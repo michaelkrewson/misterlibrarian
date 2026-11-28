@@ -64751,3 +64751,63 @@ CHAPTER_ART["ezek31"] = [dict(
     license="CC0",
     source_url="https://clevelandart.org/art/2008.56",
 )]
+
+# ======================================================================== Ezekiel 32 (both languages)
+_dict155_en('naha', old='(Ezekiel 32:18), and Micah', new='(<a href="ezekiel-32.html#v32-18">Ezekiel 32:18</a>, now on these pages), and Micah')
+_dict155_en('naha', old='(Micah 2:4; neither yet on these pages)', new='(Micah 2:4, not yet on these pages)')
+_dict155_es('naha', old='(Ezequiel 32:18), y Miqueas', new='(<a href="ezekiel-32.es.html#v32-18">Ezequiel 32:18</a>, ya en estas páginas), y Miqueas')
+_dict155_es('naha', old='(Miqueas 2:4; ninguno todavía en estas páginas)', new='(Miqueas 2:4, todavía no en estas páginas)')
+_dict155_en('qinah', add=' &#11088; <a href="ezekiel-32.html#v32-16">Ezekiel 32:16</a> (now on these pages): &lsquo;It is a dirge, and they will chant it&rsquo;, over Egypt.')
+_dict155_es('qinah', add=' &#11088; <a href="ezekiel-32.es.html#v32-16">Ezequiel 32:16</a> (ya en estas páginas): «Endecha es, y la entonarán», sobre Egipto.')
+_dict155_en('tannin', add=' &#11088; <a href="ezekiel-32.html#v32-2">Ezekiel 32:2</a> (now on these pages): Pharaoh is &lsquo;like the sea-beast in the seas&rsquo;.')
+_dict155_es('tannin', add=' &#11088; <a href="ezekiel-32.es.html#v32-2">Ezequiel 32:2</a> (ya en estas páginas): el faraón es «como la bestia marina en los mares».')
+_dict155_en('kefir', add=' &#11088; <a href="ezekiel-32.html#v32-2">Ezekiel 32:2</a> (now on these pages): &lsquo;To a young lion of the nations you were likened&rsquo;.')
+_dict155_es('kefir', add=' &#11088; <a href="ezekiel-32.es.html#v32-2">Ezequiel 32:2</a> (ya en estas páginas): «A un león joven de las naciones fuiste comparado».')
+_dict155_en('reshet', add=' &#11088; <a href="ezekiel-32.html#v32-3">Ezekiel 32:3</a> (now on these pages): &lsquo;I will spread my net over you&rsquo;.')
+_dict155_es('reshet', add=' &#11088; <a href="ezekiel-32.es.html#v32-3">Ezequiel 32:3</a> (ya en estas páginas): «Extenderé mi red sobre ti».')
+_dict155_en('gibbor', add=' &#11088; <a href="ezekiel-32.html#v32-21">Ezekiel 32:21</a> (now on these pages): &lsquo;The mighty ones among the warriors&rsquo; speak from Sheol (also verses 12 and 27).')
+_dict155_es('gibbor', add=' &#11088; <a href="ezekiel-32.es.html#v32-21">Ezequiel 32:21</a> (ya en estas páginas): «Los poderosos entre los guerreros» hablan desde el Seol (también los versículos 12 y 27).')
+_dict155_en('nasi', add=' &#11088; <a href="ezekiel-32.html#v32-29">Ezekiel 32:29</a> (now on these pages): Edom, her kings and all her princes.')
+_dict155_es('nasi', add=' &#11088; <a href="ezekiel-32.es.html#v32-29">Ezequiel 32:29</a> (ya en estas páginas): Edom, sus reyes y todos sus príncipes.')
+_dict155_en('nasikh', add=' &#11088; <a href="ezekiel-32.html#v32-30">Ezekiel 32:30</a> (now on these pages): &lsquo;The princes of the north are there&rsquo;.')
+_dict155_es('nasikh', add=' &#11088; <a href="ezekiel-32.es.html#v32-30">Ezequiel 32:30</a> (ya en estas páginas): «Allí están los príncipes del norte».')
+_dict155_en('qahal', add=' &#11088; <a href="ezekiel-32.html#v32-22">Ezekiel 32:22</a> (now on these pages): &lsquo;Assyria is there and all her assembly&rsquo; (also verses 3 and 23).')
+_dict155_es('qahal', add=' &#11088; <a href="ezekiel-32.es.html#v32-22">Ezequiel 32:22</a> (ya en estas páginas): «Allí está Asiria y toda su asamblea» (también los versículos 3 y 23).')
+_dict155_en('hamon', add=' &#11088; <a href="ezekiel-32.html#v32-32">Ezekiel 32:32</a> (now on these pages): &lsquo;Pharaoh and all his multitude&rsquo;.')
+_dict155_es('hamon', add=' &#11088; <a href="ezekiel-32.es.html#v32-32">Ezequiel 32:32</a> (ya en estas páginas): «el faraón y toda su multitud».')
+_dict155_en('arel', add=' &#11088; <a href="ezekiel-32.html#v32-19">Ezekiel 32:19</a> (now on these pages): &lsquo;Go down and be laid with the uncircumcised&rsquo;.')
+_dict155_es('arel', add=' &#11088; <a href="ezekiel-32.es.html#v32-19">Ezequiel 32:19</a> (ya en estas páginas): «Desciende y sé acostado con los incircuncisos».')
+_dict155_en('sheol', add=' &#11088; <a href="ezekiel-32.html#v32-27">Ezekiel 32:27</a> (now on these pages): warriors who &lsquo;went down to Sheol with their weapons of war&rsquo;.')
+_dict155_es('sheol', add=' &#11088; <a href="ezekiel-32.es.html#v32-27">Ezequiel 32:27</a> (ya en estas páginas): guerreros que «descendieron al Seol con sus armas de guerra».')
+_dict155_en('bor', add=' &#11088; <a href="ezekiel-32.html#v32-23">Ezekiel 32:23</a> (now on these pages): &lsquo;in the far reaches of the pit&rsquo;.')
+_dict155_es('bor', add=' &#11088; <a href="ezekiel-32.es.html#v32-23">Ezequiel 32:23</a> (ya en estas páginas): «en los rincones lejanos de la fosa».')
+_ency155_en('pharaoh', add=' &#11088; <a href="ezekiel-32.html#v32-2">Ezekiel 32:2</a> (now on these pages): a dirge is taken up over an unnamed Pharaoh, king of Egypt.')
+_enc_l4_es('pharaoh', ' &#11088; <a href="ezekiel-32.es.html#v32-2">Ezequiel 32:2</a> (ya en estas páginas): se levanta una endecha por un faraón sin nombre, rey de Egipto.')
+_ency155_en('assyria', add=' &#11088; <a href="ezekiel-32.html#v32-22">Ezekiel 32:22</a> (now on these pages): Assyria is already in the pit when Pharaoh comes down.')
+_enc_l4_es('assyria', ' &#11088; <a href="ezekiel-32.es.html#v32-22">Ezequiel 32:22</a> (ya en estas páginas): Asiria ya está en la fosa cuando el faraón desciende.')
+_ency155_en('elam', add=' &#11088; <a href="ezekiel-32.html#v32-24">Ezekiel 32:24</a> (now on these pages): Elam is there among those who put terror in the land of the living.')
+_enc_l4_es('elam', ' &#11088; <a href="ezekiel-32.es.html#v32-24">Ezequiel 32:24</a> (ya en estas páginas): Elam está allí entre los que pusieron terror en la tierra de los vivientes.')
+_ency155_en('edom', add=' &#11088; <a href="ezekiel-32.html#v32-29">Ezekiel 32:29</a> (now on these pages): Edom, her kings and princes, are named among those in the pit.')
+_enc_l4_es('edom', ' &#11088; <a href="ezekiel-32.es.html#v32-29">Ezequiel 32:29</a> (ya en estas páginas): Edom, sus reyes y príncipes, son nombrados entre los que están en la fosa.')
+_ency155_en('sidon', add=' &#11088; <a href="ezekiel-32.html#v32-30">Ezekiel 32:30</a> (now on these pages): the Sidonians are there with the princes of the north.')
+_enc_l4_es('sidon', ' &#11088; <a href="ezekiel-32.es.html#v32-30">Ezequiel 32:30</a> (ya en estas páginas): los sidonios están allí con los príncipes del norte.')
+_ency155_en('ezekiel', add=' &#11088; <a href="ezekiel-32.html">Ezekiel 32</a> (now on these pages): a dirge over Pharaoh, and those already lying in the pit.')
+_enc_l4_es('ezekiel', ' &#11088; <a href="ezekiel-32.es.html">Ezequiel 32</a> (ya en estas páginas): una endecha por el faraón, y los que ya yacen en la fosa.')
+
+CHRON_CHAPTERS["ezek32"] = dict(era="exile",
+    when="Ezekiel is told to take up a dirge over Pharaoh, and then to wail over the multitude of Egypt, which goes down among nations already in the pit.",
+    clock="The twelfth year: the first of the twelfth month, and then the fifteenth of the month.")
+
+CHAPTER_ART["ezek32"] = [dict(
+    file="cma-egyptian-statuette-lion.jpg",
+    title="Statuette of a Lion",
+    title_es="Estatuilla de un león",
+    artist="Egypt, Late Period, Dynasty 30", artist_es="Egipto, Período Tardío, dinastía XXX",
+    year="380–246 BCE", year_es="380–246 a. C.", location="Cleveland Museum of Art, 1920.2001", location_es="Museo de Arte de Cleveland, 1920.2001",
+    alt="Small limestone statuette of a lion lying on a rectangular base, its head turned to face the viewer and its tail hanging over the front.",
+    alt_es="Estatuilla de piedra caliza de un león echado sobre una base rectangular, con la cabeza vuelta hacia el espectador y la cola colgando por delante.",
+    note="An Egyptian lion, for the young lion of verse 2. The museum says it probably represents the lion god Mahes; it was not made for this chapter, and it lies at rest.",
+    note_es="Un león egipcio, para el león joven del versículo 2. El museo dice que probablemente representa al dios león Mahes; no se hizo para este capítulo, y está en reposo.",
+    license="CC0",
+    source_url="https://clevelandart.org/art/1920.2001",
+)]
