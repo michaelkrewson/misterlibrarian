@@ -63178,7 +63178,7 @@ for _a, _b, _n in [
 
 CHRON_CHAPTERS["ezek36"] = dict(era='exile',
     when='A word to the mountains of Israel: the nations that gloated over the land will bear their own shame, and the mountains will bear fruit for the people who are about to come home. The house of Israel defiled the ground by their way and were scattered, and the nations said of them that the people of Jehovah had to leave his land. Jehovah acts for his holy name, not for their sake: he will take them from the nations, sprinkle clean water on them, give them a new heart and put his spirit within them, call to the grain, and rebuild the ruined cities until the land is like the garden of Eden and the cities are full of people like a flock.',
-    clock='Undated in the chapter itself. It sits in the book among the words of restoration that follow the news that Jerusalem has been struck (Ezekiel 33:21, not yet on these pages, dated to the twelfth year of the exile), and it speaks of the land lying desolate and of the people scattered among the nations. &#9888; Nothing in the chapter fixes a day, and the order of the book is the only guide.')
+    clock='Undated in the chapter itself. It sits in the book among the words of restoration that follow the news that Jerusalem has been struck (Ezekiel 33:21, now on these pages, dated to the twelfth year of the exile), and it speaks of the land lying desolate and of the people scattered among the nations. &#9888; Nothing in the chapter fixes a day, and the order of the book is the only guide.')
 
 CHAPTER_ART["ezek36"] = [dict(
     file='dore-ezekiel-prophesying.jpg',
@@ -64812,3 +64812,51 @@ CHAPTER_ART["ezek32"] = [dict(
     source_url="https://clevelandart.org/art/1920.2001",
 )]
 _dict155_es('naha', old='se le manda «gemir por la multitud de Egipto»', new='se le manda gemir, «gime sobre la multitud de Egipto»')
+
+# ======================================================================== Ezekiel 33 (both languages)
+_dict155_en('tsofeh', old='and 33:7 (not yet on these pages).', new='and <a href="ezekiel-33.html#v33-7">33:7</a> (now on these pages).')
+_dict155_es('tsofeh', old='y 33:7 (todavía no en estas páginas).', new='y <a href="ezekiel-33.es.html#v33-7">33:7</a> (ya en estas páginas).')
+_dict155_en('shofar', add=' &#11088; <a href="ezekiel-33.html#v33-3">Ezekiel 33:3</a> (now on these pages): the watchman blows the ram&rsquo;s horn when he sees the sword (also verses 4 to 6).')
+_dict155_es('shofar', add=' &#11088; <a href="ezekiel-33.es.html#v33-3">Ezequiel 33:3</a> (ya en estas páginas): el atalaya toca el cuerno de carnero cuando ve la espada (también los versículos 4 a 6).')
+_dict155_en('nefesh', add=' &#11088; <a href="ezekiel-33.html#v33-9">Ezekiel 33:9</a> (now on these pages): &lsquo;you have delivered your own life&rsquo;.')
+_dict155_es('nefesh', add=' &#11088; <a href="ezekiel-33.es.html#v33-9">Ezequiel 33:9</a> (ya en estas páginas): «tú habrás librado tu propia vida».')
+_dict155_en('chafets', add=' &#11088; <a href="ezekiel-33.html#v33-11">Ezekiel 33:11</a> (now on these pages): &lsquo;I take no delight in the death of the wicked&rsquo;.')
+_dict155_es('chafets', add=' &#11088; <a href="ezekiel-33.es.html#v33-11">Ezequiel 33:11</a> (ya en estas páginas): «no me deleito en la muerte del malvado».')
+_dict155_en('shuv', add=' &#11088; <a href="ezekiel-33.html#v33-11">Ezekiel 33:11</a> (now on these pages): &lsquo;Turn back, turn back from your evil ways&rsquo;.')
+_dict155_es('shuv', add=' &#11088; <a href="ezekiel-33.es.html#v33-11">Ezequiel 33:11</a> (ya en estas páginas): «Vuélvanse, vuélvanse de sus malos caminos».')
+_dict155_en('pesha', add=' &#11088; <a href="ezekiel-33.html#v33-12">Ezekiel 33:12</a> (now on these pages): &lsquo;in the day of his transgression&rsquo;.')
+_dict155_es('pesha', add=' &#11088; <a href="ezekiel-33.es.html#v33-12">Ezequiel 33:12</a> (ya en estas páginas): «en el día de su rebelión».')
+_dict155_en('avel', add=' &#11088; <a href="ezekiel-33.html#v33-13">Ezekiel 33:13</a> (now on these pages): &lsquo;and he trusts in his righteousness and does injustice&rsquo;.')
+_dict155_es('avel', add=' &#11088; <a href="ezekiel-33.es.html#v33-13">Ezequiel 33:13</a> (ya en estas páginas): «y él confíe en su justicia y haga injusticia».')
+_dict155_en('morashah', add=' &#11088; <a href="ezekiel-33.html#v33-24">Ezekiel 33:24</a> (now on these pages): &lsquo;to us the land is given for a possession&rsquo;.')
+_dict155_es('morashah', add=' &#11088; <a href="ezekiel-33.es.html#v33-24">Ezequiel 33:24</a> (ya en estas páginas): «a nosotros se nos ha dado la tierra en posesión».')
+_dict155_en('gillulim', add=' &#11088; <a href="ezekiel-33.html#v33-25">Ezekiel 33:25</a> (now on these pages): &lsquo;you lift up your eyes to your idols&rsquo;.')
+_dict155_es('gillulim', add=' &#11088; <a href="ezekiel-33.es.html#v33-25">Ezequiel 33:25</a> (ya en estas páginas): «alzan sus ojos a sus ídolos».')
+_dict155_en('dever', add=' &#11088; <a href="ezekiel-33.html#v33-27">Ezekiel 33:27</a> (now on these pages): those in the strongholds and caves &lsquo;will die of pestilence&rsquo;.')
+_dict155_es('dever', add=' &#11088; <a href="ezekiel-33.es.html#v33-27">Ezequiel 33:27</a> (ya en estas páginas): los de las fortalezas y las cuevas «morirán de pestilencia».')
+_dict155_en('betsa', add=' &#11088; <a href="ezekiel-33.html#v33-31">Ezekiel 33:31</a> (now on these pages): &lsquo;while their heart goes after their unjust gain&rsquo;.')
+_dict155_es('betsa', add=' &#11088; <a href="ezekiel-33.es.html#v33-31">Ezequiel 33:31</a> (ya en estas páginas): «mientras su corazón va tras su ganancia injusta».')
+_ency155_en('abraham', add=' &#11088; <a href="ezekiel-33.html#v33-24">Ezekiel 33:24</a> (now on these pages): those in the ruins argue from him: Abraham was one and took possession of the land.')
+_enc_l4_es('abraham', ' &#11088; <a href="ezekiel-33.es.html#v33-24">Ezequiel 33:24</a> (ya en estas páginas): los de las ruinas argumentan desde él: uno era Abraham y tomó posesión de la tierra.')
+_ency155_en('jerusalem', add=' &#11088; <a href="ezekiel-33.html#v33-21">Ezekiel 33:21</a> (now on these pages): a fugitive brings word that the city has been struck down.')
+_enc_l4_es('jerusalem', ' &#11088; <a href="ezekiel-33.es.html#v33-21">Ezequiel 33:21</a> (ya en estas páginas): un fugitivo trae la noticia de que la ciudad ha sido herida.')
+_ency155_en('ezekiel', add=' &#11088; <a href="ezekiel-33.html#v33-22">Ezekiel 33:22</a> (now on these pages): his mouth is opened and he is mute no longer.')
+_enc_l4_es('ezekiel', ' &#11088; <a href="ezekiel-33.es.html#v33-22">Ezequiel 33:22</a> (ya en estas páginas): se abre su boca y ya no está mudo.')
+
+CHRON_CHAPTERS["ezek33"] = dict(era="exile",
+    when="Ezekiel is again set as a watchman; a fugitive arrives with word that Jerusalem has been struck down, and his mouth has been opened.",
+    clock="The twelfth year of the exile, tenth month, fifth day (the date the chapter gives at verse 21).")
+
+CHAPTER_ART["ezek33"] = [dict(
+    file="cma-roberts-citadel-jerusalem.jpg",
+    title="Citadel of Jerusalem, without the Walls, Tower of David",
+    title_es="Ciudadela de Jerusalén, fuera de los muros, torre de David",
+    artist="David Roberts (Scottish, 1796–1864)", artist_es="David Roberts (escocés, 1796–1864)",
+    year="1839", year_es="1839", location="Cleveland Museum of Art, 1927.96", location_es="Museo de Arte de Cleveland, 1927.96",
+    alt="Color lithograph of high stone walls and towers on a slope, with travelers on camels and on foot on the road below.",
+    alt_es="Litografía en color de altos muros y torres de piedra sobre una ladera, con viajeros en camello y a pie en el camino de abajo.",
+    note="David Roberts’s 1839 lithograph of walls and towers at Jerusalem, for the city of verse 21.",
+    note_es="Litografía de David Roberts, de 1839, de muros y torres en Jerusalén, para la ciudad del versículo 21.",
+    license="CC0",
+    source_url="https://clevelandart.org/art/1927.96",
+)]
