@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28 10:02 UTC",
+ "generated": "2026-11-28 18:45 UTC",
  "assets": [
   {
    "name": "Gold",
@@ -624,9 +624,9 @@
    "country": "🌐",
    "emoji": "₿",
    "domain": null,
-   "market_cap": 1196075366714.3066,
-   "price": 59451.62890625,
-   "change_pct": -0.68,
+   "market_cap": 1195921971269.752,
+   "price": 59443.5703125,
+   "change_pct": -0.69,
    "spark": [
     77198.2109,
     77434.75,
@@ -657,7 +657,7 @@
     60378.1992,
     60494.7109,
     59866.3711,
-    59451.6289
+    59443.5703
    ],
    "rank": 15
   },
@@ -799,7 +799,7 @@
  "constants": {
   "gold_tonnes": 216265,
   "silver_tonnes": 1750000,
-  "btc_circulating": 20118462.5,
-  "btc_block_height": 977923
+  "btc_circulating": 20118609.38,
+  "btc_block_height": 977970
  }
 }
