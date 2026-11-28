@@ -64855,8 +64855,8 @@ CHAPTER_ART["ezek33"] = [dict(
     year="1839", year_es="1839", location="Cleveland Museum of Art, 1927.96", location_es="Museo de Arte de Cleveland, 1927.96",
     alt="Color lithograph of high stone walls and towers on a slope, with travelers on camels and on foot on the road below.",
     alt_es="Litografía en color de altos muros y torres de piedra sobre una ladera, con viajeros en camello y a pie en el camino de abajo.",
-    note="The walls and towers of Jerusalem as a nineteenth-century artist drew them, for the city of verse 21. They are not the walls of Ezekiel’s day.",
-    note_es="Los muros y torres de Jerusalén tal como los dibujó un artista del siglo XIX, para la ciudad del versículo 21. No son los muros de los días de Ezequiel.",
+    note="David Roberts’s 1839 lithograph of walls and towers at Jerusalem, for the city of verse 21.",
+    note_es="Litografía de David Roberts, de 1839, de muros y torres en Jerusalén, para la ciudad del versículo 21.",
     license="CC0",
     source_url="https://clevelandart.org/art/1927.96",
 )]
