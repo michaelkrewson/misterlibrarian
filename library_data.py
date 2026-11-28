@@ -64811,3 +64811,4 @@ CHAPTER_ART["ezek32"] = [dict(
     license="CC0",
     source_url="https://clevelandart.org/art/1920.2001",
 )]
+_dict155_es('naha', old='se le manda «gemir por la multitud de Egipto»', new='se le manda gemir, «gime sobre la multitud de Egipto»')
