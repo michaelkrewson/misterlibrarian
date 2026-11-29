@@ -64890,3 +64890,51 @@ CHAPTER_ART["ezek35"] = [dict(
     license="CC0",
     source_url="https://clevelandart.org/art/1927.101",
 )]
+
+# ======================================================================== Ezekiel 38 (both languages)
+_dict155_en('nasi', add=' &#11088; <a href="ezekiel-38.html#v38-2">Ezekiel 38:2</a> (now on these pages): Gog is &lsquo;chief prince of Meshech and Tubal&rsquo;, <em>nesi rosh</em>; the ASV reads Rosh as a name.')
+_dict155_es('nasi', add=' &#11088; <a href="ezekiel-38.es.html#v38-2">Ezequiel 38:2</a> (ya en estas páginas): Gog es «príncipe principal de Mesec y Tubal», <em>nesi rosh</em>; algunas versiones leen Rosh como nombre.')
+_dict155_en('shuv', add=' &#11088; <a href="ezekiel-38.html#v38-4">Ezekiel 38:4</a> (now on these pages): &lsquo;I will turn you around&rsquo;; verse 8 has the land &lsquo;brought back&rsquo;.')
+_dict155_es('shuv', add=' &#11088; <a href="ezekiel-38.es.html#v38-4">Ezequiel 38:4</a> (ya en estas páginas): «te daré la vuelta»; el versículo 8 tiene la tierra «traída de vuelta».')
+_dict155_en('shalal', add=' &#11088; <a href="ezekiel-38.html#v38-12">Ezekiel 38:12</a> (now on these pages): &lsquo;to take spoil and to seize plunder&rsquo;.')
+_dict155_es('shalal', add=' &#11088; <a href="ezekiel-38.es.html#v38-12">Ezequiel 38:12</a> (ya en estas páginas): «para tomar despojo y arrebatar botín».')
+_dict155_en('baz', add=' &#11088; <a href="ezekiel-38.html#v38-12">Ezekiel 38:12</a> (now on these pages): &lsquo;to take spoil and to seize plunder&rsquo;.')
+_dict155_es('baz', add=' &#11088; <a href="ezekiel-38.es.html#v38-12">Ezequiel 38:12</a> (ya en estas páginas): «para tomar despojo y arrebatar botín».')
+_dict155_en('acharit-hayamim', add=' &#11088; <a href="ezekiel-38.html#v38-16">Ezekiel 38:16</a> (now on these pages): &lsquo;In the latter days it will be&rsquo;, of Gog&rsquo;s coming.')
+_dict155_es('acharit-hayamim', add=' &#11088; <a href="ezekiel-38.es.html#v38-16">Ezequiel 38:16</a> (ya en estas páginas): «En los últimos días sucederá», de la venida de Gog.')
+_dict155_en('qadash', add=' &#11088; <a href="ezekiel-38.html#v38-16">Ezekiel 38:16</a> (now on these pages): &lsquo;when I am sanctified in you before their eyes&rsquo;, to Gog.')
+_dict155_es('qadash', add=' &#11088; <a href="ezekiel-38.es.html#v38-16">Ezequiel 38:16</a> (ya en estas páginas): «cuando yo sea santificado en ti delante de sus ojos», a Gog.')
+_dict155_en('af', add=' &#11088; <a href="ezekiel-38.html#v38-18">Ezekiel 38:18</a> (now on these pages): &lsquo;my fury will come up in my anger&rsquo;.')
+_dict155_es('af', add=' &#11088; <a href="ezekiel-38.es.html#v38-18">Ezequiel 38:18</a> (ya en estas páginas): «mi furia subirá en mi ira».')
+_dict155_en('chemah-fury', add=' &#11088; <a href="ezekiel-38.html#v38-18">Ezekiel 38:18</a> (now on these pages): &lsquo;my fury will come up in my anger&rsquo;.')
+_dict155_es('chemah-fury', add=' &#11088; <a href="ezekiel-38.es.html#v38-18">Ezequiel 38:18</a> (ya en estas páginas): «mi furia subirá en mi ira».')
+_dict155_en('qinah-jealousy', add=' &#11088; <a href="ezekiel-38.html#v38-19">Ezekiel 38:19</a> (now on these pages): &lsquo;in my jealousy, in the fire of my wrath&rsquo;.')
+_dict155_es('qinah-jealousy', add=' &#11088; <a href="ezekiel-38.es.html#v38-19">Ezequiel 38:19</a> (ya en estas páginas): «en mi celo, en el fuego de mi ira».')
+_dict155_en('raash', add=' &#11088; <a href="ezekiel-38.html#v38-19">Ezekiel 38:19</a> (now on these pages): &lsquo;there will be a great shaking on the ground of Israel&rsquo;.')
+_dict155_es('raash', add=' &#11088; <a href="ezekiel-38.es.html#v38-19">Ezequiel 38:19</a> (ya en estas páginas): «habrá un gran temblor en el suelo de Israel».')
+_dict155_en('dever', add=' &#11088; <a href="ezekiel-38.html#v38-22">Ezekiel 38:22</a> (now on these pages): &lsquo;I will enter into judgment with him with pestilence and with blood&rsquo;.')
+_dict155_es('dever', add=' &#11088; <a href="ezekiel-38.es.html#v38-22">Ezequiel 38:22</a> (ya en estas páginas): «entraré en juicio con él con pestilencia y con sangre».')
+_ency155_en('cush', add=' &#11088; <a href="ezekiel-38.html#v38-5">Ezekiel 38:5</a> (now on these pages): Cush stands with Persia and Put in Gog&rsquo;s army.')
+_enc_l4_es('cush', ' &#11088; <a href="ezekiel-38.es.html#v38-5">Ezequiel 38:5</a> (ya en estas páginas): Cus está con Persia y Fut en el ejército de Gog.')
+_ency155_en('tarshish', add=' &#11088; <a href="ezekiel-38.html#v38-13">Ezekiel 38:13</a> (now on these pages): the merchants of Tarshish are among those who ask Gog whether he comes for plunder.')
+_enc_l4_es('tarshish', ' &#11088; <a href="ezekiel-38.es.html#v38-13">Ezequiel 38:13</a> (ya en estas páginas): los mercaderes de Tarsis están entre los que preguntan a Gog si viene a por botín.')
+
+CHRON_CHAPTERS["ezek38"] = dict(era="exile",
+    when="A word against Gog, of the land of Magog: he will come in the latter years against the mountains of Israel, where a gathered people dwell securely, and God will enter into judgment with him.",
+    clock="The chapter gives no date for itself. It speaks of &lsquo;the latter years&rsquo; and &lsquo;the latter days&rsquo; (verses 8 and 16) without fixing them. &#9888; This page places it with the exile because it stands in the book of a prophet among the exiles.")
+
+CHAPTER_ART["ezek38"] = [dict(
+    file="cma-persepolis-guardsman.jpg",
+    title="Fragment of a Wall Decoration from the Palace of Xerxes: &ldquo;Guardsman&rdquo; in Procession",
+    title_es="Fragmento de decoración mural del palacio de Jerjes: «guardia» en procesión",
+    artist="Iran, Achaemenid, Persepolis", artist_es="Irán, aqueménida, Persépolis",
+    year="486–465 BCE", year_es="486–465 a. C.", location="Cleveland Museum of Art, 1943.279", location_es="Museo de Arte de Cleveland, 1943.279",
+    alt="Gray stone relief of a bearded man in profile, with tightly curled hair and beard and a tall fluted headdress.",
+    alt_es="Relieve de piedra gris de un hombre barbado de perfil, con el cabello y la barba en rizos apretados y un tocado alto acanalado.",
+    note="A Persian guard carved in stone; Persia is the first people named with Gog&rsquo;s army (verse 5). The carving is later than Ezekiel and does not show the army of this chapter.",
+    note_es="Un guardia persa tallado en piedra; Persia es el primer pueblo nombrado con el ejército de Gog (versículo 5). La talla es posterior a Ezequiel y no representa el ejército de este capítulo.",
+    license="CC0",
+    source_url="https://clevelandart.org/art/1943.279",
+)]
+_dict155_en('qahal', add=' &#11088; <a href="ezekiel-38.html#v38-7">Ezekiel 38:7</a> (now on these pages): &lsquo;all your assembly that is assembled to you&rsquo;, to Gog.')
+_dict155_es('qahal', add=' &#11088; <a href="ezekiel-38.es.html#v38-7">Ezequiel 38:7</a> (ya en estas páginas): «toda tu asamblea que se ha reunido junto a ti», a Gog.')
