@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29 08:30 UTC",
+ "generated": "2026-11-29 17:34 UTC",
  "assets": [
   {
    "name": "Gold",
@@ -52,9 +52,9 @@
    "country": "🇸🇦",
    "emoji": null,
    "domain": "aramco.com",
-   "market_cap": 6386355267719.65,
-   "price": 26.399999618530273,
-   "change_pct": 0.15,
+   "market_cap": 6405707841263.58,
+   "price": 26.479999542236328,
+   "change_pct": 0.46,
    "spark": [
     25.4726,
     25.4726,
@@ -85,7 +85,7 @@
     26.3,
     26.26,
     26.38,
-    26.4
+    26.48
    ],
    "rank": 2
   },
@@ -624,9 +624,9 @@
    "country": "🌐",
    "emoji": "₿",
    "domain": null,
-   "market_cap": 1183034116654.004,
-   "price": 58802.328125,
-   "change_pct": -0.87,
+   "market_cap": 1204185661887.1929,
+   "price": 59853.12890625,
+   "change_pct": 0.91,
    "spark": [
     77434.75,
     78248.4531,
@@ -657,7 +657,7 @@
     60494.7109,
     59866.3711,
     59321.4219,
-    58802.3281
+    59853.8086
    ],
    "rank": 15
   },
@@ -799,7 +799,7 @@
  "constants": {
   "gold_tonnes": 216265,
   "silver_tonnes": 1750000,
-  "btc_circulating": 20118831.25,
-  "btc_block_height": 978041
+  "btc_circulating": 20119009.38,
+  "btc_block_height": 978098
  }
 }
