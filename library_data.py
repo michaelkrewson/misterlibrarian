@@ -64936,3 +64936,5 @@ CHAPTER_ART["ezek38"] = [dict(
     license="CC0",
     source_url="https://clevelandart.org/art/1943.279",
 )]
+_dict155_en('qahal', add=' &#11088; <a href="ezekiel-38.html#v38-7">Ezekiel 38:7</a> (now on these pages): &lsquo;all your assembly that is assembled to you&rsquo;, to Gog.')
+_dict155_es('qahal', add=' &#11088; <a href="ezekiel-38.es.html#v38-7">Ezequiel 38:7</a> (ya en estas páginas): «toda tu asamblea que se ha reunido junto a ti», a Gog.')
