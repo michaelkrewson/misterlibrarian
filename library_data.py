@@ -64860,3 +64860,33 @@ CHAPTER_ART["ezek33"] = [dict(
     license="CC0",
     source_url="https://clevelandart.org/art/1927.96",
 )]
+
+# ======================================================================== Ezekiel 35 (both languages)
+_dict155_en('olam', add=' &#11088; <a href="ezekiel-35.html#v35-5">Ezekiel 35:5</a> (now on these pages): &lsquo;you have had an ancient enmity&rsquo;, of Mount Seir; the same word is &lsquo;everlasting&rsquo; at verse 9.')
+_dict155_es('olam', add=' &#11088; <a href="ezekiel-35.es.html#v35-5">Ezequiel 35:5</a> (ya en estas páginas): «has tenido una enemistad antigua», del monte Seír; la misma palabra es «perpetuas» en el versículo 9.')
+_dict155_en('ketiv-qere', add=' &#11088; <a href="ezekiel-35.html#v35-9">Ezekiel 35:9</a> (now on these pages): written &lsquo;will not be inhabited&rsquo;, read &lsquo;will not return&rsquo;; these pages follow the reading.')
+_dict155_es('ketiv-qere', add=' &#11088; <a href="ezekiel-35.es.html#v35-9">Ezequiel 35:9</a> (ya en estas páginas): escrito «no serán habitadas», leído «no volverán»; estas páginas siguen la lectura.')
+_dict155_en('qinah-jealousy', add=' &#11088; <a href="ezekiel-35.html#v35-11">Ezekiel 35:11</a> (now on these pages): &lsquo;your jealousy with which you acted out of your hatred of them&rsquo;.')
+_dict155_es('qinah-jealousy', add=' &#11088; <a href="ezekiel-35.es.html#v35-11">Ezequiel 35:11</a> (ya en estas páginas): «tu celo con que actuaste por tu odio contra ellos».')
+_dict155_en('nachalah', add=' &#11088; <a href="ezekiel-35.html#v35-15">Ezekiel 35:15</a> (now on these pages): &lsquo;you rejoiced over the inheritance of the house of Israel&rsquo;.')
+_dict155_es('nachalah', add=' &#11088; <a href="ezekiel-35.es.html#v35-15">Ezequiel 35:15</a> (ya en estas páginas): «te alegraste por la herencia de la casa de Israel».')
+_ency155_en('edom', add=' &#11088; <a href="ezekiel-35.html#v35-3">Ezekiel 35</a> (now on these pages): a word against Mount Seir and all Edom, for an ancient enmity.')
+_enc_l4_es('edom', ' &#11088; <a href="ezekiel-35.es.html#v35-3">Ezequiel 35</a> (ya en estas páginas): una palabra contra el monte Seír y toda Edom, por una enemistad antigua.')
+
+CHRON_CHAPTERS["ezek35"] = dict(era="exile",
+    when="A word against Mount Seir and all Edom: for an ancient enmity, for handing over the sons of Israel to the sword in their calamity, and for claiming the two lands.",
+    clock="Undated in the chapter itself. It speaks of the inheritance of the house of Israel as desolate (verse 15), and stands in the book after the news that Jerusalem has been struck down (Ezekiel 33:21, now on these pages). &#9888; Nothing in the chapter fixes a day.")
+
+CHAPTER_ART["ezek35"] = [dict(
+    file="cma-roberts-mount-seir.jpg",
+    title="Mount Seir Wady el Chor",
+    title_es="El monte Seír, uadi el Chor",
+    artist="David Roberts (Scottish, 1796–1864)", artist_es="David Roberts (escocés, 1796–1864)",
+    year="1839", year_es="1839", location="Cleveland Museum of Art, 1927.101", location_es="Museo de Arte de Cleveland, 1927.101",
+    alt="Color lithograph of groups of robed men beside tents on a sandy plain, with camels and a long range of mountains beyond under a pale sky.",
+    alt_es="Litografía en color de grupos de hombres con mantos junto a tiendas en una llanura arenosa, con camellos y una larga cadena de montañas al fondo bajo un cielo pálido.",
+    note="Mount Seir as a nineteenth-century traveler drew it; the lettering on the print reads &lsquo;Mount Seir, Wady el Ghor, March 4th 1839&rsquo;. It shows the country long after Ezekiel, not the events of the chapter.",
+    note_es="El monte Seír tal como lo dibujó un viajero del siglo XIX; la leyenda de la lámina dice en inglés «Mount Seir, Wady el Ghor, March 4th 1839». Muestra la región mucho después de Ezequiel, no los hechos del capítulo.",
+    license="CC0",
+    source_url="https://clevelandart.org/art/1927.101",
+)]
