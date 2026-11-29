@@ -64885,8 +64885,8 @@ CHAPTER_ART["ezek35"] = [dict(
     year="1839", year_es="1839", location="Cleveland Museum of Art, 1927.101", location_es="Museo de Arte de Cleveland, 1927.101",
     alt="Color lithograph of groups of robed men beside tents on a sandy plain, with camels and a long range of mountains beyond under a pale sky.",
     alt_es="Litografía en color de grupos de hombres con mantos junto a tiendas en una llanura arenosa, con camellos y una larga cadena de montañas al fondo bajo un cielo pálido.",
-    note="Mount Seir as a nineteenth-century traveler drew it; the lettering on the print reads &lsquo;Mount Seir, Wady el Ghor, March 4th 1839&rsquo;. It shows the country long after Ezekiel, not the events of the chapter.",
-    note_es="El monte Seír tal como lo dibujó un viajero del siglo XIX; la leyenda de la lámina dice en inglés «Mount Seir, Wady el Ghor, March 4th 1839». Muestra la región mucho después de Ezequiel, no los hechos del capítulo.",
+    note="Mount Seir as a nineteenth-century traveler drew it; the lettering on the print reads &lsquo;Mount Seir, Wady el Ghor. March 4th 1839&rsquo; (the museum&rsquo;s title spells it &lsquo;Chor&rsquo;). It shows the country long after Ezekiel, not the events of the chapter.",
+    note_es="El monte Seír tal como lo dibujó un viajero del siglo XIX; la leyenda de la lámina dice en inglés «Mount Seir, Wady el Ghor. March 4th 1839» (el título del museo escribe «Chor»). Muestra la región mucho después de Ezequiel, no los hechos del capítulo.",
     license="CC0",
     source_url="https://clevelandart.org/art/1927.101",
 )]
