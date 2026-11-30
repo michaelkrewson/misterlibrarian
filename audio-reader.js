@@ -116,6 +116,73 @@
 
   // ---- Pre-generated MP3 path -----------------------------------------------
 
+  // Playback speed for a recording, remembered across chapters. Its own key:
+  // the browser-speech slider ("mtlib_rate") is on a different scale. The
+  // browser keeps the voice at its own pitch when the speed changes.
+  var SPEEDS = [0.8, 0.9, 1, 1.1, 1.25, 1.5];
+  var SPEED_KEY = "mtlib_mp3_rate";
+
+  function savedSpeed() {
+    try {
+      var r = parseFloat(localStorage.getItem(SPEED_KEY));
+      return SPEEDS.indexOf(r) >= 0 ? r : 1;
+    } catch (e) { return 1; }
+  }
+
+  function addSpeedButtons(bar, audio) {
+    var row = document.createElement("div");
+    row.className = "audio-row audio-speeds";
+    row.setAttribute("role", "group");
+    row.setAttribute("aria-label", T.speedAria);
+    row.style.cssText = "margin-top:10px;gap:6px";
+    var lab = document.createElement("span");
+    lab.className = "audio-lab";
+    lab.textContent = T.speed;
+    lab.style.flexBasis = "100%";
+    row.appendChild(lab);
+
+    var buttons = SPEEDS.map(function (r) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "audio-btn";
+      b.textContent = r + "\u00d7";
+      // Equal shares of one line, so all six fit on a narrow phone.
+      b.style.cssText = "flex:1 1 0;min-width:0;max-width:72px;padding-left:0;padding-right:0";
+      b.addEventListener("click", function () { apply(r); });
+      row.appendChild(b);
+      return b;
+    });
+
+    function mark(rate) {
+      buttons.forEach(function (b, i) {
+        var on = SPEEDS[i] === rate;
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+        b.style.borderColor = on ? "var(--gold)" : "";
+        b.style.color = on ? "var(--gold)" : "";
+      });
+    }
+
+    function apply(r) {
+      // defaultPlaybackRate too: loading a source resets playbackRate to it.
+      audio.defaultPlaybackRate = r;
+      audio.playbackRate = r;
+      mark(r);
+      try { localStorage.setItem(SPEED_KEY, String(r)); } catch (e) { /* private mode */ }
+    }
+
+    // A speed picked from the browser's own player menu moves the highlight too.
+    audio.addEventListener("ratechange", function () {
+      mark(audio.playbackRate);
+      if (SPEEDS.indexOf(audio.playbackRate) >= 0) {
+        try { localStorage.setItem(SPEED_KEY, String(audio.playbackRate)); } catch (e) {}
+      }
+    });
+
+    apply(savedSpeed());
+    bar.appendChild(row);
+    return row;
+  }
+
   function mountMp3(bar, src, onFail) {
     var note = document.createElement("div");
     note.className = "audio-hint";
@@ -127,6 +194,7 @@
     audio.src = src;
     bar.appendChild(note);
     bar.appendChild(audio);
+    addSpeedButtons(bar, audio);
     audio.addEventListener("error", function () {
       // File missing or undecodable — fall back to browser speech.
       bar.innerHTML = "";
