@@ -4053,7 +4053,7 @@ DICTIONARY = [
     ("chasam", "chasam", "חָסַם", "chasam",
      "TO MUZZLE — to stop a mouth; and, once, to block a road. <span data-heb=\"חסם|חסמת\">The verb stands in "
      "<strong>two verses</strong> of the Hebrew Bible</span>: <a href=\"deuteronomy-25.html#v25-4\">Deuteronomy "
-     "25:4</a>, <em>you shall not muzzle an ox while it threshes</em>, and Ezekiel 39:11 (not yet on these "
+     "25:4</a>, <em>you shall not muzzle an ox while it threshes</em>, and <a href=\"ezekiel-39.html#v39-11\">Ezekiel 39:11</a> (now on these "
      "pages), where a valley of graves <em>blocks</em> the passers-by. The threshing is <em>dush</em>: the animal "
      "drags a sledge over cut grain on the floor — the sledges of iron of <a href=\"amos-1.html#v3\">Amos 1:3</a> "
      "(already on these pages), Micah 4:13's <em>arise and thresh, daughter of Zion</em>, Hosea 10:11's <em>heifer "
@@ -31113,7 +31113,7 @@ DICTIONARY_ES["qalah"] = ("qalah / niqlah",
 DICTIONARY_ES["chasam"] = ("chasam",
     "PONER BOZAL —tapar una boca; y, una vez, obstruir un camino. <span data-heb=\"חסם|חסמת\">El verbo está en "
     "<strong>dos versículos</strong> de la Biblia hebrea</span>: <a href=\"deuteronomy-25.es.html#v25-4\">"
-    "Deuteronomio 25:4</a>, <em>no pondrás bozal al buey mientras trilla</em>, y Ezequiel 39:11 (todavía no en "
+    "Deuteronomio 25:4</a>, <em>no pondrás bozal al buey mientras trilla</em>, y <a href=\"ezekiel-39.es.html#v39-11\">Ezequiel 39:11</a> (ya en "
     "estas páginas), donde un valle de tumbas <em>obstruye</em> a los que pasan. La trilla es <em>dush</em>: el "
     "animal arrastra un trillo sobre el grano cortado en la era —los trillos de hierro de <a "
     "href=\"amos-1.es.html#v3\">Amós 1:3</a> (ya en estas páginas), el <em>levántate y trilla, hija de Sion</em> "
@@ -64938,3 +64938,43 @@ CHAPTER_ART["ezek38"] = [dict(
 )]
 _dict155_en('qahal', add=' &#11088; <a href="ezekiel-38.html#v38-7">Ezekiel 38:7</a> (now on these pages): &lsquo;all your assembly that is assembled to you&rsquo;, to Gog.')
 _dict155_es('qahal', add=' &#11088; <a href="ezekiel-38.es.html#v38-7">Ezequiel 38:7</a> (ya en estas páginas): «toda tu asamblea que se ha reunido junto a ti», a Gog.')
+
+# ======================================================================== Ezekiel 39 (both languages)
+_dict155_en('nasi', add=' &#11088; <a href="ezekiel-39.html#v39-1">Ezekiel 39:1</a> (now on these pages): Gog again as &lsquo;chief prince of Meshech and Tubal&rsquo;.')
+_dict155_es('nasi', add=' &#11088; <a href="ezekiel-39.es.html#v39-1">Ezequiel 39:1</a> (ya en estas páginas): Gog otra vez como «príncipe principal de Mesec y Tubal».')
+_dict155_en('shalal', add=' &#11088; <a href="ezekiel-39.html#v39-10">Ezekiel 39:10</a> (now on these pages): &lsquo;they will spoil those who spoiled them&rsquo;.')
+_dict155_es('shalal', add=' &#11088; <a href="ezekiel-39.es.html#v39-10">Ezequiel 39:10</a> (ya en estas páginas): «despojarán a quienes los despojaron».')
+_dict155_en('baz', add=' &#11088; <a href="ezekiel-39.html#v39-10">Ezekiel 39:10</a> (now on these pages): &lsquo;and plunder those who plundered them&rsquo;.')
+_dict155_es('baz', add=' &#11088; <a href="ezekiel-39.es.html#v39-10">Ezequiel 39:10</a> (ya en estas páginas): «y saquearán a quienes los saquearon».')
+_dict155_en('hamon', add=' &#11088; <a href="ezekiel-39.html#v39-11">Ezekiel 39:11</a> (now on these pages): &lsquo;the Valley of Hamon-gog&rsquo;, the multitude of Gog.')
+_dict155_es('hamon', add=' &#11088; <a href="ezekiel-39.es.html#v39-11">Ezequiel 39:11</a> (ya en estas páginas): «el Valle de Hamón-gog», la multitud de Gog.')
+_dict155_en('tamid', add=' &#11088; <a href="ezekiel-39.html#v39-14">Ezekiel 39:14</a> (now on these pages): &lsquo;men for continual duty&rsquo;, <em>anshei tamid</em>.')
+_dict155_es('tamid', add=' &#11088; <a href="ezekiel-39.es.html#v39-14">Ezequiel 39:14</a> (ya en estas páginas): «hombres de servicio continuo», <em>anshei tamid</em>.')
+_dict155_en('zevach', add=' &#11088; <a href="ezekiel-39.html#v39-17">Ezekiel 39:17</a> (now on these pages): &lsquo;a great sacrifice on the mountains of Israel&rsquo;, to which birds and beasts are called.')
+_dict155_es('zevach', add=' &#11088; <a href="ezekiel-39.es.html#v39-17">Ezequiel 39:17</a> (ya en estas páginas): «un gran sacrificio sobre los montes de Israel», al que se llama a aves y fieras.')
+_dict155_en('maal', add=' &#11088; <a href="ezekiel-39.html#v39-23">Ezekiel 39:23</a> (now on these pages): &lsquo;they committed trespass against me&rsquo;.')
+_dict155_es('maal', add=' &#11088; <a href="ezekiel-39.es.html#v39-23">Ezequiel 39:23</a> (ya en estas páginas): «cometieron transgresión contra mí».')
+_dict155_en('pesha', add=' &#11088; <a href="ezekiel-39.html#v39-24">Ezekiel 39:24</a> (now on these pages): &lsquo;according to their transgressions I dealt with them&rsquo;.')
+_dict155_es('pesha', add=' &#11088; <a href="ezekiel-39.es.html#v39-24">Ezequiel 39:24</a> (ya en estas páginas): «conforme a sus rebeliones hice con ellos».')
+_dict155_en('shevut', add=' &#11088; <a href="ezekiel-39.html#v39-25">Ezekiel 39:25</a> (now on these pages): &lsquo;Now I will bring back the captivity of Jacob&rsquo;.')
+_dict155_es('shevut', add=' &#11088; <a href="ezekiel-39.es.html#v39-25">Ezequiel 39:25</a> (ya en estas páginas): «Ahora haré volver el cautiverio de Jacob».')
+_ency155_en('bashan', add=' &#11088; <a href="ezekiel-39.html#v39-18">Ezekiel 39:18</a> (now on these pages): &lsquo;fattened beasts of Bashan, all of them&rsquo;, at the sacrifice on the mountains of Israel.')
+_enc_l4_es('bashan', ' &#11088; <a href="ezekiel-39.es.html#v39-18">Ezequiel 39:18</a> (ya en estas páginas): «animales cebados de Basán, todos ellos», en el sacrificio sobre los montes de Israel.')
+
+CHRON_CHAPTERS["ezek39"] = dict(era="exile",
+    when="The rest of the word against Gog: he falls on the mountains of Israel, is buried in a valley there, and the chapter turns to the house of Israel, whose captivity will be brought back.",
+    clock="The chapter gives no date for itself. &#9888; This page places it with the exile because it stands in the book of a prophet among the exiles.")
+
+CHAPTER_ART["ezek39"] = [dict(
+    file="cma-audubon-peregrine-falcons.jpg",
+    title="Peregrine Falcons (Duck Hawks)",
+    title_es="Halcones peregrinos (halcones pateros)",
+    artist="John James Audubon", artist_es="John James Audubon",
+    year="c. 1827", year_es="c. 1827", location="Cleveland Museum of Art, 1964.351", location_es="Museo de Arte de Cleveland, 1964.351",
+    alt="Oil painting of two falcons with spread wings standing over dead ducks on a bare hillside, with distant mountains and a cloudy sky.",
+    alt_es="Óleo de dos halcones con las alas abiertas sobre unos patos muertos en una ladera pelada, con montañas lejanas y cielo nublado.",
+    note="Birds of prey on their kill: verse 4 gives Gog to the birds of prey, and verse 17 calls every bird to eat. Audubon painted American falcons and ducks, not this chapter&rsquo;s scene.",
+    note_es="Aves de rapiña sobre su presa: el versículo 4 entrega a Gog a las aves de rapiña, y el 17 llama a toda ave a comer. Audubon pintó halcones y patos de América, no la escena de este capítulo.",
+    license="CC0",
+    source_url="https://clevelandart.org/art/1964.351",
+)]
