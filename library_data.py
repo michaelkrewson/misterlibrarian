@@ -64956,13 +64956,13 @@ _dict155_en('maal', add=' &#11088; <a href="ezekiel-39.html#v39-23">Ezekiel 39:2
 _dict155_es('maal', add=' &#11088; <a href="ezekiel-39.es.html#v39-23">Ezequiel 39:23</a> (ya en estas páginas): «cometieron transgresión contra mí».')
 _dict155_en('pesha', add=' &#11088; <a href="ezekiel-39.html#v39-24">Ezekiel 39:24</a> (now on these pages): &lsquo;according to their transgressions I dealt with them&rsquo;.')
 _dict155_es('pesha', add=' &#11088; <a href="ezekiel-39.es.html#v39-24">Ezequiel 39:24</a> (ya en estas páginas): «conforme a sus rebeliones hice con ellos».')
-_dict155_en('shevut', add=' &#11088; <a href="ezekiel-39.html#v39-25">Ezekiel 39:25</a> (now on these pages): &lsquo;Now I will turn the captivity of Jacob&rsquo;.')
+_dict155_en('shevut', add=' &#11088; <a href="ezekiel-39.html#v39-25">Ezekiel 39:25</a> (now on these pages): &lsquo;Now I will bring back the captivity of Jacob&rsquo;.')
 _dict155_es('shevut', add=' &#11088; <a href="ezekiel-39.es.html#v39-25">Ezequiel 39:25</a> (ya en estas páginas): «Ahora haré volver el cautiverio de Jacob».')
 _ency155_en('bashan', add=' &#11088; <a href="ezekiel-39.html#v39-18">Ezekiel 39:18</a> (now on these pages): &lsquo;fattened beasts of Bashan, all of them&rsquo;, at the sacrifice on the mountains of Israel.')
 _enc_l4_es('bashan', ' &#11088; <a href="ezekiel-39.es.html#v39-18">Ezequiel 39:18</a> (ya en estas páginas): «animales cebados de Basán, todos ellos», en el sacrificio sobre los montes de Israel.')
 
 CHRON_CHAPTERS["ezek39"] = dict(era="exile",
-    when="The rest of the word against Gog: he falls on the mountains of Israel, is buried in a valley there, and the chapter turns to the house of Israel, whose captivity will be turned.",
+    when="The rest of the word against Gog: he falls on the mountains of Israel, is buried in a valley there, and the chapter turns to the house of Israel, whose captivity will be brought back.",
     clock="The chapter gives no date for itself. &#9888; This page places it with the exile because it stands in the book of a prophet among the exiles.")
 
 CHAPTER_ART["ezek39"] = [dict(
