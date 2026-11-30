@@ -5315,6 +5315,12 @@ def build_index(chapters, ref):
   </div>
 </section>
 
+<h2>All 66 Books</h2>
+<p class="lede">Every book of the Bible, and how far the translation has reached in each. A book in
+gold has been started — open it for its chapters and the commentary on each one.</p>
+{_all_books_panel()}
+<p class="muted" style="margin:10px 0 0"><a href="toc.html">\U0001F4DC Full Table of Contents, with progress →</a></p>
+
 <div class="panel votd" id="votd">
   <div class="votd-label">Verse of the Day · from this translation</div>
   <div class="votd-q" id="votdText">—</div>
@@ -5353,12 +5359,6 @@ as the translation itself.</p>
   <div class="card-d">{len(CHAPTERS):,} of {TOTAL_BIBLE_CHAPTERS:,} chapters translated, book by book, in the full Table of Contents.</div></a>
 </div>
 <p class="muted" style="margin:10px 0 0"><a href="library.html">\U0001F4DA Enter the library →</a></p>
-
-<h2>All 66 Books</h2>
-<p class="lede">Every book of the Bible, and how far the translation has reached in each. A book in
-gold has been started — open it for its chapters and the commentary on each one.</p>
-{_all_books_panel()}
-<p class="muted" style="margin:10px 0 0"><a href="toc.html">\U0001F4DC Full Table of Contents, with progress →</a></p>
 
 <script>
 var MTLIB_VOTD = {votd_json};
