@@ -64978,3 +64978,45 @@ CHAPTER_ART["ezek39"] = [dict(
     license="CC0",
     source_url="https://clevelandart.org/art/1964.351",
 )]
+
+# ======================================================================== Ezekiel 40 (both languages)
+for _i, _t in enumerate(DICTIONARY):
+    if _t[0] == 'ritspah':
+        _old = 'Ezekiel 40:17, not yet on these pages'
+        assert _t[4].count(_old) == 1
+        DICTIONARY[_i] = _t[:4] + (_t[4].replace(_old, '<a href="ezekiel-40.html#v40-17">Ezekiel 40:17</a>, now on these pages'),) + _t[5:]
+_d = DICTIONARY_ES['ritspah']
+assert _d[1].count('Ezequiel 40:17, todavía no en estas páginas') == 1
+DICTIONARY_ES['ritspah'] = (_d[0], _d[1].replace('Ezequiel 40:17, todavía no en estas páginas', '<a href="ezekiel-40.es.html#v40-17">Ezequiel 40:17</a>, ya en estas páginas'))
+_dict155_en('nechoshet', add=' &#11088; <a href="ezekiel-40.html#v40-3">Ezekiel 40:3</a> (now on these pages): a man &lsquo;whose appearance was like the appearance of bronze&rsquo;.')
+_dict155_es('nechoshet', add=' &#11088; <a href="ezekiel-40.es.html#v40-3">Ezequiel 40:3</a> (ya en estas páginas): un hombre «cuya apariencia era como la apariencia del bronce».')
+_dict155_en('qaneh', add=' &#11088; <a href="ezekiel-40.html#v40-5">Ezekiel 40:5</a> (now on these pages): the measuring reed, six cubits, each a cubit and a handbreadth.')
+_dict155_es('qaneh', add=' &#11088; <a href="ezekiel-40.es.html#v40-5">Ezequiel 40:5</a> (ya en estas páginas): la caña de medir, de seis codos, cada uno de un codo y un palmo.')
+_dict155_en('olah', add=' &#11088; <a href="ezekiel-40.html#v40-39">Ezekiel 40:39</a> (now on these pages): tables on which to slaughter the burnt-offering.')
+_dict155_es('olah', add=' &#11088; <a href="ezekiel-40.es.html#v40-39">Ezequiel 40:39</a> (ya en estas páginas): mesas para degollar el holocausto.')
+_dict155_en('gazit', add=' &#11088; <a href="ezekiel-40.html#v40-42">Ezekiel 40:42</a> (now on these pages): four tables of hewn stone for the burnt-offering.')
+_dict155_es('gazit', add=' &#11088; <a href="ezekiel-40.es.html#v40-42">Ezequiel 40:42</a> (ya en estas páginas): cuatro mesas de piedra labrada para el holocausto.')
+_dict155_en('qorban', add=' &#11088; <a href="ezekiel-40.html#v40-43">Ezekiel 40:43</a> (now on these pages): &lsquo;on the tables was the flesh of the offering&rsquo;.')
+_dict155_es('qorban', add=' &#11088; <a href="ezekiel-40.es.html#v40-43">Ezequiel 40:43</a> (ya en estas páginas): «sobre las mesas estaba la carne de la ofrenda».')
+_dict155_en('mishmeret', add=' &#11088; <a href="ezekiel-40.html#v40-45">Ezekiel 40:45</a> (now on these pages): priests who &lsquo;keep the charge of the house&rsquo;, and in verse 46 &lsquo;of the altar&rsquo;.')
+_dict155_es('mishmeret', add=' &#11088; <a href="ezekiel-40.es.html#v40-45">Ezequiel 40:45</a> (ya en estas páginas): sacerdotes que «guardan el encargo de la casa», y en el versículo 46 «del altar».')
+_ency155_en('zadok', add=' &#11088; <a href="ezekiel-40.html#v40-46">Ezekiel 40:46</a> (now on these pages): &lsquo;the sons of Zadok&rsquo;, who from among the sons of Levi come near to Jehovah.')
+_enc_l4_es('zadok', ' &#11088; <a href="ezekiel-40.es.html#v40-46">Ezequiel 40:46</a> (ya en estas páginas): «los hijos de Sadoc», los que de entre los hijos de Leví se acercan a Jehová.')
+
+CHRON_CHAPTERS["ezek40"] = dict(era="exile",
+    when="In the twenty-fifth year of the exile the prophet is taken in visions to a very high mountain in the land of Israel, where a man with a measuring reed measures the gates and courts of a temple.",
+    clock="The twenty-fifth year of the exile, the head of the year, the tenth of the month (the date the chapter gives at verse 1), often reckoned as 573 BCE.")
+
+CHAPTER_ART["ezek40"] = [dict(
+    file="cma-duvet-angel-new-jerusalem.jpg",
+    title="The Apocalypse: The Angel Shows Saint John the New Jerusalem",
+    title_es="El Apocalipsis: el ángel muestra a san Juan la Nueva Jerusalén",
+    artist="Jean Duvet", artist_es="Jean Duvet",
+    year="1546–56", year_es="1546–56", location="Cleveland Museum of Art, 1953.213.28", location_es="Museo de Arte de Cleveland, 1953.213.28",
+    alt="Engraving with an arched top: a winged figure holding a long rod takes a seated man by the arm; above them rises a crowded city of columns and domes.",
+    alt_es="Grabado de remate en arco: una figura alada con una vara larga toma del brazo a un hombre sentado; arriba se alza una ciudad apretada de columnas y cúpulas.",
+    note="A guide with a long rod and a city shown to a seer: Duvet engraved Revelation 21, which takes up this chapter&rsquo;s opening (verses 2 and 3). It is John&rsquo;s city, not Ezekiel&rsquo;s gates and courts.",
+    note_es="Un guía con una vara larga y una ciudad mostrada a un vidente: Duvet grabó Apocalipsis 21, que retoma el comienzo de este capítulo (versículos 2 y 3). Es la ciudad de Juan, no las puertas y atrios de Ezequiel.",
+    license="CC0",
+    source_url="https://clevelandart.org/art/1953.213.28",
+)]
