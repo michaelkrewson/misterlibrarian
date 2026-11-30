@@ -5280,12 +5280,6 @@ def votd_entries(chapters):
 
 
 def build_index(chapters, ref):
-    # "Newest" = most-recently-published = the LAST panel in the source file
-    # (PUBLISH_ORDER), NOT CHAPTERS[-1]: CHAPTERS is in canonical order, so its tail is
-    # the canonically-last chapter (currently Exodus), not the one shipped most recently.
-    _by_slug = {slug: (slug, book, num, teaser) for slug, book, num, teaser in CHAPTERS}
-    pub = [_by_slug[s] for s in PUBLISH_ORDER if s in _by_slug] or list(CHAPTERS)
-    latest = pub[-1]
     votd_json = json.dumps(votd_entries(chapters), ensure_ascii=False).replace("</", "<\\/")
     body = f"""<figure class="fronthero">
     <img src="img/great-isaiah-scroll.jpg" width="1040" height="639" loading="eager"
@@ -5300,25 +5294,19 @@ def build_index(chapters, ref):
     </figcaption>
   </figure>
 <section class="hero">
-  <h1>A new translation of the Bible,<br/>made one chapter at a time.</h1>
+  <h1 style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap">A new translation of the Bible, made one chapter at a time.</h1>
   <div class="hero-copy">
   <p>Modern English, straight from the Hebrew and the Greek, with the original text beside every verse and
   <strong>translator's notes</strong> weighing each choice against seven landmark versions.</p>
   <div class="hero-cta">
     <a class="btn" href="genesis-1.html">Start at Genesis 1</a>
-    <a class="btn btn-2" href="{chapter_filename(latest[1], latest[2])}">Newest: {latest[1]} {latest[2]}</a>
   </div>
-  <p class="hero-more">No verse is smoothed over and no difficulty hidden: where the Hebrew puns, the
-  translation puns or the notes admit it can't; where the manuscripts disagree, the notes say so. The seven
-  versions are the NIV, the KJV, the Douay-Rheims, The Living Bible, the 1599 Geneva, the ASV and the New
-  World Translation. <a href="about.html">More on the method →</a></p>
   </div>
 </section>
 
-<h2>All 66 Books</h2>
-<p class="lede">Every book of the Bible, and how far the translation has reached in each. A book in
-gold has been started — open it for its chapters and the commentary on each one.</p>
+<div style="margin-top:22px">
 {_all_books_panel()}
+</div>
 <p class="muted" style="margin:10px 0 0"><a href="toc.html">\U0001F4DC Full Table of Contents, with progress →</a></p>
 
 <div class="panel votd" id="votd">
@@ -5359,6 +5347,11 @@ as the translation itself.</p>
   <div class="card-d">{len(CHAPTERS):,} of {TOTAL_BIBLE_CHAPTERS:,} chapters translated, book by book, in the full Table of Contents.</div></a>
 </div>
 <p class="muted" style="margin:10px 0 0"><a href="library.html">\U0001F4DA Enter the library →</a></p>
+
+<p class="muted" style="margin:28px 0 0;font-size:13px;line-height:1.75">No verse is smoothed over and no difficulty hidden: where the Hebrew puns, the
+  translation puns or the notes admit it can't; where the manuscripts disagree, the notes say so. The seven
+  versions are the NIV, the KJV, the Douay-Rheims, The Living Bible, the 1599 Geneva, the ASV and the New
+  World Translation. <a href="about.html">More on the method →</a></p>
 
 <script>
 var MTLIB_VOTD = {votd_json};
