@@ -65319,3 +65319,62 @@ CHAPTER_ART["ezek45"] = [dict(
     license="CC0",
     source_url="https://www.metmuseum.org/art/collection/search/324633",
 )]
+
+# ======================================================================== Ezekiel 46 (both languages)
+assert 'shabbat-noun' in DICTIONARY_ES
+_dict155_en('shabbat-noun', add=' &#11088; <a href="ezekiel-46.html#v46-1">Ezekiel 46:1</a> (now on these pages): the inner east gate is opened &lsquo;on the Sabbath day&rsquo;.')
+_dict155_es('shabbat-noun', add=' &#11088; <a href="ezekiel-46.es.html#v46-1">Ezequiel 46:1</a> (ya en estas páginas): la puerta oriental interior se abre «el día de sábado».')
+assert 'chodesh' in DICTIONARY_ES
+_dict155_en('chodesh', add=' &#11088; <a href="ezekiel-46.html#v46-1">Ezekiel 46:1</a> (now on these pages): and &lsquo;on the day of the new moon&rsquo; as well.')
+_dict155_es('chodesh', add=' &#11088; <a href="ezekiel-46.es.html#v46-1">Ezequiel 46:1</a> (ya en estas páginas): y también «el día de la luna nueva».')
+assert 'hishtachavah' in DICTIONARY_ES
+_dict155_en('hishtachavah', add=' &#11088; <a href="ezekiel-46.html#v46-2">Ezekiel 46:2</a> (now on these pages): the prince &lsquo;shall bow down on the threshold of the gate&rsquo;.')
+_dict155_es('hishtachavah', add=' &#11088; <a href="ezekiel-46.es.html#v46-2">Ezequiel 46:2</a> (ya en estas páginas): el príncipe «se postrará en el umbral de la puerta».')
+assert 'nasi' in DICTIONARY_ES
+_dict155_en('nasi', add=' &#11088; <a href="ezekiel-46.html#v46-10">Ezekiel 46:10</a> (now on these pages): &lsquo;and the prince in their midst&rsquo;, coming in and going out when the people do.')
+_dict155_es('nasi', add=' &#11088; <a href="ezekiel-46.es.html#v46-10">Ezequiel 46:10</a> (ya en estas páginas): «y el príncipe en medio de ellos», entrando y saliendo cuando lo hace el pueblo.')
+assert 'nedavah' in DICTIONARY_ES
+_dict155_en('nedavah', add=' &#11088; <a href="ezekiel-46.html#v46-12">Ezekiel 46:12</a> (now on these pages): the prince&rsquo;s &lsquo;freewill offering&rsquo; has the east gate opened for it.')
+_dict155_es('nedavah', add=' &#11088; <a href="ezekiel-46.es.html#v46-12">Ezequiel 46:12</a> (ya en estas páginas): la «ofrenda voluntaria» del príncipe hace que se le abra la puerta oriental.')
+assert 'chuqqah' in DICTIONARY_ES
+_dict155_en('chuqqah', add=' &#11088; <a href="ezekiel-46.html#v46-14">Ezekiel 46:14</a> (now on these pages): the daily grain offering, &lsquo;everlasting statutes&rsquo;.')
+_dict155_es('chuqqah', add=' &#11088; <a href="ezekiel-46.es.html#v46-14">Ezequiel 46:14</a> (ya en estas páginas): la ofrenda diaria de grano, «estatutos perpetuos».')
+assert 'tamid' in DICTIONARY_ES
+_dict155_en('tamid', add=' &#11088; <a href="ezekiel-46.html#v46-15">Ezekiel 46:15</a> (now on these pages): &lsquo;a continual burnt-offering&rsquo;, morning by morning.')
+_dict155_es('tamid', add=' &#11088; <a href="ezekiel-46.es.html#v46-15">Ezequiel 46:15</a> (ya en estas páginas): «un holocausto continuo», mañana a mañana.')
+assert 'deror' in DICTIONARY_ES
+_dict155_en('deror', add=' &#11088; <a href="ezekiel-46.html#v46-17">Ezekiel 46:17</a> (now on these pages): land given to a servant is his &lsquo;until the year of liberty&rsquo;.')
+_dict155_es('deror', add=' &#11088; <a href="ezekiel-46.es.html#v46-17">Ezequiel 46:17</a> (ya en estas páginas): la tierra dada a un siervo es suya «hasta el año de la libertad».')
+assert 'yanah' in DICTIONARY_ES
+_dict155_en('yanah', add=' &#11088; <a href="ezekiel-46.html#v46-18">Ezekiel 46:18</a> (now on these pages): the prince is not to take land, &lsquo;wronging them out of their possession&rsquo;.')
+_dict155_es('yanah', add=' &#11088; <a href="ezekiel-46.es.html#v46-18">Ezequiel 46:18</a> (ya en estas páginas): el príncipe no ha de tomar tierra «oprimiéndolos fuera de su posesión».')
+assert 'puts' in DICTIONARY_ES
+_dict155_en('puts', add=' &#11088; <a href="ezekiel-46.html#v46-18">Ezekiel 46:18</a> (now on these pages): &lsquo;so that my people may not be scattered&rsquo;.')
+_dict155_es('puts', add=' &#11088; <a href="ezekiel-46.es.html#v46-18">Ezequiel 46:18</a> (ya en estas páginas): «para que mi pueblo no sea esparcido».')
+assert 'ketef' in DICTIONARY_ES
+_dict155_en('ketef', add=' &#11088; <a href="ezekiel-46.html#v46-19">Ezekiel 46:19</a> (now on these pages): the way in &lsquo;at the side of the gate&rsquo;.')
+_dict155_es('ketef', add=' &#11088; <a href="ezekiel-46.es.html#v46-19">Ezequiel 46:19</a> (ya en estas páginas): el acceso «al costado de la puerta».')
+assert 'bashal' in DICTIONARY_ES
+_dict155_en('bashal', add=' &#11088; <a href="ezekiel-46.html#v46-24">Ezekiel 46:24</a> (now on these pages): &lsquo;where the ministers of the house shall boil the sacrifice of the people&rsquo;.')
+_dict155_es('bashal', add=' &#11088; <a href="ezekiel-46.es.html#v46-24">Ezequiel 46:24</a> (ya en estas páginas): «donde los servidores de la casa cocerán el sacrificio del pueblo».')
+assert 'zevach' in DICTIONARY_ES
+_dict155_en('zevach', add=' &#11088; <a href="ezekiel-46.html#v46-24">Ezekiel 46:24</a> (now on these pages): &lsquo;the sacrifice of the people&rsquo;, boiled in the corner kitchens.')
+_dict155_es('zevach', add=' &#11088; <a href="ezekiel-46.es.html#v46-24">Ezequiel 46:24</a> (ya en estas páginas): «el sacrificio del pueblo», cocido en las cocinas de las esquinas.')
+
+CHRON_CHAPTERS["ezek46"] = dict(era="exile",
+    when="In the same vision, in the twenty-fifth year of the exile, rules are given for the prince and the people at the gates, for his gifts of land, and the guide shows the temple kitchens.",
+    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BCE; chapter 46 gives no new date.")
+
+CHAPTER_ART["ezek46"] = [dict(
+    file="met-israelite-cooking-pot.jpg",
+    title="Cooking pot",
+    title_es="Olla de cocina",
+    artist="Israelite", artist_es="Arte israelita",
+    year="about the late 8th to 7th century BC", year_es="hacia finales del siglo VIII a. C. y el siglo VII a. C.", location="Metropolitan Museum of Art, 34.126.43", location_es="Museo Metropolitano de Arte, 34.126.43",
+    alt="A small round reddish clay pot with a short ridged neck and two loop handles.",
+    alt_es="Una olla pequeña y redonda de barro rojizo, de cuello corto con surcos y dos asas en forma de lazo.",
+    note="An everyday Israelite cooking pot from before the exile, about 11 centimeters high. Nothing connects it with the temple, and it is not one of the vessels of the vision; it is the kind of thing in which people boiled their food.",
+    note_es="Una olla israelita de uso diario, anterior al destierro, de unos 11 centímetros de alto. Nada la relaciona con el templo, ni es un utensilio de la visión; es el tipo de vasija en que la gente cocía su comida.",
+    license="CC0",
+    source_url="https://www.metmuseum.org/art/collection/search/323153",
+)]
