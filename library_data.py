@@ -65229,3 +65229,93 @@ CHAPTER_ART["ezek44"] = [dict(
     license="CC0",
     source_url="https://www.metmuseum.org/art/collection/search/286916",
 )]
+
+# ======================================================================== Ezekiel 45 (both languages)
+assert 'terumah' in DICTIONARY_ES
+_dict155_en('terumah', add=' &#11088; <a href="ezekiel-45.html#v45-1">Ezekiel 45:1</a> (now on these pages): &lsquo;you shall lift out a contribution to Jehovah&rsquo;, a whole strip of land.')
+_dict155_es('terumah', add=' &#11088; <a href="ezekiel-45.es.html#v45-1">Ezequiel 45:1</a> (ya en estas páginas): «levantarán una contribución a Jehová», una franja entera de tierra.')
+assert 'migrash' in DICTIONARY_ES
+_dict155_en('migrash', add=' &#11088; <a href="ezekiel-45.html#v45-2">Ezekiel 45:2</a> (now on these pages): &lsquo;fifty cubits of pastureland&rsquo; around the holy place, with no town or cattle named.')
+_dict155_es('migrash', add=' &#11088; <a href="ezekiel-45.es.html#v45-2">Ezequiel 45:2</a> (ya en estas páginas): «cincuenta codos de pastizal» alrededor del lugar santo, sin que se nombre ciudad ni ganado.')
+assert 'miqdash' in DICTIONARY_ES
+_dict155_en('miqdash', add=' &#11088; <a href="ezekiel-45.html#v45-4">Ezekiel 45:4</a> (now on these pages): &lsquo;a sanctuary for the sanctuary&rsquo;, the word twice.')
+_dict155_es('miqdash', add=' &#11088; <a href="ezekiel-45.es.html#v45-4">Ezequiel 45:4</a> (ya en estas páginas): «un santuario para el santuario», la palabra dos veces.')
+assert 'achuzzah' in DICTIONARY_ES
+_dict155_en('achuzzah', add=' &#11088; <a href="ezekiel-45.html#v45-8">Ezekiel 45:8</a> (now on these pages): the prince&rsquo;s land is to be &lsquo;his as a possession in Israel&rsquo;.')
+_dict155_es('achuzzah', add=' &#11088; <a href="ezekiel-45.es.html#v45-8">Ezequiel 45:8</a> (ya en estas páginas): la tierra del príncipe será «suya como posesión en Israel».')
+assert 'chamas' in DICTIONARY_ES
+_dict155_en('chamas', add=' &#11088; <a href="ezekiel-45.html#v45-9">Ezekiel 45:9</a> (now on these pages): &lsquo;remove violence and destruction&rsquo;, said to the princes.')
+_dict155_es('chamas', add=' &#11088; <a href="ezekiel-45.es.html#v45-9">Ezequiel 45:9</a> (ya en estas páginas): «aparten la violencia y la destrucción», dicho a los príncipes.')
+assert 'tsedeq' in DICTIONARY_ES
+_dict155_en('tsedeq', add=' &#11088; <a href="ezekiel-45.html#v45-10">Ezekiel 45:10</a> (now on these pages): &lsquo;honest scales, and an honest ephah, and an honest bath&rsquo;.')
+_dict155_es('tsedeq', add=' &#11088; <a href="ezekiel-45.es.html#v45-10">Ezequiel 45:10</a> (ya en estas páginas): «balanzas justas, y efa justa y bato justo».')
+assert 'eiphah' in DICTIONARY_ES
+_dict155_en('eiphah', add=' &#11088; <a href="ezekiel-45.html#v45-11">Ezekiel 45:11</a> (now on these pages): &lsquo;the ephah a tenth of the homer&rsquo;, of one amount with the bath.')
+_dict155_es('eiphah', add=' &#11088; <a href="ezekiel-45.es.html#v45-11">Ezequiel 45:11</a> (ya en estas páginas): «la efa la décima parte del homer», de la misma cantidad que el bato.')
+assert 'sheqel' in DICTIONARY_ES
+_dict155_en('sheqel', add=' &#11088; <a href="ezekiel-45.html#v45-12">Ezekiel 45:12</a> (now on these pages): &lsquo;the shekel is twenty gerahs&rsquo;.')
+_dict155_es('sheqel', add=' &#11088; <a href="ezekiel-45.es.html#v45-12">Ezequiel 45:12</a> (ya en estas páginas): «el siclo es de veinte géras».')
+assert 'maaser' in DICTIONARY_ES
+_dict155_en('maaser', add=' &#11088; <a href="ezekiel-45.html#v45-14">Ezekiel 45:14</a> (now on these pages): &lsquo;a tenth of a bath from the cor&rsquo;, a measure here and no temple tithe.')
+_dict155_es('maaser', add=' &#11088; <a href="ezekiel-45.es.html#v45-14">Ezequiel 45:14</a> (ya en estas páginas): «la décima parte de un bato del coro», aquí una medida y no el diezmo del templo.')
+assert 'nasi' in DICTIONARY_ES
+_dict155_en('nasi', add=' &#11088; <a href="ezekiel-45.html#v45-17">Ezekiel 45:17</a> (now on these pages): &lsquo;on the prince shall be the burnt-offerings&rsquo; of the whole year.')
+_dict155_es('nasi', add=' &#11088; <a href="ezekiel-45.es.html#v45-17">Ezequiel 45:17</a> (ya en estas páginas): «sobre el príncipe estarán los holocaustos» de todo el año.')
+assert 'nesekh' in DICTIONARY_ES
+_dict155_en('nesekh', add=' &#11088; <a href="ezekiel-45.html#v45-17">Ezekiel 45:17</a> (now on these pages): &lsquo;the grain offering and the drink offering&rsquo; are the prince&rsquo;s to supply.')
+_dict155_es('nesekh', add=' &#11088; <a href="ezekiel-45.es.html#v45-17">Ezequiel 45:17</a> (ya en estas páginas): «la ofrenda de grano y la libación» corren a cargo del príncipe.')
+assert 'mezuzah' in DICTIONARY_ES
+_dict155_en('mezuzah', add=' &#11088; <a href="ezekiel-45.html#v45-19">Ezekiel 45:19</a> (now on these pages): blood &lsquo;on the doorpost of the house&rsquo;.')
+_dict155_es('mezuzah', add=' &#11088; <a href="ezekiel-45.es.html#v45-19">Ezequiel 45:19</a> (ya en estas páginas): sangre «sobre el poste de la casa».')
+assert 'shagah' in DICTIONARY_ES
+_dict155_en('shagah', add=' &#11088; <a href="ezekiel-45.html#v45-20">Ezekiel 45:20</a> (now on these pages): &lsquo;because of anyone who errs or is simple&rsquo;.')
+_dict155_es('shagah', add=' &#11088; <a href="ezekiel-45.es.html#v45-20">Ezequiel 45:20</a> (ya en estas páginas): «por cualquiera que yerre o sea simple».')
+assert 'peti' in DICTIONARY_ES
+_dict155_en('peti', add=' &#11088; <a href="ezekiel-45.html#v45-20">Ezekiel 45:20</a> (now on these pages): the &lsquo;simple&rsquo; person, for whom atonement is made along with the one who errs.')
+_dict155_es('peti', add=' &#11088; <a href="ezekiel-45.es.html#v45-20">Ezequiel 45:20</a> (ya en estas páginas): la persona «simple», por la que se hace expiación junto con el que yerra.')
+assert 'pesach' in DICTIONARY_ES
+_dict155_en('pesach', add=' &#11088; <a href="ezekiel-45.html#v45-21">Ezekiel 45:21</a> (now on these pages): &lsquo;you shall have the Passover; a feast&rsquo;.')
+_dict155_es('pesach', add=' &#11088; <a href="ezekiel-45.es.html#v45-21">Ezequiel 45:21</a> (ya en estas páginas): «tendrán la Pascua; una fiesta».')
+assert 'shavua' in DICTIONARY_ES
+_dict155_en('shavua', add=' &#11088; <a href="ezekiel-45.html#v45-21">Ezekiel 45:21</a> (now on these pages): &lsquo;a feast, weeks of days, unleavened bread shall be eaten&rsquo;, where versions print &lsquo;seven days&rsquo;.')
+_dict155_es('shavua', add=' &#11088; <a href="ezekiel-45.es.html#v45-21">Ezequiel 45:21</a> (ya en estas páginas): «una fiesta, semanas de días, se comerán panes sin levadura», donde las versiones dicen «siete días».')
+
+# Ezekiel 45: the three prophet texts in the yanah entry now exist (Jeremiah 22 not yet in Spanish)
+def _flip45(text, pairs):
+    for a, b in pairs:
+        assert a in text, ('yanah', a)
+        text = text.replace(a, b)
+    return text
+for _i, _t in enumerate(DICTIONARY):
+    if _t[0] == 'yanah':
+        DICTIONARY[_i] = _t[:4] + (_flip45(_t[4], [
+            ('Jeremiah 22:3 forbids', '<a href="jeremiah-22.html#v22-3">Jeremiah 22:3</a> forbids'),
+            ('Ezekiel 45:8 says the princes <em>shall no more oppress my people</em>', '<a href="ezekiel-45.html#v45-8">Ezekiel 45:8</a> says the princes <em>shall no longer wrong my people</em>'),
+            ('and Zephaniah 3:1 is usually', 'and <a href="zephaniah-3.html#v3-1">Zephaniah 3:1</a> is usually'),
+            ('with its participle (the others not yet on these pages)', 'with its participle (all now on these pages)'),
+        ]),) + _t[5:]
+_d = DICTIONARY_ES['yanah']
+DICTIONARY_ES['yanah'] = (_d[0], _flip45(_d[1], [
+    ('Ezequiel 45:8 dice', '<a href="ezekiel-45.es.html#v45-8">Ezequiel 45:8</a> dice'),
+    ('y Sofonías 3:1 suele', 'y <a href="zephaniah-3.es.html#v3-1">Sofonías 3:1</a> suele'),
+    ('con su participio (los demás todavía no en estas páginas)', 'con su participio (ya en estas páginas)'),
+    ('Jeremías 22:3 lo prohíbe', '<a href="jeremiah-22.html#v22-3">Jeremías 22:3</a> (todavía no en español) lo prohíbe'),
+])) + _d[2:]
+
+CHRON_CHAPTERS["ezek45"] = dict(era="exile",
+    when="In the same vision, in the twenty-fifth year of the exile, a holy portion of the land is set apart, honest measures are required of the princes, and the offerings of the year are laid down.",
+    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BCE; chapter 45 gives no new date.")
+
+CHAPTER_ART["ezek45"] = [dict(
+    file="met-duck-weight-assyrian.jpg",
+    title="Weight in the shape of a duck",
+    title_es="Pesa en forma de pato",
+    artist="Assyrian", artist_es="Arte asirio",
+    year="about the 7th to 6th century BC", year_es="hacia los siglos VII a VI a. C.", location="Metropolitan Museum of Art, 57.27.39", location_es="Museo Metropolitano de Arte, 57.27.39",
+    alt="A rounded, speckled dark stone carved as a duck at rest, its head laid back along its body.",
+    alt_es="Una piedra oscura, redondeada y moteada, tallada como un pato en reposo, con la cabeza echada hacia atrás sobre el cuerpo.",
+    note="A stone weight from Mesopotamia, from about Ezekiel&rsquo;s time. It is not an Israelite weight and not the shekel of verse 12; it shows what a standard of weight could look like in Mesopotamia.",
+    note_es="Una pesa de piedra de Mesopotamia, de la época de Ezequiel más o menos. No es una pesa israelita ni el siclo del versículo 12; muestra cómo podía ser un patrón de peso en Mesopotamia.",
+    license="CC0",
+    source_url="https://www.metmuseum.org/art/collection/search/324633",
+)]
