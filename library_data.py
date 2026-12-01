@@ -65166,6 +65166,9 @@ CHAPTER_ART["ezek43"] = [dict(
 )]
 
 # ======================================================================== Ezekiel 44 (both languages)
+assert 'nasi' in DICTIONARY_ES
+_dict155_en('nasi', add=' &#11088; <a href="ezekiel-44.html#v44-3">Ezekiel 44:3</a> (now on these pages): the prince sits in the shut gate &lsquo;to eat bread before Jehovah&rsquo;.')
+_dict155_es('nasi', add=' &#11088; <a href="ezekiel-44.es.html#v44-3">Ezequiel 44:3</a> (ya en estas páginas): el príncipe se sienta en la puerta cerrada «para comer pan delante de Jehová».')
 assert 'miqdash' in DICTIONARY_ES
 _dict155_en('miqdash', add=' &#11088; <a href="ezekiel-44.html#v44-1">Ezekiel 44:1</a> (now on these pages): &lsquo;the outer gate of the sanctuary&rsquo;, shut because Jehovah has come in by it.')
 _dict155_es('miqdash', add=' &#11088; <a href="ezekiel-44.es.html#v44-1">Ezequiel 44:1</a> (ya en estas páginas): «la puerta exterior del santuario», cerrada porque Jehová ha entrado por ella.')
