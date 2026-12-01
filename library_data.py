@@ -65364,3 +65364,17 @@ _dict155_es('zevach', add=' &#11088; <a href="ezekiel-46.es.html#v46-24">Ezequie
 CHRON_CHAPTERS["ezek46"] = dict(era="exile",
     when="In the same vision, in the twenty-fifth year of the exile, rules are given for the prince and the people at the gates, for his gifts of land, and the guide shows the temple kitchens.",
     clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BCE; chapter 46 gives no new date.")
+
+CHAPTER_ART["ezek46"] = [dict(
+    file="met-israelite-cooking-pot.jpg",
+    title="Cooking pot",
+    title_es="Olla de cocina",
+    artist="Israelite", artist_es="Arte israelita",
+    year="about the late 8th to 7th century BC", year_es="hacia finales del siglo VIII a. C. y el siglo VII a. C.", location="Metropolitan Museum of Art, 34.126.43", location_es="Museo Metropolitano de Arte, 34.126.43",
+    alt="A small round reddish clay pot with a short ridged neck and two loop handles.",
+    alt_es="Una olla pequeña y redonda de barro rojizo, de cuello corto con surcos y dos asas en forma de lazo.",
+    note="An everyday Israelite cooking pot from before the exile, about 11 centimeters high. It did not come from the temple and is not one of the vessels of the vision; it is the kind of thing in which people boiled their food.",
+    note_es="Una olla israelita de uso diario, anterior al destierro, de unos 11 centímetros de alto. No procede del templo ni es un utensilio de la visión; es el tipo de vasija en que la gente cocía su comida.",
+    license="CC0",
+    source_url="https://www.metmuseum.org/art/collection/search/323153",
+)]
