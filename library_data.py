@@ -50239,7 +50239,7 @@ DICTIONARY.extend([
      """SO-AND-SO, SUCH-AND-SUCH &mdash; a pair of words that stands for a name the speaker knows and will not say. <span data-heb-read="פלני">The pair stands in three verses of the Hebrew Bible</span>. Boaz uses it of a man: &lsquo;Turn aside, sit down here, so-and-so&rsquo; (<a href="ruth-4.html#v4-1">Ruth 4:1</a>, already on these pages), and the nearer redeemer is never named. David uses it of a place: &lsquo;the young men I have directed to such-and-such a place&rsquo; (<a href="1-samuel-21.html#v21-3">1 Samuel 21:3</a>, now on these pages). And the king of Aram uses it of the site of his camp, &lsquo;in such-and-such a place&rsquo;, which the prophet reveals anyway (2 Kings 6:8, not yet on these pages). ⚠ In 1 Samuel 21:3 the Greek did not translate it but wrote it as a name, <em>Phellani Maemoni</em>, in &lsquo;the place called God&rsquo;s Faithfulness&rsquo;. ⚠ The letters of <em>peloni</em> also spell &lsquo;the Pelonite&rsquo;, a clan name among David&rsquo;s mighty men (1 Chronicles 11:36).""",
      ("1 Samuel", 21, 3)),
     ("chol", "chol", "חֹל", "chol",
-     """COMMON, ordinary, not set apart &mdash; the opposite of <a href="dictionary.html#qodesh">qodesh</a>, holy. <span data-heb-read="חל">As a noun it stands in seven verses of the Hebrew Bible</span>, and in six of them <em>qodesh</em> stands in the same verse. The priests are &lsquo;to distinguish between the holy and the common&rsquo; (<a href="leviticus-10.html#v10-10">Leviticus 10:10</a>, already on these pages); Ezekiel accuses them of failing to (<a href=\"ezekiel-22.html#v22-26\">Ezekiel 22:26</a>, now on these pages), gives them the duty again (44:23), and builds the wall round the temple &lsquo;to separate the holy from the common&rsquo; (42:20); and in the seventh he marks the land left over for the city as common (48:15). Two of the six are at Nob, where the priest has &lsquo;no common bread&rsquo; but only holy bread, and David calls his errand &lsquo;a common journey&rsquo; (<a href="1-samuel-21.html#v21-5">1 Samuel 21:5&ndash;6</a>, now on these pages). ⚠ It is not a word for unclean: the common is clean, merely not holy. ⚠ The same two letters spell <em>hechel</em>, he began, and other words; a search of the letters finds them all together.""",
+     """COMMON, ordinary, not set apart &mdash; the opposite of <a href="dictionary.html#qodesh">qodesh</a>, holy. <span data-heb-read="חל">As a noun it stands in seven verses of the Hebrew Bible</span>, and in six of them <em>qodesh</em> stands in the same verse. The priests are &lsquo;to distinguish between the holy and the common&rsquo; (<a href="leviticus-10.html#v10-10">Leviticus 10:10</a>, already on these pages); Ezekiel accuses them of failing to (<a href=\"ezekiel-22.html#v22-26\">Ezekiel 22:26</a>, now on these pages), gives them the duty again (44:23), and builds the wall round the temple &lsquo;to separate between the holy and the common&rsquo; (<a href="ezekiel-42.html#v42-20">42:20</a>, now on these pages); and in the seventh he marks the land left over for the city as common (48:15). Two of the six are at Nob, where the priest has &lsquo;no common bread&rsquo; but only holy bread, and David calls his errand &lsquo;a common journey&rsquo; (<a href="1-samuel-21.html#v21-5">1 Samuel 21:5&ndash;6</a>, now on these pages). ⚠ It is not a word for unclean: the common is clean, merely not holy. ⚠ The same two letters spell <em>hechel</em>, he began, and other words; a search of the letters finds them all together.""",
      ("1 Samuel", 21, 5)),
 ])
 DICTIONARY_ES["meshugga"] = ("meshuggá",
@@ -50247,7 +50247,7 @@ DICTIONARY_ES["meshugga"] = ("meshuggá",
 DICTIONARY_ES["peloni-almoni"] = ("peloní almoní",
     """FULANO, TAL Y CUAL &mdash;un par de palabras que ocupa el lugar de un nombre que quien habla conoce y no quiere decir. <span data-heb-read="פלני">El par está en tres versículos de la Biblia hebrea</span>. Booz lo usa de un hombre: «Desvíate, siéntate aquí, fulano» (<a href="ruth-4.es.html#v4-1">Rut 4:1</a>, ya en estas páginas), y el redentor más cercano nunca recibe nombre. David lo usa de un lugar: «a los jóvenes los he citado a tal y cual lugar» (<a href="1-samuel-21.es.html#v21-3">1 Samuel 21:3</a>, ya en estas páginas). Y el rey de Siria lo usa del sitio de su campamento, «en tal y cual lugar», que el profeta revela de todos modos (2 Reyes 6:8, todavía no en estas páginas). ⚠ En 1 Samuel 21:3 el griego no lo tradujo, sino que lo escribió como un nombre, <em>Felaní Maemoní</em>, en «el lugar llamado Fidelidad de Dios». ⚠ Las letras de <em>peloní</em> forman también «el pelonita», un nombre de clan entre los valientes de David (1 Crónicas 11:36).""")
 DICTIONARY_ES["chol"] = ("jol",
-    """COMÚN, ordinario, no apartado &mdash;lo contrario de <a href="diccionario.html#qodesh">qódesh</a>, santo. <span data-heb-read="חל">Como sustantivo está en siete versículos de la Biblia hebrea</span>, y en seis de ellos <em>qódesh</em> está en el mismo versículo. Los sacerdotes han de «distinguir entre lo santo y lo común» (<a href="leviticus-10.es.html#v10-10">Levítico 10:10</a>, ya en estas páginas); Ezequiel los acusa de no hacerlo (<a href=\"ezekiel-22.es.html#v22-26\">Ezequiel 22:26</a>, ya en estas páginas), les vuelve a dar el deber (44:23), y levanta el muro alrededor del templo «para separar lo santo de lo común» (42:20); y en el séptimo marca como común la tierra que queda para la ciudad (48:15). Dos de los seis están en Nob, donde el sacerdote no tiene «pan común», sino solo pan santo, y David llama a su encargo «un viaje común» (<a href="1-samuel-21.es.html#v21-5">1 Samuel 21:5&ndash;6</a>, ya en estas páginas). ⚠ No es una palabra para impuro: lo común es puro, solo que no es santo. ⚠ Las mismas dos letras forman <em>hejel</em>, comenzó, y otras palabras; una búsqueda de las letras las encuentra todas juntas.""")
+    """COMÚN, ordinario, no apartado &mdash;lo contrario de <a href="diccionario.html#qodesh">qódesh</a>, santo. <span data-heb-read="חל">Como sustantivo está en siete versículos de la Biblia hebrea</span>, y en seis de ellos <em>qódesh</em> está en el mismo versículo. Los sacerdotes han de «distinguir entre lo santo y lo común» (<a href="leviticus-10.es.html#v10-10">Levítico 10:10</a>, ya en estas páginas); Ezequiel los acusa de no hacerlo (<a href=\"ezekiel-22.es.html#v22-26\">Ezequiel 22:26</a>, ya en estas páginas), les vuelve a dar el deber (44:23), y levanta el muro alrededor del templo «para separar entre lo santo y lo común» (<a href="ezekiel-42.es.html#v42-20">42:20</a>, ya en estas páginas); y en el séptimo marca como común la tierra que queda para la ciudad (48:15). Dos de los seis están en Nob, donde el sacerdote no tiene «pan común», sino solo pan santo, y David llama a su encargo «un viaje común» (<a href="1-samuel-21.es.html#v21-5">1 Samuel 21:5&ndash;6</a>, ya en estas páginas). ⚠ No es una palabra para impuro: lo común es puro, solo que no es santo. ⚠ Las mismas dos letras forman <em>hejel</em>, comenzó, y otras palabras; una búsqueda de las letras las encuentra todas juntas.""")
 
 # encyclopedia
 _REF21 = {"david": [("1 Samuel", 21, 11)], "saul-king": [("1 Samuel", 21, 11)], "jonathan": [("1 Samuel", 21, 1)],
@@ -65067,3 +65067,41 @@ CHAPTER_ART["ezek41"] = [dict(
     license="CC0",
     source_url="https://www.metmuseum.org/art/collection/search/324198",
 )]
+
+# ======================================================================== Ezekiel 42 (both languages)
+assert 'havdil' in DICTIONARY_ES
+_dict155_en('havdil', add=' &#11088; <a href="ezekiel-42.html#v42-20">Ezekiel 42:20</a> (now on these pages): the wall all around is &lsquo;to separate between the holy and the common&rsquo;.')
+_dict155_es('havdil', add=' &#11088; <a href="ezekiel-42.es.html#v42-20">Ezequiel 42:20</a> (ya en estas páginas): el muro de todo alrededor está «para separar entre lo santo y lo común».')
+assert 'ruach' in DICTIONARY_ES
+_dict155_en('ruach', add=' &#11088; <a href="ezekiel-42.html#v42-20">Ezekiel 42:20</a> (now on these pages): &lsquo;on the four sides he measured it&rsquo;: the sides of the compass in verses 16&ndash;20 are this word, winds.')
+_dict155_es('ruach', add=' &#11088; <a href="ezekiel-42.es.html#v42-20">Ezequiel 42:20</a> (ya en estas páginas): «por los cuatro lados la midió»: los lados de los puntos cardinales en los versículos 16&ndash;20 son esta palabra, vientos.')
+assert 'chomah' in DICTIONARY_ES
+_dict155_en('chomah', add=' &#11088; <a href="ezekiel-42.html#v42-20">Ezekiel 42:20</a> (now on these pages): &lsquo;it had a wall all around&rsquo;, five hundred by five hundred.')
+_dict155_es('chomah', add=' &#11088; <a href="ezekiel-42.es.html#v42-20">Ezequiel 42:20</a> (ya en estas páginas): «tenía un muro todo alrededor», de quinientos por quinientos.')
+assert 'qaneh' in DICTIONARY_ES
+_dict155_en('qaneh', add=' &#11088; <a href="ezekiel-42.html#v42-16">Ezekiel 42:16</a> (now on these pages): &lsquo;five hundred reeds, by the measuring reed&rsquo;.')
+_dict155_es('qaneh', add=' &#11088; <a href="ezekiel-42.es.html#v42-16">Ezequiel 42:16</a> (ya en estas páginas): «quinientas cañas, por la caña de medir».')
+assert 'ritspah' in DICTIONARY_ES
+_dict155_en('ritspah', add=' &#11088; <a href="ezekiel-42.html#v42-3">Ezekiel 42:3</a> (now on these pages): &lsquo;the pavement that belonged to the outer court&rsquo;, a paved floor again.')
+_dict155_es('ritspah', add=' &#11088; <a href="ezekiel-42.es.html#v42-3">Ezequiel 42:3</a> (ya en estas páginas): «el pavimento que pertenecía al atrio exterior», otra vez un suelo enlosado.')
+
+CHRON_CHAPTERS["ezek42"] = dict(era="exile",
+    when="In the same vision, in the twenty-fifth year of the exile, the man shows the priests\u2019 chambers and then measures the whole enclosure on its four sides.",
+    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BCE; chapter 42 gives no new date.")
+
+CHAPTER_ART["ezek42"] = [dict(
+    file="met-salzmann-temple-enclosure-west.jpg",
+    title="Jerusalem, Temple Enclosure, West Side, Heit-el-Morharby",
+    title_es="Jerusalén, recinto del Templo, lado oeste, Heit-el-Morharby",
+    artist="Auguste Salzmann", artist_es="Auguste Salzmann",
+    year="1854", year_es="1854", location="Metropolitan Museum of Art, 2005.100.373.1", location_es="Museo Metropolitano de Arte, 2005.100.373.1",
+    alt="Photograph of a tall wall of very large weathered stones seen at an angle, with plants in the joints and a heap of rubble at its foot.",
+    alt_es="Fotografía de un muro alto de piedras muy grandes y gastadas, visto en ángulo, con plantas en las juntas y un montón de escombros al pie.",
+    note="A wall around holy ground, photographed in 1854 on the west side of Jerusalem&rsquo;s Temple enclosure. The great lower stones of the Western Wall date from Herod&rsquo;s building work, more than five centuries after Ezekiel. This is not the wall of verse 20.",
+    note_es="Un muro alrededor de suelo santo, fotografiado en 1854 en el lado oeste del recinto del Templo de Jerusalén. Las grandes piedras inferiores del Muro Occidental son de las obras de Herodes, más de cinco siglos después de Ezequiel. No es el muro del versículo 20.",
+    license="CC0",
+    source_url="https://www.metmuseum.org/art/collection/search/286901",
+)]
+assert 'minchah' in DICTIONARY_ES
+_dict155_en('minchah', add=' &#11088; <a href="ezekiel-42.html#v42-13">Ezekiel 42:13</a> (now on these pages): the priests are to lay &lsquo;the grain offering&rsquo; in the holy chambers.')
+_dict155_es('minchah', add=' &#11088; <a href="ezekiel-42.es.html#v42-13">Ezequiel 42:13</a> (ya en estas páginas): los sacerdotes han de poner «la ofrenda de grano» en las cámaras santas.')
