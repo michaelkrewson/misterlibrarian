@@ -65032,7 +65032,7 @@ assert 'tsela' in DICTIONARY_ES
 _dict155_en('tsela', add=' &#11088; <a href="ezekiel-41.html#v41-5">Ezekiel 41:5</a> (now on these pages): the side rooms around the visionary temple.')
 _dict155_es('tsela', add=' &#11088; <a href="ezekiel-41.es.html#v41-5">Ezequiel 41:5</a> (ya en estas páginas): las cámaras laterales alrededor del templo de la visión.')
 assert 'keruv' in DICTIONARY_ES
-_dict155_en('keruv', add=' &#11088; <a href="ezekiel-41.html#v41-18">Ezekiel 41:18</a> (now on these pages): carved work again, but here each cherub has two faces, a human&rsquo;s and a young lion&rsquo;s (verse 19).')
+_dict155_en('keruv', add=' &#11088; <a href="ezekiel-41.html#v41-18">Ezekiel 41:18</a> (now on these pages): cherubim on the walls again, but here each cherub has two faces, a human&rsquo;s and a young lion&rsquo;s (verse 19).')
 _dict155_es('keruv', add=' &#11088; <a href="ezekiel-41.es.html#v41-18">Ezequiel 41:18</a> (ya en estas páginas): otra vez querubines en las paredes, pero aquí cada uno tiene dos rostros, de ser humano y de león joven (versículo 19).')
 assert 'kefir' in DICTIONARY_ES
 _dict155_en('kefir', add=' &#11088; <a href="ezekiel-41.html#v41-19">Ezekiel 41:19</a> (now on these pages): one of the two faces of the cherubim on the temple walls is a young lion&rsquo;s.')
@@ -65041,11 +65041,11 @@ assert 'mezuzah' in DICTIONARY_ES
 _dict155_en('mezuzah', add=' &#11088; <a href="ezekiel-41.html#v41-21">Ezekiel 41:21</a> (now on these pages): &lsquo;The temple had a squared doorpost&rsquo;.')
 _dict155_es('mezuzah', add=' &#11088; <a href="ezekiel-41.es.html#v41-21">Ezequiel 41:21</a> (ya en estas páginas): «El templo tenía un poste cuadrado».')
 assert 'mizbeach' in DICTIONARY_ES
-_dict155_en('mizbeach', add=' &#11088; <a href="ezekiel-41.html#v41-22">Ezekiel 41:22</a> (now on these pages): &lsquo;an altar of wood&rsquo;, which the man then calls a table.')
-_dict155_es('mizbeach', add=' &#11088; <a href="ezekiel-41.es.html#v41-22">Ezequiel 41:22</a> (ya en estas páginas): «un altar de madera», que el hombre llama luego mesa.')
+_dict155_en('mizbeach', add=' &#11088; <a href="ezekiel-41.html#v41-22">Ezekiel 41:22</a> (now on these pages): &lsquo;The altar was of wood&rsquo;, and the man then calls it a table.')
+_dict155_es('mizbeach', add=' &#11088; <a href="ezekiel-41.es.html#v41-22">Ezequiel 41:22</a> (ya en estas páginas): «El altar era de madera», y el hombre lo llama luego mesa.')
 assert 'shulchan' in DICTIONARY_ES
-_dict155_en('shulchan', add=' &#11088; <a href="ezekiel-41.html#v41-22">Ezekiel 41:22</a> (now on these pages): &lsquo;This is the table that is before Jehovah&rsquo;, said of what the same verse calls an altar of wood.')
-_dict155_es('shulchan', add=' &#11088; <a href="ezekiel-41.es.html#v41-22">Ezequiel 41:22</a> (ya en estas páginas): «Esta es la mesa que está delante de Jehová», dicho de lo que el mismo versículo llama altar de madera.')
+_dict155_en('shulchan', add=' &#11088; <a href="ezekiel-41.html#v41-22">Ezekiel 41:22</a> (now on these pages): &lsquo;This is the table that is before Jehovah&rsquo;, said of the wooden altar named earlier in the verse.')
+_dict155_es('shulchan', add=' &#11088; <a href="ezekiel-41.es.html#v41-22">Ezequiel 41:22</a> (ya en estas páginas): «Esta es la mesa que está delante de Jehová», dicho del altar de madera nombrado antes en el versículo.')
 assert 'ketef' in DICTIONARY_ES
 _dict155_en('ketef', add=' &#11088; <a href="ezekiel-41.html#v41-2">Ezekiel 41:2</a> (now on these pages): the &lsquo;sides&rsquo; of the temple entrance (also verse 26) are this word.')
 _dict155_es('ketef', add=' &#11088; <a href="ezekiel-41.es.html#v41-2">Ezequiel 41:2</a> (ya en estas páginas): los «costados» de la entrada del templo (también el versículo 26) son esta palabra.')
@@ -65060,10 +65060,10 @@ CHAPTER_ART["ezek41"] = [dict(
     title_es="Placa calada con una esfinge junto a un árbol",
     artist="Assyrian period ivory carver", artist_es="Tallista de marfil de época asiria",
     year="ca. 9th–8th century BCE", year_es="hacia los siglos IX–VIII a. C.", location="Metropolitan Museum of Art, 52.23.1", location_es="Museo Metropolitano de Arte, 52.23.1",
-    alt="Carved ivory openwork: a winged creature with a human head faces a palm tree and touches its trunk and fronds.",
-    alt_es="Marfil calado: una criatura alada de cabeza humana, de cara a una palmera, toca su tronco y sus hojas.",
-    note="A human face turned to a palm, as in verses 18 and 19. The museum calls the creature a sphinx; this is not a picture of Ezekiel&rsquo;s temple, and whether his cherubim looked like it is not known.",
-    note_es="Un rostro humano vuelto hacia una palmera, como en los versículos 18 y 19. El museo llama esfinge a la criatura; no es una imagen del templo de Ezequiel, y no se sabe si sus querubines se le parecían.",
+    alt="Carved ivory openwork: a winged creature with a human head faces a tree with palm-like fronds and touches it.",
+    alt_es="Marfil calado: una criatura alada de cabeza humana toca un árbol de hojas como de palmera, de cara a él.",
+    note="A human face turned to a tree with palm fronds, much as in verses 18 and 19. The museum calls the creature a sphinx; this is not a picture of Ezekiel&rsquo;s temple, and whether his cherubim looked like it is not known.",
+    note_es="Un rostro humano vuelto hacia un árbol de hojas de palmera, algo así como en los versículos 18 y 19. El museo llama esfinge a la criatura; no es una imagen del templo de Ezequiel, y no se sabe si sus querubines se le parecían.",
     license="CC0",
     source_url="https://www.metmuseum.org/art/collection/search/324198",
 )]
