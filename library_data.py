@@ -65150,3 +65150,17 @@ _dict155_es('kalam', add=' &#11088; <a href="ezekiel-43.es.html#v43-10">Ezequiel
 CHRON_CHAPTERS["ezek43"] = dict(era="exile",
     when="In the same vision, in the twenty-fifth year of the exile, the glory returns to the house from the east, and the altar is measured and its consecration laid down.",
     clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BCE; chapter 43 gives no new date.")
+
+CHAPTER_ART["ezek43"] = [dict(
+    file="turin-relief-bull-horned-altar.jpg",
+    title="Relief with a sacrifice scene: a bull led to a horned altar",
+    title_es="Relieve con una escena de sacrificio: un toro llevado a un altar con cuernos",
+    artist="Unknown sculptor, Roman Egypt", artist_es="Escultor desconocido, Egipto romano",
+    year="30 BC &ndash; AD 395", year_es="30 a. C. &ndash; 395 d. C.", location="Museo Egizio, Turin, Suppl. 1324", location_es="Museo Egizio, Turín, Suppl. 1324",
+    alt="A weathered limestone block carved in relief: at left a bull is led by a man toward a small altar with raised points at its top, with other figures to the right.",
+    alt_es="Un bloque de caliza gastado, tallado en relieve: a la izquierda un hombre lleva un toro hacia un pequeño altar con puntas alzadas, y hay otras figuras a la derecha.",
+    note="A bull and an altar with horns. This is not an Israelite scene and not the altar of the vision: it was carved in Egypt under Roman rule, many centuries after Ezekiel. It shows what &lsquo;horns&rsquo; on an altar can look like (verses 15 and 20).",
+    note_es="Un toro y un altar con cuernos. No es una escena israelita ni el altar de la visión: se talló en Egipto bajo dominio romano, muchos siglos después de Ezequiel. Muestra qué aspecto pueden tener los «cuernos» de un altar (versículos 15 y 20).",
+    license="CC0",
+    source_url="https://commons.wikimedia.org/wiki/File:Relief_with_a_sacrifice_scene_-_a_bull_is_led_to_a_four-horned_altar,_limestone_-_Museo_Egizio_(Turin)_S_1324_p01.jpg",
+)]
