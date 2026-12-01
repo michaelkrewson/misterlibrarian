@@ -65304,3 +65304,17 @@ DICTIONARY_ES['yanah'] = (_d[0], _flip45(_d[1], [
 CHRON_CHAPTERS["ezek45"] = dict(era="exile",
     when="In the same vision, in the twenty-fifth year of the exile, a holy portion of the land is set apart, honest measures are required of the princes, and the offerings of the year are laid down.",
     clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BCE; chapter 45 gives no new date.")
+
+CHAPTER_ART["ezek45"] = [dict(
+    file="met-duck-weight-assyrian.jpg",
+    title="Weight in the shape of a duck",
+    title_es="Pesa en forma de pato",
+    artist="Assyrian", artist_es="Arte asirio",
+    year="about the 7th to 6th century BC", year_es="hacia los siglos VII a VI a. C.", location="Metropolitan Museum of Art, 57.27.39", location_es="Museo Metropolitano de Arte, 57.27.39",
+    alt="A rounded, speckled dark stone carved as a duck at rest, its head laid back along its body.",
+    alt_es="Una piedra oscura, redondeada y moteada, tallada como un pato en reposo, con la cabeza echada hacia atrás sobre el cuerpo.",
+    note="A stone weight from Mesopotamia, from about Ezekiel&rsquo;s time. It is not an Israelite weight and not the shekel of verse 12; it shows what a standard of weight could look like where the exiles lived and thereabouts.",
+    note_es="Una pesa de piedra de Mesopotamia, de la época de Ezequiel más o menos. No es una pesa israelita ni el siclo del versículo 12; muestra cómo podía ser un patrón de peso en la región donde vivían los desterrados y sus alrededores.",
+    license="CC0",
+    source_url="https://www.metmuseum.org/art/collection/search/324633",
+)]
