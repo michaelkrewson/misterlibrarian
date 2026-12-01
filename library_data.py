@@ -2674,7 +2674,7 @@ DICTIONARY = [
      "BLUE — specifically a blue-violet dyed wool, and one of the three coloured yarns of the tabernacle (with purple and scarlet). It is the colour of the curtains, of the high priest's robe, and of the single cord tied into each <em><a href=\"dictionary.html#tsitsit\">tsitsit</a></em> at <a href=\"numbers-15.html#n15-37\">Numbers 15:38</a> — so one thread of the sanctuary's own colour is worn by every ordinary person. ⚠ The dye is traditionally identified with a secretion of a Mediterranean sea snail, and the identification is a modern RECONSTRUCTION, not continuous knowledge: the source was lost for centuries, and the case for the snail was argued back on chemical and rabbinic evidence together rather than handed down. Worth stating plainly, because the tassels themselves were kept without interruption while the blue in them was not. The shelf renders the cord variously — KJV 'a ribband of blue', ASV 'a cord of blue', NIV 'a blue cord', NWT 1984 'a blue string'.",
      ("Numbers", 15, 38)),
     ("challah", "challah", "חַלָּה", "challah",
-     "A LOAF — the round baked loaf a portion of which is lifted out and given away before the rest is eaten (<a href=\"numbers-15.html#n15-17\">Numbers 15:20</a>). ⚠ The word has outlived the law that uses it: the plaited bread on a Jewish Sabbath table is called <em>challah</em> not for its shape but for this verse, because it is made from dough from which a <em>challah</em> has been separated — a practice still kept, with the portion burned since there is no priest to receive it. The etymology is less settled than the afterlife: it is often derived from <em>chalal</em>, to pierce or bore, which would make it a perforated or ring-shaped cake, and that is the reading behind NWT 1984 'ring-shaped cakes' and TNM 2019 'roscas de pan'. It is a real proposal, not a certainty; KJV, ASV and Geneva print 'cake' and NIV 'loaf'. The dough itself is <em>arisah</em>, a genuinely rare noun occurring in only four verses in the whole Hebrew Bible — Numbers 15:20 and 21, and then Nehemiah 10:38 and Ezekiel 44:30, both of which are this same law being quoted back centuries later.",
+     "A LOAF — the round baked loaf a portion of which is lifted out and given away before the rest is eaten (<a href=\"numbers-15.html#n15-17\">Numbers 15:20</a>). ⚠ The word has outlived the law that uses it: the plaited bread on a Jewish Sabbath table is called <em>challah</em> not for its shape but for this verse, because it is made from dough from which a <em>challah</em> has been separated — a practice still kept, with the portion burned since there is no priest to receive it. The etymology is less settled than the afterlife: it is often derived from <em>chalal</em>, to pierce or bore, which would make it a perforated or ring-shaped cake, and that is the reading behind NWT 1984 'ring-shaped cakes' and TNM 2019 'roscas de pan'. It is a real proposal, not a certainty; KJV, ASV and Geneva print 'cake' and NIV 'loaf'. The dough itself is <em>arisah</em>, a genuinely rare noun occurring in only four verses in the whole Hebrew Bible — Numbers 15:20 and 21, and then Nehemiah 10:38 and <a href=\"ezekiel-44.html#v44-30\">Ezekiel 44:30</a>, both of which are this same law being quoted back centuries later.",
      ("Numbers", 15, 20)),
     ("ezrach", "ezrach", "אֶזְרָח", "ezrach",
      "A NATIVE, home-born — the legal counterpart of the <em><a href=\"dictionary.html#ger\">ger</a></em>, and almost always paired with it. The root is the one behind a tree that is native to its soil (Psalm 37:35 uses it of a green tree in its own ground), so the image is of somebody rooted where they grew rather than of a status conferred. ⚠ The word matters because of the company it keeps: the Torah reaches for it precisely when it is about to say that the distinction makes no difference — 'one law for the <em>ezrach</em> and for the <em>ger</em>' (<a href=\"exodus-12.html#v12-49\">Exodus 12:49</a>), 'as the <em>ezrach</em> among you' (<a href=\"leviticus-19.html\">Leviticus 19:34</a>), and five times over in <a href=\"numbers-15.html#n15-13\">Numbers 15:13-30</a>, where native and sojourner get the same offering, the same atonement for error, and the same sentence for defiance. It is a term that exists in these texts mainly in order to be levelled.",
@@ -3895,7 +3895,7 @@ DICTIONARY = [
      "priest who may not marry her at <a href=\"leviticus-21.html#v21-7\">Leviticus 21:7</a> and <a "
      "href=\"leviticus-21.html#v21-14\">21:14</a>, the priest's daughter come home as one at <a "
      "href=\"leviticus-22.html#v22-13\">22:13</a>, her vow at <a href=\"numbers-30.html#v10\">Numbers 30:10</a>, "
-     "and Ezekiel 44:22 — and it never appears in the one chapter that describes the divorce. The Greek New "
+     "and <a href=\"ezekiel-44.html#v44-22\">Ezekiel 44:22</a> — and it never appears in the one chapter that describes the divorce. The Greek New "
      "Testament calls the document a <em>biblion apostasiou</em>, a writ of standing-away (<a "
      "href=\"matthew-5.html#v5-31\">Matthew 5:31</a>, <a href=\"matthew-19.html#v19-7\">19:7</a>). The shelf "
      "prints 'bill of divorcement' (<span class=\"tag t-kjv\">KJV</span>, <span class=\"tag t-asv\">ASV</span>, "
@@ -21079,7 +21079,7 @@ DICTIONARY_ES = {
         "«roscas de pan» en la revisión de 2019. Es una propuesta real, no una certeza; RV60 y RVA imprimen "
         "«torta» y la NVI «torta de harina». La masa misma es <em>arisá</em>, un sustantivo genuinamente raro "
         "que aparece en solo cuatro versículos de toda la Biblia hebrea —Números 15:20 y 21, y luego Nehemías "
-        "10:38 y Ezequiel 44:30, que son esta misma ley citada de vuelta siglos después."),
+        "10:38 y <a href=\"ezekiel-44.es.html#v44-30\">Ezequiel 44:30</a>, que son esta misma ley citada de vuelta siglos después."),
     "ezrach": ("ezraj",
         "EL NATURAL, el nacido en la tierra —la contraparte legal del <em><a href=\"diccionario.html#ger\">guer</a></em>, "
         "y casi siempre emparejado con él. La raíz es la de un árbol que es propio de su suelo (el Salmo 37:35 la "
@@ -30893,7 +30893,7 @@ DICTIONARY_ES["keritut"] = ("keritut",
     "Biblia hebrea</span> —el sacerdote que no puede casarse con ella en <a "
     "href=\"leviticus-21.es.html#v21-7\">Levítico 21:7</a> y <a href=\"leviticus-21.es.html#v21-14\">21:14</a>, "
     "la hija de sacerdote que vuelve a casa siendo una en <a href=\"leviticus-22.es.html#v22-13\">22:13</a>, su "
-    "voto en <a href=\"numbers-30.es.html#v10\">Números 30:10</a>, y Ezequiel 44:22— y nunca aparece en el "
+    "voto en <a href=\"numbers-30.es.html#v10\">Números 30:10</a>, y <a href=\"ezekiel-44.es.html#v44-22\">Ezequiel 44:22</a>— y nunca aparece en el "
     "único capítulo que describe el divorcio. El Nuevo Testamento griego llama al documento <em>biblíon "
     "apostasíou</em>, un escrito de apartamiento (Mateo 5:31; <a "
     "href=\"matthew-19.es.html#v19-7\">19:7</a>). El estante imprime «carta de repudio» (<span class=\"tag "
@@ -50239,7 +50239,7 @@ DICTIONARY.extend([
      """SO-AND-SO, SUCH-AND-SUCH &mdash; a pair of words that stands for a name the speaker knows and will not say. <span data-heb-read="פלני">The pair stands in three verses of the Hebrew Bible</span>. Boaz uses it of a man: &lsquo;Turn aside, sit down here, so-and-so&rsquo; (<a href="ruth-4.html#v4-1">Ruth 4:1</a>, already on these pages), and the nearer redeemer is never named. David uses it of a place: &lsquo;the young men I have directed to such-and-such a place&rsquo; (<a href="1-samuel-21.html#v21-3">1 Samuel 21:3</a>, now on these pages). And the king of Aram uses it of the site of his camp, &lsquo;in such-and-such a place&rsquo;, which the prophet reveals anyway (2 Kings 6:8, not yet on these pages). ⚠ In 1 Samuel 21:3 the Greek did not translate it but wrote it as a name, <em>Phellani Maemoni</em>, in &lsquo;the place called God&rsquo;s Faithfulness&rsquo;. ⚠ The letters of <em>peloni</em> also spell &lsquo;the Pelonite&rsquo;, a clan name among David&rsquo;s mighty men (1 Chronicles 11:36).""",
      ("1 Samuel", 21, 3)),
     ("chol", "chol", "חֹל", "chol",
-     """COMMON, ordinary, not set apart &mdash; the opposite of <a href="dictionary.html#qodesh">qodesh</a>, holy. <span data-heb-read="חל">As a noun it stands in seven verses of the Hebrew Bible</span>, and in six of them <em>qodesh</em> stands in the same verse. The priests are &lsquo;to distinguish between the holy and the common&rsquo; (<a href="leviticus-10.html#v10-10">Leviticus 10:10</a>, already on these pages); Ezekiel accuses them of failing to (<a href=\"ezekiel-22.html#v22-26\">Ezekiel 22:26</a>, now on these pages), gives them the duty again (44:23), and builds the wall round the temple &lsquo;to separate between the holy and the common&rsquo; (<a href="ezekiel-42.html#v42-20">42:20</a>, now on these pages); and in the seventh he marks the land left over for the city as common (48:15). Two of the six are at Nob, where the priest has &lsquo;no common bread&rsquo; but only holy bread, and David calls his errand &lsquo;a common journey&rsquo; (<a href="1-samuel-21.html#v21-5">1 Samuel 21:5&ndash;6</a>, now on these pages). ⚠ It is not a word for unclean: the common is clean, merely not holy. ⚠ The same two letters spell <em>hechel</em>, he began, and other words; a search of the letters finds them all together.""",
+     """COMMON, ordinary, not set apart &mdash; the opposite of <a href="dictionary.html#qodesh">qodesh</a>, holy. <span data-heb-read="חל">As a noun it stands in seven verses of the Hebrew Bible</span>, and in six of them <em>qodesh</em> stands in the same verse. The priests are &lsquo;to distinguish between the holy and the common&rsquo; (<a href="leviticus-10.html#v10-10">Leviticus 10:10</a>, already on these pages); Ezekiel accuses them of failing to (<a href=\"ezekiel-22.html#v22-26\">Ezekiel 22:26</a>, now on these pages), gives them the duty again (<a href=\"ezekiel-44.html#v44-23\">44:23</a>), and builds the wall round the temple &lsquo;to separate between the holy and the common&rsquo; (<a href="ezekiel-42.html#v42-20">42:20</a>, now on these pages); and in the seventh he marks the land left over for the city as common (48:15). Two of the six are at Nob, where the priest has &lsquo;no common bread&rsquo; but only holy bread, and David calls his errand &lsquo;a common journey&rsquo; (<a href="1-samuel-21.html#v21-5">1 Samuel 21:5&ndash;6</a>, now on these pages). ⚠ It is not a word for unclean: the common is clean, merely not holy. ⚠ The same two letters spell <em>hechel</em>, he began, and other words; a search of the letters finds them all together.""",
      ("1 Samuel", 21, 5)),
 ])
 DICTIONARY_ES["meshugga"] = ("meshuggá",
@@ -50247,7 +50247,7 @@ DICTIONARY_ES["meshugga"] = ("meshuggá",
 DICTIONARY_ES["peloni-almoni"] = ("peloní almoní",
     """FULANO, TAL Y CUAL &mdash;un par de palabras que ocupa el lugar de un nombre que quien habla conoce y no quiere decir. <span data-heb-read="פלני">El par está en tres versículos de la Biblia hebrea</span>. Booz lo usa de un hombre: «Desvíate, siéntate aquí, fulano» (<a href="ruth-4.es.html#v4-1">Rut 4:1</a>, ya en estas páginas), y el redentor más cercano nunca recibe nombre. David lo usa de un lugar: «a los jóvenes los he citado a tal y cual lugar» (<a href="1-samuel-21.es.html#v21-3">1 Samuel 21:3</a>, ya en estas páginas). Y el rey de Siria lo usa del sitio de su campamento, «en tal y cual lugar», que el profeta revela de todos modos (2 Reyes 6:8, todavía no en estas páginas). ⚠ En 1 Samuel 21:3 el griego no lo tradujo, sino que lo escribió como un nombre, <em>Felaní Maemoní</em>, en «el lugar llamado Fidelidad de Dios». ⚠ Las letras de <em>peloní</em> forman también «el pelonita», un nombre de clan entre los valientes de David (1 Crónicas 11:36).""")
 DICTIONARY_ES["chol"] = ("jol",
-    """COMÚN, ordinario, no apartado &mdash;lo contrario de <a href="diccionario.html#qodesh">qódesh</a>, santo. <span data-heb-read="חל">Como sustantivo está en siete versículos de la Biblia hebrea</span>, y en seis de ellos <em>qódesh</em> está en el mismo versículo. Los sacerdotes han de «distinguir entre lo santo y lo común» (<a href="leviticus-10.es.html#v10-10">Levítico 10:10</a>, ya en estas páginas); Ezequiel los acusa de no hacerlo (<a href=\"ezekiel-22.es.html#v22-26\">Ezequiel 22:26</a>, ya en estas páginas), les vuelve a dar el deber (44:23), y levanta el muro alrededor del templo «para separar entre lo santo y lo común» (<a href="ezekiel-42.es.html#v42-20">42:20</a>, ya en estas páginas); y en el séptimo marca como común la tierra que queda para la ciudad (48:15). Dos de los seis están en Nob, donde el sacerdote no tiene «pan común», sino solo pan santo, y David llama a su encargo «un viaje común» (<a href="1-samuel-21.es.html#v21-5">1 Samuel 21:5&ndash;6</a>, ya en estas páginas). ⚠ No es una palabra para impuro: lo común es puro, solo que no es santo. ⚠ Las mismas dos letras forman <em>hejel</em>, comenzó, y otras palabras; una búsqueda de las letras las encuentra todas juntas.""")
+    """COMÚN, ordinario, no apartado &mdash;lo contrario de <a href="diccionario.html#qodesh">qódesh</a>, santo. <span data-heb-read="חל">Como sustantivo está en siete versículos de la Biblia hebrea</span>, y en seis de ellos <em>qódesh</em> está en el mismo versículo. Los sacerdotes han de «distinguir entre lo santo y lo común» (<a href="leviticus-10.es.html#v10-10">Levítico 10:10</a>, ya en estas páginas); Ezequiel los acusa de no hacerlo (<a href=\"ezekiel-22.es.html#v22-26\">Ezequiel 22:26</a>, ya en estas páginas), les vuelve a dar el deber (<a href=\"ezekiel-44.es.html#v44-23\">44:23</a>), y levanta el muro alrededor del templo «para separar entre lo santo y lo común» (<a href="ezekiel-42.es.html#v42-20">42:20</a>, ya en estas páginas); y en el séptimo marca como común la tierra que queda para la ciudad (48:15). Dos de los seis están en Nob, donde el sacerdote no tiene «pan común», sino solo pan santo, y David llama a su encargo «un viaje común» (<a href="1-samuel-21.es.html#v21-5">1 Samuel 21:5&ndash;6</a>, ya en estas páginas). ⚠ No es una palabra para impuro: lo común es puro, solo que no es santo. ⚠ Las mismas dos letras forman <em>hejel</em>, comenzó, y otras palabras; una búsqueda de las letras las encuentra todas juntas.""")
 
 # encyclopedia
 _REF21 = {"david": [("1 Samuel", 21, 11)], "saul-king": [("1 Samuel", 21, 11)], "jonathan": [("1 Samuel", 21, 1)],
@@ -65163,4 +65163,66 @@ CHAPTER_ART["ezek43"] = [dict(
     note_es="Un toro y un altar con cuernos. No es una escena israelita ni el altar de la visión. El museo fecha la caliza en la época romana, siglos después de Ezequiel, y da su lugar de origen como desconocido. Muestra qué aspecto pueden tener los «cuernos» de un altar (versículos 15 y 20).",
     license="CC0",
     source_url="https://collezioni.museoegizio.it/en-GB/material/S_1324",
+)]
+
+# ======================================================================== Ezekiel 44 (both languages)
+assert 'miqdash' in DICTIONARY_ES
+_dict155_en('miqdash', add=' &#11088; <a href="ezekiel-44.html#v44-1">Ezekiel 44:1</a> (now on these pages): &lsquo;the outer gate of the sanctuary&rsquo;, shut because Jehovah has come in by it.')
+_dict155_es('miqdash', add=' &#11088; <a href="ezekiel-44.es.html#v44-1">Ezequiel 44:1</a> (ya en estas páginas): «la puerta exterior del santuario», cerrada porque Jehová ha entrado por ella.')
+assert 'meri-rebellion' in DICTIONARY_ES
+_dict155_en('meri-rebellion', add=' &#11088; <a href="ezekiel-44.html#v44-6">Ezekiel 44:6</a> (now on these pages): &lsquo;and you shall say to Rebellion&rsquo;, the noun used as a name for the house.')
+_dict155_es('meri-rebellion', add=' &#11088; <a href="ezekiel-44.es.html#v44-6">Ezequiel 44:6</a> (ya en estas páginas): «y dirás a Rebeldía», el nombre usado para llamar a la casa.')
+assert 'arel' in DICTIONARY_ES
+_dict155_en('arel', add=' &#11088; <a href="ezekiel-44.html#v44-9">Ezekiel 44:9</a> (now on these pages): &lsquo;uncircumcised of heart and uncircumcised of flesh&rsquo;.')
+_dict155_es('arel', add=' &#11088; <a href="ezekiel-44.es.html#v44-9">Ezequiel 44:9</a> (ya en estas páginas): «incircunciso de corazón e incircunciso de carne».')
+assert 'nekhar' in DICTIONARY_ES
+_dict155_en('nekhar', add=' &#11088; <a href="ezekiel-44.html#v44-9">Ezekiel 44:9</a> (now on these pages): &lsquo;no foreigner&rsquo; of that kind is to come into the sanctuary.')
+_dict155_es('nekhar', add=' &#11088; <a href="ezekiel-44.es.html#v44-9">Ezequiel 44:9</a> (ya en estas páginas): «ningún extranjero» de esa clase entrará en el santuario.')
+assert 'gillulim' in DICTIONARY_ES
+_dict155_en('gillulim', add=' &#11088; <a href="ezekiel-44.html#v44-10">Ezekiel 44:10</a> (now on these pages): the Levites &lsquo;went astray from me after their idols&rsquo;.')
+_dict155_es('gillulim', add=' &#11088; <a href="ezekiel-44.es.html#v44-10">Ezequiel 44:10</a> (ya en estas páginas): los levitas «se extraviaron de mí tras sus ídolos».')
+assert 'sharet' in DICTIONARY_ES
+_dict155_en('sharet', add=' &#11088; <a href="ezekiel-44.html#v44-15">Ezekiel 44:15</a> (now on these pages): the sons of Zadok &lsquo;shall come near to me to minister to me&rsquo;.')
+_dict155_es('sharet', add=' &#11088; <a href="ezekiel-44.es.html#v44-15">Ezequiel 44:15</a> (ya en estas páginas): los hijos de Sadoc «se acercarán a mí para servirme».')
+assert 'mishmeret' in DICTIONARY_ES
+_dict155_en('mishmeret', add=' &#11088; <a href="ezekiel-44.html#v44-16">Ezekiel 44:16</a> (now on these pages): &lsquo;and they shall keep my charge&rsquo;.')
+_dict155_es('mishmeret', add=' &#11088; <a href="ezekiel-44.es.html#v44-16">Ezequiel 44:16</a> (ya en estas páginas): «y guardarán mi encargo».')
+assert 'peer' in DICTIONARY_ES
+_dict155_en('peer', add=' &#11088; <a href="ezekiel-44.html#v44-18">Ezekiel 44:18</a> (now on these pages): &lsquo;linen headdresses shall be on their heads&rsquo;.')
+_dict155_es('peer', add=' &#11088; <a href="ezekiel-44.es.html#v44-18">Ezequiel 44:18</a> (ya en estas páginas): «tocados de lino estarán sobre sus cabezas».')
+assert 'riv' in DICTIONARY_ES
+_dict155_en('riv', add=' &#11088; <a href="ezekiel-44.html#v44-24">Ezekiel 44:24</a> (now on these pages): &lsquo;in a dispute they shall stand for judgment&rsquo;.')
+_dict155_es('riv', add=' &#11088; <a href="ezekiel-44.es.html#v44-24">Ezequiel 44:24</a> (ya en estas páginas): «en un pleito ellos estarán para el juicio».')
+assert 'nachalah' in DICTIONARY_ES
+_dict155_en('nachalah', add=' &#11088; <a href="ezekiel-44.html#v44-28">Ezekiel 44:28</a> (now on these pages): &lsquo;I am their inheritance&rsquo;, said of the priests.')
+_dict155_es('nachalah', add=' &#11088; <a href="ezekiel-44.es.html#v44-28">Ezequiel 44:28</a> (ya en estas páginas): «Yo soy su heredad», dicho de los sacerdotes.')
+assert 'achuzzah' in DICTIONARY_ES
+_dict155_en('achuzzah', add=' &#11088; <a href="ezekiel-44.html#v44-28">Ezekiel 44:28</a> (now on these pages): &lsquo;you shall give them no possession in Israel: I am their possession&rsquo;.')
+_dict155_es('achuzzah', add=' &#11088; <a href="ezekiel-44.es.html#v44-28">Ezequiel 44:28</a> (ya en estas páginas): «no les darán posesión en Israel: Yo soy su posesión».')
+assert 'herem' in DICTIONARY_ES
+_dict155_en('herem', add=' &#11088; <a href="ezekiel-44.html#v44-29">Ezekiel 44:29</a> (now on these pages): &lsquo;everything devoted in Israel shall be theirs&rsquo;.')
+_dict155_es('herem', add=' &#11088; <a href="ezekiel-44.es.html#v44-29">Ezequiel 44:29</a> (ya en estas páginas): «todo lo consagrado por anatema en Israel será de ellos».')
+assert 'terumah' in DICTIONARY_ES
+_dict155_en('terumah', add=' &#11088; <a href="ezekiel-44.html#v44-30">Ezekiel 44:30</a> (now on these pages): &lsquo;every contribution of everything&rsquo; goes to the priests.')
+_dict155_es('terumah', add=' &#11088; <a href="ezekiel-44.es.html#v44-30">Ezequiel 44:30</a> (ya en estas páginas): «toda contribución de todo» será de los sacerdotes.')
+assert 'trefah' in DICTIONARY_ES
+_dict155_en('trefah', add=' &#11088; <a href="ezekiel-44.html#v44-31">Ezekiel 44:31</a> (now on these pages): what &lsquo;died of itself or was torn&rsquo; the priests shall not eat.')
+_dict155_es('trefah', add=' &#11088; <a href="ezekiel-44.es.html#v44-31">Ezequiel 44:31</a> (ya en estas páginas): ninguna cosa «muerta por sí misma ni despedazada» comerán los sacerdotes.')
+
+CHRON_CHAPTERS["ezek44"] = dict(era="exile",
+    when="In the same vision, in the twenty-fifth year of the exile, the outer east gate is found shut, and rules are given for who may enter the sanctuary and how the priests are to live.",
+    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BCE; chapter 44 gives no new date.")
+
+CHAPTER_ART["ezek44"] = [dict(
+    file="met-salzmann-golden-gate.jpg",
+    title="Jerusalem, Temple Enclosure, Golden Gate",
+    title_es="Jerusalén, recinto del Templo, la Puerta Dorada",
+    artist="Auguste Salzmann", artist_es="Auguste Salzmann",
+    year="1854", year_es="1854", location="Metropolitan Museum of Art, 2005.100.373.16", location_es="Museo Metropolitano de Arte, 2005.100.373.16",
+    alt="Photograph of a stone wall with two carved arches side by side, both filled in with masonry and pierced by narrow windows, with rubble at the foot.",
+    alt_es="Fotografía de un muro de piedra con dos arcos labrados juntos, ambos tapiados y con ventanas estrechas, y escombros al pie.",
+    note="A shut gate in the east wall of Jerusalem&rsquo;s Temple enclosure, photographed in 1854. It is often connected with verse 2, but it is not the gate of Ezekiel&rsquo;s vision: the building standing here is much later than Ezekiel.",
+    note_es="Una puerta tapiada en el muro oriental del recinto del Templo de Jerusalén, fotografiada en 1854. Se suele relacionar con el versículo 2, pero no es la puerta de la visión de Ezequiel: la construcción que aquí se ve es muy posterior a Ezequiel.",
+    license="CC0",
+    source_url="https://www.metmuseum.org/art/collection/search/286916",
 )]
