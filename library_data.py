@@ -65373,8 +65373,8 @@ CHAPTER_ART["ezek46"] = [dict(
     year="about the late 8th to 7th century BC", year_es="hacia finales del siglo VIII a. C. y el siglo VII a. C.", location="Metropolitan Museum of Art, 34.126.43", location_es="Museo Metropolitano de Arte, 34.126.43",
     alt="A small round reddish clay pot with a short ridged neck and two loop handles.",
     alt_es="Una olla pequeña y redonda de barro rojizo, de cuello corto con surcos y dos asas en forma de lazo.",
-    note="An everyday Israelite cooking pot from before the exile, about 11 centimeters high. It did not come from the temple and is not one of the vessels of the vision; it is the kind of thing in which people boiled their food.",
-    note_es="Una olla israelita de uso diario, anterior al destierro, de unos 11 centímetros de alto. No procede del templo ni es un utensilio de la visión; es el tipo de vasija en que la gente cocía su comida.",
+    note="An everyday Israelite cooking pot from before the exile, about 11 centimeters high. Nothing connects it with the temple, and it is not one of the vessels of the vision; it is the kind of thing in which people boiled their food.",
+    note_es="Una olla israelita de uso diario, anterior al destierro, de unos 11 centímetros de alto. Nada la relaciona con el templo, ni es un utensilio de la visión; es el tipo de vasija en que la gente cocía su comida.",
     license="CC0",
     source_url="https://www.metmuseum.org/art/collection/search/323153",
 )]
