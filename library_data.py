@@ -65091,14 +65091,17 @@ CHRON_CHAPTERS["ezek42"] = dict(era="exile",
 
 CHAPTER_ART["ezek42"] = [dict(
     file="met-salzmann-temple-enclosure-west.jpg",
-    title="Jerusalem, Temple Enclosure, West Side",
-    title_es="Jerusalén, recinto del Templo, lado oeste",
+    title="Jerusalem, Temple Enclosure, West Side, Heit-el-Morharby",
+    title_es="Jerusalén, recinto del Templo, lado oeste, Heit-el-Morharby",
     artist="Auguste Salzmann", artist_es="Auguste Salzmann",
     year="1854", year_es="1854", location="Metropolitan Museum of Art, 2005.100.373.1", location_es="Museo Metropolitano de Arte, 2005.100.373.1",
     alt="Photograph of a tall wall of very large weathered stones seen at an angle, with plants in the joints and a heap of rubble at its foot.",
     alt_es="Fotografía de un muro alto de piedras muy grandes y gastadas, visto en ángulo, con plantas en las juntas y un montón de escombros al pie.",
-    note="A wall around holy ground, photographed in 1854: this is the stretch now called the Western Wall. Its great lower stones come from Herod&rsquo;s enlargement, more than five centuries after Ezekiel. It is not the wall of verse 20.",
-    note_es="Un muro alrededor de suelo santo, fotografiado en 1854: es el tramo que hoy se llama Muro Occidental. Sus grandes piedras inferiores son de la ampliación de Herodes, más de cinco siglos después de Ezequiel. No es el muro del versículo 20.",
+    note="A wall around holy ground, photographed in 1854 on the west side of Jerusalem&rsquo;s Temple enclosure. The great lower stones of the Western Wall date from Herod&rsquo;s building work, more than five centuries after Ezekiel. This is not the wall of verse 20.",
+    note_es="Un muro alrededor de suelo santo, fotografiado en 1854 en el lado oeste del recinto del Templo de Jerusalén. Las grandes piedras inferiores del Muro Occidental son de las obras de Herodes, más de cinco siglos después de Ezequiel. No es el muro del versículo 20.",
     license="CC0",
     source_url="https://www.metmuseum.org/art/collection/search/286901",
 )]
+assert 'minchah' in DICTIONARY_ES
+_dict155_en('minchah', add=' &#11088; <a href="ezekiel-42.html#v42-13">Ezekiel 42:13</a> (now on these pages): the priests are to lay &lsquo;the grain offering&rsquo; in the holy chambers.')
+_dict155_es('minchah', add=' &#11088; <a href="ezekiel-42.es.html#v42-13">Ezequiel 42:13</a> (ya en estas páginas): los sacerdotes han de poner «la ofrenda de grano» en las cámaras santas.')
