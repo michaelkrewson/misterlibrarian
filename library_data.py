@@ -2618,7 +2618,7 @@ DICTIONARY = [
      "generation sentenced to die in the wilderness: 'your carcasses will fall in this wilderness.' \u26a0 The shelf "
      "splits on whether to keep the harshness: KJV, Geneva and Douay-Rheims print 'carcases', while the ASV softens "
      "to 'dead bodies' and the NIV to 'bodies'. Ezekiel later uses it for the corpses of kings defiling the "
-     "sanctuary (Ezekiel 43:7, 9, not yet on these pages).",
+     "sanctuary (<a href=\"ezekiel-43.html#v43-7\">Ezekiel 43:7</a>, <a href=\"ezekiel-43.html#v43-9\">9</a>, now on these pages), where this translation prints &lsquo;dead bodies&rsquo;, as at <a href=\"ezekiel-6.html#v6-5\">6:5</a>.",
      ("Numbers", 14, 29)),
     ("zenut", "zenut", "זְנוּת", "zenut",
      "WHOREDOM, faithlessness — the noun, as distinct from the common verb 'to prostitute oneself'. \u26a0 Checked "
@@ -20958,7 +20958,7 @@ DICTIONARY_ES = {
         "la generación condenada a morir en el desierto: 'vuestros cadáveres caerán en este desierto'. ⚠ El estante "
         "se divide sobre si conservar la dureza: la KJV, la Ginebra y la Douay-Rheims imprimen 'carcases', mientras "
         "que la ASV la suaviza a 'dead bodies' y la NIV a 'bodies'. Ezequiel la usará después para los cadáveres de "
-        "los reyes que profanan el santuario (Ezequiel 43:7, 9, todavía no en estas páginas)."),
+        "los reyes que profanan el santuario (<a href=\"ezekiel-43.es.html#v43-7\">Ezequiel 43:7</a>, <a href=\"ezekiel-43.es.html#v43-9\">9</a>, ya en estas páginas), donde esta traducción dice «cadáveres», como en <a href=\"ezekiel-6.es.html#v6-5\">6:5</a>."),
     "zenut": ("zenut",
         "FORNICACIÓN, infidelidad —el sustantivo, a diferencia del verbo corriente 'prostituirse'—. ⚠ Verificado "
         "contra el hebreo de los cinco libros: el SUSTANTIVO aparece en la Torá exactamente una vez, en "
@@ -65105,3 +65105,48 @@ CHAPTER_ART["ezek42"] = [dict(
 assert 'minchah' in DICTIONARY_ES
 _dict155_en('minchah', add=' &#11088; <a href="ezekiel-42.html#v42-13">Ezekiel 42:13</a> (now on these pages): the priests are to lay &lsquo;the grain offering&rsquo; in the holy chambers.')
 _dict155_es('minchah', add=' &#11088; <a href="ezekiel-42.es.html#v42-13">Ezequiel 42:13</a> (ya en estas páginas): los sacerdotes han de poner «la ofrenda de grano» en las cámaras santas.')
+
+# ======================================================================== Ezekiel 43 (both languages)
+assert 'kavod' in DICTIONARY_ES
+_dict155_en('kavod', add=' &#11088; <a href="ezekiel-43.html#v43-2">Ezekiel 43:2</a> (now on these pages): &lsquo;the earth shone with his glory&rsquo;, as the glory comes back from the east.')
+_dict155_es('kavod', add=' &#11088; <a href="ezekiel-43.es.html#v43-2">Ezequiel 43:2</a> (ya en estas páginas): «la tierra resplandecía con su gloria», cuando la gloria vuelve del oriente.')
+assert 'kisse' in DICTIONARY_ES
+_dict155_en('kisse', add=' &#11088; <a href="ezekiel-43.html#v43-7">Ezekiel 43:7</a> (now on these pages): &lsquo;the place of my throne&rsquo;, said of the house.')
+_dict155_es('kisse', add=' &#11088; <a href="ezekiel-43.es.html#v43-7">Ezequiel 43:7</a> (ya en estas páginas): «el lugar de mi trono», dicho de la casa.')
+assert 'zenut' in DICTIONARY_ES
+_dict155_en('zenut', add=' &#11088; <a href="ezekiel-43.html#v43-7">Ezekiel 43:7</a> (now on these pages): &lsquo;by their whoredom&rsquo;, which the house of Israel is to put far from him (43:9).')
+_dict155_es('zenut', add=' &#11088; <a href="ezekiel-43.es.html#v43-7">Ezequiel 43:7</a> (ya en estas páginas): «con su fornicación», que la casa de Israel ha de alejar de él (43:9).')
+assert 'torah' in DICTIONARY_ES
+_dict155_en('torah', add=' &#11088; <a href="ezekiel-43.html#v43-12">Ezekiel 43:12</a> (now on these pages): &lsquo;this is the law of the house&rsquo;, said twice in one verse.')
+_dict155_es('torah', add=' &#11088; <a href="ezekiel-43.es.html#v43-12">Ezequiel 43:12</a> (ya en estas páginas): «esta es la ley de la casa», dicho dos veces en un versículo.')
+assert 'qeren' in DICTIONARY_ES
+_dict155_en('qeren', add=' &#11088; <a href="ezekiel-43.html#v43-15">Ezekiel 43:15</a> (now on these pages): &lsquo;the four horns&rsquo; of the altar of the vision.')
+_dict155_es('qeren', add=' &#11088; <a href="ezekiel-43.es.html#v43-15">Ezequiel 43:15</a> (ya en estas páginas): «los cuatro cuernos» del altar de la visión.')
+assert 'zaraq' in DICTIONARY_ES
+_dict155_en('zaraq', add=' &#11088; <a href="ezekiel-43.html#v43-18">Ezekiel 43:18</a> (now on these pages): burnt-offering on the altar, &lsquo;and to dash blood on it&rsquo;.')
+_dict155_es('zaraq', add=' &#11088; <a href="ezekiel-43.es.html#v43-18">Ezequiel 43:18</a> (ya en estas páginas): el holocausto sobre el altar, «y para rociar sobre él sangre».')
+assert 'chata' in DICTIONARY_ES
+_dict155_en('chata', add=' &#11088; <a href="ezekiel-43.html#v43-20">Ezekiel 43:20</a> (now on these pages): &lsquo;you shall purify it&rsquo;, the intensive form: to take sin away from an altar.')
+_dict155_es('chata', add=' &#11088; <a href="ezekiel-43.es.html#v43-20">Ezequiel 43:20</a> (ya en estas páginas): «lo purificarás», la forma intensiva: quitar el pecado de un altar.')
+assert 'kaphar' in DICTIONARY_ES
+_dict155_en('kaphar', add=' &#11088; <a href="ezekiel-43.html#v43-26">Ezekiel 43:26</a> (now on these pages): &lsquo;for seven days they shall make atonement for the altar&rsquo;.')
+_dict155_es('kaphar', add=' &#11088; <a href="ezekiel-43.es.html#v43-26">Ezequiel 43:26</a> (ya en estas páginas): «durante siete días harán expiación por el altar».')
+assert 'melach' in DICTIONARY_ES
+_dict155_en('melach', add=' &#11088; <a href="ezekiel-43.html#v43-24">Ezekiel 43:24</a> (now on these pages): &lsquo;the priests shall throw salt on them&rsquo;.')
+_dict155_es('melach', add=' &#11088; <a href="ezekiel-43.es.html#v43-24">Ezequiel 43:24</a> (ya en estas páginas): «los sacerdotes echarán sal sobre ellos».')
+assert 'mizbeach' in DICTIONARY_ES
+_dict155_en('mizbeach', add=' &#11088; <a href="ezekiel-43.html#v43-13">Ezekiel 43:13</a> (now on these pages): &lsquo;these are the measures of the altar&rsquo;, tier by tier.')
+_dict155_es('mizbeach', add=' &#11088; <a href="ezekiel-43.es.html#v43-13">Ezequiel 43:13</a> (ya en estas páginas): «estas son las medidas del altar», cuerpo por cuerpo.')
+assert 'gevul' in DICTIONARY_ES
+_dict155_en('gevul', add=' &#11088; <a href="ezekiel-43.html#v43-12">Ezekiel 43:12</a> (now on these pages): &lsquo;all its territory all around is most holy&rsquo;; the same word is the &lsquo;border&rsquo; of the altar (43:13).')
+_dict155_es('gevul', add=' &#11088; <a href="ezekiel-43.es.html#v43-12">Ezequiel 43:12</a> (ya en estas páginas): «todo su territorio todo alrededor es santísimo»; la misma palabra es el «borde» del altar (43:13).')
+assert 'shelamim' in DICTIONARY_ES
+_dict155_en('shelamim', add=' &#11088; <a href="ezekiel-43.html#v43-27">Ezekiel 43:27</a> (now on these pages): &lsquo;your burnt-offerings and your peace-offerings&rsquo; on the altar from the eighth day.')
+_dict155_es('shelamim', add=' &#11088; <a href="ezekiel-43.es.html#v43-27">Ezequiel 43:27</a> (ya en estas páginas): «los holocaustos de ustedes y sus ofrendas de paz» sobre el altar desde el octavo día.')
+assert 'kalam' in DICTIONARY_ES
+_dict155_en('kalam', add=' &#11088; <a href="ezekiel-43.html#v43-10">Ezekiel 43:10</a> (now on these pages): &lsquo;so that they may be humbled for their iniquities&rsquo;.')
+_dict155_es('kalam', add=' &#11088; <a href="ezekiel-43.es.html#v43-10">Ezequiel 43:10</a> (ya en estas páginas): «para que se humillen por sus iniquidades».')
+
+CHRON_CHAPTERS["ezek43"] = dict(era="exile",
+    when="In the same vision, in the twenty-fifth year of the exile, the glory returns to the house from the east, and the altar is measured and its consecration laid down.",
+    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BCE; chapter 43 gives no new date.")
