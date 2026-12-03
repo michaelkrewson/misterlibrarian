@@ -65485,6 +65485,115 @@ CHAPTER_ART["ezek47"] = [dict(
 )]
 
 
+# ======================================================================== Ezekiel 48 (both languages)
+DICTIONARY.append(('terumiyah', 'terumiyah (a contribution from a contribution)', 'תְּרוּמִיָּה', 'terumiyah',
+    'A CONTRIBUTION OUT OF A CONTRIBUTION &mdash; the priests&rsquo; share of the holy strip, said in a word built on <em><a href="dictionary.html#terumah">terumah</a></em>. <span data-heb="תרומיה">The word stands in one verse of the Hebrew Bible</span>, <a href="ezekiel-48.html#v48-12">Ezekiel 48:12</a> (now on these pages): &lsquo;a contribution from the contribution of the land, most holy&rsquo;. &#9888; The shelf prints &lsquo;an oblation from the oblation&rsquo; (<span class="tag t-asv">ASV</span>), &lsquo;a contribution from the contribution&rsquo; (<span class="tag t-nwt">NWT&nbsp;1984</span>) and &lsquo;the firstfruits of the firstfruits&rsquo; (<span class="tag t-drb">Douay</span>).',
+    ('Ezekiel', 48, 12)))
+DICTIONARY_ES["terumiyah"] = ("terumiyah (una contribución de una contribución)",
+    'UNA CONTRIBUCIÓN DE UNA CONTRIBUCIÓN &mdash; la parte de los sacerdotes de la franja santa, dicha con una palabra construida sobre <em><a href="diccionario.html#terumah">terumah</a></em>. <span data-heb="תרומיה">La palabra está en un versículo de la Biblia hebrea</span>, <a href="ezekiel-48.es.html#v48-12">Ezequiel 48:12</a> (ya en estas páginas): «una contribución de la contribución de la tierra, lo santísimo». &#9888; La RVR1960 imprime «la porción de la tierra reservada» y la NVI «una ofrenda especial de la tierra».')
+DICTIONARY.append(('machloqet', 'machloqot (divisions)', 'מַחְלְקוֹת', 'machloqot',
+    'DIVISIONS &mdash; the groups or shares into which something is divided. In <a href="ezekiel-48.html#v48-29">Ezekiel 48:29</a> (now on these pages) it is what the tribes receive of the land: &lsquo;these are their divisions&rsquo;. In Chronicles the same plural names the courses into which the priests and the Levites were divided (1 Chronicles 24:1; 2 Chronicles 31:2; 35:10). &#11088; Near <em><a href="dictionary.html#chelek">chelek</a></em>, a portion, which is what the verses of Ezekiel 48 call each tribe&rsquo;s strip. &#9888; The shelf prints &lsquo;portions&rsquo; (<span class="tag t-asv">ASV</span>), &lsquo;shares&rsquo; (<span class="tag t-nwt">NWT&nbsp;1984</span>) and &lsquo;allotments&rsquo; (<span class="tag t-tlb">TLB</span>).',
+    ('Ezekiel', 48, 29)))
+DICTIONARY_ES["machloqet"] = ("machloqot (divisiones)",
+    'DIVISIONES &mdash; los grupos o partes en que se divide algo. En <a href="ezekiel-48.es.html#v48-29">Ezequiel 48:29</a> (ya en estas páginas) es lo que las tribus reciben de la tierra: «estas son sus divisiones». En Crónicas el mismo plural nombra los turnos en que se dividían los sacerdotes y los levitas (1 Crónicas 24:1; 2 Crónicas 31:2; 35:10). &#11088; Cerca de <em><a href="diccionario.html#chelek">chelek</a></em>, una porción, que es como los versículos de Ezequiel 48 llaman a la franja de cada tribu. &#9888; La RVR1960 imprime «sus porciones».')
+DICTIONARY.append(('shammah', 'shammah (there, to there)', 'שָׁמָּה', 'shammah',
+    '&lsquo;THERE&rsquo; with the ending that means &lsquo;to there&rsquo;. The last two words of Ezekiel, <em>Yhwh shammah</em>, are the name of the city (<a href="ezekiel-48.html#v48-35">48:35</a>, now on these pages), with no verb, which is why the versions add &lsquo;is&rsquo;. <span data-heb-read="יהוה שמה">The two words stand side by side in two verses of the Hebrew Bible</span>, and only in this one are they a name: <a href="deuteronomy-28.html#v28-37">Deuteronomy 28:37</a> has them in a sentence about the peoples where Jehovah will drive Israel. &#9888; The shelf prints &lsquo;Jehovah is there&rsquo; (<span class="tag t-asv">ASV</span>), &lsquo;Jehovah Himself Is There&rsquo; (<span class="tag t-nwt">NWT&nbsp;1984</span>) and &lsquo;The City of God&rsquo; (<span class="tag t-tlb">TLB</span>).',
+    ('Ezekiel', 48, 35)))
+DICTIONARY_ES["shammah"] = ("shammah (allí, hacia allí)",
+    '«ALLÍ» con la terminación que significa «hacia allí». Las dos últimas palabras de Ezequiel, <em>Yhwh shammah</em>, son el nombre de la ciudad (<a href="ezekiel-48.es.html#v48-35">48:35</a>, ya en estas páginas), sin verbo, y por eso las versiones añaden «está». <span data-heb-read="יהוה שמה">Las dos palabras están juntas en dos versículos de la Biblia hebrea</span>, y solo en este son un nombre: <a href="deuteronomy-28.es.html#v28-37">Deuteronomio 28:37</a> las tiene en una frase sobre los pueblos adonde Jehová llevará a Israel. &#9888; La RVR1960 imprime «Jehová-sama» y la NVI «El Señor está allí».')
+
+_dict155_en('terumah', add=' &#11088; <a href="ezekiel-48.html#v48-8">Ezekiel 48:8&ndash;20</a> (now on these pages): the contribution is a strip twenty-five thousand by ten thousand for the priests and the same for the Levites, with the city&rsquo;s five thousand making a square; the priests&rsquo; share is a <em><a href="dictionary.html#terumiyah">terumiyah</a></em> out of it.')
+_dict155_es('terumah', add=' &#11088; <a href="ezekiel-48.es.html#v48-8">Ezequiel 48:8&ndash;20</a> (ya en estas páginas): la contribución es una franja de veinticinco mil por diez mil para los sacerdotes y lo mismo para los levitas, con los cinco mil de la ciudad formando un cuadrado; la parte de los sacerdotes es una <em><a href="diccionario.html#terumiyah">terumiyah</a></em> de ella.')
+_dict155_en('chol', add=' &#11088; <a href="ezekiel-48.html#v48-15">Ezekiel 48:15</a> (now on these pages): the five thousand left over beside the holy strip is common, for the city.')
+_dict155_es('chol', add=' &#11088; <a href="ezekiel-48.es.html#v48-15">Ezequiel 48:15</a> (ya en estas páginas): los cinco mil que sobran junto a la franja santa son comunes, para la ciudad.')
+_dict155_en('migrash', add=' &#11088; <a href="ezekiel-48.html#v48-15">Ezekiel 48:15&ndash;17</a> (now on these pages): the city has two hundred and fifty of pastureland on each of its four sides.')
+_dict155_es('migrash', add=' &#11088; <a href="ezekiel-48.es.html#v48-15">Ezequiel 48:15&ndash;17</a> (ya en estas páginas): la ciudad tiene doscientos cincuenta de pastizal a cada uno de sus cuatro lados.')
+_dict155_en('achuzzah', add=' &#11088; <a href="ezekiel-48.html#v48-20">Ezekiel 48:20&ndash;22</a> (now on these pages): &lsquo;the possession of the city&rsquo; and &lsquo;the possession of the Levites&rsquo;, which stands in one verse.')
+_dict155_es('achuzzah', add=' &#11088; <a href="ezekiel-48.es.html#v48-20">Ezequiel 48:20&ndash;22</a> (ya en estas páginas): «la posesión de la ciudad» y «la posesión de los levitas», que está en un versículo.')
+_dict155_en('nachalah', add=' &#11088; <a href="ezekiel-48.html#v48-28">Ezekiel 48:28</a> (now on these pages): the south border ends on a word spelled the same, read as &lsquo;the brook&rsquo;; 48:29 gives the land to the tribes &lsquo;as an inheritance&rsquo;.')
+_dict155_es('nachalah', add=' &#11088; <a href="ezekiel-48.es.html#v48-28">Ezequiel 48:28</a> (ya en estas páginas): la frontera sur termina en una palabra escrita igual, leída «el arroyo»; 48:29 da la tierra a las tribus «en herencia».')
+_dict155_en('goral', add=' &#11088; <a href="ezekiel-48.html#v48-29">Ezekiel 48:29</a> (now on these pages): the land is allotted to the tribes with the verb of the lot, as at 47:22.')
+_dict155_es('goral', add=' &#11088; <a href="ezekiel-48.es.html#v48-29">Ezequiel 48:29</a> (ya en estas páginas): la tierra se reparte a las tribus con el verbo de la suerte, como en 47:22.')
+_dict155_en('chelek', add=' &#11088; <a href="ezekiel-48.html#v48-8">Ezekiel 48:8</a> (now on these pages): the holy strip is &lsquo;in length like one of the portions&rsquo;; see <em><a href="dictionary.html#machloqet">machloqot</a></em>, the divisions of verse 29.')
+_dict155_es('chelek', add=' &#11088; <a href="ezekiel-48.es.html#v48-8">Ezequiel 48:8</a> (ya en estas páginas): la franja santa es «de longitud como una de las porciones»; véase <em><a href="diccionario.html#machloqet">machloqot</a></em>, las divisiones del versículo 29.')
+_dict155_en('nasi', add=' &#11088; <a href="ezekiel-48.html#v48-21">Ezekiel 48:21&ndash;22</a> (now on these pages): the prince&rsquo;s land lies on both sides of the holy square, between Judah and Benjamin.')
+_dict155_es('nasi', add=' &#11088; <a href="ezekiel-48.es.html#v48-21">Ezequiel 48:21&ndash;22</a> (ya en estas páginas): la tierra del príncipe queda a ambos lados del cuadrado santo, entre Judá y Benjamín.')
+_dict155_en('shaar', add=' &#11088; <a href="ezekiel-48.html#v48-31">Ezekiel 48:31&ndash;34</a> (now on these pages): the city has twelve gates, three on each side, each named for a tribe.')
+_dict155_es('shaar', add=' &#11088; <a href="ezekiel-48.es.html#v48-31">Ezequiel 48:31&ndash;34</a> (ya en estas páginas): la ciudad tiene doce puertas, tres a cada lado, cada una con el nombre de una tribu.')
+
+ENCYCLOPEDIA.append(dict(slug="tamar-south", name="Tamar (on the southern border)", kind="place", aliases=["Tamar"],
+    coords=(30.77, 35.25, 0.4), approx=True, modern="Not certain; often identified with Ein Husb (Hazeva), in the Arabah south of the Dead Sea",
+    desc="The place where the south border of the land begins: &lsquo;from Tamar to the waters of Meribath-kadesh, the brook, to the Great Sea&rsquo; (<a href=\"ezekiel-47.html#v47-19\">Ezekiel 47:19</a> and <a href=\"ezekiel-48.html#v48-28\">48:28</a>, both now on these pages). Not the woman Tamar. The map pin is a guess in the Arabah.",
+    refs=[("Ezekiel", 47, 19), ("Ezekiel", 48, 28)], videos=[]))
+ENCYCLOPEDIA_ES["tamar-south"] = ("Tamar (en la frontera sur)",
+    "El lugar donde empieza la frontera sur de la tierra: «desde Tamar hasta las aguas de Meribat-cades, el arroyo, hasta el mar Grande» (<a href=\"ezekiel-47.es.html#v47-19\">Ezequiel 47:19</a> y <a href=\"ezekiel-48.es.html#v48-28\">48:28</a>, ambos ya en estas páginas). No es la mujer Tamar. La marca del mapa es una conjetura en el Arabá.")
+
+_ency155_en('zadok', add=' &#11088; <a href="ezekiel-48.html#v48-11">Ezekiel 48:11</a> (now on these pages): the sons of Zadok are the priests for whom the holy contribution is lifted out, because they kept the charge when the sons of Israel and the Levites went astray.')
+_ency155_es('zadok', add=' &#11088; <a href="ezekiel-48.es.html#v48-11">Ezequiel 48:11</a> (ya en estas páginas): los hijos de Sadoc son los sacerdotes para quienes se levanta la contribución santa, porque guardaron el encargo cuando los hijos de Israel y los levitas se extraviaron.')
+_ency155_en('levi', add=' &#11088; <a href="ezekiel-48.html#v48-13">Ezekiel 48:13</a> (now on these pages): the Levites have a strip beside the priests&rsquo;, and a gate of the city is named for Levi (48:31), though Levi has no tribal strip.')
+_ency155_es('levi', add=' &#11088; <a href="ezekiel-48.es.html#v48-13">Ezequiel 48:13</a> (ya en estas páginas): los levitas tienen una franja junto a la de los sacerdotes, y una puerta de la ciudad lleva el nombre de Leví (48:31), aunque Leví no tiene franja tribal.')
+_ency155_en('dan', add=' &#11088; <a href="ezekiel-48.html#v48-1">Ezekiel 48:1</a> (now on these pages): Dan holds the first strip, on the northern border; its gate is on the east of the city (48:32).')
+_ency155_es('dan', add=' &#11088; <a href="ezekiel-48.es.html#v48-1">Ezequiel 48:1</a> (ya en estas páginas): Dan tiene la primera franja, en la frontera norte; su puerta está al este de la ciudad (48:32).')
+_ency155_en('asher', add=' &#11088; <a href="ezekiel-48.html#v48-2">Ezekiel 48:2</a> (now on these pages): the second strip from the north; its gate is on the west of the city (48:34).')
+_ency155_es('asher', add=' &#11088; <a href="ezekiel-48.es.html#v48-2">Ezequiel 48:2</a> (ya en estas páginas): la segunda franja desde el norte; su puerta está al oeste de la ciudad (48:34).')
+_ency155_en('naphtali', add=' &#11088; <a href="ezekiel-48.html#v48-3">Ezekiel 48:3</a> (now on these pages): the third strip from the north; its gate is on the west of the city (48:34).')
+_ency155_es('naphtali', add=' &#11088; <a href="ezekiel-48.es.html#v48-3">Ezequiel 48:3</a> (ya en estas páginas): la tercera franja desde el norte; su puerta está al oeste de la ciudad (48:34).')
+_ency155_en('manasseh', add=' &#11088; <a href="ezekiel-48.html#v48-4">Ezekiel 48:4</a> (now on these pages): the fourth strip from the north, next to Ephraim&rsquo;s; the city has no gate of its own for it, only the gate of Joseph.')
+_ency155_es('manasseh', add=' &#11088; <a href="ezekiel-48.es.html#v48-4">Ezequiel 48:4</a> (ya en estas páginas): la cuarta franja desde el norte, junto a la de Efraín; la ciudad no tiene para ella una puerta propia, solo la puerta de José.')
+_ency155_en('ephraim', add=' &#11088; <a href="ezekiel-48.html#v48-5">Ezekiel 48:5</a> (now on these pages): the fifth strip from the north, next to Manasseh&rsquo;s; the city&rsquo;s gate is called the gate of Joseph.')
+_ency155_es('ephraim', add=' &#11088; <a href="ezekiel-48.es.html#v48-5">Ezequiel 48:5</a> (ya en estas páginas): la quinta franja desde el norte, junto a la de Manasés; la puerta de la ciudad se llama la puerta de José.')
+_ency155_en('reuben', add=' &#11088; <a href="ezekiel-48.html#v48-6">Ezekiel 48:6</a> (now on these pages): the sixth strip from the north, west of the Jordan; its gate is on the north of the city (48:31).')
+_ency155_es('reuben', add=' &#11088; <a href="ezekiel-48.es.html#v48-6">Ezequiel 48:6</a> (ya en estas páginas): la sexta franja desde el norte, al oeste del Jordán; su puerta está al norte de la ciudad (48:31).')
+_ency155_en('judah', add=' &#11088; <a href="ezekiel-48.html#v48-7">Ezekiel 48:7</a> (now on these pages): the seventh and last strip of the north, beside the holy contribution; its gate is on the north of the city (48:31).')
+_ency155_es('judah', add=' &#11088; <a href="ezekiel-48.es.html#v48-7">Ezequiel 48:7</a> (ya en estas páginas): la séptima y última franja del norte, junto a la contribución santa; su puerta está al norte de la ciudad (48:31).')
+_ency155_en('benjamin', add=' &#11088; <a href="ezekiel-48.html#v48-23">Ezekiel 48:23</a> (now on these pages): the first strip south of the holy contribution, with the prince&rsquo;s land between it and Judah (48:22); its gate is on the east of the city (48:32).')
+_ency155_es('benjamin', add=' &#11088; <a href="ezekiel-48.es.html#v48-23">Ezequiel 48:23</a> (ya en estas páginas): la primera franja al sur de la contribución santa, con la tierra del príncipe entre ella y Judá (48:22); su puerta está al este de la ciudad (48:32).')
+_ency155_en('simeon', add=' &#11088; <a href="ezekiel-48.html#v48-24">Ezekiel 48:24</a> (now on these pages): the second strip south of the holy contribution; its gate is on the south of the city (48:33).')
+_ency155_es('simeon', add=' &#11088; <a href="ezekiel-48.es.html#v48-24">Ezequiel 48:24</a> (ya en estas páginas): la segunda franja al sur de la contribución santa; su puerta está al sur de la ciudad (48:33).')
+_ency155_en('issachar', add=' &#11088; <a href="ezekiel-48.html#v48-25">Ezekiel 48:25</a> (now on these pages): the third strip south of the holy contribution; its gate is on the south of the city (48:33).')
+_ency155_es('issachar', add=' &#11088; <a href="ezekiel-48.es.html#v48-25">Ezequiel 48:25</a> (ya en estas páginas): la tercera franja al sur de la contribución santa; su puerta está al sur de la ciudad (48:33).')
+_ency155_en('zebulun', add=' &#11088; <a href="ezekiel-48.html#v48-26">Ezekiel 48:26</a> (now on these pages): the fourth strip south of the holy contribution; its gate is on the south of the city (48:33).')
+_ency155_es('zebulun', add=' &#11088; <a href="ezekiel-48.es.html#v48-26">Ezequiel 48:26</a> (ya en estas páginas): la cuarta franja al sur de la contribución santa; su puerta está al sur de la ciudad (48:33).')
+_ency155_en('gad', add=' &#11088; <a href="ezekiel-48.html#v48-27">Ezekiel 48:27</a> (now on these pages): the last strip, at the south, where the border runs from Tamar to the Great Sea; its gate is on the west of the city (48:34).')
+_ency155_es('gad', add=' &#11088; <a href="ezekiel-48.es.html#v48-27">Ezequiel 48:27</a> (ya en estas páginas): la última franja, al sur, donde la frontera va desde Tamar hasta el mar Grande; su puerta está al oeste de la ciudad (48:34).')
+_ency155_en('joseph', add=' &#11088; <a href="ezekiel-48.html#v48-32">Ezekiel 48:32</a> (now on these pages): the gate of Joseph, on the east of the city, stands for the two strips of Manasseh and Ephraim.')
+_ency155_es('joseph', add=' &#11088; <a href="ezekiel-48.es.html#v48-32">Ezequiel 48:32</a> (ya en estas páginas): la puerta de José, al este de la ciudad, está por las dos franjas de Manasés y Efraín.')
+_ency155_en('hamath', add=' &#11088; <a href="ezekiel-48.html#v48-1">Ezekiel 48:1</a> (now on these pages): the northern strip of Dan runs along the way of Hethlon to the entrance of Hamath.')
+_ency155_es('hamath', add=' &#11088; <a href="ezekiel-48.es.html#v48-1">Ezequiel 48:1</a> (ya en estas páginas): la franja norte de Dan corre por el camino de Hetlón hasta la entrada de Hamat.')
+_ency155_en('damascus', add=' &#11088; <a href="ezekiel-48.html#v48-1">Ezekiel 48:1</a> (now on these pages): its border is the northern edge of Dan&rsquo;s strip.')
+_ency155_es('damascus', add=' &#11088; <a href="ezekiel-48.es.html#v48-1">Ezequiel 48:1</a> (ya en estas páginas): su frontera es el borde norte de la franja de Dan.')
+_ency155_en('hazar-enan', add=' &#11088; <a href="ezekiel-48.html#v48-1">Ezekiel 48:1</a> (now on these pages) spells the name <em>Hazar-enan</em>, as at Numbers 34:9.')
+_ency155_es('hazar-enan', add=' &#11088; <a href="ezekiel-48.es.html#v48-1">Ezequiel 48:1</a> (ya en estas páginas) escribe el nombre <em>Hazar-enán</em>, como en Números 34:9.')
+_ency155_en('hethlon', add=' &#11088; <a href="ezekiel-48.html#v48-1">Ezekiel 48:1</a> (now on these pages): the way of Hethlon is the first line of the northern border again.')
+_ency155_es('hethlon', add=' &#11088; <a href="ezekiel-48.es.html#v48-1">Ezequiel 48:1</a> (ya en estas páginas): el camino de Hetlón es otra vez la primera línea de la frontera norte.')
+_ency155_en('meribah', add=' &#11088; <a href="ezekiel-48.html#v48-28">Ezekiel 48:28</a> (now on these pages): the south border runs to &lsquo;the waters of Meribath-kadesh&rsquo;, here in the singular.')
+_ency155_es('meribah', add=' &#11088; <a href="ezekiel-48.es.html#v48-28">Ezequiel 48:28</a> (ya en estas páginas): la frontera sur corre hasta «las aguas de Meribat-cades», aquí en singular.')
+_ency155_en('brook-of-egypt', add=' &#11088; <a href="ezekiel-48.html#v48-28">Ezekiel 48:28</a> (now on these pages): the south border again ends &lsquo;the brook, to the Great Sea&rsquo;; &lsquo;of Egypt&rsquo; is not in the Hebrew there either.')
+_ency155_es('brook-of-egypt', add=' &#11088; <a href="ezekiel-48.es.html#v48-28">Ezequiel 48:28</a> (ya en estas páginas): la frontera sur termina otra vez «el arroyo, hasta el mar Grande»; «de Egipto» tampoco está allí en el hebreo.')
+_ency155_en('great-sea', add=' &#11088; <a href="ezekiel-48.html#v48-1">Ezekiel 48:1</a> (now on these pages): &lsquo;the sea&rsquo; is the west end of every strip, and the south border ends at the Great Sea (48:28).')
+_ency155_es('great-sea', add=' &#11088; <a href="ezekiel-48.es.html#v48-1">Ezequiel 48:1</a> (ya en estas páginas): «el mar» es el extremo occidental de cada franja, y la frontera sur termina en el mar Grande (48:28).')
+_ency155_en('jerusalem', add=' &#11088; <a href="ezekiel-48.html#v48-35">Ezekiel 48:35</a> (now on these pages): the city of the last chapter is never called Jerusalem; its name is &lsquo;Jehovah is there&rsquo;.')
+_ency155_es('jerusalem', add=' &#11088; <a href="ezekiel-48.es.html#v48-35">Ezequiel 48:35</a> (ya en estas páginas): la ciudad del último capítulo nunca se llama Jerusalén; su nombre es «Jehová está allí».')
+
+CHRON_CHAPTERS["ezek48"] = dict(era="exile",
+    when="In the same vision, in the twenty-fifth year of the exile, the tribes are given their strips of land from north to south, with the holy contribution, the Levites&rsquo; strip, the city and the prince&rsquo;s land between Judah and Benjamin. The city has twelve gates named for the tribes, and its name is &lsquo;Jehovah is there&rsquo;.",
+    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BCE; chapter 48 gives no new date.")
+
+CHAPTER_ART["ezek48"] = [dict(
+    file="nicholas-of-lyra-ezekiel-temple-plan.jpg",
+    title="Plan of the temple of Ezekiel's vision",
+    title_es="Plano del templo de la visión de Ezequiel",
+    artist="Nicholas of Lyra", artist_es="Nicolás de Lira",
+    year="Late 14th century", year_es="finales del siglo XIV", location="Commentary on the Bible, French manuscript", location_es="Comentario sobre la Biblia, manuscrito francés",
+    alt="A manuscript page with a ruled plan of a walled temple precinct in red, blue and tan. A red outer wall encloses blue-walled courts with small Latin labels. A thin blue line runs from the building at the top down through the middle court and out through a gate at the bottom of the page. A column of small Latin commentary text stands at the right margin.",
+    alt_es="Una página de manuscrito con el plano de un recinto de templo amurallado, en rojo, azul y ocre. Un muro exterior rojo rodea patios de muros azules con pequeñas etiquetas en latín. Una fina línea azul baja desde el edificio de arriba por el patio central y sale por una puerta en la parte inferior de la página. Una columna de pequeño texto de comentario en latín ocupa el margen derecho.",
+    note="A plan of the temple of Ezekiel&rsquo;s vision from a French manuscript of Nicholas of Lyra&rsquo;s commentary on the Bible. East is at the bottom, and the blue line is the water of chapter 47, running from the sanctuary out through the east gate. It shows the precinct only: the strips of land, the city and its twelve gates are not on it. The sanctuary it shows is the one that stands, in verse 10, in the middle of the priests&rsquo; strip.",
+    note_es="Un plano del templo de la visión de Ezequiel, de un manuscrito francés del comentario de Nicolás de Lira sobre la Biblia. El este está abajo, y la línea azul es el agua del capítulo 47, que sale del santuario por la puerta oriental. Muestra solo el recinto: las franjas de tierra, la ciudad y sus doce puertas no están en él. El santuario que muestra es el que, en el versículo 10, queda en medio de la franja de los sacerdotes.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Nicholas_of_Lyra_Temple_plan.jpg",
+)]
+
+
 # =====================================================================
 # Song of Solomon 2 (both languages)
 # =====================================================================
