@@ -8388,7 +8388,7 @@ ENCYCLOPEDIA = [
               "oldest continuously occupied sites in the region, mentioned in Egyptian texts centuries before "
               "Israel's monarchy. It is paired with Gath in David's lament, 'proclaim it not in the streets of "
               "ASHKELON' (2 Samuel 1:20) — the two named as the places where the news would be celebrated. The "
-              "prophets return to it repeatedly in their oracles against Philistia (Amos 1:8; Zephaniah 2:4-7; "
+              "prophets return to it repeatedly in their oracles against Philistia (Amos 1:8; <a href=\"zephaniah-2.html#v2-4\">Zephaniah 2:4-7</a>; "
               "Jeremiah 47:5-7).",
          refs=[("2 Samuel", 1, 20)], videos=[]),
     dict(slug="yam-suph", name="the Red Sea (Sea of Reeds)", kind="place", aliases=["Red Sea", "Sea of Reeds"],
@@ -17047,16 +17047,16 @@ BOOK_INTROS = {
         author="ZEPHANIAH, of the royal house — his heading traces four generations back to HEZEKIAH (1:1), the longest pedigree of any prophet and almost certainly King Hezekiah, making Zephaniah a member of David's line and a distant cousin of the reigning king. That insider status shows: he knows Jerusalem's gates and districts (the Fish Gate, the Mishneh, the Maktesh) and its officials by class, and he does not spare 'the king's sons' (1:8). His father's name Cushi ('the Cushite') has raised the question of African ancestry, which the royal genealogy argues against.",
         date="c. 630 BC, in the reign of JOSIAH (640-609). ⚠ The internal evidence points before the great reform of 622: Zephaniah still condemns live Baal-worship, the idol-priests, rooftop star-worship and swearing by Milcom (1:4-5) — precisely the practices Josiah's reform would abolish — so he most likely preached in Josiah's early years, as a herald of that reform, an older contemporary of the young Jeremiah. The book's world-ending horizon also seems to anticipate the Babylonian storm that would break a generation later.",
         place="JERUSALEM and JUDAH under Josiah — a society that had absorbed a century of Assyrian influence (star-worship, foreign dress) under Manasseh and had grown rich and complacent. Zephaniah's geography is intimately local (the Fish Gate, the Second Quarter, the Mortar market) even as his theology is cosmic ('the whole earth'). Chapter 2 widens to the nations on every side — Philistia west, Moab and Ammon east, Cush south, Assyria north.",
-        audience="Judah in its false security — and especially the COMPLACENT rich, the men 'congealed on their dregs' who say 'Jehovah will do no good and do no harm' (1:12). Zephaniah writes for a people who assume the Day of Jehovah is for other nations and that their own prosperity proves God's approval; his whole first chapter is the demolition of that assumption, and his hope (2:3) is offered only to 'the humble of the land' who seek God.",
+        audience="Judah in its false security — and especially the COMPLACENT rich, the men 'congealed on their dregs' who say 'Jehovah will do no good and do no harm' (1:12). Zephaniah writes for a people who assume the Day of Jehovah is for other nations and that their own prosperity proves God's approval; his whole first chapter is the demolition of that assumption, and his hope (2:3) is offered only to 'the humble of the earth' who seek Jehovah.",
         structure=[
             ["1", "THE DAY OF JEHOVAH ON JUDAH — a de-creation sweeping away all life (Genesis 1 reversed), the cutting-off of Baal, the idol-priests, the star-worshippers and the hedgers, the sacrifice where Judah is the meat, the panic mapped onto Jerusalem's streets, and the Day of Wrath poem (the Dies Irae)."],
-            ["2", "THE NATIONS, AND A DOOR OF HOPE — 'gather yourselves… seek Jehovah… perhaps you will be hidden' (2:1-3), then oracles against Philistia, Moab and Ammon, Cush, and Assyria — 'he will stretch out his hand against the north and destroy Nineveh, and make it a desolation, dry as the desert.'"],
+            ["2", "THE NATIONS, AND A DOOR OF HOPE — 'gather yourselves… seek Jehovah… perhaps you will be hidden' (2:1-3), then oracles against Philistia, Moab and Ammon, Cush, and Assyria — 'he will stretch out his hand against the north and destroy Assyria, and he will make Nineveh a desolation, and make it a desolation, dry as the desert.'"],
             ["3", "WOE, THEN SINGING — a final woe on 'the rebellious, defiled, oppressing city' and its faithless prophets and priests; then the great turn to joy: 'Sing aloud, daughter Zion… Jehovah your God is in your midst… he will exult over you with loud singing' — the brightest ending in the Twelve after the darkest beginning."],
         ],
         themes=[
             "THE DAY OF JEHOVAH, TOTAL — no book concentrates it like this. It is de-creation (1:2-3), a sacrifice (1:7), a search with lamps (1:12), and above all the Day of Wrath of 1:14-18 — 'a day of darkness and gloom, a day of cloud and thick darkness' — from which no silver or gold can buy escape.",
             "AGAINST COMPLACENCY AND SYNCRETISM — Zephaniah's real targets are not the openly pagan but the DIVIDED and the SMUG: those who swear by Jehovah AND by Milcom (1:5), and the settled rich who believe God is indifferent (1:12). The quiet unbelief of the comfortable is more dangerous to him than open idolatry.",
-            "THE HIDDEN REMNANT — the hope folded into the prophet's own name. Judgment is not the last word; 'the humble of the land' who seek righteousness may be 'hidden on the day of Jehovah's anger' (2:3), and the book ends with them gathered, restored, and sung over.",
+            "THE HIDDEN REMNANT — the hope folded into the prophet's own name. Judgment is not the last word; 'the humble of the earth' who seek righteousness may be 'hidden on the day of Jehovah's anger' (2:3), and the book ends with them gathered, restored, and sung over.",
             "GOD IN THE MIDST, SINGING — the astonishing close (3:17): 'Jehovah your God is in your midst, a mighty one who saves; he will rejoice over you with gladness, he will be quiet in his love, he will exult over you with singing.' The God of the Day of Wrath is, at the end, a God who sings over the people he has saved — one of the tenderest images of God in the Bible.",
             "COSMIC AND LOCAL AT ONCE — the book zooms from 'the whole earth' to a single Jerusalem market and back, insisting that the God of the ends of the earth is also the God who knows which street the merchants live on. Judgment is never abstract; it has an address.",
         ],
@@ -35718,7 +35718,7 @@ ENCYCLOPEDIA_ES["ashkelon"] = ("Ascalón",
     "interrupción más antiguos de la región, mencionado en textos egipcios siglos antes de la monarquía de Israel. Va junto a "
     "Gat en el lamento de David, «no lo proclamen en las calles de Ascalón» "
     "(<a href=\"2-samuel-1.es.html#v20\">2 Samuel 1:20</a>): las dos ciudades nombradas como los lugares donde la noticia se "
-    "celebraría. Los profetas vuelven a ella una y otra vez en sus oráculos contra Filistea (Amós 1:8; Sofonías 2:4-7; "
+    "celebraría. Los profetas vuelven a ella una y otra vez en sus oráculos contra Filistea (Amós 1:8; <a href=\"zephaniah-2.es.html#v2-4\">Sofonías 2:4-7</a>; "
     "Jeremías 47:5-7).")
 ENCYCLOPEDIA_ES["en-gedi"] = ("En-gadi",
     "«Fuente del cabrito»: un manantial de agua dulce en los acantilados de la ORILLA OCCIDENTAL DEL MAR MUERTO, cuya superficie "
@@ -65878,3 +65878,5 @@ XREFS += [
 ]
 _dict155_en('shereqah', add=' &#11088; The verb stands in <a href="zephaniah-2.html#v2-15">Zephaniah 2:15</a> (now on these pages): everyone who passes Nineveh &lsquo;will hiss&rsquo;.')
 _dict155_es('shereqah', add=' &#11088; El verbo está en <a href="zephaniah-2.es.html#v2-15">Sofonías 2:15</a> (ya en estas páginas): todo el que pase junto a Nínive «silbará».')
+_dict155_en('seter', add=' &#11088; The verb <em>satar</em>, to hide, is the &lsquo;perhaps you will be hidden&rsquo; of <a href="zephaniah-2.html#v2-3">Zephaniah 2:3</a> (now on these pages).')
+_dict155_es('seter', add=' &#11088; El verbo <em>satar</em>, esconder, es el «quizá sean escondidos» de <a href="zephaniah-2.es.html#v2-3">Sofonías 2:3</a> (ya en estas páginas).')
