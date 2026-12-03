@@ -36048,10 +36048,10 @@ DICTIONARY_ES['epithanatios'] = ('epithanatios', 'CONDENADO A MUERTE, DESTINADO 
 # -- Joshua 21-22 (2026-10-12): entries the notes discuss, added after an audit
 # showed the chapters had linked nothing new and unlinked names they needed.
 DICTIONARY.append(('gelilot', 'gelilot', 'גְּלִילוֹת', 'gelilot',
-    """CIRCUITS, DISTRICTS &mdash; a plural noun from the root for a circle or ring, and in Joshua 22 a place name: the district by the Jordan on the west bank, facing the land of Canaan, where the two and a half tribes build their altar. The word stands in <strong>five verses</strong> of the Hebrew Bible: <a href="joshua-13.html#v13-2">Joshua 13:2</a> and <a href="joshua-18.html#v18-17">18:17</a> (both on these pages), <a href="joshua-22.html#v22-10">Joshua 22:10</a> and <a href="joshua-22.html#v22-11">22:11</a> (here), and Joel 4:4 (not yet on these pages). The translation keeps the place sense throughout; the root gives the reader only a hint of why the name fits a region of loops and boundaries.""",
+    """CIRCUITS, DISTRICTS &mdash; a plural noun from the root for a circle or ring, and in Joshua 22 a place name: the district by the Jordan on the west bank, facing the land of Canaan, where the two and a half tribes build their altar. The word stands in <strong>five verses</strong> of the Hebrew Bible: <a href="joshua-13.html#v13-2">Joshua 13:2</a> and <a href="joshua-18.html#v18-17">18:17</a> (both on these pages), <a href="joshua-22.html#v22-10">Joshua 22:10</a> and <a href="joshua-22.html#v22-11">22:11</a> (here), and <a href="joel-3.html#v3-4">Joel 4:4</a> (3:4 in English Bibles, now on these pages). The translation keeps the place sense throughout; the root gives the reader only a hint of why the name fits a region of loops and boundaries.""",
     ('Joshua', 22, 10)))
 DICTIONARY_ES['gelilot'] = ('gelilot',
-    """CÍRCULOS, DISTRITOS &mdash; un sustantivo plural de la raíz de círculo o anillo, y en Josué 22 un nombre de lugar: la región junto al Jordán donde las dos tribus y media levantan su altar. La palabra aparece en <strong>cinco versículos</strong> de la Biblia hebrea: <a href="joshua-13.es.html#v13-2">Josué 13:2</a> y <a href="joshua-18.es.html#v18-17">18:17</a> (ya en estas páginas), <a href="joshua-22.es.html#v22-10">Josué 22:10</a> y <a href="joshua-22.es.html#v22-11">22:11</a> (aquí), y Joel 4:4 (todavía no en estas páginas). La traducción conserva el sentido de lugar en todo el capítulo.""")
+    """CÍRCULOS, DISTRITOS &mdash; un sustantivo plural de la raíz de círculo o anillo, y en Josué 22 un nombre de lugar: la región junto al Jordán donde las dos tribus y media levantan su altar. La palabra aparece en <strong>cinco versículos</strong> de la Biblia hebrea: <a href="joshua-13.es.html#v13-2">Josué 13:2</a> y <a href="joshua-18.es.html#v18-17">18:17</a> (ya en estas páginas), <a href="joshua-22.es.html#v22-10">Josué 22:10</a> y <a href="joshua-22.es.html#v22-11">22:11</a> (aquí), y <a href="joel-3.es.html#v3-4">Joel 4:4</a> (3:4 en las Biblias españolas, ya en estas páginas). La traducción conserva el sentido de lugar en todo el capítulo.""")
 
 DICTIONARY.append(('dabaq', 'dabaq', 'דָּבַק', 'davaq',
     """TO CLING, TO CLEAVE &mdash; to stick fast to something, the verb of a body joined to another. In the law it is the verb for loyalty to Jehovah: Israel is told to <em>cling</em> to him (<a href="joshua-22.html#v22-5">Joshua 22:5</a>, here), and Genesis 2:24 uses the same verb for a man joined to his wife (<a href="genesis-2.html">Genesis 2</a>, already on these pages). Used of the covenant, it is a binding, not a feeling; the translation keeps the verb rather than softening it to &lsquo;love&rsquo;, which v5 already gives its own word.""",
@@ -44991,10 +44991,10 @@ DICTIONARY_ES['mesouranema'] = ('mesouránema',
     'MEDIO DEL CIELO &mdash; el punto más alto del cielo, donde está el sol a mediodía, de <em>mésos</em>, «medio», y <em>ouranós</em>, «cielo». &#9888; Está en tres versículos del Nuevo Testamento, todos en el Apocalipsis, cada vez de una criatura que clama para que toda la tierra la oiga: el águila «que volaba en medio del cielo» con sus tres ayes (<a href="revelation-8.es.html#v8-13">Apocalipsis 8:13</a>), el ángel «que volaba en medio del cielo, que tenía una buena noticia eterna» (<a href="revelation-14.es.html#v14-6">Apocalipsis 14:6</a>), y las aves que vuelan en medio del cielo en Apocalipsis 19:17 (todavía no en estas páginas). RV60 «en medio del cielo».')
 
 DICTIONARY.append(('drepanon', 'drepanon', 'δρέπανον', 'drepanon',
-    'SICKLE &mdash; the curved blade for cutting grain or pruning vines. &#9888; It stands in seven verses of the New Testament: once in a parable, &lsquo;immediately he sends in the sickle, because the harvest has come&rsquo; (<a href="mark-4.html#v4-29">Mark 4:29</a>), and six times in <a href="revelation-14.html#v14-14">Revelation 14:14</a>&ndash;19, in the hand of one like a son of man for the grain and of an angel for the grapes. The command &lsquo;Send your sickle&rsquo; is Joel&rsquo;s, Joel 3:13 (not yet on these pages). KJV &lsquo;Thrust in thy sickle&rsquo;; ASV &lsquo;Send forth thy sickle.&rsquo;',
+    'SICKLE &mdash; the curved blade for cutting grain or pruning vines. &#9888; It stands in seven verses of the New Testament: once in a parable, &lsquo;immediately he sends in the sickle, because the harvest has come&rsquo; (<a href="mark-4.html#v4-29">Mark 4:29</a>), and six times in <a href="revelation-14.html#v14-14">Revelation 14:14</a>&ndash;19, in the hand of one like a son of man for the grain and of an angel for the grapes. The command &lsquo;Send your sickle&rsquo; is Joel&rsquo;s, <a href="joel-3.html#v3-13">Joel 3:13</a> (now on these pages). KJV &lsquo;Thrust in thy sickle&rsquo;; ASV &lsquo;Send forth thy sickle.&rsquo;',
     ('Mark', 4, 29)))
 DICTIONARY_ES['drepanon'] = ('drépanon',
-    'HOZ &mdash; la hoja curva para cortar el grano o podar la vid. &#9888; Está en siete versículos del Nuevo Testamento: una vez en una parábola, «enseguida envía la hoz, porque ha llegado la siega» (<a href="mark-4.es.html#v4-29">Marcos 4:29</a>), y seis veces en <a href="revelation-14.es.html#v14-14">Apocalipsis 14:14</a>&ndash;19, en la mano de uno semejante a un hijo de hombre para el grano y de un ángel para la uva. La orden «Envía tu hoz» es de Joel, Joel 3:13 (todavía no en estas páginas). RV60 «Mete tu hoz».')
+    'HOZ &mdash; la hoja curva para cortar el grano o podar la vid. &#9888; Está en siete versículos del Nuevo Testamento: una vez en una parábola, «enseguida envía la hoz, porque ha llegado la siega» (<a href="mark-4.es.html#v4-29">Marcos 4:29</a>), y seis veces en <a href="revelation-14.es.html#v14-14">Apocalipsis 14:14</a>&ndash;19, en la mano de uno semejante a un hijo de hombre para el grano y de un ángel para la uva. La orden «Envía tu hoz» es de Joel, <a href="joel-3.es.html#v3-13">Joel 3:13</a> (ya en estas páginas). RV60 «Mete tu hoz».')
 
 DICTIONARY.append(('lenos', 'lēnos', 'ληνός', 'lēnos',
     'WINEPRESS &mdash; the trough, often cut in rock, where grapes were trodden underfoot and the juice ran off into a vat below. &#9888; It stands in four verses of the New Testament: the householder who &lsquo;dug a winepress&rsquo; in his vineyard (<a href="matthew-21.html#v21-33">Matthew 21:33</a>); &lsquo;the great winepress of the fury of God&rsquo; and the winepress &lsquo;trodden outside the city&rsquo; (<a href="revelation-14.html#v14-19">Revelation 14:19</a>, <a href="revelation-14.html#v14-20">14:20</a>); and Revelation 19:15 (not yet on these pages). The picture is Isaiah&rsquo;s, &lsquo;I have trodden the winepress alone,&rsquo; Isaiah 63:3 (not yet on these pages). KJV &lsquo;winepress&rsquo;; Douay at Revelation 14:19 &lsquo;the great press.&rsquo;',
@@ -65735,3 +65735,75 @@ CHAPTER_ART["haggai2"] = [dict(
 
 _dict8k_en("shiddafon", 'Amos 4:9 and Haggai 2:17 (none of the others yet on these pages)', 'Amos 4:9 (neither yet on these pages) and <a href="haggai-2.html#v2-17">Haggai 2:17</a> (now on these pages)')
 _dict8k_es("shiddafon", 'Amós 4:9 y Hageo 2:17 (ninguno de los otros todavía en estas páginas)', 'Amós 4:9 (ninguno de los dos todavía en estas páginas) y <a href="haggai-2.es.html#v2-17">Hageo 2:17</a> (ya en estas páginas)')
+
+
+# ======================================================================== Joel 3 (both languages)
+DICTIONARY.append(('asis', "'asis (sweet wine)", 'עָסִיס', "'asis",
+    'SWEET WINE, the fresh pressing. <span data-heb="עסיס">The word stands in five verses of the Hebrew Bible</span>: Isaiah 49:26, Joel 1:5, Joel 3:18 (4:18 in the Hebrew numbering), Amos 9:13 and Song of Songs 8:2. <a href="joel-1.html#v5">Joel 1:5</a> has it cut off from the drinkers&rsquo; mouth; <a href="joel-3.html#v3-18">Joel 3:18</a> (now on these pages) has the mountains drip it.',
+    ('Joel', 3, 18)))
+DICTIONARY_ES["asis"] = ("'asis (mosto)",
+    'MOSTO, el vino nuevo y dulce. <span data-heb="עסיס">La palabra está en cinco versículos de la Biblia hebrea</span>: Isaías 49:26, Joel 1:5, Joel 3:18 (4:18 en la numeración hebrea), Amós 9:13 y Cantares 8:2. <a href="joel-1.es.html#v5">Joel 1:5</a> lo muestra cortado de la boca de los bebedores; <a href="joel-3.es.html#v3-18">Joel 3:18</a> (ya en estas páginas) hace que los montes lo goteen.')
+DICTIONARY.append(('charuts', 'charuts (decided; a threshing sledge)', 'חָרוּץ', 'charuts',
+    'From a verb of cutting. The word can mean something decided or determined, and elsewhere a threshing sledge. In <a href="joel-3.html#v3-14">Joel 3:14</a> (now on these pages) the &lsquo;valley of <em>hecharuts</em>&rsquo; is read as decision, threshing or destruction in different versions.',
+    ('Joel', 3, 14)))
+DICTIONARY_ES["charuts"] = ("charuts (decidido; un trillo)",
+    'De un verbo de cortar. La palabra puede querer decir algo decidido o determinado, y en otros lugares un trillo. En <a href="joel-3.es.html#v3-14">Joel 3:14</a> (ya en estas páginas) el «valle de <em>hecharuts</em>» se lee como decisión, trilla o destrucción según la versión.')
+DICTIONARY.append(('maggal', 'maggal (a sickle)', 'מַגָּל', 'maggal',
+    'A SICKLE. It is the sickle of <a href="joel-3.html#v3-13">Joel 3:13</a> (now on these pages), &lsquo;send in the sickle, for the harvest is ripe&rsquo;, and of Jeremiah 50:16, where it is the reaper who is cut off from Babylon.',
+    ('Joel', 3, 13)))
+DICTIONARY_ES["maggal"] = ("maggal (una hoz)",
+    'UNA HOZ. Es la hoz de <a href="joel-3.es.html#v3-13">Joel 3:13</a> (ya en estas páginas), «metan la hoz, porque la mies está madura», y la de Jeremías 50:16, donde es el segador el que es cortado de Babilonia.')
+
+_dict155_en('goral', add=' &#11088; <a href="joel-3.html#v3-3">Joel 3:3</a> (now on these pages): the nations &lsquo;cast lots&rsquo; for Jehovah&rsquo;s people.')
+_dict155_es('goral', add=' &#11088; <a href="joel-3.es.html#v3-3">Joel 3:3</a> (ya en estas páginas): las naciones «echaron suertes» sobre el pueblo de Jehová.')
+_dict155_en('gemul', add=' &#11088; <a href="joel-3.html#v3-4">Joel 3:4 and 3:7</a> (now on these pages): Tyre, Sidon and Philistia&rsquo;s &lsquo;payment&rsquo; comes back on their own head.')
+_dict155_es('gemul', add=' &#11088; <a href="joel-3.es.html#v3-4">Joel 3:4 y 3:7</a> (ya en estas páginas): la «paga» de Tiro, Sidón y Filistea vuelve sobre su propia cabeza.')
+_dict155_en('chamad', add=' &#11088; <a href="joel-3.html#v3-5">Joel 3:5</a> (now on these pages): a noun of this root, <em>machamad</em>, for the &lsquo;good treasures&rsquo; carried into foreign temples.')
+_dict155_es('chamad', add=' &#11088; <a href="joel-3.es.html#v3-5">Joel 3:5</a> (ya en estas páginas): un sustantivo de esta raíz, <em>machamad</em>, para los «buenos tesoros» llevados a templos ajenos.')
+_dict155_en('shaag', add=' &#11088; <a href="joel-3.html#v3-16">Joel 3:16</a> (now on these pages): &lsquo;Jehovah roars from Zion&rsquo;, the line that also opens Amos&rsquo;s oracles.')
+_dict155_es('shaag', add=' &#11088; <a href="joel-3.es.html#v3-16">Joel 3:16</a> (ya en estas páginas): «Jehová ruge desde Sion», la línea que también abre los oráculos de Amós.')
+_dict155_en('maoz', add=' &#11088; <a href="joel-3.html#v3-16">Joel 3:16</a> (now on these pages): Jehovah is &lsquo;a stronghold for the sons of Israel&rsquo;.')
+_dict155_es('maoz', add=' &#11088; <a href="joel-3.es.html#v3-16">Joel 3:16</a> (ya en estas páginas): Jehová es «fortaleza para los hijos de Israel».')
+_dict155_en('afiq', add=' &#11088; <a href="joel-3.html#v3-18">Joel 3:18</a> (now on these pages): the channels that had dried up in <a href="joel-1.html#v20">Joel 1:20</a> all flow with water.')
+_dict155_es('afiq', add=' &#11088; <a href="joel-3.es.html#v3-18">Joel 3:18</a> (ya en estas páginas): los cauces que se habían secado en <a href="joel-1.es.html#v20">Joel 1:20</a> corren todos con agua.')
+_dict155_en('shevut', add=' &#11088; <a href="joel-3.html#v3-1">Joel 3:1</a> (now on these pages): &lsquo;when I turn back the captivity of Judah and Jerusalem&rsquo;, the verb printed both as written and as read.')
+_dict155_es('shevut', add=' &#11088; <a href="joel-3.es.html#v3-1">Joel 3:1</a> (ya en estas páginas): «cuando yo haga volver la cautividad de Judá y Jerusalén», con el verbo impreso como se escribe y como se lee.')
+_dict155_en('naqah', add=' &#11088; <a href="joel-3.html#v3-21">Joel 3:21</a> (now on these pages): &lsquo;I will clear their blood that I have not cleared&rsquo;, a line read both as pardon and as not leaving blood unavenged.')
+_dict155_es('naqah', add=' &#11088; <a href="joel-3.es.html#v3-21">Joel 3:21</a> (ya en estas páginas): «dejaré limpia su sangre que no he dejado limpia», línea leída como perdón o como no dejar la sangre sin venganza.')
+_dict155_en('gibbor', add=' &#11088; <a href="joel-3.html#v3-10">Joel 3:9&ndash;11</a> (now on these pages): the nations&rsquo; warriors are stirred up, and the weak one is told to say &lsquo;I am a warrior&rsquo;.')
+_dict155_es('gibbor', add=' &#11088; <a href="joel-3.es.html#v3-10">Joel 3:9&ndash;11</a> (ya en estas páginas): se despierta a los valientes de las naciones, y al débil se le hace decir «Soy un valiente».')
+
+ENCYCLOPEDIA.append(dict(slug="valley-of-jehoshaphat", name="The Valley of Jehoshaphat", kind="place",
+    aliases=["valley of Jehoshaphat"], coords=(31.777, 35.237, 0.05), approx=True,
+    modern="Not securely located; later tradition identifies it with the Kidron valley east of Jerusalem",
+    refs=[("Joel", 3, 2)],
+    desc="The place where Joel has Jehovah gather the nations to judge them (<a href=\"joel-3.html#v3-2\">Joel 3:2</a> and <a href=\"joel-3.html#v3-12\">3:12</a>). The name means &lsquo;Jehovah judges&rsquo;, and the chapter plays on it. &#9888; The text does not say where it is, and it may be a name for the event more than a spot on a map. Later Jewish, Christian and Muslim tradition places the judgment in the <a href=\"encyclopedia.html#kidron-valley\">Kidron valley</a>; the map point here follows that tradition and is not a finding."))
+ENCYCLOPEDIA_ES["valley-of-jehoshaphat"] = ("El valle de Josafat",
+    "El lugar donde Joel hace que Jehová reúna a las naciones para juzgarlas (<a href=\"joel-3.es.html#v3-2\">Joel 3:2</a> y <a href=\"joel-3.es.html#v3-12\">3:12</a>). El nombre significa «Jehová juzga», y el capítulo juega con él. &#9888; El texto no dice dónde está, y puede ser un nombre para el suceso más que un punto en el mapa. La tradición judía, cristiana y musulmana posterior sitúa el juicio en el <a href=\"enciclopedia.html#kidron-valley\">valle de Cedrón</a>; el punto del mapa sigue esa tradición y no es un hallazgo.")
+
+_ency155_en('joel', add=' <a href="joel-3.html">Joel 3</a> (now on these pages) completes the book: the nations gathered to the <a href="encyclopedia.html#valley-of-jehoshaphat">valley of Jehoshaphat</a>, plowshares beaten into swords, and a spring from the house of Jehovah.')
+ENCYCLOPEDIA_ES["joel"] = ("Joel",
+    "«Jehová es Dios» (Yo’el) &mdash;hijo de Petuel, y una de las figuras más anónimas de la Biblia. &#9888; Su encabezado NO nombra a ningún rey, y nada dentro del libro lo suple: ni monarca reinante, ni imperio nombrado, ni suceso fechable. Por eso las propuestas sobre cuándo escribió van del siglo IX al IV, quinientos años de margen, sostenidas con los mismos silencios leídos en sentidos opuestos. Lo que el libro sí muestra es un profeta que se dirige a un PUEBLO y a un SACERDOCIO más que a una corte, en una Judá cuya vida gira en torno a la ofrenda diaria del templo. Se le cita en Pentecostés (Hechos 2:17&ndash;21, desde el hebreo 3:1&ndash;5) y lo cita Pablo en Romanos 10:13. <a href=\"joel-3.es.html\">Joel 3</a> (ya en estas páginas) completa el libro: las naciones reunidas en el <a href=\"enciclopedia.html#valley-of-jehoshaphat\">valle de Josafat</a>, rejas de arado forjadas en espadas y un manantial desde la casa de Jehová.")
+_ency155_en('tyre', add=' <a href="joel-3.html#v3-4">Joel 3:4&ndash;6</a> (now on these pages) charges Tyre, with Sidon and Philistia, with taking silver and gold and selling people of Judah to the Greeks.')
+_ency155_es('tyre', add=' <a href="joel-3.es.html#v3-4">Joel 3:4&ndash;6</a> (ya en estas páginas) acusa a Tiro, con Sidón y Filistea, de llevarse plata y oro y vender gente de Judá a los griegos.')
+_ency155_en('shittim', add=' <a href="joel-3.html#v3-18">Joel 3:18</a> (now on these pages) has a spring from the house of Jehovah water &lsquo;the wadi of Shittim&rsquo;; which valley is meant is not certain.')
+_ency155_es('shittim', add=' <a href="joel-3.es.html#v3-18">Joel 3:18</a> (ya en estas páginas) hace que un manantial de la casa de Jehová riegue «el torrente de Sitim»; no es seguro de qué valle se trata.')
+
+CHRON_CHAPTERS["joel3"] = dict(era="monarchy",
+    when="The nations are gathered to the valley of Jehoshaphat to be judged for scattering Judah and selling its children; plowshares are beaten into swords; Jehovah roars from Zion; and the mountains drip sweet wine while a spring goes out from his house.",
+    clock="Undatable, as in chapters 1 and 2: the heading names no king, so this page files it under the monarchy by the same default. &#9888; This is chapter 3 in English Bibles and chapter 4 in the Hebrew Bible.")
+
+CHAPTER_ART["joel3"] = [dict(
+    file="seddon-valley-of-jehoshaphat.jpg",
+    title="Jerusalem and the Valley of Jehoshaphat from the Hill of Evil Counsel",
+    title_es="Jerusalén y el valle de Josafat desde el monte del Mal Consejo",
+    artist="Thomas Seddon", artist_es="Thomas Seddon",
+    year="c. 1854", year_es="c. 1854",
+    location="Oil on canvas, Tate, London", location_es="Óleo sobre lienzo, Tate, Londres",
+    alt="A bright, finely detailed painting of a dry valley seen from a hillside: city walls and a domed building on the left, a village of square stone houses on the slope at right, terraces and olive trees between, and in the foreground a man resting under a small tree beside sheep and black goats.",
+    alt_es="Una pintura luminosa y muy detallada de un valle seco visto desde una ladera: murallas y un edificio con cúpula a la izquierda, un pueblo de casas cuadradas de piedra en la pendiente de la derecha, terrazas y olivos entre ambos, y en primer plano un hombre que descansa bajo un árbol pequeño junto a ovejas y cabras negras.",
+    note="Painted on the spot in the 1850s. It shows the valley east of Jerusalem that later tradition identifies with Joel&rsquo;s valley of Jehoshaphat, as it looked in the painter&rsquo;s day, with no army and no judgment in it. The identification is traditional; the book does not say where the valley is.",
+    note_es="Pintada sobre el terreno en la década de 1850. Muestra el valle al oriente de Jerusalén que la tradición posterior identifica con el valle de Josafat de Joel, tal como se veía en tiempos del pintor, sin ejércitos ni juicio. La identificación es tradicional; el libro no dice dónde está el valle.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Thomas_Seddon_-_Jerusalem_and_the_Valley_of_Jehoshaphat_from_the_Hill_of_Evil_Counsel_-_Google_Art_Project.jpg",
+)]
