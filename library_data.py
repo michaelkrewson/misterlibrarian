@@ -65580,17 +65580,17 @@ CHRON_CHAPTERS["ezek48"] = dict(era="exile",
     clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BCE; chapter 48 gives no new date.")
 
 CHAPTER_ART["ezek48"] = [dict(
-    file="nicholas-of-lyra-ezekiel-temple-plan.jpg",
-    title="Plan of the temple of Ezekiel's vision",
-    title_es="Plano del templo de la visión de Ezequiel",
-    artist="Nicholas of Lyra", artist_es="Nicolás de Lira",
-    year="Late 14th century", year_es="finales del siglo XIV", location="Commentary on the Bible, French manuscript", location_es="Comentario sobre la Biblia, manuscrito francés",
-    alt="A manuscript page with a ruled plan of a walled temple precinct in red, blue and tan. A red outer wall encloses blue-walled courts with small Latin labels. A thin blue line runs from the building at the top down through the middle court and out through a gate at the bottom of the page. A column of small Latin commentary text stands at the right margin.",
-    alt_es="Una página de manuscrito con el plano de un recinto de templo amurallado, en rojo, azul y ocre. Un muro exterior rojo rodea patios de muros azules con pequeñas etiquetas en latín. Una fina línea azul baja desde el edificio de arriba por el patio central y sale por una puerta en la parte inferior de la página. Una columna de pequeño texto de comentario en latín ocupa el margen derecho.",
-    note="A plan of the temple of Ezekiel&rsquo;s vision from a French manuscript of Nicholas of Lyra&rsquo;s commentary on the Bible. East is at the bottom, and the blue line is the water of chapter 47, running from the sanctuary out through the east gate. It shows the precinct only: the strips of land, the city and its twelve gates are not on it. The sanctuary it shows is the one that stands, in verse 10, in the middle of the priests&rsquo; strip.",
-    note_es="Un plano del templo de la visión de Ezequiel, de un manuscrito francés del comentario de Nicolás de Lira sobre la Biblia. El este está abajo, y la línea azul es el agua del capítulo 47, que sale del santuario por la puerta oriental. Muestra solo el recinto: las franjas de tierra, la ciudad y sus doce puertas no están en él. El santuario que muestra es el que, en el versículo 10, queda en medio de la franja de los sacerdotes.",
+    file="holy-oblation-tribal-divisions-map.jpg",
+    title="The Holy Land shewing the Holy Oblation and tribal divisions, according to the measures by Ezekiel",
+    title_es="La Tierra Santa mostrando la Santa Ofrenda y las divisiones tribales, según las medidas de Ezequiel",
+    artist="Drawn for The Messenger", artist_es="Dibujado para The Messenger",
+    year="1887", location="Printed map, Eran Laor Cartographic Collection, National Library of Israel", location_es="Mapa impreso, Colección Cartográfica Eran Laor, Biblioteca Nacional de Israel",
+    alt="A printed black-and-white map of the Holy Land, with the Mediterranean on the left and the Jordan, the Sea of Galilee and the Dead Sea on the right. Twelve horizontal bands, each labelled with a tribe, run across the land from the northern border to the southern, from Dan at the top to Gad at the bottom. In the middle a large rectangle, labelled the Oblation, is divided into three bands marked Levites, Priests and a smaller square for the city. Faint ink from the reverse of the page shows through.",
+    alt_es="Un mapa impreso en blanco y negro de la Tierra Santa, con el Mediterráneo a la izquierda y el Jordán, el mar de Galilea y el mar Muerto a la derecha. Doce franjas horizontales, cada una con el nombre de una tribu, cruzan la tierra de la frontera norte a la sur, de Dan arriba a Gad abajo. En el centro, un gran rectángulo, rotulado la Ofrenda, está dividido en tres franjas marcadas Levitas, Sacerdotes y un cuadrado menor para la ciudad. Se transparenta tinta tenue del reverso de la página.",
+    note="One nineteenth-century reading of this chapter&rsquo;s measures, laid over a map of the land: the twelve strips run from the Mediterranean to the Jordan side, seven in the north and five in the south, with the holy strip between Judah and Benjamin. The map takes the unstated unit to be reeds (it prints &lsquo;25,000 reeds = 59&frac14; British miles&rsquo;) and puts the sanctuary beside Shiloh and the city square over Jerusalem; the chapter names neither choice. Where the strips fall on the real land is the mapmaker&rsquo;s, not the text&rsquo;s.",
+    note_es="Una lectura del siglo XIX de las medidas de este capítulo, puesta sobre un mapa de la tierra: las doce franjas van del Mediterráneo al lado del Jordán, siete al norte y cinco al sur, con la franja santa entre Judá y Benjamín. El mapa toma la unidad no dicha por cañas (imprime «25.000 cañas = 59&frac14; millas británicas») y pone el santuario junto a Silo y el cuadrado de la ciudad sobre Jerusalén; el capítulo no nombra ninguna de las dos elecciones. Dónde caen las franjas sobre la tierra real lo decide el cartógrafo, no el texto.",
     license="Public domain",
-    source_url="https://commons.wikimedia.org/wiki/File:Nicholas_of_Lyra_Temple_plan.jpg",
+    source_url="https://commons.wikimedia.org/wiki/File:The_Holy_Land_shewing_the_Holy_Oblation_and_tribal_divisions.according_to_the_measures_by_Ezekiel_(FL37110386_3893071).jpg",
 )]
 
 
