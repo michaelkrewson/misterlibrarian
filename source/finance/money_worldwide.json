@@ -1,38 +1,38 @@
 {
- "generated": "2026-12-02 08:39 UTC",
+ "generated": "2026-12-03 11:12 UTC",
  "fx": {
   "base": "USD",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "rates": {
-   "AUD": 1.5039,
-   "BRL": 5.5566,
+   "AUD": 1.5094,
+   "BRL": 5.5928,
    "CAD": 1.4257,
-   "CHF": 0.84285,
-   "CNY": 6.6646,
-   "CZK": 22.332,
-   "DKK": 6.8522,
-   "EUR": 0.91684,
-   "GBP": 0.76596,
-   "HKD": 7.8377,
-   "HUF": 337.9,
-   "IDR": 18361,
-   "ILS": 3.2435,
-   "INR": 92.5,
-   "ISK": 125.79,
-   "JPY": 159.87,
-   "KRW": 1327.45,
-   "MXN": 19.5819,
-   "MYR": 4.133,
-   "NOK": 9.7977,
-   "NZD": 1.8371,
-   "PHP": 63.764,
-   "PLN": 4.0731,
-   "RON": 4.8987,
-   "SEK": 10.265,
-   "SGD": 1.2914,
-   "THB": 33.835,
-   "TRY": 50.833,
-   "ZAR": 17.3409
+   "CHF": 0.84958,
+   "CNY": 6.6605,
+   "CZK": 22.418,
+   "DKK": 6.8841,
+   "EUR": 0.92115,
+   "GBP": 0.7681,
+   "HKD": 7.8364,
+   "HUF": 339.75,
+   "IDR": 18412,
+   "ILS": 3.2645,
+   "INR": 92.99,
+   "ISK": 126.2,
+   "JPY": 161.36,
+   "KRW": 1327.39,
+   "MXN": 19.6104,
+   "MYR": 4.163,
+   "NOK": 9.8416,
+   "NZD": 1.8443,
+   "PHP": 63.989,
+   "PLN": 4.0741,
+   "RON": 4.917,
+   "SEK": 10.3427,
+   "SGD": 1.2947,
+   "THB": 34.055,
+   "TRY": 50.862,
+   "ZAR": 17.4124
   }
  },
  "money_supply": {
@@ -72,13 +72,13 @@
     "m2_date": "2026-10",
     "m3": 17732.466623364173,
     "m3_date": "2026-10",
-    "usd_m0": 4327.690763928275,
-    "usd_m1": 12366.574648929409,
-    "usd_m2": 17997.5174401017,
-    "usd_m3": 19340.851864408374,
-    "broad_usd": 19340.851864408374,
-    "broad_yoy_pct": 4.033554045253807,
-    "volatility_pct": 5.559022285965012,
+    "usd_m0": 4307.4417847256145,
+    "usd_m1": 12308.712263067295,
+    "usd_m2": 17913.308244892625,
+    "usd_m3": 19250.357296166934,
+    "broad_usd": 19250.357296166934,
+    "broad_yoy_pct": null,
+    "volatility_pct": 5.574576718495362,
     "turnover_usd": 2774400000000.0,
     "source": "European Central Bank BSI dataset (billions of euro → USD at today's rate)"
    },
@@ -101,7 +101,7 @@
     "usd_m3": 2893.24822894017,
     "broad_usd": 2893.24822894017,
     "broad_yoy_pct": 4.815261660556325,
-    "volatility_pct": 4.353126433368785,
+    "volatility_pct": 4.347651408230528,
     "turnover_usd": 556800000000.0
    },
    {
@@ -111,19 +111,19 @@
     "source": "Swiss National Bank Data Portal — monetary base M0 (banknotes in circulation + sight deposit accounts of domestic banks at the SNB, not seasonally adjusted, from the SNB's own \"snbmoba\" cube) + monetary aggregates M1/M2/M3 (CHF millions)",
     "m0": 504.543,
     "m0_date": "2026-10",
-    "usd_m0": 598.6154119950169,
+    "usd_m0": 593.8734433484781,
     "m1": 789.452,
     "m1_date": "2026-10",
-    "usd_m1": 936.6459037788456,
+    "usd_m1": 929.2262058899692,
     "m2": 1133.871,
     "m2_date": "2026-10",
-    "usd_m2": 1345.2820786616837,
+    "usd_m2": 1334.6253442877658,
     "m3": 1248.933,
     "m3_date": "2026-10",
-    "usd_m3": 1481.7974728599395,
-    "broad_usd": 1481.7974728599395,
+    "usd_m3": 1470.0593234304008,
+    "broad_usd": 1470.0593234304008,
     "broad_yoy_pct": 3.878994856507889,
-    "volatility_pct": 6.93280276760712,
+    "volatility_pct": 6.975273551029209,
     "turnover_usd": 614400000000.0
    },
    {
@@ -133,19 +133,19 @@
     "source": "Banco Central do Brasil SGS API — série 1788 \"Base monetária restrita\" for M0 (the Bank's own definition: moeda em circulação e as reservas bancárias, currency in circulation + bank reserves — a single ready-made series, unlike Canada/Switzerland's two-series constructions) + Meios de pagamento M1/M2/M3 (thousands of reais)",
     "m0": 438.019276,
     "m0_date": "2026-10-01",
-    "usd_m0": 78.82864989381996,
+    "usd_m0": 78.31842297239307,
     "m1": 650.72489,
     "m1_date": "2026-09-01",
-    "usd_m1": 117.10846380880393,
+    "usd_m1": 116.35046667143469,
     "m2": 7779.15191,
     "m2_date": "2026-09-01",
-    "usd_m2": 1399.9841467804051,
+    "usd_m2": 1390.9225986983263,
     "m3": 14266.116876,
     "m3_date": "2026-10-01",
-    "usd_m3": 2567.4183630277507,
-    "broad_usd": 2567.4183630277507,
+    "usd_m3": 2550.8004713202686,
+    "broad_usd": 2550.8004713202686,
     "broad_yoy_pct": 8.686939895841505,
-    "volatility_pct": 16.305961127276163,
+    "volatility_pct": 16.317096967413146,
     "turnover_usd": 86400000000.00002
    },
    {
@@ -153,21 +153,21 @@
     "flag": "🇬🇧",
     "currency": "GBP",
     "source": "Bank of England IADB — M0 (Notes & Coin in circulation, monthly average, + Reserve Balances at the Bank of England, both not seasonally adjusted: the Bank discontinued its own \"M0\" label in 2006 and replaced it with exactly these two series, published to be read together, matching its own M0 definition of currency + banks' operational deposits at the Bank) + M2 (\"Retail M4\", the Bank's own parenthetical equivalence for this concept in its M4 documentation — the household/business retail slice of M4 as against wholesale deposits, NOT a classic M1-plus-savings-deposits M2, seasonally adjusted) + M4 (shown in the M3 column: the UK discontinued M1/M2/M3-class reporting in 2006, so M4 is its own broadest published aggregate today, seasonally adjusted); no current UK M1-class series was found — the Bank's own M0 and M4 detail pages define those two but neither defines a current M1; £ millions",
-    "m0": 751.483,
-    "m0_date": "2026-10-31",
-    "usd_m0": 981.0995352237715,
+    "m0": 754.178,
+    "m0_date": "2026-11-30",
+    "usd_m0": 981.87475589116,
     "m1": null,
     "m1_date": null,
     "usd_m1": null,
     "m2": 2521.49,
     "m2_date": "2026-10-31",
-    "usd_m2": 3291.9343046634285,
+    "usd_m2": 3282.762661111834,
     "m3": 3314.919,
     "m3_date": "2026-10-31",
-    "usd_m3": 4327.7964906783645,
-    "broad_usd": 4327.7964906783645,
+    "usd_m3": 4315.738836089051,
+    "broad_usd": 4315.738836089051,
     "broad_yoy_pct": 3.9626252286292685,
-    "volatility_pct": 6.035574472444527,
+    "volatility_pct": 6.039981681872678,
     "turnover_usd": 979199999999.9999
    },
    {
@@ -177,19 +177,19 @@
     "source": "Statistics Norway StatBank — base money M0 + monetary aggregates M1/M2/M3 (NOK millions)",
     "m0": 131.003,
     "m0_date": "2026M10",
-    "usd_m0": 13.370791104034618,
+    "usd_m0": 13.311148593724596,
     "m1": 3135.126,
     "m1_date": "2026M10",
-    "usd_m1": 319.98591506169817,
+    "usd_m1": 318.5585677125671,
     "m2": 3635.534,
     "m2_date": "2026M10",
-    "usd_m2": 371.05994263959906,
+    "usd_m2": 369.4047715818566,
     "m3": 3651.642,
     "m3_date": "2026M10",
-    "usd_m3": 372.70400195964356,
-    "broad_usd": 372.70400195964356,
+    "usd_m3": 371.04149731750937,
+    "broad_usd": 371.04149731750937,
     "broad_yoy_pct": 7.158175338761019,
-    "volatility_pct": 8.29525235780927,
+    "volatility_pct": 8.30669100205383,
     "turnover_usd": 124800000000.00002
    },
    {
@@ -199,19 +199,19 @@
     "source": "People's Bank of China — Financial Statistics Report (July 2026), read by hand from the Bank's own plain-English press release (pbc.gov.cn); no live keyless API confirmed (FRED's IMF-mirrored M2 series stopped updating in 2019-08, and the Bank's own \"Money Supply\" statistical tables are real .htm/.xls/.pdf files but sit behind a per-month, unpredictably-timestamped URL with no stable series id or listing feed — hand-refreshing periodically off the monthly report, same posture as the Euro area's hand-curated M0). No M3 published. RMB billions.",
     "m0": 14820.0,
     "m0_date": "2026-07-31",
-    "usd_m0": 2223.689343696546,
+    "usd_m0": 2225.0581788154045,
     "m1": 115460.0,
     "m1_date": "2026-07-31",
-    "usd_m1": 17324.37055487201,
+    "usd_m1": 17335.034907289242,
     "m2": 355510.0,
     "m2_date": "2026-07-31",
-    "usd_m2": 53343.03634126579,
+    "usd_m2": 53375.872682231064,
     "m3": null,
     "m3_date": null,
     "usd_m3": null,
-    "broad_usd": 53343.03634126579,
+    "broad_usd": 53375.872682231064,
     "broad_yoy_pct": null,
-    "volatility_pct": 2.0924778278165457,
+    "volatility_pct": 2.0910532220714657,
     "turnover_usd": 816000000000.0
    },
    {
@@ -221,19 +221,19 @@
     "source": "Reserve Bank of India — Weekly Statistical Supplement: \"Reserve Money: Components and Sources\" for M0, \"Money Stock: Components and Sources\" for M3 (M1 has no row of its own there — derived by summing that same table's own component rows: Currency with the Public + Demand Deposits with Banks + 'Other' Deposits with the RBI, the RBI's own textbook M1 definition). Not RBI's DBIE portal (a JS app with no confirmed keyless API) — these are separate, permanent, server-rendered WSS release pages, crawled for the latest release each time. No M2 published (needs post office savings-bank data RBI doesn't report on this cadence). ₹ Crore.",
     "m0": 54628.16,
     "m0_date": "Nov 15, 2026",
-    "usd_m0": 590.5747027027028,
+    "usd_m0": 587.4627379288096,
     "m1": 79874.01,
     "m1_date": "Nov 15, 2026",
-    "usd_m1": 863.5028108108107,
+    "usd_m1": 858.9526830842026,
     "m2": null,
     "m2_date": null,
     "usd_m2": null,
     "m3": 336444.51,
     "m3_date": "Nov 15, 2026",
-    "usd_m3": 3637.237945945946,
-    "broad_usd": 3637.237945945946,
+    "usd_m3": 3618.0719432197016,
+    "broad_usd": 3618.0719432197016,
     "broad_yoy_pct": null,
-    "volatility_pct": 5.390741842167102,
+    "volatility_pct": 5.414314034634529,
     "turnover_usd": 182400000000.0
    },
    {
@@ -243,19 +243,19 @@
     "source": "Bank of Japan — \"Main Time-series Statistics\" CSV exports (stat-search.boj.or.jp/ssi/mtshtml/csv/), not the REST API (real and keyless, but its exact M1/M2/M3/monetary-base FAME mnemonics couldn't be pinned down from its own documentation — these codes were instead found by hand from the Monetary Base and Money Stock pages' own CSV downloads, whose \"Series code\" header row names them itself). md01 = Monetary Base (M0, Average Amounts Outstanding); md02 = Money Stock M1/M2/M3 (same measure). 100 million yen.",
     "m0": 530855.4,
     "m0_date": "2026/11",
-    "usd_m0": 3320.544192156127,
+    "usd_m0": 3289.882250867625,
     "m1": 1077590.2,
     "m1_date": "2026/10",
-    "usd_m1": 6740.415337461687,
+    "usd_m1": 6678.174268715914,
     "m2": 1291380.8,
     "m2_date": "2026/10",
-    "usd_m2": 8077.693125664602,
+    "usd_m2": 8003.103619236489,
     "m3": 1633159.0,
     "m3_date": "2026/10",
-    "usd_m3": 10215.543879402014,
-    "broad_usd": 10215.543879402014,
+    "usd_m3": 10121.213435795735,
+    "broad_usd": 10121.213435795735,
     "broad_yoy_pct": 0.9072675878671221,
-    "volatility_pct": 7.526133158251912,
+    "volatility_pct": 7.57966224602805,
     "turnover_usd": 1612800000000.0
    },
    {
@@ -265,19 +265,19 @@
     "source": "Reserve Bank of Australia — \"D3 Monetary Aggregates\" CSV (rba.gov.au/statistics/tables/csv/d3-data.csv), already in A$ billion. Supersedes an earlier finding that this table was xlsx-only (a spreadsheet-parsing dependency this stdlib-only fetcher deliberately avoids) — the RBA has since added a genuine CSV export for it. M0 = \"Money base\" (DMAMMB, not seasonally adjusted — no SA variant is published); M1/M3 use the seasonally-adjusted series (DMAM1S/DMAM3S). No M2 — Australia's own convention skips straight from M1 to M3 (it separately publishes an even-broader \"Broad money\" aggregate, but M3 is this economy's own real M3, not a substitution the way the UK's M4 is).",
     "m0": 302.7,
     "m0_date": "31/10/2026",
-    "usd_m0": 201.27668063036106,
+    "usd_m0": 200.5432622234,
     "m1": 2024.6,
     "m1_date": "31/10/2026",
-    "usd_m1": 1346.2331272026065,
+    "usd_m1": 1341.327679872797,
     "m2": null,
     "m2_date": null,
     "usd_m2": null,
     "m3": 3513.5,
     "m3_date": "31/10/2026",
-    "usd_m3": 2336.259059777911,
-    "broad_usd": 2336.259059777911,
+    "usd_m3": 2327.746124287796,
+    "broad_usd": 2327.746124287796,
     "broad_yoy_pct": 5.681886542741976,
-    "volatility_pct": 8.079394192112908,
+    "volatility_pct": 8.087802129335763,
     "turnover_usd": 585600000000.0
    },
    {
@@ -290,16 +290,16 @@
     "usd_m0": null,
     "m1": 1715.1253000000002,
     "m1_date": "2026M10",
-    "usd_m1": 250.3028662327428,
+    "usd_m1": 249.14299617960228,
     "m2": 1967.8491999999999,
     "m2_date": "2026M10",
-    "usd_m2": 287.1850208692099,
+    "usd_m2": 285.85424383724813,
     "m3": 2172.1839,
     "m3_date": "2026M10",
-    "usd_m3": 317.0053267563702,
-    "broad_usd": 317.0053267563702,
+    "usd_m3": 315.53636640955244,
+    "broad_usd": 315.53636640955244,
     "broad_yoy_pct": 6.858894396291215,
-    "volatility_pct": 5.558595797283515,
+    "volatility_pct": 5.573796228579931,
     "turnover_usd": 67199999999.99999
    },
    {
@@ -312,16 +312,16 @@
     "usd_m0": null,
     "m1": 4158.81,
     "m1_date": "2026M10",
-    "usd_m1": 405.14466634193866,
+    "usd_m1": 402.1009987720808,
     "m2": 5131.105,
     "m2_date": "2026M10",
-    "usd_m2": 499.8641013151485,
+    "usd_m2": 496.10884972009234,
     "m3": 5177.625,
     "m3_date": "2026M10",
-    "usd_m3": 504.3960058451047,
-    "broad_usd": 504.3960058451047,
+    "usd_m3": 500.60670811296853,
+    "broad_usd": 500.60670811296853,
     "broad_yoy_pct": null,
-    "volatility_pct": 9.311422247985586,
+    "volatility_pct": 9.338533674231234,
     "turnover_usd": null
    },
    {
@@ -334,16 +334,16 @@
     "usd_m0": null,
     "m1": 320.1205,
     "m1_date": "2026Oct",
-    "usd_m1": 247.88640235403435,
+    "usd_m1": 247.25457634973353,
     "m2": 901.1716,
     "m2_date": "2026Oct",
-    "usd_m2": 697.8253058695989,
+    "usd_m2": 696.0466517339925,
     "m3": 917.9187,
     "m3_date": "2026Oct",
-    "usd_m3": 710.7934799442464,
-    "broad_usd": 710.7934799442464,
+    "usd_m3": 708.981771839036,
+    "broad_usd": 708.981771839036,
     "broad_yoy_pct": null,
-    "volatility_pct": 3.418220787357393,
+    "volatility_pct": 3.4275671623745203,
     "turnover_usd": null
    },
    {
@@ -353,19 +353,19 @@
     "source": "Reserve Bank of New Zealand — hand-curated because the ENTIRE rbnz.govt.nz domain sits behind Cloudflare bot protection that 403s any non-browser request, confirmed across four separate page/file paths (the statistics page, the site search, the data-file index, and a direct .xlsx media URL) — Michael downloaded the actual files by hand through a real browser (from the \"Data file index\" page, rbnz.govt.nz/statistics/series/data-file-index-page — exact per-file URLs pending, to be filled in once confirmed) and Claude read them locally with pandas/openpyxl (a one-off manual-extraction tool, not a fetcher dependency — the automated fetcher stays stdlib-only and can't reach this domain regardless). M0 = table R1 \"Reserve Bank Balance Sheet (Annual Report)\" (file hr1.xlsx), Deposits (series RBNZ.MRL121, banks' settlement balances) + Currency in Circulation (RBNZ.MRL124) — the standard currency+bank-reserves construction used everywhere else on this board. M1 + M3 = table C50 \"Money & credit aggregates (depository corporations)\" (file hc50.xlsx): \"A. Narrow money (M1)\" (series MCA.MDB.M1) and \"Broad money (A+B)\" (series MCA.MDB.BM, the RBNZ's own headline broadest aggregate — no separate M2 is published). Refresh periodically the same way, same posture as China's hand-curated entry. NZD billion.",
     "m0": 65.669,
     "m0_date": "2026-07-31",
-    "usd_m0": 35.74601273746666,
+    "usd_m0": 35.606463156753236,
     "m1": 138.369,
     "m1_date": "2026-07-31",
-    "usd_m1": 75.31925317075826,
+    "usd_m1": 75.02521281787128,
     "m2": null,
     "m2_date": null,
     "usd_m2": null,
     "m3": 458.49,
     "m3_date": "2026-07-31",
-    "usd_m3": 249.5726960971096,
-    "broad_usd": 249.5726960971096,
+    "usd_m3": 248.5983842108117,
+    "broad_usd": 248.5983842108117,
     "broad_yoy_pct": null,
-    "volatility_pct": 8.345233938514317,
+    "volatility_pct": 8.353368141394363,
     "turnover_usd": null
    },
    {
@@ -464,7 +464,7 @@
     "broad_usd": null
    }
   ],
-  "total_broad_usd_b": 125830.46115690873,
+  "total_broad_usd_b": 125600.673069371,
   "n_resolved": 15,
   "n_total": 20
  },
@@ -533,99 +533,99 @@
     "country": "United States",
     "flag": "🇺🇸",
     "tonnes": 8133,
-    "usd": 953101970546.481
+    "usd": 984689011583.572
    },
    {
     "country": "Germany",
     "flag": "🇩🇪",
     "tonnes": 3355,
-    "usd": 393170676402.735
+    "usd": 406200864854.6519
    },
    {
     "country": "Italy",
     "flag": "🇮🇹",
     "tonnes": 2452,
-    "usd": 287348583767.36395
+    "usd": 296871690200.7769
    },
    {
     "country": "France",
     "flag": "🇫🇷",
     "tonnes": 2437,
-    "usd": 285590741697.009
+    "usd": 295055590954.0348
    },
    {
     "country": "China",
     "flag": "🇨🇳",
     "tonnes": 2313,
-    "usd": 271059247248.74103
+    "usd": 280042503847.6334
    },
    {
     "country": "Russia",
     "flag": "🇷🇺",
     "tonnes": 2299,
-    "usd": 269418594649.74295
+    "usd": 278347477884.0074
    },
    {
     "country": "Switzerland",
     "flag": "🇨🇭",
     "tonnes": 1040,
-    "usd": 121877050211.28
+    "usd": 125916214440.78629
    },
    {
     "country": "India",
     "flag": "🇮🇳",
     "tonnes": 880,
-    "usd": 103126734794.15999
+    "usd": 106544489142.20378
    },
    {
     "country": "Japan",
     "flag": "🇯🇵",
     "tonnes": 846,
-    "usd": 99142292768.02199
+    "usd": 102427997516.255
    },
    {
     "country": "Turkey",
     "flag": "🇹🇷",
     "tonnes": 635,
-    "usd": 74415314311.69499
+    "usd": 76881534778.74931
    },
    {
     "country": "Netherlands",
     "flag": "🇳🇱",
     "tonnes": 612,
-    "usd": 71719956470.484
+    "usd": 74096849267.0781
    },
    {
     "country": "Poland",
     "flag": "🇵🇱",
     "tonnes": 582,
-    "usd": 68204272329.773994
+    "usd": 70464650773.59386
    },
    {
     "country": "Taiwan",
     "flag": "🇹🇼",
     "tonnes": 424,
-    "usd": 49688335855.368
+    "usd": 51335072041.243645
    },
    {
     "country": "Uzbekistan",
     "flag": "🇺🇿",
     "tonnes": 416,
-    "usd": 48750820084.512
+    "usd": 50366485776.31452
    },
    {
     "country": "Portugal",
     "flag": "🇵🇹",
     "tonnes": 383,
-    "usd": 44883567529.730995
+    "usd": 46371067433.48187
    }
   ],
   "total_tonnes": 26807,
-  "total_usd": 3141498158667.0986,
+  "total_usd": 3245611500494.383,
   "world_official_tonnes_estimate": 36600,
-  "price_usd_oz": 3645.0,
-  "price_as_of": "2026-12-02 08:37 UTC",
-  "world_market_value_usd": 25343981023021.605,
+  "price_usd_oz": 3765.800048828125,
+  "price_as_of": "2026-12-03 11:09 UTC",
+  "world_market_value_usd": 26183913573112.16,
   "source_note": "World Gold Council, compiled from IMF International Financial Statistics reporting; most recent WGC compilation as of early 2026 (Q4 2025 / Q1 2026 reporting round, per-country update cadence varies — several countries report only quarterly or annually). Tonnages are official-sector holdings only — they exclude private and unofficial holdings entirely."
  },
  "debt_gdp": {
@@ -2003,26 +2003,26 @@
   "world_debt_usd_b": 120669.37616820235
  },
  "bitcoin": {
-  "price_usd": 60242.73046875,
-  "market_cap_usd": 1212089573346.9778,
+  "price_usd": 52757.69140625,
+  "market_cap_usd": 1061516570312.591,
   "btc_rank": 15,
-  "volatility_pct": 36.25015380096775,
-  "turnover_usd": 28417102563.466866,
-  "broad_yoy_pct": 0.816907100300205,
+  "volatility_pct": 37.30566104609512,
+  "turnover_usd": 55042976309.289185,
+  "broad_yoy_pct": 0.816886546689163,
   "lineup": [
    {
     "label": "Broad money — 15 economies with live data",
-    "usd": 125830461156908.73,
+    "usd": 125600673069371.0,
     "note": "The 15 economies on the Money Supply page with a real, current figure today — a genuine floor under the true global figure, not the whole world's money supply."
    },
    {
     "label": "Gold — all above-ground supply",
-    "usd": 25343981023021.605,
+    "usd": 26183913573112.16,
     "note": "Every ounce ever mined, at today's price — not just central-bank reserves, and deliberately NOT added into the money-supply bar above it."
    },
    {
     "label": "Bitcoin — total market cap",
-    "usd": 1212089573346.9778,
+    "usd": 1061516570312.591,
     "note": "21 million coins, fixed by consensus rule — the fixed point this whole lineup is measured against."
    }
   ]
