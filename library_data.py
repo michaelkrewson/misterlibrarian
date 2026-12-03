@@ -16989,7 +16989,7 @@ BOOK_INTROS = {
         structure=[
             ["1", "THE WRATH-HYMN AND THE VERDICT — an acrostic hymn on the God who comes in storm, 'slow to anger and great in power' yet leaving no guilty party unpunished; the one verse of refuge for those who trust him (1:7); and the sentence pronounced — a full end, the yoke broken off Judah, the king's grave dug."],
             ["2", "THE SIEGE OF NINEVEH — a dazzling, staccato battle-scene: the herald with good news on the mountains (Hebrew 2:1), the scarlet shields and flashing chariots, the river-gates opened, the city plundered, and the taunt: 'where now is the lions' den?' — Assyria, who had made the nations its prey."],
-            ["3", "WOE TO THE CITY OF BLOODS — the final oracle: 'woe to the bloody city, all full of lies and plunder'; the mountains of corpses; the comparison to fallen Thebes ('are you better than No-Amon?'); and the last line, an obituary read over the whole empire: 'all who hear the news of you clap their hands, for on whom has your endless cruelty not passed?'"],
+            ["3", "WOE TO THE CITY OF BLOOD — the final oracle: 'woe to the city of blood! All of her is deception, full of robbery'; the mountains of corpses; the comparison to fallen Thebes ('are you better than No-Amon?'); and the last line, words to the king of Assyria that end on a question: 'for over whom has your evil not passed continually?'"],
         ],
         themes=[
             "GOD'S JUSTICE ON EMPIRE — Nahum is the Bible's clearest statement that the great predator-nations are themselves answerable. Assyria had been God's rod (Isaiah 10) but is not therefore exempt; the God who is patient for a hundred and fifty years is not asleep, and 'will by no means clear the guilty' (1:3).",
@@ -53059,10 +53059,10 @@ DICTIONARY_ES["cheiq"] = ("jéiq",
     'UN SENO, un regazo &mdash; el pliegue del pecho y del brazo donde se sostiene a un niño o a un cordero. La corderita del pobre «en su seno yacía» (<a href="2-samuel-12.es.html#v12-3">2 Samuel 12:3</a>, ya en estas páginas), y Natán dice de las mujeres de Saúl «las di en tu seno» (<a href="2-samuel-12.es.html#v12-8">12:8</a>). <span data-heb="בחיקך">«En tu seno» está en cinco versículos</span>. Son el «yo misma di mi sierva en tu seno» de Sarai (Génesis 16:5, ya en estas páginas, todavía no en español), la mano de Moisés (<a href="exodus-4.es.html#v4-6">Éxodo 4:6</a>), «llévalo en tu seno» (<a href="numbers-11.es.html#v11-12">Números 11:12</a>, ya en estas páginas), 2 Samuel 12:8, y Abisag en <a href="1-kings-1.es.html#v2">1 Reyes 1:2</a> (ya en estas páginas).')
 
 DICTIONARY.append(("malben", "malben", "מַלְבֵּן", "malben",
-    'A BRICKMOLD &mdash; the frame that bricks are shaped in, and so brickwork. <span data-heb="מלבן">&lsquo;The brickmold&rsquo; stands in three verses</span>. They are Jeremiah 43:9 and Nahum 3:14 (not yet on these pages) and <a href="2-samuel-12.html#v12-31">2 Samuel 12:31</a> (now on these pages), where David &lsquo;made them pass through the brickmold&rsquo; at Rabbah. Whether that is forced labor or a killing the Hebrew does not say; the bricks of Egypt were &lsquo;mortar and bricks&rsquo; (<a href="exodus-1.html#v1-14">Exodus 1:14</a>, already on these pages), and the Chronicles read &lsquo;cut them with saws&rsquo; and have no brickmold (1 Chronicles 20:3, not yet on these pages).',
+    'A BRICKMOLD &mdash; the frame that bricks are shaped in, and so brickwork. <span data-heb="מלבן">&lsquo;The brickmold&rsquo; stands in three verses</span>. They are Jeremiah 43:9 and <a href="nahum-3.html#v3-14">Nahum 3:14</a> (now on these pages) and <a href="2-samuel-12.html#v12-31">2 Samuel 12:31</a> (now on these pages), where David &lsquo;made them pass through the brickmold&rsquo; at Rabbah. Whether that is forced labor or a killing the Hebrew does not say; the bricks of Egypt were &lsquo;mortar and bricks&rsquo; (<a href="exodus-1.html#v1-14">Exodus 1:14</a>, already on these pages), and the Chronicles read &lsquo;cut them with saws&rsquo; and have no brickmold (1 Chronicles 20:3, not yet on these pages).',
     ("2 Samuel", 12, 31)))
 DICTIONARY_ES["malben"] = ("málben",
-    'UN MOLDE DE LADRILLOS &mdash; el marco en que se forman los ladrillos, y por tanto el ladrillar. <span data-heb="מלבן">«El molde de ladrillos» está en tres versículos</span>. Son Jeremías 43:9 y Nahúm 3:14 (todavía no en estas páginas) y <a href="2-samuel-12.es.html#v12-31">2 Samuel 12:31</a> (ya en estas páginas), donde David «hizo que pasaran por el molde de ladrillos» en Rabá. Si eso es trabajo forzado o una matanza el hebreo no lo dice; los ladrillos de Egipto eran «mezcla y ladrillos» (<a href="exodus-1.es.html#v14">Éxodo 1:14</a>, ya en estas páginas), y Crónicas lee «los aserró con sierras» y no tiene molde de ladrillos (1 Crónicas 20:3, todavía no en estas páginas).')
+    'UN MOLDE DE LADRILLOS &mdash; el marco en que se forman los ladrillos, y por tanto el ladrillar. <span data-heb="מלבן">«El molde de ladrillos» está en tres versículos</span>. Son Jeremías 43:9 y <a href="nahum-3.es.html#v3-14">Nahúm 3:14</a> (ya en estas páginas) y <a href="2-samuel-12.es.html#v12-31">2 Samuel 12:31</a> (ya en estas páginas), donde David «hizo que pasaran por el molde de ladrillos» en Rabá. Si eso es trabajo forzado o una matanza el hebreo no lo dice; los ladrillos de Egipto eran «mezcla y ladrillos» (<a href="exodus-1.es.html#v14">Éxodo 1:14</a>, ya en estas páginas), y Crónicas lee «los aserró con sierras» y no tiene molde de ladrillos (1 Crónicas 20:3, todavía no en estas páginas).')
 
 DICTIONARY.append(("chata", "chata", "חָטָא", "chata",
     'TO SIN, to miss &mdash; the ordinary verb for wrongdoing, and its form <em>chatati</em>, &lsquo;I have sinned&rsquo;, is the confession. <span data-heb="חטאתי ליהוה">&lsquo;I have sinned against Jehovah&rsquo; stands in three verses</span>. They are Pharaoh&rsquo;s (<a href="exodus-10.html#v10-16">Exodus 10:16</a>), Achan&rsquo;s (<a href="joshua-7.html#v7-20">Joshua 7:20</a>, both already on these pages) and David&rsquo;s, after Nathan&rsquo;s &lsquo;You are the man&rsquo; (<a href="2-samuel-12.html#v12-13">2 Samuel 12:13</a>, now on these pages), where Nathan answers &lsquo;Jehovah also has taken away your sin&rsquo;. Saul had said only &lsquo;I have sinned&rsquo; (<a href="1-samuel-15.html#v15-24">1 Samuel 15:24</a>, already on these pages) and asked to be honored before the elders.',
@@ -65939,3 +65939,73 @@ XREFS += [
     (('Nahum', 2, 12), ('Zephaniah', 3, 13), 'none to make them afraid'),
     (('Nahum', 2, 14), ('Ezekiel', 36, 9), 'against you, and for you'),
 ]
+
+
+# ======================================================================== Nahum 3 (both languages)
+_dict155_en('damim', add=' &#11088; <a href="nahum-3.html#v3-1">Nahum 3:1</a> (now on these pages): Nineveh is &lsquo;the city of blood&rsquo;.')
+_dict155_es('damim', add=' &#11088; <a href="nahum-3.es.html#v3-1">Nahúm 3:1</a> (ya en estas páginas): Nínive es «la ciudad de sangre».')
+_dict155_en('zenunim', add=' &#11088; <a href="nahum-3.html#v3-4">Nahum 3:4</a> (now on these pages): the &lsquo;promiscuity&rsquo; by which Nineveh sells nations, in a figure of the city as a woman.')
+_dict155_es('zenunim', add=' &#11088; <a href="nahum-3.es.html#v3-4">Nahúm 3:4</a> (ya en estas páginas): las «prostituciones» con que Nínive vende naciones, en la figura de la ciudad como mujer.')
+_dict155_en('kashaph', add=' &#11088; <a href="nahum-3.html#v3-4">Nahum 3:4</a> (now on these pages): Nineveh is a &lsquo;mistress of sorceries&rsquo;.')
+_dict155_es('kashaph', add=' &#11088; <a href="nahum-3.es.html#v3-4">Nahúm 3:4</a> (ya en estas páginas): Nínive es «señora de hechicerías».')
+_dict155_en('shiqquts', add=' &#11088; <a href="nahum-3.html#v3-6">Nahum 3:6</a> (now on these pages): &lsquo;detestable things&rsquo; thrown on the city.')
+_dict155_es('shiqquts', add=' &#11088; <a href="nahum-3.es.html#v3-6">Nahúm 3:6</a> (ya en estas páginas): «cosas detestables» arrojadas sobre la ciudad.')
+_dict155_en('nacham', add=' &#11088; <a href="nahum-3.html#v3-7">Nahum 3:7</a> (now on these pages): &lsquo;from where shall I seek comforters for you?&rsquo;, in the book of Nahum, whose name is from this root.')
+_dict155_es('nacham', add=' &#11088; <a href="nahum-3.es.html#v3-7">Nahúm 3:7</a> (ya en estas páginas): «¿de dónde buscaré consoladores para ti?», en el libro de Nahúm, cuyo nombre viene de esta raíz.')
+_dict155_en('golah', add=' &#11088; <a href="nahum-3.html#v3-10">Nahum 3:10</a> (now on these pages): even Thebes &lsquo;went into exile&rsquo;.')
+_dict155_es('golah', add=' &#11088; <a href="nahum-3.es.html#v3-10">Nahúm 3:10</a> (ya en estas páginas): también Tebas «fue al destierro».')
+_dict155_en('goral', add=' &#11088; <a href="nahum-3.html#v3-10">Nahum 3:10</a> (now on these pages): lots cast over the honored men of Thebes.')
+_dict155_es('goral', add=' &#11088; <a href="nahum-3.es.html#v3-10">Nahúm 3:10</a> (ya en estas páginas): suertes echadas sobre los hombres honrados de Tebas.')
+_dict155_en('maoz', add=' &#11088; <a href="nahum-3.html#v3-11">Nahum 3:11</a> (now on these pages): Nineveh will seek a &lsquo;stronghold&rsquo; from the enemy.')
+_dict155_es('maoz', add=' &#11088; <a href="nahum-3.es.html#v3-11">Nahúm 3:11</a> (ya en estas páginas): Nínive buscará una «fortaleza» contra el enemigo.')
+_dict155_en('mivtsar', add=' &#11088; <a href="nahum-3.html#v3-12">Nahum 3:12</a> (now on these pages): the fortresses of Nineveh are figs ready to drop.')
+_dict155_es('mivtsar', add=' &#11088; <a href="nahum-3.es.html#v3-12">Nahúm 3:12</a> (ya en estas páginas): las plazas fuertes de Nínive son brevas a punto de caer.')
+_dict155_en('teenah', add=' &#11088; <a href="nahum-3.html#v3-12">Nahum 3:12</a> (now on these pages): fortresses like fig trees with first-ripe figs.')
+_dict155_es('teenah', add=' &#11088; <a href="nahum-3.es.html#v3-12">Nahúm 3:12</a> (ya en estas páginas): plazas fuertes como higueras con brevas.')
+_dict155_en('arbeh', add=' &#11088; <a href="nahum-3.html#v3-15">Nahum 3:15</a> (now on these pages): the &lsquo;swarmer&rsquo;, as a number to be matched and a thing that vanishes (verses 15&ndash;17).')
+_dict155_es('arbeh', add=' &#11088; <a href="nahum-3.es.html#v3-15">Nahúm 3:15</a> (ya en estas páginas): el «enjambre», como número que igualar y cosa que desaparece (versículos 15&ndash;17).')
+DICTIONARY.append(('tifsar', 'tifsar (an official, marshal)', 'טִפְסָר', 'tifsar',
+    'AN OFFICIAL, a rare title reported to be a loanword. <a href="nahum-3.html#v3-17">Nahum 3:17</a> (now on these pages) compares Nineveh&rsquo;s marshals to swarms of locusts; it also stands in Jeremiah 51:27 (not yet on these pages).',
+    ('Nahum', 3, 17)))
+DICTIONARY_ES['tifsar'] = ('tifsar (funcionario, mariscal)',
+    'UN FUNCIONARIO, título raro del que se dice que es un préstamo. <a href="nahum-3.es.html#v3-17">Nahúm 3:17</a> (ya en estas páginas) compara a los mariscales de Nínive con nubes de langostas; está también en Jeremías 51:27 (todavía no en estas páginas).')
+ENCYCLOPEDIA.append(dict(slug='no-amon', name='No-amon (Thebes)', kind='place', coords=(25.72, 32.65, 0.2),
+    aliases=['No-amon', 'No of Amon', 'Thebes'], refs=[('Ezekiel', 30, 14), ('Nahum', 3, 8)],
+    desc='The great city of southern Egypt, called No after its god Amon; Greek writers called it Thebes. Its temples stand at Karnak and Luxor. <a href="ezekiel-30.html#v30-14">Ezekiel 30:14</a> pronounces judgment on No, and <a href="nahum-3.html#v3-8">Nahum 3:8&ndash;10</a> holds up its capture as a mirror to Nineveh. Assyrian records report that Assyria took it in 663 BC.'))
+ENCYCLOPEDIA_ES['no-amon'] = ('No-amón (Tebas)',
+    'La gran ciudad del sur de Egipto, llamada No por su dios Amón; los escritores griegos la llamaron Tebas. Sus templos están en Karnak y Luxor. <a href="ezekiel-30.es.html#v30-14">Ezequiel 30:14</a> anuncia juicio contra No, y <a href="nahum-3.es.html#v3-8">Nahúm 3:8&ndash;10</a> pone su toma como espejo ante Nínive. Los registros asirios cuentan que Asiria la tomó en el 663 a. C.')
+_ency155_en('nahum', add=' All three chapters are on these pages, ending with <a href="nahum-3.html">chapter 3</a>: the city of blood, the fall of Thebes held up to Nineveh, and a closing question to the king of Assyria.')
+_ency155_en('nineveh', add=' <a href="nahum-3.html">Nahum 3</a> (now on these pages) calls it the city of blood and asks whether it is better than Thebes.')
+_ency155_es('nineveh', add=' <a href="nahum-3.es.html">Nahúm 3</a> (ya en estas páginas) la llama ciudad de sangre y le pregunta si es mejor que Tebas.')
+
+CHRON_CHAPTERS["nahum3"] = dict(era="monarchy",
+    when="Woe is cried over Nineveh as the city of blood; the capture of Thebes is held up to it; and the book closes with words to the king of Assyria.",
+    clock="Thebes had already fallen (663 BC), and Nineveh fell in 612 BC. &#9888; Where between those dates the words belong is not settled.")
+
+CHAPTER_ART["nahum3"] = [dict(
+    file="roberts-thebes-amun.jpg",
+    title="Entrance at the Temple of Amun, Thebes", title_es="Entrada del templo de Amón, Tebas",
+    artist="David Roberts; lithograph by Louis Haghe", artist_es="David Roberts; litografía de Louis Haghe",
+    year="1846", year_es="1846",
+    location="Colour lithograph, Library of Congress", location_es="Litografía en color, Biblioteca del Congreso",
+    alt="A colour lithograph of a group of people standing and sitting in bright robes before great carved columns and fallen blocks of an Egyptian temple, with open country seen through the doorways.",
+    alt_es="Una litografía en color de un grupo de personas, de pie y sentadas, con ropas vivas, ante grandes columnas labradas y bloques caídos de un templo egipcio, con campo abierto visto por los vanos.",
+    note="The ruins of the temple of Amun, the god in the name No of Amon (verse 8), as a visitor drew them in the nineteenth century. The picture is not evidence for the events of 663 BC.",
+    note_es="Las ruinas del templo de Amón, el dios del nombre No de Amón (versículo 8), tal como las dibujó un viajero en el siglo XIX. La imagen no es prueba de lo sucedido en el 663 a. C.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Entrance_at_the_Temple_of_Amun-Thebes_-_David_Roberts,_R.A._LCCN2002718670.jpg",
+)]
+
+XREFS += [
+    (('Nahum', 3, 1), ('Ezekiel', 22, 2), 'the city of blood'),
+    (('Nahum', 3, 5), ('Nahum', 2, 14), 'I am against you'),
+    (('Nahum', 3, 10), ('Joel', 3, 3), 'casting lots over captives'),
+    (('Nahum', 3, 19), ('Jonah', 1, 2), 'the evil of Nineveh'),
+]
+_dict155_en('gazam', add=' &#11088; <a href="nahum-3.html#v3-15">Nahum 3:15</a> (now on these pages): <em>yeleq</em>, &lsquo;the licker&rsquo;, as what devours, as a number to be matched, and as what flies off.')
+_dict155_es('gazam', add=' &#11088; <a href="nahum-3.es.html#v3-15">Nahúm 3:15</a> (ya en estas páginas): <em>yeleq</em>, «el lamedor», como lo que devora, como número que igualar y como lo que se va volando.')
+_dict155_en('menachem', add=' &#11088; <a href="nahum-3.html#v3-7">Nahum 3:7</a> (now on these pages): &lsquo;from where shall I seek comforters for you?&rsquo;, asked of Nineveh.')
+_dict155_es('menachem', add=' &#11088; <a href="nahum-3.es.html#v3-7">Nahúm 3:7</a> (ya en estas páginas): «¿de dónde buscaré consoladores para ti?», preguntado a Nínive.')
+_dict155_en('taqa', add=' &#11088; <a href="nahum-3.html#v3-19">Nahum 3:19</a> (now on these pages): the verb of clapping the hands over the king of Assyria.')
+_dict155_es('taqa', add=' &#11088; <a href="nahum-3.es.html#v3-19">Nahúm 3:19</a> (ya en estas páginas): el verbo de batir las palmas sobre el rey de Asiria.')
+_ency155_es('nahum', add=' Sus tres capítulos están en estas páginas; <a href="nahum-3.es.html">el capítulo 3</a> cierra con la ciudad de sangre, la caída de Tebas puesta ante Nínive y una pregunta al rey de Asiria.')
