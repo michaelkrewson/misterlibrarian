@@ -8388,7 +8388,7 @@ ENCYCLOPEDIA = [
               "oldest continuously occupied sites in the region, mentioned in Egyptian texts centuries before "
               "Israel's monarchy. It is paired with Gath in David's lament, 'proclaim it not in the streets of "
               "ASHKELON' (2 Samuel 1:20) — the two named as the places where the news would be celebrated. The "
-              "prophets return to it repeatedly in their oracles against Philistia (Amos 1:8; Zephaniah 2:4-7; "
+              "prophets return to it repeatedly in their oracles against Philistia (Amos 1:8; <a href=\"zephaniah-2.html#v2-4\">Zephaniah 2:4-7</a>; "
               "Jeremiah 47:5-7).",
          refs=[("2 Samuel", 1, 20)], videos=[]),
     dict(slug="yam-suph", name="the Red Sea (Sea of Reeds)", kind="place", aliases=["Red Sea", "Sea of Reeds"],
@@ -17047,16 +17047,16 @@ BOOK_INTROS = {
         author="ZEPHANIAH, of the royal house — his heading traces four generations back to HEZEKIAH (1:1), the longest pedigree of any prophet and almost certainly King Hezekiah, making Zephaniah a member of David's line and a distant cousin of the reigning king. That insider status shows: he knows Jerusalem's gates and districts (the Fish Gate, the Mishneh, the Maktesh) and its officials by class, and he does not spare 'the king's sons' (1:8). His father's name Cushi ('the Cushite') has raised the question of African ancestry, which the royal genealogy argues against.",
         date="c. 630 BC, in the reign of JOSIAH (640-609). ⚠ The internal evidence points before the great reform of 622: Zephaniah still condemns live Baal-worship, the idol-priests, rooftop star-worship and swearing by Milcom (1:4-5) — precisely the practices Josiah's reform would abolish — so he most likely preached in Josiah's early years, as a herald of that reform, an older contemporary of the young Jeremiah. The book's world-ending horizon also seems to anticipate the Babylonian storm that would break a generation later.",
         place="JERUSALEM and JUDAH under Josiah — a society that had absorbed a century of Assyrian influence (star-worship, foreign dress) under Manasseh and had grown rich and complacent. Zephaniah's geography is intimately local (the Fish Gate, the Second Quarter, the Mortar market) even as his theology is cosmic ('the whole earth'). Chapter 2 widens to the nations on every side — Philistia west, Moab and Ammon east, Cush south, Assyria north.",
-        audience="Judah in its false security — and especially the COMPLACENT rich, the men 'congealed on their dregs' who say 'Jehovah will do no good and do no harm' (1:12). Zephaniah writes for a people who assume the Day of Jehovah is for other nations and that their own prosperity proves God's approval; his whole first chapter is the demolition of that assumption, and his hope (2:3) is offered only to 'the humble of the land' who seek God.",
+        audience="Judah in its false security — and especially the COMPLACENT rich, the men 'congealed on their dregs' who say 'Jehovah will do no good and do no harm' (1:12). Zephaniah writes for a people who assume the Day of Jehovah is for other nations and that their own prosperity proves God's approval; his whole first chapter is the demolition of that assumption, and his hope (2:3) is offered only to 'the humble of the earth' who seek Jehovah.",
         structure=[
             ["1", "THE DAY OF JEHOVAH ON JUDAH — a de-creation sweeping away all life (Genesis 1 reversed), the cutting-off of Baal, the idol-priests, the star-worshippers and the hedgers, the sacrifice where Judah is the meat, the panic mapped onto Jerusalem's streets, and the Day of Wrath poem (the Dies Irae)."],
-            ["2", "THE NATIONS, AND A DOOR OF HOPE — 'gather yourselves… seek Jehovah… perhaps you will be hidden' (2:1-3), then oracles against Philistia, Moab and Ammon, Cush, and Assyria — 'he will stretch out his hand against the north and destroy Nineveh, and make it a desolation, dry as the desert.'"],
+            ["2", "THE NATIONS, AND A DOOR OF HOPE — 'gather yourselves… seek Jehovah… perhaps you will be hidden' (2:1-3), then oracles against Philistia, Moab and Ammon, Cush, and Assyria — 'he will stretch out his hand against the north and destroy Assyria, and he will make Nineveh a desolation, and make it a desolation, dry as the desert.'"],
             ["3", "WOE, THEN SINGING — a final woe on 'the rebellious, defiled, oppressing city' and its faithless prophets and priests; then the great turn to joy: 'Sing aloud, daughter Zion… Jehovah your God is in your midst… he will exult over you with loud singing' — the brightest ending in the Twelve after the darkest beginning."],
         ],
         themes=[
             "THE DAY OF JEHOVAH, TOTAL — no book concentrates it like this. It is de-creation (1:2-3), a sacrifice (1:7), a search with lamps (1:12), and above all the Day of Wrath of 1:14-18 — 'a day of darkness and gloom, a day of cloud and thick darkness' — from which no silver or gold can buy escape.",
             "AGAINST COMPLACENCY AND SYNCRETISM — Zephaniah's real targets are not the openly pagan but the DIVIDED and the SMUG: those who swear by Jehovah AND by Milcom (1:5), and the settled rich who believe God is indifferent (1:12). The quiet unbelief of the comfortable is more dangerous to him than open idolatry.",
-            "THE HIDDEN REMNANT — the hope folded into the prophet's own name. Judgment is not the last word; 'the humble of the land' who seek righteousness may be 'hidden on the day of Jehovah's anger' (2:3), and the book ends with them gathered, restored, and sung over.",
+            "THE HIDDEN REMNANT — the hope folded into the prophet's own name. Judgment is not the last word; 'the humble of the earth' who seek righteousness may be 'hidden on the day of Jehovah's anger' (2:3), and the book ends with them gathered, restored, and sung over.",
             "GOD IN THE MIDST, SINGING — the astonishing close (3:17): 'Jehovah your God is in your midst, a mighty one who saves; he will rejoice over you with gladness, he will be quiet in his love, he will exult over you with singing.' The God of the Day of Wrath is, at the end, a God who sings over the people he has saved — one of the tenderest images of God in the Bible.",
             "COSMIC AND LOCAL AT ONCE — the book zooms from 'the whole earth' to a single Jerusalem market and back, insisting that the God of the ends of the earth is also the God who knows which street the merchants live on. Judgment is never abstract; it has an address.",
         ],
@@ -35718,7 +35718,7 @@ ENCYCLOPEDIA_ES["ashkelon"] = ("Ascalón",
     "interrupción más antiguos de la región, mencionado en textos egipcios siglos antes de la monarquía de Israel. Va junto a "
     "Gat en el lamento de David, «no lo proclamen en las calles de Ascalón» "
     "(<a href=\"2-samuel-1.es.html#v20\">2 Samuel 1:20</a>): las dos ciudades nombradas como los lugares donde la noticia se "
-    "celebraría. Los profetas vuelven a ella una y otra vez en sus oráculos contra Filistea (Amós 1:8; Sofonías 2:4-7; "
+    "celebraría. Los profetas vuelven a ella una y otra vez en sus oráculos contra Filistea (Amós 1:8; <a href=\"zephaniah-2.es.html#v2-4\">Sofonías 2:4-7</a>; "
     "Jeremías 47:5-7).")
 ENCYCLOPEDIA_ES["en-gedi"] = ("En-gadi",
     "«Fuente del cabrito»: un manantial de agua dulce en los acantilados de la ORILLA OCCIDENTAL DEL MAR MUERTO, cuya superficie "
@@ -62332,11 +62332,11 @@ CHAPTER_ART["1chr4"] = [dict(
 
 # ---- dictionary (EN)
 DICTIONARY.append(('helel', 'helel', 'הֵילֵל', 'helel', 'SHINING ONE, from <em>halal</em>, &lsquo;to shine&rsquo;. <span data-heb="הילל בן שחר">&lsquo;Helel, son of Dawn&rsquo; stands in this one verse of the Hebrew Bible</span> (<a href="isaiah-14.html#v14-12">Isaiah 14:12</a>, now on these pages), in the taunt over the king of Babylon, and the word is a proper name or title for a bright body in the dawn sky. The same consonants stand in four other verses as forms of &lsquo;howl&rsquo; (Jeremiah 47:2, Joel 1:5 and Zechariah 11:2, none yet on these pages, and <a href="ezekiel-21.html#v21-17">Ezekiel 21:17</a>, now on these pages). &#9888; The shelf prints &lsquo;Lucifer&rsquo; (<span class="tag t-kjv">KJV</span>, <span class="tag t-tlb">TLB</span>, <span class="tag t-gnv">Geneva</span>, <span class="tag t-drb">Douay</span>), &lsquo;day-star&rsquo; (<span class="tag t-asv">ASV</span>), &lsquo;morning star&rsquo; (<span class="tag t-niv">NIV</span>) and &lsquo;shining one&rsquo; (<span class="tag t-nwt">NWT&nbsp;1984</span>). <em>Lucifer</em> is the Latin for &lsquo;light-bearer&rsquo; and not a Hebrew word; the Hebrew verse is a taunt over a king who is called a man in verse 16.', ('Isaiah', 14, 12)))
-DICTIONARY.append(('qippod', 'qippod', 'קִפֹּד', 'qippod', 'A SMALL ANIMAL OF RUINS, the one that takes over a ruined city; its identity is not settled. <span data-heb="קפד">The consonants stand in four verses of the Hebrew Bible</span>: <a href="isaiah-14.html#v14-23">Isaiah 14:23</a> (now on these pages), &lsquo;a possession for the <em>qippod</em>&rsquo; in the ruin of Babylon, Isaiah 38:12 (as a verb, &lsquo;I have rolled up&rsquo;), Ezekiel 7:25 (as a noun, &lsquo;anguish&rsquo;; now on these pages) and Zephaniah 2:14, where it lodges among the capitals of Nineveh (Isaiah 38:12 and Zephaniah 2:14 not yet on these pages). &#9888; The shelf prints &lsquo;bittern&rsquo; (<span class="tag t-kjv">KJV</span>), &lsquo;porcupine&rsquo; (<span class="tag t-asv">ASV</span>, <span class="tag t-tlb">TLB</span>, <span class="tag t-nwt">NWT&nbsp;1984</span>), &lsquo;owls&rsquo; (<span class="tag t-niv">NIV</span>), &lsquo;hedgehog&rsquo; (<span class="tag t-gnv">Geneva</span>) and <em>ericius</em> (<span class="tag t-drb">Douay</span>).', ('Isaiah', 14, 23)))
+DICTIONARY.append(('qippod', 'qippod', 'קִפֹּד', 'qippod', 'A SMALL ANIMAL OF RUINS, the one that takes over a ruined city; its identity is not settled. <span data-heb="קפד">The consonants stand in four verses of the Hebrew Bible</span>: <a href="isaiah-14.html#v14-23">Isaiah 14:23</a> (now on these pages), &lsquo;a possession for the <em>qippod</em>&rsquo; in the ruin of Babylon, Isaiah 38:12 (as a verb, &lsquo;I have rolled up&rsquo;), Ezekiel 7:25 (as a noun, &lsquo;anguish&rsquo;; now on these pages) and <a href="zephaniah-2.html#v2-14">Zephaniah 2:14</a> (now on these pages), where it lodges among the capitals of Nineveh (Isaiah 38:12 not yet on these pages). &#9888; The shelf prints &lsquo;bittern&rsquo; (<span class="tag t-kjv">KJV</span>), &lsquo;porcupine&rsquo; (<span class="tag t-asv">ASV</span>, <span class="tag t-tlb">TLB</span>, <span class="tag t-nwt">NWT&nbsp;1984</span>), &lsquo;owls&rsquo; (<span class="tag t-niv">NIV</span>), &lsquo;hedgehog&rsquo; (<span class="tag t-gnv">Geneva</span>) and <em>ericius</em> (<span class="tag t-drb">Douay</span>).', ('Isaiah', 14, 23)))
 
 # ---- dictionary (ES)
 DICTIONARY_ES['helel'] = ('helel', 'EL RESPLANDECIENTE, de <em>halal</em>, «brillar». <span data-heb="הילל בן שחר">«Helel, hijo del alba» está en este único versículo de la Biblia hebrea</span> (<a href="isaiah-14.es.html#v14-12">Isaías 14:12</a>, ya en estas páginas), en la burla sobre el rey de Babilonia, y la palabra es un nombre o título propio de un cuerpo brillante en el cielo del alba. Las mismas consonantes están en otros cuatro versículos como formas de «aullar» (Jeremías 47:2, Joel 1:5 y Zacarías 11:2, ninguno todavía en estas páginas, y <a href="ezekiel-21.es.html#v21-17">Ezequiel 21:17</a>, ya en estas páginas). &#9888; El estante imprime «Lucero» (<span class="tag t-rv">RV&nbsp;1909</span>, <span class="tag t-rv60">RV60</span>, <span class="tag t-nvi">NVI</span>) y «el resplandeciente» (<span class="tag t-tnm">TNM&nbsp;1987</span>, <span class="tag t-tnm">TNM&nbsp;2019</span>). <em>Lucifer</em> es el latín para «portador de luz» y no una palabra hebrea; el versículo hebreo es una burla sobre un rey a quien el versículo 16 llama un varón.')
-DICTIONARY_ES['qippod'] = ('qippod', 'UN ANIMAL PEQUEÑO DE LAS RUINAS, el que se apodera de una ciudad en ruinas; su identidad no está resuelta. <span data-heb="קפד">Las consonantes están en cuatro versículos de la Biblia hebrea</span>: <a href="isaiah-14.es.html#v14-23">Isaías 14:23</a> (ya en estas páginas), «posesión del <em>qippod</em>» en la ruina de Babilonia, Isaías 38:12 (como verbo, «he enrollado»), Ezequiel 7:25 (como sustantivo, «angustia»; ya en estas páginas) y Sofonías 2:14, donde se aloja entre los capiteles de Nínive (Isaías 38:12 y Sofonías 2:14 todavía no en estas páginas). &#9888; El estante imprime «erizos» (<span class="tag t-rv">RV&nbsp;1909</span>, <span class="tag t-rv60">RV60</span>), «lechuzas» (<span class="tag t-nvi">NVI</span>) y «puercoespines» (<span class="tag t-tnm">TNM&nbsp;1987</span>, <span class="tag t-tnm">TNM&nbsp;2019</span>).')
+DICTIONARY_ES['qippod'] = ('qippod', 'UN ANIMAL PEQUEÑO DE LAS RUINAS, el que se apodera de una ciudad en ruinas; su identidad no está resuelta. <span data-heb="קפד">Las consonantes están en cuatro versículos de la Biblia hebrea</span>: <a href="isaiah-14.es.html#v14-23">Isaías 14:23</a> (ya en estas páginas), «posesión del <em>qippod</em>» en la ruina de Babilonia, Isaías 38:12 (como verbo, «he enrollado»), Ezequiel 7:25 (como sustantivo, «angustia»; ya en estas páginas) y <a href="zephaniah-2.es.html#v2-14">Sofonías 2:14</a> (ya en estas páginas), donde se aloja entre los capiteles de Nínive (Isaías 38:12 todavía no en estas páginas). &#9888; El estante imprime «erizos» (<span class="tag t-rv">RV&nbsp;1909</span>, <span class="tag t-rv60">RV60</span>), «lechuzas» (<span class="tag t-nvi">NVI</span>) y «puercoespines» (<span class="tag t-tnm">TNM&nbsp;1987</span>, <span class="tag t-tnm">TNM&nbsp;2019</span>).')
 
 # ---- extensions
 for _i, _t in enumerate(DICTIONARY):
@@ -65811,3 +65811,72 @@ _dict155_en('raash', add=' &#11088; <a href="joel-3.html#v3-16">Joel 3:16</a> (n
 _dict155_es('raash', add=' &#11088; <a href="joel-3.es.html#v3-16">Joel 3:16</a> (ya en estas páginas): «se estremecen cielos y tierra» cuando Jehová ruge desde Sion.')
 _dict155_en('machseh', add=' &#11088; <a href="joel-3.html#v3-16">Joel 3:16</a> (now on these pages): Jehovah is &lsquo;a refuge for his people&rsquo;.')
 _dict155_es('machseh', add=' &#11088; <a href="joel-3.es.html#v3-16">Joel 3:16</a> (ya en estas páginas): Jehová es «refugio para su pueblo».')
+
+
+# ======================================================================== Zephaniah 2 (both languages)
+_dict155_en('qashash', add=' &#11088; <a href="zephaniah-2.html#v2-1">Zephaniah 2:1</a> (now on these pages) turns the verb on a people: gather yourselves, before the day passes like chaff.')
+_dict155_es('qashash', add=' &#11088; <a href="zephaniah-2.es.html#v2-1">Sofonías 2:1</a> (ya en estas páginas) vuelve el verbo sobre un pueblo: júntense, antes que el día pase como tamo.')
+DICTIONARY.append(('razah', 'razah (to make lean)', 'רָזָה', 'razah',
+    'TO MAKE LEAN, to waste away. In <a href="zephaniah-2.html#v2-11">Zephaniah 2:11</a> (now on these pages) Jehovah will &lsquo;starve all the gods of the earth&rsquo;.',
+    ('Zephaniah', 2, 11)))
+DICTIONARY_ES["razah"] = ("razah (enflaquecer)",
+    'ENFLAQUECER, consumirse. En <a href="zephaniah-2.es.html#v2-11">Sofonías 2:11</a> (ya en estas páginas) Jehová «hará enflaquecer a todos los dioses de la tierra».')
+
+_dict155_en('anav', add=' &#11088; <a href="zephaniah-2.html#v2-3">Zephaniah 2:3</a> (now on these pages): &lsquo;seek Jehovah, all you humble of the earth&rsquo;.')
+_dict155_es('anav', add=' &#11088; <a href="zephaniah-2.es.html#v2-3">Sofonías 2:3</a> (ya en estas páginas): «busquen a Jehová, todos los humildes de la tierra».')
+_dict155_en('paqad', add=' &#11088; <a href="zephaniah-2.html#v2-7">Zephaniah 2:7</a> (now on these pages): Jehovah &lsquo;will attend to them&rsquo; for good, after three visits for judgment in chapter 1.')
+_dict155_es('paqad', add=' &#11088; <a href="zephaniah-2.es.html#v2-7">Sofonías 2:7</a> (ya en estas páginas): Jehová «los atenderá» para bien, después de tres visitas de juicio en el capítulo 1.')
+_dict155_en('shevut', add=' &#11088; <a href="zephaniah-2.html#v2-7">Zephaniah 2:7</a> (now on these pages): &lsquo;and turn back their captivity&rsquo;, the noun printed both as written and as read.')
+_dict155_es('shevut', add=' &#11088; <a href="zephaniah-2.es.html#v2-7">Sofonías 2:7</a> (ya en estas páginas): «y hará volver su cautiverio», con el sustantivo impreso como se escribe y como se lee.')
+_dict155_en('chevel', add=' &#11088; <a href="zephaniah-2.html#v2-5">Zephaniah 2:5&ndash;7</a> (now on these pages): the &lsquo;coast&rsquo; of the sea is this word, a measured district handed to the remnant of Judah.')
+_dict155_es('chevel', add=' &#11088; <a href="zephaniah-2.es.html#v2-5">Sofonías 2:5&ndash;7</a> (ya en estas páginas): la «costa» del mar es esta palabra, una franja medida que pasa al remanente de Judá.')
+_dict155_en('cherpah', add=' &#11088; <a href="zephaniah-2.html#v2-8">Zephaniah 2:8</a> (now on these pages): the &lsquo;taunt&rsquo; of Moab is the charge against it.')
+_dict155_es('cherpah', add=' &#11088; <a href="zephaniah-2.es.html#v2-8">Sofonías 2:8</a> (ya en estas páginas): la «afrenta» de Moab es el cargo contra él.')
+
+ENCYCLOPEDIA.append(dict(slug="cherethites", name="The Cherethites", kind="people",
+    aliases=["Cherethites"], refs=[("1 Samuel", 30, 14), ("Zephaniah", 2, 5)],
+    desc="A people of the southern coast, linked with the Philistines. <a href=\"1-samuel-30.html#v30-14\">1 Samuel 30:14</a> speaks of &lsquo;the Negeb of the Cherethites&rsquo;; <a href=\"ezekiel-25.html#v25-16\">Ezekiel 25:16</a> and <a href=\"zephaniah-2.html#v2-5\">Zephaniah 2:5</a> pronounce sentence on them beside the Philistines. Cherethites also serve in David&rsquo;s guard (<a href=\"2-samuel-8.html#v8-18\">2 Samuel 8:18</a>). &#9888; A connection with Crete is often proposed; the text does not state it."))
+ENCYCLOPEDIA_ES["cherethites"] = ("Los cereteos",
+    "Un pueblo de la costa del sur, ligado a los filisteos. <a href=\"1-samuel-30.es.html#v30-14\">1 Samuel 30:14</a> habla del Néguev de los cereteos; <a href=\"ezekiel-25.es.html#v25-16\">Ezequiel 25:16</a> y <a href=\"zephaniah-2.es.html#v2-5\">Sofonías 2:5</a> dictan sentencia contra ellos junto a los filisteos. Hay cereteos en la guardia de David (2 Samuel 8:18). &#9888; Se propone a menudo una relación con Creta; el texto no la afirma.")
+
+ENCYCLOPEDIA_ES["zephaniah"] = ("Sofonías",
+    "Profeta de Judá en los días del rey Josías (<a href=\"zephaniah-1.es.html#v1\">Sofonías 1:1</a>); su encabezado lo remonta cuatro generaciones hasta un Ezequías. Su nombre significa «Jehová ha escondido». Sus tres capítulos están en estas páginas: <a href=\"zephaniah-1.es.html\">el día de Jehová</a>, <a href=\"zephaniah-2.es.html\">el llamado a buscarlo y las naciones</a>, y <a href=\"zephaniah-3.es.html\">la ciudad opresora y el canto de Sion</a>.")
+_ency155_en('zephaniah', add=' All three chapters stand on these pages, including <a href="zephaniah-2.html">chapter 2</a>, the call to seek Jehovah and the words against the nations.')
+
+_ency155_en('ashkelon', add=' <a href="zephaniah-2.html#v2-4">Zephaniah 2:4&ndash;7</a> (now on these pages) has Ashkelon made desolate, and the remnant of Judah lying down in its houses at evening.')
+_ency155_es('ashkelon', add=' <a href="zephaniah-2.es.html#v2-4">Sofonías 2:4&ndash;7</a> (ya en estas páginas) deja a Ascalón desolada, y al remanente de Judá echándose en sus casas al atardecer.')
+_ency155_en('gaza', add=' <a href="zephaniah-2.html#v2-4">Zephaniah 2:4</a> (now on these pages): &lsquo;Gaza will be forsaken&rsquo;, a play on the sound of the name.')
+_ency155_es('gaza', add=' <a href="zephaniah-2.es.html#v2-4">Sofonías 2:4</a> (ya en estas páginas): «Gaza será abandonada», juego con el sonido del nombre.')
+_ency155_en('nineveh', add=' <a href="zephaniah-2.html#v2-13">Zephaniah 2:13&ndash;15</a> (now on these pages) foretells Nineveh a desolation where animals lie down.')
+_ency155_es('nineveh', add=' <a href="zephaniah-2.es.html#v2-13">Sofonías 2:13&ndash;15</a> (ya en estas páginas) anuncia a Nínive hecha una desolación donde se echan los animales.')
+_ency155_en('moab', add=' <a href="zephaniah-2.html#v2-8">Zephaniah 2:8&ndash;11</a> (now on these pages) sentences Moab, with Ammon, to become like Sodom and Gomorrah.')
+_ency155_es('moab', add=' <a href="zephaniah-2.es.html#v2-8">Sofonías 2:8&ndash;11</a> (ya en estas páginas) sentencia a Moab, con Amón, a ser como Sodoma y Gomorra.')
+
+CHRON_CHAPTERS["zephaniah2"] = dict(era="monarchy",
+    when="Judah is told to gather and seek Jehovah before the day of his anger; then sentence falls on the Philistine coast, Moab and Ammon, Cush, and Assyria with Nineveh.",
+    clock="The book is dated to the reign of Josiah (1:1). &#9888; Nineveh, still standing in verses 13&ndash;15 as a city to be ruined, fell in 612 BC.")
+
+CHAPTER_ART["zephaniah2"] = [dict(
+    file="roberts-ashkelon.jpg",
+    title="Askelon", title_es="Ascalón",
+    artist="David Roberts; lithograph by Louis Haghe", artist_es="David Roberts; litografía de Louis Haghe",
+    year="1843", year_es="1843",
+    location="Colour lithograph, Library of Congress", location_es="Litografía en color, Biblioteca del Congreso",
+    alt="A colour lithograph of a wide, pale coastal landscape: a group of men in bright clothes sit and talk on blocks of old stone in the foreground, ruined walls stand along a ridge on the left, and the sea lies to the right.",
+    alt_es="Una litografía en color de un amplio paisaje costero de tonos claros: un grupo de hombres con ropas vivas conversa sentado sobre bloques de piedra antigua en primer plano, hay muros en ruinas sobre una loma a la izquierda y el mar a la derecha.",
+    note="The site of Ashkelon as a visitor drew it in the nineteenth century: broken walls and open ground beside the sea. It shows the place long after the prophet and is not evidence for how or when the words of verses 4&ndash;7 came about.",
+    note_es="El sitio de Ascalón tal como lo dibujó un viajero en el siglo XIX: muros rotos y campo abierto junto al mar. Muestra el lugar mucho después del profeta y no prueba cómo ni cuándo sucedió lo que dicen los versículos 4&ndash;7.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Askelon_-_D_Roberts,_R.A._LCCN2002717503.jpg",
+)]
+
+XREFS += [
+    (('Zephaniah', 2, 1), ('Exodus', 5, 12), 'gathering stubble'),
+    (('Zephaniah', 2, 5), ('Ezekiel', 25, 16), 'the Cherethites'),
+    (('Zephaniah', 2, 9), ('Genesis', 19, 24), 'Sodom and Gomorrah'),
+    (('Zephaniah', 2, 13), ('Zephaniah', 1, 4), 'the outstretched hand'),
+]
+_dict155_en('shereqah', add=' &#11088; The verb stands in <a href="zephaniah-2.html#v2-15">Zephaniah 2:15</a> (now on these pages): everyone who passes Nineveh &lsquo;will hiss&rsquo;.')
+_dict155_es('shereqah', add=' &#11088; El verbo está en <a href="zephaniah-2.es.html#v2-15">Sofonías 2:15</a> (ya en estas páginas): todo el que pase junto a Nínive «silbará».')
+_dict155_en('seter', add=' &#11088; The verb <em>satar</em>, to hide, is the &lsquo;perhaps you will be hidden&rsquo; of <a href="zephaniah-2.html#v2-3">Zephaniah 2:3</a> (now on these pages).')
+_dict155_es('seter', add=' &#11088; El verbo <em>satar</em>, esconder, es el «quizá sean escondidos» de <a href="zephaniah-2.es.html#v2-3">Sofonías 2:3</a> (ya en estas páginas).')
