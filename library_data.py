@@ -9532,7 +9532,7 @@ ENCYCLOPEDIA = [
          coords=(33.9, 36.6, 1.0), approx=True,
          modern="Unidentified; somewhere on the desert margin north-east of Damascus",
          refs=[("Numbers", 34, 9), ("Numbers", 34, 10)],
-         desc="The north-eastern corner post of Canaan (<a href=\"numbers-34.html#n34-6\">Numbers 34:9-10</a>), where the northern border stops and the eastern one starts. \u2b50 The name is <em>chatzar einan</em>, &lsquo;the enclosure of springs&rsquo; &mdash; and <em>ayin</em>, a spring, is also the ordinary Hebrew word for an EYE, so the corner of the land is a courtyard of eyes. The next verse&rsquo;s &lsquo;Ain&rsquo; is that same word again, bare. \u26a0 It is unidentified. It has to lie far enough north-east to make sense of a line running from the approach to Hamath down toward the sea of Chinnereth, which puts it somewhere on the desert margin beyond Damascus; the coordinates here are a reasoned guess and are marked approximate. Ezekiel 47:17 uses the same name for the same corner (not yet on these pages)."),
+         desc="The north-eastern corner post of Canaan (<a href=\"numbers-34.html#n34-6\">Numbers 34:9-10</a>), where the northern border stops and the eastern one starts. \u2b50 The name is <em>chatzar einan</em>, &lsquo;the enclosure of springs&rsquo; &mdash; and <em>ayin</em>, a spring, is also the ordinary Hebrew word for an EYE, so the corner of the land is a courtyard of eyes. The next verse&rsquo;s &lsquo;Ain&rsquo; is that same word again, bare. \u26a0 It is unidentified. It has to lie far enough north-east to make sense of a line running from the approach to Hamath down toward the sea of Chinnereth, which puts it somewhere on the desert margin beyond Damascus; the coordinates here are a reasoned guess and are marked approximate."),
     dict(slug="brook-of-egypt", name="The Brook of Egypt", aliases=["Brook of Egypt"], kind="place",
          coords=(31.13, 33.80, 0.8), approx=True,
          modern="Generally the Wadi el-Arish, northern Sinai",
@@ -65377,6 +65377,111 @@ CHAPTER_ART["ezek46"] = [dict(
     note_es="Una olla israelita de uso diario, anterior al destierro, de unos 11 centímetros de alto. Nada la relaciona con el templo, ni es un utensilio de la visión; es el tipo de vasija en que la gente cocía su comida.",
     license="CC0",
     source_url="https://www.metmuseum.org/art/collection/search/323153",
+)]
+
+
+# ======================================================================== Ezekiel 47 (both languages)
+DICTIONARY.append(('nachal', 'nachal (stream, wadi)', 'נַחַל', 'nachal',
+    'A STREAM &mdash; a wadi, the bed that a flow cuts through dry country, and the water in it; it is the word of the &lsquo;brook&rsquo; of <a href="numbers-34.html#v34-5">Numbers 34:5</a>. &#11088; In <a href="ezekiel-47.html#v47-5">Ezekiel 47:5</a> (now on these pages) a <em>nachal</em> that comes out from under the temple grows until it cannot be crossed. &#9888; Not <em><a href="dictionary.html#nachalah">nachalah</a></em>, &lsquo;inheritance&rsquo;: <a href="ezekiel-47.html#v47-19">47:19</a> ends on a word spelled like it, read as &lsquo;to the brook&rsquo;.',
+    ('Ezekiel', 47, 5)))
+DICTIONARY_ES["nachal"] = ("nachal (arroyo, uadi)",
+    'UN ARROYO &mdash; un uadi, el cauce que un caudal abre en tierra seca, y el agua que va por él; es la palabra del «arroyo» de <a href="numbers-34.es.html#v34-5">Números 34:5</a>. &#11088; En <a href="ezekiel-47.es.html#v47-5">Ezequiel 47:5</a> (ya en estas páginas) un <em>nachal</em> que sale de debajo del templo crece hasta que no se puede cruzar. &#9888; No es <em><a href="diccionario.html#nachalah">nachalah</a></em>, «herencia»: <a href="ezekiel-47.es.html#v47-19">47:19</a> termina en una palabra escrita igual, leída «hasta el arroyo».')
+DICTIONARY.append(('terufah', 'terufah (healing)', 'תְּרוּפָה', 'terufah',
+    'HEALING, a remedy &mdash; what the leaves of the trees by the temple stream are for. <span data-heb="תרופה">The word stands in one verse of the Hebrew Bible</span>, <a href="ezekiel-47.html#v47-12">Ezekiel 47:12</a> (now on these pages): &lsquo;its fruit shall be for food, and its leaf for healing&rsquo;. It is a noun of the family of <em><a href="dictionary.html#rapha">rapha</a></em>, to heal.',
+    ('Ezekiel', 47, 12)))
+DICTIONARY_ES["terufah"] = ("terufah (curación)",
+    'CURACIÓN, un remedio &mdash; para lo que sirven las hojas de los árboles junto al arroyo del templo. <span data-heb="תרופה">La palabra está en un versículo de la Biblia hebrea</span>, <a href="ezekiel-47.es.html#v47-12">Ezequiel 47:12</a> (ya en estas páginas): «su fruto será para comer, y su hoja para curación». Es un nombre de la familia de <em><a href="diccionario.html#rapha">rapha</a></em>, sanar.')
+DICTIONARY_ES["sharats"] = ("sharats (bullir)",
+    'BULLIR, pulular &mdash; la palabra de creación para la vida que se multiplica (Génesis 1:20, las aguas «bullen de bullires»; 9:7, a Noé se le dice «bullan»). Éxodo 1:7 la apila en los cinco verbos del crecimiento &mdash; Israel «fructificaron, y bulleron, y se multiplicaron, y se fortalecieron» &mdash; de modo que el comienzo de la esclavitud es la BENDICIÓN DE LA CREACIÓN todavía a todo volumen sobre un pueblo esclavo.')
+_dict155_en('sharats', add=' &#11088; <a href="ezekiel-47.html#v47-9">Ezekiel 47:9</a> (now on these pages): &lsquo;every living being that swarms&rsquo; shall live wherever the stream comes.')
+_dict155_es('sharats', add=' &#11088; <a href="ezekiel-47.es.html#v47-9">Ezequiel 47:9</a> (ya en estas páginas): «todo ser viviente que bulle» vivirá por donde llegue el arroyo.')
+_dict155_en('rapha', add=' &#11088; <a href="ezekiel-47.html#v47-8">Ezekiel 47:8&ndash;9</a> (now on these pages): the waters of the sea are healed by the stream from the temple; the swamps and marshes are not (47:11).')
+_dict155_es('rapha', add=' &#11088; <a href="ezekiel-47.es.html#v47-8">Ezequiel 47:8&ndash;9</a> (ya en estas páginas): las aguas del mar son sanadas por el arroyo del templo; los pantanos y las ciénagas no (47:11).')
+_dict155_en('min', add=' &#11088; <a href="ezekiel-47.html#v47-10">Ezekiel 47:10</a> (now on these pages): the fish of the healed sea are &lsquo;after its kind&rsquo;, as many as the fish of the Great Sea.')
+_dict155_es('min', add=' &#11088; <a href="ezekiel-47.es.html#v47-10">Ezequiel 47:10</a> (ya en estas páginas): los peces del mar sanado son «según su especie», tantos como los del mar Grande.')
+_dict155_en('ger', add=' &#11088; <a href="ezekiel-47.html#v47-22">Ezekiel 47:22&ndash;23</a> (now on these pages): the strangers who reside among Israel and have fathered children there are allotted an inheritance in the tribe they live with.')
+_dict155_es('ger', add=' &#11088; <a href="ezekiel-47.es.html#v47-22">Ezequiel 47:22&ndash;23</a> (ya en estas páginas): los forasteros que residen entre Israel y han engendrado hijos allí reciben una herencia en la tribu con la que viven.')
+_dict155_en('ezrach', add=' &#11088; <a href="ezekiel-47.html#v47-22">Ezekiel 47:22</a> (now on these pages): such strangers are to be &lsquo;like the native-born&rsquo;.')
+_dict155_es('ezrach', add=' &#11088; <a href="ezekiel-47.es.html#v47-22">Ezequiel 47:22</a> (ya en estas páginas): esos forasteros han de ser «como el natural».')
+_dict155_en('chevel', add=' &#11088; <a href="ezekiel-47.html#v47-13">Ezekiel 47:13</a> (now on these pages): &lsquo;Joseph, <em>chavalim</em>&rsquo;, cords or portions, a plural with no number.')
+_dict155_es('chevel', add=' &#11088; <a href="ezekiel-47.es.html#v47-13">Ezequiel 47:13</a> (ya en estas páginas): «José, <em>javalim</em>», cordeles o porciones, un plural sin número.')
+_dict155_en('nachalah', add=' &#11088; <a href="ezekiel-47.html#v47-14">Ezekiel 47:14</a> (now on these pages): the land &lsquo;shall fall to you as an inheritance&rsquo;. Verse 19 ends on a word spelled the same, read there as &lsquo;to the brook&rsquo;.')
+_dict155_es('nachalah', add=' &#11088; <a href="ezekiel-47.es.html#v47-14">Ezequiel 47:14</a> (ya en estas páginas): la tierra «les caerá en herencia». El versículo 19 termina en una palabra escrita igual, leída allí «hasta el arroyo».')
+_dict155_en('goral', add=' &#11088; <a href="ezekiel-47.html#v47-22">Ezekiel 47:22</a> (now on these pages): the land is allotted by the verb of the lot, to the tribes and to the strangers among them.')
+_dict155_es('goral', add=' &#11088; <a href="ezekiel-47.es.html#v47-22">Ezequiel 47:22</a> (ya en estas páginas): la tierra se reparte con el verbo de la suerte, a las tribus y a los forasteros entre ellas.')
+_dict155_en('ketef', add=' &#11088; <a href="ezekiel-47.html#v47-1">Ezekiel 47:1&ndash;2</a> (now on these pages): the water runs from &lsquo;the right <em>ketef</em>&rsquo; of the house.')
+_dict155_es('ketef', add=' &#11088; <a href="ezekiel-47.es.html#v47-1">Ezequiel 47:1&ndash;2</a> (ya en estas páginas): el agua corre del «<em>ketef</em> derecho» de la casa.')
+
+ENCYCLOPEDIA.append(dict(slug="arabah", name="The Arabah", kind="place", aliases=["Arabah"],
+    coords=(31.9, 35.5, 0.6), approx=True, modern="The Jordan Rift Valley, from the Sea of Galilee through the Dead Sea to the Gulf of Aqaba; the pin sits on the stretch above the Dead Sea",
+    desc="<em>Ha-Aravah</em>, &lsquo;the Arabah&rsquo; &mdash; the rift valley that runs south from the Sea of Galilee, down the Jordan and past the Dead Sea to the Gulf of Aqaba. In <a href=\"ezekiel-47.html#v47-8\">Ezekiel 47:8</a> (now on these pages) the water from the temple goes &lsquo;down to the Arabah&rsquo; on its way to the sea. &#9888; The KJV prints it as a common noun, &lsquo;the desert&rsquo;; the ASV and NIV keep the name.",
+    refs=[("Ezekiel", 47, 8)], videos=[]))
+ENCYCLOPEDIA_ES["arabah"] = ("El Arabá",
+    "<em>Ha-Aravá</em>, «el Arabá» &mdash; el valle de la falla que corre al sur desde el mar de Galilea, por el Jordán y más allá del mar Muerto hasta el golfo de Aqaba. En <a href=\"ezekiel-47.es.html#v47-8\">Ezequiel 47:8</a> (ya en estas páginas) el agua del templo baja «al Arabá» camino del mar. &#9888; La KJV, en inglés, lo imprime como nombre común, «the desert»; la ASV y la NIV, en inglés, conservan el nombre.")
+ENCYCLOPEDIA.append(dict(slug="en-eglaim", name="En-eglaim", kind="place", aliases=["En-eglaim"],
+    coords=(31.72, 35.45, 0.12), approx=True, modern="Not certain; sites on the north-west shore of the Dead Sea have been proposed",
+    desc="&lsquo;Spring of two calves&rsquo; (<em>en eglayim</em>), the far end of the line of fishermen in <a href=\"ezekiel-47.html#v47-10\">Ezekiel 47:10</a> (now on these pages): &lsquo;from En-gedi to En-eglaim&rsquo;. <span data-heb=\"עין עגלים\">The name stands in one verse of the Hebrew Bible</span>. The map pin is a guess on the north-west shore.",
+    refs=[("Ezekiel", 47, 10)], videos=[]))
+ENCYCLOPEDIA_ES["en-eglaim"] = ("En-eglaim",
+    "«Manantial de dos becerros» (<em>en eglayim</em>), el otro extremo de la línea de pescadores de <a href=\"ezekiel-47.es.html#v47-10\">Ezequiel 47:10</a> (ya en estas páginas): «desde En-gadi hasta En-eglaim». <span data-heb=\"עין עגלים\">El nombre está en un versículo de la Biblia hebrea</span>. La marca del mapa es una conjetura en la orilla noroeste.")
+ENCYCLOPEDIA.append(dict(slug="hauran", name="Hauran", kind="place", aliases=["Hauran"],
+    coords=(32.9, 36.5, 0.7), approx=True, modern="The Hauran plain of southern Syria, south of Damascus",
+    desc="The plain south of Damascus and east of Gilead. It marks the north-east of the land in <a href=\"ezekiel-47.html#v47-16\">Ezekiel 47:16</a> (&lsquo;Hazer-hatticon, which is by the border of Hauran&rsquo;) and in <a href=\"ezekiel-47.html#v47-18\">47:18</a> (the east side starts &lsquo;from between Hauran and Damascus&rsquo;), both now on these pages. The pin marks the region, not a town.",
+    refs=[("Ezekiel", 47, 16), ("Ezekiel", 47, 18)], videos=[]))
+ENCYCLOPEDIA_ES["hauran"] = ("Haurán",
+    "La llanura al sur de Damasco y al este de Galaad. Marca el nordeste de la tierra en <a href=\"ezekiel-47.es.html#v47-16\">Ezequiel 47:16</a> («Hazer-haticón, que está junto a la frontera de Haurán») y en <a href=\"ezekiel-47.es.html#v47-18\">47:18</a> (el lado oriental empieza «de entre Haurán y Damasco»), ambos ya en estas páginas. La marca señala la región, no un pueblo.")
+ENCYCLOPEDIA.append(dict(slug="zedad", name="Zedad", kind="place", aliases=["Zedad"],
+    coords=(34.32, 36.92, 0.2), approx=True, modern="Usually identified with Sadad, in Syria; not certain",
+    desc="A place on the northern border of the land: &lsquo;the goings-out of the border shall be at Zedad&rsquo; (<a href=\"numbers-34.html#v34-8\">Numbers 34:8</a>), and &lsquo;the way of Hethlon, as far as the approach to Zedad&rsquo; (<a href=\"ezekiel-47.html#v47-15\">Ezekiel 47:15</a>, now on these pages).",
+    refs=[("Numbers", 34, 8), ("Ezekiel", 47, 15)], videos=[]))
+ENCYCLOPEDIA_ES["zedad"] = ("Zedad",
+    "Un lugar de la frontera norte de la tierra: «sus salidas estarán en Zedad» (<a href=\"numbers-34.es.html#v34-8\">Números 34:8</a>), y «el camino de Hetlón, hasta la llegada a Zedad» (<a href=\"ezekiel-47.es.html#v47-15\">Ezequiel 47:15</a>, ya en estas páginas).")
+ENCYCLOPEDIA.append(dict(slug="hethlon", name="Hethlon", kind="place", aliases=["Hethlon"],
+    coords=(34.65, 36.2, 0.4), approx=True, modern="Unidentified; proposals place it in northern Lebanon or western Syria",
+    desc="&lsquo;The way of Hethlon&rsquo;, on the northern border of the land between the Great Sea and Zedad (<a href=\"ezekiel-47.html#v47-15\">Ezekiel 47:15</a>, now on these pages). It is not placed with certainty and the pin is a guess.",
+    refs=[("Ezekiel", 47, 15)], videos=[]))
+ENCYCLOPEDIA_ES["hethlon"] = ("Hetlón",
+    "«El camino de Hetlón», en la frontera norte de la tierra, entre el mar Grande y Zedad (<a href=\"ezekiel-47.es.html#v47-15\">Ezequiel 47:15</a>, ya en estas páginas). No se sitúa con certeza y la marca es una conjetura.")
+
+_ency155_en('en-gedi', add=' &#11088; <a href="ezekiel-47.html#v47-10">Ezekiel 47:10</a> (now on these pages): the fishermen of the healed sea stand &lsquo;from En-gedi to En-eglaim&rsquo;.')
+_ency155_es('en-gedi', add=' &#11088; <a href="ezekiel-47.es.html#v47-10">Ezequiel 47:10</a> (ya en estas páginas): los pescadores del mar sanado están «desde En-gadi hasta En-eglaim».')
+_ency155_en('salt-sea', add=' &#11088; <a href="ezekiel-47.html#v47-8">Ezekiel 47:8</a> (now on these pages): the stream from the temple runs down to a sea the text does not name, the Dead Sea by geography, and its waters are healed; the swamps are left to salt (47:11), and 47:18 calls it &lsquo;the eastern sea&rsquo;.')
+_ency155_es('salt-sea', add=' &#11088; <a href="ezekiel-47.es.html#v47-8">Ezequiel 47:8</a> (ya en estas páginas): el arroyo del templo baja a un mar que el texto no nombra, el mar Muerto por la geografía, y sus aguas son sanadas; los pantanos quedan para la sal (47:11), y 47:18 lo llama «el mar oriental».')
+_ency155_en('great-sea', add=' &#11088; <a href="ezekiel-47.html#v47-10">Ezekiel 47:10</a> (now on these pages): the fish of the healed sea are as many as those of the Great Sea; it is also the western side of the land in 47:20.')
+_ency155_es('great-sea', add=' &#11088; <a href="ezekiel-47.es.html#v47-10">Ezequiel 47:10</a> (ya en estas páginas): los peces del mar sanado son tantos como los del mar Grande; es también el lado occidental de la tierra en 47:20.')
+_ency155_en('hamath', add=' &#11088; <a href="ezekiel-47.html#v47-16">Ezekiel 47:16&ndash;17</a> (now on these pages): Hamath and its border are named on the north side, and 47:20 ends the west side opposite its entrance.')
+_ency155_es('hamath', add=' &#11088; <a href="ezekiel-47.es.html#v47-16">Ezequiel 47:16&ndash;17</a> (ya en estas páginas): Hamat y su frontera se nombran en el lado norte, y 47:20 termina el lado occidental frente a su entrada.')
+_ency155_en('damascus', add=' &#11088; <a href="ezekiel-47.html#v47-16">Ezekiel 47:16&ndash;18</a> (now on these pages): its border is named on the north side, and the east side starts between Hauran and Damascus.')
+_ency155_es('damascus', add=' &#11088; <a href="ezekiel-47.es.html#v47-16">Ezequiel 47:16&ndash;18</a> (ya en estas páginas): su frontera se nombra en el lado norte, y el lado oriental empieza entre Haurán y Damasco.')
+_ency155_en('jordan', add=' &#11088; <a href="ezekiel-47.html#v47-18">Ezekiel 47:18</a> (now on these pages): the Jordan is the east side of the land, with Gilead across it.')
+_ency155_es('jordan', add=' &#11088; <a href="ezekiel-47.es.html#v47-18">Ezequiel 47:18</a> (ya en estas páginas): el Jordán es el lado oriental de la tierra, con Galaad al otro lado.')
+_ency155_en('meribah', add=' &#11088; <a href="ezekiel-47.html#v47-19">Ezekiel 47:19</a> (now on these pages): the south side runs &lsquo;to the waters of Meriboth-kadesh&rsquo;, in the plural.')
+_ency155_es('meribah', add=' &#11088; <a href="ezekiel-47.es.html#v47-19">Ezequiel 47:19</a> (ya en estas páginas): el lado sur corre «hasta las aguas de Meriboth-cades», en plural.')
+_ency155_en('brook-of-egypt', add=' &#11088; <a href="ezekiel-47.html#v47-19">Ezekiel 47:19</a> (now on these pages): the south side ends &lsquo;the brook, to the Great Sea&rsquo;; &lsquo;of Egypt&rsquo; is not in the Hebrew there.')
+_ency155_es('brook-of-egypt', add=' &#11088; <a href="ezekiel-47.es.html#v47-19">Ezequiel 47:19</a> (ya en estas páginas): el lado sur termina «el arroyo, hasta el mar Grande»; «de Egipto» no está en el hebreo de ese versículo.')
+_ency155_en('joseph', add=' &#11088; <a href="ezekiel-47.html#v47-13">Ezekiel 47:13</a> (now on these pages): &lsquo;Joseph, portions&rsquo; in the Hebrew, read as two shares for Ephraim and Manasseh.')
+_ency155_es('joseph', add=' &#11088; <a href="ezekiel-47.es.html#v47-13">Ezequiel 47:13</a> (ya en estas páginas): «José, porciones» en el hebreo, leído como dos partes para Efraín y Manasés.')
+_ency155_en('gilead', add=' &#11088; <a href="ezekiel-47.html#v47-18">Ezekiel 47:18</a> (now on these pages): the east side of the land runs between Gilead and the land of Israel, along the Jordan.')
+_ency155_es('gilead', add=' &#11088; <a href="ezekiel-47.es.html#v47-18">Ezequiel 47:18</a> (ya en estas páginas): el lado oriental de la tierra corre entre Galaad y la tierra de Israel, a lo largo del Jordán.')
+_ency155_en('hazar-enan', add=' &#11088; <a href="ezekiel-47.html#v47-17">Ezekiel 47:17</a> (now on these pages) has the name as <em>Hazar-enon</em>.')
+_ency155_es('hazar-enan', add=' &#11088; <a href="ezekiel-47.es.html#v47-17">Ezequiel 47:17</a> (ya en estas páginas) tiene el nombre como <em>Hazar-enón</em>.')
+
+CHRON_CHAPTERS["ezek47"] = dict(era="exile",
+    when="In the same vision, in the twenty-fifth year of the exile, a stream comes out from under the threshold of the house and deepens as it is measured; it heals the sea, and trees grow beside it. Then the borders of the land are given, with an inheritance for the strangers among the tribes.",
+    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BCE; chapter 47 gives no new date.")
+
+CHAPTER_ART["ezek47"] = [dict(
+    file="wellcome-dead-sea-from-engedi.jpg",
+    title="The Dead Sea, looking east from Engedi towards the monastery",
+    title_es="El mar Muerto, mirando al este desde En-gadi hacia el monasterio",
+    artist="Louis Haghe, after David Roberts", artist_es="Louis Haghe, según David Roberts",
+    year="1843", location="Coloured lithograph, Wellcome Collection, London (V0049461)", location_es="Litografía coloreada, Wellcome Collection, Londres (V0049461)",
+    alt="A coloured lithograph in tan and grey of a wide, bare landscape. In the middle distance a flat sheet of dark blue-grey water lies between pale, eroded hills; far hills rise behind it under a pale sky. In the foreground a walled monastery with small domes and two towers clings to the edge of a deep gorge, and bare slopes of sand and rock fall away on both sides.",
+    alt_es="Una litografía coloreada en tonos pardos y grises de un paisaje amplio y árido. En el plano medio, una lámina plana de agua azul grisácea oscura entre colinas pálidas y erosionadas; al fondo se alzan otras colinas bajo un cielo pálido. En primer plano, un monasterio amurallado con pequeñas cúpulas y dos torres se aferra al borde de un barranco profundo, y laderas peladas de arena y roca caen a ambos lados.",
+    note="A travel print, not an illustration of Ezekiel: the Dead Sea with the hills of Moab beyond, as a visitor of the 1830s drew it. It is the water that verses 8 to 10 heal, and its title names En-gedi, where the line of fishermen begins at verse 10. The title also names the monastery of St. Saba, which stands in the Kidron valley, north of En-gedi, so the title&rsquo;s own two places do not sit easily together; what the picture shows without doubt is the sea with Moab behind it. In the vision this shore has fishermen on it; here there is nothing alive in sight.",
+    note_es="Una lámina de viaje, no una ilustración de Ezequiel: el mar Muerto con las colinas de Moab al fondo, tal como lo dibujó un visitante de la década de 1830. Es el agua que los versículos 8 a 10 sanan, y su título nombra En-gadi, donde empieza en el versículo 10 la línea de pescadores. El título nombra también el monasterio de San Saba, que está en el valle del Cedrón, al norte de En-gadi, de modo que los dos lugares del propio título no encajan fácilmente; lo que la imagen muestra sin duda es el mar con Moab detrás. En la visión esta orilla tiene pescadores; aquí no hay nada vivo a la vista.",
+    license="CC BY 4.0 (Wellcome Collection)",
+    source_url="https://commons.wikimedia.org/wiki/File:The_Dead_Sea,_looking_east_from_Engedi_towards_the_monastery_Wellcome_V0049461.jpg",
 )]
 
 
