@@ -16989,7 +16989,7 @@ BOOK_INTROS = {
         structure=[
             ["1", "THE WRATH-HYMN AND THE VERDICT — an acrostic hymn on the God who comes in storm, 'slow to anger and great in power' yet leaving no guilty party unpunished; the one verse of refuge for those who trust him (1:7); and the sentence pronounced — a full end, the yoke broken off Judah, the king's grave dug."],
             ["2", "THE SIEGE OF NINEVEH — a dazzling, staccato battle-scene: the herald with good news on the mountains (Hebrew 2:1), the scarlet shields and flashing chariots, the river-gates opened, the city plundered, and the taunt: 'where now is the lions' den?' — Assyria, who had made the nations its prey."],
-            ["3", "WOE TO THE CITY OF BLOODS — the final oracle: 'woe to the bloody city, all full of lies and plunder'; the mountains of corpses; the comparison to fallen Thebes ('are you better than No-Amon?'); and the last line, an obituary read over the whole empire: 'all who hear the news of you clap their hands, for on whom has your endless cruelty not passed?'"],
+            ["3", "WOE TO THE CITY OF BLOOD — the final oracle: 'woe to the city of blood! All of her is deception, full of robbery'; the mountains of corpses; the comparison to fallen Thebes ('are you better than No-Amon?'); and the last line, words to the king of Assyria that end on a question: 'for over whom has your evil not passed continually?'"],
         ],
         themes=[
             "GOD'S JUSTICE ON EMPIRE — Nahum is the Bible's clearest statement that the great predator-nations are themselves answerable. Assyria had been God's rod (Isaiah 10) but is not therefore exempt; the God who is patient for a hundred and fifty years is not asleep, and 'will by no means clear the guilty' (1:3).",
@@ -65944,8 +65944,8 @@ XREFS += [
 # ======================================================================== Nahum 3 (both languages)
 _dict155_en('damim', add=' &#11088; <a href="nahum-3.html#v3-1">Nahum 3:1</a> (now on these pages): Nineveh is &lsquo;the city of blood&rsquo;.')
 _dict155_es('damim', add=' &#11088; <a href="nahum-3.es.html#v3-1">Nahúm 3:1</a> (ya en estas páginas): Nínive es «la ciudad de sangre».')
-_dict155_en('zenunim', add=' &#11088; <a href="nahum-3.html#v3-4">Nahum 3:4</a> (now on these pages): the &lsquo;promiscuities&rsquo; by which Nineveh sells nations, in a figure of the city as a woman.')
-_dict155_es('zenunim', add=' &#11088; <a href="nahum-3.es.html#v3-4">Nahúm 3:4</a> (ya en estas páginas): las «promiscuidades» con que Nínive vende naciones, en la figura de la ciudad como mujer.')
+_dict155_en('zenunim', add=' &#11088; <a href="nahum-3.html#v3-4">Nahum 3:4</a> (now on these pages): the &lsquo;promiscuity&rsquo; by which Nineveh sells nations, in a figure of the city as a woman.')
+_dict155_es('zenunim', add=' &#11088; <a href="nahum-3.es.html#v3-4">Nahúm 3:4</a> (ya en estas páginas): las «prostituciones» con que Nínive vende naciones, en la figura de la ciudad como mujer.')
 _dict155_en('kashaph', add=' &#11088; <a href="nahum-3.html#v3-4">Nahum 3:4</a> (now on these pages): Nineveh is a &lsquo;mistress of sorceries&rsquo;.')
 _dict155_es('kashaph', add=' &#11088; <a href="nahum-3.es.html#v3-4">Nahúm 3:4</a> (ya en estas páginas): Nínive es «señora de hechicerías».')
 _dict155_en('shiqquts', add=' &#11088; <a href="nahum-3.html#v3-6">Nahum 3:6</a> (now on these pages): &lsquo;detestable things&rsquo; thrown on the city.')
@@ -65964,17 +65964,12 @@ _dict155_en('teenah', add=' &#11088; <a href="nahum-3.html#v3-12">Nahum 3:12</a>
 _dict155_es('teenah', add=' &#11088; <a href="nahum-3.es.html#v3-12">Nahúm 3:12</a> (ya en estas páginas): plazas fuertes como higueras con brevas.')
 _dict155_en('arbeh', add=' &#11088; <a href="nahum-3.html#v3-15">Nahum 3:15</a> (now on these pages): the &lsquo;swarmer&rsquo;, as a number to be matched and a thing that vanishes (verses 15&ndash;17).')
 _dict155_es('arbeh', add=' &#11088; <a href="nahum-3.es.html#v3-15">Nahúm 3:15</a> (ya en estas páginas): el «enjambre», como número que igualar y cosa que desaparece (versículos 15&ndash;17).')
-DICTIONARY.append(('yeleq', 'yeleq (a locust: the licker)', 'יֶלֶק', 'yeleq',
-    'A KIND OR STAGE OF LOCUST, rendered &lsquo;the licker&rsquo; in <a href="joel-1.html#v4">Joel 1:4</a>. <a href="nahum-3.html#v3-15">Nahum 3:15</a> (now on these pages) uses it for what devours, for a number to be matched, and for what strips and flies away. &#9888; Which insect or stage is meant is uncertain.',
-    ('Nahum', 3, 15)))
-DICTIONARY_ES['yeleq'] = ('yeleq (langosta: el lamedor)',
-    'UNA CLASE O FASE DE LANGOSTA, traducida «el lamedor» en <a href="joel-1.es.html#v4">Joel 1:4</a>. <a href="nahum-3.es.html#v3-15">Nahúm 3:15</a> (ya en estas páginas) la usa para lo que devora, para un número que igualar y para lo que despoja y se va volando. &#9888; No es seguro qué insecto o fase designa.')
 DICTIONARY.append(('tifsar', 'tifsar (an official, marshal)', 'טִפְסָר', 'tifsar',
     'AN OFFICIAL, a rare title reported to be a loanword. <a href="nahum-3.html#v3-17">Nahum 3:17</a> (now on these pages) compares Nineveh&rsquo;s marshals to swarms of locusts; it also stands in Jeremiah 51:27 (not yet on these pages).',
     ('Nahum', 3, 17)))
 DICTIONARY_ES['tifsar'] = ('tifsar (funcionario, mariscal)',
     'UN FUNCIONARIO, título raro del que se dice que es un préstamo. <a href="nahum-3.es.html#v3-17">Nahúm 3:17</a> (ya en estas páginas) compara a los mariscales de Nínive con nubes de langostas; está también en Jeremías 51:27 (todavía no en estas páginas).')
-ENCYCLOPEDIA.append(dict(slug='no-amon', name='No-amon (Thebes)', kind='place', coords=(25.72, 32.65, 6.0),
+ENCYCLOPEDIA.append(dict(slug='no-amon', name='No-amon (Thebes)', kind='place', coords=(25.72, 32.65, 0.2),
     aliases=['No-amon', 'No of Amon', 'Thebes'], refs=[('Ezekiel', 30, 14), ('Nahum', 3, 8)],
     desc='The great city of southern Egypt, called No after its god Amon; Greek writers called it Thebes. Its temples stand at Karnak and Luxor. <a href="ezekiel-30.html#v30-14">Ezekiel 30:14</a> pronounces judgment on No, and <a href="nahum-3.html#v3-8">Nahum 3:8&ndash;10</a> holds up its capture as a mirror to Nineveh. Assyrian records report that Assyria took it in 663 BC.'))
 ENCYCLOPEDIA_ES['no-amon'] = ('No-amón (Tebas)',
@@ -66007,3 +66002,10 @@ XREFS += [
     (('Nahum', 3, 10), ('Joel', 3, 3), 'casting lots over captives'),
     (('Nahum', 3, 19), ('Jonah', 1, 2), 'the evil of Nineveh'),
 ]
+_dict155_en('gazam', add=' &#11088; <a href="nahum-3.html#v3-15">Nahum 3:15</a> (now on these pages): <em>yeleq</em>, &lsquo;the licker&rsquo;, as what devours, as a number to be matched, and as what flies off.')
+_dict155_es('gazam', add=' &#11088; <a href="nahum-3.es.html#v3-15">Nahúm 3:15</a> (ya en estas páginas): <em>yeleq</em>, «el lamedor», como lo que devora, como número que igualar y como lo que se va volando.')
+_dict155_en('menachem', add=' &#11088; <a href="nahum-3.html#v3-7">Nahum 3:7</a> (now on these pages): &lsquo;from where shall I seek comforters for you?&rsquo;, asked of Nineveh.')
+_dict155_es('menachem', add=' &#11088; <a href="nahum-3.es.html#v3-7">Nahúm 3:7</a> (ya en estas páginas): «¿de dónde buscaré consoladores para ti?», preguntado a Nínive.')
+_dict155_en('taqa', add=' &#11088; <a href="nahum-3.html#v3-19">Nahum 3:19</a> (now on these pages): the verb of clapping the hands over the king of Assyria.')
+_dict155_es('taqa', add=' &#11088; <a href="nahum-3.es.html#v3-19">Nahúm 3:19</a> (ya en estas páginas): el verbo de batir las palmas sobre el rey de Asiria.')
+_ency155_es('nahum', add=' Sus tres capítulos están en estas páginas; <a href="nahum-3.es.html">el capítulo 3</a> cierra con la ciudad de sangre, la caída de Tebas puesta ante Nínive y una pregunta al rey de Asiria.')
