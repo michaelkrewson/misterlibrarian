@@ -65732,3 +65732,6 @@ CHAPTER_ART["haggai2"] = [dict(
     license="CC0",
     source_url="https://commons.wikimedia.org/wiki/File:The_Prophet_Haggai,_from_Prophets_and_Sibyls_MET_DP835426.jpg",
 )]
+
+_dict8k_en("shiddafon", 'Amos 4:9 and Haggai 2:17 (none of the others yet on these pages)', 'Amos 4:9 (neither yet on these pages) and <a href="haggai-2.html#v2-17">Haggai 2:17</a> (now on these pages)')
+_dict8k_es("shiddafon", 'Amós 4:9 y Hageo 2:17 (ninguno de los otros todavía en estas páginas)', 'Amós 4:9 (ninguno de los dos todavía en estas páginas) y <a href="haggai-2.es.html#v2-17">Hageo 2:17</a> (ya en estas páginas)')
