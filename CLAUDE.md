@@ -543,6 +543,11 @@ from `CHAPTERS` and orders it by demand (the order is a judgment kept in `tools/
      PARTIAL lines rather than trusting "clean"**; PARAPHRASES are counted and NOT checked;
      UNTAGGED version-name warnings are yours to read. ⭐ **WRITE SHELF LISTS TAG-FIRST, and
      run the check on BOTH panels** (English and Spanish).
+   - **VERSE NUMBERING IS THE STANDARD (ENGLISH BIBLE) ONE (Michael, 2026-12-05).** Chapter
+     and verse numbers follow the New World Translation and other common Bibles, so a reader
+     moving between them lands on the same verse. Where the Hebrew numbers differ, say so in a
+     note. Number every NEW chapter this way. Many older Old Testament pages are still
+     Hebrew-numbered and are being converted book by book.
    - **A matching VERSE COUNT does not prove matching VERSE NUMBERS.** English Exodus 22 is
      offset by one against the Masoretic text, while `deuteronomy-5` follows MT — the
      convention is not uniform across the site. **The check is to open the target verse and
