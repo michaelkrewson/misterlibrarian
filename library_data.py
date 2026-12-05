@@ -66338,6 +66338,43 @@ CHAPTER_ART["qoh7"] = [dict(
 )]
 
 
+# ======================================================================== Job 19 (both languages)
+_dict155_en('goel', add=' &#11088; <a href="job-19.html#v19-25">Job 19:25</a> (now on these pages): &lsquo;I know that my redeemer lives&rsquo;.')
+_dict155_es('goel', add=' &#11088; <a href="job-19.es.html#v19-25">Job 19:25</a> (ya en estas páginas): «yo sé que mi redentor vive».')
+_dict155_en('chanan', add=' &#11088; <a href="job-19.html#v19-21">Job 19:21</a> (now on these pages): the doubled plea, &lsquo;pity me, pity me&rsquo;.')
+_dict155_es('chanan', add=' &#11088; <a href="job-19.es.html#v19-21">Job 19:21</a> (ya en estas páginas): el ruego doblado, «tengan piedad de mí».')
+_dict155_en('kilyot', add=' &#11088; <a href="job-19.html#v19-27">Job 19:27</a> (now on these pages): Job&rsquo;s kidneys waste away with longing.')
+_dict155_es('kilyot', add=' &#11088; <a href="job-19.es.html#v19-27">Job 19:27</a> (ya en estas páginas): los riñones de Job se consumen de anhelo.')
+_dict155_en('chamas', add=' &#11088; <a href="job-19.html#v19-7">Job 19:7</a> (now on these pages): Job cries &lsquo;Violence!&rsquo; and is not answered.')
+_dict155_es('chamas', add=' &#11088; <a href="job-19.es.html#v19-7">Job 19:7</a> (ya en estas páginas): Job grita «¡Violencia!» y no se le responde.')
+_dict155_en('tiqvah', add=' &#11088; <a href="job-19.html#v19-10">Job 19:10</a> (now on these pages): hope pulled up like a tree.')
+_dict155_es('tiqvah', add=' &#11088; <a href="job-19.es.html#v19-10">Job 19:10</a> (ya en estas páginas): la esperanza arrancada como un árbol.')
+_dict155_en('afar', add=' &#11088; <a href="job-19.html#v19-25">Job 19:25</a> (now on these pages): the redeemer will rise up on the dust.')
+_dict155_es('afar', add=' &#11088; <a href="job-19.es.html#v19-25">Job 19:25</a> (ya en estas páginas): el redentor se levantará sobre el polvo.')
+_dict155_en('sefer', add=' &#11088; <a href="job-19.html#v19-23">Job 19:23</a> (now on these pages): Job wishes his words inscribed in a book.')
+_dict155_es('sefer', add=' &#11088; <a href="job-19.es.html#v19-23">Job 19:23</a> (ya en estas páginas): Job quisiera sus palabras inscritas en un libro.')
+_dict155_en('eloah', add=' &#11088; <a href="job-19.html#v19-6">Job 19:6</a> (now on these pages): &lsquo;Eloah has wronged me&rsquo;.')
+_dict155_es('eloah', add=' &#11088; <a href="job-19.es.html#v19-6">Job 19:6</a> (ya en estas páginas): «Eloah me ha agraviado».')
+
+CHRON_CHAPTERS["job19"] = dict(era="patriarchs",
+    when="Job answers Bildad in the second round of speeches: God has wronged him and all have left him; yet he knows that his redeemer lives.",
+    clock="Undated. The book gives no date and names no king; this speech falls in the second of the three rounds with the friends.")
+
+CHAPTER_ART["job19"] = [dict(
+    file="repin-job-friends.jpg",
+    title="Job and His Friends", title_es="Job y sus amigos",
+    artist="Ilya Repin", artist_es="Iliá Repin",
+    year="1869", year_es="1869",
+    location="State Russian Museum, St. Petersburg", location_es="Museo Estatal Ruso, San Petersburgo",
+    alt="Job, thin and bare to the waist, sits on the ground; his visitors crouch and stand around him before a landscape of misty mountains.",
+    alt_es="Job, flaco y desnudo hasta la cintura, está sentado en el suelo; sus visitantes están agachados y de pie a su alrededor ante un paisaje de montañas brumosas.",
+    note="Repin painted it in 1869 as a young student. It shows the friends’ visit that the whole debate grows out of, not a line of this chapter.",
+    note_es="Repin la pintó en 1869, siendo un joven estudiante. Muestra la visita de los amigos de la que nace todo el debate, no una frase de este capítulo.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Job_and_his_friends.jpg",
+)]
+
+
 # ===== Jonah 2-4 (both languages) =====
 DICTIONARY_ES["dag-gadol"] = ("dag gadol",
     'UN GRAN PEZ &mdash;las dos palabras hebreas corrientes de <a href="jonah-2.es.html#v2-1">Jonás 2:1</a> (1:17 en las Biblias castellanas). No es una ballena: <em>dag</em> es la palabra corriente para pez, y el libro no nombra ninguna especie. Jesús lo llama en griego <em>ketos</em>, monstruo marino o pez enorme (<a href="matthew-12.es.html#v12-40">Mateo 12:40</a>). El pez es masculino en 2:1 y femenino (<em>dagah</em>) en 2:2.')
