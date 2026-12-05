@@ -66086,3 +66086,69 @@ _ency155_en("horeb", add=' &#11088; <a href="malachi-4.html#v4-4">Malachi 4:4</a
 _ency155_es("horeb", add=' &#11088; <a href="malachi-4.es.html#v4-4">Malaquías 4:4</a> (ya en estas páginas): donde se mandó la ley de Moisés.')
 _ency155_en("moses", add=' &#11088; <a href="malachi-4.html#v4-4">Malachi 4:4</a> (now on these pages): &lsquo;remember the law of Moses my servant&rsquo;.')
 _ency155_es("moses", add=' &#11088; <a href="malachi-4.es.html#v4-4">Malaquías 4:4</a> (ya en estas páginas): «acuérdense de la ley de Moisés mi siervo».')
+
+# ======================================================================== Song of Solomon 8 (both languages)
+DICTIONARY.append(('shalhevet', 'shalhevet (a blazing flame)', 'שַׁלְהֶבֶת', 'shalhevet',
+    'A BLAZING FLAME. It is the flame of the forest fire at Ezekiel 21:3 (the Hebrew numbering) and, with the ending <em>-yah</em>, the last word of <a href="song-of-solomon-8.html#v8-6">Song of Solomon 8:6</a> (now on these pages): <em>shalhevetyah</em>, read either as &lsquo;a flame of Yah&rsquo; or as the mightiest of flames. <span data-heb="שלהבתיה">The longer word stands in one verse of the Hebrew Bible</span>.',
+    ('Song of Solomon', 8, 6)))
+DICTIONARY_ES['shalhevet'] = ('shalhevet (una llama ardiente)',
+    'UNA LLAMA ARDIENTE. Es la llama del incendio del bosque en Ezequiel 21:3 (numeración hebrea) y, con la terminación <em>-yah</em>, la última palabra de <a href="song-of-solomon-8.es.html#v8-6">Cantar de los Cantares 8:6</a> (ya en estas páginas): <em>shalhevetyah</em>, leída como «una llama de Yah» o como la más poderosa de las llamas. <span data-heb="שלהבתיה">La palabra larga está en un solo versículo de la Biblia hebrea</span>.')
+DICTIONARY.append(('rimmon', 'rimmon (a pomegranate)', 'רִמּוֹן', 'rimmon',
+    'A POMEGRANATE, the tree or the fruit. Small ones of colored thread hang on the hem of the high priest&rsquo;s robe (Exodus 28:33), and the spies bring some back from the valley of Eshcol (Numbers 13:23). In <a href="song-of-solomon-8.html#v8-2">Song of Solomon 8:2</a> (now on these pages) she would give him the juice of &lsquo;my pomegranate&rsquo;.',
+    ('Song of Solomon', 8, 2)))
+DICTIONARY_ES['rimmon'] = ('rimmon (una granada)',
+    'UNA GRANADA, el árbol o el fruto. Pequeñas, de hilo de color, cuelgan del borde del manto del sumo sacerdote (Éxodo 28:33), y los espías traen algunas del valle de Escol (Números 13:23). En <a href="song-of-solomon-8.es.html#v8-2">Cantar de los Cantares 8:2</a> (ya en estas páginas) ella le daría el jugo de «mi granada».')
+DICTIONARY.append(('natar', 'natar (to keep, to guard)', 'נָטַר', 'natar',
+    'TO KEEP or GUARD, especially a vineyard. She was made a keeper of the vineyards and did not keep her own (Song of Solomon 1:6); in <a href="song-of-solomon-8.html#v8-11">Song of Solomon 8:11</a> (now on these pages) and 8:12 the <em>noterim</em>, keepers, tend Solomon&rsquo;s vineyard for a share.',
+    ('Song of Solomon', 8, 11)))
+DICTIONARY_ES['natar'] = ('natar (guardar)',
+    'GUARDAR o CUIDAR, sobre todo una viña. A ella la pusieron a guardar las viñas y no guardó la suya (Cantar de los Cantares 1:6); en <a href="song-of-solomon-8.es.html#v8-11">Cantar de los Cantares 8:11</a> (ya en estas páginas) y 8:12 los <em>noterim</em>, guardianes, cuidan la viña de Salomón por una parte.')
+DICTIONARY.append(('buz', 'buz (to despise; contempt)', 'בּוּז', 'buz',
+    'TO DESPISE, or the contempt itself. It frames the first half of <a href="song-of-solomon-8.html#v8-1">Song of Solomon 8</a> (now on these pages): a kiss for which no one would despise her (verse 1), and a man despised for offering money for love (verse 7), where the verb is doubled, <em>boz yavuzu</em>.',
+    ('Song of Solomon', 8, 1)))
+DICTIONARY_ES['buz'] = ('buz (despreciar; desprecio)',
+    'DESPRECIAR, o el desprecio mismo. Enmarca la primera mitad de <a href="song-of-solomon-8.es.html#v8-1">Cantar de los Cantares 8</a> (ya en estas páginas): un beso por el que nadie la despreciaría (versículo 1), y un hombre despreciado por ofrecer dinero por el amor (versículo 7), donde el verbo va duplicado, <em>boz yavuzu</em>.')
+_dict155_en('chotam', add=' &#11088; <a href="song-of-solomon-8.html#v8-6">Song of Solomon 8:6</a> (now on these pages): &lsquo;Set me like a seal on your heart, like a seal on your arm.&rsquo;')
+_dict155_es('chotam', add=' &#11088; <a href="song-of-solomon-8.es.html#v8-6">Cantar de los Cantares 8:6</a> (ya en estas páginas): «Ponme como un sello sobre tu corazón, como un sello sobre tu brazo».')
+_dict155_en('resheph', add=' &#11088; <a href="song-of-solomon-8.html#v8-6">Song of Solomon 8:6</a> (now on these pages): &lsquo;its flashes are flashes of fire&rsquo;: the plural, of love&rsquo;s fire.')
+_dict155_es('resheph', add=' &#11088; <a href="song-of-solomon-8.es.html#v8-6">Cantar de los Cantares 8:6</a> (ya en estas páginas): «sus destellos son destellos de fuego»: el plural, del fuego del amor.')
+_dict155_en('sheol', add=' &#11088; <a href="song-of-solomon-8.html#v8-6">Song of Solomon 8:6</a> (now on these pages): jealousy is &lsquo;hard as Sheol&rsquo;, beside love &lsquo;strong as death&rsquo;.')
+_dict155_es('sheol', add=' &#11088; <a href="song-of-solomon-8.es.html#v8-6">Cantar de los Cantares 8:6</a> (ya en estas páginas): los celos son «duros como el Seol», junto al amor «fuerte como la muerte».')
+_dict155_en('qinah-jealousy', add=' &#11088; <a href="song-of-solomon-8.html#v8-6">Song of Solomon 8:6</a> (now on these pages): <em>qin&rsquo;ah</em> as the equal of love, &lsquo;hard as Sheol&rsquo;, with nothing said against it.')
+_dict155_es('qinah-jealousy', add=' &#11088; <a href="song-of-solomon-8.es.html#v8-6">Cantar de los Cantares 8:6</a> (ya en estas páginas): <em>qin&rsquo;ah</em> como par del amor, «dura como el Seol», sin una palabra en contra.')
+_dict155_en('tappuach', add=' &#11088; <a href="song-of-solomon-8.html#v8-5">Song of Solomon 8:5</a> (now on these pages): &lsquo;Under the apple tree I awakened you.&rsquo;')
+_dict155_es('tappuach', add=' &#11088; <a href="song-of-solomon-8.es.html#v8-5">Cantar de los Cantares 8:5</a> (ya en estas páginas): «Debajo del manzano te desperté».')
+_dict155_en('chaval', add=' &#11088; <a href="song-of-solomon-8.html#v8-5">Song of Solomon 8:5</a> (now on these pages): the verb of labor, <em>chibbelah</em>, spelled with these letters; the Douay reads damage.')
+_dict155_es('chaval', add=' &#11088; <a href="song-of-solomon-8.es.html#v8-5">Cantar de los Cantares 8:5</a> (ya en estas páginas): el verbo del parto, <em>chibbelah</em>, escrito con estas letras; la Douay lee daño.')
+_dict155_en('asis', add=' &#11088; <a href="song-of-solomon-8.html#v8-2">Song of Solomon 8:2</a> (now on these pages): the juice of her pomegranate.')
+_dict155_es('asis', add=' &#11088; <a href="song-of-solomon-8.es.html#v8-2">Cantar de los Cantares 8:2</a> (ya en estas páginas): el jugo de su granada.')
+_dict155_en('chomah', add=' &#11088; <a href="song-of-solomon-8.html#v8-9">Song of Solomon 8:9</a> (now on these pages): &lsquo;If she is a wall&rsquo;, and in verse 10 her answer, &lsquo;I am a wall.&rsquo;')
+_dict155_es('chomah', add=' &#11088; <a href="song-of-solomon-8.es.html#v8-9">Cantar de los Cantares 8:9</a> (ya en estas páginas): «Si ella es un muro», y en el versículo 10 su respuesta, «Yo soy un muro».')
+_dict155_en('shalom', add=' &#11088; <a href="song-of-solomon-8.html#v8-10">Song of Solomon 8:10</a> (now on these pages): she became in his eyes &lsquo;as one who finds peace&rsquo;, just before the name <em>Shelomoh</em>.')
+_dict155_es('shalom', add=' &#11088; <a href="song-of-solomon-8.es.html#v8-10">Cantar de los Cantares 8:10</a> (ya en estas páginas): fue a sus ojos «como la que halla paz», justo antes del nombre <em>Shelomoh</em>.')
+_dict155_en('kerem', add=' &#11088; <a href="song-of-solomon-8.html#v8-12">Song of Solomon 8:12</a> (now on these pages): &lsquo;My vineyard, my own, is before me&rsquo;, in the words of 1:6.')
+_dict155_es('kerem', add=' &#11088; <a href="song-of-solomon-8.es.html#v8-12">Cantar de los Cantares 8:12</a> (ya en estas páginas): «Mi viña, la mía, está delante de mí», con las palabras de 1:6.')
+_dict155_en('tzvi', add=' &#11088; <a href="song-of-solomon-8.html#v8-14">Song of Solomon 8:14</a> (now on these pages): the gazelle of 2:17 again, on the mountains of spices.')
+_dict155_es('tzvi', add=' &#11088; <a href="song-of-solomon-8.es.html#v8-14">Cantar de los Cantares 8:14</a> (ya en estas páginas): otra vez la gacela de 2:17, sobre los montes de las especias.')
+_dict155_en('besem', add=' &#11088; <a href="song-of-solomon-8.html#v8-14">Song of Solomon 8:14</a> (now on these pages): the book&rsquo;s last words, &lsquo;the mountains of spices&rsquo;.')
+_dict155_es('besem', add=' &#11088; <a href="song-of-solomon-8.es.html#v8-14">Cantar de los Cantares 8:14</a> (ya en estas páginas): las últimas palabras del libro, «los montes de las especias».')
+_dict155_en('hamon', add=' &#11088; <a href="song-of-solomon-8.html#v8-11">Song of Solomon 8:11</a> (now on these pages): the second half of the unknown place-name Baal-hamon.')
+_dict155_es('hamon', add=' &#11088; <a href="song-of-solomon-8.es.html#v8-11">Cantar de los Cantares 8:11</a> (ya en estas páginas): la segunda mitad del topónimo desconocido Baal-hamón.')
+
+CHRON_CHAPTERS["sos8"] = dict(era="monarchy",
+    when="No narrative and no date: a wish, a last oath, a question from those who have a little sister, and a vineyard that Solomon let out.",
+    clock="&#9888; Filed with Song of Solomon 1 and 2 under the monarchy because of the title, &lsquo;which is Solomon&rsquo;s&rsquo;. Solomon is named in verses 11 and 12 as the owner of a vineyard; the chapter gives no year.")
+
+CHAPTER_ART["sos8"] = [dict(
+    file="van-gogh-red-vineyard.jpg",
+    title="The Red Vineyard",
+    title_es="El viñedo rojo",
+    artist="Vincent van Gogh", artist_es="Vincent van Gogh",
+    year="November 1888", year_es="noviembre de 1888", location="Pushkin State Museum of Fine Arts, Moscow", location_es="Museo Pushkin de Bellas Artes, Moscú",
+    alt="Pickers stooping among red and orange vines under a yellow sky and a low sun, beside a shining road.",
+    alt_es="Vendimiadores inclinados entre cepas rojas y anaranjadas bajo un cielo amarillo y un sol bajo, junto a un camino reluciente.",
+    note="Van Gogh painted it at Arles in November 1888. It is not a picture of the Song of Solomon; it shows people working a vineyard for its fruit, as the keepers of verses 11 and 12 do.",
+    note_es="Van Gogh la pintó en Arlés en noviembre de 1888. No es una imagen del Cantar de los Cantares; muestra a gente que trabaja una viña por su fruto, como los guardianes de los versículos 11 y 12.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Red_vineyards.jpg",
+)]
