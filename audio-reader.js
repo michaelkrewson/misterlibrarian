@@ -104,6 +104,61 @@
     );
   }
 
+  // ---- Original-language reading (trial: these two English pages only) -------
+
+  var ORIGINAL_PAGES = /\/(genesis-1|john-1)(\.html)?$/;
+  var silencers = []; // one "stop talking" function per player on the page
+
+  function silenceOthers(mine) {
+    silencers.forEach(function (f) { if (f !== mine) f(); });
+  }
+
+  function lineText(vrs, sel) {
+    var line = $(sel, vrs);
+    if (!line) return "";
+    var clone = line.cloneNode(true);
+    clone.querySelectorAll(".pe, .notelink, .xrefs, .vclip, .v-tools, .v-note, .v-editor")
+      .forEach(function (n) { n.remove(); });
+    return clone.textContent || "";
+  }
+
+  // The divine name is read "Yahweh", whatever vowel points the page prints.
+  var DIVINE = /י[֑-ׇ]*ה[֑-ׇ]*ו[֑-ׇ]*ה[֑-ׇ]*/g;
+  var YAHWEH = "יַהְוֶה";
+
+  function hebrewText(vrs) {
+    var words = lineText(vrs, ".heb")
+      .replace(/\{[^}]*\}/g, " ")
+      .replace(/[־\-]+/g, " ")
+      .split(/\s+/).filter(Boolean);
+    // Where the written form (no vowel points) sits beside the read form,
+    // speak only the pointed, read one.
+    return words.filter(function (w) { return /[ְ-ׇּ]/.test(w); })
+      .join(" ").replace(DIVINE, YAHWEH);
+  }
+
+  // Modern Greek voices expect one accent mark and no breathings.
+  function greekText(vrs) {
+    return lineText(vrs, ".grk")
+      .replace(/[⸀-⸏\[\]⟦⟧]/g, "")
+      .normalize("NFD")
+      .replace(/[̀͂]/g, "́")
+      .replace(/[̓̔ͅ]/g, "")
+      .normalize("NFC")
+      .replace(/\s+/g, " ").trim();
+  }
+
+  var ORIGINALS = [
+    { sel: ".heb", button: "🔊 Hebrew", text: hebrewText,
+      voiceLang: "(he|iw)", defaultVoiceLang: "he-IL", voiceKey: "mtlib_voice_he",
+      preferred: ["Carmit", "Carmit (Enhanced)"],
+      noVoice: "This device has no Hebrew voice installed." },
+    { sel: ".grk", button: "🔊 Greek", text: greekText,
+      voiceLang: "el", defaultVoiceLang: "el-GR", voiceKey: "mtlib_voice_el",
+      preferred: ["Melina", "Melina (Enhanced)"],
+      noVoice: "This device has no Greek voice installed." }
+  ];
+
   // ---- The control bar (built lazily on first Listen click) -----------------
 
   function buildBar(btn) {
@@ -192,6 +247,9 @@
     audio.controls = true;
     audio.preload = "none";
     audio.src = src;
+    function quiet() { audio.pause(); }
+    silencers.push(quiet);
+    audio.addEventListener("play", function () { silenceOthers(quiet); });
     bar.appendChild(note);
     bar.appendChild(audio);
     addSpeedButtons(bar, audio);
@@ -206,7 +264,11 @@
 
   // ---- Browser-speech path --------------------------------------------------
 
-  function SpeechReader(bar) {
+  function SpeechReader(bar, L) {
+    L = L || {
+      text: verseText, voiceLang: T.voiceLang, defaultVoiceLang: T.defaultVoiceLang,
+      voiceKey: T.voiceKey, preferred: PREFERRED_VOICES
+    };
     var synth = window.speechSynthesis;
     var verses = chapterVerses();
     var idx = 0;
@@ -235,7 +297,7 @@
     rate.setAttribute("aria-label", T.speedAria);
     var hint = document.createElement("span");
     hint.className = "audio-hint";
-    hint.textContent = T.hint;
+    hint.textContent = L.noVoice ? "" : T.hint;
 
     var row = document.createElement("div");
     row.className = "audio-row";
@@ -266,13 +328,15 @@
     }
 
     function loadVoices() {
-      var want = new RegExp("^" + T.voiceLang, "i");
+      var want = new RegExp("^" + L.voiceLang, "i");
       voices = (synth.getVoices() || []).filter(function (v) {
         return want.test(v.lang);
       });
       // No voice installed for this language: offer every voice rather than an
       // empty list, so the reader can at least pick something that speaks.
-      if (!voices.length) voices = synth.getVoices() || [];
+      // Never for Hebrew or Greek: another language's voice cannot read them.
+      if (!voices.length && !L.noVoice) voices = synth.getVoices() || [];
+      if (L.noVoice) hint.textContent = voices.length ? "" : L.noVoice;
       voiceSel.innerHTML = "";
       voices.forEach(function (v, i) {
         var o = document.createElement("option");
@@ -280,16 +344,16 @@
         o.textContent = v.name + regionTag(v);
         voiceSel.appendChild(o);
       });
-      var saved = localStorage.getItem(T.voiceKey);
+      var saved = localStorage.getItem(L.voiceKey);
       var pick = -1;
       if (saved) pick = voices.findIndex(function (v) { return v.name === saved; });
       if (pick < 0) {
-        for (var p = 0; p < PREFERRED_VOICES.length && pick < 0; p++) {
-          pick = voices.findIndex(function (v) { return v.name === PREFERRED_VOICES[p]; });
+        for (var p = 0; p < L.preferred.length && pick < 0; p++) {
+          pick = voices.findIndex(function (v) { return v.name === L.preferred[p]; });
         }
       }
       if (pick < 0) {
-        var home = new RegExp("^" + T.defaultVoiceLang, "i");
+        var home = new RegExp("^" + L.defaultVoiceLang, "i");
         pick = voices.findIndex(function (v) { return home.test(v.lang); });
       }
       if (pick < 0) pick = 0;
@@ -310,13 +374,13 @@
 
     function speakCurrent() {
       if (idx >= verses.length) { finish(); return; }
-      var text = verseText(verses[idx]);
+      var text = L.text(verses[idx]);
       if (!text) { idx++; speakCurrent(); return; }
       var u = new SpeechSynthesisUtterance(text);
       var v = currentVoice();
       // Always stamp a lang: with no matching voice installed the engine still
       // has to be told this is Spanish, or it reads it with English phonetics.
-      u.lang = (v && v.lang) || T.defaultVoiceLang;
+      u.lang = (v && v.lang) || L.defaultVoiceLang;
       if (v) u.voice = v;
       u.rate = parseFloat(rate.value) || 1;
       u.onend = function () { if (playing) { idx++; speakCurrent(); } };
@@ -327,6 +391,7 @@
 
     function start() {
       if (playing) return;
+      silenceOthers(quiet);
       playing = true;
       play.textContent = T.pause;
       if (idx >= verses.length) idx = 0;
@@ -344,6 +409,9 @@
       if (keepAlive) { clearInterval(keepAlive); keepAlive = null; }
     }
 
+    function quiet() { if (playing) pause(); }
+    silencers.push(quiet);
+
     function finish() {
       playing = false;
       idx = 0;
@@ -356,7 +424,7 @@
     stop.addEventListener("click", function () { synth.cancel(); finish(); });
     voiceSel.addEventListener("change", function () {
       var v = currentVoice();
-      if (v) localStorage.setItem(T.voiceKey, v.name);
+      if (v) localStorage.setItem(L.voiceKey, v.name);
       if (playing) { synth.cancel(); speakCurrent(); } // apply the new voice now
     });
     rate.addEventListener("change", function () {
@@ -366,7 +434,8 @@
 
     loadVoices();
     if (typeof synth.onvoiceschanged !== "undefined") {
-      synth.onvoiceschanged = loadVoices;
+      // addEventListener, so a second player does not unhook the first.
+      synth.addEventListener("voiceschanged", loadVoices);
     }
 
     // Stop cleanly if the reader leaves the page.
@@ -383,6 +452,31 @@
     bar.appendChild(d);
   }
 
+  function addOriginalButtons(listen) {
+    if (ES || !ORIGINAL_PAGES.test(location.pathname)) return;
+    if (!("speechSynthesis" in window)) return;
+    ORIGINALS.forEach(function (L) {
+      if (!$("article.chapter .vrs " + L.sel)) return;
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "tgl tgl-audio";
+      btn.textContent = L.button;
+      listen.insertAdjacentElement("afterend", btn);
+      var bar = null;
+      btn.addEventListener("click", function () {
+        if (bar) {
+          bar.hidden = !bar.hidden;
+          btn.classList.toggle("done", !bar.hidden);
+          return;
+        }
+        bar = buildBar(btn);
+        bar.hidden = false;
+        btn.classList.add("done");
+        new SpeechReader(bar, L).autostart();
+      });
+    });
+  }
+
   // ---- Wire the Listen button ----------------------------------------------
 
   function init() {
@@ -390,6 +484,7 @@
     if (!btn) return; // not a chapter page
     var bar = null;
     var started = false;
+    addOriginalButtons(btn);
 
     btn.addEventListener("click", function () {
       if (!bar) bar = buildBar(btn);
