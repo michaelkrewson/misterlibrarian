@@ -66504,7 +66504,7 @@ for _k, _when, _extra in [
     ("micah2", "The woe on those who plan land-grabbing at night and carry it out at daybreak, the taunt-song of the ruined, the people who want their prophets silent, and the promise of a gathered flock with one who breaks through ahead of it.", ""),
     ("micah3", "Against the heads who tear the skin from the people, the prophets who cry peace for a meal, and the judges, priests and seers who work for pay; ending with Zion plowed as a field.", " Jeremiah 26:18 places these words in the reign of Hezekiah."),
     ("micah4", "The mountain of Jehovah’s house lifted up and the nations streaming to it, swords beaten into plowshares, the lame gathered, and Zion in labor on the way to Babylon, then threshing.", " Whether the lines about Babylon come from Micah or were added later is disputed."),
-    ("micah7", "A lament that no upright person is left, a voice that waits in darkness for God, a prayer for the flock, and the closing question of who is a God like Jehovah.", " Many readers date the closing verses later; the text does not say."),
+    ("micah7", "A lament that no upright person is left, a voice that waits in darkness for God, a prayer for the flock, and the closing question of who is a God like Jehovah.", ""),
 ]:
     CHRON_CHAPTERS[_k] = dict(era="monarchy", when=_when, clock=_MIC_CLOCK + _extra)
 
@@ -66525,7 +66525,7 @@ CHAPTER_ART["micah7"] = [dict(
     file="tissot-micah.jpg",
     title="Micah", title_es="Miqueas",
     artist="James Tissot", artist_es="James Tissot",
-    year="c. 1896–1902", year_es="c. 1896–1902", location="Reproduction in black and white", location_es="Reproducción en blanco y negro",
+    year="c. 1896–1902", year_es="c. 1896–1902", location="From Tissot’s Old Testament pictures", location_es="De las ilustraciones del Antiguo Testamento de Tissot",
     alt="A black-and-white painting of a white-haired man in a white cloak standing before stone steps and an arch, both hands raised to his cheeks.",
     alt_es="Una pintura en blanco y negro de un hombre de cabello blanco y manto blanco, de pie ante unas gradas de piedra y un arco, con las dos manos en las mejillas.",
     note="Tissot’s portrait of the prophet whose last question, in verse 18, plays on his own name.",
@@ -66534,8 +66534,8 @@ CHAPTER_ART["micah7"] = [dict(
     source_url="https://commons.wikimedia.org/wiki/File:Tissot_Micah.jpg",
     max_width=300,
 )]
-ART_SKIPPED["micah2"] = "No public-domain picture of the land-grabbers or the gathered flock was found; the book's prophet pictures are used on other chapters."
-ART_SKIPPED["micah3"] = "No public-domain picture of the rulers, prophets and priests this chapter addresses was found; none was added just to fill the space."
+ART_SKIPPED["micah2"] = "No picture search was run for this chapter; none was added."
+ART_SKIPPED["micah3"] = "No picture search was run for this chapter; none was added."
 
 def _mil(c, v, t, es=False):
     return '<a href="micah-%d.%shtml#v%d-%d">%s</a>' % (c, "es." if es else "", c, v, t)
@@ -66557,3 +66557,12 @@ _jon('naha', False, '(Micah 2:4, not yet on these pages)', '(' + _mil(2, 4, 'Mic
 _jon('naha', True, '(Miqueas 2:4, todavía no en estas páginas)', '(' + _mil(2, 4, 'Miqueas 2:4', True) + ', ya en estas páginas)')
 _jon('tsolea', False, 'Micah 4:6 and 4:7 (not yet on these pages)', _mil(4, 6, 'Micah 4:6') + ' and ' + _mil(4, 7, '4:7') + ' (now on these pages)')
 _jon('tsolea', True, 'Miqueas 4:6 y 4:7 (todavía no en estas páginas)', _mil(4, 6, 'Miqueas 4:6', True) + ' y ' + _mil(4, 7, '4:7', True) + ' (ya en estas páginas)')
+_jon('adon', False, '(now on these pages) and Psalm 97:5', '(now on these pages) and Psalm 97:5 (neither Zechariah 6 nor Psalm 97:5 is on these pages yet)')
+_jon('adon', True, '(ya en estas páginas) y el Salmo 97:5', '(ya en estas páginas) y el Salmo 97:5 (ni Zacarías 6 ni el Salmo 97:5 todavía en estas páginas)')
+_jon('naha', False, '&ldquo;a bitter lament&rdquo;', '&ldquo;a bitter wailing&rdquo;')
+_jon('naha', True, '«un lamento amargo»', '«un amargo lamento»')
+_jon('chasam', False, '<em>arise and thresh, daughter of Zion</em>', '<em>rise and thresh, Daughter Zion</em>')
+_jon('qatsin', True, '<em>príncipes de la casa de Israel</em>', '<em>jefes de la casa de Israel</em>')
+_jon('qosem', False, 'Micah 3:11', _mil(3, 11, 'Micah 3:11'))
+_jon('qosem', True, 'Miqueas 3:11', _mil(3, 11, 'Miqueas 3:11', True))
+_jon('qosem', True, '«adivinan por dinero»', '«adivinan por plata»')
