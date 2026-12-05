@@ -51429,13 +51429,13 @@ DICTIONARY.extend([
      """TO SEARCH out, and in the reflexive form TO DISGUISE ONESELF, to make oneself hard to find. Saul &lsquo;disguised himself, and put on other garments&rsquo; to go to the woman at En-dor by night (<a href="1-samuel-28.html#v28-8">1 Samuel 28:8</a>, now on these pages). <span data-heb="תחפש">The letters stand in seven verses of the Hebrew Bible</span>, and five of them are the disguise: Saul; the prophet who disguised himself with ashes over his eyes before Ahab (1 Kings 20:38); Ahab himself, &lsquo;I will disguise myself and go into the battle&rsquo; (1 Kings 22:30, told again at 2 Chronicles 18:29); and Josiah at Megiddo (2 Chronicles 35:22), none of these yet on these pages. Saul, Ahab and Josiah each disguise themselves on the eve of the battle in which they die.""",
      ("1 Samuel", 28, 8)),
     ("marbeq", "marbeq", "מַרְבֵּק", "marbeq",
-     """THE STALL, where calves are kept and fattened; an <em>egel-marbeq</em> is a stall-fed calf. The woman of En-dor &lsquo;had a stall-fed calf in the house&rsquo;, and killed it for Saul&rsquo;s last meal (<a href="1-samuel-28.html#v28-24">1 Samuel 28:24</a>, now on these pages). <span data-heb="מרבק">The word stands in four verses of the Hebrew Bible</span>: this one, Jeremiah&rsquo;s hired soldiers &lsquo;like stall-fed calves&rsquo; (Jeremiah 46:21), the rich of Amos eating &lsquo;calves from the midst of the stall&rsquo; (Amos 6:4), and Malachi&rsquo;s &lsquo;you will go out and leap like stall-fed calves&rsquo; (Malachi 3:20 in the Hebrew numbering), none of them yet on these pages.""",
+     """THE STALL, where calves are kept and fattened; an <em>egel-marbeq</em> is a stall-fed calf. The woman of En-dor &lsquo;had a stall-fed calf in the house&rsquo;, and killed it for Saul&rsquo;s last meal (<a href="1-samuel-28.html#v28-24">1 Samuel 28:24</a>, now on these pages). <span data-heb="מרבק">The word stands in four verses of the Hebrew Bible</span>: this one, Jeremiah&rsquo;s hired soldiers &lsquo;like stall-fed calves&rsquo; (Jeremiah 46:21), the rich of Amos eating &lsquo;calves from the midst of the stall&rsquo; (Amos 6:4), and Malachi&rsquo;s &lsquo;you will go out and leap like stall-fed calves&rsquo; (<a href="malachi-4.html#v4-2">Malachi 3:20</a> in the Hebrew numbering). Of the others, Jeremiah 46:21 and Amos 6:4 are not yet on these pages.""",
      ("1 Samuel", 28, 24)),
 ])
 DICTIONARY_ES["chapas"] = ("japás (hitjappés)",
     'BUSCAR, rebuscar, y en la forma reflexiva DISFRAZARSE, hacerse difícil de hallar. Saúl «se disfrazó, y se puso otras ropas» para ir de noche a la mujer de Endor (<a href="1-samuel-28.es.html#v28-8">1 Samuel 28:8</a>, ya en estas páginas). <span data-heb="תחפש">Las letras están en siete versículos de la Biblia hebrea</span>, y cinco son el disfraz: Saúl; el profeta que se disfrazó con ceniza sobre los ojos delante de Acab (1 Reyes 20:38); el propio Acab, «yo me disfrazaré y entraré en la batalla» (1 Reyes 22:30, contado otra vez en 2 Crónicas 18:29); y Josías en Meguido (2 Crónicas 35:22), ninguno de ellos todavía en estas páginas. Saúl, Acab y Josías se disfrazan cada uno en la víspera de la batalla en que mueren.')
 DICTIONARY_ES["marbeq"] = ("marbéq",
-    'EL ESTABLO, donde se guardan y engordan los terneros; un <em>éguel-marbéq</em> es un ternero de engorde. La mujer de Endor «tenía en casa un ternero de engorde», y lo mató para la última comida de Saúl (<a href="1-samuel-28.es.html#v28-24">1 Samuel 28:24</a>, ya en estas páginas). <span data-heb="מרבק">La palabra está en cuatro versículos de la Biblia hebrea</span>: este, los soldados a sueldo de Jeremías «como becerros de engorde» (Jeremías 46:21), los ricos de Amós que comen «becerros de en medio del establo» (Amós 6:4), y el «saldréis y saltaréis como becerros de engorde» de Malaquías (Malaquías 3:20 en la numeración hebrea), ninguno de ellos todavía en estas páginas.')
+    'EL ESTABLO, donde se guardan y engordan los terneros; un <em>éguel-marbéq</em> es un ternero de engorde. La mujer de Endor «tenía en casa un ternero de engorde», y lo mató para la última comida de Saúl (<a href="1-samuel-28.es.html#v28-24">1 Samuel 28:24</a>, ya en estas páginas). <span data-heb="מרבק">La palabra está en cuatro versículos de la Biblia hebrea</span>: este, los soldados a sueldo de Jeremías «como becerros de engorde» (Jeremías 46:21), los ricos de Amós que comen «becerros de en medio del establo» (Amós 6:4), y el «saldréis y saltaréis como becerros de engorde» de Malaquías (<a href="malachi-4.es.html#v4-2">Malaquías 3:20</a> en la numeración hebrea). De los otros, Jeremías 46:21 y Amós 6:4 todavía no están en estas páginas.')
 
 # encyclopedia: refs + additions to existing entries
 _REF1S28 = {"samuel": [("1 Samuel", 28, 3)], "gilboa": [("1 Samuel", 28, 4)], "achish": [("1 Samuel", 28, 1)],
@@ -66053,6 +66053,39 @@ CHAPTER_ART["mal2"] = [dict(
     source_url="https://commons.wikimedia.org/wiki/File:Tissot_Malachi.jpg",
 )]
 
+
+# ===== Malachi 4 (both languages) =====
+CHAPTER_ART["mal2"][0]["max_width"] = 220
+_dict155_en("kanaf", add=' &#11088; <a href="malachi-4.html#v4-2">Malachi 4:2</a> (now on these pages): the sun of righteousness has &lsquo;healing in its wings&rsquo;.')
+_dict155_es("kanaf", add=' &#11088; <a href="malachi-4.es.html#v4-2">Malaquías 4:2</a> (ya en estas páginas): el sol de justicia trae «sanidad en sus alas».')
+_dict155_en("cherem", add=' &#11088; <a href="malachi-4.html#v4-6">Malachi 4:6</a> (now on these pages): &lsquo;lest I come and strike the land with a ban of destruction&rsquo;.')
+_dict155_es("cherem", add=' &#11088; <a href="malachi-4.es.html#v4-6">Malaquías 4:6</a> (ya en estas páginas): «no sea que yo venga y hiera la tierra con anatema».')
+
+CHRON_CHAPTERS["mal4"] = dict(era="return",
+    when="The close of Malachi: the day that burns, the sun of righteousness, and the promise of Elijah before the day of Jehovah.",
+    clock="&#9888; No date is given. It is filed with the rest of Malachi after the return from exile.")
+
+CHAPTER_ART["mal4"] = [dict(
+    file="dore-elijah-ascends.jpg",
+    title="Elijah Ascends to Heaven in a Chariot of Fire", title_es="Elías sube al cielo en un carro de fuego",
+    artist="Gustave Doré", artist_es="Gustave Doré",
+    year="1866", year_es="1866", location="From Doré’s illustrated Bible", location_es="De la Biblia ilustrada por Doré",
+    alt="An engraving of an old man standing in a chariot drawn by winged horses among dark clouds and flames, while a man on stone steps below looks up.",
+    alt_es="Un grabado de un anciano de pie en un carro tirado por caballos alados entre nubes oscuras y llamas, mientras abajo un hombre mira desde unos escalones de piedra.",
+    note="The scene of 2 Kings 2, not of Malachi: the departure that lies behind the promise of verse 5, that Elijah will be sent.",
+    note_es="La escena es de 2 Reyes 2, no de Malaquías: la partida que está detrás de la promesa del versículo 5, que Elías será enviado.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:095.Elijah_Ascends_to_Heaven_in_a_Chariot_of_Fire.jpg",
+)]
+
+_dict155_en("marbeq", add=' &#11088; <a href="malachi-4.html#v4-2">Malachi 4:2</a> (now on these pages): &lsquo;you will go out and leap like stall-fed calves&rsquo;.')
+_dict155_es("marbeq", add=' &#11088; <a href="malachi-4.es.html#v4-2">Malaquías 4:2</a> (ya en estas páginas): «saldrán y saltarán como becerros de engorde».')
+_ency155_en("elijah", add=' &#11088; <a href="malachi-4.html#v4-5">Malachi 4:5</a> (now on these pages): the promise that he will be sent before the day of Jehovah.')
+_ency155_es("elijah", add=' &#11088; <a href="malachi-4.es.html#v4-5">Malaquías 4:5</a> (ya en estas páginas): la promesa de que será enviado antes del día de Jehová.')
+_ency155_en("horeb", add=' &#11088; <a href="malachi-4.html#v4-4">Malachi 4:4</a> (now on these pages): where the law of Moses was commanded.')
+_ency155_es("horeb", add=' &#11088; <a href="malachi-4.es.html#v4-4">Malaquías 4:4</a> (ya en estas páginas): donde se mandó la ley de Moisés.')
+_ency155_en("moses", add=' &#11088; <a href="malachi-4.html#v4-4">Malachi 4:4</a> (now on these pages): &lsquo;remember the law of Moses my servant&rsquo;.')
+_ency155_es("moses", add=' &#11088; <a href="malachi-4.es.html#v4-4">Malaquías 4:4</a> (ya en estas páginas): «acuérdense de la ley de Moisés mi siervo».')
 
 # ======================================================================== Song of Solomon 8 (both languages)
 DICTIONARY.append(('shalhevet', 'shalhevet (a blazing flame)', 'שַׁלְהֶבֶת', 'shalhevet',
