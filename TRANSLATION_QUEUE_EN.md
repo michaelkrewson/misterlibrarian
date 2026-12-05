@@ -26,70 +26,70 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Tier 2 - well known by passage or by story, then the rest of the famous Psalms, Proverbs, Isaiah, Job and the prophets** | |
-| 1 | Ecclesiastes 9 | 'whatever your hand finds to do'; 'the race is not to the swift' |
-| 2 | Ecclesiastes 7 | **IN PROGRESS (PR #1008)** 'a good name is better than precious oil' |
-| 3 | Job 19 | 'I know that my Redeemer lives' |
-| 4 | Job 14 | 'if a man dies, shall he live again?' |
-| 5 | Proverbs 6 | the sluggard; the six things Jehovah hates |
-| 6 | Proverbs 15 | 'a soft answer turns away wrath' |
-| 7 | Proverbs 14 | 'there is a way that seems right to a man' |
-| 8 | Proverbs 27 | 'iron sharpens iron' |
-| 9 | Proverbs 10 | the first of the sayings of Solomon |
-| 10 | Proverbs 12 | 'whoever loves discipline loves knowledge' |
-| 11 | Proverbs 11 | 'a false balance is an abomination' |
-| 12 | Proverbs 17 | 'a friend loves at all times' |
-| 13 | Proverbs 19 | 'many are the plans in the mind of a man' |
-| 14 | Proverbs 20 | 'wine is a mocker' |
-| 15 | Proverbs 23 | 'do not wear yourself out to get rich'; 'as he thinks in his heart' |
-| 16 | Proverbs 30 | Agur's sayings; 'give me neither poverty nor riches' |
-| 17 | 2 Kings 19 | Hezekiah and Sennacherib |
-| 18 | 2 Kings 22 | the book of the law found |
-| 19 | 1 Chronicles 16 | David's psalm of thanksgiving |
-| 20 | 1 Chronicles 17 | the Davidic covenant |
-| 21 | 2 Chronicles 20 | 'the battle is not yours but God's'; Jehoshaphat |
-| 22 | Nehemiah 2 | rebuilding the wall begins |
-| 23 | Nehemiah 4 | 'the people had a mind to work' |
-| 24 | Jonah 2 | Jonah's prayer from the fish |
-| 25 | Jonah 3 | Nineveh repents |
-| 26 | Jonah 4 | 'should I not pity Nineveh' |
-| 27 | Hosea 11 | 'when Israel was a child' |
-| 28 | Hosea 6 | 'I desire mercy, not sacrifice' |
-| 29 | Amos 5 | 'let justice roll down like waters' |
-| 30 | Zechariah 9 | the king riding on a donkey |
-| 31 | Zechariah 12 | 'they will look on me, the one they have pierced' |
-| 32 | Zechariah 14 | the day of Jehovah; the mount of Olives splits |
-| 33 | Psalms 133 | 'how good and pleasant when brothers dwell together' |
-| 34 | Psalms 95 | 'come, let us sing to Jehovah' |
-| 35 | Psalms 4 | 'in peace I will lie down and sleep' |
-| 36 | Psalms 16 | 'you will not abandon my soul to Sheol' |
-| 37 | Psalms 33 | 'by the word of Jehovah the heavens were made' |
-| 38 | Psalms 73 | 'surely God is good to Israel' |
-| 39 | Psalms 84 | 'how lovely is your dwelling place' |
-| 40 | Psalms 110 | 'sit at my right hand' (110:1), a verse the New Testament quotes again and again |
-| 41 | Psalms 136 | 'his steadfast love endures forever' |
-| 42 | Psalms 143 | 'teach me to do your will' |
-| 43 | Psalms 20 | 'some trust in chariots' |
-| 44 | Psalms 30 | 'weeping may tarry for the night' |
-| 45 | Psalms 31 | 'into your hand I commit my spirit' |
-| 46 | Psalms 57 | 'my heart is steadfast' |
-| 47 | Psalms 61 | 'lead me to the rock that is higher than I' |
-| 48 | Psalms 67 | 'may God be gracious to us and bless us' |
-| 49 | Psalms 96 | 'sing to Jehovah a new song' |
-| 50 | Psalms 98 | 'sing to Jehovah a new song, for he has done marvelous things' |
-| 51 | Psalms 107 | 'let the redeemed of Jehovah say so' |
-| 52 | Psalms 126 | 'those who sow in tears' |
-| 53 | Psalms 127 | 'unless Jehovah builds the house' |
-| 54 | Psalms 128 | 'blessed is everyone who fears Jehovah' |
-| 55 | Psalms 148 | 'praise Jehovah from the heavens' |
-| 56 | Psalms 149 | 'sing to Jehovah a new song' |
-| 57 | Isaiah 25 | 'he will swallow up death forever' |
-| 58 | Isaiah 52 | 'how beautiful on the mountains' |
-| 59 | Isaiah 64 | 'we are the clay, you are the potter' |
-| 60 | Isaiah 65 | 'new heavens and a new earth' |
-| 61 | Isaiah 2 | 'they shall beat their swords into plowshares' |
-| 62 | Isaiah 5 | the song of the vineyard; 'woe to those who call evil good' |
-| 63 | Isaiah 12 | 'with joy you will draw water from the wells of salvation' |
-| 64 | Isaiah 66 | the last chapter of Isaiah |
+| 1 | Ecclesiastes 7 | 'a good name is better than precious oil' |
+| 2 | Job 19 | 'I know that my Redeemer lives' |
+| 3 | Job 14 | 'if a man dies, shall he live again?' |
+| 4 | Proverbs 6 | the sluggard; the six things Jehovah hates |
+| 5 | Proverbs 15 | 'a soft answer turns away wrath' |
+| 6 | Proverbs 14 | 'there is a way that seems right to a man' |
+| 7 | Proverbs 27 | 'iron sharpens iron' |
+| 8 | Proverbs 10 | the first of the sayings of Solomon |
+| 9 | Proverbs 12 | 'whoever loves discipline loves knowledge' |
+| 10 | Proverbs 11 | 'a false balance is an abomination' |
+| 11 | Proverbs 17 | 'a friend loves at all times' |
+| 12 | Proverbs 19 | 'many are the plans in the mind of a man' |
+| 13 | Proverbs 20 | 'wine is a mocker' |
+| 14 | Proverbs 23 | 'do not wear yourself out to get rich'; 'as he thinks in his heart' |
+| 15 | Proverbs 30 | Agur's sayings; 'give me neither poverty nor riches' |
+| 16 | 2 Kings 19 | Hezekiah and Sennacherib |
+| 17 | 2 Kings 22 | the book of the law found |
+| 18 | 1 Chronicles 16 | David's psalm of thanksgiving |
+| 19 | 1 Chronicles 17 | the Davidic covenant |
+| 20 | 2 Chronicles 20 | 'the battle is not yours but God's'; Jehoshaphat |
+| 21 | Nehemiah 2 | rebuilding the wall begins |
+| 22 | Nehemiah 4 | 'the people had a mind to work' |
+| 23 | Jonah 2 | Jonah's prayer from the fish |
+| 24 | Jonah 3 | Nineveh repents |
+| 25 | Jonah 4 | 'should I not pity Nineveh' |
+| 26 | Hosea 11 | 'when Israel was a child' |
+| 27 | Hosea 6 | 'I desire mercy, not sacrifice' |
+| 28 | Amos 5 | 'let justice roll down like waters' |
+| 29 | Zechariah 9 | the king riding on a donkey |
+| 30 | Zechariah 12 | 'they will look on me, the one they have pierced' |
+| 31 | Zechariah 14 | the day of Jehovah; the mount of Olives splits |
+| 32 | Psalms 133 | 'how good and pleasant when brothers dwell together' |
+| 33 | Psalms 95 | 'come, let us sing to Jehovah' |
+| 34 | Psalms 4 | 'in peace I will lie down and sleep' |
+| 35 | Psalms 16 | 'you will not abandon my soul to Sheol' |
+| 36 | Psalms 33 | 'by the word of Jehovah the heavens were made' |
+| 37 | Psalms 73 | 'surely God is good to Israel' |
+| 38 | Psalms 84 | 'how lovely is your dwelling place' |
+| 39 | Psalms 110 | 'sit at my right hand' (110:1), a verse the New Testament quotes again and again |
+| 40 | Psalms 136 | 'his steadfast love endures forever' |
+| 41 | Psalms 143 | 'teach me to do your will' |
+| 42 | Psalms 20 | 'some trust in chariots' |
+| 43 | Psalms 30 | 'weeping may tarry for the night' |
+| 44 | Psalms 31 | 'into your hand I commit my spirit' |
+| 45 | Psalms 57 | 'my heart is steadfast' |
+| 46 | Psalms 61 | 'lead me to the rock that is higher than I' |
+| 47 | Psalms 67 | 'may God be gracious to us and bless us' |
+| 48 | Psalms 96 | 'sing to Jehovah a new song' |
+| 49 | Psalms 98 | 'sing to Jehovah a new song, for he has done marvelous things' |
+| 50 | Psalms 107 | 'let the redeemed of Jehovah say so' |
+| 51 | Psalms 126 | 'those who sow in tears' |
+| 52 | Psalms 127 | 'unless Jehovah builds the house' |
+| 53 | Psalms 128 | 'blessed is everyone who fears Jehovah' |
+| 54 | Psalms 148 | 'praise Jehovah from the heavens' |
+| 55 | Psalms 149 | 'sing to Jehovah a new song' |
+| 56 | Isaiah 25 | 'he will swallow up death forever' |
+| 57 | Isaiah 52 | 'how beautiful on the mountains' |
+| 58 | Isaiah 64 | 'we are the clay, you are the potter' |
+| 59 | Isaiah 65 | 'new heavens and a new earth' |
+| 60 | Isaiah 2 | 'they shall beat their swords into plowshares' |
+| 61 | Isaiah 5 | the song of the vineyard; 'woe to those who call evil good' |
+| 62 | Isaiah 12 | 'with joy you will draw water from the wells of salvation' |
+| 63 | Isaiah 66 | the last chapter of Isaiah |
+| 64 | Daniel 8 | **IN PROGRESS (PR #1006)** the ram and the goat |
 | 65 | Daniel 10 | the man clothed in linen; Michael |
 | 66 | Esther 2 | Esther becomes queen |
 | 67 | Esther 3 | Haman's plot |
