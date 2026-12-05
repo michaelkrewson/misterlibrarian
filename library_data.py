@@ -66540,3 +66540,72 @@ CHAPTER_ART["prov6"] = [dict(
 )]
 _dict155_en('chamad', add=' &#11088; <a href="proverbs-6.html#v6-25">Proverbs 6:25</a>: do not covet her beauty.')
 _dict155_es('chamad', add=' &#11088; <a href="proverbs-6.es.html#v6-25">Proverbios 6:25</a>: no codicies su hermosura.')
+
+# --- Micah 2, 3, 4, 7 ---
+_MIC_CLOCK = "c. 730–700 BC — Micah prophesied in the days of Jotham, Ahaz and Hezekiah, kings of Judah (Micah 1:1). The chapter itself carries no date."
+for _k, _when, _extra in [
+    ("micah2", "The woe on those who plan land-grabbing at night and carry it out at daybreak, the taunt-song of the ruined, the people who want their prophets silent, and the promise of a gathered flock with one who breaks through ahead of it.", ""),
+    ("micah3", "Against the heads who tear the skin from the people, the prophets who cry peace for a meal, and the judges, priests and seers who work for pay; ending with Zion plowed as a field.", " Jeremiah 26:18 places these words in the reign of Hezekiah."),
+    ("micah4", "The mountain of Jehovah’s house lifted up and the nations streaming to it, swords beaten into plowshares, the lame gathered, and Zion in labor on the way to Babylon, then threshing.", " Whether the lines about Babylon come from Micah or were added later is disputed."),
+    ("micah7", "A lament that no upright person is left, a voice that waits in darkness for God, a prayer for the flock, and the closing question of who is a God like Jehovah.", ""),
+]:
+    CHRON_CHAPTERS[_k] = dict(era="monarchy", when=_when, clock=_MIC_CLOCK + _extra)
+
+CHAPTER_ART["micah4"] = [dict(
+    file="tissot-flight-of-prisoners.jpg",
+    title="The Flight of the Prisoners", title_es="La huida de los prisioneros",
+    artist="James Tissot or follower", artist_es="James Tissot o un seguidor",
+    year="c. 1896–1902", location="Jewish Museum, New York", location_es="Museo Judío, Nueva York",
+    alt="A long column of people carrying bundles winds down a hillside from a burning walled city, watched by armed soldiers in the foreground.",
+    alt_es="Una larga columna de gente con bultos baja por una ladera desde una ciudad amurallada en llamas, vigilada por soldados armados en primer plano.",
+    note="A painting of the captivity that followed the fall of Jerusalem, the road to Babylon that verse 10 speaks of beforehand.",
+    note_es="Una pintura del cautiverio que siguió a la caída de Jerusalén, el camino a Babilonia del que habla de antemano el versículo 10.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Tissot_The_Flight_of_the_Prisoners.jpg",
+)]
+
+CHAPTER_ART["micah7"] = [dict(
+    file="tissot-micah.jpg",
+    title="Micah", title_es="Miqueas",
+    artist="James Tissot", artist_es="James Tissot",
+    year="c. 1896–1902", year_es="c. 1896–1902", location="From Tissot’s Old Testament pictures", location_es="De las ilustraciones del Antiguo Testamento de Tissot",
+    alt="A black-and-white painting of a white-haired man in a white cloak standing before stone steps and an arch, both hands raised to his cheeks.",
+    alt_es="Una pintura en blanco y negro de un hombre de cabello blanco y manto blanco, de pie ante unas gradas de piedra y un arco, con las dos manos en las mejillas.",
+    note="Tissot’s portrait of the prophet whose last question, in verse 18, plays on his own name.",
+    note_es="El retrato que hace Tissot del profeta cuya última pregunta, en el versículo 18, juega con su propio nombre.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Tissot_Micah.jpg",
+    max_width=300,
+)]
+ART_SKIPPED["micah2"] = "No picture search was run for this chapter; none was added."
+ART_SKIPPED["micah3"] = "No picture search was run for this chapter; none was added."
+
+def _mil(c, v, t, es=False):
+    return '<a href="micah-%d.%shtml#v%d-%d">%s</a>' % (c, "es." if es else "", c, v, t)
+_jon('olel', False, 'Micah 7:1, <em>like', _mil(7, 1, 'Micah 7:1') + ', <em>like')
+_jon('olel', False, 'no cluster to eat</em> (none yet on these pages)', 'no cluster to eat</em> (of these, Micah’s is now on these pages)')
+_jon('olel', True, 'Miqueas 7:1, <em>como', _mil(7, 1, 'Miqueas 7:1', True) + ', <em>como')
+_jon('olel', True, 'sin racimo que comer</em> (ninguno todavía en estas páginas)', 'sin racimo que comer</em> (de estos, el de Miqueas ya está en estas páginas)')
+_jon('chasam', False, 'Micah 4:13\'s <em>arise', _mil(4, 13, 'Micah 4:13') + '\'s <em>arise')
+_jon('chasam', False, '(neither yet on these pages)', '(Micah’s now on these pages, Hosea’s not yet)')
+_jon('chasam', True, 'de Miqueas 4:13, la', 'de ' + _mil(4, 13, 'Miqueas 4:13', True) + ', la')
+_jon('chasam', True, '(ninguno todavía en estas páginas)—', '(el de Miqueas ya está en estas páginas; el de Oseas todavía no)—')
+_jon('adon', False, 'Micah 4:13 and Psalm 97:5 (none yet on these pages)', _mil(4, 13, 'Micah 4:13') + ' (now on these pages) and Psalm 97:5')
+_jon('adon', True, 'Miqueas 4:13 y el Salmo 97:5 (ninguno todavía en estas páginas)', _mil(4, 13, 'Miqueas 4:13', True) + ' (ya en estas páginas) y el Salmo 97:5')
+_jon('qatsin', False, '(Micah 3:1, 9)', '(' + _mil(3, 1, 'Micah 3:1') + ', ' + _mil(3, 9, '9') + ')')
+_jon('qatsin', False, '(apart from the last, none of these yet on these pages)', '(of these, Micah’s and Proverbs’ are now on these pages)')
+_jon('qatsin', True, '(Miqueas 3:1, 9)', '(' + _mil(3, 1, 'Miqueas 3:1', True) + ', ' + _mil(3, 9, '9', True) + ')')
+_jon('qatsin', True, '(salvo el último, ninguno de estos todavía en estas páginas)', '(de estos, los de Miqueas y Proverbios ya están en estas páginas)')
+_jon('naha', False, '(Micah 2:4, not yet on these pages)', '(' + _mil(2, 4, 'Micah 2:4') + ', now on these pages)')
+_jon('naha', True, '(Miqueas 2:4, todavía no en estas páginas)', '(' + _mil(2, 4, 'Miqueas 2:4', True) + ', ya en estas páginas)')
+_jon('tsolea', False, 'Micah 4:6 and 4:7 (not yet on these pages)', _mil(4, 6, 'Micah 4:6') + ' and ' + _mil(4, 7, '4:7') + ' (now on these pages)')
+_jon('tsolea', True, 'Miqueas 4:6 y 4:7 (todavía no en estas páginas)', _mil(4, 6, 'Miqueas 4:6', True) + ' y ' + _mil(4, 7, '4:7', True) + ' (ya en estas páginas)')
+_jon('adon', False, '(now on these pages) and Psalm 97:5', '(now on these pages) and Psalm 97:5 (neither Zechariah 6 nor Psalm 97:5 is on these pages yet)')
+_jon('adon', True, '(ya en estas páginas) y el Salmo 97:5', '(ya en estas páginas) y el Salmo 97:5 (ni Zacarías 6 ni el Salmo 97:5 todavía en estas páginas)')
+_jon('naha', False, '&ldquo;a bitter lament&rdquo;', '&ldquo;a bitter wailing&rdquo;')
+_jon('naha', True, '«un lamento amargo»', '«un amargo lamento»')
+_jon('chasam', False, '<em>arise and thresh, daughter of Zion</em>', '<em>rise and thresh, Daughter Zion</em>')
+_jon('qatsin', True, '<em>príncipes de la casa de Israel</em>', '<em>jefes de la casa de Israel</em>')
+_jon('qosem', False, 'Micah 3:11', _mil(3, 11, 'Micah 3:11'))
+_jon('qosem', True, 'Miqueas 3:11', _mil(3, 11, 'Miqueas 3:11', True))
+_jon('qosem', True, '«adivinan por dinero»', '«adivinan por plata»')
