@@ -66696,8 +66696,8 @@ _dict155_en('ormah', add=' &#11088; <a href="proverbs-8.html#v8-5">Proverbs 8:5<
 _dict155_es('ormah', add=' &#11088; <a href="proverbs-8.es.html#v8-5">Proverbios 8:5</a>: simples, entiendan sagacidad.')
 _dict155_en('peninim', add=' &#11088; <a href="proverbs-8.html#v8-11">Proverbs 8:11</a>: wisdom is better than corals.')
 _dict155_es('peninim', add=' &#11088; <a href="proverbs-8.es.html#v8-11">Proverbios 8:11</a>: mejor es la sabiduría que los corales.')
-_dict155_en('etsah', add=' &#11088; <a href="proverbs-8.html#v8-14">Proverbs 8:14</a>: mine are counsel and practical wisdom.')
-_dict155_es('etsah', add=' &#11088; <a href="proverbs-8.es.html#v8-14">Proverbios 8:14</a>: míos son el consejo y la sabiduría práctica.')
+_dict155_en('etsah', add=' &#11088; <a href="proverbs-8.html#v8-14">Proverbs 8:14</a>: counsel is mine, and practical wisdom.')
+_dict155_es('etsah', add=' &#11088; <a href="proverbs-8.es.html#v8-14">Proverbios 8:14</a>: mío es el consejo, y la sabiduría práctica.')
 _dict155_en('shachar', add=' &#11088; <a href="proverbs-8.html#v8-17">Proverbs 8:17</a>: those who seek me earnestly will find me.')
 _dict155_es('shachar', add=' &#11088; <a href="proverbs-8.es.html#v8-17">Proverbios 8:17</a>: los que me buscan con afán me hallarán.')
 _dict155_en('qanah', add=' &#11088; <a href="proverbs-8.html#v8-22">Proverbs 8:22</a>: Jehovah acquired me at the beginning of his way.')
@@ -66719,8 +66719,8 @@ CHAPTER_ART["prov8"] = [dict(
     location="Austrian National Library, Vienna (Codex Vindobonensis 2554)", location_es="Biblioteca Nacional de Austria, Viena (Codex Vindobonensis 2554)",
     alt="A bearded figure with a halo, in blue and rose robes, bends over and sets a large golden compass on a round world of waves, stars, sun and moon, against a gold ground.",
     alt_es="Una figura barbada con nimbo, vestida de azul y rosa, se inclina y apoya un gran compás dorado sobre un mundo redondo de olas, estrellas, sol y luna, sobre fondo de oro.",
-    note="A medieval picture of the Creator drawing a circle, as in verse 27. It was not made for this chapter, and it does not show Wisdom.",
-    note_es="Una imagen medieval del Creador trazando un círculo, como en el versículo 27. No se hizo para este capítulo y no representa a la Sabiduría.",
+    note="A medieval picture of the Creator drawing a circle, as in verse 27. It was not made for this chapter.",
+    note_es="Una imagen medieval del Creador trazando un círculo, como en el versículo 27. No se hizo para este capítulo.",
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:God_the_Geometer.jpg",
 )]
