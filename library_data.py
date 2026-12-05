@@ -66375,6 +66375,93 @@ CHAPTER_ART["job19"] = [dict(
 )]
 
 
+# ===== Jonah 2-4 (both languages) =====
+DICTIONARY_ES["dag-gadol"] = ("dag gadol",
+    'UN GRAN PEZ &mdash;las dos palabras hebreas corrientes de <a href="jonah-2.es.html#v2-1">Jonás 2:1</a> (1:17 en las Biblias castellanas). No es una ballena: <em>dag</em> es la palabra corriente para pez, y el libro no nombra ninguna especie. Jesús lo llama en griego <em>ketos</em>, monstruo marino o pez enorme (<a href="matthew-12.es.html#v12-40">Mateo 12:40</a>). El pez es masculino en 2:1 y femenino (<em>dagah</em>) en 2:2.')
+for _s, _c, _v, _en, _es in (
+    ("adderet", 3, 6, "the king of Nineveh takes off his mantle and covers himself with sackcloth.", "el rey de Nínive se quita el manto y se cubre de cilicio."),
+    ("chus", 4, 11, "&lsquo;shall I not pity Nineveh?&rsquo;, the book&rsquo;s last question.", "«¿no he de tener lástima de Nínive?», la última pregunta del libro."),
+    ("sheol", 2, 3, "&lsquo;from the belly of Sheol I cried for help&rsquo;.", "«desde el vientre del Seol pedí auxilio»."),
+    ("chesed", 2, 9, "those who keep empty vanities forsake &lsquo;their steadfast love&rsquo;.", "los que guardan vanidades vacías abandonan «su misericordia»."),
+    ("chamas", 3, 8, "the violence that is in the hands of the Ninevites.", "la violencia que hay en las manos de los ninivitas."),
+):
+    _dict155_en(_s, add=' &#11088; <a href="jonah-%d.html#v%d-%d">Jonah %d:%d</a> (now on these pages): %s' % (_c, _c, _v, _c, _v, _en))
+    _dict155_es(_s, add=' &#11088; <a href="jonah-%d.es.html#v%d-%d">Jonás %d:%d</a> (ya en estas páginas): %s' % (_c, _c, _v, _c, _v, _es))
+for _s, _c, _v, _en, _es in (
+    ("jonah", 4, 2, "he gives God&rsquo;s mercy as the reason he fled.", "da la misericordia de Dios como la razón de su huida."),
+    ("nineveh", 3, 5, "its people believe God, fast, and put on sackcloth.", "sus habitantes creen a Dios, ayunan y visten cilicio."),
+):
+    _ency155_en(_s, add=' &#11088; <a href="jonah-%d.html#v%d-%d">Jonah %d:%d</a> (now on these pages): %s' % (_c, _c, _v, _c, _v, _en))
+    _ency155_es(_s, add=' &#11088; <a href="jonah-%d.es.html#v%d-%d">Jonás %d:%d</a> (ya en estas páginas): %s' % (_c, _c, _v, _c, _v, _es))
+
+for _c, _when, _clock in (
+    (2, "Inside the great fish, Jonah prays, and is put back on dry land.", "No date is given in the chapter; it follows Jonah 1, filed with it."),
+    (3, "Jonah warns Nineveh, and the city turns.", "No date is given; no king of Nineveh is named."),
+    (4, "East of Nineveh, Jonah waits under a booth and argues with God.", "No date is given; filed with the rest of the book."),
+):
+    CHRON_CHAPTERS["jonah%d" % _c] = dict(era=CHRON_CHAPTERS["jonah1"]["era"], when=_when, clock="&#9888; " + _clock)
+
+def _jonart(f, t, te, artist, artist_es, year, year_es, loc, loc_es, alt, alt_es, note, note_es, url, w=None):
+    d = dict(file=f, title=t, title_es=te, artist=artist, artist_es=artist_es, year=year, year_es=year_es,
+             location=loc, location_es=loc_es, alt=alt, alt_es=alt_es, note=note, note_es=note_es,
+             license="Public domain", source_url=url)
+    if w:
+        d["max_width"] = w
+    return [d]
+
+CHAPTER_ART["jonah2"] = _jonart("dore-jonah-whale.jpg", "Jonah Is Spewed Forth by the Whale", "Jonás es vomitado por la ballena",
+    "Gustave Doré", "Gustave Doré", "1866", "1866", "From Doré’s illustrated Bible", "De la Biblia ilustrada por Doré",
+    "An engraving of a robed man pulling himself up a sandy shore while a huge sea creature turns away in the water.",
+    "Un grabado de un hombre con túnica que se arrastra por una orilla arenosa mientras un enorme animal marino se aleja en el agua.",
+    "The moment of verse 11. Doré draws a whale; the Hebrew says only a great fish.",
+    "El momento del versículo 11. Doré dibuja una ballena; el hebreo dice solo un gran pez.",
+    "https://commons.wikimedia.org/wiki/File:137.Jonah_Is_Spewed_Forth_by_the_Whale.jpg", 400)
+CHAPTER_ART["jonah3"] = _jonart("dore-jonah-preaches.jpg", "Jonah preaches to the Ninevites", "Jonás predica a los ninivitas",
+    "Gustave Doré", "Gustave Doré", "1866", "1866", "From Doré’s illustrated Bible", "De la Biblia ilustrada por Doré",
+    "An engraving of a hooded prophet with arms spread, standing above a bowed and listening crowd among great columns.",
+    "Un grabado de un profeta encapuchado con los brazos abiertos, sobre una multitud inclinada que escucha entre grandes columnas.",
+    "Doré’s imagining of verses 4 and 5; the architecture is his own.",
+    "Los versículos 4 y 5 tal como los imaginó Doré; la arquitectura es suya.",
+    "https://commons.wikimedia.org/wiki/File:138.Jonah_Preaches_to_the_Ninevites.jpg", 400)
+CHAPTER_ART["jonah4"] = _jonart("heemskerck-jonah-gourd.jpg", "Jonah under his gourd", "Jonás bajo su calabacera",
+    "Maarten van Heemskerck", "Maarten van Heemskerck", "16th century", "siglo XVI", "Royal Collection, RCIN 405465", "Royal Collection, RCIN 405465",
+    "A bearded man in a pink robe sits under a leafy vine beneath a great stone arch, with a city across the water.",
+    "Un hombre barbado con túnica rosada sentado bajo una planta frondosa junto a un gran arco de piedra, con una ciudad al otro lado del agua.",
+    "The painter follows the tradition that the plant of verse 6 was a gourd; the Hebrew word is not identified.",
+    "El pintor sigue la tradición de que la planta del versículo 6 era una calabacera; la palabra hebrea no está identificada.",
+    "https://commons.wikimedia.org/wiki/File:Maarten_van_Heemskerck_(Heemskerk_1498-Haarlem_1574)_-_Jonah_Under_His_Gourd_-_RCIN_405465_-_Royal_Collection.jpg")
+
+# ---- Jonah 2-4 shipped: update only these entries' Jonah claims
+def _jon(slug, es, old, new):
+    if es:
+        v = DICTIONARY_ES[slug]
+        assert old in v[1], (slug, old)
+        DICTIONARY_ES[slug] = (v[0], v[1].replace(old, new)) + tuple(v[2:])
+    else:
+        i = [k for k, t in enumerate(DICTIONARY) if t[0] == slug][0]
+        t = DICTIONARY[i]
+        assert old in t[4], (slug, old)
+        DICTIONARY[i] = tuple(t[:4]) + (t[4].replace(old, new),) + tuple(t[5:])
+def _jl(c, v, t, es=False):
+    return '<a href="jonah-%d.%shtml#v%d-%d">%s</a>' % (c, "es." if es else "", c, v, t)
+_jon('chus', False, 'Jonah 4:10–11 (not yet on these pages)', _jl(4, 10, 'Jonah 4:10–11') + ' (now on these pages)')
+_jon('chus', True, 'Jonás 4:10–11 (todavía no en estas páginas)', _jl(4, 10, 'Jonás 4:10–11', True) + ' (ya en estas páginas)')
+_jon('heitev', False, 'Jonah 4:4 and 4:9 (not yet on these pages)', _jl(4, 4, 'Jonah 4:4') + ' and ' + _jl(4, 9, '4:9') + ' (now on these pages)')
+_jon('heitev', True, 'Jonás 4:4 y 4:9 (todavía no en estas páginas)', _jl(4, 4, 'Jonás 4:4', True) + ' y ' + _jl(4, 9, '4:9', True) + ' (ya en estas páginas)')
+_jon('yabbashah', False, 'Jonah 2:11, English 2:10, not yet on these pages)', _jl(2, 11, 'Jonah 2:11') + ', English 2:10, now on these pages)')
+_jon('yabbashah', True, 'Jonás 2:11, 2:10 en la numeración española, todavía no en estas páginas)', _jl(2, 11, 'Jonás 2:11', True) + ', 2:10 en la numeración española, ya en estas páginas)')
+_jon('gal', False, 'Jonah 2:4, not yet on these pages;', _jl(2, 4, 'Jonah 2:4') + ', now on these pages;')
+_jon('gal', True, 'Jonás 2:4, todavía no en estas páginas;', _jl(2, 4, 'Jonás 2:4', True) + ', ya en estas páginas;')
+_jon('tsom', False, 'Jonah 3:5 (neither yet on these pages)', _jl(3, 5, 'Jonah 3:5') + ' (Jeremiah 36:9 not yet on these pages)')
+_jon('tsom', True, 'Jonás 3:5 (ninguno de los dos todavía en estas páginas)', _jl(3, 5, 'Jonás 3:5', True) + ' (Jeremías 36:9 todavía no en estas páginas)')
+
+assert not any(_d[0] in ("qiqayon", "manah") for _d in DICTIONARY)
+DICTIONARY.append(("qiqayon", "qiqayon", "קִיקָיוֹן", "qiqayon", 'THE PLANT that came up over Jonah and withered. <span data-heb="קיקיון">The word stands in four verses of the Hebrew Bible, all in Jonah 4</span> (' + _jl(4, 6, "4:6") + ', 7, 9 and 10). What plant it was is not known; &lsquo;gourd&rsquo; (<span class="tag t-kjv">KJV</span>) and the castor-oil plant are both proposals.', ("Jonah", 4, 6)))
+DICTIONARY_ES["qiqayon"] = ("qiqayón", 'LA PLANTA que creció sobre Jonás y se secó. <span data-heb="קיקיון">La palabra está en cuatro versículos de la Biblia hebrea, todos en Jonás 4</span> (' + _jl(4, 6, "4:6", True) + ', 7, 9 y 10). No se sabe qué planta era; «calabacera» (<span class="tag t-rv60">RV60</span>) y el ricino son propuestas.')
+DICTIONARY.append(("manah", "manah", "מָנָה", "manah", 'TO COUNT, and in Jonah to APPOINT: Jehovah appoints the fish (' + _jl(2, 1, "Jonah 2:1") + '), a plant, a worm and an east wind (' + _jl(4, 6, "4:6") + '&ndash;8).', ("Jonah", 2, 1)))
+DICTIONARY_ES["manah"] = ("manah", 'CONTAR, y en Jonás DISPONER: Jehová dispone el pez (' + _jl(2, 1, "Jonás 2:1", True) + '), una planta, un gusano y un viento del este (' + _jl(4, 6, "4:6", True) + '&ndash;8).')
+
+
 # ======================================================================== Job 14 (both languages)
 _dict155_en('tiqvah', add=' &#11088; <a href="job-14.html#v14-7">Job 14:7</a> (now on these pages): &lsquo;there is hope for a tree&rsquo;.')
 _dict155_es('tiqvah', add=' &#11088; <a href="job-14.es.html#v14-7">Job 14:7</a> (ya en estas páginas): «para un árbol hay esperanza».')
