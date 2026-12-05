@@ -66625,7 +66625,7 @@ _dict155_es('ayyelet', add=' &#11088; <a href="proverbs-5.es.html#v5-19">Proverb
 _dict155_en('shagah', add=' &#11088; <a href="proverbs-5.html#v5-19">Proverbs 5:19</a>: in her love may you reel; the verb comes again at verses 20 and 23.')
 _dict155_es('shagah', add=' &#11088; <a href="proverbs-5.es.html#v5-19">Proverbios 5:19</a>: en su amor tambaléate; el verbo vuelve en los versículos 20 y 23.')
 _dict155_en('maagal', add=' &#11088; <a href="proverbs-5.html#v5-21">Proverbs 5:21</a>: Jehovah levels all a man&rsquo;s tracks.')
-_dict155_es('maagal', add=' &#11088; <a href="proverbs-5.es.html#v5-21">Proverbios 5:21</a>: Jehová allana todas las sendas del hombre.')
+_dict155_es('maagal', add=' &#11088; <a href="proverbs-5.es.html#v5-21">Proverbios 5:21</a>: Jehová allana todos los caminos del hombre.')
 _dict155_en('lakad', add=' &#11088; <a href="proverbs-5.html#v5-22">Proverbs 5:22</a>: his own iniquities capture the wicked.')
 _dict155_es('lakad', add=' &#11088; <a href="proverbs-5.es.html#v5-22">Proverbios 5:22</a>: sus propias iniquidades capturan al malvado.')
 
