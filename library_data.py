@@ -66331,8 +66331,8 @@ CHAPTER_ART["qoh7"] = [dict(
     year="1879", year_es="1879", location="Cleveland Museum of Art, 1965.235", location_es="Museo de Arte de Cleveland, 1965.235",
     alt="A still life: a skull resting on a thick volume of Shakespeare, an unlit candle, an hourglass and open books on a draped table.",
     alt_es="Una naturaleza muerta: una calavera sobre un grueso volumen de Shakespeare, una vela apagada, un reloj de arena y libros abiertos sobre una mesa cubierta.",
-    note="Harnett painted it in 1879, with lines from Hamlet written on a card that hangs from one of the books. It is not a picture of Ecclesiastes; it is a reminder of death, the subject of the chapter&rsquo;s first verses.",
-    note_es="Harnett la pintó en 1879, con unas líneas de Hamlet escritas en una tarjeta que cuelga de uno de los libros. No es una imagen de Eclesiastés; es un recordatorio de la muerte, el tema de los primeros versículos del capítulo.",
+    note="Harnett painted it in 1879, with lines from Hamlet inscribed on the inside cover of a tattered book. It is not a picture of Ecclesiastes; it is a reminder of death, the subject of the chapter&rsquo;s first verses.",
+    note_es="Harnett la pintó en 1879, con unas líneas de Hamlet escritas en el interior de la tapa de un libro gastado. No es una imagen de Eclesiastés; es un recordatorio de la muerte, el tema de los primeros versículos del capítulo.",
     license="CC0",
     source_url="https://commons.wikimedia.org/wiki/File:Clevelandart_1965.235.jpg",
 )]
