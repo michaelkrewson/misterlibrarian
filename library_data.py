@@ -34518,7 +34518,7 @@ DICTIONARY.extend([
   '''OPPORTUNITY, A STARTING POINT &mdash; a base from which something is launched (the sense the lexica give; not checked here). &#9888; It stands in six verses of the New Testament, seven times (searched): <a href="romans-7.html#v7-8">Romans 7:8</a> and <a href="romans-7.html#v7-11">7:11</a> (&lsquo;sin, taking an opportunity through the commandment&rsquo;), and <a href="2-corinthians-5.html#v12">2 Corinthians 5:12</a>, <a href="2-corinthians-11.html#v12">2 Corinthians 11:12</a> (twice), Galatians 5:13 and 1 Timothy 5:14 (the last two not yet on these pages). The KJV, Douay and Geneva print &lsquo;occasion&rsquo;; the NIV, &lsquo;seizing the opportunity afforded by&rsquo;; the NWT 1984, &lsquo;an inducement,&rsquo; where its 2013 revision has &lsquo;the opportunity afforded by.&rsquo;''',
   ('Romans', 7, 8)),
  ('hypandros', 'hypandros', 'ὕπανδρος', 'hypandros',
-  '''MARRIED WOMAN, &lsquo;UNDER A MAN&rsquo; &mdash; <em>hypo</em>, &lsquo;under,&rsquo; and <em>anēr</em>, &lsquo;man, husband.&rsquo; &#9888; It stands once in the New Testament, at <a href="romans-7.html#v7-2">Romans 7:2</a>, and three times in Rahlfs&rsquo;s Greek Old Testament: Proverbs 6:24 and Sirach 9:9 and 41:21 (not yet on these pages; verse numbers by the usual division), each time in a warning about another man&rsquo;s wife. The preposition is that of &lsquo;under law&rsquo; and &lsquo;under grace&rsquo; (<a href="romans-6.html#v6-14">Romans 6:14</a>).''',
+  '''MARRIED WOMAN, &lsquo;UNDER A MAN&rsquo; &mdash; <em>hypo</em>, &lsquo;under,&rsquo; and <em>anēr</em>, &lsquo;man, husband.&rsquo; &#9888; It stands once in the New Testament, at <a href="romans-7.html#v7-2">Romans 7:2</a>, and in Rahlfs&rsquo;s Greek Old Testament at <a href="proverbs-6.html#v6-24">Proverbs 6:24</a> and <a href="proverbs-6.html#v6-29">6:29</a> and at Sirach 9:9 and 41:21 (Sirach not yet on these pages; verse numbers by the usual division), each time in a warning about another man&rsquo;s wife. The preposition is that of &lsquo;under law&rsquo; and &lsquo;under grace&rsquo; (<a href="romans-6.html#v6-14">Romans 6:14</a>).''',
   ('Romans', 7, 2)),
  ('sarkinos', 'sarkinos', 'σάρκινος', 'sarkinos',
   '''MADE OF FLESH &mdash; from <em>sarx</em>, &lsquo;flesh,&rsquo; with the ending <em>-inos</em> that names the stuff a thing is made of, as <em>lithinos</em> is &lsquo;of stone&rsquo; (<a href="john-2.html#v2-6">John 2:6</a>). &#9888; It stands in four verses (searched): <a href="romans-7.html#v7-14">Romans 7:14</a>, <a href="1-corinthians-3.html#v1">1 Corinthians 3:1</a>, 2 Corinthians 3:3 (&lsquo;tablets of flesh&rsquo;) and Hebrews 7:16 (these two not yet on these pages). The apparatus of the SBLGNT has the same pair of readings, <em>sarkinos</em> against Robinson&ndash;Pierpont&rsquo;s <em>sarkikos</em>, at Romans 7:14, 1 Corinthians 3:1 and Hebrews 7:16, and in no other note. It is not the word of <a href="1-corinthians-3.html#v3">1 Corinthians 3:3</a> or Romans 15:27, <em>sarkikos</em>, &lsquo;of the flesh, belonging to it.&rsquo; The KJV, ASV, Geneva and Douay print &lsquo;carnal&rsquo; for it at Romans 7:14, the NWT &lsquo;fleshly,&rsquo; the NIV &lsquo;unspiritual.&rsquo;''',
@@ -34585,7 +34585,7 @@ DICTIONARY_ES.update({
  'aphorme': ('aphormḗ',
   '''OPORTUNIDAD, PUNTO DE PARTIDA &mdash; una base desde la cual algo se lanza (el sentido que dan los léxicos; no comprobado aquí). &#9888; Está en seis versículos del Nuevo Testamento, siete veces (buscado): <a href="romans-7.es.html#v7-8">Romanos 7:8</a> y <a href="romans-7.es.html#v7-11">7:11</a> («el pecado, tomando oportunidad mediante el mandamiento»), y <a href="2-corinthians-5.es.html#v12">2 Corintios 5:12</a>, <a href="2-corinthians-11.es.html#v12">2 Corintios 11:12</a> (dos veces), Gálatas 5:13 y 1 Timoteo 5:14 (estos dos últimos todavía no en estas páginas). La RV de 1909 y la RVR1960 ponen «ocasión»; la NVI, «aprovechando la oportunidad que le proporcionó»; la TNM de 1987, «un incentivo», y la de 2019, «aprovechando la oportunidad que le daba».'''),
  'hypandros': ('hýpandros',
-  '''MUJER CASADA, «BAJO UN HOMBRE» &mdash; <em>hypó</em>, «bajo», y <em>anḗr</em>, «hombre, marido». &#9888; Está una vez en el Nuevo Testamento, en <a href="romans-7.es.html#v7-2">Romanos 7:2</a>, y tres veces en el Antiguo Testamento griego de Rahlfs: Proverbios 6:24 y Sirácida 9:9 y 41:21 (todavía no en estas páginas; versículos según la división usual), cada vez en una advertencia sobre la mujer de otro. La preposición es la de «bajo ley» y «bajo gracia» (<a href="romans-6.es.html#v6-14">Romanos 6:14</a>). La RV de 1909 dice «la mujer que está sujeta á marido»; la RVR1960, «la mujer casada»; la NVI, «la casada».'''),
+  '''MUJER CASADA, «BAJO UN HOMBRE» &mdash; <em>hypó</em>, «bajo», y <em>anḗr</em>, «hombre, marido». &#9888; Está una vez en el Nuevo Testamento, en <a href="romans-7.es.html#v7-2">Romanos 7:2</a>, y en el Antiguo Testamento griego de Rahlfs en <a href="proverbs-6.es.html#v6-24">Proverbios 6:24</a> y <a href="proverbs-6.es.html#v6-29">6:29</a> y en Sirácida 9:9 y 41:21 (Sirácida todavía no en estas páginas; versículos según la división usual), cada vez en una advertencia sobre la mujer de otro. La preposición es la de «bajo ley» y «bajo gracia» (<a href="romans-6.es.html#v6-14">Romanos 6:14</a>). La RV de 1909 dice «la mujer que está sujeta á marido»; la RVR1960, «la mujer casada»; la NVI, «la casada».'''),
  'sarkinos': ('sárkinos',
   '''DE CARNE, HECHO DE CARNE &mdash; de <em>sárx</em>, «carne», con la terminación <em>-inos</em> que nombra la materia de que está hecha una cosa, como <em>líthinos</em> es «de piedra» (<a href="john-2.es.html#v2-6">Juan 2:6</a>). &#9888; Está en cuatro versículos (buscado): <a href="romans-7.es.html#v7-14">Romanos 7:14</a>, <a href="1-corinthians-3.es.html#v1">1 Corintios 3:1</a>, 2 Corintios 3:3 («tablas de carne») y Hebreos 7:16 (estos dos todavía no en estas páginas). El aparato del SBLGNT trae el mismo par de lecturas, <em>sárkinos</em> frente a <em>sarkikós</em> de Robinson&ndash;Pierpont, en Romanos 7:14, 1 Corintios 3:1 y Hebreos 7:16, y en ninguna otra nota. No es la palabra de <a href="1-corinthians-3.es.html#v3">1 Corintios 3:3</a> ni de Romanos 15:27, <em>sarkikós</em>, «de la carne, perteneciente a ella». En Romanos 7:14 la RV de 1909, la RVR1960 y la TNM de 1987 y 2019 ponen «carnal»; la NVI, «meramente humano».'''),
  'piprasko': ('pipráskō',
@@ -66496,4 +66496,45 @@ CHAPTER_ART["job14"] = [dict(
     note_es="Van Gogh la dibujó en La Haya en 1882, con tinta y acuarela sobre papel. No es una imagen de Job; muestra un árbol cortado que vuelve a echar brotes, la imagen de los versículos 7&ndash;9.",
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Pollard_Willow,_1882_(Van_Gogh_Museum).jpg",
+)]
+
+
+# ======================================================================== Proverbs 6 (both languages)
+_dict155_en('arav', add=' &#11088; <a href="proverbs-6.html#v6-1">Proverbs 6:1</a>: &lsquo;if you have stood surety for your neighbor&rsquo;.')
+_dict155_es('arav', add=' &#11088; <a href="proverbs-6.es.html#v6-1">Proverbios 6:1</a>: «si has salido fiador por tu prójimo».')
+_dict155_en('qatsin', add=' &#11088; <a href="proverbs-6.html#v6-7">Proverbs 6:7</a>: the ant has no chief.')
+_dict155_es('qatsin', add=' &#11088; <a href="proverbs-6.es.html#v6-7">Proverbios 6:7</a>: la hormiga no tiene jefe.')
+_dict155_en('shoter', add=' &#11088; <a href="proverbs-6.html#v6-7">Proverbs 6:7</a>: the ant has no officer.')
+_dict155_es('shoter', add=' &#11088; <a href="proverbs-6.es.html#v6-7">Proverbios 6:7</a>: la hormiga no tiene oficial.')
+_dict155_en('beliyaal', add=' &#11088; <a href="proverbs-6.html#v6-12">Proverbs 6:12</a>: &lsquo;a worthless man&rsquo;.')
+_dict155_es('beliyaal', add=' &#11088; <a href="proverbs-6.es.html#v6-12">Proverbios 6:12</a>: «un hombre que no vale nada».')
+_dict155_en('tahpukhot', add=' &#11088; <a href="proverbs-6.html#v6-14">Proverbs 6:14</a>: perversities in his heart.')
+_dict155_es('tahpukhot', add=' &#11088; <a href="proverbs-6.es.html#v6-14">Proverbios 6:14</a>: perversidades en su corazón.')
+_dict155_en('toevah', add=' &#11088; <a href="proverbs-6.html#v6-16">Proverbs 6:16</a>: seven are an abomination to Jehovah&rsquo;s soul.')
+_dict155_es('toevah', add=' &#11088; <a href="proverbs-6.es.html#v6-16">Proverbios 6:16</a>: siete son abominación para el alma de Jehová.')
+_dict155_en('nefesh', add=' &#11088; <a href="proverbs-6.html#v6-26">Proverbs 6:26</a>: a man&rsquo;s wife hunts a precious soul.')
+_dict155_es('nefesh', add=' &#11088; <a href="proverbs-6.es.html#v6-26">Proverbios 6:26</a>: la esposa de un hombre caza un alma preciosa.')
+_dict155_en('qinah-jealousy', add=' &#11088; <a href="proverbs-6.html#v6-34">Proverbs 6:34</a>: jealousy is a man&rsquo;s fury.')
+_dict155_es('qinah-jealousy', add=' &#11088; <a href="proverbs-6.es.html#v6-34">Proverbios 6:34</a>: los celos son la furia de un hombre.')
+_dict155_en('kofer-ransom', add=' &#11088; <a href="proverbs-6.html#v6-35">Proverbs 6:35</a>: he will not accept any ransom.')
+_dict155_es('kofer-ransom', add=' &#11088; <a href="proverbs-6.es.html#v6-35">Proverbios 6:35</a>: no aceptará ningún rescate.')
+_dict155_en('shochad', add=' &#11088; <a href="proverbs-6.html#v6-35">Proverbs 6:35</a>: though you multiply the bribe.')
+_dict155_es('shochad', add=' &#11088; <a href="proverbs-6.es.html#v6-35">Proverbios 6:35</a>: aunque multipliques el soborno.')
+
+CHRON_CHAPTERS["prov6"] = dict(era="monarchy",
+    when="A father's warnings in the book's opening collection: get free of a pledge made for another, learn from the ant, beware the worthless man, six things Jehovah hates and seven, keep the commandment as a lamp, and stay away from another man's wife.",
+    clock="Attributed to Solomon, son of David (reigned c. 970–931 BC), like the rest of the book's opening collection; wisdom literature keeps no calendar of its own.")
+
+CHAPTER_ART["prov6"] = [dict(
+    file="merian-ants-plate-18.jpg",
+    title="Spiders, ants and hummingbird on a guava branch", title_es="Arañas, hormigas y colibrí en una rama de guayabo",
+    artist="Maria Sibylla Merian", artist_es="Maria Sibylla Merian",
+    year="1705", year_es="1705",
+    location="Metamorphosis insectorum Surinamensium, plate 18 (British Library copy)", location_es="Metamorphosis insectorum Surinamensium, lámina 18 (ejemplar de la British Library)",
+    alt="A hand-coloured engraving of a guava branch with large black ants, several of them linked in a chain; large spiders in webs and on the branch, one of them on top of a small bird beside a nest of eggs; and a yellow fruit.",
+    alt_es="Un grabado coloreado de una rama de guayabo con grandes hormigas negras, varias enlazadas en cadena; grandes arañas en sus telas y en la rama, una de ellas sobre un pajarillo junto a un nido con huevos; y un fruto amarillo.",
+    note="Merian drew from what she saw in Surinam. Her text for this plate describes ants that make a bridge by holding one to another. The picture illustrates the ant of verse 6, among creatures the chapter does not mention.",
+    note_es="Merian dibujó lo que vio en Surinam. Su texto para esta lámina describe hormigas que hacen un puente agarrándose unas a otras. La imagen ilustra la hormiga del versículo 6, entre criaturas que el capítulo no menciona.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Spiders_-_Metamorphosis_insectorum_surinamensium_(1705),_74_plate_18_-_BL.jpg",
 )]
