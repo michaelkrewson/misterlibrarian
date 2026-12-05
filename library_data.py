@@ -66497,3 +66497,42 @@ CHAPTER_ART["job14"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Pollard_Willow,_1882_(Van_Gogh_Museum).jpg",
 )]
+
+# --- Micah 2, 3, 4, 7 ---
+_MIC_CLOCK = "c. 730–700 BC — Micah prophesied in the days of Jotham, Ahaz and Hezekiah, kings of Judah (Micah 1:1). The chapter itself carries no date."
+for _k, _when, _extra in [
+    ("micah2", "The woe on those who plan land-grabbing at night and carry it out at daybreak, the taunt-song of the ruined, the people who want their prophets silent, and the promise of a gathered flock with one who breaks through ahead of it.", ""),
+    ("micah3", "Against the heads who tear the skin from the people, the prophets who cry peace for a meal, and the judges, priests and seers who work for pay; ending with Zion plowed as a field.", " Jeremiah 26:18 places these words in the reign of Hezekiah."),
+    ("micah4", "The mountain of Jehovah’s house lifted up and the nations streaming to it, swords beaten into plowshares, the lame gathered, and Zion in labor on the way to Babylon, then threshing.", " Whether the lines about Babylon come from Micah or were added later is disputed."),
+    ("micah7", "A lament that no upright person is left, a voice that waits in darkness for God, a prayer for the flock, and the closing question of who is a God like Jehovah.", " Many readers date the closing verses later; the text does not say."),
+]:
+    CHRON_CHAPTERS[_k] = dict(era="monarchy", when=_when, clock=_MIC_CLOCK + _extra)
+
+CHAPTER_ART["micah4"] = [dict(
+    file="tissot-flight-of-prisoners.jpg",
+    title="The Flight of the Prisoners", title_es="La huida de los prisioneros",
+    artist="James Tissot or follower", artist_es="James Tissot o un seguidor",
+    year="c. 1896–1902", location="Jewish Museum, New York", location_es="Museo Judío, Nueva York",
+    alt="A long column of people carrying bundles winds down a hillside from a burning walled city, watched by armed soldiers in the foreground.",
+    alt_es="Una larga columna de gente con bultos baja por una ladera desde una ciudad amurallada en llamas, vigilada por soldados armados en primer plano.",
+    note="A painting of the captivity that followed the fall of Jerusalem, the road to Babylon that verse 10 speaks of beforehand.",
+    note_es="Una pintura del cautiverio que siguió a la caída de Jerusalén, el camino a Babilonia del que habla de antemano el versículo 10.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Tissot_The_Flight_of_the_Prisoners.jpg",
+)]
+
+CHAPTER_ART["micah7"] = [dict(
+    file="tissot-micah.jpg",
+    title="Micah", title_es="Miqueas",
+    artist="James Tissot", artist_es="James Tissot",
+    year="c. 1896–1902", year_es="c. 1896–1902", location="Reproduction in black and white", location_es="Reproducción en blanco y negro",
+    alt="A black-and-white painting of a white-haired man in a white cloak standing before stone steps and an arch, both hands raised to his cheeks.",
+    alt_es="Una pintura en blanco y negro de un hombre de cabello blanco y manto blanco, de pie ante unas gradas de piedra y un arco, con las dos manos en las mejillas.",
+    note="Tissot’s portrait of the prophet whose last question, in verse 18, plays on his own name.",
+    note_es="El retrato que hace Tissot del profeta cuya última pregunta, en el versículo 18, juega con su propio nombre.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Tissot_Micah.jpg",
+    max_width=300,
+)]
+ART_SKIPPED["micah2"] = "No public-domain picture of the land-grabbers or the gathered flock was found; the book's prophet pictures are used on other chapters."
+ART_SKIPPED["micah3"] = "No public-domain picture of the rulers, prophets and priests this chapter addresses was found; none was added just to fill the space."
