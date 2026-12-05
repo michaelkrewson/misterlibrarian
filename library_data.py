@@ -66152,3 +66152,55 @@ CHAPTER_ART["sos8"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Red_vineyards.jpg",
 )]
+
+
+# ======================================================================== Ecclesiastes 9 (both languages)
+DICTIONARY.append(('holelot', 'holelot (madness)', 'הוֹלֵלוֹת', 'holelot',
+    'MADNESS, wild folly. <span data-heb="הוללות">The noun stands in four verses of the Hebrew Bible</span>, all in Ecclesiastes: 2:12, 7:25, 10:13 and <a href="ecclesiastes-9.html#v9-3">Ecclesiastes 9:3</a> (now on these pages), where it is in the heart of the sons of man while they live.',
+    ('Ecclesiastes', 9, 3)))
+DICTIONARY_ES['holelot'] = ('holelot (locura)',
+    'LOCURA, desvarío. <span data-heb="הוללות">El sustantivo está en cuatro versículos de la Biblia hebrea</span>, todos de Eclesiastés: 2:12, 7:25, 10:13 y <a href="ecclesiastes-9.es.html#v9-3">Eclesiastés 9:3</a> (ya en estas páginas), donde está en el corazón de los hijos del hombre mientras viven.')
+DICTIONARY.append(('bittachon', 'bittachon (trust)', 'בִּטָּחוֹן', 'bittachon',
+    'TRUST, something to lean on. <span data-heb="בטחון">The noun stands in three verses of the Hebrew Bible</span>: 2 Kings 18:19 and Isaiah 36:4, where an Assyrian envoy mocks Hezekiah&rsquo;s, and <a href="ecclesiastes-9.html#v9-4">Ecclesiastes 9:4</a> (now on these pages), where whoever is joined to the living has it.',
+    ('Ecclesiastes', 9, 4)))
+DICTIONARY_ES['bittachon'] = ('bittachon (confianza)',
+    'CONFIANZA, algo en que apoyarse. <span data-heb="בטחון">El sustantivo está en tres versículos de la Biblia hebrea</span>: 2 Reyes 18:19 e Isaías 36:4, donde un enviado asirio se burla de la de Ezequías, y <a href="ecclesiastes-9.es.html#v9-4">Eclesiastés 9:4</a> (ya en estas páginas), donde la tiene quien está unido a los vivos.')
+DICTIONARY.append(('misken', 'misken (poor)', 'מִסְכֵּן', 'misken',
+    'POOR, needy. <span data-heb="מסכן">The word stands in four verses of the Hebrew Bible</span>: Isaiah 40:20, Ecclesiastes 4:13, and <a href="ecclesiastes-9.html#v9-15">Ecclesiastes 9:15</a> (now on these pages) and 9:16, the poor wise man who delivered a city and was not remembered.',
+    ('Ecclesiastes', 9, 15)))
+DICTIONARY_ES['misken'] = ('misken (pobre)',
+    'POBRE, necesitado. <span data-heb="מסכן">La palabra está en cuatro versículos de la Biblia hebrea</span>: Isaías 40:20, Eclesiastés 4:13, y <a href="ecclesiastes-9.es.html#v9-15">Eclesiastés 9:15</a> (ya en estas páginas) y 9:16, el pobre sabio que libró una ciudad y no fue recordado.')
+_dict155_en('miqreh', add=' &#11088; <a href="ecclesiastes-9.html#v9-2">Ecclesiastes 9:2</a> (now on these pages): &lsquo;one fate&rsquo; for the righteous and the wicked, taken up from 3:19.')
+_dict155_es('miqreh', add=' &#11088; <a href="ecclesiastes-9.es.html#v9-2">Eclesiastés 9:2</a> (ya en estas páginas): «una misma suerte» para el justo y el malvado, retomada de 3:19.')
+_dict155_en('chelek', add=' &#11088; <a href="ecclesiastes-9.html#v9-9">Ecclesiastes 9:9</a> (now on these pages): the portion that is a person&rsquo;s in life; in verse 6 the dead have none.')
+_dict155_es('chelek', add=' &#11088; <a href="ecclesiastes-9.es.html#v9-9">Eclesiastés 9:9</a> (ya en estas páginas): la porción que le toca al hombre en la vida; en el versículo 6 los muertos no tienen.')
+_dict155_en('sheol', add=' &#11088; <a href="ecclesiastes-9.html#v9-10">Ecclesiastes 9:10</a> (now on these pages): the place with no work, reckoning, knowledge or wisdom.')
+_dict155_es('sheol', add=' &#11088; <a href="ecclesiastes-9.es.html#v9-10">Eclesiastés 9:10</a> (ya en estas páginas): el lugar sin obra, cálculo, conocimiento ni sabiduría.')
+_dict155_en('hevel', add=' &#11088; <a href="ecclesiastes-9.html#v9-9">Ecclesiastes 9:9</a> (now on these pages): &lsquo;your life of vapor &hellip; your days of vapor&rsquo;.')
+_dict155_es('hevel', add=' &#11088; <a href="ecclesiastes-9.es.html#v9-9">Eclesiastés 9:9</a> (ya en estas páginas): «tu vida de vapor &hellip; tus días de vapor».')
+_dict155_en('kelev', add=' &#11088; <a href="ecclesiastes-9.html#v9-4">Ecclesiastes 9:4</a> (now on these pages): &lsquo;a living dog is better off than a dead lion&rsquo;.')
+_dict155_es('kelev', add=' &#11088; <a href="ecclesiastes-9.es.html#v9-4">Eclesiastés 9:4</a> (ya en estas páginas): «más le va a un perro vivo que a un león muerto».')
+_dict155_en('amal', add=' &#11088; <a href="ecclesiastes-9.html#v9-9">Ecclesiastes 9:9</a> (now on these pages): the toil at which one is toiling under the sun.')
+_dict155_es('amal', add=' &#11088; <a href="ecclesiastes-9.es.html#v9-9">Eclesiastés 9:9</a> (ya en estas páginas): el afán con que uno se afana bajo el sol.')
+_dict155_en('paga', add=' &#11088; <a href="ecclesiastes-9.html#v9-11">Ecclesiastes 9:11</a> (now on these pages): the noun <em>pega</em>, what meets a person: &lsquo;time and chance&rsquo;.')
+_dict155_es('paga', add=' &#11088; <a href="ecclesiastes-9.es.html#v9-11">Eclesiastés 9:11</a> (ya en estas páginas): el sustantivo <em>pega</em>, lo que sale al encuentro: «el tiempo y la ocasión».')
+_dict155_en('pach', add=' &#11088; <a href="ecclesiastes-9.html#v9-12">Ecclesiastes 9:12</a> (now on these pages): birds caught in a snare, beside fish in an evil net.')
+_dict155_es('pach', add=' &#11088; <a href="ecclesiastes-9.es.html#v9-12">Eclesiastés 9:12</a> (ya en estas páginas): pájaros en el lazo, junto a peces en una red mala.')
+
+CHRON_CHAPTERS["qoh9"] = dict(era="monarchy",
+    when="No narrative and no date: reflections on one fate for all, a call to eat and drink while one can, and an unnamed little city besieged by an unnamed great king.",
+    clock="&#9888; Filed with the other chapters of Ecclesiastes under the monarchy because the book presents its speaker as a son of David, king in Jerusalem (1:1). The chapter names no king and gives no year, and the century the book was written is a separate question.")
+
+CHAPTER_ART["qoh9"] = [dict(
+    file="millet-gleaners.jpg",
+    title="The Gleaners",
+    title_es="Las espigadoras",
+    artist="Jean-François Millet", artist_es="Jean-François Millet",
+    year="1857", year_es="1857", location="Musée d’Orsay, Paris", location_es="Museo de Orsay, París",
+    alt="Three women stooping to gather leftover stalks in a harvested field, with haystacks and harvesters far behind them.",
+    alt_es="Tres mujeres inclinadas recogiendo espigas sueltas en un campo segado, con almiares y segadores muy atrás.",
+    note="Millet painted it in 1857. It is not a picture of Ecclesiastes; it shows work done with the whole body, close to verse 10&rsquo;s &lsquo;whatever your hand finds to do&rsquo;.",
+    note_es="Millet la pintó en 1857. No es una imagen de Eclesiastés; muestra un trabajo hecho con todo el cuerpo, cercano al «todo lo que tu mano halle para hacer» del versículo 10.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_(II)_-_The_Gleaners_-_WGA15691.jpg",
+)]
