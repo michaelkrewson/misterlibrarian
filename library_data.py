@@ -66204,3 +66204,51 @@ CHAPTER_ART["qoh9"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_(II)_-_The_Gleaners_-_WGA15691.jpg",
 )]
+
+
+# ======================================================================== Ecclesiastes 7 (both languages)
+DICTIONARY.append(('kaas', 'kaas (vexation)', 'כַּעַס', 'kaas',
+    'VEXATION, the grief or anger that eats at a person. <a href="ecclesiastes-7.html#v7-3">Ecclesiastes 7:3</a> (now on these pages) prefers it to laughter, and 7:9 says it rests in the bosom of fools.',
+    ('Ecclesiastes', 7, 3)))
+DICTIONARY_ES['kaas'] = ('kaas (disgusto)',
+    'DISGUSTO, el pesar o el enojo que roe por dentro. <a href="ecclesiastes-7.es.html#v7-3">Eclesiastés 7:3</a> (ya en estas páginas) lo prefiere a la risa, y 7:9 dice que reposa en el seno de los necios.')
+DICTIONARY.append(('chishshavon', 'chishshavon (a contrivance)', 'חִשָּׁבוֹן', 'chishshavon',
+    'A CONTRIVANCE, a thing thought out, from the root of reckoning. <span data-heb="חשבנות">The plural stands in two verses of the Hebrew Bible</span>: 2 Chronicles 26:15, King Uzziah&rsquo;s engines of war, and <a href="ecclesiastes-7.html#v7-29">Ecclesiastes 7:29</a> (now on these pages), the many things people have sought out though God made them upright.',
+    ('Ecclesiastes', 7, 29)))
+DICTIONARY_ES['chishshavon'] = ('chishshavon (una invención)',
+    'UNA INVENCIÓN, algo ideado, de la raíz de calcular. <span data-heb="חשבנות">El plural está en dos versículos de la Biblia hebrea</span>: 2 Crónicas 26:15, las máquinas de guerra del rey Uzías, y <a href="ecclesiastes-7.es.html#v7-29">Eclesiastés 7:29</a> (ya en estas páginas), las muchas cosas que la gente ha buscado aunque Dios la hizo recta.')
+_dict155_en('shem', add=' &#11088; <a href="ecclesiastes-7.html#v7-1">Ecclesiastes 7:1</a> (now on these pages): &lsquo;a name is better than good oil&rsquo;.')
+_dict155_es('shem', add=' &#11088; <a href="ecclesiastes-7.es.html#v7-1">Eclesiastés 7:1</a> (ya en estas páginas): «mejor es un nombre que el buen aceite».')
+_dict155_en('evel', add=' &#11088; <a href="ecclesiastes-7.html#v7-2">Ecclesiastes 7:2</a> (now on these pages): the house of mourning, preferred to the house of feasting.')
+_dict155_es('evel', add=' &#11088; <a href="ecclesiastes-7.es.html#v7-2">Eclesiastés 7:2</a> (ya en estas páginas): la casa del duelo, preferida a la del banquete.')
+_dict155_en('ashaq', add=' &#11088; <a href="ecclesiastes-7.html#v7-7">Ecclesiastes 7:7</a> (now on these pages): the noun <em>osheq</em>, which makes a wise man act mad.')
+_dict155_es('ashaq', add=' &#11088; <a href="ecclesiastes-7.es.html#v7-7">Eclesiastés 7:7</a> (ya en estas páginas): el sustantivo <em>osheq</em>, que hace enloquecer al sabio.')
+_dict155_en('tsel', add=' &#11088; <a href="ecclesiastes-7.html#v7-12">Ecclesiastes 7:12</a> (now on these pages): wisdom and silver as two shades.')
+_dict155_es('tsel', add=' &#11088; <a href="ecclesiastes-7.es.html#v7-12">Eclesiastés 7:12</a> (ya en estas páginas): la sabiduría y la plata como dos sombras.')
+_dict155_en('holelot', add=' &#11088; <a href="ecclesiastes-7.html#v7-7">Ecclesiastes 7:7</a> (now on these pages): the verb of the same root, <em>yeholel</em>, makes mad.')
+_dict155_es('holelot', add=' &#11088; <a href="ecclesiastes-7.es.html#v7-7">Eclesiastés 7:7</a> (ya en estas páginas): el verbo de la misma raíz, <em>yeholel</em>, hace enloquecer.')
+_dict155_en('yashar', add=' &#11088; <a href="ecclesiastes-7.html#v7-29">Ecclesiastes 7:29</a> (now on these pages): &lsquo;God made humankind upright&rsquo;.')
+_dict155_es('yashar', add=' &#11088; <a href="ecclesiastes-7.es.html#v7-29">Eclesiastés 7:29</a> (ya en estas páginas): «Dios hizo recta a la humanidad».')
+_dict155_en('chata', add=' &#11088; <a href="ecclesiastes-7.html#v7-20">Ecclesiastes 7:20</a> (now on these pages): no righteous man does good and does not sin.')
+_dict155_es('chata', add=' &#11088; <a href="ecclesiastes-7.es.html#v7-20">Eclesiastés 7:20</a> (ya en estas páginas): no hay justo que haga el bien y no peque.')
+_dict155_en('hevel', add=' &#11088; <a href="ecclesiastes-7.html#v7-6">Ecclesiastes 7:6</a> (now on these pages): the laughter of the fool, &lsquo;this too is vapor&rsquo;.')
+_dict155_es('hevel', add=' &#11088; <a href="ecclesiastes-7.es.html#v7-6">Eclesiastés 7:6</a> (ya en estas páginas): la risa del necio, «también esto es vapor».')
+_dict155_en('tzaddiq', add=' &#11088; <a href="ecclesiastes-7.html#v7-16">Ecclesiastes 7:16</a> (now on these pages): &lsquo;do not be very righteous&rsquo;.')
+
+CHRON_CHAPTERS["qoh7"] = dict(era="monarchy",
+    when="No narrative and no date: a run of sayings on mourning and mirth, wisdom and money, righteousness in moderation, and a search for the sum of things.",
+    clock="&#9888; Filed with the other chapters of Ecclesiastes under the monarchy because the book presents its speaker as a son of David, king in Jerusalem (1:1). The chapter names no king and gives no year, and the century the book was written is a separate question.")
+
+CHAPTER_ART["qoh7"] = [dict(
+    file="harnett-memento-mori.jpg",
+    title="Memento Mori, “To This Favour”",
+    title_es="Memento mori, «To This Favour»",
+    artist="William Michael Harnett", artist_es="William Michael Harnett",
+    year="1879", year_es="1879", location="Cleveland Museum of Art, 1965.235", location_es="Museo de Arte de Cleveland, 1965.235",
+    alt="A still life: a skull resting on a thick volume of Shakespeare, an unlit candle, an hourglass and open books on a draped table.",
+    alt_es="Una naturaleza muerta: una calavera sobre un grueso volumen de Shakespeare, una vela apagada, un reloj de arena y libros abiertos sobre una mesa cubierta.",
+    note="Harnett painted it in 1879, with lines from Hamlet written on a card that hangs from one of the books. It is not a picture of Ecclesiastes; it is a reminder of death, the subject of the chapter&rsquo;s first verses.",
+    note_es="Harnett la pintó en 1879, con unas líneas de Hamlet escritas en una tarjeta que cuelga de uno de los libros. No es una imagen de Eclesiastés; es un recordatorio de la muerte, el tema de los primeros versículos del capítulo.",
+    license="CC0",
+    source_url="https://commons.wikimedia.org/wiki/File:Clevelandart_1965.235.jpg",
+)]
