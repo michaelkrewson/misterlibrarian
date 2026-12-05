@@ -66536,3 +66536,24 @@ CHAPTER_ART["micah7"] = [dict(
 )]
 ART_SKIPPED["micah2"] = "No public-domain picture of the land-grabbers or the gathered flock was found; the book's prophet pictures are used on other chapters."
 ART_SKIPPED["micah3"] = "No public-domain picture of the rulers, prophets and priests this chapter addresses was found; none was added just to fill the space."
+
+def _mil(c, v, t, es=False):
+    return '<a href="micah-%d.%shtml#v%d-%d">%s</a>' % (c, "es." if es else "", c, v, t)
+_jon('olel', False, 'Micah 7:1, <em>like', _mil(7, 1, 'Micah 7:1') + ', <em>like')
+_jon('olel', False, 'no cluster to eat</em> (none yet on these pages)', 'no cluster to eat</em> (of these, Micah’s is now on these pages)')
+_jon('olel', True, 'Miqueas 7:1, <em>como', _mil(7, 1, 'Miqueas 7:1', True) + ', <em>como')
+_jon('olel', True, 'sin racimo que comer</em> (ninguno todavía en estas páginas)', 'sin racimo que comer</em> (de estos, el de Miqueas ya está en estas páginas)')
+_jon('chasam', False, 'Micah 4:13\'s <em>arise', _mil(4, 13, 'Micah 4:13') + '\'s <em>arise')
+_jon('chasam', False, '(neither yet on these pages)', '(Micah’s now on these pages, Hosea’s not yet)')
+_jon('chasam', True, 'de Miqueas 4:13, la', 'de ' + _mil(4, 13, 'Miqueas 4:13', True) + ', la')
+_jon('chasam', True, '(ninguno todavía en estas páginas)—', '(el de Miqueas ya está en estas páginas; el de Oseas todavía no)—')
+_jon('adon', False, 'Micah 4:13 and Psalm 97:5 (none yet on these pages)', _mil(4, 13, 'Micah 4:13') + ' (now on these pages) and Psalm 97:5')
+_jon('adon', True, 'Miqueas 4:13 y el Salmo 97:5 (ninguno todavía en estas páginas)', _mil(4, 13, 'Miqueas 4:13', True) + ' (ya en estas páginas) y el Salmo 97:5')
+_jon('qatsin', False, '(Micah 3:1, 9)', '(' + _mil(3, 1, 'Micah 3:1') + ', ' + _mil(3, 9, '9') + ')')
+_jon('qatsin', False, '(none of these yet on these pages)', '(of these, Micah’s are now on these pages)')
+_jon('qatsin', True, '(Miqueas 3:1, 9)', '(' + _mil(3, 1, 'Miqueas 3:1', True) + ', ' + _mil(3, 9, '9', True) + ')')
+_jon('qatsin', True, '(ninguno de estos todavía en estas páginas)', '(de estos, los de Miqueas ya están en estas páginas)')
+_jon('naha', False, '(Micah 2:4, not yet on these pages)', '(' + _mil(2, 4, 'Micah 2:4') + ', now on these pages)')
+_jon('naha', True, '(Miqueas 2:4, todavía no en estas páginas)', '(' + _mil(2, 4, 'Miqueas 2:4', True) + ', ya en estas páginas)')
+_jon('tsolea', False, 'Micah 4:6 and 4:7 (not yet on these pages)', _mil(4, 6, 'Micah 4:6') + ' and ' + _mil(4, 7, '4:7') + ' (now on these pages)')
+_jon('tsolea', True, 'Miqueas 4:6 y 4:7 (todavía no en estas páginas)', _mil(4, 6, 'Miqueas 4:6', True) + ' y ' + _mil(4, 7, '4:7', True) + ' (ya en estas páginas)')
