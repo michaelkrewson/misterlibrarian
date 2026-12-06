@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 23:02 UTC",
+ "generated": "2026-12-06 06:55 UTC",
  "assets": [
   {
    "name": "Gold",
@@ -316,9 +316,9 @@
    "country": "🌐",
    "emoji": "🥈",
    "domain": null,
-   "market_cap": 2570299399074.105,
-   "price": 45.68299865722656,
-   "change_pct": 2.88,
+   "market_cap": 2595055611318.914,
+   "price": 46.12300109863281,
+   "change_pct": 3.87,
    "spark": [
     53.711,
     54.108,
@@ -349,7 +349,7 @@
     42.798,
     44.237,
     45.926,
-    45.683
+    46.123
    ],
    "rank": 8
   },
@@ -362,7 +362,7 @@
    "domain": "tsmc.com",
    "market_cap": 1858883804772.9714,
    "price": 358.4100036621094,
-   "change_pct": -4.93,
+   "change_pct": -4.91,
    "spark": [
     418.51,
     424.37,
@@ -626,7 +626,7 @@
    "domain": "walmart.com",
    "market_cap": 1003745261186.1566,
    "price": 126.76000213623047,
-   "change_pct": 0.68,
+   "change_pct": 0.71,
    "spark": [
     119.89,
     120.29,
@@ -668,9 +668,9 @@
    "country": "🌐",
    "emoji": "₿",
    "domain": null,
-   "market_cap": 860573424252.4169,
-   "price": 42768.578125,
-   "change_pct": -5.83,
+   "market_cap": 877915207182.9346,
+   "price": 43630.12109375,
+   "change_pct": 1.4,
    "spark": [
     75746.9297,
     75747.5781,
@@ -701,7 +701,7 @@
     58867.9922,
     52760.8906,
     45358.2891,
-    42768.5781
+    43630.1211
    ],
    "rank": 16
   },
@@ -799,7 +799,7 @@
  "constants": {
   "gold_tonnes": 216265,
   "silver_tonnes": 1750000,
-  "btc_circulating": 20121628.12,
-  "btc_block_height": 978936
+  "btc_circulating": 20121768.75,
+  "btc_block_height": 978981
  }
 }

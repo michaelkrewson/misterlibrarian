@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 23:03 UTC",
+ "generated": "2026-12-06 06:56 UTC",
  "fx": {
   "base": "USD",
   "date": "2026-12-04",
@@ -78,7 +78,7 @@
     "usd_m3": 19152.841336909372,
     "broad_usd": 19152.841336909372,
     "broad_yoy_pct": 4.033554045253807,
-    "volatility_pct": 5.562128944372572,
+    "volatility_pct": 5.527502621539942,
     "turnover_usd": 2774400000000.0,
     "source": "European Central Bank BSI dataset (billions of euro → USD at today's rate)"
    },
@@ -101,7 +101,7 @@
     "usd_m3": 2890.8150536127273,
     "broad_usd": 2890.8150536127273,
     "broad_yoy_pct": 4.815261660556325,
-    "volatility_pct": 4.331147497171592,
+    "volatility_pct": 4.322015061299119,
     "turnover_usd": 556800000000.0
    },
    {
@@ -123,7 +123,7 @@
     "usd_m3": 1462.622086895421,
     "broad_usd": 1462.622086895421,
     "broad_yoy_pct": 3.878994856507889,
-    "volatility_pct": 6.975707130284488,
+    "volatility_pct": 6.958639121678548,
     "turnover_usd": 614400000000.0
    },
    {
@@ -145,7 +145,7 @@
     "usd_m3": 2501.291641272903,
     "broad_usd": 2501.291641272903,
     "broad_yoy_pct": 8.686939895841505,
-    "volatility_pct": 16.320669319699157,
+    "volatility_pct": 16.351993526643525,
     "turnover_usd": 86400000000.00002
    },
    {
@@ -167,7 +167,7 @@
     "usd_m3": 4292.435288176414,
     "broad_usd": 4292.435288176414,
     "broad_yoy_pct": 3.9626252286292685,
-    "volatility_pct": 6.027856380129061,
+    "volatility_pct": 6.02653248716241,
     "turnover_usd": 979199999999.9999
    },
    {
@@ -189,7 +189,7 @@
     "usd_m3": 366.9475651667102,
     "broad_usd": 366.9475651667102,
     "broad_yoy_pct": 7.158175338761019,
-    "volatility_pct": 8.32668904771326,
+    "volatility_pct": 8.3197445558574,
     "turnover_usd": 124800000000.00002
    },
    {
@@ -211,7 +211,7 @@
     "usd_m3": null,
     "broad_usd": 53295.05591700896,
     "broad_yoy_pct": null,
-    "volatility_pct": 2.0924525140008696,
+    "volatility_pct": 2.0962944139684625,
     "turnover_usd": 816000000000.0
    },
    {
@@ -233,7 +233,7 @@
     "usd_m3": 3618.461066896107,
     "broad_usd": 3618.461066896107,
     "broad_yoy_pct": null,
-    "volatility_pct": 5.3934090375956805,
+    "volatility_pct": 5.403643522904845,
     "turnover_usd": 182400000000.0
    },
    {
@@ -255,7 +255,7 @@
     "usd_m3": 10140.695436199938,
     "broad_usd": 10140.695436199938,
     "broad_yoy_pct": 0.9072675878671221,
-    "volatility_pct": 7.588234685183311,
+    "volatility_pct": 7.554830821445213,
     "turnover_usd": 1612800000000.0
    },
    {
@@ -277,30 +277,8 @@
     "usd_m3": 2307.7175697865355,
     "broad_usd": 2307.7175697865355,
     "broad_yoy_pct": 5.681886542741976,
-    "volatility_pct": 8.090762172784453,
+    "volatility_pct": 8.086030424457721,
     "turnover_usd": 585600000000.0
-   },
-   {
-    "area": "Denmark",
-    "flag": "🇩🇰",
-    "currency": "DKK",
-    "source": "Danmarks Nationalbank — table DNMNOGL \"Key figures for the MFI sector\" on the api.statbank.dk PxWebAPI instance it shares with Statistics Denmark (a different dialect from Norway's SSB PxWebAPI: metadata lives at a \"tableinfo\" endpoint and the data query is a plain GET with variable-name params, not a POST json-stat2 body — the earlier note's blocker was the wrong request shape, not a missing endpoint). SEKTORNAT pinned to \"all sectors domestic and foreign\" (the headline total, not a sector breakdown). No M0 published in this table. DKK million.",
-    "m0": null,
-    "m0_date": null,
-    "usd_m0": null,
-    "m1": 1715.1253000000002,
-    "m1_date": "2026M10",
-    "usd_m1": 247.88988133951932,
-    "m2": 1967.8491999999999,
-    "m2_date": "2026M10",
-    "usd_m2": 284.416482388819,
-    "m3": 2172.1839,
-    "m3_date": "2026M10",
-    "usd_m3": 313.9493127520271,
-    "broad_usd": 313.9493127520271,
-    "broad_yoy_pct": 6.858894396291215,
-    "volatility_pct": 5.561194668292271,
-    "turnover_usd": 67199999999.99999
    },
    {
     "area": "Sweden",
@@ -321,7 +299,7 @@
     "usd_m3": 497.7193420938795,
     "broad_usd": 497.7193420938795,
     "broad_yoy_pct": null,
-    "volatility_pct": 9.309595017742431,
+    "volatility_pct": 9.295119074366303,
     "turnover_usd": null
    },
    {
@@ -343,7 +321,7 @@
     "usd_m3": 708.0520672631903,
     "broad_usd": 708.0520672631903,
     "broad_yoy_pct": null,
-    "volatility_pct": 3.4213433485574445,
+    "volatility_pct": 3.41431218383001,
     "turnover_usd": null
    },
    {
@@ -365,7 +343,7 @@
     "usd_m3": 246.16912751677853,
     "broad_usd": 246.16912751677853,
     "broad_yoy_pct": null,
-    "volatility_pct": 8.348623185644072,
+    "volatility_pct": 8.338729926920847,
     "turnover_usd": null
    },
    {
@@ -464,9 +442,9 @@
     "broad_usd": null
    }
   ],
-  "total_broad_usd_b": 125327.57281155097,
-  "n_resolved": 15,
-  "n_total": 20
+  "total_broad_usd_b": 125013.62349879894,
+  "n_resolved": 14,
+  "n_total": 19
  },
  "reserves_fx": {
   "rows": [
@@ -624,7 +602,7 @@
   "total_usd": 3260694139116.241,
   "world_official_tonnes_estimate": 36600,
   "price_usd_oz": 3783.300048828125,
-  "price_as_of": "2026-12-05 23:02 UTC",
+  "price_as_of": "2026-12-06 06:55 UTC",
   "world_market_value_usd": 26305592494347.52,
   "source_note": "World Gold Council, compiled from IMF International Financial Statistics reporting; most recent WGC compilation as of early 2026 (Q4 2025 / Q1 2026 reporting round, per-country update cadence varies — several countries report only quarterly or annually). Tonnages are official-sector holdings only — they exclude private and unofficial holdings entirely."
  },
@@ -2003,17 +1981,17 @@
   "world_debt_usd_b": 120669.37616820235
  },
  "bitcoin": {
-  "price_usd": 42768.578125,
-  "market_cap_usd": 860573424252.4169,
+  "price_usd": 43630.12109375,
+  "market_cap_usd": 877915207182.9346,
   "btc_rank": 16,
   "volatility_pct": null,
   "turnover_usd": null,
-  "broad_yoy_pct": 0.8168449343153847,
+  "broad_yoy_pct": 0.8168392254284306,
   "lineup": [
    {
-    "label": "Broad money — 15 economies with live data",
-    "usd": 125327572811550.97,
-    "note": "The 15 economies on the Money Supply page with a real, current figure today — a genuine floor under the true global figure, not the whole world's money supply."
+    "label": "Broad money — 14 economies with live data",
+    "usd": 125013623498798.94,
+    "note": "The 14 economies on the Money Supply page with a real, current figure today — a genuine floor under the true global figure, not the whole world's money supply."
    },
    {
     "label": "Gold — all above-ground supply",
@@ -2022,7 +2000,7 @@
    },
    {
     "label": "Bitcoin — total market cap",
-    "usd": 860573424252.4169,
+    "usd": 877915207182.9346,
     "note": "21 million coins, fixed by consensus rule — the fixed point this whole lineup is measured against."
    }
   ]
