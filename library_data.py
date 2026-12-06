@@ -66738,8 +66738,8 @@ _dict155_en('ganav', add=' &#11088; <a href="proverbs-9.html#v9-17">Proverbs 9:1
 _dict155_es('ganav', add=' &#11088; <a href="proverbs-9.es.html#v9-17">Proverbios 9:17</a>: las aguas robadas son dulces.')
 _dict155_en('rephaim-shades', add=' &#11088; <a href="proverbs-9.html#v9-18">Proverbs 9:18</a>: he does not know that the shades are there.')
 _dict155_es('rephaim-shades', add=' &#11088; <a href="proverbs-9.es.html#v9-18">Proverbios 9:18</a>: no sabe que las sombras están allí.')
-_dict155_en('sheol', add=' &#11088; <a href="proverbs-9.html#v9-18">Proverbs 9:18</a>: her guests are in the depths of Sheol.')
-_dict155_es('sheol', add=' &#11088; <a href="proverbs-9.es.html#v9-18">Proverbios 9:18</a>: sus invitados están en lo hondo del Seol.')
+_dict155_en('sheol', add=' &#11088; <a href="proverbs-9.html#v9-18">Proverbs 9:18</a>: those she has called are in the depths of Sheol.')
+_dict155_es('sheol', add=' &#11088; <a href="proverbs-9.es.html#v9-18">Proverbios 9:18</a>: sus llamados están en lo hondo del Seol.')
 
 CHRON_CHAPTERS["prov9"] = dict(era="monarchy",
     when="The close of the book's opening addresses: two invitations, from Wisdom's house and from the door of a foolish woman.",
@@ -66751,8 +66751,8 @@ CHAPTER_ART["prov9"] = [dict(
     artist="Unknown Novgorod painter", artist_es="Pintor novgorodense desconocido",
     year="16th century", year_es="siglo XVI",
     location="State Tretyakov Gallery, Moscow", location_es="Galería Estatal Tretiakov, Moscú",
-    alt="A gold-ground icon: a domed building above; below, a winged figure in white enthroned in a red and dark circle, a laid table with cups, young men holding cups, animals being slaughtered, and a mother and child in a second circle.",
-    alt_es="Un icono de fondo dorado: arriba un edificio con cúpulas; abajo, una figura alada de blanco entronizada en un círculo rojo y oscuro, una mesa con copas, jóvenes con copas, animales que son degollados y una madre con su niño en otro círculo.",
+    alt="A gold-ground icon: a domed building above; below, a figure in white enthroned in a red and dark circle, a laid table with cups, young men holding cups, animals being slaughtered, and a mother and child in a second circle.",
+    alt_es="Un icono de fondo dorado: arriba un edificio con cúpulas; abajo, una figura de blanco entronizada en un círculo rojo y oscuro, una mesa con copas, jóvenes con copas, animales que son degollados y una madre con su niño en otro círculo.",
     note="The icon takes its title from verse 1 and shows the slaughter, the table and the wine of verses 2&ndash;5. This type of icon reads Wisdom as Christ.",
     note_es="El icono toma su título del versículo 1 y muestra el degüello, la mesa y el vino de los versículos 2&ndash;5. Este tipo de icono lee la Sabiduría como Cristo.",
     license="Public domain",
