@@ -66888,3 +66888,66 @@ CHAPTER_ART["prov12"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
 )]
+
+
+# ======================================================================== Proverbs 13 (both languages)
+_dict155_en('tsir', old='<em>a faithful envoy is healing</em> (Proverbs 13:17)', new='<em>a faithful envoy is healing</em> (<a href="proverbs-13.html#v13-17">Proverbs 13:17</a>)')
+_dict155_es('tsir', old='<em>el emisario fiel es medicina</em> (Proverbios 13:17)', new='<em>el emisario fiel es curación</em> (<a href="proverbs-13.es.html#v13-17">Proverbios 13:17</a>)')
+_dict155_en('musar', add=' &#11088; <a href="proverbs-13.html#v13-1">Proverbs 13:1</a>: a wise son hears a father&rsquo;s discipline; verse 24 closes the circle with a father who seeks his son out with it.')
+_dict155_es('musar', add=' &#11088; <a href="proverbs-13.es.html#v13-1">Proverbios 13:1</a>: el hijo sabio oye la disciplina del padre; el versículo 24 cierra el círculo con un padre que busca a su hijo con ella.')
+_dict155_en('bagad', add=' &#11088; <a href="proverbs-13.html#v13-2">Proverbs 13:2</a>: the soul of the treacherous eats violence.')
+_dict155_es('bagad', add=' &#11088; <a href="proverbs-13.es.html#v13-2">Proverbios 13:2</a>: el alma de los traidores come violencia.')
+_dict155_en('charuts', add=' &#11088; <a href="proverbs-13.html#v13-4">Proverbs 13:4</a>: the soul of the diligent will be made fat.')
+_dict155_es('charuts', add=' &#11088; <a href="proverbs-13.es.html#v13-4">Proverbios 13:4</a>: el alma de los diligentes será engordada.')
+_dict155_en('sheqer', add=' &#11088; <a href="proverbs-13.html#v13-5">Proverbs 13:5</a>: a righteous man hates a lying word.')
+_dict155_es('sheqer', add=' &#11088; <a href="proverbs-13.es.html#v13-5">Proverbios 13:5</a>: el justo aborrece la palabra mentirosa.')
+_dict155_en('kofer-ransom', add=' &#11088; <a href="proverbs-13.html#v13-8">Proverbs 13:8</a>: the ransom of a man&rsquo;s soul is his riches.')
+_dict155_es('kofer-ransom', add=' &#11088; <a href="proverbs-13.es.html#v13-8">Proverbios 13:8</a>: el rescate del alma del hombre es su riqueza.')
+_dict155_en('zadon', add=' &#11088; <a href="proverbs-13.html#v13-10">Proverbs 13:10</a>: only by insolence does one cause strife.')
+_dict155_es('zadon', add=' &#11088; <a href="proverbs-13.es.html#v13-10">Proverbios 13:10</a>: solo por la insolencia se provoca riña.')
+_dict155_en('hevel', add=' &#11088; <a href="proverbs-13.html#v13-11">Proverbs 13:11</a>: wealth from vanity dwindles.')
+_dict155_es('hevel', add=' &#11088; <a href="proverbs-13.es.html#v13-11">Proverbios 13:11</a>: la riqueza de vanidad mengua.')
+_dict155_en('taavah', add=' &#11088; <a href="proverbs-13.html#v13-12">Proverbs 13:12</a>: a desire that comes is a tree of life; verses 4 and 19 have the same word.')
+_dict155_es('taavah', add=' &#11088; <a href="proverbs-13.es.html#v13-12">Proverbios 13:12</a>: el deseo que llega es árbol de vida; los versículos 4 y 19 tienen la misma palabra.')
+_dict155_en('shalam', add=' &#11088; <a href="proverbs-13.html#v13-13">Proverbs 13:13</a>: he who fears the commandment will be repaid; verse 21 has the same root.')
+_dict155_es('shalam', add=' &#11088; <a href="proverbs-13.es.html#v13-13">Proverbios 13:13</a>: el que teme el mandamiento recibirá su pago; el versículo 21 tiene la misma raíz.')
+_dict155_en('torah', add=' &#11088; <a href="proverbs-13.html#v13-14">Proverbs 13:14</a>: the teaching of the wise is a fountain of life.')
+_dict155_es('torah', add=' &#11088; <a href="proverbs-13.es.html#v13-14">Proverbios 13:14</a>: la enseñanza del sabio es fuente de vida.')
+_dict155_en('moqesh', add=' &#11088; <a href="proverbs-13.html#v13-14">Proverbs 13:14</a>: to turn away from the snares of death.')
+_dict155_es('moqesh', add=' &#11088; <a href="proverbs-13.es.html#v13-14">Proverbios 13:14</a>: para apartarse de los lazos de la muerte.')
+_dict155_en('chen', add=' &#11088; <a href="proverbs-13.html#v13-15">Proverbs 13:15</a>: good insight gives favor.')
+_dict155_es('chen', add=' &#11088; <a href="proverbs-13.es.html#v13-15">Proverbios 13:15</a>: la buena perspicacia da favor.')
+_dict155_en('eitan', add=' &#11088; <a href="proverbs-13.html#v13-15">Proverbs 13:15</a>: the way of the treacherous is hard; the versions turn the word every way.')
+_dict155_es('eitan', add=' &#11088; <a href="proverbs-13.es.html#v13-15">Proverbios 13:15</a>: el camino de los traidores es duro; las versiones vuelven la palabra de todos modos.')
+_dict155_en('toevah', add=' &#11088; <a href="proverbs-13.html#v13-19">Proverbs 13:19</a>: turning away from evil is an abomination to fools.')
+_dict155_es('toevah', add=' &#11088; <a href="proverbs-13.es.html#v13-19">Proverbios 13:19</a>: apartarse del mal es abominación para los necios.')
+_dict155_en('ketiv-qere', add=' &#11088; <a href="proverbs-13.html#v13-20">Proverbs 13:20</a>: the first line has two readings, written and read.')
+_dict155_es('ketiv-qere', add=' &#11088; <a href="proverbs-13.es.html#v13-20">Proverbios 13:20</a>: la primera línea tiene dos lecturas, la escrita y la leída.')
+_dict155_en('chayil', add=' &#11088; <a href="proverbs-13.html#v13-22">Proverbs 13:22</a>: the form <em>chel</em> is &ldquo;wealth&rdquo;: the wealth of the sinner is stored up for the righteous.')
+_dict155_es('chayil', add=' &#11088; <a href="proverbs-13.es.html#v13-22">Proverbios 13:22</a>: la forma <em>jel</em> es «caudal»: el caudal del pecador está atesorado para el justo.')
+_dict155_en('nir', add=' &#11088; <a href="proverbs-13.html#v13-23">Proverbs 13:23</a>: there is much food in the plowed ground of the poor.')
+_dict155_es('nir', add=' &#11088; <a href="proverbs-13.es.html#v13-23">Proverbios 13:23</a>: hay mucho alimento en la tierra labrada de los pobres.')
+_dict155_en('mishpat', add=' &#11088; <a href="proverbs-13.html#v13-23">Proverbs 13:23</a>: one swept away for lack of justice.')
+_dict155_es('mishpat', add=' &#11088; <a href="proverbs-13.es.html#v13-23">Proverbios 13:23</a>: quien es barrido por falta de justicia.')
+_dict155_en('shevet', add=' &#11088; <a href="proverbs-13.html#v13-24">Proverbs 13:24</a>: whoever spares his rod hates his son.')
+_dict155_es('shevet', add=' &#11088; <a href="proverbs-13.es.html#v13-24">Proverbios 13:24</a>: el que escatima su vara aborrece a su hijo.')
+_dict155_en('shachar', add=' &#11088; <a href="proverbs-13.html#v13-24">Proverbs 13:24</a>: he who loves him seeks him earnestly with discipline.')
+_dict155_es('shachar', add=' &#11088; <a href="proverbs-13.es.html#v13-24">Proverbios 13:24</a>: el que lo ama lo busca con afán con disciplina.')
+
+CHRON_CHAPTERS["prov13"] = dict(era="monarchy",
+    when="Short sayings in the collection headed 'The proverbs of Solomon'.",
+    clock="Attributed to Solomon, son of David (reigned c. 970–931 BC); wisdom literature keeps no calendar of its own.")
+
+CHAPTER_ART["prov13"] = [dict(
+    file="klimt-tree-of-life-stoclet-cartoon.jpg",
+    title="The Tree of Life (cartoon for the Stoclet Frieze)", title_es="El árbol de la vida (cartón para el friso Stoclet)",
+    artist="Gustav Klimt", artist_es="Gustav Klimt",
+    year="1910–1911", year_es="1910–1911",
+    location="MAK – Museum of Applied Arts, Vienna", location_es="MAK – Museo de Artes Aplicadas, Viena",
+    alt="A tall panel of a tree whose trunk and branches curl into gold spirals across a pale ground; a black bird perches on a branch at the right, and a bed of colored flowers runs along the foot.",
+    alt_es="Un panel alto con un árbol cuyo tronco y ramas se enroscan en espirales doradas sobre un fondo pálido; un pájaro negro se posa en una rama a la derecha, y un lecho de flores de colores recorre la base.",
+    note="Chosen for verse 12, &lsquo;a tree of life&rsquo;. It is Klimt&rsquo;s full-size working drawing for a panel of the Stoclet Frieze, not a picture of this chapter.",
+    note_es="Elegido por el versículo 12, &laquo;árbol de vida&raquo;. Es el dibujo de trabajo a tamaño natural de Klimt para un panel del friso Stoclet, no una imagen de este capítulo.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Klimt_-_Nine_Cartoons_for_the_Stoclet_Frieze-_Part_4,_Part_of_the_tree_of_life_(1910-11).jpg",
+)]
