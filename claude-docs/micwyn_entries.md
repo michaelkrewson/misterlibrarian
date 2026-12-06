@@ -21,14 +21,22 @@ chapter page the same day. Read this whole file before writing or editing a Micw
 
 Do not write one for every name. Write one when the chapter you are shipping makes the subject central (a person, place or Hebrew word
 that readers will click), and when you can source every claim. The 20 done so far: Aaron, Joshua, Eleazar, Phinehas, Isaac, Jacob,
-Abraham, Balaam, Joseph, Moses; brit, torah, emet, tamim, qadosh, qanna, ed, chok, sefer, yam-suf. Check
+Abraham, Balaam, Joseph, Moses, and (added 12-06, converting older short entries) Esau, Terah, Nahor; brit, torah, emet, tamim, qadosh, qanna, ed, chok, sefer, yam-suf. Check
 `functions/_lib/mt_entries.js` in the agorai repo for the current list before starting.
+
+## Converting an older short entry (done for Esau, Terah, Nahor on 12-06)
+
+Michael asked to move the older biblical encyclopedia entries over. The short `ency/<slug>.html` entry is **material, not a source**: read it to see what
+the site already says, then write the Micwyn entry from real sources and keep the short entry as the fallback (do not delete it). Pick subjects the
+chapters link most (`grep -o 'encyclopedia.html#[a-z0-9-]*' <chapter>.html`, minus what `mt_entries.js` already maps). One entry took roughly an hour
+of reading and checking, so do a few at a time. Worked examples with the build scripts: `tools/micwyn_entries/examples/esau_build.py`,
+`terah_nahor_build.py`.
 
 ## The steps (one entry)
 
 1. **Check it does not exist.** Search Micwyn for the title and the agorai `mt_entries.js` map. For a Hebrew word, check by Hebrew
    consonants, not only slug (Mister Translation's own dictionary has had duplicates under different spellings).
-2. **Open every source and read it** (rule from Michael, no exceptions: every source opened, every claim sourced, nothing written from
+2. **Open every source and read it** (`tools/micwyn_entries/fetch_sources.py je|ej|jefind`, and `verses.py` for Mister Translation's own wording) (rule from Michael, no exceptions: every source opened, every claim sourced, nothing written from
    memory). Sources that work by `curl`: jewishencyclopedia.com (find the article id on its search page), encyclopedia.com
    (*Encyclopaedia Judaica*, 2007), Sefaria API v3 texts and `api/words/<hebrew>` (BDB, Klein, Jastrow), api.alquran.cloud (Saheeh
    International). Britannica returns 403. Quote **Mister Translation's own rendering** of a verse (read the built page), and write
@@ -47,7 +55,11 @@ Abraham, Balaam, Joseph, Moses; brit, torah, emet, tamim, qadosh, qanna, ed, cho
    links only where Mister Translation has translated the verse. **Letter matches catch other words** (emet: *amah*; tamim: *tummim*;
    ed: *mo'ed*, *ad*, the infinitive; chok: Isaiah 30:8; sefer: Kiriath-sepher): filter by vowels, read the odd forms, drop the strangers
    by hand, and say in the entry which look-alikes were excluded and that each matched FORM (not every verse) was checked.
-6. **Pictures** (up to 3): `pictures=[{"search": "<Wikimedia Commons query>", "caption": "<one plain sentence describing the picture>"}]`,
+6. **Pictures** (up to 3; **always look at the picture the site chose, then fix the caption** with an edit, because it is read aloud to people who
+   cannot see it and the first caption you write is a guess; the image itself did not change when only the caption changed). A Commons search that
+   returns scanned book PDFs places nothing (Terah got no picture until the query was a photo of the Ziggurat of Ur): name the actual thing, or a
+   painter and title ("Matthias Stom Esau selling his birthright"). Describe the whole scene, not what you wish it showed. **Keep a caption under about 150 characters**: a 164-character one was cut off mid-word in the panel.
+   Original instructions: `pictures=[{"search": "<Wikimedia Commons query>", "caption": "<one plain sentence describing the picture>"}]`,
    with `[[picture 1]]` on a line of its own in the body. The site finds, checks and stores a freely licensed image; you never write an
    address. See `~/projects/agorai/house/ENCYCLOPEDIA.md` ("Pictures") for the rules.
 7. **Title.** Dictionary entries are titled `<word> (Hebrew word)`. A common first name needs a qualifier so Micwyn's title auto-linking
@@ -66,6 +78,15 @@ Abraham, Balaam, Joseph, Moses; brit, torah, emet, tamim, qadosh, qanna, ed, cho
 11. **Verify live.** `curl -s 'https://micwyn.com/api/ref-entry?kind=ency&slug=<slug>&lang=en'` must return JSON with `html`. Then open a chapter
     that links the subject, click it, and confirm the panel shows the Micwyn text with the "Discuss this on Micwyn" link and the folded
     "Every verse" list (headless Chrome, 500px minimum width, per the visual-check rule).
+
+## Mistakes made on 12-06 (do not repeat)
+
+- A command line that ended with a second `publish.py create` for the same file would have posted a duplicate entry (it was blocked). Run `create`
+  exactly once per payload, in a command by itself, and read the thread id it prints; use `edit <id>` for every later change.
+- `publish.py edit <id> /dev/null` is NOT a way to "check" an entry. Check with a plain `curl https://micwyn.com/t/<id>`.
+- The Jewish Encyclopedia search page is `/search?keywords=<word>`, not `?q=`. Some names have no article of their own (Balak).
+- The Encyclopaedia Judaica prints verse numbers in its own way (Surah "6:740" was a garble): do not repeat a number you cannot read cleanly.
+- Genesis 32 in Mister Translation uses Hebrew numbering (its 32:4 is 32:3 in many English Bibles): say so when you cite it.
 
 ## Tracking (GoatCounter on mistertranslation)
 

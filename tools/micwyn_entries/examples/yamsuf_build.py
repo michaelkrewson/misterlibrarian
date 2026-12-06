@@ -1,3 +1,5 @@
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from mk import *
 head='''Yam Suf (יַם־סוּף) is the Hebrew Bible's name for the sea that Israel crossed when it left Egypt. The name means "sea of reeds," and English Bibles usually render it "the Red Sea."«bdb»«mtdict»
 
