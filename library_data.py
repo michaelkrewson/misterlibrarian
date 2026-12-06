@@ -66843,7 +66843,7 @@ _dict155_es('chayil', old='solo vuelve en Proverbios 12:4 y 31:10', new='solo vu
 _dict155_en('musar', add=' &#11088; <a href="proverbs-12.html#v12-1">Proverbs 12:1</a>: he who loves discipline loves knowledge.')
 _dict155_es('musar', add=' &#11088; <a href="proverbs-12.es.html#v12-1">Proverbios 12:1</a>: el que ama la disciplina ama el conocimiento.')
 _dict155_en('ratson', add=' &#11088; <a href="proverbs-12.html#v12-2">Proverbs 12:2</a>: goodwill drawn out from Jehovah; verse 22 has the same word as delight.')
-_dict155_es('ratson', add=' &#11088; <a href="proverbs-12.es.html#v12-2">Proverbios 12:2</a>: la benevolencia que se saca de Jehová; el versículo 22 tiene la misma palabra como delicia.')
+_dict155_es('ratson', add=' &#11088; <a href="proverbs-12.es.html#v12-2">Proverbios 12:2</a>: la benevolencia que se obtiene de Jehová; el versículo 22 tiene la misma palabra como delicia.')
 _dict155_en('mezimmah', add=' &#11088; <a href="proverbs-12.html#v12-2">Proverbs 12:2</a>: a man of schemes he condemns.')
 _dict155_es('mezimmah', add=' &#11088; <a href="proverbs-12.es.html#v12-2">Proverbios 12:2</a>: al hombre de maquinaciones él lo condena.')
 _dict155_en('mirmah', add=' &#11088; <a href="proverbs-12.html#v12-5">Proverbs 12:5</a>: the guidance of the wicked is deceit.')
