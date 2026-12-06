@@ -15,7 +15,16 @@
   var API = "https://micwyn.com/api/ref-entry";
   var LINK = /(?:^|\/)(encyclopedia|dictionary)\.html#([a-z0-9]+(?:-[a-z0-9]+)*)$|(?:^|\/)(ency|dict)\/([a-z0-9]+(?:-[a-z0-9]+)*)\.html$/;
   var cache = {};
-  var panel, shade, bodyEl, titleEl, subEl, footEl, lastFocus;
+  var panel, shade, bodyEl, titleEl, subEl, footEl, lastFocus, cur = "", endSent = false;
+
+  // Counts (GoatCounter events, the site's own counter) so we can see whether the panel is used and whether readers
+  // go on to Micwyn: open, shown (micwyn|own), end (scrolled to the bottom), to-micwyn (clicked through), short-entry.
+  function track(what) {
+    try {
+      if (window.goatcounter && window.goatcounter.count)
+        window.goatcounter.count({ path: "refpanel/" + what + (cur ? "/" + cur : ""), title: "Ref panel " + what, event: true });
+    } catch (e) {}
+  }
 
   function css() {
     var s = document.createElement("style");
@@ -41,6 +50,8 @@
       ".rp-body ol li,.rp-body ul li{margin:4px 0}" +
       ".rp-foot{padding:10px 18px;border-top:1px solid var(--border,rgba(255,255,255,.08));font-size:14px;display:flex;gap:16px;flex-wrap:wrap}" +
       ".rp-foot a{color:var(--gold,#e8c968)}" +
+      ".rp-discuss{margin:12px 0;font-size:15px}.rp-discuss a{font-weight:600}.rp-end{margin-top:22px;padding-top:12px;border-top:1px solid var(--border,rgba(255,255,255,.1))}" +
+      ".rp-body details summary{cursor:pointer;color:var(--b,#22d3ee);margin:6px 0}" +
       ".rp-wait{color:var(--muted,#94a3b8);padding:20px 0}" +
       "@media (prefers-reduced-motion:reduce){.rp,.rp-shade{transition:none}}";
     document.head.appendChild(s);
@@ -65,6 +76,11 @@
     bodyEl = panel.querySelector(".rp-body");
     footEl = panel.querySelector(".rp-foot");
     panel.querySelector(".rp-x").addEventListener("click", close);
+    bodyEl.addEventListener("scroll", function () {
+      if (!endSent && bodyEl.scrollTop + bodyEl.clientHeight >= bodyEl.scrollHeight - 40 && bodyEl.scrollHeight > bodyEl.clientHeight + 200) {
+        endSent = true; track("end");
+      }
+    });
     document.body.appendChild(shade);
     document.body.appendChild(panel);
     document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !panel.hidden) close(); });
@@ -109,6 +125,20 @@
     return root;
   }
 
+  // The long "Every verse" list folds away until asked for, so the entry ends sooner.
+  function foldVerses(root) {
+    var h = null;
+    root.querySelectorAll("h2,h3,h4").forEach(function (n) { if (/^every verse/i.test(n.textContent.trim())) h = n; });
+    if (!h) return;
+    var det = document.createElement("details"), sum = document.createElement("summary");
+    sum.textContent = "Show every verse";
+    det.appendChild(sum);
+    var n = h.nextElementSibling;
+    while (n && !/^H[234]$/.test(n.tagName)) { var nx = n.nextElementSibling; det.appendChild(n); n = nx; }
+    h.parentNode.insertBefore(det, n);
+    h.parentNode.insertBefore(h, det);
+  }
+
   // The entry cites its sources as [1], [2]: make each a small link down to that line of Sources.
   function numberCites(root) {
     var lists = root.querySelectorAll("ol");
@@ -145,6 +175,7 @@
       var a = document.createElement("a");
       a.href = l[1]; a.textContent = l[0];
       if (l[2]) { a.target = "_blank"; a.rel = "noopener"; }
+      if (l[3]) a.addEventListener("click", function () { track(l[3]); });
       footEl.appendChild(a);
     });
   }
@@ -154,9 +185,25 @@
     subEl.textContent = d.subtitle || "";
     bodyEl.innerHTML = "";
     var root = clean(d.html);
+    foldVerses(root);
     numberCites(root);
+    var top = document.createElement("p");
+    top.className = "rp-discuss";
+    top.innerHTML = '<a target="_blank" rel="noopener">💬 Discuss this on Micwyn ↗</a>';
+    var ta = top.firstChild;
+    ta.href = d.url;
+    ta.addEventListener("click", function () { track("to-micwyn-top"); });
+    bodyEl.appendChild(top);
     while (root.firstChild) bodyEl.appendChild(root.firstChild);
-    foot([["Read on Micwyn ↗", d.url, true], ["Short entry on this site", shortHref]]);
+    var end = document.createElement("p");
+    end.className = "rp-discuss rp-end";
+    end.innerHTML = 'Question or correction? <a target="_blank" rel="noopener">Join the conversation on Micwyn ↗</a>';
+    var ea = end.querySelector("a");
+    ea.href = d.url;
+    ea.addEventListener("click", function () { track("to-micwyn-end"); });
+    bodyEl.appendChild(end);
+    bodyEl.scrollTop = 0;
+    foot([["Read on Micwyn ↗", d.url, true, "to-micwyn-foot"], ["Short entry on this site", shortHref, false, "short-entry"]]);
   }
 
   // Fallback: this site's own short entry, from its page.
@@ -188,12 +235,15 @@
     bodyEl.innerHTML = '<p class="rp-wait">Loading…</p>';
     foot([]);
     open();
+    cur = kind + "/" + slug;
+    endSent = false;
+    track("open");
     var key = kind + ":" + slug;
     var got = cache[key] || (cache[key] = fetch(API + "?kind=" + kind + "&slug=" + encodeURIComponent(slug) + "&lang=en")
       .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }));
     got.then(function (d) {
-      if (d && d.html) showMicwyn(d, shortHref);
-      else { delete cache[key]; showOwn(kind, slug, shortHref, name); }
+      if (d && d.html) { track("shown-micwyn"); showMicwyn(d, shortHref); }
+      else { track("shown-own"); delete cache[key]; showOwn(kind, slug, shortHref, name); }
     });
   }
 
