@@ -4192,8 +4192,8 @@ DICTIONARY = [
      "Bible</span>, <a href=\"exodus-17.html#v17-14\">Exodus 17:14</a>, where Jehovah swears to blot it out, and "
      "<a href=\"deuteronomy-25.html#v25-19\">Deuteronomy 25:19</a>, where Israel is told to — the same sentence "
      "with the subject changed. ⚠ The Greek read <em>the name of Amalek</em> there, and the NIV, TLB and Douay "
-     "follow it; the KJV, ASV and Geneva keep 'remembrance', the NWT 1984 'mention'. Proverbs 10:7 (not yet on "
-     "these pages) sets the two fates side by side, <em>the memory of the righteous is a blessing, but the name "
+     "follow it; the KJV, ASV and Geneva keep 'remembrance', the NWT 1984 'mention'. <a href=\"proverbs-10.html#v10-7\">Proverbs 10:7</a> "
+     " sets the two fates side by side, <em>the memory of the righteous is a blessing, but the name "
      "of the wicked rots</em>; Psalm 9:7, <em>their memory has perished</em> (9:6 in English numbering); Psalm 112:6, <em>the righteous "
      "will be remembered for ever</em> (neither yet on these pages). ⚠ Not the same word as <em>zikkaron</em>, "
      "a memorial object — the book of Exodus 17:14 itself is one — nor <em>azkarah</em>, the offering's memorial "
@@ -31244,7 +31244,7 @@ DICTIONARY_ES["zekher"] = ("zekher",
     "href=\"deuteronomy-25.es.html#v25-19\">Deuteronomio 25:19</a>, donde se le manda a Israel borrarla —la "
     "misma frase con el sujeto cambiado. ⚠ El griego leyó allí <em>el nombre de Amalec</em>, y la NIV, la TLB y "
     "la Douay lo siguen; la KJV, la ASV y la Ginebra conservan «remembrance», la NWT 1984 «mention», las dos "
-    "Reina-Valeras «la memoria». Proverbios 10:7 (todavía no en estas páginas) pone los dos destinos uno junto "
+    "Reina-Valeras «la memoria». <a href=\"proverbs-10.es.html#v10-7\">Proverbios 10:7</a> pone los dos destinos uno junto "
     "al otro, <em>la memoria del justo es bendición, pero el nombre de los malvados se pudre</em>; el Salmo 9:7, "
     "<em>su memoria ha perecido</em> (9:6 en la numeración inglesa); el Salmo 112:6, <em>el justo será recordado "
     "para siempre</em> (ninguno todavía en estas páginas). ⚠ No es la misma palabra que <em>zikkaron</em>, un "
@@ -46177,10 +46177,10 @@ ENCYCLOPEDIA_ES["rock-of-rimmon"] = ("La peña de Rimón",
     """«La peña del granado» (<em>sela ha-rimón</em>) — un peñasco hacia el desierto, al este de las ciudades de Benjamín. En <a href="judges-20.es.html#v20-45">Jueces 20:45&ndash;47</a> (ya en estas páginas) los benjamitas huyen hacia ella después de la emboscada de Guibeá, y seiscientos hombres la alcanzan y resisten allí «cuatro meses»; después la asamblea les envía mensajeros allí para hacer la paz (Jueces 21:13, todavía no en estas páginas). Josefo la llama «una peña llamada Roa» en el desierto (<em>Antigüedades</em> 5.166, numerado 5.2.12 en Whiston). El sitio no es seguro; el punto del mapa sigue la identificación habitual con la aldea de Rammún.""")
 
 DICTIONARY.append(("zimmah", "zimmah", "זִמָּה", "zimmah",
-    """DEPRAVITY &mdash; a deliberate, shameful wickedness, most often sexual. In the Torah it stands only in Leviticus, of a man who takes a woman and her daughter (<a href="leviticus-18.html#v18-17">18:17</a>), of a father who makes his daughter a prostitute (<a href="leviticus-19.html#v19-29">19:29</a>), and of a man who takes a woman and her mother (<a href="leviticus-20.html#v20-14">20:14</a>), all now on these pages; this translation renders it &ldquo;depravity&rdquo; each time. ⭐ In the history from Joshua to Kings it stands once, in the Levite&rsquo;s account of Gibeah: &ldquo;they have done depravity and an outrage in Israel&rdquo; (<a href="judges-20.html#v20-6">Judges 20:6</a>, now on these pages), the one verse that pairs it with <em>nevalah</em>. Ezekiel uses it again and again of Jerusalem pictured as an unfaithful wife (<a href="ezekiel-16.html">Ezekiel 16</a>, now on these pages, and <a href=\"ezekiel-23.html#v23-44\">Ezekiel 23:44</a>, now on these pages). ⚠ The same root gives <em>mezimmah</em>, a plan or scheme, good or bad, and Job 42:2 and Proverbs 10:23 show the word drifting between &ldquo;plan&rdquo; and &ldquo;wicked plan&rdquo;. The KJV and the ASV have &ldquo;lewdness&rdquo; at Judges 20:6, the NWT 1984 &ldquo;loose conduct&rdquo;.""",
+    """DEPRAVITY &mdash; a deliberate, shameful wickedness, most often sexual. In the Torah it stands only in Leviticus, of a man who takes a woman and her daughter (<a href="leviticus-18.html#v18-17">18:17</a>), of a father who makes his daughter a prostitute (<a href="leviticus-19.html#v19-29">19:29</a>), and of a man who takes a woman and her mother (<a href="leviticus-20.html#v20-14">20:14</a>), all now on these pages; this translation renders it &ldquo;depravity&rdquo; each time. ⭐ In the history from Joshua to Kings it stands once, in the Levite&rsquo;s account of Gibeah: &ldquo;they have done depravity and an outrage in Israel&rdquo; (<a href="judges-20.html#v20-6">Judges 20:6</a>, now on these pages), the one verse that pairs it with <em>nevalah</em>. Ezekiel uses it again and again of Jerusalem pictured as an unfaithful wife (<a href="ezekiel-16.html">Ezekiel 16</a>, now on these pages, and <a href=\"ezekiel-23.html#v23-44\">Ezekiel 23:44</a>, now on these pages). ⚠ The same root gives <em>mezimmah</em>, a plan or scheme, good or bad, and Job 42:2 shows that word as a plan, while <a href="proverbs-10.html#v10-23">Proverbs 10:23</a> has <em>zimmah</em> itself, the fool&rsquo;s depravity. The KJV and the ASV have &ldquo;lewdness&rdquo; at Judges 20:6, the NWT 1984 &ldquo;loose conduct&rdquo;.""",
     ("Leviticus", 18, 17)))
 DICTIONARY_ES["zimmah"] = ("zimá",
-    """DEPRAVACIÓN — una maldad deliberada y vergonzosa, casi siempre sexual. En la Torá está solo en Levítico: del hombre que toma a una mujer y a su hija (<a href="leviticus-18.es.html#v18-17">18:17</a>), del padre que hace prostituta a su hija (<a href="leviticus-19.es.html#v19-29">19:29</a>) y del hombre que toma a una mujer y a su madre (<a href="leviticus-20.es.html#v20-14">20:14</a>), todos ya en estas páginas; esta traducción la vierte «depravación» en 18:17 y 20:14, y «perversidad» en 19:29. ⭐ En la historia de Josué a Reyes está una sola vez, en el relato del levita sobre Guibeá: «han cometido depravación e infamia en Israel» (<a href="judges-20.es.html#v20-6">Jueces 20:6</a>, ya en estas páginas), el único versículo que la junta con <em>nevalah</em>. Ezequiel la usa una y otra vez de Jerusalén pintada como esposa infiel (<a href="ezekiel-16.es.html">Ezequiel 16</a>, ya en estas páginas, y <a href=\"ezekiel-23.es.html#v23-44\">Ezequiel 23:44</a>, ya en estas páginas). ⚠ De la misma raíz sale <em>mezimá</em>, un plan o designio, bueno o malo, y Job 42:2 y Proverbios 10:23 muestran la palabra oscilando entre «plan» y «plan perverso». La RV 1909 y la RV60 dicen «maldad y crimen» en Jueces 20:6, la TNM 1987 «conducta relajada».""")
+    """DEPRAVACIÓN — una maldad deliberada y vergonzosa, casi siempre sexual. En la Torá está solo en Levítico: del hombre que toma a una mujer y a su hija (<a href="leviticus-18.es.html#v18-17">18:17</a>), del padre que hace prostituta a su hija (<a href="leviticus-19.es.html#v19-29">19:29</a>) y del hombre que toma a una mujer y a su madre (<a href="leviticus-20.es.html#v20-14">20:14</a>), todos ya en estas páginas; esta traducción la vierte «depravación» en 18:17 y 20:14, y «perversidad» en 19:29. ⭐ En la historia de Josué a Reyes está una sola vez, en el relato del levita sobre Guibeá: «han cometido depravación e infamia en Israel» (<a href="judges-20.es.html#v20-6">Jueces 20:6</a>, ya en estas páginas), el único versículo que la junta con <em>nevalah</em>. Ezequiel la usa una y otra vez de Jerusalén pintada como esposa infiel (<a href="ezekiel-16.es.html">Ezequiel 16</a>, ya en estas páginas, y <a href=\"ezekiel-23.es.html#v23-44\">Ezequiel 23:44</a>, ya en estas páginas). ⚠ De la misma raíz sale <em>mezimá</em>, un plan o designio, bueno o malo, y Job 42:2 muestra esa palabra como un plan, mientras <a href="proverbs-10.es.html#v10-23">Proverbios 10:23</a> trae la propia <em>zimá</em>, la depravación del necio. La RV 1909 y la RV60 dicen «maldad y crimen» en Jueces 20:6, la TNM 1987 «conducta relajada».""")
 
 DICTIONARY.append(("ratsach", "ratsach", "רָצַח", "ratsach",
     """TO MURDER, to kill a human being &mdash; the verb of the commandment &ldquo;You shall not murder&rdquo; (<a href="exodus-20.html#v20-13">Exodus 20:13</a>; <a href="deuteronomy-5.html#v5-17">Deuteronomy 5:17</a>, both now on these pages). The law also uses it of the one who kills without intent, the <em>rotseach</em> or manslayer who may flee to a city of refuge (<a href="numbers-35.html#v35-11">Numbers 35:11</a>; <a href="joshua-20.html#v20-3">Joshua 20:3</a>, both now on these pages), and Numbers 35 is where the line between murder and manslaughter is drawn. ⭐ In <a href="judges-20.html#v20-4">Judges 20:4</a> (now on these pages) the Levite is introduced as &ldquo;the husband of the murdered woman&rdquo;, <em>ha-nirtsachah</em>, a form found in no other verse: the narrator calls her death by the commandment&rsquo;s word. The KJV has &ldquo;the woman that was slain&rdquo;, the ASV &ldquo;the woman that was murdered&rdquo;.""",
@@ -66748,3 +66748,41 @@ CHAPTER_ART["prov9"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Holy_Wisdom_created_home.jpg",
 )]
+
+
+# ======================================================================== Proverbs 10 (both languages)
+_dict155_en('kesil-evil-lets', add=' &#11088; <a href="proverbs-10.html#v10-1">Proverbs 10:1</a>: a foolish son is his mother’s grief.')
+_dict155_es('kesil-evil-lets', add=' &#11088; <a href="proverbs-10.es.html#v10-1">Proverbios 10:1</a>: el hijo necio es la pena de su madre.')
+_dict155_en('tom', add=' &#11088; <a href="proverbs-10.html#v10-9">Proverbs 10:9</a>: he who walks in integrity walks securely.')
+_dict155_es('tom', add=' &#11088; <a href="proverbs-10.es.html#v10-9">Proverbios 10:9</a>: el que anda en integridad anda seguro.')
+_dict155_en('pesha', add=' &#11088; <a href="proverbs-10.html#v10-12">Proverbs 10:12</a>: love covers all transgressions.')
+_dict155_es('pesha', add=' &#11088; <a href="proverbs-10.es.html#v10-12">Proverbios 10:12</a>: el amor cubre todas las transgresiones.')
+_dict155_en('etsev', add=' &#11088; <a href="proverbs-10.html#v10-22">Proverbs 10:22</a>: he adds no pain with it.')
+_dict155_es('etsev', add=' &#11088; <a href="proverbs-10.es.html#v10-22">Proverbios 10:22</a>: él no añade dolor con ella.')
+_dict155_en('zimmah', add=' &#11088; <a href="proverbs-10.html#v10-23">Proverbs 10:23</a>: committing depravity is like sport to a fool.')
+_dict155_es('zimmah', add=' &#11088; <a href="proverbs-10.es.html#v10-23">Proverbios 10:23</a>: cometer depravación es como un juego para el necio.')
+_dict155_en('ratson', add=' &#11088; <a href="proverbs-10.html#v10-32">Proverbs 10:32</a>: the lips of the righteous know what wins goodwill.')
+_dict155_es('ratson', add=' &#11088; <a href="proverbs-10.es.html#v10-32">Proverbios 10:32</a>: los labios del justo saben lo que gana benevolencia.')
+_dict155_en('tahpukhot', add=' &#11088; <a href="proverbs-10.html#v10-31">Proverbs 10:31</a>: the tongue of perversities will be cut off.')
+_dict155_es('tahpukhot', add=' &#11088; <a href="proverbs-10.es.html#v10-31">Proverbios 10:31</a>: la lengua de perversidades será cortada.')
+
+CHRON_CHAPTERS["prov10"] = dict(era="monarchy",
+    when="The first chapter of short sayings, under the heading 'The proverbs of Solomon'.",
+    clock="Attributed to Solomon, son of David (reigned c. 970–931 BC); wisdom literature keeps no calendar of its own.")
+
+CHAPTER_ART["prov10"] = [dict(
+    file="vangogh-noon-rest.jpg",
+    title="Noon: Rest from Work (after Millet)", title_es="Mediodía: descanso del trabajo (según Millet)",
+    artist="Vincent van Gogh", artist_es="Vincent van Gogh",
+    year="1890", year_es="1890",
+    location="Musée d'Orsay, Paris", location_es="Museo de Orsay, París",
+    alt="Two harvest workers lie asleep in the shade of a golden haystack, sickles and shoes beside them, with cattle and a cart beyond under a blue sky.",
+    alt_es="Dos segadores duermen a la sombra de un montón de mies dorada, con las hoces y los zapatos al lado; detrás, unas reses y un carro bajo un cielo azul.",
+    note="It shows an honest midday rest, not the shameful sleeper of verse 5, whose harvest goes ungathered; the painting sets the scene in which that verse is spoken.",
+    note_es="Muestra un descanso honrado de mediodía, no al dormilón del versículo 5 que deja la cosecha sin recoger; la pintura sitúa la escena de que habla ese versículo.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Noon_%E2%80%93_Rest_from_Work_(after_Millet).jpg",
+)]
+
+_dict155_en('pesha', add=' &#9888; The root sense is revolt; where a chapter on these pages prints &lsquo;transgression&rsquo;, as at <a href="proverbs-10.html#v10-12">Proverbs 10:12</a>, that is the act meant.')
+_dict155_es('pesha', add=' &#9888; El sentido de la raíz es revuelta; donde un capítulo de estas páginas dice «transgresión», como en <a href="proverbs-10.es.html#v10-12">Proverbios 10:12</a>, se refiere a ese acto.')
