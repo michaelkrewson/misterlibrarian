@@ -1,0 +1,13 @@
+# Guard for the Micwyn side panel (2026-12-06): a stale-branch merge reverted ref-panel.js twice in one day.
+# Fails the run (and shows red on main) if the panel script lost its tracking / Discuss code or a chapter page lost its tag.
+name: Ref panel guard
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/check_ref_panel.py
