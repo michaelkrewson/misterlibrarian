@@ -66835,3 +66835,56 @@ CHAPTER_ART["prov11"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_The_Sower_-_Google_Art_Project.jpg",
 )]
+
+
+# ======================================================================== Proverbs 12 (both languages)
+_dict155_en('chayil', old='stands elsewhere only in Proverbs 12:4 and 31:10', new='stands elsewhere only in <a href="proverbs-12.html#v12-4">Proverbs 12:4</a> and <a href="proverbs-31.html#v31-10">31:10</a>')
+_dict155_es('chayil', old='solo vuelve en Proverbios 12:4 y 31:10', new='solo vuelve en <a href="proverbs-12.es.html#v12-4">Proverbios 12:4</a> y <a href="proverbs-31.es.html#v31-10">31:10</a>')
+_dict155_en('musar', add=' &#11088; <a href="proverbs-12.html#v12-1">Proverbs 12:1</a>: he who loves discipline loves knowledge.')
+_dict155_es('musar', add=' &#11088; <a href="proverbs-12.es.html#v12-1">Proverbios 12:1</a>: el que ama la disciplina ama el conocimiento.')
+_dict155_en('ratson', add=' &#11088; <a href="proverbs-12.html#v12-2">Proverbs 12:2</a>: goodwill drawn out from Jehovah; verse 22 has the same word as delight.')
+_dict155_es('ratson', add=' &#11088; <a href="proverbs-12.es.html#v12-2">Proverbios 12:2</a>: la benevolencia que se obtiene de Jehová; el versículo 22 tiene la misma palabra como delicia.')
+_dict155_en('mezimmah', add=' &#11088; <a href="proverbs-12.html#v12-2">Proverbs 12:2</a>: a man of schemes he condemns.')
+_dict155_es('mezimmah', add=' &#11088; <a href="proverbs-12.es.html#v12-2">Proverbios 12:2</a>: al hombre de maquinaciones él lo condena.')
+_dict155_en('mirmah', add=' &#11088; <a href="proverbs-12.html#v12-5">Proverbs 12:5</a>: the guidance of the wicked is deceit.')
+_dict155_es('mirmah', add=' &#11088; <a href="proverbs-12.es.html#v12-5">Proverbios 12:5</a>: la dirección de los malvados, engaño.')
+_dict155_en('rachamim', add=' &#11088; <a href="proverbs-12.html#v12-10">Proverbs 12:10</a>: the mercies of the wicked are cruel.')
+_dict155_es('rachamim', add=' &#11088; <a href="proverbs-12.es.html#v12-10">Proverbios 12:10</a>: las misericordias de los malvados son crueles.')
+_dict155_en('pesha', add=' &#11088; <a href="proverbs-12.html#v12-13">Proverbs 12:13</a>: in the transgression of the lips is a snare.')
+_dict155_es('pesha', add=' &#11088; <a href="proverbs-12.es.html#v12-13">Proverbios 12:13</a>: en la transgresión de los labios hay lazo.')
+_dict155_en('moqesh', add=' &#11088; <a href="proverbs-12.html#v12-13">Proverbs 12:13</a>: a snare for the evil man.')
+_dict155_es('moqesh', add=' &#11088; <a href="proverbs-12.es.html#v12-13">Proverbios 12:13</a>: lazo para el malo.')
+_dict155_en('yashar', add=' &#11088; <a href="proverbs-12.html#v12-15">Proverbs 12:15</a>: the way of a fool is straight in his own eyes.')
+_dict155_es('yashar', add=' &#11088; <a href="proverbs-12.es.html#v12-15">Proverbios 12:15</a>: el camino del insensato es recto a sus propios ojos.')
+_dict155_en('kaas', add=' &#11088; <a href="proverbs-12.html#v12-16">Proverbs 12:16</a>: a fool&rsquo;s vexation is known the same day.')
+_dict155_es('kaas', add=' &#11088; <a href="proverbs-12.es.html#v12-16">Proverbios 12:16</a>: la irritación del insensato se da a conocer el mismo día.')
+_dict155_en('arum', add=' &#11088; <a href="proverbs-12.html#v12-16">Proverbs 12:16</a>: a shrewd man covers disgrace.')
+_dict155_es('arum', add=' &#11088; <a href="proverbs-12.es.html#v12-16">Proverbios 12:16</a>: el sagaz encubre la deshonra.')
+_dict155_en('emunah', add=' &#11088; <a href="proverbs-12.html#v12-17">Proverbs 12:17</a>: he who breathes out faithfulness declares righteousness.')
+_dict155_es('emunah', add=' &#11088; <a href="proverbs-12.es.html#v12-17">Proverbios 12:17</a>: el que exhala fidelidad declara justicia.')
+_dict155_en('sheqer', add=' &#11088; <a href="proverbs-12.html#v12-22">Proverbs 12:22</a>: lying lips are an abomination to Jehovah.')
+_dict155_es('sheqer', add=' &#11088; <a href="proverbs-12.es.html#v12-22">Proverbios 12:22</a>: los labios mentirosos son abominación a Jehová.')
+_dict155_en('toevah', add=' &#11088; <a href="proverbs-12.html#v12-22">Proverbs 12:22</a>: lying lips are an abomination to Jehovah.')
+_dict155_es('toevah', add=' &#11088; <a href="proverbs-12.es.html#v12-22">Proverbios 12:22</a>: los labios mentirosos son abominación a Jehová.')
+_dict155_en('charuts', add=' &#11088; <a href="proverbs-12.html#v12-24">Proverbs 12:24</a>: the hand of the diligent will rule; verse 27 ends on diligence as a man&rsquo;s precious wealth.')
+_dict155_es('charuts', add=' &#11088; <a href="proverbs-12.es.html#v12-24">Proverbios 12:24</a>: la mano de los diligentes gobernará; el versículo 27 termina con la diligencia como riqueza preciosa del hombre.')
+_dict155_en('mas', add=' &#11088; <a href="proverbs-12.html#v12-24">Proverbs 12:24</a>: the slack hand will be put to forced labor.')
+_dict155_es('mas', add=' &#11088; <a href="proverbs-12.es.html#v12-24">Proverbios 12:24</a>: la mano floja será puesta a trabajo forzado.')
+
+CHRON_CHAPTERS["prov12"] = dict(era="monarchy",
+    when="Short sayings in the collection headed 'The proverbs of Solomon'.",
+    clock="Attributed to Solomon, son of David (reigned c. 970–931 BC); wisdom literature keeps no calendar of its own.")
+
+CHAPTER_ART["prov12"] = [dict(
+    file="bruegel-hunters-in-the-snow.jpg",
+    title="The Hunters in the Snow", title_es="Los cazadores en la nieve",
+    artist="Pieter Bruegel the Elder", artist_es="Pieter Bruegel el Viejo",
+    year="1565", year_es="1565",
+    location="Kunsthistorisches Museum, Vienna", location_es="Kunsthistorisches Museum, Viena",
+    alt="Three hunters with spears and a pack of dogs trudge down a snowy hill toward a village; below them skaters cross frozen ponds, and a fire burns outside an inn at the left.",
+    alt_es="Tres cazadores con lanzas y una jauría de perros bajan fatigosamente por una colina nevada hacia una aldea; abajo, patinadores cruzan estanques helados y a la izquierda arde una hoguera ante una posada.",
+    note="Chosen for verse 27, the hunt: these men have been out in the cold and carry home little, while the village below goes on with its work and play.",
+    note_es="Elegido por el versículo 27, la caza: estos hombres han salido al frío y traen poco a casa, mientras la aldea de abajo sigue con su trabajo y su juego.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
+)]
