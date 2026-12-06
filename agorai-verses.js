@@ -35,13 +35,21 @@
 
   // A book's page (book-habakkuk.html) lists the conversations that link to it: that is where Micwyn sends a
   // reference to a chapter that isn't translated yet. Nothing else on these pages changes.
+  // A dictionary or encyclopedia entry (dict/<slug>.html, ency/<slug>.html; AR-1326, 2026-12-05) gets the same list:
+  // the Micwyn conversations whose posts cite the entry (an Archivist answer's Sources line, say), apart from the
+  // entry's own conversation, whose "Discuss on Micwyn" button also gets its count. English entries only (no .es).
   var bookPage = /\/book-[a-z0-9-]+\.html$/.test(location.pathname);
-  if (bookPage && !host) {
+  var entryPage = /^\/(dict|ency)\/[a-z0-9]+(?:-[a-z0-9]+)*\.html$/.test(location.pathname);
+  if ((bookPage || entryPage) && !host) {
     var foot = document.querySelector("footer.site-foot");
     if (!foot) return;
     fetch("https://micwyn.com/api/discussed?url=" + encodeURIComponent("https://mistertranslation.com" + location.pathname))
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (d) {
+        if (entryPage && d && d.chapter && d.chapter.posts) {
+          var own = document.querySelector("[data-agorai-chapter]");
+          if (own) own.textContent += " · " + d.chapter.posts;
+        }
         var items = ((d && d.mentions) || []).filter(function (m) { return m && m.url && m.title; });
         if (!items.length) return;
         var st = document.createElement("style");
@@ -51,7 +59,7 @@
         document.head.appendChild(st);
         var box = document.createElement("section");
         box.className = "agv-bookm";
-        box.setAttribute("aria-label", "Conversations that mention this book");
+        box.setAttribute("aria-label", entryPage ? "Conversations that mention this entry" : "Conversations that mention this book");
         var h = document.createElement("h2"); h.textContent = "Mentioned in conversations"; box.appendChild(h);
         items.forEach(function (m) {
           var a = document.createElement("a");
