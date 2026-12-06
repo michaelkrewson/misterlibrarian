@@ -1,0 +1,9 @@
+- **Exodus** (5): [10:19](https://mistertranslation.com/exodus-10.html#v10-19), [13:18](https://mistertranslation.com/exodus-13.html#v13-18), [15:4](https://mistertranslation.com/exodus-15.html#v15-4), [15:22](https://mistertranslation.com/exodus-15.html#v15-22), [23:31](https://mistertranslation.com/exodus-23.html#v23-31)
+- **Numbers** (4): [14:25](https://mistertranslation.com/numbers-14.html#v14-25), [21:4](https://mistertranslation.com/numbers-21.html#v21-4), [33:10](https://mistertranslation.com/numbers-33.html#v33-10), [33:11](https://mistertranslation.com/numbers-33.html#v33-11)
+- **Deuteronomy** (3): 1:40, [2:1](https://mistertranslation.com/deuteronomy-2.html#v2-1), [11:4](https://mistertranslation.com/deuteronomy-11.html#v11-4)
+- **Joshua** (3): [2:10](https://mistertranslation.com/joshua-2.html#v2-10), [4:23](https://mistertranslation.com/joshua-4.html#v4-23), [24:6](https://mistertranslation.com/joshua-24.html#v24-6)
+- **Judges** (1): [11:16](https://mistertranslation.com/judges-11.html#v11-16)
+- **1 Kings** (1): [9:26](https://mistertranslation.com/1-kings-9.html#v9-26)
+- **Jeremiah** (1): 49:21
+- **Psalms** (5): 106:7, 106:9, 106:22, 136:13, 136:15
+- **Nehemiah** (1): 9:9

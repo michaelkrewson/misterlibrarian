@@ -426,6 +426,13 @@ Not yet on the Spanish (`.es.html`) pages. History of the X version: `claude-doc
 stays the source for the short entries and for Spanish. Pilot chapter: Joshua 24. Don't remove the script tag from a
 pilot page by hand; change `REF_PANEL_PAGES` and rebuild.
 
+## Micwyn encyclopedia + dictionary entries (Michael's call, 2026-12-06)
+
+Full encyclopedia/dictionary entries are written ONCE on Micwyn (Scribe account) and shown in a side panel on every English chapter page
+(`ref-panel.js`, tagged by `build.py`; `tools/check_ref_panel.py` guards it). A subject with no Micwyn entry falls back to our short
+`ency/` / `dict/` entry in the same panel, so a new chapter needs nothing extra to work. **To give a subject a full entry** (or edit one),
+read `claude-docs/micwyn_entries.md` first: steps, sources, concordance tools (`tools/micwyn_entries/`), and the mapping in the agorai repo.
+
 ## Per-chapter checklist
 
 The steps below are the current rules. **The full original text of this checklist — every
