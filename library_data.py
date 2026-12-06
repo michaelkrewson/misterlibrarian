@@ -66723,3 +66723,38 @@ CHAPTER_ART["prov8"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:God_the_Geometer.jpg",
 )]
+
+
+# ======================================================================== Proverbs 9 (both languages)
+_dict155_en('chokhmah', add=' &#11088; <a href="proverbs-9.html#v9-1">Proverbs 9:1</a>: Wisdom has built her house.')
+_dict155_es('chokhmah', add=' &#11088; <a href="proverbs-9.es.html#v9-1">Proverbios 9:1</a>: la Sabiduría ha edificado su casa.')
+_dict155_en('shulchan', add=' &#11088; <a href="proverbs-9.html#v9-2">Proverbs 9:2</a>: she has also set her table.')
+_dict155_es('shulchan', add=' &#11088; <a href="proverbs-9.es.html#v9-2">Proverbios 9:2</a>: también ha puesto su mesa.')
+_dict155_en('peti', add=' &#11088; <a href="proverbs-9.html#v9-4">Proverbs 9:4</a>: whoever is simple, let him turn in here.')
+_dict155_es('peti', add=' &#11088; <a href="proverbs-9.es.html#v9-4">Proverbios 9:4</a>: el que sea simple, que entre aquí.')
+_dict155_en('daat', add=' &#11088; <a href="proverbs-9.html#v9-10">Proverbs 9:10</a>: knowledge of the Holy One is understanding.')
+_dict155_es('daat', add=' &#11088; <a href="proverbs-9.es.html#v9-10">Proverbios 9:10</a>: el conocimiento del Santo es entendimiento.')
+_dict155_en('ganav', add=' &#11088; <a href="proverbs-9.html#v9-17">Proverbs 9:17</a>: stolen waters are sweet.')
+_dict155_es('ganav', add=' &#11088; <a href="proverbs-9.es.html#v9-17">Proverbios 9:17</a>: las aguas robadas son dulces.')
+_dict155_en('rephaim-shades', add=' &#11088; <a href="proverbs-9.html#v9-18">Proverbs 9:18</a>: he does not know that the shades are there.')
+_dict155_es('rephaim-shades', add=' &#11088; <a href="proverbs-9.es.html#v9-18">Proverbios 9:18</a>: no sabe que las sombras están allí.')
+_dict155_en('sheol', add=' &#11088; <a href="proverbs-9.html#v9-18">Proverbs 9:18</a>: those she has called are in the depths of Sheol.')
+_dict155_es('sheol', add=' &#11088; <a href="proverbs-9.es.html#v9-18">Proverbios 9:18</a>: sus llamados están en lo hondo del Seol.')
+
+CHRON_CHAPTERS["prov9"] = dict(era="monarchy",
+    when="The close of the book's opening addresses: two invitations, from Wisdom's house and from the door of a foolish woman.",
+    clock="Attributed to Solomon, son of David (reigned c. 970–931 BC), like the rest of the book's opening collection; wisdom literature keeps no calendar of its own.")
+
+CHAPTER_ART["prov9"] = [dict(
+    file="novgorod-wisdom-built-house.jpg",
+    title="Wisdom Has Built Her House, Novgorod icon", title_es="La Sabiduría ha edificado su casa, icono de Nóvgorod",
+    artist="Unknown Novgorod painter", artist_es="Pintor novgorodense desconocido",
+    year="16th century", year_es="siglo XVI",
+    location="State Tretyakov Gallery, Moscow", location_es="Galería Estatal Tretiakov, Moscú",
+    alt="A gold-ground icon: a domed building above; below, a figure in white enthroned in a red and dark circle, a laid table with cups, young men holding cups, animals being slaughtered, and a mother and child in a second circle.",
+    alt_es="Un icono de fondo dorado: arriba un edificio con cúpulas; abajo, una figura de blanco entronizada en un círculo rojo y oscuro, una mesa con copas, jóvenes con copas, animales que son degollados y una madre con su niño en otro círculo.",
+    note="The icon takes its title from verse 1 and shows the slaughter, the table and the wine of verses 2&ndash;5. This type of icon reads Wisdom as Christ.",
+    note_es="El icono toma su título del versículo 1 y muestra el degüello, la mesa y el vino de los versículos 2&ndash;5. Este tipo de icono lee la Sabiduría como Cristo.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Holy_Wisdom_created_home.jpg",
+)]
