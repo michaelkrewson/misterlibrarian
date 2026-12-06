@@ -6836,6 +6836,16 @@ def check_library_parity():
     return len(dict_gap), len(ency_gap)
 
 
+def check_ref_panel():
+    """The Micwyn side panel must not be silently rolled back (tools/check_ref_panel.py has the why)."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("check_ref_panel", os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools", "check_ref_panel.py"))
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    bad = [p for p in mod.problems() if "lack the ref-panel.js tag" not in p]  # pages are written by THIS build, so only the source checks apply here
+    if bad:
+        raise SystemExit("Ref-panel check failed:\n  " + "\n  ".join(bad))
+
+
 def check_library_dupes():
     """A duplicate slug in a library structure must not be able to ship silently.
 
@@ -7550,6 +7560,7 @@ def main():
     check_shelf_density(chapters)
     check_library_dupes()
     check_library_parity()
+    check_ref_panel()
     check_seo(chapters)
     check_entry_seo()
     check_sblgnt_sigla(chapters)
