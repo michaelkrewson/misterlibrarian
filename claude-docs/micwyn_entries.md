@@ -58,7 +58,7 @@ of reading and checking, so do a few at a time. Worked examples with the build s
 6. **Pictures** (up to 3; **always look at the picture the site chose, then fix the caption** with an edit, because it is read aloud to people who
    cannot see it and the first caption you write is a guess; the image itself did not change when only the caption changed). A Commons search that
    returns scanned book PDFs places nothing (Terah got no picture until the query was a photo of the Ziggurat of Ur): name the actual thing, or a
-   painter and title ("Matthias Stom Esau selling his birthright"). Title a caption for the whole scene, not for what you wish it showed.
+   painter and title ("Matthias Stom Esau selling his birthright"). Describe the whole scene, not what you wish it showed. **Keep a caption under about 150 characters**: a 164-character one was cut off mid-word in the panel.
    Original instructions: `pictures=[{"search": "<Wikimedia Commons query>", "caption": "<one plain sentence describing the picture>"}]`,
    with `[[picture 1]]` on a line of its own in the body. The site finds, checks and stores a freely licensed image; you never write an
    address. See `~/projects/agorai/house/ENCYCLOPEDIA.md` ("Pictures") for the rules.
