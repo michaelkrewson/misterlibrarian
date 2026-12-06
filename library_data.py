@@ -66786,3 +66786,52 @@ CHAPTER_ART["prov10"] = [dict(
 
 _dict155_en('pesha', add=' &#9888; The root sense is revolt; where a chapter on these pages prints &lsquo;transgression&rsquo;, as at <a href="proverbs-10.html#v10-12">Proverbs 10:12</a>, that is the act meant.')
 _dict155_es('pesha', add=' &#9888; El sentido de la raíz es revuelta; donde un capítulo de estas páginas dice «transgresión», como en <a href="proverbs-10.es.html#v10-12">Proverbios 10:12</a>, se refiere a ese acto.')
+
+
+# ======================================================================== Proverbs 11 (both languages)
+_dict155_en('even', old="Proverbs 11:1's", new='<a href="proverbs-11.html#v11-1">Proverbs 11:1</a>\'s')
+_dict155_en('even', old='; Proverbs 11:1 not yet', new='; so is <a href="proverbs-11.html#v11-1">Proverbs 11:1</a>')
+_dict155_es('even', old='de Proverbios 11:1', new='de <a href="proverbs-11.es.html#v11-1">Proverbios 11:1</a>')
+_dict155_es('even', old='; Proverbios 11:1 todavía no', new='; también <a href="proverbs-11.es.html#v11-1">Proverbios 11:1</a>')
+_dict155_en('shalem', old='Proverbs 11:1&rsquo;s', new='<a href="proverbs-11.html#v11-1">Proverbs 11:1</a>&rsquo;s')
+_dict155_en('shalem', old='; Proverbs 11:1 not yet', new='; so is <a href="proverbs-11.html#v11-1">Proverbs 11:1</a>')
+_dict155_es('shalem', old='<em>la piedra cabal es su deleite</em> de Proverbios 11:1', new='<em>la piedra cabal es su delicia</em> de <a href="proverbs-11.es.html#v11-1">Proverbios 11:1</a>')
+_dict155_es('shalem', old='; Proverbios 11:1 todavía no', new='; también <a href="proverbs-11.es.html#v11-1">Proverbios 11:1</a>')
+_dict155_en('sheqer', old='deceitful balance (Proverbs 11:1)', new='deceptive wage (<a href="proverbs-11.html#v11-18">Proverbs 11:18</a>)')
+_dict155_es('sheqer', old='la de la balanza engañosa (Proverbios 11:1)', new='la del salario engañoso (<a href="proverbs-11.es.html#v11-18">Proverbios 11:18</a>)')
+_dict155_en('tsana', old='(Proverbs 11:2, not yet on these pages)', new='(<a href="proverbs-11.html#v11-2">Proverbs 11:2</a>)')
+_dict155_es('tsana', old='(Proverbios 11:2, todavía no en estas páginas)', new='(<a href="proverbs-11.es.html#v11-2">Proverbios 11:2</a>)')
+_dict155_en('sod', old='(Proverbs 11:13)', new='(<a href="proverbs-11.html#v11-13">Proverbs 11:13</a>)')
+_dict155_es('sod', old='(Proverbios 11:13)', new='(<a href="proverbs-11.es.html#v11-13">Proverbios 11:13</a>)')
+_dict155_en('nezem', old='and Proverbs 11:22 and 25:12', new='and <a href="proverbs-11.html#v11-22">Proverbs 11:22</a> and Proverbs 25:12')
+_dict155_es('nezem', old='y Proverbios 11:22 y 25:12', new='y <a href="proverbs-11.es.html#v11-22">Proverbios 11:22</a> y Proverbios 25:12')
+_dict155_en('mirmah', add=' &#11088; <a href="proverbs-11.html#v11-1">Proverbs 11:1</a>: a false balance is an abomination to Jehovah.')
+_dict155_es('mirmah', add=' &#11088; <a href="proverbs-11.es.html#v11-1">Proverbios 11:1</a>: la balanza falsa es abominación a Jehová.')
+_dict155_en('toevah', add=' &#11088; <a href="proverbs-11.html#v11-20">Proverbs 11:20</a>: the crooked of heart are an abomination to Jehovah.')
+_dict155_es('toevah', add=' &#11088; <a href="proverbs-11.es.html#v11-20">Proverbios 11:20</a>: los torcidos de corazón son abominación a Jehová.')
+_dict155_en('ratson', add=' &#11088; <a href="proverbs-11.html#v11-27">Proverbs 11:27</a>: he who earnestly seeks good seeks goodwill.')
+_dict155_es('ratson', add=' &#11088; <a href="proverbs-11.es.html#v11-27">Proverbios 11:27</a>: el que busca con afán el bien busca benevolencia.')
+_dict155_en('zadon', add=' &#11088; <a href="proverbs-11.html#v11-2">Proverbs 11:2</a>: insolence comes, and disgrace comes.')
+_dict155_es('zadon', add=' &#11088; <a href="proverbs-11.es.html#v11-2">Proverbios 11:2</a>: viene la insolencia, y viene la deshonra.')
+_dict155_en('arav', add=' &#11088; <a href="proverbs-11.html#v11-15">Proverbs 11:15</a>: one who has stood surety for a stranger.')
+_dict155_es('arav', add=' &#11088; <a href="proverbs-11.es.html#v11-15">Proverbios 11:15</a>: el que ha salido fiador por un extraño.')
+_dict155_en('taam', add=' &#11088; <a href="proverbs-11.html#v11-22">Proverbs 11:22</a>: a beautiful woman who turns away from good sense.')
+_dict155_es('taam', add=' &#11088; <a href="proverbs-11.es.html#v11-22">Proverbios 11:22</a>: la mujer hermosa que se aparta del buen juicio.')
+
+CHRON_CHAPTERS["prov11"] = dict(era="monarchy",
+    when="Short sayings in the collection headed 'The proverbs of Solomon'.",
+    clock="Attributed to Solomon, son of David (reigned c. 970–931 BC); wisdom literature keeps no calendar of its own.")
+
+CHAPTER_ART["prov11"] = [dict(
+    file="millet-the-sower.jpg",
+    title="The Sower", title_es="El sembrador",
+    artist="Jean-François Millet", artist_es="Jean-François Millet",
+    year="1850", year_es="1850",
+    location="Museum of Fine Arts, Boston", location_es="Museo de Bellas Artes de Boston",
+    alt="A man in a hat and red-brown smock strides down a dark slope, flinging seed from his hand, a seed bag at his side; birds fly behind him and oxen work on the far skyline.",
+    alt_es="Un hombre con sombrero y blusa rojiza baja a grandes pasos por una ladera oscura, arrojando semilla con la mano, la bolsa al costado; detrás vuelan aves y a lo lejos trabajan unos bueyes.",
+    note="A sower for two sayings of the chapter: he who sows righteousness (verse 18), and the one who scatters and yet gains more (verse 24).",
+    note_es="Un sembrador para dos dichos del capítulo: el que siembra justicia (versículo 18) y el que esparce y, con todo, recibe más (versículo 24).",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_The_Sower_-_Google_Art_Project.jpg",
+)]
