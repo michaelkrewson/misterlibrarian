@@ -72,6 +72,15 @@ AGORAI_JS_VER = _asset_ver("agorai-verses.js")
 SHARE_JS_VER = _asset_ver("share.js")
 APP_JS_VER = _asset_ver("app-install.js")   # offline reading + the get-the-app bar (2026-10-22)
 READBAR_JS_VER = _asset_ver("reading-bar.js")   # the reading-progress line (2026-11-24)
+REFPANEL_JS_VER = _asset_ver("ref-panel.js")   # encyclopedia/dictionary side panel from Micwyn (pilot 2026-12-06)
+# Chapters that open Encyclopedia and Dictionary links in the side panel (ref-panel.js) instead of going to the entry page.
+# Pilot, Michael's call 2026-12-06: the full entry is written once on Micwyn; this page shows it beside the verses.
+REF_PANEL_PAGES = {"joshua-24.html"}
+
+
+def _refpanel_tag(url):
+    """The side-panel script, on the pilot chapters only (REF_PANEL_PAGES)."""
+    return f'\n<script src="ref-panel.js?v={REFPANEL_JS_VER}" defer></script>' if url in REF_PANEL_PAGES else ""
 
 
 def _readbar_tag(body):
@@ -2279,7 +2288,7 @@ def page(title, body, active="", desc="", url="", image="", lang="en", base="", 
 <script src="player-clips.js?v={JS_VER}"></script>
 <script src="audio-reader.js?v={AUDIO_JS_VER}"></script>
 <script src="reader-notes.js?v={NOTES_JS_VER}" defer></script>{_readbar_tag(body)}
-<script src="agorai-verses.js?v={AGORAI_JS_VER}" defer></script>
+<script src="agorai-verses.js?v={AGORAI_JS_VER}" defer></script>{_refpanel_tag(url)}
 <script src="https://www.youtube.com/iframe_api"></script>
 {body}
 {ES_FOOTER if lang == "es" else FOOTER}
