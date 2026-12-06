@@ -66945,3 +66945,56 @@ CHAPTER_ART["prov13"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Klimt_-_Nine_Cartoons_for_the_Stoclet_Frieze-_Part_4,_Part_of_the_tree_of_life_(1910-11).jpg",
 )]
+
+
+# ======================================================================== Proverbs 14 (both languages)
+_dict155_en('yafiach', old='(Proverbs 14:5, not yet on these pages)', new='(<a href="proverbs-14.html#v14-5">Proverbs 14:5</a>, now on these pages)')
+_dict155_en('yafiach', old='the same pair as Proverbs 14:5.', new='the same pair as <a href="proverbs-14.html#v14-5">Proverbs 14:5</a>.')
+_dict155_es('yafiach', old='(Proverbios 14:5, todav&iacute;a no en estas p&aacute;ginas)', new='(<a href="proverbs-14.es.html#v14-5">Proverbios 14:5</a>, ya en estas p&aacute;ginas)')
+_dict155_es('yafiach', old='el mismo par que Proverbios 14:5.', new='el mismo par que <a href="proverbs-14.es.html#v14-5">Proverbios 14:5</a>.')
+_dict155_en('choter', old='in Proverbs 14:3 (not yet on these pages).', new='in <a href="proverbs-14.html#v14-3">Proverbs 14:3</a> (now on these pages).')
+_dict155_es('choter', old='de Proverbios 14:3 (todavía no en estas páginas).', new='de <a href="proverbs-14.es.html#v14-3">Proverbios 14:3</a> (ya en estas páginas).')
+_dict155_en('yafiach', add=' &#11088; <a href="proverbs-14.html#v14-25">Proverbs 14:25</a>: a true witness saves souls, and one who breathes out lies is deceit; verse 5 has the same verb.')
+_dict155_es('yafiach', add=' &#11088; <a href="proverbs-14.es.html#v14-25">Proverbios 14:25</a>: el testigo verdadero salva almas, y el que respira mentiras es engaño; el versículo 5 tiene el mismo verbo.')
+_dict155_en('arum', add=' &#11088; <a href="proverbs-14.html#v14-8">Proverbs 14:8</a>: the wisdom of the shrewd is to understand his way; verse 18 crowns the shrewd with knowledge.')
+_dict155_es('arum', add=' &#11088; <a href="proverbs-14.es.html#v14-8">Proverbios 14:8</a>: la sabiduría del sagaz es entender su camino; el versículo 18 corona a los sagaces con conocimiento.')
+_dict155_en('peti', add=' &#11088; <a href="proverbs-14.html#v14-15">Proverbs 14:15</a>: the simple believes every word; verse 18 has the simple inherit foolishness.')
+_dict155_es('peti', add=' &#11088; <a href="proverbs-14.es.html#v14-15">Proverbios 14:15</a>: el simple cree toda palabra; el versículo 18 hace que los simples hereden necedad.')
+_dict155_en('chesed', add=' &#11088; <a href="proverbs-14.html#v14-34">Proverbs 14:34</a>: a second <em>chesed</em>, &ldquo;reproach&rdquo;, as in Leviticus 20:17: sin is a reproach to peoples. Verse 22 has the usual one, with <em>emet</em>.')
+_dict155_es('chesed', add=' &#11088; <a href="proverbs-14.es.html#v14-34">Proverbios 14:34</a>: un segundo <em>jésed</em>, «afrenta», como en Levítico 20:17: el pecado es afrenta de los pueblos. El versículo 22 tiene el habitual, con <em>émet</em>.')
+_dict155_en('emet', add=' &#11088; <a href="proverbs-14.html#v14-22">Proverbs 14:22</a>: kindness and faithfulness are for those who devise good.')
+_dict155_es('emet', add=' &#11088; <a href="proverbs-14.es.html#v14-22">Proverbios 14:22</a>: bondad y verdad son para los que traman el bien.')
+_dict155_en('mezimmah', add=' &#11088; <a href="proverbs-14.html#v14-17">Proverbs 14:17</a>: <em>mezimmot</em>, plural, in &ldquo;a man of schemes&rdquo;, with <a href="proverbs-12.html#v12-2">12:2</a>; the same plural is discretion at <a href="proverbs-5.html#v5-2">5:2</a> and <a href="proverbs-8.html#v8-12">8:12</a>.')
+_dict155_es('mezimmah', add=' &#11088; <a href="proverbs-14.es.html#v14-17">Proverbios 14:17</a>: <em>mezimmot</em>, plural, en «hombre de maquinaciones», con <a href="proverbs-12.es.html#v12-2">12:2</a>; el mismo plural es discreción en <a href="proverbs-5.es.html#v5-2">5:2</a> y <a href="proverbs-8.es.html#v8-12">8:12</a>.')
+_dict155_en('asham', add=' &#11088; <a href="proverbs-14.html#v14-9">Proverbs 14:9</a>: fools scoff at guilt, <em>asham</em>; the guilt-offering is the other reading of the word.')
+_dict155_es('asham', add=' &#11088; <a href="proverbs-14.es.html#v14-9">Proverbios 14:9</a>: los insensatos se burlan de la culpa, <em>ashám</em>; el sacrificio por la culpa es la otra lectura de la palabra.')
+_dict155_en('ratson', add=' &#11088; <a href="proverbs-14.html#v14-9">Proverbs 14:9</a>: among the upright there is goodwill; verse 35 has the king&rsquo;s goodwill for a servant who acts with insight.')
+_dict155_es('ratson', add=' &#11088; <a href="proverbs-14.es.html#v14-9">Proverbios 14:9</a>: entre los rectos hay benevolencia; el versículo 35 tiene la benevolencia del rey para el siervo que obra con perspicacia.')
+_dict155_en('hadar', add=' &#11088; <a href="proverbs-14.html#v14-28">Proverbs 14:28</a>: in a multitude of people is a king&rsquo;s splendor.')
+_dict155_es('hadar', add=' &#11088; <a href="proverbs-14.es.html#v14-28">Proverbios 14:28</a>: en la multitud de gente está el esplendor del rey.')
+_dict155_en('etsev', add=' &#11088; <a href="proverbs-14.html#v14-23">Proverbs 14:23</a>: in all toil there is profit.')
+_dict155_es('etsev', add=' &#11088; <a href="proverbs-14.es.html#v14-23">Proverbios 14:23</a>: en toda labor hay provecho.')
+_dict155_en('anav', add=' &#11088; <a href="proverbs-14.html#v14-21">Proverbs 14:21</a>: the word the text writes as &ldquo;the poor&rdquo; and the reader says as <em>anavim</em>, &ldquo;the humble&rdquo;.')
+_dict155_es('anav', add=' &#11088; <a href="proverbs-14.es.html#v14-21">Proverbios 14:21</a>: la palabra que el texto escribe «los pobres» y el lector dice <em>anavim</em>, «los humildes».')
+_dict155_en('ketiv-qere', add=' &#11088; <a href="proverbs-14.html#v14-21">Proverbs 14:21</a>: written &ldquo;the poor&rdquo;, read &ldquo;the humble&rdquo;.')
+_dict155_es('ketiv-qere', add=' &#11088; <a href="proverbs-14.es.html#v14-21">Proverbios 14:21</a>: escrito «los pobres», leído «los humildes».')
+_dict155_en('qinah-jealousy', add=' &#11088; <a href="proverbs-14.html#v14-30">Proverbs 14:30</a>: envy is rottenness of the bones.')
+_dict155_es('qinah-jealousy', add=' &#11088; <a href="proverbs-14.es.html#v14-30">Proverbios 14:30</a>: la envidia es podredumbre de los huesos.')
+
+CHRON_CHAPTERS["prov14"] = dict(era="monarchy",
+    when="Short sayings in the collection headed 'The proverbs of Solomon'.",
+    clock="Attributed to Solomon, son of David (reigned c. 970–931 BC); wisdom literature keeps no calendar of its own.")
+
+CHAPTER_ART["prov14"] = [dict(
+    file="bruegel-blind-leading-the-blind.jpg",
+    title="The Parable of the Blind Leading the Blind", title_es="La parábola de los ciegos",
+    artist="Pieter Bruegel the Elder", artist_es="Pieter Bruegel el Viejo",
+    year="1568", year_es="1568",
+    location="Museo di Capodimonte, Naples", location_es="Museo di Capodimonte, Nápoles",
+    alt="Six blind men in a line, each with a hand on the shoulder of the one ahead, stumble across a field with a village church behind them; the leader has already fallen into a ditch at the right, and the second is toppling after him.",
+    alt_es="Seis ciegos en fila, cada uno con la mano en el hombro del de delante, avanzan a tropezones por un campo con la iglesia de una aldea detrás; el primero ya ha caído en una zanja a la derecha, y el segundo se desploma tras él.",
+    note="Chosen for verse 12, a way that is straight in a man&rsquo;s sight. It illustrates the saying about the blind leading the blind, not this chapter; the men behind the fallen one are still walking on.",
+    note_es="Elegido por el versículo 12, un camino recto a los ojos del hombre. Ilustra el dicho de los ciegos que guían a ciegos, no este capítulo; los hombres que van tras el caído siguen caminando.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Parable_of_the_Blind_Leading_the_Blind_-_WGA3511.jpg",
+)]
