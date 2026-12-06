@@ -419,6 +419,13 @@ Squares: OT chapters → `scripture/hebrew`, NT → `scripture/greek`, dictionar
 reader-notes.js stays the PRIVATE margin (browser-only); don't move public features into it.
 Not yet on the Spanish (`.es.html`) pages. History of the X version: `claude-docs/bible_public_notes.md`.
 
+**Encyclopedia/Dictionary side panel (PILOT 2026-12-06, Michael's call):** one entry per subject, written once on Micwyn.
+`ref-panel.js` (only on chapters in `build.py` `REF_PANEL_PAGES`, English only) catches clicks on `encyclopedia.html#slug` /
+`dictionary.html#slug` and opens a right-hand panel filled from Micwyn's `/api/ref-entry` (map: agorai
+`functions/_lib/mt_entries.js`); no Micwyn entry yet → this site's own short entry in the same panel. `library_data.py`
+stays the source for the short entries and for Spanish. Pilot chapter: Joshua 24. Don't remove the script tag from a
+pilot page by hand; change `REF_PANEL_PAGES` and rebuild.
+
 ## Per-chapter checklist
 
 The steps below are the current rules. **The full original text of this checklist — every
