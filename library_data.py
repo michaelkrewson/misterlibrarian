@@ -24091,8 +24091,8 @@ CHAPTER_ART = {
              "dry-laid courses a few stones high and the rubble of their collapse. That is the "
              "condition the Hebrew word names, and the word is still in use \u2014 Tel Megiddo, Tel "
              "Hazor, Tel Aviv.",
-        note_es="\u2b50 <strong>Esto es en lo que el <a href=\"deuteronomy-13.es.html#v13-17\">"
-                "vers\u00edculo 17</a> sentencia a convertirse a un pueblo.</strong> La pena final "
+        note_es="\u2b50 <strong>Esto es en lo que el <a href=\"deuteronomy-13.es.html#v13-16\">"
+                "vers\u00edculo 16</a> sentencia a convertirse a un pueblo.</strong> La pena final "
                 "del cap\u00edtulo es que el lugar sea un <em>tel olam</em>, un mont\u00f3n para "
                 "siempre, nunca reconstruido \u2014 y esas dos palabras est\u00e1n en un solo "
                 "vers\u00edculo m\u00e1s de la Biblia hebrea, Josu\u00e9 8:28, sobre Hai. Este es "
