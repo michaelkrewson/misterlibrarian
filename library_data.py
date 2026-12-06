@@ -49741,7 +49741,7 @@ _DICT2_REP = {
     "nasach": [("<em>he will tear you up from your tent</em> (Psalm 52:7), <em>the treacherous will be torn up from the land</em> (Proverbs 2:22), <em>Jehovah tears up the house of the proud</em> (15:25; none yet on these pages).",
                 '<em>he will tear you up from your tent</em> (Psalm 52:7, not yet on these pages), <em>the treacherous will be torn up from it</em>, from the land (<a href="proverbs-2.html#v2-22">Proverbs 2:22</a>, now on these pages), and <em>Jehovah tears up the house of the proud</em> (Proverbs 15:25, not yet on these pages).')],
     "rephaim-shades": [("The same word stands for the dead in a psalm that asks whether the shades will rise and praise God, and in Proverbs, where the house of the strange woman leads down to them (Psalm 88:11 and Proverbs 2:18, not yet on these pages).",
-                        'The same word stands for the dead in a psalm that asks whether the shades will rise and praise God (Psalm 88:11, not yet on these pages), and in Proverbs, where the house of the strange woman sinks down to death, and her tracks to the shades (<a href="proverbs-2.html#v2-18">Proverbs 2:18</a>, now on these pages); the Greek there has <em>gēgeneis</em>, &lsquo;the earth-born&rsquo;.')],
+                        'The same word stands for the dead in a psalm that asks whether the shades will rise and praise God (Psalm 88:11, not yet on these pages), and in Proverbs, where the house of the strange woman sinks down to death, and her tracks to the shades of the dead (<a href="proverbs-2.html#v2-18">Proverbs 2:18</a>, now on these pages); the Greek there has <em>gēgeneis</em>, &lsquo;the earth-born&rsquo;.')],
     "binah": [("enters at Proverbs 2:3 and 3:19;",
                'enters at <a href="proverbs-2.html#v2-3">Proverbs 2:3</a> and <a href="proverbs-3.html#v3-19">3:19</a>;')],
 }
@@ -49749,7 +49749,7 @@ _DICT2_EN = {
     "tevunah": ' ⭐ <a href="proverbs-2.html#v2-2">Proverbs 2</a> (now on these pages) has it four times: the heart inclined to discernment (v2), the voice lifted for it (v3), discernment from Jehovah&rsquo;s mouth (v6), and discernment that will guard you (v11).',
     "tushiyyah": ' ⭐ <a href="proverbs-2.html#v2-7">Proverbs 2:7</a> (now on these pages): &lsquo;He stores up practical wisdom for the upright&rsquo;; the Greek there reads &lsquo;salvation&rsquo;.',
     "mezimmah": ' ⭐ <a href="proverbs-2.html#v2-11">Proverbs 2:11</a> (now on these pages): &lsquo;discretion will keep watch over you&rsquo;.',
-    "magal": ' ⭐ <a href="proverbs-2.html#v2-9">Proverbs 2:9</a> (now on these pages): &lsquo;every good track&rsquo;; the devious have their tracks too (<a href="proverbs-2.html#v2-15">2:15</a>), and the strange woman&rsquo;s tracks go down &lsquo;to the shades&rsquo; (<a href="proverbs-2.html#v2-18">2:18</a>). The Greek of 2:9 and 2:18 has <em>axones</em>, axles.',
+    "magal": ' ⭐ <a href="proverbs-2.html#v2-9">Proverbs 2:9</a> (now on these pages): &lsquo;every good track&rsquo;; the devious have their tracks too (<a href="proverbs-2.html#v2-15">2:15</a>), and the strange woman&rsquo;s tracks go down &lsquo;to the shades of the dead&rsquo; (<a href="proverbs-2.html#v2-18">2:18</a>). The Greek of 2:9 and 2:18 has <em>axones</em>, axles.',
     "zarah": ' ⭐ In Proverbs it names a woman: <em>ishah zarah</em>, &lsquo;the strange woman&rsquo;, one who belongs to someone else (<a href="proverbs-2.html#v2-16">Proverbs 2:16</a>, now on these pages).',
     "nokhri": ' ⭐ <a href="proverbs-2.html#v2-16">Proverbs 2:16</a> (now on these pages) has the feminine, <em>nokhriyyah</em>, &lsquo;the foreign woman who makes her sayings smooth&rsquo;, beside the strange woman.',
     "alluf": ' ⭐ The same word is a close friend: &lsquo;a whisperer separates close friends&rsquo; (<a href="proverbs-16.html#v16-28">Proverbs 16:28</a>), and in <a href="proverbs-2.html#v2-17">Proverbs 2:17</a> (now on these pages) the strange woman &lsquo;forsakes the close friend of her youth&rsquo;, the husband she married young. Jeremiah has Israel call God &lsquo;My father, you are the close friend of my youth&rsquo; (Jeremiah 3:4, not yet on these pages).',
@@ -49770,7 +49770,7 @@ for _k, _a, _b in [
     ("nasach", "<em>te arrancará de tu tienda</em> (Salmo 52:7), <em>los traidores serán arrancados de la tierra</em> (Proverbios 2:22), <em>Jehová arranca la casa de los soberbios</em> (15:25; ninguno todavía en estas páginas).",
      '<em>te arrancará de tu tienda</em> (Salmo 52:7, todavía no en estas páginas), <em>los traidores serán arrancados de ella</em>, de la tierra (<a href="proverbs-2.es.html#v2-22">Proverbios 2:22</a>, ya en estas páginas), y <em>Jehová arranca la casa de los soberbios</em> (Proverbios 15:25, todavía no en estas páginas).'),
     ("rephaim-shades", "La misma palabra designa a los muertos en un salmo que pregunta si las sombras se levantarán a alabar a Dios, y en Proverbios, donde la casa de la mujer extraña baja hacia ellas (Salmo 88:11 y Proverbios 2:18, todavía no en estas páginas).",
-     'La misma palabra designa a los muertos en un salmo que pregunta si las sombras se levantarán a alabar a Dios (Salmo 88:11, todavía no en estas páginas), y en Proverbios, donde la casa de la mujer extraña se hunde hacia la muerte, y sus caminos hacia las sombras (<a href="proverbs-2.es.html#v2-18">Proverbios 2:18</a>, ya en estas páginas); el griego tiene allí <em>guegueneis</em>, «los nacidos de la tierra».'),
+     'La misma palabra designa a los muertos en un salmo que pregunta si las sombras se levantarán a alabar a Dios (Salmo 88:11, todavía no en estas páginas), y en Proverbios, donde la casa de la mujer extraña se hunde hacia la muerte, y sus caminos hacia las sombras de los muertos (<a href="proverbs-2.es.html#v2-18">Proverbios 2:18</a>, ya en estas páginas); el griego tiene allí <em>guegueneis</em>, «los nacidos de la tierra».'),
     ("binah", "entra en Proverbios 2:3 y 3:19;",
      'entra en <a href="proverbs-2.es.html#v2-3">Proverbios 2:3</a> y <a href="proverbs-3.es.html#v3-19">3:19</a>;'),
 ]:
@@ -49781,7 +49781,7 @@ for _k, _b in [
     ("tevunah", ' ⭐ <a href="proverbs-2.es.html#v2-2">Proverbios 2</a> (ya en estas páginas) la tiene cuatro veces: el corazón inclinado al discernimiento (v. 2), la voz alzada por él (v. 3), el discernimiento que sale de la boca de Jehová (v. 6), y el discernimiento que te custodiará (v. 11).'),
     ("tushiyyah", ' ⭐ <a href="proverbs-2.es.html#v2-7">Proverbios 2:7</a> (ya en estas páginas): «Él atesora sabiduría práctica para los rectos»; el griego lee allí «salvación».'),
     ("mezimmah", ' ⭐ <a href="proverbs-2.es.html#v2-11">Proverbios 2:11</a> (ya en estas páginas): «la discreción te guardará».'),
-    ("magal", ' ⭐ <a href="proverbs-2.es.html#v2-9">Proverbios 2:9</a> (ya en estas páginas): «todo camino bueno»; también los desviados tienen sus caminos (<a href="proverbs-2.es.html#v2-15">2:15</a>), y los caminos de la mujer extraña bajan «hacia las sombras» (<a href="proverbs-2.es.html#v2-18">2:18</a>). El griego de 2:9 y 2:18 tiene <em>áxones</em>, ejes.'),
+    ("magal", ' ⭐ <a href="proverbs-2.es.html#v2-9">Proverbios 2:9</a> (ya en estas páginas): «todo camino bueno»; también los desviados tienen sus caminos (<a href="proverbs-2.es.html#v2-15">2:15</a>), y los caminos de la mujer extraña bajan «hacia las sombras de los muertos» (<a href="proverbs-2.es.html#v2-18">2:18</a>). El griego de 2:9 y 2:18 tiene <em>áxones</em>, ejes.'),
     ("zarah", ' ⭐ En Proverbios nombra a una mujer: <em>ishá zará</em>, «la mujer extraña», la que pertenece a otro (<a href="proverbs-2.es.html#v2-16">Proverbios 2:16</a>, ya en estas páginas).'),
     ("nokhri", ' ⭐ <a href="proverbs-2.es.html#v2-16">Proverbios 2:16</a> (ya en estas páginas) tiene el femenino, <em>nojriyá</em>, «la extranjera que suaviza sus dichos», junto a la mujer extraña.'),
 ]:
@@ -66732,12 +66732,12 @@ _dict155_en('shulchan', add=' &#11088; <a href="proverbs-9.html#v9-2">Proverbs 9
 _dict155_es('shulchan', add=' &#11088; <a href="proverbs-9.es.html#v9-2">Proverbios 9:2</a>: también ha puesto su mesa.')
 _dict155_en('peti', add=' &#11088; <a href="proverbs-9.html#v9-4">Proverbs 9:4</a>: whoever is simple, let him turn in here.')
 _dict155_es('peti', add=' &#11088; <a href="proverbs-9.es.html#v9-4">Proverbios 9:4</a>: el que sea simple, que entre aquí.')
-_dict155_en('daat', add=' &#11088; <a href="proverbs-9.html#v9-10">Proverbs 9:10</a>: knowledge of the Holy One is understanding.')
-_dict155_es('daat', add=' &#11088; <a href="proverbs-9.es.html#v9-10">Proverbios 9:10</a>: el conocimiento del Santo es entendimiento.')
+_dict155_en('daat', add=' &#11088; <a href="proverbs-9.html#v9-10">Proverbs 9:10</a>: knowledge of the Most Holy One is understanding.')
+_dict155_es('daat', add=' &#11088; <a href="proverbs-9.es.html#v9-10">Proverbios 9:10</a>: el conocimiento del Santísimo es entendimiento.')
 _dict155_en('ganav', add=' &#11088; <a href="proverbs-9.html#v9-17">Proverbs 9:17</a>: stolen waters are sweet.')
 _dict155_es('ganav', add=' &#11088; <a href="proverbs-9.es.html#v9-17">Proverbios 9:17</a>: las aguas robadas son dulces.')
-_dict155_en('rephaim-shades', add=' &#11088; <a href="proverbs-9.html#v9-18">Proverbs 9:18</a>: he does not know that the shades are there.')
-_dict155_es('rephaim-shades', add=' &#11088; <a href="proverbs-9.es.html#v9-18">Proverbios 9:18</a>: no sabe que las sombras están allí.')
+_dict155_en('rephaim-shades', add=' &#11088; <a href="proverbs-9.html#v9-18">Proverbs 9:18</a>: he does not know that the shades of the dead are there.')
+_dict155_es('rephaim-shades', add=' &#11088; <a href="proverbs-9.es.html#v9-18">Proverbios 9:18</a>: no sabe que las sombras de los muertos están allí.')
 _dict155_en('sheol', add=' &#11088; <a href="proverbs-9.html#v9-18">Proverbs 9:18</a>: those she has called are in the depths of Sheol.')
 _dict155_es('sheol', add=' &#11088; <a href="proverbs-9.es.html#v9-18">Proverbios 9:18</a>: sus llamados están en lo hondo del Seol.')
 
