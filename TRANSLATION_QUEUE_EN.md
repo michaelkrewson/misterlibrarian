@@ -26,7 +26,7 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Tier 2 - well known by passage or by story, then the rest of the famous Psalms, Proverbs, Isaiah, Job and the prophets** | |
-| 1 | Proverbs 20 | 'wine is a mocker' |
+| 1 | Proverbs 20 | **IN PROGRESS (PR #1083)** 'wine is a mocker' |
 | 2 | Proverbs 23 | 'do not wear yourself out to get rich'; 'as he thinks in his heart' |
 | 3 | Proverbs 30 | Agur's sayings; 'give me neither poverty nor riches' |
 | 4 | 2 Kings 19 | Hezekiah and Sennacherib |
