@@ -21,7 +21,7 @@ chapter page the same day. Read this whole file before writing or editing a Micw
 
 Do not write one for every name. Write one when the chapter you are shipping makes the subject central (a person, place or Hebrew word
 that readers will click), and when you can source every claim. The 20 done so far: Aaron, Joshua, Eleazar, Phinehas, Isaac, Jacob,
-Abraham, Balaam, Joseph, Moses, and (added 12-06, converting older short entries) Esau, Terah, Nahor, then the most-linked subjects: Jesus (4193), David (4194), Jehovah (4195), Paul (4196), Philistines (4197); brit, torah, emet, tamim, qadosh, qanna, ed, chok, sefer, yam-suf. Check
+Abraham, Balaam, Joseph, Moses, and (added 12-06, converting older short entries) Esau, Terah, Nahor, then the most-linked subjects: Jesus (4193), David (4194), Jehovah (4195), Paul (4196), Philistines (4197), then Pharisees (4199), Saul (4200), Judah (4201), Peter (4202), Solomon (4203); brit, torah, emet, tamim, qadosh, qanna, ed, chok, sefer, yam-suf. Check
 `functions/_lib/mt_entries.js` in the agorai repo for the current list before starting.
 
 ## Converting an older short entry (done for Esau, Terah, Nahor on 12-06)
@@ -82,8 +82,8 @@ of reading and checking, so do a few at a time. Worked examples with the build s
 ## Picking what to convert next, and source notes from the top-five batch (12-06)
 
 - **Rank by chapter-page links** (a stand-in for visits until GoatCounter numbers are read): count the distinct English chapter pages that link `ency/<slug>.html` or
-  `encyclopedia.html#<slug>`, minus what `mt_entries.js` maps. As of 12-06 the next unmapped ones were Pharisees, Saul (king), Judah, Peter, Solomon, Amorites, Benjamin, Reuben,
-  Timothy, John the Baptist. `abram` was mapped to the Abraham thread (same person, no new entry).
+  `encyclopedia.html#<slug>`, minus what `mt_entries.js` maps. After the top five and the second five (Pharisees, Saul, Judah, Peter, Solomon) the next unmapped ones were Amorites, Benjamin, Reuben,
+  Timothy, John the Baptist (38 links, skipped so far), Elijah, Gad, Ammon, Satan, Samuel, Ephraim, Hittites. `abram` was mapped to the Abraham thread (same person, no new entry).
 - **JE ids found:** Jesus of Nazareth `8616-jesus-of-nazareth`, Jehovah `8568-jehovah`, Names of God `11305-names-of-god`, David `4922-david`, Saul of Tarsus (Paul) `13232-saul-of-tarsus`,
   Philistines `12107-philistines`. JE ids run alphabetically, so a missing name can be found by probing ids near its neighbours.
 - **EJ paths differ by subject:** Jesus, David, Philistines are under `religion/encyclopedias-almanacs-transcripts-and-maps/<slug>` (pass it as the third argument of `fetch_sources.py ej`);
@@ -92,6 +92,17 @@ of reading and checking, so do a few at a time. Worked examples with the build s
 - **Dated or polemical sources must be attributed, not adopted.** JE's Paul (Kohler, 1906) rejects Galatians and diagnoses epilepsy; the entry reports those as one 1906 scholar's views and says the Gale entry names Galatians undisputed.
 - **A picture search can place nothing** (Jehovah: "Great Psalms Scroll 11Q5 Tetragrammaton paleo-Hebrew" found 0 candidates). Retry with `publish.py edit <id>` and a shorter query naming the thing ("Tetragrammaton Dead Sea Scroll Hebrew").
 - **Sources to quote for a divine-name or doctrine entry live on Mister Translation itself**: its `ask/<slug>.html` pages (Dear Mr. Librarian) state why a choice was made (e.g. `ask/jehovah.html`). Read them before writing.
+
+## Source notes from the second batch (12-06): Pharisees, Saul, Judah, Peter, Solomon
+
+- **JE ids:** Pharisees `12087-pharisees`, Saul `13224-saul`, Judah `8954-judah`, Solomon `13842-solomon`, Simon Cephas (Peter) `13739-simon-cephas`. EJ (encyclopedia.com, third argument as above) exists for Pharisees, Saul, Solomon;
+  its "Judah" page is really the *New Catholic Encyclopedia* (R. Barrett) and must be cited as that (the footer names the real source: always read the end of the fetched text).
+- **No EJ for Peter**: used the Catholic Encyclopedia (Kirsch, 1911, `newadvent.org/cathen/11744a.htm`) and JE. They take opposite sides (the CE is apologetic, the JE calls much of Acts legend and Galatians "spurious"): the entry opens with a short "About the sources" section and attributes every judgment.
+- **Slugs that name one person twice**: MT has both `peter` and `simon-peter`; both map to the same thread. Check `ency/<slug>.html` for such pairs before mapping. `judah` covers both the son of Jacob and the tribe, and `saul-king` is the slug for Saul.
+- **A title for two things**: "Judah (son of Jacob, and his tribe)".
+- **Numbering**: Genesis to 1 Kings in MT now use standard (English) verse numbers, so EJ's bracketed English numbers match MT there; elsewhere say when they differ.
+- **mk.py `build()` writes `<out>.json` and `<out>.md` itself and returns the cite order**: never `print(build(...))` into the json file (it overwrote one payload with the list of keys).
+- **Picture captions were wrong for 4 of 5 again** (church interior, a Madonna by Crivelli for "Saint Peter", a dark Bassano painting): the search verdict "ok" only means a painting of the right title exists. Download the image from the thread page (`curl -sL https://micwyn.com/t/<id>/<slug>` and read the first `<img src="/m/...">`), look at it, and fix by `edit`; to change the picture, change the `search`, not just the caption.
 
 ## Mistakes made on 12-06 (do not repeat)
 
