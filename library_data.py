@@ -5187,8 +5187,8 @@ ENCYCLOPEDIA = [
               "once in Hebrew, once in Greek (Revelation 9:11). <em>Abaddon</em> ('ruin, "
               "destruction') is not a proper name anywhere else it appears in the Hebrew "
               "Bible: it stands beside Sheol as a near-personified word for the realm of "
-              "the dead, a place even God's own gaze reaches (Job 26:6; 28:22; Psalm 88:11; 27:20 — none yet on these pages; "
-              "<a href=\"proverbs-15.html#v15-11\">Proverbs 15:11</a> is now on these pages). John supplies his own Greek "
+              "the dead, a place even God's own gaze reaches (Job 26:6; 28:22; Psalm 88:11 — none yet on these pages; "
+              "<a href=\"proverbs-15.html#v15-11\">Proverbs 15:11</a> and <a href=\"proverbs-27.html#v27-20\">27:20</a> are now on these pages). John supplies his own Greek "
               "equivalent, <em>Apollyon</em>, 'Destroyer,' built from the ordinary verb "
               "<em>apollymi</em>, 'to destroy.' ⚠ It is also a near-homophone of "
               "<em>Apollōn</em>, the god Apollo — who carried the cult title "
@@ -22494,8 +22494,8 @@ ENCYCLOPEDIA_ES = {
         "('ruina, destrucción') no es un nombre propio en ningún otro lugar donde aparece "
         "en la Biblia hebrea: se coloca junto al Seol como una palabra casi personificada "
         "para el reino de los muertos, un lugar que alcanza incluso la mirada de Dios (Job "
-        "26:6; 28:22; Salmo 88:11; 27:20 — ninguno todavía en estas "
-        "páginas; <a href=\"proverbs-15.es.html#v15-11\">Proverbios 15:11</a> ya está en estas páginas). Juan aporta su propio equivalente griego, <em>Apolión</em>, "
+        "26:6; 28:22; Salmo 88:11 — ninguno todavía en estas "
+        "páginas; <a href=\"proverbs-15.es.html#v15-11\">Proverbios 15:11</a> y <a href=\"proverbs-27.es.html#v27-20\">27:20</a> ya están en estas páginas). Juan aporta su propio equivalente griego, <em>Apolión</em>, "
         "'Destructor,' formado del verbo común <em>apollymi</em>, 'destruir.' ⚠ También es "
         "casi homófono de <em>Apollōn</em>, el dios Apolo — que llevaba el título de culto "
         "<em>Parnopios</em>, 'el Dios de las Langostas,' en Atenas (una estatua de bronce "
@@ -67044,4 +67044,82 @@ CHAPTER_ART["prov15"] = [dict(
     note_es="Elegido por el versículo 17, una comida de legumbres donde hay amor. El pintor quería que las manos que cavan la tierra fueran las que sirven la comida; la mesa es pobre, y la lámpara está sobre todos.",
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_potato_eaters_-_Google_Art_Project.jpg",
+)]
+
+# --- Proverbs 27 ---
+def _P27(es, v):
+    return '<a href="proverbs-27.%shtml#v27-%d">%s 27:%d</a>' % ('es.' if es else '', v, 'Proverbios' if es else 'Proverbs', v)
+
+assert not any(_d[0] in ("tokhachat", "akhzeriyut", "naarah", "halal-praise", "rea") for _d in DICTIONARY)
+
+DICTIONARY.append(("tokhachat", "tokhachat", "תּוֹכַחַת", "tokhachat",
+    'REPROOF &mdash; what is said to turn another person back, the noun of the verb <em>hokhiach</em>, &lsquo;to reprove&rsquo;, which is what a scoffer does not love in the one who does it (<a href="proverbs-15.html#v15-12">Proverbs 15:12</a>). This translation prints &lsquo;reproof&rsquo; every time, against &lsquo;discipline&rsquo; for <em>musar</em>, so the two nouns stay two: they are the pair of <a href="proverbs-13.html#v13-18">13:18</a>, where discipline is neglected and reproof is kept. &#11088; <a href="proverbs-15.html#v15-10">Proverbs 15:10</a>: one who hates reproof will die. &#11088; <a href="proverbs-27.html#v27-5">Proverbs 27:5</a>: better is reproof laid bare than love that is hidden. &#9888; The shelf says &lsquo;rebuke&rsquo; where it says it at 27:5 (KJV, ASV, NIV, TLB) and &lsquo;reproof&rsquo; in the NWT 1984, &lsquo;a revealed reproof&rsquo;.',
+    ("Proverbs", 15, 10)))
+DICTIONARY_ES["tokhachat"] = ("tokhachat",
+    'REPRENSI&Oacute;N &mdash; lo que se dice para hacer volver a otra persona, el sustantivo del verbo <em>hokhiach</em>, &laquo;reprender&raquo;, que es lo que el burlador no ama en quien lo hace (<a href="proverbs-15.es.html#v15-12">Proverbios 15:12</a>). Esta traducci&oacute;n imprime &laquo;reprensi&oacute;n&raquo; siempre, frente a &laquo;disciplina&raquo; para <em>musar</em>, de modo que los dos sustantivos sigan siendo dos: son el par de <a href="proverbs-13.es.html#v13-18">13:18</a>, donde la disciplina se desatiende y la reprensi&oacute;n se guarda. &#11088; <a href="proverbs-15.es.html#v15-10">Proverbios 15:10</a>: el que aborrece la reprensi&oacute;n morir&aacute;. &#11088; <a href="proverbs-27.es.html#v27-5">Proverbios 27:5</a>: mejor es la reprensi&oacute;n descubierta que el amor oculto. &#9888; El estante dice &laquo;reprensi&oacute;n manifiesta&raquo; en 27:5 (RV 1909 y RV60) y &laquo;la censura revelada&raquo; en la TNM 1987.')
+
+DICTIONARY.append(("akhzeriyut", "akhzeriyut", "אַכְזְרִיּוּת", "akhzeriyut",
+    'CRUELTY &mdash; the abstract noun of a hardness that does not spare. <span data-heb="אכזריות">It stands in one verse of the Hebrew Bible</span>, and it is the first word of <a href="proverbs-27.html#v27-4">Proverbs 27:4</a>: <em>akhzeriyut chemah</em>, &lsquo;fury is cruelty&rsquo;, the next word being <em>shetef af</em>, &lsquo;a flood of anger&rsquo;, and the line asking what stands before jealousy (see <em><a href="dictionary.html#qinah-jealousy">qin&rsquo;ah</a></em>). &#9888; The shelf reads it as an adjective: KJV and ASV &lsquo;wrath is cruel&rsquo;, NWT 1984 &lsquo;there is the cruelty of rage&rsquo;, NIV &lsquo;anger is cruel&rsquo;. This translation keeps the noun, so that fury is not described as cruel but named as cruelty.',
+    ("Proverbs", 27, 4)))
+DICTIONARY_ES["akhzeriyut"] = ("akhzeriyut",
+    'CRUELDAD &mdash; el sustantivo abstracto de una dureza que no perdona. <span data-heb="אכזריות">Est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>, y es la primera palabra de <a href="proverbs-27.es.html#v27-4">Proverbios 27:4</a>: <em>akhzeriyut chemah</em>, &laquo;la furia es crueldad&raquo;, y despu&eacute;s <em>shetef af</em>, &laquo;una inundaci&oacute;n de ira&raquo;, y la l&iacute;nea pregunta qui&eacute;n est&aacute; de pie ante los celos (v&eacute;ase <em><a href="diccionario.html#qinah-jealousy">qin&rsquo;&aacute;</a></em>). &#9888; El estante la lee como adjetivo: la RV 1909 &laquo;cruel es la ira&raquo;, la TNM 1987 &laquo;hay la crueldad de la furia&raquo;, la NVI &laquo;cruel es la furia&raquo;. Esta traducci&oacute;n conserva el sustantivo, de modo que la furia no se describe como cruel sino que se nombra como crueldad.')
+
+DICTIONARY.append(("naarah", "na'arah / na'arot", "נַעֲרָה / נְעָרוֹת", "na'arah / na'arot",
+    'A GIRL, a young woman &mdash; the feminine of <em>na&rsquo;ar</em>, &lsquo;a boy, a young man&rsquo;. It is a word for age and station together: the girls who go out to draw water (<a href="1-samuel-9.html#v9-11">1 Samuel 9:11</a>, &lsquo;girls&rsquo;), the young women Boaz keeps at his harvest (<a href="ruth-2.html#v2-22">Ruth 2:22</a>), the women who serve a household (<a href="proverbs-9.html#v9-3">Proverbs 9:3</a>, her young women sent out to call). &#11088; <a href="proverbs-27.html#v27-27">Proverbs 27:27</a>, the last word of the chapter: <em>and life for your girls</em>, the word that ends the portion at <a href="proverbs-31.html#v31-15">31:15</a>. &#9888; This translation prints &lsquo;girls&rsquo; or &lsquo;young women&rsquo; as the sentence does; the shelf has &lsquo;maidens&rsquo; (ASV, KJV) and &lsquo;female servants&rsquo; (NIV) at 27:27.',
+    ("Proverbs", 27, 27)))
+DICTIONARY_ES["naarah"] = ("na'arah / na'arot",
+    'UNA MUCHACHA, una joven &mdash; el femenino de <em>na&rsquo;ar</em>, &laquo;un muchacho, un joven&raquo;. Es una palabra de edad y de condici&oacute;n a la vez: las muchachas que salen a sacar agua (<a href="1-samuel-9.es.html#v9-11">1 Samuel 9:11</a>), las j&oacute;venes que Booz tiene en su cosecha (<a href="ruth-2.es.html#v2-22">Rut 2:22</a>), las mujeres que sirven en una casa (<a href="proverbs-9.es.html#v9-3">Proverbios 9:3</a>, sus muchachas enviadas a llamar). &#11088; <a href="proverbs-27.es.html#v27-27">Proverbios 27:27</a>, la &uacute;ltima palabra del cap&iacute;tulo: <em>y vida para tus criadas</em>, la palabra con que termina la raci&oacute;n en <a href="proverbs-31.es.html#v31-15">31:15</a>. &#9888; El hebreo es una sola palabra; esta traducci&oacute;n imprime &laquo;muchachas&raquo; o &laquo;j&oacute;venes&raquo; seg&uacute;n pida la frase, y el estante tiene &laquo;criadas&raquo; (RV60) y &laquo;sirvientas&raquo; (TNM 2019) en 27:27.')
+
+DICTIONARY.append(("halal-praise", "halal / mahalal", "הָלַל / מַהֲלָל", "halal / mahalal",
+    'TO PRAISE &mdash; the verb of boasting and of praise alike, and the noun <em>mahalal</em>, &lsquo;praise&rsquo;, built on it. In <a href="proverbs-27.html#v27-2">Proverbs 27:2</a> the verb is the one the proud man would turn on himself: let a stranger praise you, and not your own mouth; and in <a href="proverbs-27.html#v27-21">27:21</a> the noun is what tests a man as the crucible tests silver. The same verb opens the chapter&rsquo;s first line in its reflexive form, <em>al-tithalel</em>, &lsquo;do not boast of yourself&rsquo; (<a href="proverbs-27.html#v27-1">27:1</a>). &#9888; <em>Mahalal</em> can be the praise a man gives or the praise he receives; this translation leaves it as &lsquo;his praise&rsquo;, and the shelf chooses: &lsquo;tried by his praise&rsquo; (ASV), &lsquo;tested by their praise&rsquo; (NIV), &lsquo;according to his praise&rsquo; (NWT 1984).',
+    ("Proverbs", 27, 2)))
+DICTIONARY_ES["halal-praise"] = ("halal / mahalal",
+    'ALABAR &mdash; el verbo de la jactancia y de la alabanza por igual, y el sustantivo <em>mahalal</em>, &laquo;alabanza&raquo;, construido sobre &eacute;l. En <a href="proverbs-27.es.html#v27-2">Proverbios 27:2</a> el verbo es el que el soberbio volver&iacute;a sobre s&iacute; mismo: que te alabe un extra&ntilde;o, y no tu propia boca; y en <a href="proverbs-27.es.html#v27-21">27:21</a> el sustantivo es lo que prueba al hombre como el crisol prueba la plata. El mismo verbo abre la primera l&iacute;nea del cap&iacute;tulo en su forma reflexiva, <em>al-tithalel</em>, &laquo;no te jactes&raquo; (<a href="proverbs-27.es.html#v27-1">27:1</a>). &#9888; <em>Mahalal</em> puede ser la alabanza que un hombre da o la que recibe; esta traducci&oacute;n la deja como &laquo;su alabanza&raquo;, y el estante escoge: &laquo;conforme a su alabanza&raquo; (TNM 1987), &laquo;ante las alabanzas&raquo; (NVI), &laquo;la boca del que lo alaba&raquo; (RV60).')
+
+DICTIONARY.append(("rea", "rea", "רֵעַ", "rea",
+    'A FRIEND, a neighbor &mdash; the one who is near, whoever he is. This translation prints &lsquo;neighbor&rsquo; where the line is about what is owed to the one next to you (<a href="proverbs-6.html#v6-1">Proverbs 6:1</a>, &lsquo;if you have stood surety for your neighbor&rsquo;) and &lsquo;friend&rsquo; where it is about the one you choose. &#11088; <a href="proverbs-27.html#v27-10">Proverbs 27:10</a> has both in one verse: the friend of verse 10 is <em>rea</em>, and the neighbor of its third line is <em>shakhen</em>, the one who lives next door. The word is the thread of <a href="proverbs-27.html">Proverbs 27</a>, in verses 9, 10, 14 and 17.',
+    ("Proverbs", 27, 10)))
+DICTIONARY_ES["rea"] = ("rea",
+    'UN AMIGO, un pr&oacute;jimo &mdash; el que est&aacute; cerca, sea quien sea. Esta traducci&oacute;n imprime &laquo;pr&oacute;jimo&raquo; donde la l&iacute;nea trata de lo que se debe al que est&aacute; a tu lado (<a href="proverbs-6.es.html#v6-1">Proverbios 6:1</a>, &laquo;si has salido fiador por tu pr&oacute;jimo&raquo;) y &laquo;amigo&raquo; donde trata del que uno escoge. &#11088; <a href="proverbs-27.es.html#v27-10">Proverbios 27:10</a> tiene las dos cosas en un versículo: el amigo del versículo 10 es <em>rea</em>, y el vecino de su tercera l&iacute;nea es <em>shakhen</em>, el que vive al lado. La palabra es el hilo de <a href="proverbs-27.es.html">Proverbios 27</a>, en los vers&iacute;culos 9, 10, 14 y 17.')
+
+_S27 = [
+ ('chemah-fury', 4, 'fury is cruelty, and anger a flood.', 'la furia es crueldad, y la ira una inundaci&oacute;n.'),
+ ('qinah-jealousy', 4, 'but who can stand before jealousy?', 'pero &iquest;qui&eacute;n puede estar de pie ante los celos?'),
+ ('arum', 12, 'the shrewd sees evil and hides himself &mdash; the saying of 22:3, said again.', 'el sagaz ve el mal y se esconde &mdash; el dicho de 22:3, dicho otra vez.'),
+ ('ketiv-qere', 10, 'a written form of the first friend beside the one read aloud.', 'una forma escrita del primer amigo junto a la que se lee en voz alta.'),
+ ('sheol', 20, 'Sheol and Abaddon are never satisfied, and neither are the eyes of man.', 'el Seol y el Abad&oacute;n nunca se sacian, ni tampoco los ojos del hombre.'),
+ ('avad', 20, 'Abaddon, spelled <em>Abaddoh</em> here.', 'el Abad&oacute;n, escrito <em>Abad&aacute;</em> aqu&iacute;.'),
+ ('nofet', 7, 'a satisfied soul tramples honey from the comb.', 'el alma saciada pisotea la miel del panal.'),
+ ('nefesh', 7, 'the same word, once full and once hungry.', 'la misma palabra, una vez llena y otra hambrienta.'),
+ ('kaved', 3, 'a fool&rsquo;s vexation is heavier than stone and sand; the same root is &lsquo;honored&rsquo; at verse 18.', 'la irritaci&oacute;n del insensato es m&aacute;s pesada que la piedra y la arena; la misma ra&iacute;z es &laquo;honrado&raquo; en el vers&iacute;culo 18.'),
+ ('zar', 2, 'let a stranger praise you, and not your own mouth.', 'que te alabe un extra&ntilde;o, y no tu propia boca.'),
+ ('nokhri', 2, 'a foreigner, and not your own lips.', 'un extranjero, y no tus propios labios.'),
+ ('barzel', 17, 'iron sharpens iron, and a man sharpens the face of his friend.', 'el hierro afila al hierro, y el hombre afila el rostro de su amigo.'),
+]
+for _slug, _v, _en, _es in _S27:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_P27(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_P27(True, _v), _es))
+_ency155_en('abaddon-apollyon', add=' &#11088; <a href="proverbs-27.html#v27-20">Proverbs 27:20</a>: Sheol and Abaddon are never satisfied.')
+_ency155_es('abaddon-apollyon', add=' &#11088; <a href="proverbs-27.es.html#v27-20">Proverbios 27:20</a>: el Seol y el Abad&oacute;n nunca se sacian.')
+_ency155_en('maktesh', add=' &#11088; The same noun is the mortar of <a href="proverbs-27.html#v27-22">Proverbs 27:22</a>, in which a fool is pounded with a pestle.')
+if 'maktesh' in ENCYCLOPEDIA_ES: _ency155_es('maktesh', add=' &#11088; El mismo sustantivo es el mortero de <a href="proverbs-27.es.html#v27-22">Proverbios 27:22</a>, en el que se machaca a un insensato con un majador.')
+_ency155_en('lehi', add=' &#11088; The hollow God split open there is <em>ha-maktesh</em>, the word for a mortar (<a href="proverbs-27.html#v27-22">Proverbs 27:22</a>).')
+if 'lehi' in ENCYCLOPEDIA_ES: _ency155_es('lehi', add=' &#11088; La hondonada que Dios abri&oacute; all&iacute; es <em>ha-maktesh</em>, la palabra para un mortero (<a href="proverbs-27.es.html#v27-22">Proverbios 27:22</a>).')
+
+CHRON_CHAPTERS["prov27"] = dict(era="monarchy",
+    when="Short sayings in the collection headed 'These also are proverbs of Solomon, which the men of Hezekiah king of Judah copied'.",
+    clock="Attributed to Solomon, son of David (reigned c. 970–931 BC) and copied in the days of Hezekiah (late 8th century BC); wisdom literature keeps no calendar of its own.")
+
+CHAPTER_ART["prov27"] = [dict(
+    file="wright-iron-forge.jpg",
+    title="An Iron Forge", title_es="Una fragua",
+    artist="Joseph Wright of Derby", artist_es="Joseph Wright de Derby",
+    year="1772", year_es="1772",
+    location="Tate, London", location_es="Tate, Londres",
+    alt="A dark timbered forge lit by a glowing bar of iron held in tongs under a tilting hammer. A man bends over the bar; a man in a head cloth stands with folded arms and watches; at right a woman with a small child and a girl look on; at left an old man shields his eyes and a small child clings to him.",
+    alt_es="Una fragua oscura de vigas, iluminada por una barra de hierro al rojo sujeta con tenazas bajo un martillo inclinado. Un hombre se inclina sobre la barra; otro, con un pa&ntilde;uelo en la cabeza, est&aacute; de pie con los brazos cruzados y mira; a la derecha una mujer con un ni&ntilde;o peque&ntilde;o y una muchacha observan; a la izquierda un anciano se cubre los ojos y un ni&ntilde;o se aferra a &eacute;l.",
+    note="Chosen for verse 17, iron sharpens iron. The painting shows iron being worked, not sharpened, and the people around it are watching and not working; what it keeps from the verse is the face lit by the person across the glow.",
+    note_es="Elegido por el vers&iacute;culo 17, el hierro afila al hierro. La pintura muestra hierro que se trabaja, no que se afila, y las personas alrededor miran y no trabajan; lo que conserva del vers&iacute;culo es el rostro iluminado por la persona que est&aacute; al otro lado del resplandor.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Joseph_Wright_of_Derby_(1734-1797)_-_An_Iron_Forge_-_T06670_-_Tate.jpg",
 )]
