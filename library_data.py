@@ -51067,9 +51067,9 @@ _dict1s26_es("parosh", old="«el rey de Israel ha salido a buscar una sola pulga
     new='«el rey de Israel ha salido a buscar una sola pulga» (<a href="1-samuel-26.es.html#v26-20">26:20</a>, ya en estas páginas), donde el griego tiene en su lugar «a buscar mi alma».')
 
 # 1 Samuel 26 added to existing dictionary entries
-_dict1s26_en("tardemah", add=' ⭐ <span data-heb="תרדמ">The noun stands in seven verses of the Hebrew Bible</span>. At <a href="1-samuel-26.html#v26-12">1 Samuel 26:12</a> (now on these pages) it is &lsquo;a deep sleep from Jehovah&rsquo;, <em>tardemat YHVH</em>, fallen on Saul&rsquo;s whole camp, so that David and Abishai walk in, take the spear and the jug of water from the king&rsquo;s head, and walk out again: &lsquo;no one who saw, and no one who knew, and no one who woke&rsquo;. The other four are Isaiah 29:10, Job 4:13 and 33:15, and Proverbs 19:15 (none yet on these pages).')
+_dict1s26_en("tardemah", add=' ⭐ <span data-heb="תרדמ">The noun stands in seven verses of the Hebrew Bible</span>. At <a href="1-samuel-26.html#v26-12">1 Samuel 26:12</a> (now on these pages) it is &lsquo;a deep sleep from Jehovah&rsquo;, <em>tardemat YHVH</em>, fallen on Saul&rsquo;s whole camp, so that David and Abishai walk in, take the spear and the jug of water from the king&rsquo;s head, and walk out again: &lsquo;no one who saw, and no one who knew, and no one who woke&rsquo;. The other four are Isaiah 29:10, Job 4:13 and 33:15, and <a href=\"proverbs-19.html#v19-15\">Proverbs 19:15</a> (of these, only the proverb is on these pages).')
 DICTIONARY_ES["tardemah"] = ("tardemá",
-    'Un SUEÑO PROFUNDO enviado por Dios: el que cayó sobre Abram en el pacto entre los animales partidos (Génesis 15:12, ya en estas páginas, todavía no en español), la misma palabra que el sueño que Dios hizo caer sobre el ser humano en el jardín (<a href=\"genesis-2.es.html#v2-21\">Génesis 2:21</a>); el sueño en que Dios hace la obra. ⭐ <span data-heb="תרדמ">El sustantivo está en siete versículos de la Biblia hebrea</span>. En <a href="1-samuel-26.es.html#v26-12">1 Samuel 26:12</a> (ya en estas páginas) es «un sueño profundo de Jehová», <em>tardemat YHVH</em>, caído sobre todo el campamento de Saúl, de modo que David y Abisai entran, toman la lanza y la jarra de agua de la cabecera del rey, y vuelven a salir: «no había quien viera, ni quien supiera, ni quien despertara». Los otros cuatro son Isaías 29:10, Job 4:13 y 33:15, y Proverbios 19:15 (ninguno todavía en estas páginas).')
+    'Un SUEÑO PROFUNDO enviado por Dios: el que cayó sobre Abram en el pacto entre los animales partidos (Génesis 15:12, ya en estas páginas, todavía no en español), la misma palabra que el sueño que Dios hizo caer sobre el ser humano en el jardín (<a href=\"genesis-2.es.html#v2-21\">Génesis 2:21</a>); el sueño en que Dios hace la obra. ⭐ <span data-heb="תרדמ">El sustantivo está en siete versículos de la Biblia hebrea</span>. En <a href="1-samuel-26.es.html#v26-12">1 Samuel 26:12</a> (ya en estas páginas) es «un sueño profundo de Jehová», <em>tardemat YHVH</em>, caído sobre todo el campamento de Saúl, de modo que David y Abisai entran, toman la lanza y la jarra de agua de la cabecera del rey, y vuelven a salir: «no había quien viera, ni quien supiera, ni quien despertara». Los otros cuatro son Isaías 29:10, Job 4:13 y 33:15, y <a href=\"proverbs-19.es.html#v19-15\">Proverbios 19:15</a> (de estos, solo el proverbio está en estas páginas).')
 _dict1s26_en("maagal", add=' ⭐ At the second sparing Saul sleeps &lsquo;within the ring&rsquo;, <em>ba-ma&rsquo;gal</em>, with the army camped round him and Abner beside him (<a href="1-samuel-26.html#v26-5">1 Samuel 26:5</a>, 7, now on these pages); the ASV has &lsquo;within the place of the wagons&rsquo; there, and the Greek <em>lampēnē</em>, a covered wagon.')
 _dict1s26_es("maagal", add=' ⭐ En el segundo perdón Saúl duerme «dentro del cerco», <em>ba-ma’gal</em>, con el ejército acampado alrededor y Abner a su lado (<a href="1-samuel-26.es.html#v26-5">1 Samuel 26:5</a>, 7, ya en estas páginas); la RV 1909 tiene allí «en la trinchera», y el griego <em>lampēnē</em>, un carro cubierto.')
 _dict1s26_en("sakhal", add=' ⭐ Saul says it of himself at the second sparing: &lsquo;Look &mdash; I have acted foolishly, and have erred very greatly&rsquo;, <em>hiskalti</em> (<a href="1-samuel-26.html#v26-21">1 Samuel 26:21</a>, now on these pages), the verdict Samuel passed on him at Gilgal, now in his own mouth.')
@@ -67142,8 +67142,8 @@ _NEW17 = [
   "A BREAKING, a crash &mdash; pride goes before it (<a href=\"proverbs-16.html#v16-18\">Proverbs 16:18</a>), a lofty heart goes before it (<a href=\"proverbs-18.html#v18-12\">18:12</a>), and the man who raises his doorway high is asking for it (" + _P17(False, 19) + ").",
   "UN QUEBRANTO, un derrumbe &mdash; antes de &eacute;l va la soberbia (<a href=\"proverbs-16.es.html#v16-18\">Proverbios 16:18</a>), antes de &eacute;l se enaltece el coraz&oacute;n (<a href=\"proverbs-18.es.html#v18-12\">18:12</a>), y el que alza su puerta lo anda buscando (" + _P17(True, 19) + ")."),
  ("mevish", "mevish", "מֵבִישׁ", 2,
-  "ONE WHO BRINGS SHAME &mdash; a participle from the root of shame. <span data-heb=\"בן מביש\">A son described with it stands in three verses</span>: <a href=\"proverbs-10.html#v10-5\">Proverbs 10:5</a>, " + _P17(False, 2) + " and 19:26 (not yet on these pages).",
-  "EL QUE AVERG&Uuml;ENZA &mdash; un participio de la ra&iacute;z de la verg&uuml;enza. <span data-heb=\"בן מביש\">Un hijo descrito as&iacute; est&aacute; en tres vers&iacute;culos</span>: <a href=\"proverbs-10.es.html#v10-5\">Proverbios 10:5</a>, " + _P17(True, 2) + " y 19:26 (todav&iacute;a no en estas p&aacute;ginas)."),
+  "ONE WHO BRINGS SHAME &mdash; a participle from the root of shame. <span data-heb=\"בן מביש\">A son described with it stands in three verses</span>: <a href=\"proverbs-10.html#v10-5\">Proverbs 10:5</a>, " + _P17(False, 2) + " and <a href=\"proverbs-19.html#v19-26\">19:26</a>.",
+  "EL QUE AVERG&Uuml;ENZA &mdash; un participio de la ra&iacute;z de la verg&uuml;enza. <span data-heb=\"בן מביש\">Un hijo descrito as&iacute; est&aacute; en tres vers&iacute;culos</span>: <a href=\"proverbs-10.es.html#v10-5\">Proverbios 10:5</a>, " + _P17(True, 2) + " y <a href=\"proverbs-19.es.html#v19-26\">19:26</a>."),
 ]
 assert not any(_d[0] in [n[0] for n in _NEW17] for _d in DICTIONARY)
 for _slug, _tr, _heb, _v, _en, _es in _NEW17:
@@ -67185,4 +67185,52 @@ CHAPTER_ART["prov17"] = [dict(
     note_es="Elegido por el vers&iacute;culo 17, el amigo ama en todo tiempo y un hermano nace para la angustia. El proverbio no nombra a nadie; el cuadro suele leerse como la despedida de David y Jonat&aacute;n.",
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_031.jpg",
+)]
+
+# --- Proverbs 19 ---
+def _P19(es, v):
+    return '<a href="proverbs-19.%shtml#v19-%d">%s 19:%d</a>' % ('es.' if es else '', v, 'Proverbios' if es else 'Proverbs', v)
+
+_NEW19 = [
+ ("delef", "delef", "דֶּלֶף", 13,
+  "A DRIPPING &mdash; water coming through a roof. A wife&rsquo;s contentions are a continual one in " + _P19(False, 13) + ", and <a href=\"proverbs-27.html#v27-15\">27:15</a> sets it on a rainy day. The word with it, <em>tored</em>, is &lsquo;driving on&rsquo; or &lsquo;driving out&rsquo;.",
+  "UNA GOTERA &mdash; el agua que entra por un techo. Las contiendas de una esposa son una gotera continua en " + _P19(True, 13) + ", y <a href=\"proverbs-27.es.html#v27-15\">27:15</a> la pone en un d&iacute;a de lluvia. La palabra que la acompa&ntilde;a, <em>tored</em>, es &laquo;que empuja&raquo; o &laquo;que echa fuera&raquo;."),
+ ("mahalumot", "mahalumot", "מַהֲלֻמוֹת", 29,
+  "BLOWS &mdash; from a verb for hammering. <span data-heb=\"מהלמות\">The noun stands in two verses of the Hebrew Bible</span>: a fool&rsquo;s mouth calls for them (<a href=\"proverbs-18.html#v18-6\">Proverbs 18:6</a>), and in " + _P19(False, 29) + " they stand ready.",
+  "GOLPES &mdash; de un verbo que es martillar. <span data-heb=\"מהלמות\">El sustantivo est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>: la boca del necio los llama (<a href=\"proverbs-18.es.html#v18-6\">Proverbios 18:6</a>), y en " + _P19(True, 29) + " ya est&aacute;n preparados."),
+ ("zaaf", "za'af", "זַעַף", 12,
+  "RAGE &mdash; a sullen, stormy anger. It is the king&rsquo;s in " + _P19(False, 12) + ", and its verb is what a man&rsquo;s heart does against Jehovah in " + _P19(False, 3) + ".",
+  "RABIA &mdash; un enojo hosco, de tormenta. Es la del rey en " + _P19(True, 12) + ", y su verbo es lo que hace el coraz&oacute;n del hombre contra Jehov&aacute; en " + _P19(True, 3) + "."),
+]
+assert not any(_d[0] in [n[0] for n in _NEW19] for _d in DICTIONARY)
+for _slug, _tr, _heb, _v, _en, _es in _NEW19:
+    DICTIONARY.append((_slug, _tr, _heb, _tr, _en, ("Proverbs", 19, _v)))
+    DICTIONARY_ES[_slug] = (_tr, _es)
+
+_S19 = [
+ ('tardemah', 15, 'sloth lets it fall, with nothing from heaven in it.', 'la pereza lo deja caer, sin nada del cielo en ello.'),
+ ('beliyaal', 28, 'a witness of worthlessness scoffs at justice.', 'el testigo de la nada se burla del derecho.'),
+ ('pesha', 11, 'it is a man&rsquo;s glory to pass over one.', 'es gloria del hombre pasarla por alto.'),
+ ('acharit', 20, 'hear counsel, to be wise at your latter end.', 'escucha el consejo, para ser sabio en tu final.'),
+ ('ketiv-qere', 7, 'written &lsquo;not&rsquo;, read &lsquo;to him&rsquo;: they are not, or they are all he has.', 'escrito &laquo;no&raquo;, le&iacute;do &laquo;para &eacute;l&raquo;: no est&aacute;n, o son todo lo que tiene.'),
+]
+for _slug, _v, _en, _es in _S19:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_P19(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_P19(True, _v), _es))
+
+CHRON_CHAPTERS["prov19"] = dict(era="monarchy",
+    when="Short sayings in the collection headed &lsquo;The proverbs of Solomon&rsquo; (10:1).",
+    clock="Attributed to Solomon, son of David (reigned c. 970&ndash;931 BC); wisdom literature keeps no calendar of its own.")
+
+CHAPTER_ART["prov19"] = [dict(
+    file="maes-idle-servant.jpg",
+    title="The Idle Servant", title_es="La sirvienta perezosa",
+    artist="Nicolaes Maes", artist_es="Nicolaes Maes", year="1655", year_es="1655",
+    location="National Gallery, London", location_es="National Gallery, Londres",
+    alt="In a dim kitchen a young maid sits asleep on a low seat, her head on her hand, with pots, plates and a colander scattered on the tiled floor at her feet. A woman holding a jug stands beside her, smiling at the viewer and pointing to her. On the cupboard above, a cat takes a plucked bird from a dish. Through a doorway at the left, people sit at a table.",
+    alt_es="En una cocina en penumbra, una joven criada duerme sentada, con la cabeza apoyada en la mano y ollas, platos y un colador esparcidos por el suelo de baldosas a sus pies. A su lado, una mujer con una jarra sonr&iacute;e al espectador y la se&ntilde;ala. Sobre la alacena, un gato se lleva un ave desplumada de una fuente. Por una puerta, a la izquierda, se ve gente sentada a la mesa.",
+    note="Chosen for verse 15, sloth lets fall a deep sleep. Maes painted a Dutch kitchen of his own day, not a scene from Proverbs.",
+    note_es="Elegido por el vers&iacute;culo 15, la pereza deja caer un sue&ntilde;o profundo. Maes pint&oacute; una cocina holandesa de su tiempo, no una escena de Proverbios.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:The_idle_servant.jpg",
 )]
