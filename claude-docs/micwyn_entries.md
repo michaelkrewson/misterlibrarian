@@ -21,7 +21,7 @@ chapter page the same day. Read this whole file before writing or editing a Micw
 
 Do not write one for every name. Write one when the chapter you are shipping makes the subject central (a person, place or Hebrew word
 that readers will click), and when you can source every claim. The 20 done so far: Aaron, Joshua, Eleazar, Phinehas, Isaac, Jacob,
-Abraham, Balaam, Joseph, Moses, and (added 12-06, converting older short entries) Esau, Terah, Nahor, then the most-linked subjects: Jesus (4193), David (4194), Jehovah (4195), Paul (4196), Philistines (4197), then Pharisees (4199), Saul (4200), Judah (4201), Peter (4202), Solomon (4203); brit, torah, emet, tamim, qadosh, qanna, ed, chok, sefer, yam-suf. Check
+Abraham, Balaam, Joseph, Moses, and (added 12-06, converting older short entries) Esau, Terah, Nahor, then the most-linked subjects: Jesus (4193), David (4194), Jehovah (4195), Paul (4196), Philistines (4197), then Pharisees (4199), Saul (4200), Judah (4201), Peter (4202), Solomon (4203), then Amorites (4205), Benjamin (4206), Reuben (4207), Timothy (4208), John the Baptist (4209); brit, torah, emet, tamim, qadosh, qanna, ed, chok, sefer, yam-suf. Check
 `functions/_lib/mt_entries.js` in the agorai repo for the current list before starting.
 
 ## Converting an older short entry (done for Esau, Terah, Nahor on 12-06)
@@ -82,8 +82,7 @@ of reading and checking, so do a few at a time. Worked examples with the build s
 ## Picking what to convert next, and source notes from the top-five batch (12-06)
 
 - **Rank by chapter-page links** (a stand-in for visits until GoatCounter numbers are read): count the distinct English chapter pages that link `ency/<slug>.html` or
-  `encyclopedia.html#<slug>`, minus what `mt_entries.js` maps. After the top five and the second five (Pharisees, Saul, Judah, Peter, Solomon) the next unmapped ones were Amorites, Benjamin, Reuben,
-  Timothy, John the Baptist (38 links, skipped so far), Elijah, Gad, Ammon, Satan, Samuel, Ephraim, Hittites. `abram` was mapped to the Abraham thread (same person, no new entry).
+  `encyclopedia.html#<slug>`, minus what `mt_entries.js` maps. After three batches of five the next unmapped ones were Elijah, Gad, Ammon, Satan, Samuel, Ephraim, Hittites. `abram` was mapped to the Abraham thread (same person, no new entry).
 - **JE ids found:** Jesus of Nazareth `8616-jesus-of-nazareth`, Jehovah `8568-jehovah`, Names of God `11305-names-of-god`, David `4922-david`, Saul of Tarsus (Paul) `13232-saul-of-tarsus`,
   Philistines `12107-philistines`. JE ids run alphabetically, so a missing name can be found by probing ids near its neighbours.
 - **EJ paths differ by subject:** Jesus, David, Philistines are under `religion/encyclopedias-almanacs-transcripts-and-maps/<slug>` (pass it as the third argument of `fetch_sources.py ej`);
@@ -103,6 +102,15 @@ of reading and checking, so do a few at a time. Worked examples with the build s
 - **Numbering**: Genesis to 1 Kings in MT now use standard (English) verse numbers, so EJ's bracketed English numbers match MT there; elsewhere say when they differ.
 - **mk.py `build()` writes `<out>.json` and `<out>.md` itself and returns the cite order**: never `print(build(...))` into the json file (it overwrote one payload with the list of keys).
 - **Picture captions were wrong for 4 of 5 again** (church interior, a Madonna by Crivelli for "Saint Peter", a dark Bassano painting): the search verdict "ok" only means a painting of the right title exists. Download the image from the thread page (`curl -sL https://micwyn.com/t/<id>/<slug>` and read the first `<img src="/m/...">`), look at it, and fix by `edit`; to change the picture, change the `search`, not just the caption.
+
+## Source notes from the third batch (12-06): Amorites, Benjamin, Reuben, Timothy, John the Baptist
+
+- **JE ids:** Amorites `1422-amorites`, Benjamin `2947-benjamin`, Reuben `12700-reuben` and `12701-reuben-tribe-of`, John the Baptist `8733-john-the-baptist` (it exists; search `jefind baptist`, not the full name). No JE or EJ article for Timothy.
+- **encyclopedia.com slugs** (all under `religion/encyclopedias-almanacs-transcripts-and-maps/`): `amorites`, `reuben`, `john-baptist` are *Encyclopaedia Judaica*; `benjamin-0` is the EJ one, while the other `benjamin` page is the *New Catholic Encyclopedia*; `timothy-st`, `john-baptist-st`, `pastoral-epistles` are *New Catholic Encyclopedia*. The footer of the fetched text names the real source.
+- **Other sources that answer curl:** Josephus (Whiston) on Perseus, Easton's Bible Dictionary on Wikisource, the Catholic Encyclopedia on newadvent.org.
+- **Both slugs** `amorite` and `amorites` are on the site; both map to 4205.
+- **A caption edit re-runs the picture search and can swap the image** (Benjamin turned from a tinted postcard into a black-and-white photo). After the LAST edit, download the picture again and look; compare, do not assume.
+- **A picture titled with the right name can be the wrong person**: a "Saint Timothy" fresco showed a bishop beside Cyril of Alexandria, not Paul's companion. Read the labels in the image.
 
 ## Mistakes made on 12-06 (do not repeat)
 
