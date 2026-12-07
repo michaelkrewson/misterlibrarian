@@ -144,3 +144,5 @@ of reading and checking, so do a few at a time. Worked examples with the build s
 - Moses is titled plainly "Moses" (titles are immutable). Some entries have no pictures. Brit has no pronunciation line.
 - No comment count on the Discuss button (would need a change to `ref-entry` in agorai, and the answer is cached a day).
 - The tools here read `~/.cache/micwyn_entries/`; nothing is written into the repo except what you commit.
+
+- 2026-12-07: an entry is also read on Micwyn, away from the chapter page. Name Mister Translation in titles, subtitles and body; never "this translation". An API edit can now change the subtitle.
