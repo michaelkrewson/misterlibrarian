@@ -67234,3 +67234,60 @@ CHAPTER_ART["prov19"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:The_idle_servant.jpg",
 )]
+
+# --- Proverbs 20 ---
+def _P20(es, v):
+    return '<a href="proverbs-20.%shtml#v20-%d">%s 20:%d</a>' % ('es.' if es else '', v, 'Proverbios' if es else 'Proverbs', v)
+
+_NEW20 = [
+ ("tachbulot", "tachbulot", "תַּחְבֻּלוֹת", 18,
+  "GUIDANCE &mdash; the steering of a course. A wise man gains the arts of it (<a href=\"proverbs-1.html#v5\">Proverbs 1:5</a>), a people falls without it (<a href=\"proverbs-11.html#v11-14\">11:14</a>), and the wicked have a false copy (<a href=\"proverbs-12.html#v12-5\">12:5</a>). <span data-heb=\"תחבלות\">The noun stands in five verses of the Hebrew Bible</span>; in " + _P20(False, 18) + " it is what a king needs to make war, and Proverbs 24:6 (not yet on these pages) says the same.",
+  "DIRECCI&Oacute;N &mdash; el gobierno de un rumbo. El sabio adquiere sus artes (<a href=\"proverbs-1.es.html#v5\">Proverbios 1:5</a>), un pueblo cae sin ella (<a href=\"proverbs-11.es.html#v11-14\">11:14</a>), y los impíos tienen una copia falsa (<a href=\"proverbs-12.es.html#v12-5\">12:5</a>). <span data-heb=\"תחבלות\">El sustantivo est&aacute; en cinco vers&iacute;culos de la Biblia hebrea</span>; en " + _P20(True, 18) + " es lo que un rey necesita para hacer la guerra, y Proverbios 24:6 (todav&iacute;a no en estas p&aacute;ginas) dice lo mismo."),
+ ("ishon", "ishon", "אִישׁוֹן", 20,
+  "THE PUPIL &mdash; literally &lsquo;the little man&rsquo; of the eye, the dark center in which a small figure shows. It stands for the middle of the night in <a href=\"proverbs-7.html#v7-9\">Proverbs 7:9</a> and for the middle of darkness in " + _P20(False, 20) + ", where the lamp of a man who curses his parents goes out.",
+  "LA NI&Ntilde;A DEL OJO &mdash; literalmente &laquo;el hombrecito&raquo; del ojo, el centro oscuro donde se ve una figura peque&ntilde;a. Designa el centro de la noche en <a href=\"proverbs-7.es.html#v7-9\">Proverbios 7:9</a> y el centro de la oscuridad en " + _P20(True, 20) + ", donde se apaga la l&aacute;mpara del que maldice a sus padres."),
+ ("mezareh", "mezareh", "מְזָרֶה", 8,
+  "WINNOWS &mdash; tosses grain so the wind carries off the chaff. A king does it to evil with his eyes in " + _P20(False, 8) + " and to the wicked, with a wheel, in " + _P20(False, 26) + "; the same verb is said of Jehovah who &lsquo;scattered Israel&rsquo; in <a href=\"jeremiah-31.html#v31-10\">Jeremiah 31:10</a>.",
+  "AVIENTA &mdash; lanza el grano al aire para que el viento se lleve la paja. Un rey lo hace con el mal, con sus ojos, en " + _P20(True, 8) + " y con los impíos, con una rueda, en " + _P20(True, 26) + "; el mismo verbo se dice de Jehov&aacute;, que &laquo;esparci&oacute; a Israel&raquo;, en <a href=\"jeremiah-31.es.html#v31-10\">Jerem&iacute;as 31:10</a>."),
+ ("chatsats", "chatsats", "חָצָץ", 17,
+  "GRAVEL &mdash; small stones. The man who ate the bread of falsehood finds his mouth full of it in " + _P20(False, 17) + ", and the man whose teeth are ground on it is in <a href=\"lamentations-3.html#v3-16\">Lamentations 3:16</a>. The Hebrew noun stands in these two verses only; Proverbs 30:27 has a different word.",
+  "GUIJARROS &mdash; piedrecitas. El que comi&oacute; el pan de la mentira encuentra su boca llena de ellos en " + _P20(True, 17) + ", y aquel cuyos dientes son triturados con ellos est&aacute; en <a href=\"lamentations-3.es.html#v3-16\">Lamentaciones 3:16</a>. El sustantivo hebreo est&aacute; solo en estos dos vers&iacute;culos; Proverbios 30:27 tiene otra palabra."),
+]
+assert not any(_d[0] in [n[0] for n in _NEW20] for _d in DICTIONARY)
+for _slug, _tr, _heb, _v, _en, _es in _NEW20:
+    DICTIONARY.append((_slug, _tr, _heb, _tr, _en, ("Proverbs", 20, _v)))
+    DICTIONARY_ES[_slug] = (_tr, _es)
+# Spanish twin for an English entry the Proverbs 20 notes reach
+if 'ofan' not in DICTIONARY_ES:
+    DICTIONARY_ES['ofan'] = ('ofan / ofannim', 'RUEDA &mdash; las ruedas junto a los seres vivientes de Ezequiel 1. Es la palabra hebrea corriente para la rueda de un carro; en ' + _P20(True, 26) + ' el rey sabio hace volver la rueda sobre los impíos.')
+_dict155_en('ofan', add=' &#11088; ' + _P20(False, 26) + ': the wise king turns the wheel back over the wicked.')
+
+_S20 = [
+ ('chaburah', 30, 'the welts of a wound scour away evil.', 'los verdugones de la herida friegan el mal.'),
+ ('even', 10, 'a stone and a stone, an ephah and an ephah, are an abomination; verse 23 says it again.', 'una piedra y una piedra, un efa y un efa, son una abominaci&oacute;n; el vers&iacute;culo 23 lo repite.'),
+ ('kefir', 2, 'the terror of a king is a growl like a young lion&rsquo;s.', 'el terror del rey es un gru&ntilde;ido como de leoncillo.'),
+ ('acharit', 21, 'an inheritance hurried into at the beginning will not be blessed at its latter end.', 'la herencia que al principio se apresura no ser&aacute; bendecida en su final.'),
+ ('ketiv-qere', 4, 'five pairs in this chapter (verses 4, 16, 20, 21, 30): the written and the read word, as at 19:7.', 'cinco pares en este cap&iacute;tulo (vers&iacute;culos 4, 16, 20, 21, 30): la palabra escrita y la le&iacute;da, como en 19:7.'),
+]
+for _slug, _v, _en, _es in _S20:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_P20(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_P20(True, _v), _es))
+
+CHRON_CHAPTERS["prov20"] = dict(era="monarchy",
+    when="Short sayings in the collection headed &lsquo;The proverbs of Solomon&rsquo; (10:1).",
+    clock="Attributed to Solomon, son of David (reigned c. 970&ndash;931 BC); wisdom literature keeps no calendar of its own.")
+
+CHAPTER_ART["prov20"] = [dict(
+    file="hogarth-gin-lane.jpg",
+    title="Gin Lane", title_es="Gin Lane (El callej&oacute;n de la ginebra)",
+    artist="William Hogarth", artist_es="William Hogarth", year="1751", year_es="1751",
+    location="Print; the Commons record does not name the holding collection", location_es="Grabado; el registro de Commons no indica la colecci&oacute;n que lo conserva",
+    alt="A London street of ruined, sagging houses. In the foreground a slatternly woman sits on a flight of steps, smiling, with a pinch of snuff in her hand, while the baby on her lap slips over the stair rail. At the right a gaunt man sits dead or asleep beside a basket, with a ballad sheet at his feet. At the left a pawnbroker&rsquo;s door has a man handing over tools and a woman handing over pots. A distiller&rsquo;s shop at the right is crowded, and a coffin is carried up the street.",
+    alt_es="Una calle de Londres de casas arruinadas y torcidas. En primer plano, una mujer desali&ntilde;ada sentada en unas escaleras sonr&iacute;e, con un pellizco de rap&eacute; en la mano, mientras el beb&eacute; que tiene en el regazo se desliza por el pasamanos. A la derecha, un hombre demacrado est&aacute; sentado, muerto o dormido, junto a un cesto, con una hoja de balada a sus pies. A la izquierda, a la puerta de un prestamista, un hombre entrega herramientas y una mujer entrega ollas. A la derecha, una destiler&iacute;a est&aacute; llena de gente, y por la calle sube un ata&uacute;d.",
+    note="Chosen for verse 1, wine is a scoffer and strong drink is loud. Hogarth etched London in 1751 as a warning against cheap gin; the plate was not made for Proverbs.",
+    note_es="Elegido por el vers&iacute;culo 1, el vino es burlador y el licor es ruidoso. Hogarth grab&oacute; Londres en 1751 como advertencia contra la ginebra barata; la l&aacute;mina no fue hecha para Proverbios.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:William_Hogarth_-_Gin_Lane.jpg",
+)]
+_dict155_en('eiphah', old='Proverbs 20:10 repeats', new=_P20(False, 10) + ' repeats')
+_dict155_es('eiphah', old='Proverbios 20:10 repite', new=_P20(True, 10) + ' repite')
