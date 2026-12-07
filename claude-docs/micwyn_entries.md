@@ -145,4 +145,14 @@ of reading and checking, so do a few at a time. Worked examples with the build s
 - No comment count on the Discuss button (would need a change to `ref-entry` in agorai, and the answer is cached a day).
 - The tools here read `~/.cache/micwyn_entries/`; nothing is written into the repo except what you commit.
 
-- 2026-12-07: an entry is also read on Micwyn, away from the chapter page. Name Mister Translation in titles, subtitles and body; never "this translation". An API edit can now change the subtitle.
+## House style: the entry is about the subject (Michael, 2026-12-07)
+
+This overrides anything earlier in this file about how to word quotations.
+
+- Quote verses in Mister Translation's wording and footnote them to the chapter. Do NOT announce it in the prose ("In Mister Translation's rendering...", "Mister Translation renders...").
+- One credit line before Sources: "Bible quotations in this entry are from [Mister Translation](https://mistertranslation.com/)."
+- No "Mister Translation says/notes". Rest a point on independent sources; if there is none, leave it out.
+- No progress remarks ("not yet translated"). Still never quote or link an untranslated verse.
+- Verse numbers follow Mister Translation's current standard (English) numbering; check every anchor against the live page.
+- The 2026-12-07 rewrite edited the live text. The example build scripts predate it: to change a published entry, start from its live body (GET /api/v1/threads/<id>) and POST the body without "pictures".
+
