@@ -21,7 +21,7 @@ chapter page the same day. Read this whole file before writing or editing a Micw
 
 Do not write one for every name. Write one when the chapter you are shipping makes the subject central (a person, place or Hebrew word
 that readers will click), and when you can source every claim. The 20 done so far: Aaron, Joshua, Eleazar, Phinehas, Isaac, Jacob,
-Abraham, Balaam, Joseph, Moses, and (added 12-06, converting older short entries) Esau, Terah, Nahor, then the most-linked subjects: Jesus (4193), David (4194), Jehovah (4195), Paul (4196), Philistines (4197), then Pharisees (4199), Saul (4200), Judah (4201), Peter (4202), Solomon (4203), then Amorites (4205), Benjamin (4206), Reuben (4207), Timothy (4208), John the Baptist (4209); brit, torah, emet, tamim, qadosh, qanna, ed, chok, sefer, yam-suf. Check
+Abraham, Balaam, Joseph, Moses, and (added 12-06, converting older short entries) Esau, Terah, Nahor, then the most-linked subjects: Jesus (4193), David (4194), Jehovah (4195), Paul (4196), Philistines (4197), then Pharisees (4199), Saul (4200), Judah (4201), Peter (4202), Solomon (4203), then Amorites (4205), Benjamin (4206), Reuben (4207), Timothy (4208), John the Baptist (4209), then Elijah (4213), Gad (4210), Ammon (4212), Satan (3284, an older entry mapped as it stood), Samuel (4214); brit, torah, emet, tamim, qadosh, qanna, ed, chok, sefer, yam-suf. Check
 `functions/_lib/mt_entries.js` in the agorai repo for the current list before starting.
 
 ## Converting an older short entry (done for Esau, Terah, Nahor on 12-06)
@@ -82,7 +82,7 @@ of reading and checking, so do a few at a time. Worked examples with the build s
 ## Picking what to convert next, and source notes from the top-five batch (12-06)
 
 - **Rank by chapter-page links** (a stand-in for visits until GoatCounter numbers are read): count the distinct English chapter pages that link `ency/<slug>.html` or
-  `encyclopedia.html#<slug>`, minus what `mt_entries.js` maps. After three batches of five the next unmapped ones were Elijah, Gad, Ammon, Satan, Samuel, Ephraim, Hittites. `abram` was mapped to the Abraham thread (same person, no new entry).
+  `encyclopedia.html#<slug>`, minus what `mt_entries.js` maps. After four batches of five the next unmapped ones were Ephraim and Hittites (recount before picking more). `abram` was mapped to the Abraham thread (same person, no new entry).
 - **JE ids found:** Jesus of Nazareth `8616-jesus-of-nazareth`, Jehovah `8568-jehovah`, Names of God `11305-names-of-god`, David `4922-david`, Saul of Tarsus (Paul) `13232-saul-of-tarsus`,
   Philistines `12107-philistines`. JE ids run alphabetically, so a missing name can be found by probing ids near its neighbours.
 - **EJ paths differ by subject:** Jesus, David, Philistines are under `religion/encyclopedias-almanacs-transcripts-and-maps/<slug>` (pass it as the third argument of `fetch_sources.py ej`);
@@ -111,6 +111,12 @@ of reading and checking, so do a few at a time. Worked examples with the build s
 - **Both slugs** `amorite` and `amorites` are on the site; both map to 4205.
 - **A caption edit re-runs the picture search and can swap the image** (Benjamin turned from a tinted postcard into a black-and-white photo). After the LAST edit, download the picture again and look; compare, do not assume.
 - **A picture titled with the right name can be the wrong person**: a "Saint Timothy" fresco showed a bishop beside Cyril of Alexandria, not Paul's companion. Read the labels in the image.
+
+## Source notes from the fourth batch (12-06): Elijah, Gad, Ammon, Satan, Samuel
+
+- **Check that Micwyn does not already have the subject** before reading sources: `curl -s https://micwyn.com/sitemap.xml | grep -i '/t/[0-9]*/<name>'`. Satan already had a long sourced entry (3284); `create` refused with HTTP 409. Map the existing one rather than overwrite it.
+- **JE ids:** Satan `13219-satan`, Elijah `5634-elijah`, Samuel `13079-samuel`. **encyclopedia.com:** `satan`, `elijah` are EJ; `samuel-0` is the EJ biblical Samuel, `samuel` is the Babylonian amora, `samuel-1` is the *New Catholic Encyclopedia*.
+- **A painting titled with Elijah's chariot showed Saint Francis.** Look at every picture.
 
 ## Mistakes made on 12-06 (do not repeat)
 
