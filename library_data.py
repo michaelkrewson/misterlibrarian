@@ -67158,7 +67158,7 @@ _S17 = [
  ('toevah', 15, 'acquitting the wicked and condemning the righteous.', 'absolver al malvado y condenar al justo.'),
  ('shochad', 8, 'a stone of favor in the eyes of its owner.', 'una piedra de favor a los ojos de su due&ntilde;o.'),
  ('naval', 7, 'lofty speech does not suit him.', 'no le va el habla altiva.'),
- ('riv', 14, 'before the quarrel flares up, abandon it.', 'antes que estalle la ri&ntilde;a, aband&oacute;nala.'),
+ ('riv', 14, 'before the quarrel flares up, abandon it.', 'antes que se encienda la ri&ntilde;a, aband&oacute;nala.'),
  ('nadiv', 26, 'to strike nobles for uprightness is not good.', 'golpear a los nobles por la rectitud no es bueno.'),
  ('tsarah', 17, 'a brother is born for distress.', 'un hermano nace para la angustia.'),
  ('petach', 19, 'he who makes his doorway high seeks a crash.', 'el que hace alta su puerta busca el quebranto.'),
