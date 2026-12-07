@@ -21,7 +21,7 @@ chapter page the same day. Read this whole file before writing or editing a Micw
 
 Do not write one for every name. Write one when the chapter you are shipping makes the subject central (a person, place or Hebrew word
 that readers will click), and when you can source every claim. The 20 done so far: Aaron, Joshua, Eleazar, Phinehas, Isaac, Jacob,
-Abraham, Balaam, Joseph, Moses, and (added 12-06, converting older short entries) Esau, Terah, Nahor; brit, torah, emet, tamim, qadosh, qanna, ed, chok, sefer, yam-suf. Check
+Abraham, Balaam, Joseph, Moses, and (added 12-06, converting older short entries) Esau, Terah, Nahor, then the most-linked subjects: Jesus (4193), David (4194), Jehovah (4195), Paul (4196), Philistines (4197); brit, torah, emet, tamim, qadosh, qanna, ed, chok, sefer, yam-suf. Check
 `functions/_lib/mt_entries.js` in the agorai repo for the current list before starting.
 
 ## Converting an older short entry (done for Esau, Terah, Nahor on 12-06)
@@ -78,6 +78,20 @@ of reading and checking, so do a few at a time. Worked examples with the build s
 11. **Verify live.** `curl -s 'https://micwyn.com/api/ref-entry?kind=ency&slug=<slug>&lang=en'` must return JSON with `html`. Then open a chapter
     that links the subject, click it, and confirm the panel shows the Micwyn text with the "Discuss this on Micwyn" link and the folded
     "Every verse" list (headless Chrome, 500px minimum width, per the visual-check rule).
+
+## Picking what to convert next, and source notes from the top-five batch (12-06)
+
+- **Rank by chapter-page links** (a stand-in for visits until GoatCounter numbers are read): count the distinct English chapter pages that link `ency/<slug>.html` or
+  `encyclopedia.html#<slug>`, minus what `mt_entries.js` maps. As of 12-06 the next unmapped ones were Pharisees, Saul (king), Judah, Peter, Solomon, Amorites, Benjamin, Reuben,
+  Timothy, John the Baptist. `abram` was mapped to the Abraham thread (same person, no new entry).
+- **JE ids found:** Jesus of Nazareth `8616-jesus-of-nazareth`, Jehovah `8568-jehovah`, Names of God `11305-names-of-god`, David `4922-david`, Saul of Tarsus (Paul) `13232-saul-of-tarsus`,
+  Philistines `12107-philistines`. JE ids run alphabetically, so a missing name can be found by probing ids near its neighbours.
+- **EJ paths differ by subject:** Jesus, David, Philistines are under `religion/encyclopedias-almanacs-transcripts-and-maps/<slug>` (pass it as the third argument of `fetch_sources.py ej`);
+  there is NO EJ article for Paul or Jehovah on encyclopedia.com. Paul used the Gale *World Religions Reference Library* entry (`paul-saint`) plus JE; Gale has slips
+  (it calls Ephesus a region, and gives Paul a brother), so use only what is plainly right.
+- **Dated or polemical sources must be attributed, not adopted.** JE's Paul (Kohler, 1906) rejects Galatians and diagnoses epilepsy; the entry reports those as one 1906 scholar's views and says the Gale entry names Galatians undisputed.
+- **A picture search can place nothing** (Jehovah: "Great Psalms Scroll 11Q5 Tetragrammaton paleo-Hebrew" found 0 candidates). Retry with `publish.py edit <id>` and a shorter query naming the thing ("Tetragrammaton Dead Sea Scroll Hebrew").
+- **Sources to quote for a divine-name or doctrine entry live on Mister Translation itself**: its `ask/<slug>.html` pages (Dear Mr. Librarian) state why a choice was made (e.g. `ask/jehovah.html`). Read them before writing.
 
 ## Mistakes made on 12-06 (do not repeat)
 
