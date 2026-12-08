@@ -67378,6 +67378,19 @@ CHAPTER_ART["prov23"] = [dict(
     source_url="https://commons.wikimedia.org/wiki/File:Adriaen_Brouwer_-_The_Bitter_Potion_-_Google_Art_Project.jpg",
 )]
 
+# --- Daniel 1 (Spanish backfill) ---
+def _D1(v):
+    return '<a href="daniel-1.es.html#v%d">Daniel 1:%d</a>' % (v, v)
+_dict155_en('zeroim', old="history's first recorded controlled trial", new='an early recorded controlled trial')
+DICTIONARY_ES['patbag'] = ('pat-bag',
+  'La porci&oacute;n de comida del rey (' + _D1(5) + ') &mdash; un pr&eacute;stamo PERSA metido en una frase hebrea (<em>patibaga</em>, &laquo;asignaci&oacute;n&raquo;), una de las palabras for&aacute;neas delatoras de Daniel. La KJV inglesa dice <em>the king&rsquo;s meat</em> (<em>meat</em>, &laquo;comida&raquo;), la ASV <em>the king&rsquo;s dainties</em>; la RV 1909 &laquo;raci&oacute;n de la comida del rey&raquo; y la TNM 1987 &laquo;manjares exquisitos del rey&raquo;.')
+DICTIONARY_ES['gaal-defile'] = ("ga'al",
+  'Contaminar &mdash; &laquo;Daniel puso en su coraz&oacute;n no contaminarse con la comida del rey&raquo; (' + _D1(8) + '). Por qu&eacute; contaminaba &mdash;&iquest;carne ofrecida a &iacute;dolos? &iquest;especies impuras? &iquest;la dependencia de comer a la mesa del rey?&mdash; se discute; el vino, nunca impuro en la ley, afila la pregunta.')
+DICTIONARY_ES['zeroim'] = ("zero'im",
+  'Comida de semillas, legumbres &mdash; una palabra que solo est&aacute; en Daniel 1 (' + _D1(12).replace('Daniel 1:12', 'vv. 12') + ' y 16), la dieta de un ensayo controlado temprano. La KJV inglesa le dio a la lengua un tesoro: <em>give us pulse to eat</em>; la RV 1909 y la RV60 dicen &laquo;legumbres&raquo;.')
+_ens = ENCYCLOPEDIA_ES['shinar']
+ENCYCLOPEDIA_ES['shinar'] = (_ens[0], _ens[1].replace('(Daniel 1:2, ya en estas páginas, todavía no en español)', '(' + _D1(2) + ')')) if isinstance(_ens, tuple) else _ens
+
 # --- Proverbs 30 ---
 def _P30(es, v):
     return '<a href="proverbs-30.%shtml#v30-%d">%s 30:%d</a>' % ('es.' if es else '', v, 'Proverbios' if es else 'Proverbs', v)

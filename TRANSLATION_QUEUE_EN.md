@@ -26,7 +26,7 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Tier 2 - well known by passage or by story, then the rest of the famous Psalms, Proverbs, Isaiah, Job and the prophets** | |
-| 1 | Proverbs 30 | Agur's sayings; 'give me neither poverty nor riches' |
+| 1 | Proverbs 30 | **IN PROGRESS (PR #1090)** Agur's sayings; 'give me neither poverty nor riches' |
 | 2 | 2 Kings 19 | Hezekiah and Sennacherib |
 | 3 | 2 Kings 22 | the book of the law found |
 | 4 | 1 Chronicles 16 | David's psalm of thanksgiving |
