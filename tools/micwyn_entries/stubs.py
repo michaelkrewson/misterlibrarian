@@ -65,5 +65,7 @@ if __name__ == "__main__":
     if "--offline" not in sys.argv:
         refresh()
     import build
+    # Without this, verse links into bare-id chapters (e.g. Galatians 3) point at anchors that do not exist.
+    build.detect_bare_verse_ids(build.extract_source(build.DEFAULT_SOURCE))
     build.ENCYCLOPEDIA = [e for e in build.ENCYCLOPEDIA if e["slug"] in build.MICWYN_STUBS]
     print("stub pages:", build.build_encyclopedia_entry_pages())
