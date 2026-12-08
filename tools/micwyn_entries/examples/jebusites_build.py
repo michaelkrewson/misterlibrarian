@@ -15,7 +15,7 @@ The table of nations makes the Jebusite a descendant of Canaan.«mt:Genesis 10:1
 
 ## Jerusalem
 
-The books of Joshua and Judges agree that Israel did not expel them, though they differ over which tribe shared the city. Joshua says that the sons of Judah "could not drive them out," and that they lived with Judah in Jerusalem;«mt:Joshua 15:63» Judges says the same of Benjamin,'''+J+''' and Joshua lists "the Jebusite — that is Jerusalem" in Benjamin's territory.«mt:Joshua 18:28» In the story of a traveling Levite, his servant proposes lodging in "this city of the Jebusites."«mt:Judges 19:11»
+The books of Joshua and Judges both say that the Jebusites stayed on in Jerusalem, though they differ over which tribe shared the city with them. Joshua says that the sons of Judah "could not drive them out," and that they lived with Judah in Jerusalem;«mt:Joshua 15:63» Judges says the same of Benjamin,'''+J+''' and Joshua lists "the Jebusite — that is Jerusalem" in Benjamin's territory.«mt:Joshua 18:28» Judges also reports that the sons of Judah captured Jerusalem and set it on fire,'''+J+''' yet the city appears later as still in Jebusite hands. In the story of a traveling Levite, his servant proposes lodging in "this city of the Jebusites."«mt:Judges 19:11»
 
 ## David's capture
 
