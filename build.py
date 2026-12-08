@@ -3190,6 +3190,8 @@ def _ency_card(e, permalink=True):
 _STUBS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "micwyn_stubs.json")
 with open(_STUBS_PATH, encoding="utf-8") as _fh:
     MICWYN_STUBS = json.load(_fh)
+# A page this short carries no ads (AdSense thin-content policy).
+NO_AD_PAGES.update(f"ency/{_k}.html" for _k in MICWYN_STUBS)
 
 
 def _ency_stub_card(e, stub):
@@ -3203,8 +3205,8 @@ def _ency_stub_card(e, stub):
     return f"""<div class="eentry" id="{e['slug']}">
   <div class="ehead">{html.escape(e['name'])}</div>
   <p>{html.escape(stub['summary'], quote=False)}</p>
-  <p><a href="{html.escape(stub['url'], quote=True)}" data-goatcounter-click="ency-stub/to-micwyn/{e['slug']}"
-     style="display:inline-block;padding:10px 18px;border:1px solid currentColor;border-radius:999px;font-weight:600;text-decoration:none">Read the full entry on Micwyn →</a></p>
+  <div class="notebtns"><a class="respond-btn respond-btn-primary" href="{html.escape(stub['url'], quote=True)}"
+     data-goatcounter-click="ency-stub/to-micwyn/{e['slug']}">Read the full entry on Micwyn →</a></div>
   <div class="erefs"><span class="xr-label">in the text</span> {refs}</div>
   {maplink}
   {vids}
