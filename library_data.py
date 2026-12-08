@@ -67971,3 +67971,35 @@ CHRON_CHAPTERS["neh4"] = dict(era="return",
     when="Jerusalem, in the weeks of Nehemiah&rsquo;s work on the wall: the enemies mock, then plot, and half the builders stand guard while the other half build.",
     clock="Undated in the chapter. The book dates Nehemiah&rsquo;s arrival to the twentieth year of Artaxerxes (2:1) and the finishing of the wall to the twenty-fifth of Elul (6:15), so the chapter falls somewhere between. Dates in years BC come from sources outside the Bible that are not checked here.")
 ART_SKIPPED['neh4'] = ("Searched Wikimedia Commons on 2026-12-08 for paintings and prints of Nehemiah rebuilding the wall of Jerusalem. The only usable-looking hit, a Jan Luyken print in the Nationalmuseum in Stockholm, is catalogued with a question mark after its title, so the scene is not certain to be this one; the other hits were book scans. None was added.")
+
+
+# --- Hosea 11 ---
+def _HS11(es, v):
+    return '<a href="hosea-11.%shtml#v11-%d">%s 11:%d</a>' % ('es.' if es else '', v, 'Oseas' if es else 'Hosea', v)
+
+for _e in ENCYCLOPEDIA:
+    if _e["slug"] == "admah":
+        _e["desc"] = _e["desc"].replace("Hosea 11:8 (not yet on these pages)", _HS11(False, 8))
+        _e["refs"] = list(_e["refs"]) + [("Hosea", 11, 8)]
+    if _e["slug"] == "zeboiim":
+        _e["desc"] = _e["desc"] + " It is named again with Admah in " + _HS11(False, 8) + ", where Jehovah asks how he could set Ephraim &lsquo;as Zeboiim&rsquo;."
+        _e["refs"] = list(_e["refs"]) + [("Hosea", 11, 8)]
+_n, _s = ENCYCLOPEDIA_ES["admah"]
+ENCYCLOPEDIA_ES["admah"] = (_n, _s.replace("Oseas 11:8 (todavía no en estas páginas)", _HS11(True, 8)))
+_n, _s = ENCYCLOPEDIA_ES["zeboiim"]
+ENCYCLOPEDIA_ES["zeboiim"] = (_n, _s + " Se nombra de nuevo con Admá en " + _HS11(True, 8) + ", donde Jehová pregunta cómo podría poner a Efraín «como a Zeboím».")
+
+_dict155_en('haphakh', add=' &#11088; ' + _HS11(False, 8) + ': &lsquo;My heart is overturned within me&rsquo;, the verb of Sodom&rsquo;s destruction turned on God himself.')
+_dict155_es('haphakh', add=' &#11088; ' + _HS11(True, 8) + ': &laquo;Mi coraz&oacute;n se ha vuelto del rev&eacute;s dentro de m&iacute;&raquo;, el verbo de la destrucci&oacute;n de Sodoma vuelto contra Dios mismo.')
+_dict155_en('nacham', add=' &#11088; ' + _HS11(False, 8) + ': &lsquo;my compassions (<em>nichumai</em>) have grown warm together&rsquo;.')
+_dict155_es('nacham', add=' &#11088; ' + _HS11(True, 8) + ': &laquo;juntas se han avivado mis compasiones (<em>nichumai</em>)&raquo;.')
+_dict155_en('shuv', add=' &#11088; ' + _HS11(False, 5) + ': &lsquo;He will not return to the land of Egypt&rsquo; &mdash; the verb recurs through the chapter (verses 5, 7 and 9).')
+_dict155_es('shuv', add=' &#11088; ' + _HS11(True, 5) + ': &laquo;No volver&aacute; a la tierra de Egipto&raquo;; el verbo vuelve en el cap&iacute;tulo (versos 5, 7 y 9).')
+_dict155_en('naar', add=' &#11088; ' + _HS11(False, 1) + ': &lsquo;When Israel was a boy&rsquo;.')
+_dict155_es('naar', add=' &#11088; ' + _HS11(True, 1) + ': &laquo;Cuando Israel era un muchacho&raquo;.')
+
+ART_SKIPPED['hos11'] = ("Searched Wikimedia Commons on 2026-12-08 for Hosea 11 (God calling his son out of Egypt), a painting of the prophet Hosea, and Sodom, Admah and Zeboiim. The hits were two digitised books of commentary on Hosea, an icon of the prophet, a medieval altarpiece panel and a 1906 book illustration of unrelated wonders; none shows a scene from this chapter. None was added.")
+
+CHRON_CHAPTERS["hos11"] = dict(era="monarchy",
+    when="God remembers Israel as a boy called out of Egypt, taught to walk and fed, and then, after the sentence, turns on himself: &lsquo;How can I give you up, Ephraim?&rsquo;",
+    clock="Undated in the chapter. The book&rsquo;s heading (Hosea 1:1) puts the prophet in the reigns of four kings of Judah and Jeroboam II of Israel, so the chapter belongs somewhere in the eighth century BC, before Samaria falls to Assyria in 722 BC (the date comes from sources outside the Bible, not checked here). Verse 5 names Assyria as the coming king.")
