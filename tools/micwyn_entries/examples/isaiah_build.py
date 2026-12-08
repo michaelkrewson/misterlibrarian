@@ -52,4 +52,4 @@ Christian art made him one of the most pictured prophets because of the passages
 '''+CREDIT
 fixed={'ej':'"Isaiah," Theodore Friedman, Bathja Bayer and others, *Encyclopaedia Judaica* (2nd ed., 2007), via Encyclopedia.com: '+EJ+'isaiah',
 'je':'"Isaiah," Emil G. Hirsch, Thomas Kelly Cheyne and others, *The Jewish Encyclopedia* (1906): '+JE+'8235-isaiah'}
-build(head,fixed,"","Isaiah (prophet)","The prophet of Jerusalem and the book that carries his name","isaiah",pictures=[{'search': 'Michelangelo prophet Isaiah Sistine Chapel', 'caption': "Michelangelo's Isaiah on the ceiling of the Sistine Chapel."}, {'search': 'Great Isaiah Scroll Qumran', 'caption': 'Part of the Great Isaiah Scroll from Qumran.'}])
+build(head,fixed,"","Isaiah (prophet)","The prophet of Jerusalem and the book that carries his name","isaiah",pictures=[{'search': 'Michelangelo prophet Isaiah Sistine Chapel', 'caption': "Michelangelo's Isaiah on the ceiling of the Sistine Chapel."}, {'search': 'Great Isaiah Scroll Ch53', 'caption': 'The Great Isaiah Scroll from Qumran, at chapter 53.'}])
