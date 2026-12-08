@@ -62,7 +62,7 @@ FORMS = {
     "busquéis": "busquen", "bebisteis": "bebieron", "elevéis ": "eleven", "enseñéis ": "enseñen",
     "habitéis": "habiten", "apartéis": "aparten", "mováis": "muevan", "aprendáis": "aprendan",
     "pasáis": "pasan", "tengáis": "tengan", "vengáis": "vengan", "digáis": "digan", "veáis": "vean",
-    "oigáis": "oigan", "hagais": "hagan", "hareís": "harán", "aminoréis": "aminoren", "cargáis": "cargan", "tramáis": "traman", "resistís": "resisten", "andéis": "anden", "hiciéreis": "hicieren", "armáreis": "armaren", "oíd": "oigan",
+    "oigáis": "oigan", "hagais": "hagan", "hareís": "harán", "extrañéis": "extrañen", "debéis": "deben", "cruzáis": "cruzan", "expulséis": "expulsen", "armáis": "arman", "turbéis": "turben", "andéis": "anden", "hiciéreis": "hicieren", "armáreis": "armaren", "oíd": "oigan",
     # preterite / pluperfect irregulars
     "fuisteis": "fueron", "hicisteis": "hicieron", "dijisteis": "dijeron", "trajisteis": "trajeron",
     "tuvisteis": "tuvieron", "visteis": "vieron", "disteis": "dieron", "estuvisteis": "estuvieron",
@@ -98,12 +98,6 @@ IMPER = {
     "venid": "vengan", "vivid": "vivan", "volved": "vuelvan", "vomitad": "vomiten",
 }
 
-# infinitive/gerund + os
-ENCL = {"despertaros": "despertarlos", "recordaros": "recordarles", "imponeros": "imponerles", "deciros": "decirles",
-        "daros": "darles", "salvaros": "salvarlos", "saciaros": "saciarse", "apartándoos": "apartándose",
-        "postraros": "postrarse", "alejaros": "alejarlos", "purificaros": "purificarlos", "contaminaros": "contaminarse",
-        "manteneros": "mantenerse", "acercaros": "acercarlos", "haceros": "hacerlos"}
-
 # reflexive imperatives (verb + os)
 REFL = {
     "acercaos": "acérquense", "acordaos": "acuérdense", "alegraos": "alégrense", "alzaos": "álcense",
@@ -113,7 +107,7 @@ REFL = {
     "lavaos": "lávense", "levantaos": "levántense", "limpiaos": "límpiense", "llevaos": "llévense",
     "purificaos": "purifíquense", "quedaos": "quédense", "regocijaos": "regocíjense",
     "revolcaos": "revuélquense", "santificaos": "santifíquense", "tomaos": "tómense",
-    "volveos": "vuélvanse", "multiplicaos": "multiplíquense",
+    "volveos": "vuélvanse",
 }
 
 # generic, unambiguous patterns
@@ -126,7 +120,7 @@ GENERIC = [
     (re.compile(r"^(\w+)íais$", re.I), r"\1ían"),                      # imperfecto -er/-ir
 ]
 # verbs where a generic pattern would be wrong
-GEN_SKIP = {"país", "anís", "dieciséis", "veintiséis", "ríos", "tíos"}
+GEN_SKIP = {"aquís", "tís", "país", "anís", "dieciséis", "veintiséis", "ríos", "tíos"}
 
 NOUN_AD = re.compile(r"(?:dad|tad)$")  # -dad/-tad nouns are never imperatives
 
@@ -134,14 +128,14 @@ NOUN_AD = re.compile(r"(?:dad|tad)$")  # -dad/-tad nouns are never imperatives
 # se (reflexive / reciprocal / benefactive), les (dative) or los (direct object).
 OS_SE = set("""rebelaron rebelan rebeléis contaminen contaminarán acerquen acercan apresuren acuerden acordarán
 engañen enseñorearán levanten levantarán alzan apartan armaren hagan harán volverán vuelvan pondrán postrarán
-lanzarán regocijarán sonrojarán acostarán deleitan sonrojan quedarán van rebelen dejan dejen quedan acercaron reúnan saciarán saciaréis aminoren la lo""".split())
-OS_LOS = set("""arrojaré arroje saqué sacó saca sacaré saquen llevo llevé llevaré traje hice libró libraré redimiré tomaré mataré
+lanzarán regocijarán sonrojarán acostarán deleitan sonrojan quedarán van rebelen dejan dejen quedan extrañen arman acercaron reúnan saciarán saciaréis la lo""".split())
+OS_LOS = set("""arroje saqué sacó saca sacaré saquen llevo llevé llevaré traje hice libró libraré redimiré tomaré mataré
 echará levantaré desecharé heriré castigaré esparciré abominará hostigan oprime rodean aborrecen persiga
 espante privarán reducirán consumirá alcanzará afligirán visitará consagrará salvará santifica santifico dejo
 dejaré dejará deje vomite vomitó multiplicaré acercó escuchará dirán haya han_apartado engañaron""".split())
 OS_LES = set("""será serán son es basta dé dará doy da dio di dicen dijo digan hable hablo envío mandó hará haga sobre
 sobrare devolverán quebrante quedó crece caerá sobrevengan servirá atiendo hemos dan abriré destruirá traeré salga
-profetizan están digo sean baste aparecerá espera pidió""".split())
+profetizan están digo sean baste aparecerá""".split())
 OS_PART_SE = {"vuelto", "rebelado", "levantado", "alzado", "apartado_se", "acordado", "contaminado", "inclinado", "postrado"}
 OS_PART_LES = {"dicho", "dado", "mandado", "hablado", "enviado", "ordenado", "prometido"}
 
@@ -164,8 +158,6 @@ def conv_word(w, flags):
         return cap_like(w, IMPER[lw])
     if lw in REFL:
         return cap_like(w, REFL[lw])
-    if lw in ENCL:
-        return cap_like(w, ENCL[lw])
     if lw in ("vosotros", "vosotras"):
         return cap_like(w, "ustedes")
     if lw in ("vuestro", "vuestra"):
@@ -243,7 +235,6 @@ def _os_pass(s, flags):
         out.append((m.start(), m.end(), cap_like(m.group(0), new)))
     for st, en, rep in reversed(out):
         s = s[:st] + rep + s[en:]
-    s = re.sub(r"\b(hacer)los (mal|daño)\b", r"\1les \2", s)
     return s
 
 
@@ -274,43 +265,48 @@ def _convert_plain(s, flags):
 ESP = re.compile(r'(<div class="esp">)(.*?)(<a class="notelink")', re.S)
 BLOCK = re.compile(r"(</?(?:p|div|li|h[1-6]|ol|ul|section|table|tr|td|th|body|head|html|br|blockquote)\b[^>]*>|<script.*?</script>|<style.*?</style>|<!--.*?-->)", re.S | re.I)
 SHELF_TAG = re.compile(r'<span class="tag t-(?:rv|rv60|tnm|nvi)\b[^>]*>.*?</span>', re.S)
-OPENQ = re.compile(r"«|“|&laquo;|&ldquo;")
+OPENQ = re.compile(r"«|“|&laquo;|&ldquo;|\"")
 CLOSEQ = {"«": ("»", "&raquo;"), "“": ("”", "&rdquo;"), "&laquo;": ("»", "&raquo;"), "&ldquo;": ("”", "&rdquo;"), '"': ('"',)}
 
 
 def _protect(region):
-    """Replace each Spanish-shelf quotation (the first quoted string after a shelf tag) by a placeholder."""
+    """Replace every quotation that belongs to a Spanish-shelf tag by a placeholder: all quoted strings from the
+    shelf tag up to the next version tag of any kind, a sentence boundary, or the end of the block."""
     saved = []
+    ranges = []
+    anytag = list(re.finditer(r'<span class="tag t-[a-z0-9]+[^>]*>', region))
+    for m in SHELF_TAG.finditer(region):
+        nxt = [x.start() for x in anytag if x.start() >= m.end()]
+        end = nxt[0] if nxt else len(region)
+        sb = re.search(r"\.\s+(?=[A-ZÁÉÍÓÚ¿¡])|:\s+(?=[A-ZÁÉÍÓÚ])", region[m.end():end])
+        if sb:
+            end = m.end() + sb.start()
+        pos = m.end()
+        while True:
+            q = OPENQ.search(region, pos, end)
+            if not q:
+                break
+            closers = CLOSEQ[q.group(0)]
+            e = min([i for i in (region.find(c, q.end()) for c in closers) if i != -1] or [-1])
+            if e == -1 or e - q.end() > 600:
+                break
+            ce = e + len(next(c for c in closers if region.startswith(c, e)))
+            ranges.append((q.start(), ce))
+            pos = ce
+    ranges.sort()
+    merged = []
+    for s_, e_ in ranges:
+        if merged and s_ <= merged[-1][1]:
+            merged[-1] = (merged[-1][0], max(merged[-1][1], e_))
+        else:
+            merged.append((s_, e_))
     out = []
     pos = 0
-    for m in SHELF_TAG.finditer(region):
-        if m.start() < pos:
-            continue
-        q = OPENQ.search(region, m.end(), m.end() + 140)
-        if not q:
-            continue
-        closers = CLOSEQ[q.group(0)]
-        e = min([i for i in (region.find(c, q.end()) for c in closers) if i != -1] or [-1])
-        if e == -1 or e - q.end() > 600:
-            continue
-        end = e + len(next(c for c in closers if region.startswith(c, e)))
-        # a tag group can list several quotations: «a» y «b», «c»
-        while True:
-            m2 = re.match(r"\s*(?:,|;|/|\by\b|\bo\b|\be\b)?\s*(?:\(?\s*)(«|“|&laquo;|&ldquo;)", region[end:end + 40])
-            if not m2:
-                break
-            q2 = m2.group(1)
-            cl2 = CLOSEQ[q2]
-            st2 = end + m2.end()
-            e2 = min([i for i in (region.find(c, st2) for c in cl2) if i != -1] or [-1])
-            if e2 == -1 or e2 - st2 > 400:
-                break
-            end = e2 + len(next(c for c in cl2 if region.startswith(c, e2)))
-        key = "\x01%d\x01" % len(saved)
-        saved.append(region[q.start():end])
-        out.append(region[pos:q.start()])
-        out.append(key)
-        pos = end
+    for s_, e_ in merged:
+        out.append(region[pos:s_])
+        out.append("\x01%d\x01" % len(saved))
+        saved.append(region[s_:e_])
+        pos = e_
     out.append(region[pos:])
     return "".join(out), saved
 
