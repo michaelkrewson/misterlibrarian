@@ -1235,6 +1235,7 @@ TEASERS_ES = {
     "gen2":  "El séptimo día, la llegada del Nombre, y «costado», no «costilla».",    "gen14": "La primera guerra de la Biblia, Abram el hebreo, y Melquisedec con pan y vino.",
     "gen15": "El pacto de los animales partidos: las estrellas, la fe «contada como justicia» y el Dios que recorre solo, entre las mitades, el pasillo del pacto.",
     "gen13": "Abram y Lot se separan: el peso que la tierra no carga, la llanura que parece Edén, y la promesa con todo el horizonte a la vista.",
+    "gen16": "Agar e Ismael: el primer ángel de la Biblia, la esclava fugitiva, y el Dios que ve.",
     "gen12": "«Vete —tú mismo—»: el llamado de Abram, el primer altar en la tierra y el primer viaje a Egipto.",
     "gen11": "La torre, la lengua confundida, y las diez generaciones que llevan de Sem a Abram.",
     "gen10": "La Tabla de las Naciones: setenta pueblos, una sola familia, y Nimrod, el único relato de la lista.",
@@ -3185,6 +3186,34 @@ def _ency_card(e, permalink=True):
 </div>"""
 
 
+# Subjects with a full Micwyn entry: their English ency/<slug>.html is a short summary and a button
+# (Michael, 2026-12-07, step 1 of retiring the short entries). Written by tools/micwyn_entries/stubs.py.
+_STUBS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "micwyn_stubs.json")
+with open(_STUBS_PATH, encoding="utf-8") as _fh:
+    MICWYN_STUBS = json.load(_fh)
+# A page this short carries no ads (AdSense thin-content policy).
+NO_AD_PAGES.update(f"ency/{_k}.html" for _k in MICWYN_STUBS)
+
+
+def _ency_stub_card(e, stub):
+    """Same .eentry/.ehead shape as _ency_card, so ref-panel.js's fallback still reads it."""
+    refs = " ".join(ref_link(b, c, v) for b, c, v in e["refs"])
+    vids = "".join(youtube_embed(u, t) for t, u in e.get("videos") or [])
+    maplink = ""
+    if e.get("coords"):
+        label = "🗺️ See the territory boundary" if e["slug"] in _REGION_BY_SLUG else "🗺️ See it on the atlas"
+        maplink = f'<div class="emap"><a href="atlas/{e["slug"]}.html">{label} →</a></div>'
+    return f"""<div class="eentry" id="{e['slug']}">
+  <div class="ehead">{html.escape(e['name'])}</div>
+  <p>{html.escape(stub['summary'], quote=False)}</p>
+  <div class="notebtns"><a class="respond-btn respond-btn-primary" href="{html.escape(stub['url'], quote=True)}"
+     onclick="try{{goatcounter.count({{path:'ency-stub/to-micwyn/{e['slug']}',title:'Stub to Micwyn',event:true}})}}catch(x){{}}">Read the full entry on Micwyn →</a></div>
+  <div class="erefs"><span class="xr-label">in the text</span> {refs}</div>
+  {maplink}
+  {vids}
+</div>"""
+
+
 def _ency_index_row(e):
     """One lean, clickable line for the encyclopedia INDEX page (encyclopedia.html)
     -- name + a short teaser, linking straight to ency/<slug>.html where the full
@@ -3284,10 +3313,10 @@ def build_encyclopedia_entry_pages():
         og_image = f"{SITE_URL}/img/ency/{img['file']}" if img else ""
         body = f"""<p style="font-size:12px;opacity:.6;margin:0 0 12px">
   <a href="encyclopedia.html">🏺 Encyclopedia</a></p>
-{_ency_card(e, permalink=False)}
+{_ency_stub_card(e, MICWYN_STUBS[e['slug']]) if e['slug'] in MICWYN_STUBS else _ency_card(e, permalink=False)}
 {_note_nudge(e['name'], f"ency/{e['slug']}.html", square="scripture/religious-history")}"""
         out = page(f"{e['name']} — Encyclopedia — {SITE_NAME_SHORT}", body, active="library",
-                   desc=_entry_desc(e['name'], e['desc']), url=f"ency/{e['slug']}.html", image=og_image,
+                   desc=_entry_desc(e['name'], MICWYN_STUBS.get(e['slug'], {}).get('summary') or e['desc']), url=f"ency/{e['slug']}.html", image=og_image,
                    base=f"{SITE_URL}/")
         open(os.path.join(outdir, f"{e['slug']}.html"), "w", encoding="utf-8").write(out)
         n += 1
@@ -6793,6 +6822,49 @@ applies to Herod, Pilate, and "the fifteenth year of Tiberius."</p>
                     "Ussher BC dates, and what archaeology can and cannot date — one honest timeline, "
                     "growing chapter by chapter.", url="chronology.html")
     open(os.path.join(OUT, "chronology.html"), "w", encoding="utf-8").write(out)
+    write_chronology_json()
+
+
+def write_chronology_json():
+    """chronology.json — the same ledger as data, for Micwyn's history timeline (its "Bible chronology" lane reads
+    https://mistertranslation.com/chronology.json, so the two never drift; 2026-12-07). Plain text (tags stripped,
+    entities decoded); each row keeps both clocks as written (am, trad) and an absolute link to its verse. `id` is
+    the verse (book-ch-v), -2/-3 for a second row on one verse: Micwyn keys discussion threads on it, so don't
+    renumber rows that have shipped. "Coming" rows (no chapter yet) are left out."""
+    import json as _json
+    import re as _re
+
+    def plain(x):
+        return _re.sub(r"\s+", " ", html.unescape(_re.sub(r"<[^>]+>", "", str(x or "")))).strip()
+
+    eras = dict(CHRON_ERAS)
+    # Which clock the trad column is on, by era: up to the Exodus it is the traditional reckoning built on the text's
+    # own count (clock ②); from the Kingdom on, the dates are historians' dates fixed from outside records (clock ③,
+    # the synchronisms with Assyria, Babylon, Persia and Rome), still approximate where marked "c.".
+    hist = {"monarchy", "exile", "return", "intertestament", "gospels", "apostolic"}
+    seen, rows = {}, []
+    for ev in CHRON_EVENTS:
+        if ev.get("coming") or not ev.get("ref"):
+            continue
+        book, ch, v = _ref(ev["ref"])
+        key = _re.sub(r"[^a-z0-9]+", "-", f"{book} {ch} {v}".lower()).strip("-")
+        seen[key] = seen.get(key, 0) + 1
+        rows.append({
+            "id": key if seen[key] == 1 else f"{key}-{seen[key]}",
+            "era": ev["era"], "era_label": eras.get(ev["era"], ev["era"]),
+            "clock": "hist" if ev["era"] in hist else "trad",
+            "am": plain(ev.get("am")) or "—", "trad": plain(ev.get("trad")) or "—",
+            "event": plain(ev["event"]), "note": plain(ev.get("note")),
+            "ref": f"{book_abbr(book)} {ch}:{v}", "book": book, "ch": ch, "v": v,
+            "href": f"https://mistertranslation.com/{verse_url(book, ch, v)}",
+        })
+    data = {"v": 1, "source": "https://mistertranslation.com/chronology.html",
+            "clocks": {"am": "Years from Adam: the text's own count (Masoretic numbers)",
+                       "trad": "Traditional date: reckoned from the text's own count (Ussher's Annals, 1650, and the tradition after him), a reconstruction, not fact",
+                       "hist": "Historians' date: fixed from records outside the Bible (Assyrian, Babylonian, Persian, Roman), approximate where marked c."},
+            "events": rows}
+    with open(os.path.join(OUT, "chronology.json"), "w", encoding="utf-8") as f:
+        _json.dump(data, f, ensure_ascii=False, indent=1)
 
 
 def check_library_slug_collisions():
