@@ -1243,6 +1243,7 @@ TEASERS_ES = {
     "gen19": "Los dos ángeles en la puerta de Sodoma, el fuego del cielo y la cueva de donde vienen Moab y Amón.",
     "gen22": "La Atadura: Abraham, Isaac y el carnero, el monte donde Jehová ve, y el único juramento que Dios hace por sí mismo.",
     "gen23": "Sara muere en Hebrón, y Abraham, un residente sin tierra en la tierra prometida a su descendencia, compra la cueva de Macpela por 400 siclos: el primer punto de apoyo de la Tierra Prometida es una tumba.",
+    "gen26": "El patriarca que se queda: Isaac repite la treta de la hermana en Guerar, cava de nuevo los pozos de su padre (Disputa, Enemistad, Espacio) y, en Beerseba, recibe de nuevo el juramento y un tratado.",
     "gen24": "El capítulo más largo de Génesis: un siervo, diez camellos, una oración junto a un pozo y el «iré» de Rebeca: cómo Isaac consigue esposa.",
     "gen25": "La muerte de Abraham y su sepultura junto a Sara, los doce príncipes de Ismael, y los mellizos que luchan en el vientre: Esaú vende la primogenitura por un plato de guisado rojo.",
     "gen13": "Abram y Lot se separan: el peso que la tierra no carga, la llanura que parece Edén, y la promesa con todo el horizonte a la vista.",
