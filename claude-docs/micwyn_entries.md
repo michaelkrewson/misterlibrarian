@@ -157,6 +157,17 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the seventeenth batch (12-08): 20 entries, Uzziah to Nabal
+
+(EJ = encyclopedia.com slug, Judaica or New Catholic.)
+
+- Uzziah to Jeremiah: EJ `uzziah`; EJ `hazael`; EJ `philip-apostle-st`; Catholic Encyclopedia 02531a; Catholic Encyclopedia 09096a; EJ `jeremiah`.
+- Melchizedek to Felix: EJ `melchizedek`; EJ `ahaziah`; EJ `kenite`; JE 7865; EJ `seir-mount`; EJ `felix-antoniusdeg`; JE 6067.
+- Matthew to Miriam: EJ `matthew-apostle-st`; EJ `claudiusdeg`; JE 4403; EJ `bath-sheba`; EJ `abimelech-0`; EJ `miriam`.
+- Gershon to Nabal: EJ `gershon-gershonites`; JE 9866; Catholic Encyclopedia 15106c; EJ `abigail`; EJ `nabal`.
+- A search for "Death of Nabal" placed a Jules Verne illustration that passed the picture check. Look at every picture.
+- A link alias can point at the wrong namesake (Judges 8 linked Gideon's son Abimelech to the king of Gerar). Add the verse to the right entry's `refs`.
+
 ## Source notes from the sixteenth batch (12-08): 20 entries, Ahaz to Micah
 
 - Ahaz to Agrippa I: JE 971, 1469 (Ananias); Judaica `ahaz`, `rahab`, `agrippa-i`; New Catholic `james-son-zebedee-st`.
