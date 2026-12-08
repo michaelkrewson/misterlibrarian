@@ -47389,7 +47389,7 @@ CHAPTER_ART["1sam10"] = [dict(
 # --- 1 Samuel 11 ---
 DICTIONARY.extend([
     ("naqar", "naqar", "נָקַר", "naqar",
-     'TO GOUGE OUT, bore out &mdash; said of eyes. ⚠ Not to be confused with <a href="dictionary.html#nakar">nakar</a>, &ldquo;to recognize&rdquo;, which differs by one letter (kaf for qof). It is the verb of Dathan and Abiram&rsquo;s taunt to Moses, &ldquo;Will you put out the eyes of these men?&rdquo; (<a href="numbers-16.html#v16-14">Numbers 16:14</a>, now on these pages), of Samson&rsquo;s blinding, &ldquo;the Philistines seized him and gouged out his eyes&rdquo; (<a href="judges-16.html#v16-21">Judges 16:21</a>, now on these pages), and of the ravens that &ldquo;pick out&rdquo; the eye that mocks a father (Proverbs 30:17, not yet on these pages). ⭐ At <a href="1-samuel-11.html#v11-2">1 Samuel 11:2</a> (now on these pages) Nahash the Ammonite offers Jabesh-gilead a covenant on condition of &ldquo;gouging out every right eye of yours&rdquo;, as a reproach on all Israel.',
+     'TO GOUGE OUT, bore out &mdash; said of eyes. ⚠ Not to be confused with <a href="dictionary.html#nakar">nakar</a>, &ldquo;to recognize&rdquo;, which differs by one letter (kaf for qof). It is the verb of Dathan and Abiram&rsquo;s taunt to Moses, &ldquo;Will you put out the eyes of these men?&rdquo; (<a href="numbers-16.html#v16-14">Numbers 16:14</a>, now on these pages), of Samson&rsquo;s blinding, &ldquo;the Philistines seized him and gouged out his eyes&rdquo; (<a href="judges-16.html#v16-21">Judges 16:21</a>, now on these pages), and of the ravens that &ldquo;pick out&rdquo; the eye that mocks a father (<a href="proverbs-30.html#v30-17">Proverbs 30:17</a>, now on these pages). ⭐ At <a href="1-samuel-11.html#v11-2">1 Samuel 11:2</a> (now on these pages) Nahash the Ammonite offers Jabesh-gilead a covenant on condition of &ldquo;gouging out every right eye of yours&rdquo;, as a reproach on all Israel.',
      ("1 Samuel", 11, 2)),
     ("natach", "natach", "נָתַח", "natach",
      'TO CUT UP, divide into pieces joint by joint; the noun <em>nettach</em> is &ldquo;a piece&rdquo;. It is first a word of the altar: &ldquo;you shall cut the ram into its pieces&rdquo; (<a href="exodus-29.html#v29-17">Exodus 29:17</a>, now on these pages), and the burnt offering is &ldquo;cut into its pieces&rdquo; (<a href="leviticus-1.html#v6">Leviticus 1:6</a>, now on these pages). ⚠ Then it is the word of the Levite at Gibeah, who &ldquo;cut her up, limb by limb, into twelve pieces, and sent her throughout all the territory of Israel&rdquo; (<a href="judges-19.html#v19-29">Judges 19:29</a>; <a href="judges-20.html#v20-6">20:6</a>, both now on these pages). ⭐ <a href="1-samuel-11.html#v11-7">1 Samuel 11:7</a> (now on these pages) repeats the act with a yoke of oxen, from the same town: Saul &ldquo;cut them up, and sent them throughout all the territory of Israel&rdquo;, to call the tribes to Jabesh-gilead. Elijah cuts up the bull on Carmel with it (1 Kings 18:23, 33, not yet on these pages).',
@@ -47405,7 +47405,7 @@ DICTIONARY.extend([
      ("1 Samuel", 11, 14)),
 ])
 DICTIONARY_ES["naqar"] = ("naqar",
-    'SACAR, perforar &mdash; dicho de los ojos. ⚠ No confundir con <a href="diccionario.html#nakar">nakar</a>, «reconocer», que se diferencia en una letra (kaf por qof). Es el verbo de la burla de Datán y Abiram a Moisés, «¿Sacarás los ojos de estos hombres?» (<a href="numbers-16.es.html#v16-14">Números 16:14</a>, ya en estas páginas), de la ceguera de Sansón, «los filisteos lo agarraron y le sacaron los ojos» (<a href="judges-16.es.html#v16-21">Jueces 16:21</a>, ya en estas páginas), y de los cuervos que «sacan» el ojo que se burla del padre (Proverbios 30:17, todavía no en estas páginas). ⭐ En <a href="1-samuel-11.es.html#v11-2">1 Samuel 11:2</a> (ya en estas páginas) Nahás el amonita ofrece a Jabes de Galaad un pacto con la condición de «sacarles a cada uno el ojo derecho», como afrenta sobre todo Israel.')
+    'SACAR, perforar &mdash; dicho de los ojos. ⚠ No confundir con <a href="diccionario.html#nakar">nakar</a>, «reconocer», que se diferencia en una letra (kaf por qof). Es el verbo de la burla de Datán y Abiram a Moisés, «¿Sacarás los ojos de estos hombres?» (<a href="numbers-16.es.html#v16-14">Números 16:14</a>, ya en estas páginas), de la ceguera de Sansón, «los filisteos lo agarraron y le sacaron los ojos» (<a href="judges-16.es.html#v16-21">Jueces 16:21</a>, ya en estas páginas), y de los cuervos que «sacan» el ojo que se burla del padre (<a href="proverbs-30.es.html#v30-17">Proverbios 30:17</a>, ya en estas páginas). ⭐ En <a href="1-samuel-11.es.html#v11-2">1 Samuel 11:2</a> (ya en estas páginas) Nahás el amonita ofrece a Jabes de Galaad un pacto con la condición de «sacarles a cada uno el ojo derecho», como afrenta sobre todo Israel.')
 DICTIONARY_ES["natach"] = ("natach",
     'DESPEDAZAR, cortar en piezas coyuntura por coyuntura; el sustantivo <em>nettach</em> es «una pieza». Primero es palabra del altar: «cortarás el carnero en sus piezas» (<a href="exodus-29.es.html#v29-17">Éxodo 29:17</a>, ya en estas páginas), y el holocausto se corta «en sus piezas» (<a href=\"leviticus-1.es.html#v6\">Levítico 1:6</a>). ⚠ Luego es la palabra del levita en Guibeá, que «la despedazó, miembro por miembro, en doce pedazos, y la envió por todo el territorio de Israel» (<a href="judges-19.es.html#v19-29">Jueces 19:29</a>; <a href="judges-20.es.html#v20-6">20:6</a>, los dos ya en estas páginas). ⭐ <a href="1-samuel-11.es.html#v11-7">1 Samuel 11:7</a> (ya en estas páginas) repite el acto con una yunta de bueyes, desde la misma ciudad: Saúl «los despedazó, y los envió por todo el territorio de Israel», para llamar a las tribus a Jabes de Galaad. Elías despedaza con él el toro del Carmelo (1 Reyes 18:23, 33, todavía no en estas páginas).')
 DICTIONARY_ES["pachad"] = ("pajad",
@@ -63340,9 +63340,9 @@ _dict60_en("shifat", old='(Job 22:11; 38:34), of camels (Isaiah 60:6) and of hor
 _dict60_es("shifat", old='(Job 22:11; 38:34), de camellos (Isaías 60:6) y de caballos (Ezequiel 26:10), ninguno todavía en estas páginas, y',
     new='(Job 22:11; 38:34, todavía no en estas páginas), de camellos (<a href="isaiah-60.es.html#v60-6">Isaías 60:6</a>, ya en estas páginas) y de caballos (Ezequiel 26:10, todavía no en estas páginas), y')
 _dict60_en("senuah", old='two are Isaiah 60:15 and Proverbs 30:23 (neither yet on these pages), where',
-    new='two are <a href="isaiah-60.html#v60-15">Isaiah 60:15</a> (now on these pages) and Proverbs 30:23 (not yet on these pages), where')
+    new='two are <a href="isaiah-60.html#v60-15">Isaiah 60:15</a> (now on these pages) and <a href="proverbs-30.html#v30-23">Proverbs 30:23</a> (now on these pages), where')
 _dict60_es("senuah", old='dos son Isa&iacute;as 60:15 y Proverbios 30:23 (ninguno todav&iacute;a en estas p&aacute;ginas), donde',
-    new='dos son <a href="isaiah-60.es.html#v60-15">Isa&iacute;as 60:15</a> (ya en estas p&aacute;ginas) y Proverbios 30:23 (todav&iacute;a no en estas p&aacute;ginas), donde')
+    new='dos son <a href="isaiah-60.es.html#v60-15">Isa&iacute;as 60:15</a> (ya en estas p&aacute;ginas) y <a href="proverbs-30.es.html#v30-23">Proverbios 30:23</a> (ya en estas p&aacute;ginas), donde')
 
 # ---------- extensions ----------
 _dict60_en("senuah", add=' &#11088; &lsquo;Forsaken&rsquo; is what Zion has been, and the verse turns it: &lsquo;Instead of your being forsaken and hated &hellip; I will make you an eternal pride&rsquo; (<a href="isaiah-60.html#v60-15">Isaiah 60:15</a>, now on these pages).')
@@ -67397,3 +67397,69 @@ _dict155_es('shifchah', old='Agar es la «esclava egipcia» de Sarai (Génesis 1
 _dict155_es('cheiq', old='«yo misma di mi sierva en tu seno» de Sarai (Génesis 16:5, ya en estas páginas, todavía no en español)', new='«yo misma di mi esclava en tu seno» de Sarai (' + _G16(5) + ')')
 _s = ENCYCLOPEDIA_ES['shur']
 ENCYCLOPEDIA_ES['shur'] = (_s[0], _s[1].replace('A Agar la encuentran «en el camino de Shur» (Génesis 16:7, ya en estas páginas, todavía no en español)', 'A Agar la encuentran «en el camino a Shur» (' + _G16(7) + ')'))
+
+# --- Proverbs 30 ---
+def _P30(es, v):
+    return '<a href="proverbs-30.%shtml#v30-%d">%s 30:%d</a>' % ('es.' if es else '', v, 'Proverbios' if es else 'Proverbs', v)
+
+_NEW30 = [
+ ("alukah", "aluqah", "עֲלוּקָה", 15,
+  "A LEECH &mdash; the word stands in one verse of the Hebrew Bible, " + _P30(False, 15) + ", where the leech has two daughters whose only word is &lsquo;Give, give!&rsquo;. The older versions print &lsquo;horseleech&rsquo;. The verse then counts four things that never say &lsquo;Enough&rsquo;: Sheol, the barren womb, the earth and fire.",
+  "UNA SANGUIJUELA &mdash; la palabra est&aacute; en un solo vers&iacute;culo de la Biblia hebrea, " + _P30(True, 15) + ", donde la sanguijuela tiene dos hijas cuya &uacute;nica palabra es &laquo;&iexcl;Da, da!&raquo;. Despu&eacute;s el vers&iacute;culo cuenta cuatro cosas que nunca dicen &laquo;Basta&raquo;: el Seol, el vientre est&eacute;ril, la tierra y el fuego."),
+ ("shafan", "shafan", "שָׁפָן", 26,
+  "A HYRAX &mdash; the small rock-dwelling animal that brings up the cud and has no split hoof (<a href=\"leviticus-11.html#v11-5\">Leviticus 11:5</a>; Deuteronomy 14:7). As the animal the word stands in four verses, the other two being Psalm 104:18 (not yet on these pages) and " + _P30(False, 26) + ", where the hyraxes are &lsquo;a people not mighty&rsquo; that set their house in the rock. The older versions print &lsquo;coney&rsquo;, which was a rabbit.",
+  "UN DAM&Aacute;N &mdash; el animalito de las rocas que rumia y no tiene la pezu&ntilde;a partida (<a href=\"leviticus-11.es.html#v11-5\">Lev&iacute;tico 11:5</a>; Deuteronomio 14:7). Como animal la palabra est&aacute; en cuatro vers&iacute;culos, los otros dos son Salmo 104:18 (todav&iacute;a no en estas p&aacute;ginas) y " + _P30(True, 26) + ", donde los damanes son &laquo;un pueblo no poderoso&raquo; que pone su casa en la roca. Las versiones antiguas imprimen &laquo;conejo&raquo;, que es otro animal."),
+ ("semamit", "semamit", "שְׂמָמִית", 28,
+  "A LIZARD (?) &mdash; the animal that can be seized in the hands and yet is in the palaces of kings (" + _P30(False, 28) + "). The word stands in one verse of the Hebrew Bible and its meaning is a guess: &lsquo;spider&rsquo; (KJV, Geneva), &lsquo;lizard&rsquo; (ASV, NIV), &lsquo;gecko&rsquo; (NWT). Its verb is <em>taphas</em>, &lsquo;seize&rsquo;, the verb of verse 9.",
+  "UNA LAGARTIJA (?) &mdash; el animal que se puede tomar en las manos y est&aacute; en los palacios de los reyes (" + _P30(True, 28) + "). La palabra est&aacute; en un solo vers&iacute;culo de la Biblia hebrea y su sentido es una conjetura: &laquo;ara&ntilde;a&raquo; (RV60), &laquo;lagartija&raquo; (NVI), &laquo;geco&raquo; (TNM). Su verbo es <em>taphas</em>, &laquo;agarrar&raquo;, el verbo del vers&iacute;culo 9."),
+ ("zarzir", "zarzir motnayim", "זַרְזִיר מָתְנַיִם", 31,
+  "THE ONE GIRDED AT THE LOINS (?) &mdash; the second creature that is stately in its step, and one of the least certain words of the chapter (" + _P30(False, 31) + "). <em>Zarzir</em> stands in one verse of the Hebrew Bible; <em>motnayim</em> is &lsquo;loins&rsquo;. The versions print &lsquo;greyhound&rsquo; (KJV, ASV, NWT), &lsquo;strutting rooster&rsquo; (NIV) and &lsquo;a cock girded about the loins&rsquo; (Douay). This translation keeps the literal &lsquo;girded at the loins&rsquo;.",
+  "EL CE&Ntilde;IDO DE LOMOS (?) &mdash; la segunda criatura majestuosa en su andar, y una de las palabras menos seguras del cap&iacute;tulo (" + _P30(True, 31) + "). <em>Zarzir</em> est&aacute; en un solo vers&iacute;culo de la Biblia hebrea; <em>motnayim</em> es &laquo;lomos&raquo;. Las versiones imprimen &laquo;galgo&raquo; (TNM), &laquo;gallo altivo&raquo; (NVI) y &laquo;lebrel ce&ntilde;ido de lomos&raquo; (RV 1909). Esta traducci&oacute;n conserva el literal &laquo;ce&ntilde;ido de lomos&raquo;."),
+ ("alqum", "alqum", "אַלְקוּם", 31,
+  "ALQUM &mdash; the last word of " + _P30(False, 31) + ", &lsquo;a king, <em>alqum</em> with him&rsquo;. It stands in one verse of the Hebrew Bible and is read two ways: as <em>al-qum</em>, &lsquo;no rising up&rsquo; (KJV, ASV, Geneva: &lsquo;against whom there is no rising up&rsquo;), or as a word for a band of followers (NWT: &lsquo;a king of a band of soldiers of his own people&rsquo;). This translation prints the first and gives the second here.",
+  "ALQUM &mdash; la &uacute;ltima palabra de " + _P30(True, 31) + ", &laquo;un rey, <em>alqum</em> con &eacute;l&raquo;. Est&aacute; en un solo vers&iacute;culo de la Biblia hebrea y se lee de dos maneras: como <em>al-qum</em>, &laquo;sin levantamiento&raquo;, o como una palabra para un grupo de seguidores (TNM: &laquo;un rey de una partida de soldados de su propio pueblo&raquo;). Esta traducci&oacute;n imprime la primera y da la segunda aqu&iacute;."),
+ ("dor", "dor", "דּוֹר", 11,
+  "A GENERATION &mdash; an age, and also a kind of people. Four verses in a row begin with it in " + _P30(False, 11) + "&ndash;14: the generation that curses its father, the one pure in its own eyes, the one with lofty eyes, and the one whose teeth are swords. <a href=\"psalms-24.html#v24-6\">Psalm 24:6</a> has its good twin, &lsquo;the generation of those who seek him&rsquo;.",
+  "UNA GENERACI&Oacute;N &mdash; una edad, y tambi&eacute;n una clase de gente. Cuatro vers&iacute;culos seguidos empiezan con ella en " + _P30(True, 11) + "&ndash;14: la generaci&oacute;n que maldice a su padre, la pura a sus propios ojos, la de ojos altos y la de dientes por espadas. <a href=\"psalms-24.es.html#v24-6\">Salmo 24:6</a> tiene su gemela buena, &laquo;la generaci&oacute;n de los que lo buscan&raquo;."),
+]
+assert not any(_d[0] in [n[0] for n in _NEW30] for _d in DICTIONARY)
+for _slug, _tr, _heb, _v, _en, _es in _NEW30:
+    DICTIONARY.append((_slug, _tr, _heb, _tr, _en, ("Proverbs", 30, _v)))
+    DICTIONARY_ES[_slug] = (_tr, _es)
+
+_S30 = [
+ ('massa', 1, 'the oracle of Agur, as at 31:1; some read it here as the place Massa.', 'el or&aacute;culo de Agur, como en 31:1; algunos lo leen aqu&iacute; como el lugar Massa.'),
+ ('eloah', 5, 'every word of Eloah is refined; the word of Eloah stands in this verse only.', 'toda palabra de Eloah es refinada; la palabra de Eloah est&aacute; solo en este vers&iacute;culo.'),
+ ('almah', 19, 'the way of a man with a young woman, the fourth of the four ways too wonderful to know.', 'el camino del hombre con una joven, el cuarto de los cuatro caminos demasiado maravillosos para conocerlos.'),
+ ('chok', 8, 'feed me with the bread of my portion; the woman of 31:15 gives the same portion to her girls.', 'alim&eacute;ntame con el pan de mi raci&oacute;n; la mujer de 31:15 da la misma raci&oacute;n a sus criadas.'),
+ ('taphas', 9, 'the poor man who steals &lsquo;seizes&rsquo; the name of his God; the lizard of verse 28 is seized with the same verb.', 'el pobre que roba &laquo;echa mano&raquo; al nombre de su Dios; a la lagartija del vers&iacute;culo 28 se le echa mano con el mismo verbo.'),
+ ('kazav', 6, 'you will be found a liar (verse 6), and the prayer for the word of a lie to be far off (verse 8).', 'ser&aacute;s hallado mentiroso (vers&iacute;culo 6), y la oraci&oacute;n para que la palabra de mentira est&eacute; lejos (vers&iacute;culo 8).'),
+ ('tsaraf', 5, 'every word of God is refined, the verb of the psalm.', 'toda palabra de Dios es refinada, el verbo del salmo.'),
+ ('naval', 22, 'a fool when he is filled with bread, and the fool who lifts himself up in verse 32.', 'un necio cuando se sacia de pan, y el necio que se enaltece en el vers&iacute;culo 32.'),
+ ('arbeh', 27, 'the locusts have no king, yet all of them go out in ranks.', 'las langostas no tienen rey, pero todas salen en filas.'),
+ ('neum', 1, 'the utterance of the man, as of Balaam and David.', 'la declaraci&oacute;n del hombre, como la de Balaam y la de David.'),
+ ('senuah', 23, 'a hated woman when she is married.', 'una mujer aborrecida cuando se casa.'),
+ ('gevirah', 23, 'a maidservant who takes the place of her mistress (<em>gevirtah</em>, &lsquo;her mistress&rsquo;, a form of the same noun).', 'una criada que ocupa el lugar de su se&ntilde;ora (<em>gevirtah</em>, &laquo;su se&ntilde;ora&raquo;, una forma del mismo sustantivo).'),
+ ('yarash', 23, 'the maidservant who takes the place of her mistress.', 'la criada que ocupa el lugar de su se&ntilde;ora.'),
+ ('ketiv-qere', 18, 'one pair in this chapter: the written <em>ve-arba</em> and the read <em>ve-arba&rsquo;ah</em>, &lsquo;and four&rsquo;.', 'un par en este cap&iacute;tulo: el escrito <em>ve-arba</em> y el le&iacute;do <em>ve-arba&rsquo;ah</em>, &laquo;y cuatro&raquo;.'),
+]
+for _slug, _v, _en, _es in _S30:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_P30(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_P30(True, _v), _es))
+
+CHRON_CHAPTERS["prov30"] = dict(era="monarchy",
+    when="&lsquo;The words of Agur son of Jakeh&rsquo;, a collection set apart from the proverbs of Solomon.",
+    clock="Agur is not otherwise known; the collection is not dated by the text. Wisdom literature keeps no calendar of its own.")
+
+CHAPTER_ART["prov30"] = [dict(
+    file="vandevelde-ship-before-storm.jpg",
+    title="A Dutch Ship Scudding Before a Storm", title_es="Un barco holand&eacute;s huyendo ante la tormenta",
+    artist="Willem van de Velde the Younger", artist_es="Willem van de Velde el Joven", year="about 1690", year_es="hacia 1690",
+    location="National Maritime Museum, Greenwich, London (BHC0905); oil on canvas", location_es="National Maritime Museum, Greenwich, Londres (BHC0905); &oacute;leo sobre lienzo",
+    alt="A three-masted sailing ship at the left plunges through rough brown-grey waves under towering dark storm clouds. A shaft of pale light breaks through the cloud behind it. One small sail is bunched on the foremast and two flags fly from the masts. A second faint ship stands far off at the right.",
+    alt_es="Un barco de tres palos, a la izquierda, se hunde entre olas agitadas de color pardo y gris bajo enormes nubes de tormenta. Un rayo de luz p&aacute;lida atraviesa la nube detr&aacute;s de &eacute;l. Una vela peque&ntilde;a est&aacute; recogida en el palo de proa y dos banderas ondean en los palos. Un segundo barco, tenue, se ve lejos, a la derecha.",
+    note="Chosen for verse 19, &lsquo;the way of a ship in the heart of the sea&rsquo;. Van de Velde painted Dutch ships in heavy weather around 1690; the canvas was not made for Proverbs.",
+    note_es="Elegido por el vers&iacute;culo 19, &laquo;el camino de la nave en medio del mar&raquo;. Van de Velde pint&oacute; barcos holandeses con mal tiempo hacia 1690; el lienzo no fue hecho para Proverbios.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Willem_van_de_Velde_the_Younger_-_A_Dutch_Ship_Scudding_Before_a_Storm.jpg",
+)]
