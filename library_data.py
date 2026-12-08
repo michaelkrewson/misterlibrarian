@@ -67300,3 +67300,15 @@ ENCYCLOPEDIA_ES["hosea"] = ("Oseas",
     "que nunca, y predica a través del caos que siguió —cuatro de los seis reyes siguientes fueron asesinados— hasta el borde de "
     "la caída de Samaria en 722 a. C. &#9888; De él casi nada se sabe salvo su matrimonio, y eso solo porque Dios lo convirtió en "
     "el mensaje: se le manda tomar una mujer de prostituciones y dar a tres hijos nombres que son oraciones.")
+
+# --- Daniel 12 (Spanish backfill) ---
+def _D12(v):
+    return '<a href="daniel-12.es.html#v12-%d">Daniel 12:%d</a>' % (v, v)
+_dict155_en('zohar', old='Eight centuries later', new='About fourteen centuries later')
+DICTIONARY_ES['zohar'] = ('zohar',
+  '&laquo;Resplandor&raquo; &mdash; los sabios de ' + _D12(3) + ' &laquo;resplandecer&aacute;n como el resplandor de la b&oacute;veda&raquo; (<em>yazhiru ke-zohar</em>, el cognado conservado). Es una palabra rara: solo aqu&iacute; y en <a href="ezekiel-8.es.html#v8-2">Ezequiel 8:2</a>. Unos catorce siglos despu&eacute;s, la obra maestra de la m&iacute;stica jud&iacute;a tom&oacute; su t&iacute;tulo de la palabra de este vers&iacute;culo: el Zohar, &laquo;Resplandor&raquo;.')
+DICTIONARY_ES['diron'] = ("dir'on",
+  '&laquo;Aborrecimiento&raquo; &mdash; el polo oscuro del doble despertar de ' + _D12(2) + ' (&laquo;estos para vida eterna, y estos para oprobios, para aborrecimiento eterno&raquo;). <span data-heb="דראון">Aparece solo dos veces en la Biblia hebrea</span>: aqu&iacute; y en la imagen final de Isa&iacute;as 66:24, de cad&aacute;veres cuyo gusano no muere, la imagen que Jes&uacute;s toma para la Gehena.')
+DICTIONARY_ES['qets'] = ('qets',
+  '&laquo;Fin&raquo; &mdash; de una ra&iacute;z que significa CORTAR: el tambor de ' + _D12(4) + ' en adelante. &laquo;El tiempo del fin&raquo; (<em>et qets</em>, 12:4 y 9), &laquo;el fin de las maravillas&raquo; (12:6) y el &uacute;ltimo aliento del libro: &laquo;ve hasta el fin&raquo; (12:13). &#11088; <a href="genesis-4.es.html#v4-3">G&eacute;nesis 4:3</a> ya tiene la palabra, de tiempo; <a href="ezekiel-7.es.html#v7-2">Ezequiel 7:2</a> clama &laquo;un fin&raquo; sobre la tierra de Israel.')
+_dict155_es('moed', old='&laquo;un tiempo se&ntilde;alado, tiempos se&ntilde;alados, y la mitad&raquo;', new='&laquo;un tiempo se&ntilde;alado, tiempos se&ntilde;alados y la mitad&raquo;') if False else None
