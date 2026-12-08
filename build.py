@@ -1249,6 +1249,7 @@ TEASERS_ES = {
     "gen28": "El fugitivo se encuentra con Dios: una piedra por almohada, una escalinata hacia el cielo, la bendición de Abraham pasada a Jacob, y un voto de «si… entonces» en Betel.",
     "gen29": "Jacob junto al pozo de Harán: llora al besar a Raquel, sirve siete años que le parecen unos pocos días, y el engañador es engañado, ¡mira, era Lea!, mientras Dios se pone del lado de la no amada.",
     "gen30": "La guerra de las esposas y el nacimiento de las tribus: Raquel y Lea compiten con sus criadas, las mandrágoras compran una noche, Dios se acuerda de Raquel y nace José, y Jacob engaña al engañador con unas varas descortezadas.",
+    "gen31": "La huida de Jacob de Harán: Raquel roba los dioses de su padre, Labán persigue y revuelve las tiendas, y el pleito de veinte años termina en un montón de piedras, el Temor de Isaac y el pacto de Mizpá.",
     "gen24": "El capítulo más largo de Génesis: un siervo, diez camellos, una oración junto a un pozo y el «iré» de Rebeca: cómo Isaac consigue esposa.",
     "gen25": "La muerte de Abraham y su sepultura junto a Sara, los doce príncipes de Ismael, y los mellizos que luchan en el vientre: Esaú vende la primogenitura por un plato de guisado rojo.",
     "gen13": "Abram y Lot se separan: el peso que la tierra no carga, la llanura que parece Edén, y la promesa con todo el horizonte a la vista.",
