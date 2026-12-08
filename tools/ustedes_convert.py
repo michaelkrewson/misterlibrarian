@@ -18,7 +18,8 @@ import re
 import sys
 
 A = "áéíóúÁÉÍÓÚñÑüÜ"
-WORD = re.compile(r"[A-Za-z" + A + r"]+")
+LET = r"[^\W\d_]"
+WORD = re.compile(LET + "+")
 
 # --- accented-letter entities are decoded inside verse lines only (rendering is identical) ---------
 ENT = re.compile(r"&([aeiouAEIOUnN])(acute|tilde|uml);")
@@ -62,7 +63,7 @@ FORMS = {
     "busquéis": "busquen", "bebisteis": "bebieron", "elevéis ": "eleven", "enseñéis ": "enseñen",
     "habitéis": "habiten", "apartéis": "aparten", "mováis": "muevan", "aprendáis": "aprendan",
     "pasáis": "pasan", "tengáis": "tengan", "vengáis": "vengan", "digáis": "digan", "veáis": "vean",
-    "oigáis": "oigan", "hagais": "hagan", "hareís": "harán", "andéis": "anden", "hiciéreis": "hicieren", "armáreis": "armaren", "oíd": "oigan",
+    "oigáis": "oigan", "hagais": "hagan", "hareís": "harán", "despertéis": "despierten", "sufrís": "sufren", "cometéis": "cometen", "defraudáis": "defraudan", "neguéis": "nieguen", "defraudéis": "defrauden", "reconocéis": "reconocen", "enmendéis": "enmienden", "volvéis": "vuelven", "perdonáis": "perdonan", "dudáis": "dudan", "moráis": "moran", "debáis": "deban", "extrañéis": "extrañen", "debéis": "deben", "cruzáis": "cruzan", "expulséis": "expulsen", "armáis": "arman", "turbéis": "turben", "andéis": "anden", "hiciéreis": "hicieren", "armáreis": "armaren", "oíd": "oigan",
     # preterite / pluperfect irregulars
     "fuisteis": "fueron", "hicisteis": "hicieron", "dijisteis": "dijeron", "trajisteis": "trajeron",
     "tuvisteis": "tuvieron", "visteis": "vieron", "disteis": "dieron", "estuvisteis": "estuvieron",
@@ -120,24 +121,24 @@ GENERIC = [
     (re.compile(r"^(\w+)íais$", re.I), r"\1ían"),                      # imperfecto -er/-ir
 ]
 # verbs where a generic pattern would be wrong
-GEN_SKIP = {"país", "anís", "dieciséis", "veintiséis", "ríos", "tíos"}
+GEN_SKIP = {"sphragís", "euangelís", "elpís", "aspís", "moichalís", "atmís", "asís", "kephalís", "rhaphís", "splanjnistheís", "orgistheís", "apotís", "opís", "nepheláis", "aquís", "tís", "país", "anís", "dieciséis", "veintiséis", "ríos", "tíos"}
 
 NOUN_AD = re.compile(r"(?:dad|tad)$")  # -dad/-tad nouns are never imperatives
 
 # 'os' clitic. After the verb has been converted to 3rd person, the NEXT word decides
 # se (reflexive / reciprocal / benefactive), les (dative) or los (direct object).
-OS_SE = set("""rebelaron rebelan rebeléis contaminen contaminarán acerquen acercan apresuren acuerden acordarán
+OS_SE = set("""esforzaron nieguen defrauden vuelven hacen sentarán rebelaron rebelan rebeléis contaminen contaminarán acerquen acercan apresuren acuerden acordarán
 engañen enseñorearán levanten levantarán alzan apartan armaren hagan harán volverán vuelvan pondrán postrarán
-lanzarán regocijarán sonrojarán acostarán deleitan sonrojan quedarán van rebelen dejan dejen quedan acercaron reúnan saciarán saciaréis la lo""".split())
-OS_LOS = set("""arroje saqué sacó saca sacaré saquen llevo llevé llevaré traje hice libró libraré redimiré tomaré mataré
+lanzarán regocijarán sonrojarán acostarán deleitan sonrojan quedarán van rebelen dejan dejen quedan extrañen arman nieguen defrauden vuelven hacen sentarán acercaron reúnan saciarán saciaréis la lo""".split())
+OS_LOS = set("""tenga librará arroje saqué sacó saca sacaré saquen llevo llevé llevaré traje hice libró libraré redimiré tomaré mataré
 echará levantaré desecharé heriré castigaré esparciré abominará hostigan oprime rodean aborrecen persiga
 espante privarán reducirán consumirá alcanzará afligirán visitará consagrará salvará santifica santifico dejo
 dejaré dejará deje vomite vomitó multiplicaré acercó escuchará dirán haya han_apartado engañaron""".split())
-OS_LES = set("""será serán son es basta dé dará doy da dio di dicen dijo digan hable hablo envío mandó hará haga sobre
+OS_LES = set("""pidió parece saludan importa perdonará enseñen será serán son es basta dé dará doy da dio di dicen dijo digan hable hablo envío mandó hará haga sobre
 sobrare devolverán quebrante quedó crece caerá sobrevengan servirá atiendo hemos dan abriré destruirá traeré salga
 profetizan están digo sean baste aparecerá""".split())
 OS_PART_SE = {"vuelto", "rebelado", "levantado", "alzado", "apartado_se", "acordado", "contaminado", "inclinado", "postrado"}
-OS_PART_LES = {"dicho", "dado", "mandado", "hablado", "enviado", "ordenado", "prometido"}
+OS_PART_LES = {"nacido", "dicho", "dado", "mandado", "hablado", "enviado", "ordenado", "prometido"}
 
 
 def cap_like(src, dst):
@@ -180,21 +181,21 @@ SED_NOUN_PREV = {"la", "de", "con", "su", "mi", "tu", "una", "sin", "por", "teng
 
 
 def _sed_pass(s, flags):
-    toks = [m for m in re.finditer(r"<[^>]+>|&[a-z]+;|[A-Za-z" + A + r"]+", s) if not m.group(0).startswith(("<", "&"))]
+    toks = [m for m in re.finditer(r"<[^>]+>|&[a-z]+;|" + LET + "+", s) if not m.group(0).startswith(("<", "&"))]
     words = [m.group(0) for m in toks]
     out = []
     for i, m in enumerate(toks):
         if m.group(0).lower() != "sed":
             continue
         prev = words[i - 1].lower() if i else ""
-        # imperative: sentence start / after punctuation, not after a determiner or preposition
-        before = s[max(0, m.start() - 3):m.start()]
-        starts = (i == 0) or bool(re.search(r"[:;,.¡!¿?«“—-]\s*$|^\s*$", before)) 
-        if prev in SED_NOUN_PREV and not starts:
-            continue
-        if prev in SED_NOUN_PREV and not starts:
-            continue
-        if starts or prev not in SED_NOUN_PREV:
+        before = s[max(0, m.start() - 24):m.start()]
+        for ent, ch in (("&laquo;", "«"), ("&mdash;", "—"), ("&iquest;", "¿"), ("&iexcl;", "¡"), ("&ldquo;", "“"), ("&lsquo;", "‘"), ("&hellip;", "…")):
+            before = before.replace(ent, ch)
+        before = re.sub(r"<[^>]+>|&[a-z]+;", "", before)
+        nxt = words[i + 1].lower() if i + 1 < len(words) else ""
+        ADJ = {"santos", "fuertes", "perfectos", "sabios", "misericordiosos", "benignos", "imitadores", "prudentes", "mansos", "firmes", "hacedores", "sobrios", "pacientes", "constantes", "fieles", "amables"}
+        clause_start = (i == 0) or bool(re.search(r"[:;,.¡!¿?«“—(\-]\s*$", before)) or (bool(re.search(r"(^|\s)(y|pero|entonces|oh)\s*$", before.lower())) and nxt in ADJ)
+        if clause_start and nxt not in ("y", "ni", "o", "de", "en", "para", "que", "con", "a"):
             out.append((m.start(), m.end(), cap_like(m.group(0), "sean")))
             flags.append("sed -> sean (revisar: %s)" % (" ".join(words[max(0, i - 2):i + 3])))
     for st, en, rep in reversed(out):
@@ -204,7 +205,7 @@ def _sed_pass(s, flags):
 
 def _os_pass(s, flags):
     # 'os' clitic: walk the word tokens (tags skipped) so two 'os' in a row are both seen
-    toks = [m for m in re.finditer(r"<[^>]+>|&[a-z]+;|[A-Za-z" + A + r"]+", s) if not m.group(0).startswith(("<", "&"))]
+    toks = [m for m in re.finditer(r"<[^>]+>|&[a-z]+;|" + LET + "+", s) if not m.group(0).startswith(("<", "&"))]
     words = [m.group(0) for m in toks]
     out = []
     for i, m in enumerate(toks):
@@ -241,8 +242,7 @@ def _os_pass(s, flags):
 def convert_text(text):
     """Convert one verse line (text already has accented entities decoded). Returns (new, flags)."""
     flags = []
-    out = []
-    pos = 0
+    text = re.sub(r"&#\d+;", lambda m: html.unescape(m.group(0)) if int(m.group(0)[2:-1]) > 255 else m.group(0), text)
     # protect tags
     parts = re.split(r"(<[^>]+>)", text)
     res = []
@@ -257,6 +257,10 @@ def convert_text(text):
 def _convert_plain(s, flags):
     def sub(m):
         w = m.group(0)
+        b = s[m.start() - 1] if m.start() else ""
+        a = s[m.end()] if m.end() < len(s) else ""
+        if (b and b in "'’-") or (a and a in "'’-") or s[max(0, m.start() - 7):m.start()] == "&rsquo;" or s[m.end():m.end() + 7] == "&rsquo;":
+            return w
         return conv_word(w, flags)
     s = WORD.sub(sub, s)
     return s
@@ -264,44 +268,49 @@ def _convert_plain(s, flags):
 
 ESP = re.compile(r'(<div class="esp">)(.*?)(<a class="notelink")', re.S)
 BLOCK = re.compile(r"(</?(?:p|div|li|h[1-6]|ol|ul|section|table|tr|td|th|body|head|html|br|blockquote)\b[^>]*>|<script.*?</script>|<style.*?</style>|<!--.*?-->)", re.S | re.I)
-SHELF_TAG = re.compile(r'<span class="tag t-(?:rv|rv60|tnm|nvi)\b[^>]*>.*?</span>', re.S)
+SHELF_TAG = re.compile(r'<span class="tag t-(?:rv|rv60|tnm|nvi)\b[^>]*>.*?</span>|(?<![A-Za-z])(?:RV60|RV(?:&nbsp;| )?1909|RV|TNM(?:&nbsp;| )?(?:1987|2019)?|NVI|Reina-Valeras?(?: de 1909| de 1960| 1909| 1960)?)(?![A-Za-z])', re.S)
 OPENQ = re.compile(r"«|“|&laquo;|&ldquo;|\"")
 CLOSEQ = {"«": ("»", "&raquo;"), "“": ("”", "&rdquo;"), "&laquo;": ("»", "&raquo;"), "&ldquo;": ("”", "&rdquo;"), '"': ('"',)}
 
 
 def _protect(region):
-    """Replace each Spanish-shelf quotation (the first quoted string after a shelf tag) by a placeholder."""
+    """Replace every quotation that belongs to a Spanish-shelf tag by a placeholder: all quoted strings from the
+    shelf tag up to the next version tag of any kind, a sentence boundary, or the end of the block."""
     saved = []
+    ranges = []
+    anytag = list(re.finditer(r'<span class="tag t-[a-z0-9]+[^>]*>', region))
+    for m in SHELF_TAG.finditer(region):
+        nxt = [x.start() for x in anytag if x.start() >= m.end()]
+        end = nxt[0] if nxt else len(region)
+        sb = re.search(r"\.\s+(?=[A-ZÁÉÍÓÚ¿¡])|:\s+(?=[A-ZÁÉÍÓÚ])", region[m.end():end])
+        if sb:
+            end = m.end() + sb.start()
+        pos = m.end()
+        while True:
+            q = OPENQ.search(region, pos, end)
+            if not q:
+                break
+            closers = CLOSEQ[q.group(0)]
+            e = min([i for i in (region.find(c, q.end()) for c in closers) if i != -1] or [-1])
+            if e == -1 or e - q.end() > 600:
+                break
+            ce = e + len(next(c for c in closers if region.startswith(c, e)))
+            ranges.append((q.start(), ce))
+            pos = ce
+    ranges.sort()
+    merged = []
+    for s_, e_ in ranges:
+        if merged and s_ <= merged[-1][1]:
+            merged[-1] = (merged[-1][0], max(merged[-1][1], e_))
+        else:
+            merged.append((s_, e_))
     out = []
     pos = 0
-    for m in SHELF_TAG.finditer(region):
-        if m.start() < pos:
-            continue
-        q = OPENQ.search(region, m.end(), m.end() + 140)
-        if not q:
-            continue
-        closers = CLOSEQ[q.group(0)]
-        e = min([i for i in (region.find(c, q.end()) for c in closers) if i != -1] or [-1])
-        if e == -1 or e - q.end() > 600:
-            continue
-        end = e + len(next(c for c in closers if region.startswith(c, e)))
-        # a tag group can list several quotations: «a» y «b», «c»
-        while True:
-            m2 = re.match(r"\s*(?:,|;|/|\by\b|\bo\b|\be\b)?\s*(?:\(?\s*)(«|“|&laquo;|&ldquo;)", region[end:end + 40])
-            if not m2:
-                break
-            q2 = m2.group(1)
-            cl2 = CLOSEQ[q2]
-            st2 = end + m2.end()
-            e2 = min([i for i in (region.find(c, st2) for c in cl2) if i != -1] or [-1])
-            if e2 == -1 or e2 - st2 > 400:
-                break
-            end = e2 + len(next(c for c in cl2 if region.startswith(c, e2)))
-        key = "\x01%d\x01" % len(saved)
-        saved.append(region[q.start():end])
-        out.append(region[pos:q.start()])
-        out.append(key)
-        pos = end
+    for s_, e_ in merged:
+        out.append(region[pos:s_])
+        out.append("\x01%d\x01" % len(saved))
+        saved.append(region[s_:e_])
+        pos = e_
     out.append(region[pos:])
     return "".join(out), saved
 
@@ -310,6 +319,10 @@ def _restore(s, saved):
     for i, v in enumerate(saved):
         s = s.replace("\x01%d\x01" % i, v)
     return s
+
+
+def _dec(s):
+    return re.sub(r"&#\d+;", lambda m: html.unescape(m.group(0)) if int(m.group(0)[2:-1]) > 255 else m.group(0), s)
 
 
 def convert_page(html_text, refname="", hunks=None, flags_out=None):
@@ -323,7 +336,7 @@ def convert_page(html_text, refname="", hunks=None, flags_out=None):
         prot, saved = _protect(part)
         u = unesc(prot)
         new, flags = convert_text(u)
-        if new != u:
+        if new != _dec(u):
             n_changed += 1
             if hunks is not None:
                 hunks.append((refname, re.sub(r"<[^>]+>", "", _restore(u, saved)), re.sub(r"<[^>]+>", "", _restore(new, saved))))
