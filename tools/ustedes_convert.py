@@ -63,7 +63,7 @@ FORMS = {
     "busquéis": "busquen", "bebisteis": "bebieron", "elevéis ": "eleven", "enseñéis ": "enseñen",
     "habitéis": "habiten", "apartéis": "aparten", "mováis": "muevan", "aprendáis": "aprendan",
     "pasáis": "pasan", "tengáis": "tengan", "vengáis": "vengan", "digáis": "digan", "veáis": "vean",
-    "oigáis": "oigan", "hagais": "hagan", "hareís": "harán", "despertéis": "despierten", "sufrís": "sufren", "cometéis": "cometen", "defraudáis": "defraudan", "neguéis": "nieguen", "defraudéis": "defrauden", "reconocéis": "reconocen", "enmendéis": "enmienden", "volvéis": "vuelven", "perdonáis": "perdonan", "dudáis": "dudan", "moráis": "moran", "debáis": "deban", "extrañéis": "extrañen", "debéis": "deben", "cruzáis": "cruzan", "expulséis": "expulsen", "armáis": "arman", "turbéis": "turben", "andéis": "anden", "hiciéreis": "hicieren", "armáreis": "armaren", "oíd": "oigan",
+    "oigáis": "oigan", "hagais": "hagan", "hareís": "harán", "aminoréis": "aminoren", "cargáis": "cargan", "recogéis": "recogen", "resistís": "resisten", "retrocedáis": "retrocedan", "sembráis": "siembran", "tramáis": "traman", "despertéis": "despierten", "sufrís": "sufren", "cometéis": "cometen", "defraudáis": "defraudan", "neguéis": "nieguen", "defraudéis": "defrauden", "reconocéis": "reconocen", "enmendéis": "enmienden", "volvéis": "vuelven", "perdonáis": "perdonan", "dudáis": "dudan", "moráis": "moran", "debáis": "deban", "extrañéis": "extrañen", "debéis": "deben", "cruzáis": "cruzan", "expulséis": "expulsen", "armáis": "arman", "turbéis": "turben", "andéis": "anden", "hiciéreis": "hicieren", "armáreis": "armaren", "oíd": "oigan",
     # preterite / pluperfect irregulars
     "fuisteis": "fueron", "hicisteis": "hicieron", "dijisteis": "dijeron", "trajisteis": "trajeron",
     "tuvisteis": "tuvieron", "visteis": "vieron", "disteis": "dieron", "estuvisteis": "estuvieron",
@@ -99,6 +99,12 @@ IMPER = {
     "venid": "vengan", "vivid": "vivan", "volved": "vuelvan", "vomitad": "vomiten",
 }
 
+# infinitive/gerund + os
+ENCL = {"despertaros": "despertarlos", "recordaros": "recordarles", "imponeros": "imponerles", "deciros": "decirles",
+        "daros": "darles", "salvaros": "salvarlos", "saciaros": "saciarse", "apartándoos": "apartándose",
+        "postraros": "postrarse", "alejaros": "alejarlos", "purificaros": "purificarlos", "contaminaros": "contaminarse",
+        "manteneros": "mantenerse", "acercaros": "acercarlos", "haceros": "hacerlos"}
+
 # reflexive imperatives (verb + os)
 REFL = {
     "acercaos": "acérquense", "acordaos": "acuérdense", "alegraos": "alégrense", "alzaos": "álcense",
@@ -108,7 +114,7 @@ REFL = {
     "lavaos": "lávense", "levantaos": "levántense", "limpiaos": "límpiense", "llevaos": "llévense",
     "purificaos": "purifíquense", "quedaos": "quédense", "regocijaos": "regocíjense",
     "revolcaos": "revuélquense", "santificaos": "santifíquense", "tomaos": "tómense",
-    "volveos": "vuélvanse",
+    "volveos": "vuélvanse", "multiplicaos": "multiplíquense",
 }
 
 # generic, unambiguous patterns
@@ -127,10 +133,10 @@ NOUN_AD = re.compile(r"(?:dad|tad)$")  # -dad/-tad nouns are never imperatives
 
 # 'os' clitic. After the verb has been converted to 3rd person, the NEXT word decides
 # se (reflexive / reciprocal / benefactive), les (dative) or los (direct object).
-OS_SE = set("""esforzaron nieguen defrauden vuelven hacen sentarán rebelaron rebelan rebeléis contaminen contaminarán acerquen acercan apresuren acuerden acordarán
+OS_SE = set("""aminoren esforzaron nieguen defrauden vuelven hacen sentarán rebelaron rebelan rebeléis contaminen contaminarán acerquen acercan apresuren acuerden acordarán
 engañen enseñorearán levanten levantarán alzan apartan armaren hagan harán volverán vuelvan pondrán postrarán
 lanzarán regocijarán sonrojarán acostarán deleitan sonrojan quedarán van rebelen dejan dejen quedan extrañen arman nieguen defrauden vuelven hacen sentarán acercaron reúnan saciarán saciaréis la lo""".split())
-OS_LOS = set("""tenga librará arroje saqué sacó saca sacaré saquen llevo llevé llevaré traje hice libró libraré redimiré tomaré mataré
+OS_LOS = set("""arrojaré tenga librará arroje saqué sacó saca sacaré saquen llevo llevé llevaré traje hice libró libraré redimiré tomaré mataré
 echará levantaré desecharé heriré castigaré esparciré abominará hostigan oprime rodean aborrecen persiga
 espante privarán reducirán consumirá alcanzará afligirán visitará consagrará salvará santifica santifico dejo
 dejaré dejará deje vomite vomitó multiplicaré acercó escuchará dirán haya han_apartado engañaron""".split())
@@ -159,6 +165,8 @@ def conv_word(w, flags):
         return cap_like(w, IMPER[lw])
     if lw in REFL:
         return cap_like(w, REFL[lw])
+    if lw in ENCL:
+        return cap_like(w, ENCL[lw])
     if lw in ("vosotros", "vosotras"):
         return cap_like(w, "ustedes")
     if lw in ("vuestro", "vuestra"):
@@ -236,6 +244,7 @@ def _os_pass(s, flags):
         out.append((m.start(), m.end(), cap_like(m.group(0), new)))
     for st, en, rep in reversed(out):
         s = s[:st] + rep + s[en:]
+    s = re.sub(r"\b(hacer)los (mal|daño)\b", r"\1les \2", s)
     return s
 
 
