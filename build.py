@@ -1251,6 +1251,7 @@ TEASERS_ES = {
     "gen30": "La guerra de las esposas y el nacimiento de las tribus: Raquel y Lea compiten con sus criadas, las mandrágoras compran una noche, Dios se acuerda de Raquel y nace José, y Jacob engaña al engañador con unas varas descortezadas.",
     "gen31": "La huida de Jacob de Harán: Raquel roba los dioses de su padre, Labán persigue y revuelve las tiendas, y el pleito de veinte años termina en un montón de piedras, el Temor de Isaac y el pacto de Mizpá.",
     "gen32": "Jacob vuelve a casa y teme a Esaú: el regalo escalonado, la oración «soy demasiado pequeño» y la noche junto al Jaboc, donde un hombre lucha con él hasta el alba y lo renombra Israel.",
+    "gen33": "El reencuentro temido se vuelve un abrazo: Esaú corre a Jacob y llora, el regalo se vuelve «mi bendición» devuelta, y Jacob llega en paz a Siquem, compra tierra y levanta el altar El-Elohe-Israel.",
     "gen24": "El capítulo más largo de Génesis: un siervo, diez camellos, una oración junto a un pozo y el «iré» de Rebeca: cómo Isaac consigue esposa.",
     "gen25": "La muerte de Abraham y su sepultura junto a Sara, los doce príncipes de Ismael, y los mellizos que luchan en el vientre: Esaú vende la primogenitura por un plato de guisado rojo.",
     "gen13": "Abram y Lot se separan: el peso que la tierra no carga, la llanura que parece Edén, y la promesa con todo el horizonte a la vista.",
