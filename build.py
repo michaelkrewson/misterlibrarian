@@ -1243,6 +1243,7 @@ TEASERS_ES = {
     "gen22": "La Atadura: Abraham, Isaac y el carnero, el monte donde Jehová ve, y el único juramento que Dios hace por sí mismo.",
     "gen23": "Sara muere en Hebrón, y Abraham, un residente sin tierra en la tierra prometida a su descendencia, compra la cueva de Macpela por 400 siclos: el primer punto de apoyo de la Tierra Prometida es una tumba.",
     "gen26": "El patriarca que se queda: Isaac repite la treta de la hermana en Guerar, cava de nuevo los pozos de su padre (Disputa, Enemistad, Espacio) y, en Beerseba, recibe de nuevo el juramento y un tratado.",
+    "gen24": "El capítulo más largo de Génesis: un siervo, diez camellos, una oración junto a un pozo y el «iré» de Rebeca: cómo Isaac consigue esposa.",
     "gen13": "Abram y Lot se separan: el peso que la tierra no carga, la llanura que parece Edén, y la promesa con todo el horizonte a la vista.",
     "gen17": "El pacto en la carne: El Shaddai, Abram se vuelve Abraham, Sarai se vuelve Sara, y una risa rostro en tierra pone nombre a Isaac.",
     "gen20": "La treta de la hermana repetida en Guerar: el sueño de Abimelec, el primer «profeta» de la Biblia y el rey pagano de corazón íntegro.",
