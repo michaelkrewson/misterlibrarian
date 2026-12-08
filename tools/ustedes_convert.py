@@ -128,19 +128,21 @@ NOUN_AD = re.compile(r"(?:dad|tad)$")  # -dad/-tad nouns are never imperatives
 # se (reflexive / reciprocal / benefactive), les (dative) or los (direct object).
 OS_SE = set("""rebelaron rebelan rebeléis contaminen contaminarán acerquen acercan apresuren acuerden acordarán
 engañen enseñorearán levanten levantarán alzan apartan armaren hagan harán volverán vuelvan pondrán postrarán
-lanzarán regocijarán sonrojarán acostarán deleitan sonrojan quedarán van rebelen dejan dejen quedan acercaron la lo""".split())
+lanzarán regocijarán sonrojarán acostarán deleitan sonrojan quedarán van rebelen dejan dejen quedan acercaron reúnan saciarán saciaréis la lo""".split())
 OS_LOS = set("""arroje saqué sacó saca sacaré saquen llevo llevé llevaré traje hice libró libraré redimiré tomaré mataré
-echará levantaré desecharé heriré castigaré esparciré abominará saciarán hostigan oprime rodean aborrecen persiga
+echará levantaré desecharé heriré castigaré esparciré abominará hostigan oprime rodean aborrecen persiga
 espante privarán reducirán consumirá alcanzará afligirán visitará consagrará salvará santifica santifico dejo
-dejaré dejará deje acercó escuchará dirán reúnan haya han_apartado engañaron""".split())
+dejaré dejará deje vomite vomitó multiplicaré acercó escuchará dirán haya han_apartado engañaron""".split())
 OS_LES = set("""será serán son es basta dé dará doy da dio di dicen dijo digan hable hablo envío mandó hará haga sobre
 sobrare devolverán quebrante quedó crece caerá sobrevengan servirá atiendo hemos dan abriré destruirá traeré salga
-profetizan están digo sean baste""".split())
+profetizan están digo sean baste aparecerá""".split())
 OS_PART_SE = {"vuelto", "rebelado", "levantado", "alzado", "apartado_se", "acordado", "contaminado", "inclinado", "postrado"}
 OS_PART_LES = {"dicho", "dado", "mandado", "hablado", "enviado", "ordenado", "prometido"}
 
 
 def cap_like(src, dst):
+    if len(src) > 1 and src.isupper():
+        return dst.upper()
     if src[:1].isupper() and not dst[:1].isupper():
         return dst[:1].upper() + dst[1:]
     return dst
@@ -210,7 +212,10 @@ def _os_pass(s, flags):
             continue
         v1 = words[i + 1].lower() if i + 1 < len(words) else ""
         v2 = words[i + 2].lower() if i + 2 < len(words) else ""
-        if v1 == "haré":
+        prev = words[i - 1].lower() if i else ""
+        if prev == "se":
+            new = "les"
+        elif v1 == "haré":
             new = "los" if v2 in ("fructificar", "caminar", "crecer", "temblar") else "les"
         elif v1 == "hemos" and v2 == "de":
             new = "les"
