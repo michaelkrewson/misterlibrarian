@@ -1238,6 +1238,7 @@ TEASERS_ES = {
     "gen15": "El pacto de los animales partidos: las estrellas, la fe «contada como justicia» y el Dios que recorre solo, entre las mitades, el pasillo del pacto.",
     "gen18": "Tres visitantes en Mamre, la risa de Sara y Abraham regateando con el Juez de toda la tierra por Sodoma.",
     "gen13": "Abram y Lot se separan: el peso que la tierra no carga, la llanura que parece Edén, y la promesa con todo el horizonte a la vista.",
+    "gen17": "El pacto en la carne: El Shaddai, Abram se vuelve Abraham, Sarai se vuelve Sara, y una risa rostro en tierra pone nombre a Isaac.",
     "gen16": "Agar e Ismael: el primer ángel de la Biblia, la esclava fugitiva, y el Dios que ve.",
     "gen12": "«Vete —tú mismo—»: el llamado de Abram, el primer altar en la tierra y el primer viaje a Egipto.",
     "gen11": "La torre, la lengua confundida, y las diez generaciones que llevan de Sem a Abram.",
