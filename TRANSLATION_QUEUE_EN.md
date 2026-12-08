@@ -26,7 +26,7 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Tier 2 - well known by passage or by story, then the rest of the famous Psalms, Proverbs, Isaiah, Job and the prophets** | |
-| 1 | 1 Chronicles 16 | David's psalm of thanksgiving |
+| 1 | 1 Chronicles 16 | **IN PROGRESS (PR #1114)** David's psalm of thanksgiving |
 | 2 | 1 Chronicles 17 | the Davidic covenant |
 | 3 | 2 Chronicles 20 | 'the battle is not yours but God's'; Jehoshaphat |
 | 4 | Nehemiah 2 | rebuilding the wall begins |
