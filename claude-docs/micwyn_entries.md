@@ -157,6 +157,16 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the fifteenth batch (12-08): 20 entries, Zelophehad to Chemosh
+
+- Zelophehad, John Mark, Jair, Potter, Mary Magdalene: JE 15234, 8504, 12319 (Pottery); Judaica `zelophehad`, `jair`, `pottery`; New Catholic `mark-evangelist-st`, `mary-magdalene-st`; Catholic Encyclopedia 09674b.
+- Sons of the Prophets to Girgashites: JE 12389, 6640, 6688, 12430, 14273; Judaica `prophets-and-prophecy`, `zerah`, `girgashites`; New Catholic `publicans`, `aramaeans`.
+- Pilate to Josiah: JE 12147, 2046, 2477; Judaica `zadok`, `abiathar`, `josiah-1` (`josiah` is a tanna); New Catholic `pilate-pontius`, `barabbas`, `assyria`.
+- Jehoiakim to Chemosh: JE 8562, 15209, 7688, 4296; Judaica `jehoiakim`, `zedekiah`, `chemosh`; New Catholic `titus-st`.
+- Not translated yet, so never link: 2 Kings 15, 17, 18, 23-25; Jeremiah 36-39, 48, 52; Isaiah 10, 36.
+- The picture search often returns a different work from the one named. Write the caption after looking.
+- Three Micwyn land runs at once on the 8 GB Mac make one deploy take 20 minutes. Map two groups in one commit.
+
 ## Source notes from the fourteenth batch (12-08): 20 entries, John to Aram
 
 - Batches are now 20 entries (Michael, 12-08). Publish and map in groups of five, so finished entries go live as you go.
