@@ -26,7 +26,7 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Tier 2 - well known by passage or by story, then the rest of the famous Psalms, Proverbs, Isaiah, Job and the prophets** | |
-| 1 | 2 Kings 22 | **IN PROGRESS (PR #1110)** the book of the law found |
+| 1 | 2 Kings 22 | the book of the law found |
 | 2 | 1 Chronicles 16 | David's psalm of thanksgiving |
 | 3 | 1 Chronicles 17 | the Davidic covenant |
 | 4 | 2 Chronicles 20 | 'the battle is not yours but God's'; Jehoshaphat |
