@@ -68102,3 +68102,79 @@ ART_SKIPPED['hos11'] = ("Searched Wikimedia Commons on 2026-12-08 for Hosea 11 (
 CHRON_CHAPTERS["hos11"] = dict(era="monarchy",
     when="God remembers Israel as a boy called out of Egypt, taught to walk and fed, and then, after the sentence, turns on himself: &lsquo;How can I give you up, Ephraim?&rsquo;",
     clock="Undated in the chapter. The book&rsquo;s heading (Hosea 1:1) puts the prophet in the reigns of four kings of Judah and Jeroboam II of Israel, so the chapter belongs somewhere in the eighth century BC, before Samaria falls to Assyria in 722 BC (the date comes from sources outside the Bible, not checked here). Verse 5 names Assyria as the coming king.")
+
+
+# --- Zechariah 9 ---
+def _Z9(es, v):
+    return '<a href="zechariah-9.%shtml#v9-%d">%s 9:%d</a>' % ('es.' if es else '', v, 'Zacar&iacute;as' if es else 'Zechariah', v)
+
+for _i, _d in enumerate(DICTIONARY):
+    if _d[0] == 'mamzer':
+        DICTIONARY[_i] = tuple(_d[:4]) + (_d[4].replace("Zechariah 9:6 (not yet on these pages)", _Z9(False, 6)),) + tuple(_d[5:])
+_h, _s = DICTIONARY_ES['mamzer']
+DICTIONARY_ES['mamzer'] = (_h, _s.replace("Zacar&iacute;as 9:6 (todav&iacute;a no en estas p&aacute;ginas)", _Z9(True, 6)).replace("Zacarías 9:6 (todavía no en estas páginas)", _Z9(True, 6)))
+
+assert 'ayir' not in [d[0] for d in DICTIONARY]
+DICTIONARY.append(("ayir", "ayir", "עַיִר", "ayir",
+  "A YOUNG MALE DONKEY, a colt &mdash; the animal the king rides in " + _Z9(False, 9) + ", beside the ordinary <em>chamor</em>, &lsquo;donkey&rsquo;: &lsquo;on a donkey, and on a young donkey, the son of she-donkeys&rsquo;. <span data-heb=\"בן אתנות\">&lsquo;Son of she-donkeys&rsquo; stands in one verse of the Hebrew Bible</span>. The Hebrew <em>and</em> before <em>ayir</em> can add a second animal or restate the first, and Matthew reads two (<a href=\"matthew-21.html#v21-5\">Matthew 21:5</a>) where John has one (<a href=\"john-12.html#v12-15\">John 12:15</a>). The shelf has &lsquo;colt the foal of an ass&rsquo; (ASV, KJV, Geneva, Douay), &lsquo;a full-grown animal&rsquo; (NWT 1984) and &lsquo;colt, the foal of a donkey&rsquo; (NIV).",
+  ("Zechariah", 9, 9)))
+DICTIONARY_ES['ayir'] = ("ayir",
+  "UN BURRO JOVEN, un pollino &mdash; el animal sobre el que monta el rey en " + _Z9(True, 9) + ", junto al <em>chamor</em> corriente, &laquo;asno&raquo;: &laquo;sobre un asno, y sobre un pollino, hijo de asnas&raquo;. <span data-heb=\"בן אתנות\">&laquo;Hijo de asnas&raquo; est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>. La <em>y</em> hebrea ante <em>ayir</em> puede a&ntilde;adir un segundo animal o repetir el primero, y Mateo lee dos (<a href=\"matthew-21.es.html#v21-5\">Mateo 21:5</a>) donde Juan tiene uno (<a href=\"john-12.es.html#v12-15\">Juan 12:15</a>). La estanter&iacute;a tiene &laquo;pollino hijo de asna&raquo; (RV 1909, RV60), &laquo;un animal plenamente desarrollado&raquo; (TNM 1987) y &laquo;burrito, cr&iacute;a de asna&raquo; (NVI).")
+
+_dict155_en('noges', add=' &#11088; ' + _Z9(False, 8) + ': &lsquo;no taskmaster will pass over them again&rsquo;, the Egypt word turned into a promise.')
+_dict155_es('noges', add=' &#11088; ' + _Z9(True, 8) + ': &laquo;no pasar&aacute; sobre ellos m&aacute;s un capataz&raquo;, la palabra de Egipto vuelta promesa.')
+_dict155_en('yarash', add=' &#11088; ' + _Z9(False, 4) + ': &lsquo;the Lord will dispossess her&rsquo;, said of Tyre.')
+_dict155_es('yarash', add=' &#11088; ' + _Z9(True, 4) + ': &laquo;el Se&ntilde;or la desposeer&aacute;&raquo;, dicho de Tiro.')
+_dict155_en('bor', add=' &#11088; ' + _Z9(False, 11) + ': &lsquo;I have sent out your prisoners from the pit with no water in it&rsquo;.')
+_dict155_es('bor', add=' &#11088; ' + _Z9(True, 11) + ': &laquo;he sacado a tus presos del foso sin agua&raquo;.')
+_dict155_en('tiqvah', add=' &#11088; ' + _Z9(False, 12) + ': &lsquo;prisoners of hope&rsquo;.')
+_dict155_es('tiqvah', add=' &#11088; ' + _Z9(True, 12) + ': &laquo;presos de la esperanza&raquo;.')
+_dict155_en('mishneh', add=' &#11088; ' + _Z9(False, 12) + ': &lsquo;I will give back to you double&rsquo;.')
+_dict155_es('mishneh', add=' &#11088; ' + _Z9(True, 12) + ': &laquo;te devolver&eacute; el doble&raquo;.')
+_dict155_en('qeshet', add=' &#11088; ' + _Z9(False, 13) + ': &lsquo;I have bent Judah for myself as a bow&rsquo;; and the bow of war is cut off in verse 10.')
+_dict155_es('qeshet', add=' &#11088; ' + _Z9(True, 13) + ': &laquo;he doblado a Jud&aacute; para m&iacute; como un arco&raquo;; y el arco de guerra es cortado en el vers&iacute;culo 10.')
+_dict155_en('yasha', add=' &#11088; ' + _Z9(False, 9) + ': the king is &lsquo;righteous and saved&rsquo; (<em>noshav</em>).')
+_dict155_es('yasha', add=' &#11088; ' + _Z9(True, 9) + ': el rey es &laquo;justo y salvado&raquo; (<em>noshav</em>).')
+
+_ENCZ9 = [
+ dict(slug="hadrach", name="Hadrach", kind="place", aliases=["Hadrach", "Hadrak"], refs=[("Zechariah", 9, 1)], videos=[],
+  desc="A land named only at " + _Z9(False, 1) + ', where &lsquo;the word of Jehovah&rsquo; rests on it and on <a href="encyclopedia.html#damascus">Damascus</a>. [[heb:חדרך|It stands in one verse of the Hebrew Bible]]. It is known from Assyrian records as Hatarikka, a state in northern Syria (reported, not checked). No site is settled on here; it is not plotted on the atlas.'.replace('[[heb:חדרך|', '<span data-heb="חדרך">').replace('Bible]]', 'Bible</span>')),
+]
+_ENCZ9_ES = {
+ "hadrach": ("Hadrac", "Una tierra nombrada solo en " + _Z9(True, 1) + ', donde &laquo;la palabra de Jehov&aacute;&raquo; reposa sobre ella y sobre <a href="enciclopedia.html#damascus">Damasco</a>. <span data-heb="חדרך">Est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>. Se conoce por los registros asirios como Hatarikka, un estado del norte de Siria (por referencia, sin comprobar). Aqu&iacute; no se fija ning&uacute;n sitio; no est&aacute; marcada en el atlas.'),
+}
+assert not ({e['slug'] for e in ENCYCLOPEDIA} & {e['slug'] for e in _ENCZ9})
+for _e in _ENCZ9:
+    ENCYCLOPEDIA.append(_e)
+for _k, _v in _ENCZ9_ES.items():
+    ENCYCLOPEDIA_ES[_k] = _v
+_Z9REFS = {'tyre': (3, 'Tyre &ldquo;built herself a rampart&rdquo; and heaped up silver like dust, and the Lord will strike her force into the sea', 'Tiro &laquo;se edific&oacute; un baluarte&raquo; y amonton&oacute; plata como polvo, y el Se&ntilde;or herir&aacute; su fuerza en el mar'),
+           'ashkelon': (5, 'Ashkelon sees the fall of Tyre and is afraid, and &ldquo;will not be inhabited&rdquo;', 'Ascal&oacute;n ve la ca&iacute;da de Tiro y tiene miedo, y &laquo;no ser&aacute; habitada&raquo;'),
+           'gaza': (5, 'Gaza &ldquo;will writhe in great pain&rdquo; and loses a king', 'Gaza &laquo;se retorcer&aacute; de gran dolor&raquo; y pierde a un rey'),
+           'ekron': (7, 'Ekron is to be &ldquo;like the Jebusite&rdquo;, a people absorbed into Judah', 'Ecr&oacute;n ser&aacute; &laquo;como el jebuseo&raquo;, un pueblo absorbido en Jud&aacute;'),
+           'ashdod': (6, 'a <em>mamzer</em> will dwell in Ashdod and the pride of the Philistines is cut off', 'un <em>mamzer</em> habitar&aacute; en Asdod y se corta el orgullo de los filisteos'),
+           'hamath': (2, 'Hamath &ldquo;borders on&rdquo; Hadrach and Damascus in the oracle', 'Hamat &laquo;linda&raquo; con Hadrac y Damasco en el or&aacute;culo'),
+           'damascus': (1, 'Damascus is &ldquo;its resting place&rdquo; for the word of Jehovah', 'Damasco es &laquo;su lugar de reposo&raquo; para la palabra de Jehov&aacute;')}
+for _e in ENCYCLOPEDIA:
+    if _e['slug'] in _Z9REFS:
+        _e['refs'] = list(_e['refs']) + [("Zechariah", 9, _Z9REFS[_e['slug']][0])]
+for _s, (_v, _en, _es) in _Z9REFS.items():
+    _ency155_en(_s, add=' &#11088; ' + _Z9(False, _v) + ': ' + _en + '.')
+    _ency155_es(_s, add=' &#11088; ' + _Z9(True, _v) + ': ' + _es + '.')
+
+CHAPTER_ART["zechariah9"] = [dict(
+    file="coecke-entry-into-jerusalem.jpg",
+    title="Entry of Christ into Jerusalem", title_es="La entrada de Cristo en Jerusal&eacute;n",
+    artist="Pieter Coecke van Aelst or workshop", artist_es="Pieter Coecke van Aelst o su taller",
+    year="Circa 1530", year_es="hacia 1530",
+    location="Bonnefantenmuseum, Maastricht", location_es="Bonnefantenmuseum, Maastricht",
+    alt="A tall oil panel. At the centre left a long-haired man in a grey robe sits sideways on a dark donkey, one hand raised, riding along a dusty road. Behind him on the left stand an older bearded man in a red cloak and a younger man. On the right a crowd presses out of a stone arch with arms lifted, a bearded man in a yellow and blue tunic spreads a cloth under the donkey, and a man in the foreground kneels and spreads a large red cloth across the ground. A man in green holds up a small child, and a youth in a tree at the top cuts a leafy branch; leafy twigs lie on the road. A hill town with a round tower stands in the background.",
+    alt_es="Una tabla al &oacute;leo, alta y estrecha. A la izquierda del centro un hombre de pelo largo con t&uacute;nica gris va sentado de lado sobre un asno oscuro, con una mano alzada, por un camino polvoriento. Detr&aacute;s, a la izquierda, est&aacute;n un hombre mayor barbado con capa roja y otro m&aacute;s joven. A la derecha una multitud sale de un arco de piedra con los brazos alzados, un hombre barbado con t&uacute;nica amarilla y azul extiende un pa&ntilde;o bajo el asno, y otro en primer plano se arrodilla y extiende un gran manto rojo por el suelo. Un hombre de verde levanta a un ni&ntilde;o peque&ntilde;o, y un joven en un &aacute;rbol, arriba, corta una rama con hojas; hay ramitas con hojas en el camino. Al fondo se ve una ciudad en una colina con una torre redonda.",
+    note="Chosen for verse 9, the king on a donkey. The panel shows the scene the Gospels tell (Matthew 21:5, 7; John 12:14&ndash;15), where Zechariah&rsquo;s sentence is quoted; the painter shows one donkey, as John does, and the Gospel of Matthew has two.",
+    note_es="Elegido para el vers&iacute;culo 9, el rey sobre un asno. La tabla muestra la escena que cuentan los Evangelios (Mateo 21:5, 7; Juan 12:14&ndash;15), donde se cita la frase de Zacar&iacute;as; el pintor muestra un solo asno, como Juan, y el Evangelio de Mateo tiene dos.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Entry_of_Christ_into_Jerusalem_by_Pieter_Coecke_van_Aelst_Bonnefantenmuseum_1246.jpg",
+)]
+CHRON_CHAPTERS["zechariah9"] = dict(era="return",
+    when="An oracle that moves down the coast from Hadrach and Damascus to Tyre and the Philistine cities, then turns to a king riding on a donkey, prisoners freed from a waterless pit, and Jehovah appearing over Judah and Ephraim like lightning.",
+    clock="Undated in the chapter. The book&rsquo;s opening dates its first oracles to the eighth and the eleventh months of the second year of Darius (Zechariah 1:1, 7), and this chapter belongs to the later section of the book, whose date the text does not give (reported, not checked). Dates in years BC for Darius come from sources outside the Bible that are not checked here.")
