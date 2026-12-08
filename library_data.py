@@ -67312,3 +67312,7 @@ DICTIONARY_ES['diron'] = ("dir'on",
 DICTIONARY_ES['qets'] = ('qets',
   '&laquo;Fin&raquo; &mdash; de una ra&iacute;z que significa CORTAR: el tambor de ' + _D12(4) + ' en adelante. &laquo;El tiempo del fin&raquo; (<em>et qets</em>, 12:4 y 9), &laquo;el fin de las maravillas&raquo; (12:6) y el &uacute;ltimo aliento del libro: &laquo;ve hasta el fin&raquo; (12:13). &#11088; <a href="genesis-4.es.html#v4-3">G&eacute;nesis 4:3</a> ya tiene la palabra, de tiempo; <a href="ezekiel-7.es.html#v7-2">Ezequiel 7:2</a> clama &laquo;un fin&raquo; sobre la tierra de Israel.')
 _dict155_es('moed', old='&laquo;un tiempo se&ntilde;alado, tiempos se&ntilde;alados, y la mitad&raquo;', new='&laquo;un tiempo se&ntilde;alado, tiempos se&ntilde;alados y la mitad&raquo;') if False else None
+
+# --- Daniel 11 (Spanish backfill) ---
+_dict155_es('chanaph', old='en Daniel 11:32 (ya en estas páginas, todavía no en español) un rey corrompe PERSONAS «con halagos»', new='en <a href="daniel-11.es.html#v11-32">Daniel 11:32</a> un rey corrompe PERSONAS «con palabras suaves»')
+_dict155_es('oniyah', old='(Daniel 11:40, ya en estas páginas, todavía no en español)', new='(<a href="daniel-11.es.html#v11-40">Daniel 11:40</a>)')
