@@ -26,7 +26,7 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Tier 2 - well known by passage or by story, then the rest of the famous Psalms, Proverbs, Isaiah, Job and the prophets** | |
-| 1 | 2 Chronicles 20 | 'the battle is not yours but God's'; Jehoshaphat |
+| 1 | 2 Chronicles 20 | **IN PROGRESS (PR #1128)** 'the battle is not yours but God's'; Jehoshaphat |
 | 2 | Nehemiah 2 | rebuilding the wall begins |
 | 3 | Nehemiah 4 | 'the people had a mind to work' |
 | 4 | Hosea 11 | 'when Israel was a child' |
