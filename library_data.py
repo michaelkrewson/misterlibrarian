@@ -67762,6 +67762,33 @@ for _d29 in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
             if _n29 != _v29[1]:
                 _d29[_k29] = (_v29[0], _n29)
 
+# --- 1 Chronicles 17 ---
+def _C17(es, v):
+    return '<a href="1-chronicles-17.%shtml#v17-%d">%s 17:%d</a>' % ('es.' if es else '', v, '1 Cr&oacute;nicas' if es else '1 Chronicles', v)
+
+assert 'tor' not in [d[0] for d in DICTIONARY]
+DICTIONARY.append(("tor", "tor", "תֹּר", "tor",
+  "AN ORDER, A TURN &mdash; a noun that is hard to pin down. It is the &lsquo;turn&rsquo; of each maiden to go in to the king in Esther 2:12 and 2:15 (not yet on these pages). In " + _C17(False, 17) + " David says Jehovah has regarded him <em>ketor ha&rsquo;adam hamma&rsquo;alah</em>, &lsquo;in the order of the human who is on high&rsquo;; <span data-heb=\"כתור האדם\">&lsquo;in the order of the human&rsquo; stands in one verse of the Hebrew Bible</span>, and the parallel at 2 Samuel 7:19 has a different phrase, <em>torat ha&rsquo;adam</em>, &lsquo;the law of the human&rsquo;. The shelf reads it as &lsquo;the estate of a man of high degree&rsquo; (ASV, KJV, Geneva), &lsquo;the opportunity of the man in the ascendancy&rsquo; (NWT 1984), &lsquo;the most exalted of men&rsquo; (NIV) and &lsquo;remarkable above all men&rsquo; (Douay); the translation says that the line is obscure.",
+  ("1 Chronicles", 17, 17)))
+DICTIONARY_ES['tor'] = ("tor",
+  "UN ORDEN, UN TURNO &mdash; un sustantivo dif&iacute;cil de precisar. Es el &laquo;turno&raquo; de cada doncella para entrar al rey en Ester 2:12 y 2:15 (todav&iacute;a no en estas p&aacute;ginas). En " + _C17(True, 17) + " David dice que Jehov&aacute; lo ha mirado <em>ketor ha&rsquo;adam hamma&rsquo;alah</em>, &laquo;seg&uacute;n el orden del ser humano que est&aacute; en lo alto&raquo;; <span data-heb=\"כתור האדם\">&laquo;seg&uacute;n el orden del ser humano&raquo; est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>, y el paralelo de 2 Samuel 7:19 tiene otra frase, <em>torat ha&rsquo;adam</em>, &laquo;la ley del ser humano&raquo;. La estanter&iacute;a lo lee como &laquo;un hombre excelente&raquo; (RV 1909, RV60), &laquo;la oportunidad del hombre que va en ascenso&raquo; (TNM 1987) y &laquo;un hombre muy importante&raquo; (NVI); la traducci&oacute;n dice que la l&iacute;nea es oscura.")
+
+_dict155_en('nagid', add=' &#11088; ' + _C17(False, 7) + ': &lsquo;I took you from the pasture, from following the sheep, to be leader over my people Israel&rsquo;, as at 2 Samuel 7:8.')
+_dict155_es('nagid', add=' &#11088; ' + _C17(True, 7) + ': &laquo;Yo te tom&eacute; del pastizal, de detr&aacute;s de las ovejas, para que fueras caudillo sobre mi pueblo Israel&raquo;, como en 2 Samuel 7:8.')
+_dict155_en('chesed', add=' &#11088; ' + _C17(False, 13) + ': &lsquo;I will not remove my steadfast love from him, as I removed it from the one who was before you&rsquo;; 2 Samuel 7:15 names Saul.')
+_dict155_es('chesed', add=' &#11088; ' + _C17(True, 13) + ': &laquo;no apartar&eacute; de &eacute;l mi amor leal, como lo apart&eacute; del que fue antes de ti&raquo;; 2 Samuel 7:15 nombra a Sa&uacute;l.')
+_dict155_en('shofet', add=' &#11088; ' + _C17(False, 6) + ': &lsquo;one of the judges of Israel&rsquo;, where 2 Samuel 7:7 has &lsquo;one of the tribes of Israel&rsquo; (<em>shofet</em> for <em>shevet</em>, one letter).')
+_dict155_es('shofet', add=' &#11088; ' + _C17(True, 6) + ': &laquo;alguno de los jueces de Israel&raquo;, donde 2 Samuel 7:7 tiene &laquo;alguna de las tribus de Israel&raquo; (<em>shofet</em> por <em>shevet</em>, una letra).')
+_dict155_en('mishkan', add=' &#11088; ' + _C17(False, 5) + ': &lsquo;from tent to tent, and from tabernacle [to tabernacle]&rsquo;, with the second &lsquo;to&rsquo; unwritten.')
+_dict155_es('mishkan', add=' &#11088; ' + _C17(True, 5) + ': &laquo;de tienda en tienda, y de tabern&aacute;culo [a tabern&aacute;culo]&raquo;, con el segundo &laquo;a&raquo; sin escribir.')
+for _e in ENCYCLOPEDIA:
+    if _e['slug'] == 'nathan':
+        _e['refs'] = list(_e['refs']) + [("1 Chronicles", 17, 1)]
+
+CHRON_CHAPTERS["1chr17"] = dict(era="monarchy",
+    when="David&rsquo;s reign in Jerusalem, in his own house, after the ark was brought into its tent.",
+    clock="This chapter gives no dates. Dates for David&rsquo;s reign come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['1chr17'] = ("Searched Wikimedia Commons on 2026-12-08 for paintings and prints of Nathan's message to David and David praying before Jehovah; the hits were book scans, a Tissot of Nathan rebuking David (a different scene, 2 Samuel 12), a Très Riches Heures page of the same rebuke, and a Lastman of David bringing the ark in with musicians (2 Samuel 6), and none shows this chapter's scene without a stretch. No image is recorded.")
 DICTIONARY_ES['dudaim'] = ('dudaim',
     "MANDRÁGORAS &mdash;una planta baja de la familia de las solanáceas cuya raíz bifurcada, de vaga forma humana, y cuyo fruto dulce y embriagador hicieron de ella el gran hechizo de amor y la droga de fertilidad del Cercano Oriente antiguo (el nombre suena como <em>dod</em>, «amado», de ahí «manzanas del amor»). Rubén las encuentra en la siega del trigo, y Raquel cambia una noche con Jacob por ellas (<a href=\"genesis-30.es.html#v30-14\">Génesis 30:14</a>-16), con la esperanza de que le abran la matriz. La ironía del capítulo es punzante: es LEA quien concibe de esa noche, no Raquel; el texto no dice que Raquel las usara, y ella da a luz solo después, cuando «Dios se acordó» de ella (30:22). La planta vuelve en el Cantar de los Cantares, donde las mandrágoras de los amantes «dan su aroma» (7:14).")
 
