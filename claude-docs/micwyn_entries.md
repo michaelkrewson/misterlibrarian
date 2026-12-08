@@ -148,6 +148,13 @@ of reading and checking, so do a few at a time. Worked examples with the build s
 - Pictures: long queries often place nothing, so use short ones. Before wording a caption, look up the file the
   search picked (the edit response's `picture_report` names it): "Golan dolmen" gave a drawing, not a photo.
 
+## Source notes from the ninth batch (12-07)
+
+- JE `5682-elisha`, `13676-simeon`, `13677-simeon-tribe-of`, `11571-noah`, `13194-sarah-sarai`, `279-abigail`, `328-abishai`,
+  `1872-asahel`, `11276-nahash` (the useful one for Zeruiah, who has no JE or EJ article).
+- The encyclopedia.com page at `.../transcripts-and-maps/noah` is the New Catholic Encyclopedia, not EJ.
+- `sarai` and `sarah` both map to the Sarah entry. Untranslated on 12-07: 1 Chronicles 2, 2 Kings 13, Isaiah 51.
+
 ## Mistakes made on 12-06 (do not repeat)
 
 - A command line that ended with a second `publish.py create` for the same file would have posted a duplicate entry (it was blocked). Run `create`
