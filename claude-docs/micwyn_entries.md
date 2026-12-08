@@ -155,7 +155,7 @@ summary plus "Read the full entry on Micwyn". **After mapping a new batch, run `
 (after the agorai mapping is on origin/main), commit `micwyn_stubs.json` and the changed pages. No full build needed.
 Text added to such a subject's `library_data.py` entry no longer shows on its page: a new fact belongs in the Micwyn
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
-Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` and `refpanel/`.
+Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
 ## Source notes from the ninth batch (12-07)
 

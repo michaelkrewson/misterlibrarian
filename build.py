@@ -3206,7 +3206,7 @@ def _ency_stub_card(e, stub):
   <div class="ehead">{html.escape(e['name'])}</div>
   <p>{html.escape(stub['summary'], quote=False)}</p>
   <div class="notebtns"><a class="respond-btn respond-btn-primary" href="{html.escape(stub['url'], quote=True)}"
-     data-goatcounter-click="ency-stub/to-micwyn/{e['slug']}">Read the full entry on Micwyn →</a></div>
+     onclick="try{{goatcounter.count({{path:'ency-stub/to-micwyn/{e['slug']}',title:'Stub to Micwyn',event:true}})}}catch(x){{}}">Read the full entry on Micwyn →</a></div>
   <div class="erefs"><span class="xr-label">in the text</span> {refs}</div>
   {maplink}
   {vids}
