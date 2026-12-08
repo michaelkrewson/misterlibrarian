@@ -157,6 +157,16 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the nineteenth batch (12-08): 20 entries, Hophni and Phinehas to Hebron
+
+Ids 4499-4518; map-only: nathan->4426, pilate->4400, zadok->4403. Examples: phinehas_to_samaritans, uriah_to_gilead, james_to_adonijah, annas_to_hebron.
+
+- encyclopedia.com `enoch` is the New Catholic article; the Judaica one is `enoch-0`.
+- No usable encyclopedia.com article for Annas, Ahithophel, Ahinoam or James: used the Jewish Encyclopedia (and New Advent for James).
+- Cite each signed section by its own author (Judaica "Hebron" and "Enoch", JE "Ahithophel" have several).
+- JE "James" quotes Josephus with inner quote marks, so q.py cannot match across them.
+- Baasha (4510) has no picture; several searches placed nothing.
+
 ## Source notes from the eighteenth batch (12-08): 20 entries, Kadesh to Goliath
 
 - Kadesh to Darius: EJ `kadesh`; EJ `ruth-book-0`; EJ `high-priest`; EJ `abinadab`; EJ `darius-mede`.
