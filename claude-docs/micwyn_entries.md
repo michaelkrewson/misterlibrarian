@@ -157,6 +157,15 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the thirteenth batch (12-08)
+
+- JE `3918-caleb`, `9465-korah`; no JE article used for Joseph, Mary or Leah. encyclopedia.com: `caleb-calebites`, `leah`, `korah`
+  are EJ; `joseph-st`, `mary-blessed-virgin-i-bible`, `assumption-mary`, `immaculate-conception` are New Catholic Encyclopedia
+  (`joseph` is a Canadian family). Catholic Encyclopedia: `08504a` (Joseph), `15464b` (Mary).
+- Catholic-heavy subjects need an "About the sources" line and another view: Easton's "Brother" (Wikisource) for the brothers of Jesus.
+- Check every quoted phrase against the page text before publishing; two came from the short entry's wording.
+- `mary` and `mary-mother` both map to the Mary entry.
+
 ## Source notes from the twelfth batch (12-07)
 
 - JE `12610-rebekah`, `11310-naphtali-tribe-of`, `8251-ishmael`, `955-ahab`, `9568-laban`. EJ `ahab` is the false prophet in
