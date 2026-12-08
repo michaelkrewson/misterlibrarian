@@ -67390,3 +67390,10 @@ DICTIONARY_ES['zeroim'] = ("zero'im",
   'Comida de semillas, legumbres &mdash; una palabra que solo est&aacute; en Daniel 1 (' + _D1(12).replace('Daniel 1:12', 'vv. 12') + ' y 16), la dieta de un ensayo controlado temprano. La KJV inglesa le dio a la lengua un tesoro: <em>give us pulse to eat</em>; la RV 1909 y la RV60 dicen &laquo;legumbres&raquo;.')
 _ens = ENCYCLOPEDIA_ES['shinar']
 ENCYCLOPEDIA_ES['shinar'] = (_ens[0], _ens[1].replace('(Daniel 1:2, ya en estas páginas, todavía no en español)', '(' + _D1(2) + ')')) if isinstance(_ens, tuple) else _ens
+
+# --- Genesis 16 (Spanish backfill) ---
+_G16 = lambda v: '<a href="genesis-16.es.html#v16-%d">G&eacute;nesis 16:%d</a>' % (v, v)
+_dict155_es('shifchah', old='Agar es la «esclava egipcia» de Sarai (Génesis 16:1) y Bilhá es dada a Raquel «como esclava» (Génesis 29:29), los dos ya en estas páginas, todavía no en español.', new='Agar es la «esclava egipcia» de Sarai (' + _G16(1) + ') y Bilhá es dada a Raquel «como esclava» (Génesis 29:29, ya en estas páginas, todavía no en español).')
+_dict155_es('cheiq', old='«yo misma di mi sierva en tu seno» de Sarai (Génesis 16:5, ya en estas páginas, todavía no en español)', new='«yo misma di mi esclava en tu seno» de Sarai (' + _G16(5) + ')')
+_s = ENCYCLOPEDIA_ES['shur']
+ENCYCLOPEDIA_ES['shur'] = (_s[0], _s[1].replace('A Agar la encuentran «en el camino de Shur» (Génesis 16:7, ya en estas páginas, todavía no en español)', 'A Agar la encuentran «en el camino a Shur» (' + _G16(7) + ')'))
