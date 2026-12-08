@@ -124,6 +124,14 @@ of reading and checking, so do a few at a time. Worked examples with the build s
 - **JE ids:** `5793-ephraim`, `10343-manasseh`, `7774-hittites`, `8684-joab`, `1351-amalek-amalekites`, `12086-pharaoh`, `5939-exodus`. **encyclopedia.com:** `ephraim-1` (EJ; `ephraim` is Catholic, `ephraim-0` a Berlin family), `manasseh` (the tribe; `manasseh-0` is the king), `hittites`, `joab`, `amalekites`, `pharaoh`, `exodus-book`.
 - **A caption edit swapped two images again** (a whole stele became a traced close-up). Re-look after the last edit, every time.
 
+## Source notes from the sixth batch (12-07): Nebuchadnezzar (4261), Sihon (4262), Ark of the Covenant (4263), Canaanites (4264), Judas Iscariot (4265)
+
+- **JE ids:** `11407-nebuchadnezzar`, `13655-sihon`, `7642-heshbon`, `1777-ark-of-the-covenant`, `3955-canaan`, `3956-canaanites-the`, `9033-judas-iscariot`. **encyclopedia.com:** `nebuchadnezzar`, `sihon`, `ark-covenant`, `canaan-land` are EJ; `canaanites` is the modern Israeli movement; `ugarit` is the *New Catholic Encyclopedia*. No encyclopedia.com article for Judas: Catholic Encyclopedia `08539a.htm` and Easton.
+- **Grep the sitemap unanchored** (`grep -oiE '/t/[0-9]+/[a-z0-9-]*(name)[a-z0-9-]*'`): it turned up an existing Gospel of Judas entry (3480), which Judas now links.
+- **Some chapter pages have no verse anchors** (acts-1, daniel-1): `verses.py` prints MISSING although they are translated. Cite the chapter page without `#v`.
+- `canaan` (the land and its ancestor) was left unmapped on purpose; only `canaanite` points at 4264.
+- The review before publishing caught claims taken from the short entry or from memory (captions too). Check each sentence against a source you opened, and read verses in full, not cut off.
+
 ## Mistakes made on 12-06 (do not repeat)
 
 - A command line that ended with a second `publish.py create` for the same file would have posted a duplicate entry (it was blocked). Run `create`
