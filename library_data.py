@@ -67973,6 +67973,176 @@ CHRON_CHAPTERS["neh4"] = dict(era="return",
 ART_SKIPPED['neh4'] = ("Searched Wikimedia Commons on 2026-12-08 for paintings and prints of Nehemiah rebuilding the wall of Jerusalem. The only usable-looking hit, a Jan Luyken print in the Nationalmuseum in Stockholm, is catalogued with a question mark after its title, so the scene is not certain to be this one; the other hits were book scans. None was added.")
 
 
+# --- Hosea 6 ------------------------------------------------------------------------------------------------
+def _H6(es, v):
+    return '<a href="hosea-6.%shtml#v6-%d">%s 6:%d</a>' % ('es.' if es else '', v, 'Oseas' if es else 'Hosea', v)
+
+DICTIONARY.append(("chatzav", "chatzav", "חָצַב", "chatzav",
+  "TO HEW &mdash; to cut stone or timber to shape, the verb of the digger of cisterns and the man with the axe: the cisterns the people did not &lsquo;hew&rsquo; (<a href=\"deuteronomy-6.html#v6-11\">Deuteronomy 6:11</a>, now on these pages), and Isaiah 10:15 (not yet on these pages), where the axe is asked whether it boasts over &lsquo;the one who hews with it&rsquo;. <span data-heb=\"חצבתי\">The first-person form, &lsquo;I have hewn&rsquo;, stands in one verse of the Hebrew Bible</span>, " + _H6(False, 5) + ": Jehovah says &lsquo;I have hewn by the prophets; I have killed them by the words of my mouth&rsquo;, and the first verb has no object. &#9888; The shelf supplies one (<span class=\"tag t-kjv\">KJV</span> &lsquo;have I hewed them by the prophets&rsquo;; <span class=\"tag t-niv\">NIV</span> &lsquo;I cut you in pieces with my prophets&rsquo;) or takes the axe away (<span class=\"tag t-tlb\">TLB</span> &lsquo;I sent my prophets to warn you of your doom&rsquo;).",
+  ("Hosea", 6, 5)))
+DICTIONARY_ES['chatzav'] = ("jatsáv",
+  "TALLAR &mdash; cortar piedra o madera hasta darle forma, el verbo de quien cava cisternas y de quien maneja el hacha: las cisternas que el pueblo no &laquo;talló&raquo; (<a href=\"deuteronomy-6.es.html#v6-11\">Deuteronomio 6:11</a>, ya en estas p&aacute;ginas), e Isa&iacute;as 10:15 (todav&iacute;a no en estas p&aacute;ginas), donde se le pregunta al hacha si se jacta frente a &laquo;el que talla con ella&raquo;. <span data-heb=\"חצבתי\">La forma en primera persona, &laquo;he tallado&raquo;, est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _H6(True, 5) + ": Jehov&aacute; dice &laquo;he tallado por medio de los profetas; los he matado con las palabras de mi boca&raquo;, y el primer verbo no tiene objeto. &#9888; El estante pone uno (<span class=\"tag t-rv\">RV&nbsp;1909</span> &laquo;cort&eacute; con los profetas&raquo;; <span class=\"tag t-nvi\">NVI</span> &laquo;los hice pedazos por medio de los profetas&raquo;).")
+
+DICTIONARY.append(("shaarurah", "sha'arurah", "שַׁעֲרוּרָה", "sha'arurah",
+  "A THING TO SHUDDER AT, a horror &mdash; <span data-heb=\"שערור\">the letters stand in three verses of the Hebrew Bible</span>: Jeremiah 5:30 (not yet on these pages), <a href=\"jeremiah-23.html#v23-14\">Jeremiah 23:14</a> (now on these pages), where Jehovah says of the prophets of Jerusalem &lsquo;I have seen a thing to shudder at&rsquo;, and " + _H6(False, 10) + ", where he says it of the house of Israel and the Hebrew column prints the written form beside the read form, a ketiv/qere pair that differs by one letter. &#9888; The shelf prints &lsquo;horrible thing&rsquo; (<span class=\"tag t-kjv\">KJV</span>, <span class=\"tag t-asv\">ASV</span>, <span class=\"tag t-niv\">NIV</span>) and, further off, &lsquo;villainy&rsquo; (<span class=\"tag t-gnv\">Geneva</span>).",
+  ("Hosea", 6, 10)))
+DICTIONARY_ES['shaarurah'] = ("shaarurá",
+  "UNA COSA QUE ESTREMECE, un horror &mdash; <span data-heb=\"שערור\">las letras est&aacute;n en tres vers&iacute;culos de la Biblia hebrea</span>: Jerem&iacute;as 5:30 (todav&iacute;a no en estas p&aacute;ginas), <a href=\"jeremiah-23.es.html#v23-14\">Jerem&iacute;as 23:14</a> (ya en estas p&aacute;ginas), donde Jehov&aacute; dice de los profetas de Jerusal&eacute;n &laquo;he visto cosa que estremece&raquo;, y " + _H6(True, 10) + ", donde lo dice de la casa de Israel y la columna hebrea imprime la forma escrita junto a la le&iacute;da, un par ketiv/qere que difiere en una letra. &#9888; El estante lo imprime &laquo;suciedad&raquo; (<span class=\"tag t-rv\">RV&nbsp;1909</span>), &laquo;inmundicia&raquo; (<span class=\"tag t-rv60\">RV60</span>) y &laquo;algo horrible&raquo; (<span class=\"tag t-nvi\">NVI</span>).")
+
+DICTIONARY_ES['taraf'] = ("taraf",
+  "DESGARRAR, despedazar &mdash; lo que hace un depredador con un cad&aacute;ver. El sustantivo <em>terefá</em> es el animal desgarrado del que un pastor ten&iacute;a que dar cuenta (G&eacute;nesis 31:39; &Eacute;xodo 22:13) y que a los israelitas se les prohib&iacute;a comer (&Eacute;xodo 22:31), y los propios hijos de Jacob usan el verbo cuando presentan la t&uacute;nica ensangrentada: &laquo;una fiera lo ha DESGARRADO&raquo; (G&eacute;nesis 37:33). &#9888; Am&oacute;s se lo da a un enojo: &laquo;su ira desgarr&oacute; sin cesar&raquo; (1:11), el registro animal del rugido con que abre el libro entregado al rencor de un hombre.")
+
+_dict155_en('taraf', add=' &#11088; ' + _H6(False, 1) + ': the people say &lsquo;he has torn, and he will heal us&rsquo;; Hosea 5:14 (not yet on these pages) has Jehovah using the same verb of himself, &lsquo;I, I will tear and go away&rsquo;.')
+_dict155_es('taraf', add=' &#11088; ' + _H6(True, 1) + ': el pueblo dice &laquo;&eacute;l ha desgarrado, y &eacute;l nos sanar&aacute;&raquo;; Oseas 5:14 (todav&iacute;a no en estas p&aacute;ginas) tiene a Jehov&aacute; usando el mismo verbo de s&iacute; mismo, &laquo;yo, yo desgarrar&eacute; y me ir&eacute;&raquo;.')
+
+_dict155_en('chesed', add=' &#11088; ' + _H6(False, 4) + ' and ' + _H6(False, 6) + ' (now on these pages): &lsquo;your loyal love is like a morning cloud, like the dew that goes away early&rsquo; and &lsquo;I desire loyal love, and not sacrifice&rsquo;, the same word twice, the second quoted by Jesus as &lsquo;mercy&rsquo; (<a href="matthew-9.html#v9-13">Matthew 9:13</a>; <a href="matthew-12.html#v12-7">12:7</a>). <span data-heb="חסד">The word stands in six verses of Hosea</span>.')
+_dict155_es('chesed', add=' &#11088; ' + _H6(True, 4) + ' y ' + _H6(True, 6) + ' (ya en estas p&aacute;ginas): &laquo;el amor leal de ustedes es como nube de la ma&ntilde;ana, como el roc&iacute;o que se va temprano&raquo; y &laquo;amor leal deseo, y no sacrificio&raquo;, la misma palabra dos veces, la segunda citada por Jes&uacute;s como &laquo;misericordia&raquo; (<a href="matthew-9.es.html#v9-13">Mateo 9:13</a>; <a href="matthew-12.es.html#v12-7">12:7</a>). <span data-heb="חסד">La palabra est&aacute; en seis vers&iacute;culos de Oseas</span>.')
+
+_dict155_en('malqosh', old='(Jeremiah 3:3 and 5:24, Hosea 6:3, Zechariah 10:1, Job 29:23 — none yet on these pages — and <a href="joel-2.html#v2-23">Joel 2:23</a> and <a href="proverbs-16.html#v16-15">Proverbs 16:15</a>, now on these pages), three of them reusing this verse\'s exact pairing.',
+    new='(Jeremiah 3:3 and 5:24, Zechariah 10:1 and Job 29:23 — none yet on these pages — and <a href="joel-2.html#v2-23">Joel 2:23</a>, <a href="proverbs-16.html#v16-15">Proverbs 16:15</a> and ' + _H6(False, 3) + ', now on these pages), two of them naming it beside the early rain, as this verse does.')
+_dict155_en('malqosh', add=' &#11088; ' + _H6(False, 3) + ': &lsquo;like the late rain that soaks the earth&rsquo;; the word after it, <em>yoreh</em>, is read by the shelf as a verb (&lsquo;soaks&rsquo;) or as the early rain.')
+_dict155_es('malqosh', old='(Jeremías 3:3 y 5:24, Oseas 6:3, Zacarías 10:1, Job 29:23 —ninguno todavía en estas páginas— y <a href="joel-2.es.html#v2-23">Joel 2:23</a> y <a href="proverbs-16.es.html#v16-15">Proverbios 16:15</a>, ya en estas páginas), y tres de ellos reutilizan el emparejamiento exacto de este versículo.',
+    new='(Jeremías 3:3 y 5:24, Zacarías 10:1 y Job 29:23 —ninguno todavía en estas páginas— y <a href="joel-2.es.html#v2-23">Joel 2:23</a>, <a href="proverbs-16.es.html#v16-15">Proverbios 16:15</a> y ' + _H6(True, 3) + ', ya en estas páginas), y dos de ellos lo nombran junto a la lluvia temprana, como hace este versículo.')
+_dict155_es('malqosh', add=' &#11088; ' + _H6(True, 3) + ': &laquo;como la lluvia tard&iacute;a que empapa la tierra&raquo;; la palabra que sigue, <em>yoreh</em>, el estante la lee como un verbo (&laquo;empapar&raquo;) o como la lluvia temprana.')
+
+_dict155_en('chaphets', old='and Hosea 6:6 (not yet on these pages), <em>I delight in mercy and not sacrifice</em>', new='and ' + _H6(False, 6) + ' (now on these pages), <em>I desire loyal love, and not sacrifice</em>')
+_dict155_es('chaphets', old='y Oseas 6:6 (todavía no en estas páginas), <em>misericordia quiero y no sacrificio</em>', new='y ' + _H6(True, 6) + ' (ya en estas páginas), <em>amor leal deseo, y no sacrificio</em>')
+_dict155_en('shevut', add=' &#11088; ' + _H6(False, 11) + ': &lsquo;when I turn back the captivity of my people&rsquo;, Jehovah&rsquo;s own &lsquo;when&rsquo; at the end of a chapter that began with the people saying &lsquo;let us return&rsquo;.')
+_dict155_es('shevut', add=' &#11088; ' + _H6(True, 11) + ': &laquo;cuando yo haga volver el cautiverio de mi pueblo&raquo;, el propio &laquo;cuando&raquo; de Jehov&aacute; al final de un cap&iacute;tulo que empez&oacute; con el pueblo diciendo &laquo;volvamos&raquo;.')
+_dict155_en('shuv', add=' &#11088; ' + _H6(False, 1) + ' and ' + _H6(False, 11) + ': &lsquo;let us return to Jehovah&rsquo; in the people&rsquo;s mouth, and &lsquo;when I turn back the captivity of my people&rsquo; in Jehovah&rsquo;s, the same root at both ends of the chapter.')
+_dict155_es('shuv', add=' &#11088; ' + _H6(True, 1) + ' y ' + _H6(True, 11) + ': &laquo;volvamos a Jehov&aacute;&raquo; en boca del pueblo, y &laquo;cuando yo haga volver el cautiverio de mi pueblo&raquo; en la de Jehov&aacute;, la misma ra&iacute;z en los dos extremos del cap&iacute;tulo.')
+_dict155_en('rapha', add=' &#11088; ' + _H6(False, 1) + ': &lsquo;he has torn, and he will heal us&rsquo;; Hosea 7:1 (not yet on these pages) opens &lsquo;when I would heal Israel&rsquo; with the same verb.')
+_dict155_es('rapha', add=' &#11088; ' + _H6(True, 1) + ': &laquo;&eacute;l ha desgarrado, y &eacute;l nos sanar&aacute;&raquo;; Oseas 7:1 (todav&iacute;a no en estas p&aacute;ginas) empieza &laquo;cuando yo sane a Israel&raquo; con el mismo verbo.')
+_dict155_en('shachar', add=' &#11088; ' + _H6(False, 3) + ': &lsquo;his going out is as fixed as the dawn&rsquo;; the verb of Hosea 5:15 (not yet on these pages), &lsquo;in their distress they will seek me earnestly&rsquo;, is built on the same word.')
+_dict155_es('shachar', add=' &#11088; ' + _H6(True, 3) + ': &laquo;su salida es tan firme como el alba&raquo;; el verbo de Oseas 5:15 (todav&iacute;a no en estas p&aacute;ginas), &laquo;en su angustia me buscar&aacute;n con ah&iacute;nco&raquo;, est&aacute; hecho sobre la misma palabra.')
+_dict155_en('daat', add=' &#11088; ' + _H6(False, 6) + ': &lsquo;the knowledge of God rather than burnt offerings&rsquo;; <span data-heb="דעת אלהים">the phrase stands in three verses of the Hebrew Bible</span>: Hosea 4:1 (not yet on these pages), this one, and <a href="proverbs-2.html#v2-5">Proverbs 2:5</a>.')
+_dict155_es('daat', add=' &#11088; ' + _H6(True, 6) + ': &laquo;el conocimiento de Dios m&aacute;s bien que holocaustos&raquo;; <span data-heb="דעת אלהים">la frase est&aacute; en tres vers&iacute;culos de la Biblia hebrea</span>: Oseas 4:1 (todav&iacute;a no en estas p&aacute;ginas), este, y <a href="proverbs-2.es.html#v2-5">Proverbios 2:5</a>.')
+_dict155_en('bagad', add=' &#11088; ' + _H6(False, 7) + ': &lsquo;there they dealt treacherously against me&rsquo;, after &lsquo;like Adam, they transgressed a covenant&rsquo;.')
+_dict155_es('bagad', add=' &#11088; ' + _H6(True, 7) + ': &laquo;all&iacute; obraron con traici&oacute;n contra m&iacute;&raquo;, despu&eacute;s de &laquo;como Ad&aacute;n, traspasaron un pacto&raquo;.')
+_dict155_en('ratsach', add=' &#11088; ' + _H6(False, 9) + ': a company of priests &lsquo;murder toward Shechem&rsquo;, the town the law made a city of refuge for the manslayer (<a href="joshua-20.html#v20-7">Joshua 20:7</a>).')
+_dict155_es('ratsach', add=' &#11088; ' + _H6(True, 9) + ': una compa&ntilde;&iacute;a de sacerdotes &laquo;asesinan hacia Siquem&raquo;, la ciudad que la ley hizo de refugio para el homicida (<a href="joshua-20.es.html#v20-7">Josu&eacute; 20:7</a>).')
+_dict155_en('zimmah', add=' &#11088; ' + _H6(False, 9) + ': &lsquo;for they have done depravity&rsquo;, said of priests who murder on a road.')
+_dict155_es('zimmah', add=' &#11088; ' + _H6(True, 9) + ': &laquo;porque han cometido depravaci&oacute;n&raquo;, dicho de unos sacerdotes que asesinan en un camino.')
+_dict155_en('ketiv-qere', add=' &#11088; ' + _H6(False, 10) + ' prints an unpointed written form beside the pointed read form of &lsquo;a thing to shudder at&rsquo;; the two differ by one letter.')
+_dict155_es('ketiv-qere', add=' &#11088; ' + _H6(True, 10) + ' imprime una forma escrita sin puntuar junto a la forma le&iacute;da con puntos de &laquo;una cosa que estremece&raquo;; las dos difieren en una letra.')
+_dict155_en('olah', add=' &#11088; ' + _H6(False, 6) + ': &lsquo;the knowledge of God rather than burnt offerings&rsquo;.')
+_dict155_es('olah', add=' &#11088; ' + _H6(True, 6) + ': &laquo;el conocimiento de Dios m&aacute;s bien que holocaustos&raquo;.')
+_dict155_en('zevach', add=' &#11088; ' + _H6(False, 6) + ': &lsquo;I desire loyal love, and not sacrifice&rsquo;, quoted twice by Jesus in Matthew.')
+_dict155_es('zevach', add=' &#11088; ' + _H6(True, 6) + ': &laquo;amor leal deseo, y no sacrificio&raquo;, citado dos veces por Jes&uacute;s en Mateo.')
+
+_ency155_en('hosea', add=' &#11088; ' + _H6(False, 1) + ' (now on these pages): the people&rsquo;s call to return, Jehovah&rsquo;s &lsquo;What shall I do with you, Ephraim?&rsquo;, and &lsquo;I desire loyal love, and not sacrifice&rsquo;.')
+_ency155_es('hosea', add=' &#11088; ' + _H6(True, 1) + ' (ya en estas p&aacute;ginas): el llamado del pueblo a volver, el &laquo;&iquest;Qu&eacute; har&eacute; contigo, Efra&iacute;n?&raquo; de Jehov&aacute;, y &laquo;amor leal deseo, y no sacrificio&raquo;.')
+_ency155_en('adam-city', add=' &#11088; ' + _H6(False, 7) + ' (now on these pages) sets out the three readings of <em>ke-Adam</em> &mdash; the first human, humankind, or this town &mdash; and does not choose.')
+_ency155_es('adam-city', add=' &#11088; ' + _H6(True, 7) + ' (ya en estas p&aacute;ginas) expone las tres lecturas de <em>ke-Adam</em> &mdash;el primer ser humano, la humanidad, o esta ciudad&mdash; y no elige.')
+_ency155_en('shechem', add=' &#11088; ' + _H6(False, 9) + ' (now on these pages): a company of priests &lsquo;murder on the road toward Shechem&rsquo;, on the way to a city of refuge.')
+_ency155_es('shechem', add=' &#11088; ' + _H6(True, 9) + ' (ya en estas p&aacute;ginas): una compa&ntilde;&iacute;a de sacerdotes &laquo;asesinan en el camino hacia Siquem&raquo;, rumbo a una ciudad de refugio.')
+_ency155_en('gilead', add=' &#11088; ' + _H6(False, 8) + ' (now on these pages): &lsquo;Gilead is a city of those who work iniquity, tracked with footprints of blood&rsquo;; Ramoth in Gilead is one of the cities of refuge (<a href="joshua-20.html#v20-8">Joshua 20:8</a>).')
+_ency155_es('gilead', add=' &#11088; ' + _H6(True, 8) + ' (ya en estas p&aacute;ginas): &laquo;Galaad es una ciudad de los que obran iniquidad, marcada con huellas de sangre&raquo;; Ramot de Galaad es una de las ciudades de refugio (<a href="joshua-20.es.html#v20-8">Josu&eacute; 20:8</a>).')
+
+CHRON_CHAPTERS["hos6"] = dict(era="monarchy",
+    when="A call to return to Jehovah, his answer (&lsquo;What shall I do with you, Ephraim?&rsquo;), and a charge sheet of places: Adam, Gilead, Shechem.",
+    clock="Undated in the chapter. The book&rsquo;s heading (1:1) dates Hosea by four kings of Judah and by Jeroboam II of Israel, and this chapter names no king, enemy or battle, so it cannot be placed more narrowly than the book&rsquo;s span, from the mid-eighth century BC to the years before Samaria fell in 722. Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['hos6'] = ("Searched Wikimedia Commons on 2026-12-08 for \"Hosea prophet Luyken\" and \"Hosea 6 I desire mercy not sacrifice\"; the hits were scanned books and pamphlets, with no painting or print of this chapter's call to return or of its places. No image is recorded.")
+# --- Amos 5 ---------------------------------------------------------------------------------------------
+def _A5(es, v):
+    return '<a href="amos-5.%shtml#v5-%d">%s 5:%d</a>' % ('es.' if es else '', v, 'Am&oacute;s' if es else 'Amos', v)
+
+assert not any(_d[0] in ("aven", "balag", "boshaskhem", "ulai") for _d in DICTIONARY)
+assert not any(_k in DICTIONARY_ES for _k in ("aven", "balag", "boshaskhem", "ulai"))
+
+DICTIONARY.append(("aven", "aven", "אָוֶן", "aven",
+    'NOTHING, TROUBLE, WICKEDNESS &mdash; one Hebrew word under several English ones, and a pun that survives only in the original. At ' + _A5(False, 5) + ' Bethel, <em>beit-el</em>, &lsquo;house of God&rsquo;, &lsquo;will become <em>aven</em>&rsquo;, and Hosea&rsquo;s name for the town, Beth-aven, &lsquo;house of nothing&rsquo;, is built on the same word (Hosea 4:15, not yet on these pages; see the <a href="encyclopedia.html#beth-aven">encyclopedia entry</a>). &#9888; The shelf has to pick a meaning: <span class="tag t-kjv">KJV</span> and <span class="tag t-asv">ASV</span> &lsquo;shall come to nought&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;reduced to nothing&rsquo;, <span class="tag t-nwt">NWT&nbsp;1984</span> &lsquo;something uncanny&rsquo;, <span class="tag t-drb">Douay</span> &lsquo;unprofitable&rsquo;, <span class="tag t-tlb">TLB</span> &lsquo;come to grief&rsquo;. This translation leaves the word in the verse, so that a reader who goes to the note meets the pun.',
+    ("Amos", 5, 5)))
+DICTIONARY_ES["aven"] = ("aven",
+    'NADA, AFLICCI&Oacute;N, MALDAD &mdash;una palabra hebrea bajo varias espa&ntilde;olas, y un juego de palabras que solo sobrevive en el original. En ' + _A5(True, 5) + ' Betel, <em>beit-el</em>, &laquo;casa de Dios&raquo;, &laquo;vendr&aacute; a ser <em>aven</em>&raquo;, y el nombre que Oseas da a la ciudad, Bet-aven, &laquo;casa de nada&raquo;, se construye sobre la misma palabra (Oseas 4:15, todav&iacute;a no en estas p&aacute;ginas; v&eacute;ase la <a href="enciclopedia.html#beth-aven">entrada de la enciclopedia</a>). &#9888; El estante tiene que elegir un sentido: <span class="tag t-rv">RV&nbsp;1909</span> y <span class="tag t-rv60">RV60</span> &laquo;ser&aacute; deshecha&raquo;, <span class="tag t-nvi">NVI</span> &laquo;reducida a la nada&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;algo m&aacute;gico&raquo;. Esta traducci&oacute;n deja la palabra en el vers&iacute;culo, para que quien vaya a la nota encuentre el juego.')
+
+DICTIONARY.append(("balag", "balag", "בָּלַג", "balag",
+    'TO BRIGHTEN, to cheer up &mdash; a rare verb of a face or a mood clearing. <span data-heb="בליג">Its letters stand in five verses of the Hebrew Bible</span>: Job 9:27 and Psalm 39 (neither yet on these pages), where a person brightens and takes comfort, one more verse each in Job and Jeremiah, and ' + _A5(False, 9) + '. There the verb is turned on ruin: <em>hammavlig shod</em>, Jehovah &lsquo;makes devastation flash&rsquo; against the strong. &#9888; The sense is argued, and the shelf shows it: <span class="tag t-drb">Douay</span> &lsquo;with a smile bringeth destruction&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;blinding flash&rsquo;, <span class="tag t-nwt">NWT&nbsp;1984</span> &lsquo;to flash forth&rsquo;, <span class="tag t-asv">ASV</span> &lsquo;bringeth sudden destruction&rsquo;, <span class="tag t-kjv">KJV</span> &lsquo;strengtheneth the spoiled against the strong&rsquo;.',
+    ("Amos", 5, 9)))
+DICTIONARY_ES["balag"] = ("balag",
+    'ILUMINARSE, animarse &mdash;un verbo raro de un rostro o un &aacute;nimo que se despeja. <span data-heb="בליג">Sus letras est&aacute;n en cinco vers&iacute;culos de la Biblia hebrea</span>: Job 9:27 y el Salmo 39 (ninguno todav&iacute;a en estas p&aacute;ginas), donde una persona se ilumina y se consuela, un vers&iacute;culo m&aacute;s en Job y otro en Jerem&iacute;as, y ' + _A5(True, 9) + '. All&iacute; el verbo se vuelve contra la ruina: <em>hammavlig shod</em>, Jehov&aacute; &laquo;hace destellar la devastaci&oacute;n&raquo; contra el fuerte. &#9888; El sentido se discute, y el estante lo muestra: <span class="tag t-rv">RV&nbsp;1909</span> &laquo;que da esfuerzo al despojador sobre el fuerte&raquo;, <span class="tag t-nvi">NVI</span> &laquo;una destrucci&oacute;n repentina&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;relumbre&raquo;.')
+
+DICTIONARY.append(("boshaskhem", "boshaskhem", "בּוֹשַׁסְכֶם", "boshaskhem",
+    'YOUR TRAMPLING &mdash; <span data-heb="בושסכם">the word stands in one verse of the Hebrew Bible</span>, ' + _A5(False, 11) + ', beside <em>masat-bar</em>, a levy of grain taken from the poor. &#9888; The shelf guesses three ways: tread (<span class="tag t-kjv">KJV</span> &lsquo;your treading is upon the poor&rsquo;, <span class="tag t-asv">ASV</span> &lsquo;ye trample upon the poor&rsquo;), tax or rent (<span class="tag t-niv">NIV</span> &lsquo;a straw tax on the poor&rsquo;, <span class="tag t-nwt">NWT&nbsp;1984</span> &lsquo;extracting farm rent&rsquo;) and rob (<span class="tag t-drb">Douay</span> &lsquo;you robbed the poor&rsquo;). This translation takes the first, &lsquo;you trample on the poor&rsquo;, and the note says the others are possible.',
+    ("Amos", 5, 11)))
+DICTIONARY_ES["boshaskhem"] = ("boshaskhem",
+    'SU PISOTEO &mdash;<span data-heb="בושסכם">la palabra est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, ' + _A5(True, 11) + ', junto a <em>masat-bar</em>, un tributo de grano tomado a los pobres. &#9888; El estante adivina de tres maneras: pisotear (<span class="tag t-rv">RV&nbsp;1909</span> &laquo;vej&aacute;is al pobre&raquo;), gravar o alquilar (<span class="tag t-nvi">NVI</span> &laquo;un impuesto sobre el grano&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;extrayendo alquiler de granja&raquo;). Esta traducci&oacute;n toma la primera, &laquo;ustedes pisotean al pobre&raquo;, y la nota dice que las otras son posibles.')
+
+DICTIONARY.append(("ulai", "ulai", "אוּלַי", "ulai",
+    'PERHAPS, it may be &mdash; the Hebrew hedge. <span data-heb-read="אולי">In the book of Amos it stands in one verse</span>, ' + _A5(False, 15) + ': after seeking, hating evil and setting justice up in the gate, &lsquo;perhaps Jehovah, the God of armies, will be gracious to the remnant of Joseph&rsquo;, the one hedge in the book. &#11088; <a href="zephaniah-2.html#v2-3">Zephaniah 2:3</a> (now on these pages): &lsquo;perhaps you will be hidden on the day of Jehovah&rsquo;s anger&rsquo;. &#11088; <a href="joel-2.html#v2-14">Joel 2:14</a> (now on these pages) puts the same hope as a question with another phrase, &lsquo;Who knows whether he will turn and relent?&rsquo;.',
+    ("Amos", 5, 15)))
+DICTIONARY_ES["ulai"] = ("ulai",
+    'QUIZ&Aacute;, tal vez &mdash;la cautela hebrea. <span data-heb-read="אולי">En el libro de Am&oacute;s est&aacute; en un solo vers&iacute;culo</span>, ' + _A5(True, 15) + ': tras buscar, odiar el mal y poner en pie el derecho en la puerta, &laquo;quiz&aacute; Jehov&aacute;, Dios de los ej&eacute;rcitos, tenga piedad del remanente de Jos&eacute;&raquo;, la &uacute;nica cautela del libro. &#11088; <a href="zephaniah-2.es.html#v2-3">Sofon&iacute;as 2:3</a> (ya en estas p&aacute;ginas): &laquo;quiz&aacute; sean escondidos en el d&iacute;a de la ira de Jehov&aacute;&raquo;. &#11088; <a href="joel-2.es.html#v2-14">Joel 2:14</a> (ya en estas p&aacute;ginas) pone la misma esperanza como pregunta, con otra expresi&oacute;n: &laquo;&iquest;Qui&eacute;n sabe si volver&aacute; y se arrepentir&aacute;?&raquo;.')
+
+# ---- extensions and stale-claim flips (the old strings must match exactly once)
+_dict155_en("eitan", old="Amos 5:24 (not yet on these pages), <em>let justice roll down like waters, and righteousness like a nachal eitan</em>",
+            new=_A5(False, 24) + ": <em>And let justice roll like water, and righteousness like a perennial stream</em>")
+_dict155_es("eitan", old="Am&oacute;s 5:24 (todav&iacute;a no en estas p&aacute;ginas), <em>corra el juicio como las aguas, y la justicia como un najal eitan</em>",
+            new=_A5(True, 24) + ": <em>Y ruede el derecho como el agua, y la justicia como un arroyo perenne</em>")
+_dict155_en("qinah", old="devastating effect (5:1-2)", new="devastating effect (" + _A5(False, 1) + "&ndash;2)")
+_dict155_es("qinah", old="efecto devastador (5:1-2)", new="efecto devastador (" + _A5(True, 1) + "&ndash;2)")
+_dict155_en("yom-yhwh", old="Amos had already said so bitterly ('why do you want the day of Jehovah? it is darkness and not light,' 5:18)",
+            new="Amos says so bitterly (" + _A5(False, 18) + ": &lsquo;Why do you want the day of Jehovah? It is darkness and not light&rsquo;)")
+_dict155_es("yom-yhwh", old="Amós ya lo había dicho con amargura («¿para qué queréis el día de Jehová? es tinieblas y no luz», 5:18)",
+            new="Amós lo dice con amargura (" + _A5(True, 18) + ": «¿Para qué quieren el día de Jehová? Es tinieblas y no luz»)")
+_dict155_en("apsinthos", old="justice itself turned to wormwood (Amos 5:7)", new="justice itself turned to wormwood (" + _A5(False, 7) + ")")
+_dict155_es("apsinthos", old="la justicia misma convertida en ajenjo (Amós 5:7)", new="la justicia misma convertida en ajenjo (" + _A5(True, 7) + ")")
+
+_dict155_en("hoy", add=' &#11088; ' + _A5(False, 18) + ': <em>hoy</em> opens the woe over those who long for the day of Jehovah, right after the <em>hoh hoh</em> of the mourners in verse 16; Amos has two woes, this one and Amos 6:1 (not yet on these pages).')
+_dict155_es("hoy", add=' &#11088; ' + _A5(True, 18) + ': <em>hoy</em> abre el ay sobre los que anhelan el d&iacute;a de Jehov&aacute;, justo despu&eacute;s del <em>hoh hoh</em> de los que hacen duelo en el vers&iacute;culo 16; Am&oacute;s tiene dos ayes, este y Am&oacute;s 6:1 (todav&iacute;a no en estas p&aacute;ginas).')
+_dict155_en("darash", add=' &#11088; ' + _A5(False, 4) + ': <span data-heb-read="דרש">the verb stands in four verses of Amos</span>, all in this chapter (verses 4, 5, 6 and 14): &lsquo;Seek me, and live&rsquo;, &lsquo;do not seek Bethel&rsquo;, &lsquo;Seek Jehovah, and live&rsquo;, &lsquo;Seek good&rsquo;.')
+_dict155_es("darash", add=' &#11088; ' + _A5(True, 4) + ': <span data-heb-read="דרש">el verbo est&aacute; en cuatro vers&iacute;culos de Am&oacute;s</span>, todos en este cap&iacute;tulo (vers&iacute;culos 4, 5, 6 y 14): &laquo;B&uacute;squenme, y vivan&raquo;, &laquo;no busquen a Betel&raquo;, &laquo;Busquen a Jehov&aacute;, y vivan&raquo;, &laquo;Busquen el bien&raquo;.')
+_dict155_en("laanah", add=' &#11088; ' + _A5(False, 7) + ': &lsquo;those who turn justice to wormwood&rsquo;, with the same verb that turns deepest darkness to morning in verse 8.')
+_dict155_es("laanah", add=' &#11088; ' + _A5(True, 7) + ': &laquo;los que convierten el derecho en ajenjo&raquo;, con el mismo verbo que convierte en ma&ntilde;ana la m&aacute;s profunda oscuridad en el vers&iacute;culo 8.')
+_dict155_en("kimah", add=' &#11088; ' + _A5(False, 8) + ': &lsquo;he who makes the Pleiades and Orion&rsquo; (<em>kimah</em> and <em>kesil</em>); Job 9:9 (not yet on these pages) has the name a third time.')
+_dict155_es("kimah", add=' &#11088; ' + _A5(True, 8) + ': &laquo;el que hace las Pl&eacute;yades y Ori&oacute;n&raquo; (<em>kim&aacute;</em> y <em>kesil</em>); Job 9:9 (todav&iacute;a no en estas p&aacute;ginas) tiene el nombre una tercera vez.')
+_dict155_en("gazit", add=' &#11088; ' + _A5(False, 11) + ': &lsquo;houses of hewn stone you have built, but you will not live in them&rsquo;, the stone now of private houses.')
+_dict155_es("gazit", add=' &#11088; ' + _A5(True, 11) + ': &laquo;casas de piedra labrada han edificado, pero no habitar&aacute;n en ellas&raquo;, la piedra ahora de casas particulares.')
+_dict155_en("kofer-ransom", add=' &#11088; ' + _A5(False, 12) + ': the ones &lsquo;who take a ransom&rsquo; in the gate, where it is a bribe.')
+_dict155_es("kofer-ransom", add=' &#11088; ' + _A5(True, 12) + ': los que &laquo;toman rescate&raquo; en la puerta, donde es un soborno.')
+_dict155_en("sheerit", add=' &#11088; ' + _A5(False, 15) + ': &lsquo;perhaps Jehovah, the God of armies, will be gracious to the remnant of Joseph&rsquo;.')
+_dict155_es("sheerit", add=' &#11088; ' + _A5(True, 15) + ': &laquo;quiz&aacute; Jehov&aacute;, Dios de los ej&eacute;rcitos, tenga piedad del remanente de Jos&eacute;&raquo;.')
+_dict155_en("tsalmavet", add=' &#11088; ' + _A5(False, 8) + ': Jehovah &lsquo;turns deepest darkness to morning&rsquo;, the Amos verse of the count above.')
+_dict155_es("tsalmavet", add=' &#11088; ' + _A5(True, 8) + ': Jehov&aacute; &laquo;convierte en ma&ntilde;ana la m&aacute;s profunda oscuridad&raquo;, el vers&iacute;culo de Am&oacute;s del recuento de arriba.')
+_dict155_en("natash", add=' &#9888; A different verb with the same romanization: <em>natash</em> with a <em>tet</em> (נטש), &lsquo;to leave, to let go&rsquo;, is the verb of ' + _A5(False, 2) + ', where the virgin of Israel is &lsquo;left lying on her own ground&rsquo;. This entry is the one with a <em>tav</em> (נתש), to uproot.')
+_dict155_es("natash", add=' &#9888; Un verbo distinto con la misma romanizaci&oacute;n: <em>natash</em> con <em>tet</em> (נטש), &laquo;dejar, soltar&raquo;, es el verbo de ' + _A5(True, 2) + ', donde la virgen de Israel &laquo;queda tendida sobre su propio suelo&raquo;. Esta entrada es la de <em>tav</em> (נתש), arrancar de ra&iacute;z.')
+
+_ency155_en("beth-aven", add=' &#11088; ' + _A5(False, 5) + ': Bethel itself &lsquo;will become <em>aven</em>&rsquo;, the word the name is built on (<a href="dictionary.html#aven">dictionary</a>).')
+_ency155_es("beth-aven", add=' &#11088; ' + _A5(True, 5) + ': el propio Betel &laquo;vendr&aacute; a ser <em>aven</em>&raquo;, la palabra sobre la que se construye el nombre (<a href="diccionario.html#aven">diccionario</a>).')
+_ency155_en("gilgal", add=' &#11088; ' + _A5(False, 5) + ': &lsquo;Gilgal will surely go into exile&rsquo;, a pun on the name, and ' + _A5(False, 24) + ' has the verb behind the name, &lsquo;let justice roll like water&rsquo;.')
+_ency155_es("gilgal", add=' &#11088; ' + _A5(True, 5) + ': &laquo;Gilgal ir&aacute; sin falta al destierro&raquo;, un juego con el nombre, y ' + _A5(True, 24) + ' tiene el verbo que est&aacute; detr&aacute;s del nombre, &laquo;que ruede el derecho como el agua&raquo;.')
+_ency155_en("beersheba", add=' &#11088; ' + _A5(False, 5) + ': a northern audience is told not to &lsquo;cross over to Beersheba&rsquo;, the southern end of the same list of shrines.')
+_ency155_es("beersheba", add=' &#11088; ' + _A5(True, 5) + ': a un p&uacute;blico del norte se le dice que no &laquo;pase a Beerseba&raquo;, el extremo sur de la misma lista de santuarios.')
+_ency155_en("bethel", add=' &#11088; ' + _A5(False, 5) + ': &lsquo;do not seek Bethel&rsquo; and &lsquo;Bethel will become <em>aven</em>&rsquo;; verse 6 adds &lsquo;none to put it out for Bethel&rsquo;.')
+_ency155_es("bethel", add=' &#11088; ' + _A5(True, 5) + ': &laquo;no busquen a Betel&raquo; y &laquo;Betel vendr&aacute; a ser <em>aven</em>&raquo;; el vers&iacute;culo 6 a&ntilde;ade &laquo;sin que haya quien lo apague para Betel&raquo;.')
+
+for _e in ENCYCLOPEDIA:
+    if _e['slug'] == 'rephan':
+        _e['desc'] = _one155(_e['desc'], "from Amos 5:26 in its Greek form", "from " + _A5(False, 26) + " in its Greek form")
+    if _e['slug'] == 'milcom':
+        _e['desc'] = _one155(_e['desc'], "the Greek of Amos 5:26, quoted at", "the Greek of " + _A5(False, 26) + ", quoted at")
+_h, _d = ENCYCLOPEDIA_ES['rephan']
+ENCYCLOPEDIA_ES['rephan'] = (_h, _one155(_d, "de Amós 5:26 en su forma griega", "de " + _A5(True, 26) + " en su forma griega"))
+_h, _d = ENCYCLOPEDIA_ES['milcom']
+ENCYCLOPEDIA_ES['milcom'] = (_h, _one155(_d, "griego de Amós 5:26, citado en", "griego de " + _A5(True, 26) + ", citado en"))
+
+CHRON_CHAPTERS["amos5"] = dict(era="monarchy",
+    when="The northern kingdom, in the days of Jeroboam II: a dirge over a nation still standing, a call to seek Jehovah and not Bethel, Gilgal or Beersheba, and a sentence of exile beyond Damascus.",
+    clock="Undated in the chapter. The book&rsquo;s heading (<a href=\"amos-1.html#v1\">Amos 1:1</a>) puts Amos in the reigns of Uzziah of Judah and Jeroboam II of Israel, two years before the earthquake, which is about 760 BC on the usual reckoning; that date comes from sources outside the Bible that are not checked here.")
+
+CHAPTER_ART["amos5"] = [dict(
+    file="dore-prophet-amos.jpg",
+    title="The Prophet Amos", title_es="El profeta Amós",
+    artist="Gustave Doré", artist_es="Gustave Doré", year="1866", year_es="1866",
+    location="Wood-engraving from Doré&rsquo;s English Bible", location_es="Grabado en madera de la Biblia inglesa de Doré",
+    alt="A black-and-white wood-engraving. A tall robed figure, seen from the side and behind, stands on a rocky hilltop with his head bowed and a hood drawn over it, one arm folded across his chest and a long staff planted in front of him. A prickly-pear cactus grows at the left; far below, under a streaked evening sky, the pale walls of a distant city stand beside flat water.",
+    alt_es="Un grabado en madera en blanco y negro. Una figura alta con t&uacute;nica, vista de lado y de espaldas, est&aacute; de pie en una cima rocosa con la cabeza inclinada y una capucha sobre ella, un brazo cruzado sobre el pecho y un largo bast&oacute;n clavado delante. A la izquierda crece una chumbera; muy abajo, bajo un cielo veteado de atardecer, las murallas p&aacute;lidas de una ciudad lejana se alzan junto a un agua plana.",
+    note="A portrait of the speaker, not a scene from the chapter. Doré made the plate in 1866 for his English Bible; it shows the prophet looking toward a walled city, and the plate does not say which. It is chosen because the chapter is a speech by a man from the south aimed at a northern kingdom.",
+    note_es="Un retrato del que habla, no una escena del cap&iacute;tulo. Doré hizo la l&aacute;mina en 1866 para su Biblia inglesa; muestra al profeta mirando hacia una ciudad amurallada, y la l&aacute;mina no dice cu&aacute;l. Se elige porque el cap&iacute;tulo es un discurso de un hombre del sur dirigido a un reino del norte.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:136.The_Prophet_Amos.jpg",
+)]
+
 # --- Hosea 11 ---
 def _HS11(es, v):
     return '<a href="hosea-11.%shtml#v11-%d">%s 11:%d</a>' % ('es.' if es else '', v, 'Oseas' if es else 'Hosea', v)
@@ -68003,3 +68173,79 @@ ART_SKIPPED['hos11'] = ("Searched Wikimedia Commons on 2026-12-08 for Hosea 11 (
 CHRON_CHAPTERS["hos11"] = dict(era="monarchy",
     when="God remembers Israel as a boy called out of Egypt, taught to walk and fed, and then, after the sentence, turns on himself: &lsquo;How can I give you up, Ephraim?&rsquo;",
     clock="Undated in the chapter. The book&rsquo;s heading (Hosea 1:1) puts the prophet in the reigns of four kings of Judah and Jeroboam II of Israel, so the chapter belongs somewhere in the eighth century BC, before Samaria falls to Assyria in 722 BC (the date comes from sources outside the Bible, not checked here). Verse 5 names Assyria as the coming king.")
+
+
+# --- Zechariah 9 ---
+def _Z9(es, v):
+    return '<a href="zechariah-9.%shtml#v9-%d">%s 9:%d</a>' % ('es.' if es else '', v, 'Zacar&iacute;as' if es else 'Zechariah', v)
+
+for _i, _d in enumerate(DICTIONARY):
+    if _d[0] == 'mamzer':
+        DICTIONARY[_i] = tuple(_d[:4]) + (_d[4].replace("Zechariah 9:6 (not yet on these pages)", _Z9(False, 6)),) + tuple(_d[5:])
+_h, _s = DICTIONARY_ES['mamzer']
+DICTIONARY_ES['mamzer'] = (_h, _s.replace("Zacar&iacute;as 9:6 (todav&iacute;a no en estas p&aacute;ginas)", _Z9(True, 6)).replace("Zacarías 9:6 (todavía no en estas páginas)", _Z9(True, 6)))
+
+assert 'ayir' not in [d[0] for d in DICTIONARY]
+DICTIONARY.append(("ayir", "ayir", "עַיִר", "ayir",
+  "A YOUNG MALE DONKEY, a colt &mdash; the animal the king rides in " + _Z9(False, 9) + ", beside the ordinary <em>chamor</em>, &lsquo;donkey&rsquo;: &lsquo;on a donkey, and on a young donkey, the son of she-donkeys&rsquo;. <span data-heb=\"בן אתנות\">&lsquo;Son of she-donkeys&rsquo; stands in one verse of the Hebrew Bible</span>. The Hebrew <em>and</em> before <em>ayir</em> can add a second animal or restate the first, and Matthew reads two (<a href=\"matthew-21.html#v21-5\">Matthew 21:5</a>) where John has one (<a href=\"john-12.html#v12-15\">John 12:15</a>). The shelf has &lsquo;colt the foal of an ass&rsquo; (ASV, KJV, Geneva, Douay), &lsquo;a full-grown animal&rsquo; (NWT 1984) and &lsquo;colt, the foal of a donkey&rsquo; (NIV).",
+  ("Zechariah", 9, 9)))
+DICTIONARY_ES['ayir'] = ("ayir",
+  "UN BURRO JOVEN, un pollino &mdash; el animal sobre el que monta el rey en " + _Z9(True, 9) + ", junto al <em>chamor</em> corriente, &laquo;asno&raquo;: &laquo;sobre un asno, y sobre un pollino, hijo de asnas&raquo;. <span data-heb=\"בן אתנות\">&laquo;Hijo de asnas&raquo; est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>. La <em>y</em> hebrea ante <em>ayir</em> puede a&ntilde;adir un segundo animal o repetir el primero, y Mateo lee dos (<a href=\"matthew-21.es.html#v21-5\">Mateo 21:5</a>) donde Juan tiene uno (<a href=\"john-12.es.html#v12-15\">Juan 12:15</a>). La estanter&iacute;a tiene &laquo;pollino hijo de asna&raquo; (RV 1909, RV60), &laquo;un animal plenamente desarrollado&raquo; (TNM 1987) y &laquo;burrito, cr&iacute;a de asna&raquo; (NVI).")
+
+_dict155_en('noges', add=' &#11088; ' + _Z9(False, 8) + ': &lsquo;no taskmaster will pass over them again&rsquo;, the Egypt word turned into a promise.')
+_dict155_es('noges', add=' &#11088; ' + _Z9(True, 8) + ': &laquo;no pasar&aacute; sobre ellos m&aacute;s un capataz&raquo;, la palabra de Egipto vuelta promesa.')
+_dict155_en('yarash', add=' &#11088; ' + _Z9(False, 4) + ': &lsquo;the Lord will dispossess her&rsquo;, said of Tyre.')
+_dict155_es('yarash', add=' &#11088; ' + _Z9(True, 4) + ': &laquo;el Se&ntilde;or la desposeer&aacute;&raquo;, dicho de Tiro.')
+_dict155_en('bor', add=' &#11088; ' + _Z9(False, 11) + ': &lsquo;I have sent out your prisoners from the pit with no water in it&rsquo;.')
+_dict155_es('bor', add=' &#11088; ' + _Z9(True, 11) + ': &laquo;he sacado a tus presos del foso sin agua&raquo;.')
+_dict155_en('tiqvah', add=' &#11088; ' + _Z9(False, 12) + ': &lsquo;prisoners of hope&rsquo;.')
+_dict155_es('tiqvah', add=' &#11088; ' + _Z9(True, 12) + ': &laquo;presos de la esperanza&raquo;.')
+_dict155_en('mishneh', add=' &#11088; ' + _Z9(False, 12) + ': &lsquo;I will give back to you double&rsquo;.')
+_dict155_es('mishneh', add=' &#11088; ' + _Z9(True, 12) + ': &laquo;te devolver&eacute; el doble&raquo;.')
+_dict155_en('qeshet', add=' &#11088; ' + _Z9(False, 13) + ': &lsquo;I have bent Judah for myself as a bow&rsquo;; and the bow of war is cut off in verse 10.')
+_dict155_es('qeshet', add=' &#11088; ' + _Z9(True, 13) + ': &laquo;he doblado a Jud&aacute; para m&iacute; como un arco&raquo;; y el arco de guerra es cortado en el vers&iacute;culo 10.')
+_dict155_en('yasha', add=' &#11088; ' + _Z9(False, 9) + ': the king is &lsquo;righteous and saved&rsquo; (<em>noshav</em>).')
+_dict155_es('yasha', add=' &#11088; ' + _Z9(True, 9) + ': el rey es &laquo;justo y salvado&raquo; (<em>noshav</em>).')
+
+_ENCZ9 = [
+ dict(slug="hadrach", name="Hadrach", kind="place", aliases=["Hadrach", "Hadrak"], refs=[("Zechariah", 9, 1)], videos=[],
+  desc="A land named only at " + _Z9(False, 1) + ', where &lsquo;the word of Jehovah&rsquo; rests on it and on <a href="encyclopedia.html#damascus">Damascus</a>. [[heb:חדרך|It stands in one verse of the Hebrew Bible]]. It is known from Assyrian records as Hatarikka, a state in northern Syria (reported, not checked). No site is settled on here; it is not plotted on the atlas.'.replace('[[heb:חדרך|', '<span data-heb="חדרך">').replace('Bible]]', 'Bible</span>')),
+]
+_ENCZ9_ES = {
+ "hadrach": ("Hadrac", "Una tierra nombrada solo en " + _Z9(True, 1) + ', donde &laquo;la palabra de Jehov&aacute;&raquo; reposa sobre ella y sobre <a href="enciclopedia.html#damascus">Damasco</a>. <span data-heb="חדרך">Est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>. Se conoce por los registros asirios como Hatarikka, un estado del norte de Siria (por referencia, sin comprobar). Aqu&iacute; no se fija ning&uacute;n sitio; no est&aacute; marcada en el atlas.'),
+}
+assert not ({e['slug'] for e in ENCYCLOPEDIA} & {e['slug'] for e in _ENCZ9})
+for _e in _ENCZ9:
+    ENCYCLOPEDIA.append(_e)
+for _k, _v in _ENCZ9_ES.items():
+    ENCYCLOPEDIA_ES[_k] = _v
+_Z9REFS = {'tyre': (3, 'Tyre &ldquo;built herself a rampart&rdquo; and heaped up silver like dust, and the Lord will strike her force into the sea', 'Tiro &laquo;se edific&oacute; un baluarte&raquo; y amonton&oacute; plata como polvo, y el Se&ntilde;or herir&aacute; su fuerza en el mar'),
+           'ashkelon': (5, 'Ashkelon sees the fall of Tyre and is afraid, and &ldquo;will not be inhabited&rdquo;', 'Ascal&oacute;n ve la ca&iacute;da de Tiro y tiene miedo, y &laquo;no ser&aacute; habitada&raquo;'),
+           'gaza': (5, 'Gaza &ldquo;will writhe in great pain&rdquo; and loses a king', 'Gaza &laquo;se retorcer&aacute; de gran dolor&raquo; y pierde a un rey'),
+           'ekron': (7, 'Ekron is to be &ldquo;like the Jebusite&rdquo;, a people absorbed into Judah', 'Ecr&oacute;n ser&aacute; &laquo;como el jebuseo&raquo;, un pueblo absorbido en Jud&aacute;'),
+           'ashdod': (6, 'a <em>mamzer</em> will dwell in Ashdod and the pride of the Philistines is cut off', 'un <em>mamzer</em> habitar&aacute; en Asdod y se corta el orgullo de los filisteos'),
+           'hamath': (2, 'Hamath &ldquo;borders on&rdquo; Hadrach and Damascus in the oracle', 'Hamat &laquo;linda&raquo; con Hadrac y Damasco en el or&aacute;culo'),
+           'damascus': (1, 'Damascus is &ldquo;its resting place&rdquo; for the word of Jehovah', 'Damasco es &laquo;su lugar de reposo&raquo; para la palabra de Jehov&aacute;')}
+for _e in ENCYCLOPEDIA:
+    if _e['slug'] in _Z9REFS:
+        _e['refs'] = list(_e['refs']) + [("Zechariah", 9, _Z9REFS[_e['slug']][0])]
+for _s, (_v, _en, _es) in _Z9REFS.items():
+    _ency155_en(_s, add=' &#11088; ' + _Z9(False, _v) + ': ' + _en + '.')
+    _ency155_es(_s, add=' &#11088; ' + _Z9(True, _v) + ': ' + _es + '.')
+
+CHAPTER_ART["zechariah9"] = [dict(
+    file="coecke-entry-into-jerusalem.jpg",
+    title="Entry of Christ into Jerusalem", title_es="La entrada de Cristo en Jerusal&eacute;n",
+    artist="Pieter Coecke van Aelst or workshop", artist_es="Pieter Coecke van Aelst o su taller",
+    year="Circa 1530", year_es="hacia 1530",
+    location="Bonnefantenmuseum, Maastricht", location_es="Bonnefantenmuseum, Maastricht",
+    alt="A tall oil panel. At the centre left a long-haired man in a grey robe sits sideways on a dark donkey, one hand raised, riding along a dusty road. Behind him on the left stand an older bearded man in a red cloak and a younger man. On the right a crowd presses out of a stone arch with arms lifted, a bearded man in a yellow and blue tunic spreads a cloth under the donkey, and a man in the foreground kneels and spreads a large red cloth across the ground. A man in green holds up a small child, and a youth in a tree at the top cuts a leafy branch; leafy twigs lie on the road. A hill town with a round tower stands in the background.",
+    alt_es="Una tabla al &oacute;leo, alta y estrecha. A la izquierda del centro un hombre de pelo largo con t&uacute;nica gris va sentado de lado sobre un asno oscuro, con una mano alzada, por un camino polvoriento. Detr&aacute;s, a la izquierda, est&aacute;n un hombre mayor barbado con capa roja y otro m&aacute;s joven. A la derecha una multitud sale de un arco de piedra con los brazos alzados, un hombre barbado con t&uacute;nica amarilla y azul extiende un pa&ntilde;o bajo el asno, y otro en primer plano se arrodilla y extiende un gran manto rojo por el suelo. Un hombre de verde levanta a un ni&ntilde;o peque&ntilde;o, y un joven en un &aacute;rbol, arriba, corta una rama con hojas; hay ramitas con hojas en el camino. Al fondo se ve una ciudad en una colina con una torre redonda.",
+    note="Chosen for verse 9, the king on a donkey. The panel shows the scene the Gospels tell (Matthew 21:5, 7; John 12:14&ndash;15), where Zechariah&rsquo;s sentence is quoted; the painter shows one donkey, as John does, and the Gospel of Matthew has two.",
+    note_es="Elegido para el vers&iacute;culo 9, el rey sobre un asno. La tabla muestra la escena que cuentan los Evangelios (Mateo 21:5, 7; Juan 12:14&ndash;15), donde se cita la frase de Zacar&iacute;as; el pintor muestra un solo asno, como Juan, y el Evangelio de Mateo tiene dos.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Entry_of_Christ_into_Jerusalem_by_Pieter_Coecke_van_Aelst_Bonnefantenmuseum_1246.jpg",
+)]
+CHRON_CHAPTERS["zechariah9"] = dict(era="return",
+    when="An oracle that moves down the coast from Hadrach and Damascus to Tyre and the Philistine cities, then turns to a king riding on a donkey, prisoners freed from a waterless pit, and Jehovah appearing over Judah and Ephraim like lightning.",
+    clock="Undated in the chapter. The book&rsquo;s opening dates its first oracles to the eighth and the eleventh months of the second year of Darius (Zechariah 1:1, 7), and this chapter belongs to the later section of the book, whose date the text does not give (reported, not checked). Dates in years BC for Darius come from sources outside the Bible that are not checked here.")
