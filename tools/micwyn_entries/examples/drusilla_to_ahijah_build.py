@@ -104,7 +104,7 @@ Cain brought an offering from the fruit of the ground and Abel from the firstbor
 
 ## Punishment and mark
 
-Cain was cursed from the ground, which would no longer yield its strength to him, and was to be a restless wanderer.«mt:Genesis 4:11»«mt:Genesis 4:12» When he protested that whoever found him would kill him, Jehovah placed a mark on him to prevent it.«mt:Genesis 4:13»«mt:Genesis 4:14»«mt:Genesis 4:15» He settled in the land of Nod, east of Eden, had a son Enoch and built a city named for him.«mt:Genesis 4:16»«mt:Genesis 4:17»
+Cain was cursed from the ground, which would no longer yield its strength to him, and was to be a restless wanderer.«mt:Genesis 4:11»«mt:Genesis 4:12» When he protested that whoever found him would kill him, Jehovah placed a mark on him to prevent it.«mt:Genesis 4:13»«mt:Genesis 4:14»«mt:Genesis 4:15» He settled in the land of Nod, on the eastern side of Eden, had a son Enoch and built a city named for him.«mt:Genesis 4:16»«mt:Genesis 4:17»
 
 ## In the New Testament
 
