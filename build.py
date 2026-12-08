@@ -6792,6 +6792,49 @@ applies to Herod, Pilate, and "the fifteenth year of Tiberius."</p>
                     "Ussher BC dates, and what archaeology can and cannot date — one honest timeline, "
                     "growing chapter by chapter.", url="chronology.html")
     open(os.path.join(OUT, "chronology.html"), "w", encoding="utf-8").write(out)
+    write_chronology_json()
+
+
+def write_chronology_json():
+    """chronology.json — the same ledger as data, for Micwyn's history timeline (its "Bible chronology" lane reads
+    https://mistertranslation.com/chronology.json, so the two never drift; 2026-12-07). Plain text (tags stripped,
+    entities decoded); each row keeps both clocks as written (am, trad) and an absolute link to its verse. `id` is
+    the verse (book-ch-v), -2/-3 for a second row on one verse: Micwyn keys discussion threads on it, so don't
+    renumber rows that have shipped. "Coming" rows (no chapter yet) are left out."""
+    import json as _json
+    import re as _re
+
+    def plain(x):
+        return _re.sub(r"\s+", " ", html.unescape(_re.sub(r"<[^>]+>", "", str(x or "")))).strip()
+
+    eras = dict(CHRON_ERAS)
+    # Which clock the trad column is on, by era: up to the Exodus it is the traditional reckoning built on the text's
+    # own count (clock ②); from the Kingdom on, the dates are historians' dates fixed from outside records (clock ③,
+    # the synchronisms with Assyria, Babylon, Persia and Rome), still approximate where marked "c.".
+    hist = {"monarchy", "exile", "return", "intertestament", "gospels", "apostolic"}
+    seen, rows = {}, []
+    for ev in CHRON_EVENTS:
+        if ev.get("coming") or not ev.get("ref"):
+            continue
+        book, ch, v = _ref(ev["ref"])
+        key = _re.sub(r"[^a-z0-9]+", "-", f"{book} {ch} {v}".lower()).strip("-")
+        seen[key] = seen.get(key, 0) + 1
+        rows.append({
+            "id": key if seen[key] == 1 else f"{key}-{seen[key]}",
+            "era": ev["era"], "era_label": eras.get(ev["era"], ev["era"]),
+            "clock": "hist" if ev["era"] in hist else "trad",
+            "am": plain(ev.get("am")) or "—", "trad": plain(ev.get("trad")) or "—",
+            "event": plain(ev["event"]), "note": plain(ev.get("note")),
+            "ref": f"{book_abbr(book)} {ch}:{v}", "book": book, "ch": ch, "v": v,
+            "href": f"https://mistertranslation.com/{verse_url(book, ch, v)}",
+        })
+    data = {"v": 1, "source": "https://mistertranslation.com/chronology.html",
+            "clocks": {"am": "Years from Adam: the text's own count (Masoretic numbers)",
+                       "trad": "Traditional date: reckoned from the text's own count (Ussher's Annals, 1650, and the tradition after him), a reconstruction, not fact",
+                       "hist": "Historians' date: fixed from records outside the Bible (Assyrian, Babylonian, Persian, Roman), approximate where marked c."},
+            "events": rows}
+    with open(os.path.join(OUT, "chronology.json"), "w", encoding="utf-8") as f:
+        _json.dump(data, f, ensure_ascii=False, indent=1)
 
 
 def check_library_slug_collisions():
