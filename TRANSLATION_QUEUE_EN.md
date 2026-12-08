@@ -26,7 +26,7 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Tier 2 - well known by passage or by story, then the rest of the famous Psalms, Proverbs, Isaiah, Job and the prophets** | |
-| 1 | Nehemiah 2 | rebuilding the wall begins |
+| 1 | Nehemiah 2 | **IN PROGRESS (PR #1135)** rebuilding the wall begins |
 | 2 | Nehemiah 4 | 'the people had a mind to work' |
 | 3 | Hosea 11 | 'when Israel was a child' |
 | 4 | Hosea 6 | 'I desire mercy, not sacrifice' |
