@@ -67632,6 +67632,84 @@ _dict155_en('torah', old='(2 Kings 22:8, 11; 2 Chronicles 34:15), and the one Ez
 _dict155_es('torah', old='(2 Reyes 22:8, 11; 2 Crónicas 34:15), y el que Esdras lee desde el amanecer hasta el mediodía (Nehemías 8:3; los últimos cuatro todavía no en estas páginas).',
     new='(' + _K22(True, 8) + ', <a href="2-kings-22.es.html#v22-11">11</a>, ya en estas páginas ambos; 2 Crónicas 34:15, todavía no), y el que Esdras lee desde el amanecer hasta el mediodía (<a href="nehemiah-8.es.html#v8-3">Nehemías 8:3</a>, ya en estas páginas).')
 
+# --- 1 Chronicles 16 ---
+def _C16(es, v):
+    return '<a href="1-chronicles-16.%shtml#v16-%d">%s 16:%d</a>' % ('es.' if es else '', v, '1 Cr&oacute;nicas' if es else '1 Chronicles', v)
+
+assert 'hizkir' not in [d[0] for d in DICTIONARY]
+DICTIONARY.append(("hizkir", "hizkir", "הִזְכִּיר", "hizkir",
+  "TO CALL TO REMEMBRANCE &mdash; the causative of <a href=\"dictionary.html#zakhar\"><em>zakhar</em></a>, &lsquo;to remember&rsquo;: to make remembered, to bring to mind. In " + _C16(False, 4) + " David puts Levites before the ark &lsquo;to call to remembrance, and to give thanks, and to praise&rsquo;, <em>lehazkir ulehodot ulehallel</em>; the infinitive <em>lehazkir</em> is also the word in the heading of Psalm 38 (not yet on these pages). The shelf cannot agree on the job: &lsquo;celebrate&rsquo; (ASV), &lsquo;record&rsquo; (KJV), &lsquo;call to remembrance&rsquo; (NWT 1984), &lsquo;extol&rsquo; (NIV), &lsquo;remember his works&rsquo; (Douay) and &lsquo;rehearse&rsquo; (Geneva).",
+  ("1 Chronicles", 16, 4)))
+DICTIONARY_ES['hizkir'] = ("hizkir",
+  "HACER RECORDAR &mdash; el causativo de <a href=\"diccionario.html#zakhar\"><em>zakhar</em></a>, &laquo;recordar&raquo;: hacer recordado, traer a la mente. En " + _C16(True, 4) + " David pone levitas delante del arca &laquo;para hacer recordar, y para dar gracias, y para alabar&raquo;, <em>lehazkir ulehodot ulehallel</em>; el infinitivo <em>lehazkir</em> es tambi&eacute;n la palabra del encabezado del Salmo 38 (todav&iacute;a no en estas p&aacute;ginas). La estanter&iacute;a no se pone de acuerdo sobre el oficio: &laquo;recordasen&raquo; (RV 1909, RV60), &laquo;ministraran&raquo; (NVI) y &laquo;hacer recordaci&oacute;n&raquo; (TNM 1987).")
+
+_dict155_en('eshpar', old='the parallel at 1 Chronicles 16:3 (not yet on these pages).', new='the parallel at ' + _C16(False, 3) + ' (now on these pages).')
+_dict155_es('eshpar', old='el paralelo de 1 Crónicas 16:3 (todavía no en estas páginas).', new='el paralelo de ' + _C16(True, 3) + ' (ya en estas páginas).')
+_dict155_en('ashishah', old='the parallel in 1 Chronicles 16:3 (not yet on these pages).', new='the parallel in ' + _C16(False, 3) + ' (now on these pages).')
+_dict155_es('ashishah', old='el paralelo de 1 Crónicas 16:3 (todavía no en estas páginas).', new='el paralelo de ' + _C16(True, 3) + ' (ya en estas páginas).')
+_dict155_en('hadar', old='before Jehovah (1 Chronicles 16:27, Psalm 96:6)', new='before Jehovah (' + _C16(False, 27) + ', now on these pages, and Psalm 96:6)')
+_dict155_es('hadar', old='delante de Jehová (1 Crónicas 16:27, Salmo 96:6)', new='delante de Jehová (' + _C16(True, 27) + ', ya en estas páginas, y Salmo 96:6)')
+_dict155_en('chedvah', add=' &#11088; ' + _C16(False, 27) + ': &lsquo;strength and joy are in his place&rsquo;, where Psalm 96:6 has &lsquo;strength and beauty are in his sanctuary&rsquo;.')
+_dict155_es('chedvah', add=' &#11088; ' + _C16(True, 27) + ': &laquo;fortaleza y gozo est&aacute;n en su lugar&raquo;, donde el Salmo 96:6 tiene &laquo;fortaleza y hermosura est&aacute;n en su santuario&raquo;.')
+_dict155_en('tamid', add=' &#11088; ' + _C16(False, 40) + ': the burnt offerings at Gibeon, morning and evening, &lsquo;continually&rsquo;; the word comes four times in that chapter (verses 6, 11, 37 and 40).')
+_dict155_es('tamid', add=' &#11088; ' + _C16(True, 40) + ': los holocaustos en Gabaón, por la ma&ntilde;ana y por la tarde, &laquo;continuamente&raquo;; la palabra viene cuatro veces en ese cap&iacute;tulo (vers&iacute;culos 6, 11, 37 y 40).')
+_dict155_en('bamah', add=' &#11088; ' + _C16(False, 39) + ': Zadok and the priests are left &lsquo;before the tabernacle of Jehovah at the high place that was at Gibeon&rsquo;, while the ark is in its tent in Jerusalem.')
+_dict155_es('bamah', add=' &#11088; ' + _C16(True, 39) + ': Sadoc y los sacerdotes quedan &laquo;delante del tabern&aacute;culo de Jehov&aacute; en el lugar alto que estaba en Gabaón&raquo;, mientras el arca est&aacute; en su tienda en Jerusal&eacute;n.')
+_dict155_en('amen', add=' &#11088; ' + _C16(False, 36) + ': &lsquo;and all the people said, Amen, and praised Jehovah&rsquo;, the report form of the wish at Psalm 106:48.')
+_dict155_es('amen', add=' &#11088; ' + _C16(True, 36) + ': &laquo;y todo el pueblo dijo: Am&eacute;n, y alab&oacute; a Jehov&aacute;&raquo;, la forma de informe del deseo del Salmo 106:48.')
+_dict155_en('mashiach', add=' &#11088; ' + _C16(False, 22) + ': &lsquo;Do not touch my anointed ones&rsquo;, said of the patriarchs, as in Psalm 105:15.')
+_dict155_es('mashiach', add=' &#11088; ' + _C16(True, 22) + ': &laquo;No toquen a mis ungidos&raquo;, dicho de los patriarcas, como en el Salmo 105:15.')
+_dict155_en('elil', add=' &#11088; ' + _C16(False, 26) + ': &lsquo;all the gods of the peoples are worthless things&rsquo;, as in Psalm 96:5.')
+_dict155_es('elil', add=' &#11088; ' + _C16(True, 26) + ': &laquo;todos los dioses de los pueblos son cosas vanas&raquo;, como en el Salmo 96:5.')
+
+_ENC16 = [
+ dict(slug="asaph", name="Asaph", kind="person", aliases=["Asaph"], refs=[("1 Chronicles", 16, 5), ("1 Chronicles", 16, 7), ("1 Chronicles", 16, 37)], videos=[],
+  desc="The chief of the Levites whom David puts before the ark (" + _C16(False, 5) + "): second to him are Zechariah and the rest, and Asaph himself sounds the cymbals. David first appoints the giving of thanks &lsquo;by the hand of Asaph and his brothers&rsquo; (" + _C16(False, 7) + "), and the psalm of verses 8&ndash;36 is put in their hands. At the end of the chapter David leaves &lsquo;Asaph and his brothers&rsquo; before the ark in Jerusalem (" + _C16(False, 37) + "). 1 Chronicles 15:17 gives him as &lsquo;the son of Berechiah&rsquo; (not yet on these pages)."),
+ dict(slug="heman", name="Heman", kind="person", aliases=["Heman"], refs=[("1 Chronicles", 16, 41), ("1 Chronicles", 16, 42)], videos=[],
+  desc="A Levite singer, named with <a href=\"encyclopedia.html#jeduthun\">Jeduthun</a> among those chosen &lsquo;designated by name, to give thanks to Jehovah&rsquo; (" + _C16(False, 41) + "), who sound trumpets and cymbals and the instruments of the song of God (" + _C16(False, 42) + "). 1 Chronicles 15:17 names him first of the three, &lsquo;Heman the son of Joel&rsquo;, with Asaph and Ethan (not yet on these pages). The plate of the Charles the Bald Psalter on the page of 1 Chronicles 16 letters him &lsquo;Eman&rsquo;."),
+ dict(slug="jeduthun", name="Jeduthun", kind="person", aliases=["Jeduthun"], refs=[("1 Chronicles", 16, 38), ("1 Chronicles", 16, 41), ("1 Chronicles", 16, 42)], videos=[],
+  desc="A Levite named with <a href=\"encyclopedia.html#heman\">Heman</a> for the trumpets, cymbals and instruments of the song of God (" + _C16(False, 41) + "&ndash;42). His sons are &lsquo;at the gate&rsquo; (" + _C16(False, 42) + "), and a doorkeeper is &lsquo;Obed-edom son of Jeduthun&rsquo; (" + _C16(False, 38) + "), with <a href=\"encyclopedia.html#hosah\">Hosah</a>. The shelf spells the name &lsquo;Idithun&rsquo; (Douay)."),
+ dict(slug="hosah", name="Hosah", kind="person", aliases=["Hosah"], refs=[("1 Chronicles", 16, 38)], videos=[],
+  desc="A doorkeeper named with Obed-edom son of <a href=\"encyclopedia.html#jeduthun\">Jeduthun</a> (" + _C16(False, 38) + "). The 1909 Reina-Valera reads &lsquo;Asa&rsquo; here; the RV60 and the TNM 1987 read Hosa and Hos&aacute;."),
+]
+_ENC16_ES = {
+ "asaph": ("Asaf", "El jefe de los levitas a quienes David pone delante del arca (" + _C16(True, 5) + "): segundo despu&eacute;s de &eacute;l est&aacute; Zacar&iacute;as y los dem&aacute;s, y el propio Asaf hace sonar los c&iacute;mbalos. David establece por primera vez el dar gracias &laquo;por mano de Asaf y de sus hermanos&raquo; (" + _C16(True, 7) + "), y el salmo de los vers&iacute;culos 8&ndash;36 se pone en sus manos. Al final del cap&iacute;tulo David deja a &laquo;Asaf y a sus hermanos&raquo; delante del arca en Jerusal&eacute;n (" + _C16(True, 37) + "). 1 Cr&oacute;nicas 15:17 lo da como &laquo;hijo de Berequ&iacute;as&raquo; (todav&iacute;a no en estas p&aacute;ginas)."),
+ "heman": ("Hem&aacute;n", "Un cantor levita, nombrado con <a href=\"enciclopedia.html#jeduthun\">Jedut&uacute;n</a> entre los escogidos &laquo;designados por nombre, para dar gracias a Jehov&aacute;&raquo; (" + _C16(True, 41) + "), que hacen sonar trompetas y c&iacute;mbalos y los instrumentos del canto de Dios (" + _C16(True, 42) + "). 1 Cr&oacute;nicas 15:17 lo nombra el primero de los tres, &laquo;Hem&aacute;n hijo de Joel&raquo;, con Asaf y Et&aacute;n (todav&iacute;a no en estas p&aacute;ginas). La l&aacute;mina del Salterio de Carlos el Calvo en la p&aacute;gina de 1 Cr&oacute;nicas 16 lo rotula &laquo;Eman&raquo;."),
+ "jeduthun": ("Jedut&uacute;n", "Un levita nombrado con <a href=\"enciclopedia.html#heman\">Hem&aacute;n</a> para las trompetas, los c&iacute;mbalos y los instrumentos del canto de Dios (" + _C16(True, 41) + "&ndash;42). Sus hijos est&aacute;n &laquo;a la puerta&raquo; (" + _C16(True, 42) + "), y un portero es &laquo;Obed-edom hijo de Jedut&uacute;n&raquo; (" + _C16(True, 38) + "), con <a href=\"enciclopedia.html#hosah\">Hosa</a>. La estanter&iacute;a escribe el nombre &laquo;Idithun&raquo; (Douay)."),
+ "hosah": ("Hosa", "Un portero nombrado con Obed-edom hijo de <a href=\"enciclopedia.html#jeduthun\">Jedut&uacute;n</a> (" + _C16(True, 38) + "). La Reina-Valera de 1909 lee &laquo;Asa&raquo; aqu&iacute;; la RV60 y la TNM 1987 leen Hosa y Hos&aacute;."),
+}
+assert not ({e['slug'] for e in ENCYCLOPEDIA} & {e['slug'] for e in _ENC16})
+for _e in _ENC16:
+    ENCYCLOPEDIA.append(_e)
+for _k, _v in _ENC16_ES.items():
+    ENCYCLOPEDIA_ES[_k] = _v
+for _e in ENCYCLOPEDIA:
+    if _e['slug'] == 'obed-edom':
+        _e['refs'] = list(_e['refs']) + [("1 Chronicles", 16, 5), ("1 Chronicles", 16, 38)]
+    if _e['slug'] == 'zadok':
+        _e['refs'] = list(_e['refs']) + [("1 Chronicles", 16, 39)]
+    if _e['slug'] == 'gibeon':
+        _e['refs'] = list(_e['refs']) + [("1 Chronicles", 16, 39)]
+
+CHRON_CHAPTERS["1chr16"] = dict(era="monarchy",
+    when="David&rsquo;s reign in Jerusalem, on the day the ark is set in the tent he pitched for it.",
+    clock="This chapter gives no dates. Dates for David&rsquo;s reign come from sources outside the Bible that are not checked here.")
+
+CHAPTER_ART["1chr16"] = [dict(
+    file="charles-bald-psalter-david-musicians.jpg",
+    title="King David and His Four Musicians", title_es="El rey David y sus cuatro m&uacute;sicos",
+    artist="Court school of Charles the Bald", artist_es="Escuela de la corte de Carlos el Calvo", year="9th century, before 869", year_es="siglo IX, antes de 869",
+    location="Charles the Bald Psalter, Bibliothèque nationale de France, Latin 1152", location_es="Salterio de Carlos el Calvo, Biblioth&egrave;que nationale de France, Latin 1152",
+    alt="A framed manuscript page painted in red, green and white bands. Across the top in gold capitals runs a Latin line. In the upper row a central figure in a red-lined cloak holds a gold frame-shaped lyre, between a dancing man at the left, labelled ASAPH, who swings a long red scarf, and a dancing man at the right, labelled EMAN, who raises a pair of clappers. In the lower row two more dancers move barefoot across a pale ground: at the left a man labelled ETHAN holds a long gold paddle-shaped instrument, and at the right a man labelled IDITHUN lifts a curved horn.",
+    alt_es="Una p&aacute;gina de manuscrito enmarcada, pintada en franjas rojas, verdes y blancas. Arriba, en capitales de oro, corre una l&iacute;nea en lat&iacute;n. En la fila superior una figura central con una capa forrada de rojo sostiene una lira dorada en forma de marco, entre un hombre que baila a la izquierda, rotulado ASAPH, que agita una larga bufanda roja, y otro que baila a la derecha, rotulado EMAN, que alza un par de castañuelas. En la fila inferior otros dos bailarines se mueven descalzos sobre un fondo p&aacute;lido: a la izquierda un hombre rotulado ETHAN sostiene un largo instrumento dorado en forma de paleta, y a la derecha otro rotulado IDITHUN levanta un cuerno curvo.",
+    note="Chosen for verses 5&ndash;7 and 41&ndash;42, the singers and players. The plate letters four names, Asaph, Eman (Heman), Ethan and Idithun (Jeduthun), all named in 1 Chronicles; this chapter names Asaph, Heman and Jeduthun, and Ethan is named in 1 Chronicles 15:17 (not yet on these pages). The Latin line at the top reads &lsquo;four companions here accompany David in order&rsquo;.",
+    note_es="Elegido para los vers&iacute;culos 5&ndash;7 y 41&ndash;42, los cantores y m&uacute;sicos. La l&aacute;mina rotula cuatro nombres, Asaph, Eman (Hem&aacute;n), Ethan e Idithun (Jedut&uacute;n), todos nombrados en 1 Cr&oacute;nicas; este cap&iacute;tulo nombra a Asaf, Hem&aacute;n y Jedut&uacute;n, y Et&aacute;n se nombra en 1 Cr&oacute;nicas 15:17 (todav&iacute;a no en estas p&aacute;ginas). La l&iacute;nea latina de arriba dice &laquo;cuatro compa&ntilde;eros acompa&ntilde;an aqu&iacute; a David en orden&raquo;.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:King_David_and_musicians_in_the_Charles_the_Bald_Psalter.jpg",
+)]
+
+_dict155_en('hadar', old="and the dress he tells Job to put on (Job 40:10), none of them yet on these pages.", new="and the dress he tells Job to put on (Job 40:10), none of the others yet on these pages.")
+_dict155_es('hadar', old="y el vestido que dice a Job que se ponga (Job 40:10), ninguno todavía en estas páginas.", new="y el vestido que dice a Job que se ponga (Job 40:10), ninguno de los otros todavía en estas páginas.")
 
 # --- Genesis 26 (Spanish backfill): wells, Isaac, Rebekah -----------------------------------------
 DICTIONARY_ES["esek"] = ("Esek",
