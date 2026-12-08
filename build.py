@@ -1235,6 +1235,7 @@ TEASERS_ES = {
     "amos1": "Un criador de ovejas de una aldea de Judá se planta en el reino del norte, en su momento más rico, y empieza condenando a todos los demás — Damasco, Gaza, Tiro, Edom, Amón — cinco naciones sentenciadas con una fórmula que sonará OCHO veces, y cuya octava apunta a los que llevan toda la lista asintiendo. Ninguna acusación es de idolatría: todas son atrocidades contra seres humanos —trillar una región con trillos de hierro, vender poblaciones enteras, olvidar un pacto de hermanos, cazar al propio gemelo y «arruinar sus entrañas de compasión» (palabra construida sobre el hebreo de ÚTERO)— y, la única con motivo declarado, abrir en canal a las mujeres encintas de Galaad para ensanchar una frontera. ⚠ Y el libro se fecha dos veces: por dos reyes, y por un terremoto — «dos años antes DEL terremoto», con artículo, porque sus lectores sabían cuál.",
     "gen1":  "Los siete días — el día uno, la bóveda, y la imagen de Dios.",
     "gen2":  "El séptimo día, la llegada del Nombre, y «costado», no «costilla».",    "gen14": "La primera guerra de la Biblia, Abram el hebreo, y Melquisedec con pan y vino.",
+    "gen15": "El pacto de los animales partidos: las estrellas, la fe «contada como justicia» y el Dios que recorre solo, entre las mitades, el pasillo del pacto.",
     "gen13": "Abram y Lot se separan: el peso que la tierra no carga, la llanura que parece Edén, y la promesa con todo el horizonte a la vista.",
     "gen16": "Agar e Ismael: el primer ángel de la Biblia, la esclava fugitiva, y el Dios que ve.",
     "gen12": "«Vete —tú mismo—»: el llamado de Abram, el primer altar en la tierra y el primer viaje a Egipto.",
@@ -3187,6 +3188,34 @@ def _ency_card(e, permalink=True):
 </div>"""
 
 
+# Subjects with a full Micwyn entry: their English ency/<slug>.html is a short summary and a button
+# (Michael, 2026-12-07, step 1 of retiring the short entries). Written by tools/micwyn_entries/stubs.py.
+_STUBS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "micwyn_stubs.json")
+with open(_STUBS_PATH, encoding="utf-8") as _fh:
+    MICWYN_STUBS = json.load(_fh)
+# A page this short carries no ads (AdSense thin-content policy).
+NO_AD_PAGES.update(f"ency/{_k}.html" for _k in MICWYN_STUBS)
+
+
+def _ency_stub_card(e, stub):
+    """Same .eentry/.ehead shape as _ency_card, so ref-panel.js's fallback still reads it."""
+    refs = " ".join(ref_link(b, c, v) for b, c, v in e["refs"])
+    vids = "".join(youtube_embed(u, t) for t, u in e.get("videos") or [])
+    maplink = ""
+    if e.get("coords"):
+        label = "🗺️ See the territory boundary" if e["slug"] in _REGION_BY_SLUG else "🗺️ See it on the atlas"
+        maplink = f'<div class="emap"><a href="atlas/{e["slug"]}.html">{label} →</a></div>'
+    return f"""<div class="eentry" id="{e['slug']}">
+  <div class="ehead">{html.escape(e['name'])}</div>
+  <p>{html.escape(stub['summary'], quote=False)}</p>
+  <div class="notebtns"><a class="respond-btn respond-btn-primary" href="{html.escape(stub['url'], quote=True)}"
+     onclick="try{{goatcounter.count({{path:'ency-stub/to-micwyn/{e['slug']}',title:'Stub to Micwyn',event:true}})}}catch(x){{}}">Read the full entry on Micwyn →</a></div>
+  <div class="erefs"><span class="xr-label">in the text</span> {refs}</div>
+  {maplink}
+  {vids}
+</div>"""
+
+
 def _ency_index_row(e):
     """One lean, clickable line for the encyclopedia INDEX page (encyclopedia.html)
     -- name + a short teaser, linking straight to ency/<slug>.html where the full
@@ -3286,10 +3315,10 @@ def build_encyclopedia_entry_pages():
         og_image = f"{SITE_URL}/img/ency/{img['file']}" if img else ""
         body = f"""<p style="font-size:12px;opacity:.6;margin:0 0 12px">
   <a href="encyclopedia.html">🏺 Encyclopedia</a></p>
-{_ency_card(e, permalink=False)}
+{_ency_stub_card(e, MICWYN_STUBS[e['slug']]) if e['slug'] in MICWYN_STUBS else _ency_card(e, permalink=False)}
 {_note_nudge(e['name'], f"ency/{e['slug']}.html", square="scripture/religious-history")}"""
         out = page(f"{e['name']} — Encyclopedia — {SITE_NAME_SHORT}", body, active="library",
-                   desc=_entry_desc(e['name'], e['desc']), url=f"ency/{e['slug']}.html", image=og_image,
+                   desc=_entry_desc(e['name'], MICWYN_STUBS.get(e['slug'], {}).get('summary') or e['desc']), url=f"ency/{e['slug']}.html", image=og_image,
                    base=f"{SITE_URL}/")
         open(os.path.join(outdir, f"{e['slug']}.html"), "w", encoding="utf-8").write(out)
         n += 1
