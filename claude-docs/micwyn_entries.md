@@ -157,6 +157,12 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the twelfth batch (12-07)
+
+- JE `12610-rebekah`, `11310-naphtali-tribe-of`, `8251-ishmael`, `955-ahab`, `9568-laban`. EJ `ahab` is the false prophet in
+  Babylon; the king is `ahab-0`.
+- Don't pipe `publish.py create` into anything that doesn't read it: the new thread id is only in that output.
+
 ## Source notes from the eleventh batch (12-07)
 
 - JE `2533-barnabas-joses`, `12989-sadducees`, `10122-lot`, `637-absalom`, `12035-perizzites`. EJ has `sadducees`, `lot`,
