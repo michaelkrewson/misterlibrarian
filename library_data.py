@@ -1342,7 +1342,7 @@ DICTIONARY = [
     ("chatat", "chatat", "חָתַת", "chatat",
      "TO BE SHATTERED, dismayed, broken with terror. In Jeremiah's charge it is a warning built on a pun: 'do not be SHATTERED (chatat) before them, lest I SHATTER (achittekha) you before them' (1:17) — fear the people and God himself will break you; the only safety is obedience. The same root sounds through the prophets for the panic of armies and the collapse of courage; its opposite is the steadiness of the one who trusts. ⭐ Paired with <em>yare</em> as <em>al-tira ve&rsquo;al-techat</em>, &lsquo;do not be afraid and do not be dismayed,&rsquo; the two verbs stand together in exactly four verses of the Hebrew Bible: <a href=\"deuteronomy-1.html#n19\">Deuteronomy 1:21</a> (already on these pages), Moses to the whole nation on the very edge of the land, before the spies were ever sent; <a href=\"joshua-8.html#v8-1\">Joshua 8:1</a>, Jehovah to Joshua alone, on the far side of the failure that formula&rsquo;s first hearing led to; and 1 Chronicles 22:13 and 28:20 (neither yet on these pages), David to Solomon, twice, about building the house of God. Each use answers a setback with the identical two verbs, never with a new one.", ("Jeremiah", 1, 17)),
     ("baqbuq", "baqbuq", "בַּקְבֻּק", "baqbuq",
-     "A FLASK, narrow-necked jug — and the Hebrew word is almost certainly onomatopoeic, imitating the buq-buq gurgle of liquid poured from just such a vessel (compare English 'glug-glug'). Jeremiah is sent to buy one made by a potter (19:1) — not the soft, reshapable clay of the previous chapter's wheel, but a finished, FIRED piece — and ordered to smash it before witnesses at the valley's edge, 'that it cannot be mended again' (19:11). ⚠️ The same three consonants, b-q-q, return four verses after the purchase in a very different verb: 'I will EMPTY OUT (baqoti) the counsel of Judah and Jerusalem' (19:7) — the sign's own name becomes the sentence.", ("Jeremiah", 19, 1)),
+     "A FLASK, narrow-necked jug — and the Hebrew word is very likely onomatopoeic, imitating the buq-buq gurgle of liquid poured from just such a vessel (compare English 'glug-glug'). Jeremiah is sent to buy one made by a potter (19:1) — not the soft, reshapable clay of the previous chapter's wheel, but a finished, FIRED piece — and ordered to smash it before witnesses at the valley's edge, 'that it cannot be mended again' (19:11). ⚠️ The root b-q-q, of which baqbuq looks like the reduplicated form, returns six verses after the purchase in a very different verb: 'I will EMPTY OUT (baqoti) the counsel of Judah and Jerusalem' (19:7) — the sign's own name becomes the sentence.", ("Jeremiah", 19, 1)),
     ("cheres", "cheres", "חֶרֶס", "cheres",
      "CLAY, earthenware — and, in the plural, POTSHERDS: the broken pieces a firing, and a lifetime of use, leave behind. It names the material of Jeremiah's flask ('a vessel of cheres,' 19:1) and, almost certainly, the gate he carries it through — sha'ar ha-charsit (19:2), 'the Potsherd Gate,' the industrial quarter's own name for its rubbish, opening exactly where the potters' broken rejects were thrown out. ⚠️ The gate's name is one of the Bible's small, genuine puzzles: the consonants are written one way and traditionally read another, a ketiv/qere pair, and the shelf itself divides on what it even means. KJV, apparently hearing a different sense of the same letters (cheres, 'sun'), reads 'the east gate'; ASV simply transliterates, 'the gate Harsith'; Douay, following the Vulgate, reads 'the earthen gate.' This translation follows the reading that fits the scene it stands in: a flask of fired clay, broken at the gate named for broken clay.", ("Jeremiah", 19, 2)),
     ("raz", "raz", "רָז", "raz",
@@ -7883,7 +7883,7 @@ ENCYCLOPEDIA = [
     dict(slug="pashhur", name="Pashhur son of Immer", kind="person", aliases=["Pashhur"],
          desc="Priest and paqid nagid — 'chief overseer in the house of Jehovah,' head of temple order — who "
               "answered the sermon over the Hinnom valley by striking Jeremiah and locking him overnight in "
-              "the stocks (20:1-2): the first recorded violence against the prophet, administered by the "
+              "the stocks (20:1-2): a blow and a night in the stocks, administered by the "
               "temple's own police. He came back the next morning to a new name — Magor-Missaviv, "
               "Terror-All-Around — and a measured sentence: exile, death, and burial in Babylon, 'you, and all "
               "who love you, to whom you have prophesied falsehood' (20:6) — the chief of order was also a "
@@ -19481,12 +19481,12 @@ DICTIONARY_ES = {
         "usa la misma raíz de sí mismo como participio y con otro objeto: «mirad, estoy FORMANDO el mal "
         "contra vosotros» (18:11). El alfarero sigue en el torno; lo que ahora está en el torno es esto."),
     "baqbuq": ("frasco",
-        "UN FRASCO, jarra de cuello angosto — y la palabra hebrea es, casi con toda certeza, onomatopéyica: "
+        "UN FRASCO, jarra de cuello angosto — y la palabra hebrea es, muy probablemente, onomatopéyica: "
         "imita el gluglú (<em>buq-buq</em>) del líquido al verterse de una vasija así. Jeremías recibe la "
         "orden de comprar uno hecho por un alfarero (19:1) — no ya el barro blando y remodelable del torno "
         "del capítulo anterior, sino una pieza terminada y COCIDA — y de romperlo ante testigos, en el filo "
-        "del valle, «de modo que no se pueda remendar más» (19:11). ⚠ Las mismas tres consonantes, b-q-q, "
-        "vuelven cuatro versículos después de la compra en un verbo muy distinto: «VACIARÉ el consejo de "
+        "del valle, «de modo que no se pueda remendar más» (19:11). ⚠ La raíz b-q-q, de la que <em>baqbuq</em> parece la forma reduplicada, "
+        "vuelve seis versículos después de la compra en un verbo muy distinto: «VACIARÉ el consejo de "
         "Judá y de Jerusalén» (19:7, <em>baqoti</em>) — el nombre de la señal se vuelve la sentencia misma."),
     "cheres": ("barro cocido",
         "BARRO COCIDO, cerámica — y, en plural, TIESTOS: los pedazos rotos que deja una cocción y toda una "
@@ -67806,3 +67806,22 @@ DICTIONARY_ES['kesitah'] = ('kesitá',
 
 DICTIONARY_ES['el-elohe-israel'] = ('El-Elohe-Israel',
     "«El, el Dios de Israel» &mdash;el nombre que Jacob da al altar que construye en Siquem (<a href=\"genesis-33.es.html#v33-20\">Génesis 33:20</a>), el quinto de los grandes nombres-hito con EL de Génesis (tras El Elyón en Salem, 14:18; El Roi en el pozo de Agar, 16:13; El Shaddai en el pacto, 17:1; y El Olam en Beerseba, 21:33). Es la primera vez que Jacob reclama al Dios de sus padres bajo su PROPIO nombre nuevo, Israel, plegando el nombre que le acababa de dar el ángel (32:28) en una confesión de fe: el voto que hizo huyendo de la tierra, «entonces Jehová será mi Dios» (28:21), cumplido en un altar sobre el suelo que acaba de comprar. <span class=\"tag t-rv\">RV 1909</span> «El Dios de Israel» y <span class=\"tag t-tnm\">TNM 1987</span> «Dios el Dios de Israel» lo traducen; <span class=\"tag t-rv60\">RV60</span> «El-Elohe-Israel» y <span class=\"tag t-nvi\">NVI</span> «El Elohé Israel» lo dejan en hebreo.")
+
+
+# --- Jeremiah 19 (Spanish backfill): flip "not yet in Spanish" flags, as a final pass over the finished entries ---
+import re as _re19
+def _j19_fix(s):
+    def _sub(m):
+        lab = m.group(1)
+        v = m.group(2)
+        pg = 'p&aacute;ginas' if '&aacute;' in m.group(0) else 'páginas'
+        return '<a href="jeremiah-19.es.html#v19-%s">%s</a> (ya en estas %s' % (v, lab, pg)
+    s = _re19.sub(r'(?<!>)(Jerem(?:ías|&iacute;as) 19:(\d+)) \(ya en estas p(?:áginas|&aacute;ginas), todav(?:ía|&iacute;a) no en espa(?:ñol|&ntilde;ol)\)',
+                  lambda m: _sub(m) + ')', s)
+    return s
+for _d19 in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+    for _k19, _v19 in list(_d19.items()):
+        if isinstance(_v19, tuple) and len(_v19) == 2 and isinstance(_v19[1], str):
+            _n19 = _j19_fix(_v19[1])
+            if _n19 != _v19[1]:
+                _d19[_k19] = (_v19[0], _n19)
