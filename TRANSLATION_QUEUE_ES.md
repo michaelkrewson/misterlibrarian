@@ -11,7 +11,7 @@ English card, `TRANSLATION_QUEUE_EN.md`; this card is only the catch-up.
 
 | # | Chapter | Note |
 |--:|---------|------|
-| 1 | Daniel 11 | the long prophecy of the kings of the north and south |
+| 1 | Daniel 11 | **IN PROGRESS (PR #1086)** the long prophecy of the kings of the north and south |
 | 2 | Daniel 1 | the four in Babylon; the king's food |
 | 3 | Genesis 15 | Genesis, in book order (in progress) |
 | 4 | Genesis 16 | Genesis, in book order (in progress) |
