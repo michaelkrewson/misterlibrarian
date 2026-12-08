@@ -1234,6 +1234,7 @@ TEASERS_ES = {
     "gen1":  "Los siete días — el día uno, la bóveda, y la imagen de Dios.",
     "gen2":  "El séptimo día, la llegada del Nombre, y «costado», no «costilla».",    "gen14": "La primera guerra de la Biblia, Abram el hebreo, y Melquisedec con pan y vino.",
     "gen13": "Abram y Lot se separan: el peso que la tierra no carga, la llanura que parece Edén, y la promesa con todo el horizonte a la vista.",
+    "gen16": "Agar e Ismael: el primer ángel de la Biblia, la esclava fugitiva, y el Dios que ve.",
     "gen12": "«Vete —tú mismo—»: el llamado de Abram, el primer altar en la tierra y el primer viaje a Egipto.",
     "gen11": "La torre, la lengua confundida, y las diez generaciones que llevan de Sem a Abram.",
     "gen10": "La Tabla de las Naciones: setenta pueblos, una sola familia, y Nimrod, el único relato de la lista.",
