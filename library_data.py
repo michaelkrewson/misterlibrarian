@@ -20306,7 +20306,7 @@ DICTIONARY_ES = {
     "ophthalmos-poneros": ("ojo malo",
         "EL OJO MALO — un modismo semítico fijo, y no una cuestión de vista ni la magia popular del mal de "
         "ojo. Un «ojo bueno» es la generosidad y un «ojo malo» la tacañería y la envidia: «no comas el pan "
-        "del hombre de ojo maligno» (Proverbios 23:6); «no será maligno tu ojo contra tu hermano pobre» "
+        "del hombre de mal ojo» (Proverbios 23:6); «no será maligno tu ojo contra tu hermano pobre» "
         "(Deuteronomio 15:9). ⚠ Mateo usa el par dos veces, y las dos dentro de enseñanzas sobre el DINERO: "
         "en el Sermón, donde un ojo «sencillo» llena de luz el cuerpo y uno malo de tinieblas (6:22-23, tres "
         "versículos antes de «no podéis servir a Dios y a las riquezas»), y aquí, donde el dueño pregunta al "
@@ -67310,8 +67310,8 @@ _NEW23 = [
   "AN EVIL EYE &mdash; the grudging look of a host who counts what his guest eats. The phrase stands in two verses of the Hebrew Bible, " + _P23(False, 6) + ", where his bread is not to be eaten, and Proverbs 28:22 (not yet on these pages), where the man with it hurries after riches. The Greek of the Gospels has the same two words, <em>ophthalmos pon&ecirc;ros</em>, in <a href=\"matthew-20.html#v20-15\">Matthew 20:15</a> and <a href=\"mark-7.html#v7-22\">Mark 7:22</a>.",
   "MAL OJO &mdash; la mirada tacaña de un anfitrión que cuenta lo que come su invitado. La frase está en dos versículos de la Biblia hebrea, " + _P23(True, 6) + ", donde no se ha de comer su pan, y Proverbios 28:22 (todavía no en estas páginas), donde el que lo tiene corre tras las riquezas. El griego de los Evangelios tiene las mismas dos palabras, <em>ophthalmos pon&ecirc;ros</em>, en <a href=\"matthew-20.es.html#v20-15\">Mateo 20:15</a> y <a href=\"mark-7.es.html#v7-22\">Marcos 7:22</a>."),
  ("zolel", "zolel", "זוֹלֵל", 21,
-  "A GLUTTON &mdash; the word paired with the drinker in <a href=\"deuteronomy-21.html#v21-20\">Deuteronomy 21:20</a>, where parents say of a rebellious son, &lsquo;a glutton and a drunkard&rsquo;, and split over " + _P23(False, 20) + " and 21. The same letters stand in five verses, and the glutton is in three of them: Deuteronomy 21:20, " + _P23(False, 21) + " and Proverbs 28:7 (not yet on these pages).",
-  "UN GLOT&Oacute;N &mdash; la palabra emparejada con el bebedor en <a href=\"deuteronomy-21.es.html#v21-20\">Deuteronomio 21:20</a>, donde los padres dicen del hijo rebelde: &laquo;un glot&oacute;n y un borracho&raquo;, y repartida entre " + _P23(True, 20) + " y 21. Las mismas letras est&aacute;n en cinco vers&iacute;culos, y el glot&oacute;n est&aacute; en tres de ellos: Deuteronomio 21:20, " + _P23(True, 21) + " y Proverbios 28:7 (todav&iacute;a no en estas p&aacute;ginas)."),
+  "A GLUTTON &mdash; the word paired with the drinker in <a href=\"deuteronomy-21.html#v21-20\">Deuteronomy 21:20</a>, where parents say of a rebellious son, &lsquo;a glutton and a drunkard&rsquo;, and split over " + _P23(False, 20) + " and 21. The root stands in six verses and means a glutton in four of them: Deuteronomy 21:20, " + _P23(False, 20) + " and 21, and Proverbs 28:7 (not yet on these pages).",
+  "UN GLOT&Oacute;N &mdash; la palabra emparejada con el bebedor en <a href=\"deuteronomy-21.es.html#v21-20\">Deuteronomio 21:20</a>, donde los padres dicen del hijo rebelde: &laquo;un glot&oacute;n y un borracho&raquo;, y repartida entre " + _P23(True, 20) + " y 21. La ra&iacute;z est&aacute; en seis vers&iacute;culos y significa glot&oacute;n en cuatro de ellos: Deuteronomio 21:20, " + _P23(True, 20) + " y 21, y Proverbios 28:7 (todav&iacute;a no en estas p&aacute;ginas)."),
  ("tsifoni", "tsif&rsquo;oni", "צִפְעֹנִי", 32,
   "A VIPER &mdash; the snake of the end of the wine in " + _P23(False, 32) + ". In this spelling the word stands in two verses, here and Jeremiah 8:17 (not yet on these pages); Isaiah writes it longer, at <a href=\"isaiah-11.html#v11-8\">11:8</a> and 59:5 (not yet on these pages). The verb that follows it, <em>yafrish</em>, is uncertain, and the versions print &lsquo;stingeth&rsquo;, &lsquo;poisons&rsquo; and &lsquo;spread abroad poison&rsquo;.",
   "UNA V&Iacute;BORA &mdash; la serpiente del final del vino en " + _P23(True, 32) + ". En esta grafía la palabra está en dos versículos, este y Jeremías 8:17 (todavía no en estas páginas); Isaías la escribe más larga, en <a href=\"isaiah-11.es.html#v11-8\">11:8</a> y 59:5 (todavía no en estas páginas). El verbo que la sigue, <em>yafrish</em>, es incierto, y las versiones imprimen &laquo;dará dolor&raquo;, &laquo;envenenando&raquo; y &laquo;segrega veneno&raquo;."),
@@ -67338,7 +67338,7 @@ _S23 = [
  ('shevet', 13, 'the rod a boy survives, and the rod that rescues his soul from Sheol (verse 14).', 'la vara que un muchacho sobrevive, y la vara que rescata su alma del Seol (vers&iacute;culo 14).'),
  ('yarash', 21, 'the drunkard and the glutton will come to poverty, as the sleeper of 20:13.', 'el borracho y el glot&oacute;n llegar&aacute;n a la pobreza, como el dormil&oacute;n de 20:13.'),
  ('zonah', 27, 'a prostitute is a deep pit.', 'la prostituta es una fosa profunda.'),
- ('tahpukhot', 33, 'the drunk&rsquo;s heart speaks perverse things; the word stands in nine verses, all in Proverbs.', 'el coraz&oacute;n del borracho habla perversidades; la palabra est&aacute; en nueve vers&iacute;culos, todos en Proverbios.'),
+ ('tahpukhot', 33, 'the drunk&rsquo;s heart speaks perverse things; in this spelling the word stands in nine verses, all in Proverbs, and Deuteronomy 32:20 has it without the <em>vav</em>.', 'el coraz&oacute;n del borracho habla perversidades; en esta grafía la palabra est&aacute; en nueve vers&iacute;culos, todos en Proverbios, y Deuteronomio 32:20 la tiene sin la <em>vav</em>.'),
  ('ketiv-qere', 5, 'eight pairs in this chapter (verses 5 twice, 24 three times, 26, 29 and 31): the written and the read word, as at 20:4.', 'ocho pares en este cap&iacute;tulo (vers&iacute;culos 5 dos veces, 24 tres veces, 26, 29 y 31): la palabra escrita y la le&iacute;da, como en 20:4.'),
 ]
 for _slug, _v, _en, _es in _S23:
@@ -67351,13 +67351,13 @@ CHRON_CHAPTERS["prov23"] = dict(era="monarchy",
 
 CHAPTER_ART["prov23"] = [dict(
     file="brouwer-bitter-potion.jpg",
-    title="The Bitter Draught", title_es="La pócima amarga",
+    title="The Bitter Potion", title_es="La pócima amarga",
     artist="Adriaen Brouwer", artist_es="Adriaen Brouwer", year="1636/1638", year_es="1636/1638",
-    location="Oil on panel; the Commons record does not name the holding collection", location_es="Óleo sobre tabla; el registro de Commons no indica la colección que lo conserva",
+    location="Städel Museum, Frankfurt (inv. 1076); oil on oak panel", location_es="Städel Museum, Fráncfort (inv. 1076); óleo sobre tabla de roble",
     alt="A young man in a dark cap and a grey tunic, seen from the chest up and turned to the right. His eyes are screwed shut and his mouth is open wide in a grimace. One hand is pressed to his chest and holds a small glass flask; at the lower right another hand holds a shallow bowl.",
     alt_es="Un joven con gorra oscura y túnica gris, visto de medio cuerpo y vuelto hacia la derecha. Tiene los ojos apretados y la boca abierta en una mueca. Una mano está pegada al pecho y sostiene un pequeño frasco de vidrio; abajo, a la derecha, otra mano sostiene un cuenco poco hondo.",
-    note="Chosen for verse 32, &lsquo;In the end it bites like a snake&rsquo;. Brouwer painted a drinker pulling a face at something bitter in the 1630s; the panel was not made for Proverbs, and the title is the one the Commons record gives.",
-    note_es="Elegido por el versículo 32, &laquo;Al final muerde como una serpiente&raquo;. Brouwer pintó en la década de 1630 a un bebedor haciendo una mueca ante algo amargo; la tabla no fue hecha para Proverbios, y el título es el que da el registro de Commons.",
+    note="Chosen for verse 32, &lsquo;In the end it bites like a snake&rsquo;. Brouwer painted a drinker pulling a face at something bitter in the 1630s; the panel was not made for Proverbs.",
+    note_es="Elegido por el versículo 32, &laquo;Al final muerde como una serpiente&raquo;. Brouwer pintó en la década de 1630 a un bebedor haciendo una mueca ante algo amargo; la tabla no fue hecha para Proverbios.",
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Adriaen_Brouwer_-_The_Bitter_Potion_-_Google_Art_Project.jpg",
 )]
