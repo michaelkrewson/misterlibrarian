@@ -157,6 +157,16 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the eighteenth batch (12-08): 20 entries, Kadesh to Goliath
+
+- Kadesh to Darius: EJ `kadesh`; EJ `ruth-book-0`; EJ `high-priest`; EJ `abinadab`; EJ `darius-mede`.
+- Ezekiel to Ai: EJ `ezekiel`; EJ `gilgal`; EJ `tamar-0`; EJ `samson-0`; JE 1010; https://www.bibleplaces.com/ettell/; https://aish.com/fact-checking-the-bible-the-lost-city-of-ai/.
+- Jericho to Bethuel: EJ `jericho`; EJ `ben-hadad`; https://www.biblestudytools.com/encyclopedias/isbe/joanna.html; EJ `hamor`; EJ `bethuel`.
+- Ahimelech to Goliath: EJ `ahimelech`; JE 6100; EJ `rehoboam`; EJ `queen-sheba`; EJ `goliath`.
+- `anak` maps to the existing Anakim entry (4381); `ben-hadad-son-of-tabrimmon` shares the Ben-hadad entry.
+- Art searches return nudes (a Ruth statue, Michelangelo's frame figures, a Zoffany David). Look before keeping.
+- A one-candidate name links in every chapter: 1 Samuel 16, 17 and 31 open the ark-keeper Abinadab for other men.
+
 ## Source notes from the seventeenth batch (12-08): 20 entries, Uzziah to Nabal
 
 (EJ = encyclopedia.com slug, Judaica or New Catholic.)
