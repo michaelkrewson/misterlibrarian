@@ -157,6 +157,16 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the sixteenth batch (12-08): 20 entries, Ahaz to Micah
+
+- Ahaz to Agrippa I: JE 971, 1469 (Ananias); Judaica `ahaz`, `rahab`, `agrippa-i`; New Catholic `james-son-zebedee-st`.
+- Agrippa II to Jehoiachin: JE 913, 10937 (Moloch); Judaica `agrippa-ii`, `jehoiachin`; New Catholic `stephen-protomartyr-st`, `thomas-apostle-st`; Catholic Encyclopedia 01431b (Ammonites), 14658b.
+- Kohath to Ithamar: JE 9412, 8675, 8344; Judaica `kohath-heb-qhat-and-kohathites`, `nathan`, `jezebel`, `ithamar`; New Catholic `nathan-0`, `prisca-pricilla-and-aquila`.
+- Nahshon to Micah: Judaica `nahshon`, `zipporah`, `mephibosheth`, `micah`; New Catholic `job-book-0`; Catholic Encyclopedia 08413a.
+- A coin search for Agrippa I returned a coin of Herod of Chalcis. Read the picture's title in the create output.
+- `publish.py edit` searches the pictures again, so view them again after any edit.
+- If `land.sh` says "Merged." then fails on `cannot lock ref`, another session moved main: the next landing deploys it.
+
 ## Source notes from the fifteenth batch (12-08): 20 entries, Zelophehad to Chemosh
 
 - Zelophehad, John Mark, Jair, Potter, Mary Magdalene: JE 15234, 8504, 12319 (Pottery); Judaica `zelophehad`, `jair`, `pottery`; New Catholic `mark-evangelist-st`, `mary-magdalene-st`; Catholic Encyclopedia 09674b.
