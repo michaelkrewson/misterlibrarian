@@ -157,6 +157,15 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the fourteenth batch (12-08): 20 entries, John to Aram
+
+- Batches are now 20 entries (Michael, 12-08). Publish and map in groups of five, so finished entries go live as you go.
+- John, Jeroboam, Zebulun, Apollos, Pharaoh: Jewish Encyclopedia 8599, 15197, 1650, 12086; encyclopedia.com `jeroboam`, `zebulun`, `pharaoh` are Judaica, `apollos` and `john-apostle-st` are New Catholic; Catholic Encyclopedia 08492a.
+- Dan, Asher, Issachar, Jonah, Abel: JE 4866, 1916, 1917, 8334, 8335, 8750, 3904 (Cain); Judaica `dan-0` (`dan` is the city), `jonah-book` (`jonah` is an amora). JE 217-abel is a place name.
+- Eli, Michal, Jesse, Abner, Balak: JE 5572, 10792, 8613, 2397; JE 339-abner is a medieval cabalist, not the general.
+- Andrew, Simon, Noah's sons, Anakim, Aram: JE 1507, 4826 (Cyrene), 1453, 1698; Judaica `shem`, `ham-0`, `japheth`, `nations-seventy`, `canaan-curse`, `aram-arameans`; New Catholic `andrew-apostle-st`, `aramaeans`; Catholic Encyclopedia 02326a (Basilides, for the Simon story).
+- A Commons archive photo can carry a "not for publication" stamp across it (Tell Halaf). Look at every picture.
+
 ## Source notes from the thirteenth batch (12-08)
 
 - JE `3918-caleb`, `9465-korah`; no JE article used for Joseph, Mary or Leah. encyclopedia.com: `caleb-calebites`, `leah`, `korah`
