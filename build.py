@@ -1240,6 +1240,7 @@ TEASERS_ES = {
     "gen18": "Tres visitantes en Mamre, la risa de Sara y Abraham regateando con el Juez de toda la tierra por Sodoma.",
     "gen19": "Los dos ángeles en la puerta de Sodoma, el fuego del cielo y la cueva de donde vienen Moab y Amón.",
     "gen22": "La Atadura: Abraham, Isaac y el carnero, el monte donde Jehová ve, y el único juramento que Dios hace por sí mismo.",
+    "gen23": "Sara muere en Hebrón, y Abraham, un residente sin tierra en la tierra prometida a su descendencia, compra la cueva de Macpela por 400 siclos: el primer punto de apoyo de la Tierra Prometida es una tumba.",
     "gen13": "Abram y Lot se separan: el peso que la tierra no carga, la llanura que parece Edén, y la promesa con todo el horizonte a la vista.",
     "gen17": "El pacto en la carne: El Shaddai, Abram se vuelve Abraham, Sarai se vuelve Sara, y una risa rostro en tierra pone nombre a Isaac.",
     "gen20": "La treta de la hermana repetida en Guerar: el sueño de Abimelec, el primer «profeta» de la Biblia y el rey pagano de corazón íntegro.",
