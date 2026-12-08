@@ -26,9 +26,9 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Tier 2 - well known by passage or by story, then the rest of the famous Psalms, Proverbs, Isaiah, Job and the prophets** | |
-| 1 | Hosea 11 | 'when Israel was a child' |
-| 2 | Hosea 6 | 'I desire mercy, not sacrifice' |
-| 3 | Amos 5 | 'let justice roll down like waters' |
+| 1 | Hosea 11 | **IN PROGRESS (PR #1141)** 'when Israel was a child' |
+| 2 | Hosea 6 | **IN PROGRESS (PR #1142)** 'I desire mercy, not sacrifice' |
+| 3 | Amos 5 | **IN PROGRESS (PR #1143)** 'let justice roll down like waters' |
 | 4 | Zechariah 9 | the king riding on a donkey |
 | 5 | Zechariah 12 | 'they will look on me, the one they have pierced' |
 | 6 | Zechariah 14 | the day of Jehovah; the mount of Olives splits |
