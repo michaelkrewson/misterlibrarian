@@ -132,6 +132,29 @@ of reading and checking, so do a few at a time. Worked examples with the build s
 - `canaan` (the land and its ancestor) was left unmapped on purpose; only `canaanite` points at 4264.
 - The review before publishing caught claims taken from the short entry or from memory (captions too). Check each sentence against a source you opened, and read verses in full, not cut off.
 
+## Source notes from the seventh batch (12-07): Jonathan (4266), Levi (4267), Caiaphas (4268), Og (4269), Baal (4270)
+
+- **JE ids:** `8760-jonathan-jehonathan`, `9800-levi`, `3903-caiaphas`, `11672-og`, `2236-baal-and-baal-worship`. **encyclopedia.com:** `jonathan-0` (son of Saul), `levi`, `caiaphas-joseph`, `og`, `baal-worship` are EJ; `baal` is the *New Catholic Encyclopedia*. Catholic Encyclopedia for Caiaphas: `03143b.htm`.
+- Verse text: strip the `vnum` span before reading a verse block; for pages without anchors split on `<div class="vrs">`.
+- A `[[picture N]]` marker with no matching picture is easy to leave behind: count markers against `pictures` before `create`, and again if a search places nothing (Og).
+- EJ text shows accented transliterations as `?`: do not rebuild such a name from the garble.
+
+## Source notes from the eighth batch (12-07)
+
+- Sources: JE `8542-jebusites`, `13178-sanhedrin`, `6658-giants` (Rephaim), `8235-isaiah`, `8236-isaiah-book-of`.
+  EJ `sanhedrin` is the Mishnah tractate, `isaiah-book` is the New Catholic Encyclopedia, and EJ `silas` is a
+  different, Jewish Silas. No JE/EJ article for Silvanus: Easton's "Silas" on Wikisource was used.
+- `valley-of-rephaim` is a separate subject from `rephaim`; it is left unmapped.
+- Pictures: long queries often place nothing, so use short ones. Before wording a caption, look up the file the
+  search picked (the edit response's `picture_report` names it): "Golan dolmen" gave a drawing, not a photo.
+
+## Source notes from the ninth batch (12-07)
+
+- JE `5682-elisha`, `13676-simeon`, `13677-simeon-tribe-of`, `11571-noah`, `13194-sarah-sarai`, `279-abigail`, `328-abishai`,
+  `1872-asahel`, `11276-nahash` (the useful one for Zeruiah, who has no JE or EJ article).
+- The encyclopedia.com page at `.../transcripts-and-maps/noah` is the New Catholic Encyclopedia, not EJ.
+- `sarai` and `sarah` both map to the Sarah entry. Untranslated on 12-07: 1 Chronicles 2, 2 Kings 13, Isaiah 51.
+
 ## Mistakes made on 12-06 (do not repeat)
 
 - A command line that ended with a second `publish.py create` for the same file would have posted a duplicate entry (it was blocked). Run `create`
