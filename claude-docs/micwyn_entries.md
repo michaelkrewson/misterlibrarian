@@ -148,6 +148,15 @@ of reading and checking, so do a few at a time. Worked examples with the build s
 - Pictures: long queries often place nothing, so use short ones. Before wording a caption, look up the file the
   search picked (the edit response's `picture_report` names it): "Golan dolmen" gave a drawing, not a photo.
 
+## Short pages for subjects that have a Micwyn entry (2026-12-07)
+
+Michael's step 1 of retiring the short encyclopedia: the English `ency/<slug>.html` of a mapped subject is a short
+summary plus "Read the full entry on Micwyn". **After mapping a new batch, run `python3 tools/micwyn_entries/stubs.py`**
+(after the agorai mapping is on origin/main), commit `micwyn_stubs.json` and the changed pages. No full build needed.
+Text added to such a subject's `library_data.py` entry no longer shows on its page: a new fact belongs in the Micwyn
+entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
+Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` and `refpanel/`.
+
 ## Source notes from the ninth batch (12-07)
 
 - JE `5682-elisha`, `13676-simeon`, `13677-simeon-tribe-of`, `11571-noah`, `13194-sarah-sarai`, `279-abigail`, `328-abishai`,
