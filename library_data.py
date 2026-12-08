@@ -67721,7 +67721,7 @@ DICTIONARY_ES["rehoboth"] = ("Rehobot",
 ENCYCLOPEDIA_ES["isaac"] = ("Isaac",
     "Yitsjak, «él ríe» \u2014nombrado por Dios antes de ser concebido, a partir de la risa de Abraham boca abajo (17:17-19), y con la primera fecha firme puesta a la promesa: «en este tiempo señalado el año que viene» (17:21). El heredero designado del pacto \u2014«mi pacto lo estableceré con Isaac»\u2014, anunciado un capítulo antes de que la propia Sara lo oiga. Nace en Génesis 21; Beer-lajay-roi, el pozo de Agar, será más tarde su hogar (24:62; 25:11). Muere a los 180 años, «anciano y lleno de días», en Hebrón, y lo entierran en la cueva de Macpela sus dos hijos, Esaú y Jacob juntos (35:27-29). En Génesis 26 es por una vez el que actúa: <a href=\"genesis-26.es.html\">el patriarca que se queda</a>, que vuelve a cavar los pozos de su padre.")
 ENCYCLOPEDIA_ES["rebekah"] = ("Rebeca",
-    "La futura esposa de Isaac, nombrada casi de pasada al final de la Aqedá: la lista de los ocho hijos que Milca dio a Najor, hermano de Abraham, allá en la tierra de origen, se cierra con «Betuel engendró a Rebeca» (22:23). El capítulo que estuvo a punto de acabar con la línea de la promesa termina nombrando en silencio a la mujer que la continuará, dos capítulos antes de que Isaac la conozca. Cuando el siervo es enviado a buscarla (cap. 24), ella es la decisiva: «Iré» (24:58); en el pozo da de beber, sin que se lo pidan, a diez camellos. Da a luz a los gemelos Esaú y Jacob, recibe el oráculo de que «el mayor servirá al menor» (25:23) y maquina la bendición para Jacob (cap. 27): la matriarca que lee la promesa mejor que su marido. En Génesis 26 es la mujer que su marido hace pasar por su hermana ante Abimelec (<a href=\"genesis-26.es.html#v26-7\">26:7</a>).")
+    "La futura esposa de Isaac, nombrada casi de pasada al final de la Aqedá: la lista de los ocho hijos que Milca dio a Nacor, hermano de Abraham, allá en la tierra de origen, se cierra con «Betuel engendró a Rebeca» (22:23). El capítulo que estuvo a punto de acabar con la línea de la promesa termina nombrando en silencio a la mujer que la continuará, dos capítulos antes de que Isaac la conozca. Cuando el siervo es enviado a buscarla (cap. 24), ella es la decisiva: «Iré» (24:58); en el pozo da de beber, sin que se lo pidan, a diez camellos. Da a luz a los gemelos Esaú y Jacob, recibe el oráculo de que «el mayor servirá al menor» (25:23) y maquina la bendición para Jacob (cap. 27): la matriarca que lee la promesa mejor que su marido. En Génesis 26 es la mujer que su marido hace pasar por su hermana ante Abimelec (<a href=\"genesis-26.es.html#v26-7\">26:7</a>).")
 DICTIONARY_ES['neesaf-el-ammav'] = ('neesaf el-ammav',
     "«Y fue REUNIDO a su pueblo»: la fórmula de la muerte, dicha de Abraham (<a href=\"genesis-25.es.html#v25-8\">Génesis 25:8</a>) y de Ismael (25:17), y después de Isaac, Jacob, Moisés y Aarón. No es lo mismo que la sepultura (Abraham es «reunido» en el v. 8 y luego sepultado en el v. 9): la frase alcanza más allá de la tumba hasta una REUNIÓN con los antepasados, una insinuación callada y sin dogma de una existencia que continúa, mucho antes de que la Biblia hebrea hable claramente de resurrección (Daniel 12:2). No una tumba sino un regreso a casa; la misma dignidad se da a Ismael que a Abraham.")
 
@@ -67736,3 +67736,26 @@ _b = ENCYCLOPEDIA_ES["bethel"]
 _old_b = "(Génesis 28:19, todavía no en estas páginas, como todo el capítulo 28 en español)"
 assert _old_b in _b[1]
 ENCYCLOPEDIA_ES["bethel"] = (_b[0], _b[1].replace(_old_b, "(<a href='genesis-28.es.html#v28-19'>Génesis 28:19</a>, ya en estas páginas)"))
+
+
+# --- Genesis 29 (Spanish backfill): flip "not yet in Spanish" flags, as a final pass over the finished entries ---
+import re as _re29
+def _g29_fix(s):
+    def _link(m):
+        v = m.group(2)
+        return '<a href="genesis-29.es.html#v29-%s">%s</a>%sya en estas páginas' % (v, m.group(1), m.group(4))
+    s = _re29.sub(r'<a href="genesis-29\.html#v29-(\d+)">(Génesis 29:\d+)</a>(, | \()ya en estas páginas, todavía no en español',
+                  lambda m: '<a href="genesis-29.es.html#v29-%s">%s</a>%sya en estas páginas' % (m.group(1), m.group(2), m.group(3)), s)
+    s = _re29.sub(r'(?<![">])(Génesis 29:(\d+)(?:[-–]\d+)?)(, | \()ya en estas páginas, todavía no en español',
+                  lambda m: '<a href="genesis-29.es.html#v29-%s">%s</a>%sya en estas páginas' % (m.group(2), m.group(1), m.group(3)), s)
+    s = s.replace('(Génesis 29:17, véase <em><a href="diccionario.html#rakkot">rakkot</a></em>; los tres ya en estas páginas, todavía no en español)',
+                  '(<a href="genesis-29.es.html#v29-17">Génesis 29:17</a>, véase <em><a href="diccionario.html#rakkot">rakkot</a></em>; los tres ya en estas páginas, y el de Génesis 29 también en español)')
+    s = s.replace('Génesis 29–31, ya en estas páginas, todavía no en español',
+                  '<a href="genesis-29.es.html">Génesis 29</a>, ya en estas páginas; Génesis 30–31, ya en estas páginas, todavía no en español')
+    return s
+for _d29 in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+    for _k29, _v29 in list(_d29.items()):
+        if isinstance(_v29, tuple) and len(_v29) == 2 and isinstance(_v29[1], str):
+            _n29 = _g29_fix(_v29[1])
+            if _n29 != _v29[1]:
+                _d29[_k29] = (_v29[0], _n29)
