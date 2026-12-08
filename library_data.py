@@ -67801,6 +67801,57 @@ DICTIONARY_ES['pachad-yitzchak'] = ('pachad Yitzchak',
 DICTIONARY_ES['qatonti'] = ('qatonti',
     "«Soy demasiado PEQUEÑO» &mdash;literalmente «me he vuelto pequeño» (de <em>qaton</em>, «ser poco»), la palabra de Jacob al frente de su oración: «soy demasiado pequeño para toda la bondad (<em>chesed</em>) y toda la fidelidad que has mostrado a tu siervo» (<a href=\"genesis-32.es.html#v32-10\">Génesis 32:10</a>; la KJV «I am not worthy»). Es la gran inversión de su vida dicha en una palabra: el hombre que se pasó los años agarrando para ser GRANDE, que acaba de volverse «dos campamentos» de riqueza, se confiesa pequeño ante Dios, recordando que cruzó el Jordán con nada más que un bastón. Las dos Reina-Valera guardan «menor soy»; otras versiones dicen «no soy digno» o «no merezco». La humildad nombrada con exactitud, no por desprecio de sí, sino midiéndose uno contra una gracia inmerecida.")
 
+# --- 2 Chronicles 20 ---
+def _H20(es, v):
+    return '<a href="2-chronicles-20.%shtml#v20-%d">%s 20:%d</a>' % ('es.' if es else '', v, '2 Cr&oacute;nicas' if es else '2 Chronicles', v)
+
+assert 'maarav' not in [d[0] for d in DICTIONARY]
+DICTIONARY.append(("maarav", "ma'arav", "מְאָרֵב", "me'arvim",
+  "AN AMBUSHER, a man lying in wait &mdash; the plural <em>me&rsquo;arvim</em>. In " + _H20(False, 22) + " &lsquo;Jehovah set ambushers&rsquo; against Ammon, Moab and Mount Seir as Judah began to sing; <span data-heb=\"מארבים\">&lsquo;ambushers&rsquo; stands in two verses of the Hebrew Bible</span>, here and <a href=\"judges-9.html#v9-25\">Judges 9:25</a>, where the men of Shechem set them on the mountaintops. The verse does not say who they were; the next verse says Ammon and Moab turned on Seir and then on each other. The shelf has &lsquo;liers-in-wait&rsquo; (ASV), &lsquo;ambushments&rsquo; (KJV), &lsquo;men in ambush&rsquo; (NWT 1984) and &lsquo;ambushes&rsquo; (NIV).",
+  ("2 Chronicles", 20, 22)))
+DICTIONARY_ES['maarav'] = ("ma'arav",
+  "UN EMBOSCADOR, un hombre al acecho &mdash; el plural <em>me&rsquo;arvim</em>. En " + _H20(True, 22) + " &laquo;Jehov&aacute; puso emboscadores&raquo; contra Am&oacute;n, Moab y el monte de Seir cuando Jud&aacute; empez&oacute; a cantar; <span data-heb=\"מארבים\">&laquo;emboscadores&raquo; est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, este y <a href=\"judges-9.es.html#v9-25\">Jueces 9:25</a>, donde los hombres de Siquem los ponen en las cumbres de los montes. El vers&iacute;culo no dice qui&eacute;nes eran; el siguiente dice que Am&oacute;n y Moab se volvieron contra Seir y luego unos contra otros. La estanter&iacute;a tiene &laquo;las emboscadas de ellos mismos&raquo; (RV 1909, RV60), &laquo;hombres en emboscada&raquo; (TNM 1987) y &laquo;emboscadas&raquo; (NVI).")
+
+_dict155_en('aman', add=' &#11088; ' + _H20(False, 20) + ': &lsquo;have faith in Jehovah your God and you will stand firm&rsquo;, <em>ha&rsquo;aminu</em> and <em>vete&rsquo;amenu</em>, the second verb of Isaiah 7:9.')
+_dict155_es('aman', add=' &#11088; ' + _H20(True, 20) + ': &laquo;tengan fe en Jehov&aacute; su Dios y se mantendr&aacute;n firmes&raquo;, <em>ha&rsquo;aminu</em> y <em>vete&rsquo;amenu</em>, el segundo verbo de Isa&iacute;as 7:9.')
+_dict155_en('tsom', add=' &#11088; ' + _H20(False, 3) + ': Jehoshaphat proclaims a fast throughout all Judah when the multitude comes.')
+_dict155_es('tsom', add=' &#11088; ' + _H20(True, 3) + ': Josafat proclama ayuno en todo Jud&aacute; cuando viene la multitud.')
+_dict155_en('darash', add=' &#11088; ' + _H20(False, 3) + ': Jehoshaphat sets his face to seek Jehovah, and all Judah comes to seek him (verse 4).')
+_dict155_es('darash', add=' &#11088; ' + _H20(True, 3) + ': Josafat pone su rostro en buscar a Jehov&aacute;, y todo Jud&aacute; viene a buscarlo (vers&iacute;culo 4).')
+_dict155_en('berakhah', add=' &#11088; ' + _H20(False, 26) + ': the valley of Beracah, named because there Judah &lsquo;blessed&rsquo; Jehovah.')
+_dict155_es('berakhah', add=' &#11088; ' + _H20(True, 26) + ': el valle de Beraca, llamado as&iacute; porque all&iacute; Jud&aacute; &laquo;bendijo&raquo; a Jehov&aacute;.')
+_dict155_en('pachad', add=' &#11088; ' + _H20(False, 29) + ': &lsquo;the dread of God&rsquo; falls on the kingdoms of the lands when they hear that Jehovah has fought for Israel.')
+_dict155_es('pachad', add=' &#11088; ' + _H20(True, 29) + ': &laquo;el terror de Dios&raquo; cae sobre los reinos de las tierras cuando oyen que Jehov&aacute; ha peleado por Israel.')
+
+_ENC20 = [
+ dict(slug="jahaziel", name="Jahaziel", kind="person", aliases=["Jahaziel"], refs=[("2 Chronicles", 20, 14)], videos=[],
+  desc="The Levite of the sons of <a href=\"encyclopedia.html#asaph\">Asaph</a> on whom &lsquo;the spirit of Jehovah&rsquo; comes in the assembly (" + _H20(False, 14) + "), son of Zechariah son of Benaiah son of Jeiel son of Mattaniah. His message is that &lsquo;the battle is not yours, but God&rsquo;s&rsquo; (" + _H20(False, 15) + "), and that Judah is to take its position, stand still and see the salvation of Jehovah (" + _H20(False, 17) + "). A priest named Jahaziel blows a trumpet before the ark in <a href=\"1-chronicles-16.html#v16-6\">1 Chronicles 16:6</a>; the text does not say whether it is the same man."),
+ dict(slug="eliezer-son-of-dodavahu", name="Eliezer son of Dodavahu", kind="person", aliases=["Eliezer son of Dodavahu", "Eliezer of Mareshah"], refs=[("2 Chronicles", 20, 37)], videos=[],
+  desc="The prophet of <a href=\"encyclopedia.html#mareshah\">Mareshah</a> who tells Jehoshaphat that because he has joined himself with <a href=\"encyclopedia.html#ahaziah-israel\">Ahaziah</a> of Israel, &lsquo;Jehovah has broken your works&rsquo;, and the ships made at <a href=\"encyclopedia.html#ezion-geber\">Ezion-geber</a> are broken (" + _H20(False, 37) + "). He is named nowhere else in the Hebrew Bible that has been checked here, and is not the Eliezer of Damascus or the son of Moses."),
+ dict(slug="valley-of-beracah", name="The Valley of Beracah", kind="place", aliases=["Valley of Beracah", "Beracah"], coords=(31.636, 35.177, 0.08), approx=True, refs=[("2 Chronicles", 20, 26)], videos=[],
+  desc="&lsquo;The valley of Blessing&rsquo; (<em>emek Berakhah</em>), where Judah assembled on the fourth day and &lsquo;blessed&rsquo; Jehovah after the multitude was found dead, and which was called by that name &lsquo;to this day&rsquo; (" + _H20(False, 26) + "). It lies on the road from the wilderness of <a href=\"encyclopedia.html#tekoa\">Tekoa</a> back to Jerusalem; the site on the map is a reported identification near Tekoa, drawn approximate, and is not checked here. See <a href=\"dictionary.html#berakhah\">the entry on <em>berakhah</em></a>."),
+]
+_ENC20_ES = {
+ "jahaziel": ("Jahaziel", "El levita de los hijos de <a href=\"enciclopedia.html#asaph\">Asaf</a> sobre quien viene &laquo;el esp&iacute;ritu de Jehov&aacute;&raquo; en la asamblea (" + _H20(True, 14) + "), hijo de Zarac&iacute;as hijo de Bena&iacute;a hijo de Jeiel hijo de Matan&iacute;as. Su mensaje es que &laquo;la batalla no es de ustedes, sino de Dios&raquo; (" + _H20(True, 15) + "), y que Jud&aacute; ha de tomar su posici&oacute;n, estar quieta y ver la salvaci&oacute;n de Jehov&aacute; (" + _H20(True, 17) + "). Un sacerdote llamado Jahaziel toca una trompeta delante del arca en <a href=\"1-chronicles-16.es.html#v16-6\">1 Cr&oacute;nicas 16:6</a>; el texto no dice si es el mismo hombre."),
+ "eliezer-son-of-dodavahu": ("Eliezer hijo de Dodava", "El profeta de <a href=\"enciclopedia.html#mareshah\">Maresa</a> que dice a Josafat que, por haberse asociado con <a href=\"enciclopedia.html#ahaziah-israel\">Ocoz&iacute;as</a> de Israel, &laquo;Jehov&aacute; ha quebrado tus obras&raquo;, y las naves hechas en <a href=\"enciclopedia.html#ezion-geber\">Ezi&oacute;n-gu&eacute;ber</a> se rompen (" + _H20(True, 37) + "). No se nombra en ning&uacute;n otro lugar de la Biblia hebrea de los comprobados aqu&iacute;, y no es el Eliezer de Damasco ni el hijo de Mois&eacute;s."),
+ "valley-of-beracah": ("El valle de Beraca", "&laquo;El valle de la Bendici&oacute;n&raquo; (<em>emek Berakhah</em>), donde Jud&aacute; se reuni&oacute; al cuarto d&iacute;a y &laquo;bendijo&raquo; a Jehov&aacute; despu&eacute;s de hallar muerta a la multitud, y que se llam&oacute; as&iacute; &laquo;hasta hoy&raquo; (" + _H20(True, 26) + "). Est&aacute; en el camino del desierto de <a href=\"enciclopedia.html#tekoa\">Tecoa</a> de vuelta a Jerusal&eacute;n; el sitio en el mapa es una identificaci&oacute;n por referencia cerca de Tecoa, dibujada aproximada, y aqu&iacute; no se comprueba. V&eacute;ase <a href=\"diccionario.html#berakhah\">la entrada sobre <em>berakhah</em></a>."),
+}
+assert not ({e['slug'] for e in ENCYCLOPEDIA} & {e['slug'] for e in _ENC20})
+for _e in _ENC20:
+    ENCYCLOPEDIA.append(_e)
+for _k, _v in _ENC20_ES.items():
+    ENCYCLOPEDIA_ES[_k] = _v
+_add20 = {'jehoshaphat-king-of-judah': [("2 Chronicles", 20, 1)], 'ahaziah-israel': [("2 Chronicles", 20, 35)], 'jehu-son-of-hanani': [("2 Chronicles", 20, 34)],
+  'en-gedi': [("2 Chronicles", 20, 2)], 'tekoa': [("2 Chronicles", 20, 20)], 'ezion-geber': [("2 Chronicles", 20, 36)], 'mareshah': [("2 Chronicles", 20, 37)],
+  'seir': [("2 Chronicles", 20, 10)], 'moab': [("2 Chronicles", 20, 1)], 'ammon': [("2 Chronicles", 20, 1)], 'asaph': [("2 Chronicles", 20, 14)]}
+for _e in ENCYCLOPEDIA:
+    if _e['slug'] in _add20:
+        _e['refs'] = list(_e['refs']) + _add20[_e['slug']]
+
+CHRON_CHAPTERS["2chr20"] = dict(era="monarchy",
+    when="The reign of Jehoshaphat of Judah, some years after his alliance with Ahab (2 Chronicles 18); the chapter gives no year.",
+    clock="This chapter gives no dates beyond Jehoshaphat&rsquo;s age and length of reign (verse 31). Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['2chr20'] = ("Searched Wikimedia Commons on 2026-12-08 for paintings and prints of Jehoshaphat's prayer, Jahaziel's prophecy and the singers going out before the army, in English and Dutch; the hits were book scans and a Rijksmuseum print of Micaiah before Jehoshaphat and Ahab (1 Kings 22), and none shows this chapter's scenes. No image is recorded.")
 DICTIONARY_ES['kesitah'] = ('kesitá',
     "Una antigua unidad de DINERO o de peso &mdash;Jacob compra el campo de Siquem «por cien kesitá» (<a href=\"genesis-33.es.html#v33-19\">Génesis 33:19</a>; la KJV «pieces of money»). Su valor exacto se desconoce; la palabra sobrevive en solo tres lugares de toda la Biblia (aquí, Josué 24:32 y <a href=\"job-42.es.html#v42-11\">Job 42:11</a>), señal de su gran antigüedad: el hebreo posterior ya la había reemplazado por el siclo. Se refiere que la Septuaginta y los rabinos suponían que valía un cordero (algunas monedas antiguas llevaban un cordero), de modo que quizá significó «el valor de un cordero» de plata; esto se cuenta aquí y no se ha comprobado. Esta traducción deja la palabra antigua sin traducir en lugar de alisarla en «monedas», que sería un anacronismo, porque la moneda propiamente dicha llegó mil años después. &#11088; En Job 42:11 (ya en estas páginas) cada invitado le da a Job una <em>kesitá</em> y un anillo de oro.")
 
