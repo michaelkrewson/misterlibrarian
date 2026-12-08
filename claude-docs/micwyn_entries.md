@@ -139,6 +139,15 @@ of reading and checking, so do a few at a time. Worked examples with the build s
 - A `[[picture N]]` marker with no matching picture is easy to leave behind: count markers against `pictures` before `create`, and again if a search places nothing (Og).
 - EJ text shows accented transliterations as `?`: do not rebuild such a name from the garble.
 
+## Source notes from the eighth batch (12-07)
+
+- Sources: JE `8542-jebusites`, `13178-sanhedrin`, `6658-giants` (Rephaim), `8235-isaiah`, `8236-isaiah-book-of`.
+  EJ `sanhedrin` is the Mishnah tractate, `isaiah-book` is the New Catholic Encyclopedia, and EJ `silas` is a
+  different, Jewish Silas. No JE/EJ article for Silvanus: Easton's "Silas" on Wikisource was used.
+- `valley-of-rephaim` is a separate subject from `rephaim`; it is left unmapped.
+- Pictures: long queries often place nothing, so use short ones. Before wording a caption, look up the file the
+  search picked (the edit response's `picture_report` names it): "Golan dolmen" gave a drawing, not a photo.
+
 ## Mistakes made on 12-06 (do not repeat)
 
 - A command line that ended with a second `publish.py create` for the same file would have posted a duplicate entry (it was blocked). Run `create`
