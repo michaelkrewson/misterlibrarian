@@ -67876,3 +67876,60 @@ for _d19 in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
             _n19 = _j19_fix(_v19[1])
             if _n19 != _v19[1]:
                 _d19[_k19] = (_v19[0], _n19)
+
+# --- Nehemiah 2 ---
+def _N2(es, v):
+    return '<a href="nehemiah-2.%shtml#v2-%d">%s 2:%d</a>' % ('es.' if es else '', v, 'Nehem&iacute;as' if es else 'Nehemiah', v)
+
+assert 'pardes' not in [d[0] for d in DICTIONARY]
+DICTIONARY.append(("pardes", "pardes", "פַּרְדֵּס", "pardes",
+  "A PARK, AN ORCHARD &mdash; a Persian word taken into Hebrew (reported, not checked). <span data-heb=\"פרדס\">It stands in three verses of the Hebrew Bible</span>: the keeper of the king&rsquo;s park, Asaph, from whom Nehemiah asks timber (" + _N2(False, 8) + "); the &lsquo;<em>pardes</em> of pomegranates&rsquo; in Song of Solomon 4:13; and the gardens and parks Qohelet plants in Ecclesiastes 2:5 (neither yet on these pages). The shelf prints &lsquo;forest&rsquo; (ASV, KJV, Douay, TLB), &lsquo;park&rsquo; (NWT 1984, Geneva) and &lsquo;royal park&rsquo; (NIV).",
+  ("Nehemiah", 2, 8)))
+DICTIONARY_ES['pardes'] = ("pardes",
+  "UN PARQUE, UN HUERTO &mdash; una palabra persa tomada en pr&eacute;stamo por el hebreo (por referencia, sin comprobar). <span data-heb=\"פרדס\">Est&aacute; en tres vers&iacute;culos de la Biblia hebrea</span>: el guarda del parque del rey, Asaf, a quien Nehem&iacute;as pide madera (" + _N2(True, 8) + "); el <em>pardes</em> de granados de Cantares 4:13; y los jardines y parques que Coh&eacute;let planta en Eclesiast&eacute;s 2:5 (ninguno todav&iacute;a en estas p&aacute;ginas). La estanter&iacute;a imprime &laquo;bosque&raquo; (RV 1909, RV60) y &laquo;parque&raquo; (TNM 1987).")
+if 'birah' not in DICTIONARY_ES:
+    DICTIONARY_ES['birah'] = ("birah",
+      "UNA CIUDADELA, un complejo fortificado &mdash; no un palacio en el sentido de residencia sino la acr&oacute;polis amurallada donde se alojaba el gobierno. &laquo;Sh&uacute;shan ha-birah&raquo;, Susa la ciudadela, es donde est&aacute; Nehem&iacute;as cuando se entera de lo de Jerusal&eacute;n (Nehem&iacute;as 1:1); en " + _N2(True, 8) + " pide madera para &laquo;las puertas de la ciudadela que pertenece a la casa&raquo;, la de Jerusal&eacute;n junto al templo. La estanter&iacute;a la imprime &laquo;palacio&raquo; (RV 1909, RV60), &laquo;Castillo&raquo; (TNM 1987) y no la nombra (NVI).")
+_dict155_en('cherpah', add=' &#11088; ' + _N2(False, 17) + ': &lsquo;come, and let us build the wall of Jerusalem, and we will no longer be a reproach&rsquo;.')
+_dict155_es('cherpah', add=' &#11088; ' + _N2(True, 17) + ': &laquo;Vengan, y edifiquemos el muro de Jerusal&eacute;n, y no seamos m&aacute;s un oprobio&raquo;.')
+_dict155_en('chazaq', add=' &#11088; ' + _N2(False, 18) + ': the people &lsquo;strengthened their hands for the good&rsquo;.')
+_dict155_es('chazaq', add=' &#11088; ' + _N2(True, 18) + ': el pueblo &laquo;fortaleci&oacute; sus manos para lo bueno&raquo;.')
+_dict155_en('tsalach', add=' &#11088; ' + _N2(False, 20) + ': &lsquo;The God of the heavens, he will make us succeed&rsquo;.')
+_dict155_es('tsalach', add=' &#11088; ' + _N2(True, 20) + ': &laquo;El Dios de los cielos, &eacute;l nos har&aacute; prosperar&raquo;.')
+_dict155_en('tannin', add=' &#11088; ' + _N2(False, 13) + ': &lsquo;the Well of the Tannin&rsquo;, a spring on the walls&rsquo; route; the shelf has dragon, big snake and jackal.')
+_dict155_es('tannin', add=' &#11088; ' + _N2(True, 13) + ': &laquo;el Pozo del Tann&iacute;n&raquo;, una fuente en el recorrido de los muros; la estanter&iacute;a tiene dragón, culebra grande y chacal.'.replace('dragón','drag&oacute;n'))
+
+_ENC2 = [
+ dict(slug="sanballat", name="Sanballat", kind="person", aliases=["Sanballat", "Sanballat the Horonite"], refs=[("Nehemiah", 2, 10), ("Nehemiah", 2, 19)], videos=[],
+  desc="&lsquo;The Horonite&rsquo;, first named with <a href=\"encyclopedia.html#tobiah\">Tobiah</a> when they hear that a man has come to seek good for Israel and it is &lsquo;a great evil&rsquo; to them (" + _N2(False, 10) + "); with <a href=\"encyclopedia.html#geshem\">Geshem</a> he mocks the building and asks whether they are rebelling against the king (" + _N2(False, 19) + "). &lsquo;Horonite&rsquo; may mean a man of <a href=\"encyclopedia.html#beth-horon\">Beth-horon</a> (reported, not checked)."),
+ dict(slug="tobiah", name="Tobiah", kind="person", aliases=["Tobiah", "Tobiah the Ammonite"], refs=[("Nehemiah", 2, 10), ("Nehemiah", 2, 19)], videos=[],
+  desc="&lsquo;The servant, the Ammonite&rsquo; (" + _N2(False, 10) + "), who with <a href=\"encyclopedia.html#sanballat\">Sanballat</a> is grieved that a man has come to seek good for Israel and joins the mockery in " + _N2(False, 19) + ". The title &lsquo;servant&rsquo; (<em>ha&rsquo;eved</em>) may be official (reported, not checked); the NIV prints &lsquo;official&rsquo;. His name means &lsquo;Jehovah is good&rsquo;, a name that includes the word <em>tov</em> set against <em>ra&rsquo;</em> in this chapter (reported from the Hebrew name, not checked as a lexical claim)."),
+ dict(slug="geshem", name="Geshem", kind="person", aliases=["Geshem", "Geshem the Arab"], refs=[("Nehemiah", 2, 19)], videos=[],
+  desc="&lsquo;The Arab&rsquo;, the third who mocks the building with <a href=\"encyclopedia.html#sanballat\">Sanballat</a> and <a href=\"encyclopedia.html#tobiah\">Tobiah</a> (" + _N2(False, 19) + "). The ASV prints &lsquo;Geshem the Arabian&rsquo; and the NIV &lsquo;Geshem the Arab&rsquo;. See <a href=\"atlas/arabia.html\">Arabia</a>."),
+]
+_ENC2_ES = {
+ "sanballat": ("Sanbalat", "&laquo;El horonita&raquo;, nombrado por primera vez con <a href=\"enciclopedia.html#tobiah\">Tob&iacute;as</a> cuando oyen que un hombre ha venido a buscar el bien de Israel y es &laquo;un gran mal&raquo; para ellos (" + _N2(True, 10) + "); con <a href=\"enciclopedia.html#geshem\">Gesem</a> se burla de la edificaci&oacute;n y pregunta si se rebelan contra el rey (" + _N2(True, 19) + "). &laquo;Horonita&raquo; puede significar un hombre de <a href=\"enciclopedia.html#beth-horon\">Bet-hor&oacute;n</a> (por referencia, sin comprobar)."),
+ "tobiah": ("Tob&iacute;as", "&laquo;El siervo, el amonita&raquo; (" + _N2(True, 10) + "), que con <a href=\"enciclopedia.html#sanballat\">Sanbalat</a> se disgusta de que un hombre haya venido a buscar el bien de Israel y se une a la burla en " + _N2(True, 19) + ". El t&iacute;tulo &laquo;siervo&raquo; (<em>ha&rsquo;eved</em>) puede ser oficial (por referencia, sin comprobar); la NVI imprime &laquo;oficial&raquo;. Su nombre significa &laquo;Jehov&aacute; es bueno&raquo;, un nombre que incluye la palabra <em>tov</em> frente a <em>ra&rsquo;</em> en este cap&iacute;tulo (por referencia desde el nombre hebreo, sin comprobar como afirmaci&oacute;n l&eacute;xica)."),
+ "geshem": ("Gesem", "&laquo;El &aacute;rabe&raquo;, el tercero que se burla de la edificaci&oacute;n con <a href=\"enciclopedia.html#sanballat\">Sanbalat</a> y <a href=\"enciclopedia.html#tobiah\">Tob&iacute;as</a> (" + _N2(True, 19) + "). La RV 1909 y la RV60 imprimen &laquo;Gesem el &aacute;rabe&raquo; y la NVI &laquo;Gues&eacute;n el &aacute;rabe&raquo;. V&eacute;ase <a href=\"atlas/arabia.es.html\">Arabia</a>."),
+}
+assert not ({e['slug'] for e in ENCYCLOPEDIA} & {e['slug'] for e in _ENC2})
+for _e in _ENC2:
+    ENCYCLOPEDIA.append(_e)
+for _k, _v in _ENC2_ES.items():
+    ENCYCLOPEDIA_ES[_k] = _v
+for _e in ENCYCLOPEDIA:
+    if _e['slug'] == 'artaxerxes':
+        _e['refs'] = list(_e['refs']) + [("Nehemiah", 2, 1)]
+    if _e['slug'] == 'susa':
+        _e['refs'] = list(_e['refs']) + [("Nehemiah", 2, 8)]
+    if _e['slug'] == 'beth-horon':
+        _e['refs'] = list(_e['refs']) + [("Nehemiah", 2, 10)]
+    if _e['slug'] == 'asaph':
+        pass
+
+CHRON_CHAPTERS["neh2"] = dict(era="return",
+    when="Susa and then Jerusalem: Nehemiah asks the king in the month of Nisan, travels with the king&rsquo;s letters and escort, and rides round the broken wall by night.",
+    clock="445 BC &mdash; Nisan of the twentieth year of Artaxerxes I, the same &lsquo;twentieth year&rsquo; as the Kislev of Nehemiah 1:1 (see the note on that chapter&rsquo;s clock for how the two months fall).")
+ART_SKIPPED['neh2'] = ("Searched Wikimedia Commons on 2026-12-08 for paintings and prints of Nehemiah before Artaxerxes and of Nehemiah inspecting the walls of Jerusalem by night, in English, Italian and Dutch; the searches returned no usable image files, only book scans, so no image is recorded.")
+if 'artaxerxes' not in ENCYCLOPEDIA_ES:
+    ENCYCLOPEDIA_ES['artaxerxes'] = ("Artajerjes", "Artajerjes I Longimano, rey de Persia, 465-424 a. C., seg&uacute;n la entrada en ingl&eacute;s, el monarca detr&aacute;s de las comisiones de Esdras y de Nehem&iacute;as y el &laquo;este hombre&raquo; de la oraci&oacute;n de Nehem&iacute;as (Nehem&iacute;as 1:11). En esta literatura aparece como un administrador corriente: detiene la reedificaci&oacute;n de los muros de Jerusal&eacute;n cuando se le pide (Esdras 4, todav&iacute;a no en estas p&aacute;ginas) y luego concede a su copero permiso, cartas y madera para hacer la misma obra (<a href=\"nehemiah-2.es.html#v2-5\">Nehem&iacute;as 2:5</a>, <a href=\"nehemiah-2.es.html#v2-8\">8</a>). &#9888; La identificaci&oacute;n no es del todo segura: hubo tres reyes con ese nombre, y si el a&ntilde;o s&eacute;ptimo de Esdras (Esdras 7:7) pertenece a Artajerjes I en 458 a. C. o a Artajerjes II en 398 a. C. es el nudo de la larga discusi&oacute;n sobre si Esdras precedi&oacute; a Nehem&iacute;as o lo sigui&oacute;.")
