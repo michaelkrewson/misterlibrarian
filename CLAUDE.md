@@ -356,9 +356,9 @@ footers, sibling links or the legal pages.
   — shelf phrasing belongs in notes only, never in the verse text's own cadence.
 - **Spanish verse text addresses a plural "you" as *ustedes*, never *vosotros*** (Michael's call,
   2026-09-25): *les digo*, *saben*, *Dejen*, *Vayan*, *Tengan*, *su Padre* — never *os digo*,
-  *sabéis*, *Dejad*, *Id*, *Tened*, *vuestro Padre*. Mark is converted; Matthew, John, Acts and
-  most of the OT are legacy *vosotros* — convert a whole book at a time, and change a note's
-  quote of a verse with the verse. Shelf quotations (RV 1909/RV60 print *vosotros*) stay exact.
+  *sabéis*, *Dejad*, *Id*, *Tened*, *vuestro Padre*. Every book is converted (2026-12-08);
+  new chapters must come out ustedes. `tools/ustedes_convert.py` converts a page and FLAGs forms it
+  doesn't know; change a note's quote of a verse with the verse. Shelf quotations (RV 1909/RV60 print *vosotros*) stay exact.
 - **Give near-synonyms their own dictionary entries — don't lump a word-family together.** Hebrew
   keeps related words distinct (a wisdom vocabulary of six near-synonyms is six entries, not one),
   and the translation + dictionary should too.
