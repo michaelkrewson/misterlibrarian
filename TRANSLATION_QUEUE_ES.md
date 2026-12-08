@@ -12,7 +12,7 @@ English card, `TRANSLATION_QUEUE_EN.md`; this card is only the catch-up.
 | # | Chapter | Note |
 |--:|---------|------|
 | 1 | Genesis 15 | **IN PROGRESS (PR #1089)** Genesis, in book order (in progress) |
-| 2 | Genesis 16 | Genesis, in book order (in progress) |
+| 2 | Genesis 16 | **IN PROGRESS (PR #1092)** Genesis, in book order (in progress) |
 | 3 | Genesis 17 | Genesis, in book order (in progress) |
 | 4 | Genesis 18 | Genesis, in book order (in progress) |
 | 5 | Genesis 19 | Genesis, in book order (in progress) |
