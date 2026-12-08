@@ -157,6 +157,12 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the eleventh batch (12-07)
+
+- JE `2533-barnabas-joses`, `12989-sadducees`, `10122-lot`, `637-absalom`, `12035-perizzites`. EJ has `sadducees`, `lot`,
+  `absalom`, `perizzites`; `barnabas-st` there is the New Catholic Encyclopedia. Catholic Encyclopedia: newadvent.org/cathen/02300a.htm.
+- A picture search can surface a drawing credited by file name only; don't name the artist in the caption on that alone.
+
 ## Source notes from the tenth batch (12-07)
 
 - JE `1597-antipas-herod-antipas`, `7776-hivites`, `12521-rachel`, `10242-machir`, `328-abishai`. EJ `herod` is Herodias's
