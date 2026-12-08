@@ -132,6 +132,13 @@ of reading and checking, so do a few at a time. Worked examples with the build s
 - `canaan` (the land and its ancestor) was left unmapped on purpose; only `canaanite` points at 4264.
 - The review before publishing caught claims taken from the short entry or from memory (captions too). Check each sentence against a source you opened, and read verses in full, not cut off.
 
+## Source notes from the seventh batch (12-07): Jonathan (4266), Levi (4267), Caiaphas (4268), Og (4269), Baal (4270)
+
+- **JE ids:** `8760-jonathan-jehonathan`, `9800-levi`, `3903-caiaphas`, `11672-og`, `2236-baal-and-baal-worship`. **encyclopedia.com:** `jonathan-0` (son of Saul), `levi`, `caiaphas-joseph`, `og`, `baal-worship` are EJ; `baal` is the *New Catholic Encyclopedia*. Catholic Encyclopedia for Caiaphas: `03143b.htm`.
+- Verse text: strip the `vnum` span before reading a verse block; for pages without anchors split on `<div class="vrs">`.
+- A `[[picture N]]` marker with no matching picture is easy to leave behind: count markers against `pictures` before `create`, and again if a search places nothing (Og).
+- EJ text shows accented transliterations as `?`: do not rebuild such a name from the garble.
+
 ## Mistakes made on 12-06 (do not repeat)
 
 - A command line that ended with a second `publish.py create` for the same file would have posted a duplicate entry (it was blocked). Run `create`
