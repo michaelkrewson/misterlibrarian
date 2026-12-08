@@ -62,7 +62,7 @@ FORMS = {
     "busquéis": "busquen", "bebisteis": "bebieron", "elevéis ": "eleven", "enseñéis ": "enseñen",
     "habitéis": "habiten", "apartéis": "aparten", "mováis": "muevan", "aprendáis": "aprendan",
     "pasáis": "pasan", "tengáis": "tengan", "vengáis": "vengan", "digáis": "digan", "veáis": "vean",
-    "oigáis": "oigan", "hagais": "hagan", "hareís": "harán", "andéis": "anden", "hiciéreis": "hicieren", "armáreis": "armaren", "oíd": "oigan",
+    "oigáis": "oigan", "hagais": "hagan", "hareís": "harán", "extrañéis": "extrañen", "debéis": "deben", "cruzáis": "cruzan", "expulséis": "expulsen", "armáis": "arman", "turbéis": "turben", "andéis": "anden", "hiciéreis": "hicieren", "armáreis": "armaren", "oíd": "oigan",
     # preterite / pluperfect irregulars
     "fuisteis": "fueron", "hicisteis": "hicieron", "dijisteis": "dijeron", "trajisteis": "trajeron",
     "tuvisteis": "tuvieron", "visteis": "vieron", "disteis": "dieron", "estuvisteis": "estuvieron",
@@ -120,7 +120,7 @@ GENERIC = [
     (re.compile(r"^(\w+)íais$", re.I), r"\1ían"),                      # imperfecto -er/-ir
 ]
 # verbs where a generic pattern would be wrong
-GEN_SKIP = {"país", "anís", "dieciséis", "veintiséis", "ríos", "tíos"}
+GEN_SKIP = {"aquís", "tís", "país", "anís", "dieciséis", "veintiséis", "ríos", "tíos"}
 
 NOUN_AD = re.compile(r"(?:dad|tad)$")  # -dad/-tad nouns are never imperatives
 
@@ -128,7 +128,7 @@ NOUN_AD = re.compile(r"(?:dad|tad)$")  # -dad/-tad nouns are never imperatives
 # se (reflexive / reciprocal / benefactive), les (dative) or los (direct object).
 OS_SE = set("""rebelaron rebelan rebeléis contaminen contaminarán acerquen acercan apresuren acuerden acordarán
 engañen enseñorearán levanten levantarán alzan apartan armaren hagan harán volverán vuelvan pondrán postrarán
-lanzarán regocijarán sonrojarán acostarán deleitan sonrojan quedarán van rebelen dejan dejen quedan acercaron reúnan saciarán saciaréis la lo""".split())
+lanzarán regocijarán sonrojarán acostarán deleitan sonrojan quedarán van rebelen dejan dejen quedan extrañen arman acercaron reúnan saciarán saciaréis la lo""".split())
 OS_LOS = set("""arroje saqué sacó saca sacaré saquen llevo llevé llevaré traje hice libró libraré redimiré tomaré mataré
 echará levantaré desecharé heriré castigaré esparciré abominará hostigan oprime rodean aborrecen persiga
 espante privarán reducirán consumirá alcanzará afligirán visitará consagrará salvará santifica santifico dejo
@@ -270,38 +270,43 @@ CLOSEQ = {"«": ("»", "&raquo;"), "“": ("”", "&rdquo;"), "&laquo;": ("»", 
 
 
 def _protect(region):
-    """Replace each Spanish-shelf quotation (the first quoted string after a shelf tag) by a placeholder."""
+    """Replace every quotation that belongs to a Spanish-shelf tag by a placeholder: all quoted strings from the
+    shelf tag up to the next version tag of any kind, a sentence boundary, or the end of the block."""
     saved = []
+    ranges = []
+    anytag = list(re.finditer(r'<span class="tag t-[a-z0-9]+[^>]*>', region))
+    for m in SHELF_TAG.finditer(region):
+        nxt = [x.start() for x in anytag if x.start() >= m.end()]
+        end = nxt[0] if nxt else len(region)
+        sb = re.search(r"\.\s+(?=[A-ZÁÉÍÓÚ¿¡])|:\s+(?=[A-ZÁÉÍÓÚ])", region[m.end():end])
+        if sb:
+            end = m.end() + sb.start()
+        pos = m.end()
+        while True:
+            q = OPENQ.search(region, pos, end)
+            if not q:
+                break
+            closers = CLOSEQ[q.group(0)]
+            e = min([i for i in (region.find(c, q.end()) for c in closers) if i != -1] or [-1])
+            if e == -1 or e - q.end() > 600:
+                break
+            ce = e + len(next(c for c in closers if region.startswith(c, e)))
+            ranges.append((q.start(), ce))
+            pos = ce
+    ranges.sort()
+    merged = []
+    for s_, e_ in ranges:
+        if merged and s_ <= merged[-1][1]:
+            merged[-1] = (merged[-1][0], max(merged[-1][1], e_))
+        else:
+            merged.append((s_, e_))
     out = []
     pos = 0
-    for m in SHELF_TAG.finditer(region):
-        if m.start() < pos:
-            continue
-        q = OPENQ.search(region, m.end(), m.end() + 140)
-        if not q:
-            continue
-        closers = CLOSEQ[q.group(0)]
-        e = min([i for i in (region.find(c, q.end()) for c in closers) if i != -1] or [-1])
-        if e == -1 or e - q.end() > 600:
-            continue
-        end = e + len(next(c for c in closers if region.startswith(c, e)))
-        # a tag group can list several quotations: «a» y «b», «c»
-        while True:
-            m2 = re.match(r"\s*(?:,|;|/|\by\b|\bo\b|\be\b)?\s*(?:\(?\s*)(«|“|&laquo;|&ldquo;)", region[end:end + 40])
-            if not m2:
-                break
-            q2 = m2.group(1)
-            cl2 = CLOSEQ[q2]
-            st2 = end + m2.end()
-            e2 = min([i for i in (region.find(c, st2) for c in cl2) if i != -1] or [-1])
-            if e2 == -1 or e2 - st2 > 400:
-                break
-            end = e2 + len(next(c for c in cl2 if region.startswith(c, e2)))
-        key = "\x01%d\x01" % len(saved)
-        saved.append(region[q.start():end])
-        out.append(region[pos:q.start()])
-        out.append(key)
-        pos = end
+    for s_, e_ in merged:
+        out.append(region[pos:s_])
+        out.append("\x01%d\x01" % len(saved))
+        saved.append(region[s_:e_])
+        pos = e_
     out.append(region[pos:])
     return "".join(out), saved
 
