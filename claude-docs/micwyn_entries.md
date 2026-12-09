@@ -157,6 +157,18 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the thirtieth batch (12-09): 20 entries, Ehud to Beth-peor
+
+Threads 4878-4884 (Ehud, Barak, Shamgar, Delilah, Heber), 4891-4895 (Rufus, Archippus, Onesimus, Chloe, Bartholomew), 4896-4900 (Micaiah, Ahikam, Adoniram, Zimri, Eliab), 4916-4920 (Gezer, Golan, Ramoth-gilead, Pisgah, Beth-peor); maps 74-77. Mapped under the Mister Translation slugs `heber` (Heber the Kenite) and `ramoth-gilead`. The ranked list of subjects ran thin at this point (three or fewer chapter links each), so subjects were picked by judgment from it.
+
+- **Author first names auto-link again**: "Samuel Cohon" linked the prophet Samuel. Initials for every signer (S. Cohon, E. D. Isaacs, W. J. Beecher, E. B. Pollard, J. A. Lees).
+- **Common nouns auto-link to generic entries**: "lead", "lightning", "silver" and "Iron" (in "Iron Age") linked unrelated entries; reword or drop the clause. Run links.py and look at every non-name link.
+- **Wrong namesake links**: Abinadab linked the man of Kiriath-jearim, not Jesse's son; end the quote before the name. Micaiah in "Achbor son of Micaiah" would link the prophet; end the quote early.
+- **Garbled Judaica names** (Husn Ajlun, Ras al-Siyagha, al-Ramm) are guessed fill-ins; use the source's own fully spelled form or omit.
+- **ISBE slugs**: Golan is `G/golan-gaulonitis`; Zimri is `Z/zimri-%281%29`; the Ramoth-gilead page has a stray splice from another entry (ignore the jaw-bone sentence), and prints "Micalab" for Micaiah.
+- **Judaica pages missing**: no Eliab, no Beth-peor, no Heber-the-Kenite page of its own (Heber is a combined page).
+- **Left for later**: moab-ammon (still unmapped), Heli, Jeroboam II (2 Kings 14), Susanna, Jehu son of Hanani, Qohelet, Rephan, Joash king of Judah, Nehemiah, James, captain-of-the-temple, house-of-rimmon, the-seven, davids-officials, Samaria, Gilead, Canaan, Jerusalem (search Micwyn for an existing entry first).
+
 ## Source notes from the twenty-ninth batch (12-09): 20 entries, Seth to Zeus
 
 Threads 4841-4845 (Seth, Abijam, Asa, Bartimaeus, Jehoshaphat), 4847-4851 (Oreb and Zeeb, Emim, Zamzummim, Eliezer of Damascus, Corinth), 4853-4857 (Herod the Great, Michael, Joshua son of Jehozadak, Ephah, Jerahmeelites), 4858-4862 (Edom, Moab, Joash the Abiezrite, Goshen in Judah, Zeus); maps 70-73. Michael is also mapped under the slug `michael`; Oreb and Zeeb under `oreb`, `zeeb`.

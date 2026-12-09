@@ -69650,3 +69650,81 @@ CHAPTER_ART["psalms57"] = [dict(
 CHRON_CHAPTERS["psalms57"] = dict(era='monarchy',
     when='&ldquo;Be gracious to me, God, be gracious to me&rdquo;: a miktam of David for the director, on &ldquo;Do Not Bring to Ruin&rdquo;, in eleven verses, headed &ldquo;when he fled from Saul, in the cave&rdquo;. The speaker takes refuge in the shadow of God&rsquo;s wings until the calamities pass and calls to God Most High, who completes it for him and will send his steadfast love and truth from heaven. His soul is among lions and those aflame, with teeth like spears and a tongue like a sharp sword; a net is spread for his steps and a pit dug that the diggers fall into; a refrain asks God to be exalted above the heavens and his glory over all the earth. Then a steadfast heart, the harp and lyre told to wake, the dawn awakened, thanks among the peoples, steadfast love great to the heavens, and the refrain again.',
     clock='The Hebrew heading names Saul and a cave and no more; it does not say which cave, and the psalm itself names no place. Radak pictures David and his men in the recesses of a cave while Saul comes in to cover his feet (1 Samuel 24:3). Psalm 108 repeats lines from verses 7&ndash;11 here.')
+
+# =====================================================================
+# Psalms 30 (both languages)
+# =====================================================================
+_P30 = lambda es, v, t=None: '<a href="psalms-30.%shtml#v30-%d">%s</a>' % ('es.' if es else '', v, t or (('Salmo 30:%d' if es else 'Psalm 30:%d') % v))
+
+assert not any(_d[0] in ("dalah", "machol", "shalvah") for _d in DICTIONARY)
+assert not any(_k in DICTIONARY_ES for _k in ("dalah", "machol", "shalvah"))
+
+DICTIONARY.append(("dalah", "dalah (dillitani)", "דָּלָה", "dillitani",
+    'TO DRAW UP, as water is drawn &mdash; what Jehovah has done for the speaker in ' + _P30(False, 1) + ', <em>dillitani</em>, &lsquo;you have drawn me up&rsquo;. <span data-heb="דליתני">The form stands in one verse of the Hebrew Bible</span>. The root is the bucket&rsquo;s: Moses &lsquo;drew water&rsquo; for the daughters of Midian (<a href="exodus-2.html#v2-19">Exodus 2:19</a>), and <span data-heb="ידלנה"><em>yidlennah</em>, &lsquo;will draw it out&rsquo;, stands in one verse</span>, <a href="proverbs-20.html#v20-5">Proverbs 20:5</a>, where a man of understanding draws counsel out of deep water. The shelf has &lsquo;drawn me up&rsquo; (NWT 1984), &lsquo;lifted me up&rsquo; (KJV, NWT 2013), &lsquo;raised me up&rsquo; (ASV), &lsquo;lifted me out of the depths&rsquo; (NIV) and &lsquo;upheld me&rsquo; (Douay).',
+    ("Psalms", 30, 1)))
+DICTIONARY_ES["dalah"] = ("dalah (dillitani)",
+    'SACAR, como se saca agua &mdash;lo que Jehov&aacute; ha hecho por el que habla en ' + _P30(True, 1) + ', <em>dillitani</em>, &laquo;me has sacado&raquo;. <span data-heb="דליתני">La forma est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>. La ra&iacute;z es la del cubo: Mois&eacute;s &laquo;sac&oacute; agua&raquo; para las hijas de Madi&aacute;n (<a href="exodus-2.es.html#v2-19">&Eacute;xodo 2:19</a>), y <span data-heb="ידלנה"><em>yidlennah</em>, &laquo;lo sacar&aacute;&raquo;, est&aacute; en un vers&iacute;culo</span>, <a href="proverbs-20.es.html#v20-5">Proverbios 20:5</a>, donde un hombre de entendimiento saca el consejo de aguas profundas. La estanter&iacute;a tiene &laquo;me has exaltado&raquo; (RV60), &laquo;me levantaste&raquo; (NVI y TNM 2019) y &laquo;tirando de m&iacute; me has subido&raquo; (TNM 1987).')
+
+DICTIONARY.append(("machol", "machol", "מָחוֹל", "machol",
+    'DANCING, a dance &mdash; what mourning is turned into in ' + _P30(False, 11) + ', <em>hafakhta mispedi lemachol li</em>. It is the root of &lsquo;the dance of the two camps&rsquo; (<a href="song-of-solomon-6.html#v6-13">Song of Solomon 6:13</a>). The turn runs both ways in the prophets: <a href="lamentations-5.html#v15">Lamentations 5:15</a>, &lsquo;our dancing has turned into mourning&rsquo;, and <a href="jeremiah-31.html#v31-13">Jeremiah 31:13</a>, where the young woman rejoices in the dance. The shelf has &lsquo;dancing&rsquo; (KJV, ASV, NIV, NWT).',
+    ("Psalms", 30, 11)))
+DICTIONARY_ES["machol"] = ("machol",
+    'BAILE, una danza &mdash;aquello en lo que se convierte el duelo en ' + _P30(True, 11) + ', <em>hafakhta mispedi lemachol li</em>. Es la ra&iacute;z de &laquo;la danza de los dos campamentos&raquo; (<a href="song-of-solomon-6.es.html#v6-13">Cantar de los Cantares 6:13</a>). El giro corre en los dos sentidos en los profetas: <a href="lamentations-5.es.html#v15">Lamentaciones 5:15</a>, &laquo;nuestro baile se ha vuelto duelo&raquo;, y <a href="jeremiah-31.es.html#v31-13">Jerem&iacute;as 31:13</a>, donde la joven se alegra en el baile. La estanter&iacute;a tiene &laquo;baile&raquo; (RV60 y TNM 2019) y &laquo;danza&raquo; (NVI y TNM 1987).')
+
+DICTIONARY.append(("shalvah", "shalvah (veshalvi)", "בְשַׁלְוִי", "veshalvi",
+    'EASE, security &mdash; what the speaker was in when he said he would never be moved (' + _P30(False, 6) + '). <span data-heb="בשלוי">The form <em>veshalvi</em> stands in one verse of the Hebrew Bible</span>. The shelf has &lsquo;in my prosperity&rsquo; (KJV, ASV, TLB), &lsquo;When I felt secure&rsquo; (NIV), &lsquo;in my ease&rsquo; (NWT 1984), &lsquo;When I was untroubled&rsquo; (NWT 2013) and &lsquo;in my abundance&rsquo; (Douay).',
+    ("Psalms", 30, 6)))
+DICTIONARY_ES["shalvah"] = ("shalvah (veshalvi)",
+    'TRANQUILIDAD, seguridad &mdash;aquello en lo que estaba el que habla cuando dijo que jam&aacute;s ser&iacute;a movido (' + _P30(True, 6) + '). <span data-heb="בשלוי">La forma <em>veshalvi</em> est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>. La estanter&iacute;a tiene &laquo;en mi prosperidad&raquo; (RV60), &laquo;Cuando me sent&iacute; seguro&raquo; (NVI), &laquo;en mi desahogo&raquo; (TNM 1987) y &laquo;Cuando viv&iacute;a tranquilo&raquo; (TNM 2019).')
+
+_dict155_en("chanukkah", old="and so does Psalm 30's own superscription", new="and so does " + _P30(False, 1, "Psalm 30") + "'s own superscription")
+_dict155_es("chanukkah", old="del Salmo 30, ", new="del " + _P30(True, 1, "Salmo 30") + ", ")
+_dict155_en("chasid", add=' &#11088; ' + _P30(False, 4) + ' (now on these pages): <em>chasidav</em>, &lsquo;his loyal ones&rsquo;, are called to give thanks at the memorial of his holiness.')
+_dict155_es("chasid", add=' &#11088; ' + _P30(True, 4) + ' (ya en estas p&aacute;ginas): <em>jasidav</em>, &laquo;sus leales&raquo;, son llamados a dar gracias al memorial de su santidad.')
+_dict155_en("saq", add=' &#11088; ' + _P30(False, 11) + ' (now on these pages): &lsquo;you opened my sackcloth&rsquo;, <em>pittachta saqqi</em>.')
+_dict155_es("saq", add=' &#11088; ' + _P30(True, 11) + ' (ya en estas p&aacute;ginas): &laquo;abriste mi saco&raquo;, <em>pittachta saqqi</em>.')
+_dict155_en("kavod", add=' &#11088; ' + _P30(False, 12) + ' (now on these pages): &lsquo;that my glory may sing to you and not be silent&rsquo;, the speaker himself.')
+_dict155_es("kavod", add=' &#11088; ' + _P30(True, 12) + ' (ya en estas p&aacute;ginas): &laquo;para que mi gloria te cante y no calle&raquo;, el propio que habla.')
+_dict155_en("rinnah", add=' &#11088; ' + _P30(False, 5) + ' (now on these pages): &lsquo;in the morning, a cry of joy&rsquo;, after weeping that lodges at evening.')
+_dict155_es("rinnah", add=' &#11088; ' + _P30(True, 5) + ' (ya en estas p&aacute;ginas): &laquo;a la ma&ntilde;ana, un grito de alegr&iacute;a&raquo;, despu&eacute;s del llanto que se hospeda al atardecer.')
+_dict155_en("zekher", add=' &#11088; ' + _P30(False, 4) + ' (now on these pages): &lsquo;the memorial of his holiness&rsquo;, with Psalm 97:12.')
+_dict155_es("zekher", add=' &#11088; ' + _P30(True, 4) + ' (ya en estas p&aacute;ginas): &laquo;el memorial de su santidad&raquo;, con el Salmo 97:12.')
+_dict155_en("sheol", add=' &#11088; ' + _P30(False, 3) + ' (now on these pages): &lsquo;you brought my soul up from Sheol&rsquo;, with the pit beside it.')
+_dict155_es("sheol", add=' &#11088; ' + _P30(True, 3) + ' (ya en estas p&aacute;ginas): &laquo;hiciste subir mi alma del Seol&raquo;, con el hoyo al lado.')
+
+CHRON_CHAPTERS["psalms30"] = dict(era="monarchy",
+    when="No scene and no date &mdash; a song of thanks after a near-death sickness (&lsquo;you healed me&rsquo;, &lsquo;from going down to the pit&rsquo;), headed &lsquo;a song for the dedication of the house; of David&rsquo;.",
+    clock="&#9888; Filed with David&rsquo;s psalms under the monarchy because of the heading; the Hebrew does not say which house is dedicated, and the psalm itself names no event. The first verse of the Hebrew is the heading, so Hebrew 30:2&ndash;13 are verses 1&ndash;12 here.")
+
+ART_SKIPPED['psalms30'] = ("Searched Wikimedia Commons on 2026-12-09 for \"Psalm 30 weeping may endure for a night mourning into dancing painting\" and \"David dancing before the ark painting\"; the first returned only scans of old books (collections of verse and addresses to children), and the second returned paintings of David dancing before the ark, which is the scene of 2 Samuel 6 and not of this psalm. No image is recorded.")
+
+# --- Proverbs 28 ---
+def _P28(es, v):
+    return '<a href="proverbs-28.%shtml#v28-%d">%s 28:%d</a>' % ('es.' if es else '', v, 'Proverbios' if es else 'Proverbs', v)
+
+assert not any(_d[0] == "tarbit" for _d in DICTIONARY)
+DICTIONARY.append(("tarbit", "tarbit", "תַּרְבִּית", "tarbit",
+    "INCREASE &mdash; the second word of the pair for what a lender takes beyond the loan, with <a href=\"dictionary.html#neshekh\">neshekh</a>, the &lsquo;bite&rsquo; of interest: the pair of Leviticus 25:36 and of " + _P28(False, 8) + ", where the one who multiplies his wealth by interest and increase gathers it for one who is gracious to the lowly. The written text of " + _P28(False, 8) + " has <em>uvetarbit</em> and the read text <em>vetarbit</em>, and the printed text keeps both. The shelf prints &lsquo;increase&rsquo; (ASV), &lsquo;unjust gain&rsquo; (KJV), &lsquo;usury&rsquo; (NWT 1984, Douay) and &lsquo;profit&rsquo; (NIV).",
+    ("Proverbs", 28, 8)))
+DICTIONARY_ES["tarbit"] = ("tarbit",
+    "AUMENTO &mdash; la segunda palabra del par de lo que un prestamista toma m&aacute;s all&aacute; del pr&eacute;stamo, con <a href=\"diccionario.html#neshekh\">neshekh</a>, la &laquo;mordida&raquo; del inter&eacute;s: el par de Lev&iacute;tico 25:36 y de " + _P28(True, 8) + ", donde el que multiplica su riqueza con inter&eacute;s y aumento la junta para el que es compasivo con los humildes. El texto escrito de " + _P28(True, 8) + " tiene <em>uvetarbit</em> y el le&iacute;do <em>vetarbit</em>, y el texto impreso conserva ambos. El estante imprime &laquo;crecido inter&eacute;s&raquo; (RV60) y &laquo;usura&raquo; (TNM 1987, NVI).")
+
+_S28 = [
+ ('neshekh', 8, 'the bite of interest, with <em>tarbit</em>, in the wealth that is gathered for one who is gracious to the lowly.', 'la mordida del inter&eacute;s, con <em>tarbit</em>, en la riqueza que se junta para el compasivo con los humildes.'),
+ ('kefir', 1, 'the righteous are as confident as a young lion.', 'los justos est&aacute;n tan confiados como un le&oacute;n joven.'),
+ ('batach', 1, 'a young lion that is confident; verses 25 and 26 set trust in Jehovah beside trust in the heart.', 'un le&oacute;n joven que est&aacute; confiado; los vers&iacute;culos 25 y 26 ponen la confianza en Jehov&aacute; junto a la confianza en el coraz&oacute;n.'),
+ ('dov', 15, 'a roaring lion and a rushing bear is a wicked ruler over a poor people.', 'un le&oacute;n que ruge y un oso que se lanza es el gobernante imp&iacute;o sobre un pueblo pobre.'),
+ ('torah', 4, 'teaching forsaken (verse 4), kept (verse 7) and not heard (verse 9, where even his prayer is an abomination).', 'la ense&ntilde;anza abandonada (vers&iacute;culo 4), guardada (vers&iacute;culo 7) y no o&iacute;da (vers&iacute;culo 9, donde hasta su oraci&oacute;n es abominaci&oacute;n).'),
+ ('emunah', 20, 'a man of faithful acts has many blessings.', 'el hombre de obras fieles tiene muchas bendiciones.'),
+ ('chaqar', 11, 'the poor man who understands searches the rich man out.', 'el pobre que entiende escudri&ntilde;a al rico.'),
+ ('ketiv-qere', 8, '<em>uvetarbit</em> written and <em>vetarbit</em> read in verse 8, and <em>sone&rsquo;ei</em> written and <em>sone</em> read in verse 16.', '<em>uvetarbit</em> escrito y <em>vetarbit</em> le&iacute;do en el vers&iacute;culo 8, y <em>sone&rsquo;ei</em> escrito y <em>sone</em> le&iacute;do en el vers&iacute;culo 16.'),
+]
+for _slug, _v, _en, _es in _S28:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_P28(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_P28(True, _v), _es))
+
+CHRON_CHAPTERS["prov28"] = dict(era="monarchy",
+    when="A chapter of the wicked who flee with no pursuer and the righteous who are confident, of the poor and the rich, the ruler and the teaching, in the collection of the men of Hezekiah: confession and forsaking, a lion and a bear, a man sated with poverty, and the wicked who arise and perish.",
+    clock="Attributed to Solomon, son of David (reigned c. 970&ndash;931 BC); the collection is credited to the copying of men of Hezekiah, king of Judah, in a later century; wisdom literature keeps no calendar of its own.")
+
+ART_SKIPPED['prov28'] = ("Searched Wikimedia Commons on 2026-12-09 for \"he who covers his transgressions will not prosper Proverbs\", \"wicked flee when no man pursueth\" and \"wicked ruler lion bear poor people painting\"; the only hit that used the verse was a Boston Public Library shoe-polish advertising card (chromolithograph, 1870&ndash;1900) titled with the line, which is a trade card and not art of this chapter, and the rest were scanned sermons and books. No image is recorded.")
