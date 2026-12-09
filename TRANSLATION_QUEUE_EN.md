@@ -26,7 +26,7 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Tier 2 - well known by passage or by story, then the rest of the famous Psalms, Proverbs, Isaiah, Job and the prophets** | |
-| 1 | Psalms 31 | **IN PROGRESS (PR #1196)** 'into your hand I commit my spirit' |
+| 1 | Psalms 31 | 'into your hand I commit my spirit' |
 | 2 | Psalms 61 | 'lead me to the rock that is higher than I' |
 | 3 | Psalms 67 | 'may God be gracious to us and bless us' |
 | 4 | Psalms 96 | 'sing to Jehovah a new song' |
