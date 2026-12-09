@@ -69663,14 +69663,11 @@ ART_SKIPPED['psalms31'] = ("Searched Wikimedia Commons on 2026-12-09 for art of 
 def _P57(es, v):
     return '<a href="psalms-57.%shtml#v57-%d">%s 57:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
 
-for _s in ("chasah", "havvah", "lahat"):
+for _s in ("havvah", "lahat"):
     assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
 
-DICTIONARY.append(("chasah", "chasah", "חָסָה", "chasah",
-    'TO TAKE REFUGE &mdash; to run under a cover, a shadow, a wing. ' + _P57(False, 1) + ' (now on these pages) says it twice in a verse: <em>ki vekha chasayah nafshi</em>, &lsquo;for in you my soul has taken refuge&rsquo;, and &lsquo;in the shadow of your wings I take refuge&rsquo;; <span data-heb="חסיה נפשי">the words <em>chasayah nafshi</em> stand in one verse of the Hebrew Bible</span>. <a href="psalms-91.html#v91-4">Psalm 91:4</a>, &lsquo;under his wings you will take refuge&rsquo;, has the same verb. &#9888; The shelf prints &lsquo;trusteth&rsquo; (KJV), &lsquo;taketh refuge&rsquo; (ASV) and &lsquo;take refuge&rsquo; (NIV, NWT).',
-    ("Psalms", 57, 1)))
-DICTIONARY_ES["chasah"] = ("jasáh",
-    'REFUGIARSE &mdash;correr bajo una cubierta, una sombra, un ala. ' + _P57(True, 1) + ' (ya en estas páginas) lo dice dos veces en un versículo: <em>ki vejá jasayáh nafshi</em>, &laquo;porque en ti mi alma se ha refugiado&raquo;, y &laquo;a la sombra de tus alas me refugio&raquo;; <span data-heb="חסיה נפשי">las palabras <em>jasayáh nafshi</em> están en un solo versículo de la Biblia hebrea</span>. El <a href="psalms-91.es.html#v91-4">Salmo 91:4</a>, &laquo;bajo sus alas te refugiarás&raquo;, tiene el mismo verbo. &#9888; El estante imprime &laquo;ha confiado&raquo; (RV60), &laquo;me refugio&raquo; (NVI) y &laquo;se ha refugiado&raquo; (TNM).')
+_dict155_en("chasah", add=' &#11088; ' + _P57(False, 1) + ' (now on these pages) says it twice in a verse: <em>ki vekha chasayah nafshi</em>, &lsquo;for in you my soul has taken refuge&rsquo;, and &lsquo;in the shadow of your wings I take refuge&rsquo;; <span data-heb="חסיה נפשי">the words <em>chasayah nafshi</em> stand in one verse of the Hebrew Bible</span>. <a href="psalms-91.html#v91-4">Psalm 91:4</a>, &lsquo;under his wings you will take refuge&rsquo;, has the same verb, and the verb runs under a cover, a shadow, a wing.')
+_dict155_es("chasah", add=' &#11088; ' + _P57(True, 1) + ' (ya en estas p&aacute;ginas) lo dice dos veces en un vers&iacute;culo: <em>ki vej&aacute; jasay&aacute;h nafshi</em>, &laquo;porque en ti mi alma se ha refugiado&raquo;, y &laquo;a la sombra de tus alas me refugio&raquo;; <span data-heb="חסיה נפשי">las palabras <em>jasay&aacute;h nafshi</em> est&aacute;n en un solo vers&iacute;culo de la Biblia hebrea</span>. El <a href="psalms-91.es.html#v91-4">Salmo 91:4</a>, &laquo;bajo sus alas te refugiar&aacute;s&raquo;, tiene el mismo verbo, y el verbo corre bajo una cubierta, una sombra, un ala.')
 
 DICTIONARY.append(("havvah", "havvah", "הַוָּה", "havvot",
     'A RUINOUS THING, a calamity &mdash; a word that is nearly always plural, <em>havvot</em>, destructive things. ' + _P57(False, 1) + ' (now on these pages): <em>ad ya&rsquo;avor havvot</em>, &lsquo;until the calamities pass&rsquo;. &#9888; The shelf prints &lsquo;calamities&rsquo; (KJV, ASV), &lsquo;disaster&rsquo; (NIV), &lsquo;adversities&rsquo; (NWT 1984) and &lsquo;storm&rsquo; (TLB); the Greek and the Latin read &lsquo;iniquity&rsquo; (<em>anomia</em>, <em>iniquitas</em>), and the Douay prints &lsquo;iniquity&rsquo;. Rashi glosses it &lsquo;the evil&rsquo;.',
@@ -69811,3 +69808,47 @@ CHRON_CHAPTERS["prov28"] = dict(era="monarchy",
     clock="Attributed to Solomon, son of David (reigned c. 970&ndash;931 BC); the collection is credited to the copying of men of Hezekiah, king of Judah, in a later century; wisdom literature keeps no calendar of its own.")
 
 ART_SKIPPED['prov28'] = ("Searched Wikimedia Commons on 2026-12-09 for \"he who covers his transgressions will not prosper Proverbs\", \"wicked flee when no man pursueth\" and \"wicked ruler lion bear poor people painting\"; the only hit that used the verse was a Boston Public Library shoe-polish advertising card (chromolithograph, 1870&ndash;1900) titled with the line, which is a trade card and not art of this chapter, and the rest were scanned sermons and books. No image is recorded.")
+
+# --- Proverbs 29 ---
+def _P29(es, v):
+    return '<a href="proverbs-29.%shtml#v29-%d">%s 29:%d</a>' % ('es.' if es else '', v, 'Proverbios' if es else 'Proverbs', v)
+
+for _s in ("chazon", "manon", "para"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("chazon", "chazon", "חָזוֹן", "chazon",
+    "A VISION &mdash; what a prophet sees, from <em>chazah</em>, to see. It is the word of the book of a prophet&rsquo;s own vision (Isaiah 1:1; Obadiah 1:1), and it is the word of " + _P29(False, 18) + ": <em>be&rsquo;ein chazon yippara am</em>, &lsquo;where there is no vision the people run loose&rsquo;. &#9888; The shelf prints &lsquo;vision&rsquo; (KJV, ASV, NWT 1984), &lsquo;revelation&rsquo; (NIV) and &lsquo;prophecy&rsquo; (Douay), and the verb <em>para</em> as &lsquo;perish&rsquo; (KJV), &lsquo;cast off restraint&rsquo; (ASV, NIV), &lsquo;go unrestrained&rsquo; (NWT 1984) and &lsquo;be scattered abroad&rsquo; (Douay).",
+    ("Proverbs", 29, 18)))
+DICTIONARY_ES["chazon"] = ("jazón",
+    "UNA VISI&Oacute;N &mdash;lo que ve un profeta, de <em>chazah</em>, ver. Es la palabra del libro de la propia visi&oacute;n de un profeta (Isa&iacute;as 1:1; Abd&iacute;as 1:1), y es la palabra de " + _P29(True, 18) + ": <em>be&rsquo;ein chazon yippara am</em>, &laquo;donde no hay visi&oacute;n el pueblo se desenfrena&raquo;. &#9888; El estante imprime &laquo;profec&iacute;a&raquo; (RV60, RV 1909) y &laquo;visi&oacute;n&raquo; (TNM 1987, NVI), y el verbo <em>para</em> como &laquo;se desenfrena&raquo; (RV60, TNM 1987), &laquo;ser&aacute; disipado&raquo; (RV 1909) y &laquo;se extrav&iacute;a&raquo; (NVI).")
+
+DICTIONARY.append(("para", "para", "פָּרַע", "para",
+    "TO LET LOOSE, to uncover &mdash; the verb of the people &lsquo;broken loose&rsquo; at the calf, &lsquo;for Aaron had let them loose&rsquo; (<a href=\"exodus-32.html#v32-25\">Exodus 32:25</a>), and of Pharaoh&rsquo;s charge that Moses and Aaron are taking the people away from their work (<a href=\"exodus-5.html#v5-4\">Exodus 5:4</a>). &#11088; " + _P29(False, 18) + ": <em>yippara am</em>, &lsquo;the people run loose&rsquo;, where there is no vision and the one who keeps teaching is happy.",
+    ("Proverbs", 29, 18)))
+DICTIONARY_ES["para"] = ("pará",
+    "SOLTAR, descubrir &mdash;el verbo del pueblo &laquo;suelto&raquo; ante el becerro, &laquo;porque Aar&oacute;n los hab&iacute;a soltado&raquo; (<a href=\"exodus-32.es.html#v32-25\">&Eacute;xodo 32:25</a>), y de la acusaci&oacute;n de Fara&oacute;n de que Mois&eacute;s y Aar&oacute;n apartan al pueblo de su trabajo (<a href=\"exodus-5.es.html#v5-4\">&Eacute;xodo 5:4</a>). &#11088; " + _P29(True, 18) + ": <em>yippara am</em>, &laquo;el pueblo se desenfrena&raquo;, donde no hay visi&oacute;n y es feliz el que guarda la ense&ntilde;anza.")
+
+DICTIONARY.append(("manon", "manon", "מָנוֹן", "manon",
+    "AN UNKNOWN WORD &mdash; it stands in one verse of the Hebrew Bible, " + _P29(False, 21) + ", where the servant who has been pampered from his youth will be a <em>manon</em> in his end. The shelf guesses: &lsquo;a son&rsquo; (KJV, ASV), &lsquo;a thankless one&rsquo; (NWT 1984), &lsquo;insolent&rsquo; (NIV) and &lsquo;stubborn&rsquo; (Douay). The verb <em>mefannek</em>, &lsquo;pampers&rsquo;, is also alone in this verse. This translation leaves the word as it is.",
+    ("Proverbs", 29, 21)))
+DICTIONARY_ES["manon"] = ("manón",
+    "UNA PALABRA DESCONOCIDA &mdash;est&aacute; en un vers&iacute;culo de la Biblia hebrea, " + _P29(True, 21) + ", donde el siervo que ha sido mimado desde su juventud ser&aacute; un <em>manon</em> en su final. El estante adivina: &laquo;heredero&raquo; (RV60), &laquo;hijo&raquo; (RV 1909), &laquo;un ingrato&raquo; (TNM 1987) y &laquo;insolente&raquo; (NVI). El verbo <em>mefannek</em>, &laquo;mima&raquo;, tambi&eacute;n est&aacute; solo en este vers&iacute;culo. Esta traducci&oacute;n deja la palabra como es.")
+
+_S29 = [
+ ('terumah', 4, 'a man of <em>terumot</em>, contributions, tears a land down; the shelf reads bribes or gifts.', 'un hombre de <em>terumot</em>, contribuciones, derriba una tierra; el estante lee sobornos o presentes.'),
+ ('moqesh', 6, 'a snare in the transgression of an evil man, and the fear of man that lays a snare in verse 25.', 'un lazo en la transgresi&oacute;n del hombre malo, y el temor del hombre que tiende un lazo en el vers&iacute;culo 25.'),
+ ('torah', 18, 'happy is one who keeps teaching, beside the vision that is lacking.', 'feliz el que guarda la ense&ntilde;anza, junto a la visi&oacute;n que falta.'),
+ ('ruach', 11, 'a fool lets out all his spirit, and a wise man stills it afterward.', 'el necio deja salir todo su esp&iacute;ritu, y el sabio lo calma despu&eacute;s.'),
+ ('kavod', 23, 'one lowly in spirit takes hold of glory.', 'el humilde de esp&iacute;ritu se asir&aacute; de la gloria.'),
+ ('chemah', 22, 'a master of fury is great in transgression.', 'un due&ntilde;o de furia es grande en transgresi&oacute;n.'),
+ ('kesil-evil-lets', 8, 'men of scoffing set a city aflame; verse 9 has the fool in court and verse 20 more hope for a fool than for a hasty man.', 'los hombres de escarnio ponen la ciudad en llamas; el vers&iacute;culo 9 tiene al necio en juicio y el 20 m&aacute;s esperanza para un necio que para un apresurado.'),
+]
+for _slug, _v, _en, _es in _S29:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_P29(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_P29(True, _v), _es))
+
+CHRON_CHAPTERS["prov29"] = dict(era="monarchy",
+    when="The last chapter of the collection headed &lsquo;which the men of Hezekiah king of Judah copied out&rsquo; (25:1): the stiff-necked man, the people who rejoice or sigh, a king who judges the lowly in truth, the people who run loose without a vision, the servant who does not answer, the fear of man, and the abomination that goes both ways.",
+    clock="Attributed to Solomon, son of David (reigned c. 970&ndash;931 BC); the collection is credited to the copying of men of Hezekiah, king of Judah, in a later century; wisdom literature keeps no calendar of its own.")
+
+ART_SKIPPED['prov29'] = ("Searched Wikimedia Commons on 2026-12-09 for \"where there is no vision the people perish painting\", \"stiffnecked people Proverbs\" and \"king judges the poor in truth throne\"; the hits were scanned books, sermons and hymnals, with no painting or print of a scene in this chapter. No image is recorded.")
