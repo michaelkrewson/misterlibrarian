@@ -70602,6 +70602,69 @@ CHRON_CHAPTERS["isa66"] = dict(era="return",
     clock="The chapter gives no date and names no event. The temple in verse 6 and the house in verse 1 are reported without a setting, and the readings that set it in the generation after the return, or before, are reported here and not adopted; dates in years BC come from sources outside the Bible that are not checked here.")
 ART_SKIPPED['isa66'] = ("Searched Wikimedia Commons on 2026-12-09 for art of Isaiah 66 (the heavens as throne, Zion as a mother giving birth, the new heavens and new earth, the unquenched fire); the results were scanned books, hymnals and sermons, and none illustrates this chapter's own scenes. No image is recorded here.")
 
+# --- Isaiah 2 ----------------------------------------------------------------------------------------------
+def _I2(es, v):
+    return '<a href="isaiah-2.%shtml#v2-%d">%s 2:%d</a>' % ('es.' if es else '', v, 'Isaías' if es else 'Isaiah', v)
+
+for _s in ("ittim", "nahar", "qedem", "gaon", "gavhut"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("ittim", "ittim", "אִתִּים", "le'ittim",
+    'PLOWSHARES &mdash; the blades of a plow, the part that cuts the ground; its partner in the line is <em>mazmerot</em>, pruning hooks, the blade that cuts the vine. ' + _I2(False, 4) + ' (now on these pages): <span data-heb="חרבותם לאתים">&lsquo;their swords into plowshares&rsquo; stands in one verse of the Hebrew Bible</span>; <a href="micah-4.html#v4-3">Micah 4:3</a> has the same line, and <a href="joel-3.html#v3-10">Joel 3:10</a> turns it around.',
+    ("Isaiah", 2, 4)))
+DICTIONARY_ES["ittim"] = ("ittím",
+    'REJAS DE ARADO &mdash;las hojas del arado, la parte que corta la tierra; su pareja en la línea es <em>mazmerot</em>, podaderas, la hoja que corta la vid. ' + _I2(True, 4) + ' (ya en estas páginas): <span data-heb="חרבותם לאתים">&laquo;sus espadas en rejas de arado&raquo; está en un solo versículo de la Biblia hebrea</span>; <a href="micah-4.es.html#v4-3">Miqueas 4:3</a> tiene la misma línea, y <a href="joel-3.es.html#v3-10">Joel 3:10</a> la da vuelta.')
+
+DICTIONARY.append(("nahar", "nahar", "נָהַר", "venaharu",
+    'TO STREAM, to flow like a river &mdash; from <em>nahar</em>, a river. ' + _I2(False, 2) + ' (now on these pages): <em>venaharu elav kol-haggoyim</em>, &lsquo;all the nations will stream to it&rsquo;; <span data-heb-read="ונהרו">the verb stands in three verses</span>, this one, <a href="micah-4.html#v4-1">Micah 4:1</a> and <a href="jeremiah-31.html#v31-12">Jeremiah 31:12</a>. &#9888; The KJV prints &lsquo;flow unto it&rsquo;, the NIV &lsquo;stream to it&rsquo; and the Greek &lsquo;come to it&rsquo;.',
+    ("Isaiah", 2, 2)))
+DICTIONARY_ES["nahar"] = ("nahár",
+    'AFLUIR, correr como un río &mdash;de <em>nahar</em>, un río. ' + _I2(True, 2) + ' (ya en estas páginas): <em>venaharu elav kol-haggoyim</em>, &laquo;todas las naciones afluirán a él&raquo;; <span data-heb-read="ונהרו">el verbo está en tres versículos</span>, este, <a href="micah-4.es.html#v4-1">Miqueas 4:1</a> y <a href="jeremiah-31.es.html#v31-12">Jeremías 31:12</a>. &#9888; La RV60 imprime &laquo;correrán a él&raquo;, la NVI &laquo;correrán hacia él&raquo; y el griego &laquo;vendrán a él&raquo;.')
+
+DICTIONARY.append(("qedem", "qedem", "קֶדֶם", "miqqedem",
+    'THE EAST, and OF OLD &mdash; one word for the direction where the sun rises and for what came before. ' + _I2(False, 6) + ' (now on these pages): <em>ki mal&rsquo;u miqqedem</em>, &lsquo;they are full from the east&rsquo;, and the shelf splits on it: the KJV and ASV print &lsquo;from the east&rsquo;, the Douay &lsquo;as in times past&rsquo; and Brenton&rsquo;s Greek &lsquo;as at the beginning&rsquo;. Radak reads it with <em>bnei qedem</em>, the sons of the east.',
+    ("Isaiah", 2, 6)))
+DICTIONARY_ES["qedem"] = ("qédem",
+    'EL ORIENTE, y DE ANTIGUO &mdash;una sola palabra para la dirección por donde sale el sol y para lo que vino antes. ' + _I2(True, 6) + ' (ya en estas páginas): <em>ki mal&rsquo;u miqqedem</em>, &laquo;están llenos de oriente&raquo;, y el estante se divide: la RV60 imprime &laquo;costumbres traídas del oriente&raquo;, el griego &laquo;llena como desde el principio&raquo;. Radak lo lee con <em>bnei qedem</em>, los hijos del oriente.')
+
+DICTIONARY.append(("gaon", "ga'on", "גָּאוֹן", "ge'ono",
+    'MAJESTY, and in a person PRIDE &mdash; the word for what rises. ' + _I2(False, 10) + ', ' + _I2(False, 19) + ' and ' + _I2(False, 21) + ' (now on these pages): <em>umehadar ge&rsquo;ono</em>, &lsquo;and from the splendor of his majesty&rsquo;, the second half of the refrain of the day of Jehovah; <span data-heb="מהדר גאונו">the full spelling stands in two verses</span>, 19 and 21, and verse 10 has it without the <em>vav</em>.',
+    ("Isaiah", 2, 10)))
+DICTIONARY_ES["gaon"] = ("gaón",
+    'MAJESTAD, y en una persona ORGULLO &mdash;la palabra para lo que se alza. ' + _I2(True, 10) + ', ' + _I2(True, 19) + ' y ' + _I2(True, 21) + ' (ya en estas páginas): <em>umehadar ge&rsquo;ono</em>, &laquo;y del esplendor de su majestad&raquo;, la segunda mitad del estribillo del día de Jehová; <span data-heb="מהדר גאונו">la grafía completa está en dos versículos</span>, el 19 y el 21, y el versículo 10 la tiene sin la <em>vav</em>.')
+
+DICTIONARY.append(("gavhut", "gavhut", "גַּבְהוּת", "gavhut",
+    'HEIGHT, loftiness &mdash; for a person, the look of it in the eyes. ' + _I2(False, 11) + ' and ' + _I2(False, 17) + ' (now on these pages): <span data-heb="עיני גבהות אדם">&lsquo;the eyes of the height of the human&rsquo; stands in one verse of the Hebrew Bible</span>, answered by &lsquo;Jehovah alone is exalted on that day&rsquo;; Radak: &lsquo;since the height of the human is seen in the eyes&rsquo;.',
+    ("Isaiah", 2, 11)))
+DICTIONARY_ES["gavhut"] = ("gavhút",
+    'ALTURA, altivez &mdash;en una persona, su aspecto en los ojos. ' + _I2(True, 11) + ' y ' + _I2(True, 17) + ' (ya en estas páginas): <span data-heb="עיני גבהות אדם">&laquo;los ojos de la altura del ser humano&raquo; está en un solo versículo de la Biblia hebrea</span>, respondido por &laquo;solo Jehová es exaltado en aquel día&raquo;; Radak: &laquo;puesto que la altura del hombre se ve en los ojos&raquo;.')
+
+_dict155_en('acharit', add=' &#11088; ' + _I2(False, 2) + ' (now on these pages): <span data-heb="באחרית הימים">&lsquo;in the end of days&rsquo; stands in thirteen verses of the Hebrew Bible</span>, and here it opens the vision of the mountain of the house of Jehovah.')
+_dict155_es('acharit', add=' &#11088; ' + _I2(True, 2) + ' (ya en estas páginas): <span data-heb="באחרית הימים">&laquo;en el fin de los días&raquo; está en trece versículos de la Biblia hebrea</span>, y aquí abre la visión del monte de la casa de Jehová.')
+_dict155_en('torah', add=' &#11088; ' + _I2(False, 3) + ' (now on these pages): <span data-heb="מציון תצא תורה">&lsquo;from Zion instruction will go out&rsquo; stands in two verses of the Hebrew Bible</span>, this one and <a href="micah-4.html#v4-2">Micah 4:2</a>.')
+_dict155_es('torah', add=' &#11088; ' + _I2(True, 3) + ' (ya en estas páginas): <span data-heb="מציון תצא תורה">&laquo;de Sion saldrá instrucción&raquo; está en dos versículos de la Biblia hebrea</span>, este y <a href="micah-4.es.html#v4-2">Miqueas 4:2</a>.')
+_dict155_en('yakach', add=' &#11088; ' + _I2(False, 4) + ' (now on these pages): <em>vehochiach le&rsquo;ammim rabbim</em>, &lsquo;and decide for many peoples&rsquo;; the KJV prints &lsquo;rebuke&rsquo;, the ASV &lsquo;decide concerning&rsquo; and the NIV &lsquo;settle disputes for&rsquo;.')
+_dict155_es('yakach', add=' &#11088; ' + _I2(True, 4) + ' (ya en estas páginas): <em>vehochiach le&rsquo;ammim rabbim</em>, &laquo;y decidirá por muchos pueblos&raquo;; la RV60 imprime &laquo;reprenderá&raquo; y la TNM 1987 &laquo;enderezará los asuntos respecto a&raquo;.')
+_dict155_en('onen', add=' &#11088; ' + _I2(False, 6) + ' (now on these pages): <em>ve&rsquo;onenim kappelishtim</em>, &lsquo;soothsayers like the Philistines&rsquo;; the NIV prints &lsquo;practice divination&rsquo; and the NWT 1984 &lsquo;practicers of magic&rsquo;.')
+_dict155_es('onen', add=' &#11088; ' + _I2(True, 6) + ' (ya en estas páginas): <em>ve&rsquo;onenim kappelishtim</em>, &laquo;adivinos como los filisteos&raquo;; la RV60 imprime &laquo;agoreros&raquo; y la TNM 1987 &laquo;practicantes de magia&raquo;.')
+_dict155_en('elil', add=' &#11088; ' + _I2(False, 8) + ', ' + _I2(False, 18) + ' and ' + _I2(False, 20) + ' (now on these pages): the land is &lsquo;full of worthless things&rsquo;, the worthless things &lsquo;will pass away completely&rsquo;, and the human throws his away &lsquo;to the moles and to the bats&rsquo;.')
+_dict155_es('elil', add=' &#11088; ' + _I2(True, 8) + ', ' + _I2(True, 18) + ' y ' + _I2(True, 20) + ' (ya en estas páginas): la tierra está &laquo;llena de cosas sin valor&raquo;, las cosas sin valor &laquo;pasarán por completo&raquo;, y el ser humano arroja las suyas &laquo;a los topos y a los murciélagos&raquo;.')
+_dict155_en('nisgav', add=' &#11088; ' + _I2(False, 11) + ' and ' + _I2(False, 17) + ' (now on these pages): <span data-heb="ונשגב יהוה לבדו ביום ההוא">&lsquo;and Jehovah alone is exalted on that day&rsquo; stands in two verses of the Hebrew Bible</span>, the refrain after the haughty are brought low.')
+_dict155_es('nisgav', add=' &#11088; ' + _I2(True, 11) + ' y ' + _I2(True, 17) + ' (ya en estas páginas): <span data-heb="ונשגב יהוה לבדו ביום ההוא">&laquo;y solo Jehová es exaltado en aquel día&raquo; está en dos versículos de la Biblia hebrea</span>, el estribillo después de que los altivos son abatidos.')
+_dict155_en('yom-yhwh', add=' &#11088; ' + _I2(False, 12) + ' (now on these pages): <span data-heb="יום ליהוה צבאות">&lsquo;a day for Jehovah of armies&rsquo; stands in one verse of the Hebrew Bible</span>, a day against everything proud and high.')
+_dict155_es('yom-yhwh', add=' &#11088; ' + _I2(True, 12) + ' (ya en estas páginas): <span data-heb="יום ליהוה צבאות">&laquo;un día para Jehová de los ejércitos&raquo; está en un solo versículo de la Biblia hebrea</span>, un día contra todo lo soberbio y altivo.')
+_dict155_en('maskit', add=' &#11088; ' + _I2(False, 16) + ' (now on these pages): <em>sekhiyyot hachemdah</em>, &lsquo;the desirable images&rsquo;; the consonants of <em>sekhiyyot</em> are inside <em>maskiyyot</em> in Psalm 73:7 and Proverbs 25:11, and the shelf prints &lsquo;pleasant pictures&rsquo; (KJV), &lsquo;stately vessel&rsquo; (NIV) and &lsquo;desirable boats&rsquo; (NWT 1984).')
+_dict155_es('maskit', add=' &#11088; ' + _I2(True, 16) + ' (ya en estas páginas): <em>sekhiyyot hachemdah</em>, &laquo;las imágenes deseables&raquo;; las consonantes de <em>sekhiyyot</em> están dentro de <em>maskiyyot</em> en el Salmo 73:7 y Proverbios 25:11, y el estante imprime &laquo;pinturas preciadas&raquo; (RV60), &laquo;barcos lujosos&raquo; (NVI) y &laquo;barcos deseables&raquo; (TNM 1987).')
+_dict155_en('kalil', add=' &#11088; ' + _I2(False, 18) + ' (now on these pages): <span data-heb="כליל יחלף">&lsquo;completely pass away&rsquo; stands in one verse of the Hebrew Bible</span>, said of the worthless things.')
+_dict155_es('kalil', add=' &#11088; ' + _I2(True, 18) + ' (ya en estas páginas): <span data-heb="כליל יחלף">&laquo;pasarán por completo&raquo; está en un solo versículo de la Biblia hebrea</span>, dicho de las cosas sin valor.')
+_dict155_en('adam', add=' &#11088; ' + _I2(False, 9) + ', ' + _I2(False, 20) + ' and ' + _I2(False, 22) + ' (now on these pages): the human bowed down, throwing away his worthless things, and told to cease from &lsquo;the human, whose breath is in his nostrils&rsquo;.')
+_dict155_es('adam', add=' &#11088; ' + _I2(True, 9) + ', ' + _I2(True, 20) + ' y ' + _I2(True, 22) + ' (ya en estas páginas): el ser humano que se inclina, que arroja sus cosas sin valor, y a quien se manda dejar &laquo;del ser humano, cuyo aliento está en su nariz&raquo;.')
+
+ART_SKIPPED['isa2'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this chapter&rsquo;s scenes (the nations streaming to the mountain of the house of Jehovah, swords beaten into plowshares, people hiding in caves from the day of Jehovah); the hits were a mid-century sculpture whose copyright is not clear and scanned books and journals with no plate of these scenes. No image is recorded.")
+CHRON_CHAPTERS["isa2"] = dict(era='monarchy',
+    when='&ldquo;In the end of days the mountain of the house of Jehovah will be established at the head of the mountains&rdquo;: twenty-two verses that begin with the nations streaming up to be taught, &ldquo;they will beat their swords into plowshares,&rdquo; and the call &ldquo;house of Jacob, come, and let us walk in the light of Jehovah.&rdquo; Then the land full of silver, horses and worthless things, and a day for Jehovah of armies on all that is high, cedars, towers and ships of Tarshish, until the worthless things go to the moles and the bats and the human is told to cease, for his breath is in his nostrils.',
+    clock='The heading names Judah and Jerusalem and no king, unlike Isaiah 1:1; the chapter is filed here under the monarchy as an undated oracle. Micah 4:1&ndash;3 has the same vision of the mountain with small differences, and which book had it first, or whether both took an older piece, is not settled.')
+
 # --- Isaiah 12 ---
 def _I12(es, v):
     return '<a href="isaiah-12.%shtml#v12-%d">%s 12:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
