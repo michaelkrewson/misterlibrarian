@@ -157,6 +157,17 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the twenty-ninth batch (12-09): 20 entries, Seth to Zeus
+
+Threads 4841-4845 (Seth, Abijam, Asa, Bartimaeus, Jehoshaphat), 4847-4851 (Oreb and Zeeb, Emim, Zamzummim, Eliezer of Damascus, Corinth), 4853-4857 (Herod the Great, Michael, Joshua son of Jehozadak, Ephah, Jerahmeelites), 4858-4862 (Edom, Moab, Joash the Abiezrite, Goshen in Judah, Zeus); maps 70-73. Michael is also mapped under the slug `michael`; Oreb and Zeeb under `oreb`, `zeeb`.
+
+- **Run v.py on the key chapters before fetching sources.** 2 Kings 12, 13 and 14, Psalms and Ezra 3 are untranslated, so Jeroboam II and Joash king of Judah were dropped after the reading was done.
+- **Read each source to its signature.** A truncated print hid sections (Edom's Assyrian rule, Moab's later history) that the entries then told from the other signer alone.
+- **Michael:** the Judaica fetch returned a New Catholic Encyclopedia article (T. L. Fallon); it is cited by that name through its encyclopedia.com URL.
+- **Judaica "joash"** is the king of Judah, not Gideon's father; Joash the Abiezrite cites only ISBE "Joash (1)".
+- **Auto-link traps:** "Jupiter" links the planet (Zeus was reworded to avoid the word); "Hebrews", "Antipater" and "Jehoram" need a look after create. `[P]` chapters (Judges 7, Ruth 1, Obadiah 1) take page cites.
+- **Left for later:** Heli, Jeroboam II (2 Kings 14), Susanna (Luke 8), Jehu son of Hanani, Qohelet, Rephan, Joash king of Judah (2 Kings 12), Nehemiah.
+
 ## Source notes from the twenty-eighth batch (12-09): 20 entries, Ashdod to Shimron
 
 Threads 4803-4807 (Ashdod, Hazor, Jezreel, Kiriath-jearim, Midian), 4808-4812 (Bezalel, Shimei son of Gera, Abishag, Mesha, Obed-edom), 4813-4817 (Cornelius, Anna, Lysanias, Shealtiel, Achshaph), 4823-4827 (Simeon of Jerusalem, Judas called Barsabbas, Eliam, Joses, Shimron); maps 66-69.
