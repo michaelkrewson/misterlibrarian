@@ -68296,3 +68296,78 @@ CHAPTER_ART["psalms133"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Holman_Consecration_of_Aaron_and_His_Sons.jpg",
 )]
+
+# --- Zechariah 12 ---
+def _Z12(es, v):
+    return '<a href="zechariah-12.%shtml#v12-%d">%s 12:%d</a>' % ('es.' if es else '', v, 'Zacar&iacute;as' if es else 'Zechariah', v)
+
+for _i, _d in enumerate(DICTIONARY):
+    if _d[0] == 'shiggaon':
+        DICTIONARY[_i] = tuple(_d[:4]) + (_d[4].replace("Zechariah 12:4 (not yet on these pages)", _Z12(False, 4) + " (now on these pages)"),) + tuple(_d[5:])
+_h, _s = DICTIONARY_ES['shiggaon']
+DICTIONARY_ES['shiggaon'] = (_h, _s.replace("Zacarías 12:4 (todavía no en estas páginas)", _Z12(True, 4) + " (ya en estas páginas)"))
+
+_dict155_en('daqar', add=' &#11088; ' + _Z12(False, 10) + ': &lsquo;they will look to me, to the one whom they pierced&rsquo;.')
+_dict155_es('daqar', add=' &#11088; ' + _Z12(True, 10) + ': &laquo;mirar&aacute;n a m&iacute;, al que traspasaron&raquo;.')
+_dict155_en('chen', add=' &#11088; ' + _Z12(False, 10) + ': &lsquo;a spirit of grace and of supplications&rsquo;.')
+_dict155_es('chen', add=' &#11088; ' + _Z12(True, 10) + ': &laquo;un esp&iacute;ritu de gracia y de s&uacute;plicas&raquo;.')
+_dict155_en('yachid', add=' &#11088; ' + _Z12(False, 10) + ': the mourning &lsquo;over the only one&rsquo;, beside &lsquo;the firstborn&rsquo;.')
+_dict155_es('yachid', add=' &#11088; ' + _Z12(True, 10) + ': el duelo &laquo;por el &uacute;nico&raquo;, junto a &laquo;el primog&eacute;nito&raquo;.')
+_dict155_en('bekhor', add=' &#11088; ' + _Z12(False, 10) + ': the bitterness &lsquo;over the firstborn&rsquo;.')
+_dict155_es('bekhor', add=' &#11088; ' + _Z12(True, 10) + ': la amargura &laquo;por el primog&eacute;nito&raquo;.')
+_dict155_en('alluf', add=' &#11088; ' + _Z12(False, 5) + ': &lsquo;the chieftains of Judah&rsquo; say &lsquo;my strength&rsquo; of Jerusalem&rsquo;s people.')
+_dict155_es('alluf', add=' &#11088; ' + _Z12(True, 5) + ': &laquo;los jefes de Jud&aacute;&raquo; dicen &laquo;mi fuerza&raquo; de la gente de Jerusal&eacute;n.')
+_dict155_en('massa', add=' &#11088; ' + _Z12(False, 1) + ': &lsquo;a burden: the word of Jehovah concerning Israel&rsquo;.')
+_dict155_es('massa', add=' &#11088; ' + _Z12(True, 1) + ': &laquo;una carga: la palabra de Jehov&aacute; acerca de Israel&raquo;.')
+_dict155_en('yatsar', add=' &#11088; ' + _Z12(False, 1) + ': Jehovah &lsquo;forms the spirit of man within him&rsquo;, a participle.')
+_dict155_es('yatsar', add=' &#11088; ' + _Z12(True, 1) + ': Jehov&aacute; &laquo;forma el esp&iacute;ritu del hombre dentro de &eacute;l&raquo;, un participio.')
+
+for _e in ENCYCLOPEDIA:
+    if _e['slug'] == 'nathan-son-of-david':
+        _e['desc'] = _e['desc'].replace("(Zechariah 12:12)", "(" + _Z12(False, 12) + ")")
+        _e['refs'] = list(_e['refs']) + [("Zechariah", 12, 12)]
+_n, _s = ENCYCLOPEDIA_ES['nathan-son-of-david']
+ENCYCLOPEDIA_ES['nathan-son-of-david'] = (_n, _s.replace("(Zacarías 12:12)", "(" + _Z12(True, 12) + ")"))
+
+_ENCZ12 = [
+ dict(slug="hadad-rimmon", name="Hadad-rimmon", kind="place", aliases=["Hadad-rimmon", "Hadadrimmon", "Hadad Rimmon"], refs=[("Zechariah", 12, 11)], videos=[],
+  desc="A place or a name of mourning, named only at " + _Z12(False, 11) + ': &lsquo;the mourning of Hadad-rimmon in the valley of Megiddo&rsquo;. <span data-heb="הדדרמון">It stands in one verse of the Hebrew Bible</span>. The verse does not say whose death was mourned there; the Living Bible names King <a href="encyclopedia.html#josiah">Josiah</a>, which the Hebrew does not, and Hadad and Rimmon may both be names of gods (reported, not checked). See <a href="encyclopedia.html#megiddo">Megiddo</a>. No site is settled on here; it is not plotted on the atlas.'),
+]
+_ENCZ12_ES = {
+ "hadad-rimmon": ("Hadad-rim&oacute;n", "Un lugar o un nombre de duelo, nombrado solo en " + _Z12(True, 11) + ': &laquo;el duelo de Hadad-rim&oacute;n en el valle de Meguido&raquo;. <span data-heb="הדדרמון">Est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>. El vers&iacute;culo no dice de qui&eacute;n fue la muerte que all&iacute; se lloraba; la Biblia Viviente nombra al rey <a href="enciclopedia.html#josiah">Jos&iacute;as</a>, lo que el hebreo no hace, y Hadad y Rim&oacute;n pueden ser ambos nombres de dioses (por referencia, sin comprobar). V&eacute;ase <a href="enciclopedia.html#megiddo">Meguido</a>. Aqu&iacute; no se fija ning&uacute;n sitio; no est&aacute; marcado en el atlas.'),
+}
+assert not ({e['slug'] for e in ENCYCLOPEDIA} & {e['slug'] for e in _ENCZ12})
+for _e in _ENCZ12:
+    ENCYCLOPEDIA.append(_e)
+for _k, _v in _ENCZ12_ES.items():
+    ENCYCLOPEDIA_ES[_k] = _v
+_Z12REFS = {'megiddo': (11, 'the mourning &lsquo;of Hadad-rimmon in the valley of Megiddo&rsquo;', 'el duelo &laquo;de Hadad-rim&oacute;n en el valle de Meguido&raquo;'),
+            'josiah': (11, 'the Living Bible reads the mourning of Hadad-rimmon at Megiddo as grief for Josiah; the Hebrew does not name him', 'la Biblia Viviente lee el duelo de Hadad-rim&oacute;n en Meguido como duelo por Jos&iacute;as; el hebreo no lo nombra'),
+            'david': (8, 'the house of David is to be &lsquo;like God, like the angel of Jehovah before them&rsquo;', 'la casa de David ser&aacute; &laquo;como Dios, como el &aacute;ngel de Jehov&aacute; delante de ellos&raquo;'),
+            'jerusalem': (3, 'Jerusalem becomes &lsquo;a stone of burden for all the peoples&rsquo;', 'Jerusal&eacute;n se vuelve &laquo;una piedra de carga para todos los pueblos&raquo;'),
+            'levi': (13, 'the family of the house of Levi mourns apart', 'la familia de la casa de Lev&iacute; hace duelo aparte'),
+            'gershon': (13, 'Shimei, Gershon&rsquo;s son, gives his name to the Shimeites who mourn apart', 'Simei, hijo de Ger&oacute;n, da su nombre a los simeitas que hacen duelo aparte'),
+            'judah': (5, 'the chieftains of Judah say that Jerusalem&rsquo;s people are their strength', 'los jefes de Jud&aacute; dicen que la gente de Jerusal&eacute;n es su fuerza')}
+for _e in ENCYCLOPEDIA:
+    if _e['slug'] in _Z12REFS:
+        _e['refs'] = list(_e['refs']) + [("Zechariah", 12, _Z12REFS[_e['slug']][0])]
+for _s, (_v, _en, _es) in _Z12REFS.items():
+    _ency155_en(_s, add=' &#11088; ' + _Z12(False, _v) + ': ' + _en + '.')
+    _ency155_es(_s, add=' &#11088; ' + _Z12(True, _v) + ': ' + _es + '.')
+
+CHAPTER_ART["zechariah12"] = [dict(
+    file="michelangelo-zechariah.jpg",
+    title="The prophet Zechariah", title_es="El profeta Zacar&iacute;as",
+    artist="Michelangelo", artist_es="Miguel &Aacute;ngel",
+    year="1509", year_es="1509",
+    location="Sistine Chapel ceiling, Vatican", location_es="B&oacute;veda de la Capilla Sixtina, Vaticano",
+    alt="A fresco of an elderly bald man with a long white beard, seen in profile and seated, in an orange robe with a blue collar, a red cloak and a pale green mantle across his lap. He holds an open book up close in both hands and reads it. Two young attendants with curly hair look over his shoulder from behind. On each side a pair of embracing child figures is painted as white stone relief, above balusters. A painted label at the foot reads ZACHARIAS.",
+    alt_es="Un fresco de un anciano calvo de larga barba blanca, visto de perfil y sentado, con una t&uacute;nica naranja de cuello azul, una capa roja y un manto verde p&aacute;lido sobre el regazo. Sostiene un libro abierto, muy cerca, con ambas manos, y lo lee. Dos j&oacute;venes asistentes de pelo rizado miran por encima de su hombro. A cada lado, una pareja de figuras infantiles abrazadas est&aacute; pintada como relieve de piedra blanca, sobre balaustres. Una etiqueta pintada al pie dice ZACHARIAS.",
+    note="Chosen as the prophet&rsquo;s portrait: this chapter has no scene to paint, only an oracle, and Michelangelo&rsquo;s Zechariah is shown reading a book. The Sistine ceiling carries the Latin form of the name.",
+    note_es="Elegido como retrato del profeta: este cap&iacute;tulo no tiene una escena que pintar, solo un or&aacute;culo, y el Zacar&iacute;as de Miguel &Aacute;ngel aparece leyendo un libro. La b&oacute;veda de la Sixtina lleva la forma latina del nombre.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Michelangelo,_profeti,_Zechariah_01.jpg",
+)]
+CHRON_CHAPTERS["zechariah12"] = dict(era="return",
+    when="An oracle about Jerusalem on a single day: a cup of reeling and a stone of burden for the nations, every horse struck blind, the chieftains of Judah like fire among sheaves, a spirit of grace poured out, and a mourning, family by family, for one they have pierced.",
+    clock="Undated in the chapter. It belongs to the later section of the book, opened by the second &lsquo;burden&rsquo; of Zechariah 9:1, and the text gives no year (reported, not checked). The mourning of Hadad-rimmon (verse 11) is tied by some readers to the death of Josiah at Megiddo, which the chapter itself does not say.")
