@@ -69808,6 +69808,45 @@ CHRON_CHAPTERS["prov28"] = dict(era="monarchy",
     clock="Attributed to Solomon, son of David (reigned c. 970&ndash;931 BC); the collection is credited to the copying of men of Hezekiah, king of Judah, in a later century; wisdom literature keeps no calendar of its own.")
 
 ART_SKIPPED['prov28'] = ("Searched Wikimedia Commons on 2026-12-09 for \"he who covers his transgressions will not prosper Proverbs\", \"wicked flee when no man pursueth\" and \"wicked ruler lion bear poor people painting\"; the only hit that used the verse was a Boston Public Library shoe-polish advertising card (chromolithograph, 1870&ndash;1900) titled with the line, which is a trade card and not art of this chapter, and the rest were scanned sermons and books. No image is recorded.")
+# --- Psalm 96 -------------------------------------------------------------------------------------------------
+def _P96(es, v=1):
+    return '<a href="psalms-96.%shtml#v96-%d">%s 96:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+assert 'basar' not in [_d[0] for _d in DICTIONARY] and 'basar' not in DICTIONARY_ES
+
+DICTIONARY.append(("basar", "basar (basseru)", "בִּשֵּׂר", "basseru",
+    'TO BRING NEWS &mdash; tidings, whether good or bad, and the one who carries them. Ahimaaz asks to run and bear the king tidings of Absalom&rsquo;s defeat, and David says of a second runner, &lsquo;he also brings tidings&rsquo; (<a href="2-samuel-18.html#v18-19">2 Samuel 18:19</a>, <a href="2-samuel-18.html#v18-26">26</a>, now on these pages); and the man who told David that Saul was dead &lsquo;was in his own eyes as though he brought good tidings&rsquo; and was killed for it (<a href="2-samuel-4.html#v4-10">2 Samuel 4:10</a>, now on these pages). Isaiah 40:9 gives the verb to Zion, the one who brings good news (<a href="isaiah-40.html#v40-9">Isaiah 40:9</a>, now on these pages). &#11088; ' + _P96(False, 2) + ': <em>basseru mi-yom-leyom yeshuato</em>, &lsquo;announce his salvation from day to day&rsquo;, and <span data-heb="בשרו מיום ליום">&lsquo;announce &hellip; from day to day&rsquo; stands in only one verse of the Hebrew Bible</span>. &#9888; The shelf: &lsquo;shew forth&rsquo; (KJV, Douay), &lsquo;proclaim&rsquo; (NIV) and &lsquo;tell the good news of&rsquo; (NWT&nbsp;1984). This translation prints &lsquo;announce&rsquo;.',
+    ("Psalms", 96, 2)))
+DICTIONARY_ES["basar"] = ("basar (basseru)",
+    'LLEVAR NOTICIAS &mdash;nuevas, buenas o malas, y el que las lleva. Ahimaás pide correr y llevar al rey la noticia de la derrota de Absalón, y David dice de un segundo corredor: &laquo;también este trae noticias&raquo; (<a href="2-samuel-18.es.html#v18-19">2 Samuel 18:19</a>, <a href="2-samuel-18.es.html#v18-26">26</a>, ya en estas páginas); y el hombre que le dijo a David que Saúl había muerto &laquo;se creía a sus propios ojos portador de buenas noticias&raquo; y lo mataron por ello (<a href="2-samuel-4.es.html#v4-10">2 Samuel 4:10</a>, ya en estas páginas). Isaías 40:9 da el verbo a Sion, la que lleva la buena noticia (<a href="isaiah-40.es.html#v40-9">Isaías 40:9</a>, ya en estas páginas). &#11088; ' + _P96(True, 2) + ': <em>basseru mi-yom-leyom yeshuato</em>, &laquo;anuncien de día en día su salvación&raquo;, y <span data-heb="בשרו מיום ליום">&laquo;anuncien … de día en día&raquo; está en un solo versículo de la Biblia hebrea</span>. &#9888; El estante: &laquo;anunciad&raquo; (RV 1909, RV60), &laquo;proclamen&raquo; (NVI) y &laquo;anuncien las buenas nuevas de&raquo; (TNM&nbsp;1987). Esta traducción pone &laquo;anunciar&raquo;.')
+
+_dict155_en("elil", add=' &#11088; ' + _P96(False, 5) + ': <em>kol-elohei ha&rsquo;ammim elilim</em>, &lsquo;all the gods of the peoples are worthless things&rsquo;, the same line as 1 Chronicles 16:26; the Douay has &lsquo;devils&rsquo;.')
+_dict155_es("elil", add=' &#11088; ' + _P96(True, 5) + ': <em>kol-elohei ha&rsquo;ammim elilim</em>, &laquo;todos los dioses de los pueblos son cosas vanas&raquo;, la misma línea que 1 Crónicas 16:26.')
+_dict155_en("hod", add=' &#11088; ' + _P96(False, 6) + ': <em>hod vehadar lefanav</em>, &lsquo;majesty and splendor are before him&rsquo;.')
+_dict155_es("hod", add=' &#11088; ' + _P96(True, 6) + ': <em>hod vehadar lefanav</em>, &laquo;majestad y esplendor hay delante de él&raquo;.')
+_dict155_en("hadar", add=' &#11088; ' + _P96(False, 6) + ': &lsquo;majesty and splendor are before him&rsquo;; the Chronicles go on &lsquo;strength and joy are in his place&rsquo; where the psalm has &lsquo;strength and beauty are in his sanctuary&rsquo;.')
+_dict155_es("hadar", add=' &#11088; ' + _P96(True, 6) + ': &laquo;majestad y esplendor hay delante de él&raquo;; las Crónicas siguen con &laquo;fortaleza y gozo están en su lugar&raquo; donde el salmo tiene &laquo;fortaleza y hermosura en su santuario&raquo;.')
+_dict155_en("tiferet", add=' &#11088; ' + _P96(False, 6) + ': <em>oz vetiferet bemiqdasho</em>, &lsquo;strength and beauty are in his sanctuary&rsquo;.')
+_dict155_es("tiferet", add=' &#11088; ' + _P96(True, 6) + ': <em>oz vetiferet bemiqdasho</em>, &laquo;fortaleza y hermosura en su santuario&raquo;.')
+_dict155_en("minchah", add=' &#11088; ' + _P96(False, 8) + ': <em>se&rsquo;u minchah</em>, &lsquo;lift up an offering&rsquo;, which stands in two verses of the Hebrew Bible with 1 Chronicles 16:29.')
+_dict155_es("minchah", add=' &#11088; ' + _P96(True, 8) + ': <em>se&rsquo;u minchah</em>, &laquo;levanten una ofrenda&raquo;, que está en dos versículos de la Biblia hebrea con 1 Crónicas 16:29.')
+_dict155_en("malakh", add=' &#11088; ' + _P96(False, 10) + ': <em>imru vaggoyim YHWH malakh</em>, &lsquo;say among the nations: Jehovah reigns&rsquo;.')
+_dict155_es("malakh", add=' &#11088; ' + _P96(True, 10) + ': <em>imru vaggoyim YHWH malakh</em>, &laquo;digan entre las naciones: ¡Jehová reina!&raquo;.')
+_dict155_en("tevel", add=' &#11088; ' + _P96(False, 10) + ' and ' + _P96(False, 13) + ': the world &lsquo;is established, it cannot be moved&rsquo;, and is judged &lsquo;in righteousness&rsquo;.')
+_dict155_es("tevel", add=' &#11088; ' + _P96(True, 10) + ' y ' + _P96(True, 13) + ': el mundo &laquo;está afirmado, no será conmovido&raquo;, y es juzgado &laquo;con justicia&raquo;.')
+_dict155_en("mesharim", add=' &#11088; ' + _P96(False, 10) + ': <em>yadin ammim bemesharim</em>, &lsquo;he will judge the peoples with equity&rsquo;.')
+_dict155_es("mesharim", add=' &#11088; ' + _P96(True, 10) + ': <em>yadin ammim bemesharim</em>, &laquo;él juzgará a los pueblos con rectitud&raquo;.')
+_dict155_en("alaz", add=' &#11088; ' + _P96(False, 12) + ': <em>ya&rsquo;aloz sadai</em>, &lsquo;let the field exult&rsquo;.')
+_dict155_es("alaz", add=' &#11088; ' + _P96(True, 12) + ': <em>ya&rsquo;aloz sadai</em>, &laquo;regocíjese el campo&raquo;.')
+_dict155_en("emunah", add=' &#11088; ' + _P96(False, 13) + ': <em>ve&rsquo;ammim be&rsquo;emunato</em>, &lsquo;and the peoples in his faithfulness&rsquo; (KJV, ASV, Geneva, Douay &lsquo;his truth&rsquo;).')
+_dict155_es("emunah", add=' &#11088; ' + _P96(True, 13) + ': <em>ve&rsquo;ammim be&rsquo;emunato</em>, &laquo;y a los pueblos con su fidelidad&raquo;.')
+_dict155_en("gadol", add=' &#11088; ' + _P96(False, 4) + ': <span data-heb="גדול יהוה ומהלל מאד">&lsquo;great is Jehovah, and greatly to be praised&rsquo; stands in four verses of the Hebrew Bible</span>, Psalm 48:2 in the Hebrew, this verse, Psalm 145:3 and 1 Chronicles 16:25.')
+_dict155_es("gadol", add=' &#11088; ' + _P96(True, 4) + ': <span data-heb="גדול יהוה ומהלל מאד">&laquo;grande es Jehová, y digno de gran alabanza&raquo; está en cuatro versículos de la Biblia hebrea</span>, el Salmo 48:2 en el hebreo, este versículo, el Salmo 145:3 y 1 Crónicas 16:25.')
+
+CHRON_CHAPTERS["psalms96"] = dict(era="monarchy",
+    when="A psalm with no heading that calls the whole earth to sing Jehovah a new song, tells the nations his glory, sets him above the worthless gods, summons the families of the peoples to ascribe to him glory and strength, proclaims that he reigns, and has the sea, the field and the trees of the forest sing before him because he is coming to judge.",
+    clock="The psalm has no heading and gives no date. Its lines are also the song David hands to Asaph in 1 Chronicles 16:23&ndash;33, and the Douay (from the Latin) has a heading, &lsquo;when the house was built after the captivity&rsquo;, which is reported here and not checked.")
+ART_SKIPPED['psalms96'] = ("Searched Wikimedia Commons on 2026-12-09 for art of Psalm 96 (a new song, the heavens and the earth rejoicing, trees of the forest singing); the results were scanned hymnals, song collections and Sunday-school books, and none illustrates this psalm's own scenes. No image is recorded here.")
 
 
 # =====================================================================
@@ -69996,3 +70035,44 @@ ART_SKIPPED['psalms107'] = ("Searched Wikimedia Commons on 2026-12-09 for art of
 CHRON_CHAPTERS["psalms107"] = dict(era='monarchy',
     when='&ldquo;Give thanks to Jehovah, for he is good&rdquo;: forty-three verses that open the fifth book of the Psalter. The redeemed of Jehovah, gathered from the lands, are told to say so, and four scenes follow: hungry wanderers in a wasteland who find a city to live in; prisoners of affliction and iron whose doors of bronze he breaks; fools who were afflicted and whom he heals by sending his word; and sailors in a storm that he makes stand and then hushes. Each scene has the same two refrains, &ldquo;they cried to Jehovah in their distress&rdquo; and &ldquo;let them give thanks to Jehovah for his steadfast love.&rdquo; Then rivers turned to wilderness and wilderness to pools, the hungry settled and diminished, nobles poured on with contempt and the needy set on high, and a last question, &ldquo;Who is wise?&rdquo;',
     clock='The psalm has no heading and no author in the Hebrew, and gives no date; verse 3 speaks of those gathered from the lands, which readers have taken to be the return from exile, and Radak says it was said of the four who must give thanks and of the gathering of the exile of Jerusalem. Neither is stated in the psalm. It follows Psalm 106, which ends the fourth book.')
+# --- Psalms 98 ---
+def _S98(es, v):
+    return '<a href="psalms-98.%shtml#v98-%d">%s 98:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+for _s in ("machaa", "pitsach"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("machaa", "machaa", "מָחָא", "yimcha'u",
+    "TO CLAP &mdash; to strike the hands together. It is said of the rivers in " + _S98(False, 8) + ", <em>neharot yimcha&rsquo;u chaf</em>, &lsquo;let the rivers clap their hands&rsquo;, and of the trees of the field in <a href=\"isaiah-55.html#v55-12\">Isaiah 55:12</a>; <span data-heb=\"ימחאו כף\">the words <em>yimcha&rsquo;u chaf</em> stand in two verses of the Hebrew Bible</span>, these two. The shelf prints &lsquo;clap their hands&rsquo; in both.",
+    ("Psalms", 98, 8)))
+DICTIONARY_ES["machaa"] = ("majá",
+    "BATIR PALMAS &mdash;golpear una mano con otra. Se dice de los r&iacute;os en " + _S98(True, 8) + ", <em>neharot yimcha&rsquo;u chaf</em>, &laquo;batan las manos los r&iacute;os&raquo;, y de los &aacute;rboles del campo en <a href=\"isaiah-55.es.html#v55-12\">Isa&iacute;as 55:12</a>; <span data-heb=\"ימחאו כף\">las palabras <em>yimcha&rsquo;u chaf</em> est&aacute;n en dos vers&iacute;culos de la Biblia hebrea</span>, estos dos.")
+
+DICTIONARY.append(("pitsach", "pitsach", "פָּצַח", "pitschu",
+    "TO BREAK OUT &mdash; to burst into singing. In " + _S98(False, 4) + " it opens the three verbs of the shout, <em>pitschu verannenu vezammeru</em>, &lsquo;break out, cry out for joy, and make music&rsquo;; it is said of the mountains and hills in <a href=\"isaiah-55.html#v55-12\">Isaiah 55:12</a>, &lsquo;shall break out before you in singing&rsquo;. The shelf prints &lsquo;break forth&rsquo; (ASV), &lsquo;make a loud noise&rsquo; (KJV), &lsquo;be cheerful&rsquo; (NWT 1984) and &lsquo;burst into jubilant song&rsquo; (NIV).",
+    ("Psalms", 98, 4)))
+DICTIONARY_ES["pitsach"] = ("pitsaj",
+    "PRORRUMPIR &mdash;estallar en canto. En " + _S98(True, 4) + " abre los tres verbos del grito, <em>pitschu verannenu vezammeru</em>, &laquo;prorrumpan, clamen de gozo y canten salmos&raquo;; se dice de los montes y collados en <a href=\"isaiah-55.es.html#v55-12\">Isa&iacute;as 55:12</a>. El estante imprime &laquo;levantad la voz&raquo; (RV60), &laquo;estén alegres&raquo; (TNM 1987) y &laquo;prorrumpan en alegres c&aacute;nticos&raquo; (NVI).")
+
+_SS98 = [
+ ('mizmor', 1, 'the heading of a psalm that commands music: <em>zammeru</em> twice in verses 4 and 5, and <em>zimrah</em>.', 'el encabezado de un salmo que manda m&uacute;sica: <em>zammeru</em> dos veces en los vers&iacute;culos 4 y 5, y <em>zimrah</em>.'),
+ ('niflaot', 1, '&lsquo;for he has done wonders&rsquo;, the reason for the new song.', '&laquo;porque ha hecho maravillas&raquo;, la raz&oacute;n del c&aacute;ntico nuevo.'),
+ ('zeroa', 1, '&lsquo;his holy arm&rsquo;, which stands in two verses, this one and Isaiah 52:10.', '&laquo;su santo brazo&raquo;, que est&aacute; en dos vers&iacute;culos, este e Isa&iacute;as 52:10.'),
+ ('yeshuah', 2, 'salvation made known before the nations (verse 2) and seen to the ends of the earth (verse 3).', 'la salvaci&oacute;n dada a conocer ante las naciones (vers&iacute;culo 2) y vista hasta los confines de la tierra (vers&iacute;culo 3).'),
+ ('chesed', 3, '&lsquo;he has remembered his steadfast love and his faithfulness to the house of Israel&rsquo;.', '&laquo;se ha acordado de su amor leal y de su fidelidad para con la casa de Israel&raquo;.'),
+ ('emunah', 3, 'faithfulness beside steadfast love, remembered toward the house of Israel.', 'la fidelidad junto al amor leal, recordada para con la casa de Israel.'),
+ ('teruah', 4, 'the shout of verses 4 and 6, with <em>hari&rsquo;u</em>.', 'el grito de los vers&iacute;culos 4 y 6, con <em>hari&rsquo;u</em>.'),
+ ('kinnor', 5, 'the lyre, with the voice of song.', 'la lira, con la voz de canto.'),
+ ('shofar', 6, 'the horn beside the silver trumpets, shouted before the King.', 'el cuerno junto a las trompetas de plata, con gritos ante el Rey.'),
+ ('tevel', 7, 'the world and those who dwell in it, as at Psalm 24:1; verse 9 has the world judged in righteousness.', 'el mundo y los que habitan en &eacute;l, como en el Salmo 24:1; el vers&iacute;culo 9 tiene al mundo juzgado con justicia.'),
+ ('mesharim', 9, 'the peoples judged with uprightness.', 'los pueblos juzgados con rectitud.'),
+]
+for _slug, _v, _en, _es in _SS98:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_S98(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_S98(True, _v), _es))
+
+CHRON_CHAPTERS["psalms98"] = dict(era="monarchy",
+    when="A psalm of the new song: Jehovah&rsquo;s right hand and holy arm have brought salvation, he has made it known before the nations, and the sea, the rivers and the mountains join the lyre, the trumpets and the horn before the King, because he is coming to judge the earth in righteousness.",
+    clock="The psalm carries no heading of author or occasion beyond &lsquo;a psalm&rsquo;, and the text names no king, battle or date; verses 1, 7 and 9 recur in Psalm 96 and in the song of 1 Chronicles 16, and no order between them is settled here. Dates in years BC come from sources outside the Bible that are not checked here.")
+
+ART_SKIPPED['psalms98'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm (the new song, rivers clapping their hands and mountains singing, trumpets before the King); the hits were scanned hymnals, sermons and books, with no painting or print of these scenes. No image is recorded.")
