@@ -69423,3 +69423,34 @@ ART_SKIPPED['psalms143'] = ("Searched Wikimedia Commons on 2026-12-09 for art of
 
 _dict155_en('rechov', add=' &#11088; ' + _P26(False, 13) + ': &lsquo;a lion among the squares&rsquo;, the sluggard&rsquo;s excuse.')
 _dict155_es('rechov', add=' &#11088; ' + _P26(True, 13) + ': &laquo;un le&oacute;n entre las plazas&raquo;, la excusa del perezoso.')
+
+# --- Proverbs 28 ---
+def _P28(es, v):
+    return '<a href="proverbs-28.%shtml#v28-%d">%s 28:%d</a>' % ('es.' if es else '', v, 'Proverbios' if es else 'Proverbs', v)
+
+assert not any(_d[0] == "tarbit" for _d in DICTIONARY)
+DICTIONARY.append(("tarbit", "tarbit", "תַּרְבִּית", "tarbit",
+    "INCREASE &mdash; the second word of the pair for what a lender takes beyond the loan, with <a href=\"dictionary.html#neshekh\">neshekh</a>, the &lsquo;bite&rsquo; of interest: the pair of Leviticus 25:36 and of " + _P28(False, 8) + ", where the one who multiplies his wealth by interest and increase gathers it for one who is gracious to the lowly. The written text of " + _P28(False, 8) + " has <em>uvetarbit</em> and the read text <em>vetarbit</em>, and the printed text keeps both. The shelf prints &lsquo;increase&rsquo; (ASV), &lsquo;unjust gain&rsquo; (KJV), &lsquo;usury&rsquo; (NWT 1984, Douay) and &lsquo;profit&rsquo; (NIV).",
+    ("Proverbs", 28, 8)))
+DICTIONARY_ES["tarbit"] = ("tarbit",
+    "AUMENTO &mdash; la segunda palabra del par de lo que un prestamista toma m&aacute;s all&aacute; del pr&eacute;stamo, con <a href=\"diccionario.html#neshekh\">neshekh</a>, la &laquo;mordida&raquo; del inter&eacute;s: el par de Lev&iacute;tico 25:36 y de " + _P28(True, 8) + ", donde el que multiplica su riqueza con inter&eacute;s y aumento la junta para el que es compasivo con los humildes. El texto escrito de " + _P28(True, 8) + " tiene <em>uvetarbit</em> y el le&iacute;do <em>vetarbit</em>, y el texto impreso conserva ambos. El estante imprime &laquo;crecido inter&eacute;s&raquo; (RV60) y &laquo;usura&raquo; (TNM 1987, NVI).")
+
+_S28 = [
+ ('neshekh', 8, 'the bite of interest, with <em>tarbit</em>, in the wealth that is gathered for one who is gracious to the lowly.', 'la mordida del inter&eacute;s, con <em>tarbit</em>, en la riqueza que se junta para el compasivo con los humildes.'),
+ ('kefir', 1, 'the righteous are as confident as a young lion.', 'los justos est&aacute;n tan confiados como un le&oacute;n joven.'),
+ ('batach', 1, 'a young lion that is confident; verses 25 and 26 set trust in Jehovah beside trust in the heart.', 'un le&oacute;n joven que est&aacute; confiado; los vers&iacute;culos 25 y 26 ponen la confianza en Jehov&aacute; junto a la confianza en el coraz&oacute;n.'),
+ ('dov', 15, 'a roaring lion and a rushing bear is a wicked ruler over a poor people.', 'un le&oacute;n que ruge y un oso que se lanza es el gobernante imp&iacute;o sobre un pueblo pobre.'),
+ ('torah', 4, 'teaching forsaken (verse 4), kept (verse 7) and not heard (verse 9, where even his prayer is an abomination).', 'la ense&ntilde;anza abandonada (vers&iacute;culo 4), guardada (vers&iacute;culo 7) y no o&iacute;da (vers&iacute;culo 9, donde hasta su oraci&oacute;n es abominaci&oacute;n).'),
+ ('emunah', 20, 'a man of faithful acts has many blessings.', 'el hombre de obras fieles tiene muchas bendiciones.'),
+ ('chaqar', 11, 'the poor man who understands searches the rich man out.', 'el pobre que entiende escudri&ntilde;a al rico.'),
+ ('ketiv-qere', 8, '<em>uvetarbit</em> written and <em>vetarbit</em> read in verse 8, and <em>sone&rsquo;ei</em> written and <em>sone</em> read in verse 16.', '<em>uvetarbit</em> escrito y <em>vetarbit</em> le&iacute;do en el vers&iacute;culo 8, y <em>sone&rsquo;ei</em> escrito y <em>sone</em> le&iacute;do en el vers&iacute;culo 16.'),
+]
+for _slug, _v, _en, _es in _S28:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_P28(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_P28(True, _v), _es))
+
+CHRON_CHAPTERS["prov28"] = dict(era="monarchy",
+    when="A chapter of the wicked who flee with no pursuer and the righteous who are confident, of the poor and the rich, the ruler and the teaching, in the collection of the men of Hezekiah: confession and forsaking, a lion and a bear, a man sated with poverty, and the wicked who arise and perish.",
+    clock="Attributed to Solomon, son of David (reigned c. 970&ndash;931 BC); the collection is credited to the copying of men of Hezekiah, king of Judah, in a later century; wisdom literature keeps no calendar of its own.")
+
+ART_SKIPPED['prov28'] = ("Searched Wikimedia Commons on 2026-12-09 for \"he who covers his transgressions will not prosper Proverbs\", \"wicked flee when no man pursueth\" and \"wicked ruler lion bear poor people painting\"; the only hit that used the verse was a Boston Public Library shoe-polish advertising card (chromolithograph, 1870&ndash;1900) titled with the line, which is a trade card and not art of this chapter, and the rest were scanned sermons and books. No image is recorded.")
