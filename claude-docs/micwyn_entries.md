@@ -157,6 +157,17 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the twenty-seventh batch (12-09): 20 entries, Machir son of Ammiel to Jochebed
+
+- Threads 4765-4769, 4770-4774, 4775-4779, 4798-4802; maps 62-65.
+- Skipped Jehu son of Hanani: ISBE has only "Hanani" (the father) and the Judaica has no page; the Chronicles episodes are untranslated.
+- Judaica pages that exist: jokneam, debir, othniel, ziklag, elhanan, jochebed, jehoram (Israel's king only), ahaziah (both kings, unsigned), rechab-and-baanah, palti. None for talmai, manoah, tabeel, erastus, gaius, philip the tetrarch. Judaica "machir" is Machir son of Manasseh only.
+- Philip the tetrarch is only in ISBE "Herod" (Dosker, section 4); ISBE "Philip (3)" just points there. ISBE separates him from the Philip whom Matthew 14:3 names as Herodias's husband.
+- Auto-link trap: an entry whose title starts with another entry's title (here "Machir son of Ammiel" vs "Machir") gets its own lead linked to the shorter entry. Fix: make the lead a self-link, and put one sentence naming the other man before the first quotation.
+- Picture search is not repeatable: the same search placed Turner's painting on create and a Priscilla catacomb fresco on edit. Look again after every `edit`, and match the caption to what is shown. Jokneam's "Tel Jokneam" search placed nothing.
+- Wrap parentheses in ISBE URLs as %28 and %29 (debir-%282%29.html).
+- q.py now closes up " ," before comparing; quotes that span a verse boundary still report NOTFOUND (verse numbers sit between them), so split such quotes at the boundary.
+
 ## Source notes from the twenty-sixth batch (12-08): 20 entries, Tappuah to Malchus
 
 - Threads 4710-4729 (4710-4724 and 4725-4729); maps 58-61. Jerubbaal and Cherethites mapped to existing 4597 and 4617.
