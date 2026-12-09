@@ -70313,3 +70313,49 @@ CHRON_CHAPTERS["psalms149"] = dict(era="monarchy",
     clock="The psalm carries no heading of author or occasion beyond its Hallelujah, and the text names no king, battle or date; it is the second of the closing Hallelujah psalms, 146&ndash;150. Dates in years BC come from sources outside the Bible that are not checked here.")
 
 ART_SKIPPED['psalms149'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm (the loyal ones singing on their beds, dancing with timbrel and lyre, a two-edged sword with praise in the throat); the hits were scanned hymnals, sermons and books, with no painting or print of these scenes. No image is recorded.")
+# --- Isaiah 64 ------------------------------------------------------------------------------------------------
+def _I64(es, v=2):
+    return '<a href="isaiah-64.%shtml#v64-%d">%s 64:%d</a>' % ('es.' if es else '', v, 'Isaías' if es else 'Isaiah', v)
+
+for _s64 in ('nazal', 'iddim'):
+    assert _s64 not in [_d[0] for _d in DICTIONARY] and _s64 not in DICTIONARY_ES
+
+DICTIONARY.append(("nazal", "nazal (nazollu)", "נָזַל", "nazollu",
+    'TO FLOW, to run down &mdash; water, oil, speech, and in one line of poetry the mountains. <span data-heb="הרים נזלו">&lsquo;The mountains flowed&rsquo; (<em>harim nazollu</em>) stands in three verses of the Hebrew Bible</span>: <a href="judges-5.html#v5-5">Judges 5:5</a> (now on these pages), where the mountains flow before Jehovah at the Song of Deborah, Isaiah 63:19 (not yet on these pages) and ' + _I64(False, 3) + ', where they flow before him again. &#9888; The shelf: &lsquo;flowed down&rsquo; (KJV), &lsquo;melted&rsquo; (Geneva, Douay) and &lsquo;quaked&rsquo; or &lsquo;trembled&rsquo; (ASV, NIV, NWT&nbsp;1984). This translation prints &lsquo;flowed&rsquo;, the literal word.',
+    ("Isaiah", 64, 3)))
+DICTIONARY_ES["nazal"] = ("nazal (nazollu)",
+    'FLUIR, correr hacia abajo &mdash;el agua, el aceite, el habla, y en una línea de poesía los montes. <span data-heb="הרים נזלו">&laquo;Los montes fluyeron&raquo; (<em>harim nazollu</em>) está en tres versículos de la Biblia hebrea</span>: <a href="judges-5.es.html#v5-5">Jueces 5:5</a> (ya en estas páginas), donde los montes fluyen ante Jehová en el cántico de Débora, Isaías 63:19 (todavía no en estas páginas) y ' + _I64(True, 3) + ', donde fluyen ante él otra vez. &#9888; El estante: &laquo;fluyeron&raquo; (RV 1909, RV60) y &laquo;temblaron&raquo; o &laquo;se estremecieron&raquo; (NVI, TNM&nbsp;1987). Esta traducción pone &laquo;fluyeron&raquo;, la palabra literal.')
+
+DICTIONARY.append(("iddim", "iddim", "עִדִּים", "iddim",
+    'MENSTRUAL CLOTHS &mdash; the cloths of a woman&rsquo;s period, from a word that stands in the phrase <em>beged iddim</em>, &lsquo;a garment of menstrual cloths&rsquo;, which <span data-heb="בגד עדים">stands in only one verse of the Hebrew Bible</span>, ' + _I64(False, 6) + ': all the speakers&rsquo; righteous deeds are like it. The impurity it points to is <a href="dictionary.html#niddah"><em>niddah</em></a>. &#9888; The shelf: &lsquo;filthy rags&rsquo; (KJV, NIV, TLB), &lsquo;a polluted garment&rsquo; (ASV), &lsquo;filthy cloths&rsquo; (Geneva), &lsquo;the rag of a menstruous woman&rsquo; (Douay) and &lsquo;a garment for periods of menstruation&rsquo; (NWT&nbsp;1984). This translation keeps the cloth.',
+    ("Isaiah", 64, 6)))
+DICTIONARY_ES["iddim"] = ("iddim",
+    'PAÑOS MENSTRUALES &mdash;los paños del período de una mujer, en la frase <em>beged iddim</em>, &laquo;un vestido de paños menstruales&raquo;, que <span data-heb="בגד עדים">está en un solo versículo de la Biblia hebrea</span>, ' + _I64(True, 6) + ': todas las obras justas de los que hablan son como él. La impureza a la que apunta es <a href="dictionary.html#niddah"><em>niddah</em></a>. &#9888; El estante: &laquo;trapo de inmundicia&raquo; (RV 1909, RV60, NVI) y &laquo;una prenda de vestir para períodos de menstruación&raquo; (TNM&nbsp;1987). Esta traducción guarda el paño.')
+
+_dict155_en("yotser", add=' &#11088; ' + _I64(False, 8) + ': <em>ve&rsquo;attah yotsrenu</em>, &lsquo;and you are our potter&rsquo;, which stands in only one verse of the Hebrew Bible, beside &lsquo;we are the clay&rsquo;.')
+_dict155_es("yotser", add=' &#11088; ' + _I64(True, 8) + ': <em>ve&rsquo;attah yotsrenu</em>, &laquo;y tú nuestro alfarero&raquo;, que está en un solo versículo de la Biblia hebrea, junto a &laquo;nosotros somos el barro&raquo;.')
+_dict155_en("chomer", add=' &#11088; ' + _I64(False, 8) + ': <em>anachnu hachomer</em>, &lsquo;we are the clay&rsquo;, said by the people to the one who forms them.')
+_dict155_es("chomer", add=' &#11088; ' + _I64(True, 8) + ': <em>anachnu hachomer</em>, &laquo;nosotros somos el barro&raquo;, dicho por el pueblo al que lo forma.')
+_dict155_en("yatsar", add=' &#11088; ' + _I64(False, 8) + ': the participle <em>yotsrenu</em>, &lsquo;our potter&rsquo;, the one who forms us.')
+_dict155_es("yatsar", add=' &#11088; ' + _I64(True, 8) + ': el participio <em>yotsrenu</em>, &laquo;nuestro alfarero&raquo;, el que nos forma.')
+_dict155_en("mug", add=' &#11088; ' + _I64(False, 7) + ': <em>vattemugenu</em>, &lsquo;you have made us melt&rsquo;, which stands in only one verse of the Hebrew Bible; the shelf has &lsquo;consumed&rsquo; (KJV, ASV, Geneva), &lsquo;melt&rsquo; (NWT&nbsp;1984) or &lsquo;given us over&rsquo; (NIV, TLB).')
+_dict155_es("mug", add=' &#11088; ' + _I64(True, 7) + ': <em>vattemugenu</em>, &laquo;nos has hecho derretirnos&raquo;, que está en un solo versículo de la Biblia hebrea; el estante tiene &laquo;marchitar&raquo; (RV 1909, RV60), &laquo;derretirnos&raquo; (TNM&nbsp;1987) o &laquo;entregado&raquo; (NVI).')
+_dict155_en("niddah", add=' &#11088; ' + _I64(False, 6) + ': <em>beged iddim</em>, &lsquo;a garment of menstrual cloths&rsquo;, the likeness for all the speakers&rsquo; righteous deeds (<a href="dictionary.html#iddim"><em>iddim</em></a>).')
+_dict155_es("niddah", add=' &#11088; ' + _I64(True, 6) + ': <em>beged iddim</em>, &laquo;un vestido de paños menstruales&raquo;, la comparación de todas las obras justas de los que hablan (<a href="dictionary.html#iddim"><em>iddim</em></a>).')
+_dict155_en("tame", add=' &#11088; ' + _I64(False, 6) + ': &lsquo;we all became like the unclean&rsquo;, the word of Isaiah&rsquo;s own &lsquo;unclean lips&rsquo; at Isaiah 6:5.')
+_dict155_es("tame", add=' &#11088; ' + _I64(True, 6) + ': &laquo;todos nosotros llegamos a ser como el inmundo&raquo;, la palabra de los &laquo;labios inmundos&raquo; del propio Isaías en Isaías 6:5.')
+_dict155_en("tiferet", add=' &#11088; ' + _I64(False, 11) + ': <em>beit qodshenu vetifartenu</em>, &lsquo;our holy house and our beauty&rsquo;, burned with fire.')
+_dict155_es("tiferet", add=' &#11088; ' + _I64(True, 11) + ': <em>beit qodshenu vetifartenu</em>, &laquo;nuestra casa santa y nuestra hermosura&raquo;, quemada con fuego.')
+_dict155_en("panim", add=' &#11088; ' + _I64(False, 7) + ': <em>hastarta panekha</em>, &lsquo;you have hidden your face from us&rsquo;, which stands in two verses of the Hebrew Bible with Psalm 30:7.')
+_dict155_es("panim", add=' &#11088; ' + _I64(True, 7) + ': <em>hastarta panekha</em>, &laquo;has escondido de nosotros tu rostro&raquo;, que está en dos versículos de la Biblia hebrea con el Salmo 30:7.')
+_dict155_en("avon", add=' &#11088; ' + _I64(False, 9) + ': <em>tizkor avon</em>, &lsquo;remember iniquity&rsquo;, which stands in only one verse of the Hebrew Bible.')
+_dict155_es("avon", add=' &#11088; ' + _I64(True, 9) + ': <em>tizkor avon</em>, &laquo;te acuerdes de la iniquidad&raquo;, que está en un solo versículo de la Biblia hebrea.')
+_dict155_en("yarad", add=' &#11088; ' + _I64(False, 3) + ': &lsquo;you came down; the mountains flowed before you&rsquo;; the wish for it is the line at the end of Isaiah 63.')
+_dict155_es("yarad", add=' &#11088; ' + _I64(True, 3) + ': &laquo;descendiste; los montes fluyeron ante ti&raquo;; el deseo de ello es la línea del final de Isaías 63.')
+_dict155_en("charavah", add=' &#11088; ' + _I64(False, 11) + ': &lsquo;all our precious things have become a ruin&rsquo;, after the holy cities and Zion have become a wilderness.')
+_dict155_es("charavah", add=' &#11088; ' + _I64(True, 11) + ': &laquo;todas nuestras cosas preciosas han llegado a ser una ruina&raquo;, tras volverse desierto las ciudades santas y Sion.')
+
+CHRON_CHAPTERS["isa64"] = dict(era="exile",
+    when="The end of a long prayer: the wish that Jehovah would come down so that mountains flow and nations tremble, the confession that no one has seen a God who acts as he does for the one who waits, that the speakers are like the unclean and wither like a leaf, that he has hidden his face, the plea &lsquo;we are the clay, and you are our potter&rsquo;, and the sight of the holy cities, Zion and the burned house, ending on the question whether he will keep silent.",
+    clock="The poem gives no date and names no event. The burning of the house points to the Babylonian destruction (2 Kings 25:9, not yet on these pages), and that reading is reported here, not adopted; dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['isa64'] = ("Searched Wikimedia Commons on 2026-12-09 for art of Isaiah 64 (the potter and the clay, the mountains flowing before God, the burned house); the results were scanned books, sermons and genre pictures of potters at the wheel, and none illustrates this chapter's own scenes. No image is recorded here.")
