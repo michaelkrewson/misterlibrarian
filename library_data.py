@@ -68250,6 +68250,52 @@ CHRON_CHAPTERS["zechariah9"] = dict(era="return",
     when="An oracle that moves down the coast from Hadrach and Damascus to Tyre and the Philistine cities, then turns to a king riding on a donkey, prisoners freed from a waterless pit, and Jehovah appearing over Judah and Ephraim like lightning.",
     clock="Undated in the chapter. The book&rsquo;s opening dates its first oracles to the eighth and the eleventh months of the second year of Darius (Zechariah 1:1, 7), and this chapter belongs to the later section of the book, whose date the text does not give (reported, not checked). Dates in years BC for Darius come from sources outside the Bible that are not checked here.")
 
+# --- Psalm 133 ---------------------------------------------------------------------------------------------
+def _P133(es, v=1):
+    return '<a href="psalms-133.%shtml#v133-%d">%s 133:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+assert not any(_d[0] in ("yachad", "shemen") for _d in DICTIONARY)
+assert not any(_k in DICTIONARY_ES for _k in ("yachad", "shemen"))
+
+DICTIONARY.append(("yachad", "yachad", "יַחַד", "yachad",
+    'TOGETHER &mdash; an adverb, and the reason ' + _P133(False) + ' has no word for unity: <em>shevet achim gam-yachad</em> is &lsquo;the dwelling of brothers, even together&rsquo;, and the shelf supplies the noun (<span class="tag t-kjv">KJV</span> and <span class="tag t-asv">ASV</span> &lsquo;in unity&rsquo;, <span class="tag t-tlb">TLB</span> &lsquo;in harmony&rsquo;), while the <span class="tag t-gnv">Geneva</span> has &lsquo;even together&rsquo;. &#11088; The longer form <em>yachdav</em> is what the land could not allow Abram and Lot (<a href="genesis-13.html#v13-6">Genesis 13:6</a>, now on these pages) or Jacob and Esau (<a href="genesis-36.html#v36-7">Genesis 36:7</a>, also now on these pages), and what the brothers do in <a href="deuteronomy-25.html#v25-5">Deuteronomy 25:5</a>, &lsquo;When brothers live together&rsquo;.',
+    ("Psalms", 133, 1)))
+DICTIONARY_ES["yachad"] = ("yachad",
+    'JUNTOS &mdash;un adverbio, y la raz&oacute;n de que el ' + _P133(True) + ' no tenga palabra para unidad: <em>shevet achim gam-yachad</em> es &laquo;el habitar de hermanos, aun juntos&raquo;, y el estante pone el sustantivo (<span class="tag t-rv60">RV60</span> &laquo;en armon&iacute;a&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;en unidad&raquo;), mientras que la <span class="tag t-rv">RV&nbsp;1909</span> tiene &laquo;igualmente en uno&raquo;. &#11088; La forma m&aacute;s larga <em>yachdav</em> es lo que la tierra no permiti&oacute; a Abram y Lot (<a href="genesis-13.es.html#v13-6">G&eacute;nesis 13:6</a>, ya en estas p&aacute;ginas) ni a Jacob y Esa&uacute; (<a href="genesis-36.es.html#v36-7">G&eacute;nesis 36:7</a>, tambi&eacute;n ya en estas p&aacute;ginas), y lo que hacen los hermanos en <a href="deuteronomy-25.es.html#v25-5">Deuteronomio 25:5</a>, &laquo;Cuando unos hermanos vivan juntos&raquo;.')
+
+DICTIONARY.append(("shemen", "shemen", "שֶׁמֶן", "shemen",
+    'OIL &mdash; the ordinary Hebrew word, from the oil of the table to the oil of anointing. &#11088; ' + _P133(False, 2) + ': <em>hashemen hatov</em>, &lsquo;the good oil&rsquo;, goes down from Aaron&rsquo;s head, where <a href="leviticus-8.html#v8-12">Leviticus 8:12</a> (now on these pages) has the law&rsquo;s name for it, <em>shemen hamishchah</em>, &lsquo;the oil of anointing&rsquo;. The psalm leaves out the word of holiness, and the shelf adds its own: <span class="tag t-kjv">KJV</span> &lsquo;the precious ointment&rsquo;, <span class="tag t-tlb">TLB</span> &lsquo;fragrant anointing oil&rsquo;.',
+    ("Psalms", 133, 2)))
+DICTIONARY_ES["shemen"] = ("shemen",
+    'ACEITE &mdash;la palabra hebrea corriente, del aceite de la mesa al aceite de la unci&oacute;n. &#11088; ' + _P133(True, 2) + ': <em>hashemen hatov</em>, &laquo;el buen aceite&raquo;, baja de la cabeza de Aar&oacute;n, donde <a href="leviticus-8.es.html#v8-12">Lev&iacute;tico 8:12</a> (ya en estas p&aacute;ginas) tiene el nombre que le da la ley, <em>shemen hamishj&aacute;</em>, &laquo;el aceite de la unci&oacute;n&raquo;. El salmo omite la palabra de santidad, y el estante pone las suyas: <span class="tag t-rv">RV&nbsp;1909</span> &laquo;el buen &oacute;leo&raquo;, <span class="tag t-nvi">NVI</span> &laquo;el buen aceite&raquo;.')
+
+_dict155_en("hineh", add=' &#11088; ' + _P133(False) + ': the song opens on <em>hinneh</em>, &lsquo;Look &mdash;&rsquo;, before it says what to look at; Psalm 134:1 (not yet on these pages) opens the same way.')
+_dict155_es("hineh", add=' &#11088; ' + _P133(True) + ': el cántico abre con <em>hinneh</em>, &laquo;Miren&raquo;, antes de decir qu&eacute; mirar; el Salmo 134:1 (todav&iacute;a no en estas p&aacute;ginas) abre igual.')
+_dict155_en("berakhah", add=' &#11088; ' + _P133(False, 3) + ': &lsquo;there Jehovah commanded the blessing &mdash; life, forever&rsquo;, in the words of <a href="deuteronomy-28.html#v28-8">Deuteronomy 28:8</a> and <a href="leviticus-25.html#v25-21">Leviticus 25:21</a>.')
+_dict155_es("berakhah", add=' &#11088; ' + _P133(True, 3) + ': &laquo;all&iacute; mand&oacute; Jehov&aacute; la bendici&oacute;n: vida para siempre&raquo;, con las palabras de <a href="deuteronomy-28.es.html#v28-8">Deuteronomio 28:8</a> y <a href="leviticus-25.es.html#v25-21">Lev&iacute;tico 25:21</a>.')
+_dict155_en("olam", add=' &#11088; ' + _P133(False, 3) + ': &lsquo;life, forever&rsquo; (<em>chayyim ad-ha&rsquo;olam</em>); the NWT 1984 has &lsquo;life to time indefinite&rsquo;.')
+_dict155_es("olam", add=' &#11088; ' + _P133(True, 3) + ': &laquo;vida para siempre&raquo; (<em>jayyim ad-ha&rsquo;olam</em>); la TNM 1987 tiene &laquo;vida hasta tiempo indefinido&raquo;.')
+_ency155_en("hermon", add=' &#11088; ' + _P133(False, 3) + ': &lsquo;like the dew of Hermon, which goes down on the mountains of Zion&rsquo;; whether the &lsquo;mountains of Zion&rsquo; are Jerusalem&rsquo;s or Hermon&rsquo;s own range (<a href="deuteronomy-4.html#v4-48">Deuteronomy 4:48</a>, spelled <em>Siyon</em>) the note does not decide.')
+_ency155_es("hermon", add=' &#11088; ' + _P133(True, 3) + ': &laquo;como el roc&iacute;o de Herm&oacute;n, que baja sobre los montes de Sion&raquo;; si los &laquo;montes de Sion&raquo; son los de Jerusal&eacute;n o la propia cordillera del Herm&oacute;n (<a href="deuteronomy-4.es.html#v4-48">Deuteronomio 4:48</a>, escrito <em>Siy&oacute;n</em>) la nota no lo decide.')
+_ency155_en("aaron", add=' &#11088; ' + _P133(False, 2) + ': the good oil goes down on &lsquo;the beard of Aaron&rsquo; and over the opening of his garments.')
+_ency155_es("aaron", add=' &#11088; ' + _P133(True, 2) + ': el buen aceite baja por &laquo;la barba de Aar&oacute;n&raquo; y sobre la abertura de sus vestiduras.')
+
+CHRON_CHAPTERS["psalms133"] = dict(era="monarchy",
+    when="A song of ascents in three verses: brothers dwelling together, the oil that goes down on Aaron&rsquo;s beard, the dew of Hermon, and the blessing Jehovah commanded at Zion.",
+    clock="The heading says &ldquo;of David&rdquo; and the psalm gives no event; it is not dated, and it is filed here under the monarchy as an undated psalm, as Psalms 121 and 130 are. It is one of the fifteen songs of ascents, Psalms 120 to 134.")
+
+CHAPTER_ART["psalms133"] = [dict(
+    file="holman-consecration-of-aaron.jpg",
+    title="The Consecration of Aaron and His Sons", title_es="La consagraci&oacute;n de Aar&oacute;n y sus hijos",
+    artist="Illustrators of the 1890 Holman Bible", artist_es="Ilustradores de la Biblia Holman de 1890", year="1890", year_es="1890",
+    location="Wood-engraving from the Holman Bible", location_es="Grabado en madera de la Biblia Holman",
+    alt="A black-and-white wood-engraving. At the left a bearded man in a long robe raises a tall turban above the bowed head of a second bearded man, who wears a robe with a square jeweled breastpiece and reaches forward as he bends. At the right four men stand watching, one with his hands pressed together; behind them an ox, and in the background a crowd, a tent hanging and a tall column.",
+    alt_es="Un grabado en madera en blanco y negro. A la izquierda un hombre barbado con t&uacute;nica larga alza un alto turbante sobre la cabeza inclinada de un segundo hombre barbado, que lleva una t&uacute;nica con un pectoral cuadrado de piedras y se inclina extendiendo las manos. A la derecha cuatro hombres miran, uno con las manos juntas; detr&aacute;s de ellos un buey, y al fondo una multitud, un cortinaje de tienda y una columna alta.",
+    note="The ceremony of Leviticus 8, where the oil is poured on Aaron&rsquo;s head at verse 12. This plate shows the turban being set on his bowed head, with his sons and the animal for the offering waiting, and not the oil of verse 2. It was printed in the 1890 Holman Bible; the top edge of the scan, which carried a website&rsquo;s address, is cropped from this copy.",
+    note_es="La ceremonia de Lev&iacute;tico 8, donde el aceite se derrama sobre la cabeza de Aar&oacute;n en el vers&iacute;culo 12. Esta l&aacute;mina muestra el turbante puesto sobre su cabeza inclinada, con sus hijos y el animal de la ofrenda esperando, y no el aceite del vers&iacute;culo 2. Se imprimi&oacute; en la Biblia Holman de 1890; el borde superior del escaneo, que llevaba la direcci&oacute;n de un sitio web, est&aacute; recortado de esta copia.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Holman_Consecration_of_Aaron_and_His_Sons.jpg",
+)]
 
 # --- Zechariah 12 ---
 def _Z12(es, v):
