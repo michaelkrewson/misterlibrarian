@@ -69420,7 +69420,101 @@ CHRON_CHAPTERS["psalms143"] = dict(era='monarchy',
     when='&ldquo;Jehovah, hear my prayer&rdquo;: a psalm of David in twelve verses. The speaker asks to be answered in God&rsquo;s faithfulness and righteousness and not to be brought into judgment, for no living one is righteous before him; the enemy has crushed his life to the earth and made him dwell in dark places like those long dead; his spirit faints and his heart is appalled; he remembers days of old and spreads out his hands, his soul like a weary land; he asks for a quick answer, for the morning and steadfast love, for the way to go, for rescue, for teaching to do God&rsquo;s will and a good spirit on level ground, for life for his name&rsquo;s sake, and for his enemies to be cut off, because he is God&rsquo;s servant.',
     clock='The Hebrew heading says only &ldquo;A psalm of David&rdquo; and names no occasion; the Greek and Latin headings add &ldquo;when his son pursued him&rdquo;, which the Hebrew does not say. The psalm carries no date and no place, and is filed here under the monarchy as an undated psalm of David.')
 ART_SKIPPED['psalms143'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm&rsquo;s scenes (a man in the dark with his hands spread out, David pursued by Absalom); the hits were scanned books with no plate of these scenes. No image is recorded.")
+# --- Zechariah 13 ---------------------------------------------------------------------------------------------
+def _Z13(es, v=1):
+    return '<a href="zechariah-13.%shtml#v13-%d">%s 13:%d</a>' % ('es.' if es else '', v, 'Zacarías' if es else 'Zechariah', v)
 
+for _s13 in ('maqor', 'amit'):
+    assert _s13 not in [_d[0] for _d in DICTIONARY] and _s13 not in DICTIONARY_ES
+
+DICTIONARY.append(("maqor", "maqor", "מָקוֹר", "maqor",
+    'A SPRING, a source &mdash; the place water, or something like water, wells up from. A woman after childbirth is cleansed &lsquo;from the fountain of her blood&rsquo; (<a href="leviticus-12.html#v12-7">Leviticus 12:7</a>, now on these pages), and Jehovah says of his people that they forsook him, &lsquo;the fountain of living waters&rsquo; (<a href="jeremiah-2.html#v2-13">Jeremiah 2:13</a>, now on these pages). &#11088; ' + _Z13(False, 1) + ': <span data-heb="מקור נפתח">&lsquo;a fountain opened&rsquo; stands in only one verse of the Hebrew Bible</span>, for the house of David and the inhabitants of Jerusalem, &lsquo;for sin and for impurity&rsquo;. &#9888; The shelf: &lsquo;fountain&rsquo; (KJV, Douay, NIV, TLB) and &lsquo;well&rsquo; (NWT&nbsp;1984); the Spanish shelf has &lsquo;manantial&rsquo; (RV 1909, RV60), &lsquo;fuente&rsquo; (NVI) and &lsquo;pozo&rsquo; (TNM&nbsp;1987).',
+    ("Zechariah", 13, 1)))
+DICTIONARY_ES["maqor"] = ("maqor",
+    'UN MANANTIAL, una fuente &mdash;el lugar de donde brota el agua, o algo parecido al agua. A la mujer después del parto se la limpia &laquo;de la fuente de su sangre&raquo; (<a href="leviticus-12.es.html#v12-7">Levítico 12:7</a>, ya en estas páginas), y Jehová dice de su pueblo que lo dejaron a él, &laquo;fuente de aguas vivas&raquo; (<a href="jeremiah-2.es.html#v2-13">Jeremías 2:13</a>, ya en estas páginas). &#11088; ' + _Z13(True, 1) + ': <span data-heb="מקור נפתח">&laquo;una fuente abierta&raquo; está en un solo versículo de la Biblia hebrea</span>, para la casa de David y los habitantes de Jerusalén, &laquo;para el pecado y para la impureza&raquo;. &#9888; El estante: &laquo;manantial&raquo; (RV 1909, RV60), &laquo;fuente&raquo; (NVI) y &laquo;pozo&raquo; (TNM&nbsp;1987); el estante inglés tiene &laquo;fountain&raquo; (KJV, Douay, NIV, TLB) y &laquo;well&raquo; (NWT&nbsp;1984).')
+
+DICTIONARY.append(("amit", "amit", "עָמִית", "amit",
+    'AN ASSOCIATE, a fellow &mdash; the other member of one&rsquo;s own community, on an equal footing. <span data-heb="עמית">The letters stand in ten verses of the Hebrew Bible</span>, nine of them in Leviticus, where the <em>amit</em> is the fellow citizen one must not defraud (<a href="leviticus-19.html#v19-11">Leviticus 19:11</a>), judge unjustly (<a href="leviticus-19.html#v19-15">19:15</a>), hate or fail to reprove (<a href="leviticus-19.html#v19-17">19:17</a>) or cheat in a sale (<a href="leviticus-25.html#v25-14">25:14</a>, all now on these pages). &#11088; ' + _Z13(False, 7) + ': <em>gever amiti</em>, &lsquo;the man who is my associate&rsquo;, against whom the sword is told to wake, and <span data-heb="עמיתי">&lsquo;my associate&rsquo; stands in only one verse</span>. &#9888; The shelf: &lsquo;my fellow&rsquo; (KJV, ASV, Geneva), &lsquo;cleaveth to me&rsquo; (Douay), &lsquo;close to me&rsquo; (NIV), &lsquo;my associate&rsquo; (NWT&nbsp;1984), &lsquo;my associate and equal&rsquo; (TLB).',
+    ("Zechariah", 13, 7)))
+DICTIONARY_ES["amit"] = ("amit",
+    'UN COMPAÑERO, un semejante &mdash;el otro miembro de la propia comunidad, en pie de igualdad. <span data-heb="עמית">Las letras están en diez versículos de la Biblia hebrea</span>, nueve de ellos en Levítico, donde el <em>amit</em> es el conciudadano al que no se debe defraudar (<a href="leviticus-19.es.html#v19-11">Levítico 19:11</a>), juzgar con injusticia (<a href="leviticus-19.es.html#v19-15">19:15</a>), odiar o dejar sin reprender (<a href="leviticus-19.es.html#v19-17">19:17</a>) ni engañar en una venta (<a href="leviticus-25.es.html#v25-14">25:14</a>, todos ya en estas páginas). &#11088; ' + _Z13(True, 7) + ': <em>gever amiti</em>, &laquo;el hombre que es mi compañero&raquo;, contra el que se manda despertar a la espada, y <span data-heb="עמיתי">&laquo;mi compañero&raquo; está en un solo versículo</span>. &#9888; El estante: &laquo;el hombre compañero mío&raquo; (RV 1909), &laquo;mi compañero&raquo; (NVI), &laquo;mi asociado&raquo; (TNM&nbsp;1987).')
+
+_dict155_en("chattat", add=' &#11088; ' + _Z13(False, 1) + ': <em>lechatta&rsquo;t ulniddah</em>, &lsquo;for sin and for impurity&rsquo;, the two words of the red heifer&rsquo;s law (<a href="numbers-19.html#v19-9">Numbers 19:9</a>) set over a fountain.')
+_dict155_es("chattat", add=' &#11088; ' + _Z13(True, 1) + ': <em>lechatta&rsquo;t ulniddah</em>, &laquo;para el pecado y para la impureza&raquo;, las dos palabras de la ley de la vaca roja (<a href="numbers-19.es.html#v19-9">Números 19:9</a>) puestas sobre una fuente.')
+_dict155_en("niddah", add=' &#11088; ' + _Z13(False, 1) + ': a fountain opened &lsquo;for sin and for impurity&rsquo;; <span data-heb="מי נדה">&lsquo;water of impurity&rsquo; stands in four verses of the Hebrew Bible</span>, all in Numbers (19:9, 19:13, 19:20 and 31:23).')
+_dict155_es("niddah", add=' &#11088; ' + _Z13(True, 1) + ': una fuente abierta &laquo;para el pecado y para la impureza&raquo;; <span data-heb="מי נדה">&laquo;agua de impureza&raquo; está en cuatro versículos de la Biblia hebrea</span>, todos en Números (19:9, 19:13, 19:20 y 31:23).')
+_dict155_en("daqar", add=' &#11088; ' + _Z13(False, 3) + ': the parents &lsquo;thrust him through&rsquo; when he prophesies &mdash; the verb of the pierced one of Zechariah 12:10.')
+_dict155_es("daqar", add=' &#11088; ' + _Z13(True, 3) + ': los padres &laquo;lo traspasarán&raquo; cuando profetice &mdash;el verbo del traspasado de Zacarías 12:10.')
+_dict155_en("bosh", add=' &#11088; ' + _Z13(False, 4) + ': the prophets &lsquo;will be ashamed, each of his vision&rsquo;.')
+_dict155_es("bosh", add=' &#11088; ' + _Z13(True, 4) + ': los profetas &laquo;se avergonzarán, cada uno de su visión&raquo;.')
+_dict155_en("qanah", add=' &#11088; ' + _Z13(False, 5) + ': <em>adam hiqnani</em>, &lsquo;a man acquired me from my youth&rsquo;, which the shelf reads as a purchase, a bondage, a herdsman&rsquo;s trade or &lsquo;Adam&rsquo;.')
+_dict155_es("qanah", add=' &#11088; ' + _Z13(True, 5) + ': <em>adam hiqnani</em>, &laquo;un hombre me adquirió desde mi juventud&raquo;, que el estante lee como compra, como aprendizaje o como ocupación.')
+_dict155_en("tsaraf", add=' &#11088; ' + _Z13(False, 9) + ': the third is brought into the fire and refined &lsquo;as silver is refined&rsquo; and tested &lsquo;as gold is tested&rsquo;.')
+_dict155_es("tsaraf", add=' &#11088; ' + _Z13(True, 9) + ': la tercera parte es traída al fuego y refinada &laquo;como se refina la plata&raquo; y probada &laquo;como se prueba el oro&raquo;.')
+_dict155_en("atsab", add=' &#11088; ' + _Z13(False, 2) + ': &lsquo;I will cut off the names of the idols from the land&rsquo;, with the article.')
+_dict155_es("atsab", add=' &#11088; ' + _Z13(True, 2) + ': &laquo;cortaré de la tierra los nombres de los ídolos&raquo;, con artículo.')
+_dict155_en("roeh", add=' &#11088; ' + _Z13(False, 7) + ': &lsquo;Sword, awake against my shepherd&rsquo;, the word <em>ro&rsquo;i</em> of Zechariah 11:17 turned on the other side.')
+_dict155_es("roeh", add=' &#11088; ' + _Z13(True, 7) + ': &laquo;Espada, despierta contra mi pastor&raquo;, la palabra <em>ro&rsquo;i</em> de Zacarías 11:17 vuelta del otro lado.')
+
+# stale claim inside an entry that named this chapter as not yet on the site
+_dict155_en("adderet", old='(Zechariah 13:4; the rest not yet on these pages)', new='(' + _Z13(False, 4) + ', now on these pages)')
+_dict155_es("adderet", old='(Zacarías 13:4; los demás todavía no en estas páginas)', new='(' + _Z13(True, 4) + ', ya en estas páginas)')
+_dict155_en("bekhorah", old='and Zechariah 13:8, two parts in three cut off (neither of the last two yet on these pages)', new='and ' + _Z13(False, 8) + ', two parts in three cut off (now on these pages)')
+
+_ency155_en("zechariah", add=' &#11088; ' + _Z13(False, 1) + ': the last chapter of the book on these pages, where the same day opens a fountain, strikes the shepherd and brings a third through the fire.')
+_ency155_es("zechariah", add=' &#11088; ' + _Z13(True, 1) + ': el último capítulo del libro en estas páginas, donde el mismo día abre una fuente, hiere al pastor y trae una tercera parte por el fuego.')
+
+CHRON_CHAPTERS["zechariah13"] = dict(era="return",
+    when="An oracle of the same day as chapter 12: a fountain opened for the house of David and Jerusalem, the idols and the prophets removed, a prophet whose parents kill him, the sword told to wake against my shepherd, and two parts of the land cut off while a third is refined and answered.",
+    clock="Undated in the chapter. It belongs to the later section of the book, opened by the second &lsquo;burden&rsquo; of Zechariah 9:1, and the text gives no year (reported, not checked). The text does not say who the shepherd of verse 7 is or when the day falls.")
+ART_SKIPPED['zechariah13'] = ("Searched Wikimedia Commons on 2026-12-09 for the fountain opened for the house of David, for the sword against the shepherd and for a Doré plate of the prophet; the results were scanned books and sermons and none is a picture of this chapter's scenes. The chapter's portrait of the prophet is already used for Zechariah 12. No image is recorded here.")
+
+# --- Psalms 20 ---------------------------------------------------------------------------------------------
+def _P20(es, v):
+    return '<a href="psalms-20.%shtml#v20-%d">%s 20:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+assert not any(_d[0] == "oded" for _d in DICTIONARY) and "oded" not in DICTIONARY_ES
+DICTIONARY.append(("oded", "oded", "עוֹדֵד", "oded",
+    'TO RAISE UP, to support &mdash; a rare verb for setting someone upright after a fall. ' + _P20(False, 8) + ' (now on these pages): <em>va&rsquo;anachnu qamnu vanit&rsquo;odad</em>, &lsquo;but we have risen and been set upright&rsquo;, said against the chariots and horses of the verse before; <span data-heb="נתעודד">the form <em>nit&rsquo;odad</em> stands in this verse alone</span>. <span data-heb-read="עודד">The verb stands in three verses of the Hebrew Bible by reading</span>: this one and Psalm 146:9 and 147:6 (not yet on these pages), where it is Jehovah who supports the widow and the humble. A man named Oded (2 Chronicles 15:1) has the same letters. &#9888; The shelf prints &lsquo;stand upright&rsquo;, &lsquo;stand firm&rsquo; and &lsquo;been restored&rsquo;.',
+    ("Psalms", 20, 8)))
+DICTIONARY_ES["oded"] = ("odéd",
+    'LEVANTAR, sostener &mdash;un verbo raro para poner de pie a alguien tras una caída. ' + _P20(True, 8) + ' (ya en estas páginas): <em>vaanájnu qamnú vanitodád</em>, &laquo;pero nosotros nos hemos levantado y se nos ha puesto en pie&raquo;, dicho frente a los carros y caballos del versículo anterior; <span data-heb="נתעודד">la forma <em>nitodád</em> está solo en este versículo</span>. <span data-heb-read="עודד">El verbo está en tres versículos de la Biblia hebrea, por lectura</span>: este y el Salmo 146:9 y 147:6 (todavía no en estas páginas), donde es Jehová quien sostiene a la viuda y a los humildes. Un hombre llamado Oded (2 Crónicas 15:1) tiene las mismas letras. &#9888; El estante imprime &laquo;estamos en pie&raquo;, &laquo;nos mantenemos firmes&raquo; y &laquo;se nos restaure&raquo;.')
+
+_dict155_en('sus', old='(Isaiah 31:1, Psalm 20:8, Psalm 33:17)', new='(Isaiah 31:1, ' + _P20(False, 7) + ', Psalm 33:17)')
+_dict155_es('sus', old='(Isaías 31:1, Salmo 20:8, Salmo 33:17)', new='(Isaías 31:1, ' + _P20(True, 7) + ', Salmo 33:17)')
+_dict155_en('sus', add=' &#11088; ' + _P20(False, 7) + ' (now on these pages): &lsquo;Some in chariots and some in horses&rsquo;, a line with no verb in the Hebrew; the shelf supplies &lsquo;trust&rsquo; or &lsquo;rely on&rsquo;.')
+_dict155_es('sus', add=' &#11088; ' + _P20(True, 7) + ' (ya en estas páginas): &laquo;Unos en carros y otros en caballos&raquo;, una línea sin verbo en el hebreo; el estante pone &laquo;confían&raquo;.')
+_dict155_en('tsarah', add=' &#11088; ' + _P20(False, 1) + ' (now on these pages): &lsquo;in the day of distress&rsquo;; <span data-heb="ביום צרה">the words <em>beyom tsarah</em> stand in eight verses of the Hebrew Bible</span>.')
+_dict155_es('tsarah', add=' &#11088; ' + _P20(True, 1) + ' (ya en estas páginas): &laquo;en el día de angustia&raquo;; <span data-heb="ביום צרה">las palabras <em>beyom tsaráh</em> están en ocho versículos de la Biblia hebrea</span>.')
+_dict155_en('anah', add=' &#11088; ' + _P20(False, 1) + ', ' + _P20(False, 6) + ' and ' + _P20(False, 9) + ' (now on these pages): the verb <em>anah</em> in its other sense, &lsquo;to answer&rsquo;, three times in one psalm.')
+_dict155_es('anah', add=' &#11088; ' + _P20(True, 1) + ', ' + _P20(True, 6) + ' y ' + _P20(True, 9) + ' (ya en estas páginas): el verbo <em>anáh</em> en su otro sentido, &laquo;responder&raquo;, tres veces en un solo salmo.')
+_dict155_en('misgav', add=' &#11088; ' + _P20(False, 1) + ' (now on these pages): the verb itself, <em>yesaggevkha</em>, &lsquo;may the name of the God of Jacob set you on high&rsquo;.')
+_dict155_es('misgav', add=' &#11088; ' + _P20(True, 1) + ' (ya en estas páginas): el verbo mismo, <em>yesaggevjá</em>, &laquo;que el nombre del Dios de Jacob te ponga en alto&raquo;.')
+_dict155_en('minchah', add=' &#11088; ' + _P20(False, 3) + ' (now on these pages): &lsquo;may he remember all your offerings&rsquo;.')
+_dict155_es('minchah', add=' &#11088; ' + _P20(True, 3) + ' (ya en estas páginas): &laquo;que recuerde todas tus ofrendas&raquo;.')
+_dict155_en('olah', add=' &#11088; ' + _P20(False, 3) + ' (now on these pages): &lsquo;make your burnt offering fat&rsquo;, a verb the shelf reads as fat, as ashes, or only as acceptance.')
+_dict155_es('olah', add=' &#11088; ' + _P20(True, 3) + ' (ya en estas páginas): &laquo;engorde tu ofrenda quemada&raquo;, un verbo que el estante lee como grasa, como cenizas o solo como aceptación.')
+_dict155_en('zakhar', add=' &#11088; ' + _P20(False, 3) + ' and ' + _P20(False, 7) + ' (now on these pages): &lsquo;may he remember all your offerings&rsquo; and, in the causative, &lsquo;we make mention of the name of Jehovah our God&rsquo;; <span data-heb="נזכיר">the form <em>nazkir</em> stands in three verses of the Hebrew Bible</span>, this one, <a href="isaiah-26.html#v26-13">Isaiah 26:13</a> and <a href="song-of-solomon-1.html#v4">Song of Solomon 1:4</a>.')
+_dict155_es('zakhar', add=' &#11088; ' + _P20(True, 3) + ' y ' + _P20(True, 7) + ' (ya en estas páginas): &laquo;que recuerde todas tus ofrendas&raquo; y, en causativo, &laquo;hacemos mención del nombre de Jehová nuestro Dios&raquo;; <span data-heb="נזכיר">la forma <em>nazkír</em> está en tres versículos de la Biblia hebrea</span>, este, <a href="isaiah-26.es.html#v26-13">Isaías 26:13</a> y <a href="song-of-solomon-1.es.html#v4">Cantares 1:4</a>.')
+_dict155_en('dashen', add=' &#11088; ' + _P20(False, 3) + ' (now on these pages): <span data-heb="ידשנה">the form <em>yedashneh</em> stands in one verse of the Hebrew Bible</span>; the same three consonants spell the ashes cleared from an altar, Leviticus 1:16 (not yet on these pages).')
+_dict155_es('dashen', add=' &#11088; ' + _P20(True, 3) + ' (ya en estas páginas): <span data-heb="ידשנה">la forma <em>yedashnéh</em> está en un solo versículo de la Biblia hebrea</span>; las mismas tres consonantes escriben las cenizas que se sacan de un altar, Levítico 1:16 (todavía no en estas páginas).')
+_dict155_en('selah', add=' &#11088; ' + _P20(False, 3) + ' (now on these pages): the psalm&rsquo;s only one, after the offering is remembered; the Greek reads <em>diapsalma</em> and the Clementine Latin leaves it out.')
+_dict155_es('selah', add=' &#11088; ' + _P20(True, 3) + ' (ya en estas páginas): el único del salmo, tras recordar la ofrenda; el griego lee <em>diapsalma</em> y el latín clementino lo omite.')
+_dict155_en('yasha', add=' &#11088; ' + _P20(False, 5) + ', ' + _P20(False, 6) + ' and ' + _P20(False, 9) + ' (now on these pages): &lsquo;your salvation&rsquo;, &lsquo;has saved his anointed&rsquo; and the last word, <em>hoshi&rsquo;ah</em>, &lsquo;save!&rsquo;; the last verse can be divided as &lsquo;Jehovah, save! The King will answer us&rsquo; or &lsquo;Jehovah, save the king&rsquo;.')
+_dict155_es('yasha', add=' &#11088; ' + _P20(True, 5) + ', ' + _P20(True, 6) + ' y ' + _P20(True, 9) + ' (ya en estas páginas): &laquo;tu salvación&raquo;, &laquo;ha salvado a su ungido&raquo; y la última palabra, <em>hoshiáh</em>, &laquo;¡salva!&raquo;; el último versículo puede dividirse como &laquo;Jehová, ¡salva! El Rey nos responderá&raquo; o &laquo;Jehová, salva al rey&raquo;.')
+_dict155_en('degel', add=' &#11088; ' + _P20(False, 5) + ' (now on these pages): the verb, <em>nidgol</em>, &lsquo;we will lift our banners&rsquo;, &lsquo;in the name of our God&rsquo;.')
+_dict155_es('degel', add=' &#11088; ' + _P20(True, 5) + ' (ya en estas páginas): el verbo, <em>nidgól</em>, &laquo;alzaremos nuestros estandartes&raquo;, &laquo;en el nombre de nuestro Dios&raquo;.')
+_dict155_en('shaal', add=' &#11088; ' + _P20(False, 5) + ' (now on these pages): <em>mish&rsquo;alotekha</em>, &lsquo;may Jehovah fulfil all your petitions&rsquo;.')
+_dict155_es('shaal', add=' &#11088; ' + _P20(True, 5) + ' (ya en estas páginas): <em>mishalótej</em>, &laquo;que Jehová cumpla todas tus peticiones&raquo;.')
+_dict155_en('mashiach', add=' &#11088; ' + _P20(False, 6) + ' (now on these pages): &lsquo;Now I know that Jehovah has saved his anointed&rsquo;; the Greek reads <em>ton christon autou</em>, &lsquo;his Christ&rsquo;.')
+_dict155_es('mashiach', add=' &#11088; ' + _P20(True, 6) + ' (ya en estas páginas): &laquo;Ahora sé que Jehová ha salvado a su ungido&raquo;; el griego lee <em>ton christon autou</em>, &laquo;su Cristo&raquo;.')
+_dict155_en('naphal', add=' &#11088; ' + _P20(False, 8) + ' (now on these pages): &lsquo;they bowed down and fell&rsquo;; <span data-heb="כרעו ונפלו">the words <em>kar&rsquo;u venafalu</em> stand in one verse of the Hebrew Bible</span>.')
+_dict155_es('naphal', add=' &#11088; ' + _P20(True, 8) + ' (ya en estas páginas): &laquo;ellos se doblegaron y cayeron&raquo;; <span data-heb="כרעו ונפלו">las palabras <em>karú venafalú</em> están en un solo versículo de la Biblia hebrea</span>.')
+
+CHRON_CHAPTERS["psalms20"] = dict(era='monarchy',
+    when='&ldquo;May Jehovah answer you in the day of distress&rdquo;: a psalm of David for the director in nine verses. A prayer is said over someone going out to war: the name of the God of Jacob to set him on high, help from the holy place and from Zion, his offerings remembered and his burnt offering made fat, his heart&rsquo;s measure given and his counsel fulfilled. A &ldquo;we&rdquo; will shout over his salvation and lift banners in the name of God; a single &ldquo;I&rdquo; knows that Jehovah has saved his anointed; some are in chariots and some in horses, but &ldquo;we make mention of the name of Jehovah our God&rdquo;; they bowed down and fell, and &ldquo;we have risen and been set upright&rdquo;; and it ends on a request, &ldquo;Jehovah, save! May the King answer us in the day we call.&rdquo;',
+    clock='Headed &lsquo;of David&rsquo; and undated by the psalm itself. &#9888; The psalm names no battle, no enemy and no king; Rashi reads it as David&rsquo;s prayer for Joab and Israel going to war, and the Geneva Bible&rsquo;s summary as the people&rsquo;s prayer for their king, and neither reading is in the Hebrew.')
+ART_SKIPPED['psalms20'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm&rsquo;s scenes (chariots and horses, a king going out to war, banners lifted); the hits were scanned hymnals and books with no plate of these scenes. No image is recorded.")
 
 # =====================================================================
 # Song of Solomon 7 (both languages)
@@ -69529,3 +69623,34 @@ CHRON_CHAPTERS["psalms30"] = dict(era="monarchy",
     clock="&#9888; Filed with David&rsquo;s psalms under the monarchy because of the heading; the Hebrew does not say which house is dedicated, and the psalm itself names no event. The first verse of the Hebrew is the heading, so Hebrew 30:2&ndash;13 are verses 1&ndash;12 here.")
 
 ART_SKIPPED['psalms30'] = ("Searched Wikimedia Commons on 2026-12-09 for \"Psalm 30 weeping may endure for a night mourning into dancing painting\" and \"David dancing before the ark painting\"; the first returned only scans of old books (collections of verse and addresses to children), and the second returned paintings of David dancing before the ark, which is the scene of 2 Samuel 6 and not of this psalm. No image is recorded.")
+
+# --- Proverbs 28 ---
+def _P28(es, v):
+    return '<a href="proverbs-28.%shtml#v28-%d">%s 28:%d</a>' % ('es.' if es else '', v, 'Proverbios' if es else 'Proverbs', v)
+
+assert not any(_d[0] == "tarbit" for _d in DICTIONARY)
+DICTIONARY.append(("tarbit", "tarbit", "תַּרְבִּית", "tarbit",
+    "INCREASE &mdash; the second word of the pair for what a lender takes beyond the loan, with <a href=\"dictionary.html#neshekh\">neshekh</a>, the &lsquo;bite&rsquo; of interest: the pair of Leviticus 25:36 and of " + _P28(False, 8) + ", where the one who multiplies his wealth by interest and increase gathers it for one who is gracious to the lowly. The written text of " + _P28(False, 8) + " has <em>uvetarbit</em> and the read text <em>vetarbit</em>, and the printed text keeps both. The shelf prints &lsquo;increase&rsquo; (ASV), &lsquo;unjust gain&rsquo; (KJV), &lsquo;usury&rsquo; (NWT 1984, Douay) and &lsquo;profit&rsquo; (NIV).",
+    ("Proverbs", 28, 8)))
+DICTIONARY_ES["tarbit"] = ("tarbit",
+    "AUMENTO &mdash; la segunda palabra del par de lo que un prestamista toma m&aacute;s all&aacute; del pr&eacute;stamo, con <a href=\"diccionario.html#neshekh\">neshekh</a>, la &laquo;mordida&raquo; del inter&eacute;s: el par de Lev&iacute;tico 25:36 y de " + _P28(True, 8) + ", donde el que multiplica su riqueza con inter&eacute;s y aumento la junta para el que es compasivo con los humildes. El texto escrito de " + _P28(True, 8) + " tiene <em>uvetarbit</em> y el le&iacute;do <em>vetarbit</em>, y el texto impreso conserva ambos. El estante imprime &laquo;crecido inter&eacute;s&raquo; (RV60) y &laquo;usura&raquo; (TNM 1987, NVI).")
+
+_S28 = [
+ ('neshekh', 8, 'the bite of interest, with <em>tarbit</em>, in the wealth that is gathered for one who is gracious to the lowly.', 'la mordida del inter&eacute;s, con <em>tarbit</em>, en la riqueza que se junta para el compasivo con los humildes.'),
+ ('kefir', 1, 'the righteous are as confident as a young lion.', 'los justos est&aacute;n tan confiados como un le&oacute;n joven.'),
+ ('batach', 1, 'a young lion that is confident; verses 25 and 26 set trust in Jehovah beside trust in the heart.', 'un le&oacute;n joven que est&aacute; confiado; los vers&iacute;culos 25 y 26 ponen la confianza en Jehov&aacute; junto a la confianza en el coraz&oacute;n.'),
+ ('dov', 15, 'a roaring lion and a rushing bear is a wicked ruler over a poor people.', 'un le&oacute;n que ruge y un oso que se lanza es el gobernante imp&iacute;o sobre un pueblo pobre.'),
+ ('torah', 4, 'teaching forsaken (verse 4), kept (verse 7) and not heard (verse 9, where even his prayer is an abomination).', 'la ense&ntilde;anza abandonada (vers&iacute;culo 4), guardada (vers&iacute;culo 7) y no o&iacute;da (vers&iacute;culo 9, donde hasta su oraci&oacute;n es abominaci&oacute;n).'),
+ ('emunah', 20, 'a man of faithful acts has many blessings.', 'el hombre de obras fieles tiene muchas bendiciones.'),
+ ('chaqar', 11, 'the poor man who understands searches the rich man out.', 'el pobre que entiende escudri&ntilde;a al rico.'),
+ ('ketiv-qere', 8, '<em>uvetarbit</em> written and <em>vetarbit</em> read in verse 8, and <em>sone&rsquo;ei</em> written and <em>sone</em> read in verse 16.', '<em>uvetarbit</em> escrito y <em>vetarbit</em> le&iacute;do en el vers&iacute;culo 8, y <em>sone&rsquo;ei</em> escrito y <em>sone</em> le&iacute;do en el vers&iacute;culo 16.'),
+]
+for _slug, _v, _en, _es in _S28:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_P28(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_P28(True, _v), _es))
+
+CHRON_CHAPTERS["prov28"] = dict(era="monarchy",
+    when="A chapter of the wicked who flee with no pursuer and the righteous who are confident, of the poor and the rich, the ruler and the teaching, in the collection of the men of Hezekiah: confession and forsaking, a lion and a bear, a man sated with poverty, and the wicked who arise and perish.",
+    clock="Attributed to Solomon, son of David (reigned c. 970&ndash;931 BC); the collection is credited to the copying of men of Hezekiah, king of Judah, in a later century; wisdom literature keeps no calendar of its own.")
+
+ART_SKIPPED['prov28'] = ("Searched Wikimedia Commons on 2026-12-09 for \"he who covers his transgressions will not prosper Proverbs\", \"wicked flee when no man pursueth\" and \"wicked ruler lion bear poor people painting\"; the only hit that used the verse was a Boston Public Library shoe-polish advertising card (chromolithograph, 1870&ndash;1900) titled with the line, which is a trade card and not art of this chapter, and the rest were scanned sermons and books. No image is recorded.")
