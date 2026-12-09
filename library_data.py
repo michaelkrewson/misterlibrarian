@@ -69131,6 +69131,45 @@ CHRON_CHAPTERS["prov25"] = dict(era="monarchy",
 
 ART_SKIPPED['prov25'] = ("Searched Wikimedia Commons on 2026-12-09 for \"apples of gold in pictures of silver proverbs\", \"Hezekiah scribes copy proverbs of Solomon\", \"heap coals of fire on his head enemy hungry painting\" and \"good news from a far country cold water weary\"; every hit was a scanned book, hymnal or commentary, with no painting or print of any scene in this chapter. No image is recorded.")
 
+# --- Proverbs 26 ---
+def _P26(es, v):
+    return '<a href="proverbs-26.%shtml#v26-%d">%s 26:%d</a>' % ('es.' if es else '', v, 'Proverbios' if es else 'Proverbs', v)
+
+_NEW26 = [
+ ("margemah", "margemah", "מַרְגֵּמָה", 8,
+  "A SLING &mdash; or a heap of stones. The word stands in one verse of the Hebrew Bible, " + _P26(False, 8) + ", and the shelf can only guess from the verse: &lsquo;a stone in a sling&rsquo; (KJV, ASV, NIV), &lsquo;a stone in a heap of stones&rsquo; (NWT 1984, Geneva) and &lsquo;the heap of Mercury&rsquo; (Douay). This translation says the sling: the stone is bound where it cannot be thrown, as glory is given to a fool where it does not do what glory does.",
+  "UNA HONDA &mdash; o un mont&oacute;n de piedras. La palabra est&aacute; en un vers&iacute;culo de la Biblia hebrea, " + _P26(True, 8) + ", y el estante solo puede adivinar por el vers&iacute;culo: &laquo;una piedra en la honda&raquo; (RV60, NVI) y &laquo;una piedra entre un mont&oacute;n de piedras&raquo; (TNM 1987). Esta traducci&oacute;n dice la honda: la piedra queda atada donde no se la puede lanzar, como la gloria se da a un necio donde no hace lo que hace la gloria."),
+ ("tsalachat", "tsalachat", "צַלָּחַת", 15,
+  "A DISH &mdash; the bowl the sluggard buries his hand in. It is the dish of " + _P26(False, 15) + " and of <a href=\"proverbs-19.html#v19-24\">Proverbs 19:24</a>, the same words in both verses. The shelf prints &lsquo;dish&rsquo; (ASV, NIV, Geneva reads a bosom), &lsquo;banquet bowl&rsquo; (NWT 1984), &lsquo;bosom&rsquo; (KJV, Geneva) and &lsquo;armpit&rsquo; (Douay).",
+  "UN PLATO &mdash; el cuenco donde el perezoso entierra su mano. Es el plato de " + _P26(True, 15) + " y de <a href=\"proverbs-19.es.html#v19-24\">Proverbios 19:24</a>, las mismas palabras en ambos vers&iacute;culos. El estante imprime &laquo;plato&raquo; (RV60, NVI), &laquo;taz&oacute;n del banquete&raquo; (TNM 1987) y &laquo;seno&raquo; (RV 1909)."),
+]
+assert not any(_d[0] in [n[0] for n in _NEW26] for _d in DICTIONARY)
+for _slug, _tr, _heb, _v, _en, _es in _NEW26:
+    DICTIONARY.append((_slug, _tr, _heb, _tr, _en, ("Proverbs", 26, _v)))
+    DICTIONARY_ES[_slug] = (_tr, _es)
+
+_S26 = [
+ ('kavod', 1, 'glory is not fitting for a fool; verse 8 says it again, one who gives glory to a fool.', 'la gloria no es propia del necio; el vers&iacute;culo 8 lo dice otra vez, el que da gloria a un necio.'),
+ ('ketiv-qere', 2, '<em>lo</em> written (&lsquo;not&rsquo;) and <em>lo</em> read (&lsquo;to him&rsquo;) in the curse that does not come; verse 21 has <em>midonim</em> written and <em>midyanim</em> read.', '<em>lo</em> escrito (&laquo;no&raquo;) y <em>lo</em> le&iacute;do (&laquo;a &eacute;l&raquo;) en la maldici&oacute;n que no llega; el vers&iacute;culo 21 tiene <em>midonim</em> escrito y <em>midyanim</em> le&iacute;do.'),
+ ('chinnam', 2, 'a curse for nothing does not come.', 'una maldici&oacute;n sin motivo no llega.'),
+ ('mashal', 7, 'a proverb in the mouth of fools, twice, in verses 7 and 9.', 'un proverbio en la boca de los necios, dos veces, en los vers&iacute;culos 7 y 9.'),
+ ('nirgan', 20, 'where there is no whisperer strife grows quiet; verse 22 repeats the words of 18:8.', 'donde no hay chismoso la contienda se calma; el vers&iacute;culo 22 repite las palabras de 18:8.'),
+ ('sigim', 23, 'silver dross overlaid on a potsherd.', 'escoria de plata aplicada sobre un tiesto.'),
+ ('atsel', 13, 'the sluggard&rsquo;s lion in the road, his door on its hinge, his hand in the dish and his wisdom in his own eyes, in verses 13&ndash;16.', 'el le&oacute;n del perezoso en el camino, su puerta en el quicio, su mano en el plato y su sabidur&iacute;a en sus propios ojos, en los vers&iacute;culos 13&ndash;16.'),
+ ('tsirah', 14, 'a door turns on its hinge, and the sluggard on his bed.', 'la puerta gira sobre su quicio, y el perezoso sobre su cama.'),
+ ('kesil-evil-lets', 4, 'the fool who is answered, and not answered, according to his folly, in verses 4 and 5.', 'el necio a quien se responde, y no se responde, conforme a su necedad, en los vers&iacute;culos 4 y 5.'),
+ ('rib', 17, 'a passer-by furious over a quarrel that is not his.', 'un transe&uacute;nte que se enfurece por una ri&ntilde;a que no es suya.'),
+]
+for _slug, _v, _en, _es in _S26:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_P26(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_P26(True, _v), _es))
+
+CHRON_CHAPTERS["prov26"] = dict(era="monarchy",
+    when="A chapter of the fool, the sluggard and the whisperer, in the collection headed &lsquo;which the men of Hezekiah king of Judah copied out&rsquo; (25:1): out-of-season weather, two verses that answer the fool both ways, the lion in the road, a dog seized by the ears, and the pit that returns on the one who dug it.",
+    clock="Attributed to Solomon, son of David (reigned c. 970&ndash;931 BC); the collection is credited to the copying of men of Hezekiah, king of Judah, in a later century; wisdom literature keeps no calendar of its own.")
+
+ART_SKIPPED['prov26'] = ("Searched Wikimedia Commons on 2026-12-09 for \"dog returns to its vomit proverbs painting\", \"Answer not a fool according to his folly\" and \"sluggard lion in the streets Proverbs\"; the hits were scanned books and sermons, with no painting or print of a scene in this chapter. No image is recorded.")
+
 # --- Zechariah 8 -------------------------------------------------------------------------------------------
 def _Z8(es, v):
     return '<a href="zechariah-8.%shtml#v8-%d">%s 8:%d</a>' % ('es.' if es else '', v, 'Zacarías' if es else 'Zechariah', v)
@@ -69240,3 +69279,6 @@ CHRON_CHAPTERS["psalms143"] = dict(era='monarchy',
     when='&ldquo;Jehovah, hear my prayer&rdquo;: a psalm of David in twelve verses. The speaker asks to be answered in God&rsquo;s faithfulness and righteousness and not to be brought into judgment, for no living one is righteous before him; the enemy has crushed his life to the earth and made him dwell in dark places like those long dead; his spirit faints and his heart is appalled; he remembers days of old and spreads out his hands, his soul like a weary land; he asks for a quick answer, for the morning and steadfast love, for the way to go, for rescue, for teaching to do God&rsquo;s will and a good spirit on level ground, for life for his name&rsquo;s sake, and for his enemies to be cut off, because he is God&rsquo;s servant.',
     clock='The Hebrew heading says only &ldquo;A psalm of David&rdquo; and names no occasion; the Greek and Latin headings add &ldquo;when his son pursued him&rdquo;, which the Hebrew does not say. The psalm carries no date and no place, and is filed here under the monarchy as an undated psalm of David.')
 ART_SKIPPED['psalms143'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm&rsquo;s scenes (a man in the dark with his hands spread out, David pursued by Absalom); the hits were scanned books with no plate of these scenes. No image is recorded.")
+
+_dict155_en('rechov', add=' &#11088; ' + _P26(False, 13) + ': &lsquo;a lion among the squares&rsquo;, the sluggard&rsquo;s excuse.')
+_dict155_es('rechov', add=' &#11088; ' + _P26(True, 13) + ': &laquo;un le&oacute;n entre las plazas&raquo;, la excusa del perezoso.')
