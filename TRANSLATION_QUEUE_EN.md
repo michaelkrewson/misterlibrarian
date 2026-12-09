@@ -26,7 +26,7 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Tier 2 - well known by passage or by story, then the rest of the famous Psalms, Proverbs, Isaiah, Job and the prophets** | |
-| 1 | Psalms 84 | **IN PROGRESS (PR #1164)** 'how lovely is your dwelling place' |
+| 1 | Psalms 73 | 'surely God is good to Israel' |
 | 2 | Psalms 136 | 'his steadfast love endures forever' |
 | 3 | Psalms 143 | 'teach me to do your will' |
 | 4 | Psalms 20 | 'some trust in chariots' |

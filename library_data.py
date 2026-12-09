@@ -68566,6 +68566,44 @@ CHRON_CHAPTERS["psalms33"] = dict(era="monarchy",
     when="A hymn of praise for the righteous: the word that made the heavens, the counsel of the nations broken and the counsel of Jehovah standing, the horse that is a lie, and a people who wait.",
     clock="Undated, and the Hebrew has no title; the Greek and Latin Psalters head it &lsquo;of David&rsquo; (reported). The psalm names no event or king (reported, not checked).")
 
+# --- Psalm 84 ---------------------------------------------------------------------------------------------
+def _P84(es, v=1):
+    return '<a href="psalms-84.%shtml#v84-%d">%s 84:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+assert not any(_d[0] in ("histopef", "yedid") for _d in DICTIONARY)
+assert not any(_k in DICTIONARY_ES for _k in ("histopef", "yedid"))
+
+DICTIONARY.append(("yedid", "yedid", "יָדִיד", "yedid",
+    'BELOVED &mdash; the word of Moses&rsquo;s blessing on Benjamin, &lsquo;The beloved of Jehovah dwells in safety by him&rsquo; (<a href="deuteronomy-33.html#v33-12">Deuteronomy 33:12</a>, now on these pages). &#11088; ' + _P84(False) + ': <em>mah-yedidot mishkenotekha</em>, the plural, &lsquo;how lovely&rsquo; are your dwellings, and the Greek keeps &lsquo;beloved&rsquo; (<em>agap&ecirc;ta</em>). The shelf has <span class="tag t-kjv">KJV</span> and <span class="tag t-asv">ASV</span> &lsquo;amiable&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;lovely&rsquo;.',
+    ("Psalms", 84, 1)))
+DICTIONARY_ES["yedid"] = ("yedid",
+    'AMADO &mdash;la palabra de la bendici&oacute;n de Mois&eacute;s sobre Benjam&iacute;n, &laquo;El amado de Jehov&aacute; habita en seguridad junto a &eacute;l&raquo; (<a href="deuteronomy-33.es.html#v33-12">Deuteronomio 33:12</a>, ya en estas p&aacute;ginas). &#11088; ' + _P84(True) + ': <em>mah-yedidot mishkenotekha</em>, el plural, &laquo;qu&eacute; amables&raquo; son tus moradas, y el griego conserva &laquo;amadas&raquo; (<em>agap&ecirc;ta</em>). El estante tiene <span class="tag t-rv">RV&nbsp;1909</span> &laquo;amables&raquo;, <span class="tag t-nvi">NVI</span> &laquo;hermosas&raquo;.')
+
+DICTIONARY.append(("histopef", "histopef", "הִסְתּוֹפֵף", "histopef",
+    'TO STAND AT THE THRESHOLD &mdash; <span data-heb="הסתופף">the verb stands in one verse of the Hebrew Bible</span>, ' + _P84(False, 10) + ', built on <em>sef</em>, &lsquo;threshold&rsquo;: &lsquo;I have chosen to stand at the threshold of the house of my God&rsquo;. &#9888; The shelf calls it a post: <span class="tag t-kjv">KJV</span>, <span class="tag t-asv">ASV</span> and <span class="tag t-niv">NIV</span> &lsquo;doorkeeper&rsquo;, <span class="tag t-tlb">TLB</span> &lsquo;doorman&rsquo;, <span class="tag t-nwt">NWT&nbsp;1984</span> &lsquo;stand at the threshold&rsquo;. The sons of Korah, named in the heading, are the keepers of the thresholds in 1 Chronicles 9:19 (not yet on these pages).',
+    ("Psalms", 84, 10)))
+DICTIONARY_ES["histopef"] = ("histopef",
+    'ESTAR DE PIE EN EL UMBRAL &mdash;<span data-heb="הסתופף">el verbo est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, ' + _P84(True, 10) + ', hecho sobre <em>sef</em>, &laquo;umbral&raquo;: &laquo;he escogido estar de pie en el umbral de la casa de mi Dios&raquo;. &#9888; El estante lo hace un puesto: <span class="tag t-nvi">NVI</span> &laquo;cuidar la entrada&raquo;, <span class="tag t-rv">RV&nbsp;1909</span> &laquo;estar &aacute; la puerta&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;estar de pie al umbral&raquo;. Los hijos de Cor&eacute;, nombrados en el encabezamiento, son los guardas de los umbrales en 1 Cr&oacute;nicas 9:19 (todav&iacute;a no en estas p&aacute;ginas).')
+
+_dict155_en("gittit", old="are the only verses that have it</span> (the last two not yet on these pages).", new="are the only verses that have it</span> (Psalm 81:1 is not yet on these pages; " + _P84(False) + " is).")
+_dict155_es("gittit", old="son los únicos versículos que la tienen</span> (los dos últimos todavía no en estas páginas).", new="son los únicos versículos que la tienen</span> (el Salmo 81:1 todavía no está en estas páginas; el " + _P84(True) + " sí).")
+_dict155_en("deror", old="(Psalm 84:3, not yet on these pages)", new="(" + _P84(False, 3) + ")")
+_dict155_es("deror", old="(Salmo 84:3, todav&iacute;a no en estas p&aacute;ginas)", new="(" + _P84(True, 3) + ")")
+_dict155_en("el-chai", old="and Psalm 84:3, the soul thirsting and the heart crying out <em>for a living God</em> (none yet on these pages).", new="and " + _P84(False, 2) + " (84:3 in the Hebrew numbering), the soul longing and the heart and flesh singing out <em>to the living God</em>.")
+_dict155_es("el-chai", old="y el Salmo 84:3, el alma sedienta y el corazón que clama <em>por un Dios vivo</em> (ninguno todavía en estas páginas).", new="y el " + _P84(True, 2) + " (84:3 en la numeración hebrea), el alma que anhela y el corazón y la carne que cantan <em>al Dios vivo</em>.")
+_dict155_en("moreh", add=' &#11088; ' + _P84(False, 6) + ': &lsquo;the early rain also wraps it in blessings&rsquo;, where the NWT 1984 reads &lsquo;the instructor&rsquo; and the Greek &lsquo;the lawgiver&rsquo;.')
+_dict155_es("moreh", add=' &#11088; ' + _P84(True, 6) + ': &laquo;la lluvia temprana lo envuelve de bendiciones&raquo;, donde la TNM 1987 lee &laquo;el instructor&raquo; y el griego &laquo;el legislador&raquo;.')
+_dict155_en("ashrei", add=' &#11088; ' + _P84(False, 4) + ': <em>ashrei</em> opens verses 4, 5 and 12, each time naming a different person: the one who dwells in the house, the one whose strength is in Jehovah, the one who trusts.')
+_dict155_es("ashrei", add=' &#11088; ' + _P84(True, 4) + ': <em>ashrei</em> abre los vers&iacute;culos 4, 5 y 12, y cada vez nombra a una persona distinta: el que habita en la casa, el que tiene su fuerza en Jehov&aacute;, el que conf&iacute;a.')
+_dict155_en("magen", add=' &#11088; ' + _P84(False, 9) + ' and ' + _P84(False, 11) + ': &lsquo;our shield&rsquo; and &lsquo;a sun and a shield&rsquo;.')
+_dict155_es("magen", add=' &#11088; ' + _P84(True, 9) + ' y ' + _P84(True, 11) + ': &laquo;escudo nuestro&raquo; y &laquo;sol y escudo&raquo;.')
+_dict155_en("chatzer", add=' &#11088; ' + _P84(False, 2) + ' and ' + _P84(False, 10) + ': the soul longs for the courts of Jehovah, and a day in them is better than a thousand.')
+_dict155_es("chatzer", add=' &#11088; ' + _P84(True, 2) + ' y ' + _P84(True, 10) + ': el alma anhela los atrios de Jehov&aacute;, y un d&iacute;a en ellos es mejor que mil.')
+
+CHRON_CHAPTERS["psalms84"] = dict(era="monarchy",
+    when="A pilgrim song of the sons of Korah in twelve verses: longing for the courts, the sparrow and the swallow at the altars, the highways in the heart and the valley of Baca, a prayer for the anointed, and a day in the courts better than a thousand.",
+    clock="The heading names the sons of Korah and gives no event; the psalm is not dated, and it is filed here under the monarchy as an undated psalm, as Psalms 121 and 130 are.")
+ART_SKIPPED['psalms84'] = ("Searched Wikimedia Commons on 2026-12-09 for art of the psalm&rsquo;s opening line and of pilgrims going up to the temple, including in Doré&rsquo;s English Bible; the hits were scanned psalters, hymnals and travel books, and no picture fits the chapter without a stretch. No image is recorded here.")
 
 # --- Psalm 110 ----------------------------------------------------------------------------------------------
 def _P110(es, v):
