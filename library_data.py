@@ -70313,3 +70313,70 @@ CHRON_CHAPTERS["psalms149"] = dict(era="monarchy",
     clock="The psalm carries no heading of author or occasion beyond its Hallelujah, and the text names no king, battle or date; it is the second of the closing Hallelujah psalms, 146&ndash;150. Dates in years BC come from sources outside the Bible that are not checked here.")
 
 ART_SKIPPED['psalms149'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm (the loyal ones singing on their beds, dancing with timbrel and lyre, a two-edged sword with praise in the throat); the hits were scanned hymnals, sermons and books, with no painting or print of these scenes. No image is recorded.")
+
+# --- Isaiah 65 ---
+def _I65(es, v):
+    return '<a href="isaiah-65.%shtml#v65-%d">%s 65:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
+
+for _s in ("meni", "ul"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("meni", "meni", "מְנִי", "Meni",
+    "MENI &mdash; a god of destiny, and the verb behind the name: <em>manah</em>, to count out, to apportion. The people of " + _I65(False, 11) + " &lsquo;fill mixed wine for Meni&rsquo;, beside the table set for Gad, Fortune (<a href=\"genesis-30.html#v30-11\">Genesis 30:11</a>), and the answer is the same verb: <span data-heb=\"ומניתי\">&lsquo;and I will count you out&rsquo; (<em>umanitti</em>) stands in one verse of the Hebrew Bible</span>, counted out for the sword. &#9888; The shelf prints the names as &lsquo;Fortune&rsquo; and &lsquo;Destiny&rsquo; (ASV, NIV), &lsquo;the god of Good Luck&rsquo; and &lsquo;the god of Destiny&rsquo; (NWT 1984), and not as names at all in the KJV, &lsquo;that troop&rsquo; and &lsquo;that number&rsquo;; this translation keeps Gad and Meni.",
+    ("Isaiah", 65, 11)))
+DICTIONARY_ES["meni"] = ("men&iacute;",
+    "MEN&Iacute; &mdash;un dios del destino, y el verbo detr&aacute;s del nombre: <em>manah</em>, contar, repartir. La gente de " + _I65(True, 11) + " &laquo;llena vino mezclado para Men&iacute;&raquo;, junto a la mesa puesta para Gad, la Fortuna (<a href=\"genesis-30.es.html#v30-11\">G&eacute;nesis 30:11</a>), y la respuesta es el mismo verbo: <span data-heb=\"ומניתי\">&laquo;y los contar&eacute;&raquo; (<em>umanitti</em>) est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, contados para la espada. &#9888; El estante imprime los nombres como &laquo;la Fortuna&raquo; y &laquo;el Destino&raquo; (RV60), &laquo;el dios de la Buena Suerte&raquo; y &laquo;el dios del Destino&raquo; (TNM 1987); esta traducci&oacute;n conserva Gad y Men&iacute;.")
+
+DICTIONARY.append(("ul", "ul yamim", "עוּל יָמִים", "ul yamim",
+    "AN INFANT OF DAYS &mdash; a nursing child, one only days old. <span data-heb=\"עול ימים\">&lsquo;An infant of days&rsquo; (<em>ul yamim</em>) stands in one verse of the Hebrew Bible</span>, " + _I65(False, 20) + ", where there will be none more from the new Jerusalem, and no old man who does not fill his days; the youth will die at a hundred. &#9888; The shelf prints &lsquo;an infant of days&rsquo; (KJV, ASV, Douay), &lsquo;a child of years&rsquo; (Geneva), &lsquo;an infant who lives but a few days&rsquo; (NIV) and &lsquo;a suckling a few days old&rsquo; (NWT 1984).",
+    ("Isaiah", 65, 20)))
+DICTIONARY_ES["ul"] = ("ul yam&iacute;m",
+    "UN LACTANTE DE D&Iacute;AS &mdash;un ni&ntilde;o de pecho, de unos pocos d&iacute;as. <span data-heb=\"עול ימים\">&laquo;Un lactante de d&iacute;as&raquo; (<em>ul yamim</em>) est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _I65(True, 20) + ", donde ya no habr&aacute; ninguno en la nueva Jerusal&eacute;n, ni un viejo que no cumpla sus d&iacute;as; el joven morir&aacute; a los cien. &#9888; El estante imprime &laquo;ni&ntilde;o de d&iacute;as&raquo; (RV 1909), &laquo;ni&ntilde;o que muera de pocos d&iacute;as&raquo; (RV60), &laquo;ni&ntilde;os que vivan pocos d&iacute;as&raquo; (NVI) y &laquo;un ni&ntilde;o de pecho de unos cuantos d&iacute;as de edad&raquo; (TNM 1987).")
+
+_SS65 = [
+ ('manah', 12, '<span data-heb="ומניתי">&lsquo;and I will count you out&rsquo; stands in one verse of the Hebrew Bible</span>, the verb of the name Meni, counted out for the sword.', '<span data-heb="ומניתי">&laquo;y los contar&eacute;&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, el verbo del nombre Men&iacute;, contados para la espada.'),
+ ('piggul', 4, '<span data-heb="מרק פגלים">&lsquo;broth of foul meat&rsquo; stands in one verse of the Hebrew Bible</span>, with a ketiv and a qere on the first word.', '<span data-heb="מרק פגלים">&laquo;caldo de carne inmunda&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, con un ketiv y un qere en la primera palabra.'),
+ ('tirosh', 8, '<span data-heb="התירוש באשכול">&lsquo;the new wine in the cluster&rsquo; stands in one verse of the Hebrew Bible</span>, and the line said of it, &lsquo;do not destroy it, for a blessing is in it&rsquo;.', '<span data-heb="התירוש באשכול">&laquo;el mosto en el racimo&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, y la l&iacute;nea que se dice de &eacute;l, &laquo;no lo destruyas, porque bendici&oacute;n hay en &eacute;l&raquo;.'),
+ ('bara', 17, '<span data-heb="בורא שמים חדשים">&lsquo;I am creating new heavens&rsquo; stands in one verse of the Hebrew Bible</span>, a participle, a thing being done, and again of Jerusalem in verse 18.', '<span data-heb="בורא שמים חדשים">&laquo;estoy creando cielos nuevos&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, un participio, algo que se est&aacute; haciendo, y otra vez de Jerusal&eacute;n en el vers&iacute;culo 18.'),
+ ('aman', 16, '<span data-heb="אלהי אמן">&lsquo;the God of Amen&rsquo; stands in one verse of the Hebrew Bible</span>, said twice, of the blessing and of the oath.', '<span data-heb="אלהי אמן">&laquo;el Dios del Am&eacute;n&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, dicho dos veces, de la bendici&oacute;n y del juramento.'),
+ ('amen', 16, '<em>Elohei amen</em>, &lsquo;the God of Amen&rsquo;, a name of God, said twice.', '<em>Elohei amen</em>, &laquo;el Dios del Am&eacute;n&raquo;, un nombre de Dios, dicho dos veces.'),
+ ('qadash', 5, '<em>ki qedashtikha</em>, &lsquo;for I have made you holy&rsquo;, the verb of making holy in the mouth of those who keep others away.', '<em>ki qedashtikha</em>, &laquo;porque te he hecho santo&raquo;, el verbo de hacer santo en la boca de los que mantienen lejos a otros.'),
+ ('sorer', 2, '<span data-heb="עם סורר">&lsquo;a stubborn people&rsquo; stands in one verse of the Hebrew Bible</span>, the adjective of the stubborn son of Deuteronomy 21:18.', '<span data-heb="עם סורר">&laquo;un pueblo terco&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, el adjetivo del hijo terco de Deuteronomio 21:18.'),
+ ('qever', 4, '<span data-heb="הישבים בקברים">&lsquo;who sit among the graves&rsquo; stands in one verse of the Hebrew Bible</span>.', '<span data-heb="הישבים בקברים">&laquo;que se sientan entre los sepulcros&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.'),
+ ('ashan', 5, '&lsquo;smoke in my nostrils, a fire burning all day&rsquo;, said of those who say &lsquo;do not come near me&rsquo;.', '&laquo;humo en mi nariz, un fuego que arde todo el d&iacute;a&raquo;, dicho de los que dicen &laquo;no te acerques a m&iacute;&raquo;.'),
+ ('bachar', 9, '<em>bechiri</em>, &lsquo;my chosen&rsquo;, in verses 9, 15 and 22, beside &lsquo;my servants&rsquo;.', '<em>bechiri</em>, &laquo;mis escogidos&raquo;, en los vers&iacute;culos 9, 15 y 22, junto a &laquo;mis siervos&raquo;.'),
+ ('zera', 23, '<span data-heb="זרע ברוכי יהוה">&lsquo;the seed of the blessed of Jehovah&rsquo; stands in one verse of the Hebrew Bible</span>.', '<span data-heb="זרע ברוכי יהוה">&laquo;la simiente de los benditos de Jehov&aacute;&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.'),
+ ('shamayim', 17, '<span data-heb="שמים חדשים וארץ חדשה">&lsquo;new heavens and a new earth&rsquo; stands in one verse of the Hebrew Bible</span>.', '<span data-heb="שמים חדשים וארץ חדשה">&laquo;cielos nuevos y tierra nueva&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.'),
+ ('chadash', 17, '&lsquo;new heavens and a new earth&rsquo;, and Jerusalem created a joy.', '&laquo;cielos nuevos y tierra nueva&raquo;, y Jerusal&eacute;n creada como un gozo.'),
+ ('shever', 14, '<span data-heb="משבר רוח">&lsquo;from a broken spirit&rsquo; stands in one verse of the Hebrew Bible</span>, in the cry of those who are set against the servants.', '<span data-heb="משבר רוח">&laquo;por el quebrantamiento de esp&iacute;ritu&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, en el clamor de los que se oponen a los siervos.'),
+ ('nachash', 25, '<span data-heb="ונחש עפר לחמו">&lsquo;and the serpent, dust is its bread&rsquo; stands in one verse of the Hebrew Bible</span>, on the holy mountain, with nothing harmed or destroyed.', '<span data-heb="ונחש עפר לחמו">&laquo;y para la serpiente el polvo es su pan&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, en el santo monte, sin que nada sea da&ntilde;ado ni destruido.'),
+ ('afar', 25, 'the serpent&rsquo;s bread is dust, as in Genesis 3:14, on the holy mountain.', 'el pan de la serpiente es polvo, como en G&eacute;nesis 3:14, en el santo monte.'),
+]
+for _slug, _v, _en, _es in _SS65:
+    _dict155_en(_slug, add=' &#11088; %s (now on these pages): %s' % (_I65(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s (ya en estas p&aacute;ginas): %s' % (_I65(True, _v), _es))
+
+_ency155_en("achor", add=' &#11088; ' + _I65(False, 10) + ' (now on these pages): the valley of Achor, &lsquo;trouble&rsquo;, becomes a lying-place for cattle, for the people who have sought Jehovah.')
+_ency155_es("achor", add=' &#11088; ' + _I65(True, 10) + ' (ya en estas p&aacute;ginas): el valle de Acor, &laquo;turbaci&oacute;n&raquo;, se vuelve un lugar de reposo para el ganado, para el pueblo que ha buscado a Jehov&aacute;.')
+_ency155_en("sharon", add=' &#11088; ' + _I65(False, 10) + ' (now on these pages): Sharon becomes a pasture for flocks, with the valley of Achor beside it.')
+_ency155_es("sharon", add=' &#11088; ' + _I65(True, 10) + ' (ya en estas p&aacute;ginas): Sar&oacute;n se vuelve un pastizal de ovejas, con el valle de Acor a su lado.')
+_ency155_en("jerusalem", add=' &#11088; ' + _I65(False, 18) + ' (now on these pages): &lsquo;I am creating Jerusalem a joy, and her people a gladness&rsquo;.')
+_ency155_es("jerusalem", add=' &#11088; ' + _I65(True, 18) + ' (ya en estas p&aacute;ginas): &laquo;estoy creando a Jerusal&eacute;n un gozo, y a su pueblo una alegr&iacute;a&raquo;.')
+
+CHRON_CHAPTERS["isa65"] = dict(era="exile",
+    when="An answer to a people who did not call: Jehovah let himself be found, and spread out his hands all day to a stubborn people who sat among graves and set tables for Gad and Meni; his servants will eat and drink and rejoice while they are hungry and ashamed; then new heavens and a new earth, a Jerusalem created as a joy, houses lived in, and the wolf and the lamb grazing as one.",
+    clock="&#9888; Filed with the later chapters of Isaiah under the exile; the chapter gives no date and names no king. The people it speaks to are in the land, at their gardens and their graves, and what it promises is not tied to a year.")
+
+CHAPTER_ART["isa65"] = [dict(
+    file="hicks-peaceable-kingdom-nga.jpg",
+    title="The Peaceable Kingdom",   title_es="El reino pac&iacute;fico",
+    artist="Edward Hicks",
+    year="circa 1834",
+    location="National Gallery of Art, Washington",
+    location_es="Galer&iacute;a Nacional de Arte, Washington",
+    alt="A lion, a large white-faced ox, a leopard, a wolf, a lamb, a kid, a bear and other animals sit and lie close together in the foreground beneath a tree, with small children among them, one reaching out toward the lion and another sitting on the grass; at the left, in the background beside a wide river, a small group of men in eighteenth-century dress meets a group of Native Americans.",
+    note="&#9888; The wolf beside the lamb, the lion and the ox, and a child among them, the scene of <a href=\"isaiah-65.html#v65-25\">verse 25</a>, &lsquo;the wolf and the lamb will graze as one, and the lion will eat straw like the ox,&rsquo; which <a href=\"isaiah-11.html#v11-6\">Isaiah 11:6&ndash;9</a> says in other words.",
+    note_es="&#9888; El lobo junto al cordero, el le&oacute;n y el buey, y un ni&ntilde;o entre ellos, la escena del <a href=\"isaiah-65.es.html#v65-25\">vers&iacute;culo 25</a>, &laquo;el lobo y el cordero pacer&aacute;n como uno, y el le&oacute;n comer&aacute; paja como el buey&raquo;, que <a href=\"isaiah-11.es.html#v11-6\">Isa&iacute;as 11:6&ndash;9</a> dice con otras palabras.",
+    license="CC0",
+    source_url="https://commons.wikimedia.org/wiki/File:Edward_Hicks,_Peaceable_Kingdom,_c._1834,_NGA_59908FXD.jpg",
+)]
