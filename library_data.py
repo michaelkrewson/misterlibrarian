@@ -69084,6 +69084,53 @@ CHRON_CHAPTERS["prov24"] = dict(era="monarchy",
 
 ART_SKIPPED['prov24'] = ("Searched Wikimedia Commons on 2026-12-09 for \"sluggard field overgrown thorns painting\" and \"idle apprentice Hogarth\"; the first returned only scanned books and the second Hogarth prints of an apprentice's career, not a neglected field or the sluggard&rsquo;s vineyard. No image is recorded.")
 
+# --- Proverbs 25 ---
+def _P25(es, v):
+    return '<a href="proverbs-25.%shtml#v25-%d">%s 25:%d</a>' % ('es.' if es else '', v, 'Proverbios' if es else 'Proverbs', v)
+
+_NEW25 = [
+ ("sigim", "sigim", "סִיגִים", 4,
+  "DROSS &mdash; the scum that rises when silver is melted and is skimmed off. In the plural spelled <em>sigim</em> it stands in three verses of the Hebrew Bible: <a href=\"isaiah-1.html#v22\">Isaiah 1:22</a> (&lsquo;Your silver has become dross&rsquo;), " + _P25(False, 4) + " and Proverbs 26:23 (not yet on these pages); <a href=\"psalms-119.html#v119-119\">Psalm 119:119</a> has it spelled a little differently, of the wicked of the earth. It is not the <a href=\"dictionary.html#sig\">sig</a> of Elijah&rsquo;s taunt. &#11088; " + _P25(False, 4) + " and " + _P25(False, 5) + ": take the dross from the silver and a vessel comes out for the refiner; take the wicked from before the king and his throne is established. The shelf keeps the vessel in the KJV, ASV, NIV and Douay and drops it in the NWT 1984 (&lsquo;all of it will come forth refined&rsquo;).",
+  "ESCORIA &mdash; la espuma que sube cuando se funde la plata y se retira. En plural, escrita <em>sigim</em>, est&aacute; en tres vers&iacute;culos de la Biblia hebrea: <a href=\"isaiah-1.es.html#v22\">Isa&iacute;as 1:22</a> (&laquo;Tu plata se ha vuelto escoria&raquo;), " + _P25(True, 4) + " y Proverbios 26:23 (todav&iacute;a no en estas p&aacute;ginas); el <a href=\"psalms-119.es.html#v119-119\">Salmo 119:119</a> la tiene escrita un poco distinto, dicha de los malvados de la tierra. No es el <a href=\"diccionario.html#sig\">sig</a> de la burla de El&iacute;as. &#11088; " + _P25(True, 4) + " y " + _P25(True, 5) + ": quita la escoria de la plata y sale una vasija para el fundidor; quita al imp&iacute;o de delante del rey y su trono se afirma. El estante conserva la vasija en la RV60 (&laquo;alhaja&raquo;) y la RV 1909 (&laquo;vaso&raquo;), la cambia por &laquo;material para el orfebre&raquo; en la NVI y la suprime en la TNM 1987 (&laquo;toda ella saldr&aacute; refinada&raquo;)."),
+ ("mefits", "mefits", "מֵפִיץ", 18,
+  "A CLUB &mdash; the smashing weapon, or the one who scatters. The form stands in two verses of the Hebrew Bible. In " + _P25(False, 18) + " it is the first of three weapons for the false witness against his neighbor, with the sword and the sharp arrow; in <a href=\"nahum-2.html#v2-1\">Nahum 2:1</a> (Hebrew 2:2) it is a &lsquo;scatterer&rsquo; who &lsquo;has come up against your face&rsquo;. The shelf prints &lsquo;maul&rsquo; (KJV, ASV), &lsquo;war club&rsquo; (NWT 1984), &lsquo;club&rsquo; (NIV), &lsquo;hammer&rsquo; (Geneva), &lsquo;dart&rsquo; (Douay) and &lsquo;ax&rsquo; (TLB).",
+  "UN MAZO &mdash; el arma que machaca, o el que dispersa. La forma est&aacute; en dos vers&iacute;culos de la Biblia hebrea. En " + _P25(True, 18) + " es la primera de tres armas del testigo falso contra su pr&oacute;jimo, con la espada y la flecha aguda; en <a href=\"nahum-2.es.html#v2-1\">Nahum 2:1</a> (hebreo 2:2) es un &laquo;dispersador&raquo; que &laquo;ha subido contra tu rostro&raquo;. El estante imprime &laquo;martillo&raquo; (RV60, RV 1909), &laquo;garrote de guerra&raquo; (TNM 1987) y &laquo;mazo&raquo; (NVI)."),
+ ("neter", "neter", "נֶתֶר", 20,
+  "A MINERAL SALT used for washing and, with vinegar, for the fizz of a wrong kindness. This translation says &lsquo;lye&rsquo;, as at <a href=\"jeremiah-2.html#v2-22\">Jeremiah 2:22</a>, where the same word is what a stained people scrub with. &#11088; " + _P25(False, 20) + ": &lsquo;vinegar on lye&rsquo; is the song sung to a heavy heart. The shelf prints &lsquo;soda&rsquo; (ASV), &lsquo;nitre&rsquo; (KJV, Geneva, Douay) and &lsquo;alkali&rsquo; (NWT 1984), and the NIV drops the mineral for &lsquo;a wound&rsquo;. The Douay adds a further line about a moth and a worm that is not in the Hebrew printed here.",
+  "UNA SAL MINERAL que se usaba para lavar y, con vinagre, para el burbujeo de un trato equivocado. Esta traducci&oacute;n dice &laquo;lej&iacute;a&raquo;, como en <a href=\"jeremiah-2.es.html#v2-22\">Jerem&iacute;as 2:22</a>, donde la misma palabra es aquello con que se restriega un pueblo manchado. &#11088; " + _P25(True, 20) + ": &laquo;vinagre sobre lej&iacute;a&raquo; es la canci&oacute;n cantada a un coraz&oacute;n afligido. El estante imprime &laquo;jab&oacute;n&raquo; (RV60, RV 1909) y &laquo;&aacute;lcali&raquo; (TNM 1987), y la NVI deja el mineral por &laquo;una herida&raquo;."),
+]
+assert not any(_d[0] in [n[0] for n in _NEW25] for _d in DICTIONARY)
+for _slug, _tr, _heb, _v, _en, _es in _NEW25:
+    DICTIONARY.append((_slug, _tr, _heb, _tr, _en, ("Proverbs", 25, _v)))
+    DICTIONARY_ES[_slug] = (_tr, _es)
+
+_S25 = [
+ ('chaqar', 3, 'the noun in &lsquo;there is no searching&rsquo; (<em>ein cheqer</em>), said of the heart of a king, in the five verses that say it, four of them of God; the root is in verse 2 (kings search out a matter) and again in verse 27.', 'el sustantivo en &laquo;no hay indagaci&oacute;n&raquo; (<em>ein cheqer</em>), dicho del coraz&oacute;n de un rey, en los cinco vers&iacute;culos que lo dicen, cuatro de ellos de Dios; la ra&iacute;z est&aacute; en el vers&iacute;culo 2 (los reyes indagan un asunto) y otra vez en el 27.'),
+ ('kavod', 2, 'the glory of God and the glory of kings in one word, and in verse 27 the glory that is searched for.', 'la gloria de Dios y la gloria de los reyes en una sola palabra, y en el vers&iacute;culo 27 la gloria que se busca.'),
+ ('maskit', 11, 'the plural, apples of gold in <em>maskiyyot</em> of silver; the shelf prints network, pictures, carvings, settings, a basket and beds.', 'el plural, manzanas de oro en <em>maskiyyot</em> de plata; el estante imprime figuras, entalladuras e incrustaciones.'),
+ ('tsir', 13, 'a faithful envoy is like the coolness of snow at harvest.', 'un emisario fiel es como el frescor de la nieve en la siega.'),
+ ('nezem', 12, 'a ring of gold, the wise reprover on a hearing ear.', 'un arete de oro, el que reprende con sabidur&iacute;a para un o&iacute;do que oye.'),
+ ('sod', 9, 'do not uncover the secret of another.', 'no descubras el secreto de otro.'),
+ ('dibbah', 10, 'your ill report that does not turn back.', 'tu mala fama que no vuelve atr&aacute;s.'),
+ ('chesed', 10, '<em>yechasdekha</em>, &lsquo;shame you&rsquo;, the verb of the other meaning of the word, disgrace.', '<em>yechasdekha</em>, &laquo;te avergüence&raquo;, el verbo del otro sentido de la palabra, deshonra.'),
+ ('atsar', 28, '<em>ein ma&rsquo;tsar</em>, a man with no restraint for his spirit.', '<em>ein ma&rsquo;tsar</em>, un hombre sin freno para su esp&iacute;ritu.'),
+ ('ketiv-qere', 24, '<em>midonim</em> written, <em>midyanim</em> read, in the line repeated from 21:9, where only the read form is printed.', '<em>midonim</em> escrito, <em>midyanim</em> le&iacute;do, en la l&iacute;nea repetida de 21:9, donde solo se imprime la forma le&iacute;da.'),
+ ('devash', 16, 'honey enough, and sated with it; verse 27 says it again, too much honey is not good.', 'miel suficiente, y saciado de ella; el vers&iacute;culo 27 lo dice otra vez, mucha miel no es buena.'),
+ ('rib', 9, '<em>rivkha riv et re&rsquo;ekha</em>, plead your plea with your neighbor, the noun and the verb together.', '<em>rivkha riv et re&rsquo;ekha</em>, litiga tu litigio con tu pr&oacute;jimo, el sustantivo y el verbo juntos.'),
+ ('tsaraf', 4, 'a vessel comes out for the refiner, <em>latsoref</em>, once the dross is taken away.', 'sale una vasija para el fundidor, <em>latsoref</em>, una vez quitada la escoria.'),
+ ('kisse', 5, 'take the wicked from before the king and his throne will be established in righteousness.', 'quita al imp&iacute;o de delante del rey y su trono se afirmar&aacute; en justicia.'),
+ ('chomah', 28, 'a city broken through, without a wall, is the man with no restraint for his spirit.', 'una ciudad con brecha, sin muro, es el hombre que no tiene freno para su esp&iacute;ritu.'),
+]
+for _slug, _v, _en, _es in _S25:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_P25(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_P25(True, _v), _es))
+
+CHRON_CHAPTERS["prov25"] = dict(era="monarchy",
+    when="The second collection of Solomon&rsquo;s proverbs, headed &lsquo;which the men of Hezekiah king of Judah copied out&rsquo; (verse 1): the glory of God to conceal and of kings to search out, the king&rsquo;s court, the neighbor, the enemy who is hungry, and the city without a wall.",
+    clock="Attributed to Solomon, son of David (reigned c. 970&ndash;931 BC); the heading credits the copying to men of Hezekiah, king of Judah, in a later century; wisdom literature keeps no calendar of its own.")
+
+ART_SKIPPED['prov25'] = ("Searched Wikimedia Commons on 2026-12-09 for \"apples of gold in pictures of silver proverbs\", \"Hezekiah scribes copy proverbs of Solomon\", \"heap coals of fire on his head enemy hungry painting\" and \"good news from a far country cold water weary\"; every hit was a scanned book, hymnal or commentary, with no painting or print of any scene in this chapter. No image is recorded.")
+
 # --- Zechariah 8 -------------------------------------------------------------------------------------------
 def _Z8(es, v):
     return '<a href="zechariah-8.%shtml#v8-%d">%s 8:%d</a>' % ('es.' if es else '', v, 'Zacarías' if es else 'Zechariah', v)
@@ -69118,6 +69165,147 @@ CHRON_CHAPTERS["zechariah8"] = dict(era="return",
     when="Ten oracles of comfort: Jehovah jealous for Zion and returned to dwell in Jerusalem, old men and children in its squares, hands made strong for the building, a list of things to do in the gates, four fasts turned to feasts, and peoples going from city to city to seek Jehovah, with ten men from every language taking hold of a Jewish man&rsquo;s garment.",
     clock="The chapter gives no date of its own. Chapter 7 is dated to the fourth of the ninth month in the fourth year of Darius (7:1), and these oracles answer the question put there; verse 9 looks back to the day the temple was founded, which Haggai dates to the twenty-fourth of the ninth month of Darius&rsquo;s second year (Haggai 2:18). Dates in years BC come from sources outside the Bible that are not checked here.")
 ART_SKIPPED['zechariah8'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this chapter&rsquo;s scenes (old men and children in the squares of Jerusalem, the nations taking hold of a Jewish man&rsquo;s garment); the hits were scanned commentaries and books on prophecy, with no painting or print of these scenes. No image is recorded.")
+# --- Zechariah 11 ---------------------------------------------------------------------------------------------
+def _Z11(es, v=1):
+    return '<a href="zechariah-11.%shtml#v11-%d">%s 11:%d</a>' % ('es.' if es else '', v, 'Zacarías' if es else 'Zechariah', v)
+
+for _s11 in ('kachad', 'achavah', 'yotser'):
+    assert _s11 not in [_d[0] for _d in DICTIONARY] and _s11 not in DICTIONARY_ES
+
+DICTIONARY.append(("kachad", "kachad", "כָּחַד", "kachad",
+    'TO HIDE, and in the causative and the passive TO CUT OFF, to wipe out &mdash; one root with two directions. The ordinary use is hiding: Joshua tells Achan not to hide what he has done (<a href="joshua-7.html#v7-19">Joshua 7:19</a>), Eli tells Samuel not to hide what Jehovah said, and Samuel &lsquo;hid nothing from him&rsquo; (<a href="1-samuel-3.html#v3-18">1 Samuel 3:18</a>), and the Egyptians come to Joseph in the famine saying they will not hide it from their lord (<a href="genesis-47.html#v47-18">Genesis 47:18</a>). The other direction is destruction: Jehovah tells Pharaoh that he could have struck him with the plague and he would have been cut off from the earth (<a href="exodus-9.html#v9-15">Exodus 9:15</a>), and the angel brings Israel to the Amorites and the others and &lsquo;I will cut them off&rsquo; (<a href="exodus-23.html#v23-23">Exodus 23:23</a>). &#11088; ' + _Z11(False, 8) + ', ' + _Z11(False, 9) + ' and ' + _Z11(False, 16) + ': the root stands four times in this chapter, <em>va&rsquo;akhchid</em> (&lsquo;I cut off the three shepherds&rsquo;), <em>hanikhchedet tikkachad</em> (&lsquo;the one that is being cut off, let her be cut off&rsquo;) and <em>hanikhchadot</em> (&lsquo;the cut off&rsquo;, whom the last shepherd will not visit). &#9888; The shelf: the NWT&nbsp;1984 keeps &lsquo;effaced&rsquo; for all four, and the KJV has &lsquo;cut off&rsquo; in the first three. This translation keeps &lsquo;cut off&rsquo; each time and uses &lsquo;cut down&rsquo; for the staffs, which is another verb.',
+    ("Zechariah", 11, 8)))
+DICTIONARY_ES["kachad"] = ("kachad",
+    'OCULTAR y, en la forma causativa y la pasiva, EXTERMINAR, borrar &mdash;una raíz con dos direcciones. El uso corriente es ocultar: Josué le dice a Acán que no oculte lo que ha hecho (<a href="joshua-7.es.html#v7-19">Josué 7:19</a>), Elí le dice a Samuel que no oculte lo que dijo Jehová, y Samuel &laquo;no le ocultó nada&raquo; (<a href="1-samuel-3.es.html#v3-18">1 Samuel 3:18</a>), y los egipcios van a José en el hambre diciendo que no se lo ocultarán a su señor (<a href="genesis-47.es.html#v47-18">Génesis 47:18</a>). La otra dirección es la destrucción: Jehová le dice al faraón que podría haberlo herido con la plaga y habría sido borrado de la tierra (<a href="exodus-9.es.html#v9-15">Éxodo 9:15</a>), y el ángel lleva a Israel hasta los amorreos y los demás y &laquo;los exterminaré&raquo; (<a href="exodus-23.es.html#v23-23">Éxodo 23:23</a>). &#11088; ' + _Z11(True, 8) + ', ' + _Z11(True, 9) + ' y ' + _Z11(True, 16) + ': la raíz está cuatro veces en este capítulo, <em>va&rsquo;akhchid</em> (&laquo;exterminé a los tres pastores&raquo;), <em>hanikhchedet tikkachad</em> (&laquo;la que está siendo exterminada, que sea exterminada&raquo;) y <em>hanikhchadot</em> (&laquo;las exterminadas&raquo;, a las que el último pastor no visitará). &#9888; El estante: la TNM de 1987 guarda &laquo;raer&raquo; en los cuatro lugares. Esta traducción guarda &laquo;exterminar&raquo; cada vez y usa &laquo;cortar&raquo; para los bastones, que es otro verbo.')
+
+DICTIONARY.append(("achavah", "achavah", "אַחֲוָה", "achavah",
+    'BROTHERHOOD &mdash; the bond between brothers, built on <em>ach</em>, &lsquo;brother&rsquo;. <span data-heb="אחוה">The letters stand in three verses of the Hebrew Bible</span>, but in two of them, Job 32:10 and 32:17 (not yet on these pages), they are the verb &lsquo;I will declare&rsquo;, and as the noun meaning &lsquo;brotherhood&rsquo; the word stands only in ' + _Z11(False, 14) + ': the second staff, Binders, is cut down &lsquo;to break the brotherhood between Judah and Israel&rsquo;. &#9888; The shelf: &lsquo;brotherhood&rsquo; (KJV, ASV, Geneva, Douay, NWT&nbsp;1984), &lsquo;family bond&rsquo; (NIV), &lsquo;bond of unity&rsquo; (TLB). Ezekiel is told to join two pieces of wood for Judah and Joseph until they are one in his hand (<a href="ezekiel-37.html#v37-17">Ezekiel 37:17</a>, now on these pages); this is the act the other way round.',
+    ("Zechariah", 11, 14)))
+DICTIONARY_ES["achavah"] = ("achavah",
+    'HERMANDAD &mdash;el lazo entre hermanos, hecho sobre <em>ach</em>, &laquo;hermano&raquo;. <span data-heb="אחוה">Las letras están en tres versículos de la Biblia hebrea</span>, pero en dos de ellos, Job 32:10 y 32:17 (todavía no en estas páginas), son el verbo &laquo;declararé&raquo;, y como sustantivo que significa &laquo;hermandad&raquo; la palabra está solo en ' + _Z11(True, 14) + ': el segundo bastón, Ligaduras, se corta &laquo;para romper la hermandad entre Judá e Israel&raquo;. &#9888; El estante: &laquo;la hermandad&raquo; (RV 1909, RV60, TNM&nbsp;1987), &laquo;el vínculo fraternal&raquo; (NVI). A Ezequiel se le manda unir dos trozos de madera para Judá y José hasta que sean uno en su mano (<a href="ezekiel-37.es.html#v37-17">Ezequiel 37:17</a>, ya en estas páginas); este es el acto al revés.')
+
+DICTIONARY.append(("yotser", "yotser", "יוֹצֵר", "yotser",
+    'A POTTER &mdash; the participle of <em>yatsar</em>, &lsquo;to form&rsquo;, the verb of the first shaping of the man: &lsquo;Jehovah God formed the man&rsquo; (<a href="genesis-2.html#v2-7">Genesis 2:7</a>, now on these pages). Jeremiah is sent down to the potter&rsquo;s house and watches a spoiled vessel made again (<a href="jeremiah-18.html#v18-4">Jeremiah 18:4</a>, now on these pages), and Paul asks whether the potter has no right over the clay (<a href="romans-9.html#v9-21">Romans 9:21</a>, now on these pages). &#11088; <span data-heb="היוצר">The letters of <em>ha-yotser</em> stand in seven verses of the Hebrew Bible</span>: six have &lsquo;the potter&rsquo; with the article &mdash; Jeremiah 18:2, 18:3, 18:4, 18:6, 19:11 and ' + _Z11(False, 13) + ' &mdash; and <a href="1-chronicles-4.html#v4-23">1 Chronicles 4:23</a> (now on these pages) has the plural. &#9888; In Zechariah 11:13 Jehovah says &lsquo;throw it to the potter&rsquo;. Some propose <a href="dictionary.html#otsar"><em>ha-otsar</em></a>, &lsquo;the treasury&rsquo;, one letter away. On the English shelf the KJV, ASV, Geneva and NIV print &lsquo;the potter&rsquo;, the TLB &lsquo;the pottery makers&rsquo;, the Douay &lsquo;the statuary&rsquo;, and only the NWT prints &lsquo;the treasury&rsquo;. The Spanish shelf is the other way: RV 1909, RV60 and TNM 1987 print the treasury and only the NVI &lsquo;al alfarero&rsquo;.',
+    ("Zechariah", 11, 13)))
+DICTIONARY_ES["yotser"] = ("yotser",
+    'UN ALFARERO &mdash;el participio de <em>yatsar</em>, &laquo;formar&raquo;, el verbo de la primera hechura del hombre: &laquo;Jehová Dios formó al hombre&raquo; (<a href="genesis-2.es.html#v2-7">Génesis 2:7</a>, ya en estas páginas). A Jeremías lo mandan a la casa del alfarero y mira cómo se rehace una vasija estropeada (<a href="jeremiah-18.es.html#v18-4">Jeremías 18:4</a>, ya en estas páginas), y Pablo pregunta si el alfarero no tiene derecho sobre el barro (<a href="romans-9.es.html#v9-21">Romanos 9:21</a>, ya en estas páginas). &#11088; <span data-heb="היוצר">Las letras de <em>ha-yotser</em> están en siete versículos de la Biblia hebrea</span>: seis tienen &laquo;el alfarero&raquo; con artículo &mdash;Jeremías 18:2, 18:3, 18:4, 18:6, 19:11 y ' + _Z11(True, 13) + '&mdash; y <a href="1-chronicles-4.es.html#v4-23">1 Crónicas 4:23</a> (ya en estas páginas) tiene el plural. &#9888; En Zacarías 11:13 Jehová dice &laquo;échalo al alfarero&raquo;. Algunos proponen <a href="dictionary.html#otsar"><em>ha-otsar</em></a>, &laquo;el tesoro&raquo;, a una letra de distancia. En el estante español imprimen el tesoro la RV 1909, la RV60 y la TNM de 1987, y solo la NVI &laquo;al alfarero&raquo;; en el estante inglés es al revés: KJV, ASV, Geneva y NIV imprimen el alfarero, y solo la NWT el tesoro.')
+
+_dict155_en("berosh", add=' &#11088; ' + _Z11(False, 2) + ': the juniper is told to wail for the fallen cedar; the shelf has &lsquo;fir tree&rsquo; (KJV, ASV), &lsquo;juniper&rsquo; (NIV) and &lsquo;cypress&rsquo; (TLB).')
+_dict155_es("berosh", add=' &#11088; ' + _Z11(True, 2) + ': al enebro se le manda aullar por el cedro caído; el estante tiene &laquo;haya&raquo; (RV 1909), &laquo;ciprés&raquo; (RV60, NVI) y &laquo;enebro&raquo; (TNM 1987).')
+_dict155_en("adderet", add=' &#11088; ' + _Z11(False, 3) + ': <em>addartam</em>, &lsquo;their glory&rsquo;, the shepherds&rsquo; glory plundered &mdash; on the same three consonants as &lsquo;the glorious ones&rsquo; of verse 2 and the &lsquo;glorious price&rsquo; of ' + _Z11(False, 13) + '.')
+_dict155_es("adderet", add=' &#11088; ' + _Z11(True, 3) + ': <em>addartam</em>, &laquo;su gloria&raquo;, la gloria de los pastores saqueada &mdash;sobre las mismas tres consonantes que &laquo;los gloriosos&raquo; del versículo 2 y el &laquo;glorioso precio&raquo; de ' + _Z11(True, 13) + '.')
+_dict155_en("tson", add=' &#11088; ' + _Z11(False, 4) + ' and ' + _Z11(False, 7) + ': <em>tson haharegah</em>, &lsquo;the flock of slaughter&rsquo;, which the prophet is told to shepherd and shepherds with two staffs.')
+_dict155_es("tson", add=' &#11088; ' + _Z11(True, 4) + ' y ' + _Z11(True, 7) + ': <em>tson haharegah</em>, &laquo;el rebaño de la matanza&raquo;, que al profeta se le manda pastorear y que pastorea con dos bastones.')
+_dict155_en("qanah", add=' &#11088; ' + _Z11(False, 5) + ': <em>qonehen</em>, &lsquo;their buyers&rsquo; (KJV &lsquo;possessors&rsquo;), who kill the flock and bear no guilt.')
+_dict155_es("qanah", add=' &#11088; ' + _Z11(True, 5) + ': <em>qonehen</em>, &laquo;sus compradores&raquo;, que matan al rebaño y no cargan con culpa.')
+_dict155_en("chamal", add=' &#11088; ' + _Z11(False, 5) + ' and ' + _Z11(False, 6) + ': the shepherds &lsquo;do not spare&rsquo; the flock, and Jehovah &lsquo;will no longer spare&rsquo; the inhabitants of the land &mdash; the same verb on the two sides.')
+_dict155_es("chamal", add=' &#11088; ' + _Z11(True, 5) + ' y ' + _Z11(True, 6) + ': los pastores &laquo;no les tienen piedad&raquo; a las ovejas, y Jehová &laquo;ya no tendrá piedad&raquo; de los habitantes de la tierra &mdash;el mismo verbo a los dos lados.')
+_dict155_en("sakhar", add=' &#11088; ' + _Z11(False, 12) + ': the shepherd&rsquo;s own hire, &lsquo;my hire&rsquo;, weighed out as thirty of silver.')
+_dict155_es("sakhar", add=' &#11088; ' + _Z11(True, 12) + ': el salario del propio pastor, &laquo;mi salario&raquo;, pesado en treinta de plata.')
+_dict155_en("otsar", add=' &#11088; ' + _Z11(False, 13) + ': <em>ha-otsar</em>, &lsquo;the treasury&rsquo;, is the reading some propose for <a href="dictionary.html#yotser"><em>ha-yotser</em></a>, &lsquo;the potter&rsquo;, one letter away.')
+_dict155_es("otsar", add=' &#11088; ' + _Z11(True, 13) + ': <em>ha-otsar</em>, &laquo;el tesoro&raquo;, es la lectura que algunos proponen en lugar de <a href="dictionary.html#yotser"><em>ha-yotser</em></a>, &laquo;el alfarero&raquo;, a una letra de distancia.')
+_dict155_en("kenaani", add=' &#11088; ' + _Z11(False, 7) + ': editors have proposed dividing the letters of <em>lakhen aniyyei hatson</em> as &lsquo;the traders of the flock&rsquo;; a proposal reported there, not adopted.')
+_dict155_es("kenaani", add=' &#11088; ' + _Z11(True, 7) + ': los editores han propuesto dividir las letras de <em>lakhen aniyyei hatson</em> como &laquo;los mercaderes del rebaño&raquo;; una propuesta que se informa allí, no se adopta.')
+_dict155_en("elil", add=' &#11088; ' + _Z11(False, 17) + ': <em>ro&rsquo;i ha&rsquo;elil</em>, &lsquo;my worthless shepherd&rsquo; (KJV and Geneva &lsquo;the idol shepherd&rsquo;).')
+_dict155_es("elil", add=' &#11088; ' + _Z11(True, 17) + ': <em>ro&rsquo;i ha&rsquo;elil</em>, &laquo;mi pastor inútil&raquo;.')
+_dict155_en("paqad", add=' &#11088; ' + _Z11(False, 16) + ': the shepherd Jehovah raises up &lsquo;will not visit&rsquo; the cut off &mdash; the verb of <a href="zechariah-10.html#v10-3">Zechariah 10:3</a>, where Jehovah &lsquo;has visited his flock&rsquo;.')
+_dict155_es("paqad", add=' &#11088; ' + _Z11(True, 16) + ': el pastor que Jehová levanta &laquo;no visitará&raquo; a las exterminadas &mdash;el verbo de <a href="zechariah-10.es.html#v10-3">Zacarías 10:3</a>, donde Jehová &laquo;ha visitado a su rebaño&raquo;.')
+_dict155_en("roeh", add=' &#11088; ' + _Z11(False, 8) + ', ' + _Z11(False, 15) + ' and ' + _Z11(False, 17) + ': the three shepherds cut off, the foolish shepherd whose gear the prophet takes, and &lsquo;my worthless shepherd&rsquo;; <span data-heb="הוי רעי">a woe on shepherds stands in three verses of the Hebrew Bible</span>, <a href="jeremiah-23.html#v23-1">Jeremiah 23:1</a>, <a href="ezekiel-34.html#v34-2">Ezekiel 34:2</a> and ' + _Z11(False, 17) + '.')
+_dict155_es("roeh", add=' &#11088; ' + _Z11(True, 8) + ', ' + _Z11(True, 15) + ' y ' + _Z11(True, 17) + ': los tres pastores exterminados, el pastor necio cuyo equipo toma el profeta, y &laquo;mi pastor inútil&raquo;; <span data-heb="הוי רעי">un ay sobre los pastores está en tres versículos de la Biblia hebrea</span>, <a href="jeremiah-23.es.html#v23-1">Jeremías 23:1</a>, <a href="ezekiel-34.es.html#v34-2">Ezequiel 34:2</a> y ' + _Z11(True, 17) + '.')
+_dict155_en("zeroa", add=' &#11088; ' + _Z11(False, 17) + ': &lsquo;a sword on his arm and on his right eye&rsquo;, the arm that wields the staff.')
+_dict155_es("zeroa", add=' &#11088; ' + _Z11(True, 17) + ': &laquo;espada sobre su brazo y sobre su ojo derecho&raquo;, el brazo que maneja el bastón.')
+_dict155_en("kesil-evil-lets", add=' &#11088; ' + _Z11(False, 15) + ': <em>evili</em>, &lsquo;foolish&rsquo;, in &lsquo;the gear of a foolish shepherd&rsquo;, of the family of <em>evil</em>.')
+_dict155_es("kesil-evil-lets", add=' &#11088; ' + _Z11(True, 15) + ': <em>evili</em>, &laquo;necio&raquo;, en &laquo;el equipo de un pastor necio&raquo;, de la familia de <em>evil</em>.')
+
+# stale claims inside entries that named this chapter as not yet on the site
+_dict155_en("helel", old='(Jeremiah 47:2, Joel 1:5 and Zechariah 11:2, none yet on these pages, and <a href="ezekiel-21.html#v21-12">Ezekiel 21:12</a>, now on these pages)',
+    new='(Jeremiah 47:2, not yet on these pages, and <a href="joel-1.html#v5">Joel 1:5</a>, ' + _Z11(False, 2) + ' and <a href="ezekiel-21.html#v21-12">Ezekiel 21:12</a>, now on these pages)')
+_dict155_es("helel", old='(Jeremías 47:2, Joel 1:5 y Zacarías 11:2, ninguno todavía en estas páginas, y <a href="ezekiel-21.es.html#v21-12">Ezequiel 21:12</a>, ya en estas páginas)',
+    new='(Jeremías 47:2, todavía no en estas páginas, y <a href="joel-1.es.html#v5">Joel 1:5</a>, ' + _Z11(True, 2) + ' y <a href="ezekiel-21.es.html#v21-12">Ezequiel 21:12</a>, ya en estas páginas)')
+_dict155_en("symphytos", old='Zechariah 11 in the Septuagint; the book is not yet on these pages)',
+    new=_Z11(False, 2) + ' in the Septuagint, the chapter now on these pages)')
+_dict155_es("symphytos", old='Zacarías 11 en la Septuaginta; el libro todavía no está en estas páginas)',
+    new=_Z11(True, 2) + ' en la Septuaginta, el capítulo ya en estas páginas)')
+_dict155_en("korbanas", old="where a great many English Bibles print &lsquo;the treasury&rsquo; (from ha-otsar, following the Syriac)",
+    new="where some English Bibles print &lsquo;the treasury&rsquo; (from ha-otsar, said to follow the Syriac; the shelf at Zechariah 11:13 shows how the versions divide)")
+_dict155_es("korbanas", old="donde muchísimas Biblias imprimen «el tesoro» (de ha-otsár, siguiendo al siríaco)",
+    new="donde algunas Biblias imprimen «el tesoro» (de ha-otsár, que se dice que sigue al siríaco; el estante de Zacarías 11:13 muestra cómo se dividen las versiones)")
+for _e in ENCYCLOPEDIA:
+    if _e["slug"] == "potter":
+        _e["desc"] = _one155(_e["desc"], "And Zechariah 11:13&rsquo;s potter returns, by a road this project will have to walk carefully, as",
+            "And Zechariah 11:13&rsquo;s potter (now on these pages) returns, by a road the Matthew 27 note walks carefully, as")
+
+_ency155_en("lebanon", add=' &#11088; ' + _Z11(False, 1) + ': the chapter opens with Lebanon told to open its doors so that fire may eat among its cedars.')
+_ency155_es("lebanon", add=' &#11088; ' + _Z11(True, 1) + ': el capítulo abre con el Líbano al que se le manda abrir sus puertas para que el fuego coma entre sus cedros.')
+_ency155_en("bashan", add=' &#11088; ' + _Z11(False, 2) + ': the oaks of Bashan are told to wail for the forest that has come down.')
+_ency155_es("bashan", add=' &#11088; ' + _Z11(True, 2) + ': a las encinas de Basán se les manda aullar por el bosque que se ha venido abajo.')
+_ency155_en("jordan", add=' &#11088; ' + _Z11(False, 3) + ': &lsquo;the pride of the Jordan&rsquo; plundered, with young lions roaring.')
+_ency155_es("jordan", add=' &#11088; ' + _Z11(True, 3) + ': &laquo;el orgullo del Jordán&raquo; saqueado, con leoncillos que rugen.')
+
+CHRON_CHAPTERS["zechariah11"] = dict(era="return",
+    when="An oracle that opens on a burning forest, tells the prophet to shepherd a flock marked for slaughter with two staffs, Pleasantness and Binders, has him cut down both, takes his hire as thirty of silver thrown to the potter, and ends with the gear of a foolish shepherd and a woe on the worthless one.",
+    clock="Undated in the chapter. It belongs to the later section of the book, opened by the second &lsquo;burden&rsquo; of Zechariah 9:1, and the text gives no year (reported, not checked). The three shepherds of verse 8 are not named here, and no period is assigned to the cutting of the second staff.")
+ART_SKIPPED['zechariah11'] = ("Searched Wikimedia Commons on 2026-12-09 for the thirty pieces of silver thrown to the potter, for Judas returning the silver, for the two staves of Zechariah 11 and for a Doré plate of the prophet; the results were scanned books and sermons (a Doré family Bible scan too large to use, a Brighton catalogue, a sermon on the staff of beauty and the staff of bands) and none is a picture of this chapter's scenes. The chapter's portrait of the prophet is already used for Zechariah 12. No image is recorded here.")
+
+
+# =====================================================================
+# Song of Solomon 6 (both languages)
+# =====================================================================
+_SOS6_A = lambda v, t, es=False: '<a href="song-of-solomon-6.%shtml#v6-%s">%s</a>' % ("es." if es else "", v, t)
+
+assert not any(_d[0] in ("ayummah", "egoz", "harhiv") for _d in DICTIONARY)
+assert not any(_k in DICTIONARY_ES for _k in ("ayummah", "egoz", "harhiv"))
+
+DICTIONARY.append(("ayummah", "ayummah", "אֲיֻמָּה", "ayummah",
+    'AWE-INSPIRING, formidable &mdash; what she is in ' + _SOS6_A(4, "Song of Solomon 6:4") + ' and ' + _SOS6_A(10, "6:10") + ', &lsquo;awe-inspiring as those with banners&rsquo;. <span data-heb="כנדגלות">The phrase <em>kanidgalot</em> stands in two verses of the Hebrew Bible</span>, these two, and the word after it is a participle from <em>degel</em>, a banner; the Hebrew has no word for an army. The shelf has &lsquo;terrible&rsquo; (KJV, ASV, Geneva, Douay), &lsquo;majestic&rsquo; (NIV), &lsquo;awesome&rsquo; (NWT 1984) and &lsquo;breathtaking&rsquo; (NWT 2013).',
+    ("Song of Solomon", 6, 4)))
+DICTIONARY_ES["ayummah"] = ("ayummah",
+    'IMPONENTE, formidable &mdash;lo que ella es en ' + _SOS6_A(4, "Cantar de los Cantares 6:4", True) + ' y ' + _SOS6_A(10, "6:10", True) + ', &laquo;imponente como las que llevan banderas&raquo;. <span data-heb="כנדגלות">La frase <em>kanidgalot</em> est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, estos dos, y la palabra que sigue es un participio de <em>degel</em>, una bandera; el hebreo no tiene ninguna palabra para ej&eacute;rcito. La estanter&iacute;a tiene &laquo;imponente&raquo; (RV60, NVI, TNM 1987 y TNM 2019).')
+
+DICTIONARY.append(("egoz", "egoz", "אֱגוֹז", "egoz",
+    'A NUT TREE &mdash; the garden she goes down to in ' + _SOS6_A(11, "Song of Solomon 6:11") + ', <em>ginnat egoz</em>. <span data-heb="גנת אגוז">The phrase &lsquo;the garden of nut trees&rsquo; stands in one verse of the Hebrew Bible</span>, and the word is found here alone. Modern Hebrew uses <em>egoz</em> for the walnut; the Bible never says which nut. The shelf has &lsquo;the garden of nuts&rsquo; (KJV, ASV), &lsquo;the grove of nut trees&rsquo; (NIV), &lsquo;the garden of nut trees&rsquo; (NWT) and &lsquo;the orchard of nuts&rsquo; (TLB).',
+    ("Song of Solomon", 6, 11)))
+DICTIONARY_ES["egoz"] = ("egoz",
+    'UN NOGAL &mdash;el jard&iacute;n al que ella baja en ' + _SOS6_A(11, "Cantar de los Cantares 6:11", True) + ', <em>ginnat egoz</em>. <span data-heb="גנת אגוז">La frase &laquo;el jard&iacute;n de los nogales&raquo; est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>, y la palabra se encuentra solo aqu&iacute;. El hebreo moderno usa <em>egoz</em> para la nuez; la Biblia nunca dice de qu&eacute; fruto se trata. La estanter&iacute;a tiene &laquo;el huerto de los nogales&raquo; (RV60 y NVI).')
+
+DICTIONARY.append(("harhiv", "harhivuni", "הִרְהִיבֻנִי", "harhivuni",
+    'THEY HAVE OVERWHELMED ME &mdash; what her eyes have done to him (' + _SOS6_A(5, "Song of Solomon 6:5") + '). <span data-heb="הרהיבני">The form stands in one verse of the Hebrew Bible</span>. The shelf has &lsquo;overcome&rsquo; (KJV, ASV, Geneva), &lsquo;overwhelm&rsquo; (NIV, NWT 2013), &lsquo;alarmed&rsquo; (NWT 1984) and &lsquo;made me flee away&rsquo; (Douay).',
+    ("Song of Solomon", 6, 5)))
+DICTIONARY_ES["harhiv"] = ("harhivuni",
+    'ME HAN ABRUMADO &mdash;lo que los ojos de ella le han hecho a &eacute;l (' + _SOS6_A(5, "Cantar de los Cantares 6:5", True) + '). <span data-heb="הרהיבני">La forma est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>. La estanter&iacute;a tiene &laquo;me vencieron&raquo; (RV60), &laquo;me tienen fascinado&raquo; (NVI), &laquo;me han alarmado&raquo; (TNM 1987) y &laquo;me cautivan&raquo; (TNM 2019).')
+
+# stale "not yet" claims about Song 6:10
+_dict155_en("ayyelet", old='(Song 6:10, not yet on these pages)', new='(' + _SOS6_A(10, "Song 6:10") + ', now on these pages)')
+_dict155_es("ayyelet", old='(Cantares 6:10, todavía no en estas páginas)', new='(' + _SOS6_A(10, "Cantares 6:10", True) + ', ya en estas páginas)')
+_dict155_en("chammah", old='(Song of Solomon 6:10, not yet on these pages)', new='(' + _SOS6_A(10, "Song of Solomon 6:10") + ', now on these pages)')
+_dict155_es("chammah", old='(Cantar de los Cantares 6:10, todav&iacute;a no en estas p&aacute;ginas)', new='(' + _SOS6_A(10, "Cantar de los Cantares 6:10", True) + ', ya en estas p&aacute;ginas)')
+_dict155_en("barah", old='(Song of Solomon 6:10, not yet on these pages)', new='(' + _SOS6_A(10, "Song of Solomon 6:10") + ', now on these pages)')
+_dict155_es("barah", old='(Cantar de los Cantares 6:10, todav&iacute;a no en estas p&aacute;ginas)', new='(' + _SOS6_A(10, "Cantar de los Cantares 6:10", True) + ', ya en estas p&aacute;ginas)')
+
+_dict155_en("barah", add=' &#11088; ' + _SOS6_A(9, "Song of Solomon 6:9") + ' (now on these pages): the same word is what she is to the one who bore her, <em>barah hi</em>, &lsquo;pure she is&rsquo;.')
+_dict155_es("barah", add=' &#11088; ' + _SOS6_A(9, "Cantar de los Cantares 6:9", True) + ' (ya en estas p&aacute;ginas): la misma palabra es lo que ella es para la que la dio a luz, <em>barah hi</em>, &laquo;pura es&raquo;.')
+_dict155_en("shoshannah", add=' &#11088; ' + _SOS6_A(2, "Song of Solomon 6:2") + ' and ' + _SOS6_A(3, "6:3") + ' (now on these pages): he has gone down to the garden to gather lilies, and he pastures among them.')
+_dict155_es("shoshannah", add=' &#11088; ' + _SOS6_A(2, "Cantar de los Cantares 6:2", True) + ' y ' + _SOS6_A(3, "6:3", True) + ' (ya en estas p&aacute;ginas): &eacute;l ha bajado al jard&iacute;n a recoger lirios, y apacienta entre ellos.')
+_dict155_en("pilegesh", add=' &#11088; ' + _SOS6_A(8, "Song of Solomon 6:8") + ' and ' + _SOS6_A(9, "6:9") + ' (now on these pages): eighty concubines beside sixty queens, and the queens and concubines praise her.')
+_dict155_es("pilegesh", add=' &#11088; ' + _SOS6_A(8, "Cantar de los Cantares 6:8", True) + ' y ' + _SOS6_A(9, "6:9", True) + ' (ya en estas p&aacute;ginas): ochenta concubinas junto a sesenta reinas, y las reinas y las concubinas la alaban.')
+_dict155_en("almah", add=' &#11088; ' + _SOS6_A(8, "Song of Solomon 6:8") + ' (now on these pages): the <em>alamot</em> are the third group after the queens and the concubines, &lsquo;without number&rsquo;.')
+_dict155_es("almah", add=' &#11088; ' + _SOS6_A(8, "Cantar de los Cantares 6:8", True) + ' (ya en estas p&aacute;ginas): las <em>alamot</em> son el tercer grupo despu&eacute;s de las reinas y las concubinas, &laquo;sin n&uacute;mero&raquo;.')
+_dict155_en("yonah", add=' &#11088; ' + _SOS6_A(9, "Song of Solomon 6:9") + ' (now on these pages): &lsquo;my dove, my perfect one&rsquo; again, the second of two verses.')
+_dict155_es("yonah", add=' &#11088; ' + _SOS6_A(9, "Cantar de los Cantares 6:9", True) + ' (ya en estas p&aacute;ginas): &laquo;paloma m&iacute;a, perfecta m&iacute;a&raquo; otra vez, el segundo de dos vers&iacute;culos.')
+_dict155_en("degel", add=' &#11088; ' + _SOS6_A(4, "Song of Solomon 6:4") + ' and ' + _SOS6_A(10, "6:10") + ' (now on these pages): <em>kanidgalot</em>, &lsquo;as those with banners&rsquo;, twice.')
+_dict155_es("degel", add=' &#11088; ' + _SOS6_A(4, "Cantar de los Cantares 6:4", True) + ' y ' + _SOS6_A(10, "6:10", True) + ' (ya en estas p&aacute;ginas): <em>kanidgalot</em>, &laquo;como las que llevan banderas&raquo;, dos veces.')
+_ency155_en("tirzah", add=' &#11088; ' + _SOS6_A(4, "Song of Solomon 6:4") + ' (now on these pages): &lsquo;beautiful you are, my companion, like Tirzah, lovely as Jerusalem&rsquo;, the northern city beside the southern one.')
+_ency155_es("tirzah", add=' &#11088; ' + _SOS6_A(4, "Cantar de los Cantares 6:4", True) + ' (ya en estas p&aacute;ginas): &laquo;hermosa eres, compa&ntilde;era m&iacute;a, como Tirsa, agraciada como Jerusal&eacute;n&raquo;, la ciudad del norte junto a la del sur.')
+_ency155_en("mahanaim", add=' &#11088; ' + _SOS6_A(13, "Song of Solomon 6:13") + ' (now on these pages): &lsquo;the dance of the two camps&rsquo;, <em>ha-machanayim</em>, which the Hebrew text numbers 7:1.')
+_ency155_es("mahanaim", add=' &#11088; ' + _SOS6_A(13, "Cantar de los Cantares 6:13", True) + ' (ya en estas p&aacute;ginas): &laquo;la danza de los dos campamentos&raquo;, <em>ha-machanayim</em>, que el texto hebreo numera 7:1.')
+_ency155_en("gilead", add=' &#11088; ' + _SOS6_A(5, "Song of Solomon 6:5") + ' (now on these pages): the goats of her hair again, this time &lsquo;from Gilead&rsquo; and not &lsquo;from Mount Gilead&rsquo;.')
+_ency155_es("gilead", add=' &#11088; ' + _SOS6_A(5, "Cantar de los Cantares 6:5", True) + ' (ya en estas p&aacute;ginas): las cabras de su cabello otra vez, esta vez &laquo;de Galaad&raquo; y no &laquo;del monte Galaad&raquo;.')
+
+CHRON_CHAPTERS["sos6"] = dict(era="monarchy",
+    when="No narrative and no date &mdash; the daughters ask where he has gone and she answers; he praises her once more and counts the queens; and she goes down to the nut garden and hears the call to return.",
+    clock="&#9888; Filed with the other chapters of the Song under the monarchy because of the title, &lsquo;which is Solomon&rsquo;s&rsquo;; this chapter itself dates nothing. Tirzah, named in verse 4, is a royal city of the northern kingdom only later, in 1 Kings 14&ndash;16.")
+
+ART_SKIPPED['sos6'] = ("Searched Wikimedia Commons on 2026-12-09 for \"Song of Songs Shulammite dance of Mahanaim painting\", \"Song of Solomon garden of nuts Shulamite painting\", \"Song of Songs Tirzah Jerusalem bride painting\" and \"Shulamite Song of Solomon return return painting\"; they returned only scans of old books (a commentary on the Song, a study of it as a drama, books on William Blake and on the Queen of Sheba) and no painting or plate of this chapter. No image is recorded.")
 
 # --- Psalms 143 --------------------------------------------------------------------------------------------
 def _P143(es, v):
