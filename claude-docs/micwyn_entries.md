@@ -157,6 +157,14 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the twenty-second batch (12-08): 20 entries, Gideon to Cherethites and Pelethites
+
+- Ids 4597-4611, 4613-4617; maps 42-45. Tools now live in `~/.cache/micwyn_entries/` (a crash wiped the scratchpad).
+- Internet sources that worked: `internationalstandardbible.com/<Letter>/<word>.html` (ISBE 1939, signed sections) when no Judaica article exists; Kedesh is section (2) of the Judaica "Kadesh" article.
+- encyclopedia.com garbles Semitic diacritics to "?": use only the readable forms of site names.
+- A quoted phrase can pass q.py from a source file while being the wording of an untranslated chapter (Psalm headings): check by eye.
+- A plainer picture search often works where a descriptive one finds nothing ("Tel Kedesh"); a bare given name finds modern namesakes ("Tirzah" the artist).
+
 ## Source notes from the twenty-first batch (12-08): 20 entries, Ziba to Dagon
 
 Ids 4555-4559, 4564-4573, 4579-4583. Examples: ziba_to_bethel, gehazi_to_dinah, drusilla_to_ahijah, hadadezer_to_dagon.
