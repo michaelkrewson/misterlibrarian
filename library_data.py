@@ -69575,3 +69575,86 @@ ART_SKIPPED['sos7'] = ("Searched Wikimedia Commons on 2026-12-09 for \"Song of S
 
 _dict155_en('rechov', add=' &#11088; ' + _P26(False, 13) + ': &lsquo;a lion among the squares&rsquo;, the sluggard&rsquo;s excuse.')
 _dict155_es('rechov', add=' &#11088; ' + _P26(True, 13) + ': &laquo;un le&oacute;n entre las plazas&raquo;, la excusa del perezoso.')
+# --- Psalm 31 -------------------------------------------------------------------------------------------------
+def _P31(es, v=1):
+    return '<a href="psalms-31.%shtml#v31-%d">%s 31:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+for _s31 in ('chasah', 'rekes'):
+    assert _s31 not in [_d[0] for _d in DICTIONARY] and _s31 not in DICTIONARY_ES
+
+DICTIONARY.append(("chasah", "chasah", "חָסָה", "chasah",
+    'TO TAKE REFUGE &mdash; to run to a place or a person for cover. It is a verb of the Psalms: &lsquo;happy are all who take refuge in him&rsquo; (<a href="psalms-2.html#v2-12">Psalm 2:12</a>), &lsquo;keep me, God, for in you I take refuge&rsquo; (<a href="psalms-16.html#v16-1">Psalm 16:1</a>), a shield &lsquo;to all who take refuge in him&rsquo; (<a href="psalms-18.html#v18-30">Psalm 18:30</a>), &lsquo;I take refuge in you&rsquo; (<a href="psalms-25.html#v25-20">Psalm 25:20</a>), &lsquo;happy is the man who takes refuge in him&rsquo; (<a href="psalms-34.html#v34-8">Psalm 34:8</a>, all now on these pages). &#11088; ' + _P31(False, 1) + ' and ' + _P31(False, 19) + ': <span data-heb="בך יהוה חסיתי">&lsquo;in you, Jehovah, I have taken refuge&rsquo; stands in two verses of the Hebrew Bible</span>, this one and Psalm 71:1 (not yet on these pages), and the same verb names the people for whom Jehovah has stored up his goodness, &lsquo;those who take refuge in you&rsquo;. &#9888; The shelf: &lsquo;put my trust&rsquo; (KJV), &lsquo;take refuge&rsquo; (ASV, NIV, NWT&nbsp;1984), &lsquo;have I hoped&rsquo; (Douay). This translation keeps &lsquo;take refuge&rsquo; each time.',
+    ("Psalms", 31, 1)))
+DICTIONARY_ES["chasah"] = ("chasah",
+    'REFUGIARSE &mdash;correr a un lugar o a una persona en busca de cobijo. Es un verbo de los Salmos: &laquo;dichosos todos los que se refugian en él&raquo; (<a href="psalms-2.es.html#v2-12">Salmo 2:12</a>), &laquo;guárdame, Dios, porque en ti me refugio&raquo; (<a href="psalms-16.es.html#v16-1">Salmo 16:1</a>), un escudo &laquo;para todos los que se refugian en él&raquo; (<a href="psalms-18.es.html#v18-30">Salmo 18:30</a>), &laquo;en ti me refugio&raquo; (<a href="psalms-25.es.html#v25-20">Salmo 25:20</a>), &laquo;dichoso el hombre que se refugia en él&raquo; (<a href="psalms-34.es.html#v34-8">Salmo 34:8</a>, todos ya en estas páginas). &#11088; ' + _P31(True, 1) + ' y ' + _P31(True, 19) + ': <span data-heb="בך יהוה חסיתי">&laquo;en ti, Jehová, me he refugiado&raquo; está en dos versículos de la Biblia hebrea</span>, este y el Salmo 71:1 (todavía no en estas páginas), y el mismo verbo da nombre a la gente para la que Jehová ha guardado su bondad, &laquo;los que se refugian en ti&raquo;. &#9888; El estante: &laquo;he esperado&raquo; (RV 1909), &laquo;he confiado&raquo; (RV60), &laquo;busco refugio&raquo; (NVI), &laquo;me he refugiado&raquo; (TNM&nbsp;1987). Esta traducción guarda &laquo;refugiarse&raquo; cada vez.')
+
+DICTIONARY.append(("rekes", "rekes (meruksei)", "רֶכֶס", "meruksei",
+    'A BINDING-TOGETHER, a plot &mdash; a word of uncertain sense that stands in one verse of the Hebrew Bible as <em>meruksei-ish</em>, &lsquo;from the &hellip; of man&rsquo;, in ' + _P31(False, 20) + '. The related verb <em>rakas</em>, &lsquo;to bind&rsquo;, is the one that binds the breastplate to the ephod (<a href="exodus-28.html#v28-28">Exodus 28:28</a>, now on these pages), which is why the shelf can read the noun as people bound together against someone. &#9888; The shelf spreads: &lsquo;the pride of man&rsquo; (KJV; Geneva &lsquo;the pride of men&rsquo;), &lsquo;the plottings of man&rsquo; (ASV), &lsquo;human intrigues&rsquo; (NIV), &lsquo;the banding together of men&rsquo; (NWT&nbsp;1984), &lsquo;the disturbance of men&rsquo; (Douay). This translation prints &lsquo;plots&rsquo;; the route that gives &lsquo;pride&rsquo; I have not traced.',
+    ("Psalms", 31, 20)))
+DICTIONARY_ES["rekes"] = ("rekes (meruksei)",
+    'UN ATAR JUNTOS, un complot &mdash;una palabra de sentido incierto que está en un solo versículo de la Biblia hebrea como <em>meruksei-ish</em>, &laquo;de &hellip; de hombre&raquo;, en ' + _P31(True, 20) + '. El verbo relacionado <em>rakas</em>, &laquo;atar&raquo;, es el que ata el pectoral al efod (<a href="exodus-28.es.html#v28-28">Éxodo 28:28</a>, ya en estas páginas), y por eso el estante puede leer el sustantivo como gente atada junta contra alguien. &#9888; El estante se reparte: &laquo;de las arrogancias del hombre&raquo; (RV 1909), &laquo;de la conspiración del hombre&raquo; (RV60), &laquo;de las intrigas humanas&raquo; (NVI), &laquo;de la coligación de los hombres&raquo; (TNM&nbsp;1987). Esta traducción pone &laquo;intrigas&raquo;; el camino que daría &laquo;orgullo&raquo; no lo he rastreado.')
+
+_dict155_en("tsur", add=' &#11088; ' + _P31(False, 2) + ': <em>tsur ma&rsquo;oz</em>, &lsquo;a rock of refuge&rsquo;, which stands in only one verse of the Hebrew Bible.')
+_dict155_es("tsur", add=' &#11088; ' + _P31(True, 2) + ': <em>tsur ma&rsquo;oz</em>, &laquo;una roca de refugio&raquo;, que está en un solo versículo de la Biblia hebrea.')
+_dict155_en("sela", add=' &#11088; ' + _P31(False, 3) + ': &lsquo;my crag and my fortress&rsquo;, a pair that stands in three verses of the Hebrew Bible with Psalm 18:2 and Psalm 71:3.')
+_dict155_es("sela", add=' &#11088; ' + _P31(True, 3) + ': &laquo;mi peña y mi fortaleza&raquo;, una pareja que está en tres versículos de la Biblia hebrea con el Salmo 18:2 y el Salmo 71:3.')
+_dict155_en("maoz", add=' &#11088; ' + _P31(False, 2) + ' and ' + _P31(False, 4) + ': &lsquo;a rock of refuge&rsquo; and &lsquo;you are my stronghold&rsquo;.')
+_dict155_es("maoz", add=' &#11088; ' + _P31(True, 2) + ' y ' + _P31(True, 4) + ': &laquo;una roca de refugio&raquo; y &laquo;tú eres mi plaza fuerte&raquo;.')
+_dict155_en("metsudah", add=' &#11088; ' + _P31(False, 2) + ': <em>bet metsudot</em>, &lsquo;a house of strongholds&rsquo;, which stands in only one verse of the Hebrew Bible.')
+_dict155_es("metsudah", add=' &#11088; ' + _P31(True, 2) + ': <em>bet metsudot</em>, &laquo;una casa de fortalezas&raquo;, que está en un solo versículo de la Biblia hebrea.')
+_dict155_en("paqad", add=' &#11088; ' + _P31(False, 5) + ': <em>afqid</em>, &lsquo;I commit&rsquo;, in &lsquo;into your hand I commit my spirit&rsquo;, the line of Luke 23:46.')
+_dict155_es("paqad", add=' &#11088; ' + _P31(True, 5) + ': <em>afqid</em>, &laquo;encomiendo&raquo;, en &laquo;en tu mano encomiendo mi espíritu&raquo;, la línea de Lucas 23:46.')
+_dict155_en("padah", add=' &#11088; ' + _P31(False, 5) + ': &lsquo;you have redeemed me, Jehovah, God of truth&rsquo;, the ground of committing the spirit.')
+_dict155_es("padah", add=' &#11088; ' + _P31(True, 5) + ': &laquo;tú me has redimido, Jehová, Dios de verdad&raquo;, el fundamento de encomendar el espíritu.')
+_dict155_en("hevel", add=' &#11088; ' + _P31(False, 6) + ': <em>havlei shav</em>, &lsquo;the vanities of emptiness&rsquo;, which stands in two verses of the Hebrew Bible with <a href="jonah-2.html#v2-8">Jonah 2:8</a>.')
+_dict155_es("hevel", add=' &#11088; ' + _P31(True, 6) + ': <em>havlei shav</em>, &laquo;las vanidades de nada&raquo;, que está en dos versículos de la Biblia hebrea con <a href="jonah-2.es.html#v2-8">Jonás 2:8</a>.')
+_dict155_en("shav", add=' &#11088; ' + _P31(False, 6) + ': <em>havlei shav</em>, &lsquo;the vanities of emptiness&rsquo;, those the speaker hates.')
+_dict155_es("shav", add=' &#11088; ' + _P31(True, 6) + ': <em>havlei shav</em>, &laquo;las vanidades de nada&raquo;, las que aborrece el que habla.')
+_dict155_en("chesed", add=' &#11088; ' + _P31(False, 7) + ', ' + _P31(False, 16) + ' and ' + _P31(False, 21) + ': &lsquo;I will rejoice in your steadfast love&rsquo;, &lsquo;save me in your steadfast love&rsquo; and &lsquo;his marvelous steadfast love&rsquo;.')
+_dict155_es("chesed", add=' &#11088; ' + _P31(True, 7) + ', ' + _P31(True, 16) + ' y ' + _P31(True, 21) + ': &laquo;me alegraré en tu amor leal&raquo;, &laquo;sálvame por tu amor leal&raquo; y &laquo;su maravilloso amor leal&raquo;.')
+_dict155_en("oni", add=' &#11088; ' + _P31(False, 7) + ': <span data-heb="ראית את עניי">&lsquo;you have seen my affliction&rsquo; stands in only one verse of the Hebrew Bible</span>; in verse 10 the NIV and the Douay read &lsquo;affliction&rsquo; and &lsquo;poverty&rsquo; where the Hebrew as written says iniquity.')
+_dict155_es("oni", add=' &#11088; ' + _P31(True, 7) + ': <span data-heb="ראית את עניי">&laquo;has visto mi aflicción&raquo; está en un solo versículo de la Biblia hebrea</span>; en el versículo 10 la NVI lee &laquo;aflicción&raquo; donde el hebreo tal como está escrito dice iniquidad.')
+_dict155_en("sagar", add=' &#11088; ' + _P31(False, 8) + ': <em>hisgartani</em>, &lsquo;you have shut me up&rsquo;, which stands in only one verse of the Hebrew Bible; the shelf keeps &lsquo;shut me up&rsquo; (KJV, ASV, Geneva, Douay) or turns it into handing over (NIV, NWT&nbsp;1984).')
+_dict155_es("sagar", add=' &#11088; ' + _P31(True, 8) + ': <em>hisgartani</em>, &laquo;me has encerrado&raquo;, que está en un solo versículo de la Biblia hebrea; el estante lo vuelve entrega.')
+_dict155_en("merchav", add=' &#11088; ' + _P31(False, 8) + ': &lsquo;you have set my feet in a broad place&rsquo;, set against being shut up.')
+_dict155_es("merchav", add=' &#11088; ' + _P31(True, 8) + ': &laquo;has puesto mis pies en lugar espacioso&raquo;, frente a ser encerrado.')
+_dict155_en("chanan", add=' &#11088; ' + _P31(False, 9) + ': <em>chonneni</em>, &lsquo;be gracious to me&rsquo;, for I am in distress.')
+_dict155_es("chanan", add=' &#11088; ' + _P31(True, 9) + ': <em>chonneni</em>, &laquo;ten gracia de mí&raquo;, porque estoy en angustia.')
+_dict155_en("avon", add=' &#11088; ' + _P31(False, 10) + ': <em>ba&rsquo;avoni</em>, &lsquo;because of my iniquity&rsquo;, where the NIV and the Douay read &lsquo;affliction&rsquo; and &lsquo;poverty&rsquo;.')
+_dict155_es("avon", add=' &#11088; ' + _P31(True, 10) + ': <em>ba&rsquo;avoni</em>, &laquo;por mi iniquidad&raquo;, donde la NVI lee &laquo;aflicción&raquo;.')
+_dict155_en("etsem", add=' &#11088; ' + _P31(False, 10) + ': &lsquo;my bones have wasted away&rsquo;.')
+_dict155_es("etsem", add=' &#11088; ' + _P31(True, 10) + ': &laquo;mis huesos se han consumido&raquo;.')
+_dict155_en("batach", add=' &#11088; ' + _P31(False, 6) + ' and ' + _P31(False, 14) + ': &lsquo;I trust in Jehovah&rsquo; and &lsquo;I have trusted in you&rsquo;, the second answering the whisperers.')
+_dict155_es("batach", add=' &#11088; ' + _P31(True, 6) + ' y ' + _P31(True, 14) + ': &laquo;yo confío en Jehová&raquo; y &laquo;en ti he confiado&raquo;, el segundo respondiendo a los murmuradores.')
+_dict155_en("bosh", add=' &#11088; ' + _P31(False, 1) + ' and ' + _P31(False, 17) + ': <span data-heb="אל אבושה">&lsquo;let me not be ashamed&rsquo; (<em>al-evoshah</em>) stands in four verses of the Hebrew Bible</span>, here twice, in Psalm 25:2 and in Psalm 71:1; in verse 17 the shame is sent to the wicked.')
+_dict155_es("bosh", add=' &#11088; ' + _P31(True, 1) + ' y ' + _P31(True, 17) + ': <span data-heb="אל אבושה">&laquo;que no sea yo avergonzado&raquo; (<em>al-evoshah</em>) está en cuatro versículos de la Biblia hebrea</span>, aquí dos veces, en el Salmo 25:2 y en el Salmo 71:1; en el versículo 17 la vergüenza se manda a los malvados.')
+_dict155_en("sheol", add=' &#11088; ' + _P31(False, 17) + ': &lsquo;let them be silent in Sheol&rsquo;, the wicked made silent (KJV &lsquo;the grave&rsquo;, Douay &lsquo;brought down to hell&rsquo;).')
+_dict155_es("sheol", add=' &#11088; ' + _P31(True, 17) + ': &laquo;que callen en el Seol&raquo;, los malvados hechos callar.')
+_dict155_en("damam", add=' &#11088; ' + _P31(False, 17) + ': <em>yiddemu lish&rsquo;ol</em>, &lsquo;let them be silent in Sheol&rsquo;, as of the wicked in <a href="1-samuel-2.html#v2-9">1 Samuel 2:9</a>.')
+_dict155_es("damam", add=' &#11088; ' + _P31(True, 17) + ': <em>yiddemu lish&rsquo;ol</em>, &laquo;que callen en el Seol&raquo;, como de los impíos en <a href="1-samuel-2.es.html#v2-9">1 Samuel 2:9</a>.')
+_dict155_en("alam", add=' &#11088; ' + _P31(False, 18) + ': <em>te&rsquo;alamnah</em>, &lsquo;let the lying lips be struck dumb&rsquo;, a second verb of silence beside <em>damam</em> in the verse before.')
+_dict155_es("alam", add=' &#11088; ' + _P31(True, 18) + ': <em>te&rsquo;alamnah</em>, &laquo;enmudezcan los labios mentirosos&raquo;, un segundo verbo de silencio junto a <em>damam</em> en el versículo anterior.')
+_dict155_en("buz", add=' &#11088; ' + _P31(False, 18) + ': the lying lips speak against the righteous &lsquo;with pride and contempt&rsquo;.')
+_dict155_es("buz", add=' &#11088; ' + _P31(True, 18) + ': los labios mentirosos hablan contra el justo &laquo;con soberbia y desprecio&raquo;.')
+_dict155_en("panim", add=' &#11088; ' + _P31(False, 16) + ' and ' + _P31(False, 20) + ': &lsquo;make your face shine on your servant&rsquo; and &lsquo;the hiding-place of your face&rsquo;.')
+_dict155_es("panim", add=' &#11088; ' + _P31(True, 16) + ' y ' + _P31(True, 20) + ': &laquo;haz resplandecer tu rostro sobre tu siervo&raquo; y &laquo;el escondite de tu rostro&raquo;.')
+_dict155_en("sukkah", add=' &#11088; ' + _P31(False, 20) + ': &lsquo;you conceal them in a booth from the strife of tongues&rsquo;.')
+_dict155_es("sukkah", add=' &#11088; ' + _P31(True, 20) + ': &laquo;los ocultas en una cabaña, lejos de la contienda de las lenguas&raquo;.')
+_dict155_en("chasid", add=' &#11088; ' + _P31(False, 23) + ': <em>chasidav</em>, &lsquo;his faithful ones&rsquo; (KJV, ASV &lsquo;his saints&rsquo;), told to love Jehovah.')
+_dict155_es("chasid", add=' &#11088; ' + _P31(True, 23) + ': <em>chasidav</em>, &laquo;sus fieles&raquo;, a los que se manda amar a Jehová.')
+_dict155_en("ahav", add=' &#11088; ' + _P31(False, 23) + ': &lsquo;Love Jehovah, all you his faithful ones&rsquo;.')
+_dict155_es("ahav", add=' &#11088; ' + _P31(True, 23) + ': &laquo;Amen a Jehová, todos sus fieles&raquo;.')
+_dict155_en("yachal", add=' &#11088; ' + _P31(False, 24) + ': &lsquo;all you who wait for Jehovah&rsquo;, the last words of the psalm.')
+_dict155_es("yachal", add=' &#11088; ' + _P31(True, 24) + ': &laquo;todos los que esperan en Jehová&raquo;, las últimas palabras del salmo.')
+_dict155_en("chazaq", add=' &#11088; ' + _P31(False, 24) + ': <em>chizqu veya&rsquo;amets levavkhem</em>, &lsquo;be strong, and let your heart take courage&rsquo;, in the plural; the singular closes <a href="psalms-27.html#v27-14">Psalm 27:14</a>.')
+_dict155_es("chazaq", add=' &#11088; ' + _P31(True, 24) + ': <em>chizqu veya&rsquo;amets levavkhem</em>, &laquo;esfuércense, y tome ánimo su corazón&raquo;, en plural; el singular cierra el <a href="psalms-27.es.html#v27-14">Salmo 27:14</a>.')
+_dict155_en("amats", add=' &#11088; ' + _P31(False, 24) + ': &lsquo;let your heart take courage&rsquo;.')
+_dict155_es("amats", add=' &#11088; ' + _P31(True, 24) + ': &laquo;tome ánimo su corazón&raquo;.')
+_dict155_en("magor-missaviv", old="Psalm 31:13 borrows it)", new="it also stands in " + _P31(False, 13) + ", beside the same 'whispering of many')")
+_ency155_en("keilah", add=' &#9888; ' + _P31(False, 8) + ' and ' + _P31(False, 21) + ' name no city; 1 Samuel 23:7 uses the verb of &lsquo;shut up&rsquo; of David at Keilah, and no occasion is assigned to the psalm here.')
+_ency155_es("keilah", add=' &#9888; ' + _P31(True, 8) + ' y ' + _P31(True, 21) + ' no nombran ninguna ciudad; 1 Samuel 23:7 usa el verbo de &laquo;encerrar&raquo; de David en Queilá, y aquí no se asigna ninguna ocasión al salmo.')
+
+CHRON_CHAPTERS["psalms31"] = dict(era="monarchy",
+    when="A prayer of David, by its heading, that runs from taking refuge and the rock of a strong house, through the spirit committed into Jehovah&rsquo;s hand and a long complaint of reproach and whispering, to a confession made in haste, a blessing for a city under siege and a charge to the faithful to be strong.",
+    clock="The heading names David and gives no occasion, and the text names no city or enemy; the reading that places the psalm at Keilah (1 Samuel 23) is reported, not adopted. Dates in years BC for David come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['psalms31'] = ("Searched Wikimedia Commons on 2026-12-09 for art of Psalm 31 (a rock of refuge, the spirit committed into God's hand, David in a besieged city); the results were scanned books, church windows of the Crucifixion and genre pictures of a rock fortress, and none illustrates this psalm's own scenes. No image is recorded here.")
