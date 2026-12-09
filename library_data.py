@@ -70208,3 +70208,108 @@ CHRON_CHAPTERS["psalms128"] = dict(era="monarchy",
     clock="The heading names no author and no occasion beyond &lsquo;a song of ascents&rsquo;, and the text names no king or event. Dates in years BC come from sources outside the Bible that are not checked here.")
 
 ART_SKIPPED['psalms128'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm (a fruitful vine in the house, olive shoots around a table, a family at table); the hits were scanned hymnals, sermons and family-life books, with no painting or print of this psalm. No image is recorded.")
+
+# --- Isaiah 25 ---
+def _I25(es, v):
+    return '<a href="isaiah-25.%shtml#v25-%d">%s 25:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
+
+for _s in ("arits", "shemarim", "madmenah", "pele"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("arits", "arits", "עָרִיץ", "aritzim",
+    "RUTHLESS, a terror &mdash; the one who is feared for what he does to others. <span data-heb=\"עריצים\">&lsquo;The ruthless&rsquo; (<em>aritzim</em>) stands in ten verses of the Hebrew Bible</span>, three of them in " + _I25(False, 3) + ", 4 and 5: the town of the ruthless nations that fears Jehovah, the breath of the ruthless like a rainstorm against a wall, and the song of the ruthless brought low; the others include Isaiah 13:11 and 29:5 (not yet on these pages). &#9888; The shelf prints &lsquo;terrible&rsquo; (KJV, ASV), &lsquo;tyrannical&rsquo; (NWT 1984), &lsquo;ruthless&rsquo; (NIV), &lsquo;mighty&rsquo; (Douay) and &lsquo;strong&rsquo; (Geneva); this translation keeps &lsquo;ruthless&rsquo; in all three verses.",
+    ("Isaiah", 25, 3)))
+DICTIONARY_ES["arits"] = ("arits",
+    "DESPIADADO, un terror &mdash;el que se teme por lo que hace a otros. <span data-heb=\"עריצים\">&laquo;Los despiadados&raquo; (<em>aritzim</em>) est&aacute; en diez vers&iacute;culos de la Biblia hebrea</span>, tres de ellos en " + _I25(True, 3) + ", 4 y 5: la poblaci&oacute;n de las naciones despiadadas que teme a Jehov&aacute;, el soplo de los despiadados como un aguacero contra un muro, y el canto de los despiadados humillado; los otros incluyen Isa&iacute;as 13:11 y 29:5 (todav&iacute;a no en estas p&aacute;ginas). &#9888; El estante imprime &laquo;tir&aacute;nicos&raquo; (TNM 1987), &laquo;violentos&raquo; (NVI, RV60) y &laquo;robustos&raquo; (RV60); esta traducci&oacute;n deja &laquo;despiadados&raquo; en los tres vers&iacute;culos.")
+
+DICTIONARY.append(("shemarim", "shemarim", "שְׁמָרִים", "shemarim",
+    "LEES &mdash; the sediment that wine stands on while it ages. The Hebrew of " + _I25(False, 6) + " has no word for wine: <span data-heb=\"משתה שמנים\">&lsquo;a feast of fat things&rsquo; stands in one verse of the Hebrew Bible</span>, and the second feast is <em>mishteh shemarim</em>, &lsquo;a feast of lees&rsquo;, strained clear. The lees are Moab&rsquo;s in Jeremiah 48:11 (not yet on these pages), &lsquo;he has settled on his lees&rsquo;, and the dregs of <a href=\"zephaniah-1.html#v12\">Zephaniah 1:12</a>, the men &lsquo;congealed&rsquo; on them. &#9888; The shelf puts wine in: &lsquo;wines on the lees&rsquo; (KJV, ASV), &lsquo;a banquet of fine wine&rsquo; (NWT 2013), &lsquo;aged wine&rsquo; (NIV); the Douay reverses it, &lsquo;wine purified from the lees&rsquo;.",
+    ("Isaiah", 25, 6)))
+DICTIONARY_ES["shemarim"] = ("shemar&iacute;m",
+    "HECES &mdash;el sedimento sobre el que reposa el vino mientras envejece. El hebreo de " + _I25(True, 6) + " no tiene palabra para vino: <span data-heb=\"משתה שמנים\">&laquo;un banquete de manjares grasos&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, y el segundo banquete es <em>mishteh shemarim</em>, &laquo;un banquete de heces&raquo;, filtradas. Las heces son las de Moab en Jerem&iacute;as 48:11 (todav&iacute;a no en estas p&aacute;ginas), &laquo;ha reposado sobre sus heces&raquo;, y las de <a href=\"zephaniah-1.es.html#v12\">Sofon&iacute;as 1:12</a>, los hombres &laquo;espesados&raquo; sobre ellas. &#9888; El estante pone vino: &laquo;vinos refinados&raquo; (RV60), &laquo;vinos a&ntilde;ejos&raquo; (NVI), &laquo;vino mantenido sobre las heces&raquo; (TNM 1987).")
+
+DICTIONARY.append(("madmenah", "madmenah", "מַדְמֵנָה", "madmenah",
+    "A DUNG-PIT &mdash; the place where manure is dumped, from <em>domen</em>, dung. It is where straw is threshed in " + _I25(False, 10) + ", <em>kehidush matben bemo madmenah</em>, &lsquo;as straw is threshed in the water of a dung-pit&rsquo;, and the text has a ketiv and a qere on the word before it, <em>bemi</em> and <em>bemo</em>. The same letters are the name of a town in Isaiah 10:31 (not yet on these pages), and Jeremiah 48:2 names a Moabite town <em>Madmen</em> (not yet on these pages). &#9888; The Geneva prints it as a name, &lsquo;threshed in Madmenah&rsquo;; the ASV has &lsquo;the dunghill&rsquo; and the NIV &lsquo;the manure&rsquo;.",
+    ("Isaiah", 25, 10)))
+DICTIONARY_ES["madmenah"] = ("madmen&aacute;",
+    "UN MULADAR &mdash;el lugar donde se echa el esti&eacute;rcol, de <em>domen</em>, esti&eacute;rcol. Es donde se trilla la paja en " + _I25(True, 10) + ", <em>kehidush matben bemo madmenah</em>, &laquo;como se trilla la paja en el agua de un muladar&raquo;, y el texto tiene un ketiv y un qere en la palabra anterior, <em>bemi</em> y <em>bemo</em>. Las mismas letras son el nombre de una poblaci&oacute;n en Isa&iacute;as 10:31 (todav&iacute;a no en estas p&aacute;ginas), y Jerem&iacute;as 48:2 nombra una poblaci&oacute;n moabita, <em>Madmen</em> (todav&iacute;a no en estas p&aacute;ginas). &#9888; La RV60 tiene &laquo;en el muladar&raquo; y la TNM 1987 &laquo;en un estercolero&raquo;.")
+
+DICTIONARY.append(("pele", "pele", "פֶּלֶא", "pele",
+    "A WONDER &mdash; a thing too great to be done by anyone but God, from the root <em>pala</em>, to be wonderful. It is the first noun of the name in <a href=\"isaiah-9.html#v9-6\">Isaiah 9:6</a>, <em>pele yo&rsquo;etz</em>, &lsquo;Wonderful Counselor&rsquo;, and the reason for the thanksgiving of " + _I25(False, 1) + ": <em>ki asita pele</em>, &lsquo;for you have done a wonder&rsquo;, said at once of the counsels, <span data-heb=\"עצות מרחק\">&lsquo;counsels from afar&rsquo;, which stands in one verse of the Hebrew Bible</span>. &#9888; The shelf prints &lsquo;wonderful things&rsquo; (KJV, ASV, NIV, TLB, NWT), a plural the Hebrew does not have.",
+    ("Isaiah", 25, 1)))
+DICTIONARY_ES["pele"] = ("p&eacute;le",
+    "UNA MARAVILLA &mdash;algo demasiado grande para que lo haga nadie sino Dios, de la ra&iacute;z <em>pala</em>, ser maravilloso. Es el primer sustantivo del nombre de <a href=\"isaiah-9.es.html#v9-6\">Isa&iacute;as 9:6</a>, <em>pele yo&rsquo;etz</em>, &laquo;Consejero Maravilloso&raquo;, y la raz&oacute;n de la acci&oacute;n de gracias de " + _I25(True, 1) + ": <em>ki asita pele</em>, &laquo;porque has hecho una maravilla&raquo;, dicho enseguida de los consejos, <span data-heb=\"עצות מרחק\">&laquo;consejos desde lejos&raquo;, que est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>. &#9888; El estante imprime &laquo;cosas maravillosas&raquo; (TNM) y &laquo;maravillas&raquo; (RV60, NVI), un plural que el hebreo no tiene.")
+
+_dict155_en('zamir', old='a song, Isaiah 25:5, &lsquo;the song of the ruthless&rsquo; (not yet on these pages), and the next', new='a song, ' + _I25(False, 5) + ', &lsquo;the song of the ruthless&rsquo; (now on these pages), and the next')
+_dict155_es('zamir', old='un canto, Isaías 25:5, «el canto de los despiadados» (todavía no en estas páginas), y la cláusula', new='un canto, ' + _I25(True, 5) + ', «el canto de los despiadados» (ya en estas páginas), y la cláusula')
+
+_SS25 = [
+ ('qavah', 9, '<span data-heb="קוינו לו">&lsquo;we have waited for him&rsquo; stands in one verse of the Hebrew Bible</span>, said twice, of God and of Jehovah.', '<span data-heb="קוינו לו">&laquo;hemos esperado en &eacute;l&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, dicho dos veces, de Dios y de Jehov&aacute;.'),
+ ('evyon', 4, '&lsquo;a stronghold to the needy in his distress&rsquo;, beside the poor, <em>dal</em>.', '&laquo;una fortaleza para el necesitado en su angustia&raquo;, junto al pobre, <em>dal</em>.'),
+ ('maoz', 4, '<span data-heb="מעוז לדל">&lsquo;a stronghold to the poor&rsquo; stands in one verse of the Hebrew Bible</span>, said twice in the verse, of the poor and of the needy.', '<span data-heb="מעוז לדל">&laquo;una fortaleza para el pobre&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, dicho dos veces en el vers&iacute;culo, del pobre y del necesitado.'),
+ ('misgav', 12, '<span data-heb="משגב חומתיך">&lsquo;the high refuge of your walls&rsquo; stands in one verse of the Hebrew Bible</span>, brought down to the dust.', '<span data-heb="משגב חומתיך">&laquo;el alto refugio de tus muros&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, derribado hasta el polvo.'),
+ ('dimah', 8, '<span data-heb="דמעה מעל כל פנים">&lsquo;the tear from every face&rsquo; stands in one verse of the Hebrew Bible</span>, a singular, wiped away by the Lord Jehovah.', '<span data-heb="דמעה מעל כל פנים">&laquo;la l&aacute;grima de todo rostro&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, un singular, enjugada por el Se&ntilde;or Jehov&aacute;.'),
+ ('cherpah', 8, '<span data-heb="חרפת עמו">&lsquo;the reproach of his people&rsquo; stands in one verse of the Hebrew Bible</span>, taken away from all the earth.', '<span data-heb="חרפת עמו">&laquo;el oprobio de su pueblo&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, quitado de toda la tierra.'),
+ ('machah', 8, 'the Lord Jehovah <em>u-machah</em>, &lsquo;will wipe away&rsquo;, the tear from every face.', 'el Se&ntilde;or Jehov&aacute; <em>u-machah</em>, &laquo;enjugar&aacute;&raquo;, la l&aacute;grima de todo rostro.'),
+ ('massekhah', 7, '<span data-heb="המסכה">&lsquo;the veil&rsquo;, <em>hammassekhah</em>, stands in four verses of the Hebrew Bible</span>: here, where it is the covering cast over the nations, Judges 18:17 and 18:18, where it is the molten image, and Isaiah 28:20.', '<span data-heb="המסכה">&laquo;el velo&raquo;, <em>hammassekhah</em>, est&aacute; en cuatro vers&iacute;culos de la Biblia hebrea</span>: aqu&iacute;, donde es la cubierta echada sobre las naciones, Jueces 18:17 y 18:18, donde es la imagen fundida, e Isa&iacute;as 28:20.'),
+ ('mishteh', 6, '<span data-heb="משתה שמנים">&lsquo;a feast of fat things&rsquo; stands in one verse of the Hebrew Bible</span>, for all the peoples, on this mountain.', '<span data-heb="משתה שמנים">&laquo;un banquete de manjares grasos&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, para todos los pueblos, en este monte.'),
+ ('shemen', 6, '<em>shemanim</em>, &lsquo;fat things&rsquo;, the rich food of the feast, full of marrow.', '<em>shemanim</em>, &laquo;manjares grasos&raquo;, la comida rica del banquete, llena de tu&eacute;tano.'),
+ ('afar', 12, '<span data-heb="עד עפר">&lsquo;to the dust&rsquo; stands in two verses of the Hebrew Bible</span>, this one and Isaiah 26:5, where the city set on high is brought to it.', '<span data-heb="עד עפר">&laquo;hasta el polvo&raquo; est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, este e Isa&iacute;as 26:5, donde la ciudad puesta en lo alto es llevada a &eacute;l.'),
+ ('emunah', 1, '<span data-heb="אמונה אמן">&lsquo;faithfulness, firmness&rsquo; (<em>emunah omen</em>) stands in one verse of the Hebrew Bible</span>, the two nouns with no &lsquo;and&rsquo; between them.', '<span data-heb="אמונה אמן">&laquo;fidelidad, firmeza&raquo; (<em>emunah omen</em>) est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, los dos sustantivos sin &laquo;y&raquo; entre ellos.'),
+ ('shafal', 12, '<span data-heb="השח השפיל">&lsquo;brought down, laid low&rsquo; stands in one verse of the Hebrew Bible</span>, followed by &lsquo;brought to the ground, to the dust&rsquo;.', '<span data-heb="השח השפיל">&laquo;derribado, abatido&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, seguido de &laquo;hecho llegar al suelo, hasta el polvo&raquo;.'),
+]
+for _slug, _v, _en, _es in _SS25:
+    _dict155_en(_slug, add=' &#11088; %s (now on these pages): %s' % (_I25(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s (ya en estas p&aacute;ginas): %s' % (_I25(True, _v), _es))
+
+_ency155_en("moab", add=' &#11088; ' + _I25(False, 10) + ' (now on these pages): the hand of Jehovah rests on the mountain, and Moab is threshed down where he stands, as straw in the water of a dung-pit.')
+_ency155_es("moab", add=' &#11088; ' + _I25(True, 10) + ' (ya en estas p&aacute;ginas): la mano de Jehov&aacute; reposa en el monte, y Moab es trillado donde est&aacute;, como la paja en el agua de un muladar.')
+_ency155_en("zion", add=' &#11088; ' + _I25(False, 6) + ' (now on these pages): &lsquo;this mountain&rsquo;, where the feast is made for all the peoples, and the covering is swallowed; the chapter does not name it.')
+_ency155_es("zion", add=' &#11088; ' + _I25(True, 6) + ' (ya en estas p&aacute;ginas): &laquo;este monte&raquo;, donde se hace el banquete para todos los pueblos, y se traga la cubierta; el cap&iacute;tulo no lo nombra.')
+
+CHRON_CHAPTERS["isa25"] = dict(era="monarchy",
+    when="A song of thanksgiving in twelve verses after the ruin of the chapter before: counsels from afar, a city made a heap, a stronghold for the poor and needy, a feast for all the peoples on this mountain, death swallowed up, the tear wiped from every face, and Moab threshed down where he stands.",
+    clock="&#9888; Filed with Isaiah under the monarchy; the chapter gives no date and names no king, and the city and the mountain are not named. The cities and the nation of Moab are not tied to a particular year in the text.")
+
+ART_SKIPPED['isa25'] = ("Searched Wikimedia Commons on 2026-12-09 for \"feast for all peoples Isaiah 25 banquet mountain God wipes away tears painting\" and \"Isaiah prophecy death swallowed up tears wiped away engraving\"; both returned only scanned books (volumes of poems, a pictorial polyglot Bible, a review of the second coming, and whole Dor&eacute; gallery volumes with no plate for this chapter), and no painting or plate of the chapter turned up. No image is recorded.")
+# --- Psalms 149 ---
+def _S149(es, v):
+    return '<a href="psalms-149.%shtml#v149-%d">%s 149:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+for _s in ("pifiyyot", "zikkim"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("pifiyyot", "pifiyyot", "פִּיפִיּוֹת", "pifiyyot",
+    "TWO-EDGED &mdash; literally &lsquo;of mouths&rsquo;, a blade with a mouth on each side. <span data-heb=\"חרב פיפיות\">&lsquo;A two-edged sword&rsquo; (<em>cherev pifiyyot</em>) stands in one verse of the Hebrew Bible</span>, " + _S149(False, 6) + ", where it is in the hand of the loyal ones while the exaltations of God are in their throat; the same blade is written <em>cherev piyyot</em> in <a href=\"proverbs-5.html#v5-4\">Proverbs 5:4</a>, where it is the end of the strange woman. The shelf prints &lsquo;two-edged&rsquo; (KJV, ASV, NWT 1984, Douay) and &lsquo;double-edged&rsquo; (NIV).",
+    ("Psalms", 149, 6)))
+DICTIONARY_ES["pifiyyot"] = ("pifiyyót",
+    "DE DOS FILOS &mdash;literalmente &laquo;de bocas&raquo;, una hoja con una boca a cada lado. <span data-heb=\"חרב פיפיות\">&laquo;Una espada de dos filos&raquo; (<em>cherev pifiyyot</em>) est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>, " + _S149(True, 6) + ", donde est&aacute; en la mano de los leales mientras las exaltaciones de Dios est&aacute;n en su garganta; la misma hoja se escribe <em>cherev piyyot</em> en <a href=\"proverbs-5.es.html#v5-4\">Proverbios 5:4</a>, donde es el final de la mujer extra&ntilde;a. El estante imprime &laquo;de dos filos&raquo; (RV60, NVI, TNM 1987).")
+
+DICTIONARY.append(("zikkim", "zikkim", "זִקִּים", "zikkim",
+    "CHAINS &mdash; what kings are bound with in " + _S149(False, 8) + ", <em>le&rsquo;esor malkheihem bezikkim</em>, &lsquo;to bind their kings with chains&rsquo;, <span data-heb=\"מלכיהם בזקים\">which stands in one verse of the Hebrew Bible</span>. The shelf prints &lsquo;chains&rsquo; (KJV, ASV), &lsquo;shackles&rsquo; (NWT 1984) and &lsquo;fetters&rsquo; (NIV); the second line has the honored ones in <em>kavlei varzel</em>, fetters of iron.",
+    ("Psalms", 149, 8)))
+DICTIONARY_ES["zikkim"] = ("zikkím",
+    "CADENAS &mdash;con lo que se ata a los reyes en " + _S149(True, 8) + ", <em>le&rsquo;esor malkheihem bezikkim</em>, &laquo;para atar a sus reyes con cadenas&raquo;, <span data-heb=\"מלכיהם בזקים\">que est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>. El estante imprime &laquo;grillos&raquo; (RV60), &laquo;prisiones&raquo; (TNM 1987) y &laquo;cadenas&raquo; (NVI); la segunda l&iacute;nea tiene a los honrados en <em>kavlei varzel</em>, grilletes de hierro.")
+
+_SS149 = [
+ ('chasid', 1, 'the assembly of the loyal ones; the word comes again in verses 5 and 9, three times in nine verses.', 'la asamblea de los leales; la palabra viene otra vez en los vers&iacute;culos 5 y 9, tres veces en nueve vers&iacute;culos.'),
+ ('machol', 3, '&lsquo;let them praise his name with dancing&rsquo;, with timbrel and lyre.', '&laquo;alaben su nombre con danza&raquo;, con pandero y lira.'),
+ ('tof', 3, 'timbrel and lyre, <em>tof vekhinnor</em>, which stands in two verses, with Job 21:12.', 'pandero y lira, <em>tof vekhinnor</em>, que est&aacute; en dos vers&iacute;culos, con Job 21:12.'),
+ ('kinnor', 3, 'the lyre with the timbrel in the praise of his name.', 'la lira con el pandero en la alabanza de su nombre.'),
+ ('peer', 4, '<em>yefa&rsquo;er</em>, &lsquo;he beautifies&rsquo; the humble with salvation.', '<em>yefa&rsquo;er</em>, &laquo;hermosea&raquo; a los humildes con la salvaci&oacute;n.'),
+ ('anav', 4, 'the humble beautified with salvation.', 'los humildes hermoseados con la salvaci&oacute;n.'),
+ ('yeshuah', 4, 'the humble beautified with salvation.', 'los humildes hermoseados con la salvaci&oacute;n.'),
+ ('kavod', 5, 'the loyal ones exult in glory, on their beds.', 'los leales se regocijan en gloria, sobre sus camas.'),
+ ('naqam', 7, '&lsquo;to do vengeance among the nations&rsquo;, with reproofs among the peoples.', '&laquo;para hacer venganza en las naciones&raquo;, con reprensiones en los pueblos.'),
+ ('cherev', 6, 'a two-edged sword in the hand, with the exaltations of God in the throat.', 'una espada de dos filos en la mano, con las exaltaciones de Dios en la garganta.'),
+ ('hadar', 9, '&lsquo;this is splendor for all his loyal ones&rsquo;.', '&laquo;este es el esplendor de todos sus leales&raquo;.'),
+]
+for _slug, _v, _en, _es in _SS149:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_S149(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_S149(True, _v), _es))
+
+CHRON_CHAPTERS["psalms149"] = dict(era="monarchy",
+    when="A Hallelujah psalm of the loyal ones: a new song in their assembly, Israel rejoicing in its Maker, dancing with timbrel and lyre, the humble beautified with salvation, singing on their beds, and then the exaltations of God in the throat with a two-edged sword in the hand, to do vengeance among the nations and the judgment written.",
+    clock="The psalm carries no heading of author or occasion beyond its Hallelujah, and the text names no king, battle or date; it is the second of the closing Hallelujah psalms, 146&ndash;150. Dates in years BC come from sources outside the Bible that are not checked here.")
+
+ART_SKIPPED['psalms149'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm (the loyal ones singing on their beds, dancing with timbrel and lyre, a two-edged sword with praise in the throat); the hits were scanned hymnals, sermons and books, with no painting or print of these scenes. No image is recorded.")
