@@ -940,7 +940,7 @@
   "url": "https://micwyn.com/t/4640/eunice-mother-of-timothy"
  },
  "euphrates": {
-  "summary": "Euphrates is the great river of western Asia, named as the fourth river of Eden and as the northeastern limit of the land promised to Israel, called in the Old Testament \"the river.\"",
+  "summary": "Euphrates is the great river of western Asia, named as the fourth river of Eden and as the northern boundary of the land promised to Israel, called in the Old Testament \"the river.\"",
   "title": "Euphrates (river)",
   "url": "https://micwyn.com/t/5034/euphrates-river"
  },
@@ -1134,6 +1134,11 @@
   "title": "Hannah (mother of Samuel)",
   "url": "https://micwyn.com/t/4630/hannah-mother-of-samuel"
  },
+ "hauran": {
+  "summary": "Hauran is a region of northeastern Transjordan, named in the Bible only in Ezekiel 47, in the description of the ideal boundaries of the land.",
+  "title": "Hauran",
+  "url": "https://micwyn.com/t/5052/hauran"
+ },
  "hazael": {
   "summary": "Hazael was king of Aram, ruling from Damascus from about 842 to 798 BCE, and the ruler under whom Aram reached its widest control and Israel its greatest weakness.",
   "title": "Hazael",
@@ -1178,6 +1183,11 @@
   "summary": "Herodias was a granddaughter of Herod the Great, through his son Aristobulus, and the wife of Herod Antipas.",
   "title": "Herodias",
   "url": "https://micwyn.com/t/4533/herodias"
+ },
+ "heshbon": {
+  "summary": "Heshbon was the royal city of Sihon king of the Amorites on the plateau east of the Jordan, taken by Israel in the days of Moses and the subject of an ancient ballad.",
+  "title": "Heshbon",
+  "url": "https://micwyn.com/t/5044/heshbon"
  },
  "high-places": {
   "summary": "A high place (Hebrew bamah, plural bamot) was a local place of sacrifice in ancient Israel and its neighbours. The word at first meant something raised, whether a natural height or a built platform.",
@@ -1228,6 +1238,11 @@
   "summary": "Hosea son of Beeri was a prophet of the northern kingdom of Israel. His book dates his activity to the reigns of Uzziah, Jotham, Ahaz and Hezekiah of Judah and of Jeroboam son of Joash of Israel.",
   "title": "Hosea (prophet)",
   "url": "https://micwyn.com/t/4501/hosea-prophet"
+ },
+ "huldah": {
+  "summary": "Huldah was the prophetess in Jerusalem, wife of Shallum, whom King Josiah's officials consulted about the book of the law found in the temple.",
+  "title": "Huldah",
+  "url": "https://micwyn.com/t/5053/huldah"
  },
  "hushai-the-archite": {
   "summary": "Hushai the Archite was David's friend, who stayed in Jerusalem during Absalom's revolt to defeat the advice of Ahithophel.",
@@ -1283,6 +1298,16 @@
   "summary": "Ittai the Gittite, a man of Gath, was a foreign soldier who stayed loyal to David during Absalom's revolt.",
   "title": "Ittai the Gittite",
   "url": "https://micwyn.com/t/4606/ittai-the-gittite"
+ },
+ "jabbok": {
+  "summary": "Jabbok is the river east of the Jordan, running through Gilead, where Jacob crossed the ford the night he wrestled with a man until dawn.",
+  "title": "Jabbok",
+  "url": "https://micwyn.com/t/5045/jabbok"
+ },
+ "jabesh-gilead": {
+  "summary": "Jabesh-gilead was an Israelite city east of the Jordan in Gilead, punished in the period of the Judges, rescued by Saul from Nahash the Ammonite, and the place where Saul and his sons were buried.",
+  "title": "Jabesh-gilead",
+  "url": "https://micwyn.com/t/5058/jabesh-gilead"
  },
  "jabin": {
   "summary": "Jabin was a king of the Canaanite city of Hazor who led an alliance against Israel. The name appears in two accounts, one in Joshua and one in Judges.",
@@ -1479,6 +1504,11 @@
   "title": "Jonathan son of Abiathar",
   "url": "https://micwyn.com/t/4639/jonathan-son-of-abiathar"
  },
+ "joppa": {
+  "summary": "Joppa (modern Jaffa) is the ancient seaport on the Mediterranean coast from which Jonah sailed, and where Peter raised Tabitha (Dorcas) and received his vision on the rooftop of Simon the tanner.",
+  "title": "Joppa",
+  "url": "https://micwyn.com/t/5046/joppa"
+ },
  "jordan": {
   "summary": "The Jordan is a river that flows south from the Anti-Lebanon mountains through the Sea of Galilee to the Dead Sea.",
   "title": "Jordan River",
@@ -1549,6 +1579,11 @@
   "title": "Kedesh (Galilee)",
   "url": "https://micwyn.com/t/4614/kedesh-galilee"
  },
+ "keilah": {
+  "summary": "Keilah was a fortified city of Judah in the Shephelah, which David rescued from the Philistines and from which he fled when told its leaders would hand him over to Saul.",
+  "title": "Keilah",
+  "url": "https://micwyn.com/t/5057/keilah"
+ },
  "kenaz": {
   "summary": "Kenaz is a name borne in the Bible by the father of Othniel and by a grandson of Esau who ranked among the chiefs of Edom.",
   "title": "Kenaz",
@@ -1563,6 +1598,16 @@
   "summary": "Keturah was a wife or concubine of Abraham and the mother of six of his sons.",
   "title": "Keturah",
   "url": "https://micwyn.com/t/4660/keturah"
+ },
+ "kidron": {
+  "summary": "Kidron Valley is the deep valley that runs between Jerusalem and the Mount of Olives, crossed by David in his flight from Absalom and by Jesus on the way to the garden.",
+  "title": "Kidron Valley",
+  "url": "https://micwyn.com/t/5047/kidron-valley"
+ },
+ "kidron-valley": {
+  "summary": "Kidron Valley is the deep valley that runs between Jerusalem and the Mount of Olives, crossed by David in his flight from Absalom and by Jesus on the way to the garden.",
+  "title": "Kidron Valley",
+  "url": "https://micwyn.com/t/5047/kidron-valley"
  },
  "kiriath-jearim": {
   "summary": "Kiriath-jearim was a Gibeonite city on the border of Judah and Benjamin, where the ark of Jehovah stayed in the house of Abinadab for twenty years.",
@@ -1589,6 +1634,16 @@
   "title": "Laban",
   "url": "https://micwyn.com/t/4321/laban"
  },
+ "lachish": {
+  "summary": "Lachish was a fortified city of Judah in the Shephelah, a Canaanite city-state before Israel, and the city whose capture by Sennacherib in 701 BC is pictured on reliefs from his palace at Nineveh.",
+  "title": "Lachish",
+  "url": "https://micwyn.com/t/5048/lachish"
+ },
+ "laodicea": {
+  "summary": "Laodicea (the one in Phrygia, near the Lycus river; nine ancient cities shared the name) was a wealthy city in the Roman province of Asia, the home of one of the seven churches addressed in Revelation and a church named in Colossians.",
+  "title": "Laodicea (Phrygia)",
+  "url": "https://micwyn.com/t/5049/laodicea-phrygia"
+ },
  "lazarus": {
   "summary": "Lazarus of Bethany, brother of Mary and Martha, was a man whom Jesus raised from the dead after four days in the tomb. His story is told in the Gospel of John, and in no other Gospel.",
   "title": "Lazarus of Bethany",
@@ -1598,6 +1653,11 @@
   "summary": "Leah is the elder daughter of Laban, a wife of Jacob and the mother of six of his sons and his daughter Dinah. The priesthood and the royal house of Israel are both traced to her.",
   "title": "Leah (wife of Jacob)",
   "url": "https://micwyn.com/t/4350/leah-wife-of-jacob"
+ },
+ "lebanon": {
+  "summary": "Lebanon is the mountain range along the eastern Mediterranean coast, north of Israel, known in the Bible for its snow, its streams and above all its cedars.",
+  "title": "Lebanon",
+  "url": "https://micwyn.com/t/5061/lebanon"
  },
  "levi": {
   "summary": "Levi was the third son of Jacob and Leah and the ancestor of the tribe of Levi, which was set apart for the service of the sanctuary. Its members who were not priests are the Levites; the priests descended from Aaron belonged to the same tribe.",
@@ -1619,6 +1679,11 @@
   "title": "Luke (evangelist)",
   "url": "https://micwyn.com/t/4600/luke-evangelist"
  },
+ "lydda": {
+  "summary": "Lydda (Hebrew Lod) is a town in the coastal plain of Israel, about ten miles southeast of Jaffa, where the apostle Peter healed the paralyzed Aeneas; it lay near Joppa.",
+  "title": "Lydda",
+  "url": "https://micwyn.com/t/5056/lydda"
+ },
  "lysanias": {
   "summary": "Lysanias was the tetrarch of Abilene, named by Luke among the rulers of the fifteenth year of Tiberius.",
   "title": "Lysanias (tetrarch of Abilene)",
@@ -1628,6 +1693,11 @@
   "summary": "The Maacathites were the people of Maacah, a small Aramean kingdom east of the Sea of Galilee.",
   "title": "Maacathites",
   "url": "https://micwyn.com/t/4500/maacathites"
+ },
+ "macedonia": {
+  "summary": "Macedonia was the country north of Greece that became a Roman province; in the New Testament the name always refers to the province, where Paul founded the churches of Philippi, Thessalonica and Berea.",
+  "title": "Macedonia",
+  "url": "https://micwyn.com/t/5059/macedonia"
  },
  "machir": {
   "summary": "Machir was the son of Manasseh and grandson of Joseph, and the ancestor of one of the most important clans of the tribe of Manasseh, closely tied to the land of Gilead east of the Jordan.",
@@ -1639,10 +1709,30 @@
   "title": "Machir son of Ammiel",
   "url": "https://micwyn.com/t/4765/machir-son-of-ammiel"
  },
+ "machpelah": {
+  "summary": "Machpelah is the field and cave near Hebron that Abraham bought from Ephron the Hittite as a burial place, where Sarah, Abraham, Isaac, Rebekah, Jacob and Leah were buried.",
+  "title": "Machpelah",
+  "url": "https://micwyn.com/t/5060/machpelah"
+ },
+ "mahanaim": {
+  "summary": "Mahanaim was a city east of the Jordan on the border of Gad and Manasseh, where Jacob met angels, where Abner made Ish-bosheth king, and where David stayed during Absalom's revolt.",
+  "title": "Mahanaim",
+  "url": "https://micwyn.com/t/5051/mahanaim"
+ },
  "malchus": {
   "summary": "Malchus was the slave of the high priest whose right ear Simon Peter cut off at the arrest of Jesus.",
   "title": "Malchus (high priest's slave)",
   "url": "https://micwyn.com/t/4729/malchus-high-priest-s-slave"
+ },
+ "malta": {
+  "summary": "Malta is the largest of a group of Mediterranean islands south of Sicily; it is the island of Paul's shipwreck, where Paul was shipwrecked and received by Publius.",
+  "title": "Malta",
+  "url": "https://micwyn.com/t/5065/malta"
+ },
+ "mamre": {
+  "summary": "Mamre is the grove of oaks (terebinths) near Hebron where Abraham dwelt and built an altar, and the name of the Amorite who was his ally.",
+  "title": "Mamre",
+  "url": "https://micwyn.com/t/5050/mamre"
  },
  "manaen": {
   "summary": "Manaen was one of the prophets and teachers in the congregation at Antioch, described as having been brought up with Herod the tetrarch.",
@@ -1698,6 +1788,11 @@
   "summary": "Matthew was one of the twelve apostles of Jesus, a tax collector by trade. Tradition makes him the author of the first Gospel.",
   "title": "Matthew the Apostle",
   "url": "https://micwyn.com/t/4457/matthew-the-apostle"
+ },
+ "megiddo": {
+  "summary": "Megiddo was a Canaanite and Israelite city on the southern edge of the Jezreel (Esdraelon) plain, a royal city of the Canaanites, a fortified city of Solomon, and the place where King Josiah died.",
+  "title": "Megiddo",
+  "url": "https://micwyn.com/t/5062/megiddo"
  },
  "melchizedek": {
   "summary": "Melchizedek was the king of Salem and \"priest of God Most High\" who greeted Abram after his victory over a coalition of kings. Salem is often taken to be Jerusalem.",
@@ -1784,6 +1879,11 @@
   "title": "Moreh (the hill and the great trees)",
   "url": "https://micwyn.com/t/4980/moreh-the-hill-and-the-great-trees"
  },
+ "moriah": {
+  "summary": "Moriah is the name of the land to which Abraham was sent to offer Isaac, and, in a later passage, of the mount of the Temple in Jerusalem; its location in Genesis is unidentified.",
+  "title": "Moriah",
+  "url": "https://micwyn.com/t/5063/moriah"
+ },
  "moses": {
   "summary": "Moses is the central figure of the Pentateuch: the Hebrew who is raised in Pharaoh's house, leads Israel out of Egypt, receives the covenant and the law at Mount Sinai, and dies in sight of the promised land, which he does not enter.",
   "title": "Moses",
@@ -1818,6 +1918,11 @@
   "summary": "Nahshon son of Amminadab was the leader of the tribe of Judah in the wilderness, and an ancestor of King David.",
   "title": "Nahshon",
   "url": "https://micwyn.com/t/4432/nahshon"
+ },
+ "nain": {
+  "summary": "Nain was a village in the Jezreel Valley, near Mount Tabor, where Jesus raised the only son of a widow.",
+  "title": "Nain",
+  "url": "https://micwyn.com/t/5064/nain"
  },
  "naomi": {
   "summary": "Naomi, wife of Elimelech of Bethlehem, is the mother-in-law of Ruth in the book that bears Ruth's name.",
