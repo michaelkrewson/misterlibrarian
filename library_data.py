@@ -70076,6 +70076,29 @@ CHRON_CHAPTERS["psalms98"] = dict(era="monarchy",
     clock="The psalm carries no heading of author or occasion beyond &lsquo;a psalm&rsquo;, and the text names no king, battle or date; verses 1, 7 and 9 recur in Psalm 96 and in the song of 1 Chronicles 16, and no order between them is settled here. Dates in years BC come from sources outside the Bible that are not checked here.")
 
 ART_SKIPPED['psalms98'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm (the new song, rivers clapping their hands and mountains singing, trumpets before the King); the hits were scanned hymnals, sermons and books, with no painting or print of these scenes. No image is recorded.")
+# --- Psalm 127 ------------------------------------------------------------------------------------------------
+def _P127(es, v=1):
+    return '<a href="psalms-127.%shtml#v127-%d">%s 127:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+_dict155_en("shav", add=' &#11088; ' + _P127(False, 1) + ' and ' + _P127(False, 2) + ': <em>shav</em> opens three lines, &lsquo;in vain they labor&rsquo;, &lsquo;in vain the guard keeps awake&rsquo; and &lsquo;in vain for you&rsquo;.')
+_dict155_es("shav", add=' &#11088; ' + _P127(True, 1) + ' y ' + _P127(True, 2) + ': <em>shav</em> abre tres líneas, &laquo;en vano trabajan&raquo;, &laquo;en vano vela el guardia&raquo; y &laquo;en vano para ustedes&raquo;.')
+_dict155_en("etsev", add=' &#11088; ' + _P127(False, 2) + ': <em>lechem ha&rsquo;atsavim</em>, &lsquo;the bread of toil&rsquo;, which stands in only one verse of the Hebrew Bible; the root is that of the pain and the toil of Genesis 3:16&ndash;17.')
+_dict155_es("etsev", add=' &#11088; ' + _P127(True, 2) + ': <em>lechem ha&rsquo;atsavim</em>, &laquo;el pan de fatigas&raquo;, que está en un solo versículo de la Biblia hebrea; la raíz es la del dolor y la fatiga de Génesis 3:16&ndash;17.')
+_dict155_en("nachalah", add=' &#11088; ' + _P127(False, 3) + ': <em>nachalat YHWH banim</em>, &lsquo;sons are an inheritance of Jehovah&rsquo;; <span data-heb="נחלת יהוה">&lsquo;an inheritance of Jehovah&rsquo; stands in four verses of the Hebrew Bible</span>, in the three others the land and people that are his.')
+_dict155_es("nachalah", add=' &#11088; ' + _P127(True, 3) + ': <em>nachalat YHWH banim</em>, &laquo;los hijos son una herencia de Jehová&raquo;; <span data-heb="נחלת יהוה">&laquo;una herencia de Jehová&raquo; está en cuatro versículos de la Biblia hebrea</span>, en los otros tres la tierra y el pueblo que son suyos.')
+_dict155_en("sakhar", add=' &#11088; ' + _P127(False, 3) + ': &lsquo;the fruit of the womb is a reward&rsquo;.')
+_dict155_es("sakhar", add=' &#11088; ' + _P127(True, 3) + ': &laquo;el fruto del vientre es una recompensa&raquo;.')
+_dict155_en("gibbor", add=' &#11088; ' + _P127(False, 4) + ': &lsquo;like arrows in the hand of a warrior&rsquo;, and in verse 5 the <em>gever</em>, the man whose quiver is full.')
+_dict155_es("gibbor", add=' &#11088; ' + _P127(True, 4) + ': &laquo;como flechas en la mano de un guerrero&raquo;, y en el versículo 5 el <em>gever</em>, el hombre de la aljaba llena.')
+_dict155_en("ashrei", add=' &#11088; ' + _P127(False, 5) + ': &lsquo;happy is the man who has filled his quiver with them&rsquo;.')
+_dict155_es("ashrei", add=' &#11088; ' + _P127(True, 5) + ': &laquo;feliz el hombre que ha llenado de ellos su aljaba&raquo;.')
+_dict155_en("bosh", add=' &#11088; ' + _P127(False, 5) + ': &lsquo;they will not be ashamed when they speak with enemies in the gate&rsquo;.')
+_dict155_es("bosh", add=' &#11088; ' + _P127(True, 5) + ': &laquo;no serán avergonzados cuando hablen con los enemigos en la puerta&raquo;.')
+
+CHRON_CHAPTERS["psalms127"] = dict(era="monarchy",
+    when="A song of ascents, headed with Solomon&rsquo;s name, that says that a house is built and a city guarded only by Jehovah, that rising early and sitting up late is in vain, that sleep is given to his beloved, and that sons are an inheritance and a reward, arrows in the hand of a warrior, so that the man with a full quiver is not ashamed in the gate.",
+    clock="The heading names Solomon and gives no occasion; the text names no house or city. The reading that makes the house the temple is reported, not adopted. Dates in years BC for Solomon come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['psalms127'] = ("Searched Wikimedia Commons on 2026-12-09 for art of Psalm 127 (the house built by Jehovah, the watchman, sons as arrows in a quiver) and for a Doré plate of Solomon building; the results were scanned books and reports, a Doré family Bible scan too large to use, and none illustrates this psalm's own scenes. No image is recorded here.")
 
 # --- Psalms 128 ---
 def _S128(es, v):
