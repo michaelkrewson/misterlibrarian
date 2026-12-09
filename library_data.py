@@ -68730,3 +68730,43 @@ CHAPTER_ART["psalms136"] = [dict(
 CHRON_CHAPTERS["psalms136"] = dict(era="monarchy",
     when="A litany of thanks in which every one of twenty-six verses ends on the same refrain: the God of gods who made the heavens, struck Egypt, cut the sea into pieces, led his people, gave their kings&rsquo; land as an inheritance, remembered us in our low estate, and gives bread to all flesh.",
     clock="Undated, and the Hebrew has no title (reported, not checked). The refrain is the one sung at the dedication of Solomon&rsquo;s temple (2 Chronicles 7:3, 6) and by Jehoshaphat&rsquo;s singers (2 Chronicles 20:21); the psalm names no king or event of its own.")
+
+# --- Zechariah 7 ---------------------------------------------------------------------------------------------
+def _Z7(es, v=1):
+    return '<a href="zechariah-7.%shtml#v7-%d">%s 7:%d</a>' % ('es.' if es else '', v, 'Zacar&iacute;as' if es else 'Zechariah', v)
+
+assert 'shammah-horror' not in [_d[0] for _d in DICTIONARY] and 'shammah-horror' not in DICTIONARY_ES
+
+DICTIONARY.append(("shammah-horror", "shammah (a horror)", "שַׁמָּה", "shammah",
+    'A HORROR, a desolation, an object of astonishment &mdash; not the &lsquo;there&rsquo; of <a href="dictionary.html#shammah">the other <em>shammah</em></a>, which is spelled with a different vowel. It is the word beside the seventy years of <a href="jeremiah-25.html#v25-11">Jeremiah 25:11</a> (now on these pages), &lsquo;a ruin, a horror&rsquo;, and it stands in ' + _Z7(False, 14) + ' with the root twice: &lsquo;the land was desolate (<em>nashamah</em>) &hellip; they made the pleasant land a horror (<em>leshammah</em>)&rsquo;. &#9888; The shelf has <span class="tag t-kjv">KJV</span> &lsquo;laid &hellip; desolate&rsquo;, <span class="tag t-nwt">NWT&nbsp;1984</span> &lsquo;an object of astonishment&rsquo;, <span class="tag t-douay">Douay</span> &lsquo;a wilderness&rsquo;.',
+    ("Zechariah", 7, 14)))
+DICTIONARY_ES["shammah-horror"] = ("shammah (un horror)",
+    'UN HORROR, una desolaci&oacute;n, un objeto de pasmo &mdash;no el &laquo;all&iacute;&raquo; de <a href="diccionario.html#shammah">la otra <em>shammah</em></a>, que se escribe con otra vocal. Es la palabra junto a los setenta a&ntilde;os de <a href="jeremiah-25.es.html#v25-11">Jerem&iacute;as 25:11</a> (ya en estas p&aacute;ginas), &laquo;una ruina, un horror&raquo;, y est&aacute; en ' + _Z7(True, 14) + ' con la ra&iacute;z dos veces: &laquo;la tierra qued&oacute; desolada (<em>nashamah</em>) &hellip; hicieron de la tierra deseable un horror (<em>leshammah</em>)&raquo;. &#9888; El estante tiene <span class="tag t-rv">RV&nbsp;1909</span> &laquo;tornaron en asolamiento&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;un objeto de pasmo&raquo;.')
+
+_dict155_en("tsom", add=' &#11088; ' + _Z7(False, 5) + ': <em>hatzom tzamtuni ani</em>, &lsquo;did you really fast for me &mdash; for me?&rsquo;, the question put to the people and the priests about the fasts of the fifth and seventh months.')
+_dict155_es("tsom", add=' &#11088; ' + _Z7(True, 5) + ': <em>hatzom tzamtuni ani</em>, &laquo;&iquest;de veras ayunaron para m&iacute;, para m&iacute;?&raquo;, la pregunta que se hace al pueblo y a los sacerdotes sobre los ayunos de los meses quinto y s&eacute;ptimo.')
+_dict155_en("chalah", add=' &#11088; ' + _Z7(False, 2) + ': Bethel sends men &lsquo;to soften the face of Jehovah&rsquo;; the phrase stands in three verses, all in Zechariah (7:2, 8:21, 8:22).')
+_dict155_es("chalah", add=' &#11088; ' + _Z7(True, 2) + ': Betel env&iacute;a hombres &laquo;a ablandar el rostro de Jehov&aacute;&raquo;; la expresi&oacute;n est&aacute; en tres vers&iacute;culos, todos en Zacar&iacute;as (7:2, 8:21, 8:22).')
+_dict155_en("shamir", add=' &#11088; ' + _Z7(False, 12) + ': &lsquo;they made their hearts a diamond&rsquo;, so as not to hear; in Ezekiel 3:9 it is the prophet&rsquo;s forehead that is made diamond against a rebellious house.')
+_dict155_es("shamir", add=' &#11088; ' + _Z7(True, 12) + ': &laquo;pusieron su coraz&oacute;n como diamante&raquo;, para no o&iacute;r; en Ezequiel 3:9 es la frente del profeta la que se hace diamante contra una casa rebelde.')
+_dict155_en("sorer", add=' &#11088; ' + _Z7(False, 11) + ': <em>katef sorerret</em>, &lsquo;a stubborn shoulder&rsquo;, in one verse of the Hebrew Bible.')
+_dict155_es("sorer", add=' &#11088; ' + _Z7(True, 11) + ': <em>katef sorerret</em>, &laquo;un hombro terco&raquo;, en un solo vers&iacute;culo de la Biblia hebrea.')
+_dict155_en("qetsef", add=' &#11088; ' + _Z7(False, 12) + ': <em>qetsef gadol</em>, &lsquo;great fury&rsquo;, from Jehovah of armies, on those who made their hearts a diamond.')
+_dict155_es("qetsef", add=' &#11088; ' + _Z7(True, 12) + ': <em>qetsef gadol</em>, &laquo;gran furor&raquo;, de parte de Jehov&aacute; de los ej&eacute;rcitos, sobre los que hicieron su coraz&oacute;n como diamante.')
+_dict155_en("chemdah", add=' &#11088; ' + _Z7(False, 14) + ': <em>eretz chemdah</em>, &lsquo;the pleasant land&rsquo;, in three verses of the Hebrew Bible (Jeremiah 3:19, Psalm 106:24 and this one).')
+_dict155_es("chemdah", add=' &#11088; ' + _Z7(True, 14) + ': <em>eretz chemdah</em>, &laquo;la tierra deseable&raquo;, en tres vers&iacute;culos de la Biblia hebrea (Jerem&iacute;as 3:19, Salmo 106:24 y este).')
+_dict155_en("ashaq", add=' &#11088; ' + _Z7(False, 10) + ': &lsquo;do not oppress the widow or the orphan, the stranger or the poor&rsquo;.')
+_dict155_es("ashaq", add=' &#11088; ' + _Z7(True, 10) + ': &laquo;no opriman a la viuda ni al hu&eacute;rfano, al forastero ni al pobre&raquo;.')
+_dict155_en("kaved", add=' &#11088; ' + _Z7(False, 11) + ': the people &lsquo;made their ears heavy so as not to hear&rsquo;, the verb of Isaiah 6:10.')
+_dict155_es("kaved", add=' &#11088; ' + _Z7(True, 11) + ': el pueblo &laquo;hizo pesados sus o&iacute;dos para no o&iacute;r&raquo;, el verbo de Isa&iacute;as 6:10.')
+_dict155_en("searah", add=' &#11088; ' + _Z7(False, 14) + ': &lsquo;I will scatter them with a whirlwind among all the nations that they have not known&rsquo;.')
+_dict155_es("searah", add=' &#11088; ' + _Z7(True, 14) + ': &laquo;los esparcir&eacute; con un torbellino entre todas las naciones que no han conocido&raquo;.')
+_dict155_en("nazir", add=' &#11088; ' + _Z7(False, 3) + ': <em>hinnazer</em>, &lsquo;keeping myself apart&rsquo;, from the same root, in the question about the fifth-month fast.')
+_dict155_es("nazir", add=' &#11088; ' + _Z7(True, 3) + ': <em>hinnazer</em>, &laquo;apart&aacute;ndome&raquo;, de la misma ra&iacute;z, en la pregunta sobre el ayuno del mes quinto.')
+_ency155_en("bethel", add=' &#11088; ' + _Z7(False, 2) + ': in the fourth year of Darius, &lsquo;Bethel had sent&rsquo; two men to soften the face of Jehovah (or, in another reading, men were sent to the house of God).')
+_ency155_es("bethel", add=' &#11088; ' + _Z7(True, 2) + ': en el cuarto a&ntilde;o de Dar&iacute;o, &laquo;Betel hab&iacute;a enviado&raquo; a dos hombres a ablandar el rostro de Jehov&aacute; (o, en otra lectura, se enviaron hombres a la casa de Dios).')
+
+CHRON_CHAPTERS["zechariah7"] = dict(era="return",
+    when="Jerusalem, the fourth day of Kislev in the fourth year of Darius: men from Bethel ask whether to go on weeping in the fifth month, and the answer is a question about whom the fasts were for, a call to justice and compassion, and the story of a people that made its heart a diamond.",
+    clock="The fourth year of Darius, the fourth of the ninth month (verse 1), two years after the dates of Zechariah 1:1 and 1:7. The fourth year of Darius is 518 BC on the usual reckoning, which comes from sources outside the Bible that are not checked here.")
+ART_SKIPPED['zechariah7'] = ("Searched Wikimedia Commons on 2026-12-09 for art of the prophet Zechariah and for a Doré plate of this chapter; the Zechariah plates found are for the four chariots of chapter 6, and the other hits were icons and church photographs, so no image fits this chapter without a stretch. No image is recorded here.")
