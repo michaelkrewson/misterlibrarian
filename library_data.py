@@ -70208,3 +70208,71 @@ CHRON_CHAPTERS["psalms128"] = dict(era="monarchy",
     clock="The heading names no author and no occasion beyond &lsquo;a song of ascents&rsquo;, and the text names no king or event. Dates in years BC come from sources outside the Bible that are not checked here.")
 
 ART_SKIPPED['psalms128'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm (a fruitful vine in the house, olive shoots around a table, a family at table); the hits were scanned hymnals, sermons and family-life books, with no painting or print of this psalm. No image is recorded.")
+
+# --- Psalms 148 --------------------------------------------------------------------------------------------
+def _P148(es, v):
+    return '<a href="psalms-148.%shtml#v148-%d">%s 148:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+for _s in ("qitor", "remes", "chayyah", "amad"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("qitor", "qitor", "קִיטוֹר", "qitor",
+    'SMOKE &mdash; what goes up from a fire or a kiln. ' + _P148(False, 8) + ' (now on these pages): <em>esh uvarad, sheleg vekitor</em>, &lsquo;fire and hail, snow and smoke&rsquo;; <span data-heb="קיטור">the spelling <em>qitor</em> stands in two verses of the Hebrew Bible</span>, this one and <a href="psalms-119.html#v119-83">Psalm 119:83</a>, &lsquo;like a wineskin in the smoke&rsquo;, and <a href="genesis-19.html#v19-28">Genesis 19:28</a> has the word without the <em>vav</em>. &#9888; The shelf prints &lsquo;vapours&rsquo; (KJV), &lsquo;clouds&rsquo; (NIV), &lsquo;thick smoke&rsquo; (NWT 1984) and &lsquo;ice&rsquo; (Douay, from the Greek).',
+    ("Psalms", 148, 8)))
+DICTIONARY_ES["qitor"] = ("qitór",
+    'HUMO &mdash;lo que sube de un fuego o de un horno. ' + _P148(True, 8) + ' (ya en estas páginas): <em>esh uvarad, sheleg vekitor</em>, &laquo;fuego y granizo, nieve y humo&raquo;; <span data-heb="קיטור">la grafía <em>qitor</em> está en dos versículos de la Biblia hebrea</span>, este y el <a href="psalms-119.es.html#v119-83">Salmo 119:83</a>, &laquo;como un odre al humo&raquo;, y <a href="genesis-19.es.html#v19-28">Génesis 19:28</a> tiene la palabra sin la <em>vav</em>. &#9888; El estante imprime &laquo;vapor&raquo; (RV60), &laquo;neblina&raquo; (NVI) y &laquo;humo espeso&raquo; (TNM 1987).')
+
+DICTIONARY.append(("remes", "remes", "רֶמֶשׂ", "remes",
+    'WHAT CREEPS &mdash; the small creatures that move along the ground, as against cattle and wild animals. ' + _P148(False, 10) + ' (now on these pages): <span data-heb="רמש וצפור">&lsquo;creeping things and winged birds&rsquo; stands in one verse of the Hebrew Bible</span>, in the list of the earth&rsquo;s creatures told to praise.',
+    ("Psalms", 148, 10)))
+DICTIONARY_ES["remes"] = ("rémes",
+    'LO QUE SE ARRASTRA &mdash;las criaturas pequeñas que se mueven por el suelo, frente al ganado y los animales salvajes. ' + _P148(True, 10) + ' (ya en estas páginas): <span data-heb="רמש וצפור">&laquo;reptiles y aves aladas&raquo; está en un solo versículo de la Biblia hebrea</span>, en la lista de las criaturas de la tierra a las que se manda alabar.')
+
+DICTIONARY.append(("chayyah", "chayyah", "חַיָּה", "hachayyah",
+    'A LIVING CREATURE, a wild animal &mdash; the animal of the open country as against the livestock of the settled land, <em>behemah</em>. ' + _P148(False, 10) + ' (now on these pages): <span data-heb="חיה וכל בהמה">&lsquo;wild animals and all cattle&rsquo; stands in one verse of the Hebrew Bible</span>; Radak reads it so, &lsquo;the one of the wilderness&rsquo; and &lsquo;the one in the settled land&rsquo;. &#9888; The KJV prints &lsquo;beasts&rsquo; and the NIV &lsquo;wild animals&rsquo;.',
+    ("Psalms", 148, 10)))
+DICTIONARY_ES["chayyah"] = ("jayyáh",
+    'UN SER VIVIENTE, un animal salvaje &mdash;el animal del campo abierto frente al ganado de la tierra poblada, <em>behemáh</em>. ' + _P148(True, 10) + ' (ya en estas páginas): <span data-heb="חיה וכל בהמה">&laquo;animales salvajes y todo el ganado&raquo; está en un solo versículo de la Biblia hebrea</span>; Radak lo lee así, &laquo;la del desierto&raquo; y &laquo;la de la tierra poblada&raquo;. &#9888; La RV60 imprime &laquo;la bestia&raquo; y la NVI &laquo;los animales salvajes&raquo;.')
+
+DICTIONARY.append(("amad", "'amad", "עָמַד", "vaya'amidem",
+    'TO STAND &mdash; and, in the causative, to make stand, to set in place. ' + _P148(False, 6) + ' (now on these pages): <em>vaya&rsquo;amidem la&rsquo;ad le&rsquo;olam</em>, &lsquo;and he made them stand forever and ever&rsquo;, said of the heavens and what is in them; <a href="psalms-107.html#v107-25">Psalm 107:25</a> has the same stem, &lsquo;caused a stormy wind to stand&rsquo;, and <a href="psalms-33.html#v33-9">Psalm 33:9</a> the plain verb, &lsquo;he commanded, and it stood&rsquo;.',
+    ("Psalms", 148, 6)))
+DICTIONARY_ES["amad"] = ("amád",
+    'ESTAR DE PIE &mdash;y, en el causativo, hacer estar, poner en su lugar. ' + _P148(True, 6) + ' (ya en estas páginas): <em>vaya&rsquo;amidem la&rsquo;ad le&rsquo;olam</em>, &laquo;y los hizo estar firmes para siempre jamás&raquo;, dicho de los cielos y lo que hay en ellos; el <a href="psalms-107.es.html#v107-25">Salmo 107:25</a> tiene el mismo tema, &laquo;hizo que se levantara un viento tempestuoso&raquo;, y el <a href="psalms-33.es.html#v33-9">Salmo 33:9</a> el verbo simple, &laquo;él mandó, y quedó firme&raquo;.')
+
+_dict155_en('halal-praise', add=' &#11088; ' + _P148(False, 1) + ' (now on these pages): <span data-heb-read="הלל">the verb stands twelve times in this psalm</span>, from the opening <em>halelu-Yah</em> to the last word, and every time as a command or a wish.')
+_dict155_es('halal-praise', add=' &#11088; ' + _P148(True, 1) + ' (ya en estas páginas): <span data-heb-read="הלל">el verbo está doce veces en este salmo</span>, desde el <em>halelu-Yah</em> de apertura hasta la última palabra, y siempre como mandato o deseo.')
+_dict155_en('tsava', add=' &#11088; ' + _P148(False, 2) + ' (now on these pages): <em>kol-tsevaav</em>, &lsquo;all his armies&rsquo;, said right after the angels, as in <a href="psalms-103.html#v103-21">Psalm 103:21</a>.')
+_dict155_es('tsava', add=' &#11088; ' + _P148(True, 2) + ' (ya en estas páginas): <em>kol-tsevaav</em>, &laquo;todos sus ejércitos&raquo;, dicho justo después de los ángeles, como en el <a href="psalms-103.es.html#v103-21">Salmo 103:21</a>.')
+_dict155_en('tannin', add=' &#11088; ' + _P148(False, 7) + ' (now on these pages): <em>tanninim vekhol-tehomot</em>, &lsquo;great sea-beasts and all deeps&rsquo;, said of the earth&rsquo;s side of the praise; <span data-heb="תנינים">the spelling <em>tanninim</em> with the <em>yod</em> stands in two verses of the Hebrew Bible</span>, this one and Psalm 74:13. The Greek and Latin read &lsquo;dragons&rsquo;.')
+_dict155_es('tannin', add=' &#11088; ' + _P148(True, 7) + ' (ya en estas páginas): <em>tanninim vekhol-tehomot</em>, &laquo;grandes bestias marinas y todos los abismos&raquo;, dicho del lado de la tierra en la alabanza; <span data-heb="תנינים">la grafía <em>tanninim</em> con la <em>yod</em> está en dos versículos de la Biblia hebrea</span>, este y el Salmo 74:13. El griego y el latín leen &laquo;dragones&raquo;.')
+_dict155_en('qeren', add=' &#11088; ' + _P148(False, 14) + ' (now on these pages): <span data-heb="וירם קרן">&lsquo;he raised a horn&rsquo; stands in two verses of the Hebrew Bible</span>, this one and <a href="1-samuel-2.html#v2-10">1 Samuel 2:10</a>; Radak reads it as the end of the exile.')
+_dict155_es('qeren', add=' &#11088; ' + _P148(True, 14) + ' (ya en estas páginas): <span data-heb="וירם קרן">&laquo;levantó un cuerno&raquo; está en dos versículos de la Biblia hebrea</span>, este y <a href="1-samuel-2.es.html#v2-10">1 Samuel 2:10</a>; Radak lo lee como el fin del exilio.')
+_dict155_en('chasid', add=' &#11088; ' + _P148(False, 14) + ' (now on these pages): <span data-heb="תהלה לכל חסידיו">&lsquo;praise for all his loyal ones&rsquo; stands in one verse of the Hebrew Bible</span>; the Greek and Latin read &lsquo;saints&rsquo;, <em>hosiois</em>, <em>sanctis</em>.')
+_dict155_es('chasid', add=' &#11088; ' + _P148(True, 14) + ' (ya en estas páginas): <span data-heb="תהלה לכל חסידיו">&laquo;alabanza para todos sus leales&raquo; está en un solo versículo de la Biblia hebrea</span>; el griego y el latín leen &laquo;santos&raquo;, <em>hosiois</em>, <em>sanctis</em>.')
+_dict155_en('nisgav', add=' &#11088; ' + _P148(False, 13) + ' (now on these pages): <span data-heb="נשגב שמו">&lsquo;his name is exalted&rsquo; stands in two verses of the Hebrew Bible</span>, this one and Isaiah 12:4 (not yet on these pages).')
+_dict155_es('nisgav', add=' &#11088; ' + _P148(True, 13) + ' (ya en estas páginas): <span data-heb="נשגב שמו">&laquo;su nombre es enaltecido&raquo; está en dos versículos de la Biblia hebrea</span>, este e Isaías 12:4 (todavía no en estas páginas).')
+_dict155_en('hod', add=' &#11088; ' + _P148(False, 13) + ' (now on these pages): <em>hodo al-erets veshamayim</em>, &lsquo;his splendor is above earth and heaven&rsquo;; the NWT 1984 prints &lsquo;dignity&rsquo; and the NWT 2013 &lsquo;majesty&rsquo;.')
+_dict155_es('hod', add=' &#11088; ' + _P148(True, 13) + ' (ya en estas páginas): <em>hodo al-erets veshamayim</em>, &laquo;su esplendor está sobre tierra y cielo&raquo;; la TNM 1987 imprime &laquo;dignidad&raquo; y la TNM 2019 &laquo;majestad&raquo;.')
+_dict155_en('shamayim', add=' &#11088; ' + _P148(False, 4) + ' (now on these pages): <span data-heb="שמי השמים">&lsquo;heavens of the heavens&rsquo; stands in six verses of the Hebrew Bible</span>, with Deuteronomy 10:14 and 1 Kings 8:27, and &lsquo;the waters above the heavens&rsquo; answers Genesis 1:7.')
+_dict155_es('shamayim', add=' &#11088; ' + _P148(True, 4) + ' (ya en estas páginas): <span data-heb="שמי השמים">&laquo;cielos de los cielos&raquo; está en seis versículos de la Biblia hebrea</span>, con Deuteronomio 10:14 y 1 Reyes 8:27, y &laquo;las aguas sobre los cielos&raquo; responde a Génesis 1:7.')
+_dict155_en('naar', add=' &#11088; ' + _P148(False, 12) + ' (now on these pages): <span data-heb="זקנים עם נערים">&lsquo;old men with boys&rsquo; stands in one verse of the Hebrew Bible</span>, with <em>im</em>, &lsquo;with&rsquo;, not &lsquo;and&rsquo;.')
+_dict155_es('naar', add=' &#11088; ' + _P148(True, 12) + ' (ya en estas páginas): <span data-heb="זקנים עם נערים">&laquo;ancianos con muchachos&raquo; está en un solo versículo de la Biblia hebrea</span>, con <em>im</em>, &laquo;con&raquo;, no &laquo;y&raquo;.')
+_dict155_en('chok', add=' &#11088; ' + _P148(False, 6) + ' (now on these pages): <span data-heb="חק נתן ולא יעבור">&lsquo;a statute he gave, and it will not pass away&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('chok', add=' &#11088; ' + _P148(True, 6) + ' (ya en estas páginas): <span data-heb="חק נתן ולא יעבור">&laquo;un estatuto les dio, y no pasará&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+
+CHAPTER_ART["psalms148"] = [dict(
+    file="blake-job-14-morning-stars.jpg",
+    title="When the Morning Stars Sang Together (Book of Job, plate 14)", title_es="Cuando cantaban juntas las estrellas de la mañana (Libro de Job, lámina 14)",
+    artist="William Blake",
+    year="1825",
+    location="Yale Center for British Art", location_es="Centro de Arte Británico de Yale",
+    alt="A black-and-white engraving of a page with a border of small scenes and handwritten-style lettering. In the central panel four winged, nearly naked figures stand in a row at the top with their arms raised against a night sky of stars, above a bearded old man seated on clouds with his arms stretched wide; below him in a dark cave kneel a woman and four old men. The side margins hold small pictures labelled with the days of creation: light, firmament, dry land, sun and moon, birds and fish, cattle and creeping things. The caption reads: When the morning Stars sang together, and all the Sons of God shouted for joy.",
+    note="Blake&rsquo;s engraving for <a href=\"job-38.html#v38-7\">Job 38:7</a>, &lsquo;when the morning stars sang together, and all the sons of God shouted&rsquo;, with the days of creation in its margins. It is not an illustration of this psalm, but it is the same picture: stars, sun and moon, sea and land creatures, and a chorus told to sing.",
+    note_es="El grabado de Blake para <a href=\"job-38.es.html#v38-7\">Job 38:7</a>, &laquo;cuando cantaban juntas las estrellas de la mañana, y gritaban todos los hijos de Dios&raquo;, con los días de la creación en sus márgenes. No ilustra este salmo, pero es el mismo cuadro: estrellas, sol y luna, criaturas del mar y de la tierra, y un coro al que se manda cantar.",
+    license="CC0",
+    source_url="https://commons.wikimedia.org/wiki/File:William_Blake_-_Book_of_Job,_Plate_14,_When_the_Morning_Stars_Sang_Together_-_B1978.43.1516_-_Yale_Center_for_British_Art.jpg",
+)]
+CHRON_CHAPTERS["psalms148"] = dict(era='monarchy',
+    when='&ldquo;Praise Jehovah from the heavens&rdquo;: a Hallelujah psalm in fourteen verses that calls on everything in order. The heavens first, angels, armies, sun, moon, stars and the waters above, told to praise because he commanded and they were created; then the earth, great sea-beasts, fire, hail, snow and smoke, a stormy wind, mountains and trees, wild animals and cattle, kings, princes, young men and maidens, old men with boys; and last his people, for whom he has raised a horn.',
+    clock='The psalm names no author, date or occasion, and it is filed here under the monarchy as an undated psalm, as Psalm 130 is; the Greek and Latin put a heading before it naming Haggai and Zechariah, which the Hebrew does not have. Radak reads the horn of the last verse as the end of the exile.')
