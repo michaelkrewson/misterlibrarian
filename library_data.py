@@ -68734,3 +68734,62 @@ CHAPTER_ART["zechariah6"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:140.Zechariah%27s_Vision_of_Four_Chariots.jpg",
 )]
+
+# =====================================================================
+# Song of Solomon 3 (both languages)
+# =====================================================================
+_SOS3_A = lambda v, t, es=False: '<a href="song-of-solomon-3.%shtml#v3-%s">%s</a>' % ("es." if es else "", v, t)
+
+assert not any(_d[0] == "appiryon" for _d in DICTIONARY)
+
+DICTIONARY.append(("appiryon", "appiryon", "אַפִּרְיוֹן", "appiryon",
+    'THE THING KING SOLOMON MADE FOR HIMSELF OF THE WOOD OF LEBANON &mdash; and nobody knows what it is. <span data-heb="אפריון">The word stands in one verse of the Hebrew Bible</span>, ' + _SOS3_A(9, "Song of Solomon 3:9") + ', so there is no second use to read it against. The shelf guesses &lsquo;chariot&rsquo; (KJV), &lsquo;palanquin&rsquo; (ASV), &lsquo;litter&rsquo; (Douay-Rheims, NWT), &lsquo;carriage&rsquo; (NIV), and the Geneva Bible &lsquo;palace&rsquo;; Brenton&rsquo;s Greek has <em>phoreion</em>, a litter. &#9888; This translation leaves it as it stands, as with <em>chavatselet</em>, and lets the silver pillars, the gold support and the purple seat of verse 10 do the describing.',
+    ("Song of Solomon", 3, 9)))
+DICTIONARY_ES["appiryon"] = ("appiryon",
+    'LO QUE EL REY SALOMÓN SE HIZO DE MADERA DEL LÍBANO &mdash;y nadie sabe qué es. <span data-heb="אפריון">La palabra está en un versículo de la Biblia hebrea</span>, ' + _SOS3_A(9, "Cantar de los Cantares 3:9", True) + ', de modo que no hay un segundo uso con el cual leerla. La estantería conjetura «carroza» (RV60), «carruaje» (NVI) y «litera» (TNM); la Biblia griega de Brenton tiene <em>phoreion</em>, una litera. &#9888; Esta traducción la deja tal como está, como con <em>chavatselet</em>, y deja que las columnas de plata, el soporte de oro y el asiento de púrpura del versículo 10 hagan la descripción.')
+
+CHRON_CHAPTERS["sos3"] = dict(era="monarchy",
+    when="No narrative and no date &mdash; night: a woman searches the city for him and finds him, then a procession comes up from the wilderness around the bed of Solomon, and the daughters of Zion are called out to see the king crowned.",
+    clock="&#9888; Filed with Song of Solomon 1 and 2 under the monarchy because of the title, &lsquo;which is Solomon&rsquo;s&rsquo;; this chapter itself names him three times and dates nothing. The only clock in it is &lsquo;the nights&rsquo; of verses 1 and 8, and &lsquo;the day of his wedding&rsquo; of verse 11.")
+
+ART_SKIPPED['sos3'] = ("Searched Wikimedia Commons on 2026-12-09 for \"Song of Songs bed of Solomon litter painting\" and \"Song of Songs bride seeks bridegroom night watchmen painting\"; both returned only scans of old books (a history of carriages, two commentaries on the Song, a seminary magazine), and no painting or plate shows the night search or the litter of Solomon. No image is recorded.")
+
+# --- Psalms 136 ---
+def _P136(es, v):
+    return '<a href="psalms-136.%shtml#v136-%d">%s 136:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+for _i, _d in enumerate(DICTIONARY):
+    if _d[0] == 'yareach' or 'Psalm 136:9 (not yet on these pages)' in _d[4]:
+        DICTIONARY[_i] = tuple(_d[:4]) + (_d[4].replace("Psalm 136:9, where they are to govern the night as the sun governs the day in 136:8 (not yet on these pages)", _P136(False, 9) + ", where they are to govern the night as the sun governs the day in " + _P136(False, 8)[:-len('Psalm 136:8</a>')] + "136:8</a> (now on these pages)"),) + tuple(_d[5:])
+for _k, _v in list(DICTIONARY_ES.items()):
+    if 'Salmo 136:9, donde han de gobernar la noche como el sol gobierna el día en 136:8 (todavía no en estas páginas)' in _v[1]:
+        DICTIONARY_ES[_k] = (_v[0], _v[1].replace('Salmo 136:9, donde han de gobernar la noche como el sol gobierna el día en 136:8 (todavía no en estas páginas)', _P136(True, 9) + ', donde han de gobernar la noche como el sol gobierna el día en <a href="psalms-136.es.html#v136-8">136:8</a> (ya en estas páginas)'))
+
+_P136D = [
+ ('chesed', 1, 'the refrain of all twenty-six verses, &lsquo;for his steadfast love is forever&rsquo;.', 'el estribillo de los veintis&eacute;is vers&iacute;culos, &laquo;porque para siempre es su amor leal&raquo;.'),
+ ('yadah', 1, '&lsquo;Give thanks to Jehovah, for he is good&rsquo;, the opening call of verses 1, 2, 3 and 26.', '&laquo;Den gracias a Jehov&aacute;, porque &eacute;l es bueno&raquo;, la llamada inicial de los vers&iacute;culos 1, 2, 3 y 26.'),
+ ('nachalah', 21, 'Sihon&rsquo;s and Og&rsquo;s land given &lsquo;as an inheritance&rsquo;, &lsquo;an inheritance to Israel his servant&rsquo; (verses 21&ndash;22).', 'la tierra de Sej&oacute;n y de Og dada &laquo;como herencia&raquo;, &laquo;una herencia a Israel su siervo&raquo; (vers&iacute;culos 21&ndash;22).'),
+ ('yam-suf', 13, '&lsquo;To him who cut the Red Sea into pieces&rsquo; (<em>gezarim</em>, the word of the covenant pieces in Genesis 15:17).', '&laquo;Al que cort&oacute; el mar Rojo en pedazos&raquo; (<em>gezarim</em>, la palabra de los pedazos del pacto en G&eacute;nesis 15:17).'),
+ ('niflaot', 4, '&lsquo;who alone does great wonders&rsquo; (<em>nifla&rsquo;ot gedolot levaddo</em>).', '&laquo;el &uacute;nico que hace grandes maravillas&raquo; (<em>nifla&rsquo;ot gedolot levaddo</em>).'),
+]
+for _s, _v, _en, _es in _P136D:
+    _dict155_en(_s, add=' &#11088; ' + _P136(False, _v) + ': ' + _en)
+    _dict155_es(_s, add=' &#11088; ' + _P136(True, _v) + ': ' + _es)
+
+CHAPTER_ART["psalms136"] = [dict(
+    file="jordaens-crossing-red-sea.jpg",
+    title="The Crossing of the Red Sea", title_es="El paso del mar Rojo",
+    artist="Hans Jordaens III", artist_es="Hans Jordaens III",
+    year="1640", year_es="1640",
+    location="Location not recorded on the Commons file page (a 2013 Amsterdam sale image)", location_es="Ubicaci&oacute;n no registrada en la p&aacute;gina del archivo de Commons (imagen de una venta de 2013 en &Aacute;msterdam)",
+    alt="A crowded oil painting under a dark, stormy sky. In the foreground women, children and elders sit and kneel among baskets, jugs, a chest of plate and bundles, with a woman in a pink skirt and teal cloak holding a small child at the centre and a boy climbing a rock at the right. Behind them a long procession of people and animals winds over a bright rocky pass toward a mountain at the left, and a dark band of water lies across the middle distance.",
+    alt_es="Una pintura al &oacute;leo, llena de gente, bajo un cielo oscuro y tormentoso. En primer plano mujeres, ni&ntilde;os y ancianos est&aacute;n sentados y arrodillados entre cestas, jarros, un cofre de plata y fardos; una mujer con falda rosa y capa verde azulada sostiene a un ni&ntilde;o peque&ntilde;o en el centro, y un muchacho trepa por una roca a la derecha. Detr&aacute;s, una larga procesi&oacute;n de personas y animales serpentea por un paso rocoso iluminado hacia una monta&ntilde;a a la izquierda, y una franja oscura de agua cruza la media distancia.",
+    note="Chosen for verses 13 to 15, the sea cut into pieces. The painter shows the people gathered with their goods beside the water rather than the walls of the sea; the psalm itself says only that Israel was made to pass through the midst of it.",
+    note_es="Elegido para los vers&iacute;culos 13 a 15, el mar cortado en pedazos. El pintor muestra al pueblo reunido con sus bienes junto al agua y no las paredes del mar; el salmo dice solo que Israel pas&oacute; por en medio de &eacute;l.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Hans_Jordaens_III_-_The_Crossing_of_the_Red_Sea_2013_AMS_03028_0099_111353.jpg",
+)]
+
+CHRON_CHAPTERS["psalms136"] = dict(era="monarchy",
+    when="A litany of thanks in which every one of twenty-six verses ends on the same refrain: the God of gods who made the heavens, struck Egypt, cut the sea into pieces, led his people, gave their kings&rsquo; land as an inheritance, remembered us in our low estate, and gives bread to all flesh.",
+    clock="Undated, and the Hebrew has no title (reported, not checked). The refrain is the one sung at the dedication of Solomon&rsquo;s temple (2 Chronicles 7:3, 6) and by Jehoshaphat&rsquo;s singers (2 Chronicles 20:21); the psalm names no king or event of its own.")
