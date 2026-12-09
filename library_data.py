@@ -68730,3 +68730,38 @@ CHAPTER_ART["psalms136"] = [dict(
 CHRON_CHAPTERS["psalms136"] = dict(era="monarchy",
     when="A litany of thanks in which every one of twenty-six verses ends on the same refrain: the God of gods who made the heavens, struck Egypt, cut the sea into pieces, led his people, gave their kings&rsquo; land as an inheritance, remembered us in our low estate, and gives bread to all flesh.",
     clock="Undated, and the Hebrew has no title (reported, not checked). The refrain is the one sung at the dedication of Solomon&rsquo;s temple (2 Chronicles 7:3, 6) and by Jehoshaphat&rsquo;s singers (2 Chronicles 20:21); the psalm names no king or event of its own.")
+
+# --- Proverbs 21 ---
+def _P21(es, v):
+    return '<a href="proverbs-21.%shtml#v21-%d">%s 21:%d</a>' % ('es.' if es else '', v, 'Proverbios' if es else 'Proverbs', v)
+
+_NEW21 = [
+ ("yahir", "yahir", "יָהִיר", 24,
+  "HAUGHTY &mdash; the proud man who does not settle. It stands in two verses of the Hebrew Bible, " + _P21(False, 24) + ", where three adjectives define the scoffer, and Habakkuk 2:5, &lsquo;the arrogant man never settles&rsquo;.",
+  "ALTIVO &mdash; el soberbio que no se aquieta. Est&aacute; en dos vers&iacute;culos de la Biblia hebrea, " + _P21(True, 24) + ", donde tres adjetivos definen al burlador, y Habacuc 2:5, &laquo;el hombre arrogante no se aquieta&raquo;."),
+ ("mechittah", "mechittah", "מְחִתָּה", 15,
+  "TERROR &mdash; ruin, a breaking down. It stands in six verses of Proverbs (10:14, 10:29, 13:3, 18:7, " + _P21(False, 15) + " and 30:20): here justice is a joy to the righteous and terror to those who work iniquity.",
+  "TERROR &mdash; ruina, un derrumbe. Est&aacute; en seis vers&iacute;culos de Proverbios (10:14, 10:29, 13:3, 18:7, " + _P21(True, 15) + " y 30:20): aqu&iacute; la justicia es gozo para el justo y terror para los que obran iniquidad."),
+]
+assert not any(_d[0] in [n[0] for n in _NEW21] for _d in DICTIONARY)
+for _slug, _tr, _heb, _v, _en, _es in _NEW21:
+    DICTIONARY.append((_slug, _tr, _heb, _tr, _en, ("Proverbs", 21, _v)))
+    DICTIONARY_ES[_slug] = (_tr, _es)
+
+_S21 = [
+ ('shochad', 14, 'a gift in secret pacifies anger, and a bribe in the bosom, strong wrath.', 'la d&aacute;diva en secreto aplaca la c&oacute;lera, y el soborno en el seno, la furia fuerte.'),
+ ('nir', 4, 'the plowed ground of the wicked is sin; the shelf also reads the lamp.', 'la tierra arada de los imp&iacute;os es pecado; el estante lee tambi&eacute;n la l&aacute;mpara.'),
+ ('zadon', 24, 'the scoffer acts in the overflow of arrogance.', 'el burlador obra en el desborde de la arrogancia.'),
+ ('hevel', 6, 'treasures made with a lying tongue are a vapor driven away.', 'los tesoros hechos con lengua mentirosa son un vapor arrastrado.'),
+ ('teshuah', 31, 'the horse is made ready for the day of battle, but salvation is Jehovah&rsquo;s.', 'el caballo se alista para el d&iacute;a de la batalla, pero la salvaci&oacute;n es de Jehov&aacute;.'),
+ ('ketiv-qere', 19, 'written and read forms of the &lsquo;contentions&rsquo; (and again at verse 29).', 'las formas escrita y le&iacute;da de las &laquo;contiendas&raquo; (y otra vez en el vers&iacute;culo 29).'),
+]
+for _slug, _v, _en, _es in _S21:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_P21(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_P21(True, _v), _es))
+
+CHRON_CHAPTERS["prov21"] = dict(era="monarchy",
+    when="Short sayings in the collection headed &lsquo;The proverbs of Solomon&rsquo; (10:1).",
+    clock="Attributed to Solomon, son of David (reigned c. 970&ndash;931 BC); wisdom literature keeps no calendar of its own.")
+
+ART_SKIPPED['prov21'] = ("Searched Wikimedia Commons on 2026-12-09 for \"horse made ready for the day of battle painting\"; the hits were a 1680s battle scene with a white horse, a photograph of a Civil War death and a modern tile panel, none of which shows this chapter&rsquo;s sayings. No image is recorded.")
