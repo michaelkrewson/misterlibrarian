@@ -69808,3 +69808,45 @@ CHRON_CHAPTERS["prov28"] = dict(era="monarchy",
     clock="Attributed to Solomon, son of David (reigned c. 970&ndash;931 BC); the collection is credited to the copying of men of Hezekiah, king of Judah, in a later century; wisdom literature keeps no calendar of its own.")
 
 ART_SKIPPED['prov28'] = ("Searched Wikimedia Commons on 2026-12-09 for \"he who covers his transgressions will not prosper Proverbs\", \"wicked flee when no man pursueth\" and \"wicked ruler lion bear poor people painting\"; the only hit that used the verse was a Boston Public Library shoe-polish advertising card (chromolithograph, 1870&ndash;1900) titled with the line, which is a trade card and not art of this chapter, and the rest were scanned sermons and books. No image is recorded.")
+
+
+# =====================================================================
+# Psalms 61 (both languages)
+# =====================================================================
+_P61 = lambda es, v, t=None: '<a href="psalms-61.%shtml#v61-%d">%s</a>' % ('es.' if es else '', v, t or (('Salmo 61:%d' if es else 'Psalm 61:%d') % v))
+
+assert not any(_d[0] in ("atof", "migdal-oz") for _d in DICTIONARY)
+assert not any(_k in DICTIONARY_ES for _k in ("atof", "migdal-oz"))
+
+DICTIONARY.append(("atof", "atof (ba'atof libbi)", "בַּעֲטֹף לִבִּי", "ba'atof libbi",
+    'FAINT, OVERWHELMED &mdash; the state of the heart in ' + _P61(False, 2) + ', <em>ba&rsquo;atof libbi</em>, &lsquo;when my heart is faint&rsquo;. <span data-heb="בעטף לבי">The phrase stands in one verse of the Hebrew Bible</span>. The root is that of covering, wrapping round, so a heart wrapped in its own weight. The shelf has &lsquo;overwhelmed&rsquo; (KJV, ASV), &lsquo;grows faint&rsquo; (NIV), &lsquo;grows feeble&rsquo; (NWT 1984), &lsquo;in despair&rsquo; (NWT 2013), &lsquo;oppressed&rsquo; (Geneva) and &lsquo;in anguish&rsquo; (Douay).',
+    ("Psalms", 61, 2)))
+DICTIONARY_ES["atof"] = ("atof (ba'atof libbi)",
+    'DESFALLECIDO, ABRUMADO &mdash;el estado del coraz&oacute;n en ' + _P61(True, 2) + ', <em>ba&rsquo;atof libbi</em>, &laquo;cuando mi coraz&oacute;n desfallece&raquo;. <span data-heb="בעטף לבי">La frase est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>. La ra&iacute;z es la de cubrir, envolver, as&iacute; que un coraz&oacute;n envuelto en su propio peso. La estanter&iacute;a tiene &laquo;desmayare&raquo; (RV60), &laquo;desfallece&raquo; (NVI), &laquo;se haga endeble&raquo; (TNM 1987) y &laquo;est&eacute; desesperado&raquo; (TNM 2019).')
+
+DICTIONARY.append(("migdal-oz", "migdal oz", "מִגְדַּל עֹז", "migdal oz",
+    'A TOWER OF STRENGTH &mdash; a strong tower. <span data-heb="מגדל עז">The phrase stands in three verses of the Hebrew Bible</span>: <a href="judges-9.html#v9-51">Judges 9:51</a>, the strong tower in the middle of Thebez, <a href="proverbs-18.html#v18-10">Proverbs 18:10</a>, &lsquo;the name of Jehovah is a strong tower&rsquo;, and ' + _P61(False, 3) + ', said to God, <em>migdal oz mipnei oyev</em>, &lsquo;a tower of strength before the enemy&rsquo;. The shelf has &lsquo;a strong tower&rsquo; (KJV, ASV, NIV, NWT).',
+    ("Psalms", 61, 3)))
+DICTIONARY_ES["migdal-oz"] = ("migdal oz",
+    'UNA TORRE DE FORTALEZA &mdash;una torre fuerte. <span data-heb="מגדל עז">La frase est&aacute; en tres vers&iacute;culos de la Biblia hebrea</span>: <a href="judges-9.es.html#v9-51">Jueces 9:51</a>, la torre fuerte en medio de Tebes, <a href="proverbs-18.es.html#v18-10">Proverbios 18:10</a>, &laquo;torre fuerte es el nombre de Jehov&aacute;&raquo;, y ' + _P61(True, 3) + ', dicha a Dios, <em>migdal oz mipnei oyev</em>, &laquo;una torre de fortaleza frente al enemigo&raquo;. La estanter&iacute;a tiene &laquo;torre fuerte&raquo; (RV60, NVI y TNM).')
+
+_dict155_en("gur", add=' &#11088; ' + _P61(False, 4) + ' (now on these pages): <em>agurah</em>, &lsquo;let me be a guest in your tent forever&rsquo;, the wish for a sojourner&rsquo;s place.')
+_dict155_es("gur", add=' &#11088; ' + _P61(True, 4) + ' (ya en estas p&aacute;ginas): <em>agurah</em>, &laquo;que yo sea hu&eacute;sped en tu tienda para siempre&raquo;, el deseo de un lugar de forastero.')
+_dict155_en("kanaf", add=' &#11088; ' + _P61(False, 4) + ' (now on these pages): <span data-heb="כנפיך">&lsquo;your wings&rsquo; stands in seven verses of the Hebrew Bible</span>, five of them psalms with the speaker under them.')
+_dict155_es("kanaf", add=' &#11088; ' + _P61(True, 4) + ' (ya en estas p&aacute;ginas): <span data-heb="כנפיך">&laquo;tus alas&raquo; est&aacute; en siete vers&iacute;culos de la Biblia hebrea</span>, cinco de ellos salmos con el que habla debajo.')
+_dict155_en("neder", add=' &#11088; ' + _P61(False, 5) + ' and ' + _P61(False, 8) + ' (now on these pages): the vows heard, and the vows paid day by day.')
+_dict155_es("neder", add=' &#11088; ' + _P61(True, 5) + ' y ' + _P61(True, 8) + ' (ya en estas p&aacute;ginas): los votos o&iacute;dos, y los votos pagados d&iacute;a tras d&iacute;a.')
+_dict155_en("yerushah", add=' &#11088; ' + _P61(False, 5) + ' (now on these pages): <em>yerushat</em>, &lsquo;the inheritance of those who fear your name&rsquo;, with no &lsquo;me&rsquo; in the Hebrew.')
+_dict155_es("yerushah", add=' &#11088; ' + _P61(True, 5) + ' (ya en estas p&aacute;ginas): <em>yerushat</em>, &laquo;la herencia de los que temen tu nombre&raquo;, sin &laquo;me&raquo; en el hebreo.')
+_dict155_en("machseh", add=' &#11088; ' + _P61(False, 3) + ' (now on these pages): &lsquo;you have been a refuge for me&rsquo;, <em>machseh li</em>.')
+_dict155_es("machseh", add=' &#11088; ' + _P61(True, 3) + ' (ya en estas p&aacute;ginas): &laquo;has sido refugio para m&iacute;&raquo;, <em>machseh li</em>.')
+_dict155_en("tsur", add=' &#11088; ' + _P61(False, 2) + ' (now on these pages): <em>betzur yarum mimmenni</em>, &lsquo;to a rock higher than I&rsquo;, with no article in the Hebrew.')
+_dict155_es("tsur", add=' &#11088; ' + _P61(True, 2) + ' (ya en estas p&aacute;ginas): <em>betzur yarum mimmenni</em>, &laquo;a una roca m&aacute;s alta que yo&raquo;, sin art&iacute;culo en el hebreo.')
+_dict155_en("rinnah", add=' &#11088; ' + _P61(False, 1) + ' (now on these pages): <em>rinnati</em>, &lsquo;my cry&rsquo;, the cry of a prayer.')
+_dict155_es("rinnah", add=' &#11088; ' + _P61(True, 1) + ' (ya en estas p&aacute;ginas): <em>rinnati</em>, &laquo;mi clamor&raquo;, el clamor de una oraci&oacute;n.')
+
+CHRON_CHAPTERS["psalms61"] = dict(era="monarchy",
+    when="No scene and no date &mdash; a prayer from the end of the earth for a rock higher than the speaker, a wish to be a guest in the tent and under the wings, a prayer for the days of the king, and a vow to sing and to pay vows.",
+    clock="&#9888; Filed with David&rsquo;s psalms under the monarchy because of the heading; the psalm names no place or event, and its king is not named. The first verse of the Hebrew is the heading, so Hebrew 61:2&ndash;9 are verses 1&ndash;8 here.")
+
+ART_SKIPPED['psalms61'] = ("Searched Wikimedia Commons on 2026-12-09 for \"Psalm 61 rock higher than I tower refuge wings painting\" and \"under the shadow of thy wings Psalm painting\"; both returned only scans of old books (poems, children&rsquo;s verses, a book on the shepherd psalm, a novel), and no painting or plate of this psalm turned up. No image is recorded.")
