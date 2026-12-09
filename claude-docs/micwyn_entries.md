@@ -157,6 +157,13 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the twenty-third batch (12-08): 20 entries, Hannah to Avvim
+
+- Ids 4630-4634, 4636-4650; maps 46-49 (run `bash ~/.cache/micwyn_entries/map.sh`, from any folder).
+- Judaica "In the Aggadah" and "In the Arts" sections follow the main signer's name: cite them separately.
+- Left for later: Herod the Great (Judaica "herod-i", 37 KB, read it whole first), Joash the Abiezrite (Judaica "joash" is the king of Judah), Asa.
+- Auto-links: "lead" and "earth" linked to unrelated entries; rephrase.
+
 ## Source notes from the twenty-second batch (12-08): 20 entries, Gideon to Cherethites and Pelethites
 
 - Ids 4597-4611, 4613-4617; maps 42-45. Tools now live in `~/.cache/micwyn_entries/` (a crash wiped the scratchpad).

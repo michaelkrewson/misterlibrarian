@@ -68567,6 +68567,25 @@ CHRON_CHAPTERS["psalms33"] = dict(era="monarchy",
     clock="Undated, and the Hebrew has no title; the Greek and Latin Psalters head it &lsquo;of David&rsquo; (reported). The psalm names no event or king (reported, not checked).")
 
 
+# --- Psalm 110 ----------------------------------------------------------------------------------------------
+def _P110(es, v):
+    return '<a href="psalms-110.%shtml#v110-%d">%s 110:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+_dict155_en('hypopodion', add=' &#11088; ' + _P110(False, 1) + ' (now on these pages): the Hebrew <em>hadom</em>, &lsquo;footstool&rsquo;, a word of God&rsquo;s own feet elsewhere (Isaiah 66:1, 1 Chronicles 28:2, Psalm 99:5, 132:7, Lamentations 2:1), here said of a king&rsquo;s enemies.')
+_dict155_es('hypopodion', add=' &#11088; ' + _P110(True, 1) + ' (ya en estas p&aacute;ginas): el hebreo <em>hadom</em>, &laquo;estrado&raquo;, palabra de los pies de Dios en otros lugares (Isa&iacute;as 66:1, 1 Cr&oacute;nicas 28:2, Salmos 99:5, 132:7, Lamentaciones 2:1), dicha aqu&iacute; de los enemigos de un rey.')
+_dict155_en('taxis', add=' &#11088; ' + _P110(False, 4) + ' (now on these pages): the Hebrew <em>al divrati</em>, &lsquo;according to the order of&rsquo; Melchizedek, in a form that stands in one verse of the Hebrew Bible.')
+_dict155_es('taxis', add=' &#11088; ' + _P110(True, 4) + ' (ya en estas p&aacute;ginas): el hebreo <em>al divrati</em>, &laquo;seg&uacute;n el orden de&raquo; Melquisedec, en una forma que est&aacute; en un solo vers&iacute;culo de la Biblia hebrea.')
+_dict155_en('horkomosia', add=' &#11088; ' + _P110(False, 4) + ' (now on these pages): &lsquo;Jehovah has sworn, and will not change his mind&rsquo;.')
+_dict155_es('horkomosia', add=' &#11088; ' + _P110(True, 4) + ' (ya en estas p&aacute;ginas): &laquo;Jehov&aacute; ha jurado, y no cambiar&aacute; de parecer&raquo;.')
+_dict155_en('kyrios', add=' &#11088; ' + _P110(False, 1) + ' (now on these pages): the Hebrew has two different words, <em>YHWH</em> and <em>adoni</em>, &lsquo;my lord&rsquo;, where the Greek has <em>kyrios</em> twice; verse 5 has a third form, <em>Adonai</em>.')
+_dict155_es('kyrios', add=' &#11088; ' + _P110(True, 1) + ' (ya en estas p&aacute;ginas): el hebreo tiene dos palabras distintas, <em>YHWH</em> y <em>adon&iacute;</em>, &laquo;mi se&ntilde;or&raquo;, donde el griego tiene <em>kyrios</em> dos veces; el vers&iacute;culo 5 tiene una tercera forma, <em>Adon&aacute;i</em>.')
+_ency155_en('melchizedek', add=' &#11088; ' + _P110(False, 4) + ' (now on these pages): &lsquo;You are a priest forever, according to the order of Melchizedek&rsquo;, said on Jehovah&rsquo;s oath to the one who sits at his right hand.')
+_ency155_es('melchizedek', add=' &#11088; ' + _P110(True, 4) + ' (ya en estas p&aacute;ginas): &laquo;T&uacute; eres sacerdote para siempre, seg&uacute;n el orden de Melquisedec&raquo;, dicho con juramento de Jehov&aacute; al que se sienta a su derecha.')
+
+CHRON_CHAPTERS["psalms110"] = dict(era="monarchy",
+    when="A royal oracle: Jehovah seats a king at his right hand, swears him a priest after the order of Melchizedek, and sends him out to judge the nations.",
+    clock="The heading ascribes the psalm to David (<em>le-David</em>, &lsquo;of&rsquo;, &lsquo;by&rsquo; or &lsquo;for&rsquo; David), and the psalm names no event or date. The Gospels and Acts quote it as David&rsquo;s own words (Mark 12:36, Acts 2:34). Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['psalms110'] = ("Searched Wikimedia Commons on 2026-12-09 for \"Melchizedek blesses Abraham painting\" and \"Psalm 110 sit at my right hand enthroned\"; the first returned paintings and prints of Genesis 14's meeting of Melchizedek and Abram, which is the scene of that chapter and not of this psalm, and the second returned hymnals and sermons only. No image is recorded.")
 # --- Psalms 73 ---
 def _P73(es, v):
     return '<a href="psalms-73.%shtml#v73-%d">%s 73:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
