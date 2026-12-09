@@ -70272,3 +70272,44 @@ CHRON_CHAPTERS["isa25"] = dict(era="monarchy",
     clock="&#9888; Filed with Isaiah under the monarchy; the chapter gives no date and names no king, and the city and the mountain are not named. The cities and the nation of Moab are not tied to a particular year in the text.")
 
 ART_SKIPPED['isa25'] = ("Searched Wikimedia Commons on 2026-12-09 for \"feast for all peoples Isaiah 25 banquet mountain God wipes away tears painting\" and \"Isaiah prophecy death swallowed up tears wiped away engraving\"; both returned only scanned books (volumes of poems, a pictorial polyglot Bible, a review of the second coming, and whole Dor&eacute; gallery volumes with no plate for this chapter), and no painting or plate of the chapter turned up. No image is recorded.")
+# --- Psalms 149 ---
+def _S149(es, v):
+    return '<a href="psalms-149.%shtml#v149-%d">%s 149:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+for _s in ("pifiyyot", "zikkim"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("pifiyyot", "pifiyyot", "פִּיפִיּוֹת", "pifiyyot",
+    "TWO-EDGED &mdash; literally &lsquo;of mouths&rsquo;, a blade with a mouth on each side. <span data-heb=\"חרב פיפיות\">&lsquo;A two-edged sword&rsquo; (<em>cherev pifiyyot</em>) stands in one verse of the Hebrew Bible</span>, " + _S149(False, 6) + ", where it is in the hand of the loyal ones while the exaltations of God are in their throat; the same blade is written <em>cherev piyyot</em> in <a href=\"proverbs-5.html#v5-4\">Proverbs 5:4</a>, where it is the end of the strange woman. The shelf prints &lsquo;two-edged&rsquo; (KJV, ASV, NWT 1984, Douay) and &lsquo;double-edged&rsquo; (NIV).",
+    ("Psalms", 149, 6)))
+DICTIONARY_ES["pifiyyot"] = ("pifiyyót",
+    "DE DOS FILOS &mdash;literalmente &laquo;de bocas&raquo;, una hoja con una boca a cada lado. <span data-heb=\"חרב פיפיות\">&laquo;Una espada de dos filos&raquo; (<em>cherev pifiyyot</em>) est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>, " + _S149(True, 6) + ", donde est&aacute; en la mano de los leales mientras las exaltaciones de Dios est&aacute;n en su garganta; la misma hoja se escribe <em>cherev piyyot</em> en <a href=\"proverbs-5.es.html#v5-4\">Proverbios 5:4</a>, donde es el final de la mujer extra&ntilde;a. El estante imprime &laquo;de dos filos&raquo; (RV60, NVI, TNM 1987).")
+
+DICTIONARY.append(("zikkim", "zikkim", "זִקִּים", "zikkim",
+    "CHAINS &mdash; what kings are bound with in " + _S149(False, 8) + ", <em>le&rsquo;esor malkheihem bezikkim</em>, &lsquo;to bind their kings with chains&rsquo;, <span data-heb=\"מלכיהם בזקים\">which stands in one verse of the Hebrew Bible</span>. The shelf prints &lsquo;chains&rsquo; (KJV, ASV), &lsquo;shackles&rsquo; (NWT 1984) and &lsquo;fetters&rsquo; (NIV); the second line has the honored ones in <em>kavlei varzel</em>, fetters of iron.",
+    ("Psalms", 149, 8)))
+DICTIONARY_ES["zikkim"] = ("zikkím",
+    "CADENAS &mdash;con lo que se ata a los reyes en " + _S149(True, 8) + ", <em>le&rsquo;esor malkheihem bezikkim</em>, &laquo;para atar a sus reyes con cadenas&raquo;, <span data-heb=\"מלכיהם בזקים\">que est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>. El estante imprime &laquo;grillos&raquo; (RV60), &laquo;prisiones&raquo; (TNM 1987) y &laquo;cadenas&raquo; (NVI); la segunda l&iacute;nea tiene a los honrados en <em>kavlei varzel</em>, grilletes de hierro.")
+
+_SS149 = [
+ ('chasid', 1, 'the assembly of the loyal ones; the word comes again in verses 5 and 9, three times in nine verses.', 'la asamblea de los leales; la palabra viene otra vez en los vers&iacute;culos 5 y 9, tres veces en nueve vers&iacute;culos.'),
+ ('machol', 3, '&lsquo;let them praise his name with dancing&rsquo;, with timbrel and lyre.', '&laquo;alaben su nombre con danza&raquo;, con pandero y lira.'),
+ ('tof', 3, 'timbrel and lyre, <em>tof vekhinnor</em>, which stands in two verses, with Job 21:12.', 'pandero y lira, <em>tof vekhinnor</em>, que est&aacute; en dos vers&iacute;culos, con Job 21:12.'),
+ ('kinnor', 3, 'the lyre with the timbrel in the praise of his name.', 'la lira con el pandero en la alabanza de su nombre.'),
+ ('peer', 4, '<em>yefa&rsquo;er</em>, &lsquo;he beautifies&rsquo; the humble with salvation.', '<em>yefa&rsquo;er</em>, &laquo;hermosea&raquo; a los humildes con la salvaci&oacute;n.'),
+ ('anav', 4, 'the humble beautified with salvation.', 'los humildes hermoseados con la salvaci&oacute;n.'),
+ ('yeshuah', 4, 'the humble beautified with salvation.', 'los humildes hermoseados con la salvaci&oacute;n.'),
+ ('kavod', 5, 'the loyal ones exult in glory, on their beds.', 'los leales se regocijan en gloria, sobre sus camas.'),
+ ('naqam', 7, '&lsquo;to do vengeance among the nations&rsquo;, with reproofs among the peoples.', '&laquo;para hacer venganza en las naciones&raquo;, con reprensiones en los pueblos.'),
+ ('cherev', 6, 'a two-edged sword in the hand, with the exaltations of God in the throat.', 'una espada de dos filos en la mano, con las exaltaciones de Dios en la garganta.'),
+ ('hadar', 9, '&lsquo;this is splendor for all his loyal ones&rsquo;.', '&laquo;este es el esplendor de todos sus leales&raquo;.'),
+]
+for _slug, _v, _en, _es in _SS149:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_S149(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_S149(True, _v), _es))
+
+CHRON_CHAPTERS["psalms149"] = dict(era="monarchy",
+    when="A Hallelujah psalm of the loyal ones: a new song in their assembly, Israel rejoicing in its Maker, dancing with timbrel and lyre, the humble beautified with salvation, singing on their beds, and then the exaltations of God in the throat with a two-edged sword in the hand, to do vengeance among the nations and the judgment written.",
+    clock="The psalm carries no heading of author or occasion beyond its Hallelujah, and the text names no king, battle or date; it is the second of the closing Hallelujah psalms, 146&ndash;150. Dates in years BC come from sources outside the Bible that are not checked here.")
+
+ART_SKIPPED['psalms149'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm (the loyal ones singing on their beds, dancing with timbrel and lyre, a two-edged sword with praise in the throat); the hits were scanned hymnals, sermons and books, with no painting or print of these scenes. No image is recorded.")
