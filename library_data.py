@@ -68445,6 +68445,57 @@ CHRON_CHAPTERS["psalms95"] = dict(era="monarchy",
     clock="Undated, and the Hebrew has no title (the Greek Psalter headings differ, reported). Its warning looks back to the forty years in the wilderness (Numbers 14:34), so it can be no earlier than that; the psalm gives no later date (reported, not checked).")
 
 
+# --- Psalm 16 -----------------------------------------------------------------------------------------------
+def _P16(es, v):
+    return '<a href="psalms-16.%shtml#v16-%d">%s 16:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+_dict155_en('hosios', old="(a report this page does not check, since the site holds no Greek Old Testament)", new="(as the Greek Old Testament is printed in Brenton&rsquo;s edition; " + _P16(False, 10) + " is now on these pages)")
+_dict155_es('hosios', old="(un informe que esta página no comprueba, pues el sitio no tiene Antiguo Testamento griego)", new="(tal como se imprime el Antiguo Testamento griego en la edici&oacute;n de Brenton; " + _P16(True, 10) + " ya est&aacute; en estas p&aacute;ginas)")
+_dict155_en('hosios', add=' &#11088; ' + _P16(False, 10) + ': Brenton&rsquo;s Greek has <em>ton hosion sou</em>, &lsquo;your holy one&rsquo;, for the Hebrew <em>chasid</em>.')
+_dict155_es('hosios', add=' &#11088; ' + _P16(True, 10) + ': el griego de Brenton tiene <em>ton hosion sou</em>, &laquo;tu santo&raquo;, para el hebreo <em>jasíd</em>.')
+_dict155_en('miktam', add=' &#11088; ' + _P16(False, 1) + ': &lsquo;A miktam of David&rsquo;; the word heads six psalms, 16 and 56 to 60. The Greek Bible has <em>stēlographia</em>.')
+_dict155_es('miktam', add=' &#11088; ' + _P16(True, 1) + ': &laquo;Un miktam de David&raquo;; la palabra encabeza seis salmos, el 16 y del 56 al 60. La Biblia griega tiene <em>stēlographia</em>.')
+_dict155_en('sheol', add=' &#11088; ' + _P16(False, 10) + ': &lsquo;you will not abandon my soul to Sheol&rsquo;, where the Greek Bible has Hades.')
+_dict155_es('sheol', add=' &#11088; ' + _P16(True, 10) + ': &laquo;no abandonar&aacute;s mi alma al Seol&raquo;, donde la Biblia griega tiene Hades.')
+_dict155_en('chasid', add=' &#11088; ' + _P16(False, 10) + ': &lsquo;you will not give your holy one to see the pit&rsquo;; the shelf reads the word &lsquo;holy one&rsquo;, &lsquo;loyal one&rsquo; and &lsquo;faithful one&rsquo;.')
+_dict155_es('chasid', add=' &#11088; ' + _P16(True, 10) + ': &laquo;no dar&aacute;s a tu santo a ver el hoyo&raquo;; el estante lee la palabra &laquo;santo&raquo;, &laquo;leal&raquo; y &laquo;siervo fiel&raquo;.')
+_dict155_en('shachat', add=' &#11088; The noun <em>shachat</em>, &lsquo;pit&rsquo; or &lsquo;decay&rsquo;, stands at ' + _P16(False, 10) + ' in <span data-heb="לראות שחת">the words &lsquo;to see the pit&rsquo;, which stand in one verse of the Hebrew Bible</span>.')
+_dict155_es('shachat', add=' &#11088; El sustantivo <em>shájat</em>, &laquo;hoyo&raquo; o &laquo;descomposici&oacute;n&raquo;, est&aacute; en ' + _P16(True, 10) + ' en <span data-heb="לראות שחת">las palabras &laquo;a ver el hoyo&raquo;, que est&aacute;n en un solo vers&iacute;culo de la Biblia hebrea</span>.')
+_dict155_en('diaphthora', add=' &#11088; ' + _P16(False, 10) + ' (now on these pages): the Hebrew <em>shachat</em>, &lsquo;the pit&rsquo;, which the Greek Bible renders <em>diaphthora</em>.')
+_dict155_es('diaphthora', add=' &#11088; ' + _P16(True, 10) + ' (ya en estas p&aacute;ginas): el hebreo <em>sh&aacute;jat</em>, &laquo;el hoyo&raquo;, que la Biblia griega vierte <em>diaphthora</em>.')
+_dict155_en('chelek', add=' &#11088; ' + _P16(False, 5) + ': &lsquo;Jehovah is the portion of my share and of my cup&rsquo;.')
+_dict155_es('chelek', add=' &#11088; ' + _P16(True, 5) + ': &laquo;Jehov&aacute; es la porci&oacute;n de mi parte y de mi copa&raquo;.')
+_dict155_en('kos', add=' &#11088; ' + _P16(False, 5) + ': the cup as a portion, &lsquo;the portion of my share and of my cup&rsquo;.')
+_dict155_es('kos', add=' &#11088; ' + _P16(True, 5) + ': la copa como porci&oacute;n, &laquo;la porci&oacute;n de mi parte y de mi copa&raquo;.')
+_dict155_en('chevel', add=' &#11088; ' + _P16(False, 6) + ': &lsquo;the lines have fallen for me in pleasant places&rsquo;.')
+_dict155_es('chevel', add=' &#11088; ' + _P16(True, 6) + ': &laquo;los cordeles han ca&iacute;do para m&iacute; en lugares agradables&raquo;.')
+_dict155_en('nachalah', add=' &#11088; ' + _P16(False, 6) + ': &lsquo;my inheritance is beautiful to me&rsquo;.')
+_dict155_es('nachalah', add=' &#11088; ' + _P16(True, 6) + ': &laquo;mi herencia me es hermosa&raquo;.')
+_dict155_en('kelayot', add=' &#11088; ' + _P16(False, 7) + ': &lsquo;even at night my kidneys instruct me&rsquo;.')
+_dict155_es('kelayot', add=' &#11088; ' + _P16(True, 7) + ': &laquo;aun de noche mis ri&ntilde;ones me instruyen&raquo;.')
+_dict155_en('tamid', add=' &#11088; ' + _P16(False, 8) + ': &lsquo;I have set Jehovah in front of me always&rsquo;.')
+_dict155_es('tamid', add=' &#11088; ' + _P16(True, 8) + ': &laquo;he puesto a Jehov&aacute; frente a m&iacute; siempre&raquo;.')
+_dict155_en('kavod', add=' &#11088; ' + _P16(False, 9) + ': &lsquo;my glory rejoices&rsquo;, where the Greek Bible has &lsquo;my tongue&rsquo;.')
+_dict155_es('kavod', add=' &#11088; ' + _P16(True, 9) + ': &laquo;mi gloria se regocija&raquo;, donde la Biblia griega tiene &laquo;mi lengua&raquo;.')
+_dict155_en('nefesh', add=' &#11088; ' + _P16(False, 10) + ': &lsquo;you will not abandon my soul to Sheol&rsquo;.')
+_dict155_es('nefesh', add=' &#11088; ' + _P16(True, 10) + ': &laquo;no abandonar&aacute;s mi alma al Seol&raquo;.')
+_dict155_en('adir', add=' &#11088; ' + _P16(False, 3) + ': &lsquo;the holy ones who are in the land, they and the majestic&rsquo;.')
+_dict155_es('adir', add=' &#11088; ' + _P16(True, 3) + ': &laquo;los santos que est&aacute;n en la tierra, ellos y los majestuosos&raquo;.')
+_dict155_en('etsev', add=' &#11088; ' + _P16(False, 4) + ': &lsquo;their sorrows multiply&rsquo;; the same letters can be read &lsquo;their idols&rsquo;.')
+_dict155_es('etsev', add=' &#11088; ' + _P16(True, 4) + ': &laquo;sus dolores se multiplican&raquo;; las mismas letras pueden leerse &laquo;sus &iacute;dolos&raquo;.')
+_dict155_en('mohar', add=' &#11088; ' + _P16(False, 4) + ': <em>acher mahru</em>, &lsquo;hurry after another&rsquo;, read by the ASV as &lsquo;give gifts for another god&rsquo;.')
+_dict155_es('mohar', add=' &#11088; ' + _P16(True, 4) + ': <em>ajer maharú</em>, &laquo;se apresuran tras otro&raquo;, que la ASV inglesa lee &laquo;dan dones a otro dios&raquo;.')
+_dict155_en('nesekh', add=' &#11088; ' + _P16(False, 4) + ': &lsquo;I will not pour out their drink offerings of blood&rsquo;.')
+_dict155_es('nesekh', add=' &#11088; ' + _P16(True, 4) + ': &laquo;no derramar&eacute; sus libaciones de sangre&raquo;.')
+_dict155_en('qadosh', add=' &#11088; ' + _P16(False, 3) + ': &lsquo;the holy ones who are in the land&rsquo;.')
+_dict155_es('qadosh', add=' &#11088; ' + _P16(True, 3) + ': &laquo;los santos que est&aacute;n en la tierra&raquo;.')
+_dict155_en('hades', add=' &#11088; ' + _P16(False, 10) + ': in Brenton&rsquo;s Greek Bible, &lsquo;you will not abandon my soul to Hades&rsquo; (<a href="acts-2.html#v2-27">Acts 2:27</a>).')
+_dict155_es('hades', add=' &#11088; ' + _P16(True, 10) + ': en la Biblia griega de Brenton, &laquo;no abandonar&aacute;s mi alma al Hades&raquo; (<a href="acts-2.es.html#v2-27">Hechos 2:27</a>).')
+
+CHRON_CHAPTERS["psalms16"] = dict(era="monarchy",
+    when="A prayer of refuge and of portion: the poet takes Jehovah as his share and his cup, and ends on the path of life.",
+    clock="The heading ascribes the psalm to David, and the psalm gives no event or date. The Greek Bible has the same ascription, and Peter and Paul quote verse 10 as David&rsquo;s (Acts 2:25&ndash;31, 13:35&ndash;37). Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['psalms16'] = ("Searched Wikimedia Commons on 2026-12-09 for \"Psalm 16 David praying path of life\" and \"King David psalm kneeling Jehovah portion\"; the hits were scanned books and a hymnal, with no painting or print of this psalm's scene. No image is recorded.")
 # --- Psalms 33 ---
 def _P33(es, v):
     return '<a href="psalms-33.%shtml#v33-%d">%s 33:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
