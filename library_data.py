@@ -69084,6 +69084,53 @@ CHRON_CHAPTERS["prov24"] = dict(era="monarchy",
 
 ART_SKIPPED['prov24'] = ("Searched Wikimedia Commons on 2026-12-09 for \"sluggard field overgrown thorns painting\" and \"idle apprentice Hogarth\"; the first returned only scanned books and the second Hogarth prints of an apprentice's career, not a neglected field or the sluggard&rsquo;s vineyard. No image is recorded.")
 
+# --- Proverbs 25 ---
+def _P25(es, v):
+    return '<a href="proverbs-25.%shtml#v25-%d">%s 25:%d</a>' % ('es.' if es else '', v, 'Proverbios' if es else 'Proverbs', v)
+
+_NEW25 = [
+ ("sigim", "sigim", "סִיגִים", 4,
+  "DROSS &mdash; the scum that rises when silver is melted and is skimmed off. In the plural spelled <em>sigim</em> it stands in three verses of the Hebrew Bible: <a href=\"isaiah-1.html#v22\">Isaiah 1:22</a> (&lsquo;Your silver has become dross&rsquo;), " + _P25(False, 4) + " and Proverbs 26:23 (not yet on these pages); <a href=\"psalms-119.html#v119-119\">Psalm 119:119</a> has it spelled a little differently, of the wicked of the earth. It is not the <a href=\"dictionary.html#sig\">sig</a> of Elijah&rsquo;s taunt. &#11088; " + _P25(False, 4) + " and " + _P25(False, 5) + ": take the dross from the silver and a vessel comes out for the refiner; take the wicked from before the king and his throne is established. The shelf keeps the vessel in the KJV, ASV, NIV and Douay and drops it in the NWT 1984 (&lsquo;all of it will come forth refined&rsquo;).",
+  "ESCORIA &mdash; la espuma que sube cuando se funde la plata y se retira. En plural, escrita <em>sigim</em>, est&aacute; en tres vers&iacute;culos de la Biblia hebrea: <a href=\"isaiah-1.es.html#v22\">Isa&iacute;as 1:22</a> (&laquo;Tu plata se ha vuelto escoria&raquo;), " + _P25(True, 4) + " y Proverbios 26:23 (todav&iacute;a no en estas p&aacute;ginas); el <a href=\"psalms-119.es.html#v119-119\">Salmo 119:119</a> la tiene escrita un poco distinto, dicha de los malvados de la tierra. No es el <a href=\"diccionario.html#sig\">sig</a> de la burla de El&iacute;as. &#11088; " + _P25(True, 4) + " y " + _P25(True, 5) + ": quita la escoria de la plata y sale una vasija para el fundidor; quita al imp&iacute;o de delante del rey y su trono se afirma. El estante conserva la vasija en la RV60 (&laquo;alhaja&raquo;) y la RV 1909 (&laquo;vaso&raquo;), la cambia por &laquo;material para el orfebre&raquo; en la NVI y la suprime en la TNM 1987 (&laquo;toda ella saldr&aacute; refinada&raquo;)."),
+ ("mefits", "mefits", "מֵפִיץ", 18,
+  "A CLUB &mdash; the smashing weapon, or the one who scatters. The form stands in two verses of the Hebrew Bible. In " + _P25(False, 18) + " it is the first of three weapons for the false witness against his neighbor, with the sword and the sharp arrow; in <a href=\"nahum-2.html#v2-1\">Nahum 2:1</a> (Hebrew 2:2) it is a &lsquo;scatterer&rsquo; who &lsquo;has come up against your face&rsquo;. The shelf prints &lsquo;maul&rsquo; (KJV, ASV), &lsquo;war club&rsquo; (NWT 1984), &lsquo;club&rsquo; (NIV), &lsquo;hammer&rsquo; (Geneva), &lsquo;dart&rsquo; (Douay) and &lsquo;ax&rsquo; (TLB).",
+  "UN MAZO &mdash; el arma que machaca, o el que dispersa. La forma est&aacute; en dos vers&iacute;culos de la Biblia hebrea. En " + _P25(True, 18) + " es la primera de tres armas del testigo falso contra su pr&oacute;jimo, con la espada y la flecha aguda; en <a href=\"nahum-2.es.html#v2-1\">Nahum 2:1</a> (hebreo 2:2) es un &laquo;dispersador&raquo; que &laquo;ha subido contra tu rostro&raquo;. El estante imprime &laquo;martillo&raquo; (RV60, RV 1909), &laquo;garrote de guerra&raquo; (TNM 1987) y &laquo;mazo&raquo; (NVI)."),
+ ("neter", "neter", "נֶתֶר", 20,
+  "A MINERAL SALT used for washing and, with vinegar, for the fizz of a wrong kindness. This translation says &lsquo;lye&rsquo;, as at <a href=\"jeremiah-2.html#v2-22\">Jeremiah 2:22</a>, where the same word is what a stained people scrub with. &#11088; " + _P25(False, 20) + ": &lsquo;vinegar on lye&rsquo; is the song sung to a heavy heart. The shelf prints &lsquo;soda&rsquo; (ASV), &lsquo;nitre&rsquo; (KJV, Geneva, Douay) and &lsquo;alkali&rsquo; (NWT 1984), and the NIV drops the mineral for &lsquo;a wound&rsquo;. The Douay adds a further line about a moth and a worm that is not in the Hebrew printed here.",
+  "UNA SAL MINERAL que se usaba para lavar y, con vinagre, para el burbujeo de un trato equivocado. Esta traducci&oacute;n dice &laquo;lej&iacute;a&raquo;, como en <a href=\"jeremiah-2.es.html#v2-22\">Jerem&iacute;as 2:22</a>, donde la misma palabra es aquello con que se restriega un pueblo manchado. &#11088; " + _P25(True, 20) + ": &laquo;vinagre sobre lej&iacute;a&raquo; es la canci&oacute;n cantada a un coraz&oacute;n afligido. El estante imprime &laquo;jab&oacute;n&raquo; (RV60, RV 1909) y &laquo;&aacute;lcali&raquo; (TNM 1987), y la NVI deja el mineral por &laquo;una herida&raquo;."),
+]
+assert not any(_d[0] in [n[0] for n in _NEW25] for _d in DICTIONARY)
+for _slug, _tr, _heb, _v, _en, _es in _NEW25:
+    DICTIONARY.append((_slug, _tr, _heb, _tr, _en, ("Proverbs", 25, _v)))
+    DICTIONARY_ES[_slug] = (_tr, _es)
+
+_S25 = [
+ ('chaqar', 3, 'the noun in &lsquo;there is no searching&rsquo; (<em>ein cheqer</em>), said of the heart of a king, in the five verses that say it, four of them of God; the root is in verse 2 (kings search out a matter) and again in verse 27.', 'el sustantivo en &laquo;no hay indagaci&oacute;n&raquo; (<em>ein cheqer</em>), dicho del coraz&oacute;n de un rey, en los cinco vers&iacute;culos que lo dicen, cuatro de ellos de Dios; la ra&iacute;z est&aacute; en el vers&iacute;culo 2 (los reyes indagan un asunto) y otra vez en el 27.'),
+ ('kavod', 2, 'the glory of God and the glory of kings in one word, and in verse 27 the glory that is searched for.', 'la gloria de Dios y la gloria de los reyes en una sola palabra, y en el vers&iacute;culo 27 la gloria que se busca.'),
+ ('maskit', 11, 'the plural, apples of gold in <em>maskiyyot</em> of silver; the shelf prints network, pictures, carvings, settings, a basket and beds.', 'el plural, manzanas de oro en <em>maskiyyot</em> de plata; el estante imprime figuras, entalladuras e incrustaciones.'),
+ ('tsir', 13, 'a faithful envoy is like the coolness of snow at harvest.', 'un emisario fiel es como el frescor de la nieve en la siega.'),
+ ('nezem', 12, 'a ring of gold, the wise reprover on a hearing ear.', 'un arete de oro, el que reprende con sabidur&iacute;a para un o&iacute;do que oye.'),
+ ('sod', 9, 'do not uncover the secret of another.', 'no descubras el secreto de otro.'),
+ ('dibbah', 10, 'your ill report that does not turn back.', 'tu mala fama que no vuelve atr&aacute;s.'),
+ ('chesed', 10, '<em>yechasdekha</em>, &lsquo;shame you&rsquo;, the verb of the other meaning of the word, disgrace.', '<em>yechasdekha</em>, &laquo;te avergüence&raquo;, el verbo del otro sentido de la palabra, deshonra.'),
+ ('atsar', 28, '<em>ein ma&rsquo;tsar</em>, a man with no restraint for his spirit.', '<em>ein ma&rsquo;tsar</em>, un hombre sin freno para su esp&iacute;ritu.'),
+ ('ketiv-qere', 24, '<em>midonim</em> written, <em>midyanim</em> read, in the line repeated from 21:9, where only the read form is printed.', '<em>midonim</em> escrito, <em>midyanim</em> le&iacute;do, en la l&iacute;nea repetida de 21:9, donde solo se imprime la forma le&iacute;da.'),
+ ('devash', 16, 'honey enough, and sated with it; verse 27 says it again, too much honey is not good.', 'miel suficiente, y saciado de ella; el vers&iacute;culo 27 lo dice otra vez, mucha miel no es buena.'),
+ ('rib', 9, '<em>rivkha riv et re&rsquo;ekha</em>, plead your plea with your neighbor, the noun and the verb together.', '<em>rivkha riv et re&rsquo;ekha</em>, litiga tu litigio con tu pr&oacute;jimo, el sustantivo y el verbo juntos.'),
+ ('tsaraf', 4, 'a vessel comes out for the refiner, <em>latsoref</em>, once the dross is taken away.', 'sale una vasija para el fundidor, <em>latsoref</em>, una vez quitada la escoria.'),
+ ('kisse', 5, 'take the wicked from before the king and his throne will be established in righteousness.', 'quita al imp&iacute;o de delante del rey y su trono se afirmar&aacute; en justicia.'),
+ ('chomah', 28, 'a city broken through, without a wall, is the man with no restraint for his spirit.', 'una ciudad con brecha, sin muro, es el hombre que no tiene freno para su esp&iacute;ritu.'),
+]
+for _slug, _v, _en, _es in _S25:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_P25(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_P25(True, _v), _es))
+
+CHRON_CHAPTERS["prov25"] = dict(era="monarchy",
+    when="The second collection of Solomon&rsquo;s proverbs, headed &lsquo;which the men of Hezekiah king of Judah copied out&rsquo; (verse 1): the glory of God to conceal and of kings to search out, the king&rsquo;s court, the neighbor, the enemy who is hungry, and the city without a wall.",
+    clock="Attributed to Solomon, son of David (reigned c. 970&ndash;931 BC); the heading credits the copying to men of Hezekiah, king of Judah, in a later century; wisdom literature keeps no calendar of its own.")
+
+ART_SKIPPED['prov25'] = ("Searched Wikimedia Commons on 2026-12-09 for \"apples of gold in pictures of silver proverbs\", \"Hezekiah scribes copy proverbs of Solomon\", \"heap coals of fire on his head enemy hungry painting\" and \"good news from a far country cold water weary\"; every hit was a scanned book, hymnal or commentary, with no painting or print of any scene in this chapter. No image is recorded.")
+
 # --- Zechariah 8 -------------------------------------------------------------------------------------------
 def _Z8(es, v):
     return '<a href="zechariah-8.%shtml#v8-%d">%s 8:%d</a>' % ('es.' if es else '', v, 'Zacarías' if es else 'Zechariah', v)
