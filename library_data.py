@@ -68496,3 +68496,34 @@ CHRON_CHAPTERS["psalms16"] = dict(era="monarchy",
     when="A prayer of refuge and of portion: the poet takes Jehovah as his share and his cup, and ends on the path of life.",
     clock="The heading ascribes the psalm to David, and the psalm gives no event or date. The Greek Bible has the same ascription, and Peter and Paul quote verse 10 as David&rsquo;s (Acts 2:25&ndash;31, 13:35&ndash;37). Dates in years BC come from sources outside the Bible that are not checked here.")
 ART_SKIPPED['psalms16'] = ("Searched Wikimedia Commons on 2026-12-09 for \"Psalm 16 David praying path of life\" and \"King David psalm kneeling Jehovah portion\"; the hits were scanned books and a hymnal, with no painting or print of this psalm's scene. No image is recorded.")
+# --- Psalms 33 ---
+def _P33(es, v):
+    return '<a href="psalms-33.%shtml#v33-%d">%s 33:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+_P33D = [
+ ('kinnor', 2, 'Jehovah is praised &lsquo;with the lyre&rsquo;, beside the harp of ten strings.', 'a Jehov&aacute; se le da gracias &laquo;con la lira&raquo;, junto al arpa de diez cuerdas.'),
+ ('nevel', 2, '&lsquo;the harp of ten strings&rsquo; (<em>nevel asor</em>); verse 7 has the same letters in a different sense (a heap; one shelf version reads &lsquo;jars&rsquo;).', '&laquo;el arpa de diez cuerdas&raquo; (<em>nevel asor</em>); el vers&iacute;culo 7 tiene las mismas letras en otro sentido (un mont&oacute;n; una versi&oacute;n de la estanter&iacute;a lee &laquo;c&aacute;ntaros&raquo;).'),
+ ('yashar', 4, '&lsquo;the word of Jehovah is upright&rsquo;.', '&laquo;recta es la palabra de Jehov&aacute;&raquo;.'),
+ ('emunah', 4, '&lsquo;all his work is in faithfulness&rsquo;.', '&laquo;toda su obra es con fidelidad&raquo;.'),
+ ('chesed', 5, '&lsquo;the earth is full of the steadfast love of Jehovah&rsquo;, said again in the second person at Psalm 119:64.', '&laquo;llena est&aacute; la tierra del amor leal de Jehov&aacute;&raquo;, dicho otra vez en segunda persona en el Salmo 119:64.'),
+ ('ruach', 6, '&lsquo;by the breath of his mouth&rsquo; (the shelf also has &lsquo;spirit&rsquo;).', '&laquo;por el aliento de su boca&raquo; (la estanter&iacute;a tiene tambi&eacute;n &laquo;esp&iacute;ritu&raquo;).'),
+ ('tsava', 6, '&lsquo;all their host&rsquo;, the stars of the heavens.', '&laquo;todo su ej&eacute;rcito&raquo;, las estrellas de los cielos.'),
+ ('tehom', 7, '&lsquo;he puts the deeps in storehouses&rsquo;.', '&laquo;pone los abismos en dep&oacute;sitos&raquo;.'),
+ ('tevel', 8, '&lsquo;let all who live in the world stand in awe of him&rsquo;.', '&laquo;reverencien a &eacute;l todos los que habitan en el mundo&raquo;.'),
+ ('etsah', 10, 'the nations&rsquo; counsel is broken (verse 10) and &lsquo;the counsel of Jehovah stands forever&rsquo; (verse 11).', 'el consejo de las naciones es desbaratado (vers&iacute;culo 10) y &laquo;el consejo de Jehov&aacute; permanece para siempre&raquo; (vers&iacute;culo 11).'),
+ ('ashrei', 12, '&lsquo;Happy is the nation whose God is Jehovah&rsquo;, said of a people.', '&laquo;Feliz la naci&oacute;n cuyo Dios es Jehov&aacute;&raquo;, dicho de un pueblo.'),
+ ('nachalah', 12, '&lsquo;the people he chose as his own inheritance&rsquo;.', '&laquo;el pueblo que &eacute;l escogi&oacute; como su herencia&raquo;.'),
+ ('yatsar', 15, 'he &lsquo;forms their hearts all together&rsquo;, a participle.', 'forma &laquo;el coraz&oacute;n de todos juntamente&raquo;, un participio.'),
+ ('sus', 17, '&lsquo;The horse is a lie for salvation&rsquo; (<em>sheker hasus</em>).', '&laquo;El caballo es una mentira para la salvaci&oacute;n&raquo; (<em>sheker hasus</em>).'),
+ ('yachal', 18, '&lsquo;those who wait for his steadfast love&rsquo;; the waiting returns in verse 22.', '&laquo;los que esperan su amor leal&raquo;; la espera vuelve en el vers&iacute;culo 22.'),
+ ('magen', 20, '&lsquo;he is our help and our shield&rsquo;.', '&laquo;&eacute;l es nuestra ayuda y nuestro escudo&raquo;.'),
+]
+for _s, _v, _en, _es in _P33D:
+    _dict155_en(_s, add=' &#11088; ' + _P33(False, _v) + ': ' + _en)
+    _dict155_es(_s, add=' &#11088; ' + _P33(True, _v) + ': ' + _es)
+
+ART_SKIPPED['psalms33'] = ("Searched Wikimedia Commons on 2026-12-09 for paintings of David or musicians with the ten-stringed harp, and for the creation of the sea and the heavens. The only usable-looking hit, a photograph of two Sistine ceiling panels, is a sideways crop of two separate scenes and does not read as a plate for this psalm; the other hits were book scans. None was added.")
+
+CHRON_CHAPTERS["psalms33"] = dict(era="monarchy",
+    when="A hymn of praise for the righteous: the word that made the heavens, the counsel of the nations broken and the counsel of Jehovah standing, the horse that is a lie, and a people who wait.",
+    clock="Undated, and the Hebrew has no title; the Greek and Latin Psalters head it &lsquo;of David&rsquo; (reported). The psalm names no event or king (reported, not checked).")
