@@ -70607,3 +70607,119 @@ ART_SKIPPED['isa2'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this
 CHRON_CHAPTERS["isa2"] = dict(era='monarchy',
     when='&ldquo;In the end of days the mountain of the house of Jehovah will be established at the head of the mountains&rdquo;: twenty-two verses that begin with the nations streaming up to be taught, &ldquo;they will beat their swords into plowshares,&rdquo; and the call &ldquo;house of Jacob, come, and let us walk in the light of Jehovah.&rdquo; Then the land full of silver, horses and worthless things, and a day for Jehovah of armies on all that is high, cedars, towers and ships of Tarshish, until the worthless things go to the moles and the bats and the human is told to cease, for his breath is in his nostrils.',
     clock='The heading names Judah and Jerusalem and no king, unlike Isaiah 1:1; the chapter is filed here under the monarchy as an undated oracle. Micah 4:1&ndash;3 has the same vision of the mountain with small differences, and which book had it first, or whether both took an older piece, is not settled.')
+
+# --- Isaiah 12 ---
+def _I12(es, v):
+    return '<a href="isaiah-12.%shtml#v12-%d">%s 12:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
+
+for _s in ("maayan", "geut", "shaav", "anaf"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("maayan", "ma'yan", "מַעְיָן", "ma'yenei",
+    "A SPRING &mdash; water that comes out of the ground and flows, not a well that is dug (<em>be&rsquo;er</em>, as in <a href=\"numbers-21.html#v21-17\">Numbers 21:17</a>). The plural in the construct, <span data-heb=\"ממעיני\"><em>mima&rsquo;yenei</em>, &lsquo;from the springs of&rsquo;, stands in one verse of the Hebrew Bible</span>, " + _I12(False, 3) + ", &lsquo;you will draw water with rejoicing from the springs of salvation&rsquo;. &#9888; The shelf prints &lsquo;wells&rsquo; (KJV, ASV, NIV, Geneva), &lsquo;springs&rsquo; (NWT 1984), &lsquo;the saviour&rsquo;s fountains&rsquo; (Douay) and &lsquo;the Fountain of Salvation&rsquo; (TLB).",
+    ("Isaiah", 12, 3)))
+DICTIONARY_ES["maayan"] = ("ma&rsquo;y&aacute;n",
+    "UN MANANTIAL &mdash;agua que sale de la tierra y fluye, no un pozo cavado (<em>be&rsquo;er</em>, como en <a href=\"numbers-21.es.html#v21-17\">N&uacute;meros 21:17</a>). El plural en constructo, <span data-heb=\"ממעיני\"><em>mima&rsquo;yenei</em>, &laquo;de los manantiales de&raquo;, est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _I12(True, 3) + ", &laquo;sacar&aacute;n agua con regocijo de los manantiales de la salvaci&oacute;n&raquo;. &#9888; El estante imprime &laquo;fuentes&raquo; (RV60, NVI) y &laquo;manantiales&raquo; (TNM 1987, 2019).")
+
+DICTIONARY.append(("geut", "ge'ut", "גֵּאוּת", "ge'ut",
+    "MAJESTY, exaltation &mdash; the noun of the verb <em>ga&rsquo;ah</em>, to rise up, to triumph, the verb of the sea song (<a href=\"exodus-15.html#v15-1\">Exodus 15:1</a>, &lsquo;for he is highly exalted&rsquo;). <span data-heb=\"כי גאות\"><em>Ki ge&rsquo;ut</em>, &lsquo;for majesty&rsquo;, stands in one verse of the Hebrew Bible</span>, " + _I12(False, 5) + ", &lsquo;for he has done majesty&rsquo;; it is also the majesty of Jehovah that the wicked do not see in <a href=\"isaiah-26.html#v26-10\">Isaiah 26:10</a>. &#9888; The shelf prints &lsquo;excellent things&rsquo; (KJV, ASV, Geneva), &lsquo;surpassingly&rsquo; (NWT 1984), &lsquo;glorious things&rsquo; (NIV), &lsquo;great things&rsquo; (Douay) and &lsquo;wonderful things&rsquo; (TLB), all plurals; the Hebrew has one singular noun.",
+    ("Isaiah", 12, 5)))
+DICTIONARY_ES["geut"] = ("ge&rsquo;&uacute;t",
+    "MAJESTAD, exaltaci&oacute;n &mdash;el sustantivo del verbo <em>ga&rsquo;ah</em>, levantarse, triunfar, el verbo del canto del mar (<a href=\"exodus-15.es.html#v15-1\">&Eacute;xodo 15:1</a>, &laquo;porque se ha exaltado en gran manera&raquo;). <span data-heb=\"כי גאות\"><em>Ki ge&rsquo;ut</em>, &laquo;porque majestad&raquo;, est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _I12(True, 5) + ", &laquo;ha hecho majestad&raquo;; es tambi&eacute;n la majestad de Jehov&aacute; que el imp&iacute;o no ve en <a href=\"isaiah-26.es.html#v26-10\">Isa&iacute;as 26:10</a>. &#9888; El estante imprime &laquo;cosas magn&iacute;ficas&raquo; (RV60, TNM 2019), &laquo;de manera sobresaliente&raquo; (TNM 1987) y &laquo;maravillas&raquo; (NVI); el hebreo tiene un solo sustantivo singular.")
+
+DICTIONARY.append(("shaav", "sha'av", "שָׁאַב", "shav",
+    "TO DRAW WATER &mdash; to lift water out of a spring or a well, the work of the one who goes down with a jar. <span data-heb=\"שאב מים\">&lsquo;Draw water&rsquo; stands in two verses of the Hebrew Bible</span>: <a href=\"genesis-24.html#v24-13\">Genesis 24:13</a>, where the daughters of the city come out to draw it, and 1 Samuel 9:11, where young women come out to draw it; and <span data-heb=\"ושאבתם מים\">&lsquo;and you will draw water&rsquo; stands in one verse</span>, " + _I12(False, 3) + ", with rejoicing, from the springs of salvation.",
+    ("Isaiah", 12, 3)))
+DICTIONARY_ES["shaav"] = ("sh&aacute;av",
+    "SACAR AGUA &mdash;levantar agua de un manantial o de un pozo, el trabajo de la que baja con un c&aacute;ntaro. <span data-heb=\"שאב מים\">&laquo;Sacar agua&raquo; est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>: <a href=\"genesis-24.es.html#v24-13\">G&eacute;nesis 24:13</a>, donde las hijas de la ciudad salen a sacarla, y 1 Samuel 9:11, donde unas j&oacute;venes salen a sacarla; y <span data-heb=\"ושאבתם מים\">&laquo;y sacar&aacute;n agua&raquo; est&aacute; en un solo vers&iacute;culo</span>, " + _I12(True, 3) + ", con regocijo, de los manantiales de la salvaci&oacute;n.")
+
+DICTIONARY.append(("anaf", "anaf", "אָנַף", "anafta",
+    "TO BE ANGRY &mdash; a verb from <em>af</em>, the nose, the breath that snorts, which is also the word for anger (<em>af</em>, a separate entry). <span data-heb=\"כי אנפת בי\"><em>Ki anafta bi</em>, &lsquo;for you were angry with me&rsquo;, stands in one verse of the Hebrew Bible</span>, " + _I12(False, 1) + ", and the next words turn the other noun round: <span data-heb=\"ישב אפך\">&lsquo;your anger turns back&rsquo; stands in one verse</span>, the verb of the refrain &lsquo;his anger has not turned back&rsquo; (Isaiah 9:12, <a href=\"isaiah-9.html#v9-12\">now on these pages</a>) with the negative gone. &#9888; The shelf prints &lsquo;though thou wast angry&rsquo; (KJV, ASV), &lsquo;you got incensed at me&rsquo; (NWT 1984) and &lsquo;He was angry with me&rsquo; (TLB).",
+    ("Isaiah", 12, 1)))
+DICTIONARY_ES["anaf"] = ("an&aacute;f",
+    "ENOJARSE &mdash;un verbo de <em>af</em>, la nariz, el soplo que resopla, que tambi&eacute;n es la palabra para la ira (<em>af</em>, una entrada aparte). <span data-heb=\"כי אנפת בי\"><em>Ki anafta bi</em>, &laquo;porque te enojaste conmigo&raquo;, est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _I12(True, 1) + ", y las palabras siguientes dan la vuelta al otro sustantivo: <span data-heb=\"ישב אפך\">&laquo;tu enojo se vuelve atr&aacute;s&raquo; est&aacute; en un solo vers&iacute;culo</span>, el verbo del estribillo &laquo;no se ha vuelto atr&aacute;s su enojo&raquo; (Isa&iacute;as 9:12, <a href=\"isaiah-9.es.html#v9-12\">ya en estas p&aacute;ginas</a>) sin el negativo. &#9888; El estante imprime &laquo;aunque te enojaste contra m&iacute;&raquo; (RV60), &laquo;aunque te enojaste conmigo&raquo; (TNM) y &laquo;aunque estabas enojado conmigo&raquo; (NVI).")
+
+_SS12 = [
+ ('af', 1, '<span data-heb="ישב אפך">&lsquo;your anger turns back&rsquo; stands in one verse of the Hebrew Bible</span>, answering the refrain of chapters 5, 9 and 10.', '<span data-heb="ישב אפך">&laquo;tu enojo se vuelve atr&aacute;s&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, respuesta al estribillo de los cap&iacute;tulos 5, 9 y 10.'),
+ ('nacham', 1, '<span data-heb="ותנחמני">&lsquo;and you comfort me&rsquo; stands in one verse of the Hebrew Bible</span>, after the anger turns back.', '<span data-heb="ותנחמני">&laquo;y me consuelas&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, despu&eacute;s de que el enojo se vuelve atr&aacute;s.'),
+ ('batach', 2, '<span data-heb="אבטח ולא אפחד">&lsquo;I will trust and not be afraid&rsquo; stands in one verse of the Hebrew Bible</span>.', '<span data-heb="אבטח ולא אפחד">&laquo;confiar&eacute; y no tendr&eacute; miedo&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.'),
+ ('pachad', 2, '&lsquo;I will trust and not be afraid&rsquo;, said by the one who has been comforted.', '&laquo;confiar&eacute; y no tendr&eacute; miedo&raquo;, dicho por el que ha sido consolado.'),
+ ('yah', 2, '<span data-heb="עזי וזמרת יה">&lsquo;my strength and song is Yah&rsquo; stands in three verses of the Hebrew Bible</span>, Exodus 15:2, Psalm 118:14 and this one, where the name is doubled, <em>Yah YHWH</em>.', '<span data-heb="עזי וזמרת יה">&laquo;mi fortaleza y mi canto es Yah&raquo; est&aacute; en tres vers&iacute;culos de la Biblia hebrea</span>, &Eacute;xodo 15:2, Salmo 118:14 y este, donde el nombre se dobla, <em>Yah YHWH</em>.'),
+ ('yeshuah', 2, '<em>vayhi li lishu&rsquo;ah</em>, &lsquo;and he has become my salvation&rsquo;, as at Exodus 15:2 and Psalm 118:14; and <span data-heb="הישועה">&lsquo;the salvation&rsquo; with the article stands in three verses of the Hebrew Bible</span>, in verse 3 &lsquo;the springs of salvation&rsquo;.', '<em>vayhi li lishu&rsquo;ah</em>, &laquo;y ha llegado a ser mi salvaci&oacute;n&raquo;, como en &Eacute;xodo 15:2 y Salmo 118:14; y <span data-heb="הישועה">&laquo;la salvaci&oacute;n&raquo; con art&iacute;culo est&aacute; en tres vers&iacute;culos de la Biblia hebrea</span>, en el vers&iacute;culo 3 &laquo;los manantiales de la salvaci&oacute;n&raquo;.'),
+ ('yadah', 4, '<span data-heb="הודו ליהוה קראו בשמו">&lsquo;give thanks to Jehovah, call on his name&rsquo; stands in three verses of the Hebrew Bible</span>, here, 1 Chronicles 16:8 and Psalm 105:1.', '<span data-heb="הודו ליהוה קראו בשמו">&laquo;den gracias a Jehov&aacute;, invoquen su nombre&raquo; est&aacute; en tres vers&iacute;culos de la Biblia hebrea</span>, aqu&iacute;, 1 Cr&oacute;nicas 16:8 y Salmo 105:1.'),
+ ('alilah', 4, '<em>alilotav</em>, &lsquo;his deeds&rsquo;, to be made known among the peoples, as in 1 Chronicles 16:8.', '<em>alilotav</em>, &laquo;sus obras&raquo;, para darse a conocer entre los pueblos, como en 1 Cr&oacute;nicas 16:8.'),
+ ('misgav', 4, '<span data-heb="נשגב שמו">&lsquo;his name is set on high&rsquo; stands in two verses of the Hebrew Bible</span>, here and Psalm 148:13; the verb is the root of the high refuge.', '<span data-heb="נשגב שמו">&laquo;su nombre est&aacute; puesto en alto&raquo; est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, aqu&iacute; y Salmo 148:13; el verbo es la ra&iacute;z del refugio alto.'),
+ ('shem', 4, '<em>qir&rsquo;u vishmo</em>, &lsquo;call on his name&rsquo;, and <em>nisgav shemo</em>, &lsquo;his name is set on high&rsquo;.', '<em>qir&rsquo;u vishmo</em>, &laquo;invoquen su nombre&raquo;, y <em>nisgav shemo</em>, &laquo;su nombre est&aacute; puesto en alto&raquo;.'),
+ ('hizkir', 4, '<em>hazkiru</em>, &lsquo;make mention&rsquo;, said of the name set on high.', '<em>hazkiru</em>, &laquo;hagan menci&oacute;n&raquo;, dicho del nombre puesto en alto.'),
+ ('qadosh', 6, '<span data-heb="קדוש ישראל">&lsquo;the Holy One of Israel&rsquo; stands in thirty verses of the Hebrew Bible</span>, and here he is great in the midst of the inhabitant of Zion.', '<span data-heb="קדוש ישראל">&laquo;el Santo de Israel&raquo; est&aacute; en treinta vers&iacute;culos de la Biblia hebrea</span>, y aqu&iacute; es grande en medio de la moradora de Si&oacute;n.'),
+ ('rinnah', 6, '<span data-heb="צהלי ורני">&lsquo;cry out and shout for joy&rsquo; stands in one verse of the Hebrew Bible</span>, said to the inhabitant of Zion.', '<span data-heb="צהלי ורני">&laquo;griten y den voces de gozo&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, dicho a la moradora de Si&oacute;n.'),
+]
+for _slug, _v, _en, _es in _SS12:
+    _dict155_en(_slug, add=' &#11088; %s (now on these pages): %s' % (_I12(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s (ya en estas p&aacute;ginas): %s' % (_I12(True, _v), _es))
+
+_ency155_en("zion", add=' &#11088; ' + _I12(False, 6) + ' (now on these pages): &lsquo;inhabitant of Zion&rsquo;, a feminine, called to cry out because the Holy One of Israel is great in her midst.')
+_ency155_es("zion", add=' &#11088; ' + _I12(True, 6) + ' (ya en estas p&aacute;ginas): &laquo;moradora de Si&oacute;n&raquo;, un femenino, llamada a gritar porque el Santo de Israel es grande en medio de ella.')
+
+CHRON_CHAPTERS["isa12"] = dict(era="monarchy",
+    when="Two short songs of thanksgiving for that day: one voice that thanks Jehovah because his anger has turned back and he has comforted, and a people who draw water with rejoicing from the springs of salvation, call on his name, and cry out to the inhabitant of Zion because the Holy One of Israel is great in her midst.",
+    clock="&#9888; Filed with Isaiah under the monarchy; the chapter gives no date and names no king. It follows Isaiah 11, and what it says is said of &lsquo;that day&rsquo;, not of a year.")
+
+ART_SKIPPED['isa12'] = ("Searched Wikimedia Commons on 2026-12-09 for \"Isaiah 12 drawing water from the wells of salvation painting\" and \"woman drawing water from a well painting oil\"; the first returned only scanned books (a volume of sermons, a book of holy wells, graphic-arts surveys, library volumes) and the second only manuals and catalogues of painting, and no painting or plate of this chapter turned up. No image is recorded.")
+
+# --- Isaiah 5 ---
+def _I5(es, v):
+    return '<a href="isaiah-5.%shtml#v5-%d">%s 5:%d</a>' % ('es.' if es else '', v, 'Isaías' if es else 'Isaiah', v)
+
+for _s in ("beushim", "mispach", "hoi"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("beushim", "be'ushim", "בְּאֻשִׁים", "be'ushim",
+    "WILD GRAPES &mdash; literally &lsquo;stinking things&rsquo;, from the root of the stench of <a href=\"exodus-5.html#v5-21\">Exodus 5:21</a>. <span data-heb=\"באשים\">The word stands in two verses of the Hebrew Bible</span>, both in the song of the vineyard: " + _I5(False, 2) + ", where the vineyard that was hoped to make grapes made <em>be&rsquo;ushim</em>, and " + _I5(False, 4) + ", where the owner asks why. The shelf prints &lsquo;wild grapes&rsquo; (KJV, ASV, NWT 1984, Douay) and &lsquo;bad fruit&rsquo; (NIV).",
+    ("Isaiah", 5, 2)))
+DICTIONARY_ES["beushim"] = ("beushím",
+    "UVAS SILVESTRES &mdash;literalmente &laquo;cosas hediondas&raquo;, de la ra&iacute;z del hedor de <a href=\"exodus-5.es.html#v5-21\">&Eacute;xodo 5:21</a>. <span data-heb=\"באשים\">La palabra est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, ambos en el canto de la vi&ntilde;a: " + _I5(True, 2) + ", donde la vi&ntilde;a de la que se esperaba que diera uvas dio <em>be&rsquo;ushim</em>, y " + _I5(True, 4) + ", donde el due&ntilde;o pregunta por qu&eacute;. El estante imprime &laquo;uvas silvestres&raquo; (RV60, TNM 1987) y &laquo;uvas agrias&raquo; (NVI).")
+
+DICTIONARY.append(("mispach", "mispach", "מִשְׂפָּח", "mispach",
+    "AN UNKNOWN WORD &mdash; it stands in one verse of the Hebrew Bible, " + _I5(False, 7) + ", where Jehovah hoped for <em>mishpat</em>, justice, and found <em>mispach</em>, and hoped for <em>tsedaqah</em>, righteousness, and found <em>tse&rsquo;aqah</em>, a cry: two puns that no translation keeps. The shelf guesses: &lsquo;oppression&rsquo; (ASV), &lsquo;the breaking of law&rsquo; (NWT 1984), &lsquo;bloodshed&rsquo; (NIV) and &lsquo;iniquity&rsquo; (Douay). This translation leaves the word as it is.",
+    ("Isaiah", 5, 7)))
+DICTIONARY_ES["mispach"] = ("mispaj",
+    "UNA PALABRA DESCONOCIDA &mdash;est&aacute; en un vers&iacute;culo de la Biblia hebrea, " + _I5(True, 7) + ", donde Jehov&aacute; esper&oacute; <em>mishpat</em>, justicia, y hall&oacute; <em>mispach</em>, y esper&oacute; <em>tsedaqah</em>, rectitud, y hall&oacute; <em>tse&rsquo;aqah</em>, un clamor: dos juegos de palabras que ninguna traducci&oacute;n conserva. El estante adivina: &laquo;vileza&raquo; (RV60), &laquo;quebrantamiento de ley&raquo; (TNM 1987) y &laquo;r&iacute;os de sangre&raquo; (NVI). Esta traducci&oacute;n deja la palabra como es.")
+
+DICTIONARY.append(("hoi", "hoi", "הוֹי", "hoi",
+    "WOE &mdash; the cry that opens a charge: &lsquo;Woe &mdash; a sinning nation&rsquo; (<a href=\"isaiah-1.html#v4\">Isaiah 1:4</a>), the woes of <a href=\"habakkuk-2.html#v6\">Habakkuk 2</a> and the woe of <a href=\"amos-5.html#v5-18\">Amos 5:18</a>. " + _I5(False, 8) + " opens a run of six in one chapter, at verses 8, 11, 18, 20, 21 and 22: house joined to house, strong drink, cords of emptiness, evil called good, the wise in their own eyes, and the heroes of wine; the last of them, in verse 23, is the judges who justify the wicked for a bribe.",
+    ("Isaiah", 5, 8)))
+DICTIONARY_ES["hoi"] = ("hoi",
+    "AY &mdash;el grito que abre una acusaci&oacute;n: &laquo;Ay, naci&oacute;n pecadora&raquo; (<a href=\"isaiah-1.es.html#v4\">Isa&iacute;as 1:4</a>), los ayes de <a href=\"habakkuk-2.es.html#v6\">Habacuc 2</a> y el ay de <a href=\"amos-5.es.html#v5-18\">Am&oacute;s 5:18</a>. " + _I5(True, 8) + " abre una serie de seis en un solo cap&iacute;tulo, en los vers&iacute;culos 8, 11, 18, 20, 21 y 22: casa juntada a casa, la bebida fuerte, cuerdas de vac&iacute;o, el mal llamado bien, los sabios en sus propios ojos y los h&eacute;roes del vino; el &uacute;ltimo de ellos, en el vers&iacute;culo 23, son los jueces que justifican al imp&iacute;o por un soborno.")
+
+_SI5 = [
+ ('yedid', 1, 'my beloved had a vineyard on a fertile hillside; the song is sung for him, and the owner speaks from verse 3.', 'mi amado ten&iacute;a una vi&ntilde;a en una ladera f&eacute;rtil; el canto es para &eacute;l, y el due&ntilde;o habla desde el vers&iacute;culo 3.'),
+ ('dod', 1, '<em>shirat dodi</em>, a song of my loved one; the Douay reads &lsquo;my cousin&rsquo;.', '<em>shirat dodi</em>, un canto de mi querido; el estante en ingl&eacute;s lee &laquo;mi primo&raquo;.'),
+ ('qavah', 2, '&lsquo;he hoped for it to make grapes&rsquo;, in verses 2, 4 and 7, and what it made was wild grapes.', '&laquo;esper&oacute; que diera uvas&raquo;, en los vers&iacute;culos 2, 4 y 7, y lo que dio fueron uvas silvestres.'),
+ ('kerem', 7, 'the vineyard of Jehovah of armies is the house of Israel.', 'la vi&ntilde;a de Jehov&aacute; de los ej&eacute;rcitos es la casa de Israel.'),
+ ('shamir-shayit', 6, 'the brier and the thorn that come up in the waste of the vineyard; the same pair is in Isaiah 7:24&ndash;25 and 9:17.', 'el espino y el cardo que suben en el yermo de la vi&ntilde;a; el mismo par est&aacute; en Isa&iacute;as 7:24&ndash;25 y 9:17.'),
+ ('mishpat', 7, 'he hoped for <em>mishpat</em> and found <em>mispach</em>; Jehovah is high in <em>mishpat</em> in verse 16.', 'esper&oacute; <em>mishpat</em> y hall&oacute; <em>mispach</em>; Jehov&aacute; es alto en <em>mishpat</em> en el vers&iacute;culo 16.'),
+ ('shekhar', 11, 'those who rise early to pursue strong drink, and the heroes at mixing it in verse 22.', 'los que se levantan temprano tras la bebida fuerte, y los h&eacute;roes que la mezclan en el vers&iacute;culo 22.'),
+ ('kinnor', 12, 'the lyre at their feasts, with harp, timbrel, pipe and wine.', 'la lira en sus banquetes, con arpa, pandero, flauta y vino.'),
+ ('nevel', 12, 'the harp at their feasts, in the list of instruments.', 'el arpa en sus banquetes, en la lista de instrumentos.'),
+ ('tof', 12, 'the timbrel at their feasts, where the deed of Jehovah is not looked at.', 'el pandero en sus banquetes, donde no se mira la obra de Jehov&aacute;.'),
+ ('kavod', 13, '&lsquo;their glory is men of famine&rsquo;, glory as the word for the great.', '&laquo;su gloria son hombres de hambre&raquo;, la gloria como palabra para los grandes.'),
+ ('sheol', 14, 'Sheol has enlarged its appetite and opened its mouth beyond measure, and the whole feast goes down.', 'el Seol ha ensanchado su apetito y abierto su boca sin medida, y baja todo el banquete.'),
+ ('hadar', 14, '<em>hadarah</em>, her splendor, going down into Sheol with her multitude and her uproar.', '<em>hadarah</em>, su esplendor, que baja al Seol con su multitud y su alboroto.'),
+ ('ger', 17, '&lsquo;sojourners eat the ruins of the fat ones&rsquo;, with the shelf reading wanderers, aliens, strangers and lambs.', '&laquo;los forasteros comen las ruinas de los gordos&raquo;, con el estante que lee extra&ntilde;os, residentes forasteros y cabras.'),
+ ('shav', 18, 'cords of emptiness, drawing iniquity as with a cart rope.', 'cuerdas de vac&iacute;o, tirando de la iniquidad como con una soga de carreta.'),
+ ('agalah', 18, 'sin drawn as with the ropes of a cart.', 'el pecado arrastrado como con sogas de carreta.'),
+ ('shochad', 23, 'those who declare the wicked righteous for a bribe.', 'los que declaran justo al imp&iacute;o por un soborno.'),
+ ('nes', 26, 'a signal raised to a nation far away; the two verses with <em>nes lagoyim</em> are here and Isaiah 11:12.', 'una se&ntilde;al alzada a una naci&oacute;n lejana; los dos vers&iacute;culos con <em>nes lagoyim</em> son este e Isa&iacute;as 11:12.'),
+ ('sharaq', 26, 'he whistles for it from the end of the earth, as at Isaiah 7:18.', 'le silba desde el extremo de la tierra, como en Isa&iacute;as 7:18.'),
+ ('kefir', 29, 'they roar like young lions, with a roar like a lioness.', 'rugen como leoncillos, con un rugido como de leona.'),
+]
+for _slug, _v, _en, _es in _SI5:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_I5(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_I5(True, _v), _es))
+
+CHRON_CHAPTERS["isa5"] = dict(era="monarchy",
+    when="The song of the vineyard that made wild grapes, with Judge-between-me-and-my-vineyard and the hedge removed; six woes (house joined to house, strong drink, cords of emptiness, evil called good, the wise in their own eyes, the heroes of wine); Sheol with its mouth open; the instruction rejected and the hand stretched out still; and a signal raised to a nation far away.",
+    clock="The chapter gives no date and names no king; it stands before the vision of Isaiah 6, which is dated to the year King Uzziah died, and the nation of the last verses is not named. Dates in years BC come from sources outside the Bible that are not checked here.")
+
+ART_SKIPPED['isa5'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this chapter (the song of the vineyard, the vineyard of the wild grapes, the woes of Isaiah 5); the hits were scanned sermons, hymnals and commentaries, with no painting or print of these scenes. No image is recorded.")
