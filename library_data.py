@@ -68441,3 +68441,43 @@ CHRON_CHAPTERS["psalms4"] = dict(era="monarchy",
     when="A prayer in the night: a speaker who has been made room for in distress answers those who shame his glory, tells them to tremble and be silent on their beds, and lies down in peace.",
     clock="The heading says &ldquo;of David&rdquo; and the psalm gives no event; it is not dated, and it is filed here under the monarchy as an undated psalm, as Psalms 121 and 130 are.")
 ART_SKIPPED['psalms4'] = ("Searched Wikimedia Commons on 2026-12-09 for art of the evening prayer and of sleep as the Psalms treat them, and for David at prayer in Doré&rsquo;s English Bible; the hits were scanned prayer books and psalters, and no picture fits the chapter without a stretch. No image is recorded here.")
+
+# --- Psalms 95 ---
+def _P95(es, v):
+    return '<a href="psalms-95.%shtml#v95-%d">%s 95:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+_dict155_en('menuchah', add=' &#11088; ' + _P95(False, 11) + ': the oath &lsquo;They shall not enter my rest&rsquo;, a broken conditional (<em>im yevo&rsquo;un el-menuchati</em>).')
+_dict155_es('menuchah', add=' &#11088; ' + _P95(True, 11) + ': el juramento &laquo;No entrar&aacute;n en mi descanso&raquo;, un condicional cortado (<em>im yevo&rsquo;un el-menuchati</em>).')
+_dict155_en('massah-meribah', add=' &#11088; ' + _P95(False, 8) + ': &lsquo;do not harden your heart as at Meribah, as on the day of Massah&rsquo;, the two names in the order opposite to Exodus 17:7.')
+_dict155_es('massah-meribah', add=' &#11088; ' + _P95(True, 8) + ': &laquo;no endurezcan su coraz&oacute;n como en Meriba, como en el d&iacute;a de Masah&raquo;, los dos nombres en el orden opuesto al de &Eacute;xodo 17:7.')
+_dict155_en('tsur', add=' &#11088; ' + _P95(False, 1) + ': &lsquo;the Rock of our salvation&rsquo;.')
+_dict155_es('tsur', add=' &#11088; ' + _P95(True, 1) + ': &laquo;la Roca de nuestra salvaci&oacute;n&raquo;.')
+_dict155_en('tson', add=' &#11088; ' + _P95(False, 7) + ': &lsquo;the flock of his hand&rsquo;, beside &lsquo;the people of his pasture&rsquo;.')
+_dict155_es('tson', add=' &#11088; ' + _P95(True, 7) + ': &laquo;el reba&ntilde;o de su mano&raquo;, junto a &laquo;el pueblo de su pasto&raquo;.')
+_dict155_en('todah', add=' &#11088; ' + _P95(False, 2) + ': &lsquo;let us come before his face with thanksgiving&rsquo;.')
+_dict155_es('todah', add=' &#11088; ' + _P95(True, 2) + ': &laquo;vayamos ante su rostro con acci&oacute;n de gracias&raquo;.')
+_dict155_en('chaqar', add=' &#11088; ' + _P95(False, 4) + ': &lsquo;the depths of the earth&rsquo; (<em>mechqerei arets</em>), places too deep to search out.')
+_dict155_es('chaqar', add=' &#11088; ' + _P95(True, 4) + ': &laquo;las profundidades de la tierra&raquo; (<em>mechqerei arets</em>), lugares demasiado hondos para escudri&ntilde;ar.')
+_ency155_en('meribah', add=' &#11088; ' + _P95(False, 8) + ': &lsquo;as at Meribah, as on the day of Massah in the wilderness&rsquo;.')
+_ency155_es('meribah', add=' &#11088; ' + _P95(True, 8) + ': &laquo;como en Meriba, como en el d&iacute;a de Masah en el desierto&raquo;.')
+for _e in ENCYCLOPEDIA:
+    if _e['slug'] == 'meribah':
+        _e['refs'] = list(_e['refs']) + [("Psalms", 95, 8)]
+
+CHAPTER_ART["psalms95"] = [dict(
+    file="steen-moses-striking-the-rock.jpg",
+    title="Moses Striking the Rock", title_es="Mois&eacute;s golpea la roca",
+    artist="Jan Steen", artist_es="Jan Steen",
+    year="between circa 1648 and circa 1653", year_es="entre hacia 1648 y hacia 1653",
+    location="Städel Museum, Frankfurt", location_es="Städel Museum, Fr&aacute;ncfort",
+    alt="A dark oil painting of a rocky cave opening onto bright hills. At the upper left a bearded man in a brown and purple robe stands on a ledge and raises a long staff to strike the rock; a stream of water pours from the rock below him. Beneath the stream a woman in a blue dress lifts a golden bowl up into the water, and a bare-chested man in a green wrap reaches out beside her. Around them people drink and fill vessels: a seated woman in yellow holds a child over a stream, another mother carries a baby, a boy kneels to drink, and a small black dog sniffs the ground. At the right a woman rides a donkey into the scene.",
+    alt_es="Una pintura al &oacute;leo, oscura, de una cueva rocosa que se abre a unas colinas luminosas. Arriba a la izquierda un hombre barbado con t&uacute;nica parda y p&uacute;rpura est&aacute; sobre una repisa y alza un largo bast&oacute;n para golpear la roca; de la roca, debajo de &eacute;l, cae un chorro de agua. Bajo el chorro una mujer de vestido azul alza un cuenco dorado hacia el agua, y a su lado un hombre con el torso desnudo y un manto verde extiende la mano. Alrededor la gente bebe y llena vasijas: una mujer sentada, de amarillo, sostiene a un ni&ntilde;o sobre un arroyo, otra madre lleva un beb&eacute;, un muchacho se arrodilla a beber y un perrito negro husmea el suelo. A la derecha una mujer entra a lomos de un asno.",
+    note="Chosen for verse 8, Meribah and Massah. The painter shows the water from the rock that both places remember (Exodus 17:7; Numbers 20:13); the psalm itself names the places and tells nothing of the scene.",
+    note_es="Elegido para el vers&iacute;culo 8, Meriba y Masah. El pintor muestra el agua de la roca que ambos lugares recuerdan (&Eacute;xodo 17:7; N&uacute;meros 20:13); el salmo nombra los lugares y no cuenta nada de la escena.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Moses_Striking_the_Rock_(SM_1096).png",
+)]
+
+CHRON_CHAPTERS["psalms95"] = dict(era="monarchy",
+    when="A call to worship that turns into a warning: come, sing, bow down, for he is our God and we are the flock of his hand; today, do not harden your heart as at Meribah and Massah, when a generation tested him for forty years.",
+    clock="Undated, and the Hebrew has no title (the Greek Psalter headings differ, reported). Its warning looks back to the forty years in the wilderness (Numbers 14:34), so it can be no earlier than that; the psalm gives no later date (reported, not checked).")
