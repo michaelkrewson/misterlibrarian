@@ -26,7 +26,7 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Tier 2 - well known by passage or by story, then the rest of the famous Psalms, Proverbs, Isaiah, Job and the prophets** | |
-| 1 | Zechariah 14 | **IN PROGRESS (PR #1154)** the day of Jehovah; the mount of Olives splits |
+| 1 | Psalms 133 | 'how good and pleasant when brothers dwell together' |
 | 2 | Psalms 95 | **IN PROGRESS (PR #1157)** 'come, let us sing to Jehovah' |
 | 3 | Psalms 4 | 'in peace I will lie down and sleep' |
 | 4 | Psalms 16 | 'you will not abandon my soul to Sheol' |
