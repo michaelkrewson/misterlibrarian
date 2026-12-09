@@ -70477,3 +70477,60 @@ CHRON_CHAPTERS["isa52"] = dict(era="exile",
     clock="The chapter names no king and gives no date, and its setting is a people in captivity being called out of a city (verse 11) with the vessels of Jehovah; the Babylonian setting is read from the book&rsquo;s own sequence and not from this chapter. Dates in years BC come from sources outside the Bible that are not checked here.")
 
 ART_SKIPPED['isa52'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this chapter (the feet of the messenger on the mountains, Zion awake and clothed in strength, the exiles leaving Babylon with the vessels of the temple); the hits were scanned sermons, hymnals and books, with no painting or print of these scenes. No image is recorded.")
+
+# --- Isaiah 5 ---
+def _I5(es, v):
+    return '<a href="isaiah-5.%shtml#v5-%d">%s 5:%d</a>' % ('es.' if es else '', v, 'Isaías' if es else 'Isaiah', v)
+
+for _s in ("beushim", "mispach", "hoi"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("beushim", "be'ushim", "בְּאֻשִׁים", "be'ushim",
+    "WILD GRAPES &mdash; literally &lsquo;stinking things&rsquo;, from the root of the stench of <a href=\"exodus-5.html#v5-21\">Exodus 5:21</a>. <span data-heb=\"באשים\">The word stands in two verses of the Hebrew Bible</span>, both in the song of the vineyard: " + _I5(False, 2) + ", where the vineyard that was hoped to make grapes made <em>be&rsquo;ushim</em>, and " + _I5(False, 4) + ", where the owner asks why. The shelf prints &lsquo;wild grapes&rsquo; (KJV, ASV, NWT 1984, Douay) and &lsquo;bad fruit&rsquo; (NIV).",
+    ("Isaiah", 5, 2)))
+DICTIONARY_ES["beushim"] = ("beushím",
+    "UVAS SILVESTRES &mdash;literalmente &laquo;cosas hediondas&raquo;, de la ra&iacute;z del hedor de <a href=\"exodus-5.es.html#v5-21\">&Eacute;xodo 5:21</a>. <span data-heb=\"באשים\">La palabra est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, ambos en el canto de la vi&ntilde;a: " + _I5(True, 2) + ", donde la vi&ntilde;a de la que se esperaba que diera uvas dio <em>be&rsquo;ushim</em>, y " + _I5(True, 4) + ", donde el due&ntilde;o pregunta por qu&eacute;. El estante imprime &laquo;uvas silvestres&raquo; (RV60, TNM 1987) y &laquo;uvas agrias&raquo; (NVI).")
+
+DICTIONARY.append(("mispach", "mispach", "מִשְׂפָּח", "mispach",
+    "AN UNKNOWN WORD &mdash; it stands in one verse of the Hebrew Bible, " + _I5(False, 7) + ", where Jehovah hoped for <em>mishpat</em>, justice, and found <em>mispach</em>, and hoped for <em>tsedaqah</em>, righteousness, and found <em>tse&rsquo;aqah</em>, a cry: two puns that no translation keeps. The shelf guesses: &lsquo;oppression&rsquo; (ASV), &lsquo;the breaking of law&rsquo; (NWT 1984), &lsquo;bloodshed&rsquo; (NIV) and &lsquo;iniquity&rsquo; (Douay). This translation leaves the word as it is.",
+    ("Isaiah", 5, 7)))
+DICTIONARY_ES["mispach"] = ("mispaj",
+    "UNA PALABRA DESCONOCIDA &mdash;est&aacute; en un vers&iacute;culo de la Biblia hebrea, " + _I5(True, 7) + ", donde Jehov&aacute; esper&oacute; <em>mishpat</em>, justicia, y hall&oacute; <em>mispach</em>, y esper&oacute; <em>tsedaqah</em>, rectitud, y hall&oacute; <em>tse&rsquo;aqah</em>, un clamor: dos juegos de palabras que ninguna traducci&oacute;n conserva. El estante adivina: &laquo;vileza&raquo; (RV60), &laquo;quebrantamiento de ley&raquo; (TNM 1987) y &laquo;r&iacute;os de sangre&raquo; (NVI). Esta traducci&oacute;n deja la palabra como es.")
+
+DICTIONARY.append(("hoi", "hoi", "הוֹי", "hoi",
+    "WOE &mdash; the cry that opens a charge: &lsquo;Woe &mdash; a sinning nation&rsquo; (<a href=\"isaiah-1.html#v4\">Isaiah 1:4</a>), the woes of <a href=\"habakkuk-2.html#v6\">Habakkuk 2</a> and the woe of <a href=\"amos-5.html#v5-18\">Amos 5:18</a>. " + _I5(False, 8) + " opens a run of six in one chapter, at verses 8, 11, 18, 20, 21 and 22: house joined to house, strong drink, cords of emptiness, evil called good, the wise in their own eyes, and the heroes of wine; the last of them, in verse 23, is the judges who justify the wicked for a bribe.",
+    ("Isaiah", 5, 8)))
+DICTIONARY_ES["hoi"] = ("hoi",
+    "AY &mdash;el grito que abre una acusaci&oacute;n: &laquo;Ay, naci&oacute;n pecadora&raquo; (<a href=\"isaiah-1.es.html#v4\">Isa&iacute;as 1:4</a>), los ayes de <a href=\"habakkuk-2.es.html#v6\">Habacuc 2</a> y el ay de <a href=\"amos-5.es.html#v5-18\">Am&oacute;s 5:18</a>. " + _I5(True, 8) + " abre una serie de seis en un solo cap&iacute;tulo, en los vers&iacute;culos 8, 11, 18, 20, 21 y 22: casa juntada a casa, la bebida fuerte, cuerdas de vac&iacute;o, el mal llamado bien, los sabios en sus propios ojos y los h&eacute;roes del vino; el &uacute;ltimo de ellos, en el vers&iacute;culo 23, son los jueces que justifican al imp&iacute;o por un soborno.")
+
+_SI5 = [
+ ('yedid', 1, 'my beloved had a vineyard on a fertile hillside; the song is sung for him, and the owner speaks from verse 3.', 'mi amado ten&iacute;a una vi&ntilde;a en una ladera f&eacute;rtil; el canto es para &eacute;l, y el due&ntilde;o habla desde el vers&iacute;culo 3.'),
+ ('dod', 1, '<em>shirat dodi</em>, a song of my loved one; the Douay reads &lsquo;my cousin&rsquo;.', '<em>shirat dodi</em>, un canto de mi querido; el estante en ingl&eacute;s lee &laquo;mi primo&raquo;.'),
+ ('qavah', 2, '&lsquo;he hoped for it to make grapes&rsquo;, in verses 2, 4 and 7, and what it made was wild grapes.', '&laquo;esper&oacute; que diera uvas&raquo;, en los vers&iacute;culos 2, 4 y 7, y lo que dio fueron uvas silvestres.'),
+ ('kerem', 7, 'the vineyard of Jehovah of armies is the house of Israel.', 'la vi&ntilde;a de Jehov&aacute; de los ej&eacute;rcitos es la casa de Israel.'),
+ ('shamir-shayit', 6, 'the brier and the thorn that come up in the waste of the vineyard; the same pair is in Isaiah 7:24&ndash;25 and 9:17.', 'el espino y el cardo que suben en el yermo de la vi&ntilde;a; el mismo par est&aacute; en Isa&iacute;as 7:24&ndash;25 y 9:17.'),
+ ('mishpat', 7, 'he hoped for <em>mishpat</em> and found <em>mispach</em>; Jehovah is high in <em>mishpat</em> in verse 16.', 'esper&oacute; <em>mishpat</em> y hall&oacute; <em>mispach</em>; Jehov&aacute; es alto en <em>mishpat</em> en el vers&iacute;culo 16.'),
+ ('shekhar', 11, 'those who rise early to pursue strong drink, and the heroes at mixing it in verse 22.', 'los que se levantan temprano tras la bebida fuerte, y los h&eacute;roes que la mezclan en el vers&iacute;culo 22.'),
+ ('kinnor', 12, 'the lyre at their feasts, with harp, timbrel, pipe and wine.', 'la lira en sus banquetes, con arpa, pandero, flauta y vino.'),
+ ('nevel', 12, 'the harp at their feasts, in the list of instruments.', 'el arpa en sus banquetes, en la lista de instrumentos.'),
+ ('tof', 12, 'the timbrel at their feasts, where the deed of Jehovah is not looked at.', 'el pandero en sus banquetes, donde no se mira la obra de Jehov&aacute;.'),
+ ('kavod', 13, '&lsquo;their glory is men of famine&rsquo;, glory as the word for the great.', '&laquo;su gloria son hombres de hambre&raquo;, la gloria como palabra para los grandes.'),
+ ('sheol', 14, 'Sheol has enlarged its appetite and opened its mouth beyond measure, and the whole feast goes down.', 'el Seol ha ensanchado su apetito y abierto su boca sin medida, y baja todo el banquete.'),
+ ('hadar', 14, '<em>hadarah</em>, her splendor, going down into Sheol with her multitude and her uproar.', '<em>hadarah</em>, su esplendor, que baja al Seol con su multitud y su alboroto.'),
+ ('ger', 17, '&lsquo;sojourners eat the ruins of the fat ones&rsquo;, with the shelf reading wanderers, aliens, strangers and lambs.', '&laquo;los forasteros comen las ruinas de los gordos&raquo;, con el estante que lee extra&ntilde;os, residentes forasteros y cabras.'),
+ ('shav', 18, 'cords of emptiness, drawing iniquity as with a cart rope.', 'cuerdas de vac&iacute;o, tirando de la iniquidad como con una soga de carreta.'),
+ ('agalah', 18, 'sin drawn as with the ropes of a cart.', 'el pecado arrastrado como con sogas de carreta.'),
+ ('shochad', 23, 'those who declare the wicked righteous for a bribe.', 'los que declaran justo al imp&iacute;o por un soborno.'),
+ ('nes', 26, 'a signal raised to a nation far away; the two verses with <em>nes lagoyim</em> are here and Isaiah 11:12.', 'una se&ntilde;al alzada a una naci&oacute;n lejana; los dos vers&iacute;culos con <em>nes lagoyim</em> son este e Isa&iacute;as 11:12.'),
+ ('sharaq', 26, 'he whistles for it from the end of the earth, as at Isaiah 7:18.', 'le silba desde el extremo de la tierra, como en Isa&iacute;as 7:18.'),
+ ('kefir', 29, 'they roar like young lions, with a roar like a lioness.', 'rugen como leoncillos, con un rugido como de leona.'),
+]
+for _slug, _v, _en, _es in _SI5:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_I5(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_I5(True, _v), _es))
+
+CHRON_CHAPTERS["isa5"] = dict(era="monarchy",
+    when="The song of the vineyard that made wild grapes, with Judge-between-me-and-my-vineyard and the hedge removed; six woes (house joined to house, strong drink, cords of emptiness, evil called good, the wise in their own eyes, the heroes of wine); Sheol with its mouth open; the instruction rejected and the hand stretched out still; and a signal raised to a nation far away.",
+    clock="The chapter gives no date and names no king; it stands before the vision of Isaiah 6, which is dated to the year King Uzziah died, and the nation of the last verses is not named. Dates in years BC come from sources outside the Bible that are not checked here.")
+
+ART_SKIPPED['isa5'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this chapter (the song of the vineyard, the vineyard of the wild grapes, the woes of Isaiah 5); the hits were scanned sermons, hymnals and commentaries, with no painting or print of these scenes. No image is recorded.")
