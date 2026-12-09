@@ -26,7 +26,7 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Tier 2 - well known by passage or by story, then the rest of the famous Psalms, Proverbs, Isaiah, Job and the prophets** | |
-| 1 | Psalms 30 | 'weeping may tarry for the night' |
+| 1 | Psalms 30 | **IN PROGRESS (PR #1194)** 'weeping may tarry for the night' |
 | 2 | Psalms 31 | 'into your hand I commit my spirit' |
 | 3 | Psalms 57 | 'my heart is steadfast' |
 | 4 | Psalms 61 | 'lead me to the rock that is higher than I' |
