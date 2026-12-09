@@ -157,6 +157,16 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the thirty-fourth batch (12-09): 20 entries, Heshbon to Malta
+
+- Threads 5044-5048 (Heshbon, Jabbok, Joppa, Kidron Valley, Lachish), 5049-5053 (Laodicea (Phrygia), Mamre, Mahanaim, Hauran, Huldah), 5056-5060 (Lydda, Keilah, Jabesh-gilead, Macedonia, Machpelah), 5061-5065 (Lebanon, Megiddo, Moriah, Nain, Malta). Maps 88 (group 1) and 89 (groups 2-4).
+- Garbled diacritic spellings from encyclopedia.com (e.g. Q?l?, Maql?b, Amr ibn al-As, Ashurna?irpal) must be omitted or replaced with a clean source spelling (ISBE's Khurbet Kila); do not rebuild them from memory.
+- Judaica pages can be a different place than the MT entry: the Judaica "Hierapolis" is the Syrian city, not the one in Colossians; "Laodicea" is the New Catholic Encyclopedia (H. Dressler). ISBE has odd slugs (megiddo-megiddon, moriah-land-of, lod-lydda); Judaica Machpelah is `machpelah-cave`.
+- Disagreements given side by side: Megiddo site (Ewing: Khan el-Lejjun; Judaica: Tell al-Mutasallim, with Yadin vs other scholars on the gate, palaces and stables), Jabesh-gilead and Moriah sites, Nain walled or not.
+- Link traps: "Iron Age" again (Lachish, reword), "Wady Sitti Miriam" (Kidron), "great crowd" (Nain; quote only the town clause), "Baal Lebanon" (Lebanon; say "a god"). `{P("Book",ch)}` goes outside the double angle quotes.
+- Deferred as ISBE-only: Lystra, Iconium, Hierapolis (Phrygia). Others still left: Eden, Bozrah, Beth-shemesh, Damascus.
+- Corrections to the live batch 33 entries (Caesarea, Gath, Ephesus, Dor, Euphrates, Galilee, Cyprus, Esarhaddon, Capernaum) were applied by `publish.py edit` after an advisor review: unsourced inferences removed, garbled site names dropped, scholar pronouns replaced by surnames.
+
 ## Source notes from the thirty-third batch (12-09): 20 entries, Bethlehem to Galilee
 
 - Micwyn titles are numeric thread ids, so the existing-title check is to grep the search result *link text* (`<a href="/t/N...">Title`), not the URL slug. None of the 20 existed.
