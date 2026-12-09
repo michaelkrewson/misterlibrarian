@@ -157,6 +157,16 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the thirty-fifth batch (12-09): 20 entries, Ezion-geber to Edrei
+
+- Threads 5067-5071 (Ezion-geber, Negev, Nineveh, Ophir, Beersheba), 5072-5076 (Azekah, Shunem, Taanach, Zarephath, Antipatris), 5078-5082 (Makkedah, Libnah, Mareshah, Tekoa, Tiberias), 5083-5087 (Tyre, Nazareth, Shechem, Sidon, Edrei). One map (90) for all four groups.
+- The Judaica "Nineveh" and "Shechem" pages on encyclopedia.com are the New Catholic Encyclopedia (L. A. Bushinski; P. J. Kearney); the Judaica "Syracuse" page is the New York city and "Hierapolis" is the Syrian one, so those were skipped. Judaica Tyre and the ancient part of Sidon are unsigned (the bracketed signer closes the medieval section): cite them unsigned.
+- ISBE slugs: sidon is `S/sidon-%282%29` (the "(1)" page is only "oldest son of Canaan"). Use `show.py`-style slicing with explicit offsets: show.py truncates at 9,000 characters.
+- `[P]` chapters caught in review again and again: write `{P("Book",ch)}` (outside the double angle quotes), never `«mt:Book ch:v»`, for Micah 1, Amos 1, Judges 1/5, Jonah 1, Nahum 1, 1 Kings 1, Obadiah 1, John 1, Luke 1; q.py does not flag the mistake.
+- Disagreements given side by side: Nineveh's fall (606 BC ISBE, 612 NCE), Tiberias founding (about AD 26 ISBE, 14-18 Judaica), Nazareth (Christians from Constantine per ISBE, purely Jewish in the fourth century per Judaica), Shechem and Sychar, Libnah and Makkedah sites, Ophir (Arabia, Somalia, India).
+- Link traps: "Seba" in Beersheba (Tell es-Seba, Bir es-Seba: say "a tell"), "Laban" (Libnah), "Soul" (Zarephath: quote less of 1 Kings 17:22), "Great crowd" was batch 34.
+- Skipped as single-source ISBE: Lystra, Iconium, Hierapolis (Phrygia). Still left: Eden, Bozrah, Beth-shemesh, Damascus, Dibon (ISBE slug not found).
+
 ## Source notes from the thirty-fourth batch (12-09): 20 entries, Heshbon to Malta
 
 - Threads 5044-5048 (Heshbon, Jabbok, Joppa, Kidron Valley, Lachish), 5049-5053 (Laodicea (Phrygia), Mamre, Mahanaim, Hauran, Huldah), 5056-5060 (Lydda, Keilah, Jabesh-gilead, Macedonia, Machpelah), 5061-5065 (Lebanon, Megiddo, Moriah, Nain, Malta). Maps 88 (group 1) and 89 (groups 2-4).
