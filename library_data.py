@@ -68632,3 +68632,23 @@ ART_SKIPPED['psalms73'] = ("Searched Wikimedia Commons on 2026-12-09 for paintin
 CHRON_CHAPTERS["psalms73"] = dict(era="monarchy",
     when="A poet nearly loses his footing at the sight of the wicked at ease, until he enters the sanctuaries of God and sees their end; the psalm that opens the third book of the Psalter.",
     clock="Undated; the title names Asaph, the singer of David&rsquo;s time (1 Chronicles 16:5), and does not say whether the psalm is his own or by a later Asaphite (reported, not checked). It names no event or king.")
+
+
+# =====================================================================
+# Song of Solomon 3 (both languages)
+# =====================================================================
+_SOS3_A = lambda v, t, es=False: '<a href="song-of-solomon-3.%shtml#v3-%s">%s</a>' % ("es." if es else "", v, t)
+
+assert not any(_d[0] == "appiryon" for _d in DICTIONARY)
+
+DICTIONARY.append(("appiryon", "appiryon", "אַפִּרְיוֹן", "appiryon",
+    'THE THING KING SOLOMON MADE FOR HIMSELF OF THE WOOD OF LEBANON &mdash; and nobody knows what it is. <span data-heb="אפריון">The word stands in one verse of the Hebrew Bible</span>, ' + _SOS3_A(9, "Song of Solomon 3:9") + ', so there is no second use to read it against. The shelf guesses &lsquo;chariot&rsquo; (KJV), &lsquo;palanquin&rsquo; (ASV), &lsquo;litter&rsquo; (Douay-Rheims, NWT), &lsquo;carriage&rsquo; (NIV), and the Geneva Bible &lsquo;palace&rsquo;; Brenton&rsquo;s Greek has <em>phoreion</em>, a litter. &#9888; This translation leaves it as it stands, as with <em>chavatselet</em>, and lets the silver pillars, the gold support and the purple seat of verse 10 do the describing.',
+    ("Song of Solomon", 3, 9)))
+DICTIONARY_ES["appiryon"] = ("appiryon",
+    'LO QUE EL REY SALOMÓN SE HIZO DE MADERA DEL LÍBANO &mdash;y nadie sabe qué es. <span data-heb="אפריון">La palabra está en un versículo de la Biblia hebrea</span>, ' + _SOS3_A(9, "Cantar de los Cantares 3:9", True) + ', de modo que no hay un segundo uso con el cual leerla. La estantería conjetura «carroza» (RV60), «carruaje» (NVI) y «litera» (TNM); la Biblia griega de Brenton tiene <em>phoreion</em>, una litera. &#9888; Esta traducción la deja tal como está, como con <em>chavatselet</em>, y deja que las columnas de plata, el soporte de oro y el asiento de púrpura del versículo 10 hagan la descripción.')
+
+CHRON_CHAPTERS["sos3"] = dict(era="monarchy",
+    when="No narrative and no date &mdash; night: a woman searches the city for him and finds him, then a procession comes up from the wilderness around the bed of Solomon, and the daughters of Zion are called out to see the king crowned.",
+    clock="&#9888; Filed with Song of Solomon 1 and 2 under the monarchy because of the title, &lsquo;which is Solomon&rsquo;s&rsquo;; this chapter itself names him three times and dates nothing. The only clock in it is &lsquo;the nights&rsquo; of verses 1 and 8, and &lsquo;the day of his wedding&rsquo; of verse 11.")
+
+ART_SKIPPED['sos3'] = ("Searched Wikimedia Commons on 2026-12-09 for \"Song of Songs bed of Solomon litter painting\" and \"Song of Songs bride seeks bridegroom night watchmen painting\"; both returned only scans of old books (a history of carriages, two commentaries on the Song, a seminary magazine), and no painting or plate shows the night search or the litter of Solomon. No image is recorded.")
