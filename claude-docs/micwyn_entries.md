@@ -157,6 +157,16 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the thirty-first batch (12-09): 19 entries, Abimelech to Moreh
+
+- Author first names and common nouns auto-link (Samuel, lead, silver, gold, copper, earth, Baal in "Baal-Ezer"): paraphrase or trim the quote, then `edit`.
+- A quote containing a nested single quote gives NOFILE: split into a lead-in plus a separate double-quoted quote, each with its own cite.
+- The Judaica "Hadad" page is the god; Hadad the Edomite is sourced from ISBE Hadad plus the Edom articles. The Jonadab ISBE page is "Jehonadab". The Mica page is signed "John A. Less" (a misprint for Lees).
+- Judaica "Ahasuerus-Xerxes" (Gafni and Ginsberg) carries the Xerxes identification; the "Ahasuerus" page (Gutmann) is the aggadah only.
+- Samaria: Ewing and Franklin disagree on dates (Alexander 331/332, Hyrcanus 120/108); give both. Moreh maps to two MT pages (moreh, gibeath-moreh) on one thread.
+- Skipped: Jesus called Justus (link trap on "Jesus"), Simeon called Niger (ISBE one line), Jotham king of Judah (2 Kings 15 and 2 Chronicles 27 untranslated), Tahpenes (one unsigned ISBE line, no Judaica page).
+- Left for later: moab-ammon, Heli (ISBE thin), Jeroboam II, Susanna, Jehu son of Hanani, Qohelet, Rephan, Joash king of Judah, Nehemiah, James, Canaan, Jerusalem, Haran (Judaica page is the city), Cushan, captain-of-the-temple, house-of-rimmon, the-seven, davids-officials.
+
 ## Source notes from the thirtieth batch (12-09): 20 entries, Ehud to Beth-peor
 
 Threads 4878-4884 (Ehud, Barak, Shamgar, Delilah, Heber), 4891-4895 (Rufus, Archippus, Onesimus, Chloe, Bartholomew), 4896-4900 (Micaiah, Ahikam, Adoniram, Zimri, Eliab), 4916-4920 (Gezer, Golan, Ramoth-gilead, Pisgah, Beth-peor); maps 74-77. Mapped under the Mister Translation slugs `heber` (Heber the Kenite) and `ramoth-gilead`. The ranked list of subjects ran thin at this point (three or fewer chapter links each), so subjects were picked by judgment from it.
