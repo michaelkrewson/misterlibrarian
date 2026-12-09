@@ -70359,3 +70359,53 @@ CHRON_CHAPTERS["isa64"] = dict(era="exile",
     when="The end of a long prayer: the wish that Jehovah would come down so that mountains flow and nations tremble, the confession that no one has seen a God who acts as he does for the one who waits, that the speakers are like the unclean and wither like a leaf, that he has hidden his face, the plea &lsquo;we are the clay, and you are our potter&rsquo;, and the sight of the holy cities, Zion and the burned house, ending on the question whether he will keep silent.",
     clock="The poem gives no date and names no event. The burning of the house points to the Babylonian destruction (2 Kings 25:9, not yet on these pages), and that reading is reported here, not adopted; dates in years BC come from sources outside the Bible that are not checked here.")
 ART_SKIPPED['isa64'] = ("Searched Wikimedia Commons on 2026-12-09 for art of Isaiah 64 (the potter and the clay, the mountains flowing before God, the burned house); the results were scanned books, sermons and genre pictures of potters at the wheel, and none illustrates this chapter's own scenes. No image is recorded here.")
+
+# --- Isaiah 52 ---
+def _I52(es, v):
+    return '<a href="isaiah-52.%shtml#v52-%d">%s 52:%d</a>' % ('es.' if es else '', v, 'Isaías' if es else 'Isaiah', v)
+
+for _s in ("chippazon", "yazzeh", "chasaf"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("chippazon", "chippazon", "חִפָּזוֹן", "chippazon",
+    "HASTE &mdash; the panic of leaving in a hurry. <span data-heb=\"חפזון\">The noun stands in three verses of the Hebrew Bible</span>: the Passover, eaten with the loins girded &lsquo;in haste&rsquo; (<a href=\"exodus-12.html#v12-11\">Exodus 12:11</a>), the unleavened bread of Deuteronomy 16:3, and " + _I52(False, 12) + ", where the second exodus is the one that is not in haste: <em>ki lo vechippazon tetse&rsquo;u</em>, &lsquo;for you will not go out in haste&rsquo;, and not in flight, because Jehovah goes before and is the rear guard. The shelf prints &lsquo;haste&rsquo; (KJV, ASV, NIV), &lsquo;panic&rsquo; (NWT 1984) and &lsquo;tumult&rsquo; (Douay).",
+    ("Isaiah", 52, 12)))
+DICTIONARY_ES["chippazon"] = ("jippazón",
+    "PRISA &mdash;el p&aacute;nico de salir con apuro. <span data-heb=\"חפזון\">El sustantivo est&aacute; en tres vers&iacute;culos de la Biblia hebrea</span>: la Pascua, que se come con los lomos ce&ntilde;idos &laquo;con prisa&raquo; (<a href=\"exodus-12.es.html#v12-11\">&Eacute;xodo 12:11</a>), el pan sin levadura de Deuteronomio 16:3, y " + _I52(True, 12) + ", donde el segundo &eacute;xodo es el que no es con prisa: <em>ki lo vechippazon tetse&rsquo;u</em>, &laquo;porque no saldr&aacute;n apresurados&raquo;, y no en huida, porque Jehov&aacute; va delante y es la retaguardia. El estante imprime &laquo;apresurados&raquo; (RV60, NVI) y &laquo;p&aacute;nico&raquo; (TNM 1987).")
+
+DICTIONARY.append(("yazzeh", "yazzeh", "יַזֶּה", "yazzeh",
+    "TO SPRINKLE &mdash; the verb of sprinkling blood and water, as at <a href=\"leviticus-4.html#v4-6\">Leviticus 4:6</a>, <a href=\"leviticus-16.html#v16-14\">16:14</a> and <a href=\"numbers-19.html#v19-18\">Numbers 19:18</a>. In " + _I52(False, 15) + " it is <em>ken yazzeh goyim rabbim</em>, &lsquo;so he will sprinkle many nations&rsquo;, <span data-heb=\"כן יזה גוים רבים\">which stands in one verse of the Hebrew Bible</span>, and the shelf is divided: &lsquo;sprinkle&rsquo; (KJV, ASV, NIV, Douay) and &lsquo;startle&rsquo; (NWT 1984). This translation says &lsquo;sprinkle&rsquo; and records the other.",
+    ("Isaiah", 52, 15)))
+DICTIONARY_ES["yazzeh"] = ("yazzé",
+    "ROCIAR &mdash;el verbo de rociar sangre y agua, como en <a href=\"leviticus-4.es.html#v4-6\">Lev&iacute;tico 4:6</a>, <a href=\"leviticus-16.es.html#v16-14\">16:14</a> y <a href=\"numbers-19.es.html#v19-18\">N&uacute;meros 19:18</a>. En " + _I52(True, 15) + " es <em>ken yazzeh goyim rabbim</em>, &laquo;as&iacute; rociar&aacute; a muchas naciones&raquo;, <span data-heb=\"כן יזה גוים רבים\">que est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>, y el estante se divide: &laquo;rociar&aacute;&raquo; (RV 1909) y &laquo;asombrar&aacute;&raquo; (RV60), &laquo;espantar&aacute;&raquo; (TNM 1987) y &laquo;se asombrar&aacute;n&raquo; (NVI). Esta traducci&oacute;n dice &laquo;rociar&raquo; y anota la otra lectura.")
+
+DICTIONARY.append(("chasaf", "chasaf", "חָשַׂף", "chasaf",
+    "TO BARE &mdash; to strip off a covering, as a man bares his arm. <span data-heb=\"חשף יהוה את זרוע קדשו\">&lsquo;Jehovah has bared his holy arm&rsquo; (<em>chasaf YHWH et zero&rsquo;a qodsho</em>) stands in one verse of the Hebrew Bible</span>, " + _I52(False, 10) + ", before the eyes of all the nations. The shelf prints &lsquo;made bare&rsquo; (KJV, ASV), &lsquo;bared&rsquo; (NWT 1984), &lsquo;lay bare&rsquo; (NIV) and &lsquo;prepared&rsquo; (Douay).",
+    ("Isaiah", 52, 10)))
+DICTIONARY_ES["chasaf"] = ("jasáf",
+    "DESNUDAR &mdash;quitar lo que cubre, como un hombre se desnuda el brazo. <span data-heb=\"חשף יהוה את זרוע קדשו\">&laquo;Jehov&aacute; ha desnudado su santo brazo&raquo; (<em>chasaf YHWH et zero&rsquo;a qodsho</em>) est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>, " + _I52(True, 10) + ", ante los ojos de todas las naciones. El estante imprime &laquo;desnud&oacute;&raquo; (RV60, TNM 1987) y &laquo;desnudar&aacute;&raquo; (NVI).")
+
+_SI52 = [
+ ('mevasser', 7, 'the messenger on the mountains, who makes peace and salvation heard and says to Zion, &lsquo;Your God has become king&rsquo;; the feet are those of Nahum 1:15 too.', 'el mensajero sobre los montes, que hace o&iacute;r la paz y la salvaci&oacute;n y dice a Si&oacute;n: &laquo;Tu Dios se ha hecho rey&raquo;; los pies son tambi&eacute;n los de Nah&uacute;m 1:15.'),
+ ('basar', 7, 'the messenger of good, <em>mevasser tov</em>, the verb that becomes <em>euangelizomai</em>.', 'el mensajero del bien, <em>mevasser tov</em>, el verbo que se vuelve <em>euangelizomai</em>.'),
+ ('tsofeh', 8, 'the watchmen who lift up the voice together, and see eye to eye when Jehovah returns to Zion.', 'los atalayas que alzan la voz juntos, y ven ojo a ojo cuando Jehov&aacute; vuelve a Si&oacute;n.'),
+ ('zeroa', 10, '&lsquo;Jehovah has bared his holy arm&rsquo;, before the eyes of all the nations; the same two words as Psalm 98:1.', '&laquo;Jehov&aacute; ha desnudado su santo brazo&raquo;, ante los ojos de todas las naciones; las mismas dos palabras que el Salmo 98:1.'),
+ ('kelim', 11, '&lsquo;the vessels of Jehovah&rsquo; carried out of Babylon.', '&laquo;los utensilios de Jehov&aacute;&raquo; llevados fuera de Babilonia.'),
+ ('asaf', 12, '<em>um&rsquo;assifkhem</em>, &lsquo;and your rear guard&rsquo;, the God of Israel who gathers behind them.', '<em>um&rsquo;assifkhem</em>, &laquo;y su retaguardia&raquo;, el Dios de Israel que reúne tras ellos.'),
+ ('sakal', 13, '&lsquo;my servant will act with insight&rsquo;; the shelf prints deal wisely, prudently, understand and, in the Spanish, prosper.', '&laquo;mi siervo actuar&aacute; con perspicacia&raquo;; el estante imprime obrar sabiamente, prudentemente, entender y, en espa&ntilde;ol, prosperar.'),
+ ('efes', 4, '<em>be&rsquo;efes</em>, &lsquo;for no cause&rsquo;, said of Assyria&rsquo;s oppressing; the NIV reads &lsquo;lately&rsquo;.', '<em>be&rsquo;efes</em>, &laquo;sin causa&raquo;, dicho de la opresi&oacute;n de Asiria; la NVI en ingl&eacute;s lee &laquo;ultimamente&raquo;.'),
+ ('chinnam', 3, '&lsquo;for nothing you were sold&rsquo;, and again in verse 5, &lsquo;my people are taken for nothing&rsquo;.', '&laquo;por nada fueron vendidos&raquo;, y otra vez en el vers&iacute;culo 5, &laquo;mi pueblo es tomado por nada&raquo;.'),
+ ('nacham', 9, '&lsquo;Jehovah has comforted his people; he has redeemed Jerusalem&rsquo;.', '&laquo;Jehov&aacute; ha consolado a su pueblo; ha redimido a Jerusal&eacute;n&raquo;.'),
+ ('shuv', 8, '<em>beshuv YHWH Tsiyyon</em>, &lsquo;when Jehovah returns to Zion&rsquo;, with Zion as the object of the verb.', '<em>beshuv YHWH Tsiyyon</em>, &laquo;cuando Jehov&aacute; vuelve a Si&oacute;n&raquo;, con Si&oacute;n como objeto del verbo.'),
+ ('pitsach', 9, '&lsquo;break out, cry out for joy together, you ruins of Jerusalem&rsquo;.', '&laquo;prorrumpan, griten de gozo juntas, ruinas de Jerusal&eacute;n&raquo;.'),
+ ('ketiv-qere', 2, '<em>hitpatchu</em> written and <em>hitpattechi</em> read, in &lsquo;loose the bonds of your neck&rsquo;.', '<em>hitpatchu</em> escrito y <em>hitpattechi</em> le&iacute;do, en &laquo;suelta las ataduras de tu cuello&raquo;.'),
+]
+for _slug, _v, _en, _es in _SI52:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_I52(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_I52(True, _v), _es))
+
+CHRON_CHAPTERS["isa52"] = dict(era="exile",
+    when="A chapter of Zion told to awake and be dressed in strength, of a people sold for nothing and redeemed without money, of the messenger on the mountains who says &lsquo;Your God has become king&rsquo;, the watchmen who see eye to eye, the ruins that sing, the holy arm bared before the nations, the call to depart carrying the vessels of Jehovah without haste, and the first lines of the servant who acts with insight, a man marred beyond a man&rsquo;s appearance before whom kings shut their mouths.",
+    clock="The chapter names no king and gives no date, and its setting is a people in captivity being called out of a city (verse 11) with the vessels of Jehovah; the Babylonian setting is read from the book&rsquo;s own sequence and not from this chapter. Dates in years BC come from sources outside the Bible that are not checked here.")
+
+ART_SKIPPED['isa52'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this chapter (the feet of the messenger on the mountains, Zion awake and clothed in strength, the exiles leaving Babylon with the vessels of the temple); the hits were scanned sermons, hymnals and books, with no painting or print of these scenes. No image is recorded.")
