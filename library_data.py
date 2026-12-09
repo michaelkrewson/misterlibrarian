@@ -69166,6 +69166,66 @@ CHRON_CHAPTERS["zechariah8"] = dict(era="return",
     clock="The chapter gives no date of its own. Chapter 7 is dated to the fourth of the ninth month in the fourth year of Darius (7:1), and these oracles answer the question put there; verse 9 looks back to the day the temple was founded, which Haggai dates to the twenty-fourth of the ninth month of Darius&rsquo;s second year (Haggai 2:18). Dates in years BC come from sources outside the Bible that are not checked here.")
 ART_SKIPPED['zechariah8'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this chapter&rsquo;s scenes (old men and children in the squares of Jerusalem, the nations taking hold of a Jewish man&rsquo;s garment); the hits were scanned commentaries and books on prophecy, with no painting or print of these scenes. No image is recorded.")
 
+
+# =====================================================================
+# Song of Solomon 6 (both languages)
+# =====================================================================
+_SOS6_A = lambda v, t, es=False: '<a href="song-of-solomon-6.%shtml#v6-%s">%s</a>' % ("es." if es else "", v, t)
+
+assert not any(_d[0] in ("ayummah", "egoz", "harhiv") for _d in DICTIONARY)
+assert not any(_k in DICTIONARY_ES for _k in ("ayummah", "egoz", "harhiv"))
+
+DICTIONARY.append(("ayummah", "ayummah", "אֲיֻמָּה", "ayummah",
+    'AWE-INSPIRING, formidable &mdash; what she is in ' + _SOS6_A(4, "Song of Solomon 6:4") + ' and ' + _SOS6_A(10, "6:10") + ', &lsquo;awe-inspiring as those with banners&rsquo;. <span data-heb="כנדגלות">The phrase <em>kanidgalot</em> stands in two verses of the Hebrew Bible</span>, these two, and the word after it is a participle from <em>degel</em>, a banner; the Hebrew has no word for an army. The shelf has &lsquo;terrible&rsquo; (KJV, ASV, Geneva, Douay), &lsquo;majestic&rsquo; (NIV), &lsquo;awesome&rsquo; (NWT 1984) and &lsquo;breathtaking&rsquo; (NWT 2013).',
+    ("Song of Solomon", 6, 4)))
+DICTIONARY_ES["ayummah"] = ("ayummah",
+    'IMPONENTE, formidable &mdash;lo que ella es en ' + _SOS6_A(4, "Cantar de los Cantares 6:4", True) + ' y ' + _SOS6_A(10, "6:10", True) + ', &laquo;imponente como las que llevan banderas&raquo;. <span data-heb="כנדגלות">La frase <em>kanidgalot</em> est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, estos dos, y la palabra que sigue es un participio de <em>degel</em>, una bandera; el hebreo no tiene ninguna palabra para ej&eacute;rcito. La estanter&iacute;a tiene &laquo;imponente&raquo; (RV60, NVI, TNM 1987 y TNM 2019).')
+
+DICTIONARY.append(("egoz", "egoz", "אֱגוֹז", "egoz",
+    'A NUT TREE &mdash; the garden she goes down to in ' + _SOS6_A(11, "Song of Solomon 6:11") + ', <em>ginnat egoz</em>. <span data-heb="גנת אגוז">The phrase &lsquo;the garden of nut trees&rsquo; stands in one verse of the Hebrew Bible</span>, and the word is found here alone. Modern Hebrew uses <em>egoz</em> for the walnut; the Bible never says which nut. The shelf has &lsquo;the garden of nuts&rsquo; (KJV, ASV), &lsquo;the grove of nut trees&rsquo; (NIV), &lsquo;the garden of nut trees&rsquo; (NWT) and &lsquo;the orchard of nuts&rsquo; (TLB).',
+    ("Song of Solomon", 6, 11)))
+DICTIONARY_ES["egoz"] = ("egoz",
+    'UN NOGAL &mdash;el jard&iacute;n al que ella baja en ' + _SOS6_A(11, "Cantar de los Cantares 6:11", True) + ', <em>ginnat egoz</em>. <span data-heb="גנת אגוז">La frase &laquo;el jard&iacute;n de los nogales&raquo; est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>, y la palabra se encuentra solo aqu&iacute;. El hebreo moderno usa <em>egoz</em> para la nuez; la Biblia nunca dice de qu&eacute; fruto se trata. La estanter&iacute;a tiene &laquo;el huerto de los nogales&raquo; (RV60 y NVI).')
+
+DICTIONARY.append(("harhiv", "harhivuni", "הִרְהִיבֻנִי", "harhivuni",
+    'THEY HAVE OVERWHELMED ME &mdash; what her eyes have done to him (' + _SOS6_A(5, "Song of Solomon 6:5") + '). <span data-heb="הרהיבני">The form stands in one verse of the Hebrew Bible</span>. The shelf has &lsquo;overcome&rsquo; (KJV, ASV, Geneva), &lsquo;overwhelm&rsquo; (NIV, NWT 2013), &lsquo;alarmed&rsquo; (NWT 1984) and &lsquo;made me flee away&rsquo; (Douay).',
+    ("Song of Solomon", 6, 5)))
+DICTIONARY_ES["harhiv"] = ("harhivuni",
+    'ME HAN ABRUMADO &mdash;lo que los ojos de ella le han hecho a &eacute;l (' + _SOS6_A(5, "Cantar de los Cantares 6:5", True) + '). <span data-heb="הרהיבני">La forma est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>. La estanter&iacute;a tiene &laquo;me vencieron&raquo; (RV60), &laquo;me tienen fascinado&raquo; (NVI), &laquo;me han alarmado&raquo; (TNM 1987) y &laquo;me cautivan&raquo; (TNM 2019).')
+
+# stale "not yet" claims about Song 6:10
+_dict155_en("ayyelet", old='(Song 6:10, not yet on these pages)', new='(' + _SOS6_A(10, "Song 6:10") + ', now on these pages)')
+_dict155_es("ayyelet", old='(Cantares 6:10, todavía no en estas páginas)', new='(' + _SOS6_A(10, "Cantares 6:10", True) + ', ya en estas páginas)')
+_dict155_en("chammah", old='(Song of Solomon 6:10, not yet on these pages)', new='(' + _SOS6_A(10, "Song of Solomon 6:10") + ', now on these pages)')
+_dict155_es("chammah", old='(Cantar de los Cantares 6:10, todav&iacute;a no en estas p&aacute;ginas)', new='(' + _SOS6_A(10, "Cantar de los Cantares 6:10", True) + ', ya en estas p&aacute;ginas)')
+_dict155_en("barah", old='(Song of Solomon 6:10, not yet on these pages)', new='(' + _SOS6_A(10, "Song of Solomon 6:10") + ', now on these pages)')
+_dict155_es("barah", old='(Cantar de los Cantares 6:10, todav&iacute;a no en estas p&aacute;ginas)', new='(' + _SOS6_A(10, "Cantar de los Cantares 6:10", True) + ', ya en estas p&aacute;ginas)')
+
+_dict155_en("barah", add=' &#11088; ' + _SOS6_A(9, "Song of Solomon 6:9") + ' (now on these pages): the same word is what she is to the one who bore her, <em>barah hi</em>, &lsquo;pure she is&rsquo;.')
+_dict155_es("barah", add=' &#11088; ' + _SOS6_A(9, "Cantar de los Cantares 6:9", True) + ' (ya en estas p&aacute;ginas): la misma palabra es lo que ella es para la que la dio a luz, <em>barah hi</em>, &laquo;pura es&raquo;.')
+_dict155_en("shoshannah", add=' &#11088; ' + _SOS6_A(2, "Song of Solomon 6:2") + ' and ' + _SOS6_A(3, "6:3") + ' (now on these pages): he has gone down to the garden to gather lilies, and he pastures among them.')
+_dict155_es("shoshannah", add=' &#11088; ' + _SOS6_A(2, "Cantar de los Cantares 6:2", True) + ' y ' + _SOS6_A(3, "6:3", True) + ' (ya en estas p&aacute;ginas): &eacute;l ha bajado al jard&iacute;n a recoger lirios, y apacienta entre ellos.')
+_dict155_en("pilegesh", add=' &#11088; ' + _SOS6_A(8, "Song of Solomon 6:8") + ' and ' + _SOS6_A(9, "6:9") + ' (now on these pages): eighty concubines beside sixty queens, and the queens and concubines praise her.')
+_dict155_es("pilegesh", add=' &#11088; ' + _SOS6_A(8, "Cantar de los Cantares 6:8", True) + ' y ' + _SOS6_A(9, "6:9", True) + ' (ya en estas p&aacute;ginas): ochenta concubinas junto a sesenta reinas, y las reinas y las concubinas la alaban.')
+_dict155_en("almah", add=' &#11088; ' + _SOS6_A(8, "Song of Solomon 6:8") + ' (now on these pages): the <em>alamot</em> are the third group after the queens and the concubines, &lsquo;without number&rsquo;.')
+_dict155_es("almah", add=' &#11088; ' + _SOS6_A(8, "Cantar de los Cantares 6:8", True) + ' (ya en estas p&aacute;ginas): las <em>alamot</em> son el tercer grupo despu&eacute;s de las reinas y las concubinas, &laquo;sin n&uacute;mero&raquo;.')
+_dict155_en("yonah", add=' &#11088; ' + _SOS6_A(9, "Song of Solomon 6:9") + ' (now on these pages): &lsquo;my dove, my perfect one&rsquo; again, the second of two verses.')
+_dict155_es("yonah", add=' &#11088; ' + _SOS6_A(9, "Cantar de los Cantares 6:9", True) + ' (ya en estas p&aacute;ginas): &laquo;paloma m&iacute;a, perfecta m&iacute;a&raquo; otra vez, el segundo de dos vers&iacute;culos.')
+_dict155_en("degel", add=' &#11088; ' + _SOS6_A(4, "Song of Solomon 6:4") + ' and ' + _SOS6_A(10, "6:10") + ' (now on these pages): <em>kanidgalot</em>, &lsquo;as those with banners&rsquo;, twice.')
+_dict155_es("degel", add=' &#11088; ' + _SOS6_A(4, "Cantar de los Cantares 6:4", True) + ' y ' + _SOS6_A(10, "6:10", True) + ' (ya en estas p&aacute;ginas): <em>kanidgalot</em>, &laquo;como las que llevan banderas&raquo;, dos veces.')
+_ency155_en("tirzah", add=' &#11088; ' + _SOS6_A(4, "Song of Solomon 6:4") + ' (now on these pages): &lsquo;beautiful you are, my companion, like Tirzah, lovely as Jerusalem&rsquo;, the northern city beside the southern one.')
+_ency155_es("tirzah", add=' &#11088; ' + _SOS6_A(4, "Cantar de los Cantares 6:4", True) + ' (ya en estas p&aacute;ginas): &laquo;hermosa eres, compa&ntilde;era m&iacute;a, como Tirsa, agraciada como Jerusal&eacute;n&raquo;, la ciudad del norte junto a la del sur.')
+_ency155_en("mahanaim", add=' &#11088; ' + _SOS6_A(13, "Song of Solomon 6:13") + ' (now on these pages): &lsquo;the dance of the two camps&rsquo;, <em>ha-machanayim</em>, which the Hebrew text numbers 7:1.')
+_ency155_es("mahanaim", add=' &#11088; ' + _SOS6_A(13, "Cantar de los Cantares 6:13", True) + ' (ya en estas p&aacute;ginas): &laquo;la danza de los dos campamentos&raquo;, <em>ha-machanayim</em>, que el texto hebreo numera 7:1.')
+_ency155_en("gilead", add=' &#11088; ' + _SOS6_A(5, "Song of Solomon 6:5") + ' (now on these pages): the goats of her hair again, this time &lsquo;from Gilead&rsquo; and not &lsquo;from Mount Gilead&rsquo;.')
+_ency155_es("gilead", add=' &#11088; ' + _SOS6_A(5, "Cantar de los Cantares 6:5", True) + ' (ya en estas p&aacute;ginas): las cabras de su cabello otra vez, esta vez &laquo;de Galaad&raquo; y no &laquo;del monte Galaad&raquo;.')
+
+CHRON_CHAPTERS["sos6"] = dict(era="monarchy",
+    when="No narrative and no date &mdash; the daughters ask where he has gone and she answers; he praises her once more and counts the queens; and she goes down to the nut garden and hears the call to return.",
+    clock="&#9888; Filed with the other chapters of the Song under the monarchy because of the title, &lsquo;which is Solomon&rsquo;s&rsquo;; this chapter itself dates nothing. Tirzah, named in verse 4, is a royal city of the northern kingdom only later, in 1 Kings 14&ndash;16.")
+
+ART_SKIPPED['sos6'] = ("Searched Wikimedia Commons on 2026-12-09 for \"Song of Songs Shulammite dance of Mahanaim painting\", \"Song of Solomon garden of nuts Shulamite painting\", \"Song of Songs Tirzah Jerusalem bride painting\" and \"Shulamite Song of Solomon return return painting\"; they returned only scans of old books (a commentary on the Song, a study of it as a drama, books on William Blake and on the Queen of Sheba) and no painting or plate of this chapter. No image is recorded.")
+
 # --- Psalms 143 --------------------------------------------------------------------------------------------
 def _P143(es, v):
     return '<a href="psalms-143.%shtml#v143-%d">%s 143:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
