@@ -70076,3 +70076,39 @@ CHRON_CHAPTERS["psalms98"] = dict(era="monarchy",
     clock="The psalm carries no heading of author or occasion beyond &lsquo;a psalm&rsquo;, and the text names no king, battle or date; verses 1, 7 and 9 recur in Psalm 96 and in the song of 1 Chronicles 16, and no order between them is settled here. Dates in years BC come from sources outside the Bible that are not checked here.")
 
 ART_SKIPPED['psalms98'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm (the new song, rivers clapping their hands and mountains singing, trumpets before the King); the hits were scanned hymnals, sermons and books, with no painting or print of these scenes. No image is recorded.")
+
+# --- Psalms 128 ---
+def _S128(es, v):
+    return '<a href="psalms-128.%shtml#v128-%d">%s 128:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+for _s in ("maalot", "yegia"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("maalot", "ma'alot", "מַּעֲלוֹת", "ma'alot",
+    "ASCENTS &mdash; the plural of <em>ma&rsquo;alah</em>, a step or a climb: the word in the heading <em>shir hamma&rsquo;alot</em>, &lsquo;a song of the ascents&rsquo;, <span data-heb=\"שיר המעלות\">which stands in fourteen verses of the Hebrew Bible</span>, Psalms 120 and 122&ndash;134, and in <em>shir lamma&rsquo;alot</em> at Psalm 121:1, fifteen psalms in a row. On these pages it heads <a href=\"psalms-121.html#v121-1\">Psalm 121</a>, <a href=\"psalms-130.html#v130-1\">Psalm 130</a>, <a href=\"psalms-133.html#v133-1\">Psalm 133</a> and " + _S128(False, 1) + ". The heading does not say what the ascents were, and this translation does not decide it.",
+    ("Psalms", 128, 1)))
+DICTIONARY_ES["maalot"] = ("maalót",
+    "SUBIDAS &mdash;el plural de <em>ma&rsquo;alah</em>, un escal&oacute;n o una subida: la palabra del encabezado <em>shir hamma&rsquo;alot</em>, &laquo;c&aacute;ntico de las subidas&raquo;, <span data-heb=\"שיר המעלות\">que est&aacute; en catorce vers&iacute;culos de la Biblia hebrea</span>, los Salmos 120 y 122&ndash;134, y en <em>shir lamma&rsquo;alot</em> en el Salmo 121:1, quince salmos seguidos. En estas p&aacute;ginas encabeza el <a href=\"psalms-121.es.html#v121-1\">Salmo 121</a>, el <a href=\"psalms-130.es.html#v130-1\">Salmo 130</a>, el <a href=\"psalms-133.es.html#v133-1\">Salmo 133</a> y " + _S128(True, 1) + ". El encabezado no dice qu&eacute; eran las subidas, y esta traducci&oacute;n no lo decide.")
+
+DICTIONARY.append(("yegia", "yegia", "יְגִיעַ", "yegia",
+    "TOIL, the fruit of labor &mdash; what the hands work for. <span data-heb=\"יגיע כפיך\">&lsquo;The toil of your hands&rsquo; (<em>yegia kappekha</em>) stands in two verses of the Hebrew Bible</span>: " + _S128(False, 2) + ", where the one who fears Jehovah eats it, and Job 10:3, where the hands are Jehovah&rsquo;s. Jacob says it of himself, &lsquo;the toil of my hands&rsquo; (<a href=\"genesis-31.html#v31-42\">Genesis 31:42</a>), and the curse of <a href=\"deuteronomy-28.html#v28-33\">Deuteronomy 28:33</a> is that a people you have not known eats all your labor. The shelf prints &lsquo;labor&rsquo; (ASV, KJV, Douay), &lsquo;toil&rsquo; (NWT 1984) and &lsquo;the fruit of your labor&rsquo; (NIV).",
+    ("Psalms", 128, 2)))
+DICTIONARY_ES["yegia"] = ("yegía",
+    "EL TRABAJO, el fruto de la labor &mdash;aquello para lo que trabajan las manos. <span data-heb=\"יגיע כפיך\">&laquo;El trabajo de tus manos&raquo; (<em>yegia kappekha</em>) est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>: " + _S128(True, 2) + ", donde lo come el que teme a Jehov&aacute;, y Job 10:3, donde las manos son de Jehov&aacute;. Jacob lo dice de s&iacute; mismo, &laquo;el trabajo de mis manos&raquo; (<a href=\"genesis-31.es.html#v31-42\">G&eacute;nesis 31:42</a>), y la maldici&oacute;n de <a href=\"deuteronomy-28.es.html#v28-33\">Deuteronomio 28:33</a> es que un pueblo que no has conocido coma toda tu labor. El estante imprime &laquo;trabajo&raquo; (RV60, RV 1909), &laquo;afán&raquo; (TNM 1987) y &laquo;lo que ganes con tus manos&raquo; (NVI).")
+
+_SS128 = [
+ ('ashrei', 1, 'happy is everyone who fears Jehovah, who walks in his ways; verse 2 says it again, happy you will be.', 'feliz todo el que teme a Jehov&aacute;, el que anda en sus caminos; el vers&iacute;culo 2 lo dice otra vez, feliz ser&aacute;s.'),
+ ('gefen', 3, 'the wife like a fruitful vine in the innermost parts of the house.', 'la esposa como vid fecunda en lo m&aacute;s rec&oacute;ndito de la casa.'),
+ ('zayit', 3, 'the sons like olive shoots around the table.', 'los hijos como retoños de olivo alrededor de la mesa.'),
+ ('shulchan', 3, 'the table with the sons around it.', 'la mesa con los hijos alrededor.'),
+ ('shalom', 6, 'peace upon Israel, which closes the psalm and stands in two verses, with Psalm 125:5.', 'paz sobre Israel, que cierra el salmo y est&aacute; en dos vers&iacute;culos, con el Salmo 125:5.'),
+]
+for _slug, _v, _en, _es in _SS128:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_S128(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_S128(True, _v), _es))
+
+CHRON_CHAPTERS["psalms128"] = dict(era="monarchy",
+    when="A song of ascents on the blessing of the one who fears Jehovah: eating the toil of his hands, a wife like a fruitful vine within the house, sons like olive shoots around the table, the good of Jerusalem, his sons&rsquo; sons, and peace upon Israel.",
+    clock="The heading names no author and no occasion beyond &lsquo;a song of ascents&rsquo;, and the text names no king or event. Dates in years BC come from sources outside the Bible that are not checked here.")
+
+ART_SKIPPED['psalms128'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm (a fruitful vine in the house, olive shoots around a table, a family at table); the hits were scanned hymnals, sermons and family-life books, with no painting or print of this psalm. No image is recorded.")
