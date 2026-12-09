@@ -70209,6 +70209,74 @@ CHRON_CHAPTERS["psalms128"] = dict(era="monarchy",
 
 ART_SKIPPED['psalms128'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm (a fruitful vine in the house, olive shoots around a table, a family at table); the hits were scanned hymnals, sermons and family-life books, with no painting or print of this psalm. No image is recorded.")
 
+# --- Psalms 148 --------------------------------------------------------------------------------------------
+def _P148(es, v):
+    return '<a href="psalms-148.%shtml#v148-%d">%s 148:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+for _s in ("qitor", "remes", "chayyah", "amad"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("qitor", "qitor", "קִיטוֹר", "qitor",
+    'SMOKE &mdash; what goes up from a fire or a kiln. ' + _P148(False, 8) + ' (now on these pages): <em>esh uvarad, sheleg vekitor</em>, &lsquo;fire and hail, snow and smoke&rsquo;; <span data-heb="קיטור">the spelling <em>qitor</em> stands in two verses of the Hebrew Bible</span>, this one and <a href="psalms-119.html#v119-83">Psalm 119:83</a>, &lsquo;like a wineskin in the smoke&rsquo;, and <a href="genesis-19.html#v19-28">Genesis 19:28</a> has the word without the <em>vav</em>. &#9888; The shelf prints &lsquo;vapours&rsquo; (KJV), &lsquo;clouds&rsquo; (NIV), &lsquo;thick smoke&rsquo; (NWT 1984) and &lsquo;ice&rsquo; (Douay, from the Greek).',
+    ("Psalms", 148, 8)))
+DICTIONARY_ES["qitor"] = ("qitór",
+    'HUMO &mdash;lo que sube de un fuego o de un horno. ' + _P148(True, 8) + ' (ya en estas páginas): <em>esh uvarad, sheleg vekitor</em>, &laquo;fuego y granizo, nieve y humo&raquo;; <span data-heb="קיטור">la grafía <em>qitor</em> está en dos versículos de la Biblia hebrea</span>, este y el <a href="psalms-119.es.html#v119-83">Salmo 119:83</a>, &laquo;como un odre al humo&raquo;, y <a href="genesis-19.es.html#v19-28">Génesis 19:28</a> tiene la palabra sin la <em>vav</em>. &#9888; El estante imprime &laquo;vapor&raquo; (RV60), &laquo;neblina&raquo; (NVI) y &laquo;humo espeso&raquo; (TNM 1987).')
+
+DICTIONARY.append(("remes", "remes", "רֶמֶשׂ", "remes",
+    'WHAT CREEPS &mdash; the small creatures that move along the ground, as against cattle and wild animals. ' + _P148(False, 10) + ' (now on these pages): <span data-heb="רמש וצפור">&lsquo;creeping things and winged birds&rsquo; stands in one verse of the Hebrew Bible</span>, in the list of the earth&rsquo;s creatures told to praise.',
+    ("Psalms", 148, 10)))
+DICTIONARY_ES["remes"] = ("rémes",
+    'LO QUE SE ARRASTRA &mdash;las criaturas pequeñas que se mueven por el suelo, frente al ganado y los animales salvajes. ' + _P148(True, 10) + ' (ya en estas páginas): <span data-heb="רמש וצפור">&laquo;reptiles y aves aladas&raquo; está en un solo versículo de la Biblia hebrea</span>, en la lista de las criaturas de la tierra a las que se manda alabar.')
+
+DICTIONARY.append(("chayyah", "chayyah", "חַיָּה", "hachayyah",
+    'A LIVING CREATURE, a wild animal &mdash; the animal of the open country as against the livestock of the settled land, <em>behemah</em>. ' + _P148(False, 10) + ' (now on these pages): <span data-heb="חיה וכל בהמה">&lsquo;wild animals and all cattle&rsquo; stands in one verse of the Hebrew Bible</span>; Radak reads it so, &lsquo;the one of the wilderness&rsquo; and &lsquo;the one in the settled land&rsquo;. &#9888; The KJV prints &lsquo;beasts&rsquo; and the NIV &lsquo;wild animals&rsquo;.',
+    ("Psalms", 148, 10)))
+DICTIONARY_ES["chayyah"] = ("jayyáh",
+    'UN SER VIVIENTE, un animal salvaje &mdash;el animal del campo abierto frente al ganado de la tierra poblada, <em>behemáh</em>. ' + _P148(True, 10) + ' (ya en estas páginas): <span data-heb="חיה וכל בהמה">&laquo;animales salvajes y todo el ganado&raquo; está en un solo versículo de la Biblia hebrea</span>; Radak lo lee así, &laquo;la del desierto&raquo; y &laquo;la de la tierra poblada&raquo;. &#9888; La RV60 imprime &laquo;la bestia&raquo; y la NVI &laquo;los animales salvajes&raquo;.')
+
+DICTIONARY.append(("amad", "'amad", "עָמַד", "vaya'amidem",
+    'TO STAND &mdash; and, in the causative, to make stand, to set in place. ' + _P148(False, 6) + ' (now on these pages): <em>vaya&rsquo;amidem la&rsquo;ad le&rsquo;olam</em>, &lsquo;and he made them stand forever and ever&rsquo;, said of the heavens and what is in them; <a href="psalms-107.html#v107-25">Psalm 107:25</a> has the same stem, &lsquo;caused a stormy wind to stand&rsquo;, and <a href="psalms-33.html#v33-9">Psalm 33:9</a> the plain verb, &lsquo;he commanded, and it stood&rsquo;.',
+    ("Psalms", 148, 6)))
+DICTIONARY_ES["amad"] = ("amád",
+    'ESTAR DE PIE &mdash;y, en el causativo, hacer estar, poner en su lugar. ' + _P148(True, 6) + ' (ya en estas páginas): <em>vaya&rsquo;amidem la&rsquo;ad le&rsquo;olam</em>, &laquo;y los hizo estar firmes para siempre jamás&raquo;, dicho de los cielos y lo que hay en ellos; el <a href="psalms-107.es.html#v107-25">Salmo 107:25</a> tiene el mismo tema, &laquo;hizo que se levantara un viento tempestuoso&raquo;, y el <a href="psalms-33.es.html#v33-9">Salmo 33:9</a> el verbo simple, &laquo;él mandó, y quedó firme&raquo;.')
+
+_dict155_en('halal-praise', add=' &#11088; ' + _P148(False, 1) + ' (now on these pages): <span data-heb-read="הלל">the verb stands twelve times in this psalm</span>, from the opening <em>halelu-Yah</em> to the last word, and every time as a command or a wish.')
+_dict155_es('halal-praise', add=' &#11088; ' + _P148(True, 1) + ' (ya en estas páginas): <span data-heb-read="הלל">el verbo está doce veces en este salmo</span>, desde el <em>halelu-Yah</em> de apertura hasta la última palabra, y siempre como mandato o deseo.')
+_dict155_en('tsava', add=' &#11088; ' + _P148(False, 2) + ' (now on these pages): <em>kol-tsevaav</em>, &lsquo;all his armies&rsquo;, said right after the angels, as in <a href="psalms-103.html#v103-21">Psalm 103:21</a>.')
+_dict155_es('tsava', add=' &#11088; ' + _P148(True, 2) + ' (ya en estas páginas): <em>kol-tsevaav</em>, &laquo;todos sus ejércitos&raquo;, dicho justo después de los ángeles, como en el <a href="psalms-103.es.html#v103-21">Salmo 103:21</a>.')
+_dict155_en('tannin', add=' &#11088; ' + _P148(False, 7) + ' (now on these pages): <em>tanninim vekhol-tehomot</em>, &lsquo;great sea-beasts and all deeps&rsquo;, said of the earth&rsquo;s side of the praise; <span data-heb="תנינים">the spelling <em>tanninim</em> with the <em>yod</em> stands in two verses of the Hebrew Bible</span>, this one and Psalm 74:13. The Greek and Latin read &lsquo;dragons&rsquo;.')
+_dict155_es('tannin', add=' &#11088; ' + _P148(True, 7) + ' (ya en estas páginas): <em>tanninim vekhol-tehomot</em>, &laquo;grandes bestias marinas y todos los abismos&raquo;, dicho del lado de la tierra en la alabanza; <span data-heb="תנינים">la grafía <em>tanninim</em> con la <em>yod</em> está en dos versículos de la Biblia hebrea</span>, este y el Salmo 74:13. El griego y el latín leen &laquo;dragones&raquo;.')
+_dict155_en('qeren', add=' &#11088; ' + _P148(False, 14) + ' (now on these pages): <span data-heb="וירם קרן">&lsquo;he raised a horn&rsquo; stands in two verses of the Hebrew Bible</span>, this one and <a href="1-samuel-2.html#v2-10">1 Samuel 2:10</a>; Radak reads it as the end of the exile.')
+_dict155_es('qeren', add=' &#11088; ' + _P148(True, 14) + ' (ya en estas páginas): <span data-heb="וירם קרן">&laquo;levantó un cuerno&raquo; está en dos versículos de la Biblia hebrea</span>, este y <a href="1-samuel-2.es.html#v2-10">1 Samuel 2:10</a>; Radak lo lee como el fin del exilio.')
+_dict155_en('chasid', add=' &#11088; ' + _P148(False, 14) + ' (now on these pages): <span data-heb="תהלה לכל חסידיו">&lsquo;praise for all his loyal ones&rsquo; stands in one verse of the Hebrew Bible</span>; the Greek and Latin read &lsquo;saints&rsquo;, <em>hosiois</em>, <em>sanctis</em>.')
+_dict155_es('chasid', add=' &#11088; ' + _P148(True, 14) + ' (ya en estas páginas): <span data-heb="תהלה לכל חסידיו">&laquo;alabanza para todos sus leales&raquo; está en un solo versículo de la Biblia hebrea</span>; el griego y el latín leen &laquo;santos&raquo;, <em>hosiois</em>, <em>sanctis</em>.')
+_dict155_en('nisgav', add=' &#11088; ' + _P148(False, 13) + ' (now on these pages): <span data-heb="נשגב שמו">&lsquo;his name is exalted&rsquo; stands in two verses of the Hebrew Bible</span>, this one and Isaiah 12:4 (not yet on these pages).')
+_dict155_es('nisgav', add=' &#11088; ' + _P148(True, 13) + ' (ya en estas páginas): <span data-heb="נשגב שמו">&laquo;su nombre es enaltecido&raquo; está en dos versículos de la Biblia hebrea</span>, este e Isaías 12:4 (todavía no en estas páginas).')
+_dict155_en('hod', add=' &#11088; ' + _P148(False, 13) + ' (now on these pages): <em>hodo al-erets veshamayim</em>, &lsquo;his splendor is above earth and heaven&rsquo;; the NWT 1984 prints &lsquo;dignity&rsquo; and the NWT 2013 &lsquo;majesty&rsquo;.')
+_dict155_es('hod', add=' &#11088; ' + _P148(True, 13) + ' (ya en estas páginas): <em>hodo al-erets veshamayim</em>, &laquo;su esplendor está sobre tierra y cielo&raquo;; la TNM 1987 imprime &laquo;dignidad&raquo; y la TNM 2019 &laquo;majestad&raquo;.')
+_dict155_en('shamayim', add=' &#11088; ' + _P148(False, 4) + ' (now on these pages): <span data-heb="שמי השמים">&lsquo;heavens of the heavens&rsquo; stands in six verses of the Hebrew Bible</span>, with Deuteronomy 10:14 and 1 Kings 8:27, and &lsquo;the waters above the heavens&rsquo; answers Genesis 1:7.')
+_dict155_es('shamayim', add=' &#11088; ' + _P148(True, 4) + ' (ya en estas páginas): <span data-heb="שמי השמים">&laquo;cielos de los cielos&raquo; está en seis versículos de la Biblia hebrea</span>, con Deuteronomio 10:14 y 1 Reyes 8:27, y &laquo;las aguas sobre los cielos&raquo; responde a Génesis 1:7.')
+_dict155_en('naar', add=' &#11088; ' + _P148(False, 12) + ' (now on these pages): <span data-heb="זקנים עם נערים">&lsquo;old men with boys&rsquo; stands in one verse of the Hebrew Bible</span>, with <em>im</em>, &lsquo;with&rsquo;, not &lsquo;and&rsquo;.')
+_dict155_es('naar', add=' &#11088; ' + _P148(True, 12) + ' (ya en estas páginas): <span data-heb="זקנים עם נערים">&laquo;ancianos con muchachos&raquo; está en un solo versículo de la Biblia hebrea</span>, con <em>im</em>, &laquo;con&raquo;, no &laquo;y&raquo;.')
+_dict155_en('chok', add=' &#11088; ' + _P148(False, 6) + ' (now on these pages): <span data-heb="חק נתן ולא יעבור">&lsquo;a statute he gave, and it will not pass away&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('chok', add=' &#11088; ' + _P148(True, 6) + ' (ya en estas páginas): <span data-heb="חק נתן ולא יעבור">&laquo;un estatuto les dio, y no pasará&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+
+CHAPTER_ART["psalms148"] = [dict(
+    file="blake-job-14-morning-stars.jpg",
+    title="When the Morning Stars Sang Together (Book of Job, plate 14)", title_es="Cuando cantaban juntas las estrellas de la mañana (Libro de Job, lámina 14)",
+    artist="William Blake",
+    year="1825",
+    location="Yale Center for British Art", location_es="Centro de Arte Británico de Yale",
+    alt="A black-and-white engraving of a page with a border of small scenes and handwritten-style lettering. In the central panel four winged, nearly naked figures stand in a row at the top with their arms raised against a night sky of stars, above a bearded old man seated on clouds with his arms stretched wide; below him in a dark cave kneel a woman and four old men. The side margins hold small pictures labelled with the days of creation: light, firmament, dry land, sun and moon, birds and fish, cattle and creeping things. The caption reads: When the morning Stars sang together, and all the Sons of God shouted for joy.",
+    note="Blake&rsquo;s engraving for <a href=\"job-38.html#v38-7\">Job 38:7</a>, &lsquo;when the morning stars sang together, and all the sons of God shouted&rsquo;, with the days of creation in its margins. It is not an illustration of this psalm, but it is the same picture: stars, sun and moon, sea and land creatures, and a chorus told to sing.",
+    note_es="El grabado de Blake para <a href=\"job-38.es.html#v38-7\">Job 38:7</a>, &laquo;cuando cantaban juntas las estrellas de la mañana, y gritaban todos los hijos de Dios&raquo;, con los días de la creación en sus márgenes. No ilustra este salmo, pero es el mismo cuadro: estrellas, sol y luna, criaturas del mar y de la tierra, y un coro al que se manda cantar.",
+    license="CC0",
+    source_url="https://commons.wikimedia.org/wiki/File:William_Blake_-_Book_of_Job,_Plate_14,_When_the_Morning_Stars_Sang_Together_-_B1978.43.1516_-_Yale_Center_for_British_Art.jpg",
+)]
+CHRON_CHAPTERS["psalms148"] = dict(era='monarchy',
+    when='&ldquo;Praise Jehovah from the heavens&rdquo;: a Hallelujah psalm in fourteen verses that calls on everything in order. The heavens first, angels, armies, sun, moon, stars and the waters above, told to praise because he commanded and they were created; then the earth, great sea-beasts, fire, hail, snow and smoke, a stormy wind, mountains and trees, wild animals and cattle, kings, princes, young men and maidens, old men with boys; and last his people, for whom he has raised a horn.',
+    clock='The psalm names no author, date or occasion, and it is filed here under the monarchy as an undated psalm, as Psalm 130 is; the Greek and Latin put a heading before it naming Haggai and Zechariah, which the Hebrew does not have. Radak reads the horn of the last verse as the end of the exile.')
+
 # --- Isaiah 25 ---
 def _I25(es, v):
     return '<a href="isaiah-25.%shtml#v25-%d">%s 25:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
@@ -70313,3 +70381,99 @@ CHRON_CHAPTERS["psalms149"] = dict(era="monarchy",
     clock="The psalm carries no heading of author or occasion beyond its Hallelujah, and the text names no king, battle or date; it is the second of the closing Hallelujah psalms, 146&ndash;150. Dates in years BC come from sources outside the Bible that are not checked here.")
 
 ART_SKIPPED['psalms149'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm (the loyal ones singing on their beds, dancing with timbrel and lyre, a two-edged sword with praise in the throat); the hits were scanned hymnals, sermons and books, with no painting or print of these scenes. No image is recorded.")
+# --- Isaiah 64 ------------------------------------------------------------------------------------------------
+def _I64(es, v=2):
+    return '<a href="isaiah-64.%shtml#v64-%d">%s 64:%d</a>' % ('es.' if es else '', v, 'Isaías' if es else 'Isaiah', v)
+
+for _s64 in ('nazal', 'iddim'):
+    assert _s64 not in [_d[0] for _d in DICTIONARY] and _s64 not in DICTIONARY_ES
+
+DICTIONARY.append(("nazal", "nazal (nazollu)", "נָזַל", "nazollu",
+    'TO FLOW, to run down &mdash; water, oil, speech, and in one line of poetry the mountains. <span data-heb="הרים נזלו">&lsquo;The mountains flowed&rsquo; (<em>harim nazollu</em>) stands in three verses of the Hebrew Bible</span>: <a href="judges-5.html#v5-5">Judges 5:5</a> (now on these pages), where the mountains flow before Jehovah at the Song of Deborah, Isaiah 63:19 (not yet on these pages) and ' + _I64(False, 3) + ', where they flow before him again. &#9888; The shelf: &lsquo;flowed down&rsquo; (KJV), &lsquo;melted&rsquo; (Geneva, Douay) and &lsquo;quaked&rsquo; or &lsquo;trembled&rsquo; (ASV, NIV, NWT&nbsp;1984). This translation prints &lsquo;flowed&rsquo;, the literal word.',
+    ("Isaiah", 64, 3)))
+DICTIONARY_ES["nazal"] = ("nazal (nazollu)",
+    'FLUIR, correr hacia abajo &mdash;el agua, el aceite, el habla, y en una línea de poesía los montes. <span data-heb="הרים נזלו">&laquo;Los montes fluyeron&raquo; (<em>harim nazollu</em>) está en tres versículos de la Biblia hebrea</span>: <a href="judges-5.es.html#v5-5">Jueces 5:5</a> (ya en estas páginas), donde los montes fluyen ante Jehová en el cántico de Débora, Isaías 63:19 (todavía no en estas páginas) y ' + _I64(True, 3) + ', donde fluyen ante él otra vez. &#9888; El estante: &laquo;fluyeron&raquo; (RV 1909, RV60) y &laquo;temblaron&raquo; o &laquo;se estremecieron&raquo; (NVI, TNM&nbsp;1987). Esta traducción pone &laquo;fluyeron&raquo;, la palabra literal.')
+
+DICTIONARY.append(("iddim", "iddim", "עִדִּים", "iddim",
+    'MENSTRUAL CLOTHS &mdash; the cloths of a woman&rsquo;s period, from a word that stands in the phrase <em>beged iddim</em>, &lsquo;a garment of menstrual cloths&rsquo;, which <span data-heb="בגד עדים">stands in only one verse of the Hebrew Bible</span>, ' + _I64(False, 6) + ': all the speakers&rsquo; righteous deeds are like it. The impurity it points to is <a href="dictionary.html#niddah"><em>niddah</em></a>. &#9888; The shelf: &lsquo;filthy rags&rsquo; (KJV, NIV, TLB), &lsquo;a polluted garment&rsquo; (ASV), &lsquo;filthy cloths&rsquo; (Geneva), &lsquo;the rag of a menstruous woman&rsquo; (Douay) and &lsquo;a garment for periods of menstruation&rsquo; (NWT&nbsp;1984). This translation keeps the cloth.',
+    ("Isaiah", 64, 6)))
+DICTIONARY_ES["iddim"] = ("iddim",
+    'PAÑOS MENSTRUALES &mdash;los paños del período de una mujer, en la frase <em>beged iddim</em>, &laquo;un vestido de paños menstruales&raquo;, que <span data-heb="בגד עדים">está en un solo versículo de la Biblia hebrea</span>, ' + _I64(True, 6) + ': todas las obras justas de los que hablan son como él. La impureza a la que apunta es <a href="dictionary.html#niddah"><em>niddah</em></a>. &#9888; El estante: &laquo;trapo de inmundicia&raquo; (RV 1909, RV60, NVI) y &laquo;una prenda de vestir para períodos de menstruación&raquo; (TNM&nbsp;1987). Esta traducción guarda el paño.')
+
+_dict155_en("yotser", add=' &#11088; ' + _I64(False, 8) + ': <em>ve&rsquo;attah yotsrenu</em>, &lsquo;and you are our potter&rsquo;, which stands in only one verse of the Hebrew Bible, beside &lsquo;we are the clay&rsquo;.')
+_dict155_es("yotser", add=' &#11088; ' + _I64(True, 8) + ': <em>ve&rsquo;attah yotsrenu</em>, &laquo;y tú nuestro alfarero&raquo;, que está en un solo versículo de la Biblia hebrea, junto a &laquo;nosotros somos el barro&raquo;.')
+_dict155_en("chomer", add=' &#11088; ' + _I64(False, 8) + ': <em>anachnu hachomer</em>, &lsquo;we are the clay&rsquo;, said by the people to the one who forms them.')
+_dict155_es("chomer", add=' &#11088; ' + _I64(True, 8) + ': <em>anachnu hachomer</em>, &laquo;nosotros somos el barro&raquo;, dicho por el pueblo al que lo forma.')
+_dict155_en("yatsar", add=' &#11088; ' + _I64(False, 8) + ': the participle <em>yotsrenu</em>, &lsquo;our potter&rsquo;, the one who forms us.')
+_dict155_es("yatsar", add=' &#11088; ' + _I64(True, 8) + ': el participio <em>yotsrenu</em>, &laquo;nuestro alfarero&raquo;, el que nos forma.')
+_dict155_en("mug", add=' &#11088; ' + _I64(False, 7) + ': <em>vattemugenu</em>, &lsquo;you have made us melt&rsquo;, which stands in only one verse of the Hebrew Bible; the shelf has &lsquo;consumed&rsquo; (KJV, ASV, Geneva), &lsquo;melt&rsquo; (NWT&nbsp;1984) or &lsquo;given us over&rsquo; (NIV, TLB).')
+_dict155_es("mug", add=' &#11088; ' + _I64(True, 7) + ': <em>vattemugenu</em>, &laquo;nos has hecho derretirnos&raquo;, que está en un solo versículo de la Biblia hebrea; el estante tiene &laquo;marchitar&raquo; (RV 1909, RV60), &laquo;derretirnos&raquo; (TNM&nbsp;1987) o &laquo;entregado&raquo; (NVI).')
+_dict155_en("niddah", add=' &#11088; ' + _I64(False, 6) + ': <em>beged iddim</em>, &lsquo;a garment of menstrual cloths&rsquo;, the likeness for all the speakers&rsquo; righteous deeds (<a href="dictionary.html#iddim"><em>iddim</em></a>).')
+_dict155_es("niddah", add=' &#11088; ' + _I64(True, 6) + ': <em>beged iddim</em>, &laquo;un vestido de paños menstruales&raquo;, la comparación de todas las obras justas de los que hablan (<a href="dictionary.html#iddim"><em>iddim</em></a>).')
+_dict155_en("tame", add=' &#11088; ' + _I64(False, 6) + ': &lsquo;we all became like the unclean&rsquo;, the word of Isaiah&rsquo;s own &lsquo;unclean lips&rsquo; at Isaiah 6:5.')
+_dict155_es("tame", add=' &#11088; ' + _I64(True, 6) + ': &laquo;todos nosotros llegamos a ser como el inmundo&raquo;, la palabra de los &laquo;labios inmundos&raquo; del propio Isaías en Isaías 6:5.')
+_dict155_en("tiferet", add=' &#11088; ' + _I64(False, 11) + ': <em>beit qodshenu vetifartenu</em>, &lsquo;our holy house and our beauty&rsquo;, burned with fire.')
+_dict155_es("tiferet", add=' &#11088; ' + _I64(True, 11) + ': <em>beit qodshenu vetifartenu</em>, &laquo;nuestra casa santa y nuestra hermosura&raquo;, quemada con fuego.')
+_dict155_en("panim", add=' &#11088; ' + _I64(False, 7) + ': <em>hastarta panekha</em>, &lsquo;you have hidden your face from us&rsquo;, which stands in two verses of the Hebrew Bible with Psalm 30:7.')
+_dict155_es("panim", add=' &#11088; ' + _I64(True, 7) + ': <em>hastarta panekha</em>, &laquo;has escondido de nosotros tu rostro&raquo;, que está en dos versículos de la Biblia hebrea con el Salmo 30:7.')
+_dict155_en("avon", add=' &#11088; ' + _I64(False, 9) + ': <em>tizkor avon</em>, &lsquo;remember iniquity&rsquo;, which stands in only one verse of the Hebrew Bible.')
+_dict155_es("avon", add=' &#11088; ' + _I64(True, 9) + ': <em>tizkor avon</em>, &laquo;te acuerdes de la iniquidad&raquo;, que está en un solo versículo de la Biblia hebrea.')
+_dict155_en("yarad", add=' &#11088; ' + _I64(False, 3) + ': &lsquo;you came down; the mountains flowed before you&rsquo;; the wish for it is the line at the end of Isaiah 63.')
+_dict155_es("yarad", add=' &#11088; ' + _I64(True, 3) + ': &laquo;descendiste; los montes fluyeron ante ti&raquo;; el deseo de ello es la línea del final de Isaías 63.')
+_dict155_en("charavah", add=' &#11088; ' + _I64(False, 11) + ': &lsquo;all our precious things have become a ruin&rsquo;, after the holy cities and Zion have become a wilderness.')
+_dict155_es("charavah", add=' &#11088; ' + _I64(True, 11) + ': &laquo;todas nuestras cosas preciosas han llegado a ser una ruina&raquo;, tras volverse desierto las ciudades santas y Sion.')
+
+CHRON_CHAPTERS["isa64"] = dict(era="exile",
+    when="The end of a long prayer: the wish that Jehovah would come down so that mountains flow and nations tremble, the confession that no one has seen a God who acts as he does for the one who waits, that the speakers are like the unclean and wither like a leaf, that he has hidden his face, the plea &lsquo;we are the clay, and you are our potter&rsquo;, and the sight of the holy cities, Zion and the burned house, ending on the question whether he will keep silent.",
+    clock="The poem gives no date and names no event. The burning of the house points to the Babylonian destruction (2 Kings 25:9, not yet on these pages), and that reading is reported here, not adopted; dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['isa64'] = ("Searched Wikimedia Commons on 2026-12-09 for art of Isaiah 64 (the potter and the clay, the mountains flowing before God, the burned house); the results were scanned books, sermons and genre pictures of potters at the wheel, and none illustrates this chapter's own scenes. No image is recorded here.")
+
+# --- Isaiah 52 ---
+def _I52(es, v):
+    return '<a href="isaiah-52.%shtml#v52-%d">%s 52:%d</a>' % ('es.' if es else '', v, 'Isaías' if es else 'Isaiah', v)
+
+for _s in ("chippazon", "yazzeh", "chasaf"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("chippazon", "chippazon", "חִפָּזוֹן", "chippazon",
+    "HASTE &mdash; the panic of leaving in a hurry. <span data-heb=\"חפזון\">The noun stands in three verses of the Hebrew Bible</span>: the Passover, eaten with the loins girded &lsquo;in haste&rsquo; (<a href=\"exodus-12.html#v12-11\">Exodus 12:11</a>), the unleavened bread of Deuteronomy 16:3, and " + _I52(False, 12) + ", where the second exodus is the one that is not in haste: <em>ki lo vechippazon tetse&rsquo;u</em>, &lsquo;for you will not go out in haste&rsquo;, and not in flight, because Jehovah goes before and is the rear guard. The shelf prints &lsquo;haste&rsquo; (KJV, ASV, NIV), &lsquo;panic&rsquo; (NWT 1984) and &lsquo;tumult&rsquo; (Douay).",
+    ("Isaiah", 52, 12)))
+DICTIONARY_ES["chippazon"] = ("jippazón",
+    "PRISA &mdash;el p&aacute;nico de salir con apuro. <span data-heb=\"חפזון\">El sustantivo est&aacute; en tres vers&iacute;culos de la Biblia hebrea</span>: la Pascua, que se come con los lomos ce&ntilde;idos &laquo;con prisa&raquo; (<a href=\"exodus-12.es.html#v12-11\">&Eacute;xodo 12:11</a>), el pan sin levadura de Deuteronomio 16:3, y " + _I52(True, 12) + ", donde el segundo &eacute;xodo es el que no es con prisa: <em>ki lo vechippazon tetse&rsquo;u</em>, &laquo;porque no saldr&aacute;n apresurados&raquo;, y no en huida, porque Jehov&aacute; va delante y es la retaguardia. El estante imprime &laquo;apresurados&raquo; (RV60, NVI) y &laquo;p&aacute;nico&raquo; (TNM 1987).")
+
+DICTIONARY.append(("yazzeh", "yazzeh", "יַזֶּה", "yazzeh",
+    "TO SPRINKLE &mdash; the verb of sprinkling blood and water, as at <a href=\"leviticus-4.html#v4-6\">Leviticus 4:6</a>, <a href=\"leviticus-16.html#v16-14\">16:14</a> and <a href=\"numbers-19.html#v19-18\">Numbers 19:18</a>. In " + _I52(False, 15) + " it is <em>ken yazzeh goyim rabbim</em>, &lsquo;so he will sprinkle many nations&rsquo;, <span data-heb=\"כן יזה גוים רבים\">which stands in one verse of the Hebrew Bible</span>, and the shelf is divided: &lsquo;sprinkle&rsquo; (KJV, ASV, NIV, Douay) and &lsquo;startle&rsquo; (NWT 1984). This translation says &lsquo;sprinkle&rsquo; and records the other.",
+    ("Isaiah", 52, 15)))
+DICTIONARY_ES["yazzeh"] = ("yazzé",
+    "ROCIAR &mdash;el verbo de rociar sangre y agua, como en <a href=\"leviticus-4.es.html#v4-6\">Lev&iacute;tico 4:6</a>, <a href=\"leviticus-16.es.html#v16-14\">16:14</a> y <a href=\"numbers-19.es.html#v19-18\">N&uacute;meros 19:18</a>. En " + _I52(True, 15) + " es <em>ken yazzeh goyim rabbim</em>, &laquo;as&iacute; rociar&aacute; a muchas naciones&raquo;, <span data-heb=\"כן יזה גוים רבים\">que est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>, y el estante se divide: &laquo;rociar&aacute;&raquo; (RV 1909) y &laquo;asombrar&aacute;&raquo; (RV60), &laquo;espantar&aacute;&raquo; (TNM 1987) y &laquo;se asombrar&aacute;n&raquo; (NVI). Esta traducci&oacute;n dice &laquo;rociar&raquo; y anota la otra lectura.")
+
+DICTIONARY.append(("chasaf", "chasaf", "חָשַׂף", "chasaf",
+    "TO BARE &mdash; to strip off a covering, as a man bares his arm. <span data-heb=\"חשף יהוה את זרוע קדשו\">&lsquo;Jehovah has bared his holy arm&rsquo; (<em>chasaf YHWH et zero&rsquo;a qodsho</em>) stands in one verse of the Hebrew Bible</span>, " + _I52(False, 10) + ", before the eyes of all the nations. The shelf prints &lsquo;made bare&rsquo; (KJV, ASV), &lsquo;bared&rsquo; (NWT 1984), &lsquo;lay bare&rsquo; (NIV) and &lsquo;prepared&rsquo; (Douay).",
+    ("Isaiah", 52, 10)))
+DICTIONARY_ES["chasaf"] = ("jasáf",
+    "DESNUDAR &mdash;quitar lo que cubre, como un hombre se desnuda el brazo. <span data-heb=\"חשף יהוה את זרוע קדשו\">&laquo;Jehov&aacute; ha desnudado su santo brazo&raquo; (<em>chasaf YHWH et zero&rsquo;a qodsho</em>) est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>, " + _I52(True, 10) + ", ante los ojos de todas las naciones. El estante imprime &laquo;desnud&oacute;&raquo; (RV60, TNM 1987) y &laquo;desnudar&aacute;&raquo; (NVI).")
+
+_SI52 = [
+ ('mevasser', 7, 'the messenger on the mountains, who makes peace and salvation heard and says to Zion, &lsquo;Your God has become king&rsquo;; the feet are those of Nahum 1:15 too.', 'el mensajero sobre los montes, que hace o&iacute;r la paz y la salvaci&oacute;n y dice a Si&oacute;n: &laquo;Tu Dios se ha hecho rey&raquo;; los pies son tambi&eacute;n los de Nah&uacute;m 1:15.'),
+ ('basar', 7, 'the messenger of good, <em>mevasser tov</em>, the verb that becomes <em>euangelizomai</em>.', 'el mensajero del bien, <em>mevasser tov</em>, el verbo que se vuelve <em>euangelizomai</em>.'),
+ ('tsofeh', 8, 'the watchmen who lift up the voice together, and see eye to eye when Jehovah returns to Zion.', 'los atalayas que alzan la voz juntos, y ven ojo a ojo cuando Jehov&aacute; vuelve a Si&oacute;n.'),
+ ('zeroa', 10, '&lsquo;Jehovah has bared his holy arm&rsquo;, before the eyes of all the nations; the same two words as Psalm 98:1.', '&laquo;Jehov&aacute; ha desnudado su santo brazo&raquo;, ante los ojos de todas las naciones; las mismas dos palabras que el Salmo 98:1.'),
+ ('kelim', 11, '&lsquo;the vessels of Jehovah&rsquo; carried out of Babylon.', '&laquo;los utensilios de Jehov&aacute;&raquo; llevados fuera de Babilonia.'),
+ ('asaf', 12, '<em>um&rsquo;assifkhem</em>, &lsquo;and your rear guard&rsquo;, the God of Israel who gathers behind them.', '<em>um&rsquo;assifkhem</em>, &laquo;y su retaguardia&raquo;, el Dios de Israel que reúne tras ellos.'),
+ ('sakal', 13, '&lsquo;my servant will act with insight&rsquo;; the shelf prints deal wisely, prudently, understand and, in the Spanish, prosper.', '&laquo;mi siervo actuar&aacute; con perspicacia&raquo;; el estante imprime obrar sabiamente, prudentemente, entender y, en espa&ntilde;ol, prosperar.'),
+ ('efes', 4, '<em>be&rsquo;efes</em>, &lsquo;for no cause&rsquo;, said of Assyria&rsquo;s oppressing; the NIV reads &lsquo;lately&rsquo;.', '<em>be&rsquo;efes</em>, &laquo;sin causa&raquo;, dicho de la opresi&oacute;n de Asiria; la NVI en ingl&eacute;s lee &laquo;ultimamente&raquo;.'),
+ ('chinnam', 3, '&lsquo;for nothing you were sold&rsquo;, and again in verse 5, &lsquo;my people are taken for nothing&rsquo;.', '&laquo;por nada fueron vendidos&raquo;, y otra vez en el vers&iacute;culo 5, &laquo;mi pueblo es tomado por nada&raquo;.'),
+ ('nacham', 9, '&lsquo;Jehovah has comforted his people; he has redeemed Jerusalem&rsquo;.', '&laquo;Jehov&aacute; ha consolado a su pueblo; ha redimido a Jerusal&eacute;n&raquo;.'),
+ ('shuv', 8, '<em>beshuv YHWH Tsiyyon</em>, &lsquo;when Jehovah returns to Zion&rsquo;, with Zion as the object of the verb.', '<em>beshuv YHWH Tsiyyon</em>, &laquo;cuando Jehov&aacute; vuelve a Si&oacute;n&raquo;, con Si&oacute;n como objeto del verbo.'),
+ ('pitsach', 9, '&lsquo;break out, cry out for joy together, you ruins of Jerusalem&rsquo;.', '&laquo;prorrumpan, griten de gozo juntas, ruinas de Jerusal&eacute;n&raquo;.'),
+ ('ketiv-qere', 2, '<em>hitpatchu</em> written and <em>hitpattechi</em> read, in &lsquo;loose the bonds of your neck&rsquo;.', '<em>hitpatchu</em> escrito y <em>hitpattechi</em> le&iacute;do, en &laquo;suelta las ataduras de tu cuello&raquo;.'),
+]
+for _slug, _v, _en, _es in _SI52:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_I52(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_I52(True, _v), _es))
+
+CHRON_CHAPTERS["isa52"] = dict(era="exile",
+    when="A chapter of Zion told to awake and be dressed in strength, of a people sold for nothing and redeemed without money, of the messenger on the mountains who says &lsquo;Your God has become king&rsquo;, the watchmen who see eye to eye, the ruins that sing, the holy arm bared before the nations, the call to depart carrying the vessels of Jehovah without haste, and the first lines of the servant who acts with insight, a man marred beyond a man&rsquo;s appearance before whom kings shut their mouths.",
+    clock="The chapter names no king and gives no date, and its setting is a people in captivity being called out of a city (verse 11) with the vessels of Jehovah; the Babylonian setting is read from the book&rsquo;s own sequence and not from this chapter. Dates in years BC come from sources outside the Bible that are not checked here.")
+
+ART_SKIPPED['isa52'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this chapter (the feet of the messenger on the mountains, Zion awake and clothed in strength, the exiles leaving Babylon with the vessels of the temple); the hits were scanned sermons, hymnals and books, with no painting or print of these scenes. No image is recorded.")
