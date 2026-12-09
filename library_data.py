@@ -69847,3 +69847,89 @@ CHRON_CHAPTERS["psalms96"] = dict(era="monarchy",
     when="A psalm with no heading that calls the whole earth to sing Jehovah a new song, tells the nations his glory, sets him above the worthless gods, summons the families of the peoples to ascribe to him glory and strength, proclaims that he reigns, and has the sea, the field and the trees of the forest sing before him because he is coming to judge.",
     clock="The psalm has no heading and gives no date. Its lines are also the song David hands to Asaph in 1 Chronicles 16:23&ndash;33, and the Douay (from the Latin) has a heading, &lsquo;when the house was built after the captivity&rsquo;, which is reported here and not checked.")
 ART_SKIPPED['psalms96'] = ("Searched Wikimedia Commons on 2026-12-09 for art of Psalm 96 (a new song, the heavens and the earth rejoicing, trees of the forest singing); the results were scanned hymnals, song collections and Sunday-school books, and none illustrates this psalm's own scenes. No image is recorded here.")
+
+
+# =====================================================================
+# Psalms 61 (both languages)
+# =====================================================================
+_P61 = lambda es, v, t=None: '<a href="psalms-61.%shtml#v61-%d">%s</a>' % ('es.' if es else '', v, t or (('Salmo 61:%d' if es else 'Psalm 61:%d') % v))
+
+assert not any(_d[0] in ("atof", "migdal-oz") for _d in DICTIONARY)
+assert not any(_k in DICTIONARY_ES for _k in ("atof", "migdal-oz"))
+
+DICTIONARY.append(("atof", "atof (ba'atof libbi)", "בַּעֲטֹף לִבִּי", "ba'atof libbi",
+    'FAINT, OVERWHELMED &mdash; the state of the heart in ' + _P61(False, 2) + ', <em>ba&rsquo;atof libbi</em>, &lsquo;when my heart is faint&rsquo;. <span data-heb="בעטף לבי">The phrase stands in one verse of the Hebrew Bible</span>. The root is that of covering, wrapping round, so a heart wrapped in its own weight. The shelf has &lsquo;overwhelmed&rsquo; (KJV, ASV), &lsquo;grows faint&rsquo; (NIV), &lsquo;grows feeble&rsquo; (NWT 1984), &lsquo;in despair&rsquo; (NWT 2013), &lsquo;oppressed&rsquo; (Geneva) and &lsquo;in anguish&rsquo; (Douay).',
+    ("Psalms", 61, 2)))
+DICTIONARY_ES["atof"] = ("atof (ba'atof libbi)",
+    'DESFALLECIDO, ABRUMADO &mdash;el estado del coraz&oacute;n en ' + _P61(True, 2) + ', <em>ba&rsquo;atof libbi</em>, &laquo;cuando mi coraz&oacute;n desfallece&raquo;. <span data-heb="בעטף לבי">La frase est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>. La ra&iacute;z es la de cubrir, envolver, as&iacute; que un coraz&oacute;n envuelto en su propio peso. La estanter&iacute;a tiene &laquo;desmayare&raquo; (RV60), &laquo;desfallece&raquo; (NVI), &laquo;se haga endeble&raquo; (TNM 1987) y &laquo;est&eacute; desesperado&raquo; (TNM 2019).')
+
+DICTIONARY.append(("migdal-oz", "migdal oz", "מִגְדַּל עֹז", "migdal oz",
+    'A TOWER OF STRENGTH &mdash; a strong tower. <span data-heb="מגדל עז">The phrase stands in three verses of the Hebrew Bible</span>: <a href="judges-9.html#v9-51">Judges 9:51</a>, the strong tower in the middle of Thebez, <a href="proverbs-18.html#v18-10">Proverbs 18:10</a>, &lsquo;the name of Jehovah is a strong tower&rsquo;, and ' + _P61(False, 3) + ', said to God, <em>migdal oz mipnei oyev</em>, &lsquo;a tower of strength before the enemy&rsquo;. The shelf has &lsquo;a strong tower&rsquo; (KJV, ASV, NIV, NWT).',
+    ("Psalms", 61, 3)))
+DICTIONARY_ES["migdal-oz"] = ("migdal oz",
+    'UNA TORRE DE FORTALEZA &mdash;una torre fuerte. <span data-heb="מגדל עז">La frase est&aacute; en tres vers&iacute;culos de la Biblia hebrea</span>: <a href="judges-9.es.html#v9-51">Jueces 9:51</a>, la torre fuerte en medio de Tebes, <a href="proverbs-18.es.html#v18-10">Proverbios 18:10</a>, &laquo;torre fuerte es el nombre de Jehov&aacute;&raquo;, y ' + _P61(True, 3) + ', dicha a Dios, <em>migdal oz mipnei oyev</em>, &laquo;una torre de fortaleza frente al enemigo&raquo;. La estanter&iacute;a tiene &laquo;torre fuerte&raquo; (RV60, NVI y TNM).')
+
+_dict155_en("gur", add=' &#11088; ' + _P61(False, 4) + ' (now on these pages): <em>agurah</em>, &lsquo;let me be a guest in your tent forever&rsquo;, the wish for a sojourner&rsquo;s place.')
+_dict155_es("gur", add=' &#11088; ' + _P61(True, 4) + ' (ya en estas p&aacute;ginas): <em>agurah</em>, &laquo;que yo sea hu&eacute;sped en tu tienda para siempre&raquo;, el deseo de un lugar de forastero.')
+_dict155_en("kanaf", add=' &#11088; ' + _P61(False, 4) + ' (now on these pages): <span data-heb="כנפיך">&lsquo;your wings&rsquo; stands in seven verses of the Hebrew Bible</span>, five of them psalms with the speaker under them.')
+_dict155_es("kanaf", add=' &#11088; ' + _P61(True, 4) + ' (ya en estas p&aacute;ginas): <span data-heb="כנפיך">&laquo;tus alas&raquo; est&aacute; en siete vers&iacute;culos de la Biblia hebrea</span>, cinco de ellos salmos con el que habla debajo.')
+_dict155_en("neder", add=' &#11088; ' + _P61(False, 5) + ' and ' + _P61(False, 8) + ' (now on these pages): the vows heard, and the vows paid day by day.')
+_dict155_es("neder", add=' &#11088; ' + _P61(True, 5) + ' y ' + _P61(True, 8) + ' (ya en estas p&aacute;ginas): los votos o&iacute;dos, y los votos pagados d&iacute;a tras d&iacute;a.')
+_dict155_en("yerushah", add=' &#11088; ' + _P61(False, 5) + ' (now on these pages): <em>yerushat</em>, &lsquo;the inheritance of those who fear your name&rsquo;, with no &lsquo;me&rsquo; in the Hebrew.')
+_dict155_es("yerushah", add=' &#11088; ' + _P61(True, 5) + ' (ya en estas p&aacute;ginas): <em>yerushat</em>, &laquo;la herencia de los que temen tu nombre&raquo;, sin &laquo;me&raquo; en el hebreo.')
+_dict155_en("machseh", add=' &#11088; ' + _P61(False, 3) + ' (now on these pages): &lsquo;you have been a refuge for me&rsquo;, <em>machseh li</em>.')
+_dict155_es("machseh", add=' &#11088; ' + _P61(True, 3) + ' (ya en estas p&aacute;ginas): &laquo;has sido refugio para m&iacute;&raquo;, <em>machseh li</em>.')
+_dict155_en("tsur", add=' &#11088; ' + _P61(False, 2) + ' (now on these pages): <em>betzur yarum mimmenni</em>, &lsquo;to a rock higher than I&rsquo;, with no article in the Hebrew.')
+_dict155_es("tsur", add=' &#11088; ' + _P61(True, 2) + ' (ya en estas p&aacute;ginas): <em>betzur yarum mimmenni</em>, &laquo;a una roca m&aacute;s alta que yo&raquo;, sin art&iacute;culo en el hebreo.')
+_dict155_en("rinnah", add=' &#11088; ' + _P61(False, 1) + ' (now on these pages): <em>rinnati</em>, &lsquo;my cry&rsquo;, the cry of a prayer.')
+_dict155_es("rinnah", add=' &#11088; ' + _P61(True, 1) + ' (ya en estas p&aacute;ginas): <em>rinnati</em>, &laquo;mi clamor&raquo;, el clamor de una oraci&oacute;n.')
+
+CHRON_CHAPTERS["psalms61"] = dict(era="monarchy",
+    when="No scene and no date &mdash; a prayer from the end of the earth for a rock higher than the speaker, a wish to be a guest in the tent and under the wings, a prayer for the days of the king, and a vow to sing and to pay vows.",
+    clock="&#9888; Filed with David&rsquo;s psalms under the monarchy because of the heading; the psalm names no place or event, and its king is not named. The first verse of the Hebrew is the heading, so Hebrew 61:2&ndash;9 are verses 1&ndash;8 here.")
+
+ART_SKIPPED['psalms61'] = ("Searched Wikimedia Commons on 2026-12-09 for \"Psalm 61 rock higher than I tower refuge wings painting\" and \"under the shadow of thy wings Psalm painting\"; both returned only scans of old books (poems, children&rsquo;s verses, a book on the shepherd psalm, a novel), and no painting or plate of this psalm turned up. No image is recorded.")
+
+# --- Proverbs 29 ---
+def _P29(es, v):
+    return '<a href="proverbs-29.%shtml#v29-%d">%s 29:%d</a>' % ('es.' if es else '', v, 'Proverbios' if es else 'Proverbs', v)
+
+for _s in ("chazon", "manon", "para"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("chazon", "chazon", "חָזוֹן", "chazon",
+    "A VISION &mdash; what a prophet sees, from <em>chazah</em>, to see. It is the word of the book of a prophet&rsquo;s own vision (Isaiah 1:1; Obadiah 1:1), and it is the word of " + _P29(False, 18) + ": <em>be&rsquo;ein chazon yippara am</em>, &lsquo;where there is no vision the people run loose&rsquo;. &#9888; The shelf prints &lsquo;vision&rsquo; (KJV, ASV, NWT 1984), &lsquo;revelation&rsquo; (NIV) and &lsquo;prophecy&rsquo; (Douay), and the verb <em>para</em> as &lsquo;perish&rsquo; (KJV), &lsquo;cast off restraint&rsquo; (ASV, NIV), &lsquo;go unrestrained&rsquo; (NWT 1984) and &lsquo;be scattered abroad&rsquo; (Douay).",
+    ("Proverbs", 29, 18)))
+DICTIONARY_ES["chazon"] = ("jazón",
+    "UNA VISI&Oacute;N &mdash;lo que ve un profeta, de <em>chazah</em>, ver. Es la palabra del libro de la propia visi&oacute;n de un profeta (Isa&iacute;as 1:1; Abd&iacute;as 1:1), y es la palabra de " + _P29(True, 18) + ": <em>be&rsquo;ein chazon yippara am</em>, &laquo;donde no hay visi&oacute;n el pueblo se desenfrena&raquo;. &#9888; El estante imprime &laquo;profec&iacute;a&raquo; (RV60, RV 1909) y &laquo;visi&oacute;n&raquo; (TNM 1987, NVI), y el verbo <em>para</em> como &laquo;se desenfrena&raquo; (RV60, TNM 1987), &laquo;ser&aacute; disipado&raquo; (RV 1909) y &laquo;se extrav&iacute;a&raquo; (NVI).")
+
+DICTIONARY.append(("para", "para", "פָּרַע", "para",
+    "TO LET LOOSE, to uncover &mdash; the verb of the people &lsquo;broken loose&rsquo; at the calf, &lsquo;for Aaron had let them loose&rsquo; (<a href=\"exodus-32.html#v32-25\">Exodus 32:25</a>), and of Pharaoh&rsquo;s charge that Moses and Aaron are taking the people away from their work (<a href=\"exodus-5.html#v5-4\">Exodus 5:4</a>). &#11088; " + _P29(False, 18) + ": <em>yippara am</em>, &lsquo;the people run loose&rsquo;, where there is no vision and the one who keeps teaching is happy.",
+    ("Proverbs", 29, 18)))
+DICTIONARY_ES["para"] = ("pará",
+    "SOLTAR, descubrir &mdash;el verbo del pueblo &laquo;suelto&raquo; ante el becerro, &laquo;porque Aar&oacute;n los hab&iacute;a soltado&raquo; (<a href=\"exodus-32.es.html#v32-25\">&Eacute;xodo 32:25</a>), y de la acusaci&oacute;n de Fara&oacute;n de que Mois&eacute;s y Aar&oacute;n apartan al pueblo de su trabajo (<a href=\"exodus-5.es.html#v5-4\">&Eacute;xodo 5:4</a>). &#11088; " + _P29(True, 18) + ": <em>yippara am</em>, &laquo;el pueblo se desenfrena&raquo;, donde no hay visi&oacute;n y es feliz el que guarda la ense&ntilde;anza.")
+
+DICTIONARY.append(("manon", "manon", "מָנוֹן", "manon",
+    "AN UNKNOWN WORD &mdash; it stands in one verse of the Hebrew Bible, " + _P29(False, 21) + ", where the servant who has been pampered from his youth will be a <em>manon</em> in his end. The shelf guesses: &lsquo;a son&rsquo; (KJV, ASV), &lsquo;a thankless one&rsquo; (NWT 1984), &lsquo;insolent&rsquo; (NIV) and &lsquo;stubborn&rsquo; (Douay). The verb <em>mefannek</em>, &lsquo;pampers&rsquo;, is also alone in this verse. This translation leaves the word as it is.",
+    ("Proverbs", 29, 21)))
+DICTIONARY_ES["manon"] = ("manón",
+    "UNA PALABRA DESCONOCIDA &mdash;est&aacute; en un vers&iacute;culo de la Biblia hebrea, " + _P29(True, 21) + ", donde el siervo que ha sido mimado desde su juventud ser&aacute; un <em>manon</em> en su final. El estante adivina: &laquo;heredero&raquo; (RV60), &laquo;hijo&raquo; (RV 1909), &laquo;un ingrato&raquo; (TNM 1987) y &laquo;insolente&raquo; (NVI). El verbo <em>mefannek</em>, &laquo;mima&raquo;, tambi&eacute;n est&aacute; solo en este vers&iacute;culo. Esta traducci&oacute;n deja la palabra como es.")
+
+_S29 = [
+ ('terumah', 4, 'a man of <em>terumot</em>, contributions, tears a land down; the shelf reads bribes or gifts.', 'un hombre de <em>terumot</em>, contribuciones, derriba una tierra; el estante lee sobornos o presentes.'),
+ ('moqesh', 6, 'a snare in the transgression of an evil man, and the fear of man that lays a snare in verse 25.', 'un lazo en la transgresi&oacute;n del hombre malo, y el temor del hombre que tiende un lazo en el vers&iacute;culo 25.'),
+ ('torah', 18, 'happy is one who keeps teaching, beside the vision that is lacking.', 'feliz el que guarda la ense&ntilde;anza, junto a la visi&oacute;n que falta.'),
+ ('ruach', 11, 'a fool lets out all his spirit, and a wise man stills it afterward.', 'el necio deja salir todo su esp&iacute;ritu, y el sabio lo calma despu&eacute;s.'),
+ ('kavod', 23, 'one lowly in spirit takes hold of glory.', 'el humilde de esp&iacute;ritu se asir&aacute; de la gloria.'),
+ ('chemah', 22, 'a master of fury is great in transgression.', 'un due&ntilde;o de furia es grande en transgresi&oacute;n.'),
+ ('kesil-evil-lets', 8, 'men of scoffing set a city aflame; verse 9 has the fool in court and verse 20 more hope for a fool than for a hasty man.', 'los hombres de escarnio ponen la ciudad en llamas; el vers&iacute;culo 9 tiene al necio en juicio y el 20 m&aacute;s esperanza para un necio que para un apresurado.'),
+]
+for _slug, _v, _en, _es in _S29:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_P29(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_P29(True, _v), _es))
+
+CHRON_CHAPTERS["prov29"] = dict(era="monarchy",
+    when="The last chapter of the collection headed &lsquo;which the men of Hezekiah king of Judah copied out&rsquo; (25:1): the stiff-necked man, the people who rejoice or sigh, a king who judges the lowly in truth, the people who run loose without a vision, the servant who does not answer, the fear of man, and the abomination that goes both ways.",
+    clock="Attributed to Solomon, son of David (reigned c. 970&ndash;931 BC); the collection is credited to the copying of men of Hezekiah, king of Judah, in a later century; wisdom literature keeps no calendar of its own.")
+
+ART_SKIPPED['prov29'] = ("Searched Wikimedia Commons on 2026-12-09 for \"where there is no vision the people perish painting\", \"stiffnecked people Proverbs\" and \"king judges the poor in truth throne\"; the hits were scanned books, sermons and hymnals, with no painting or print of a scene in this chapter. No image is recorded.")
