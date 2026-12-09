@@ -157,6 +157,12 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the twenty-fourth batch (12-08): 20 entries, Philip the Evangelist to Baal-berith
+
+- Ids 4651-4665, 4671-4675; maps 50-53.
+- ISBE file names: check the letter index (`/J/` gives `jairus-(2).html`, `/O/` gives `obed.html`).
+- Left for later: Herod the Great, Edom (44 KB), Jeroboam II, Joash the Abiezrite, Asa. `jerubbaal` and `cherethites` could map to 4597 and 4617.
+
 ## Source notes from the twenty-third batch (12-08): 20 entries, Hannah to Avvim
 
 - Ids 4630-4634, 4636-4650; maps 46-49 (run `bash ~/.cache/micwyn_entries/map.sh`, from any folder).
