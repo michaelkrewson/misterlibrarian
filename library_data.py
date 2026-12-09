@@ -70076,6 +70076,79 @@ CHRON_CHAPTERS["psalms98"] = dict(era="monarchy",
     clock="The psalm carries no heading of author or occasion beyond &lsquo;a psalm&rsquo;, and the text names no king, battle or date; verses 1, 7 and 9 recur in Psalm 96 and in the song of 1 Chronicles 16, and no order between them is settled here. Dates in years BC come from sources outside the Bible that are not checked here.")
 
 ART_SKIPPED['psalms98'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm (the new song, rivers clapping their hands and mountains singing, trumpets before the King); the hits were scanned hymnals, sermons and books, with no painting or print of these scenes. No image is recorded.")
+
+# --- Psalms 126 --------------------------------------------------------------------------------------------
+def _P126(es, v):
+    return '<a href="psalms-126.%shtml#v126-%d">%s 126:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+for _s in ("chalam", "negev", "dimah", "qatsar", "alummah"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("chalam", "chalam", "חָלַם", "kecholmim",
+    'TO DREAM &mdash; the verb of a dreamer. ' + _P126(False, 1) + ' (now on these pages): <em>hayinu kecholmim</em>, &lsquo;we were like dreamers&rsquo;, said of what it was like when Jehovah brought back the returning of Zion. &#9888; The Greek and the Latin read &lsquo;comforted ones&rsquo; (<em>parakeklemenoi</em>, <em>consolati</em>), and the Reina-Valera puts the whole line in the future, &lsquo;Seremos como los que sueñan&rsquo;.',
+    ("Psalms", 126, 1)))
+DICTIONARY_ES["chalam"] = ("jalam",
+    'SOÑAR &mdash;el verbo del soñador. ' + _P126(True, 1) + ' (ya en estas páginas): <em>hayinú kecholmím</em>, &laquo;éramos como los que sueñan&raquo;, dicho de cómo fue cuando Jehová hizo volver el retorno de Sión. &#9888; El griego y el latín leen &laquo;consolados&raquo; (<em>parakeklemenoi</em>, <em>consolati</em>), y la Reina-Valera pone toda la línea en futuro, &laquo;Seremos como los que sueñan&raquo;.')
+
+DICTIONARY.append(("negev", "Negev", "נֶגֶב", "Negev",
+    'THE NEGEV &mdash; the dry south of the land, and the Hebrew word for &lsquo;south&rsquo; as a direction. It is &lsquo;the land of the Negev&rsquo; of <a href="joshua-15.html#v15-19">Joshua 15:19</a>, where a daughter asks for &lsquo;springs of water&rsquo; because the land she was given is dry. ' + _P126(False, 4) + ' (now on these pages): &lsquo;like streambeds in the Negev&rsquo;, a streambed that is dry until the rain and then runs full. &#9888; The KJV and ASV print &lsquo;streams in the south&rsquo;, the Douay &lsquo;a stream in the south&rsquo; and the NIV and NWT &lsquo;the Negev&rsquo; or &lsquo;the Negeb&rsquo;.',
+    ("Psalms", 126, 4)))
+DICTIONARY_ES["negev"] = ("Négev",
+    'EL NEGEV &mdash;el sur seco de la tierra, y la palabra hebrea para &laquo;sur&raquo; como dirección. Es &laquo;tierra del Negev&raquo; en <a href="joshua-15.es.html#v15-19">Josué 15:19</a>, donde una hija pide &laquo;fuentes de agua&raquo; porque la tierra que le dieron es seca. ' + _P126(True, 4) + ' (ya en estas páginas): &laquo;como los cauces del Negev&raquo;, un cauce seco hasta que llueve y entonces corre lleno. &#9888; La RV60 imprime &laquo;arroyos del Neguev&raquo;, la RV 1909 &laquo;arroyos en el austro&raquo; y la TNM &laquo;el Négueb&raquo;.')
+
+DICTIONARY.append(("dimah", "dim'ah", "דִּמְעָה", "bedim'ah",
+    'A TEAR &mdash; weeping as it falls. ' + _P126(False, 5) + ' (now on these pages): <span data-heb="הזרעים בדמעה">&lsquo;those who sow in tears&rsquo; stands in one verse of the Hebrew Bible</span>, answered by <em>berinnah</em>, &lsquo;with a ringing cry&rsquo;; in verse 6 the sower &lsquo;weeps&rsquo; with the verb <a href="dictionary.html#bakah"><em>bakah</em></a>.',
+    ("Psalms", 126, 5)))
+DICTIONARY_ES["dimah"] = ("dimáh",
+    'UNA LÁGRIMA &mdash;el llanto cuando cae. ' + _P126(True, 5) + ' (ya en estas páginas): <span data-heb="הזרעים בדמעה">&laquo;los que siembran con lágrimas&raquo; está en un solo versículo de la Biblia hebrea</span>, respondido por <em>berinnáh</em>, &laquo;con un clamor de júbilo&raquo;; en el versículo 6 el sembrador &laquo;llora&raquo; con el verbo <a href="diccionario.html#bakah"><em>bakáh</em></a>.')
+
+DICTIONARY.append(("qatsar", "qatsar", "קָצַר", "yiqtsoru",
+    'TO REAP &mdash; to cut the standing grain at harvest. ' + _P126(False, 5) + ' (now on these pages): <em>berinnah yiqtsoru</em>, &lsquo;they will reap with a ringing cry&rsquo;, the harvest that answers the sowing in tears; the KJV prints &lsquo;shall reap in joy&rsquo;.',
+    ("Psalms", 126, 5)))
+DICTIONARY_ES["qatsar"] = ("qatsár",
+    'SEGAR &mdash;cortar el grano en pie en la cosecha. ' + _P126(True, 5) + ' (ya en estas páginas): <em>berinnáh yiqtsorú</em>, &laquo;segarán con un clamor de júbilo&raquo;, la cosecha que responde a la siembra con lágrimas; la RV60 imprime &laquo;con regocijo segarán&raquo;.')
+
+DICTIONARY.append(("alummah", "alummah", "אֲלֻמָּה", "alummotav",
+    'A SHEAF &mdash; a bundle of cut grain bound for carrying. ' + _P126(False, 6) + ' (now on these pages): <em>nose alummotav</em>, &lsquo;carrying his sheaves&rsquo;, the last words of the psalm; <a href="genesis-37.html#v37-7">Genesis 37:7</a> has the same word, in Joseph&rsquo;s dream of binding sheaves in the middle of the field.',
+    ("Psalms", 126, 6)))
+DICTIONARY_ES["alummah"] = ("alummáh",
+    'UNA GAVILLA &mdash;un haz de grano cortado, atado para llevarlo. ' + _P126(True, 6) + ' (ya en estas páginas): <em>nosé alummotáv</em>, &laquo;llevando sus gavillas&raquo;, las últimas palabras del salmo; <a href="genesis-37.es.html#v37-7">Génesis 37:7</a> tiene la misma palabra, en el sueño de José de atar gavillas en medio del campo.')
+
+_dict155_en('shuv', add=' &#11088; ' + _P126(False, 1) + ' and ' + _P126(False, 4) + ' (now on these pages): <em>beshuv Yehovah et-shivat Tsiyyon</em>, &lsquo;when Jehovah brought back the returning of Zion&rsquo;, and then the command, <em>shuvah Yehovah et-shevitenu</em>, &lsquo;bring back our captivity, Jehovah&rsquo;.')
+_dict155_es('shuv', add=' &#11088; ' + _P126(True, 1) + ' y ' + _P126(True, 4) + ' (ya en estas páginas): <em>beshuv Yehováh et-shivát Tsiyyón</em>, &laquo;cuando Jehová hizo volver el retorno de Sión&raquo;, y luego el mandato, <em>shuváh Yehováh et-sheviténu</em>, &laquo;haz volver nuestra cautividad, Jehová&raquo;.')
+_dict155_en('shevut', add=' &#11088; ' + _P126(False, 4) + ' (now on these pages): <em>et-shevitenu</em>, &lsquo;our captivity&rsquo;, written <em>shevoteinu</em> and read <em>shevitenu</em>; in verse 1 the noun is the neighbouring <em>shivat</em>, &lsquo;a returning&rsquo;.')
+_dict155_es('shevut', add=' &#11088; ' + _P126(True, 4) + ' (ya en estas páginas): <em>et-sheviténu</em>, &laquo;nuestra cautividad&raquo;, escrito <em>shevoteinu</em> y leído <em>shevitenu</em>; en el versículo 1 el sustantivo es el vecino <em>shivát</em>, &laquo;un regreso&raquo;.')
+_dict155_en('afiq', add=' &#11088; ' + _P126(False, 4) + ' (now on these pages): <span data-heb="אפיקים בנגב">&lsquo;streambeds in the Negev&rsquo; stands in one verse of the Hebrew Bible</span>; the KJV prints &lsquo;streams in the south&rsquo;.')
+_dict155_es('afiq', add=' &#11088; ' + _P126(True, 4) + ' (ya en estas páginas): <span data-heb="אפיקים בנגב">&laquo;cauces del Negev&raquo; está en un solo versículo de la Biblia hebrea</span>; la RV60 imprime &laquo;arroyos del Neguev&raquo;.')
+_dict155_en('rinnah', add=' &#11088; ' + _P126(False, 2) + ', ' + _P126(False, 5) + ' and ' + _P126(False, 6) + ' (now on these pages): the word stands three times in the psalm, &lsquo;our tongue with a ringing cry&rsquo;, &lsquo;reap with a ringing cry&rsquo; and &lsquo;coming he comes with a ringing cry&rsquo;.')
+_dict155_es('rinnah', add=' &#11088; ' + _P126(True, 2) + ', ' + _P126(True, 5) + ' y ' + _P126(True, 6) + ' (ya en estas páginas): la palabra está tres veces en el salmo, &laquo;nuestra lengua de un clamor de júbilo&raquo;, &laquo;segarán con un clamor de júbilo&raquo; y &laquo;viniendo viene con un clamor de júbilo&raquo;.')
+_dict155_en('ma-alot', add=' &#11088; ' + _P126(False, 1) + ' (now on these pages): <em>shir hamma&rsquo;alot</em>, &lsquo;a song of ascents&rsquo;, the heading of this psalm, one of the fifteen songs of ascents, Psalms 120 to 134.')
+_dict155_es('ma-alot', add=' &#11088; ' + _P126(True, 1) + ' (ya en estas páginas): <em>shir hammaalót</em>, &laquo;cántico de las subidas&raquo;, el encabezado de este salmo, uno de los quince cánticos de las subidas, los Salmos 120 a 134.')
+_dict155_en('zara', add=' &#11088; ' + _P126(False, 5) + ' and ' + _P126(False, 6) + ' (now on these pages): <em>hazzor&rsquo;im bedim&rsquo;ah</em>, &lsquo;those who sow in tears&rsquo;, and the &lsquo;bag of seed&rsquo; the sower carries.')
+_dict155_es('zara', add=' &#11088; ' + _P126(True, 5) + ' y ' + _P126(True, 6) + ' (ya en estas páginas): <em>hazzorím bedimáh</em>, &laquo;los que siembran con lágrimas&raquo;, y la &laquo;bolsa de semilla&raquo; que lleva el sembrador.')
+_dict155_en('bakah', add=' &#11088; ' + _P126(False, 6) + ' (now on these pages): <em>halokh yelekh uvakhoh</em>, &lsquo;going he goes, and weeps&rsquo;, the sower on his way out.')
+_dict155_es('bakah', add=' &#11088; ' + _P126(True, 6) + ' (ya en estas páginas): <em>halokh yelekh uvakhóh</em>, &laquo;yendo va, y llora&raquo;, el sembrador al salir.')
+_dict155_en('tsachaq', add=' &#11088; ' + _P126(False, 2) + ' (now on these pages): <span data-heb="ימלא שחוק">&lsquo;filled with laughter&rsquo; stands in one verse of the Hebrew Bible</span>, the noun <em>sechoq</em>.')
+_dict155_es('tsachaq', add=' &#11088; ' + _P126(True, 2) + ' (ya en estas páginas): <span data-heb="ימלא שחוק">&laquo;se llenó de risa&raquo; está en un solo versículo de la Biblia hebrea</span>, el sustantivo <em>sejóq</em>.')
+_dict155_en('ketiv-qere', add=' &#11088; ' + _P126(False, 4) + ' (now on these pages): <em>shevoteinu</em> written, <em>shevitenu</em> read; Radak says it is written with a vav and read with a yod, &lsquo;and the matter is one&rsquo;.')
+_dict155_es('ketiv-qere', add=' &#11088; ' + _P126(True, 4) + ' (ya en estas páginas): <em>shevoteinu</em> escrito, <em>shevitenu</em> leído; Radak dice que se escribe con vav y se lee con yod, &laquo;y el asunto es uno&raquo;.')
+
+CHAPTER_ART["psalms126"] = [dict(
+    file="millet-the-sower.jpg",
+    title="The Sower", title_es="El sembrador",
+    artist="Jean-François Millet",
+    year="1850",
+    location="Museum of Fine Arts, Boston", location_es="Museo de Bellas Artes de Boston",
+    alt="An oil painting of a man in a dark hat, a rust-red jacket and blue trousers striding down a dark, bare slope. His right arm is flung out and open as he scatters seed, and his left hand holds a pouch of seed slung at his hip. Behind him on the ridge, in a pale orange glow of sunset, a second figure walks behind a team of oxen, and dark birds scatter across a grey sky.",
+    note="A French painting of a farmer sowing by hand, the &lsquo;bag of seed&rsquo; of <a href=\"psalms-126.html#v126-6\">Psalm 126:6</a> slung at his side. The painting says nothing of tears or of the harvest; it shows only the first half of the psalm&rsquo;s line, the going out with the seed.",
+    note_es="Una pintura francesa de un labrador que siembra a mano, con la &laquo;bolsa de semilla&raquo; del <a href=\"psalms-126.es.html#v126-6\">Salmo 126:6</a> colgada del costado. La pintura no dice nada de lágrimas ni de la cosecha; muestra solo la primera mitad de la línea del salmo, el salir con la semilla.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_The_Sower_-_Google_Art_Project.jpg",
+)]
+CHRON_CHAPTERS["psalms126"] = dict(era='return',
+    when='&ldquo;When Jehovah brought back the returning of Zion, we were like dreamers&rdquo;: one of the songs of ascents, in six verses. The speakers say their mouth was filled with laughter and the nations said Jehovah had done great things with them; they ask him to bring back their captivity like streambeds in the Negev, and the psalm ends on a sower who goes out weeping with his bag of seed and comes in with a ringing cry, carrying his sheaves.',
+    clock='The psalm names no author and no date, and the Hebrew verbs do not say whether the return is behind its speakers or ahead of them; Rashi and Radak read it as the return from Babylon, and the Reina-Valera puts verses 1 to 3 in the future. It is one of the fifteen songs of ascents, Psalms 120 to 134.')
+
 # --- Psalm 127 ------------------------------------------------------------------------------------------------
 def _P127(es, v=1):
     return '<a href="psalms-127.%shtml#v127-%d">%s 127:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
