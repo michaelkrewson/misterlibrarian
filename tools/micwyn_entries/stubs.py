@@ -46,7 +46,7 @@ def refresh():
     js = subprocess.run(["git", "-C", AGORAI, "show", "origin/main:functions/_lib/mt_entries.js"],
                         capture_output=True, text=True, check=True).stdout
     js = js[js.find("ency:"):js.find("dict:")]
-    slugs = [a or b for a, b in re.findall(r'(?:"([a-z0-9-]+)"|\b([a-z0-9]+)):\s*\d+', js)]
+    slugs = [a or b for a, b in re.findall(r'(?:["\']([a-z0-9-]+)["\']|\b([a-z0-9]+)):\s*\d+', js)]
     out = {}
     for slug in slugs:
         if slug not in have or slug in KEEP_FULL:

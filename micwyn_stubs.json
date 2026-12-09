@@ -59,6 +59,11 @@
   "title": "Absalom (son of David)",
   "url": "https://micwyn.com/t/4308/absalom-son-of-david"
  },
+ "achan": {
+  "summary": "Achan son of Carmi, of the tribe of Judah, took goods from fallen Jericho that were under a sacred ban, and was put to death for it.",
+  "title": "Achan",
+  "url": "https://micwyn.com/t/4558/achan"
+ },
  "achish": {
   "summary": "Achish was a Philistine king of Gath with whom David took refuge from Saul.",
   "title": "Achish (king of Gath)",
@@ -79,6 +84,11 @@
   "title": "Agabus",
   "url": "https://micwyn.com/t/4542/agabus"
  },
+ "agag": {
+  "summary": "Agag was a king of Amalek, captured by Saul and killed by the prophet Samuel.",
+  "title": "Agag",
+  "url": "https://micwyn.com/t/4566/agag"
+ },
  "agrippa-ii": {
   "summary": "Herod Agrippa II (born 28 CE) was the son of Agrippa I and the last king of the Herodian line. He is the \"King Agrippa\" before whom Paul made his defence.",
   "title": "Herod Agrippa II",
@@ -98,6 +108,11 @@
   "summary": "Ahaziah son of Ahab was king of Israel for two years, about 853–852 BCE.",
   "title": "Ahaziah (king of Israel)",
   "url": "https://micwyn.com/t/4448/ahaziah-king-of-israel"
+ },
+ "ahijah-shilonite": {
+  "summary": "Ahijah the Shilonite was a prophet from Shiloh who foretold that Jeroboam would rule ten tribes of Israel, and later announced the ruin of Jeroboam's house.",
+  "title": "Ahijah the Shilonite",
+  "url": "https://micwyn.com/t/4573/ahijah-the-shilonite"
  },
  "ahimelech": {
   "summary": "Ahimelech son of Ahitub was the priest of Nob in the time of King Saul, who had him put to death for helping David.",
@@ -199,6 +214,11 @@
   "title": "Assyria",
   "url": "https://micwyn.com/t/4402/assyria"
  },
+ "augustus": {
+  "summary": "Augustus (63 BC – AD 14), son of Gaius Octavius and heir of Julius Caesar, was the first Roman emperor to bear the title \"Augustus.\" The Gospel of Luke names him as the author of the decree for a registration at the time of Jesus' birth.",
+  "title": "Augustus (Roman emperor)",
+  "url": "https://micwyn.com/t/4571/augustus-roman-emperor"
+ },
  "baal": {
   "summary": "Baal was a storm and rain god of the Canaanites, the most popular figure of their pantheon, and in the Hebrew Bible the god whose worship the prophets oppose again and again. The word is an ordinary Semitic noun for \"owner,\" \"master\" or \"husband.\"",
   "title": "Baal",
@@ -254,6 +274,16 @@
   "title": "Benjamin (son of Jacob, and his tribe)",
   "url": "https://micwyn.com/t/4206/benjamin-son-of-jacob-and-his-tribe"
  },
+ "berenice": {
+  "summary": "Berenice (born AD 28) was the eldest daughter of Agrippa I, sister of Agrippa II and for years the companion of the Roman Titus.",
+  "title": "Berenice (daughter of Agrippa I)",
+  "url": "https://micwyn.com/t/4570/berenice-daughter-of-agrippa-i"
+ },
+ "bethel": {
+  "summary": "Bethel, \"house of God,\" was an ancient town and sanctuary north of Jerusalem, earlier called Luz. It has been identified with the village of Beitin.",
+  "title": "Bethel",
+  "url": "https://micwyn.com/t/4559/bethel"
+ },
  "bethuel": {
   "summary": "Bethuel was a nephew of Abraham, the son of Nahor and Milcah, and the father of Rebekah and Laban.",
   "title": "Bethuel",
@@ -268,6 +298,11 @@
   "summary": "Caiaphas, also called Joseph Caiaphas, was high priest in Jerusalem from about 18 to 36 CE, the period that included the public life and crucifixion of Jesus.",
   "title": "Caiaphas",
   "url": "https://micwyn.com/t/4268/caiaphas"
+ },
+ "cain": {
+  "summary": "Cain was the first son of Adam and Eve, a worker of the ground who killed his brother Abel.",
+  "title": "Cain (son of Adam)",
+  "url": "https://micwyn.com/t/4572/cain-son-of-adam"
  },
  "caleb": {
   "summary": "Caleb, son of Jephunneh, is one of the twelve men Moses sends from the wilderness to scout out Canaan, representing the tribe of Judah. He and Joshua are the only two of that generation who live to enter the land, and he is later given Hebron.",
@@ -289,20 +324,45 @@
   "title": "Claudius (Roman emperor)",
   "url": "https://micwyn.com/t/4458/claudius-roman-emperor"
  },
+ "dagon": {
+  "summary": "Dagon was a god of ancient Syria and Mesopotamia who appears in the Bible as a god of the Philistines.",
+  "title": "Dagon (god)",
+  "url": "https://micwyn.com/t/4583/dagon-god"
+ },
  "dan": {
   "summary": "Dan is the fifth son of Jacob, the first borne to him by Bilhah, Rachel's maid, and the ancestor of the Israelite tribe of Dan. The tribe's name also passed to a city in the far north.",
   "title": "Dan (son of Jacob)",
   "url": "https://micwyn.com/t/4363/dan-son-of-jacob"
+ },
+ "darius-i": {
+  "summary": "Darius I was king of Persia from 522 to 486 BC. It was in his reign that the Temple in Jerusalem was rebuilt.",
+  "title": "Darius I",
+  "url": "https://micwyn.com/t/4580/darius-i"
  },
  "darius-the-mede": {
   "summary": "Darius the Mede is the king who, in the Book of Daniel, takes over the kingdom of Babylon after the death of Belshazzar.",
   "title": "Darius the Mede",
   "url": "https://micwyn.com/t/4477/darius-the-mede"
  },
+ "dathan-abiram": {
+  "summary": "Dathan and Abiram, sons of Eliab of the tribe of Reuben, were two men who defied Moses in the wilderness and were swallowed by the earth.",
+  "title": "Dathan and Abiram",
+  "url": "https://micwyn.com/t/4556/dathan-and-abiram"
+ },
  "david": {
   "summary": "David was the second king of Israel and the founder of the dynasty that ruled Judah for almost five hundred years.",
   "title": "David (king of Israel)",
   "url": "https://micwyn.com/t/4194/david-king-of-israel"
+ },
+ "dinah": {
+  "summary": "Dinah was the daughter of Jacob and Leah. Genesis tells how she was violated by Shechem, a local prince, and how her brothers Simeon and Levi took violent revenge.",
+  "title": "Dinah",
+  "url": "https://micwyn.com/t/4568/dinah"
+ },
+ "drusilla": {
+  "summary": "Drusilla (born AD 38) was a daughter of Agrippa I who married Felix, the Roman governor of Judea.",
+  "title": "Drusilla (daughter of Agrippa I)",
+  "url": "https://micwyn.com/t/4569/drusilla-daughter-of-agrippa-i"
  },
  "eleazar": {
   "summary": "Eleazar, third son of Aaron, is the priest who succeeds his father as high priest on Mount Hor and, with Joshua, oversees the division of the land of Canaan among the tribes of Israel.",
@@ -364,6 +424,11 @@
   "title": "Gad (son of Jacob, and his tribe)",
   "url": "https://micwyn.com/t/4210/gad-son-of-jacob-and-his-tribe"
  },
+ "gehazi": {
+  "summary": "Gehazi was the attendant of the prophet Elisha. He took gifts from the Aramean commander Naaman by deceit and was struck with Naaman's disease.",
+  "title": "Gehazi",
+  "url": "https://micwyn.com/t/4564/gehazi"
+ },
  "gershon": {
   "summary": "Gershon was the eldest son of Levi and the ancestor of the Gershonites, one of the three great divisions of the Levites, beside those descended from his brothers Kohath and Merari.",
   "title": "Gershon",
@@ -398,6 +463,11 @@
   "summary": "Goliath of Gath was the Philistine champion killed by David with a sling.",
   "title": "Goliath",
   "url": "https://micwyn.com/t/4492/goliath"
+ },
+ "hadadezer": {
+  "summary": "Hadadezer son of Rehob was king of the Aramean state of Zobah and an opponent of David, who defeated him.",
+  "title": "Hadadezer",
+  "url": "https://micwyn.com/t/4579/hadadezer"
  },
  "hagar": {
   "summary": "Hagar was the Egyptian slave of Sarai (Sarah) and the mother of Abram's son Ishmael.",
@@ -533,6 +603,11 @@
   "summary": "Jehovah is the English form of the personal name of God in the Hebrew Bible, the four consonants יהוה (YHWH, the Tetragrammaton), which the text uses about 6,800 times. \"Jehovah\" is the long-established English form.",
   "title": "Jehovah (the divine name)",
   "url": "https://micwyn.com/t/4195/jehovah-the-divine-name"
+ },
+ "jehu-son-of-nimshi": {
+  "summary": "Jehu son of Jehoshaphat son of Nimshi was an army commander who was anointed king of Israel and destroyed the ruling house of Ahab. The Encyclopaedia Judaica dates his twenty-eight year reign to about 842–814 BC.",
+  "title": "Jehu son of Nimshi",
+  "url": "https://micwyn.com/t/4581/jehu-son-of-nimshi"
  },
  "jephunneh": {
   "summary": "Jephunneh was the father of Caleb, one of the men who scouted out Canaan. Joshua assigns Hebron to \"Caleb the son of Jephunneh.\"",
@@ -684,6 +759,11 @@
   "title": "Laban",
   "url": "https://micwyn.com/t/4321/laban"
  },
+ "lazarus": {
+  "summary": "Lazarus of Bethany, brother of Mary and Martha, was a man whom Jesus raised from the dead after four days in the tomb. His story is told in the Gospel of John, and in no other Gospel.",
+  "title": "Lazarus of Bethany",
+  "url": "https://micwyn.com/t/4557/lazarus-of-bethany"
+ },
  "leah": {
   "summary": "Leah is the elder daughter of Laban, a wife of Jacob and the mother of six of his sons and his daughter Dinah. The priesthood and the royal house of Israel are both traced to her.",
   "title": "Leah (wife of Jacob)",
@@ -819,6 +899,11 @@
   "title": "Nathan the prophet",
   "url": "https://micwyn.com/t/4426/nathan-the-prophet"
  },
+ "nathan-son-of-david": {
+  "summary": "Nathan was a son of King David, born in Jerusalem. He is a different person from Nathan the prophet.",
+  "title": "Nathan (son of David)",
+  "url": "https://micwyn.com/t/4567/nathan-son-of-david"
+ },
  "nebaioth": {
   "summary": "Nebaioth was the firstborn son of Ishmael. The name also belongs to a nomadic people.",
   "title": "Nebaioth",
@@ -829,6 +914,11 @@
   "title": "Nebuchadnezzar",
   "url": "https://micwyn.com/t/4261/nebuchadnezzar"
  },
+ "nicodemus": {
+  "summary": "Nicodemus was a Pharisee and \"a ruler of the Jews\" who came to Jesus by night, later objected to condemning him unheard and helped to bury him. He appears in the Gospel of John.",
+  "title": "Nicodemus",
+  "url": "https://micwyn.com/t/4582/nicodemus"
+ },
  "noah": {
   "summary": "Noah, son of Lamech, is the hero of the flood story in Genesis. He builds the ark, saves his family and the animals, and becomes the ancestor of all people after the flood.",
   "title": "Noah (patriarch)",
@@ -838,6 +928,11 @@
   "summary": "Og was the king of Bashan, a region east of the Jordan, whom Israel defeated in the time of Moses. The Bible remembers him as the last of the Rephaim, a race of giants, and is especially interested in the size of his bed.",
   "title": "Og (king of Bashan)",
   "url": "https://micwyn.com/t/4269/og-king-of-bashan"
+ },
+ "omri": {
+  "summary": "Omri was a king of Israel, the founder of Samaria as its capital and father of King Ahab. The Encyclopaedia Judaica dates his reign to about 882–871 BC.",
+  "title": "Omri",
+  "url": "https://micwyn.com/t/4565/omri"
  },
  "paul": {
   "summary": "Paul (called Saul before he used his Roman name) was a Jew from Tarsus who persecuted the first Christians, became a follower of Jesus after a vision on the road to Damascus, and carried the message to non-Jews across Asia Minor and Greece.",
@@ -1153,6 +1248,11 @@
   "summary": "Zeruiah was a kinswoman of King David, called his sister in the book of Chronicles, and the mother of three of his leading soldiers: Joab, Abishai and Asahel.",
   "title": "Zeruiah",
   "url": "https://micwyn.com/t/4292/zeruiah"
+ },
+ "ziba": {
+  "summary": "Ziba was a servant of the house of Saul who became steward of Saul's land under King David and was later accused of slandering his master.",
+  "title": "Ziba",
+  "url": "https://micwyn.com/t/4555/ziba"
  },
  "zipporah": {
   "summary": "Zipporah was the wife of Moses, a daughter of the priest of Midian.",

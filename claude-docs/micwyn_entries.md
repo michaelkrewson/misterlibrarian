@@ -157,6 +157,14 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the twenty-first batch (12-08): 20 entries, Ziba to Dagon
+
+Ids 4555-4559, 4564-4573, 4579-4583. Examples: ziba_to_bethel, gehazi_to_dinah, drusilla_to_ahijah, hadadezer_to_dagon.
+
+- Read an article to its end before citing a section: long ones have several signers.
+- Where sources disagree (Temple completed in Darius's second or sixth year), say so.
+- A Dagon search placed an engraving of plague dead; Dagon has no picture.
+
 ## Source notes from the twentieth batch (12-08): 20 entries, Jephunneh to the gods of Egypt
 
 Ids 4524-4533, 4539-4543, 4545-4549. Examples: jephunneh_to_nebaioth, naomi_to_herodias, adam_to_shear_jashub, boaz_to_gods_of_egypt.
