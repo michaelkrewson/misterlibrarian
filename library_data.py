@@ -68997,3 +68997,72 @@ CHRON_CHAPTERS["zechariah10"] = dict(era="return",
     when="An oracle that begins with the command to ask Jehovah for the late rain, then turns on the shepherds and the teraphim, makes Judah his horse and Joseph mighty, whistles for the scattered from Egypt and Assyria, and promises a crossing of the sea of distress and a people that walks in his name.",
     clock="Undated in the chapter. It belongs to the later section of the book, opened by the second &lsquo;burden&rsquo; of Zechariah 9:1, and the text gives no year (reported, not checked). Dates in years BC for Darius come from sources outside the Bible that are not checked here.")
 ART_SKIPPED['zechariah10'] = ("Searched Wikimedia Commons on 2026-12-09 for art of the prophet Zechariah, for a Doré plate of this chapter and for shepherds with sheep that have no shepherd; the results were a Doré family Bible scan too large to use, a prophets series, and genre paintings of a shepherd and sheep that do not illustrate this chapter's oracle. The chapter's portrait of the prophet is already used for Zechariah 12. No image is recorded here.")
+# --- Proverbs 24 ---
+def _P24(es, v):
+    return '<a href="proverbs-24.%shtml#v24-%d">%s 24:%d</a>' % ('es.' if es else '', v, 'Proverbios' if es else 'Proverbs', v)
+
+_NEW24 = [
+ ("atsel", "atsel", "עָצֵל", 30,
+  "SLUGGARD &mdash; the lazy man, a word that belongs to Proverbs (eighteen verses of the Hebrew Bible carry it). In " + _P24(False, 30) + " the speaker walks past his field and his vineyard and reads what neglect has done to them: thistles, nettles and a fallen wall.",
+  "PEREZOSO &mdash; el hombre flojo, palabra propia de Proverbios (dieciocho vers&iacute;culos de la Biblia hebrea la llevan). En " + _P24(True, 30) + " el que habla pasa junto a su campo y su vi&ntilde;a y lee lo que el descuido les ha hecho: cardos, ortigas y un muro ca&iacute;do."),
+ ("qimmeshonim", "qimmeshonim", "קִמְּשֹׂנִים", 31,
+  "THISTLES &mdash; the weeds that overgrow the sluggard&rsquo;s field in " + _P24(False, 31) + ". The form stands in one verse of the Hebrew Bible; its nearest relative is <em>qimmosh</em>, the weed of ruined cities in the prophets.",
+  "CARDOS &mdash; la mala hierba que cubre el campo del perezoso en " + _P24(True, 31) + ". La forma est&aacute; en un vers&iacute;culo de la Biblia hebrea; su pariente m&aacute;s cercano es <em>qimmosh</em>, la mala hierba de las ciudades arruinadas en los profetas."),
+]
+assert not any(_d[0] in [n[0] for n in _NEW24] for _d in DICTIONARY)
+for _slug, _tr, _heb, _v, _en, _es in _NEW24:
+    DICTIONARY.append((_slug, _tr, _heb, _tr, _en, ("Proverbs", 24, _v)))
+    DICTIONARY_ES[_slug] = (_tr, _es)
+
+_S24 = [
+ ('chasar-lev', 30, 'the vineyard of a man lacking heart; the one who has heart, in verse 32, looks and learns.', 'la vi&ntilde;a del hombre falto de coraz&oacute;n; el que tiene coraz&oacute;n, en el vers&iacute;culo 32, mira y aprende.'),
+ ('tachbulot', 6, 'war is made with skillful guidance; the fifth of the five verses that carry the word.', 'la guerra se hace con direcci&oacute;n diestra; el quinto de los cinco vers&iacute;culos que llevan la palabra.'),
+ ('acharit', 14, 'a future for the one who finds wisdom, and none, in verse 20, for the evil one.', 'un porvenir para el que halla la sabidur&iacute;a, y ninguno, en el vers&iacute;culo 20, para el malo.'),
+ ('mezimmah', 8, 'a master of schemes; the scheme of folly is sin (verse 9).', 'un maestro de intrigas; la intriga de la necedad es pecado (vers&iacute;culo 9).'),
+ ('teshuah', 6, 'there is safety in many counselors, as at 11:14.', 'hay seguridad en los muchos consejeros, como en 11:14.'),
+ ('ketiv-qere', 17, 'the spelling of &lsquo;your enemy&rsquo; is written one way and read another.', 'la grafía de &laquo;tu enemigo&raquo; se escribe de una manera y se lee de otra.'),
+]
+for _slug, _v, _en, _es in _S24:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_P24(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_P24(True, _v), _es))
+
+CHRON_CHAPTERS["prov24"] = dict(era="monarchy",
+    when="Short sayings; this chapter holds the last of the &lsquo;thirty sayings&rsquo; and the &lsquo;also sayings of the wise&rsquo; (verse 23), before the collection headed &lsquo;the proverbs of Solomon copied by the men of Hezekiah&rsquo; (25:1).",
+    clock="Attributed in part to Solomon, son of David (reigned c. 970&ndash;931 BC); the &lsquo;men of Hezekiah&rsquo; copy followed c. 700 BC; wisdom literature keeps no calendar of its own.")
+
+ART_SKIPPED['prov24'] = ("Searched Wikimedia Commons on 2026-12-09 for \"sluggard field overgrown thorns painting\" and \"idle apprentice Hogarth\"; the first returned only scanned books and the second Hogarth prints of an apprentice's career, not a neglected field or the sluggard&rsquo;s vineyard. No image is recorded.")
+
+# --- Zechariah 8 -------------------------------------------------------------------------------------------
+def _Z8(es, v):
+    return '<a href="zechariah-8.%shtml#v8-%d">%s 8:%d</a>' % ('es.' if es else '', v, 'Zacarías' if es else 'Zechariah', v)
+
+assert not any(_d[0] == "rechov" for _d in DICTIONARY) and "rechov" not in DICTIONARY_ES
+DICTIONARY.append(("rechov", "rechov", "רְחֹב", "rechov",
+    'A SQUARE &mdash; the broad open space of a city, usually at its gate: the people gather &lsquo;into the square that was before the Water Gate&rsquo; (<a href="nehemiah-8.html#v8-1">Nehemiah 8:1</a>). &#11088; ' + _Z8(False, 4) + ' and ' + _Z8(False, 5) + ' (now on these pages): old men and old women sit in the squares of Jerusalem, and boys and girls play in them &mdash; the word is said three times in the two verses. The squares of <a href="lamentations-2.html#v11">Lamentations 2:11</a> and <a href="lamentations-2.html#v12">12</a>, where children and infants faint, are the &lsquo;open squares&rsquo; of that page. The KJV and NIV print &lsquo;streets&rsquo;, the NWT 2013 &lsquo;public squares&rsquo;.',
+    ("Zechariah", 8, 4)))
+DICTIONARY_ES["rechov"] = ("rejov",
+    'UNA PLAZA &mdash;el amplio espacio abierto de una ciudad, por lo común junto a su puerta: el pueblo se reúne &laquo;en la plaza que estaba delante de la puerta del Agua&raquo; (<a href="nehemiah-8.es.html#v8-1">Nehemías 8:1</a>). &#11088; ' + _Z8(True, 4) + ' y ' + _Z8(True, 5) + ' (ya en estas páginas): ancianos y ancianas se sientan en las plazas de Jerusalén, y muchachos y muchachas juegan en ellas; la palabra se dice tres veces en los dos versículos. Las plazas de <a href="lamentations-2.es.html#v11">Lamentaciones 2:11</a> y <a href="lamentations-2.es.html#v12">12</a>, donde desfallecen niños y lactantes, son las &laquo;plazas&raquo; de esa página. La RV 1909 imprime &laquo;plazas&raquo;, la RV60 y la NVI &laquo;calles&raquo;, la TNM 1987 &laquo;plazas públicas&raquo;.')
+
+_dict155_en('pala', add=' &#11088; ' + _Z8(False, 6) + ' (now on these pages): the verb twice in one verse, &lsquo;If it is too wondrous in the eyes of the remnant &hellip; should it also be too wondrous in my eyes?&rsquo;; the KJV and ASV print &lsquo;marvellous&rsquo;, the NWT 2013 &lsquo;too difficult&rsquo;, the Douay &lsquo;hard&rsquo;, the Geneva &lsquo;impossible&rsquo;.')
+_dict155_es('pala', add=' &#11088; ' + _Z8(True, 6) + ' (ya en estas páginas): el verbo dos veces en un versículo, &laquo;Si es demasiado maravilloso a los ojos del resto &hellip; ¿será también demasiado maravilloso a mis ojos?&raquo;; la RV60 y la NVI imprimen &laquo;maravilloso&raquo;, la RV 1909 &laquo;dificultoso&raquo;, la TNM 2019 &laquo;demasiado difícil&raquo;.')
+_dict155_en('qinah', add=' &#11088; ' + _Z8(False, 2) + ' (now on these pages): &lsquo;I am jealous for Zion with a great jealousy, and with great fury I am jealous for her&rsquo;, the words of <a href="zechariah-1.html#v14">Zechariah 1:14</a> turned to one object.')
+_dict155_es('qinah', add=' &#11088; ' + _Z8(True, 2) + ' (ya en estas páginas): &laquo;Estoy celoso por Sion con gran celo, y con gran furia estoy celoso por ella&raquo;, las palabras de <a href="zechariah-1.es.html#v14">Zacarías 1:14</a> vueltas hacia un solo objeto.')
+_dict155_en('chemah', add=' &#11088; ' + _Z8(False, 2) + ' (now on these pages): &lsquo;with great fury I am jealous for her&rsquo;, the fury set beside jealousy and on Zion&rsquo;s side.')
+_dict155_es('chemah', add=' &#11088; ' + _Z8(True, 2) + ' (ya en estas páginas): &laquo;con gran furia estoy celoso por ella&raquo;, la furia puesta junto al celo y del lado de Sion.')
+_dict155_en('emet', add=' &#11088; ' + _Z8(False, 3) + ', ' + _Z8(False, 8) + ', ' + _Z8(False, 16) + ' and ' + _Z8(False, 19) + ' (now on these pages): the word five times in four verses of one chapter &mdash; the City of Truth, &lsquo;in truth and in righteousness&rsquo;, &lsquo;speak truth&rsquo; and &lsquo;judge with truth&rsquo; (verse 16 has it twice), and &lsquo;love truth and peace&rsquo;.')
+_dict155_es('emet', add=' &#11088; ' + _Z8(True, 3) + ', ' + _Z8(True, 8) + ', ' + _Z8(True, 16) + ' y ' + _Z8(True, 19) + ' (ya en estas páginas): la palabra cinco veces en cuatro versículos de un mismo capítulo: la Ciudad de la Verdad, &laquo;en verdad y en justicia&raquo;, &laquo;hablen verdad&raquo; y &laquo;juzguen con verdad&raquo; (el versículo 16 la tiene dos veces), y &laquo;amen la verdad y la paz&raquo;.')
+_dict155_en('zamam', add=' &#11088; ' + _Z8(False, 14) + ' and ' + _Z8(False, 15) + ' (now on these pages): &lsquo;As I purposed to do evil to you &hellip; so I have turned back and purposed in these days to do good&rsquo;; <span data-heb="זממתי">the first-person <em>zamamti</em> stands in two verses of the Hebrew Bible</span>, these two.')
+_dict155_es('zamam', add=' &#11088; ' + _Z8(True, 14) + ' y ' + _Z8(True, 15) + ' (ya en estas páginas): &laquo;Como me propuse hacerles mal &hellip; así he vuelto y me he propuesto en estos días hacer bien&raquo;; <span data-heb="זממתי">el <em>zamamtí</em> en primera persona está en dos versículos de la Biblia hebrea</span>, estos dos.')
+_dict155_en('tsom', add=' &#11088; ' + _Z8(False, 19) + ' (now on these pages): the answer to the question of <a href="zechariah-7.html#v7-3">Zechariah 7:3</a>, four fasts (the fourth, fifth, seventh and tenth months) turned to &lsquo;joy and gladness, and good appointed times&rsquo;.')
+_dict155_es('tsom', add=' &#11088; ' + _Z8(True, 19) + ' (ya en estas páginas): la respuesta a la pregunta de <a href="zechariah-7.es.html#v7-3">Zacarías 7:3</a>, cuatro ayunos (los meses cuarto, quinto, séptimo y décimo) vueltos &laquo;gozo y alegría, y buenos tiempos señalados&raquo;.')
+_dict155_en('chalah', add=' &#11088; ' + _Z8(False, 21) + ' and ' + _Z8(False, 22) + ' (now on these pages): &lsquo;to soften the face of Jehovah&rsquo;, now said of the nations; <span data-heb="לחלות את פני">the infinitive form <em>lechalot et penei</em> stands in three verses of the Hebrew Bible</span>, these two and <a href="zechariah-7.html#v7-2">Zechariah 7:2</a>.')
+_dict155_es('chalah', add=' &#11088; ' + _Z8(True, 21) + ' y ' + _Z8(True, 22) + ' (ya en estas páginas): &laquo;a ablandar el rostro de Jehová&raquo;, dicho ahora de las naciones; <span data-heb="לחלות את פני">la forma de infinitivo <em>lejalót et penéi</em> está en tres versículos de la Biblia hebrea</span>, estos dos y <a href="zechariah-7.es.html#v7-2">Zacarías 7:2</a>.')
+_dict155_en('kanaf', add=' &#11088; ' + _Z8(False, 23) + ' (now on these pages): ten men from every language &lsquo;take hold of the corner of a Jewish man&rsquo;s garment&rsquo;; the Hebrew has the corner and no word for garment, and the shelf prints &lsquo;skirt&rsquo;, &lsquo;hem&rsquo;, &lsquo;robe&rsquo;.')
+_dict155_es('kanaf', add=' &#11088; ' + _Z8(True, 23) + ' (ya en estas páginas): diez hombres de todas las lenguas &laquo;se agarrarán de la orilla del manto de un hombre judío&raquo;; el hebreo tiene la orilla y ninguna palabra para manto, y el estante imprime &laquo;falda&raquo;, &laquo;borde&raquo;, &laquo;túnica&raquo;.')
+_dict155_en('chazaq', add=' &#11088; ' + _Z8(False, 9) + ' and ' + _Z8(False, 13) + ' (now on these pages): &lsquo;let your hands be strong&rsquo; opens and closes one oracle; <span data-heb="תחזקנה ידיכם">the words stand in three verses of the Hebrew Bible</span>, these two and <a href="2-samuel-2.html#v2-7">2 Samuel 2:7</a>.')
+_dict155_es('chazaq', add=' &#11088; ' + _Z8(True, 9) + ' y ' + _Z8(True, 13) + ' (ya en estas páginas): &laquo;sean fuertes sus manos&raquo; abre y cierra un oráculo; <span data-heb="תחזקנה ידיכם">las palabras están en tres versículos de la Biblia hebrea</span>, estos dos y <a href="2-samuel-2.es.html#v2-7">2 Samuel 2:7</a>.')
+
+CHRON_CHAPTERS["zechariah8"] = dict(era="return",
+    when="Ten oracles of comfort: Jehovah jealous for Zion and returned to dwell in Jerusalem, old men and children in its squares, hands made strong for the building, a list of things to do in the gates, four fasts turned to feasts, and peoples going from city to city to seek Jehovah, with ten men from every language taking hold of a Jewish man&rsquo;s garment.",
+    clock="The chapter gives no date of its own. Chapter 7 is dated to the fourth of the ninth month in the fourth year of Darius (7:1), and these oracles answer the question put there; verse 9 looks back to the day the temple was founded, which Haggai dates to the twenty-fourth of the ninth month of Darius&rsquo;s second year (Haggai 2:18). Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['zechariah8'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this chapter&rsquo;s scenes (old men and children in the squares of Jerusalem, the nations taking hold of a Jewish man&rsquo;s garment); the hits were scanned commentaries and books on prophecy, with no painting or print of these scenes. No image is recorded.")
