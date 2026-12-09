@@ -100,7 +100,7 @@ She called the boy Ichabod, saying, "The glory has gone into exile from Israel."
 He had a brother, Ahitub, whose son Ahijah was with Saul, carrying an ephod.«mt:1 Samuel 14:3»{isI}
 """
 
-pub([("pekah","Pekah","A king of Israel",pek,[("Tiglath-Pileser III relief","A relief from the palace of Tiglath-pileser III.")]),
+pub([("pekah","Pekah","A king of Israel",pek.replace("[[picture 1]]\n\n",""),[]),
 ("shishak","Shishak","The Egyptian king who came against Jerusalem",shi,[("Shoshenq I Karnak relief Bubastite portal","A relief at Karnak.")]),
 ("nimrod","Nimrod (son of Cush)","The mighty hunter",nim,[("Nimrod mighty hunter engraving","Nimrod the hunter.")]),
 ("shinar","Shinar","A name for Mesopotamia",shn,[("Uruk archaeological site ruins photograph","Ruins at Uruk, the biblical Erech.")]),

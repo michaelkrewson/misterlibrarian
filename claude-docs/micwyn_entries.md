@@ -157,6 +157,14 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the twenty-fifth batch (12-08): 20 entries, Ananias (husband of Sapphira) to Ashtaroth
+
+- Threads 4676-4685, 4691-4695, 4698-4702; maps 54-57.
+- No Judaica page under the slugs rezon, gad-prophet, thessalonica, chaldea(ns), hor-mount, ashtaroth (ISBE used). "salonika" exists (48 KB, not read).
+- Removed the Pekah (4661) picture: the Tiglath-pileser III siege relief shows impaled prisoners. View Assyrian siege reliefs at full size; the contact sheet hides this.
+- A publish returned HTTP 500 and created nothing (Habakkuk): check the threads table before retrying, and remove its "== name" lines from created.log.
+- ISBE index grep in zsh: write ${n} before "[".
+
 ## Source notes from the twenty-fourth batch (12-08): 20 entries, Philip the Evangelist to Baal-berith
 
 - Ids 4651-4665, 4671-4675; maps 50-53.
