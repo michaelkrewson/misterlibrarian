@@ -90,7 +90,7 @@ asa=f"""**Asaph** was a Levite musician of David's time, regarded as the ancesto
 
 ## Before the ark
 
-David appointed Levites to give thanks and praise before the ark, with Asaph as chief; he sounded the cymbals.«mt:1 Chronicles 16:4»«mt:1 Chronicles 16:5» On that day David first appointed the giving of thanks "by the hand of Asaph and his brothers," and he left them there to minister before the ark continually.«mt:1 Chronicles 16:7»«mt:1 Chronicles 16:37»
+David appointed Levites to give thanks and praise before the ark, with Asaph as chief; he sounded the cymbals.«mt:1 Chronicles 16:4»«mt:1 Chronicles 16:5» He is also numbered among the Levite singers who took part in bringing up the ark to Jerusalem.{ejA} On that day David first appointed the giving of thanks "by the hand of Asaph and his brothers," and he left them there to minister before the ark continually.«mt:1 Chronicles 16:7»«mt:1 Chronicles 16:37»
 
 ## The Asaphites
 
@@ -111,7 +111,7 @@ che=f"""**The Cherethites and the Pelethites** were David's bodyguard, commanded
 
 ## In service
 
-They crossed over with David when he fled Jerusalem before Absalom, and went out in pursuit of Sheba son of Bichri.«mt:2 Samuel 15:14»«mt:2 Samuel 15:18»«mt:2 Samuel 20:7» They went with Zadok, Nathan and Benaiah to bring Solomon on David's mule to Gihon, where Zadok anointed him.{K1}
+They crossed over with David when he fled Jerusalem before Absalom, and went out in pursuit of Sheba son of Bichri.«mt:2 Samuel 15:14»«mt:2 Samuel 15:18»«mt:2 Samuel 20:7» They went with Zadok, Nathan and Benaiah to bring Solomon on David's mule to Gihon, where Zadok used the horn of oil on him as the people hailed him king.{K1}
 
 ## The Cherethites as a people
 
@@ -119,11 +119,11 @@ A young Egyptian, the slave of an Amalekite, told David that his band had raided
 
 ## Origins
 
-The International Standard Bible Encyclopedia takes it as certain that the Cherethites were a Philistine clan. The Greek translation of Ezekiel and Zephaniah calls them Cretans, though the translators may have been guided only by the sound; but a title of Zeus worshipped at Gaza, Cretagenes, suggests a connection with the island of Crete. Many ancient monarchs, it notes, kept a guard of foreign mercenaries.{isC} The same encyclopedia judges the name Pelethites probably a corrupt form of "Philistines."{isP}
+The International Standard Bible Encyclopedia takes it as certain that the Cherethites were a Philistine clan. The Greek translation of Ezekiel and Zephaniah calls them Cretans, though the translators may have been guided only by the sound; but the encyclopedia adds that "Zeus Cretagenes in Gaza suggests a connection with the island of Crete." Many ancient monarchs, it notes, kept a guard of foreign mercenaries.{isC} The same encyclopedia judges the name Pelethites probably a corrupt form of "Philistines."{isP}
 """
 
 pub([("tirzah","Tirzah (city)","A royal city before Samaria",tir,[("Tell el-Farah North","Remains at the site identified with Tirzah.")]),
 ("kedesh","Kedesh (Galilee)","A city of refuge in Naphtali",ked,[("Tel Kedesh","Ruins at Tel Kedesh.")]),
 ("hormah","Hormah","A city on the edge of the Negev",hor,[("Tel Masos excavation","Tel Masos, one of the sites proposed for Hormah.")]),
-("asaph","Asaph (musician)","David's chief of the singers",asa,[("David and the Ark of the Covenant Tissot","The ark brought up with music.")]),
+("asaph","Asaph (musician)","David's chief of the singers",asa,[("David and the Ark of the Covenant Tissot","David dancing before the ark, a drawing by Tissot.")]),
 ("cherethites","Cherethites and Pelethites","The bodyguard of King David",che,[("anointing of Solomon painting","The anointing of Solomon.")])])
