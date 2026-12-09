@@ -157,6 +157,16 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the thirty-third batch (12-09): 20 entries, Bethlehem to Galilee
+
+- Micwyn titles are numeric thread ids, so the existing-title check is to grep the search result *link text* (`<a href="/t/N...">Title`), not the URL slug. None of the 20 existed.
+- Titles qualified because of MT siblings: "Bethany (near Jerusalem)" (MT also has bethany-jordan; map key `bethany`), "Euphrates (river)", "Gath (Philistine city)" (EJ lists several Gaths), "Caesarea (on the coast)" (MT caesarea-philippi is separate; ISBE covers both, only part 1 used), "Dan (city)" (a person entry "Dan (son of Jacob)" exists; map key `dan-city`), "Mount Carmel" (map key `carmel`; ISBE's second Carmel in Judah is MT carmel-judah).
+- The Judaica "Capernaum" page on encyclopedia.com is actually the New Catholic Encyclopedia (S. Musholt and the editors); cite it that way. Judaica Elam/Esarhaddon/Dan/Dor have later signed layers by Snell, Gibson etc.; the ISBE Elam page is only a list of men named Elam (unsigned), so it is not cited.
+- Disagreements given side by side: Bethsaida (Julia daughter of Augustus per ISBE; Livia-Julia wife per Judaica), Cyprus (revolt of 116: Hadrian per ISBE, Trajan's generals per Judaica), Esarhaddon reign (680-668 ISBE, 680-669 Judaica), Capernaum site (Tell Hum vs Khan Minyeh).
+- Link traps hit: "Iron Age" links to Iron (Bethsaida, Dothan, Gath: reword to "later Israelite period" / "Philistine-period"), "gold" in "calves of gold" (Dan).
+- NOFILE chapters this batch: Ezra 4, Isaiah 21, Jeremiah 46/49/50, 2 Kings 12/15, 2 Chronicles 14/26/33, Amos 8/9; describe via the source and cite it, no quote.
+- Maps 86 (group 1) and 87 (groups 2-4 in one map). Left out: Eden (ISBE is a long survey of speculative locations, not usable), Bozrah (ISBE only, 8 lines), Beth-shemesh (ISBE only), Damascus (39k Judaica page, needs its own pass).
+
 ## Source notes from the thirty-second batch (12-09): 20 entries, Athaliah to Ashtoreth
 
 - Titles that start with another entry's first name or a famous noun need a qualifier: "Alexandria (Egypt)" (a person named Alexandria already had a thread). Words that link wrong: "Baal" in Baal-hanan (rewrite as "a king of Edom"), "Soul" in "bitter of soul", "Moon" in a goddess's epithet (accepted).
