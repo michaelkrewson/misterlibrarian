@@ -157,6 +157,14 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the twenty-sixth batch (12-08): 20 entries, Tappuah to Malchus
+
+- Threads 4710-4729 (4710-4724 and 4725-4729); maps 58-61. Jerubbaal and Cherethites mapped to existing 4597 and 4617.
+- Skipped Susanna (Luke 8:3): ISBE and Judaica pages found are about the apocryphal Susanna.
+- Judaica "tobiads" covers Tobiah the Ammonite (signed Rosenberg); no "malchus" or "epaphroditus" page.
+- Every create returned HTTP 500 for about a minute right after a map deploy; nothing was created. Wait a minute after "Deployed" before creating.
+- q.py exits 0 even when it prints NOTFOUND: gate with `tee q.out; grep -q NOTFOUND q.out ||`.
+
 ## Source notes from the twenty-fifth batch (12-08): 20 entries, Ananias (husband of Sapphira) to Ashtaroth
 
 - Threads 4676-4685, 4691-4695, 4698-4702; maps 54-57.
