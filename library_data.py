@@ -68915,6 +68915,41 @@ CHRON_CHAPTERS["sos4"] = dict(era="monarchy",
 
 ART_SKIPPED['sos4'] = ("Searched Wikimedia Commons on 2026-12-09 for \"hortus conclusus enclosed garden painting\" and \"Song of Songs Canticle of Canticles beloved garden painting\"; the first returned Madonna-in-the-enclosed-garden paintings, which show a later Christian reading of 4:12 and not the chapter's own scene, and the second returned only scans of old books. No image is recorded.")
 
+# --- Proverbs 24 ---
+def _P24(es, v):
+    return '<a href="proverbs-24.%shtml#v24-%d">%s 24:%d</a>' % ('es.' if es else '', v, 'Proverbios' if es else 'Proverbs', v)
+
+_NEW24 = [
+ ("atsel", "atsel", "עָצֵל", 30,
+  "SLUGGARD &mdash; the lazy man, a word that belongs to Proverbs (eighteen verses of the Hebrew Bible carry it). In " + _P24(False, 30) + " the speaker walks past his field and his vineyard and reads what neglect has done to them: thistles, nettles and a fallen wall.",
+  "PEREZOSO &mdash; el hombre flojo, palabra propia de Proverbios (dieciocho vers&iacute;culos de la Biblia hebrea la llevan). En " + _P24(True, 30) + " el que habla pasa junto a su campo y su vi&ntilde;a y lee lo que el descuido les ha hecho: cardos, ortigas y un muro ca&iacute;do."),
+ ("qimmeshonim", "qimmeshonim", "קִמְּשֹׂנִים", 31,
+  "THISTLES &mdash; the weeds that overgrow the sluggard&rsquo;s field in " + _P24(False, 31) + ". The form stands in one verse of the Hebrew Bible; its nearest relative is <em>qimmosh</em>, the weed of ruined cities in the prophets.",
+  "CARDOS &mdash; la mala hierba que cubre el campo del perezoso en " + _P24(True, 31) + ". La forma est&aacute; en un vers&iacute;culo de la Biblia hebrea; su pariente m&aacute;s cercano es <em>qimmosh</em>, la mala hierba de las ciudades arruinadas en los profetas."),
+]
+assert not any(_d[0] in [n[0] for n in _NEW24] for _d in DICTIONARY)
+for _slug, _tr, _heb, _v, _en, _es in _NEW24:
+    DICTIONARY.append((_slug, _tr, _heb, _tr, _en, ("Proverbs", 24, _v)))
+    DICTIONARY_ES[_slug] = (_tr, _es)
+
+_S24 = [
+ ('chasar-lev', 30, 'the vineyard of a man lacking heart; the one who has heart, in verse 32, looks and learns.', 'la vi&ntilde;a del hombre falto de coraz&oacute;n; el que tiene coraz&oacute;n, en el vers&iacute;culo 32, mira y aprende.'),
+ ('tachbulot', 6, 'war is made with skillful guidance; the fifth of the five verses that carry the word.', 'la guerra se hace con direcci&oacute;n diestra; el quinto de los cinco vers&iacute;culos que llevan la palabra.'),
+ ('acharit', 14, 'a future for the one who finds wisdom, and none, in verse 20, for the evil one.', 'un porvenir para el que halla la sabidur&iacute;a, y ninguno, en el vers&iacute;culo 20, para el malo.'),
+ ('mezimmah', 8, 'a master of schemes; the scheme of folly is sin (verse 9).', 'un maestro de intrigas; la intriga de la necedad es pecado (vers&iacute;culo 9).'),
+ ('teshuah', 6, 'there is safety in many counselors, as at 11:14.', 'hay seguridad en los muchos consejeros, como en 11:14.'),
+ ('ketiv-qere', 17, 'the spelling of &lsquo;your enemy&rsquo; is written one way and read another.', 'la grafía de &laquo;tu enemigo&raquo; se escribe de una manera y se lee de otra.'),
+]
+for _slug, _v, _en, _es in _S24:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_P24(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_P24(True, _v), _es))
+
+CHRON_CHAPTERS["prov24"] = dict(era="monarchy",
+    when="Short sayings; this chapter holds the last of the &lsquo;thirty sayings&rsquo; and the &lsquo;also sayings of the wise&rsquo; (verse 23), before the collection headed &lsquo;the proverbs of Solomon copied by the men of Hezekiah&rsquo; (25:1).",
+    clock="Attributed in part to Solomon, son of David (reigned c. 970&ndash;931 BC); the &lsquo;men of Hezekiah&rsquo; copy followed c. 700 BC; wisdom literature keeps no calendar of its own.")
+
+ART_SKIPPED['prov24'] = ("Searched Wikimedia Commons on 2026-12-09 for \"sluggard field overgrown thorns painting\" and \"idle apprentice Hogarth\"; the first returned only scanned books and the second Hogarth prints of an apprentice's career, not a neglected field or the sluggard&rsquo;s vineyard. No image is recorded.")
+
 # --- Zechariah 8 -------------------------------------------------------------------------------------------
 def _Z8(es, v):
     return '<a href="zechariah-8.%shtml#v8-%d">%s 8:%d</a>' % ('es.' if es else '', v, 'Zacarías' if es else 'Zechariah', v)
