@@ -68624,3 +68624,49 @@ CHRON_CHAPTERS["psalms110"] = dict(era="monarchy",
     when="A royal oracle: Jehovah seats a king at his right hand, swears him a priest after the order of Melchizedek, and sends him out to judge the nations.",
     clock="The heading ascribes the psalm to David (<em>le-David</em>, &lsquo;of&rsquo;, &lsquo;by&rsquo; or &lsquo;for&rsquo; David), and the psalm names no event or date. The Gospels and Acts quote it as David&rsquo;s own words (Mark 12:36, Acts 2:34). Dates in years BC come from sources outside the Bible that are not checked here.")
 ART_SKIPPED['psalms110'] = ("Searched Wikimedia Commons on 2026-12-09 for \"Melchizedek blesses Abraham painting\" and \"Psalm 110 sit at my right hand enthroned\"; the first returned paintings and prints of Genesis 14's meeting of Melchizedek and Abram, which is the scene of that chapter and not of this psalm, and the second returned hymnals and sermons only. No image is recorded.")
+# --- Psalms 73 ---
+def _P73(es, v):
+    return '<a href="psalms-73.%shtml#v73-%d">%s 73:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+for _i, _d in enumerate(DICTIONARY):
+    if _d[0] == 'maskit':
+        DICTIONARY[_i] = tuple(_d[:4]) + (_d[4].replace("(Psalm 73:7 and Proverbs 25:11, not yet on these pages)", "(" + _P73(False, 7) + ", now on these pages, and Proverbs 25:11, not yet on these pages)"),) + tuple(_d[5:])
+    if _d[0] == 'chartsubbot':
+        DICTIONARY[_i] = tuple(_d[:4]) + (_d[4].replace("and Psalm 73:4 (not yet on these pages)", "and " + _P73(False, 4) + " (now on these pages)"),) + tuple(_d[5:])
+for _k, _a, _b in [('maskit', "(Salmo 73:7 y Proverbios 25:11, todavía no en estas páginas)", "(" + _P73(True, 7) + ", ya en estas páginas, y Proverbios 25:11, todavía no en estas páginas)"),
+                   ('chartsubbot', "y el Salmo 73:4 (todavía no en estas páginas)", "y el " + _P73(True, 4) + " (ya en estas páginas)")]:
+    _h, _s = DICTIONARY_ES[_k]
+    DICTIONARY_ES[_k] = (_h, _s.replace(_a, _b))
+
+_P73D = [
+ ('shalom', 3, '&lsquo;I saw the peace of the wicked&rsquo;, the envy at the start of the psalm.', '&laquo;vi la paz de los imp&iacute;os&raquo;, la envidia del comienzo del salmo.'),
+ ('amal', 5, 'the wicked are &lsquo;not in the toil of mortal men&rsquo; (verse 5), and the poet&rsquo;s own thinking is &lsquo;toil in my eyes&rsquo; (verse 16).', 'los imp&iacute;os no est&aacute;n &laquo;en el af&aacute;n de los mortales&raquo; (vers&iacute;culo 5), y el propio pensar del poeta es &laquo;un af&aacute;n a mis ojos&raquo; (vers&iacute;culo 16).'),
+ ('anaq', 6, '&lsquo;pride is their necklace&rsquo;, the ornament of wisdom in Proverbs worn for pride.', '&laquo;la soberbia es su collar&raquo;, el adorno de la sabidur&iacute;a en Proverbios llevado por soberbia.'),
+ ('acharit', 17, '&lsquo;until I entered the sanctuaries of God; I discerned their end&rsquo;.', '&laquo;hasta que entr&eacute; en los santuarios de Dios; discern&iacute; su final&raquo;.'),
+ ('behemah', 22, '&lsquo;I was a beast with you&rsquo;, in the plural <em>behemot</em>.', '&laquo;era una bestia contigo&raquo;, en el plural <em>behemot</em>.'),
+ ('tsur', 26, '&lsquo;the rock of my heart and my portion is God forever&rsquo;.', '&laquo;la roca de mi coraz&oacute;n y mi porci&oacute;n es Dios para siempre&raquo;.'),
+ ('zonah', 27, '&lsquo;you cut off everyone who goes whoring from you&rsquo;.', '&laquo;t&uacute; cortas a todo el que se prostituye apart&aacute;ndose de ti&raquo;.'),
+ ('qarav', 28, '&lsquo;nearness to God is good for me&rsquo; (<em>qirvat Elohim</em>).', '&laquo;la cercan&iacute;a de Dios es buena para m&iacute;&raquo; (<em>qirvat Elohim</em>).'),
+]
+for _s, _v, _en, _es in _P73D:
+    _dict155_en(_s, add=' &#11088; ' + _P73(False, _v) + ': ' + _en)
+    _dict155_es(_s, add=' &#11088; ' + _P73(True, _v) + ': ' + _es)
+
+assert 'ballahot' not in [d[0] for d in DICTIONARY]
+DICTIONARY.append(("ballahot", "ballahot", "בַּלָּהוֹת", "ballahot",
+  "TERRORS &mdash; sudden terrors, the dread that ends a life or a city. <span data-heb-read=\"בלהות\">Read out from a consonantal search, the noun stands in nine verses of the Hebrew Bible</span>: Job (five verses), here at " + _P73(False, 19) + ", where the comfortable wicked are &lsquo;ended by terrors&rsquo;, and three times in Ezekiel&rsquo;s sentence on Tyre, &lsquo;Terrors I will make you, and you will be no more&rsquo; (<a href=\"ezekiel-26.html#v26-21\">Ezekiel 26:21</a>; <a href=\"ezekiel-27.html#v27-36\">27:36</a>; <a href=\"ezekiel-28.html#v28-19\">28:19</a>). The shelf has &lsquo;terrors&rsquo; (ASV, KJV), &lsquo;horribly consumed&rsquo; (Geneva) and &lsquo;an eternity of terror&rsquo; (TLB).",
+  ("Psalms", 73, 19)))
+DICTIONARY_ES['ballahot'] = ("ballahot",
+  "TERRORES &mdash; terrores repentinos, el espanto que acaba una vida o una ciudad. <span data-heb-read=\"בלהות\">Le&iacute;do a mano a partir de una b&uacute;squeda consonántica, el sustantivo est&aacute; en nueve vers&iacute;culos de la Biblia hebrea</span>: Job (cinco vers&iacute;culos), aqu&iacute; en " + _P73(True, 19) + ", donde los imp&iacute;os c&oacute;modos &laquo;terminaron por terrores&raquo;, y tres veces en la sentencia de Ezequiel sobre Tiro, &laquo;Terrores har&eacute; de ti, y ya no ser&aacute;s&raquo; (<a href=\"ezekiel-26.es.html#v26-21\">Ezequiel 26:21</a>; <a href=\"ezekiel-27.es.html#v27-36\">27:36</a>; <a href=\"ezekiel-28.es.html#v28-19\">28:19</a>). La estanter&iacute;a tiene &laquo;terrores&raquo; (RV60), &laquo;turbaciones&raquo; (RV 1909) y &laquo;el terror&raquo; (NVI).")
+
+_ency155_en('asaph', add=' &#11088; ' + _P73(False, 1) + ': &lsquo;A psalm of Asaph&rsquo;, the first of the psalms that bear his name in the third book.')
+_ency155_es('asaph', add=' &#11088; ' + _P73(True, 1) + ': &laquo;Salmo de Asaf&raquo;, el primero de los salmos que llevan su nombre en el tercer libro.')
+for _e in ENCYCLOPEDIA:
+    if _e['slug'] == 'asaph':
+        _e['refs'] = list(_e['refs']) + [("Psalms", 73, 1)]
+
+ART_SKIPPED['psalms73'] = ("Searched Wikimedia Commons on 2026-12-09 for paintings of the prosperity of the wicked (the rich man and Lazarus) and of Asaph and the Temple singers. The hits were digitised sermons and books on church music; no plate shows this psalm. None was added.")
+
+CHRON_CHAPTERS["psalms73"] = dict(era="monarchy",
+    when="A poet nearly loses his footing at the sight of the wicked at ease, until he enters the sanctuaries of God and sees their end; the psalm that opens the third book of the Psalter.",
+    clock="Undated; the title names Asaph, the singer of David&rsquo;s time (1 Chronicles 16:5), and does not say whether the psalm is his own or by a later Asaphite (reported, not checked). It names no event or king.")
