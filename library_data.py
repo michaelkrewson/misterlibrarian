@@ -69992,3 +69992,45 @@ ART_SKIPPED['psalms67'] = ("Searched Wikimedia Commons on 2026-12-09 for art of 
 CHRON_CHAPTERS["psalms67"] = dict(era='monarchy',
     when='&ldquo;May God be gracious to us and bless us&rdquo;: a psalm, a song, for the director with stringed music, in seven verses and without an author in its Hebrew heading. The three verbs of the priestly blessing in Numbers 6, gracious, bless and make his face shine, are asked for &ldquo;us&rdquo; so that God&rsquo;s way and salvation be known among all the nations; a refrain says &ldquo;let the peoples give thanks to you, God; let the peoples give thanks to you, all of them&rdquo; on either side of a verse in which the nations are glad because God judges them with uprightness and leads them; then &ldquo;the earth has given its produce&rdquo; and a last blessing, &ldquo;let all the ends of the earth fear him.&rdquo; The name Jehovah does not stand in it.',
     clock='The psalm gives no author, no date and no occasion. Radak reads it as said of the gathering of the exile of Jerusalem and the day of Gog and Magog; Rashi reads the shining face as rain and dew and the harvest as a gift for the earth as well as for Israel. Neither reading is in the Hebrew.')
+
+# --- Psalms 98 ---
+def _S98(es, v):
+    return '<a href="psalms-98.%shtml#v98-%d">%s 98:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+for _s in ("machaa", "pitsach"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("machaa", "machaa", "מָחָא", "yimcha'u",
+    "TO CLAP &mdash; to strike the hands together. It is said of the rivers in " + _S98(False, 8) + ", <em>neharot yimcha&rsquo;u chaf</em>, &lsquo;let the rivers clap their hands&rsquo;, and of the trees of the field in <a href=\"isaiah-55.html#v55-12\">Isaiah 55:12</a>; <span data-heb=\"ימחאו כף\">the words <em>yimcha&rsquo;u chaf</em> stand in two verses of the Hebrew Bible</span>, these two. The shelf prints &lsquo;clap their hands&rsquo; in both.",
+    ("Psalms", 98, 8)))
+DICTIONARY_ES["machaa"] = ("majá",
+    "BATIR PALMAS &mdash;golpear una mano con otra. Se dice de los r&iacute;os en " + _S98(True, 8) + ", <em>neharot yimcha&rsquo;u chaf</em>, &laquo;batan las manos los r&iacute;os&raquo;, y de los &aacute;rboles del campo en <a href=\"isaiah-55.es.html#v55-12\">Isa&iacute;as 55:12</a>; <span data-heb=\"ימחאו כף\">las palabras <em>yimcha&rsquo;u chaf</em> est&aacute;n en dos vers&iacute;culos de la Biblia hebrea</span>, estos dos.")
+
+DICTIONARY.append(("pitsach", "pitsach", "פָּצַח", "pitschu",
+    "TO BREAK OUT &mdash; to burst into singing. In " + _S98(False, 4) + " it opens the three verbs of the shout, <em>pitschu verannenu vezammeru</em>, &lsquo;break out, cry out for joy, and make music&rsquo;; it is said of the mountains and hills in <a href=\"isaiah-55.html#v55-12\">Isaiah 55:12</a>, &lsquo;shall break out before you in singing&rsquo;. The shelf prints &lsquo;break forth&rsquo; (ASV), &lsquo;make a loud noise&rsquo; (KJV), &lsquo;be cheerful&rsquo; (NWT 1984) and &lsquo;burst into jubilant song&rsquo; (NIV).",
+    ("Psalms", 98, 4)))
+DICTIONARY_ES["pitsach"] = ("pitsaj",
+    "PRORRUMPIR &mdash;estallar en canto. En " + _S98(True, 4) + " abre los tres verbos del grito, <em>pitschu verannenu vezammeru</em>, &laquo;prorrumpan, clamen de gozo y canten salmos&raquo;; se dice de los montes y collados en <a href=\"isaiah-55.es.html#v55-12\">Isa&iacute;as 55:12</a>. El estante imprime &laquo;levantad la voz&raquo; (RV60), &laquo;estén alegres&raquo; (TNM 1987) y &laquo;prorrumpan en alegres c&aacute;nticos&raquo; (NVI).")
+
+_SS98 = [
+ ('mizmor', 1, 'the heading of a psalm that commands music: <em>zammeru</em> twice in verses 4 and 5, and <em>zimrah</em>.', 'el encabezado de un salmo que manda m&uacute;sica: <em>zammeru</em> dos veces en los vers&iacute;culos 4 y 5, y <em>zimrah</em>.'),
+ ('niflaot', 1, '&lsquo;for he has done wonders&rsquo;, the reason for the new song.', '&laquo;porque ha hecho maravillas&raquo;, la raz&oacute;n del c&aacute;ntico nuevo.'),
+ ('zeroa', 1, '&lsquo;his holy arm&rsquo;, which stands in two verses, this one and Isaiah 52:10.', '&laquo;su santo brazo&raquo;, que est&aacute; en dos vers&iacute;culos, este e Isa&iacute;as 52:10.'),
+ ('yeshuah', 2, 'salvation made known before the nations (verse 2) and seen to the ends of the earth (verse 3).', 'la salvaci&oacute;n dada a conocer ante las naciones (vers&iacute;culo 2) y vista hasta los confines de la tierra (vers&iacute;culo 3).'),
+ ('chesed', 3, '&lsquo;he has remembered his steadfast love and his faithfulness to the house of Israel&rsquo;.', '&laquo;se ha acordado de su amor leal y de su fidelidad para con la casa de Israel&raquo;.'),
+ ('emunah', 3, 'faithfulness beside steadfast love, remembered toward the house of Israel.', 'la fidelidad junto al amor leal, recordada para con la casa de Israel.'),
+ ('teruah', 4, 'the shout of verses 4 and 6, with <em>hari&rsquo;u</em>.', 'el grito de los vers&iacute;culos 4 y 6, con <em>hari&rsquo;u</em>.'),
+ ('kinnor', 5, 'the lyre, with the voice of song.', 'la lira, con la voz de canto.'),
+ ('shofar', 6, 'the horn beside the silver trumpets, shouted before the King.', 'el cuerno junto a las trompetas de plata, con gritos ante el Rey.'),
+ ('tevel', 7, 'the world and those who dwell in it, as at Psalm 24:1; verse 9 has the world judged in righteousness.', 'el mundo y los que habitan en &eacute;l, como en el Salmo 24:1; el vers&iacute;culo 9 tiene al mundo juzgado con justicia.'),
+ ('mesharim', 9, 'the peoples judged with uprightness.', 'los pueblos juzgados con rectitud.'),
+]
+for _slug, _v, _en, _es in _SS98:
+    _dict155_en(_slug, add=' &#11088; %s: %s' % (_S98(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s: %s' % (_S98(True, _v), _es))
+
+CHRON_CHAPTERS["psalms98"] = dict(era="monarchy",
+    when="A psalm of the new song: Jehovah&rsquo;s right hand and holy arm have brought salvation, he has made it known before the nations, and the sea, the rivers and the mountains join the lyre, the trumpets and the horn before the King, because he is coming to judge the earth in righteousness.",
+    clock="The psalm carries no heading of author or occasion beyond &lsquo;a psalm&rsquo;, and the text names no king, battle or date; verses 1, 7 and 9 recur in Psalm 96 and in the song of 1 Chronicles 16, and no order between them is settled here. Dates in years BC come from sources outside the Bible that are not checked here.")
+
+ART_SKIPPED['psalms98'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm (the new song, rivers clapping their hands and mountains singing, trumpets before the King); the hits were scanned hymnals, sermons and books, with no painting or print of these scenes. No image is recorded.")
