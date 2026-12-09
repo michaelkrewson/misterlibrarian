@@ -70544,3 +70544,60 @@ CHRON_CHAPTERS["isa52"] = dict(era="exile",
     clock="The chapter names no king and gives no date, and its setting is a people in captivity being called out of a city (verse 11) with the vessels of Jehovah; the Babylonian setting is read from the book&rsquo;s own sequence and not from this chapter. Dates in years BC come from sources outside the Bible that are not checked here.")
 
 ART_SKIPPED['isa52'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this chapter (the feet of the messenger on the mountains, Zion awake and clothed in strength, the exiles leaving Babylon with the vessels of the temple); the hits were scanned sermons, hymnals and books, with no painting or print of these scenes. No image is recorded.")
+# --- Isaiah 66 ------------------------------------------------------------------------------------------------
+def _I66(es, v=1):
+    return '<a href="isaiah-66.%shtml#v66-%d">%s 66:%d</a>' % ('es.' if es else '', v, 'Isaías' if es else 'Isaiah', v)
+
+assert 'chul' not in [_d[0] for _d in DICTIONARY] and 'chul' not in DICTIONARY_ES
+
+DICTIONARY.append(("chul", "chul (tachil)", "חוּל", "tachil",
+    'TO WRITHE &mdash; to twist, whirl or tremble, and so the verb of a woman&rsquo;s labor pains. <a href="psalms-96.html#v96-9">Psalm 96:9</a> uses it of the earth trembling before Jehovah (&lsquo;tremble before him, all the earth&rsquo;), and the same root is behind &lsquo;the God who gave you birth&rsquo; in <a href="deuteronomy-32.html#v32-18">Deuteronomy 32:18</a> (now on these pages). &#11088; ' + _I66(False, 7) + ': <span data-heb="בטרם תחיל">&lsquo;before she was in labor&rsquo; (<em>beterem tachil</em>) stands in only one verse of the Hebrew Bible</span>, and ' + _I66(False, 8) + ' has <em>yuchal</em>, &lsquo;can a land be brought to labor&rsquo;, in the passive. &#9888; The shelf: &lsquo;travailed&rsquo; (KJV, ASV), &lsquo;goes into labor&rsquo; (NIV) and &lsquo;come into labor pains&rsquo; (NWT&nbsp;1984). This translation keeps &lsquo;labor&rsquo;.',
+    ("Isaiah", 66, 7)))
+DICTIONARY_ES["chul"] = ("chul (tachil)",
+    'RETORCERSE &mdash;girar, temblar, y así el verbo de los dolores de parto de una mujer. El <a href="psalms-96.es.html#v96-9">Salmo 96:9</a> lo usa de la tierra que tiembla ante Jehová (&laquo;tiemblen delante de él, toda la tierra&raquo;). &#11088; ' + _I66(True, 7) + ': <span data-heb="בטרם תחיל">&laquo;antes de tener dolores&raquo; (<em>beterem tachil</em>) está en un solo versículo de la Biblia hebrea</span>, y ' + _I66(True, 8) + ' tiene <em>yuchal</em>, &laquo;¿puede una tierra ser dada a luz?&raquo;, en pasivo. &#9888; El estante: &laquo;estuvo de parto&raquo; (RV60), &laquo;dolores de parto&raquo; (NVI) y &laquo;dolores de parto&raquo; (TNM&nbsp;1987). Esta traducción guarda &laquo;dolores&raquo;.')
+
+_dict155_en("araf", old='Isaiah 66:3 (not yet on these pages) confirms', new=_I66(False, 3) + ' (now on these pages) confirms')
+_dict155_es("araf", old='Isa&iacute;as 66:3 (todav&iacute;a no en estas p&aacute;ginas) lo confirma', new=_I66(True, 3) + ' (ya en estas p&aacute;ginas) lo confirma')
+_dict155_en("akhbar", old='and Isaiah 66:17, where people who eat pork and the mouse are condemned (not yet on these pages)', new='and ' + _I66(False, 17) + ', where people who eat pork and the mouse are condemned (now on these pages)')
+_dict155_es("akhbar", old='e Isaías 66:17, donde se condena a los que comen cerdo y ratón (todavía no en estas páginas)', new='e ' + _I66(True, 17) + ', donde se condena a los que comen cerdo y ratón (ya en estas páginas)')
+_dict155_en("diron", add=' &#11088; ' + _I66(False, 24) + ': <em>dera&rsquo;on lekhol-basar</em>, &lsquo;an abhorrence to all flesh&rsquo;, the last words of the book; <span data-heb="דראון">the word stands in two verses of the Hebrew Bible</span>, with Daniel 12:2.')
+_dict155_es("diron", add=' &#11088; ' + _I66(True, 24) + ': <em>dera&rsquo;on lekhol-basar</em>, &laquo;un horror para toda carne&raquo;, las últimas palabras del libro; <span data-heb="דראון">la palabra está en dos versículos de la Biblia hebrea</span>, con Daniel 12:2.')
+_dict155_en("geenna", add=' &#11088; ' + _I66(False, 24) + ': &lsquo;their worm will not die, and their fire will not be quenched&rsquo;, said of the carcasses of the rebels.')
+_dict155_es("geenna", add=' &#11088; ' + _I66(True, 24) + ': &laquo;su gusano no morirá, ni su fuego se apagará&raquo;, dicho de los cadáveres de los rebeldes.')
+_dict155_en("tolaat", add=' &#11088; ' + _I66(False, 24) + ': <em>tola&rsquo;tam lo tamut</em>, &lsquo;their worm will not die&rsquo;, which stands in only one verse of the Hebrew Bible.')
+_dict155_es("tolaat", add=' &#11088; ' + _I66(True, 24) + ': <em>tola&rsquo;tam lo tamut</em>, &laquo;su gusano no morirá&raquo;, que está en un solo versículo de la Biblia hebrea.')
+_dict155_en("hypopodion", add=' &#11088; ' + _I66(False, 1) + ': <em>hadom raglai</em>, &lsquo;the earth is my footstool&rsquo;, the verse quoted in Acts 7:49.')
+_dict155_es("hypopodion", add=' &#11088; ' + _I66(True, 1) + ': <em>hadom raglai</em>, &laquo;la tierra es el estrado de mis pies&raquo;, el versículo citado en Hechos 7:49.')
+_dict155_en("katapausis", add=' &#11088; ' + _I66(False, 1) + ': <em>menuchati</em>, &lsquo;the place of my rest&rsquo;, in the question &lsquo;where is the house that you could build for me?&rsquo;.')
+_dict155_es("katapausis", add=' &#11088; ' + _I66(True, 1) + ': <em>menuchati</em>, &laquo;el lugar de mi reposo&raquo;, en la pregunta &laquo;¿dónde está la casa que podrían edificarme?&raquo;.')
+_dict155_en("menuchah", add=' &#11088; ' + _I66(False, 1) + ': <em>menuchati</em>, &lsquo;my rest&rsquo;, the place the house is asked for.')
+_dict155_es("menuchah", add=' &#11088; ' + _I66(True, 1) + ': <em>menuchati</em>, &laquo;mi reposo&raquo;, el lugar para el que se pide la casa.')
+_dict155_en("oni", add=' &#11088; ' + _I66(False, 2) + ': &lsquo;to the afflicted one, stricken in spirit, who trembles at my word&rsquo;, the one he looks at.')
+_dict155_es("oni", add=' &#11088; ' + _I66(True, 2) + ': &laquo;al afligido, herido de espíritu, que tiembla ante mi palabra&raquo;, aquel a quien mira.')
+_dict155_en("aven", add=' &#11088; ' + _I66(False, 3) + ': <em>mevarekh aven</em>, &lsquo;one who blesses wickedness&rsquo;, the last of four pairs of worship and crime.')
+_dict155_es("aven", add=' &#11088; ' + _I66(True, 3) + ': <em>mevarekh aven</em>, &laquo;uno que bendice la maldad&raquo;, el último de cuatro pares de culto y crimen.')
+_dict155_en("sheqets", add=' &#11088; ' + _I66(False, 17) + ': <em>hasheqets</em>, &lsquo;the detestable thing&rsquo;, eaten with the pig and the mouse.')
+_dict155_es("sheqets", add=' &#11088; ' + _I66(True, 17) + ': <em>hasheqets</em>, &laquo;la cosa detestable&raquo;, comida con el cerdo y el ratón.')
+_dict155_en("bosh", add=' &#11088; ' + _I66(False, 5) + ': <em>vehem yevoshu</em>, &lsquo;but they will be ashamed&rsquo;, said of the brothers who cast out the ones who tremble.')
+_dict155_es("bosh", add=' &#11088; ' + _I66(True, 5) + ': <em>vehem yevoshu</em>, &laquo;pero ellos serán avergonzados&raquo;, dicho de los hermanos que echan fuera a los que tiemblan.')
+_dict155_en("gemul", add=' &#11088; ' + _I66(False, 6) + ': <em>meshallem gemul le&rsquo;oyevav</em>, &lsquo;Jehovah repaying his enemies what they deserve&rsquo;.')
+_dict155_es("gemul", add=' &#11088; ' + _I66(True, 6) + ': <em>meshallem gemul le&rsquo;oyevav</em>, &laquo;Jehová que da su merecido a sus enemigos&raquo;.')
+_dict155_en("mashber", add=' &#11088; ' + _I66(False, 9) + ': <em>ha&rsquo;ani ashbir velo olid</em>, &lsquo;shall I bring to the point of birth and not cause to bring forth?&rsquo;, on the same root.')
+_dict155_es("mashber", add=' &#11088; ' + _I66(True, 9) + ': <em>ha&rsquo;ani ashbir velo olid</em>, &laquo;¿llevaré yo al momento de nacer y no haré dar a luz?&raquo;, sobre la misma raíz.')
+_dict155_en("nacham", add=' &#11088; ' + _I66(False, 11) + ' and ' + _I66(False, 13) + ': &lsquo;the breast of her consolations&rsquo; and &lsquo;as a man whom his mother comforts, so I will comfort you&rsquo;.')
+_dict155_es("nacham", add=' &#11088; ' + _I66(True, 11) + ' y ' + _I66(True, 13) + ': &laquo;el pecho de sus consuelos&raquo; y &laquo;como un hombre a quien su madre consuela, así los consolaré yo&raquo;.')
+_dict155_en("minchah", add=' &#11088; ' + _I66(False, 20) + ': the nations bring &lsquo;all your brothers&rsquo; as a gift to Jehovah, as Israel brings the gift in a clean vessel.')
+_dict155_es("minchah", add=' &#11088; ' + _I66(True, 20) + ': las naciones traen a &laquo;todos sus hermanos&raquo; como ofrenda a Jehová, como Israel trae la ofrenda en un vaso limpio.')
+_dict155_en("ketiv-qere", add=' &#11088; ' + _I66(False, 17) + ': written <em>achar achad</em>, read <em>achat</em>, &lsquo;behind one in the midst&rsquo;.')
+_dict155_es("ketiv-qere", add=' &#11088; ' + _I66(True, 17) + ': escrito <em>achar achad</em>, leído <em>achat</em>, &laquo;tras uno que está en medio&raquo;.')
+_ency155_en("zion", add=' &#11088; ' + _I66(False, 8) + ': Zion &lsquo;has labored, and she has also given birth to her sons&rsquo;, after a birth before the pain.')
+_ency155_es("zion", add=' &#11088; ' + _I66(True, 8) + ': Sion &laquo;tuvo dolores de parto, y también dio a luz a sus hijos&raquo;, tras un parto antes del dolor.')
+_ency155_en("tarshish", add=' &#11088; ' + _I66(False, 19) + ': Tarshish is the first of the nations to which the survivors are sent, with Pul and Lud, Tubal and Javan.')
+_ency155_es("tarshish", add=' &#11088; ' + _I66(True, 19) + ': Tarsis es la primera de las naciones a las que se envía a los sobrevivientes, con Pul y Lud, Tubal y Javán.')
+_ency155_en("jerusalem", add=' &#11088; ' + _I66(False, 10) + ' and ' + _I66(False, 20) + ': the city that all who love her and all who mourn over her are told to rejoice with, and the holy mountain to which the nations bring Israel&rsquo;s brothers.')
+_ency155_es("jerusalem", add=' &#11088; ' + _I66(True, 10) + ' y ' + _I66(True, 20) + ': la ciudad con la que se manda alegrarse a todos los que la aman y se lamentan por ella, y el santo monte al que las naciones traen a los hermanos de Israel.')
+
+CHRON_CHAPTERS["isa66"] = dict(era="return",
+    when="The last chapter of the book: the heavens as throne and the earth as footstool, the one Jehovah looks at, the parody of worship, the brothers who cast out the ones who tremble, a birth before the pain, Jerusalem as the nursing mother of her mourners, fire and sword on all flesh, survivors sent to the far nations, the nations bringing Israel&rsquo;s brothers as a gift, the new heavens and the new earth, new moon and sabbath, and the carcasses of the rebels.",
+    clock="The chapter gives no date and names no event. The temple in verse 6 and the house in verse 1 are reported without a setting, and the readings that set it in the generation after the return, or before, are reported here and not adopted; dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['isa66'] = ("Searched Wikimedia Commons on 2026-12-09 for art of Isaiah 66 (the heavens as throne, Zion as a mother giving birth, the new heavens and new earth, the unquenched fire); the results were scanned books, hymnals and sermons, and none illustrates this chapter's own scenes. No image is recorded here.")
