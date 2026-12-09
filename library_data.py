@@ -68402,3 +68402,42 @@ CHAPTER_ART["zechariah12"] = [dict(
 CHRON_CHAPTERS["zechariah12"] = dict(era="return",
     when="An oracle about Jerusalem on a single day: a cup of reeling and a stone of burden for the nations, every horse struck blind, the chieftains of Judah like fire among sheaves, a spirit of grace poured out, and a mourning, family by family, for one they have pierced.",
     clock="Undated in the chapter. It belongs to the later section of the book, opened by the second &lsquo;burden&rsquo; of Zechariah 9:1, and the text gives no year (reported, not checked). The mourning of Hadad-rimmon (verse 11) is tied by some readers to the death of Josiah at Megiddo, which the chapter itself does not say.")
+
+# --- Psalm 4 ---------------------------------------------------------------------------------------------
+def _P4(es, v=1):
+    return '<a href="psalms-4.%shtml#v4-%d">%s 4:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+assert not any(_d[0] in ("rachav", "nesah") for _d in DICTIONARY)
+assert not any(_k in DICTIONARY_ES for _k in ("rachav", "nesah"))
+
+DICTIONARY.append(("rachav", "rachav", "רָחַב", "rachav",
+    'TO BE WIDE, to make room &mdash; the opposite of <em>tzar</em>, a narrow place, and the root under the &lsquo;broad place&rsquo; of <a href="psalms-18.html#v18-19">Psalm 18:19</a> (<em>merchav</em>, now on these pages). &#11088; ' + _P4(False) + ': <em>batzar hirchavta li</em>, &lsquo;in distress you made room for me&rsquo;. &#9888; The verb is a past tense, and the shelf splits on whether it states a rescue (<span class="tag t-kjv">KJV</span> &lsquo;thou hast enlarged me&rsquo;, <span class="tag t-asv">ASV</span> &lsquo;Thou hast set me at large&rsquo;) or asks for one (<span class="tag t-niv">NIV</span> &lsquo;Give me relief&rsquo;, <span class="tag t-nwt">NWT&nbsp;1984</span> &lsquo;you must make broad space for me&rsquo;).',
+    ("Psalms", 4, 1)))
+DICTIONARY_ES["rachav"] = ("rachav",
+    'ENSANCHARSE, dar lugar &mdash;lo contrario de <em>tzar</em>, un lugar estrecho, y la ra&iacute;z bajo el &laquo;lugar espacioso&raquo; del <a href="psalms-18.es.html#v18-19">Salmo 18:19</a> (<em>merchav</em>, ya en estas p&aacute;ginas). &#11088; ' + _P4(True) + ': <em>batzar hirchavta li</em>, &laquo;en la angustia me diste lugar ancho&raquo;. &#9888; El verbo est&aacute; en pasado, y el estante se divide en si dice un rescate (<span class="tag t-rv">RV&nbsp;1909</span> &laquo;t&uacute; me hiciste ensanchar&raquo;) o lo pide (<span class="tag t-nvi">NVI</span> &laquo;Dame alivio&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;tienes que hacerme espacio ancho&raquo;).')
+
+DICTIONARY.append(("nesah", "nesah", "נְסָה", "nesah",
+    'AN UNSURE VERB &mdash; <span data-heb="נסה עלינו">the phrase <em>nesah aleinu</em> stands in one verse of the Hebrew Bible</span>, ' + _P4(False, 6) + ', &lsquo;lift up the light of your face upon us&rsquo;. The ordinary command &lsquo;lift&rsquo; is <em>se&rsquo;</em>, and this form is not that one, so the shelf reads a meaning into it: <span class="tag t-kjv">KJV</span> and <span class="tag t-asv">ASV</span> &lsquo;lift thou up&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;Let the light of your face shine on us&rsquo;. &#9888; The Greek read another verb, &lsquo;the light of your face was marked upon us&rsquo;, and the Douay has &lsquo;is signed upon us&rsquo;. This translation prints &lsquo;lift up&rsquo; and says the verb is not secure.',
+    ("Psalms", 4, 6)))
+DICTIONARY_ES["nesah"] = ("nesah",
+    'UN VERBO INSEGURO &mdash;<span data-heb="נסה עלינו">la expresi&oacute;n <em>nesah aleinu</em> est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, ' + _P4(True, 6) + ', &laquo;alza sobre nosotros la luz de tu rostro&raquo;. El mandato corriente &laquo;alza&raquo; es <em>se&rsquo;</em>, y esta forma no es esa, de modo que el estante le lee un sentido: <span class="tag t-rv">RV&nbsp;1909</span> &laquo;Alza sobre nosotros, oh Jehov&aacute;, la luz de tu rostro&raquo;, <span class="tag t-nvi">NVI</span> &laquo;brille la luz de tu rostro&raquo;. &#9888; El griego ley&oacute; otro verbo, &laquo;la luz de tu rostro fue marcada sobre nosotros&raquo;. Esta traducci&oacute;n imprime &laquo;alza&raquo; y dice que el verbo no es seguro.')
+
+_dict155_en("badad", old="Micah 7:14 and Psalm 4:9.", new="Micah 7:14 and " + _P4(False, 8) + " (4:9 in the Hebrew numbering).")
+_dict155_es("badad", old="Miqueas 7:14 y Salmo 4:9.", new="Miqueas 7:14 y " + _P4(True, 8) + " (4:9 en la numeración hebrea).")
+_dict155_en("yachad", add=' &#11088; ' + _P4(False, 8) + ': <em>beshalom yachdav</em>, &lsquo;in peace, together, I will lie down and sleep&rsquo;, with one sleeper and the adverb of togetherness; the Greek has the same phrase as its Psalm 133:1, <em>epi to auto</em>.')
+_dict155_es("yachad", add=' &#11088; ' + _P4(True, 8) + ': <em>beshalom yachdav</em>, &laquo;en paz, juntos, me acostar&eacute; y dormir&eacute;&raquo;, con un solo durmiente y el adverbio de lo conjunto; el griego tiene la misma frase que su Salmo 133:1, <em>epi to auto</em>.')
+_dict155_en("pala", add=' &#11088; ' + _P4(False, 3) + ': Jehovah &lsquo;has set apart the loyal one for himself&rsquo;, the verb with which he separates Israel from Egypt in Exodus 8:22, 9:4 and 11:7.')
+_dict155_es("pala", add=' &#11088; ' + _P4(True, 3) + ': Jehov&aacute; &laquo;ha apartado para s&iacute; al leal&raquo;, el verbo con que separa a Israel de Egipto en &Eacute;xodo 8:22, 9:4 y 11:7.')
+_dict155_en("chasid", add=' &#11088; ' + _P4(False, 3) + ': &lsquo;Jehovah has set apart the loyal one for himself&rsquo;.')
+_dict155_es("chasid", add=' &#11088; ' + _P4(True, 3) + ': &laquo;Jehov&aacute; ha apartado para s&iacute; al leal&raquo;.')
+_dict155_en("ragaz", add=' &#11088; ' + _P4(False, 4) + ': <em>rigzu ve&rsquo;al-techeta&rsquo;u</em>, &lsquo;tremble, and do not sin&rsquo;; the Greek has &lsquo;be angry and do not sin&rsquo;, the words <a href="ephesians-4.html#v4-26">Ephesians 4:26</a> quotes.')
+_dict155_es("ragaz", add=' &#11088; ' + _P4(True, 4) + ': <em>rigzu ve&rsquo;al-techeta&rsquo;u</em>, &laquo;tiemblen, y no pequen&raquo;; el griego tiene &laquo;a&iacute;rense y no pequen&raquo;, las palabras que cita <a href="ephesians-4.es.html#v4-26">Efesios 4:26</a>.')
+_dict155_en("tirosh", add=' &#11088; ' + _P4(False, 7) + ': gladness &lsquo;more than in the time when their grain and their new wine were abundant&rsquo;; the Greek adds the oil to complete the triad.')
+_dict155_es("tirosh", add=' &#11088; ' + _P4(True, 7) + ': alegr&iacute;a &laquo;m&aacute;s que en el tiempo en que abundaron su grano y su vino nuevo&raquo;; el griego a&ntilde;ade el aceite para completar la tr&iacute;ada.')
+_dict155_en("kazav", add=' &#11088; ' + _P4(False, 2) + ': &lsquo;you love emptiness and seek a lie&rsquo;, the same word that follows &lsquo;the sons of man&rsquo; in Psalm 62:9.')
+_dict155_es("kazav", add=' &#11088; ' + _P4(True, 2) + ': &laquo;aman lo vac&iacute;o y buscan la mentira&raquo;, la misma palabra que sigue a &laquo;los hijos de var&oacute;n&raquo; en el Salmo 62:9.')
+
+CHRON_CHAPTERS["psalms4"] = dict(era="monarchy",
+    when="A prayer in the night: a speaker who has been made room for in distress answers those who shame his glory, tells them to tremble and be silent on their beds, and lies down in peace.",
+    clock="The heading says &ldquo;of David&rdquo; and the psalm gives no event; it is not dated, and it is filed here under the monarchy as an undated psalm, as Psalms 121 and 130 are.")
+ART_SKIPPED['psalms4'] = ("Searched Wikimedia Commons on 2026-12-09 for art of the evening prayer and of sleep as the Psalms treat them, and for David at prayer in Doré&rsquo;s English Bible; the hits were scanned prayer books and psalters, and no picture fits the chapter without a stretch. No image is recorded here.")
