@@ -157,6 +157,17 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the twenty-eighth batch (12-09): 20 entries, Ashdod to Shimron
+
+Threads 4803-4807 (Ashdod, Hazor, Jezreel, Kiriath-jearim, Midian), 4808-4812 (Bezalel, Shimei son of Gera, Abishag, Mesha, Obed-edom), 4813-4817 (Cornelius, Anna, Lysanias, Shealtiel, Achshaph), 4823-4827 (Simeon of Jerusalem, Judas called Barsabbas, Eliam, Joses, Shimron); maps 66-69.
+
+- **Author first names auto-link.** "Gershon Bacon" linked the Levite Gershon, and a later "Bezalel Porten" would link the new Bezalel entry. Cite authors by initial ("G. Bacon", "B. Porten").
+- **ISBE pages with several numbered entries** use `-%28n%29` slugs (`S/simeon-%282%29.html`, `S/shimron-%281%29.html`); read the letter index (`.../S/`) for the real slug instead of guessing. Signed sections (Simeon, Shimron, Judas) carry the signer; unsigned pages (Shealtiel, Achshaph, Eliam, Joses) are cited without one.
+- **Picture search traps.** "Anna the Prophetess Rembrandt" returned a painting of Hannah and Samuel; it was removed. Never caption from the search words; open the returned file first. Mesha's "Mesha Stele Louvre" returned the stele itself.
+- **Garbled Judaica characters** (`Me?udat`, `S?m?niyya`, `Sim?oniya`) are dropped letters, not apostrophes: use a form the text spells fully or omit the spelling.
+- **Namesake links to avoid by ending quotes early:** "Joshua son of Jehozadak" (Haggai 1:1), "Bethlehem" in Joshua 19:15 (Galilee's, not Judah's), "Jehovah's anointed", "the sun shone".
+- **Left for later:** Heli (ISBE has only two lines), Herod the Great, Edom, Jeroboam II, Joash the Abiezrite, Asa, Susanna (Luke 8), Jehu son of Hanani, Qohelet, Rephan.
+
 ## Source notes from the twenty-seventh batch (12-09): 20 entries, Machir son of Ammiel to Jochebed
 
 - Threads 4765-4769, 4770-4774, 4775-4779, 4798-4802; maps 62-65.
