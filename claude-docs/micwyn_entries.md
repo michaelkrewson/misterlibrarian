@@ -157,6 +157,15 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the thirty-second batch (12-09): 20 entries, Athaliah to Ashtoreth
+
+- Titles that start with another entry's first name or a famous noun need a qualifier: "Alexandria (Egypt)" (a person named Alexandria already had a thread). Words that link wrong: "Baal" in Baal-hanan (rewrite as "a king of Edom"), "Soul" in "bitter of soul", "Moon" in a goddess's epithet (accepted).
+- Quotes containing a nested quote (Acts 17:32, 2 Samuel 3:16) and quotes spanning two verses give NOFILE: split into a lead-in plus a separate quote, one cite each.
+- The Judaica Arad page has three signed layers (Aharoni, Gibson 2nd ed., Gavron/Gilboa on the modern town); Gibson revises Aharoni (temple abolished under Hezekiah, not Josiah), so give both side by side. The Judaica Bashan, Athens and Antioch pages end with modern political and community history that was left out on purpose.
+- ISBE Babylon is three pages (Babel, Babylon (1) Clay, Babylon in the New Testament Fortune); the "Babylon in the Old Testament" page is a one-line redirect.
+- Moreh-style double mappings: araunah also maps `araunahs-threshing-floor`. Do not map `babel`, `antioch-pisidia`, `areopagus` to these threads.
+- Skipped: Abijah son of Jeroboam (ISBE one line inside a multi-person page; the Judaica Abijah page is the king of Judah), Adoram, Aeneas, Artemas, Achaicus (ISBE about 1.3-1.8k bytes), Alexandria/Babylon/Arabia are large: Arabia was not done.
+
 ## Source notes from the thirty-first batch (12-09): 19 entries, Abimelech to Moreh
 
 - Author first names and common nouns auto-link (Samuel, lead, silver, gold, copper, earth, Baal in "Baal-Ezer"): paraphrase or trim the quote, then `edit`.
