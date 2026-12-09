@@ -68249,3 +68249,36 @@ CHAPTER_ART["zechariah9"] = [dict(
 CHRON_CHAPTERS["zechariah9"] = dict(era="return",
     when="An oracle that moves down the coast from Hadrach and Damascus to Tyre and the Philistine cities, then turns to a king riding on a donkey, prisoners freed from a waterless pit, and Jehovah appearing over Judah and Ephraim like lightning.",
     clock="Undated in the chapter. The book&rsquo;s opening dates its first oracles to the eighth and the eleventh months of the second year of Darius (Zechariah 1:1, 7), and this chapter belongs to the later section of the book, whose date the text does not give (reported, not checked). Dates in years BC for Darius come from sources outside the Bible that are not checked here.")
+
+
+# --- Zechariah 14 -------------------------------------------------------------------------------------------
+def _Z14(es, v):
+    return '<a href="zechariah-14.%shtml#v14-%d">%s 14:%d</a>' % ('es.' if es else '', v, 'Zacar&iacute;as' if es else 'Zechariah', v)
+
+_dict155_en('kenaani', old="Zechariah 14:21 plays on the double sense deliberately.", new=_Z14(False, 21) + " (now on these pages) has the word in the last clause of the book, where the shelf splits between the people (<span class=\"tag t-kjv\">KJV</span> &lsquo;the Canaanite&rsquo;) and the trade (<span class=\"tag t-douay\">Douay</span> &lsquo;the merchant&rsquo;).")
+_dict155_es('kenaani', old="Zacarías 14:21 juega con el doble sentido a propósito.", new=_Z14(True, 21) + " (ya en estas p&aacute;ginas) tiene la palabra en la &uacute;ltima cl&aacute;usula del libro, donde el estante se parte entre el pueblo (<span class=\"tag t-rv\">RV&nbsp;1909</span> &laquo;Cananeo&raquo;) y el oficio (<span class=\"tag t-rv60\">RV60</span> &laquo;mercader&raquo;).")
+_dict155_en('shagal', old="Isaiah 13:16, Jeremiah 3:2, Zechariah 14:2 (none yet on these pages)", new="Isaiah 13:16 and Jeremiah 3:2 (neither yet on these pages), and " + _Z14(False, 2) + " (now on these pages)")
+_dict155_es('shagal', old="Isaías 13:16, Jeremías 3:2, Zacarías 14:2 (ninguno todavía en estas páginas)", new="Isaías 13:16 y Jeremías 3:2 (ninguno de los dos todavía en estas páginas), y " + _Z14(True, 2) + " (ya en estas p&aacute;ginas)")
+_dict155_en('shagal', add=' &#11088; ' + _Z14(False, 2) + ': &lsquo;the women lain with&rsquo;, the read verb, with the written one in the note.')
+_dict155_es('shagal', add=' &#11088; ' + _Z14(True, 2) + ': &laquo;con las mujeres se acostar&aacute;n&raquo;, el verbo le&iacute;do, con el escrito en la nota.')
+_ency155_en('hananel-tower', add=' &#11088; ' + _Z14(False, 10) + ' (now on these pages): the city &lsquo;will rise and dwell in her place&rsquo;, from the Gate of Benjamin to the Corner Gate and &lsquo;from the Tower of Hananel to the king&rsquo;s winepresses&rsquo;.')
+_ency155_es('hananel-tower', add=' &#11088; ' + _Z14(True, 10) + ' (ya en estas p&aacute;ginas): la ciudad &laquo;se alzar&aacute; y habitar&aacute; en su lugar&raquo;, desde la puerta de Benjam&iacute;n hasta la puerta del &Aacute;ngulo y &laquo;desde la torre de Hananel hasta los lagares del rey&raquo;.')
+_ency155_en('mount-of-olives', add=' &#11088; ' + _Z14(False, 4) + ' (now on these pages): &lsquo;his feet will stand on the Mount of Olives&rsquo;, and the mountain splits in two, eastward and westward, a very great valley.')
+_ency155_es('mount-of-olives', add=' &#11088; ' + _Z14(True, 4) + ' (ya en estas p&aacute;ginas): &laquo;sus pies estar&aacute;n sobre el monte de los Olivos&raquo;, y el monte se parte en dos, hacia el oriente y hacia el occidente, un valle muy grande.')
+_dict155_en('cherem', add=' &#11088; ' + _Z14(False, 11) + ': &lsquo;there will be no more ban&rsquo;; the shelf has &lsquo;utter destruction&rsquo; (<span class="tag t-kjv">KJV</span>), &lsquo;curse&rsquo; (<span class="tag t-asv">ASV</span>) and, in the Greek and the Douay, <em>anathema</em>.')
+_dict155_es('cherem', add=' &#11088; ' + _Z14(True, 11) + ': &laquo;no habr&aacute; m&aacute;s anatema&raquo;; el estante tiene &laquo;nunca m&aacute;s ser&aacute; anatema&raquo; (<span class="tag t-rv">RV&nbsp;1909</span>) y &laquo;no habr&aacute; nunca m&aacute;s maldici&oacute;n&raquo; (<span class="tag t-rv60">RV60</span>).')
+_dict155_en('sukkah', add=' &#11088; ' + _Z14(False, 16) + ': the survivors of the nations must go up every year to keep the Feast of Booths, or have no rain.')
+_dict155_es('sukkah', add=' &#11088; ' + _Z14(True, 16) + ': los sobrevivientes de las naciones deben subir cada a&ntilde;o a celebrar la Fiesta de las Caba&ntilde;as, o quedarse sin lluvia.')
+_dict155_en('mehumah', add=' &#11088; ' + _Z14(False, 13) + ': &lsquo;a great panic from Jehovah&rsquo;, each man seizing the hand of his neighbor and raising his hand against it.')
+_dict155_es('mehumah', add=' &#11088; ' + _Z14(True, 13) + ': &laquo;un gran p&aacute;nico de parte de Jehov&aacute;&raquo;, cada uno agarrando la mano de su compa&ntilde;ero y alzando la suya contra ella.')
+_dict155_en('maggefah', add=' &#11088; ' + _Z14(False, 12) + ' and ' + _Z14(False, 15) + ': the plague that rots flesh, eyes and tongue while the man stands, and the same plague on the horse, the mule, the camel and the donkey.')
+_dict155_es('maggefah', add=' &#11088; ' + _Z14(True, 12) + ' y ' + _Z14(True, 15) + ': la plaga que pudre la carne, los ojos y la lengua mientras el hombre est&aacute; de pie, y la misma plaga sobre el caballo, el mulo, el camello y el asno.')
+_dict155_en('echad', add=' &#11088; ' + _Z14(False, 9) + ': &lsquo;on that day Jehovah will be one, and his name one&rsquo;; <span data-heb="יהוה אחד ושמו אחד">the words stand in one verse of the Hebrew Bible</span>.')
+_dict155_es('echad', add=' &#11088; ' + _Z14(True, 9) + ': &laquo;en aquel d&iacute;a Jehov&aacute; ser&aacute; uno, y su nombre uno&raquo;; <span data-heb="יהוה אחד ושמו אחד">las palabras est&aacute;n en un solo vers&iacute;culo de la Biblia hebrea</span>.')
+_dict155_en('shalal', add=' &#11088; ' + _Z14(False, 1) + ': &lsquo;your spoil will be divided in your midst&rsquo;, said of Jerusalem herself.')
+_dict155_es('shalal', add=' &#11088; ' + _Z14(True, 1) + ': &laquo;tu bot&iacute;n ser&aacute; repartido en medio de ti&raquo;, dicho de la propia Jerusal&eacute;n.')
+
+CHRON_CHAPTERS["zechariah14"] = dict(era="return",
+    when="A closing vision of &lsquo;that day&rsquo;: the nations against Jerusalem, Jehovah on the Mount of Olives, living water, one Jehovah, and the survivors at the Feast of Booths.",
+    clock="Undated in the chapter. The book dates Zechariah&rsquo;s visions to the second year of Darius (1:1, 1:7), about 520&ndash;518 BC, but the last chapters carry no date and are often placed later; this chapter names no king of its own day, only the earthquake of Uzziah&rsquo;s time (v. 5), which Amos 1:1 dates &lsquo;two years before&rsquo; his own words. Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['zechariah14'] = ("Searched Wikimedia Commons on 2026-12-09 for paintings and prints of the Day of the Lord and the Mount of Olives splitting, and of the Feast of Tabernacles in Jerusalem; the hits were scanned books and Bible dictionaries, with no painting or print of this chapter's scenes. No image is recorded.")
