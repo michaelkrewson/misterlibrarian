@@ -69421,5 +69421,63 @@ CHRON_CHAPTERS["psalms143"] = dict(era='monarchy',
     clock='The Hebrew heading says only &ldquo;A psalm of David&rdquo; and names no occasion; the Greek and Latin headings add &ldquo;when his son pursued him&rdquo;, which the Hebrew does not say. The psalm carries no date and no place, and is filed here under the monarchy as an undated psalm of David.')
 ART_SKIPPED['psalms143'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm&rsquo;s scenes (a man in the dark with his hands spread out, David pursued by Absalom); the hits were scanned books with no plate of these scenes. No image is recorded.")
 
+
+# =====================================================================
+# Song of Solomon 7 (both languages)
+# =====================================================================
+_SOS7_A = lambda v, t, es=False: '<a href="song-of-solomon-7.%shtml#v7-%s">%s</a>' % ("es." if es else "", v, t)
+
+assert not any(_d[0] in ("rehatim", "chamuq", "mazeg") for _d in DICTIONARY)
+assert not any(_k in DICTIONARY_ES for _k in ("rehatim", "chamuq", "mazeg"))
+
+DICTIONARY.append(("rehatim", "rehatim", "רְהָטִים", "rehatim",
+    'TROUGHS &mdash; and, in one verse of the Song, the thing a king is bound in (' + _SOS7_A(5, "Song of Solomon 7:5") + '). <span data-heb="רהטים">The plain form <em>rehatim</em> stands in four verses of the Hebrew Bible</span>: <a href="genesis-30.html#v30-38">Genesis 30:38</a> and <a href="genesis-30.html#v30-41">30:41</a>, where Jacob sets the peeled rods in the troughs, <a href="exodus-2.html#v2-16">Exodus 2:16</a>, where the daughters of Midian fill them, and this verse. The shelf splits: &lsquo;the galleries&rsquo; (KJV), &lsquo;the rafters&rsquo; (Geneva), &lsquo;the channels&rsquo; (Douay), &lsquo;the tresses&rsquo; (ASV, NIV) and &lsquo;the flowings&rsquo; (NWT 1984). This translation leaves the word as it stands.',
+    ("Song of Solomon", 7, 5)))
+DICTIONARY_ES["rehatim"] = ("rehatim",
+    'CANALES, ABREVADEROS &mdash;y, en un vers&iacute;culo del Cantar, aquello en lo que est&aacute; atado un rey (' + _SOS7_A(5, "Cantar de los Cantares 7:5", True) + '). <span data-heb="רהטים">La forma simple <em>rehatim</em> est&aacute; en cuatro vers&iacute;culos de la Biblia hebrea</span>: <a href="genesis-30.es.html#v30-38">G&eacute;nesis 30:38</a> y <a href="genesis-30.es.html#v30-41">30:41</a>, donde Jacob pone las varas peladas en los canales, <a href="exodus-2.es.html#v2-16">&Eacute;xodo 2:16</a>, donde las hijas de Madi&aacute;n los llenan, y este vers&iacute;culo. La estanter&iacute;a se divide: &laquo;los corredores&raquo; (RV60), &laquo;con tus rizos&raquo; (NVI), &laquo;las ondulaciones&raquo; (TNM 1987) y &laquo;tus cabellos al viento&raquo; (TNM 2019). Esta traducci&oacute;n deja la palabra tal como est&aacute;.')
+
+DICTIONARY.append(("chamuq", "chamuq (chamuqei)", "חַמּוּקֵי", "chamuqei",
+    'A CURVE &mdash; what the thighs have in ' + _SOS7_A(1, "Song of Solomon 7:1") + ', <em>chamuqei yerekhayikh</em>. <span data-heb="חמוקי">The form stands in one verse of the Hebrew Bible</span>. It is from the root <em>chamaq</em>, to turn, the verb of 5:6 where he &lsquo;had turned away&rsquo;. The shelf has &lsquo;the joints&rsquo; (KJV, Douay), &lsquo;rounded&rsquo; (ASV), &lsquo;graceful legs&rsquo; (NIV) and &lsquo;the curves&rsquo; (NWT 2013).',
+    ("Song of Solomon", 7, 1)))
+DICTIONARY_ES["chamuq"] = ("chamuq (jamuquei)",
+    'UNA CURVA &mdash;lo que tienen los muslos en ' + _SOS7_A(1, "Cantar de los Cantares 7:1", True) + ', <em>chamuqei yerekhayikh</em>. <span data-heb="חמוקי">La forma est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>. Viene de la ra&iacute;z <em>chamaq</em>, girar, el verbo de 5:6 donde &eacute;l &laquo;se hab&iacute;a ido&raquo;. La estanter&iacute;a tiene &laquo;los contornos&raquo; (RV60), &laquo;las curvas&raquo; (NVI y TNM 2019) y &laquo;las curvaturas&raquo; (TNM 1987).')
+
+DICTIONARY.append(("mazeg", "mazeg", "הַמָּזֶג", "ha-mazeg",
+    'MIXED WINE &mdash; the drink the navel-basin must never lack (' + _SOS7_A(2, "Song of Solomon 7:2") + '). <span data-heb="המזג">The word with the article stands in one verse of the Hebrew Bible</span>. The shelf has &lsquo;liquor&rsquo; (KJV), &lsquo;mingled wine&rsquo; (ASV), &lsquo;blended wine&rsquo; (NIV) and &lsquo;mixed wine&rsquo; (NWT 2013).',
+    ("Song of Solomon", 7, 2)))
+DICTIONARY_ES["mazeg"] = ("mazeg",
+    'VINO MEZCLADO &mdash;la bebida que al cuenco del ombligo nunca le debe faltar (' + _SOS7_A(2, "Cantar de los Cantares 7:2", True) + '). <span data-heb="המזג">La palabra con el art&iacute;culo est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>. La estanter&iacute;a tiene &laquo;bebida&raquo; (RV60), &laquo;buen vino&raquo; (NVI) y &laquo;vino mezclado&raquo; (TNM 1987 y 2019).')
+
+# stale "not yet" / Hebrew-numbered claims about Song 7
+_dict155_en("dudaim", old="give forth fragrance' (7:14).", new="give forth fragrance' (" + _SOS7_A(13, "7:13") + ", now on these pages).")
+_dict155_es("dudaim", old="«dan su aroma» (7:14).", new="«dan su aroma» (" + _SOS7_A(13, "7:13", True) + ", ya en estas p&aacute;ginas).")
+_dict155_en("semadar", old="and 7:13 (not yet on these pages).", new="and " + _SOS7_A(12, "7:12") + " (now on these pages).")
+_dict155_es("semadar", old="y 7:13 (todavía no en estas páginas).", new="y " + _SOS7_A(12, "7:12", True) + " (ya en estas páginas).")
+_dict155_en("tappuach", old="7:9 and 8:5 (not yet on these pages).", new=_SOS7_A(8, "7:8") + " (now on these pages) and 8:5.")
+_dict155_es("tappuach", old="7:9 y 8:5 (todavía no en estas páginas).", new=_SOS7_A(8, "7:8", True) + " (ya en estas páginas) y 8:5.")
+_dict155_en("mesharim", old="and in Song of Solomon 7:9 (not yet on these pages).", new="and in " + _SOS7_A(9, "Song of Solomon 7:9") + ", now on these pages.")
+_dict155_es("mesharim", old="y en Cantar de los Cantares 7:9 (todav&iacute;a no en estas p&aacute;ginas).", new="y en " + _SOS7_A(9, "Cantar de los Cantares 7:9", True) + ", ya en estas p&aacute;ginas.")
+
+_dict155_en("teshuqah", add=' &#11088; ' + _SOS7_A(10, "Song of Solomon 7:10") + ' (now on these pages): <em>teshuqato</em>, &lsquo;his desire is toward me&rsquo;, the man&rsquo;s desire, where Genesis 3:16 had the woman&rsquo;s.')
+_dict155_es("teshuqah", add=' &#11088; ' + _SOS7_A(10, "Cantar de los Cantares 7:10", True) + ' (ya en estas p&aacute;ginas): <em>teshuqato</em>, &laquo;hacia m&iacute; tiende su deseo&raquo;, el deseo del var&oacute;n, donde G&eacute;nesis 3:16 ten&iacute;a el de la mujer.')
+_dict155_en("shen", add=' &#11088; ' + _SOS7_A(4, "Song of Solomon 7:4") + ' (now on these pages): &lsquo;your neck is like the tower of ivory&rsquo;.')
+_dict155_es("shen", add=' &#11088; ' + _SOS7_A(4, "Cantar de los Cantares 7:4", True) + ' (ya en estas p&aacute;ginas): &laquo;tu cuello es como la torre de marfil&raquo;.')
+_dict155_en("nadiv", add=' &#11088; ' + _SOS7_A(1, "Song of Solomon 7:1") + ' (now on these pages): &lsquo;daughter of a noble&rsquo;, in the verse after &lsquo;Ammi-nadib&rsquo;.')
+_dict155_es("nadiv", add=' &#11088; ' + _SOS7_A(1, "Cantar de los Cantares 7:1", True) + ' (ya en estas p&aacute;ginas): &laquo;hija de un noble&raquo;, en el vers&iacute;culo que sigue a &laquo;Ammi-nadib&raquo;.')
+_ency155_en("heshbon", add=' &#11088; ' + _SOS7_A(4, "Song of Solomon 7:4") + ' (now on these pages): her eyes are &lsquo;pools in Heshbon, by the gate of Bat-rabbim&rsquo;.')
+_ency155_es("heshbon", add=' &#11088; ' + _SOS7_A(4, "Cantar de los Cantares 7:4", True) + ' (ya en estas p&aacute;ginas): sus ojos son &laquo;estanques en Hesb&oacute;n, junto a la puerta de Bat-rabim&raquo;.')
+_ency155_en("damascus", add=' &#11088; ' + _SOS7_A(4, "Song of Solomon 7:4") + ' (now on these pages): her nose is like the tower of Lebanon, &lsquo;looking toward Damascus&rsquo;.')
+_ency155_es("damascus", add=' &#11088; ' + _SOS7_A(4, "Cantar de los Cantares 7:4", True) + ' (ya en estas p&aacute;ginas): su nariz es como la torre del L&iacute;bano, &laquo;que mira hacia Damasco&raquo;.')
+_ency155_en("carmel", add=' &#11088; ' + _SOS7_A(5, "Song of Solomon 7:5") + ' (now on these pages): &lsquo;your head upon you is like Carmel&rsquo;.')
+_ency155_es("carmel", add=' &#11088; ' + _SOS7_A(5, "Cantar de los Cantares 7:5", True) + ' (ya en estas p&aacute;ginas): &laquo;tu cabeza sobre ti es como el Carmelo&raquo;.')
+_ency155_en("lebanon", add=' &#11088; ' + _SOS7_A(4, "Song of Solomon 7:4") + ' (now on these pages): &lsquo;the tower of Lebanon&rsquo;, her nose.')
+_ency155_es("lebanon", add=' &#11088; ' + _SOS7_A(4, "Cantar de los Cantares 7:4", True) + ' (ya en estas p&aacute;ginas): &laquo;la torre del L&iacute;bano&raquo;, su nariz.')
+
+CHRON_CHAPTERS["sos7"] = dict(era="monarchy",
+    when="No narrative and no date &mdash; a description of her from the sandals up, a verse in which she names his desire, and an invitation to go out early to the vineyards and the villages.",
+    clock="&#9888; Filed with the other chapters of the Song under the monarchy because of the title, &lsquo;which is Solomon&rsquo;s&rsquo;; this chapter itself dates nothing. The Hebrew text numbers its first line 7:2, one higher than English Bibles.")
+
+ART_SKIPPED['sos7'] = ("Searched Wikimedia Commons on 2026-12-09 for \"Song of Songs Shulamite beloved painting vineyard mandrakes\", \"Song of Solomon mandrakes Rachel Leah Reuben painting\" and \"Song of Songs bride tower of ivory painting\"; the first two matched no file and the third returned only scans of old books (a commentary on the Song and unrelated collections of songs and poems), and no painting or plate of this chapter turned up. No image is recorded.")
+
 _dict155_en('rechov', add=' &#11088; ' + _P26(False, 13) + ': &lsquo;a lion among the squares&rsquo;, the sluggard&rsquo;s excuse.')
 _dict155_es('rechov', add=' &#11088; ' + _P26(True, 13) + ': &laquo;un le&oacute;n entre las plazas&raquo;, la excusa del perezoso.')
