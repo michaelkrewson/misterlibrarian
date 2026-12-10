@@ -72273,3 +72273,64 @@ CHRON_CHAPTERS["psalms21"] = dict(era="monarchy",
     clock="&#9888; The heading gives David and no occasion; the psalm names no king and no battle, and the shelf is not agreed on which king or which day it was first sung.")
 
 ART_SKIPPED['psalms21'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this psalm (the king crowned with fine gold, the king rejoicing in Jehovah&rsquo;s strength) in two phrasings; the hits were scanned books (a paraphrase of the Psalms, devotional and biographical volumes, a manuscript sale catalogue) and no painting or print of this psalm turned up. No image is recorded.")
+# --- Psalm 17 -------------------------------------------------------------------------------------------------
+def _P17(es, v=1, txt=None):
+    return '<a href="psalms-17.%shtml#v17-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 17:%d' % ('Salmo' if es else 'Psalm', v)))
+
+for _s in ('tefillah', 'parits'):
+    assert _s not in [_d[0] for _d in DICTIONARY] and _s not in DICTIONARY_ES, _s
+
+DICTIONARY.append(("tefillah", "tefillah", "תְּפִלָּה", "tefillah",
+    'A PRAYER &mdash; the word that heads five psalms and nothing else: Psalms 17, 86, 90, 102 and 142, and the heading of <a href="habakkuk-3.html#v1">Habakkuk 3:1</a>. In ' + _P17(False, 1) + ' it stands in the heading, <em>tefillah ledavid</em>, &lsquo;a prayer of David&rsquo;, and again inside the verse: &lsquo;give ear to my prayer, from lips without deceit&rsquo;.',
+    ("Psalms", 17, 1)))
+DICTIONARY_ES["tefillah"] = ("tefillah",
+    'UNA ORACIÓN &mdash;la palabra que encabeza cinco salmos y nada más: los Salmos 17, 86, 90, 102 y 142, y el encabezado de <a href="habakkuk-3.es.html#v1">Habacuc 3:1</a>. En ' + _P17(True, 1) + ' está en el encabezado, <em>tefillah ledavid</em>, &laquo;oración de David&raquo;, y otra vez dentro del versículo: &laquo;presta oído a mi oración, de labios sin engaño&raquo;.')
+
+DICTIONARY.append(("parits", "parits", "פָּרִיץ", "parits",
+    'A VIOLENT MAN &mdash; from <em>parats</em>, &lsquo;to break through&rsquo;, one who breaks the fence. <span data-heb="ארחות פריץ">&lsquo;The paths of the violent&rsquo; (<em>orchot parits</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P17(False, 4) + ', where the speaker has kept from them by the word of Jehovah&rsquo;s lips. The shelf prints &lsquo;the violent&rsquo; (ASV, NIV) and &lsquo;the robber&rsquo; (NWT&nbsp;1984).',
+    ("Psalms", 17, 4)))
+DICTIONARY_ES["parits"] = ("parits",
+    'UN VIOLENTO &mdash;de <em>parats</em>, &laquo;irrumpir&raquo;, el que rompe la cerca. <span data-heb="ארחות פריץ">&laquo;Las sendas del violento&raquo; (<em>orchot parits</em>) está en solo un versículo de la Biblia hebrea</span>, ' + _P17(True, 4) + ', donde el que habla se ha guardado de ellas por la palabra de los labios de Jehová. El estante imprime &laquo;los violentos&raquo; (RV60) y &laquo;el salteador&raquo; (TNM&nbsp;1987).')
+
+_dict155_en("ishon", add=' &#11088; ' + _P17(False, 8) + ': <em>ke&rsquo;ishon bat ayin</em>, &lsquo;as the pupil, the daughter of the eye&rsquo;; <span data-heb="אישון בת עין">the phrase stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("ishon", add=' &#11088; ' + _P17(True, 8) + ': <em>ke&rsquo;ishon bat ayin</em>, &laquo;como la niña, la hija del ojo&raquo;; <span data-heb="אישון בת עין">la frase está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("temunah", add=' &#11088; ' + _P17(False, 15) + ': <em>temunatekha</em>, &lsquo;your likeness&rsquo;, with which the speaker will be satisfied when he awakes; <span data-heb="תמונתך">in this form it stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("temunah", add=' &#11088; ' + _P17(True, 15) + ': <em>temunatekha</em>, &laquo;tu semejanza&raquo;, con la que se saciará el que habla cuando despierte; <span data-heb="תמונתך">en esta forma está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("chelev", add=' &#11088; ' + _P17(False, 10) + ': <em>chelbamo sagru</em>, &lsquo;their fat they have closed up&rsquo;, fat as a closed heart; <span data-heb="חלבמו סגרו">the phrase stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("chelev", add=' &#11088; ' + _P17(True, 10) + ': <em>chelbamo sagru</em>, &laquo;han cerrado su grasa&raquo;, la grasa como un corazón cerrado; <span data-heb="חלבמו סגרו">la frase está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("chesed", add=' &#11088; ' + _P17(False, 7) + ': <em>haflei chasadekha</em>, &lsquo;make your kindnesses wonderful&rsquo;; <span data-heb="הפלה חסדיך">the phrase stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("chesed", add=' &#11088; ' + _P17(True, 7) + ': <em>haflei chasadekha</em>, &laquo;haz maravillosas tus bondades&raquo;; <span data-heb="הפלה חסדיך">la frase está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("tsedeq", add=' &#11088; ' + _P17(False, 1) + ' and ' + _P17(False, 15) + ': the righteous cause Jehovah is asked to hear, and the righteousness in which the speaker will behold his face.')
+_dict155_es("tsedeq", add=' &#11088; ' + _P17(True, 1) + ' y ' + _P17(True, 15) + ': la causa justa que se pide a Jehová que oiga, y la justicia en la que el que habla contemplará su rostro.')
+_dict155_en("bachan", add=' &#11088; ' + _P17(False, 3) + ': <em>bachanta libbi</em>, &lsquo;you have tested my heart&rsquo;; <span data-heb="בחנת לבי">the phrase stands in two verses of the Hebrew Bible</span>, with Jeremiah 12:3.')
+_dict155_es("bachan", add=' &#11088; ' + _P17(True, 3) + ': <em>bachanta libbi</em>, &laquo;has probado mi corazón&raquo;; <span data-heb="בחנת לבי">la frase está en dos versículos de la Biblia hebrea</span>, con Jeremías 12:3.')
+_dict155_en("rinnah", add=' &#11088; ' + _P17(False, 1) + ': <em>haqshivah rinnati</em>, &lsquo;attend to my ringing cry&rsquo;; <span data-heb="הקשיבה רנתי">the phrase stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("rinnah", add=' &#11088; ' + _P17(True, 1) + ': <em>haqshivah rinnati</em>, &laquo;atiende a mi clamor&raquo;; <span data-heb="הקשיבה רנתי">la frase está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("demut", add=' &#11088; ' + _P17(False, 12) + ': <em>dimyono</em>, &lsquo;his likeness&rsquo;, that of a lion that longs to tear.')
+_dict155_es("demut", add=' &#11088; ' + _P17(True, 12) + ': <em>dimyono</em>, &laquo;su semejanza&raquo;, la de un león que anhela despedazar.')
+
+CHRON_CHAPTERS["psalms17"] = dict(era='monarchy',
+    when="A prayer of David: hear a righteous cause, from lips without deceit; you have tested my heart by night and found nothing; keep me as the pupil of the eye, hide me in the shadow of your wings, from the wicked who have closed their fat and speak in pride, like a lion that longs to tear; arise, Jehovah, with your sword; men of the world sated with sons; as for me, in righteousness I shall behold your face and be satisfied when I awake with your likeness.",
+    clock="Undated. The heading names David and gives no occasion; the enemies are not named.")
+ART_SKIPPED['psalms17'] = ("Searched Wikimedia Commons on 2026-12-10 for art of Psalm 17 (the pupil of the eye, the shadow of the wings, the lion lurking, 'I shall behold your face'); the results were scanned psalters and hymnals, and none illustrates this psalm's own images. No image is recorded here.")
+# --- Psalms 15 ------------------------------------------------------------------------------------------------
+def _P15(es, v=1, txt=None):
+    return '<a href="psalms-15.%shtml#v15-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 15:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('gur', add=' &#11088; ' + _P15(False, 1) + ' (now on these pages): <em>yagur</em>, &lsquo;who may sojourn in your tent&rsquo;, the guest&rsquo;s verb; <a href="psalms-5.html#v5-4">Psalm 5:4</a> says what may not sojourn there.')
+_dict155_es('gur', add=' &#11088; ' + _P15(True, 1) + ' (ya en estas páginas): <em>yagur</em>, &laquo;quién puede hospedarse en tu tienda&raquo;, el verbo del huésped; el <a href="psalms-5.es.html#v5-4">Salmo 5:4</a> dice qué no puede hospedarse allí.')
+_dict155_en('tamim', add=' &#11088; ' + _P15(False, 2) + ' (now on these pages): <span data-heb="הולך תמים">&lsquo;walks blamelessly&rsquo; stands in two verses of the Hebrew Bible</span>, this one and Proverbs 28:18.')
+_dict155_es('tamim', add=' &#11088; ' + _P15(True, 2) + ' (ya en estas páginas): <span data-heb="הולך תמים">&laquo;anda sin tacha&raquo; está en dos versículos de la Biblia hebrea</span>, este y Proverbios 28:18.')
+_dict155_en('ragal', add=' &#11088; ' + _P15(False, 3) + ' (now on these pages): <span data-heb="לא רגל על לשנו">&lsquo;has not slandered with his tongue&rsquo; stands in one verse of the Hebrew Bible</span>, the same verb as in Mephibosheth&rsquo;s complaint, <a href="2-samuel-19.html#v19-27">2 Samuel 19:27</a>.')
+_dict155_es('ragal', add=' &#11088; ' + _P15(True, 3) + ' (ya en estas páginas): <span data-heb="לא רגל על לשנו">&laquo;no ha calumniado con su lengua&raquo; está en un solo versículo de la Biblia hebrea</span>, el mismo verbo de la queja de Mefiboset, <a href="2-samuel-19.es.html#v19-27">2 Samuel 19:27</a>.')
+_dict155_en('cherpah', add=' &#11088; ' + _P15(False, 3) + ' (now on these pages): <em>kherpah</em>, a reproach one &lsquo;takes up&rsquo; against a neighbor, picked up from another and carried on.')
+_dict155_es('cherpah', add=' &#11088; ' + _P15(True, 3) + ' (ya en estas páginas): <em>kherpah</em>, una afrenta que se &laquo;levanta&raquo; contra el prójimo, recogida de otro y llevada adelante.')
+_dict155_en('neshekh', add=' &#11088; ' + _P15(False, 5) + ' (now on these pages): <span data-heb="בנשך">&lsquo;at interest&rsquo; (<em>bannesheq</em>) stands in five verses of the Hebrew Bible</span>, this one among them.')
+_dict155_es('neshekh', add=' &#11088; ' + _P15(True, 5) + ' (ya en estas páginas): <span data-heb="בנשך">&laquo;a interés&raquo; (<em>bannesheq</em>) está en cinco versículos de la Biblia hebrea</span>, este entre ellos.')
+_dict155_en('shochad', add=' &#11088; ' + _P15(False, 5) + ' (now on these pages): <span data-heb="שחד על נקי">&lsquo;a bribe against the innocent&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('shochad', add=' &#11088; ' + _P15(True, 5) + ' (ya en estas páginas): <span data-heb="שחד על נקי">&laquo;un soborno contra el inocente&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+
+ART_SKIPPED["psalms15"] = "Searched Wikimedia Commons on 2026-12-10 for art of Psalm 15 (who may dwell on your holy hill, the tabernacle); the hits were scanned books, and no single picture fit the psalm, so the page carries none."
+CHRON_CHAPTERS["psalms15"] = dict(era='monarchy',
+    when='&ldquo;Jehovah, who may sojourn in your tent?&rdquo; The answer is a list: he who walks blamelessly, does righteousness and speaks truth in his heart; has not slandered, done evil to his friend or taken up a reproach against his neighbor; despises the rejected one but honors those who fear Jehovah; swears to his own hurt and does not change; has not given his money at interest or taken a bribe against the innocent. He who does these things will never be shaken.',
+    clock='The heading says &ldquo;of David&rdquo; and the psalm names no event. It is not dated, and it is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
