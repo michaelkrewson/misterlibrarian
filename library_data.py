@@ -72335,6 +72335,36 @@ CHRON_CHAPTERS["psalms15"] = dict(era='monarchy',
     when='&ldquo;Jehovah, who may sojourn in your tent?&rdquo; The answer is a list: he who walks blamelessly, does righteousness and speaks truth in his heart; has not slandered, done evil to his friend or taken up a reproach against his neighbor; despises the rejected one but honors those who fear Jehovah; swears to his own hurt and does not change; has not given his money at interest or taken a bribe against the innocent. He who does these things will never be shaken.',
     clock='The heading says &ldquo;of David&rdquo; and the psalm names no event. It is not dated, and it is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
 
+# --- Psalms 26 ------------------------------------------------------------------------------------------------
+def _P26(es, v=1, txt=None):
+    return '<a href="psalms-26.%shtml#v26-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 26:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('zimmah', add=' &#11088; ' + _P26(False, 10) + ' (now on these pages): the scheme in the hands of the men of blood, beside the right hand &lsquo;full of bribes&rsquo;.')
+_dict155_es('zimmah', add=' &#11088; ' + _P26(True, 10) + ' (ya en estas páginas): la trama en las manos de los hombres de sangre, junto a la diestra &laquo;llena de sobornos&raquo;.')
+_dict155_en('mishor', add=' &#11088; ' + _P26(False, 12) + ' (now on these pages): <span data-heb="עמדה במישור">&lsquo;stood on level ground&rsquo; stands in one verse of the Hebrew Bible</span>, the answer to the foot that could totter in verse 1.')
+_dict155_es('mishor', add=' &#11088; ' + _P26(True, 12) + ' (ya en estas páginas): <span data-heb="עמדה במישור">&laquo;ha estado en lugar llano&raquo; está en un solo versículo de la Biblia hebrea</span>, la respuesta al pie que podía vacilar en el versículo 1.')
+_dict155_en('tom', add=' &#11088; ' + _P26(False, 1) + ' (now on these pages): <span data-heb="בתמי הלכתי">&lsquo;I have walked in my integrity&rsquo; stands in one verse of the Hebrew Bible</span>, and <span data-heb="בתמי אלך">&lsquo;I will walk in my integrity&rsquo; stands in one verse of the Hebrew Bible</span> (' + _P26(False, 11) + ').')
+_dict155_es('tom', add=' &#11088; ' + _P26(True, 1) + ' (ya en estas páginas): <span data-heb="בתמי הלכתי">&laquo;he andado en mi integridad&raquo; está en un solo versículo de la Biblia hebrea</span>, y <span data-heb="בתמי אלך">&laquo;andaré en mi integridad&raquo; está en un solo versículo de la Biblia hebrea</span> (' + _P26(True, 11) + ').')
+_dict155_en('kilyot', add=' &#11088; ' + _P26(False, 2) + ' (now on these pages): <span data-heb="צרפה כליותי">&lsquo;refine my kidneys&rsquo; stands in one verse of the Hebrew Bible</span>, with the heart.')
+_dict155_es('kilyot', add=' &#11088; ' + _P26(True, 2) + ' (ya en estas páginas): <span data-heb="צרפה כליותי">&laquo;purifica mis riñones&raquo; está en un solo versículo de la Biblia hebrea</span>, con el corazón.')
+_dict155_en('chesed', add=' &#11088; ' + _P26(False, 3) + ' (now on these pages): <span data-heb="חסדך לנגד עיני">&lsquo;your steadfast love is before my eyes&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('chesed', add=' &#11088; ' + _P26(True, 3) + ' (ya en estas páginas): <span data-heb="חסדך לנגד עיני">&laquo;tu misericordia está delante de mis ojos&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('qahal', add=' &#11088; ' + _P26(False, 5) + ' (now on these pages): <span data-heb="קהל מרעים">&lsquo;the assembly of evildoers&rsquo; stands in one verse of the Hebrew Bible</span>, and in verse 12 the plural <em>maqhelim</em>, &lsquo;the assemblies&rsquo;, where he blesses Jehovah.')
+_dict155_es('qahal', add=' &#11088; ' + _P26(True, 5) + ' (ya en estas páginas): <span data-heb="קהל מרעים">&laquo;la reunión de los malhechores&raquo; está en un solo versículo de la Biblia hebrea</span>, y en el versículo 12 el plural <em>maqhelim</em>, &laquo;las congregaciones&raquo;, donde bendice a Jehová.')
+_dict155_en('mizbeach', add=' &#11088; ' + _P26(False, 6) + ' (now on these pages): <span data-heb="ואסבבה">&lsquo;and I will go around&rsquo; (<em>va&rsquo;asovevah</em>) stands in one verse of the Hebrew Bible</span>, said of the altar.')
+_dict155_es('mizbeach', add=' &#11088; ' + _P26(True, 6) + ' (ya en estas páginas): <span data-heb="ואסבבה">&laquo;y daré la vuelta&raquo; (<em>va&rsquo;asovevah</em>) está en un solo versículo de la Biblia hebrea</span>, dicho del altar.')
+_dict155_en('mishkan', add=' &#11088; ' + _P26(False, 8) + ' (now on these pages): <span data-heb="משכן כבודך">&lsquo;the tabernacle of your glory&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('mishkan', add=' &#11088; ' + _P26(True, 8) + ' (ya en estas páginas): <span data-heb="משכן כבודך">&laquo;el tabernáculo de tu gloria&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('damim', add=' &#11088; ' + _P26(False, 9) + ' (now on these pages): <span data-heb="אנשי דמים">&lsquo;men of blood&rsquo; stands in five verses of the Hebrew Bible</span>.')
+_dict155_es('damim', add=' &#11088; ' + _P26(True, 9) + ' (ya en estas páginas): <span data-heb="אנשי דמים">&laquo;hombres de sangre&raquo; está en cinco versículos de la Biblia hebrea</span>.')
+_dict155_en('shochad', add=' &#11088; ' + _P26(False, 10) + ' (now on these pages): <span data-heb="מלאה שחד">&lsquo;full of bribes&rsquo; stands in one verse of the Hebrew Bible</span>, the opposite of <a href="psalms-15.html#v15-5">Psalm 15:5</a>.')
+_dict155_es('shochad', add=' &#11088; ' + _P26(True, 10) + ' (ya en estas páginas): <span data-heb="מלאה שחד">&laquo;llena de sobornos&raquo; está en un solo versículo de la Biblia hebrea</span>, lo opuesto del <a href="psalms-15.es.html#v15-5">Salmo 15:5</a>.')
+
+ART_SKIPPED["psalms26"] = "Searched Wikimedia Commons on 2026-12-10 for art of Psalm 26 (washing the hands, going around the altar); the hits were scanned books, and no single picture fit the psalm, so the page carries none."
+CHRON_CHAPTERS["psalms26"] = dict(era='monarchy',
+    when='&ldquo;Judge me, Jehovah, for I have walked in my integrity&rdquo;: test me, refine my kidneys and my heart, for your steadfast love is before my eyes. He has not sat with men of vanity or the assembly of evildoers; he will wash his hands in innocence and go around the altar, tell of all the wonders, and loves the dwelling of the house and the place where the glory tabernacles. Do not gather my soul with sinners, men of blood, whose right hand is full of bribes; I will walk in my integrity: redeem me and be gracious. My foot stands on level ground; in the assemblies I will bless Jehovah.',
+    clock='The heading says only &ldquo;of David&rdquo; and the psalm names no event. It is not dated, and it is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
+
 # --- Psalm 28 -------------------------------------------------------------------------------------------------
 def _P28(es, v=1, txt=None):
     return '<a href="psalms-28.%shtml#v28-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 28:%d' % ('Salmo' if es else 'Psalm', v)))
