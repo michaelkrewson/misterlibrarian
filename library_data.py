@@ -72302,3 +72302,24 @@ CHRON_CHAPTERS["psalms14"] = dict(era='monarchy',
     clock='The heading says &ldquo;of David&rdquo; and the psalm names no event; Rashi reads it of Nebuchadnezzar and Psalm 53 of Titus, but the text names no king. It is not dated, and it is filed here under the monarchy as an undated psalm, as Psalms 4 and 11 are.')
 _dict155_en('naval', old="(Psalm 14:1, not yet on these pages)", new='(<a href="psalms-14.html#v14-1">Psalm 14:1</a>, now on these pages)')
 _dict155_es('naval', old="(Salmo 14:1, todavía no en estas páginas)", new='(<a href="psalms-14.es.html#v14-1">Salmo 14:1</a>, ya en estas páginas)')
+# --- Psalms 15 ------------------------------------------------------------------------------------------------
+def _P15(es, v=1, txt=None):
+    return '<a href="psalms-15.%shtml#v15-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 15:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('gur', add=' &#11088; ' + _P15(False, 1) + ' (now on these pages): <em>yagur</em>, &lsquo;who may sojourn in your tent&rsquo;, the guest&rsquo;s verb; <a href="psalms-5.html#v5-4">Psalm 5:4</a> says what may not sojourn there.')
+_dict155_es('gur', add=' &#11088; ' + _P15(True, 1) + ' (ya en estas páginas): <em>yagur</em>, &laquo;quién puede hospedarse en tu tienda&raquo;, el verbo del huésped; el <a href="psalms-5.es.html#v5-4">Salmo 5:4</a> dice qué no puede hospedarse allí.')
+_dict155_en('tamim', add=' &#11088; ' + _P15(False, 2) + ' (now on these pages): <span data-heb="הולך תמים">&lsquo;walks blamelessly&rsquo; stands in two verses of the Hebrew Bible</span>, this one and Proverbs 28:18.')
+_dict155_es('tamim', add=' &#11088; ' + _P15(True, 2) + ' (ya en estas páginas): <span data-heb="הולך תמים">&laquo;anda sin tacha&raquo; está en dos versículos de la Biblia hebrea</span>, este y Proverbios 28:18.')
+_dict155_en('ragal', add=' &#11088; ' + _P15(False, 3) + ' (now on these pages): <span data-heb="לא רגל על לשנו">&lsquo;has not slandered with his tongue&rsquo; stands in one verse of the Hebrew Bible</span>, the same verb as in Mephibosheth&rsquo;s complaint, <a href="2-samuel-19.html#v19-27">2 Samuel 19:27</a>.')
+_dict155_es('ragal', add=' &#11088; ' + _P15(True, 3) + ' (ya en estas páginas): <span data-heb="לא רגל על לשנו">&laquo;no ha calumniado con su lengua&raquo; está en un solo versículo de la Biblia hebrea</span>, el mismo verbo de la queja de Mefiboset, <a href="2-samuel-19.es.html#v19-27">2 Samuel 19:27</a>.')
+_dict155_en('cherpah', add=' &#11088; ' + _P15(False, 3) + ' (now on these pages): <em>kherpah</em>, a reproach one &lsquo;takes up&rsquo; against a neighbor, picked up from another and carried on.')
+_dict155_es('cherpah', add=' &#11088; ' + _P15(True, 3) + ' (ya en estas páginas): <em>kherpah</em>, una afrenta que se &laquo;levanta&raquo; contra el prójimo, recogida de otro y llevada adelante.')
+_dict155_en('neshekh', add=' &#11088; ' + _P15(False, 5) + ' (now on these pages): <span data-heb="בנשך">&lsquo;at interest&rsquo; (<em>bannesheq</em>) stands in five verses of the Hebrew Bible</span>, this one among them.')
+_dict155_es('neshekh', add=' &#11088; ' + _P15(True, 5) + ' (ya en estas páginas): <span data-heb="בנשך">&laquo;a interés&raquo; (<em>bannesheq</em>) está en cinco versículos de la Biblia hebrea</span>, este entre ellos.')
+_dict155_en('shochad', add=' &#11088; ' + _P15(False, 5) + ' (now on these pages): <span data-heb="שחד על נקי">&lsquo;a bribe against the innocent&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('shochad', add=' &#11088; ' + _P15(True, 5) + ' (ya en estas páginas): <span data-heb="שחד על נקי">&laquo;un soborno contra el inocente&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+
+ART_SKIPPED["psalms15"] = "Searched Wikimedia Commons on 2026-12-10 for art of Psalm 15 (who may dwell on your holy hill, the tabernacle); the hits were scanned books, and no single picture fit the psalm, so the page carries none."
+CHRON_CHAPTERS["psalms15"] = dict(era='monarchy',
+    when='&ldquo;Jehovah, who may sojourn in your tent?&rdquo; The answer is a list: he who walks blamelessly, does righteousness and speaks truth in his heart; has not slandered, done evil to his friend or taken up a reproach against his neighbor; despises the rejected one but honors those who fear Jehovah; swears to his own hurt and does not change; has not given his money at interest or taken a bribe against the innocent. He who does these things will never be shaken.',
+    clock='The heading says &ldquo;of David&rdquo; and the psalm names no event. It is not dated, and it is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
