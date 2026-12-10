@@ -26,7 +26,7 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Everything else: ordered by how heavily the book is read, then chapter number** | |
-| 1 | Psalms 28 | **IN PROGRESS (PR #1277)**  |
+| 1 | Psalms 28 |  |
 | 2 | Psalms 35 |  |
 | 3 | Psalms 36 |  |
 | 4 | Psalms 38 |  |
