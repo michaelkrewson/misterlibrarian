@@ -71342,3 +71342,48 @@ CHAPTER_ART["job3"] = [dict(
     note_es='Job 3:3 y 3:7. Blake grabó la lámina en 1825 con Job 3:3, &laquo;Let the Day perish wherein I was Born&raquo;, debajo de la imagen y Job 3:7, &laquo;Lo let that night be solitary &amp; let no joyful voice come therein&raquo;, encima, y bajo la imagen el versículo de los siete días de silencio de Job 2:13. Sus amigos aparecen inclinados hasta el suelo y callados, como los tiene ese versículo; los brazos levantados y la boca abierta son la imagen que Blake hace del grito.',
     license='CC0',
     source_url='https://commons.wikimedia.org/wiki/File:William_Blake_-_Book_of_Job,_Plate_8,_Job%27s_Despair_-_B1978.43.1510_-_Yale_Center_for_British_Art.jpg')]
+
+# --- Ecclesiastes 4 ---
+def _Q4(es, v):
+    return '<a href="ecclesiastes-4.%shtml#v4-%d">%s 4:%d</a>' % ('es.' if es else '', v, 'Eclesiast&eacute;s' if es else 'Ecclesiastes', v)
+
+for _s in ("kishron", "nachat"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+assert "menachem" not in DICTIONARY_ES
+
+DICTIONARY.append(("kishron", "kishron", "כִּשְׁרוֹן", "kishron",
+    "SKILL, success in doing &mdash; from <em>kasher</em>, to be fit, to succeed. <span data-heb=\"כשרון\">The word stands in three verses of the Hebrew Bible</span>, all in Ecclesiastes: 2:21, " + _Q4(False, 4) + " and 5:10. Here Qohelet traces all toil and all <em>kishron</em> of work back to one root: a man&rsquo;s envy of his neighbor. &#9888; The shelf prints &lsquo;every right work&rsquo; (KJV), &lsquo;every skilful work&rsquo; (ASV), &lsquo;all perfection of works&rsquo; (Geneva), &lsquo;all the proficiency in work&rsquo; (NWT 1984) and &lsquo;all achievement&rsquo; (NIV).",
+    ("Ecclesiastes", 4, 4)))
+DICTIONARY_ES["kishron"] = ("kishr&oacute;n",
+    "DESTREZA, &eacute;xito en el hacer &mdash;de <em>kasher</em>, ser apto, tener &eacute;xito. <span data-heb=\"כשרון\">La palabra est&aacute; en tres vers&iacute;culos de la Biblia hebrea</span>, todos en Eclesiast&eacute;s: 2:21, " + _Q4(True, 4) + " y 5:10. Aqu&iacute; Qoh&eacute;let remonta todo el trabajo y toda la <em>kishron</em> de la obra a una sola ra&iacute;z: la envidia del hombre contra su pr&oacute;jimo. &#9888; El estante imprime &laquo;excelencia de obras&raquo; (RV60) y &laquo;el &eacute;xito en la vida&raquo; (NVI).")
+
+DICTIONARY.append(("nachat", "nachat", "נַחַת", "nachat",
+    "QUIET, rest, settledness &mdash; the noun of the family of <em>nuach</em>, to rest. In " + _Q4(False, 6) + " a palmful of it is better than two handfuls of toil and a chasing of wind. &#9888; The shelf prints &lsquo;quietness&rsquo; (KJV, ASV, Geneva), &lsquo;rest&rsquo; (NWT 1984) and &lsquo;tranquillity&rsquo; (NIV).",
+    ("Ecclesiastes", 4, 6)))
+DICTIONARY_ES["nachat"] = ("n&aacute;jat",
+    "QUIETUD, descanso, sosiego &mdash;el sustantivo de la familia de <em>nuach</em>, descansar. En " + _Q4(True, 6) + " un puñado de ella es mejor que dos puñados de trabajo y un correr tras el viento. &#9888; El estante imprime &laquo;descanso&raquo; (RV60, TNM) y &laquo;tranquilidad&raquo; (NVI).")
+
+DICTIONARY_ES["menachem"] = ("menachem",
+    "UN CONSOLADOR &mdash;el que consuela, de <em>nacham</em>. &laquo;No tiene consolador&raquo; es el estribillo de Lamentaciones 1, cinco veces en veintid&oacute;s vers&iacute;culos (vv. 2, 9, 16, 17, 21), y a eso vuelve el cap&iacute;tulo en lugar de volver a la esperanza. " + _Q4(True, 1) + " (ya en estas p&aacute;ginas) lo dice dos veces en un solo vers&iacute;culo, tras las l&aacute;grimas de los oprimidos y tras el poder de los opresores.")
+
+_dict155_en('menachem', add=' &#11088; ' + _Q4(False, 1) + ' (now on these pages) has it twice in one verse, after the tears of the oppressed and after the power of their oppressors.')
+_dict155_en('hevel', add=' &#11088; ' + _Q4(False, 4) + ', <a href="ecclesiastes-4.html#v4-7">7</a>, <a href="ecclesiastes-4.html#v4-8">8</a> and <a href="ecclesiastes-4.html#v4-16">16</a> (now on these pages): the envy of toil, the lone man with no second, and the crowd that forgets the new king.')
+_dict155_es('hevel', add=' &#11088; ' + _Q4(True, 4) + ', <a href="ecclesiastes-4.es.html#v4-7">7</a>, <a href="ecclesiastes-4.es.html#v4-8">8</a> y <a href="ecclesiastes-4.es.html#v4-16">16</a> (ya en estas p&aacute;ginas): la envidia del trabajo, el hombre solo sin segundo, y la multitud que olvida al nuevo rey.')
+_dict155_en('amal', add=' &#11088; ' + _Q4(False, 4) + ', <a href="ecclesiastes-4.html#v4-6">6</a>, <a href="ecclesiastes-4.html#v4-8">8</a> and <a href="ecclesiastes-4.html#v4-9">9</a> (now on these pages): toil from envy, two handfuls of it, the lone man&rsquo;s toil without end, and the wage that two earn for it.')
+_dict155_es('amal', add=' &#11088; ' + _Q4(True, 4) + ', <a href="ecclesiastes-4.es.html#v4-6">6</a>, <a href="ecclesiastes-4.es.html#v4-8">8</a> y <a href="ecclesiastes-4.es.html#v4-9">9</a> (ya en estas p&aacute;ginas): el trabajo por envidia, dos puñados de &eacute;l, el trabajo sin fin del hombre solo y la paga que dos ganan por &eacute;l.')
+_dict155_en('ruach', add=' &#11088; ' + _Q4(False, 4) + ', <a href="ecclesiastes-4.html#v4-6">6</a> and <a href="ecclesiastes-4.html#v4-16">16</a> (now on these pages): &lsquo;a chasing of wind&rsquo; twice, and &lsquo;a striving of wind&rsquo; once, with the other noun.')
+_dict155_es('ruach', add=' &#11088; ' + _Q4(True, 4) + ', <a href="ecclesiastes-4.es.html#v4-6">6</a> y <a href="ecclesiastes-4.es.html#v4-16">16</a> (ya en estas p&aacute;ginas): &laquo;un correr tras el viento&raquo; dos veces, y &laquo;un empe&ntilde;o de viento&raquo; una vez, con el otro sustantivo.')
+_dict155_en('qinah', add=' &#11088; ' + _Q4(False, 4) + ' (now on these pages): <span data-heb="קנאת איש מרעהו">&lsquo;a man&rsquo;s envy of his neighbor&rsquo; stands in one verse of the Hebrew Bible</span>, the root of all toil and skill.')
+_dict155_es('qinah', add=' &#11088; ' + _Q4(True, 4) + ' (ya en estas p&aacute;ginas): <span data-heb="קנאת איש מרעהו">&laquo;la envidia del hombre contra su pr&oacute;jimo&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, la ra&iacute;z de todo trabajo y destreza.')
+_dict155_en('inyan', add=' &#11088; ' + _Q4(False, 8) + ' (now on these pages): the lone man&rsquo;s toil is &lsquo;vapor, and an evil business&rsquo;.')
+_dict155_es('inyan', add=' &#11088; ' + _Q4(True, 8) + ' (ya en estas p&aacute;ginas): el trabajo del hombre solo es &laquo;vapor, y un mal oficio&raquo;.')
+_dict155_en('sakhar', add=' &#11088; ' + _Q4(False, 9) + ' (now on these pages): &lsquo;a good reward for their toil&rsquo;, what two have that one does not.')
+_dict155_es('sakhar', add=' &#11088; ' + _Q4(True, 9) + ' (ya en estas p&aacute;ginas): &laquo;buena paga por su trabajo&raquo;, lo que tienen dos y no uno.')
+_dict155_en('misken', add=' &#11088; ' + _Q4(False, 13) + ' (now on these pages): &lsquo;a poor and wise youth&rsquo; better than an old and foolish king.')
+_dict155_es('misken', add=' &#11088; ' + _Q4(True, 13) + ' (ya en estas p&aacute;ginas): &laquo;un muchacho pobre y sabio&raquo; mejor que un rey viejo y necio.')
+
+CHRON_CHAPTERS["qoh4"] = dict(era="monarchy",
+    when="No narrative and no date: the tears of the oppressed with no comforter, the dead and the unborn praised, toil as envy, the lone man with no second, two better than one and a threefold cord, and a poor wise youth who replaces an old foolish king and is not rejoiced in by those who come after.",
+    clock="&#9888; Filed with the other chapters of Ecclesiastes under the monarchy because the book presents its speaker as a son of David, king in Jerusalem (1:1). The chapter names no king and gives no year, and the century the book was written is a separate question.")
+
+ART_SKIPPED['qoh4'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this chapter (two are better than one, the threefold cord, the oppressed under the sun, the poor wise youth and the old foolish king) in four phrasings; the hits were scanned books (Bible manuals, commentaries on Ecclesiastes, encyclopedias, a Doré family Bible volume) and no painting or print of these verses turned up. No image is recorded.")
