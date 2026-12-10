@@ -72144,6 +72144,37 @@ CHRON_CHAPTERS["psalms9"] = dict(era='monarchy',
 
 ART_SKIPPED['psalms9'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this psalm (the nations in the pit they made, the Lord on his throne judging the world); the hits were scanned books and poems and no painting or print of these lines turned up. No image is recorded.")
 
+# --- Psalms 12 ---
+def _P12(es, v):
+    return '<a href="psalms-12.%shtml#v12-%d">%s 12:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+for _s in ("baalil", "zullut"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("baalil", "ba&rsquo;alil", "בָּעֲלִיל", "ba&rsquo;alil",
+    "A WORD FOUND ONLY ONCE &mdash; the thing silver is refined in. <span data-heb=\"כסף צרוף בעליל לארץ\">&lsquo;Silver refined in a <em>ba&rsquo;alil</em> to the earth&rsquo; stands in one verse of the Hebrew Bible</span>, " + _P12(False, 6) + ". The sense is guessed from the sentence: a furnace, a crucible, a workshop. &#9888; The shelf prints &lsquo;a furnace of earth&rsquo; (KJV, ASV, Geneva), &lsquo;a smelting furnace of earth&rsquo; (NWT 1984) and &lsquo;a crucible&rsquo; (NIV). This translation leaves the word as the Hebrew has it.",
+    ("Psalms", 12, 6)))
+DICTIONARY_ES["baalil"] = ("ba&rsquo;alil",
+    "UNA PALABRA QUE SE HALLA UNA SOLA VEZ &mdash;aquello en que se refina la plata. <span data-heb=\"כסף צרוף בעליל לארץ\">&laquo;Plata refinada en un <em>ba&rsquo;alil</em> hacia la tierra&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _P12(True, 6) + ". El sentido se adivina por la frase: un horno, un crisol, un taller. &#9888; El estante imprime &laquo;horno de tierra&raquo; (RV60, RV 1909) y &laquo;horno de fundici&oacute;n de tierra&raquo; (TNM 1987). Esta traducci&oacute;n deja la palabra como la tiene el hebreo.")
+
+DICTIONARY.append(("zullut", "zullut", "זֻלּוּת", "zullut",
+    "A WORD FOUND ONLY ONCE &mdash; what is exalted among the sons of men when the wicked walk round about. <span data-heb=\"כרם זלות לבני אדם\">&lsquo;When <em>zullut</em> is exalted among the sons of men&rsquo; stands in one verse of the Hebrew Bible</span>, " + _P12(False, 8) + ". The sense is taken to be vileness, worthlessness, what is held cheap. &#9888; The shelf prints &lsquo;the vilest men&rsquo; (KJV), &lsquo;vileness&rsquo; (ASV, NWT 1984, TLB) and &lsquo;what is vile&rsquo; (NIV). This translation leaves the word as the Hebrew has it.",
+    ("Psalms", 12, 8)))
+DICTIONARY_ES["zullut"] = ("zullut",
+    "UNA PALABRA QUE SE HALLA UNA SOLA VEZ &mdash;lo que es exaltado entre los hijos de los hombres cuando los malvados andan por todas partes. <span data-heb=\"כרם זלות לבני אדם\">&laquo;Cuando la <em>zullut</em> es exaltada entre los hijos de los hombres&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _P12(True, 8) + ". Se toma el sentido como vileza, lo que no vale, lo que se tiene en poco. &#9888; El estante imprime &laquo;vileza&raquo; (RV60, TNM 1987) y &laquo;los m&aacute;s viles&raquo; (RV 1909). Esta traducci&oacute;n deja la palabra como la tiene el hebreo.")
+
+_dict155_en('chasid', add=' &#11088; ' + _P12(False, 1) + ' (now on these pages): &lsquo;the loyal one has come to an end&rsquo;.')
+_dict155_es('chasid', add=' &#11088; ' + _P12(True, 1) + ' (ya en estas p&aacute;ginas): &laquo;el leal ha llegado a su fin&raquo;.')
+_dict155_en('yafiach', add=' &#11088; ' + _P12(False, 5) + ' (now on these pages): &lsquo;the one who puffs at him&rsquo;, said of the one the poor are set in safety from.')
+_dict155_es('yafiach', add=' &#11088; ' + _P12(True, 5) + ' (ya en estas p&aacute;ginas): &laquo;del que le resopla&raquo;, dicho de aquel del que se pone a salvo a los pobres.')
+_dict155_en('sheminit', add=' &#11088; ' + _P12(False, 1) + ' (now on these pages): the heading again, &lsquo;for the leader, upon the <em>sheminit</em>&rsquo;.')
+_dict155_es('sheminit', add=' &#11088; ' + _P12(True, 1) + ' (ya en estas p&aacute;ginas): otra vez el encabezamiento, &laquo;para el director, sobre la <em>sheminit</em>&raquo;.')
+
+CHRON_CHAPTERS["psalms12"] = dict(era="monarchy",
+    when="A short psalm of David on the death of loyalty: Save, Jehovah, for the loyal one has come to an end; every man speaks emptiness to his neighbor with a smooth lip and a heart and a heart; Jehovah will cut off the smooth lips of those who say who is lord over us; then Jehovah speaks, Because of the plundering of the poor, now I will arise; the sayings of Jehovah are silver refined seven times; and the wicked walk round about.",
+    clock="&#9888; The heading gives David and no occasion; the psalm names no event and no year, and the shelf is not agreed on the situation.")
+
+ART_SKIPPED['psalms12'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this psalm (the loyal one gone, the smooth lips, silver refined seven times) in two phrasings; the hits were scanned periodicals and devotional books and no painting or print of this psalm turned up. No image is recorded.")
 # --- Psalms 11 ------------------------------------------------------------------------------------------------
 def _P11(es, v=1, txt=None):
     return '<a href="psalms-11.%shtml#v11-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 11:%d' % ('Salmo' if es else 'Psalm', v)))
@@ -72187,3 +72218,33 @@ ART_SKIPPED["psalms11"] = "Searched Wikimedia Commons on 2026-12-10 for art of t
 CHRON_CHAPTERS["psalms11"] = dict(era='monarchy',
     when='&ldquo;In Jehovah I have taken refuge&rdquo;: friends say &ldquo;Flee like a bird to your mountain,&rdquo; the wicked bend the bow to shoot at the upright in darkness, and the foundations are torn down. The answer is where Jehovah is: in his holy temple, his throne in the heavens, his eyes beholding and his eyelids testing; he tests the righteous, his soul hates the one who loves violence, he will rain snares, fire and sulfur and a scorching wind on the wicked, the portion of their cup &mdash; and the upright will behold his face.',
     clock='The heading says &ldquo;of David&rdquo; and the psalm names no event; Rashi sets it in David&rsquo;s exile from the Land, but the text does not. It is not dated, and it is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
+
+# --- Psalms 13 ------------------------------------------------------------------------------------------------
+def _P13(es, v=1, txt=None):
+    return '<a href="psalms-13.%shtml#v13-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 13:%d' % ('Salmo' if es else 'Psalm', v)))
+
+assert not any(_d[0] == "yagon" for _d in DICTIONARY) and "yagon" not in DICTIONARY_ES
+
+DICTIONARY.append(("yagon", "yagon", "יָגוֹן", "yagon",
+    'SORROW, grief &mdash; the heaviness of a heart that has been hurt. ' + _P13(False, 2) + ' (now on these pages): <span data-heb="יגון בלבבי">&lsquo;sorrow in my heart&rsquo; stands in one verse of the Hebrew Bible</span>, set against the &lsquo;How long&rsquo; asked four times in the first two verses.',
+    ("Psalms", 13, 2)))
+DICTIONARY_ES["yagon"] = ("yagon",
+    'TRISTEZA, pena &mdash;el peso de un corazón herido. ' + _P13(True, 2) + ' (ya en estas páginas): <span data-heb="יגון בלבבי">&laquo;tristeza en mi corazón&raquo; está en un solo versículo de la Biblia hebrea</span>, frente al &laquo;Hasta cuándo&raquo; preguntado cuatro veces en los dos primeros versículos.')
+
+_dict155_en('panim', add=' &#11088; ' + _P13(False, 1) + ' (now on these pages): <span data-heb="תסתיר את פניך">&lsquo;you hide your face&rsquo; stands in one verse of the Hebrew Bible</span>, the face hidden from a man who asks &lsquo;How long?&rsquo;.')
+_dict155_es('panim', add=' &#11088; ' + _P13(True, 1) + ' (ya en estas páginas): <span data-heb="תסתיר את פניך">&laquo;escondes tu rostro&raquo; está en un solo versículo de la Biblia hebrea</span>, el rostro escondido de un hombre que pregunta &laquo;¿Hasta cuándo?&raquo;.')
+_dict155_en('etsah', add=' &#11088; ' + _P13(False, 2) + ' (now on these pages): <em>etsot</em>, &lsquo;counsels&rsquo;, taken &lsquo;in my soul&rsquo; &mdash; plans turned over in a man alone.')
+_dict155_es('etsah', add=' &#11088; ' + _P13(True, 2) + ' (ya en estas páginas): <em>etsot</em>, &laquo;consejos&raquo;, tomados &laquo;en mi alma&raquo;: planes dados vueltas por un hombre solo.')
+_dict155_en('chesed', add=' &#11088; ' + _P13(False, 5) + ' (now on these pages): <span data-heb="בחסדך בטחתי">&lsquo;in your steadfast love I have trusted&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('chesed', add=' &#11088; ' + _P13(True, 5) + ' (ya en estas páginas): <span data-heb="בחסדך בטחתי">&laquo;en tu misericordia he confiado&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('batach', add=' &#11088; ' + _P13(False, 5) + ' (now on these pages): <em>batachti</em>, &lsquo;I have trusted&rsquo;, said after four verses of &lsquo;How long?&rsquo;.')
+_dict155_es('batach', add=' &#11088; ' + _P13(True, 5) + ' (ya en estas páginas): <em>batajti</em>, &laquo;he confiado&raquo;, dicho tras cuatro versículos de &laquo;¿Hasta cuándo?&raquo;.')
+_dict155_en('yeshuah', add=' &#11088; ' + _P13(False, 5) + ' (now on these pages): <em>bishuatekha</em>, &lsquo;in your salvation&rsquo;, the one in which the heart will exult.')
+_dict155_es('yeshuah', add=' &#11088; ' + _P13(True, 5) + ' (ya en estas páginas): <em>bishuatekha</em>, &laquo;en tu salvación&raquo;, aquella en la que se regocijará el corazón.')
+_dict155_en('gamal', add=' &#11088; ' + _P13(False, 6) + ' (now on these pages): <span data-heb="כי גמל עלי">&lsquo;for he has dealt bountifully with me&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('gamal', add=' &#11088; ' + _P13(True, 6) + ' (ya en estas páginas): <span data-heb="כי גמל עלי">&laquo;porque me ha tratado con generosidad&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+
+ART_SKIPPED["psalms13"] = "Searched Wikimedia Commons on 2026-12-10 for art of Psalm 13 (How long, Lord, forget me, a prayer of David); the hits were scanned books and unrelated volumes, and no single picture fit the psalm, so the page carries none."
+CHRON_CHAPTERS["psalms13"] = dict(era='monarchy',
+    when='&ldquo;How long, Jehovah?&rdquo; four times in two verses: will you forget me forever, hide your face, leave me taking counsel in my soul with sorrow in my heart, and let my enemy be exalted over me? Look, answer, give light to my eyes, lest I sleep the death and my enemy say &ldquo;I have prevailed.&rdquo; Then the turn: in your steadfast love I have trusted, my heart will exult in your salvation, I will sing to Jehovah, for he has dealt bountifully with me.',
+    clock='The heading says &ldquo;of David&rdquo; and the psalm names no event. It is not dated, and it is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
