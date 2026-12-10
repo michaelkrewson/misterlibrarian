@@ -71713,3 +71713,51 @@ CHRON_CHAPTERS["qoh5"] = dict(era='monarchy',
     clock='Undated. Filed with the other chapters of Ecclesiastes under the monarchy because the book presents its speaker as a son of David, king in Jerusalem (1:1); the chapter itself names no king and gives no year. The Hebrew text puts its first verse at the end of Hebrew chapter 4, so verse numbers here are one higher than the Hebrew from verse 2.')
 
 ART_SKIPPED['qoh5'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this chapter (keep thy foot at the house of God, the sleep of the labouring man); the hits were scanned books and tracts and no painting or print of these lines. No image is recorded.")
+
+# --- Jeremiah 7 ---
+def _J7(es, v):
+    return '<a href="jeremiah-7.%shtml#v7-%d">%s 7:%d</a>' % ('es.' if es else '', v, 'Jerem&iacute;as' if es else 'Jeremiah', v)
+
+for _s in ("maalal", "paritz", "kavvanim", "nezer"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("maalal", "ma&rsquo;alal", "מַעֲלָל", "ma&rsquo;allelekhem",
+    "A DEED, a doing &mdash; what a person&rsquo;s hands have done, the plural always of conduct. <span data-heb=\"היטיבו דרכיכם ומעלליכם\">&lsquo;Make your ways and your deeds good&rsquo; stands in three verses of the Hebrew Bible</span>, " + _J7(False, 3) + ", <a href=\"jeremiah-18.html#v18-11\">Jeremiah 18:11</a> and <a href=\"jeremiah-26.html#v26-13\">26:13</a>, each time as the way out. &#9888; The shelf prints &lsquo;doings&rsquo; (KJV), &lsquo;actions&rsquo; (NIV) and &lsquo;dealings&rsquo; (NWT 1984).",
+    ("Jeremiah", 7, 3)))
+DICTIONARY_ES["maalal"] = ("ma&rsquo;alal",
+    "UNA OBRA, un hecho &mdash;lo que las manos de una persona han hecho, el plural siempre de conducta. <span data-heb=\"היטיבו דרכיכם ומעלליכם\">&laquo;Hagan buenos sus caminos y sus obras&raquo; est&aacute; en tres vers&iacute;culos de la Biblia hebrea</span>, " + _J7(True, 3) + ", <a href=\"jeremiah-18.es.html#v18-11\">Jerem&iacute;as 18:11</a> y <a href=\"jeremiah-26.es.html#v26-13\">26:13</a>, cada vez como la salida. &#9888; El estante imprime &laquo;obras&raquo; (RV60), &laquo;acciones&raquo; (NVI) y &laquo;tratos&raquo; (TNM 1987).")
+
+DICTIONARY.append(("paritz", "paritz", "פָּרִיץ", "peritzim",
+    "A VIOLENT ONE, a robber &mdash; one who breaks through, from <em>paratz</em>, to breach. <span data-heb=\"המערת פרצים היה הבית הזה\">&lsquo;Has this house become a den of robbers&rsquo; stands in one verse of the Hebrew Bible</span>, " + _J7(False, 11) + ", the verse Jesus speaks in <a href=\"mark-11.html#v11-17\">Mark 11:17</a>. &#9888; The shelf prints &lsquo;robbers&rsquo; (KJV, ASV, NIV, NWT 1984) throughout.",
+    ("Jeremiah", 7, 11)))
+DICTIONARY_ES["paritz"] = ("paritz",
+    "UN VIOLENTO, un bandido &mdash;el que irrumpe, de <em>paratz</em>, abrir brecha. <span data-heb=\"המערת פרצים היה הבית הזה\">&laquo;&iquest;Se ha vuelto esta casa una cueva de bandidos?&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _J7(True, 11) + ", el vers&iacute;culo que Jes&uacute;s dice en <a href=\"mark-11.es.html#v11-17\">Marcos 11:17</a>. &#9888; El estante imprime &laquo;ladrones&raquo; (RV60, NVI) y &laquo;salteadores&raquo; (TNM 1987).")
+
+DICTIONARY.append(("kavvanim", "kavvanim", "כַּוָּנִים", "kavvanim",
+    "A WORD OF UNCERTAIN SENSE &mdash; what the women make of the dough for the queen of the heavens. <span data-heb=\"לעשות כונים למלכת השמים\">&lsquo;To make <em>kavvanim</em> for the queen of the heavens&rsquo; stands in one verse of the Hebrew Bible</span>, " + _J7(False, 18) + "; the word is found again in Jeremiah 44:19 (not yet on these pages). It is taken to be a kind of cake or loaf. &#9888; The shelf prints &lsquo;cakes&rsquo; (KJV, ASV, NIV) and &lsquo;sacrificial cakes&rsquo; (NWT 1984). This translation leaves the word as the Hebrew has it.",
+    ("Jeremiah", 7, 18)))
+DICTIONARY_ES["kavvanim"] = ("kavvanim",
+    "UNA PALABRA DE SENTIDO INCIERTO &mdash;lo que las mujeres hacen de la masa para la reina de los cielos. <span data-heb=\"לעשות כונים למלכת השמים\">&laquo;Para hacer <em>kavvanim</em> a la reina de los cielos&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _J7(True, 18) + "; la palabra se halla otra vez en Jerem&iacute;as 44:19 (todav&iacute;a no en estas p&aacute;ginas). Se la toma por una clase de torta o pan. &#9888; El estante imprime &laquo;tortas&raquo; (RV60, NVI) y &laquo;tortas de sacrificio&raquo; (TNM 1987). Esta traducci&oacute;n deja la palabra como la tiene el hebreo.")
+
+DICTIONARY.append(("nezer", "nezer", "נֵזֶר", "nizrekh",
+    "CONSECRATION, the sign of being set apart &mdash; the uncut hair of the nazirite (<a href=\"numbers-6.html#v6-7\">Numbers 6:7</a>), and elsewhere a crown. <span data-heb=\"גזי נזרך והשליכי\">&lsquo;Cut off your hair of consecration, and throw it away&rsquo; stands in one verse of the Hebrew Bible</span>, " + _J7(False, 29) + ", said to Jerusalem. &#9888; The shelf prints &lsquo;hair&rsquo; (KJV, ASV, NIV) and &lsquo;uncut hair&rsquo; (NWT 1984).",
+    ("Jeremiah", 7, 29)))
+DICTIONARY_ES["nezer"] = ("nezer",
+    "CONSAGRACI&Oacute;N, la se&ntilde;al de estar apartado &mdash;el cabello sin cortar del nazareo (<a href=\"numbers-6.es.html#v6-7\">N&uacute;meros 6:7</a>), y en otros lugares una corona. <span data-heb=\"גזי נזרך והשליכי\">&laquo;Corta tu cabellera de consagraci&oacute;n, y arr&oacute;jala&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _J7(True, 29) + ", dicho a Jerusal&eacute;n. &#9888; El estante imprime &laquo;cabello&raquo; (RV60, NVI) y &laquo;cabello no cortado&raquo; (TNM 1987).")
+
+_dict155_en('sheqer', add=' &#11088; ' + _J7(False, 4) + ' and <a href="jeremiah-7.html#v7-8">8</a> (now on these pages): &lsquo;words of the lie&rsquo;, the chant that the temple will save them.')
+_dict155_es('sheqer', add=' &#11088; ' + _J7(True, 4) + ' y <a href="jeremiah-7.es.html#v7-8">8</a> (ya en estas p&aacute;ginas): &laquo;palabras de la mentira&raquo;, el canto de que el templo los salvar&aacute;.')
+_dict155_en('hekhal', add=' &#11088; ' + _J7(False, 4) + ' (now on these pages): &lsquo;the temple of Jehovah&rsquo; said three times as a chant.')
+_dict155_es('hekhal', add=' &#11088; ' + _J7(True, 4) + ' (ya en estas p&aacute;ginas): &laquo;el templo de Jehov&aacute;&raquo; dicho tres veces como un canto.')
+_dict155_en('sherirut', add=' &#11088; ' + _J7(False, 24) + ' (now on these pages): &lsquo;in the stubbornness of their evil heart&rsquo;.')
+_dict155_es('sherirut', add=' &#11088; ' + _J7(True, 24) + ' (ya en estas p&aacute;ginas): &laquo;en la terquedad de su coraz&oacute;n malo&raquo;.')
+_dict155_en('emunah', add=' &#11088; ' + _J7(False, 28) + ' (now on these pages): &lsquo;faithfulness has perished, and is cut off from their mouth&rsquo;.')
+_dict155_es('emunah', add=' &#11088; ' + _J7(True, 28) + ' (ya en estas p&aacute;ginas): &laquo;la fidelidad ha perecido, y ha sido cortada de su boca&raquo;.')
+_dict155_en('gehenna', add=' &#11088; ' + _J7(False, 31) + ' and <a href="jeremiah-7.html#v7-32">32</a> (now on these pages): the valley of the son of Hinnom, where Topheth was built, is the place the Greek name comes from.')
+_dict155_es('gehenna', add=' &#11088; ' + _J7(True, 31) + ' y <a href="jeremiah-7.es.html#v7-32">32</a> (ya en estas p&aacute;ginas): el valle del hijo de Hinom, donde se edific&oacute; Tofet, es el lugar de donde viene el nombre griego.')
+
+CHRON_CHAPTERS["jer7"] = dict(era='exile',
+    when="The temple sermon: Jeremiah stands in the gate of the house of Jehovah and says that the chant &lsquo;the temple of Jehovah&rsquo; is a lie; steal, murder, commit adultery and then stand in the house and say &lsquo;we are delivered&rsquo; &mdash; has it become a den of robbers? Go and see Shiloh. Do not pray for this people; the household baking cakes for the queen of the heavens; burnt offerings that were not what Jehovah commanded; faithfulness perished from their mouth; the high places of Topheth in the valley of Hinnom, which becomes the valley of the slaughter; and the voices of the bridegroom and the bride silenced.",
+    clock="The chapter gives no date; the same sermon is placed at the beginning of the reign of Jehoiakim in Jeremiah 26:1, and the Babylonian conquest follows. &#9888; The shelf is not agreed on whether the two are one occasion.")
+
+ART_SKIPPED['jer7'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this chapter (Jeremiah&rsquo;s temple sermon, the den of robbers, the valley of Hinnom and Topheth) in three phrasings; the hits were scanned books (sermons, histories, Bible-customs volumes, a painting handbook) and no painting or print of these verses turned up. No image is recorded.")
