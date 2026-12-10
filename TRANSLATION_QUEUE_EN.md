@@ -28,7 +28,7 @@ the library stays connected whichever order we take.
 | | **Everything else: ordered by how heavily the book is read, then chapter number** | |
 | 1 | Psalms 7 |  |
 | 2 | Psalms 9 | **IN PROGRESS (PR #1260)**  |
-| 3 | Psalms 10 |  |
+| 3 | Psalms 10 | **IN PROGRESS (PR #1263)**  |
 | 4 | Psalms 11 |  |
 | 5 | Psalms 12 |  |
 | 6 | Psalms 13 |  |

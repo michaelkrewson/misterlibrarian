@@ -157,6 +157,14 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the forty-second batch (12-10): 4 entries, Mount Sinai to Maacah
+
+- Threads 5303-5306 (Mount Sinai, Olive tree, Shammah son of Agee, Maacah the queen mother). Map 98: `mount-sinai` and its alias `horeb` share thread 5303 (the Horeb page is the same mountain), plus `olive-tree`, `shammah-son-of-agee`, `maacah-queen-mother`. This is the last of the pool that had two matching, quality reference pages; the batch is short on purpose.
+- Sources: ISBE `S/sinai` (Conder), `O/olive-tree` (Masterman), `S/shammah` (Wolf), `M/maacah-maachah` (Ewing, nine men and women of the name; the Asa's-mother Maacah is number 4). Judaica `sinai-mount` (Lipschitz/Sperling; Gibson 2nd-ed. addition; Aggadah Freedman), `olive` (Feliks; Gilboa for modern Israel), `shammah` (Balter, a list), `maacah` (unsigned, a list).
+- Checks that mattered: Exodus 3:12 is plural in the Hebrew (the people serve), so not "he would"; the MT 1 Kings 6:31 reads "doors of olive wood" while the Judaica says the olive cannot be that wood, so the quote was dropped; 2 Chronicles 13:2 alone has Micaiah (11 and 15 have Maacah); Rudolph and Noth keep Maacah as Asa's mother, only Yeivin changes it; Abijam (MT) vs Abijah (the works).
+- Link traps: Bashan (an Aggadic name of Sinai; reworded).
+- Remaining unmapped pool: nothing known with two good pages; the rest need a different source or a decision to cover a title with one reference only.
+
 ## Source notes from the forty-first batch (12-10): 9 entries, Adam (city) to Jehoram of Israel
 
 - Short batch on purpose: the pool of unmapped MT titles with two matching, quality reference pages is nearly exhausted (all 450 unmapped slugs and a variant list were scanned against Judaica). Threads 5287-5291 (Adam city, Haran city, Elah son of Baasha, Nephilim, Eliphaz), 5292-5295 (Haman, Mordecai, Esther, Jehoram of Israel). One map (97) for all nine, MT slugs `adam-city`, `haran-city`, `elah-son-of-baasha`, `nephilim-entry`, `eliphaz`, `haman`, `mordecai`, `esther`, `jehoram-israel`. Stray map 94 (last batch) was a one-key landing; always launch once with all keys.
