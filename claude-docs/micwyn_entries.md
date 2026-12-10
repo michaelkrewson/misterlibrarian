@@ -157,6 +157,15 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the thirty-ninth batch (12-09): 20 entries, Tigris to Uzzah
+
+- Threads 5199-5203 (Tigris, Teman, Trachonitis, Misrephoth-maim, En-rogel), 5204-5208 (Ziph, Judea, Tadmor, Methuselah, Sheshbazzar), 5210-5214 (Uz, Tob, Tirhakah, Orpah, Lemuel), 5215-5219 (Shaphan, Theudas, Hiel, Heman, Uzzah). One map (94) for all twenty. Do not map `judean-wilderness`, `zeredah` or `zererah` to these threads.
+- Tadmor cites only Artzi's section of the long Judaica page. ISBE Ziph (1) also covers the Negeb Ziph; Ziph (2) is persons. ISBE Uz is two pages (`uz-%281%29`, `uz-%282%29`, URL-encode parentheses); ISBE Uzzah is `uzza-uzzah`; ISBE Jeduthun is only a cross-reference to Asaph, so Jeduthun was skipped.
+- Source conflicts caught by the advisor, worth repeating as a check: ISBE calls Orpah the wife of Mahlon, but Ruth 4:10 names Ruth as Mahlon's wife (lead kept neutral, both set side by side). Heman: ISBE splits two men, Judaica makes the Ezrahite the father of the singers. Shaphan: ISBE lists a second Shaphan as perhaps the father of Jaazaniah, Judaica lists Jaazaniah among the scribe's sons. Hiel: ISBE says sacrifice, Judaica says successive deaths; keep the lead on the verse's "at the cost of" wording. ISBE says "king of Edom" for 2 Kings 3:27 but the verse is Moab's king (named no king).
+- `[P]` chapters: Job 1, Ruth 1, Lamentations 4. NOFILE: Isaiah 37, Jeremiah 36, 39 and 40, 1 Chronicles 2, 6, 13, 15 and 25, 2 Chronicles 34, Psalms 88.
+- q.py is lenient on case and trailing punctuation and also searches the fetched source texts, so check capitalization ("And they set"), end punctuation outside the quote, and nested speech by hand.
+- Left for later: Jotham, Hilkiah, Shemaiah (several bearers), Tob done, Tarshish (ISBE place page is a cross-reference to Ships and Boats), Red Sea (`yam-suph`, long ISBE and Judaica with an Aggadah section), Argob, Kir-hareseth (no ISBE slug found), Paran (ISBE `paran-el-paran`, not yet read).
+
 ## Source notes from the thirty-eighth batch (12-09): 20 entries, Mount Gilboa to Zoan
 
 - Threads 5154-5158 (Mount Gilboa, Eshtaol, Rephidim, Gath-hepher, Mount Tabor), 5163-5167 (Dibon, Susa, Bethphage, Hazeroth, Hadrach), 5171-5175 (Lo-debar, Minnith, Chebar, Sepharad, Arabah), 5178-5182 (Thebez, Zaphon, Zarethan, Zered, Zoan). One map (93) for all twenty.
