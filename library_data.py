@@ -71925,3 +71925,59 @@ CHRON_CHAPTERS["psalms3"] = dict(era='monarchy',
     clock='Undated. The heading names David and Absalom&rsquo;s revolt; 2 Samuel 15&ndash;18 tells that flight, and the psalm itself gives no day or place. A heading is part of the Hebrew text but whether it was written with the psalm is a question this page leaves open.')
 
 ART_SKIPPED['psalms3'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this psalm (David fleeing from Absalom, David and Absalom's revolt, Doré's David scenes); the hits were scanned books, Dryden's poem Absalom and Achitophel and Doré gallery volumes with no single plate identified as this scene. No image is recorded.")
+
+# --- Psalms 6 -------------------------------------------------------------------------------------------------
+def _P6(es, v=1, txt=None):
+    return '<a href="psalms-6.%shtml#v6-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 6:%d' % ('Salmo' if es else 'Psalm', v)))
+
+assert not any(_d[0] in ("umlal", "ashash", "sheminit") for _d in DICTIONARY) and not any(k in DICTIONARY_ES for k in ("umlal", "ashash", "sheminit"))
+
+DICTIONARY.append(("umlal", "umlal", "אֻמְלַל", "umlal",
+    'WITHERED, drooping &mdash; a plant&rsquo;s verb said of a person: ' + _P6(False, 2) + ' (now on these pages), &lsquo;be gracious to me, Jehovah, for I am withered&rsquo;. <span data-heb-read="אמלל">The letters stand in fifteen verses of the Hebrew Bible</span>, and in most of them it is the vine, the fig tree, the field or the city that droops. &#9888; The shelf: <span class="tag t-kjv">KJV</span> &lsquo;I am weak&rsquo;, <span class="tag t-asv">ASV</span> &lsquo;I am withered away&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;I am faint&rsquo;, <span class="tag t-nwt">NWT 1984</span> &lsquo;I am fading away&rsquo;.',
+    ("Psalms", 6, 2)))
+DICTIONARY_ES["umlal"] = ("umlál",
+    'MARCHITO, decaído &mdash;un verbo de planta dicho de una persona: ' + _P6(True, 2) + ' (ya en estas páginas), &laquo;ten gracia de mí, Jehová, porque estoy marchito&raquo;. <span data-heb-read="אמלל">Las letras están en quince versículos de la Biblia hebrea</span>, y en la mayoría es la vid, la higuera, el campo o la ciudad lo que se marchita. &#9888; El estante: <span class="tag t-rv60">RV60</span> &laquo;porque estoy enfermo&raquo;, <span class="tag t-nvi">NVI</span> &laquo;porque desfallezco&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;porque voy decayendo&raquo;.')
+
+DICTIONARY.append(("ashash", "ashash", "עָשְׁשָׁה", "ashshah",
+    'TO WASTE AWAY, to grow dim &mdash; said of the eye: ' + _P6(False, 7) + ' (now on these pages), <span data-heb="עששה מכעס עיני">&lsquo;my eye is wasted from vexation&rsquo; stands in one verse of the Hebrew Bible</span>. <span data-heb="עשש">The verb stands in three verses</span>: this one, <a href="psalms-31.html#v31-9">Psalm 31:9</a> and <a href="psalms-31.html#v31-10">31:10</a> (now on these pages). Rashi reads it as a lantern, an eye &lsquo;which has impaired vision&rsquo;. &#9888; The shelf: <span class="tag t-kjv">KJV</span> &lsquo;consumed&rsquo;, <span class="tag t-asv">ASV</span> &lsquo;wasteth away&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;grow weak&rsquo;.',
+    ("Psalms", 6, 7)))
+DICTIONARY_ES["ashash"] = ("ashshá",
+    'CONSUMIRSE, apagarse &mdash;dicho del ojo: ' + _P6(True, 7) + ' (ya en estas páginas), <span data-heb="עששה מכעס עיני">&laquo;mi ojo está gastado de enojo&raquo; está en un solo versículo de la Biblia hebrea</span>. <span data-heb="עשש">El verbo está en tres versículos</span>: este, <a href="psalms-31.es.html#v31-9">Salmo 31:9</a> y <a href="psalms-31.es.html#v31-10">31:10</a> (ya en estas páginas). Rashi lo lee como una linterna, un ojo &laquo;de visión dañada&raquo;. &#9888; El estante: <span class="tag t-rv60">RV60</span> &laquo;gastados de sufrir&raquo;, <span class="tag t-nvi">NVI</span> &laquo;Se consumen mis ojos&raquo;, <span class="tag t-rv">RV&nbsp;1909</span> &laquo;carcomidos de descontento&raquo;.')
+
+DICTIONARY.append(("sheminit", "sheminit", "שְּׁמִינִית", "hashsheminit",
+    'THE SHEMINITH &mdash; a word in two psalm headings, &lsquo;on the Sheminith&rsquo;: ' + _P6(False, 1) + ' (now on these pages), Psalm 12:1 and 1 Chronicles 15:21 (neither yet on these pages). <span data-heb="על השמינית">The words stand in three verses of the Hebrew Bible</span>. It means &lsquo;the eighth&rsquo;, and what is eighth is not known; Rashi says an eight-stringed harp, and the <span class="tag t-douay">Douay</span> prints &lsquo;for the octave&rsquo;. This house leaves it as a name.',
+    ("Psalms", 6, 1)))
+DICTIONARY_ES["sheminit"] = ("hashsheminít",
+    'LA SHEMINIT &mdash;una palabra en dos encabezados de salmos, &laquo;sobre la Sheminit&raquo;: ' + _P6(True, 1) + ' (ya en estas páginas), Salmo 12:1 y 1 Crónicas 15:21 (ninguno todavía en estas páginas). <span data-heb="על השמינית">Las palabras están en tres versículos de la Biblia hebrea</span>. Significa &laquo;la octava&raquo;, y no se sabe qué es lo octavo; Rashi dice un arpa de ocho cuerdas, y la Douay imprime &laquo;for the octave&raquo;. Esta casa la deja como nombre.')
+
+_dict155_en('bahal', add=' &#11088; ' + _P6(False, 2) + ' to ' + _P6(False, 10, '6:10') + ' (now on these pages): the one verb three times, the bones dismayed, the soul &lsquo;greatly dismayed&rsquo;, and then the enemies &lsquo;greatly dismayed&rsquo;.')
+_dict155_es('bahal', add=' &#11088; ' + _P6(True, 2) + ' a ' + _P6(True, 10, '6:10') + ' (ya en estas páginas): el mismo verbo tres veces, los huesos turbados, el alma &laquo;muy turbada&raquo;, y luego los enemigos &laquo;muy turbados&raquo;.')
+_dict155_en('chanan', add=' &#11088; ' + _P6(False, 2) + ' (now on these pages): &lsquo;be gracious to me, Jehovah&rsquo;, with the cry for healing.')
+_dict155_es('chanan', add=' &#11088; ' + _P6(True, 2) + ' (ya en estas páginas): &laquo;ten gracia de mí, Jehová&raquo;, con el clamor por sanidad.')
+_dict155_en('rapha', add=' &#11088; ' + _P6(False, 2) + ' (now on these pages): &lsquo;heal me, Jehovah, for my bones are dismayed&rsquo;.')
+_dict155_es('rapha', add=' &#11088; ' + _P6(True, 2) + ' (ya en estas páginas): &laquo;sáname, Jehová, porque mis huesos están turbados&raquo;.')
+_dict155_en('chesed', add=' &#11088; ' + _P6(False, 4) + ' (now on these pages): <span data-heb="הושיעני למען חסדך">&lsquo;save me for the sake of your steadfast love&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('chesed', add=' &#11088; ' + _P6(True, 4) + ' (ya en estas páginas): <span data-heb="הושיעני למען חסדך">&laquo;sálvame por tu amor leal&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('sheol', add=' &#11088; ' + _P6(False, 5) + ' (now on these pages): <span data-heb="בשאול מי יודה">&lsquo;in Sheol, who will give thanks&rsquo; stands in one verse of the Hebrew Bible</span>, the argument of <a href="psalms-30.html#v30-9">Psalm 30:9</a>.')
+_dict155_es('sheol', add=' &#11088; ' + _P6(True, 5) + ' (ya en estas páginas): <span data-heb="בשאול מי יודה">&laquo;en el Seol, ¿quién dará gracias?&raquo; está en un solo versículo de la Biblia hebrea</span>, el argumento de <a href="psalms-30.es.html#v30-9">Salmo 30:9</a>.')
+_dict155_en('yadah', add=' &#11088; ' + _P6(False, 5) + ' (now on these pages): the thanks the dead cannot give.')
+_dict155_es('yadah', add=' &#11088; ' + _P6(True, 5) + ' (ya en estas páginas): las gracias que los muertos no pueden dar.')
+_dict155_en('kaas', add=' &#11088; ' + _P6(False, 7) + ' (now on these pages): the eye wasted &lsquo;from vexation&rsquo;, with <a href="psalms-31.html#v31-9">Psalm 31:9</a>.')
+_dict155_es('kaas', add=' &#11088; ' + _P6(True, 7) + ' (ya en estas páginas): el ojo gastado &laquo;de enojo&raquo;, con <a href="psalms-31.es.html#v31-9">Salmo 31:9</a>.')
+_dict155_en('aven', add=' &#11088; ' + _P6(False, 8) + ' (now on these pages): <span data-heb="פעלי און">&lsquo;workers of iniquity&rsquo; stands in twenty-two verses of the Hebrew Bible</span>; here it is sent away, and Jesus says it again in <a href="matthew-7.html#v7-23">Matthew 7:23</a>.')
+_dict155_es('aven', add=' &#11088; ' + _P6(True, 8) + ' (ya en estas páginas): <span data-heb="פעלי און">&laquo;los que obran iniquidad&raquo; está en veintidós versículos de la Biblia hebrea</span>; aquí se les despide, y Jesús lo dice otra vez en <a href="matthew-7.es.html#v7-23">Mateo 7:23</a>.')
+_dict155_en('shama', add=' &#11088; ' + _P6(False, 8) + ' and ' + _P6(False, 9, '6:9') + ' (now on these pages): &lsquo;Jehovah has heard&rsquo; twice running, then &lsquo;accepts my prayer&rsquo;.')
+_dict155_es('shama', add=' &#11088; ' + _P6(True, 8) + ' y ' + _P6(True, 9, '6:9') + ' (ya en estas páginas): &laquo;Jehová ha oído&raquo; dos veces seguidas, y luego &laquo;acepta mi oración&raquo;.')
+_dict155_en('bosh', add=' &#11088; ' + _P6(False, 10) + ' (now on these pages): <span data-heb="ישבו יבשו רגע">&lsquo;they will turn back, they will be ashamed in an instant&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('bosh', add=' &#11088; ' + _P6(True, 10) + ' (ya en estas páginas): <span data-heb="ישבו יבשו רגע">&laquo;volverán atrás, serán avergonzados en un instante&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('yakach', add=' &#11088; ' + _P6(False, 1) + ' (now on these pages): <span data-heb="אל באפך תוכיחני">&lsquo;do not rebuke me in your anger&rsquo; stands in one verse of the Hebrew Bible</span>; the form <em>tokhicheni</em> stands in two verses, here and Psalm 38:2 (not yet on these pages).')
+_dict155_es('yakach', add=' &#11088; ' + _P6(True, 1) + ' (ya en estas páginas): <span data-heb="אל באפך תוכיחני">&laquo;no me reprendas en tu ira&raquo; está en un solo versículo de la Biblia hebrea</span>; la forma <em>tojijéni</em> está en dos versículos, aquí y en el Salmo 38:2 (todavía no en estas páginas).')
+_ency155_en('david', add=' &#11088; ' + _P6(False, 1) + ' (now on these pages): the heading &lsquo;a psalm of David&rsquo; over a prayer in sickness that names no sin.')
+_ency155_es('david', add=' &#11088; ' + _P6(True, 1) + ' (ya en estas páginas): el encabezado &laquo;salmo de David&raquo; sobre una oración en la enfermedad que no nombra ningún pecado.')
+
+ART_SKIPPED["psalms6"] = "Searched Wikimedia Commons on 2026-12-10 for art of this psalm (David weeping, the penitential psalms, Psalm 6 and Domine ne in furore miniatures, King David penitent); the hits were scanned books and library catalogues, and no picture fit the psalm, so the page carries none."
+CHRON_CHAPTERS["psalms6"] = dict(era='monarchy',
+    when='A prayer in sickness: &ldquo;Jehovah, do not rebuke me in your anger&rdquo;; be gracious to me, I am withered, my bones are dismayed; how long?; return, rescue my soul; in Sheol who will give you thanks?; I make my bed swim with tears, my eye is wasted from vexation; then &ldquo;Depart from me, all you workers of iniquity, for Jehovah has heard the voice of my weeping,&rdquo; and the enemies turn back, ashamed in an instant.',
+    clock='The heading says &ldquo;of David&rdquo; and the psalm gives no event and names no sin; it is not dated, and it is filed here under the monarchy as an undated psalm, as Psalms 4, 121 and 130 are.')
+_dict155_en('bahal', old='of Psalm 6:10 (6:11 in the Hebrew numbering; not yet on these pages)', new='of <a href="psalms-6.html#v6-10">Psalm 6:10</a> (6:11 in the Hebrew numbering; now on these pages)')
+_dict155_es('bahal', old='del Salmo 6:10 (6:11 en la numeraci&oacute;n hebrea; todav&iacute;a no en estas p&aacute;ginas)', new='del <a href="psalms-6.es.html#v6-10">Salmo 6:10</a> (6:11 en la numeraci&oacute;n hebrea; ya en estas p&aacute;ginas)')
