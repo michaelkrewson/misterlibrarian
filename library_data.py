@@ -72417,3 +72417,43 @@ ART_SKIPPED["psalms26"] = "Searched Wikimedia Commons on 2026-12-10 for art of P
 CHRON_CHAPTERS["psalms26"] = dict(era='monarchy',
     when='&ldquo;Judge me, Jehovah, for I have walked in my integrity&rdquo;: test me, refine my kidneys and my heart, for your steadfast love is before my eyes. He has not sat with men of vanity or the assembly of evildoers; he will wash his hands in innocence and go around the altar, tell of all the wonders, and loves the dwelling of the house and the place where the glory tabernacles. Do not gather my soul with sinners, men of blood, whose right hand is full of bribes; I will walk in my integrity: redeem me and be gracious. My foot stands on level ground; in the assemblies I will bless Jehovah.',
     clock='The heading says only &ldquo;of David&rdquo; and the psalm names no event. It is not dated, and it is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
+
+# --- Psalm 28 -------------------------------------------------------------------------------------------------
+def _P28(es, v=1, txt=None):
+    return '<a href="psalms-28.%shtml#v28-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 28:%d' % ('Salmo' if es else 'Psalm', v)))
+
+for _s in ('harac', 'oz'):
+    assert _s not in [_d[0] for _d in DICTIONARY] and _s not in DICTIONARY_ES, _s
+
+_dict155_en("bor", add=' &#11088; ' + _P28(False, 1) + ': <span data-heb="יורדי בור">&lsquo;those going down to the pit&rsquo; (<em>yordei vor</em>) stands in eleven verses of the Hebrew Bible</span>, here, <a href="proverbs-1.html#v12">Proverbs 1:12</a> and <a href="ezekiel-26.html#v26-20">Ezekiel 26:20</a> among them; the speaker fears Jehovah&rsquo;s silence will make him one of them.')
+_dict155_es("bor", add=' &#11088; ' + _P28(True, 1) + ': <span data-heb="יורדי בור">&laquo;los que bajan al hoyo&raquo; (<em>yordei vor</em>) está en once versículos de la Biblia hebrea</span>, este, <a href="proverbs-1.es.html#v12">Proverbios 1:12</a> y <a href="ezekiel-26.es.html#v26-20">Ezequiel 26:20</a> entre ellos; el que habla teme que el silencio de Jehová lo haga uno de ellos.')
+
+DICTIONARY.append(("harac", "harac", "הָרַס", "harac",
+    'TO TEAR DOWN, to break through &mdash; the verb of walls, altars and houses, and the first of the pairs in Jeremiah&rsquo;s commission, &lsquo;to pluck up and to break down &hellip; to build and to plant&rsquo; (<a href="jeremiah-1.html#v10">Jeremiah 1:10</a>). <span data-heb="יהרסם ולא יבנם">&lsquo;He will tear them down and not build them up&rsquo; (<em>yehersem velo yivnem</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P28(False, 5) + ', where the reason is that the wicked have no regard for the deeds of Jehovah.',
+    ("Psalms", 28, 5)))
+DICTIONARY_ES["harac"] = ("harac",
+    'DERRIBAR, demoler &mdash;el verbo de muros, altares y casas, y el primero de los pares de la comisión de Jeremías, &laquo;arrancar y derribar &hellip; edificar y plantar&raquo; (<a href="jeremiah-1.es.html#v10">Jeremías 1:10</a>). <span data-heb="יהרסם ולא יבנם">&laquo;Los derribará y no los edificará&raquo; (<em>yehersem velo yivnem</em>) está en solo un versículo de la Biblia hebrea</span>, ' + _P28(True, 5) + ', donde la razón es que los malvados no atienden a las obras de Jehová.')
+
+DICTIONARY.append(("oz", "oz", "עֹז", "oz",
+    'STRENGTH &mdash; might, power, and by extension the thing that is strong: a stronghold, a song of victory. In ' + _P28(False, 7) + ' it is the first of two words of a pair, <em>uzzi umaginni</em>, &lsquo;my strength and my shield&rsquo; (<span data-heb="עזי ומגני">only one verse of the Hebrew Bible</span>), and in verse 8 it is <em>oz lamo</em>, &lsquo;a strength for them&rsquo;, for the people, with <a href="dictionary.html#maoz"><em>ma&rsquo;oz</em></a> carrying it to the anointed.',
+    ("Psalms", 28, 7)))
+DICTIONARY_ES["oz"] = ("oz",
+    'FUERZA &mdash;poder, y por extensión lo que es fuerte: una plaza fuerte, un canto de victoria. En ' + _P28(True, 7) + ' es la primera de las dos palabras de un par, <em>uzzi umaginni</em>, &laquo;mi fuerza y mi escudo&raquo; (<span data-heb="עזי ומגני">solo un versículo de la Biblia hebrea</span>), y en el versículo 8 es <em>oz lamo</em>, &laquo;una fuerza para ellos&raquo;, para el pueblo, con <a href="dictionary.html#maoz"><em>ma&rsquo;oz</em></a> llevándola hasta el ungido.')
+
+_dict155_en("devir", add=' &#11088; ' + _P28(False, 2) + ': <em>el devir qodshekha</em>, &lsquo;toward your holy inner sanctuary&rsquo;; <span data-heb="אל דביר קדשך">the phrase stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("devir", add=' &#11088; ' + _P28(True, 2) + ': <em>el devir qodshekha</em>, &laquo;hacia tu santo santuario interior&raquo;; <span data-heb="אל דביר קדשך">la frase está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("alaz", add=' &#11088; ' + _P28(False, 7) + ': <em>vaya&rsquo;aloz libbi</em>, &lsquo;so my heart exults&rsquo;, after the heart that trusted was helped.')
+_dict155_es("alaz", add=' &#11088; ' + _P28(True, 7) + ': <em>vaya&rsquo;aloz libbi</em>, &laquo;por eso mi corazón se alegra&raquo;, después de que el corazón que confió fue ayudado.')
+_dict155_en("gamal", add=' &#11088; ' + _P28(False, 4) + ': <em>gemulam</em>, &lsquo;what they deserve&rsquo;, the noun of the same root, asked for the wicked.')
+_dict155_es("gamal", add=' &#11088; ' + _P28(True, 4) + ': <em>gemulam</em>, &laquo;lo que merecen&raquo;, el sustantivo de la misma raíz, pedido para los malvados.')
+_dict155_en("nachalah", add=' &#11088; ' + _P28(False, 9) + ': <em>uvarekh et-nachalatekha</em>, &lsquo;and bless your inheritance&rsquo;, with <em>ure&rsquo;em venasse&rsquo;em</em>, &lsquo;shepherd them and carry them&rsquo;; <span data-heb="ורעם ונשאם">that phrase stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("nachalah", add=' &#11088; ' + _P28(True, 9) + ': <em>uvarekh et-nachalatekha</em>, &laquo;y bendice tu heredad&raquo;, con <em>ure&rsquo;em venasse&rsquo;em</em>, &laquo;pastoréalos y llévalos&raquo;; <span data-heb="ורעם ונשאם">esa frase está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("maoz", add=' &#11088; ' + _P28(False, 8) + ': <em>uma&rsquo;oz yeshu&rsquo;ot meshicho hu</em>, &lsquo;a stronghold of salvation for his anointed&rsquo;; <span data-heb="מעוז ישועות">the first two words stand in only one verse of the Hebrew Bible</span>.')
+_dict155_es("maoz", add=' &#11088; ' + _P28(True, 8) + ': <em>uma&rsquo;oz yeshu&rsquo;ot meshicho hu</em>, &laquo;una plaza fuerte de salvación para su ungido&raquo;; <span data-heb="מעוז ישועות">las dos primeras palabras están en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("magen", add=' &#11088; ' + _P28(False, 7) + ': <em>uzzi umaginni</em>, &lsquo;my strength and my shield&rsquo;.')
+_dict155_es("magen", add=' &#11088; ' + _P28(True, 7) + ': <em>uzzi umaginni</em>, &laquo;mi fuerza y mi escudo&raquo;.')
+
+CHRON_CHAPTERS["psalms28"] = dict(era='monarchy',
+    when="Of David: to you, Jehovah, I call; do not be deaf to me, lest I become like those going down to the pit; hear the voice of my supplications as I lift my hands toward your inner sanctuary; do not drag me away with the wicked who speak peace while evil is in their hearts; give them according to their deeds; he will tear them down and not build them up; blessed be Jehovah, who heard; my strength and my shield; a stronghold of salvation for his anointed; save your people, bless your inheritance, shepherd them and carry them forever.",
+    clock="Undated. The heading names David and gives no occasion; the wicked are not named.")
+ART_SKIPPED['psalms28'] = ("Searched Wikimedia Commons on 2026-12-10 for art of Psalm 28 (a prayer with raised hands; the shepherd who carries his flock). The results were the Book of Common Prayer, a psalter with music, and a third-century Good Shepherd statue, a later Christian image that does not illustrate this psalm itself. No image is recorded here.")
