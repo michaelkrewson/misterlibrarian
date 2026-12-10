@@ -72143,3 +72143,35 @@ CHRON_CHAPTERS["psalms9"] = dict(era='monarchy',
     clock='Undated. The heading names David and Muthlabben and gives no occasion; the Hebrew psalm is bound to Psalm 10 by a broken alphabetic pattern, and the Greek and Latin number the two together as one.')
 
 ART_SKIPPED['psalms9'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this psalm (the nations in the pit they made, the Lord on his throne judging the world); the hits were scanned books and poems and no painting or print of these lines turned up. No image is recorded.")
+
+# --- Psalms 12 ---
+def _P12(es, v):
+    return '<a href="psalms-12.%shtml#v12-%d">%s 12:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+for _s in ("baalil", "zullut"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("baalil", "ba&rsquo;alil", "בָּעֲלִיל", "ba&rsquo;alil",
+    "A WORD FOUND ONLY ONCE &mdash; the thing silver is refined in. <span data-heb=\"כסף צרוף בעליל לארץ\">&lsquo;Silver refined in a <em>ba&rsquo;alil</em> to the earth&rsquo; stands in one verse of the Hebrew Bible</span>, " + _P12(False, 6) + ". The sense is guessed from the sentence: a furnace, a crucible, a workshop. &#9888; The shelf prints &lsquo;a furnace of earth&rsquo; (KJV, ASV, Geneva), &lsquo;a smelting furnace of earth&rsquo; (NWT 1984) and &lsquo;a crucible&rsquo; (NIV). This translation leaves the word as the Hebrew has it.",
+    ("Psalms", 12, 6)))
+DICTIONARY_ES["baalil"] = ("ba&rsquo;alil",
+    "UNA PALABRA QUE SE HALLA UNA SOLA VEZ &mdash;aquello en que se refina la plata. <span data-heb=\"כסף צרוף בעליל לארץ\">&laquo;Plata refinada en un <em>ba&rsquo;alil</em> hacia la tierra&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _P12(True, 6) + ". El sentido se adivina por la frase: un horno, un crisol, un taller. &#9888; El estante imprime &laquo;horno de tierra&raquo; (RV60, RV 1909) y &laquo;horno de fundici&oacute;n de tierra&raquo; (TNM 1987). Esta traducci&oacute;n deja la palabra como la tiene el hebreo.")
+
+DICTIONARY.append(("zullut", "zullut", "זֻלּוּת", "zullut",
+    "A WORD FOUND ONLY ONCE &mdash; what is exalted among the sons of men when the wicked walk round about. <span data-heb=\"כרם זלות לבני אדם\">&lsquo;When <em>zullut</em> is exalted among the sons of men&rsquo; stands in one verse of the Hebrew Bible</span>, " + _P12(False, 8) + ". The sense is taken to be vileness, worthlessness, what is held cheap. &#9888; The shelf prints &lsquo;the vilest men&rsquo; (KJV), &lsquo;vileness&rsquo; (ASV, NWT 1984, TLB) and &lsquo;what is vile&rsquo; (NIV). This translation leaves the word as the Hebrew has it.",
+    ("Psalms", 12, 8)))
+DICTIONARY_ES["zullut"] = ("zullut",
+    "UNA PALABRA QUE SE HALLA UNA SOLA VEZ &mdash;lo que es exaltado entre los hijos de los hombres cuando los malvados andan por todas partes. <span data-heb=\"כרם זלות לבני אדם\">&laquo;Cuando la <em>zullut</em> es exaltada entre los hijos de los hombres&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _P12(True, 8) + ". Se toma el sentido como vileza, lo que no vale, lo que se tiene en poco. &#9888; El estante imprime &laquo;vileza&raquo; (RV60, TNM 1987) y &laquo;los m&aacute;s viles&raquo; (RV 1909). Esta traducci&oacute;n deja la palabra como la tiene el hebreo.")
+
+_dict155_en('chasid', add=' &#11088; ' + _P12(False, 1) + ' (now on these pages): &lsquo;the loyal one has come to an end&rsquo;.')
+_dict155_es('chasid', add=' &#11088; ' + _P12(True, 1) + ' (ya en estas p&aacute;ginas): &laquo;el leal ha llegado a su fin&raquo;.')
+_dict155_en('yafiach', add=' &#11088; ' + _P12(False, 5) + ' (now on these pages): &lsquo;the one who puffs at him&rsquo;, said of the one the poor are set in safety from.')
+_dict155_es('yafiach', add=' &#11088; ' + _P12(True, 5) + ' (ya en estas p&aacute;ginas): &laquo;del que le resopla&raquo;, dicho de aquel del que se pone a salvo a los pobres.')
+_dict155_en('sheminit', add=' &#11088; ' + _P12(False, 1) + ' (now on these pages): the heading again, &lsquo;for the leader, upon the <em>sheminit</em>&rsquo;.')
+_dict155_es('sheminit', add=' &#11088; ' + _P12(True, 1) + ' (ya en estas p&aacute;ginas): otra vez el encabezamiento, &laquo;para el director, sobre la <em>sheminit</em>&raquo;.')
+
+CHRON_CHAPTERS["psalms12"] = dict(era="monarchy",
+    when="A short psalm of David on the death of loyalty: Save, Jehovah, for the loyal one has come to an end; every man speaks emptiness to his neighbor with a smooth lip and a heart and a heart; Jehovah will cut off the smooth lips of those who say who is lord over us; then Jehovah speaks, Because of the plundering of the poor, now I will arise; the sayings of Jehovah are silver refined seven times; and the wicked walk round about.",
+    clock="&#9888; The heading gives David and no occasion; the psalm names no event and no year, and the shelf is not agreed on the situation.")
+
+ART_SKIPPED['psalms12'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this psalm (the loyal one gone, the smooth lips, silver refined seven times) in two phrasings; the hits were scanned periodicals and devotional books and no painting or print of this psalm turned up. No image is recorded.")
