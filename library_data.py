@@ -72364,3 +72364,22 @@ ART_SKIPPED["psalms26"] = "Searched Wikimedia Commons on 2026-12-10 for art of P
 CHRON_CHAPTERS["psalms26"] = dict(era='monarchy',
     when='&ldquo;Judge me, Jehovah, for I have walked in my integrity&rdquo;: test me, refine my kidneys and my heart, for your steadfast love is before my eyes. He has not sat with men of vanity or the assembly of evildoers; he will wash his hands in innocence and go around the altar, tell of all the wonders, and loves the dwelling of the house and the place where the glory tabernacles. Do not gather my soul with sinners, men of blood, whose right hand is full of bribes; I will walk in my integrity: redeem me and be gracious. My foot stands on level ground; in the assemblies I will bless Jehovah.',
     clock='The heading says only &ldquo;of David&rdquo; and the psalm names no event. It is not dated, and it is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
+
+# --- Psalms 29 ---
+def _P29(es, v):
+    return '<a href="psalms-29.%shtml#v29-%d">%s 29:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+_dict155_en('reem', add=' &#11088; ' + _P29(False, 6) + ' (now on these pages): &lsquo;Lebanon and Sirion like a son of the <em>re&rsquo;emim</em>&rsquo;, the shelf printing &lsquo;unicorn&rsquo; (KJV) and &lsquo;wild ox&rsquo; (ASV, NIV).')
+_dict155_es('reem', add=' &#11088; ' + _P29(True, 6) + ' (ya en estas p&aacute;ginas): &laquo;al L&iacute;bano y al Siri&oacute;n como un hijo de los <em>re&rsquo;emim</em>&raquo;, que el estante imprime &laquo;b&uacute;falos&raquo; (RV60) y &laquo;toros salvajes&raquo; (TNM 1987).')
+_dict155_en('hekhal', add=' &#11088; ' + _P29(False, 9) + ' (now on these pages): &lsquo;and in his temple all of it says, Glory&rsquo;.')
+_dict155_es('hekhal', add=' &#11088; ' + _P29(True, 9) + ' (ya en estas p&aacute;ginas): &laquo;y en su templo todo &eacute;l dice: &iexcl;Gloria!&raquo;.')
+_dict155_en('kavod', add=' &#11088; ' + _P29(False, 1) + ', <a href="psalms-29.html#v29-3">3</a> and <a href="psalms-29.html#v29-9">9</a> (now on these pages): the glory given, the God of glory, and the glory said in the temple.')
+_dict155_es('kavod', add=' &#11088; ' + _P29(True, 1) + ', <a href="psalms-29.es.html#v29-3">3</a> y <a href="psalms-29.es.html#v29-9">9</a> (ya en estas p&aacute;ginas): la gloria dada, el Dios de gloria y la gloria dicha en el templo.')
+_dict155_en('shalom', add=' &#11088; ' + _P29(False, 11) + ' (now on these pages): &lsquo;Jehovah will bless his people with peace&rsquo;, the last word of the psalm.')
+_dict155_es('shalom', add=' &#11088; ' + _P29(True, 11) + ' (ya en estas p&aacute;ginas): &laquo;Jehov&aacute; bendecir&aacute; a su pueblo con paz&raquo;, la &uacute;ltima palabra del salmo.')
+
+CHRON_CHAPTERS["psalms29"] = dict(era="monarchy",
+    when="A psalm of David that is a storm: the sons of gods are called to give Jehovah glory and strength; the voice of Jehovah, said seven times, thunders upon the many waters, breaks the cedars of Lebanon, makes Lebanon and Sirion skip like a calf, hews out flames of fire, makes the wilderness of Kadesh writhe and strips the forests; in his temple all of it says Glory; Jehovah sat enthroned at the Flood and sits as king forever; and he gives strength to his people and blesses them with peace.",
+    clock="&#9888; The heading gives David and no occasion; the psalm names no event and no year, and the shelf is not agreed on whether it describes one storm or a pattern.")
+
+ART_SKIPPED['psalms29'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this psalm (the voice of Jehovah in a storm, the cedars of Lebanon broken, Lebanon and Sirion skipping like a calf) in two phrasings; the hits were scanned books (volumes on the prophets, hymnals and magazines) and no painting or print of this psalm turned up. No image is recorded.")
