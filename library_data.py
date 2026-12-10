@@ -71957,3 +71957,58 @@ CHRON_CHAPTERS["psalms6"] = dict(era="monarchy",
     clock="&#9888; The heading gives David and no occasion; the psalm names no event and no year, and the shelf is not agreed on what the sickness was.")
 
 ART_SKIPPED['psalms6'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this psalm (David in sickness and weeping, the penitential psalm, Domine ne in furore tuo) in two phrasings; the hits were scanned books (a history of music, a novel, a book of sorrow) and no painting or print of this psalm turned up. No image is recorded.")
+
+# --- Psalm 5 ---
+# Appended to library_data.py for Psalm 5 (both languages).
+
+# ---- dictionary (EN)
+DICTIONARY.append(('hagig', 'hagig', 'הָגִיג', 'hagigi', 'A MURMURING, a muttering, a musing &mdash; from the verb for murmuring or meditating: <span data-heb="הגיגי">&lsquo;my hagig&rsquo; stands in two verses of the Hebrew Bible</span>, <a href="psalms-5.html#v5-1">Psalm 5:1</a> (now on these pages) and Psalm 39:4 (not yet on these pages). &#9888; The shelf prints &lsquo;meditation&rsquo; (<span class="tag t-kjv">KJV</span>, <span class="tag t-asv">ASV</span>), &lsquo;lament&rsquo; (<span class="tag t-niv">NIV</span>) and &lsquo;sighing&rsquo; (<span class="tag t-nwt">NWT&nbsp;1984</span>).', ('Psalms', 5, 1)))
+
+# ---- dictionary (ES)
+DICTIONARY_ES['hagig'] = ('hagigi', 'UN MURMULLO, un musitar, una reflexión &mdash; del verbo para murmurar o meditar: <span data-heb="הגיגי">&laquo;mi hagig&raquo; está en dos versículos de la Biblia hebrea</span>, <a href="psalms-5.es.html#v5-1">Salmo 5:1</a> (ya en estas páginas) y Salmo 39:4 (todavía no en estas páginas). &#9888; El estante imprime &laquo;gemir&raquo; (<span class="tag t-rv60">RV60</span>), &laquo;meditación&raquo; (<span class="tag t-rv">RV&nbsp;1909</span>), &laquo;gemido&raquo; (<span class="tag t-nvi">NVI</span>) y &laquo;suspirar&raquo; (<span class="tag t-tnm">TNM&nbsp;1987</span>).')
+
+# ---- extensions of existing entries
+_dict155_en('gur', add=' &#11088; <a href="psalms-5.html#v5-4">Psalm 5:4</a> (now on these pages): <span data-heb="לא יגרך רע">&lsquo;evil does not sojourn with you&rsquo; stands in this one verse</span>.')
+_dict155_es('gur', add=' &#11088; <a href="psalms-5.es.html#v5-4">Salmo 5:4</a> (ya en estas páginas): <span data-heb="לא יגרך רע">&laquo;el mal no mora contigo&raquo; está en este único versículo</span>.')
+_dict155_en('holelot', add=' &#11088; <a href="psalms-5.html#v5-5">Psalm 5:5</a> (now on these pages) has the participle <em>holelim</em>, &lsquo;the boasters&rsquo;, who do not stand before Jehovah&rsquo;s eyes.')
+_dict155_es('holelot', add=' &#11088; <a href="psalms-5.es.html#v5-5">Salmo 5:5</a> (ya en estas páginas) tiene el participio <em>holelim</em>, &laquo;los jactanciosos&raquo;, que no se sostienen delante de los ojos de Jehová.')
+_dict155_en('aven', add=' &#11088; <a href="psalms-5.html#v5-5">Psalm 5:5</a> (now on these pages): you hate all workers of iniquity.')
+_dict155_es('aven', add=' &#11088; <a href="psalms-5.es.html#v5-5">Salmo 5:5</a> (ya en estas páginas): aborreces a todos los que hacen iniquidad.')
+_dict155_en('toevah', add=' &#11088; <a href="psalms-5.html#v5-6">Psalm 5:6</a> (now on these pages) has the verb <em>yeta&rsquo;ev</em>: Jehovah abhors the man of blood and deceit.')
+_dict155_es('toevah', add=' &#11088; <a href="psalms-5.es.html#v5-6">Salmo 5:6</a> (ya en estas páginas) tiene el verbo <em>yeta&rsquo;ev</em>: Jehová abomina al hombre de sangre y de engaño.')
+_dict155_en('mirmah', add=' &#11088; <a href="psalms-5.html#v5-6">Psalm 5:6</a> (now on these pages), in <span data-heb="דמים ומרמה">&lsquo;blood and deceit&rsquo;, which stands in two verses</span>, there and Psalm 55:24.')
+_dict155_es('mirmah', add=' &#11088; <a href="psalms-5.es.html#v5-6">Salmo 5:6</a> (ya en estas páginas), en <span data-heb="דמים ומרמה">&laquo;sangre y engaño&raquo;, que está en dos versículos</span>, ahí y Salmo 55:24.')
+_dict155_en('chesed', add=' &#11088; <a href="psalms-5.html#v5-7">Psalm 5:7</a> (now on these pages): <span data-heb="ברב חסדך">&lsquo;in the abundance of your steadfast love&rsquo; stands in two verses</span>, there and Psalm 69:14.')
+_dict155_es('chesed', add=' &#11088; <a href="psalms-5.es.html#v5-7">Salmo 5:7</a> (ya en estas páginas): <span data-heb="ברב חסדך">&laquo;en la abundancia de tu amor leal&raquo; está en dos versículos</span>, ahí y Salmo 69:14.')
+_dict155_en('hekhal', add=' &#11088; <a href="psalms-5.html#v5-7">Psalm 5:7</a> (now on these pages): <span data-heb="היכל קדשך">&lsquo;your holy temple&rsquo; stands in five verses</span>.')
+_dict155_es('hekhal', add=' &#11088; <a href="psalms-5.es.html#v5-7">Salmo 5:7</a> (ya en estas páginas): <span data-heb="היכל קדשך">&laquo;tu santo templo&raquo; está en cinco versículos</span>.')
+_dict155_en('ketiv-qere', add=' &#11088; <a href="psalms-5.html#v5-8">Psalm 5:8</a> (now on these pages) has <em>hosher</em> written and <em>hayshar</em> read, &lsquo;make straight&rsquo;.')
+_dict155_es('ketiv-qere', add=' &#11088; <a href="psalms-5.es.html#v5-8">Salmo 5:8</a> (ya en estas páginas) tiene <em>hosher</em> escrito y <em>hayshar</em> leído, &laquo;endereza&raquo;.')
+_dict155_en('chalaq', add=' &#11088; <a href="psalms-5.html#v5-9">Psalm 5:9</a> (now on these pages): they make smooth their tongue, <em>yachalliqun</em>.')
+_dict155_es('chalaq', add=' &#11088; <a href="psalms-5.es.html#v5-9">Salmo 5:9</a> (ya en estas páginas): alisan su lengua, <em>yachalliqun</em>.')
+_dict155_en('chasah', add=' &#11088; <a href="psalms-5.html#v5-11">Psalm 5:11</a> (now on these pages): <span data-heb="חוסי בך">&lsquo;those who take refuge in you&rsquo; stands in this one verse</span>.')
+_dict155_es('chasah', add=' &#11088; <a href="psalms-5.es.html#v5-11">Salmo 5:11</a> (ya en estas páginas): <span data-heb="חוסי בך">&laquo;los que se refugian en ti&raquo; está en este único versículo</span>.')
+_dict155_en('ratson', add=' &#11088; <a href="psalms-5.html#v5-12">Psalm 5:12</a> (now on these pages): <span data-heb="רצון תעטרנו">&lsquo;with favor you encircle him&rsquo; stands in this one verse</span>.')
+_dict155_es('ratson', add=' &#11088; <a href="psalms-5.es.html#v5-12">Salmo 5:12</a> (ya en estas páginas): <span data-heb="רצון תעטרנו">&laquo;con favor lo rodeas&raquo; está en este único versículo</span>.')
+_dict155_en('magen', add=' &#11088; <a href="psalms-5.html#v5-12">Psalm 5:12</a> (now on these pages) has the large shield, <em>tsinnah</em>, where Psalm 3:3 has <em>magen</em>.')
+_dict155_es('magen', add=' &#11088; <a href="psalms-5.es.html#v5-12">Salmo 5:12</a> (ya en estas páginas) tiene el escudo grande, <em>tsinnah</em>, donde el Salmo 3:3 tiene <em>magen</em>.')
+
+# ---- XREFS
+_have = {(tuple(a), tuple(b)) for a, b, _n in XREFS} | {(tuple(b), tuple(a)) for a, b, _n in XREFS}
+for _a, _b, _n in [
+    (('Psalms', 5, 12), ('Psalms', 3, 3), 'the shield, tsinnah and magen'),
+    (('Psalms', 5, 2), ('Psalms', 84, 3), 'my King and my God'),
+    (('Psalms', 5, 5), ('Psalms', 73, 3), 'the boasters'),
+    (('Psalms', 5, 7), ('Psalms', 138, 2), 'bowing toward your holy temple'),
+    (('Psalms', 5, 8), ('Psalms', 27, 11), 'my watchers'),
+    (('Psalms', 5, 11), ('Psalms', 119, 132), 'those who love your name'),
+    (('Psalms', 5, 9), ('Romans', 3, 13), 'an open grave is their throat'),
+]:
+    if (tuple(_a), tuple(_b)) not in _have:
+        XREFS.append((_a, _b, _n))
+
+CHRON_CHAPTERS["psalms5"] = dict(era='monarchy',
+    when='A psalm headed &ldquo;for the leader, upon the Nehiloth, a psalm of David&rdquo;: give ear to my words, my King and my God; in the morning you hear my voice and I set in order for you and watch; you are not a God who delights in wickedness, the boasters do not stand before you, you hate workers of iniquity and abhor the man of blood and deceit; I will come into your house in the abundance of your steadfast love and bow toward your holy temple; lead me because of my watchers; nothing steady is in his mouth, their throat is an open grave; hold them guilty, God; let all who take refuge in you rejoice, for you bless the righteous like a shield.',
+    clock='Undated. The heading names David and the Nehiloth and gives no occasion; the psalm speaks of coming into the house of Jehovah and bowing toward his holy temple, and nothing in it fixes the day or the speaker&rsquo;s place.')
+
+ART_SKIPPED['psalms5'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this psalm (morning prayer, a shield about the righteous, an open grave for a throat); no painting or print of these lines turned up. No image is recorded.")
