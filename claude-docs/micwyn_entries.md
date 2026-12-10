@@ -157,6 +157,16 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the thirty-eighth batch (12-09): 20 entries, Mount Gilboa to Zoan
+
+- Threads 5154-5158 (Mount Gilboa, Eshtaol, Rephidim, Gath-hepher, Mount Tabor), 5163-5167 (Dibon, Susa, Bethphage, Hazeroth, Hadrach), 5171-5175 (Lo-debar, Minnith, Chebar, Sepharad, Arabah), 5178-5182 (Thebez, Zaphon, Zarethan, Zered, Zoan). One map (93) for all twenty.
+- Probing for pairs: run `ej.py` and `isb.sh` over a candidate list from the shell with `${=L}` (zsh does not word-split a variable). Many Judaica pages on encyclopedia.com are other works: Bethesda and Caesarea Philippi are the New Catholic Encyclopedia, Kinneret is the kibbutz, Tabor is the Czech town (the mountain is `tabor-mount`), Philadelphia is the US city. ISBE slugs: Gilboa `G/gilboa-mount`, Tabor `T/tabor-mount` (the plain `tabor` page is a Levitical town), Dibon `D/dibon-dibon-gad`, Susa is a cross-reference to `S/shushan`, Tarshish has no place page (skipped).
+- Skipped for compound-title link traps (a hyphenated title whose head or tail matches an existing entry): Abel-meholah and Abel of Beth-maacah (Abel), Moresheth-gath (Gath), Havvoth-jair (Jair), Baal-gad and Baal-hazor (Baal, Gad, Hazor). Gath-hepher links "hepher" to the Hepher entry (accepted, like En-dor).
+- Garbled Judaica spellings dropped or replaced by ISBE forms (Qarn/Kafr Fakkua, Zer'in, Jalbun, Shaur names, Tell Umm Hamad, Tell al-Sa'idiyya, Khirbat al-Zurra).
+- `[P]` chapters: 2 Samuel 1, Judges 4 and 7, Esther 1, Nehemiah 1, Deuteronomy 1, Ezekiel 1, Obadiah 1. NOFILE: Hosea 5, Psalms 89, Jeremiah 46 and 48, 1 Chronicles 6, 2 Kings 14, Isaiah 23, Amos 6, Esther 9.
+- Disagreements side by side: Hazeroth (third vs second camp from Sinai), Tabor (Transfiguration), Zered (Wady el-'Achsa), Zaphon (Tell 'Amateh vs Tell al-Qaws), Thebez (no doubt vs doubtful), Susa (summer vs winter residence), Geba-type pairs elsewhere.
+- Skipped, still left: Tarshish (no ISBE place page), Bethesda and Caesarea Philippi (Judaica is NCE), Tadmor (long multi-signer Judaica page), Misrephoth-maim, Teman, Trachonitis (ready if wanted), Arabah done; carry forward the earlier left-for-later lists.
+
 ## Source notes from the thirty-seventh batch (12-09): 20 entries, Sardis to Gadara
 
 - Threads 5114-5118 (Sardis, Pamphylia, Ibleam, Ijon, Jarmuth), 5119-5123 (Pergamum, Nob, Bithynia, Miletus, Phrygia), 5124-5128 (Kishon, Riblah, Gibbethon, Kedemoth, Jazer), 5136-5140 (Madon, Punon, Hepher, Geba, Gadara). One map (92) for all twenty.
