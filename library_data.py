@@ -72644,3 +72644,33 @@ ART_SKIPPED["psalms39"] = "Searched Wikimedia Commons on 2026-12-10 for art of P
 CHRON_CHAPTERS["psalms39"] = dict(era='monarchy',
     when='For the leader, for Jeduthun, a psalm of David: the speaker resolves to guard his tongue while the wicked is before him, is struck dumb, and then the fire in him breaks out in a prayer to know his end &mdash; his days are handbreadths, every man a breath &mdash; ending as a resident alien with Jehovah, asking him to look away that he may brighten before he goes.',
     clock='The heading says &ldquo;of David&rdquo; and names no occasion. The psalm is not dated, and it is filed here under the monarchy as an undated psalm, as Psalms 4, 6, 11 and 38 are.')
+# --- Psalms 44 ------------------------------------------------------------------------------------------------
+def _P44(es, v=1, txt=None):
+    return '<a href="psalms-44.%shtml#v44-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 44:%d' % ('Salmo' if es else 'Psalm', v)))
+
+assert not any(_d[0] == "maskil" for _d in DICTIONARY) and "maskil" not in DICTIONARY_ES
+
+_dict155_en('tannim', add=' &#11088; ' + _P44(False, 19) + ' (now on these pages): <span data-heb="במקום תנים">&lsquo;in the place of jackals&rsquo; stands in one verse of the Hebrew Bible</span>; the <span class="tag t-kjv">KJV</span> has &lsquo;dragons&rsquo;, the <span class="tag t-asv">ASV</span> and <span class="tag t-niv">NIV</span> &lsquo;jackals&rsquo;.')
+_dict155_es('tannim', add=' &#11088; ' + _P44(True, 19) + ' (ya en estas páginas): <span data-heb="במקום תנים">&laquo;en el lugar de chacales&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+
+DICTIONARY.append(("maskil", "maskil", "מַשְׂכִּיל", "maskil",
+    'A HEADING WORD of uncertain sense, from a verb that can mean &lsquo;to have insight&rsquo; or &lsquo;to teach&rsquo;; this translation leaves it as the Hebrew word. ' + _P44(False, 1) + ' (now on these pages): &lsquo;of the sons of Korah, a <em>maskil</em>&rsquo;; the <span class="tag t-drb">Douay</span> has &lsquo;to give understanding&rsquo;.',
+    ("Psalms", 44, 1)))
+DICTIONARY_ES["maskil"] = ("maskil",
+    'UNA PALABRA DE ENCABEZADO de sentido incierto, de un verbo que puede significar &laquo;tener entendimiento&raquo; o &laquo;enseñar&raquo;; esta traducción la deja como palabra hebrea. ' + _P44(True, 1) + ' (ya en estas páginas): &laquo;de los hijos de Coré, un <em>maskil</em>&raquo;.')
+
+_dict155_en('yarash', add=' &#11088; ' + _P44(False, 2) + ' (now on these pages): <span data-heb="גוים הורשת">&lsquo;you drove out nations&rsquo; stands in one verse of the Hebrew Bible</span>, and <span data-heb="לא בחרבם ירשו ארץ">&lsquo;not by their sword did they take possession of the land&rsquo; stands in one verse of the Hebrew Bible</span> (' + _P44(False, 3) + ').')
+_dict155_es('yarash', add=' &#11088; ' + _P44(True, 2) + ' (ya en estas páginas): <span data-heb="גוים הורשת">&laquo;echaste naciones&raquo; está en un solo versículo de la Biblia hebrea</span>, y <span data-heb="לא בחרבם ירשו ארץ">&laquo;no por su espada tomaron posesión de la tierra&raquo; está en un solo versículo de la Biblia hebrea</span> (' + _P44(True, 3) + ').')
+_dict155_en('selah', add=' &#11088; ' + _P44(False, 8) + ' (now on these pages): the one <em>Selah</em> of the psalm, after &lsquo;in God we have boasted all the day&rsquo;, just before the break of verse 9.')
+_dict155_es('selah', add=' &#11088; ' + _P44(True, 8) + ' (ya en estas páginas): el único <em>Selah</em> del salmo, tras &laquo;en Dios nos hemos gloriado todo el día&raquo;, justo antes del quiebre del versículo 9.')
+_dict155_en('mashal', add=' &#11088; ' + _P44(False, 14) + ' (now on these pages): <span data-heb="משל בגוים">&lsquo;a byword among the nations&rsquo; stands in two verses of the Hebrew Bible</span>, the other being <a href="psalms-22.html#v22-28">Psalm 22:28</a>, where the same letters mean &lsquo;rules&rsquo;.')
+_dict155_es('mashal', add=' &#11088; ' + _P44(True, 14) + ' (ya en estas páginas): <span data-heb="משל בגוים">&laquo;proverbio entre las naciones&raquo; está en dos versículos de la Biblia hebrea</span>, el otro es el <a href="psalms-22.es.html#v22-28">Salmo 22:28</a>, donde las mismas letras significan &laquo;gobierna&raquo;.')
+_dict155_en('cherpah', add=' &#11088; ' + _P44(False, 13) + ' (now on these pages): <span data-heb="חרפה לשכנינו">&lsquo;a reproach to our neighbors&rsquo; stands in two verses of the Hebrew Bible</span>, this one and Psalm 79:4.')
+_dict155_es('cherpah', add=' &#11088; ' + _P44(True, 13) + ' (ya en estas páginas): <span data-heb="חרפה לשכנינו">&laquo;afrenta de nuestros vecinos&raquo; está en dos versículos de la Biblia hebrea</span>, este y Salmo 79:4.')
+_dict155_en('chesed', add=' &#11088; ' + _P44(False, 26) + ' (now on these pages): <span data-heb="ופדנו למען חסדך">&lsquo;and redeem us for the sake of your steadfast love&rsquo; stands in one verse of the Hebrew Bible</span>, the last prayer of the psalm.')
+_dict155_es('chesed', add=' &#11088; ' + _P44(True, 26) + ' (ya en estas páginas): <span data-heb="ופדנו למען חסדך">&laquo;y redímenos por causa de tu misericordia&raquo; está en un solo versículo de la Biblia hebrea</span>, la última oración del salmo.')
+
+ART_SKIPPED["psalms44"] = "Searched Wikimedia Commons on 2026-12-10 for art of Psalm 44 (the sheep for slaughter, Israel scattered among the nations); the searches returned no picture that fit the psalm, so the page carries none."
+CHRON_CHAPTERS["psalms44"] = dict(era='monarchy',
+    when='&ldquo;God, with our ears we have heard&rdquo;: what the fathers told us, that you drove out nations and planted them, not by their sword but by your right hand and the light of your face. You are my King; not in my bow do I trust. Yet you have cast off and put us to shame, you give us like sheep for eating, sell your people for no wealth and make us a byword among the nations. All this has come upon us and we have not forgotten you; if we had, will God not search it out? For your sake we are killed all the day; we are counted as sheep for slaughter. Rouse yourself; why do you hide your face? Arise, be our help and redeem us for the sake of your steadfast love.',
+    clock='The heading says &ldquo;of the sons of Korah&rdquo; and the psalm names no event; a national defeat is described, but not dated. It is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
