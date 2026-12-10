@@ -72187,3 +72187,33 @@ ART_SKIPPED["psalms11"] = "Searched Wikimedia Commons on 2026-12-10 for art of t
 CHRON_CHAPTERS["psalms11"] = dict(era='monarchy',
     when='&ldquo;In Jehovah I have taken refuge&rdquo;: friends say &ldquo;Flee like a bird to your mountain,&rdquo; the wicked bend the bow to shoot at the upright in darkness, and the foundations are torn down. The answer is where Jehovah is: in his holy temple, his throne in the heavens, his eyes beholding and his eyelids testing; he tests the righteous, his soul hates the one who loves violence, he will rain snares, fire and sulfur and a scorching wind on the wicked, the portion of their cup &mdash; and the upright will behold his face.',
     clock='The heading says &ldquo;of David&rdquo; and the psalm names no event; Rashi sets it in David&rsquo;s exile from the Land, but the text does not. It is not dated, and it is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
+
+# --- Psalms 13 ------------------------------------------------------------------------------------------------
+def _P13(es, v=1, txt=None):
+    return '<a href="psalms-13.%shtml#v13-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 13:%d' % ('Salmo' if es else 'Psalm', v)))
+
+assert not any(_d[0] == "yagon" for _d in DICTIONARY) and "yagon" not in DICTIONARY_ES
+
+DICTIONARY.append(("yagon", "yagon", "יָגוֹן", "yagon",
+    'SORROW, grief &mdash; the heaviness of a heart that has been hurt. ' + _P13(False, 2) + ' (now on these pages): <span data-heb="יגון בלבבי">&lsquo;sorrow in my heart&rsquo; stands in one verse of the Hebrew Bible</span>, set against the &lsquo;How long&rsquo; asked four times in the first two verses.',
+    ("Psalms", 13, 2)))
+DICTIONARY_ES["yagon"] = ("yagon",
+    'TRISTEZA, pena &mdash;el peso de un corazón herido. ' + _P13(True, 2) + ' (ya en estas páginas): <span data-heb="יגון בלבבי">&laquo;tristeza en mi corazón&raquo; está en un solo versículo de la Biblia hebrea</span>, frente al &laquo;Hasta cuándo&raquo; preguntado cuatro veces en los dos primeros versículos.')
+
+_dict155_en('panim', add=' &#11088; ' + _P13(False, 1) + ' (now on these pages): <span data-heb="תסתיר את פניך">&lsquo;you hide your face&rsquo; stands in one verse of the Hebrew Bible</span>, the face hidden from a man who asks &lsquo;How long?&rsquo;.')
+_dict155_es('panim', add=' &#11088; ' + _P13(True, 1) + ' (ya en estas páginas): <span data-heb="תסתיר את פניך">&laquo;escondes tu rostro&raquo; está en un solo versículo de la Biblia hebrea</span>, el rostro escondido de un hombre que pregunta &laquo;¿Hasta cuándo?&raquo;.')
+_dict155_en('etsah', add=' &#11088; ' + _P13(False, 2) + ' (now on these pages): <em>etsot</em>, &lsquo;counsels&rsquo;, taken &lsquo;in my soul&rsquo; &mdash; plans turned over in a man alone.')
+_dict155_es('etsah', add=' &#11088; ' + _P13(True, 2) + ' (ya en estas páginas): <em>etsot</em>, &laquo;consejos&raquo;, tomados &laquo;en mi alma&raquo;: planes dados vueltas por un hombre solo.')
+_dict155_en('chesed', add=' &#11088; ' + _P13(False, 5) + ' (now on these pages): <span data-heb="בחסדך בטחתי">&lsquo;in your steadfast love I have trusted&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('chesed', add=' &#11088; ' + _P13(True, 5) + ' (ya en estas páginas): <span data-heb="בחסדך בטחתי">&laquo;en tu misericordia he confiado&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('batach', add=' &#11088; ' + _P13(False, 5) + ' (now on these pages): <em>batachti</em>, &lsquo;I have trusted&rsquo;, said after four verses of &lsquo;How long?&rsquo;.')
+_dict155_es('batach', add=' &#11088; ' + _P13(True, 5) + ' (ya en estas páginas): <em>batajti</em>, &laquo;he confiado&raquo;, dicho tras cuatro versículos de &laquo;¿Hasta cuándo?&raquo;.')
+_dict155_en('yeshuah', add=' &#11088; ' + _P13(False, 5) + ' (now on these pages): <em>bishuatekha</em>, &lsquo;in your salvation&rsquo;, the one in which the heart will exult.')
+_dict155_es('yeshuah', add=' &#11088; ' + _P13(True, 5) + ' (ya en estas páginas): <em>bishuatekha</em>, &laquo;en tu salvación&raquo;, aquella en la que se regocijará el corazón.')
+_dict155_en('gamal', add=' &#11088; ' + _P13(False, 6) + ' (now on these pages): <span data-heb="כי גמל עלי">&lsquo;for he has dealt bountifully with me&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('gamal', add=' &#11088; ' + _P13(True, 6) + ' (ya en estas páginas): <span data-heb="כי גמל עלי">&laquo;porque me ha tratado con generosidad&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+
+ART_SKIPPED["psalms13"] = "Searched Wikimedia Commons on 2026-12-10 for art of Psalm 13 (How long, Lord, forget me, a prayer of David); the hits were scanned books and unrelated volumes, and no single picture fit the psalm, so the page carries none."
+CHRON_CHAPTERS["psalms13"] = dict(era='monarchy',
+    when='&ldquo;How long, Jehovah?&rdquo; four times in two verses: will you forget me forever, hide your face, leave me taking counsel in my soul with sorrow in my heart, and let my enemy be exalted over me? Look, answer, give light to my eyes, lest I sleep the death and my enemy say &ldquo;I have prevailed.&rdquo; Then the turn: in your steadfast love I have trusted, my heart will exult in your salvation, I will sing to Jehovah, for he has dealt bountifully with me.',
+    clock='The heading says &ldquo;of David&rdquo; and the psalm names no event. It is not dated, and it is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
