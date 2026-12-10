@@ -27,10 +27,10 @@ the library stays connected whichever order we take.
 |--:|---------|------------------------|
 | | **Tier 2 - well known by passage or by story, then the rest of the famous Psalms, Proverbs, Isaiah, Job and the prophets** | |
 | 1 | Esther 3 | **IN PROGRESS (PR #1232)** Haman's plot |
-| 2 | Esther 5 | Esther approaches the king |
-| 3 | Job 28 | 'where shall wisdom be found?' |
+| 2 | Esther 5 | **IN PROGRESS (PR #1237)** Esther approaches the king |
+| 3 | Job 28 | **IN PROGRESS (PR #1238)** 'where shall wisdom be found?' |
 | 4 | Job 3 | 'let the day perish on which I was born' |
-| 5 | Job 2 | the second test |
+| 5 | Job 2 | **IN PROGRESS (PR #1239)** the second test |
 | 6 | Job 40 | Behemoth begins |
 | 7 | Job 41 | Leviathan |
 | 8 | Ecclesiastes 2 | 'I made great works' |
