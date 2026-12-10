@@ -71957,6 +71957,37 @@ CHRON_CHAPTERS["psalms6"] = dict(era="monarchy",
     clock="&#9888; The heading gives David and no occasion; the psalm names no event and no year, and the shelf is not agreed on what the sickness was.")
 
 ART_SKIPPED['psalms6'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this psalm (David in sickness and weeping, the penitential psalm, Domine ne in furore tuo) in two phrasings; the hits were scanned books (a history of music, a novel, a book of sorrow) and no painting or print of this psalm turned up. No image is recorded.")
+# --- Psalm 7 --------------------------------------------------------------------------------------------------
+def _P7(es, v=1, txt=None):
+    return '<a href="psalms-7.%shtml#v7-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 7:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en("shigionot", old='the heading of Psalm 7 (the singular, <em>shiggayon</em>, not yet on these pages)', new='the heading of ' + _P7(False, 1, 'Psalm 7') + ' (the singular, <em>shiggayon</em>, now on these pages)')
+_dict155_es("shigionot", old='el encabezado del Salmo 7 (el singular, <em>shiggay&oacute;n</em>, todav&iacute;a no en estas p&aacute;ginas)', new='el encabezado del ' + _P7(True, 1, 'Salmo 7') + ' (el singular, <em>shiggay&oacute;n</em>, ya en estas p&aacute;ginas)')
+_dict155_en("chasah", add=' &#11088; ' + _P7(False, 1) + ': <em>chasiti</em>, &lsquo;I have taken refuge&rsquo;; <span data-heb-read="חסיתי">the form stands in eight verses of the Hebrew Bible</span>.')
+_dict155_es("chasah", add=' &#11088; ' + _P7(True, 1) + ': <em>chasiti</em>, &laquo;me he refugiado&raquo;; <span data-heb-read="חסיתי">la forma está en ocho versículos de la Biblia hebrea</span>.')
+_dict155_en("selah", add=' &#11088; ' + _P7(False, 5) + ': the only <em>Selah</em> of the psalm, after the curse of the oath of innocence.')
+_dict155_es("selah", add=' &#11088; ' + _P7(True, 5) + ': el único <em>Selah</em> del salmo, tras la maldición del juramento de inocencia.')
+_dict155_en("tummah", add=' &#11088; ' + _P7(False, 8) + ': <em>kitsdeqi uchtummi alai</em>, &lsquo;according to my righteousness and according to my integrity upon me&rsquo;; <span data-heb="כצדקי וכתמי">the phrase stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("tummah", add=' &#11088; ' + _P7(True, 8) + ': <em>kitsdeqi uchtummi alai</em>, &laquo;conforme a mi justicia y conforme a mi integridad en mí&raquo;; <span data-heb="כצדקי וכתמי">la frase está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("kilyot", add=' &#11088; ' + _P7(False, 9) + ': <em>uvochen libbot ukhlayot</em>, &lsquo;a tester of hearts and kidneys&rsquo;; <span data-heb="לבות וכליות">&lsquo;hearts and kidneys&rsquo; in this form stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("kilyot", add=' &#11088; ' + _P7(True, 9) + ': <em>uvochen libbot ukhlayot</em>, &laquo;el que prueba corazones y riñones&raquo;; <span data-heb="לבות וכליות">&laquo;corazones y riñones&raquo; en esta forma está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("yashar", add=' &#11088; ' + _P7(False, 10) + ': <em>yishrei lev</em>, &lsquo;upright in heart&rsquo;, who are saved; <span data-heb="ישרי לב">the phrase stands in eight verses of the Hebrew Bible</span>.')
+_dict155_es("yashar", add=' &#11088; ' + _P7(True, 10) + ': <em>yishrei lev</em>, &laquo;rectos de corazón&raquo;, que son salvados; <span data-heb="ישרי לב">la frase está en ocho versículos de la Biblia hebrea</span>.')
+_dict155_en("aven", add=' &#11088; ' + _P7(False, 14) + ': <em>yechabbel-aven</em>, &lsquo;he is in labor with iniquity&rsquo;.')
+_dict155_es("aven", add=' &#11088; ' + _P7(True, 14) + ': <em>yechabbel-aven</em>, &laquo;está de parto con la iniquidad&raquo;.')
+_dict155_en("amal", add=' &#11088; ' + _P7(False, 14) + ' and ' + _P7(False, 16) + ': trouble conceived (<em>harah amal</em>, <span data-heb="הרה עמל">in only two verses of the Hebrew Bible</span>, with Job 15:35) and returning on his own head.')
+_dict155_es("amal", add=' &#11088; ' + _P7(True, 14) + ' y ' + _P7(True, 16) + ': el tormento concebido (<em>harah amal</em>, <span data-heb="הרה עמל">en solo dos versículos de la Biblia hebrea</span>, con Job 15:35) y que vuelve sobre su propia cabeza.')
+_dict155_en("tsedeq", add=' &#11088; ' + _P7(False, 8) + ' and ' + _P7(False, 17) + ': &lsquo;according to my righteousness&rsquo; at the start of the judgment and &lsquo;according to his righteousness&rsquo; in the thanks.')
+_dict155_es("tsedeq", add=' &#11088; ' + _P7(True, 8) + ' y ' + _P7(True, 17) + ': &laquo;conforme a mi justicia&raquo; al comienzo del juicio y &laquo;conforme a su justicia&raquo; en la acción de gracias.')
+_dict155_en("gamal", add=' &#11088; ' + _P7(False, 4) + ': <em>im gamalti sholmi ra</em>, &lsquo;if I have repaid with evil the one at peace with me&rsquo;.')
+_dict155_es("gamal", add=' &#11088; ' + _P7(True, 4) + ': <em>im gamalti sholmi ra</em>, &laquo;si he pagado con mal al que estaba en paz conmigo&raquo;.')
+_dict155_en("magen", add=' &#11088; ' + _P7(False, 10) + ': <em>magini al-Elohim</em>, &lsquo;my shield is upon God&rsquo;.')
+_dict155_es("magen", add=' &#11088; ' + _P7(True, 10) + ': <em>magini al-Elohim</em>, &laquo;mi escudo está sobre Dios&raquo;.')
+
+CHRON_CHAPTERS["psalms7"] = dict(era='monarchy',
+    when="Shiggayon of David concerning the words of Cush, a Benjaminite: refuge in Jehovah from pursuers like a lion; an oath of innocence with its curse; Arise, Jehovah, judge me and the peoples; a tester of hearts and kidneys; the wicked who sharpen the sword and give birth to falsehood fall into their own pit; thanks according to his righteousness.",
+    clock="Undated. The heading names an occasion, the words of Cush a Benjaminite, that the Bible does not otherwise report, and the psalm is not placed in David's life here.")
+ART_SKIPPED['psalms7'] = ("Searched Wikimedia Commons on 2026-12-10 for art of Psalm 7 (the lion that tears, the oath of innocence, the pit the wicked dig, 'Arise, Jehovah'); the results were scanned psalters and hymnals, and none illustrates this psalm's own images. No image is recorded here.")
 
 # --- Psalm 5 ---
 # Appended to library_data.py for Psalm 5 (both languages).
