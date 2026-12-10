@@ -72505,3 +72505,70 @@ ART_SKIPPED["psalms35"] = "Searched Wikimedia Commons on 2026-12-10 for art of P
 CHRON_CHAPTERS["psalms35"] = dict(era='monarchy',
     when='&ldquo;Contend, Jehovah, with those who contend with me&rdquo;: take hold of shield and buckler, draw the spear, say to my soul, &ldquo;I am your salvation&rdquo;; let those who seek my soul be like chaff before the wind, with the angel of Jehovah driving them on. They hid their net for me without cause; let ruin come on them unawares. Witnesses of violence repay me evil for good, though I wore sackcloth for them when they were sick; at my limping they gathered. Lord, how long will you look on? You have seen; do not be silent. Judge me according to your righteousness, and let them not say, &ldquo;We have swallowed him up.&rdquo; My tongue will murmur your righteousness all the day long.',
     clock='The heading says only &ldquo;of David&rdquo; and the psalm names no event. It is not dated, and it is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
+
+# --- Psalm 36 -------------------------------------------------------------------------------------------------
+def _P36(es, v=1, txt=None):
+    return '<a href="psalms-36.%shtml#v36-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 36:%d' % ('Salmo' if es else 'Psalm', v)))
+
+for _s in ('yaqar', 'ravah', 'eden', 'gaavah'):
+    assert _s not in [_d[0] for _d in DICTIONARY] and _s not in DICTIONARY_ES, _s
+
+DICTIONARY.append(("yaqar", "yaqar", "יָקָר", "yaqar",
+    'PRECIOUS, costly, rare &mdash; what is heavy in value. In ' + _P36(False, 7) + ' it is the cry <em>mah-yaqar chasdekha</em>, &lsquo;how precious is your kindness&rsquo;, said of <a href="dictionary.html#chesed"><em>chesed</em></a>; the shelf prints &lsquo;precious&rsquo; (NWT&nbsp;1984), &lsquo;priceless&rsquo; (NIV) and &lsquo;excellent&rsquo; (KJV).',
+    ("Psalms", 36, 7)))
+DICTIONARY_ES["yaqar"] = ("yaqar",
+    'PRECIOSO, costoso, raro &mdash;lo que pesa en valor. En ' + _P36(True, 7) + ' es el grito <em>mah-yaqar chasdekha</em>, &laquo;cuán preciosa es tu bondad&raquo;, dicho del <a href="dictionary.html#chesed"><em>chesed</em></a>; el estante imprime &laquo;preciosa&raquo; (RV60, TNM&nbsp;1987) y &laquo;precioso&raquo; (NVI).')
+
+DICTIONARY.append(("ravah", "ravah", "רָוָה", "ravah",
+    'TO DRINK ONE&rsquo;S FILL, to be saturated &mdash; to drink until the thirst is gone. In ' + _P36(False, 8) + ' the sons of men <em>yirvayun</em>, &lsquo;drink their fill&rsquo;, of the fatness of Jehovah&rsquo;s house, and are given drink from the river of his delights. The shelf prints &lsquo;drink their fill&rsquo; (NWT&nbsp;1984), &lsquo;feast&rsquo; (NIV) and &lsquo;abundantly satisfied&rsquo; (KJV, ASV).',
+    ("Psalms", 36, 8)))
+DICTIONARY_ES["ravah"] = ("ravah",
+    'SACIARSE DE BEBER, estar saturado &mdash;beber hasta que se acaba la sed. En ' + _P36(True, 8) + ' los hijos de los hombres <em>yirvayun</em>, &laquo;se sacian&raquo;, de la grosura de la casa de Jehová y se les da de beber del río de sus delicias. El estante imprime &laquo;serán completamente saciados&raquo; (RV60), &laquo;beben hasta saciarse&raquo; (TNM&nbsp;1987) y &laquo;se sacian&raquo; (NVI).')
+
+DICTIONARY.append(("eden", "eden", "עֵדֶן", "eden",
+    'DELIGHT, luxury &mdash; the common noun that the name of the garden is built on. In ' + _P36(False, 8) + ' the plural <em>adanim</em> (&lsquo;delights&rsquo;) is what the river of Jehovah&rsquo;s house is made of: <span data-heb="נחל עדניך">&lsquo;the river of your delights&rsquo; stands in only one verse of the Hebrew Bible</span>.',
+    ("Psalms", 36, 8)))
+DICTIONARY_ES["eden"] = ("eden",
+    'DELEITE, lujo &mdash;el sustantivo común sobre el que está construido el nombre del jardín. En ' + _P36(True, 8) + ' el plural <em>adanim</em> (&laquo;delicias&raquo;) es de lo que está hecho el río de la casa de Jehová: <span data-heb="נחל עדניך">&laquo;el río de tus delicias&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+
+DICTIONARY.append(("gaavah", "gaavah", "גַּאֲוָה", "ga&rsquo;avah",
+    'PRIDE, arrogance &mdash; the lifting up of oneself. <span data-heb="רגל גאוה">&lsquo;The foot of pride&rsquo; (<em>regel ga&rsquo;avah</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P36(False, 11) + ', where the speaker asks that it not come upon him; the shelf prints &lsquo;pride&rsquo; (KJV, ASV), &lsquo;haughtiness&rsquo; (NWT&nbsp;1984) and &lsquo;the proud&rsquo; (NIV).',
+    ("Psalms", 36, 11)))
+DICTIONARY_ES["gaavah"] = ("gaavah",
+    'ORGULLO, arrogancia &mdash;el levantarse a sí mismo. <span data-heb="רגל גאוה">&laquo;El pie del orgullo&raquo; (<em>regel ga&rsquo;avah</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P36(True, 11) + ', donde el que habla pide que no venga sobre él; el estante imprime &laquo;soberbia&raquo; (RV60), &laquo;altivez&raquo; (TNM&nbsp;1987) y &laquo;el orgulloso&raquo; (NVI).')
+
+_dict155_en("chesed", add=' &#11088; ' + _P36(False, 5) + ', ' + _P36(False, 7) + ' and ' + _P36(False, 10) + ': <em>chasdekha</em>, &lsquo;your kindness&rsquo;, in the heavens, precious, and drawn out to those who know him; <span data-heb="משך חסדך">&lsquo;continue your kindness&rsquo; stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("chesed", add=' &#11088; ' + _P36(True, 5) + ', ' + _P36(True, 7) + ' y ' + _P36(True, 10) + ': <em>chasdekha</em>, &laquo;tu bondad&raquo;, en los cielos, preciosa, y alargada a los que lo conocen; <span data-heb="משך חסדך">&laquo;continúa tu bondad&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("emunah", add=' &#11088; ' + _P36(False, 5) + ': <em>emunatekha ad-shechaqim</em>, &lsquo;your faithfulness to the skies&rsquo;; <span data-heb="אמונתך עד שחקים">the phrase stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("emunah", add=' &#11088; ' + _P36(True, 5) + ': <em>emunatekha ad-shechaqim</em>, &laquo;tu fidelidad hasta las nubes&raquo;; <span data-heb="אמונתך עד שחקים">la frase está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("tehom", add=' &#11088; ' + _P36(False, 6) + ': <em>mishpatekha tehom rabbah</em>, &lsquo;your judgments are a great deep&rsquo;; <span data-heb="תהום רבה">&lsquo;a great deep&rsquo; stands in four verses of the Hebrew Bible</span>, with <a href="genesis-7.html#v7-11">Genesis 7:11</a>, Isaiah 51:10 and Amos 7:4.')
+_dict155_es("tehom", add=' &#11088; ' + _P36(True, 6) + ': <em>mishpatekha tehom rabbah</em>, &laquo;tus juicios son un gran abismo&raquo;; <span data-heb="תהום רבה">&laquo;un gran abismo&raquo; está en cuatro versículos de la Biblia hebrea</span>, con <a href="genesis-7.es.html#v7-11">Génesis 7:11</a>, Isaías 51:10 y Amós 7:4.')
+_dict155_en("mishpat", add=' &#11088; ' + _P36(False, 6) + ': <em>mishpatekha</em>, &lsquo;your judgments&rsquo;, as a great deep.')
+_dict155_es("mishpat", add=' &#11088; ' + _P36(True, 6) + ': <em>mishpatekha</em>, &laquo;tus juicios&raquo;, como un gran abismo.')
+_dict155_en("tsedeq", add=' &#11088; ' + _P36(False, 6) + ' and ' + _P36(False, 10) + ': <em>tsidqatekha</em>, &lsquo;your righteousness&rsquo;, like the mountains of God, and continued to the upright in heart.')
+_dict155_es("tsedeq", add=' &#11088; ' + _P36(True, 6) + ' y ' + _P36(True, 10) + ': <em>tsidqatekha</em>, &laquo;tu justicia&raquo;, como los montes de Dios, y continuada a los rectos de corazón.')
+_dict155_en("tsel", add=' &#11088; ' + _P36(False, 7) + ': <em>betsel kenafekha yechesayun</em>, &lsquo;in the shadow of your wings they take refuge&rsquo;; <span data-heb="בצל כנפיך יחסיון">the phrase stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("tsel", add=' &#11088; ' + _P36(True, 7) + ': <em>betsel kenafekha yechesayun</em>, &laquo;a la sombra de tus alas se refugian&raquo;; <span data-heb="בצל כנפיך יחסיון">la frase está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("kanaf", add=' &#11088; ' + _P36(False, 7) + ': the wings of Jehovah, with <a href="psalms-17.html#v17-8">Psalm 17:8</a>, <a href="psalms-57.html#v57-1">57:1</a> and <a href="psalms-63.html#v63-7">63:7</a>, the four verses of &lsquo;in the shadow of your wings&rsquo;.')
+_dict155_es("kanaf", add=' &#11088; ' + _P36(True, 7) + ': las alas de Jehová, con <a href="psalms-17.es.html#v17-8">Salmo 17:8</a>, <a href="psalms-57.es.html#v57-1">57:1</a> y <a href="psalms-63.es.html#v63-7">63:7</a>, los cuatro versículos de &laquo;a la sombra de tus alas&raquo;.')
+_dict155_en("dashen", add=' &#11088; ' + _P36(False, 8) + ': <em>middeshen betekha</em>, &lsquo;of the fatness of your house&rsquo;; <span data-heb="מדשן ביתך">the phrase stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("dashen", add=' &#11088; ' + _P36(True, 8) + ': <em>middeshen betekha</em>, &laquo;de la grosura de tu casa&raquo;; <span data-heb="מדשן ביתך">la frase está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("maqor", add=' &#11088; ' + _P36(False, 9) + ': <em>meqor chayyim</em>, &lsquo;the fountain of life&rsquo;, with Proverbs 10:11, 13:14, 14:27 and 16:22: <span data-heb="מקור חיים">five verses of the Hebrew Bible</span>.')
+_dict155_es("maqor", add=' &#11088; ' + _P36(True, 9) + ': <em>meqor chayyim</em>, &laquo;la fuente de la vida&raquo;, con Proverbios 10:11, 13:14, 14:27 y 16:22: <span data-heb="מקור חיים">cinco versículos de la Biblia hebrea</span>.')
+_dict155_en("chalaq", add=' &#11088; ' + _P36(False, 2) + ': <em>hechelik elav</em>, &lsquo;he has made things smooth for himself&rsquo;; <span data-heb="החליק אליו">the phrase stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("chalaq", add=' &#11088; ' + _P36(True, 2) + ': <em>hechelik elav</em>, &laquo;se ha hecho suave a sí mismo&raquo;; <span data-heb="החליק אליו">la frase está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("pesha", add=' &#11088; ' + _P36(False, 1) + ': <em>ne&rsquo;um-pesha larasha</em>, &lsquo;the utterance of transgression to the wicked&rsquo;; <span data-heb="נאם פשע">the phrase stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("pesha", add=' &#11088; ' + _P36(True, 1) + ': <em>ne&rsquo;um-pesha larasha</em>, &laquo;la expresión de la transgresión al malvado&raquo;; <span data-heb="נאם פשע">la frase está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("neum", add=' &#11088; ' + _P36(False, 1) + ': the utterance that belongs here not to Jehovah but to transgression.')
+_dict155_es("neum", add=' &#11088; ' + _P36(True, 1) + ': la expresión que aquí pertenece no a Jehová sino a la transgresión.')
+_dict155_en("aven", add=' &#11088; ' + _P36(False, 3) + ', ' + _P36(False, 4) + ' and ' + _P36(False, 12) + ': <span data-heb="פעלי און">&lsquo;workers of iniquity&rsquo; stands in twenty-two verses of the Hebrew Bible</span>, the last verse of this psalm among them.')
+_dict155_es("aven", add=' &#11088; ' + _P36(True, 3) + ', ' + _P36(True, 4) + ' y ' + _P36(True, 12) + ': <span data-heb="פעלי און">&laquo;los que hacen iniquidad&raquo; está en veintidós versículos de la Biblia hebrea</span>, el último versículo de este salmo entre ellos.')
+_dict155_en("mirmah", add=' &#11088; ' + _P36(False, 3) + ': <span data-heb="און ומרמה">&lsquo;iniquity and deceit&rsquo; stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("mirmah", add=' &#11088; ' + _P36(True, 3) + ': <span data-heb="און ומרמה">&laquo;iniquidad y engaño&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("sakal", add=' &#11088; ' + _P36(False, 3) + ': <span data-heb="חדל להשכיל">&lsquo;he has ceased to be wise&rsquo; stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("sakal", add=' &#11088; ' + _P36(True, 3) + ': <span data-heb="חדל להשכיל">&laquo;ha dejado de ser sabio&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+
+CHRON_CHAPTERS["psalms36"] = dict(era='monarchy',
+    when="For the choirmaster, of David the servant of Jehovah: transgression speaks to the wicked in the midst of my heart, no fear of God before his eyes; he makes things smooth for himself, plots iniquity upon his bed; Jehovah, your kindness is in the heavens, your righteousness like the mountains of God, your judgments a great deep; man and beast you save; the sons of men take refuge in the shadow of your wings, drink their fill of the fatness of your house; with you is the fountain of life; continue your kindness to those who know you; let not the foot of pride come upon me; there the workers of iniquity have fallen.",
+    clock="Undated. The heading names David as the servant of Jehovah and gives no occasion; the wicked are not named.")
+ART_SKIPPED['psalms36'] = ("Searched Wikimedia Commons on 2026-12-10 for art of Psalm 36 (the fountain of life; the shadow of the wings). The results were a Persian manuscript folio of Elias and Khizr at the fountain of life (a different tradition), a magic compendium, a psalm-tune book and a book of emblems, and none illustrates this psalm. No image is recorded here.")
