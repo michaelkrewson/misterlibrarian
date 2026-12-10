@@ -71981,3 +71981,68 @@ CHRON_CHAPTERS["psalms5"] = dict(era='monarchy',
     clock='Undated. The heading names David and the Nehiloth and gives no occasion; the psalm speaks of coming into the house of Jehovah and bowing toward his holy temple, and nothing in it fixes the day or the speaker&rsquo;s place.')
 
 ART_SKIPPED['psalms5'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this psalm (morning prayer, a shield about the righteous, an open grave for a throat); no painting or print of these lines turned up. No image is recorded.")
+
+
+# --- Psalm 9 ---
+# Appended to library_data.py for Psalm 9 (both languages).
+
+# ---- dictionary (EN)
+DICTIONARY.append(('higgaion', 'higgaion', 'הִגָּיוֹן', 'higgaion', 'A WORD OF UNCERTAIN SENSE beside <em>selah</em> &mdash; from the verb for murmuring or musing, and so a murmur, a musing or a sound of the strings. <span data-heb="הגיון">It stands in three verses of the Hebrew Bible</span>: <a href="psalms-9.html#v9-16">Psalm 9:16</a> (now on these pages), where it comes with <em>selah</em>, <a href="psalms-19.html#v19-14">Psalm 19:14</a> (Hebrew 19:15; now on these pages), &lsquo;the meditation of my heart&rsquo;, and Psalm 92:4 (not yet on these pages). &#9888; The shelf leaves the word as a word in Psalm 9 (<span class="tag t-kjv">KJV</span>, <span class="tag t-asv">ASV</span>, <span class="tag t-nwt">NWT&nbsp;1984</span>) and has &lsquo;meditation&rsquo; in Psalm 19.', ('Psalms', 9, 16)))
+
+# ---- dictionary (ES)
+DICTIONARY_ES['higgaion'] = ('higgaion', 'UNA PALABRA DE SENTIDO INCIERTO junto a <em>selah</em> &mdash; del verbo para murmurar o meditar, y así un murmullo, una reflexión o un sonido de las cuerdas. <span data-heb="הגיון">Está en tres versículos de la Biblia hebrea</span>: <a href="psalms-9.es.html#v9-16">Salmo 9:16</a> (ya en estas páginas), donde viene con <em>selah</em>, <a href="psalms-19.es.html#v19-14">Salmo 19:14</a> (19:15 hebreo; ya en estas páginas), &laquo;la meditación de mi corazón&raquo;, y Salmo 92:4 (todavía no en estas páginas). &#9888; El estante deja la palabra como palabra en el Salmo 9 (<span class="tag t-rv60">RV60</span>, <span class="tag t-nvi">NVI</span>).')
+
+# ---- extensions of existing entries
+_dict155_en('pala', add=' &#11088; <a href="psalms-9.html#v9-1">Psalm 9:1</a> (now on these pages): <span data-heb="אספרה כל נפלאותיך">&lsquo;I will tell of all your wonders&rsquo; stands in this one verse</span>.')
+_dict155_es('pala', add=' &#11088; <a href="psalms-9.es.html#v9-1">Salmo 9:1</a> (ya en estas páginas): <span data-heb="אספרה כל נפלאותיך">&laquo;contaré todas tus maravillas&raquo; está en este único versículo</span>.')
+_dict155_en('mishpat', add=' &#11088; <a href="psalms-9.html#v9-4">Psalm 9:4</a>, <a href="psalms-9.html#v9-7">verse 7</a> and <a href="psalms-9.html#v9-8">verse 8</a> (now on these pages): the speaker&rsquo;s justice that Jehovah has made, the throne established for justice, and the judgment given to the peoples.')
+_dict155_es('mishpat', add=' &#11088; <a href="psalms-9.es.html#v9-4">Salmo 9:4</a>, el <a href="psalms-9.es.html#v9-7">versículo 7</a> y el <a href="psalms-9.es.html#v9-8">versículo 8</a> (ya en estas páginas): el derecho del que habla que Jehová ha hecho, el trono establecido para juicio, y el juicio dado a los pueblos.')
+_dict155_en('tsedeq', add=' &#11088; <a href="psalms-9.html#v9-4">Psalm 9:4</a> and <a href="psalms-9.html#v9-8">verse 8</a> (now on these pages): <span data-heb="שופט צדק">&lsquo;judging righteousness&rsquo; stands in this one verse</span>, and he will judge the world in righteousness.')
+_dict155_es('tsedeq', add=' &#11088; <a href="psalms-9.es.html#v9-4">Salmo 9:4</a> y el <a href="psalms-9.es.html#v9-8">versículo 8</a> (ya en estas páginas): <span data-heb="שופט צדק">&laquo;juzgando justicia&raquo; está en este único versículo</span>, y juzgará el mundo con justicia.')
+_dict155_en('tevel', add=' &#11088; <a href="psalms-9.html#v9-8">Psalm 9:8</a> (now on these pages): <span data-heb="ישפט תבל בצדק">&lsquo;he will judge the world in righteousness&rsquo; stands in three verses</span>, with Psalm 96:13 and 98:9.')
+_dict155_es('tevel', add=' &#11088; <a href="psalms-9.es.html#v9-8">Salmo 9:8</a> (ya en estas páginas): <span data-heb="ישפט תבל בצדק">&laquo;juzgará el mundo con justicia&raquo; está en tres versículos</span>, con Salmo 96:13 y 98:9.')
+_dict155_en('misgav', add=' &#11088; <a href="psalms-9.html#v9-9">Psalm 9:9</a> (now on these pages): <span data-heb="משגב לדך">&lsquo;a stronghold for the crushed&rsquo; stands in this one verse</span>.')
+_dict155_es('misgav', add=' &#11088; <a href="psalms-9.es.html#v9-9">Salmo 9:9</a> (ya en estas páginas): <span data-heb="משגב לדך">&laquo;una fortaleza para el aplastado&raquo; está en este único versículo</span>.')
+_dict155_en('azav', add=' &#11088; <a href="psalms-9.html#v9-10">Psalm 9:10</a> (now on these pages): you have not forsaken those who seek you.')
+_dict155_es('azav', add=' &#11088; <a href="psalms-9.es.html#v9-10">Salmo 9:10</a> (ya en estas páginas): no has desamparado a los que te buscan.')
+_dict155_en('alilah', add=' &#11088; <a href="psalms-9.html#v9-11">Psalm 9:11</a> (now on these pages): declare among the peoples his deeds.')
+_dict155_es('alilah', add=' &#11088; <a href="psalms-9.es.html#v9-11">Salmo 9:11</a> (ya en estas páginas): publiquen entre los pueblos sus obras.')
+_dict155_en('darash', add=' &#11088; <a href="psalms-9.html#v9-12">Psalm 9:12</a> (now on these pages): <em>doresh damim</em>, the one who seeks out blood, remembers them.')
+_dict155_es('darash', add=' &#11088; <a href="psalms-9.es.html#v9-12">Salmo 9:12</a> (ya en estas páginas): <em>doresh damim</em>, el que busca la sangre, se acuerda de ellos.')
+_dict155_en('shaar', add=' &#11088; <a href="psalms-9.html#v9-13">Psalm 9:13</a> and <a href="psalms-9.html#v9-14">verse 14</a> (now on these pages): the gates of death, and the gates of the daughter of Zion.')
+_dict155_es('shaar', add=' &#11088; <a href="psalms-9.es.html#v9-13">Salmo 9:13</a> y el <a href="psalms-9.es.html#v9-14">versículo 14</a> (ya en estas páginas): las puertas de la muerte, y las puertas de la hija de Sion.')
+_dict155_en('shachat', add=' &#11088; <a href="psalms-9.html#v9-15">Psalm 9:15</a> (now on these pages): the nations sank in the pit they made.')
+_dict155_es('shachat', add=' &#11088; <a href="psalms-9.es.html#v9-15">Salmo 9:15</a> (ya en estas páginas): las naciones se hundieron en el hoyo que hicieron.')
+_dict155_en('sheol', add=' &#11088; <a href="psalms-9.html#v9-17">Psalm 9:17</a> (now on these pages): <span data-heb="לשאולה">&lsquo;to Sheol&rsquo;, with the ending that means toward, stands in this one verse</span>.')
+_dict155_es('sheol', add=' &#11088; <a href="psalms-9.es.html#v9-17">Salmo 9:17</a> (ya en estas páginas): <span data-heb="לשאולה">&laquo;al Seol&raquo;, con la terminación que significa hacia, está en este único versículo</span>.')
+_dict155_en('evyon', add=' &#11088; <a href="psalms-9.html#v9-18">Psalm 9:18</a> (now on these pages): the needy will not be forgotten forever.')
+_dict155_es('evyon', add=' &#11088; <a href="psalms-9.es.html#v9-18">Salmo 9:18</a> (ya en estas páginas): el necesitado no será olvidado para siempre.')
+_dict155_en('enosh', add=' &#11088; <a href="psalms-9.html#v9-19">Psalm 9:19</a> and <a href="psalms-9.html#v9-20">verse 20</a> (now on these pages) close the psalm on it: let not mortal man prevail, and let the nations know they are mortal men.')
+_dict155_es('enosh', add=' &#11088; <a href="psalms-9.es.html#v9-19">Salmo 9:19</a> y el <a href="psalms-9.es.html#v9-20">versículo 20</a> (ya en estas páginas) cierran el salmo con ella: no prevalezca el hombre mortal, y sepan las naciones que son hombres mortales.')
+_dict155_en('moreh', add=' &#11088; <a href="psalms-9.html#v9-20">Psalm 9:20</a> (now on these pages): <em>morah</em>, read as fear or as a teacher; the Douay has &lsquo;a lawgiver&rsquo;.')
+_dict155_es('moreh', add=' &#11088; <a href="psalms-9.es.html#v9-20">Salmo 9:20</a> (ya en estas páginas): <em>morah</em>, leído como miedo o como maestro; el latín tiene un legislador.')
+_dict155_en('selah', add=' &#11088; <a href="psalms-9.html#v9-16">Psalm 9:16</a> and <a href="psalms-9.html#v9-20">verse 20</a> (now on these pages): <em>selah</em> twice, the first with <em>higgaion</em>.')
+_dict155_es('selah', add=' &#11088; <a href="psalms-9.es.html#v9-16">Salmo 9:16</a> y el <a href="psalms-9.es.html#v9-20">versículo 20</a> (ya en estas páginas): <em>selah</em> dos veces, la primera con <em>higgaion</em>.')
+_dict155_en('ketiv-qere', add=' &#11088; <a href="psalms-9.html#v9-12">Psalm 9:12</a> and <a href="psalms-9.html#v9-18">verse 18</a> (now on these pages): <em>aniyyim</em> written and <em>anavim</em> read in verse 12, and the two exchanged in verse 18.')
+_dict155_es('ketiv-qere', add=' &#11088; <a href="psalms-9.es.html#v9-12">Salmo 9:12</a> y el <a href="psalms-9.es.html#v9-18">versículo 18</a> (ya en estas páginas): <em>aniyyim</em> escrito y <em>anavim</em> leído en el versículo 12, y las dos intercambiadas en el versículo 18.')
+
+# ---- XREFS
+_have = {(tuple(a), tuple(b)) for a, b, _n in XREFS} | {(tuple(b), tuple(a)) for a, b, _n in XREFS}
+for _a, _b, _n in [
+    (('Psalms', 9, 8), ('Psalms', 96, 13), 'he will judge the world in righteousness'),
+    (('Psalms', 9, 8), ('Psalms', 98, 9), 'he will judge the world in righteousness'),
+    (('Psalms', 9, 13), ('Job', 38, 17), 'the gates of death'),
+    (('Psalms', 9, 13), ('Psalms', 107, 18), 'the gates of death'),
+    (('Psalms', 9, 15), ('Psalms', 31, 4), 'the net they hid'),
+    (('Psalms', 9, 16), ('Psalms', 19, 14), 'higgaion'),
+    (('Psalms', 9, 19), ('Psalms', 3, 7), "'Arise, Jehovah'"),
+    (('Psalms', 9, 2), ('Psalms', 5, 11), "'exult in you'"),
+]:
+    if (tuple(_a), tuple(_b)) not in _have:
+        XREFS.append((_a, _b, _n))
+
+CHRON_CHAPTERS["psalms9"] = dict(era='monarchy',
+    when='A psalm headed &ldquo;for the leader, upon Muthlabben, a psalm of David&rdquo;: I will give thanks with all my heart and tell of all your wonders; my enemies turn back, you have made my justice and my cause and sat on the throne; you rebuked the nations, and the ruins of the enemy are finished; Jehovah sits forever and will judge the world in righteousness, a stronghold for the crushed; sing to him who sits in Zion, for the requiter of blood has remembered them; be gracious to me, lift me from the gates of death; the nations sank in the pit they made, Higgaion, Selah; the wicked return to Sheol; the needy will not be forgotten; arise, Jehovah, set terror over them, let the nations know they are mortal men.',
+    clock='Undated. The heading names David and Muthlabben and gives no occasion; the Hebrew psalm is bound to Psalm 10 by a broken alphabetic pattern, and the Greek and Latin number the two together as one.')
+
+ART_SKIPPED['psalms9'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this psalm (the nations in the pit they made, the Lord on his throne judging the world); the hits were scanned books and poems and no painting or print of these lines turned up. No image is recorded.")
