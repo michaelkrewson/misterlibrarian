@@ -71926,6 +71926,37 @@ CHRON_CHAPTERS["psalms3"] = dict(era='monarchy',
 
 ART_SKIPPED['psalms3'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this psalm (David fleeing from Absalom, David and Absalom's revolt, Doré's David scenes); the hits were scanned books, Dryden's poem Absalom and Achitophel and Doré gallery volumes with no single plate identified as this scene. No image is recorded.")
 
+# --- Psalms 6 ---
+def _P6(es, v):
+    return '<a href="psalms-6.%shtml#v6-%d">%s 6:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+for _s in ("sheminit", "umlal"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("sheminit", "sheminit", "הַשְּׁמִינִית", "hasheminit",
+    "THE EIGHTH &mdash; a word in a psalm heading whose meaning is lost; it is taken to name a tuning, a melody or an instrument of eight strings. <span data-heb=\"למנצח בנגינות על השמינית\">&lsquo;For the leader, with stringed music, upon the <em>sheminit</em>&rsquo; stands in one verse of the Hebrew Bible</span>, " + _P6(False, 1) + ". &#9888; The shelf prints &lsquo;the lower octave&rsquo; (NWT 1984), &lsquo;for the octave&rsquo; (Douay) and, as a name, &lsquo;Seminith&rsquo; (RV 1909). This translation leaves the word as the Hebrew has it.",
+    ("Psalms", 6, 1)))
+DICTIONARY_ES["sheminit"] = ("sheminit",
+    "LA OCTAVA &mdash;una palabra de un encabezamiento de salmo cuyo sentido se ha perdido; se la toma por el nombre de una afinaci&oacute;n, una melod&iacute;a o un instrumento de ocho cuerdas. <span data-heb=\"למנצח בנגינות על השמינית\">&laquo;Para el director, con m&uacute;sica de cuerdas, sobre la <em>sheminit</em>&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _P6(True, 1) + ". &#9888; El estante imprime &laquo;Seminith&raquo; (RV 1909). Esta traducci&oacute;n deja la palabra como la tiene el hebreo.")
+
+DICTIONARY.append(("umlal", "umlal / amlal", "אֻמְלַל", "umlal",
+    "TO LANGUISH, to wither &mdash; said of a field, a vine or a land that dries up, and here of a man. <span data-heb=\"חנני יהוה כי אמלל אני\">&lsquo;Be gracious to me, Jehovah, for I am languishing&rsquo; stands in one verse of the Hebrew Bible</span>, " + _P6(False, 2) + ". &#9888; The shelf prints &lsquo;weak&rsquo; (KJV, TLB), &lsquo;withered away&rsquo; (ASV), &lsquo;fading away&rsquo; (NWT 1984) and &lsquo;faint&rsquo; (NIV).",
+    ("Psalms", 6, 2)))
+DICTIONARY_ES["umlal"] = ("umlal / amlal",
+    "LANGUIDECER, marchitarse &mdash;dicho de un campo, una vid o una tierra que se seca, y aqu&iacute; de un hombre. <span data-heb=\"חנני יהוה כי אמלל אני\">&laquo;Ten gracia de m&iacute;, Jehov&aacute;, porque estoy languideciendo&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _P6(True, 2) + ". &#9888; El estante imprime &laquo;enfermo&raquo; (RV60), &laquo;debilitado&raquo; (RV 1909), &laquo;voy decayendo&raquo; (TNM 1987) y &laquo;desfallezco&raquo; (NVI).")
+
+_dict155_en('sheol', add=' &#11088; ' + _P6(False, 5) + ' (now on these pages): &lsquo;in Sheol, who gives thanks to you?&rsquo;.')
+_dict155_es('sheol', add=' &#11088; ' + _P6(True, 5) + ' (ya en estas p&aacute;ginas): &laquo;en el Seol, &iquest;qui&eacute;n te da gracias?&raquo;.')
+_dict155_en('chesed', add=' &#11088; ' + _P6(False, 4) + ' (now on these pages): &lsquo;save me for the sake of your loyal love&rsquo;.')
+_dict155_es('chesed', add=' &#11088; ' + _P6(True, 4) + ' (ya en estas p&aacute;ginas): &laquo;s&aacute;lvame por tu amor leal&raquo;.')
+_dict155_en('bahal', add=' &#11088; ' + _P6(False, 2) + ', <a href="psalms-6.html#v6-3">3</a> and <a href="psalms-6.html#v6-10">10</a> (now on these pages): &lsquo;dismayed&rsquo;, said of the bones, of the soul and, at the end, of the enemies.')
+_dict155_es('bahal', add=' &#11088; ' + _P6(True, 2) + ', <a href="psalms-6.es.html#v6-3">3</a> y <a href="psalms-6.es.html#v6-10">10</a> (ya en estas p&aacute;ginas): &laquo;consternado&raquo;, dicho de los huesos, del alma y, al final, de los enemigos.')
+
+CHRON_CHAPTERS["psalms6"] = dict(era="monarchy",
+    when="A prayer of David in sickness, the first of the traditional penitential psalms: do not rebuke me in your anger; I am languishing and my bones are dismayed; how long?; in Sheol no one gives thanks; the nights of weeping that melt the couch; and the turn at the middle, Depart from me, for Jehovah has heard the sound of my weeping, so that the enemies are dismayed and turn back.",
+    clock="&#9888; The heading gives David and no occasion; the psalm names no event and no year, and the shelf is not agreed on what the sickness was.")
+
+ART_SKIPPED['psalms6'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this psalm (David in sickness and weeping, the penitential psalm, Domine ne in furore tuo) in two phrasings; the hits were scanned books (a history of music, a novel, a book of sorrow) and no painting or print of this psalm turned up. No image is recorded.")
 # --- Psalm 7 --------------------------------------------------------------------------------------------------
 def _P7(es, v=1, txt=None):
     return '<a href="psalms-7.%shtml#v7-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 7:%d' % ('Salmo' if es else 'Psalm', v)))
