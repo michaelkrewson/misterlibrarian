@@ -72644,6 +72644,65 @@ ART_SKIPPED["psalms39"] = "Searched Wikimedia Commons on 2026-12-10 for art of P
 CHRON_CHAPTERS["psalms39"] = dict(era='monarchy',
     when='For the leader, for Jeduthun, a psalm of David: the speaker resolves to guard his tongue while the wicked is before him, is struck dumb, and then the fire in him breaks out in a prayer to know his end &mdash; his days are handbreadths, every man a breath &mdash; ending as a resident alien with Jehovah, asking him to look away that he may brighten before he goes.',
     clock='The heading says &ldquo;of David&rdquo; and names no occasion. The psalm is not dated, and it is filed here under the monarchy as an undated psalm, as Psalms 4, 6, 11 and 38 are.')
+# --- Psalm 41 -------------------------------------------------------------------------------------------------
+def _P41(es, v=1, txt=None):
+    return '<a href="psalms-41.%shtml#v41-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 41:%d' % ('Salmo' if es else 'Psalm', v)))
+
+for _s in ('dal', 'eres', 'lachash', 'davay'):
+    assert _s not in [_d[0] for _d in DICTIONARY] and _s not in DICTIONARY_ES, _s
+
+DICTIONARY.append(("dal", "dal", "דַּל", "dal",
+    'POOR, LOW, WEAK &mdash; the one who is thin, with little. <span data-heb="משכיל אל דל">&lsquo;He who considers the poor&rsquo; (<em>maskil el-dal</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P41(False, 1) + ', where the one called happy is the one who thinks carefully about the poor man; the shelf prints &lsquo;the poor&rsquo; (KJV, ASV), &lsquo;the lowly one&rsquo; (NWT&nbsp;1984) and &lsquo;the weak&rsquo; (NIV).',
+    ("Psalms", 41, 1)))
+DICTIONARY_ES["dal"] = ("dal",
+    'POBRE, BAJO, DÉBIL &mdash;el que es delgado, el que tiene poco. <span data-heb="משכיל אל דל">&laquo;El que considera al pobre&raquo; (<em>maskil el-dal</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P41(True, 1) + ', donde el llamado dichoso es el que piensa con cuidado en el pobre; el estante imprime &laquo;el pobre&raquo; (RV60), &laquo;el de condición humilde&raquo; (TNM&nbsp;1987) y &laquo;el débil&raquo; (NVI).')
+
+DICTIONARY.append(("eres", "eres", "עֶרֶשׂ", "eres",
+    'A COUCH, a bed &mdash; the frame a person lies on. <span data-heb="ערש דוי">&lsquo;Upon the couch of sickness&rsquo; (<em>al-eres davay</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P41(False, 3) + ', where Jehovah sustains the sick man; the shelf prints &lsquo;the couch of languishing&rsquo; (ASV), &lsquo;the bed of languishing&rsquo; (KJV) and &lsquo;a divan of illness&rsquo; (NWT&nbsp;1984).',
+    ("Psalms", 41, 3)))
+DICTIONARY_ES["eres"] = ("eres",
+    'UN LECHO, una cama &mdash;el armazón sobre el que se acuesta una persona. <span data-heb="ערש דוי">&laquo;Sobre el lecho de enfermedad&raquo; (<em>al-eres davay</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P41(True, 3) + ', donde Jehová sustenta al enfermo; el estante imprime &laquo;el lecho del dolor&raquo; (RV60) y &laquo;un diván de enfermedad&raquo; (TNM&nbsp;1987).')
+
+DICTIONARY.append(("lachash", "lachash", "לָחַשׁ", "lachash",
+    'TO WHISPER &mdash; to murmur, to speak low, whether a charm or a rumor. <span data-heb="יתלחשו">&lsquo;They whisper&rsquo; (<em>yitlachashu</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P41(False, 7) + ', where all who hate the speaker whisper together against him; the same verb is the whisper of David&rsquo;s servants in <a href="2-samuel-12.html#v12-19">2 Samuel 12:19</a>.',
+    ("Psalms", 41, 7)))
+DICTIONARY_ES["lachash"] = ("lachash",
+    'CUCHICHEAR &mdash;murmurar, hablar bajo, sea un encanto o un rumor. <span data-heb="יתלחשו">&laquo;Cuchichean&raquo; (<em>yitlachashu</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P41(True, 7) + ', donde todos los que aborrecen al que habla cuchichean juntos contra él; el mismo verbo es el cuchicheo de los siervos de David en <a href="2-samuel-12.es.html#v12-19">2 Samuel 12:19</a>.')
+
+DICTIONARY.append(("davay", "davay", "דְּוָי", "davay",
+    'ILLNESS, sickness &mdash; the weakness of the sickbed. <span data-heb="ערש דוי">&lsquo;The couch of sickness&rsquo; (<em>eres davay</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P41(False, 3) + ', with the unusual clause that all his lying down is turned in his illness.',
+    ("Psalms", 41, 3)))
+DICTIONARY_ES["davay"] = ("davay",
+    'ENFERMEDAD &mdash;la debilidad del lecho de enfermo. <span data-heb="ערש דוי">&laquo;El lecho de enfermedad&raquo; (<em>eres davay</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P41(True, 3) + ', con la cláusula insólita de que todo su yacer se vuelve en su dolencia.')
+
+_dict155_en("ashrei", add=' &#11088; ' + _P41(False, 1) + ': <em>ashrei maskil el-dal</em>, &lsquo;happy is he who considers the poor&rsquo;; <span data-heb="אשרי משכיל אל דל">the phrase stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("ashrei", add=' &#11088; ' + _P41(True, 1) + ': <em>ashrei maskil el-dal</em>, &laquo;dichoso el que considera al pobre&raquo;; <span data-heb="אשרי משכיל אל דל">la frase está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("sakal", add=' &#11088; ' + _P41(False, 1) + ': <em>maskil</em>, &lsquo;he who considers&rsquo;, the one who acts with insight toward the poor.')
+_dict155_es("sakal", add=' &#11088; ' + _P41(True, 1) + ': <em>maskil</em>, &laquo;el que considera&raquo;, el que actúa con perspicacia hacia el pobre.')
+_dict155_en("chanan", add=' &#11088; ' + _P41(False, 4) + ' and ' + _P41(False, 10) + ': <span data-heb="יהוה חנני">&lsquo;Jehovah, be gracious to me&rsquo; (<em>Yhwh chonneni</em>) stands in two verses of the Hebrew Bible</span>, both in this psalm.')
+_dict155_es("chanan", add=' &#11088; ' + _P41(True, 4) + ' y ' + _P41(True, 10) + ': <span data-heb="יהוה חנני">&laquo;Jehová, ten piedad de mí&raquo; (<em>Yhwh chonneni</em>) está en dos versículos de la Biblia hebrea</span>, ambos en este salmo.')
+_dict155_en("rapha", add=' &#11088; ' + _P41(False, 4) + ': <em>refa&rsquo;ah nafshi</em>, &lsquo;heal my soul&rsquo;; <span data-heb="רפאה נפשי">the phrase stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("rapha", add=' &#11088; ' + _P41(True, 4) + ': <em>refa&rsquo;ah nafshi</em>, &laquo;sana mi alma&raquo;; <span data-heb="רפאה נפשי">la frase está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("chata", add=' &#11088; ' + _P41(False, 4) + ': <span data-heb="כי חטאתי לך">&lsquo;for I have sinned against you&rsquo; (<em>ki-chatati lakh</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("chata", add=' &#11088; ' + _P41(True, 4) + ': <span data-heb="כי חטאתי לך">&laquo;porque he pecado contra ti&raquo; (<em>ki-chatati lakh</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("nefesh", add=' &#11088; ' + _P41(False, 2) + ' and ' + _P41(False, 4) + ': <em>nefesh</em> as the appetite of enemies and as the soul to be healed.')
+_dict155_es("nefesh", add=' &#11088; ' + _P41(True, 2) + ' y ' + _P41(True, 4) + ': <em>nefesh</em> como el apetito de los enemigos y como el alma que se pide sanar.')
+_dict155_en("beliyaal", add=' &#11088; ' + _P41(False, 8) + ': <span data-heb="דבר בליעל">&lsquo;a thing of worthlessness&rsquo; (<em>devar-beliyaal</em>) stands in two verses of the Hebrew Bible</span>, with Psalm 101:3.')
+_dict155_es("beliyaal", add=' &#11088; ' + _P41(True, 8) + ': <span data-heb="דבר בליעל">&laquo;una cosa de maldad&raquo; (<em>devar-beliyaal</em>) está en dos versículos de la Biblia hebrea</span>, con el Salmo 101:3.')
+_dict155_en("shalom", add=' &#11088; ' + _P41(False, 9) + ': <span data-heb="איש שלומי">&lsquo;the man of my peace&rsquo; (<em>ish shelomi</em>) stands in only one verse of the Hebrew Bible</span>; quoted at <a href="john-13.html#v18">John 13:18</a>.')
+_dict155_es("shalom", add=' &#11088; ' + _P41(True, 9) + ': <span data-heb="איש שלומי">&laquo;el hombre de mi paz&raquo; (<em>ish shelomi</em>) está en un solo versículo de la Biblia hebrea</span>; citado en <a href="john-13.es.html#v18">Juan 13:18</a>.')
+_dict155_en("aqev", add=' &#11088; ' + _P41(False, 9) + ': <span data-heb="הגדיל עלי עקב">&lsquo;made his heel great against me&rsquo; (<em>higdil alay aqev</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("aqev", add=' &#11088; ' + _P41(True, 9) + ': <span data-heb="הגדיל עלי עקב">&laquo;ha engrandecido su talón contra mí&raquo; (<em>higdil alay aqev</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("tom", add=' &#11088; ' + _P41(False, 12) + ': <span data-heb="בתמי תמכת בי">&lsquo;in my integrity you have upheld me&rsquo; (<em>betummi tamakhta bi</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("tom", add=' &#11088; ' + _P41(True, 12) + ': <span data-heb="בתמי תמכת בי">&laquo;en mi integridad me has sostenido&raquo; (<em>betummi tamakhta bi</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("amen", add=' &#11088; ' + _P41(False, 13) + ': <span data-heb="אמן ואמן">&lsquo;Amen and Amen&rsquo; (<em>amen ve&rsquo;amen</em>) stands in three verses of the Hebrew Bible</span>, here and the closings of Books II and III (Psalm 72:19 and 89:53); this one closes Book I.')
+_dict155_es("amen", add=' &#11088; ' + _P41(True, 13) + ': <span data-heb="אמן ואמן">&laquo;Amén y Amén&raquo; (<em>amen ve&rsquo;amen</em>) está en tres versículos de la Biblia hebrea</span>, este y los cierres de los Libros II y III (Salmo 72:19 y 89:53); este cierra el Libro I.')
+
+CHRON_CHAPTERS["psalms41"] = dict(era='monarchy',
+    when="For the choirmaster, a psalm of David: happy is he who considers the poor; Jehovah will deliver him in the day of evil, sustain him on the sickbed; I said, be gracious to me, heal my soul, for I have sinned against you; my enemies ask when he will die and his name perish; one comes to see me and speaks falsehood; they whisper that a thing of worthlessness is poured out upon him; even the man of my peace, who ate my bread, has made his heel great against me; but you, Jehovah, raise me up; by this I know you delight in me; in my integrity you uphold me and set me before your face forever; blessed be Jehovah, the God of Israel, Amen and Amen.",
+    clock="Undated. The heading names David and gives no occasion; the betrayer is not named.")
+ART_SKIPPED['psalms41'] = ("Searched Wikimedia Commons on 2026-12-10 for art of Psalm 41 (the betrayer who lifted his heel, the Last Supper betrayal; David on the sickbed). The results were scanned library books (a literary study of the Bible, a novel, a political memoir), and none illustrates this psalm. No image is recorded here.")
+
 # --- Psalms 44 ------------------------------------------------------------------------------------------------
 def _P44(es, v=1, txt=None):
     return '<a href="psalms-44.%shtml#v44-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 44:%d' % ('Salmo' if es else 'Psalm', v)))
