@@ -71091,6 +71091,125 @@ CHRON_CHAPTERS["est5"] = dict(era='return',
     clock='The book dates itself to the reign of Ahasuerus, who is Xerxes I (486&ndash;465 BC), and this chapter follows the three days of fasting asked for in Esther 4:16. God is not named in the chapter, or in the book.')
 
 
+# --- Job 28 ---------------------------------------------------------------------------------------------------
+def _J28(es, v=1, txt=None):
+    return '<a href="job-28.%shtml#v28-%d">%s</a>' % ('es.' if es else '', v, txt or ('Job 28:%d' % v))
+
+for _s in ('segor', 'zekhukhit', 'gavish', 'ramot', 'meshekh', 'tikken', 'sapper', 'challamish', 'shachal', 'taalumah'):
+    assert _s not in [_d[0] for _d in DICTIONARY] and _s not in DICTIONARY_ES, _s
+
+DICTIONARY.append(("segor", "segor (sagur)", "סָגוּר", "segor",
+    'SHUT UP, CLOSED &mdash; and so fine gold, the gold that is closed in a treasury. <span data-heb="זהב סגור"><em>Zahav sagur</em>, &lsquo;shut-up gold&rsquo;, stands in eight verses of the Hebrew Bible</span>, all in the lists of the temple and Solomon&rsquo;s house, such as <a href="1-kings-6.html#v6-20">1 Kings 6:20</a>. &#11088; ' + _J28(False, 15) + ' has <em>segor</em> by itself: &lsquo;fine gold cannot be given in its place&rsquo;. The shelf prints &lsquo;gold&rsquo; (KJV, ASV), &lsquo;the finest gold&rsquo; (NIV) and &lsquo;pure gold&rsquo; (NWT&nbsp;1984).',
+    ("Job", 28, 15)))
+DICTIONARY_ES["segor"] = ("segor (sagur)",
+    'ENCERRADO &mdash;y así el oro fino, el oro guardado en un tesoro. <span data-heb="זהב סגור"><em>Zahav sagur</em>, &laquo;oro encerrado&raquo;, está en ocho versículos de la Biblia hebrea</span>, todos en las listas del templo y de la casa de Salomón, como <a href="1-kings-6.es.html#v6-20">1 Reyes 6:20</a>. &#11088; ' + _J28(True, 15) + ' tiene <em>segor</em> solo: &laquo;no se puede dar oro fino en su lugar&raquo;. El estante imprime &laquo;oro&raquo; (RV60), &laquo;oro puro&raquo; (TNM&nbsp;1987) y &laquo;el oro más fino&raquo; (NVI).')
+
+DICTIONARY.append(("zekhukhit", "zekhukhit", "זְכוּכִית", "zekhukhit",
+    'GLASS, or CRYSTAL &mdash; <span data-heb="זכוכית">the word stands in only one verse of the Hebrew Bible</span>, ' + _J28(False, 17) + ', where gold and <em>zekhukhit</em> cannot equal wisdom. The shelf is split on what it is: &lsquo;glass&rsquo; (ASV, NWT&nbsp;1984, TLB) against &lsquo;crystal&rsquo; (KJV, NIV, Douay, Geneva). This translation takes &lsquo;glass&rsquo;.',
+    ("Job", 28, 17)))
+DICTIONARY_ES["zekhukhit"] = ("zekhukhit",
+    'VIDRIO, o CRISTAL &mdash;<span data-heb="זכוכית">la palabra está en un solo versículo de la Biblia hebrea</span>, ' + _J28(True, 17) + ', donde el oro y <em>zekhukhit</em> no igualan a la sabiduría. El estante se divide sobre lo que es: &laquo;vidrio&raquo; (TNM&nbsp;1987) frente a &laquo;diamante&raquo; (RV 1909, RV60) y &laquo;cristal&raquo; (NVI). Esta traducción toma &laquo;vidrio&raquo;.')
+
+DICTIONARY.append(("gavish", "gavish", "גָּבִישׁ", "gavish",
+    'CRYSTAL, perhaps &mdash; <span data-heb-read="גביש">a word of its own in only one verse of the Hebrew Bible</span>, ' + _J28(False, 18) + ', set beside coral. Its letters are also inside <em>elgavish</em>, the &lsquo;hailstones&rsquo; of <a href="ezekiel-13.html#v13-11">Ezekiel 13:11</a>. The shelf cannot settle it: &lsquo;crystal&rsquo; (ASV), &lsquo;rock crystal&rsquo; (NWT&nbsp;1984), &lsquo;jasper&rsquo; (NIV), &lsquo;pearls&rsquo; (KJV), and the Geneva prints the Hebrew, &lsquo;gabish&rsquo;. This translation takes &lsquo;crystal&rsquo;.',
+    ("Job", 28, 18)))
+DICTIONARY_ES["gavish"] = ("gavish",
+    'CRISTAL, quizá &mdash;<span data-heb-read="גביש">una palabra propia en un solo versículo de la Biblia hebrea</span>, ' + _J28(True, 18) + ', junto al coral. Sus letras están también dentro de <em>elgavish</em>, el &laquo;granizo&raquo; de <a href="ezekiel-13.es.html#v13-11">Ezequiel 13:11</a>. El estante no lo resuelve: &laquo;cristal de roca&raquo; (TNM&nbsp;1987), &laquo;jaspe&raquo; (NVI), &laquo;perlas&raquo; (RV60, RV 1909). Esta traducción toma &laquo;cristal&raquo;.')
+
+DICTIONARY.append(("ramot", "ra'mot", "רָאמוֹת", "ra'mot",
+    'CORAL &mdash; the word the shelf agrees on, where it disagrees on almost every other stone of the verse: &lsquo;coral&rsquo; in the KJV, ASV, NIV and NWT&nbsp;1984 at ' + _J28(False, 18) + '. Aram trades it in <a href="ezekiel-27.html#v27-16">Ezekiel 27:16</a>. &#9888; It stands in the same verse as <a href="dictionary.html#peninim"><em>peninim</em></a>, which this translation also takes as coral; nobody can say how the two differed.',
+    ("Job", 28, 18)))
+DICTIONARY_ES["ramot"] = ("ra'mot",
+    'CORAL &mdash;la palabra en la que coincide el estante, donde discrepa en casi todas las demás piedras del versículo: &laquo;coral&raquo; en la RV60, la RV 1909, la NVI y la TNM&nbsp;1987 en ' + _J28(True, 18) + '. Aram la comercia en <a href="ezekiel-27.es.html#v27-16">Ezequiel 27:16</a>. &#9888; Está en el mismo versículo que <a href="dictionary.html#peninim"><em>peninim</em></a>, que esta traducción toma también como coral; nadie puede decir en qué se distinguían.')
+
+DICTIONARY.append(("meshekh", "meshekh", "מֶשֶׁךְ", "meshekh",
+    'A DRAWING, perhaps a BAG &mdash; a noun from <em>mashakh</em>, &lsquo;to draw&rsquo;. It is the noun of the &lsquo;bag of seed&rsquo; in <a href="psalms-126.html#v126-6">Psalm 126:6</a> and of the &lsquo;bag of wisdom&rsquo; in ' + _J28(False, 18) + ', and the sense is uncertain. The shelf prints &lsquo;the price of wisdom&rsquo; (KJV, ASV, NIV), &lsquo;a bagful of wisdom&rsquo; (NWT&nbsp;1984) and, from the Latin, &lsquo;wisdom is drawn out of secret places&rsquo; (Douay).',
+    ("Job", 28, 18)))
+DICTIONARY_ES["meshekh"] = ("meshekh",
+    'UN ARRASTRE, quizá una BOLSA &mdash;un sustantivo de <em>mashakh</em>, &laquo;arrastrar&raquo;. Es el sustantivo de la &laquo;bolsa de semilla&raquo; de <a href="psalms-126.es.html#v126-6">Salmo 126:6</a> y de la &laquo;bolsa de la sabiduría&raquo; de ' + _J28(True, 18) + ', y el sentido es incierto. El estante imprime &laquo;La sabiduría es mejor que las piedras preciosas&raquo; (RV60), &laquo;La sabiduría vale más que los rubíes&raquo; (NVI) y &laquo;una bolsa llena de sabiduría&raquo; (TNM&nbsp;1987).')
+
+DICTIONARY.append(("tikken", "tikken", "תִּכֵּן", "tikken",
+    'TO MEASURE OUT, to size up and fix the proportions of. <span data-heb-read="תכן">The verb in this form stands in three verses of the Hebrew Bible</span>: <a href="isaiah-40.html#v40-12">Isaiah 40:12</a> (&lsquo;marked off the heavens with a span&rsquo;), <a href="isaiah-40.html#v40-13">Isaiah 40:13</a> (&lsquo;who has directed the spirit of Jehovah&rsquo;) and ' + _J28(False, 25) + ' (&lsquo;measured out the waters by measure&rsquo;). No one English word fits all three. The shelf prints &lsquo;weigheth&rsquo; (KJV), &lsquo;meteth out&rsquo; (ASV), &lsquo;measured out&rsquo; (NIV) and &lsquo;proportioned&rsquo; (NWT&nbsp;1984) at Job 28:25.',
+    ("Job", 28, 25)))
+DICTIONARY_ES["tikken"] = ("tikken",
+    'MEDIR, calcular y fijar las proporciones de. <span data-heb-read="תכן">El verbo en esta forma está en tres versículos de la Biblia hebrea</span>: <a href="isaiah-40.es.html#v40-12">Isaías 40:12</a> (&laquo;aderezó los cielos con su palmo&raquo;), <a href="isaiah-40.es.html#v40-13">Isaías 40:13</a> (&laquo;¿quién enseñó al espíritu de Jehová?&raquo;) y ' + _J28(True, 25) + ' (&laquo;poner las aguas por medida&raquo;). Ninguna palabra española sirve para los tres. El estante imprime &laquo;poner por medida&raquo; (RV60), &laquo;repartido por medida&raquo; (TNM&nbsp;1987) y &laquo;determinaba el volumen&raquo; (NVI) en Job 28:25.')
+
+DICTIONARY.append(("sapper", "sapper (sipper)", "סִפֵּר", "sipper",
+    'TO COUNT, and so TO TELL &mdash; the verb keeps both senses together. Abraham is to <em>count</em> the stars (<a href="genesis-15.html#v15-5">Genesis 15:5</a>, in the plain form <em>sephor</em>), the heavens <em>recount</em> the glory of God (<a href="psalms-19.html#v19-1">Psalm 19:1</a>), and in ' + _J28(False, 27) + ' God saw wisdom and <em>recounted</em> it. The shelf prints &lsquo;declare&rsquo; (KJV, ASV), &lsquo;proceeded to tell about it&rsquo; (NWT&nbsp;1984) and &lsquo;appraised&rsquo; (NIV).',
+    ("Job", 28, 27)))
+DICTIONARY_ES["sapper"] = ("sapper (sipper)",
+    'CONTAR, y así DECIR &mdash;el verbo guarda juntos los dos sentidos. A Abraham se le dice que <em>cuente</em> las estrellas (<a href="genesis-15.es.html#v15-5">Génesis 15:5</a>, en la forma simple <em>sephor</em>), los cielos <em>cuentan</em> la gloria de Dios (<a href="psalms-19.es.html#v19-1">Salmo 19:1</a>), y en ' + _J28(True, 27) + ' Dios vio la sabiduría y la <em>contó</em>. El estante imprime &laquo;la manifestaba&raquo; (RV60), &laquo;procedió a informar acerca de ella&raquo; (TNM&nbsp;1987) y &laquo;ponderó su valor&raquo; (NVI).')
+
+DICTIONARY.append(("challamish", "challamish", "חַלָּמִישׁ", "challamish",
+    'FLINT &mdash; the hard rock that a man strikes and God opens. <span data-heb="חלמיש">The word stands in five verses of the Hebrew Bible</span>: water out of the flinty rock (<a href="deuteronomy-8.html#v8-15">Deuteronomy 8:15</a>), oil from the flinty rock (<a href="deuteronomy-32.html#v32-13">Deuteronomy 32:13</a>), Isaiah 50:7, Psalm 114:8 (not yet on these pages) and ' + _J28(False, 9) + ', where a man sends out his hand against it.',
+    ("Job", 28, 9)))
+DICTIONARY_ES["challamish"] = ("challamish",
+    'PEDERNAL &mdash;la roca dura que un hombre golpea y Dios abre. <span data-heb="חלמיש">La palabra está en cinco versículos de la Biblia hebrea</span>: agua de la roca de pedernal (<a href="deuteronomy-8.es.html#v8-15">Deuteronomio 8:15</a>), aceite de la roca de pedernal (<a href="deuteronomy-32.es.html#v32-13">Deuteronomio 32:13</a>), Isaías 50:7, Salmo 114:8 (todavía no en estas páginas) y ' + _J28(True, 9) + ', donde un hombre extiende su mano contra ella.')
+
+DICTIONARY.append(("shachal", "shachal", "שַׁחַל", "shachal",
+    'A LION &mdash; a poetic word beside the commoner <em>aryeh</em>. <span data-heb-read="שחל">It stands in seven verses of the Hebrew Bible</span>: Hosea 5:14 and 13:7 (not yet on these pages), <a href="psalms-91.html#v91-13">Psalm 91:13</a>, Job 4:10, 10:16 and ' + _J28(False, 8) + ' (not yet on these pages), and <a href="proverbs-26.html#v26-13">Proverbs 26:13</a>. &#11088; The same verse has <em>bnei shachatz</em>, &lsquo;sons of pride&rsquo;, which <span data-heb="בני שחץ">stands in two verses of the Hebrew Bible</span>, the other being Job 41:34 (41:26 in the Hebrew).',
+    ("Job", 28, 8)))
+DICTIONARY_ES["shachal"] = ("shachal",
+    'UN LEÓN &mdash;una palabra poética junto a la más común <em>aryeh</em>. <span data-heb-read="שחל">Está en siete versículos de la Biblia hebrea</span>: Oseas 5:14 y 13:7 (todavía no en estas páginas), <a href="psalms-91.es.html#v91-13">Salmo 91:13</a>, Job 4:10, 10:16 y ' + _J28(True, 8) + ' (todavía no en estas páginas), y <a href="proverbs-26.es.html#v26-13">Proverbios 26:13</a>. &#11088; El mismo versículo tiene <em>bnei shachatz</em>, &laquo;hijos del orgullo&raquo;, que <span data-heb="בני שחץ">está en dos versículos de la Biblia hebrea</span>, el otro Job 41:34 (41:26 en el hebreo).')
+
+DICTIONARY.append(("taalumah", "ta'alumah", "תַּעֲלֻמָה", "ta'alumah",
+    'A HIDDEN THING &mdash; from the root <em>alam</em>, &lsquo;to hide&rsquo;. <span data-heb="תעלמה">It stands in only one verse of the Hebrew Bible</span>, ' + _J28(False, 11) + ', where a man brings the hidden thing out to light. &#11088; The root returns in verse 21 for wisdom itself, <em>ne&rsquo;elmah</em>, &lsquo;hidden&rsquo; from every living eye.',
+    ("Job", 28, 11)))
+DICTIONARY_ES["taalumah"] = ("ta'alumah",
+    'UNA COSA OCULTA &mdash;de la raíz <em>alam</em>, &laquo;ocultar&raquo;. <span data-heb="תעלמה">Está en un solo versículo de la Biblia hebrea</span>, ' + _J28(True, 11) + ', donde un hombre saca lo oculto a la luz. &#11088; La raíz vuelve en el versículo 21 para la sabiduría misma, <em>ne&rsquo;elmah</em>, &laquo;oculta&raquo; a todo ojo viviente.')
+
+_dict155_en("chaziz", old='and in Job 28:26 (not yet on these pages)', new='and in ' + _J28(False, 26) + ' (now on these pages)')
+_dict155_es("chaziz", old='y en Job 28:26 (todavía no en estas páginas)', new='y en ' + _J28(True, 26) + ' (ya en estas páginas)')
+_dict155_en("tachlit", add=' &#11088; ' + _J28(False, 3) + ': <span data-heb="תכלית">the word stands in five verses of the Hebrew Bible</span>, Psalm 139:22, Job 11:7, 26:10, Job 28:3 and Nehemiah 3:21; in Job 28:3 a man searches out &lsquo;every limit&rsquo; of the rock, and Zophar had asked in Job 11:7 (not yet on these pages) whether Job could find the limit of Shaddai.')
+_dict155_es("tachlit", add=' &#11088; ' + _J28(True, 3) + ': <span data-heb="תכלית">la palabra está en cinco versículos de la Biblia hebrea</span>, Salmo 139:22, Job 11:7, 26:10, Job 28:3 y Nehemías 3:21; en Job 28:3 un hombre escudriña &laquo;todo límite&raquo; de la roca, y Zofar había preguntado en Job 11:7 (todavía no en estas páginas) si Job podía hallar el límite del Todopoderoso.')
+_dict155_en("peninim", add=' &#11088; ' + _J28(False, 18) + ': <em>umeshekh chokhmah mippeninim</em>, &lsquo;the bag of wisdom is above corals&rsquo;, in the same verse as <a href="dictionary.html#ramot"><em>ra&rsquo;mot</em></a>, which is also coral; the shelf prints &lsquo;rubies&rsquo; (KJV, ASV, NIV) and &lsquo;pearls&rsquo; (NWT&nbsp;1984, Geneva) for this word there.')
+_dict155_es("peninim", add=' &#11088; ' + _J28(True, 18) + ': <em>umeshekh chokhmah mippeninim</em>, &laquo;la bolsa de la sabiduría está por encima de los corales&raquo;, en el mismo versículo que <a href="dictionary.html#ramot"><em>ra&rsquo;mot</em></a>, que es también coral; el estante imprime &laquo;piedras preciosas&raquo; (RV60), &laquo;rubíes&raquo; (NVI) y &laquo;perlas&raquo; (TNM&nbsp;1987) para esta palabra allí.')
+_dict155_en("sappir", add=' &#11088; ' + _J28(False, 6) + ': &lsquo;its stones are the place of sapphire&rsquo;, said of the ground a miner works; and ' + _J28(False, 16) + ' puts sapphire last in the list of things wisdom cannot be valued against.')
+_dict155_es("sappir", add=' &#11088; ' + _J28(True, 6) + ': &laquo;sus piedras son el lugar del zafiro&raquo;, dicho de la tierra que trabaja un minero; y ' + _J28(True, 16) + ' pone el zafiro al final de la lista de lo que la sabiduría no puede igualar en valor.')
+_dict155_en("tsalmavet", add=' &#11088; ' + _J28(False, 3) + ': the miner searches out &lsquo;the stone of gloom and deep darkness&rsquo;.')
+_dict155_es("tsalmavet", add=' &#11088; ' + _J28(True, 3) + ': el minero escudriña &laquo;la piedra de la penumbra y de la oscuridad profunda&raquo;.')
+_dict155_en("chaqar", add=' &#11088; ' + _J28(False, 3) + ' and ' + _J28(False, 27) + ': the miner &lsquo;searches out&rsquo; every limit (<em>hu choqer</em>), and God &lsquo;searched out&rsquo; wisdom (<em>chakarah</em>), the one verb said of the man and of God.')
+_dict155_es("chaqar", add=' &#11088; ' + _J28(True, 3) + ' y ' + _J28(True, 27) + ': el minero &laquo;escudriña&raquo; todo límite (<em>hu choqer</em>), y Dios &laquo;escudriñó&raquo; la sabiduría (<em>chakarah</em>), el mismo verbo dicho del hombre y de Dios.')
+_dict155_en("nachal", add=' &#11088; ' + _J28(False, 4) + ': <em>paratz nachal</em>, &lsquo;he breaks open a shaft&rsquo;; the KJV, Geneva, Douay and RV 1909 read the word as a flood.')
+_dict155_es("nachal", add=' &#11088; ' + _J28(True, 4) + ': <em>paratz nachal</em>, &laquo;abre un pozo&raquo;; la RV 1909 lo lee como un torrente.')
+_dict155_en("yeor", add=' &#11088; ' + _J28(False, 10) + ': the plural <em>ye&rsquo;orim</em> for the channels a miner splits in the rock; the plural <span data-heb="יארים">stands in five verses of the Hebrew Bible</span>.')
+_dict155_es("yeor", add=' &#11088; ' + _J28(True, 10) + ': el plural <em>ye&rsquo;orim</em> para los canales que un minero abre en la roca; el plural <span data-heb="יארים">está en cinco versículos de la Biblia hebrea</span>.')
+_dict155_en("tehom", add=' &#11088; ' + _J28(False, 14) + ': <em>tehom amar</em>, &lsquo;the deep says, It is not in me&rsquo;, the deep given a voice.')
+_dict155_es("tehom", add=' &#11088; ' + _J28(True, 14) + ': <em>tehom amar</em>, &laquo;el abismo dice: No está en mí&raquo;, el abismo con voz.')
+_dict155_en("chokhmah", add=' &#11088; ' + _J28(False, 28) + ': &lsquo;the fear of the Lord, that is wisdom&rsquo;, the definition that ends the poem on wisdom that cannot be found or bought.')
+_dict155_es("chokhmah", add=' &#11088; ' + _J28(True, 28) + ': &laquo;el temor del Señor, eso es sabiduría&raquo;, la definición con que termina el poema sobre la sabiduría que no se puede hallar ni comprar.')
+_dict155_en("binah", add=' &#11088; ' + _J28(False, 12) + ' and ' + _J28(False, 20) + ': <em>meqom binah</em>, &lsquo;the place of understanding&rsquo;, the refrain&rsquo;s question; <span data-heb="ואי זה מקום בינה">the whole line stands in two verses of the Hebrew Bible</span>.')
+_dict155_es("binah", add=' &#11088; ' + _J28(True, 12) + ' y ' + _J28(True, 20) + ': <em>meqom binah</em>, &laquo;el lugar del entendimiento&raquo;, la pregunta del estribillo; <span data-heb="ואי זה מקום בינה">la línea entera está en dos versículos de la Biblia hebrea</span>.')
+_dict155_en("yirat-yhwh", add=' &#11088; ' + _J28(False, 28) + ': the one verse with <span data-heb="יראת אדני"><em>yirat Adonai</em>, &lsquo;the fear of the Lord&rsquo;, in only one verse of the Hebrew Bible</span>, the name replaced by the title.')
+_dict155_es("yirat-yhwh", add=' &#11088; ' + _J28(True, 28) + ': el único versículo con <span data-heb="יראת אדני"><em>yirat Adonai</em>, &laquo;el temor del Señor&raquo;, en un solo versículo de la Biblia hebrea</span>, con el título en lugar del nombre.')
+_dict155_en("adonai", add=' &#11088; ' + _J28(False, 28) + ': &lsquo;the fear of the Lord&rsquo; (<em>yirat Adonai</em>) is the one place in the Hebrew Bible where that phrase has the title and not the name; the NWT&nbsp;1984 prints &lsquo;Jehovah&rsquo; there.')
+_dict155_es("adonai", add=' &#11088; ' + _J28(True, 28) + ': &laquo;el temor del Señor&raquo; (<em>yirat Adonai</em>) es el único lugar de la Biblia hebrea donde esa frase tiene el título y no el nombre; la TNM&nbsp;1987 imprime &laquo;Jehová&raquo; allí.')
+_dict155_en("paz", add=' &#11088; ' + _J28(False, 17) + ': its &lsquo;exchange&rsquo; is not a vessel of refined gold (<em>kli-faz</em>).')
+_dict155_es("paz", add=' &#11088; ' + _J28(True, 17) + ': su &laquo;cambio&raquo; no es un vaso de oro refinado (<em>kli-faz</em>).')
+_dict155_en("nechoshet", add=' &#11088; ' + _J28(False, 2) + ': the form <em>nechushah</em>, copper &lsquo;poured out&rsquo; of stone, which the KJV and Douay print &lsquo;brass&rsquo;.')
+_dict155_es("nechoshet", add=' &#11088; ' + _J28(True, 2) + ': la forma <em>nechushah</em>, cobre &laquo;derramado&raquo; de la piedra.')
+_dict155_en("erekh", add=' &#11088; ' + _J28(False, 13) + ': <em>erkah</em>, &lsquo;its worth&rsquo;, the same word as the &lsquo;valuation&rsquo; of Leviticus 27, said of wisdom, which no mortal knows.')
+_dict155_es("erekh", add=' &#11088; ' + _J28(True, 13) + ': <em>erkah</em>, &laquo;su valor&raquo;, la misma palabra que la &laquo;valoración&raquo; de Levítico 27, dicha de la sabiduría, que ningún mortal conoce.')
+
+for _e in ENCYCLOPEDIA:
+    if _e["slug"] == "abaddon-apollyon":
+        _old = "(Job 26:6; 28:22; Psalm 88:11 — none yet on these pages;"
+        assert _old in _e["desc"]
+        _e["desc"] = _e["desc"].replace(_old, "(Job 26:6; " + _J28(False, 22, "Job 28:22") + " (now on these pages); Job 31:12 and Psalm 88:11 — not yet on these pages;")
+_n, _s = ENCYCLOPEDIA_ES["abaddon-apollyon"]
+_old = "(Job 26:6; 28:22; Salmo 88:11 — ninguno todavía en estas páginas;"
+assert _old in _s
+ENCYCLOPEDIA_ES["abaddon-apollyon"] = (_n, _s.replace(_old, "(Job 26:6; " + _J28(True, 22, "Job 28:22") + " (ya en estas páginas); Job 31:12 y Salmo 88:11 — todavía no en estas páginas;"))
+_ency155_en("ophir", add=' &#11088; ' + _J28(False, 16) + ': &lsquo;the gold of Ophir&rsquo; (<em>ketem Ofir</em>) is one of the things wisdom cannot be valued against.')
+_ency155_es("ophir", add=' &#11088; ' + _J28(True, 16) + ': &laquo;el oro de Ofir&raquo; (<em>ketem Ofir</em>) es una de las cosas con las que no se puede valorar la sabiduría.')
+_ency155_en("cush", add=' &#11088; ' + _J28(False, 19) + ': &lsquo;the topaz of Cush&rsquo; does not equal wisdom.')
+_ency155_es("cush", add=' &#11088; ' + _J28(True, 19) + ': &laquo;el topacio de Cus&raquo; no iguala a la sabiduría.')
+
+CHRON_CHAPTERS["job28"] = dict(era="patriarchs",
+    when="The poem on wisdom: silver, iron and copper have a source, a man sets an end to darkness and breaks open shafts no bird has seen; but wisdom, from where is it found? Not in the deep or the sea, not for gold or sapphire, hidden from every living eye; God alone understands its way, and he said to humankind that the fear of the Lord is wisdom, and turning from evil understanding.",
+    clock="Undated. The book gives no date and names no king. The chapter has no speaker line of its own, and between Job 27:1 and 29:1, which both open &lsquo;Job again took up his discourse&rsquo;, the Hebrew gives it to Job; whether it is his voice or an interlude is not decided here.")
+ART_SKIPPED['job28'] = ("Searched Wikimedia Commons on 2026-12-10 for art of Job 28 (mines and miners, the hidden path, the question 'where shall wisdom be found?'); the results were scanned books of Agricola's De re metallica and of Blake's Job, a few catalogues, and one small undated print of a mine with no named artist. None gives a clean, attributable image of this chapter's scenes, so no image is recorded here.")
+
 # --- Esther 3 additions to Haman (appended after the Esther 7 entry) ---
 _ency155_en('haman', add=' &#11088; <a href="esther-3.html#v3-1">Esther 3:1</a> (now on these pages) is where he is made great and set above all the princes; <a href="esther-3.html#v3-5">verses 5&ndash;6</a> have his fury at the kneeling that Mordecai refuses, and <a href="esther-3.html#v3-10">verse 10</a> the king&rsquo;s ring.')
 _ency155_es('haman', add=' &#11088; <a href="esther-3.es.html#v3-1">Ester 3:1</a> (ya en estas páginas) es donde se le engrandece y se le pone por encima de todos los príncipes; los <a href="esther-3.es.html#v3-5">versículos 5&ndash;6</a> tienen su furor por el arrodillarse que Mardoqueo rehúsa, y el <a href="esther-3.es.html#v3-10">versículo 10</a> el anillo del rey.')
