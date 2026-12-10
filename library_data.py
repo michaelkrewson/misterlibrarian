@@ -72012,3 +72012,39 @@ CHRON_CHAPTERS["psalms5"] = dict(era='monarchy',
     clock='Undated. The heading names David and the Nehiloth and gives no occasion; the psalm speaks of coming into the house of Jehovah and bowing toward his holy temple, and nothing in it fixes the day or the speaker&rsquo;s place.')
 
 ART_SKIPPED['psalms5'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this psalm (morning prayer, a shield about the righteous, an open grave for a throat); no painting or print of these lines turned up. No image is recorded.")
+
+# --- Psalm 10 -------------------------------------------------------------------------------------------------
+def _P10(es, v=1, txt=None):
+    return '<a href="psalms-10.%shtml#v10-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 10:%d' % ('Salmo' if es else 'Psalm', v)))
+
+assert 'chelkah' not in [_d[0] for _d in DICTIONARY] and 'chelkah' not in DICTIONARY_ES
+
+DICTIONARY.append(("chelkah", "chelkah (chelka'im)", "חֵלְכָה", "chelkah",
+    'THE HELPLESS, the unfortunate &mdash; <span data-heb-read="חלכה">a word found only in Psalm 10, at verses 8, 10 and 14</span>, where the wicked man lies in wait for it and, in verse 14, it &lsquo;commits itself&rsquo; to Jehovah, who is the helper of the fatherless. In verse 10 the Hebrew text has two spellings, one word written and two read (<em>chelka&rsquo;im</em>, or <em>chel ka&rsquo;im</em>, &lsquo;the host of the wretched&rsquo;). The shelf prints &lsquo;the poor&rsquo; (KJV), &lsquo;the helpless&rsquo; (ASV, NIV) and &lsquo;someone unfortunate&rsquo; (NWT&nbsp;1984). See ' + _P10(False, 8) + '.',
+    ("Psalms", 10, 8)))
+DICTIONARY_ES["chelkah"] = ("chelkah (chelka'im)",
+    'EL DESVALIDO, el desdichado &mdash;<span data-heb-read="חלכה">una palabra que está solo en el Salmo 10, en los versículos 8, 10 y 14</span>, donde el malvado lo acecha y, en el versículo 14, se «encomienda» a Jehová, que es el que ayuda al huérfano. En el versículo 10 el texto hebreo tiene dos grafías, una palabra escrita y dos leídas (<em>chelka&rsquo;im</em>, o <em>chel ka&rsquo;im</em>, «el ejército de los desdichados»). El estante imprime «el desvalido» (RV60), «el pobre» (RV 1909) y «algún desdichado» (TNM&nbsp;1987). Véase ' + _P10(True, 8) + '.')
+
+_dict155_en("chataf", old='it stands only in Psalm 10:9 (not yet on these pages), twice in one verse', new='it stands only in ' + _P10(False, 9) + ' (now on these pages), twice in one verse')
+_dict155_es("chataf", old='solo está en el Salmo 10:9 (todavía no en estas páginas), dos veces en un mismo versículo', new='solo está en el ' + _P10(True, 9) + ' (ya en estas páginas), dos veces en un mismo versículo')
+_dict155_en("chul", add=' &#11088; ' + _P10(False, 5) + ': <em>yachilu derakhav</em>, &lsquo;his ways writhe&rsquo;, which the KJV reads &lsquo;grievous&rsquo;, the ASV &lsquo;firm&rsquo; and the NWT&nbsp;1984 &lsquo;prospering&rsquo;; <span data-heb="יחילו דרכו">the phrase stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("chul", add=' &#11088; ' + _P10(True, 5) + ': <em>yachilu derakhav</em>, «sus caminos se retuercen», que la RV60 lee «torcidos», la RV 1909 «viciosos» y la TNM&nbsp;1987 «prosperando»; <span data-heb="יחילו דרכו">la frase está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("taavah", add=' &#11088; ' + _P10(False, 3) + ' and ' + _P10(False, 17) + ': the desire of the wicked man&rsquo;s soul, boasted of, and the desire of the afflicted, which Jehovah hears.')
+_dict155_es("taavah", add=' &#11088; ' + _P10(True, 3) + ' y ' + _P10(True, 17) + ': el deseo del alma del malvado, del que se jacta, y el deseo de los afligidos, que Jehová oye.')
+_dict155_en("darash", add=' &#11088; ' + _P10(False, 4) + ', ' + _P10(False, 13) + ' and ' + _P10(False, 15) + ': the wicked does not seek, says Jehovah &lsquo;will not require it&rsquo;, and is asked to have his wickedness sought out until none is found.')
+_dict155_es("darash", add=' &#11088; ' + _P10(True, 4) + ', ' + _P10(True, 13) + ' y ' + _P10(True, 15) + ': el malvado no busca, dice que Jehová «no lo exigirá», y se pide que se busque su maldad hasta que no se halle ninguna.')
+_dict155_en("ketiv-qere", add=' &#11088; ' + _P10(False, 10) + ': <em>chelka&rsquo;im</em>, written as one word and read as two, and in verse 12 <em>aniyyim</em> written, <em>anavim</em> read.')
+_dict155_es("ketiv-qere", add=' &#11088; ' + _P10(True, 10) + ': <em>chelka&rsquo;im</em>, escrito como una palabra y leído como dos, y en el versículo 12 <em>aniyyim</em> escrito, <em>anavim</em> leído.')
+_dict155_en("amal", add=' &#11088; ' + _P10(False, 7) + ' and ' + _P10(False, 14) + ': trouble under the wicked man&rsquo;s tongue, and the trouble and vexation that Jehovah looks on.')
+_dict155_es("amal", add=' &#11088; ' + _P10(True, 7) + ' y ' + _P10(True, 14) + ': el tormento bajo la lengua del malvado, y el tormento y la irritación que Jehová mira.')
+_dict155_en("kaas", add=' &#11088; ' + _P10(False, 14) + ': <em>amal vaka&rsquo;as</em>, &lsquo;trouble and vexation&rsquo;, which Jehovah looks on.')
+_dict155_es("kaas", add=' &#11088; ' + _P10(True, 14) + ': <em>amal vaka&rsquo;as</em>, «tormento e irritación», que Jehová mira.')
+_dict155_en("yatom", add=' &#11088; ' + _P10(False, 14) + ' and ' + _P10(False, 18) + ': the fatherless, whose helper Jehovah has been, and whom he is asked to judge for.')
+_dict155_es("yatom", add=' &#11088; ' + _P10(True, 14) + ' y ' + _P10(True, 18) + ': el huérfano, de quien Jehová ha sido ayuda y por quien se le pide que juzgue.')
+_dict155_en("aven", add=' &#11088; ' + _P10(False, 7) + ': <em>amal va&rsquo;aven</em>, &lsquo;trouble and iniquity&rsquo;, under the wicked man&rsquo;s tongue.')
+_dict155_es("aven", add=' &#11088; ' + _P10(True, 7) + ': <em>amal va&rsquo;aven</em>, «tormento e iniquidad», bajo la lengua del malvado.')
+
+CHRON_CHAPTERS["psalms10"] = dict(era='monarchy',
+    when="Why, Jehovah, do you stand far off? The wicked in the height of his nose says there is no God, his ways writhe, he says in his heart I shall not be moved; his mouth is full of cursing, he lies in wait like a lion for the helpless; God has forgotten, he says; arise, Jehovah, break the arm of the wicked; you have seen, you hear the desire of the afflicted, to judge the fatherless, so that mortal man from the earth may no more terrify.",
+    clock="Undated. The psalm has no heading in the Hebrew, and the Greek and Latin Bibles number it with Psalm 9 as one psalm; no author or occasion is given here.")
+ART_SKIPPED['psalms10'] = ("Searched Wikimedia Commons on 2026-12-10 for art of Psalm 10 (the wicked lying in wait like a lion, the helpless, 'Arise, Jehovah, lift up your hand'); the results were scanned psalters and hymnals, and none illustrates this psalm's own images. No image is recorded here.")
