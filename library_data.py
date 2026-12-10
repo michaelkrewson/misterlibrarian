@@ -71584,6 +71584,41 @@ CHAPTER_ART["qoh2"] = [dict(
     license='Public domain',
     source_url='https://commons.wikimedia.org/wiki/File:Antonio_de_Pereda_-_Allegory_of_Vanity_-_Google_Art_Project.jpg')]
 
+# --- Jeremiah 10 ---
+def _J10(es, v):
+    return '<a href="jeremiah-10.%shtml#v10-%d">%s 10:%d</a>' % ('es.' if es else '', v, 'Jerem&iacute;as' if es else 'Jeremiah', v)
+
+for _s in ("maatzad", "tatuim", "kinah"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("maatzad", "ma&rsquo;atzad", "מַעֲצָד", "bamma&rsquo;atzad",
+    "A CUTTING TOOL, an adze or hewing blade &mdash; the iron the craftsman cuts the tree with. <span data-heb=\"במעצד\"><em>Bamma&rsquo;atzad</em>, &lsquo;with the adze&rsquo;, stands in one verse of the Hebrew Bible</span>, " + _J10(False, 3) + ", where the tree out of the forest becomes the work of a craftsman&rsquo;s hands. &#9888; The shelf cannot agree on the tool: &lsquo;axe&rsquo; (KJV, ASV, Geneva), &lsquo;billhook&rsquo; (NWT 1984) and &lsquo;chisel&rsquo; (NIV).",
+    ("Jeremiah", 10, 3)))
+DICTIONARY_ES["maatzad"] = ("ma&rsquo;atzad",
+    "UNA HERRAMIENTA DE CORTE, una azuela o cuchilla de labrar &mdash;el hierro con que el artesano corta el &aacute;rbol. <span data-heb=\"במעצד\"><em>Bamma&rsquo;atzad</em>, &laquo;con la azuela&raquo;, est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _J10(True, 3) + ", donde el &aacute;rbol del bosque se vuelve obra de las manos de un artesano. &#9888; El estante no se pone de acuerdo sobre la herramienta: &laquo;buril&raquo; (RV60), &laquo;azuela&raquo; (RV 1909), &laquo;pod&oacute;n&raquo; (TNM 1987) y &laquo;cincel&raquo; (NVI).")
+
+DICTIONARY.append(("tatuim", "ta&rsquo;tu&rsquo;im", "תַּעְתֻּעִים", "ta&rsquo;tu&rsquo;im",
+    "A WORD OF UNCERTAIN SENSE &mdash; the thing the idols are a &lsquo;work&rsquo; of. <span data-heb=\"הבל המה מעשה תעתעים\">&lsquo;Vapor are they, a work of <em>ta&rsquo;tu&rsquo;im</em>&rsquo; stands in two verses of the Hebrew Bible</span>, " + _J10(False, 15) + " and Jeremiah 51:18 (not yet on these pages). Its root is debated. &#9888; The shelf prints &lsquo;errors&rsquo; (KJV, Geneva), &lsquo;delusion&rsquo; (ASV), &lsquo;mockery&rsquo; (NWT 1984) and &lsquo;objects of mockery&rsquo; (NIV). This translation leaves the word as the Hebrew has it.",
+    ("Jeremiah", 10, 15)))
+DICTIONARY_ES["tatuim"] = ("ta&rsquo;tu&rsquo;im",
+    "UNA PALABRA DE SENTIDO INCIERTO &mdash;aquello de lo que los &iacute;dolos son &laquo;obra&raquo;. <span data-heb=\"הבל המה מעשה תעתעים\">&laquo;Vapor son, obra de <em>ta&rsquo;tu&rsquo;im</em>&raquo; est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, " + _J10(True, 15) + " y Jerem&iacute;as 51:18 (todav&iacute;a no en estas p&aacute;ginas). Su ra&iacute;z es discutida. &#9888; El estante imprime &laquo;obra vana&raquo; (RV60), &laquo;obra de escarnios&raquo; (RV 1909), &laquo;obra de mofa&raquo; (TNM 1987) y &laquo;objetos de burla&raquo; (NVI). Esta traducci&oacute;n deja la palabra como la tiene el hebreo.")
+
+DICTIONARY.append(("kinah", "kin&rsquo;ah", "כִּנְעָה", "kin&rsquo;atekh",
+    "A WORD FOUND ONLY ONCE &mdash; what the woman in the siege is told to gather up from the land. <span data-heb=\"אספי מארץ כנעתך\">&lsquo;Gather up your <em>kin&rsquo;ah</em> from the land&rsquo; stands in one verse of the Hebrew Bible</span>, " + _J10(False, 17) + ". The sense is guessed from the sentence: what a person carries out of a besieged place. &#9888; The shelf prints &lsquo;wares&rsquo; (KJV, ASV), &lsquo;pack load&rsquo; (NWT 1984), &lsquo;belongings&rsquo; (NIV) and &lsquo;shame&rsquo; (Douay). This translation leaves the word as the Hebrew has it.",
+    ("Jeremiah", 10, 17)))
+DICTIONARY_ES["kinah"] = ("kin&rsquo;ah",
+    "UNA PALABRA QUE SE HALLA UNA SOLA VEZ &mdash;lo que a la mujer del asedio se le dice que recoja de la tierra. <span data-heb=\"אספי מארץ כנעתך\">&laquo;Recoge de la tierra tu <em>kin&rsquo;ah</em>&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _J10(True, 17) + ". El sentido se adivina por la frase: lo que una persona saca de un lugar sitiado. &#9888; El estante imprime &laquo;mercader&iacute;as&raquo; (RV60), &laquo;bulto de carga&raquo; (TNM 1987) y &laquo;pertenencias&raquo; (NVI). Esta traducci&oacute;n deja la palabra como la tiene el hebreo.")
+
+_dict155_en('hevel', add=' &#11088; ' + _J10(False, 3) + ', <a href="jeremiah-10.html#v10-8">8</a> and <a href="jeremiah-10.html#v10-15">15</a> (now on these pages): the statutes of the peoples, the instruction of the idols, and the idols themselves are vapor.')
+_dict155_es('hevel', add=' &#11088; ' + _J10(True, 3) + ', <a href="jeremiah-10.es.html#v10-8">8</a> y <a href="jeremiah-10.es.html#v10-15">15</a> (ya en estas p&aacute;ginas): las costumbres de los pueblos, la instrucci&oacute;n de los &iacute;dolos y los &iacute;dolos mismos son vapor.')
+_dict155_en('ruach', add=' &#11088; ' + _J10(False, 14) + ' (now on these pages): of the molten image, &lsquo;there is no breath in them&rsquo;.')
+_dict155_es('ruach', add=' &#11088; ' + _J10(True, 14) + ' (ya en estas p&aacute;ginas): de la imagen fundida, &laquo;no hay aliento en ellos&raquo;.')
+
+CHRON_CHAPTERS["jer10"] = dict(era='exile',
+    when="Against the idols of the nations: the tree cut from the forest, dressed in silver and gold and carried because it cannot walk, and Jehovah the true God, the living God and King of eternity; one verse in Aramaic; the maker of the earth, who sends the lightning with the rain; the Portion of Jacob; and then a woman in a siege with a torn tent, shepherds who have become brutish, a report from the north, and a prayer for correction in justice and for wrath on the nations that devoured Jacob.",
+    clock="Undated by the chapter itself; its warning of a report from the north places it before the fall of Jerusalem. &#9888; Nothing in it names a king, and the shelf is not agreed on when it was spoken.")
+
+ART_SKIPPED['jer10'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this chapter (the idol dressed in silver and gold, the scarecrow in a cucumber field, the woman in the siege with her torn tent) in two phrasings; the hits were scanned books about painters and no painting or print of these verses turned up. No image is recorded.")
 # --- Ecclesiastes 11 -------------------------------------------------------------------------------------------
 def _Q11(es, v=1, txt=None):
     return '<a href="ecclesiastes-11.%shtml#v11-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 11:%d' % ('Eclesiastés' if es else 'Ecclesiastes', v)))
