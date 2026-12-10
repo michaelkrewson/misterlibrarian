@@ -71584,6 +71584,53 @@ CHAPTER_ART["qoh2"] = [dict(
     license='Public domain',
     source_url='https://commons.wikimedia.org/wiki/File:Antonio_de_Pereda_-_Allegory_of_Vanity_-_Google_Art_Project.jpg')]
 
+# --- Ecclesiastes 11 -------------------------------------------------------------------------------------------
+def _Q11(es, v=1, txt=None):
+    return '<a href="ecclesiastes-11.%shtml#v11-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 11:%d' % ('Eclesiastés' if es else 'Ecclesiastes', v)))
+
+for _s in ('yaldut', 'shacharut', 'yikhshar'):
+    assert _s not in [_d[0] for _d in DICTIONARY] and _s not in DICTIONARY_ES, _s
+
+DICTIONARY.append(("yaldut", "yaldut", "יַלְדוּת", "yaldut",
+    'CHILDHOOD &mdash; the abstract of <em>yeled</em>, &lsquo;child&rsquo;. <span data-heb-read="ילדות">In this spelling it stands in two verses of the Hebrew Bible, both in Ecclesiastes</span>: ' + _Q11(False, 9) + ', &lsquo;Rejoice, young man, in your childhood&rsquo;, and ' + _Q11(False, 10) + ', &lsquo;childhood and the dawn of life are vapor&rsquo;. The shelf prints &lsquo;youth&rsquo; (KJV, ASV, NIV, NWT&nbsp;1984) at verse 9 and &lsquo;childhood&rsquo; (KJV) at verse 10; this translation keeps &lsquo;childhood&rsquo; in both.',
+    ("Ecclesiastes", 11, 9)))
+DICTIONARY_ES["yaldut"] = ("yaldut",
+    'NIÑEZ &mdash;el abstracto de <em>yeled</em>, &laquo;niño&raquo;. <span data-heb-read="ילדות">Con esta grafía está en dos versículos de la Biblia hebrea, los dos en Eclesiastés</span>: ' + _Q11(True, 9) + ', &laquo;Alégrate, joven, en tu niñez&raquo;, y ' + _Q11(True, 10) + ', &laquo;la niñez y el albor de la vida son vapor&raquo;. El estante imprime &laquo;juventud&raquo; (RV60, TNM&nbsp;1987, NVI) en el versículo 9; esta traducción guarda &laquo;niñez&raquo; en los dos.')
+
+DICTIONARY.append(("shacharut", "shacharut", "שַׁחֲרוּת", "shacharut",
+    'THE DAWN OF LIFE, perhaps &mdash; <span data-heb-read="שחרות">a word of its own in only one verse of the Hebrew Bible</span>, ' + _Q11(False, 10) + '. It is either from <a href="dictionary.html#shachar"><em>shachar</em></a>, &lsquo;dawn&rsquo;, the first light of life, or from <em>shachor</em>, &lsquo;black&rsquo;, the dark hair of the young, which is the other word <em>shechorot</em> of Song of Solomon 5:11. The shelf prints &lsquo;the dawn of life&rsquo; (ASV), &lsquo;youth and the prime of life&rsquo; (NWT&nbsp;1984), &lsquo;youth and vigor&rsquo; (NIV) and &lsquo;youth and pleasure&rsquo; (Douay). This translation takes &lsquo;the dawn of life&rsquo;.',
+    ("Ecclesiastes", 11, 10)))
+DICTIONARY_ES["shacharut"] = ("shacharut",
+    'EL ALBOR DE LA VIDA, quizá &mdash;<span data-heb-read="שחרות">una palabra propia en un solo versículo de la Biblia hebrea</span>, ' + _Q11(True, 10) + '. Viene o de <a href="dictionary.html#shachar"><em>shachar</em></a>, &laquo;alba&raquo;, la primera luz de la vida, o de <em>shachor</em>, &laquo;negro&raquo;, el pelo oscuro de los jóvenes, que es la otra palabra <em>shechorot</em> de Cantares 5:11. El estante imprime &laquo;la adolescencia y la juventud&raquo; (RV60), &laquo;la juventud y la flor de la vida&raquo; (TNM&nbsp;1987) y &laquo;juventud y vigor&raquo; (NVI). Esta traducción toma &laquo;el albor de la vida&raquo;.')
+
+DICTIONARY.append(("yikhshar", "yikhshar (kasher)", "יִכְשָׁר", "yikhshar",
+    'TO SUCCEED, to turn out right &mdash; the verb of <em>ki einkha yode&rsquo;a ei zeh yikhshar</em>, &lsquo;you do not know which will succeed&rsquo;. <span data-heb="יכשר">This form stands in only one verse of the Hebrew Bible</span>, ' + _Q11(False, 6) + '; its root is the one of the later word <em>kasher</em>, &lsquo;fit&rsquo;. The shelf prints &lsquo;prosper&rsquo; (KJV, ASV), &lsquo;have success&rsquo; (NWT&nbsp;1984), &lsquo;succeed&rsquo; (NIV) and &lsquo;spring up&rsquo; (Douay).',
+    ("Ecclesiastes", 11, 6)))
+DICTIONARY_ES["yikhshar"] = ("yikhshar (kasher)",
+    'TENER ÉXITO, salir bien &mdash;el verbo de <em>ki einkha yode&rsquo;a ei zeh yikhshar</em>, &laquo;no sabes cuál prosperará&raquo;. <span data-heb="יכשר">Esta forma está en un solo versículo de la Biblia hebrea</span>, ' + _Q11(True, 6) + '; su raíz es la de la palabra posterior <em>kasher</em>, &laquo;apto&raquo;. El estante imprime &laquo;lo mejor&raquo; (RV60), &laquo;tendrá éxito&raquo; (TNM&nbsp;1987) y &laquo;saldrá mejor&raquo; (NVI).')
+
+_dict155_en("shalach", add=' &#11088; ' + _Q11(False, 1) + ': <em>shallach lachmekha al pnei hamayim</em>, &lsquo;send out your bread on the face of the waters&rsquo;; <span data-heb="שלח לחמך">&lsquo;send out your bread&rsquo; stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("shalach", add=' &#11088; ' + _Q11(True, 1) + ': <em>shallach lachmekha al pnei hamayim</em>, &laquo;envía tu pan sobre la faz de las aguas&raquo;; <span data-heb="שלח לחמך">&laquo;envía tu pan&raquo; está en solo un versículo de la Biblia hebrea</span>.')
+_dict155_en("chelek", add=' &#11088; ' + _Q11(False, 2) + ': <em>ten chelek lesheva vegam leshmoneh</em>, &lsquo;give a portion to seven, and even to eight&rsquo;.')
+_dict155_es("chelek", add=' &#11088; ' + _Q11(True, 2) + ': <em>ten chelek lesheva vegam leshmoneh</em>, &laquo;da una porción a siete, y aun a ocho&raquo;.')
+_dict155_en("sheva", add=' &#11088; ' + _Q11(False, 2) + ': &lsquo;to seven, and even to eight&rsquo;, a step also found in Micah 5:5.')
+_dict155_es("sheva", add=' &#11088; ' + _Q11(True, 2) + ': &laquo;a siete, y aun a ocho&raquo;, un paso que está también en Miqueas 5:5.')
+_dict155_en("ruach", add=' &#11088; ' + _Q11(False, 5) + ': <em>mah-derekh haruach</em>, &lsquo;what the way of the wind is&rsquo; (the KJV and NWT&nbsp;1984 read &lsquo;spirit&rsquo;), with the bones in the womb; ' + _Q11(False, 4) + ' has the wind a man watches.')
+_dict155_es("ruach", add=' &#11088; ' + _Q11(True, 5) + ': <em>mah-derekh haruach</em>, &laquo;cuál es el camino del viento&raquo; (la TNM&nbsp;1987 lee &laquo;espíritu&raquo;), con los huesos en el vientre; ' + _Q11(True, 4) + ' tiene el viento que un hombre vigila.')
+_dict155_en("hevel", add=' &#11088; ' + _Q11(False, 8) + ' and ' + _Q11(False, 10) + ': &lsquo;all that comes is vapor&rsquo; and &lsquo;childhood and the dawn of life are vapor&rsquo;, the last word of the chapter.')
+_dict155_es("hevel", add=' &#11088; ' + _Q11(True, 8) + ' y ' + _Q11(True, 10) + ': &laquo;todo lo que viene es vapor&raquo; y &laquo;la niñez y el albor de la vida son vapor&raquo;, la última palabra del capítulo.')
+_dict155_en("kaas", add=' &#11088; ' + _Q11(False, 10) + ': <em>haser ka&rsquo;as milibbekha</em>, &lsquo;remove vexation from your heart&rsquo;; <span data-heb="הסר כעס">the two words stand in only one verse of the Hebrew Bible</span>.')
+_dict155_es("kaas", add=' &#11088; ' + _Q11(True, 10) + ': <em>haser ka&rsquo;as milibbekha</em>, &laquo;quita el enojo de tu corazón&raquo;; <span data-heb="הסר כעס">las dos palabras están en solo un versículo de la Biblia hebrea</span>.')
+_dict155_en("mishpat", add=' &#11088; ' + _Q11(False, 9) + ': &lsquo;for all these God will bring you into judgment&rsquo;, said to the young man who is told to rejoice.')
+_dict155_es("mishpat", add=' &#11088; ' + _Q11(True, 9) + ': &laquo;por todas estas cosas Dios te traerá a juicio&raquo;, dicho al joven a quien se manda alegrarse.')
+_dict155_en("shachar", add=' &#11088; ' + _Q11(False, 10) + ': the word <em>shacharut</em> may be from this root, &lsquo;the dawn of life&rsquo;.')
+_dict155_es("shachar", add=' &#11088; ' + _Q11(True, 10) + ': la palabra <em>shacharut</em> puede venir de esta raíz, &laquo;el albor de la vida&raquo;.')
+
+CHRON_CHAPTERS["qoh11"] = dict(era="monarchy",
+    when="Send out your bread on the face of the waters; give a portion to seven, even to eight; the tree stays where it falls; one who watches the wind will not sow; you do not know the way of the wind or the work of God; sow in the morning and in the evening; sweet is the light; remember the days of darkness; rejoice, young man, in your childhood, but know that God will bring you into judgment; remove vexation, for childhood and the dawn of life are vapor.",
+    clock="Same setting as chapters 1, 3 and 12, filed under the monarchy because the speaker claims it. The chapter's address to a young man begins at verse 9 and runs into chapter 12.")
+ART_SKIPPED['qoh11'] = ("Searched Wikimedia Commons on 2026-12-10 for art of Ecclesiastes 11 (bread on the waters, the fallen tree, sowing morning and evening, the young man told to rejoice); the results were scanned commentaries on the book, and none illustrates this chapter's own scenes. No image is recorded here.")
+
 
 # --- Ecclesiastes 5 ---
 # Appended to library_data.py for Ecclesiastes 5 (both languages).
