@@ -70544,6 +70544,126 @@ CHRON_CHAPTERS["isa52"] = dict(era="exile",
     clock="The chapter names no king and gives no date, and its setting is a people in captivity being called out of a city (verse 11) with the vessels of Jehovah; the Babylonian setting is read from the book&rsquo;s own sequence and not from this chapter. Dates in years BC come from sources outside the Bible that are not checked here.")
 
 ART_SKIPPED['isa52'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this chapter (the feet of the messenger on the mountains, Zion awake and clothed in strength, the exiles leaving Babylon with the vessels of the temple); the hits were scanned sermons, hymnals and books, with no painting or print of these scenes. No image is recorded.")
+# --- Isaiah 66 ------------------------------------------------------------------------------------------------
+def _I66(es, v=1):
+    return '<a href="isaiah-66.%shtml#v66-%d">%s 66:%d</a>' % ('es.' if es else '', v, 'Isaías' if es else 'Isaiah', v)
+
+assert 'chul' not in [_d[0] for _d in DICTIONARY] and 'chul' not in DICTIONARY_ES
+
+DICTIONARY.append(("chul", "chul (tachil)", "חוּל", "tachil",
+    'TO WRITHE &mdash; to twist, whirl or tremble, and so the verb of a woman&rsquo;s labor pains. <a href="psalms-96.html#v96-9">Psalm 96:9</a> uses it of the earth trembling before Jehovah (&lsquo;tremble before him, all the earth&rsquo;), and the same root is behind &lsquo;the God who gave you birth&rsquo; in <a href="deuteronomy-32.html#v32-18">Deuteronomy 32:18</a> (now on these pages). &#11088; ' + _I66(False, 7) + ': <span data-heb="בטרם תחיל">&lsquo;before she was in labor&rsquo; (<em>beterem tachil</em>) stands in only one verse of the Hebrew Bible</span>, and ' + _I66(False, 8) + ' has <em>yuchal</em>, &lsquo;can a land be brought to labor&rsquo;, in the passive. &#9888; The shelf: &lsquo;travailed&rsquo; (KJV, ASV), &lsquo;goes into labor&rsquo; (NIV) and &lsquo;come into labor pains&rsquo; (NWT&nbsp;1984). This translation keeps &lsquo;labor&rsquo;.',
+    ("Isaiah", 66, 7)))
+DICTIONARY_ES["chul"] = ("chul (tachil)",
+    'RETORCERSE &mdash;girar, temblar, y así el verbo de los dolores de parto de una mujer. El <a href="psalms-96.es.html#v96-9">Salmo 96:9</a> lo usa de la tierra que tiembla ante Jehová (&laquo;tiemblen delante de él, toda la tierra&raquo;). &#11088; ' + _I66(True, 7) + ': <span data-heb="בטרם תחיל">&laquo;antes de tener dolores&raquo; (<em>beterem tachil</em>) está en un solo versículo de la Biblia hebrea</span>, y ' + _I66(True, 8) + ' tiene <em>yuchal</em>, &laquo;¿puede una tierra ser dada a luz?&raquo;, en pasivo. &#9888; El estante: &laquo;estuvo de parto&raquo; (RV60), &laquo;dolores de parto&raquo; (NVI) y &laquo;dolores de parto&raquo; (TNM&nbsp;1987). Esta traducción guarda &laquo;dolores&raquo;.')
+
+_dict155_en("araf", old='Isaiah 66:3 (not yet on these pages) confirms', new=_I66(False, 3) + ' (now on these pages) confirms')
+_dict155_es("araf", old='Isa&iacute;as 66:3 (todav&iacute;a no en estas p&aacute;ginas) lo confirma', new=_I66(True, 3) + ' (ya en estas p&aacute;ginas) lo confirma')
+_dict155_en("akhbar", old='and Isaiah 66:17, where people who eat pork and the mouse are condemned (not yet on these pages)', new='and ' + _I66(False, 17) + ', where people who eat pork and the mouse are condemned (now on these pages)')
+_dict155_es("akhbar", old='e Isaías 66:17, donde se condena a los que comen cerdo y ratón (todavía no en estas páginas)', new='e ' + _I66(True, 17) + ', donde se condena a los que comen cerdo y ratón (ya en estas páginas)')
+_dict155_en("diron", add=' &#11088; ' + _I66(False, 24) + ': <em>dera&rsquo;on lekhol-basar</em>, &lsquo;an abhorrence to all flesh&rsquo;, the last words of the book; <span data-heb="דראון">the word stands in two verses of the Hebrew Bible</span>, with Daniel 12:2.')
+_dict155_es("diron", add=' &#11088; ' + _I66(True, 24) + ': <em>dera&rsquo;on lekhol-basar</em>, &laquo;un horror para toda carne&raquo;, las últimas palabras del libro; <span data-heb="דראון">la palabra está en dos versículos de la Biblia hebrea</span>, con Daniel 12:2.')
+_dict155_en("geenna", add=' &#11088; ' + _I66(False, 24) + ': &lsquo;their worm will not die, and their fire will not be quenched&rsquo;, said of the carcasses of the rebels.')
+_dict155_es("geenna", add=' &#11088; ' + _I66(True, 24) + ': &laquo;su gusano no morirá, ni su fuego se apagará&raquo;, dicho de los cadáveres de los rebeldes.')
+_dict155_en("tolaat", add=' &#11088; ' + _I66(False, 24) + ': <em>tola&rsquo;tam lo tamut</em>, &lsquo;their worm will not die&rsquo;, which stands in only one verse of the Hebrew Bible.')
+_dict155_es("tolaat", add=' &#11088; ' + _I66(True, 24) + ': <em>tola&rsquo;tam lo tamut</em>, &laquo;su gusano no morirá&raquo;, que está en un solo versículo de la Biblia hebrea.')
+_dict155_en("hypopodion", add=' &#11088; ' + _I66(False, 1) + ': <em>hadom raglai</em>, &lsquo;the earth is my footstool&rsquo;, the verse quoted in Acts 7:49.')
+_dict155_es("hypopodion", add=' &#11088; ' + _I66(True, 1) + ': <em>hadom raglai</em>, &laquo;la tierra es el estrado de mis pies&raquo;, el versículo citado en Hechos 7:49.')
+_dict155_en("katapausis", add=' &#11088; ' + _I66(False, 1) + ': <em>menuchati</em>, &lsquo;the place of my rest&rsquo;, in the question &lsquo;where is the house that you could build for me?&rsquo;.')
+_dict155_es("katapausis", add=' &#11088; ' + _I66(True, 1) + ': <em>menuchati</em>, &laquo;el lugar de mi reposo&raquo;, en la pregunta &laquo;¿dónde está la casa que podrían edificarme?&raquo;.')
+_dict155_en("menuchah", add=' &#11088; ' + _I66(False, 1) + ': <em>menuchati</em>, &lsquo;my rest&rsquo;, the place the house is asked for.')
+_dict155_es("menuchah", add=' &#11088; ' + _I66(True, 1) + ': <em>menuchati</em>, &laquo;mi reposo&raquo;, el lugar para el que se pide la casa.')
+_dict155_en("oni", add=' &#11088; ' + _I66(False, 2) + ': &lsquo;to the afflicted one, stricken in spirit, who trembles at my word&rsquo;, the one he looks at.')
+_dict155_es("oni", add=' &#11088; ' + _I66(True, 2) + ': &laquo;al afligido, herido de espíritu, que tiembla ante mi palabra&raquo;, aquel a quien mira.')
+_dict155_en("aven", add=' &#11088; ' + _I66(False, 3) + ': <em>mevarekh aven</em>, &lsquo;one who blesses wickedness&rsquo;, the last of four pairs of worship and crime.')
+_dict155_es("aven", add=' &#11088; ' + _I66(True, 3) + ': <em>mevarekh aven</em>, &laquo;uno que bendice la maldad&raquo;, el último de cuatro pares de culto y crimen.')
+_dict155_en("sheqets", add=' &#11088; ' + _I66(False, 17) + ': <em>hasheqets</em>, &lsquo;the detestable thing&rsquo;, eaten with the pig and the mouse.')
+_dict155_es("sheqets", add=' &#11088; ' + _I66(True, 17) + ': <em>hasheqets</em>, &laquo;la cosa detestable&raquo;, comida con el cerdo y el ratón.')
+_dict155_en("bosh", add=' &#11088; ' + _I66(False, 5) + ': <em>vehem yevoshu</em>, &lsquo;but they will be ashamed&rsquo;, said of the brothers who cast out the ones who tremble.')
+_dict155_es("bosh", add=' &#11088; ' + _I66(True, 5) + ': <em>vehem yevoshu</em>, &laquo;pero ellos serán avergonzados&raquo;, dicho de los hermanos que echan fuera a los que tiemblan.')
+_dict155_en("gemul", add=' &#11088; ' + _I66(False, 6) + ': <em>meshallem gemul le&rsquo;oyevav</em>, &lsquo;Jehovah repaying his enemies what they deserve&rsquo;.')
+_dict155_es("gemul", add=' &#11088; ' + _I66(True, 6) + ': <em>meshallem gemul le&rsquo;oyevav</em>, &laquo;Jehová que da su merecido a sus enemigos&raquo;.')
+_dict155_en("mashber", add=' &#11088; ' + _I66(False, 9) + ': <em>ha&rsquo;ani ashbir velo olid</em>, &lsquo;shall I bring to the point of birth and not cause to bring forth?&rsquo;, on the same root.')
+_dict155_es("mashber", add=' &#11088; ' + _I66(True, 9) + ': <em>ha&rsquo;ani ashbir velo olid</em>, &laquo;¿llevaré yo al momento de nacer y no haré dar a luz?&raquo;, sobre la misma raíz.')
+_dict155_en("nacham", add=' &#11088; ' + _I66(False, 11) + ' and ' + _I66(False, 13) + ': &lsquo;the breast of her consolations&rsquo; and &lsquo;as a man whom his mother comforts, so I will comfort you&rsquo;.')
+_dict155_es("nacham", add=' &#11088; ' + _I66(True, 11) + ' y ' + _I66(True, 13) + ': &laquo;el pecho de sus consuelos&raquo; y &laquo;como un hombre a quien su madre consuela, así los consolaré yo&raquo;.')
+_dict155_en("minchah", add=' &#11088; ' + _I66(False, 20) + ': the nations bring &lsquo;all your brothers&rsquo; as a gift to Jehovah, as Israel brings the gift in a clean vessel.')
+_dict155_es("minchah", add=' &#11088; ' + _I66(True, 20) + ': las naciones traen a &laquo;todos sus hermanos&raquo; como ofrenda a Jehová, como Israel trae la ofrenda en un vaso limpio.')
+_dict155_en("ketiv-qere", add=' &#11088; ' + _I66(False, 17) + ': written <em>achar achad</em>, read <em>achat</em>, &lsquo;behind one in the midst&rsquo;.')
+_dict155_es("ketiv-qere", add=' &#11088; ' + _I66(True, 17) + ': escrito <em>achar achad</em>, leído <em>achat</em>, &laquo;tras uno que está en medio&raquo;.')
+_ency155_en("zion", add=' &#11088; ' + _I66(False, 8) + ': Zion &lsquo;has labored, and she has also given birth to her sons&rsquo;, after a birth before the pain.')
+_ency155_es("zion", add=' &#11088; ' + _I66(True, 8) + ': Sion &laquo;tuvo dolores de parto, y también dio a luz a sus hijos&raquo;, tras un parto antes del dolor.')
+_ency155_en("tarshish", add=' &#11088; ' + _I66(False, 19) + ': Tarshish is the first of the nations to which the survivors are sent, with Pul and Lud, Tubal and Javan.')
+_ency155_es("tarshish", add=' &#11088; ' + _I66(True, 19) + ': Tarsis es la primera de las naciones a las que se envía a los sobrevivientes, con Pul y Lud, Tubal y Javán.')
+_ency155_en("jerusalem", add=' &#11088; ' + _I66(False, 10) + ' and ' + _I66(False, 20) + ': the city that all who love her and all who mourn over her are told to rejoice with, and the holy mountain to which the nations bring Israel&rsquo;s brothers.')
+_ency155_es("jerusalem", add=' &#11088; ' + _I66(True, 10) + ' y ' + _I66(True, 20) + ': la ciudad con la que se manda alegrarse a todos los que la aman y se lamentan por ella, y el santo monte al que las naciones traen a los hermanos de Israel.')
+
+CHRON_CHAPTERS["isa66"] = dict(era="return",
+    when="The last chapter of the book: the heavens as throne and the earth as footstool, the one Jehovah looks at, the parody of worship, the brothers who cast out the ones who tremble, a birth before the pain, Jerusalem as the nursing mother of her mourners, fire and sword on all flesh, survivors sent to the far nations, the nations bringing Israel&rsquo;s brothers as a gift, the new heavens and the new earth, new moon and sabbath, and the carcasses of the rebels.",
+    clock="The chapter gives no date and names no event. The temple in verse 6 and the house in verse 1 are reported without a setting, and the readings that set it in the generation after the return, or before, are reported here and not adopted; dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['isa66'] = ("Searched Wikimedia Commons on 2026-12-09 for art of Isaiah 66 (the heavens as throne, Zion as a mother giving birth, the new heavens and new earth, the unquenched fire); the results were scanned books, hymnals and sermons, and none illustrates this chapter's own scenes. No image is recorded here.")
+
+# --- Isaiah 2 ----------------------------------------------------------------------------------------------
+def _I2(es, v):
+    return '<a href="isaiah-2.%shtml#v2-%d">%s 2:%d</a>' % ('es.' if es else '', v, 'Isaías' if es else 'Isaiah', v)
+
+for _s in ("ittim", "nahar", "qedem", "gaon", "gavhut"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("ittim", "ittim", "אִתִּים", "le'ittim",
+    'PLOWSHARES &mdash; the blades of a plow, the part that cuts the ground; its partner in the line is <em>mazmerot</em>, pruning hooks, the blade that cuts the vine. ' + _I2(False, 4) + ' (now on these pages): <span data-heb="חרבותם לאתים">&lsquo;their swords into plowshares&rsquo; stands in one verse of the Hebrew Bible</span>; <a href="micah-4.html#v4-3">Micah 4:3</a> has the same line, and <a href="joel-3.html#v3-10">Joel 3:10</a> turns it around.',
+    ("Isaiah", 2, 4)))
+DICTIONARY_ES["ittim"] = ("ittím",
+    'REJAS DE ARADO &mdash;las hojas del arado, la parte que corta la tierra; su pareja en la línea es <em>mazmerot</em>, podaderas, la hoja que corta la vid. ' + _I2(True, 4) + ' (ya en estas páginas): <span data-heb="חרבותם לאתים">&laquo;sus espadas en rejas de arado&raquo; está en un solo versículo de la Biblia hebrea</span>; <a href="micah-4.es.html#v4-3">Miqueas 4:3</a> tiene la misma línea, y <a href="joel-3.es.html#v3-10">Joel 3:10</a> la da vuelta.')
+
+DICTIONARY.append(("nahar", "nahar", "נָהַר", "venaharu",
+    'TO STREAM, to flow like a river &mdash; from <em>nahar</em>, a river. ' + _I2(False, 2) + ' (now on these pages): <em>venaharu elav kol-haggoyim</em>, &lsquo;all the nations will stream to it&rsquo;; <span data-heb-read="ונהרו">the verb stands in three verses</span>, this one, <a href="micah-4.html#v4-1">Micah 4:1</a> and <a href="jeremiah-31.html#v31-12">Jeremiah 31:12</a>. &#9888; The KJV prints &lsquo;flow unto it&rsquo;, the NIV &lsquo;stream to it&rsquo; and the Greek &lsquo;come to it&rsquo;.',
+    ("Isaiah", 2, 2)))
+DICTIONARY_ES["nahar"] = ("nahár",
+    'AFLUIR, correr como un río &mdash;de <em>nahar</em>, un río. ' + _I2(True, 2) + ' (ya en estas páginas): <em>venaharu elav kol-haggoyim</em>, &laquo;todas las naciones afluirán a él&raquo;; <span data-heb-read="ונהרו">el verbo está en tres versículos</span>, este, <a href="micah-4.es.html#v4-1">Miqueas 4:1</a> y <a href="jeremiah-31.es.html#v31-12">Jeremías 31:12</a>. &#9888; La RV60 imprime &laquo;correrán a él&raquo;, la NVI &laquo;correrán hacia él&raquo; y el griego &laquo;vendrán a él&raquo;.')
+
+DICTIONARY.append(("qedem", "qedem", "קֶדֶם", "miqqedem",
+    'THE EAST, and OF OLD &mdash; one word for the direction where the sun rises and for what came before. ' + _I2(False, 6) + ' (now on these pages): <em>ki mal&rsquo;u miqqedem</em>, &lsquo;they are full from the east&rsquo;, and the shelf splits on it: the KJV and ASV print &lsquo;from the east&rsquo;, the Douay &lsquo;as in times past&rsquo; and Brenton&rsquo;s Greek &lsquo;as at the beginning&rsquo;. Radak reads it with <em>bnei qedem</em>, the sons of the east.',
+    ("Isaiah", 2, 6)))
+DICTIONARY_ES["qedem"] = ("qédem",
+    'EL ORIENTE, y DE ANTIGUO &mdash;una sola palabra para la dirección por donde sale el sol y para lo que vino antes. ' + _I2(True, 6) + ' (ya en estas páginas): <em>ki mal&rsquo;u miqqedem</em>, &laquo;están llenos de oriente&raquo;, y el estante se divide: la RV60 imprime &laquo;costumbres traídas del oriente&raquo;, el griego &laquo;llena como desde el principio&raquo;. Radak lo lee con <em>bnei qedem</em>, los hijos del oriente.')
+
+DICTIONARY.append(("gaon", "ga'on", "גָּאוֹן", "ge'ono",
+    'MAJESTY, and in a person PRIDE &mdash; the word for what rises. ' + _I2(False, 10) + ', ' + _I2(False, 19) + ' and ' + _I2(False, 21) + ' (now on these pages): <em>umehadar ge&rsquo;ono</em>, &lsquo;and from the splendor of his majesty&rsquo;, the second half of the refrain of the day of Jehovah; <span data-heb="מהדר גאונו">the full spelling stands in two verses</span>, 19 and 21, and verse 10 has it without the <em>vav</em>.',
+    ("Isaiah", 2, 10)))
+DICTIONARY_ES["gaon"] = ("gaón",
+    'MAJESTAD, y en una persona ORGULLO &mdash;la palabra para lo que se alza. ' + _I2(True, 10) + ', ' + _I2(True, 19) + ' y ' + _I2(True, 21) + ' (ya en estas páginas): <em>umehadar ge&rsquo;ono</em>, &laquo;y del esplendor de su majestad&raquo;, la segunda mitad del estribillo del día de Jehová; <span data-heb="מהדר גאונו">la grafía completa está en dos versículos</span>, el 19 y el 21, y el versículo 10 la tiene sin la <em>vav</em>.')
+
+DICTIONARY.append(("gavhut", "gavhut", "גַּבְהוּת", "gavhut",
+    'HEIGHT, loftiness &mdash; for a person, the look of it in the eyes. ' + _I2(False, 11) + ' and ' + _I2(False, 17) + ' (now on these pages): <span data-heb="עיני גבהות אדם">&lsquo;the eyes of the height of the human&rsquo; stands in one verse of the Hebrew Bible</span>, answered by &lsquo;Jehovah alone is exalted on that day&rsquo;; Radak: &lsquo;since the height of the human is seen in the eyes&rsquo;.',
+    ("Isaiah", 2, 11)))
+DICTIONARY_ES["gavhut"] = ("gavhút",
+    'ALTURA, altivez &mdash;en una persona, su aspecto en los ojos. ' + _I2(True, 11) + ' y ' + _I2(True, 17) + ' (ya en estas páginas): <span data-heb="עיני גבהות אדם">&laquo;los ojos de la altura del ser humano&raquo; está en un solo versículo de la Biblia hebrea</span>, respondido por &laquo;solo Jehová es exaltado en aquel día&raquo;; Radak: &laquo;puesto que la altura del hombre se ve en los ojos&raquo;.')
+
+_dict155_en('acharit', add=' &#11088; ' + _I2(False, 2) + ' (now on these pages): <span data-heb="באחרית הימים">&lsquo;in the end of days&rsquo; stands in thirteen verses of the Hebrew Bible</span>, and here it opens the vision of the mountain of the house of Jehovah.')
+_dict155_es('acharit', add=' &#11088; ' + _I2(True, 2) + ' (ya en estas páginas): <span data-heb="באחרית הימים">&laquo;en el fin de los días&raquo; está en trece versículos de la Biblia hebrea</span>, y aquí abre la visión del monte de la casa de Jehová.')
+_dict155_en('torah', add=' &#11088; ' + _I2(False, 3) + ' (now on these pages): <span data-heb="מציון תצא תורה">&lsquo;from Zion instruction will go out&rsquo; stands in two verses of the Hebrew Bible</span>, this one and <a href="micah-4.html#v4-2">Micah 4:2</a>.')
+_dict155_es('torah', add=' &#11088; ' + _I2(True, 3) + ' (ya en estas páginas): <span data-heb="מציון תצא תורה">&laquo;de Sion saldrá instrucción&raquo; está en dos versículos de la Biblia hebrea</span>, este y <a href="micah-4.es.html#v4-2">Miqueas 4:2</a>.')
+_dict155_en('yakach', add=' &#11088; ' + _I2(False, 4) + ' (now on these pages): <em>vehochiach le&rsquo;ammim rabbim</em>, &lsquo;and decide for many peoples&rsquo;; the KJV prints &lsquo;rebuke&rsquo;, the ASV &lsquo;decide concerning&rsquo; and the NIV &lsquo;settle disputes for&rsquo;.')
+_dict155_es('yakach', add=' &#11088; ' + _I2(True, 4) + ' (ya en estas páginas): <em>vehochiach le&rsquo;ammim rabbim</em>, &laquo;y decidirá por muchos pueblos&raquo;; la RV60 imprime &laquo;reprenderá&raquo; y la TNM 1987 &laquo;enderezará los asuntos respecto a&raquo;.')
+_dict155_en('onen', add=' &#11088; ' + _I2(False, 6) + ' (now on these pages): <em>ve&rsquo;onenim kappelishtim</em>, &lsquo;soothsayers like the Philistines&rsquo;; the NIV prints &lsquo;practice divination&rsquo; and the NWT 1984 &lsquo;practicers of magic&rsquo;.')
+_dict155_es('onen', add=' &#11088; ' + _I2(True, 6) + ' (ya en estas páginas): <em>ve&rsquo;onenim kappelishtim</em>, &laquo;adivinos como los filisteos&raquo;; la RV60 imprime &laquo;agoreros&raquo; y la TNM 1987 &laquo;practicantes de magia&raquo;.')
+_dict155_en('elil', add=' &#11088; ' + _I2(False, 8) + ', ' + _I2(False, 18) + ' and ' + _I2(False, 20) + ' (now on these pages): the land is &lsquo;full of worthless things&rsquo;, the worthless things &lsquo;will pass away completely&rsquo;, and the human throws his away &lsquo;to the moles and to the bats&rsquo;.')
+_dict155_es('elil', add=' &#11088; ' + _I2(True, 8) + ', ' + _I2(True, 18) + ' y ' + _I2(True, 20) + ' (ya en estas páginas): la tierra está &laquo;llena de cosas sin valor&raquo;, las cosas sin valor &laquo;pasarán por completo&raquo;, y el ser humano arroja las suyas &laquo;a los topos y a los murciélagos&raquo;.')
+_dict155_en('nisgav', add=' &#11088; ' + _I2(False, 11) + ' and ' + _I2(False, 17) + ' (now on these pages): <span data-heb="ונשגב יהוה לבדו ביום ההוא">&lsquo;and Jehovah alone is exalted on that day&rsquo; stands in two verses of the Hebrew Bible</span>, the refrain after the haughty are brought low.')
+_dict155_es('nisgav', add=' &#11088; ' + _I2(True, 11) + ' y ' + _I2(True, 17) + ' (ya en estas páginas): <span data-heb="ונשגב יהוה לבדו ביום ההוא">&laquo;y solo Jehová es exaltado en aquel día&raquo; está en dos versículos de la Biblia hebrea</span>, el estribillo después de que los altivos son abatidos.')
+_dict155_en('yom-yhwh', add=' &#11088; ' + _I2(False, 12) + ' (now on these pages): <span data-heb="יום ליהוה צבאות">&lsquo;a day for Jehovah of armies&rsquo; stands in one verse of the Hebrew Bible</span>, a day against everything proud and high.')
+_dict155_es('yom-yhwh', add=' &#11088; ' + _I2(True, 12) + ' (ya en estas páginas): <span data-heb="יום ליהוה צבאות">&laquo;un día para Jehová de los ejércitos&raquo; está en un solo versículo de la Biblia hebrea</span>, un día contra todo lo soberbio y altivo.')
+_dict155_en('maskit', add=' &#11088; ' + _I2(False, 16) + ' (now on these pages): <em>sekhiyyot hachemdah</em>, &lsquo;the desirable images&rsquo;; the consonants of <em>sekhiyyot</em> are inside <em>maskiyyot</em> in Psalm 73:7 and Proverbs 25:11, and the shelf prints &lsquo;pleasant pictures&rsquo; (KJV), &lsquo;stately vessel&rsquo; (NIV) and &lsquo;desirable boats&rsquo; (NWT 1984).')
+_dict155_es('maskit', add=' &#11088; ' + _I2(True, 16) + ' (ya en estas páginas): <em>sekhiyyot hachemdah</em>, &laquo;las imágenes deseables&raquo;; las consonantes de <em>sekhiyyot</em> están dentro de <em>maskiyyot</em> en el Salmo 73:7 y Proverbios 25:11, y el estante imprime &laquo;pinturas preciadas&raquo; (RV60), &laquo;barcos lujosos&raquo; (NVI) y &laquo;barcos deseables&raquo; (TNM 1987).')
+_dict155_en('kalil', add=' &#11088; ' + _I2(False, 18) + ' (now on these pages): <span data-heb="כליל יחלף">&lsquo;completely pass away&rsquo; stands in one verse of the Hebrew Bible</span>, said of the worthless things.')
+_dict155_es('kalil', add=' &#11088; ' + _I2(True, 18) + ' (ya en estas páginas): <span data-heb="כליל יחלף">&laquo;pasarán por completo&raquo; está en un solo versículo de la Biblia hebrea</span>, dicho de las cosas sin valor.')
+_dict155_en('adam', add=' &#11088; ' + _I2(False, 9) + ', ' + _I2(False, 20) + ' and ' + _I2(False, 22) + ' (now on these pages): the human bowed down, throwing away his worthless things, and told to cease from &lsquo;the human, whose breath is in his nostrils&rsquo;.')
+_dict155_es('adam', add=' &#11088; ' + _I2(True, 9) + ', ' + _I2(True, 20) + ' y ' + _I2(True, 22) + ' (ya en estas páginas): el ser humano que se inclina, que arroja sus cosas sin valor, y a quien se manda dejar &laquo;del ser humano, cuyo aliento está en su nariz&raquo;.')
+
+ART_SKIPPED['isa2'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this chapter&rsquo;s scenes (the nations streaming to the mountain of the house of Jehovah, swords beaten into plowshares, people hiding in caves from the day of Jehovah); the hits were a mid-century sculpture whose copyright is not clear and scanned books and journals with no plate of these scenes. No image is recorded.")
+CHRON_CHAPTERS["isa2"] = dict(era='monarchy',
+    when='&ldquo;In the end of days the mountain of the house of Jehovah will be established at the head of the mountains&rdquo;: twenty-two verses that begin with the nations streaming up to be taught, &ldquo;they will beat their swords into plowshares,&rdquo; and the call &ldquo;house of Jacob, come, and let us walk in the light of Jehovah.&rdquo; Then the land full of silver, horses and worthless things, and a day for Jehovah of armies on all that is high, cedars, towers and ships of Tarshish, until the worthless things go to the moles and the bats and the human is told to cease, for his breath is in his nostrils.',
+    clock='The heading names Judah and Jerusalem and no king, unlike Isaiah 1:1; the chapter is filed here under the monarchy as an undated oracle. Micah 4:1&ndash;3 has the same vision of the mountain with small differences, and which book had it first, or whether both took an older piece, is not settled.')
 
 # --- Isaiah 12 ---
 def _I12(es, v):
@@ -70604,6 +70724,79 @@ CHRON_CHAPTERS["isa12"] = dict(era="monarchy",
 
 ART_SKIPPED['isa12'] = ("Searched Wikimedia Commons on 2026-12-09 for \"Isaiah 12 drawing water from the wells of salvation painting\" and \"woman drawing water from a well painting oil\"; the first returned only scanned books (a volume of sermons, a book of holy wells, graphic-arts surveys, library volumes) and the second only manuals and catalogues of painting, and no painting or plate of this chapter turned up. No image is recorded.")
 
+# --- Esther 2 ---
+def _E2(es, v):
+    return '<a href="esther-2.%shtml#v2-%d">%s 2:%d</a>' % ('es.' if es else '', v, 'Ester' if es else 'Esther', v)
+
+for _s in ("tamruq", "hanachah", "omen"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+
+DICTIONARY.append(("tamruq", "tamruq", "תַּמְרוּק", "tamruqim",
+    "A SCOURING, a beauty treatment &mdash; from the root of rubbing clean. <span data-heb=\"תמרוק\">The noun stands in three verses of the Hebrew Bible</span>: " + _E2(False, 3) + ", the treatments to be given to the young women gathered to Susa, " + _E2(False, 9) + " and " + _E2(False, 12) + ", the twelve months, six with oil of myrrh and six with spices; and <a href=\"proverbs-20.html#v20-30\">Proverbs 20:30</a>, &lsquo;the welts of a wound scour away evil&rsquo;, where the same root is the cleansing blow. &#9888; The shelf prints &lsquo;massages&rsquo; (NWT 1984), &lsquo;things for purification&rsquo; (KJV, ASV), &lsquo;the women&rsquo;s ornaments&rsquo; (Douay) and &lsquo;beauty treatments&rsquo; (NIV, TLB).",
+    ("Esther", 2, 3)))
+DICTIONARY_ES["tamruq"] = ("tamr&uacute;q",
+    "UN FREGAR, un tratamiento de belleza &mdash;de la ra&iacute;z de frotar hasta limpiar. <span data-heb=\"תמרוק\">El sustantivo est&aacute; en tres vers&iacute;culos de la Biblia hebrea</span>: " + _E2(True, 3) + ", los tratamientos que se han de dar a las j&oacute;venes reunidas en Susa, " + _E2(True, 9) + " y " + _E2(True, 12) + ", los doce meses, seis con aceite de mirra y seis con perfumes; y <a href=\"proverbs-20.es.html#v20-30\">Proverbios 20:30</a>, &laquo;los verdugones de la herida friegan el mal&raquo;, donde la misma ra&iacute;z es el golpe que limpia. &#9888; El estante imprime &laquo;masajes&raquo; (TNM 1987), &laquo;atav&iacute;os&raquo; (RV60, RV 1909) y &laquo;tratamiento de belleza&raquo; (NVI).")
+
+DICTIONARY.append(("hanachah", "hanachah", "הֲנָחָה", "hanachah",
+    "A HANACHAH &mdash; the word the king makes for the provinces at the banquet of Esther. <span data-heb=\"והנחה\">It stands in one verse of the Hebrew Bible</span>, " + _E2(False, 18) + ", beside gifts &lsquo;according to the hand of the king&rsquo;, and its root is the one of resting and setting down, so a rest, a release. The text does not say what was released, and this translation leaves the word as it stands. &#9888; The shelf prints &lsquo;a release&rsquo; (KJV, ASV), &lsquo;an amnesty&rsquo; (NWT 1984, 2013), &lsquo;a holiday&rsquo; (NIV), &lsquo;rest&rsquo; (Douay) and &lsquo;remission of taxes&rsquo; (TLB).",
+    ("Esther", 2, 18)))
+DICTIONARY_ES["hanachah"] = ("hanaj&aacute;",
+    "UNA HANACHAH &mdash;lo que el rey hace para las provincias en el banquete de Ester. <span data-heb=\"והנחה\">Est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _E2(True, 18) + ", junto a regalos &laquo;conforme a la mano del rey&raquo;, y su ra&iacute;z es la de reposar y dejar, as&iacute; que un descanso, una liberaci&oacute;n. El texto no dice qu&eacute; se liber&oacute;, y esta traducci&oacute;n deja la palabra como est&aacute;. &#9888; El estante imprime &laquo;disminuy&oacute; tributos&raquo; (RV60), &laquo;alivi&oacute;&raquo; (RV 1909), &laquo;una amnist&iacute;a&raquo; (TNM 1987) y &laquo;un d&iacute;a de fiesta&raquo; (NVI).")
+
+DICTIONARY.append(("omen", "omen", "אֹמֵן", "omen",
+    "A GUARDIAN, one who brings up &mdash; from the root of being firm, the one in <em>amen</em>; the one who carries and raises a child. <span data-heb=\"אמן את\"><em>Omen et</em> stands in two verses of the Hebrew Bible</span>: " + _E2(False, 7) + ", where Mordecai is <em>omen</em> to Hadassah, that is Esther, the daughter of his uncle, and <a href=\"numbers-11.html#v11-12\">Numbers 11:12</a>, &lsquo;as a nurse carries a suckling child&rsquo;. In " + _E2(False, 20) + " the noun is <em>omnah</em>, &lsquo;as when she was being brought up by him&rsquo;. &#9888; The shelf prints &lsquo;brought up&rsquo; (KJV, ASV, NIV), &lsquo;the caretaker&rsquo; (NWT 1984) and &lsquo;adopted&hellip; and raised&rsquo; (TLB).",
+    ("Esther", 2, 7)))
+DICTIONARY_ES["omen"] = ("&oacute;men",
+    "UN TUTOR, el que cr&iacute;a &mdash;de la ra&iacute;z de ser firme, la de <em>am&eacute;n</em>; el que lleva y cr&iacute;a a un ni&ntilde;o. <span data-heb=\"אמן את\"><em>Omen et</em> est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>: " + _E2(True, 7) + ", donde Mardoqueo es <em>omen</em> de Hadasa, es decir Ester, la hija de su t&iacute;o, y <a href=\"numbers-11.es.html#v11-12\">N&uacute;meros 11:12</a>, &laquo;como lleva una nodriza al ni&ntilde;o de pecho&raquo;. En " + _E2(True, 20) + " el sustantivo es <em>omnah</em>, &laquo;como cuando era criada por &eacute;l&raquo;. &#9888; El estante imprime &laquo;hab&iacute;a criado&raquo; (RV60, NVI), &laquo;el cuidador&raquo; (TNM 1987) y &laquo;el tutor&raquo; (TNM 2019).")
+
+DICTIONARY_ES["moledet"] = ("m&oacute;ledet",
+    "TIERRA NATAL, parentela, lugar de nacimiento &mdash;la palabra de Abram, lo que la llamada le dijo que DEJARA: &laquo;vete de tu tierra, de tu parentela y de la casa de tu padre&raquo; (<a href=\"genesis-12.es.html#v12-1\">G&eacute;nesis 12:1</a>). En " + _E2(True, 10) + " y " + _E2(True, 20) + " es lo que Ester no dio a conocer: <span data-heb=\"מולדתה\"><em>moladtah</em> est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, junto a su pueblo, por orden de Mardoqueo.") if "moledet" not in DICTIONARY_ES else None
+
+_SS_E2 = [
+ ('saris', 3, '<em>saris hammelekh shomer hannashim</em>, &lsquo;the king&rsquo;s eunuch, keeper of the women&rsquo;, Hegai, and Shaashgaz in verse 14.', '<em>saris hammelekh shomer hannashim</em>, &laquo;eunuco del rey, guardi&aacute;n de las mujeres&raquo;, Hegai, y Saasgaz en el vers&iacute;culo 14.'),
+ ('moledet', 10, '<span data-heb="מולדתה">&lsquo;her kindred&rsquo; (<em>moladtah</em>) stands in two verses of the Hebrew Bible</span>, here and verse 20: what Esther did not tell.', '<span data-heb="מולדתה">&laquo;su parentela&raquo; (<em>moladtah</em>) est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, este y el vers&iacute;culo 20: lo que Ester no dijo.'),
+ ('mishteh', 18, '<span data-heb="משתה גדול">&lsquo;a great banquet&rsquo; stands in two verses of the Hebrew Bible</span>, here, &lsquo;the banquet of Esther&rsquo;, and Genesis 21:8, for the weaning of Isaac.', '<span data-heb="משתה גדול">&laquo;un gran banquete&raquo; est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, este, &laquo;el banquete de Ester&raquo;, y G&eacute;nesis 21:8, por el destete de Isaac.'),
+ ('chen', 15, '<span data-heb="נשאת חן"><em>noset chen</em>, &lsquo;winning favor&rsquo;, stands in one verse of the Hebrew Bible</span>, said of Esther in the eyes of all who saw her.', '<span data-heb="נשאת חן"><em>noset chen</em>, &laquo;ganando favor&raquo;, est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, dicho de Ester a los ojos de todos los que la ve&iacute;an.'),
+ ('chesed', 17, '<span data-heb="חן וחסד">&lsquo;favor and kindness&rsquo; (<em>chen vachesed</em>) stands in one verse of the Hebrew Bible</span>, said of the king and Esther.', '<span data-heb="חן וחסד">&laquo;favor y bondad&raquo; (<em>chen vachesed</em>) est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, dicho del rey y de Ester.'),
+ ('etz', 23, '<span data-heb="על עץ">&lsquo;on a tree&rsquo;</span>: the two doorkeepers are hanged on it, the word of Deuteronomy 21:22 and Genesis 40:19.', '&laquo;en un madero&raquo;: los dos porteros son colgados en &eacute;l, la palabra de Deuteronomio 21:22 y G&eacute;nesis 40:19.'),
+ ('naarah', 2, '<span data-heb="נערות בתולות">&lsquo;young women, virgins&rsquo; stands in one verse of the Hebrew Bible</span>, the young women sought for the king.', '<span data-heb="נערות בתולות">&laquo;mujeres j&oacute;venes, v&iacute;rgenes&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, las j&oacute;venes buscadas para el rey.'),
+ ('pilegesh', 14, '<span data-heb="פילגשים">the plural <em>pilagshim</em> stands in six verses of the Hebrew Bible</span>, and Shaashgaz is the keeper of them.', '<span data-heb="פילגשים">el plural <em>pilagshim</em> est&aacute; en seis vers&iacute;culos de la Biblia hebrea</span>, y Saasgaz es su guardi&aacute;n.'),
+ ('dat', 12, '<span data-heb="כדת הנשים"><em>kedat hannashim</em>, &lsquo;according to the law for the women&rsquo;, stands in one verse of the Hebrew Bible</span>, the twelve months of treatments.', '<span data-heb="כדת הנשים"><em>kedat hannashim</em>, &laquo;seg&uacute;n la ley de las mujeres&raquo;, est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, los doce meses de tratamientos.'),
+]
+for _slug, _v, _en, _es in _SS_E2:
+    _dict155_en(_slug, add=' &#11088; %s (now on these pages): %s' % (_E2(False, _v), _en))
+    _dict155_es(_slug, add=' &#11088; %s (ya en estas p&aacute;ginas): %s' % (_E2(True, _v), _es))
+
+for _slug, _name, _desc, _desc_es, _ref in [
+ ("mordecai", "Mordecai", "A Jewish man of Susa, a Benjaminite, son of Jair, son of Shimei, son of Kish (Esther 2:5), carried into exile from Jerusalem, or descended from the one who was (the Hebrew clause allows either), who is the guardian (<em>omen</em>) of his uncle&rsquo;s daughter Hadassah, that is Esther. He tells her not to tell her people (Esther 2:10, 2:20), walks every day before the house of the women (2:11), sits in the king&rsquo;s gate, and learns of the plot of Bigthan and Teresh and has it told to the king in his name (2:21&ndash;23). &#9888; The book gives no reason for the command to be silent.", "Un hombre jud&iacute;o de Susa, benjaminita, hijo de Ja&iacute;r, hijo de Simei, hijo de Quis (Ester 2:5), llevado al destierro desde Jerusal&eacute;n, o descendiente del que lo fue (la cl&aacute;usula hebrea admite las dos), que es el tutor (<em>omen</em>) de la hija de su t&iacute;o, Hadasa, es decir Ester. Le dice que no d&eacute; a conocer su pueblo (Ester 2:10, 2:20), se pasea cada d&iacute;a delante de la casa de las mujeres (2:11), est&aacute; sentado a la puerta del rey, y se entera del complot de Bigt&aacute;n y Teres y hace que se lo digan al rey en su nombre (2:21&ndash;23). &#9888; El libro no da raz&oacute;n de la orden de callar.", ("Esther", 2, 5)),
+ ("esther", "Esther (Hadassah)", "A young Jewish woman of Susa, the daughter of Mordecai&rsquo;s uncle Abihail, orphaned and raised by Mordecai, whose first name is Hadassah, &lsquo;myrtle&rsquo;, and whose second name <em>Ester</em> has the letters of a verb of hiding. She is taken to the house of the women under Hegai, wins his favor, does not tell her people at Mordecai&rsquo;s word, and is taken to King Ahasuerus in the tenth month of his seventh year, where he loves her more than all the women and makes her queen in place of Vashti (Esther 2:7&ndash;17). &#9888; The origin of the name is proposed (Persian &lsquo;star&rsquo;, Akkadian Ishtar) and not settled.", "Una joven jud&iacute;a de Susa, hija de Abihail, t&iacute;o de Mardoqueo, hu&eacute;rfana y criada por Mardoqueo, cuyo primer nombre es Hadasa, &laquo;mirto&raquo;, y cuyo segundo nombre <em>Ester</em> tiene las letras de un verbo de esconder. Es llevada a la casa de las mujeres a cargo de Hegai, se gana su favor, no da a conocer su pueblo por la palabra de Mardoqueo, y es llevada al rey Asuero en el mes d&eacute;cimo de su a&ntilde;o s&eacute;ptimo, donde &eacute;l la ama m&aacute;s que a todas las mujeres y la hace reina en lugar de Vasti (Ester 2:7&ndash;17). &#9888; El origen del nombre se propone (persa &laquo;estrella&raquo;, acadio Ishtar) y no est&aacute; resuelto.", ("Esther", 2, 7)),
+ ("hegai", "Hegai", "The king&rsquo;s eunuch, keeper of the women, in whose hand the young women are gathered at Susa (Esther 2:3, 2:8, 2:15). He is pleased with Esther, hurries to give her her treatments and portions and seven young women, and moves her to the best place in the house of the women; she asks for nothing but what he says. &#9888; The Hebrew spells the name with an <em>aleph</em> at verse 3 and with a <em>yod</em> at verses 8 and 15.", "El eunuco del rey, guardi&aacute;n de las mujeres, a cuya mano son reunidas las j&oacute;venes en Susa (Ester 2:3, 2:8, 2:15). Se agrada de Ester, se apresura a darle sus tratamientos y raciones y siete j&oacute;venes, y la traslada al mejor lugar de la casa de las mujeres; ella no pide nada sino lo que &eacute;l dice. &#9888; El hebreo escribe el nombre con <em>aleph</em> en el vers&iacute;culo 3 y con <em>yod</em> en los vers&iacute;culos 8 y 15.", ("Esther", 2, 3)),
+]:
+    assert not any(_e["slug"] == _slug for _e in ENCYCLOPEDIA) and _slug not in ENCYCLOPEDIA_ES
+    ENCYCLOPEDIA.append(dict(slug=_slug, name=_name, kind="person", aliases=[_name.split(" ")[0]], desc=_desc, refs=[_ref], videos=[]))
+    ENCYCLOPEDIA_ES[_slug] = (_name, _desc_es)
+
+_ency155_en("ahasuerus", add=' &#11088; ' + _E2(False, 1) + ' (now on these pages): his rage subsides, he remembers Vashti, and he takes Esther in the tenth month of his seventh year.')
+_ency155_en("vashti", add=' &#11088; ' + _E2(False, 1) + ' (now on these pages): the king remembers her, &lsquo;and what she had done, and what had been decreed against her&rsquo;, and Esther reigns in her place (2:17).')
+_ency155_en("susa", add=' &#11088; ' + _E2(False, 3) + ' (now on these pages): the young women are gathered to Susa the citadel, to the house of the women, in the hand of Hegai.')
+
+CHRON_CHAPTERS["est2"] = dict(era='return',
+    when="The king remembers Vashti and his young men propose a search; the young women are gathered at Susa under Hegai, and Mordecai, a Benjaminite of the exile, has brought up his uncle&rsquo;s daughter Hadassah, that is Esther, and bids her not to tell her people. After a year of treatments she is taken to the king in the tenth month of his seventh year, is loved above all the women and crowned in Vashti&rsquo;s place; and Mordecai, sitting in the king&rsquo;s gate, uncovers a plot of two doorkeepers, who are hanged.",
+    clock="Xerxes I (Ahasuerus) reigned 486&ndash;465 BC, and the seventh year of his reign is about 479&ndash;478 BC by the usual count; the exile of Jeconiah was in 597 BC, about 119 years earlier.")
+
+CHAPTER_ART["est2"] = [dict(
+    file="long-queen-esther.jpg",
+    title="Queen Esther",   title_es="La reina Ester",
+    artist="Edwin Long",
+    year="1878",
+    location="National Gallery of Victoria, Melbourne",
+    location_es="Galer&iacute;a Nacional de Victoria, Melbourne",
+    alt="A young woman in a pale cream gown and a jeweled headband sits on a low inlaid bench and looks out with a grave expression; behind her a standing attendant holds up a large embroidered veil, and at the left another kneels beside an open jeweled chest; the walls of the hall are carved with rows of figures, a winged symbol and lines of wedge-shaped writing, and a pot of roses stands at the right.",
+    note="&#9888; Esther prepared before she goes in to the king, the veil held up and the jewels brought, the scene of <a href=\"esther-2.html#v2-15\">verse 15</a>, where she &lsquo;asked for nothing except what Hegai &hellip; said&rsquo;. Long paints her unsmiling.",
+    note_es="&#9888; Ester preparada antes de ir al rey, el velo levantado y las joyas tra&iacute;das, la escena del <a href=\"esther-2.es.html#v2-15\">vers&iacute;culo 15</a>, donde &laquo;no pidi&oacute; nada, salvo lo que dijo Hegai&raquo;. Long la pinta sin sonre&iacute;r.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Edwin_Long_-_Queen_Esther_-_Google_Art_Project.jpg",
+)]
 # --- Isaiah 5 ---
 def _I5(es, v):
     return '<a href="isaiah-5.%shtml#v5-%d">%s 5:%d</a>' % ('es.' if es else '', v, 'Isaías' if es else 'Isaiah', v)
