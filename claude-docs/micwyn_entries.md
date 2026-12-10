@@ -157,6 +157,15 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the forty-first batch (12-10): 9 entries, Adam (city) to Jehoram of Israel
+
+- Short batch on purpose: the pool of unmapped MT titles with two matching, quality reference pages is nearly exhausted (all 450 unmapped slugs and a variant list were scanned against Judaica). Threads 5287-5291 (Adam city, Haran city, Elah son of Baasha, Nephilim, Eliphaz), 5292-5295 (Haman, Mordecai, Esther, Jehoram of Israel). One map (97) for all nine, MT slugs `adam-city`, `haran-city`, `elah-son-of-baasha`, `nephilim-entry`, `eliphaz`, `haman`, `mordecai`, `esther`, `jehoram-israel`. Stray map 94 (last batch) was a one-key landing; always launch once with all keys.
+- Sources: ISBE `A/adam-city-of`, `H/haran-%282%29`, `E/elah-%282%29` (+`%281%29`), `N/nephilim`, `E/eliphaz-%282%29` (+`%281%29`), `H/haman`, `M/mordecai`, `E/esther`, `J/jehoram-joram`. Judaica slugs `adam`, `haran`, `elah` (signer bracket broken: cite with no signer), `nephilim`, `eliphaz`, `haman` (Porten/Sperling; Aggadah Grintz; Islam Hirschberg), `mordecai` (Porten; Aggadah unsigned), `esther` (head unsigned; only the Aggadah is signed, Halevy), `jehoram` (signer is a scholar whose surname is also a city entry, so cite it with no signer; Aggadah unsigned).
+- Conflicts set side by side: Haman "the Agagite" (ISBE: Agag a territory near Media, name Medo-Persian per Oppert; Judaica: descent from Agag intended), Mordecai's refusal to bow (custom of prostration per ISBE Haman vs the Amalek feud per Judaica), Esther (change of name vs double name), Jehoram (reform sincere or duplicity; co-regency vs compiler's double chronology; Ramoth-gilead recovered vs attempted).
+- Skipped: Pithom and Raamses (the MT page covers both cities; ISBE Raamses page is empty and the Judaica Ramses page is about the rulers, so no half-match stub). Pools still unchecked: Mount Sinai (`sinai-mount`), Olive (`olive`), Goiim (covers only Tidal), Shammah (list), Maacah (list).
+- Link traps: "Esther Rabbah" (links to Rabbah), "Tel Dan" (bare Dan), "Jair", "Ahaziah", "Tadmor" (the scholar). Reword prose; quotes stay.
+- `[P]` chapters used: none beyond Exodus 1 (dropped with Pithom). NOFILE: Esther 8, 9, 10; 2 Kings 10.
+
 ## Source notes from the fortieth batch (12-09): 20 entries, Kedar to Zephaniah
 
 - Threads 5226-5230 (Kedar, Kittim, Ethbaal, Kir-hareseth, Paran), 5233-5237 (Argob, Harosheth-goiim, En-harod, Pashhur, Hilkiah), 5238-5242 (Jotham king of Judah, Jannes and Jambres, Jeroboam II, Cherith, Meroz), 5245, 5246, 5248-5250 (Tibni, Abilene, Gershom, Rhodes, Zephaniah). One map (96) for all twenty, with `gershom-son-of-moses` as a second key for the Gershom thread. Do not map `jotham`, `jeroboam`, `kir`, `pashhur-malchiah` or `eglon` (the city) to these threads.
