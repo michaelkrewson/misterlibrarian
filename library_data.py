@@ -72624,3 +72624,23 @@ _dict155_en('shaagah', old='Psalm 38:9 (not yet on these pages)', new='<a href="
 _dict155_es('shaagah', old='Salmo 38:9 (todavía no en estas páginas)', new='<a href="psalms-38.es.html#v38-8">Salmo 38:8</a> (38:9 en la numeración hebrea; ya en estas páginas)')
 _dict155_en('hizkir', old='heading of Psalm 38 (not yet on these pages)', new='heading of <a href="psalms-38.html#v38-1">Psalm 38</a> (now on these pages)')
 _dict155_es('hizkir', old='encabezado del Salmo 38 (todav&iacute;a no en estas p&aacute;ginas)', new='encabezado del <a href="psalms-38.es.html#v38-1">Salmo 38</a> (ya en estas p&aacute;ginas)')
+
+# --- Psalms 39 ------------------------------------------------------------------------------------------------
+def _P39(es, v=1, txt=None):
+    return '<a href="psalms-39.%shtml#v39-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 39:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('dumiyyah', old='Psalm 39:2 (the Hebrew Bible&rsquo;s 39:3), where the speaker is silent and it hurts (not yet on these pages)', new=_P39(False, 2) + ' (the Hebrew Bible&rsquo;s 39:3), where the speaker is silent and it hurts (now on these pages)')
+_dict155_es('dumiyyah', old='Salmo 39:2 (el 39:3 de la Biblia hebrea), donde el que habla calla y le duele (todavía no en estas páginas)', new=_P39(True, 2) + ' (el 39:3 de la Biblia hebrea), donde el que habla calla y le duele (ya en estas páginas)')
+_dict155_en('hagig', old='Psalm 39:4 (not yet on these pages)', new=_P39(False, 3) + ' (the Hebrew Bible&rsquo;s 39:4; now on these pages)')
+_dict155_es('hagig', old='Salmo 39:4 (todavía no en estas páginas)', new=_P39(True, 3) + ' (el 39:4 de la Biblia hebrea; ya en estas páginas)')
+_dict155_en('balag', old='Job 9:27 and Psalm 39 (neither yet on these pages), where', new='Job 9:27 (not yet on these pages) and ' + _P39(False, 13) + ' (now on these pages), where')
+_dict155_es('balag', old='Job 9:27 y el Salmo 39 (ninguno todav&iacute;a en estas p&aacute;ginas), donde', new='Job 9:27 (todav&iacute;a no en estas p&aacute;ginas) y ' + _P39(True, 13) + ' (ya en estas p&aacute;ginas), donde')
+_dict155_en('ger', add=' &#11088; ' + _P39(False, 12) + ' (now on these pages): <span data-heb="כי גר אנכי עמך">&lsquo;for I am a resident alien with you&rsquo; stands in one verse of the Hebrew Bible</span>, said to Jehovah himself, with the settler &lsquo;like all my fathers&rsquo;, as in 1 Chronicles 29:15 (not yet on these pages).')
+_dict155_es('ger', add=' &#11088; ' + _P39(True, 12) + ' (ya en estas p&aacute;ginas): <span data-heb="כי גר אנכי עמך">&laquo;porque soy un extranjero residente contigo&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, dicho al mismo Jehov&aacute;, con el poblador &laquo;como todos mis padres&raquo;, como en 1 Cr&oacute;nicas 29:15 (todav&iacute;a no en estas p&aacute;ginas).')
+_dict155_en('hevel', add=' &#11088; ' + _P39(False, 5) + ' and ' + _P39(False, 11) + ' (now on these pages): <span data-heb="אך הבל כל אדם סלה">&lsquo;surely every man is a breath. Selah&rsquo; stands in one verse of the Hebrew Bible</span>, the refrain of the psalm; these pages print &lsquo;breath&rsquo; for the word in the Psalms.')
+_dict155_es('hevel', add=' &#11088; ' + _P39(True, 5) + ' y ' + _P39(True, 11) + ' (ya en estas p&aacute;ginas): <span data-heb="אך הבל כל אדם סלה">&laquo;de cierto todo hombre es un soplo. Selah&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, el estribillo del salmo; estas p&aacute;ginas ponen &laquo;soplo&raquo; para la palabra en los Salmos.')
+
+ART_SKIPPED["psalms39"] = "Searched Wikimedia Commons on 2026-12-10 for art of Psalm 39 (the muzzled mouth, the handbreadth of days, Jeduthun, David silent in sickness). The hits were scanned books, a war-verse anthology and a manuscript of virtues; none illustrates this psalm, so it is left without art."
+CHRON_CHAPTERS["psalms39"] = dict(era='monarchy',
+    when='For the leader, for Jeduthun, a psalm of David: the speaker resolves to guard his tongue while the wicked is before him, is struck dumb, and then the fire in him breaks out in a prayer to know his end &mdash; his days are handbreadths, every man a breath &mdash; ending as a resident alien with Jehovah, asking him to look away that he may brighten before he goes.',
+    clock='The heading says &ldquo;of David&rdquo; and names no occasion. The psalm is not dated, and it is filed here under the monarchy as an undated psalm, as Psalms 4, 6, 11 and 38 are.')
