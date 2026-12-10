@@ -70887,14 +70887,6 @@ _dict155_en('achashdarpan', add=' &#11088; <a href="esther-3.html#v3-12">Esther 
 _dict155_es('achashdarpan', add=' &#11088; <a href="esther-3.es.html#v3-12">Ester 3:12</a> (ya en estas páginas) tiene el decreto escrito a los sátrapas del rey, a los gobernadores y a los príncipes de cada pueblo.')
 
 # ---- encyclopedia
-ENCYCLOPEDIA.append({'slug': 'haman', 'name': 'Haman', 'kind': 'person', 'aliases': ['Haman'],
-    'desc': 'Haman son of Hammedatha, called the Agagite, whom King Ahasuerus makes great and sets above all the princes (<a href="esther-3.html#v3-1">Esther 3:1</a>). When Mordecai will not kneel or bow down to him, Haman is filled with fury and seeks to destroy all the Jews of the kingdom (<a href="esther-3.html#v3-5">verses 5&ndash;6</a>), and the king gives him his ring and the people (<a href="esther-3.html#v3-10">verses 10&ndash;11</a>). The Hebrew word <em>ha&rsquo;agagi</em> stands in five verses, all in Esther; whether it ties him to <a href="encyclopedia.html#agag">Agag</a> of <a href="encyclopedia.html#amalek">Amalek</a> is a reading and not a statement of the text.',
-    'refs': [('Esther', 3, 1), ('Esther', 3, 5), ('Esther', 3, 8), ('Esther', 3, 10)]})
-ENCYCLOPEDIA.append({'slug': 'mordecai', 'name': 'Mordecai', 'kind': 'person', 'aliases': ['Mordecai'],
-    'desc': 'A Jew who sits at the king&rsquo;s gate in Shushan. In <a href="esther-3.html#v3-2">Esther 3:2</a> he alone of the king&rsquo;s servants will not kneel or bow down to Haman, and the verse gives no reason; the servants ask him why he transgresses the king&rsquo;s commandment, and report that he has told them he is a Jew (<a href="esther-3.html#v3-3">verses 3&ndash;4</a>). In <a href="esther-4.html#v4-1">Esther 4:1</a> he puts on sackcloth and ashes and sends the word that sets Esther in motion.',
-    'refs': [('Esther', 3, 2), ('Esther', 3, 4), ('Esther', 4, 1), ('Esther', 4, 13)]})
-ENCYCLOPEDIA_ES['haman'] = ('Hamán', 'Hamán hijo de Hamedata, llamado el agaguita, a quien el rey Asuero engrandece y pone por encima de todos los príncipes (<a href="esther-3.es.html#v3-1">Ester 3:1</a>). Cuando Mardoqueo no se arrodilla ni se postra ante él, Hamán se llena de furor y procura destruir a todos los judíos del reino (<a href="esther-3.es.html#v3-5">versículos 5&ndash;6</a>), y el rey le da su anillo y el pueblo (<a href="esther-3.es.html#v3-10">versículos 10&ndash;11</a>). La palabra hebrea <em>ha&rsquo;agagi</em> está en cinco versículos, todos en Ester; si lo une a <a href="enciclopedia.html#agag">Agag</a> de <a href="enciclopedia.html#amalek">Amalec</a> es una lectura y no una declaración del texto.')
-ENCYCLOPEDIA_ES['mordecai'] = ('Mardoqueo', 'Un judío que se sienta a la puerta del rey en Susa. En <a href="esther-3.es.html#v3-2">Ester 3:2</a> es el único de los siervos del rey que no se arrodilla ni se postra ante Hamán, y el versículo no da razón; los siervos le preguntan por qué traspasa el mandamiento del rey, e informan que les ha dicho que es judío (<a href="esther-3.es.html#v3-3">versículos 3&ndash;4</a>). En <a href="esther-4.es.html#v4-1">Ester 4:1</a> se viste de cilicio y ceniza y envía el aviso que pone en marcha a Ester.')
 _ency155_en('agag', add=' &#11088; <a href="esther-3.html#v3-1">Esther 3:1</a> (now on these pages) has <em>ha&rsquo;agagi</em>, &lsquo;the Agagite&rsquo;, as the title of <a href="encyclopedia.html#haman">Haman</a>; the text gives the word and not a descent.')
 _ency155_es('agag', add=' &#11088; <a href="esther-3.es.html#v3-1">Ester 3:1</a> (ya en estas páginas) tiene <em>ha&rsquo;agagi</em>, &laquo;el agaguita&raquo;, como título de <a href="enciclopedia.html#haman">Hamán</a>; el texto da la palabra y no una descendencia.')
 
@@ -70920,3 +70912,94 @@ CHRON_CHAPTERS["est3"] = dict(era='return',
     clock='The twelfth year of Xerxes by the book&rsquo;s own reckoning (about 474 BC), the scribes called on the thirteenth day of the first month (Nisan) and the day of the killing set for the thirteenth of the twelfth month (Adar), eleven months later. &#9888; The date rests on the book&rsquo;s chronology as the site has it for Esther 1 (the third year, 483 BC); this chapter names the twelfth year (verse 7) and no year BC of its own.')
 
 ART_SKIPPED['est3'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this chapter (Mordecai refusing to bow to Haman, Haman and Mordecai at the king's gate, Ahasuerus giving the ring to Haman); the hits were scanned sermons and books, two Rijksmuseum prints of Mordecai and Haman before Ahasuerus (which I did not take to show this chapter) and no painting or print of the kneeling at the gate or the giving of the ring. No image is recorded.")
+# --- Esther 7 ----------------------------------------------------------------------------------------------
+def _E7(es, v):
+    return '<a href="esther-7.%shtml#v7-%d">%s 7:%d</a>' % ('es.' if es else '', v, 'Ester' if es else 'Esther', v)
+
+for _s in ("bitan", "nezeq", "kavash", "chafah", "shakak"):
+    assert not any(_d[0] == _s for _d in DICTIONARY) and _s not in DICTIONARY_ES
+for _s in ("haman",):
+    assert not any(_e["slug"] == _s for _e in ENCYCLOPEDIA) and _s not in ENCYCLOPEDIA_ES
+
+DICTIONARY.append(("bitan", "bitan", "בִּיתָן", "habbitan",
+    'A PAVILION &mdash; a garden building of the palace; <span data-heb="ביתן">the word stands in three verses of the Hebrew Bible</span>, all in Esther. ' + _E7(False, 7) + ' and ' + _E7(False, 8) + ' (now on these pages): <em>ginnat habbitan</em>, &lsquo;the garden of the pavilion&rsquo;, where the king goes in his rage; <a href="esther-1.html#v5">Esther 1:5</a> has the same garden for the seven-day banquet.',
+    ("Esther", 7, 7)))
+DICTIONARY_ES["bitan"] = ("bitán",
+    'UN PABELLÓN &mdash;una construcción de jardín del palacio; <span data-heb="ביתן">la palabra está en tres versículos de la Biblia hebrea</span>, todos en Ester. ' + _E7(True, 7) + ' y ' + _E7(True, 8) + ' (ya en estas páginas): <em>ginnat habbitan</em>, &laquo;el jardín del pabellón&raquo;, adonde va el rey en su furia; <a href="esther-1.es.html#v5">Ester 1:5</a> tiene el mismo jardín para el banquete de siete días.')
+
+DICTIONARY.append(("nezeq", "nezeq", "נֵזֶק", "benezeq",
+    'DAMAGE, LOSS &mdash; what the king would lose. ' + _E7(False, 4) + ' (now on these pages): <em>ki ein hatsar showeh benezeq hammelekh</em>, &lsquo;for the adversary is not worth the king&rsquo;s loss&rsquo;; <span data-heb="נזק">the letters stand in five verses</span>, four of them the Aramaic of Ezra 4 and Daniel 6:3, so this is the only Hebrew use. &#9888; The sentence is a crux: the KJV prints &lsquo;could not countervail the king&rsquo;s damage&rsquo;, the NIV &lsquo;no such distress would justify disturbing the king&rsquo;, and Rashi reads &lsquo;he is not concerned about the king&rsquo;s loss&rsquo;.',
+    ("Esther", 7, 4)))
+DICTIONARY_ES["nezeq"] = ("nézeq",
+    'DAÑO, PÉRDIDA &mdash;lo que el rey perdería. ' + _E7(True, 4) + ' (ya en estas páginas): <em>ki ein hatsar showeh benezeq hammelekh</em>, &laquo;porque el adversario no vale la pérdida del rey&raquo;; <span data-heb="נזק">las letras están en cinco versículos</span>, cuatro de ellos el arameo de Esdras 4 y Daniel 6:3, así que este es el único uso hebreo. &#9888; La oración es un punto difícil: la RV60 imprime &laquo;un daño irreparable&raquo;, la NVI &laquo;tal angustia no sería motivo suficiente para inquietar a Su Majestad&raquo;, y Rashi lee &laquo;no le preocupa la pérdida del rey&raquo;.')
+
+DICTIONARY.append(("kavash", "kavash", "כָּבַשׁ", "likhbosh",
+    'TO SUBDUE, bring under &mdash; to put something under one&rsquo;s feet by force. <a href="genesis-1.html#v28">Genesis 1:28</a> says it of the earth, <a href="numbers-32.html#v32-22">Numbers 32:22</a> of the land, and ' + _E7(False, 8) + ' (now on these pages) of the queen: <span data-heb="לכבוש את המלכה">&lsquo;to subdue the queen&rsquo; stands in one verse of the Hebrew Bible</span>. &#9888; The shelf reads it as rape (the KJV &lsquo;force&rsquo;, the NIV &lsquo;molest&rsquo;, the NWT 1984 &lsquo;raping&rsquo;); Rashi calls it &lsquo;an expression of wonder&rsquo;.',
+    ("Esther", 7, 8)))
+DICTIONARY_ES["kavash"] = ("kavásh",
+    'SOMETER, poner bajo uno &mdash;poner algo bajo los pies por la fuerza. <a href="genesis-1.es.html#v28">Génesis 1:28</a> lo dice de la tierra, <a href="numbers-32.es.html#v32-22">Números 32:22</a> del país, y ' + _E7(True, 8) + ' (ya en estas páginas) de la reina: <span data-heb="לכבוש את המלכה">&laquo;someter a la reina&raquo; está en un solo versículo de la Biblia hebrea</span>. &#9888; El estante lo lee como violación (la RV60 &laquo;violar&raquo;, la TNM 1987 &laquo;forzar&raquo;); Rashi lo llama &laquo;una expresión de asombro&raquo;.')
+
+DICTIONARY.append(("chafah", "chafah", "חָפָה", "chafu",
+    'TO COVER &mdash; a head or a face. ' + _E7(False, 8) + ' (now on these pages): <em>upenei Haman chafu</em>, &lsquo;they covered Haman&rsquo;s face&rsquo;; the verb is the one of the mourners who cover their heads, as in <a href="2-samuel-15.html#v15-30">2 Samuel 15:30</a>, and of Haman himself in Esther 6:12. The Hebrew does not say who &lsquo;they&rsquo; are; the TLB prints &lsquo;the death veil&rsquo; and Brenton&rsquo;s Greek has &lsquo;he changed countenance&rsquo;.',
+    ("Esther", 7, 8)))
+DICTIONARY_ES["chafah"] = ("jafáh",
+    'CUBRIR &mdash;una cabeza o un rostro. ' + _E7(True, 8) + ' (ya en estas páginas): <em>upenei Haman chafu</em>, &laquo;cubrieron el rostro de Hamán&raquo;; el verbo es el de los dolientes que se cubren la cabeza, como en <a href="2-samuel-15.es.html#v15-30">2 Samuel 15:30</a>, y de Hamán mismo en Ester 6:12. El hebreo no dice quiénes son &laquo;ellos&raquo;; el griego de Brenton tiene &laquo;cambió de semblante&raquo;.')
+
+DICTIONARY.append(("shakak", "shakak", "שָׁכַךְ", "shakakhah",
+    'TO SUBSIDE, die down &mdash; the word of water going down and of anger going down. ' + _E7(False, 10) + ' (now on these pages): <em>vachamat hammelekh shakakhah</em>, &lsquo;and the king&rsquo;s rage subsided&rsquo;; <a href="genesis-8.html#v8-1">Genesis 8:1</a> has it of the flood, &lsquo;and the waters subsided&rsquo;, and <a href="esther-2.html#v2-1">Esther 2:1</a> of the same king&rsquo;s rage at the other end of the story.',
+    ("Esther", 7, 10)))
+DICTIONARY_ES["shakak"] = ("shakák",
+    'CALMARSE, ceder &mdash;la palabra del agua que baja y de la ira que baja. ' + _E7(True, 10) + ' (ya en estas páginas): <em>vachamat hammelekh shakakhah</em>, &laquo;y la furia del rey se calmó&raquo;; <a href="genesis-8.es.html#v8-1">Génesis 8:1</a> la tiene del diluvio, &laquo;y las aguas bajaron&raquo;, y <a href="esther-2.es.html#v2-1">Ester 2:1</a> de la misma furia del rey en el otro extremo de la historia.')
+
+ENCYCLOPEDIA.append(dict(slug="haman", name="Haman", kind="person", aliases=["Haman the Agagite", "Haman son of Hammedatha"], refs=[("Esther", 7, 6), ("Esther", 7, 10)], videos=[],
+    desc='HAMAN SON OF HAMMEDATHA THE AGAGITE &mdash; the courtier Ahasuerus promotes in the third chapter of Esther and the one the book makes its adversary. In this chapter Esther names him to the king, &ldquo;a man, an adversary and an enemy &mdash; this wicked Haman&rdquo;, he is terrified, falls on the queen&rsquo;s couch asking for his life, and is hanged on the tree he had prepared for Mordecai (Esther 7:6, 7:8, 7:10). &#9888; The text calls him an Agagite and says no more of the name; later Jewish tradition connects it with the Amalekite king Agag, and the page leaves that as tradition.'))
+ENCYCLOPEDIA_ES["haman"] = ("Hamán",
+    'HAMÁN HIJO DE HAMEDATA EL AGAGUITA &mdash;el cortesano a quien Asuero asciende en el tercer capítulo de Ester y a quien el libro hace su adversario. En este capítulo Ester lo nombra al rey, &laquo;un hombre, un adversario y enemigo —este malvado Hamán&raquo;, él se aterra, cae sobre el lecho de la reina pidiendo su vida, y es colgado en el árbol que había preparado para Mardoqueo (Ester 7:6, 7:8, 7:10). &#9888; El texto lo llama agaguita y no dice más del nombre; la tradición judía posterior lo une con el rey amalecita Agag, y la página lo deja como tradición.')
+
+_ency155_en("mordecai", add=' &#11088; ' + _E7(False, 9) + ' (now on these pages): the eunuch Harbona describes him as the one &lsquo;who spoke good for the king&rsquo;, the man Haman made the tree for.')
+_ency155_es("mordecai", add=' &#11088; ' + _E7(True, 9) + ' (ya en estas páginas): el eunuco Harbona lo describe como aquel &laquo;que habló bien por el rey&raquo;, el hombre para quien Hamán hizo el árbol.')
+_ency155_en("esther", add=' &#11088; ' + _E7(False, 3) + ' to ' + _E7(False, 6) + ' (now on these pages): at the second banquet she asks for her life and her people&rsquo;s, says &lsquo;we have been sold&rsquo;, and names Haman.')
+_ency155_es("esther", add=' &#11088; ' + _E7(True, 3) + ' a ' + _E7(True, 6) + ' (ya en estas páginas): en el segundo banquete pide su vida y la de su pueblo, dice &laquo;hemos sido vendidos&raquo; y nombra a Hamán.')
+_ency155_en("ahasuerus", add=' &#11088; ' + _E7(False, 5) + ' (now on these pages): &lsquo;King Ahasuerus said, and he said to Esther the queen: Who is he, and where is he?&rsquo;, the king asking about the man whose edict he approved.')
+
+_dict155_en('mishteh', add=' &#11088; ' + _E7(False, 2) + ', ' + _E7(False, 7) + ' and ' + _E7(False, 8) + ' (now on these pages): <span data-heb="משתה היין">&lsquo;the banquet of wine&rsquo; stands in four verses of the Hebrew Bible</span>, all in Esther, the second banquet at which Haman falls.')
+_dict155_es('mishteh', add=' &#11088; ' + _E7(True, 2) + ', ' + _E7(True, 7) + ' y ' + _E7(True, 8) + ' (ya en estas páginas): <span data-heb="משתה היין">&laquo;el banquete de vino&raquo; está en cuatro versículos de la Biblia hebrea</span>, todos en Ester, el segundo banquete en que cae Hamán.')
+_dict155_en('nefesh', add=' &#11088; ' + _E7(False, 3) + ' and ' + _E7(False, 7) + ' (now on these pages): <em>nafshi</em> and <em>al-nafsho</em>, the &lsquo;soul&rsquo; that Esther asks to have given her and that Haman asks for; the page prints &lsquo;life&rsquo;, as the KJV, the NIV and the TLB do, where the NWT 1984 has &lsquo;soul&rsquo;.')
+_dict155_es('nefesh', add=' &#11088; ' + _E7(True, 3) + ' y ' + _E7(True, 7) + ' (ya en estas páginas): <em>nafshi</em> y <em>al-nafsho</em>, el &laquo;alma&raquo; que Ester pide que se le dé y que Hamán pide; la página imprime &laquo;vida&raquo;, como la RV60 y la NVI, donde la TNM 1987 tiene &laquo;alma&raquo;.')
+_dict155_en('charash', add=' &#11088; ' + _E7(False, 4) + ' (now on these pages): <em>hecherashti</em>, &lsquo;I would have kept silent&rsquo;, the verb Mordecai used to Esther in <a href="esther-4.html#v4-14">Esther 4:14</a>.')
+_dict155_es('charash', add=' &#11088; ' + _E7(True, 4) + ' (ya en estas páginas): <em>hecherashti</em>, &laquo;yo habría callado&raquo;, el verbo que Mardoqueo usó con Ester en <a href="esther-4.es.html#v4-14">Ester 4:14</a>.')
+_dict155_en('tsar', add=' &#11088; ' + _E7(False, 6) + ' (now on these pages): <span data-heb="איש צר ואויב">&lsquo;a man, an adversary and an enemy&rsquo; stands in one verse of the Hebrew Bible</span>, said of Haman.')
+_dict155_es('tsar', add=' &#11088; ' + _E7(True, 6) + ' (ya en estas páginas): <span data-heb="איש צר ואויב">&laquo;un hombre, un adversario y enemigo&raquo; está en un solo versículo de la Biblia hebrea</span>, dicho de Hamán.')
+_dict155_en('kalah', add=' &#11088; ' + _E7(False, 7) + ' (now on these pages): <span data-heb="כלתה אליו הרעה">&lsquo;the evil was decided against him&rsquo; stands in one verse of the Hebrew Bible</span>, with the evil decided of 1 Samuel 20:7.')
+_dict155_es('kalah', add=' &#11088; ' + _E7(True, 7) + ' (ya en estas páginas): <span data-heb="כלתה אליו הרעה">&laquo;el mal estaba decidido contra él&raquo; está en un solo versículo de la Biblia hebrea</span>, con el mal decidido de 1 Samuel 20:7.')
+_dict155_en('etz', add=' &#11088; ' + _E7(False, 9) + ' and ' + _E7(False, 10) + ' (now on these pages): the &lsquo;tree&rsquo; fifty cubits high that Haman made for Mordecai and on which Haman is hanged; the shelf prints &lsquo;gallows&rsquo; (KJV), &lsquo;pole&rsquo; (NIV) and &lsquo;stake&rsquo; (NWT 1984).')
+_dict155_es('etz', add=' &#11088; ' + _E7(True, 9) + ' y ' + _E7(True, 10) + ' (ya en estas páginas): el &laquo;árbol&raquo; de cincuenta codos que Hamán hizo para Mardoqueo y en el que Hamán es colgado; el estante imprime &laquo;horca&raquo; (RV60) y &laquo;madero&raquo; (TNM).')
+_dict155_en('tala', add=' &#11088; ' + _E7(False, 9) + ' and ' + _E7(False, 10) + ' (now on these pages): <span data-heb="תלהו עליו">&lsquo;hang him on it&rsquo; stands in one verse of the Hebrew Bible</span>, and they hang Haman on the tree he had prepared.')
+_dict155_es('tala', add=' &#11088; ' + _E7(True, 9) + ' y ' + _E7(True, 10) + ' (ya en estas páginas): <span data-heb="תלהו עליו">&laquo;cuélguenlo en él&raquo; está en un solo versículo de la Biblia hebrea</span>, y cuelgan a Hamán en el árbol que había preparado.')
+_dict155_en('chemah', add=' &#11088; ' + _E7(False, 7) + ' and ' + _E7(False, 10) + ' (now on these pages): the king rises &lsquo;in his rage&rsquo; and the king&rsquo;s rage &lsquo;subsided&rsquo;.')
+_dict155_es('chemah', add=' &#11088; ' + _E7(True, 7) + ' y ' + _E7(True, 10) + ' (ya en estas páginas): el rey se levanta &laquo;en su furia&raquo; y la furia del rey &laquo;se calmó&raquo;.')
+_dict155_en('saris', add=' &#11088; ' + _E7(False, 9) + ' (now on these pages): Harbona, &lsquo;one of the eunuchs before the king&rsquo;, who names the tree.')
+_dict155_es('saris', add=' &#11088; ' + _E7(True, 9) + ' (ya en estas páginas): Harbona, &laquo;uno de los eunucos delante del rey&raquo;, que nombra el árbol.')
+
+CHAPTER_ART["est7"] = [dict(
+    file="rembrandt-ahasuerus-haman-esther.jpg",
+    title="Ahasuerus and Haman at the Feast of Esther", title_es="Asuero y Hamán en el banquete de Ester",
+    artist="Rembrandt van Rijn",
+    year="1660",
+    location="Pushkin Museum of Fine Arts, Moscow", location_es="Museo Pushkin de Bellas Artes, Moscú",
+    alt="An oil painting in dark browns and gold of three figures at a table. At the centre sits a king in a jewelled turban and a heavy fur-edged golden robe, looking down. On the right a young queen in an orange dress and a tall jewelled headdress leans toward him with her hands raised as she speaks. On the left, half in shadow, a bearded man in a red robe and orange turban holds a cup and looks away.",
+    note="Rembrandt&rsquo;s painting of the second banquet, dated 1660, which the Dutch art-history record RKD catalogues as Esther 7:1&ndash;7. The king listens, the queen speaks, and Haman sits with a cup before him: it is the moment before <a href=\"esther-7.html#v7-5\">verses 5 and 6</a>.",
+    note_es="La pintura de Rembrandt del segundo banquete, fechada en 1660, que el registro neerlandés de historia del arte RKD cataloga como Ester 7:1&ndash;7. El rey escucha, la reina habla, y Hamán está sentado con una copa delante: es el momento anterior a los <a href=\"esther-7.es.html#v7-5\">versículos 5 y 6</a>.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Ahasuerus,_Haman_and_Esther_-_Google_Art_Project.jpg",
+)]
+CHRON_CHAPTERS["est7"] = dict(era='return',
+    when='&ldquo;What is your petition, Esther the queen?&rdquo;: ten verses, the second banquet of wine. The king offers up to half the kingdom, Esther asks for her life and her people&rsquo;s, &ldquo;we have been sold, I and my people,&rdquo; and names &ldquo;a man, an adversary and an enemy &mdash; this wicked Haman.&rdquo; The king walks out into the garden of the pavilion, Haman falls on the couch, and Harbona names the tree fifty cubits high that Haman made for Mordecai; Haman is hanged on it and the king&rsquo;s rage subsides.',
+    clock='The book dates itself to the reign of Ahasuerus, who is Xerxes I (486&ndash;465 BC), and this chapter falls after the edict of Esther 3. God is not named in the chapter, or in the book.')
+
+
+# --- Esther 3 additions to Haman (appended after the Esther 7 entry) ---
+_ency155_en('haman', add=' &#11088; <a href="esther-3.html#v3-1">Esther 3:1</a> (now on these pages) is where he is made great and set above all the princes; <a href="esther-3.html#v3-5">verses 5&ndash;6</a> have his fury at the kneeling that Mordecai refuses, and <a href="esther-3.html#v3-10">verse 10</a> the king&rsquo;s ring.')
+_ency155_es('haman', add=' &#11088; <a href="esther-3.es.html#v3-1">Ester 3:1</a> (ya en estas páginas) es donde se le engrandece y se le pone por encima de todos los príncipes; los <a href="esther-3.es.html#v3-5">versículos 5&ndash;6</a> tienen su furor por el arrodillarse que Mardoqueo rehúsa, y el <a href="esther-3.es.html#v3-10">versículo 10</a> el anillo del rey.')
+_ency155_en('mordecai', add=' &#11088; <a href="esther-3.html#v3-2">Esther 3:2</a> (now on these pages) is where he alone of the king&rsquo;s servants will not kneel or bow down to Haman, with no reason given, and <a href="esther-3.html#v3-4">verse 4</a> where the servants report that he has told them he is a Jew.')
+_ency155_es('mordecai', add=' &#11088; <a href="esther-3.es.html#v3-2">Ester 3:2</a> (ya en estas páginas) es donde él solo entre los siervos del rey no se arrodilla ni se postra ante Hamán, sin que se dé razón, y el <a href="esther-3.es.html#v3-4">versículo 4</a> donde los siervos informan que les ha dicho que es judío.')
