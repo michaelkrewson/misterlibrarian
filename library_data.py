@@ -71343,6 +71343,82 @@ CHAPTER_ART["job3"] = [dict(
     license='CC0',
     source_url='https://commons.wikimedia.org/wiki/File:William_Blake_-_Book_of_Job,_Plate_8,_Job%27s_Despair_-_B1978.43.1510_-_Yale_Center_for_British_Art.jpg')]
 
+# --- Job 41 ---------------------------------------------------------------------------------------------------
+def _J41(es, v=1, txt=None):
+    return '<a href="job-41.%shtml#v41-%d">%s</a>' % ('es.' if es else '', v, txt or ('Job 41:%d' % v))
+
+for _s in ('yitchatta', 'ben-qeshet', 'hiqdim'):
+    assert _s not in [_d[0] for _d in DICTIONARY] and _s not in DICTIONARY_ES, _s
+
+DICTIONARY.append(("yitchatta", "yitchatta (hitchatte)", "הִתְחַטֵּא", "yitchatta",
+    'TO PURIFY ONESELF &mdash; the reflexive of the verb of the sin offering, <em>chitte</em>, &lsquo;to un-sin&rsquo;, and so to cleanse from uncleanness. <span data-heb-read="יתחטא">The form stands in six verses of the Hebrew Bible</span>, five of them in Numbers: the Levites in <a href="numbers-8.html#v8-21">Numbers 8:21</a>, uncleanness from the dead in <a href="numbers-19.html#v19-12">19:12</a>, <a href="numbers-19.html#v19-13">13</a> and <a href="numbers-19.html#v19-20">20</a>, and <a href="numbers-31.html#v31-23">31:23</a>. The sixth is ' + _J41(False, 25) + ': the mighty ones are afraid when Leviathan rises, and &lsquo;from the breakings they purify themselves&rsquo;. The shelf prints &lsquo;purify themselves&rsquo; (KJV, Douay), &lsquo;are beside themselves&rsquo; (ASV) and &lsquo;get bewildered&rsquo; (NWT&nbsp;1984).',
+    ("Job", 41, 25)))
+DICTIONARY_ES["yitchatta"] = ("yitchatta (hitchatte)",
+    'PURIFICARSE &mdash;el reflexivo del verbo de la ofrenda por el pecado, <em>chitte</em>, &laquo;quitar el pecado&raquo;, y así limpiar de inmundicia. <span data-heb-read="יתחטא">La forma está en seis versículos de la Biblia hebrea</span>, cinco de ellos en Números: los levitas en <a href="numbers-8.es.html#v8-21">Números 8:21</a>, la inmundicia por los muertos en <a href="numbers-19.es.html#v19-12">19:12</a>, <a href="numbers-19.es.html#v19-13">13</a> y <a href="numbers-19.es.html#v19-20">20</a>, y <a href="numbers-31.es.html#v31-23">31:23</a>. El sexto es ' + _J41(True, 25) + ': los poderosos temen cuando Leviatán se levanta, y &laquo;de los quebrantos se purifican&raquo;. El estante imprime &laquo;hacen por purificarse&raquo; (RV60) y &laquo;se aturden&raquo; (TNM&nbsp;1987).')
+
+DICTIONARY.append(("ben-qeshet", "ben-qeshet", "בֶּן־קֶשֶׁת", "ben-qeshet",
+    'THE SON OF THE BOW &mdash; an arrow. <span data-heb="בן קשת">The phrase stands in only one verse of the Hebrew Bible</span>, ' + _J41(False, 28) + ', where the arrow cannot make Leviathan flee. The &lsquo;son of&rsquo; idiom is the one of &lsquo;the sons of pride&rsquo; in verse 34 (see <a href="dictionary.html#shachal"><em>shachal</em></a>). The shelf prints &lsquo;the arrow&rsquo; (KJV, ASV, NWT&nbsp;1984) and &lsquo;arrows&rsquo; (NIV).',
+    ("Job", 41, 28)))
+DICTIONARY_ES["ben-qeshet"] = ("ben-qeshet",
+    'EL HIJO DEL ARCO &mdash;una flecha. <span data-heb="בן קשת">La frase está en un solo versículo de la Biblia hebrea</span>, ' + _J41(True, 28) + ', donde la flecha no puede hacer huir a Leviatán. El modismo de &laquo;hijo de&raquo; es el de &laquo;los hijos del orgullo&raquo; del versículo 34 (véase <a href="dictionary.html#shachal"><em>shachal</em></a>). El estante imprime &laquo;saeta&raquo; (RV60), &laquo;una flecha&raquo; (TNM&nbsp;1987) y &laquo;las flechas&raquo; (NVI).')
+
+DICTIONARY.append(("hiqdim", "hiqdim", "הִקְדִּים", "hiqdim",
+    'TO COME BEFORE, to get ahead of someone &mdash; from <em>qedem</em>, &lsquo;the front, the east, of old&rsquo;. In ' + _J41(False, 11) + ' Jehovah asks <em>mi hiqdimani va&rsquo;ashallem</em>, &lsquo;who has come before me, that I should repay?&rsquo;, the verse Paul quotes in <a href="romans-11.html#v11-35">Romans 11:35</a>. The shelf prints &lsquo;prevented me&rsquo; (KJV), &lsquo;first given unto me&rsquo; (ASV), &lsquo;has a claim against me&rsquo; (NIV) and &lsquo;given me something first&rsquo; (NWT&nbsp;1984).',
+    ("Job", 41, 11)))
+DICTIONARY_ES["hiqdim"] = ("hiqdim",
+    'ADELANTARSE, ir antes que alguien &mdash;de <em>qedem</em>, &laquo;el frente, el oriente, lo antiguo&raquo;. En ' + _J41(True, 11) + ' Jehová pregunta <em>mi hiqdimani va&rsquo;ashallem</em>, &laquo;¿quién se me ha adelantado, para que yo pague?&raquo;, el versículo que Pablo cita en <a href="romans-11.es.html#v11-35">Romanos 11:35</a>. El estante imprime &laquo;me ha dado a mí primero&raquo; (RV60), &laquo;me ha anticipado&raquo; (RV 1909), &laquo;tiene alguna cuenta que cobrarme&raquo; (NVI) y &laquo;me ha dado algo primero&raquo; (TNM&nbsp;1987).')
+
+_dict155_en("livyatan", old='and Job 40:25 (the first verse of the Leviathan chapter, 41:1 in English Bibles); the others are not yet on these pages.', new='and Job 40:25 (the first verse of the Leviathan chapter, which is ' + _J41(False, 1) + ' in English Bibles and now on these pages); Isaiah 27:1, Psalm 74:14 and Psalm 104:26 are not yet on these pages.')
+_dict155_es("livyatan", old='y Job 40:25 (el primer versículo del capítulo de Leviatán, 41:1 en las Biblias en español); los demás todavía no en estas páginas.', new='y Job 40:25 (el primer versículo del capítulo de Leviatán, que es ' + _J41(True, 1) + ' en las Biblias en español y ya está en estas páginas); Isaías 27:1, Salmo 74:14 y Salmo 104:26 todavía no están en estas páginas.')
+_dict155_en("livyatan", add=' &#11088; ' + _J41(False, 1) + ': <em>timshokh livyatan bechakkah</em>, &lsquo;can you draw out Leviathan with a hook?&rsquo;, the first of the questions of the Leviathan speech; ' + _J41(False, 34) + ' ends it with &lsquo;king over all the sons of pride&rsquo;.')
+_dict155_es("livyatan", add=' &#11088; ' + _J41(True, 1) + ': <em>timshokh livyatan bechakkah</em>, &laquo;¿sacarás a Leviatán con un anzuelo?&raquo;, la primera de las preguntas del discurso de Leviatán; ' + _J41(True, 34) + ' lo termina con &laquo;rey sobre todos los hijos del orgullo&raquo;.')
+_dict155_en("tzelatzal", old='once a fish-harpoon (Job 40:31; none yet on these pages)', new='once a fish-harpoon (' + _J41(False, 7, 'Job 41:7') + ', 40:31 in the Hebrew, now on these pages)')
+_dict155_es("tzelatzal", old='una vez un arpón de pescar (Job 40:31; ninguno todavía en estas páginas)', new='una vez un arpón de pescar (' + _J41(True, 7, 'Job 41:7') + ', 40:31 en el hebreo, ya en estas páginas)')
+_dict155_en("kidon", old='and once Leviathan laughing at its rattle (Job 41:21, none yet on these pages)', new='and once Leviathan laughing at its rattle (' + _J41(False, 29, 'Job 41:29') + ', 41:21 in the Hebrew, now on these pages)')
+_dict155_es("kidon", old='y una vez Leviatán riéndose de su traqueteo (Job 41:21, ninguna todavía en estas páginas)', new='y una vez Leviatán riéndose de su traqueteo (' + _J41(True, 29, 'Job 41:29') + ', 41:21 en el hebreo, ya en estas páginas)')
+_dict155_en("olam", old='and the great sea-beast of Job 40:28 (not yet on these pages)', new='and the great sea-beast of ' + _J41(False, 4, 'Job 41:4') + ' (40:28 in the Hebrew, now on these pages)')
+_dict155_es("olam", old='y la gran bestia del mar de Job 40:28 (todavía no en estas páginas)', new='y la gran bestia del mar de ' + _J41(True, 4, 'Job 41:4') + ' (40:28 en el hebreo, ya en estas páginas)')
+_dict155_en("agmon", add=' &#11088; ' + _J41(False, 2) + ' and ' + _J41(False, 20) + ': the rush through Leviathan&rsquo;s nose, and the rushes under his boiling pot; <span data-heb="אגמן">the spelling stands in three verses of the Hebrew Bible</span>, with Isaiah 58:5.')
+_dict155_es("agmon", add=' &#11088; ' + _J41(True, 2) + ' y ' + _J41(True, 20) + ': el junco en la nariz de Leviatán, y los juncos bajo su olla que hierve; <span data-heb="אגמן">la grafía está en tres versículos de la Biblia hebrea</span>, con Isaías 58:5.')
+_dict155_en("kenaani", add=' &#11088; ' + _J41(False, 6) + ': <em>yechetsuhu bein kena&rsquo;anim</em>, &lsquo;will they divide him among the merchants?&rsquo;, the Canaanites as traders.')
+_dict155_es("kenaani", add=' &#11088; ' + _J41(True, 6) + ': <em>yechetsuhu bein kena&rsquo;anim</em>, &laquo;¿lo repartirán entre los mercaderes?&raquo;, los cananeos como comerciantes.')
+_dict155_en("karat", add=' &#11088; ' + _J41(False, 4) + ': <em>hayikhrot berit immakh</em>, &lsquo;will he make a covenant with you?&rsquo;, asked of Leviathan.')
+_dict155_es("karat", add=' &#11088; ' + _J41(True, 4) + ': <em>hayikhrot berit immakh</em>, &laquo;¿hará un pacto contigo?&raquo;, preguntado de Leviatán.')
+_dict155_en("erekh", add=' &#11088; ' + _J41(False, 12) + ': <em>chin erko</em>, &lsquo;the grace of his arrangement&rsquo;, said of Leviathan; <span data-heb="חין ערכו">the phrase stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("erekh", add=' &#11088; ' + _J41(True, 12) + ': <em>chin erko</em>, &laquo;la gracia de su disposición&raquo;, dicho de Leviatán; <span data-heb="חין ערכו">la frase está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("afiq", add=' &#11088; ' + _J41(False, 15) + ': <em>afiqei maginnim</em>, &lsquo;channels of shields&rsquo;, the rows of Leviathan&rsquo;s scales; <span data-heb="אפיקי מגנים">the phrase stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("afiq", add=' &#11088; ' + _J41(True, 15) + ': <em>afiqei maginnim</em>, &laquo;canales de escudos&raquo;, las hileras de escamas de Leviatán; <span data-heb="אפיקי מגנים">la frase está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("nefesh", add=' &#11088; ' + _J41(False, 21) + ': <em>nafsho gechalim telahet</em>, &lsquo;his breath sets coals ablaze&rsquo;, where the NWT&nbsp;1984 prints &lsquo;its soul itself&rsquo;.')
+_dict155_es("nefesh", add=' &#11088; ' + _J41(True, 21) + ': <em>nafsho gechalim telahet</em>, &laquo;su aliento enciende carbones&raquo;, donde la TNM&nbsp;1987 imprime &laquo;su alma misma&raquo;.')
+_dict155_en("yatsaq", add=' &#11088; ' + _J41(False, 23) + ' and ' + _J41(False, 24) + ': the folds of his flesh and his heart are &lsquo;cast&rsquo; (<em>yatsuq</em>), the heart like stone, the verb of the copper poured from stone in <a href="job-28.html#v28-2">Job 28:2</a>.')
+_dict155_es("yatsaq", add=' &#11088; ' + _J41(True, 23) + ' y ' + _J41(True, 24) + ': los pliegues de su carne y su corazón están &laquo;fundidos&raquo; (<em>yatsuq</em>), el corazón como piedra, el verbo del cobre derramado de la piedra en <a href="job-28.es.html#v28-2">Job 28:2</a>.')
+_dict155_en("charuts", add=' &#11088; ' + _J41(False, 30) + ': the threshing sledge Leviathan spreads on the mud; in this sense <span data-heb-read="חרוץ">the word stands in three verses of the Hebrew Bible</span>.')
+_dict155_es("charuts", add=' &#11088; ' + _J41(True, 30) + ': el trillo que Leviatán extiende sobre el fango; en este sentido <span data-heb-read="חרוץ">la palabra está en tres versículos de la Biblia hebrea</span>.')
+_dict155_en("tehom", add=' &#11088; ' + _J41(False, 32) + ': <em>yachshov tehom leseivah</em>, &lsquo;one would think the deep white-haired&rsquo;, after Leviathan&rsquo;s wake.')
+_dict155_es("tehom", add=' &#11088; ' + _J41(True, 32) + ': <em>yachshov tehom leseivah</em>, &laquo;se diría que el abismo tiene canas&raquo;, tras la estela de Leviatán.')
+_dict155_en("sachaq", add=' &#11088; ' + _J41(False, 5) + ' and ' + _J41(False, 29) + ': Job is asked whether he can play with Leviathan, who himself laughs at the javelin; <span data-heb="שחק בו">&lsquo;play with him&rsquo; (<em>sachaq</em> with <em>bo</em>) stands in two verses of the Hebrew Bible</span>, the other being Psalm 104:26 (not yet on these pages).')
+_dict155_es("sachaq", add=' &#11088; ' + _J41(True, 5) + ' y ' + _J41(True, 29) + ': a Job se le pregunta si puede jugar con Leviatán, que se ríe de la jabalina; <span data-heb="שחק בו">&laquo;jugar con él&raquo; (<em>sachaq</em> con <em>bo</em>) está en dos versículos de la Biblia hebrea</span>, el otro el Salmo 104:26 (todavía no en estas páginas).')
+_dict155_en("nechoshet", add=' &#11088; ' + _J41(False, 27) + ': <em>nechushah</em>, copper, &lsquo;as rotten wood&rsquo; to Leviathan.')
+_dict155_es("nechoshet", add=' &#11088; ' + _J41(True, 27) + ': <em>nechushah</em>, cobre, &laquo;como madera podrida&raquo; para Leviatán.')
+_dict155_en("ketiv-qere", add=' &#11088; ' + _J41(False, 12) + ': written <em>lo</em>, &lsquo;not&rsquo;, read <em>lo</em>, &lsquo;to him&rsquo;, two spellings that sound alike.')
+_dict155_es("ketiv-qere", add=' &#11088; ' + _J41(True, 12) + ': escrito <em>lo</em>, &laquo;no&raquo;, leído <em>lo</em>, &laquo;a él&raquo;, dos grafías que suenan igual.')
+_dict155_en("shachal", add=' &#11088; ' + _J41(False, 34) + ': <em>melekh al kol bnei shachatz</em>, &lsquo;king over all the sons of pride&rsquo; (now on these pages).')
+_dict155_es("shachal", add=' &#11088; ' + _J41(True, 34) + ': <em>melekh al kol bnei shachatz</em>, &laquo;rey sobre todos los hijos del orgullo&raquo; (ya en estas páginas).')
+
+CHRON_CHAPTERS["job41"] = dict(era="patriarchs",
+    when="Jehovah's questions about Leviathan: can you draw him out with a hook, put a rush in his nose, take him as a servant forever; the hope of mastering him is deceived, and who can stand before me; his limbs, his scales like channels of shields, his sneezing light and his breath of fire, his heart cast like stone, his contempt for sword and arrow, his wake that whitens the deep, and he is king over all the sons of pride.",
+    clock="Undated. The book gives no date and names no king; this is the second of the two animals in Jehovah's answer from the storm, and Job's reply is in Job 42:1&ndash;6. The English chapter begins eight verses before the Hebrew one: English 41:1&ndash;8 are Hebrew 40:25&ndash;32.")
+CHAPTER_ART["job41"] = [dict(
+    file="blake-job-15-behemoth-leviathan.jpg",
+    title="Behemoth and Leviathan", title_es="Behemot y Leviatán",
+    artist="William Blake", artist_es="William Blake",
+    year="1825", location="Illustrations of the Book of Job, plate 15 (Yale Center for British Art)", location_es="Ilustraciones del libro de Job, lámina 15 (Yale Center for British Art)",
+    alt="A framed black-and-white engraving. At the top a bearded figure with a halo leans on a cloud between two winged angels and points down at three bowed men; below, inside a circle, a heavy tusked beast stands among reeds while a coiled, scaled serpent with an open, toothed jaw lies in the water beneath it. Lettering fills the margins, among it the line that Leviathan is king over all the children of pride.",
+    alt_es="Un grabado enmarcado en blanco y negro. Arriba una figura barbada con halo se apoya en una nube entre dos ángeles alados y señala hacia abajo a tres hombres inclinados; debajo, dentro de un círculo, una bestia pesada con colmillos está entre juncos mientras una serpiente enroscada, con escamas y la mandíbula abierta y dentada, yace en el agua bajo ella. Textos llenan los márgenes, entre ellos la línea de que Leviatán es rey sobre todos los hijos del orgullo.",
+    note="Job 40:15 and 41:34. Blake draws both animals in one circle, Behemoth as a tusked land beast and Leviathan as a coiled serpent, with Jehovah pointing at them from the cloud above Job and his friends. The margins quote the speech in his own wording, including the last line of this chapter. The Hebrew describes no wings, tusks or serpent coils for Leviathan; it gives the scales, the breath of fire and the wake on the deep.",
+    note_es="Job 40:15 y 41:34. Blake dibuja los dos animales en un mismo círculo, Behemot como una bestia de tierra con colmillos y Leviatán como una serpiente enroscada, con Jehová señalándolos desde la nube sobre Job y sus amigos. Los márgenes citan el discurso con sus propias palabras, incluida la última línea de este capítulo. El hebreo no describe alas, colmillos ni anillos de serpiente para Leviatán; da las escamas, el aliento de fuego y la estela sobre el abismo.",
+    license="CC0",
+    source_url="https://commons.wikimedia.org/wiki/File:William_Blake_-_Book_of_Job,_Plate_15,_Behemoth_and_Leviathan_-_B1978.43.1517_-_Yale_Center_for_British_Art.jpg")]
 
 # --- Ecclesiastes 2 ---
 # Appended to library_data.py for Ecclesiastes 2 (both languages).
