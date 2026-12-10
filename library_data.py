@@ -72624,3 +72624,43 @@ _dict155_en('shaagah', old='Psalm 38:9 (not yet on these pages)', new='<a href="
 _dict155_es('shaagah', old='Salmo 38:9 (todavía no en estas páginas)', new='<a href="psalms-38.es.html#v38-8">Salmo 38:8</a> (38:9 en la numeración hebrea; ya en estas páginas)')
 _dict155_en('hizkir', old='heading of Psalm 38 (not yet on these pages)', new='heading of <a href="psalms-38.html#v38-1">Psalm 38</a> (now on these pages)')
 _dict155_es('hizkir', old='encabezado del Salmo 38 (todav&iacute;a no en estas p&aacute;ginas)', new='encabezado del <a href="psalms-38.es.html#v38-1">Salmo 38</a> (ya en estas p&aacute;ginas)')
+
+# --- Psalms 43 ------------------------------------------------------------------------------------------------
+def _P43(es, v=1, txt=None):
+    return '<a href="psalms-43.%shtml#v43-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 43:%d' % ('Salmo' if es else 'Psalm', v)))
+
+assert not any(_d[0] in ("shafat", "zanach") for _d in DICTIONARY) and not any(k in DICTIONARY_ES for k in ("shafat", "zanach"))
+
+DICTIONARY.append(("shafat", "shafat", "שָׁפַט", "shofteni",
+    'TO JUDGE &mdash; to decide a case, here to vindicate the one who asks: ' + _P43(False, 1) + ' (now on these pages), <span data-heb="שפטני אלהים">&lsquo;judge me, God&rsquo; stands in one verse of the Hebrew Bible</span>, put beside &lsquo;plead my cause&rsquo;, as at <a href="psalms-26.html#v26-1">Psalm 26:1</a> (now on these pages). &#9888; The shelf: <span class="tag t-kjv">KJV</span> &lsquo;Judge me, O God, and plead my cause&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;Vindicate me, my God&rsquo;, <span class="tag t-nwt">NWT 1984</span> &lsquo;Judge me, O God&rsquo;.',
+    ("Psalms", 43, 1)))
+DICTIONARY_ES["shafat"] = ("shofténi",
+    'JUZGAR &mdash;decidir un caso, aquí vindicar al que pide: ' + _P43(True, 1) + ' (ya en estas páginas), <span data-heb="שפטני אלהים">&laquo;júzgame, Dios&raquo; está en un solo versículo de la Biblia hebrea</span>, puesto junto a &laquo;defiende mi causa&raquo;, como en <a href="psalms-26.es.html#v26-1">Salmo 26:1</a> (ya en estas páginas). &#9888; El estante: <span class="tag t-rv60">RV60</span> &laquo;Júzgame, oh Dios, y defiende mi causa&raquo;, <span class="tag t-nvi">NVI</span> &laquo;¡Júzgame, oh Dios!&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;Júzgame, oh Dios&raquo;.')
+
+DICTIONARY.append(("zanach", "zanach", "זָנַח", "zenachtani",
+    'TO CAST OFF, to reject &mdash; what a man in distress accuses God of doing: ' + _P43(False, 2) + ' (now on these pages), <span data-heb="למה זנחתני">&lsquo;why have you cast me off&rsquo; stands in one verse of the Hebrew Bible</span>. &#9888; The shelf: <span class="tag t-kjv">KJV</span> &lsquo;why dost thou cast me off&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;Why have you rejected me&rsquo;, <span class="tag t-nwt">NWT 1984</span> &lsquo;Why have you cast me off&rsquo;.',
+    ("Psalms", 43, 2)))
+DICTIONARY_ES["zanach"] = ("zenajtaní",
+    'DESECHAR, rechazar &mdash;lo que un hombre en apuro acusa a Dios de hacer: ' + _P43(True, 2) + ' (ya en estas páginas), <span data-heb="למה זנחתני">&laquo;¿por qué me has desechado?&raquo; está en un solo versículo de la Biblia hebrea</span>. &#9888; El estante: <span class="tag t-rv60">RV60</span> &laquo;¿por qué me has desechado?&raquo;, <span class="tag t-nvi">NVI</span> &laquo;¿Por qué me has rechazado?&raquo;, <span class="tag t-tnm">TNM&nbsp;2019</span> &laquo;¿Por qué me has rechazado?&raquo;.')
+
+_dict155_en('chasid', add=' &#11088; ' + _P43(False, 1) + ' (now on these pages): <span data-heb="מגוי לא חסיד">&lsquo;a nation that is not loyal&rsquo; stands in one verse of the Hebrew Bible</span>, the nation that lacks the loyal one of <a href="psalms-12.html#v12-1">Psalm 12:1</a>.')
+_dict155_es('chasid', add=' &#11088; ' + _P43(True, 1) + ' (ya en estas páginas): <span data-heb="מגוי לא חסיד">&laquo;una nación que no es leal&raquo; está en un solo versículo de la Biblia hebrea</span>, la nación a la que falta el leal de <a href="psalms-12.es.html#v12-1">Salmo 12:1</a>.')
+_dict155_en('riv', add=' &#11088; ' + _P43(False, 1) + ' (now on these pages): <span data-heb="וריבה ריבי">&lsquo;and plead my cause&rsquo; stands in one verse of the Hebrew Bible</span>, verb and noun of the same root.')
+_dict155_es('riv', add=' &#11088; ' + _P43(True, 1) + ' (ya en estas páginas): <span data-heb="וריבה ריבי">&laquo;y defiende mi causa&raquo; está en un solo versículo de la Biblia hebrea</span>, verbo y sustantivo de la misma raíz.')
+_dict155_en('maoz', add=' &#11088; ' + _P43(False, 2) + ' (now on these pages): <span data-heb="כי אתה אלהי מעוזי">&lsquo;for you are the God of my stronghold&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('maoz', add=' &#11088; ' + _P43(True, 2) + ' (ya en estas páginas): <span data-heb="כי אתה אלהי מעוזי">&laquo;porque tú eres el Dios de mi fortaleza&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('mishkan', add=' &#11088; ' + _P43(False, 3) + ' (now on these pages): <em>mishkenotekha</em>, &lsquo;your dwelling places&rsquo;, the place the light and truth are to lead to, beside <a href="psalms-84.html#v84-1">Psalm 84:1</a>.')
+_dict155_es('mishkan', add=' &#11088; ' + _P43(True, 3) + ' (ya en estas páginas): <em>mishkenotékha</em>, &laquo;tus moradas&raquo;, el lugar adonde han de llevar la luz y la verdad, junto a <a href="psalms-84.es.html#v84-1">Salmo 84:1</a>.')
+_dict155_en('mizbeach', add=' &#11088; ' + _P43(False, 4) + ' (now on these pages): <span data-heb="ואבואה אל מזבח אלהים">&lsquo;then I will come to the altar of God&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('mizbeach', add=' &#11088; ' + _P43(True, 4) + ' (ya en estas páginas): <span data-heb="ואבואה אל מזבח אלהים">&laquo;entonces vendré al altar de Dios&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('kinnor', add=' &#11088; ' + _P43(False, 4) + ' (now on these pages): <span data-heb="ואודך בכנור">&lsquo;and I will thank you with the harp&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('kinnor', add=' &#11088; ' + _P43(True, 4) + ' (ya en estas páginas): <span data-heb="ואודך בכנור">&laquo;y te daré gracias con el arpa&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('yeshuah', add=' &#11088; ' + _P43(False, 5) + ' (now on these pages): <span data-heb="ישועת פני">&lsquo;the salvations of my face&rsquo; stands in two verses of the Hebrew Bible</span>, here and <a href="psalms-42.html#v42-11">Psalm 42:11</a>.')
+_dict155_es('yeshuah', add=' &#11088; ' + _P43(True, 5) + ' (ya en estas páginas): <span data-heb="ישועת פני">&laquo;las salvaciones de mi rostro&raquo; está en dos versículos de la Biblia hebrea</span>, aquí y <a href="psalms-42.es.html#v42-11">Salmo 42:11</a>.')
+_ency155_en('david', add=' &#11088; ' + _P43(False, 1) + ' (now on these pages): a psalm with no heading in the Hebrew, whose refrain is that of Psalm 42.')
+_ency155_es('david', add=' &#11088; ' + _P43(True, 1) + ' (ya en estas páginas): un salmo sin encabezado en el hebreo, cuyo estribillo es el del Salmo 42.')
+
+ART_SKIPPED["psalms43"] = "Searched Wikimedia Commons on 2026-12-10 for art of this psalm (the deer at the stream, Psalm 42 and 43, the altar and the harp); the hits were scanned books, and the deer of the first verse already stands at Psalm 42, so this page carries none of its own."
+CHRON_CHAPTERS["psalms43"] = dict(era='monarchy',
+    when='&ldquo;Judge me, God, and plead my cause against a nation that is not loyal&rdquo;: rescue from the man of deceit and injustice; &ldquo;you are the God of my stronghold &mdash; why have you cast me off?&rdquo;; send out your light and your truth to lead me to your holy mountain and your dwelling places; then the altar of God, God my exceeding joy, and thanks with the harp; and the refrain a third time: why are you bowed down, my soul? Wait for God, for I will yet thank him.',
+    clock='Undated. The psalm has no heading in the Hebrew and names no occasion; its refrain is that of Psalm 42, and some readers take the two as one poem. It is filed here under the monarchy as an undated psalm, as Psalm 42 is.')
