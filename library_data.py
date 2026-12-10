@@ -71761,3 +71761,57 @@ CHRON_CHAPTERS["jer7"] = dict(era='exile',
     clock="The chapter gives no date; the same sermon is placed at the beginning of the reign of Jehoiakim in Jeremiah 26:1, and the Babylonian conquest follows. &#9888; The shelf is not agreed on whether the two are one occasion.")
 
 ART_SKIPPED['jer7'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this chapter (Jeremiah&rsquo;s temple sermon, the den of robbers, the valley of Hinnom and Topheth) in three phrasings; the hits were scanned books (sermons, histories, Bible-customs volumes, a painting handbook) and no painting or print of these verses turned up. No image is recorded.")
+
+# --- Psalm 3 ---
+# Appended to library_data.py for Psalm 3 (both languages).
+
+# ---- dictionary (EN)
+DICTIONARY.append(('lechi', 'lechi', 'לֶחִי', 'lechi', 'THE CHEEK, the jaw &mdash; the part of the face struck: <span data-heb="הכית את כל איבי">&lsquo;you have struck all my enemies&rsquo; stands in this one verse</span>, <a href="psalms-3.html#v3-7">Psalm 3:7</a> (now on these pages), with the cheek as the place of the blow. &#9888; The shelf prints &lsquo;the cheek bone&rsquo; (<span class="tag t-kjv">KJV</span>, <span class="tag t-asv">ASV</span>, <span class="tag t-gnv">Geneva</span>) and &lsquo;the jaw&rsquo; (<span class="tag t-niv">NIV</span>, <span class="tag t-nwt">NWT&nbsp;1984</span>), and the <span class="tag t-tlb">TLB</span> has &lsquo;slap them in the face&rsquo;.', ('Psalms', 3, 7)))
+DICTIONARY.append(('revavah', 'revavah (ten thousand)', 'רְבָבָה', 'revavot', 'TEN THOUSAND, a myriad &mdash; <span data-heb="לא אירא מרבבות עם">&lsquo;I am not afraid of ten thousands of people&rsquo; stands in this one verse</span>, <a href="psalms-3.html#v3-6">Psalm 3:6</a> (now on these pages), the numbers of the enemy set round about. &#9888; The shelf prints &lsquo;ten thousands&rsquo; (<span class="tag t-kjv">KJV</span>, <span class="tag t-nwt">NWT&nbsp;1984</span>), &lsquo;tens of thousands&rsquo; (<span class="tag t-niv">NIV</span>) and &lsquo;thousands&rsquo; (<span class="tag t-drb">Douay</span>).', ('Psalms', 3, 6)))
+
+# ---- dictionary (ES)
+DICTIONARY_ES['lechi'] = ('lechi', 'LA MEJILLA, la mandíbula &mdash; la parte de la cara que se golpea: <span data-heb="הכית את כל איבי">&laquo;has herido a todos mis enemigos&raquo; está en este único versículo</span>, <a href="psalms-3.es.html#v3-7">Salmo 3:7</a> (ya en estas páginas), con la mejilla como lugar del golpe. &#9888; El estante imprime &laquo;en la mejilla&raquo; (<span class="tag t-rv60">RV60</span>), &laquo;en la quijada&raquo; (<span class="tag t-rv">RV&nbsp;1909</span>) y &laquo;en la mandíbula&raquo; (<span class="tag t-tnm">TNM&nbsp;1987</span>); la <span class="tag t-nvi">NVI</span> lo vuelve mandato, &laquo;Rómpeles la quijada&raquo;.')
+DICTIONARY_ES['revavah'] = ('revavot', 'DIEZ MIL, un millar de millares &mdash; <span data-heb="לא אירא מרבבות עם">&laquo;no temo a diez millares de gente&raquo; está en este único versículo</span>, <a href="psalms-3.es.html#v3-6">Salmo 3:6</a> (ya en estas páginas), el número del enemigo puesto alrededor. &#9888; El estante imprime &laquo;diez millares&raquo; (<span class="tag t-rv60">RV60</span>, <span class="tag t-tnm">TNM&nbsp;1987</span>) y &laquo;los miles de escuadrones&raquo; (<span class="tag t-nvi">NVI</span>).')
+
+# ---- extensions of existing entries
+_dict155_en('selah', add=' &#11088; <a href="psalms-3.html#v3-2">Psalm 3:2</a>, <a href="psalms-3.html#v3-4">verse 4</a> and <a href="psalms-3.html#v3-8">verse 8</a> (now on these pages): three in this psalm, after the adversaries&rsquo; sentence, after the answer from the holy mountain, and at the end.')
+_dict155_es('selah', add=' &#11088; <a href="psalms-3.es.html#v3-2">Salmo 3:2</a>, el <a href="psalms-3.es.html#v3-4">versículo 4</a> y el <a href="psalms-3.es.html#v3-8">versículo 8</a> (ya en estas páginas): tres en este salmo, después de la frase de los adversarios, después de la respuesta desde el monte santo, y al final.')
+_dict155_en('tsar', add=' &#11088; <a href="psalms-3.html#v3-1">Psalm 3:1</a> (now on these pages) opens with the count of them: &lsquo;how many are my adversaries&rsquo;.')
+_dict155_es('tsar', add=' &#11088; <a href="psalms-3.es.html#v3-1">Salmo 3:1</a> (ya en estas páginas) abre con la cuenta de ellos: &laquo;cuántos son mis adversarios&raquo;.')
+_dict155_en('mizmor', add=' &#11088; <a href="psalms-3.html#v3-1">Psalm 3:1</a> (now on these pages): the heading of the first psalm with a named occasion, David&rsquo;s flight from Absalom.')
+_dict155_es('mizmor', add=' &#11088; <a href="psalms-3.es.html#v3-1">Salmo 3:1</a> (ya en estas páginas): el encabezado del primer salmo con una ocasión nombrada, la huida de David de Absalón.')
+_dict155_en('shen', add=' &#11088; <a href="psalms-3.html#v3-7">Psalm 3:7</a> (now on these pages): &lsquo;the teeth of the wicked you have broken&rsquo;.')
+_dict155_es('shen', add=' &#11088; <a href="psalms-3.es.html#v3-7">Salmo 3:7</a> (ya en estas páginas): &laquo;los dientes de los malos has quebrantado&raquo;.')
+_dict155_en('kavod', add=' &#11088; <a href="psalms-3.html#v3-3">Psalm 3:3</a> (now on these pages) has it as a title of Jehovah: &lsquo;my glory, and the lifter of my head&rsquo;.')
+_dict155_es('kavod', add=' &#11088; <a href="psalms-3.es.html#v3-3">Salmo 3:3</a> (ya en estas páginas) lo tiene como título de Jehová: &laquo;mi gloria, y el que levanta mi cabeza&raquo;.')
+_dict155_en('magen', add=' &#11088; <a href="psalms-3.html#v3-3">Psalm 3:3</a> (now on these pages): <span data-heb="מגן בעדי">&lsquo;a shield about me&rsquo; stands in this one verse</span>.')
+_dict155_es('magen', add=' &#11088; <a href="psalms-3.es.html#v3-3">Salmo 3:3</a> (ya en estas páginas): <span data-heb="מגן בעדי">&laquo;un escudo alrededor de mí&raquo; está en este único versículo</span>.')
+_dict155_en('samakh', add=' &#11088; <a href="psalms-3.html#v3-5">Psalm 3:5</a> (now on these pages) has the verb in <em>yismekheni</em>, &lsquo;Jehovah sustains me&rsquo;.')
+_dict155_es('samakh', add=' &#11088; <a href="psalms-3.es.html#v3-5">Salmo 3:5</a> (ya en estas páginas) tiene el verbo en <em>yismekheni</em>, &laquo;Jehová me sostiene&raquo;.')
+_dict155_en('yeshuah', add=' &#11088; <a href="psalms-3.html#v3-2">Psalm 3:2</a> and <a href="psalms-3.html#v3-8">verse 8</a> (now on these pages) have it at the two ends of the psalm: the adversaries say there is none for him in God, and the psalm closes with salvation belonging to Jehovah.')
+_dict155_es('yeshuah', add=' &#11088; <a href="psalms-3.es.html#v3-2">Salmo 3:2</a> y el <a href="psalms-3.es.html#v3-8">versículo 8</a> (ya en estas páginas) lo tienen en los dos extremos del salmo: los adversarios dicen que no hay para él en Dios, y el salmo cierra con la salvación que pertenece a Jehová.')
+_dict155_en('berakhah', add=' &#11088; <a href="psalms-3.html#v3-8">Psalm 3:8</a> (now on these pages): &lsquo;your blessing is upon your people&rsquo;.')
+_dict155_es('berakhah', add=' &#11088; <a href="psalms-3.es.html#v3-8">Salmo 3:8</a> (ya en estas páginas): &laquo;sobre tu pueblo está tu bendición&raquo;.')
+_ency155_en('absalom', add=' &#11088; <a href="psalms-3.html#v3-1">Psalm 3:1</a> (now on these pages) is headed with his name: &lsquo;when he fled from Absalom his son&rsquo;.')
+_ency155_es('absalom', add=' &#11088; <a href="psalms-3.es.html#v3-1">Salmo 3:1</a> (ya en estas páginas) lleva su nombre en el encabezado: &laquo;cuando huía de Absalón su hijo&raquo;.')
+
+# ---- XREFS
+_have = {(tuple(a), tuple(b)) for a, b, _n in XREFS} | {(tuple(b), tuple(a)) for a, b, _n in XREFS}
+for _a, _b, _n in [
+    (('Psalms', 3, 1), ('Genesis', 35, 7), "'when he fled' — from his brother"),
+    (('Psalms', 3, 1), ('Psalms', 57, 1), "'when he fled' — from Saul"),
+    (('Psalms', 3, 1), ('2 Samuel', 15, 14), 'the flight from Absalom'),
+    (('Psalms', 3, 2), ('2 Samuel', 18, 31), "'those who rise up against you'"),
+    (('Psalms', 3, 2), ('Jonah', 2, 9), 'yeshu\'ah belongs to Jehovah'),
+    (('Psalms', 3, 5), ('Psalms', 4, 8), 'lying down and sleeping'),
+    (('Psalms', 3, 7), ('Numbers', 10, 35), "'Arise, Jehovah'"),
+    (('Psalms', 3, 4), ('Psalms', 2, 6), 'his holy mountain'),
+]:
+    if (tuple(_a), tuple(_b)) not in _have:
+        XREFS.append((_a, _b, _n))
+
+CHRON_CHAPTERS["psalms3"] = dict(era='monarchy',
+    when='A psalm headed &ldquo;of David, when he fled from Absalom his son&rdquo;: how many are my adversaries, many say there is no salvation for him in God; but you, Jehovah, are a shield about me, my glory and the lifter of my head; I call with my voice and he answers from his holy mountain; I lay down and slept and woke, for Jehovah sustains me; I am not afraid of ten thousands; arise, Jehovah, save me; salvation belongs to Jehovah, and his blessing is upon his people.',
+    clock='Undated. The heading names David and Absalom&rsquo;s revolt; 2 Samuel 15&ndash;18 tells that flight, and the psalm itself gives no day or place. A heading is part of the Hebrew text but whether it was written with the psalm is a question this page leaves open.')
+
+ART_SKIPPED['psalms3'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this psalm (David fleeing from Absalom, David and Absalom's revolt, Doré's David scenes); the hits were scanned books, Dryden's poem Absalom and Achitophel and Doré gallery volumes with no single plate identified as this scene. No image is recorded.")
