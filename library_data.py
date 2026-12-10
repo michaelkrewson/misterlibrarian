@@ -72302,6 +72302,30 @@ CHRON_CHAPTERS["psalms14"] = dict(era='monarchy',
     clock='The heading says &ldquo;of David&rdquo; and the psalm names no event; Rashi reads it of Nebuchadnezzar and Psalm 53 of Titus, but the text names no king. It is not dated, and it is filed here under the monarchy as an undated psalm, as Psalms 4 and 11 are.')
 _dict155_en('naval', old="(Psalm 14:1, not yet on these pages)", new='(<a href="psalms-14.html#v14-1">Psalm 14:1</a>, now on these pages)')
 _dict155_es('naval', old="(Salmo 14:1, todavía no en estas páginas)", new='(<a href="psalms-14.es.html#v14-1">Salmo 14:1</a>, ya en estas páginas)')
+# --- Psalms 21 ---
+def _P21(es, v):
+    return '<a href="psalms-21.%shtml#v21-%d">%s 21:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+assert not any(_d[0] == "areshet" for _d in DICTIONARY) and "areshet" not in DICTIONARY_ES
+
+DICTIONARY.append(("areshet", "areshet", "אֲרֶשֶׁת", "va&rsquo;areshet",
+    "A WORD FOUND ONLY ONCE &mdash; what the king&rsquo;s lips have asked and Jehovah has not withheld. <span data-heb=\"וארשת שפתיו בל מנעת\">&lsquo;And the <em>areshet</em> of his lips you have not withheld&rsquo; stands in one verse of the Hebrew Bible</span>, " + _P21(False, 2) + ". The sense is guessed from the sentence: the utterance, the request, what the lips put forward. &#9888; The shelf prints &lsquo;the request of his lips&rsquo; (KJV, ASV, NIV) and &lsquo;the wish of his lips&rsquo; (NWT 1984). This translation leaves the word as the Hebrew has it.",
+    ("Psalms", 21, 2)))
+DICTIONARY_ES["areshet"] = ("areshet",
+    "UNA PALABRA QUE SE HALLA UNA SOLA VEZ &mdash;lo que los labios del rey han pedido y Jehov&aacute; no ha negado. <span data-heb=\"וארשת שפתיו בל מנעת\">&laquo;Y la <em>areshet</em> de sus labios no la has negado&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _P21(True, 2) + ". El sentido se adivina por la frase: la expresi&oacute;n, la petici&oacute;n, lo que los labios ponen adelante. &#9888; El estante imprime &laquo;la petici&oacute;n de sus labios&raquo; (RV60) y &laquo;el anhelo de sus labios&raquo; (TNM 1987). Esta traducci&oacute;n deja la palabra como la tiene el hebreo.")
+
+_dict155_en('selah', add=' &#11088; ' + _P21(False, 2) + ' (now on these pages): after &lsquo;the <em>areshet</em> of his lips you have not withheld&rsquo;.')
+_dict155_es('selah', add=' &#11088; ' + _P21(True, 2) + ' (ya en estas p&aacute;ginas): despu&eacute;s de &laquo;la <em>areshet</em> de sus labios no la has negado&raquo;.')
+_dict155_en('paz', add=' &#11088; ' + _P21(False, 3) + ' (now on these pages): &lsquo;a crown of fine gold on his head&rsquo;.')
+_dict155_es('paz', add=' &#11088; ' + _P21(True, 3) + ' (ya en estas p&aacute;ginas): &laquo;una corona de oro fino&raquo; sobre su cabeza.')
+_dict155_en('chesed', add=' &#11088; ' + _P21(False, 7) + ' (now on these pages): &lsquo;through the loyal love of the Most High he will not be moved&rsquo;.')
+_dict155_es('chesed', add=' &#11088; ' + _P21(True, 7) + ' (ya en estas p&aacute;ginas): &laquo;por el amor leal del Alt&iacute;simo no ser&aacute; conmovido&raquo;.')
+
+CHRON_CHAPTERS["psalms21"] = dict(era="monarchy",
+    when="A royal psalm of David that answers Psalm 20: the king rejoices in Jehovah&rsquo;s strength; his heart&rsquo;s desire and the <em>areshet</em> of his lips are granted; Jehovah meets him with blessings, sets a crown of fine gold on his head, and gives him length of days; the king trusts and will not be moved; Jehovah&rsquo;s hand will find his enemies, make them a furnace of fire, and destroy their fruit and seed; they stretched out evil and devised a scheme they cannot carry out; and the people sing to Jehovah&rsquo;s might.",
+    clock="&#9888; The heading gives David and no occasion; the psalm names no king and no battle, and the shelf is not agreed on which king or which day it was first sung.")
+
+ART_SKIPPED['psalms21'] = ("Searched Wikimedia Commons on 2026-12-10 for art of this psalm (the king crowned with fine gold, the king rejoicing in Jehovah&rsquo;s strength) in two phrasings; the hits were scanned books (a paraphrase of the Psalms, devotional and biographical volumes, a manuscript sale catalogue) and no painting or print of this psalm turned up. No image is recorded.")
 # --- Psalm 17 -------------------------------------------------------------------------------------------------
 def _P17(es, v=1, txt=None):
     return '<a href="psalms-17.%shtml#v17-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 17:%d' % ('Salmo' if es else 'Psalm', v)))
