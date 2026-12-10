@@ -157,6 +157,16 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the thirty-seventh batch (12-09): 20 entries, Sardis to Gadara
+
+- Threads 5114-5118 (Sardis, Pamphylia, Ibleam, Ijon, Jarmuth), 5119-5123 (Pergamum, Nob, Bithynia, Miletus, Phrygia), 5124-5128 (Kishon, Riblah, Gibbethon, Kedemoth, Jazer), 5136-5140 (Madon, Punon, Hepher, Geba, Gadara). One map (92) for all twenty.
+- ISBE slug oddities: Pergamum is `P/pergamos-pergamum`; Kir-hareseth, Paran, Succoth and Jahaz variants were not found. Judaica via encyclopedia.com returns nothing for many names (Beth-shean, Beth-horon, Bozrah, Ramah, Phoenicia, Pontus, Salamis, Smyrna, Medeba, Michmash, Achaia, Beroea, Cnidus, Lydia, Lycaonia, Perga, Paphos, Patara).
+- Judaica Geba is signed in two parts (Aharoni closes the Benjaminite city; Avi-Yonah closes the other two Gebas); Judaica Gadara is signed Avi-Yonah and Gibson (2nd ed.). Garbled spellings (Qarn Hittin, Khirbat Faynan, er-Ram, al-Tayyiba) were omitted or replaced by plain descriptions.
+- NOFILE chapters this batch: Isaiah 10, 2 Kings 23, Nehemiah 11 (describe via the source, never quote). The Geba verses in 2 Kings 23 and Isaiah 10 are named in prose only.
+- Disagreements side by side: Jarmuth (Gibeon vs Aijalon), Madon (Meiron/Maron vs the Horns of Hittin), Geba (Ewing "no doubt" vs Aharoni unsure of Joshua 18:24), Gadara (Ewing's second Gadara, Jedur).
+- Link traps: write Beersheba (not Beer-sheba) and avoid "Samuel" in prose; Gold/Silver (Sardis, Pergamum) and Copper (Punon) accepted as legitimate.
+- Skipped, still left: Lystra, Iconium, Hierapolis (single-source), Qumran (no ISBE page), Apollonia (Judaica page is the coastal city), Abilene, Seleucia (Judaica pages are other cities), Paran (no ISBE page), Kedar and Kittim (peoples), Rhodes and Damascus (long multi-signer Judaica pages), Eglon (Judaica is the king of Moab).
+
 ## Source notes from the thirty-sixth batch (12-09): 20 entries, Aphek to Succoth
 
 - Threads 5090 (Aphek), 5092-5095 (Arnon, Beeroth, Bezek, Cabul), 5097-5101 (Chorazin, Cilicia, Colossae, Decapolis, Elath), 5102-5106 (Emmaus, En-dor, Galatia, Goshen (in Egypt), Havilah), 5107-5111 (Timnah, Rabbah, Penuel, Ophrah, Succoth). One map (91) for all four groups; it also maps `aphek-of-aram` to Aphek and `succoth-egypt` to Succoth, which cover both places.
