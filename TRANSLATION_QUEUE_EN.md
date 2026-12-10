@@ -27,7 +27,7 @@ the library stays connected whichever order we take.
 |--:|---------|------------------------|
 | | **Everything else: ordered by how heavily the book is read, then chapter number** | |
 | 1 | Psalms 39 | **IN PROGRESS (PR #1287)**  |
-| 2 | Psalms 41 | **IN PROGRESS (PR #1289)**  |
+| 2 | Psalms 41 |  |
 | 3 | Psalms 45 |  |
 | 4 | Psalms 47 |  |
 | 5 | Psalms 48 |  |
