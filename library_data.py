@@ -72773,3 +72773,41 @@ ART_SKIPPED["psalms44"] = "Searched Wikimedia Commons on 2026-12-10 for art of P
 CHRON_CHAPTERS["psalms44"] = dict(era='monarchy',
     when='&ldquo;God, with our ears we have heard&rdquo;: what the fathers told us, that you drove out nations and planted them, not by their sword but by your right hand and the light of your face. You are my King; not in my bow do I trust. Yet you have cast off and put us to shame, you give us like sheep for eating, sell your people for no wealth and make us a byword among the nations. All this has come upon us and we have not forgotten you; if we had, will God not search it out? For your sake we are killed all the day; we are counted as sheep for slaughter. Rouse yourself; why do you hide your face? Arise, be our help and redeem us for the sake of your steadfast love.',
     clock='The heading says &ldquo;of the sons of Korah&rdquo; and the psalm names no event; a national defeat is described, but not dated. It is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
+
+# --- Psalms 45 ------------------------------------------------------------------------------------------------
+def _P45(es, v=1, txt=None):
+    return '<a href="psalms-45.%shtml#v45-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 45:%d' % ('Salmo' if es else 'Psalm', v)))
+
+assert not any(_d[0] in ("yafyafita", "shegal", "minni") for _d in DICTIONARY) and not any(k in DICTIONARY_ES for k in ("yafyafita", "shegal", "minni"))
+
+DICTIONARY.append(("yafyafita", "yafyafita", "יָפְיָפִיתָ", "yafyafita",
+    'FAIRER THAN FAIR &mdash; a doubled form of <em>yafeh</em>, &lsquo;beautiful&rsquo;, said to the king: ' + _P45(False, 2) + ' (now on these pages), <span data-heb="יפיפית">which stands in one verse of the Hebrew Bible</span>. The word says &lsquo;beautiful&rsquo; twice over, so he is not just fair but fair beyond fair. &#9888; The shelf: <span class="tag t-kjv">KJV</span> &lsquo;fairer than the children of men&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;the most excellent of men&rsquo;, <span class="tag t-nwt">NWT&nbsp;1984</span> &lsquo;more handsome than the sons of men&rsquo;.',
+    ("Psalms", 45, 2)))
+DICTIONARY_ES["yafyafita"] = ("yafyafita",
+    'M&Aacute;S HERMOSO QUE LO HERMOSO &mdash;una forma doblada de <em>yafeh</em>, &laquo;hermoso&raquo;, dicha al rey: ' + _P45(True, 2) + ' (ya en estas p&aacute;ginas), <span data-heb="יפיפית">que est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>. La palabra dice &laquo;hermoso&raquo; dos veces, de modo que no es solo hermoso sino hermoso m&aacute;s all&aacute; de lo hermoso. &#9888; El estante: <span class="tag t-rv60">RV60</span> &laquo;el m&aacute;s hermoso de los hijos de los hombres&raquo;, <span class="tag t-nvi">NVI</span> &laquo;el m&aacute;s apuesto de los hombres&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;m&aacute;s hermoso que los hijos de los hombres&raquo;.')
+
+DICTIONARY.append(("shegal", "shegal", "שֵׁגַל", "shegal",
+    'THE CONSORT, the queen &mdash; a rare word for the king&rsquo;s wife, used of the one who &lsquo;stands at your right hand&rsquo; in ' + _P45(False, 9) + ' (now on these pages), and of the queen who sits beside the king of Persia in <a href="nehemiah-2.html#v2-6">Nehemiah 2:6</a>. &#9888; The shelf: <span class="tag t-kjv">KJV</span> &lsquo;the queen&rsquo;, <span class="tag t-asv">ASV</span> &lsquo;the queen&rsquo;, <span class="tag t-nwt">NWT&nbsp;1984</span> &lsquo;queenly consort&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;the royal bride&rsquo;.',
+    ("Psalms", 45, 9)))
+DICTIONARY_ES["shegal"] = ("shegal",
+    'LA CONSORTE, la reina &mdash;una palabra rara para la esposa del rey, dicha de la que &laquo;est&aacute; a tu diestra&raquo; en ' + _P45(True, 9) + ' (ya en estas p&aacute;ginas), y de la reina que se sienta junto al rey de Persia en <a href="nehemiah-2.es.html#v2-6">Nehem&iacute;as 2:6</a>. &#9888; El estante: <span class="tag t-rv60">RV60</span> &laquo;la reina&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;regia consorte&raquo;, <span class="tag t-nvi">NVI</span> &laquo;la novia real&raquo;.')
+
+DICTIONARY.append(("minni", "minni", "מִנִּי", "minni",
+    'STRINGS (or &lsquo;from them&rsquo;, or a land) &mdash; the hard word of ' + _P45(False, 8) + ' (now on these pages): the king is made glad by <em>minni</em> out of ivory palaces. &#9888; It can be read as the preposition &lsquo;from&rsquo; with a pronoun, as the name of a land, or as &lsquo;strings&rsquo;; the shelf shows the split: <span class="tag t-kjv">KJV</span> &lsquo;whereby they have made thee glad&rsquo;, <span class="tag t-asv">ASV</span> &lsquo;stringed instruments&rsquo;, <span class="tag t-nwt">NWT&nbsp;1984</span> &lsquo;stringed instruments&rsquo;. This translation prints &lsquo;strings&rsquo; and says so.',
+    ("Psalms", 45, 8)))
+DICTIONARY_ES["minni"] = ("minni",
+    'CUERDAS (o &laquo;de ellos&raquo;, o una tierra) &mdash;la palabra dif&iacute;cil de ' + _P45(True, 8) + ' (ya en estas p&aacute;ginas): el rey es alegrado por <em>minni</em> desde palacios de marfil. &#9888; Se puede leer como la preposici&oacute;n &laquo;de&raquo; con un pronombre, como el nombre de una tierra, o como &laquo;cuerdas&raquo;; el estante muestra la divisi&oacute;n: <span class="tag t-rv60">RV60</span> &laquo;te recrean&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;instrumentos de cuerda&raquo;, <span class="tag t-nvi">NVI</span> &laquo;m&uacute;sica de cuerdas&raquo;. Esta traducci&oacute;n imprime &laquo;cuerdas&raquo; y lo dice.')
+
+_dict155_en('chrio', old='quoting Psalm 45 (not yet on these pages)', new='quoting ' + _P45(False, 7) + ' (now on these pages)')
+_dict155_es('chrio', old='que cita el Salmo 45 (todavía no en estas páginas)', new='que cita el ' + _P45(True, 7) + ' (ya en estas páginas)')
+_dict155_en('ketsiah', old='Psalm 45:9 (<span data-heb="קציעות">which stands in this one verse</span>, not yet on these pages)', new=_P45(False, 8) + ' (45:9 in the Hebrew numbering; <span data-heb="קציעות">which stands in this one verse</span>, now on these pages)')
+_dict155_es('ketsiah', old='Salmo 45:9 (<span data-heb="קציעות">que está en este único versículo</span>, todavía no en estas páginas)', new=_P45(True, 8) + ' (el 45:9 de la Biblia hebrea; <span data-heb="קציעות">que está en este único versículo</span>, ya en estas páginas)')
+_dict155_en('hekhal', add=' &#11088; ' + _P45(False, 8) + ' (now on these pages): <span data-heb="היכלי שן">&lsquo;ivory palaces&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('hekhal', add=' &#11088; ' + _P45(True, 8) + ' (ya en estas p&aacute;ginas): <span data-heb="היכלי שן">&laquo;palacios de marfil&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.')
+_dict155_en('mashiach', add=' &#11088; ' + _P45(False, 7) + ' (now on these pages): <span data-heb="משחך אלהים אלהיך">&lsquo;God, your God, has anointed you&rsquo; stands in one verse of the Hebrew Bible</span>, quoted in <a href="hebrews-1.html#v9">Hebrews 1:9</a>.')
+_dict155_es('mashiach', add=' &#11088; ' + _P45(True, 7) + ' (ya en estas p&aacute;ginas): <span data-heb="משחך אלהים אלהיך">&laquo;Dios, tu Dios, te ha ungido&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, citado en <a href="hebrews-1.es.html#v9">Hebreos 1:9</a>.')
+
+ART_SKIPPED["psalms45"] = "Searched Wikimedia Commons on 2026-12-11 for art of Psalm 45 (a royal wedding song, the king and the queen in the gold of Ophir, the bride led in embroidery). The hits were a scanned history-of-gold book and nothing that illustrates this psalm, so it is left without art."
+CHRON_CHAPTERS["psalms45"] = dict(era='monarchy',
+    when='For the leader, upon the lilies, of the sons of Korah, a maskil, a song of loves: a poet whose heart overflows addresses a king &mdash; fairer than the sons of man, girded with his sword, his throne forever, anointed with the oil of gladness &mdash; then the bride, told to forget her people and her father&rsquo;s house, and ends by promising to make his name remembered in every generation.',
+    clock='The heading names the sons of Korah and gives no king or occasion. The psalm is not dated, and it is filed here under the monarchy as an undated royal psalm, as Psalms 2 and 110 are.')
