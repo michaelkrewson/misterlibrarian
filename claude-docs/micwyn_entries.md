@@ -157,6 +157,14 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the forty-fifth batch (12-10): 20 entries, Calah to Ibzan (all ISBE only)
+
+- Threads 5381-5385 (Calah, Etham, Hobab, Ituraea, Jahaz), 5386-5390 (Medeba, Michmash, Mysia, Narcissus, Neapolis), 5391-5395 (Nicopolis, Phoebe of Cenchreae, Publius, Rhegium, Samothrace), 5396-5400 (Sceva, Tertius, Tyrannus, Zebul, Ibzan). Map 101, MT slugs as titles; Phoebe's thread title is "Phoebe of Cenchreae" (the plain title "Phoebe" is Saturn's moon, thread 3059).
+- All 20 are single-source (ISBE). Signers: Pinches (Calah), Conder (Etham), Cotton (Hobab), Ewing (Ituraea, Jahaz, Medeba, Michmash), Banks (Mysia), Hunter (Narcissus, Phoebe, Sceva, Tertius, Tyrannus), Tod (Neapolis), Harry (Nicopolis), Kerr (Publius), Allen (Rhegium), Kinsella (Samothrace), Roberts (Zebul), Isaacs (Ibzan). Judaica was scanned for every title and had no page.
+- Checks that mattered: Numbers 10:30 (Hobab refuses) comes before 10:31 ("as eyes"), and no verse says what he decided; Joshua 13:9 is the whole Reuben/Gad grant, 13:16 Reuben's border; Acts 20:1 and 20:6 do not name Neapolis; Cheyne says either Jahaz or Kedemoth is Umm er-Recac; Ewing's Aristobulus date (140 BC) was dropped as likely wrong, Banks's 190 BC kept as his date.
+- Link traps: Phoebe (the lead links the Saturn moon, unfixable because the word cannot be avoided; entry titled "Phoebe of Cenchreae"), Neptune (reworded "the sea god"), Lydia (reworded), "Baal" inside Baal-zephon and Beth-baal-meon links the Baal entry.
+- Remaining ISBE-only candidates: baalath, bedan, beer, bochim, chimham, crescens, crispus, damaris, eden, eliakim, gaash, gibeah, golgotha, hamath, hanun, heli, jeduthun, kir, lasea, malachi, meribah, naioth, nod, obadiah, patmos, philemon, philippi (long), quirinius, ramah, seir, sela, shebna, shihor, shur, sychar, tabitha, tarsus (long), zacchaeus, zeresh, zobah, zorah. Several are very short ISBE pages (1.4-2 KB).
+
 ## Source notes from the forty-fourth batch (12-10): 20 entries, Baal-gad to Zoar (single-source policy)
 
 - Threads 5342-5346 (Baal-gad, Beroea, Bethesda, Bozrah, Candace), 5347-5351 (Cenchreae, Cnidus, Cos, Derbe, Iconium), 5352-5356 (Lystra, Thyatira, Troas, Perga, Paphos), 5357-5361 (Salamis, Myra, Patara, Gabbatha, Zoar). One map (100).
