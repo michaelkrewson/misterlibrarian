@@ -73009,6 +73009,16 @@ CHRON_CHAPTERS["psalms53"] = dict(era='monarchy',
     when='&ldquo;The fool says in his heart, There is no God&rdquo;: they have acted corruptly; God has looked down from heaven to see whether there is one who has insight, who seeks God, and finds that every one has fallen away, not even one who does good. Do they not know, those who eat my people as they eat bread? There they were in great dread where there was no dread, for God has scattered the bones of him who encamped against you. Oh that the salvations of Israel would come out of Zion; when God brings back the captivity of his people, let Jacob rejoice.',
     clock='The heading says only &ldquo;of David&rdquo; and the psalm names no event. It is the twin of Psalm 14, with the divine name replaced by God in most places. It is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
 
+# --- Psalms 54 ------------------------------------------------------------------------------------------------
+def _P54(es, v=1, txt=None):
+    return '<a href="psalms-54.%shtml#v54-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 54:%d' % ('Salmo' if es else 'Psalm', v)))
+
+ART_SKIPPED["psalms54"] = "Searched Wikimedia Commons on 2026-12-11 for art of Psalm 54 (David hiding from Saul in the wilderness of Ziph, the Ziphites betraying him, a freewill offering). The hits were scanned books and nothing that illustrates this psalm, so it is left without art."
+CHRON_CHAPTERS["psalms54"] = dict(era='monarchy',
+    when='For the leader, with stringed music, a maskil of David, when the Ziphites came and said to Saul, &ldquo;Is not David hiding with us?&rdquo;: a short prayer, &lsquo;O God, by your name save me&rsquo;, against strangers and the ruthless who seek his soul, ending in a freewill offering and the sentence that his eye has gazed on his enemies.',
+    clock='The heading names the occasion: the Ziphites betray David to Saul (1 Samuel 23:19; 26:1), in the years of his flight before he is king. The psalm is filed here under the monarchy beside the other psalms of David&rsquo;s flight.')
+_dict155_en('nedavah', add=' &#11088; ' + _P54(False, 6) + ' (now on these pages): <span data-heb="בנדבה אזבחה לך">&lsquo;with a freewill offering I will sacrifice to you&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('nedavah', add=' &#11088; ' + _P54(True, 6) + ' (ya en estas p&aacute;ginas): <span data-heb="בנדבה אזבחה לך">&laquo;con una ofrenda voluntaria te sacrificar&eacute;&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.')
 # --- Psalms 49 ------------------------------------------------------------------------------------------------
 def _P49(es, v=1, txt=None):
     return '<a href="psalms-49.%shtml#v49-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 49:%d' % ('Salmo' if es else 'Psalm', v)))
