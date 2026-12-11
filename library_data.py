@@ -73336,3 +73336,94 @@ ART_SKIPPED["psalms60"] = "Searched Wikimedia Commons on 2026-12-11 for art of P
 CHRON_CHAPTERS["psalms60"] = dict(era='monarchy',
     when='&ldquo;God, you have cast us off, you have broken through us&rdquo;: a miktam of David, to teach, headed by his fight with Aram-naharaim and Aram-zobah and Joab&rsquo;s return to strike Edom in the Valley of Salt, in twelve verses. The land quakes and God has made his people drink the wine of reeling; a banner is given to those who fear him; then God speaks in his holiness, dividing Shechem and measuring the valley of Succoth, claiming Gilead, Manasseh, Ephraim and Judah, and throwing his sandal over Edom; and the psalm ends asking who will lead the speaker to Edom, since the salvation of a human is vain and in God there is valor.',
     clock='The heading sets it at David&rsquo;s wars with Aram and Edom (<a href="2-samuel-8.html#v8-13">2 Samuel 8:13</a>), in his reign; the three accounts of the Valley of Salt give different commanders and numbers, and the psalm itself names no event beyond its heading. Psalm 108 repeats its second half.')
+
+# --- Psalms 59 ------------------------------------------------------------------------------------------------
+def _P59(es, v=1, txt=None):
+    return '<a href="psalms-59.%shtml#v59-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 59:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('misgav', add=' &#11088; ' + _P59(False, 9) + ' (now on these pages): <span data-heb="כי אלהים משגבי">&lsquo;for God is my high refuge&rsquo; stands in two verses of the Hebrew Bible</span>, here and in verse 17, with the verb <em>tesaggeveni</em>, &lsquo;set me on high&rsquo;, in verse 1.')
+_dict155_es('misgav', add=' &#11088; ' + _P59(True, 9) + ' (ya en estas páginas): <span data-heb="כי אלהים משגבי">&laquo;porque Dios es mi alto refugio&raquo; está en dos versículos de la Biblia hebrea</span>, aquí y en el versículo 17, con el verbo <em>tesaggeveni</em>, &laquo;ponme en alto&raquo;, en el versículo 1.')
+_dict155_en('oz', add=' &#11088; ' + _P59(False, 9) + ' (now on these pages): <span data-heb="עזו אליך אשמרה">&lsquo;his strength, for you I will watch&rsquo; stands in one verse of the Hebrew Bible</span> as written, read &lsquo;my strength&rsquo; in many versions.')
+_dict155_es('oz', add=' &#11088; ' + _P59(True, 9) + ' (ya en estas páginas): <span data-heb="עזו אליך אשמרה">&laquo;su fortaleza, por ti estaré en vela&raquo; está en un solo versículo de la Biblia hebrea</span> tal como está escrito, leído &laquo;fortaleza mía&raquo; en muchas versiones.')
+_dict155_en('chesed', add=' &#11088; ' + _P59(False, 10) + ' (now on these pages): <span data-heb="אלהי חסדי">&lsquo;the God of my steadfast love&rsquo; stands in one verse of the Hebrew Bible</span>, written <em>chasdo</em> in verse 10 and read <em>chasdi</em>.')
+_dict155_es('chesed', add=' &#11088; ' + _P59(True, 10) + ' (ya en estas páginas): <span data-heb="אלהי חסדי">&laquo;el Dios de mi misericordia&raquo; está en un solo versículo de la Biblia hebrea</span>, escrito <em>chasdo</em> en el versículo 10 y leído <em>chasdi</em>.')
+_dict155_en('kalah', add=' &#11088; ' + _P59(False, 13) + ' (now on these pages): <span data-heb="כלה בחמה">&lsquo;consume them in wrath&rsquo; stands in one verse of the Hebrew Bible</span>, and the purpose that follows: that they know that God rules in Jacob.')
+_dict155_es('kalah', add=' &#11088; ' + _P59(True, 13) + ' (ya en estas páginas): <span data-heb="כלה בחמה">&laquo;acábalos con furor&raquo; está en un solo versículo de la Biblia hebrea</span>, y el propósito que sigue: que sepan que Dios gobierna en Jacob.')
+_dict155_en('aven', add=' &#11088; ' + _P59(False, 2) + ' (now on these pages): <span data-heb="הצילני מפעלי און">&lsquo;deliver me from those who work iniquity&rsquo; stands in one verse of the Hebrew Bible</span>, and <span data-heb="בגדי און">&lsquo;treacherous workers of iniquity&rsquo; stands in one verse of the Hebrew Bible</span> (' + _P59(False, 5) + ').')
+_dict155_es('aven', add=' &#11088; ' + _P59(True, 2) + ' (ya en estas páginas): <span data-heb="הצילני מפעלי און">&laquo;líbrame de los que obran iniquidad&raquo; está en un solo versículo de la Biblia hebrea</span>, y <span data-heb="בגדי און">&laquo;traidores que obran iniquidad&raquo; está en un solo versículo de la Biblia hebrea</span> (' + _P59(True, 5) + ').')
+_dict155_en('sachaq', add=' &#11088; ' + _P59(False, 8) + ' (now on these pages): <span data-heb="תשחק למו">&lsquo;you laugh at them&rsquo; stands in one verse of the Hebrew Bible</span>, said to Jehovah.')
+_dict155_es('sachaq', add=' &#11088; ' + _P59(True, 8) + ' (ya en estas páginas): <span data-heb="תשחק למו">&laquo;te ríes de ellos&raquo; está en un solo versículo de la Biblia hebrea</span>, dicho a Jehová.')
+_dict155_en('kelev', add=' &#11088; ' + _P59(False, 6) + ' (now on these pages): <span data-heb="יהמו ככלב">&lsquo;they growl like a dog&rsquo; stands in two verses of the Hebrew Bible</span>, the refrain of verses 6 and 14.')
+_dict155_es('kelev', add=' &#11088; ' + _P59(True, 6) + ' (ya en estas páginas): <span data-heb="יהמו ככלב">&laquo;gruñen como perros&raquo; está en dos versículos de la Biblia hebrea</span>, el estribillo de los versículos 6 y 14.')
+
+ART_SKIPPED["psalms59"] = "Searched Wikimedia Commons on 2026-12-11 for art of Psalm 59 (Michal letting David down from the window; the dogs of the evening); the searches returned no single picture that fit the psalm, so the page carries none."
+CHRON_CHAPTERS["psalms59"] = dict(era='monarchy',
+    when='&ldquo;Deliver me from my enemies, my God&rdquo;, with the heading that places it when Saul sent and they watched the house to put David to death: they lie in wait for my soul, not for my transgression; rouse yourself, Jehovah God of hosts, awake to visit all the nations. They return at evening, they growl like a dog and go around the city; you laugh at them. Do not kill them, lest my people forget; consume them, that they may know that God rules in Jacob. But I will sing of your strength in the morning; O my strength, to you I will sing praises, for God is my high refuge.',
+    clock='The heading ties the psalm to the night of 1 Samuel 19:11, when Saul sent men to watch David&rsquo;s house; the psalm itself names no one. On that heading it is filed with David&rsquo;s time under Saul.')
+
+# --- Psalm 64 -------------------------------------------------------------------------------------------------
+def _P64(es, v=1, txt=None):
+    return '<a href="psalms-64.%shtml#v64-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 64:%d' % ('Salmo' if es else 'Psalm', v)))
+
+for _s in ('rigshah', 'tam', 'pitom', 'kashal'):
+    assert _s not in [_d[0] for _d in DICTIONARY] and _s not in DICTIONARY_ES, _s
+
+DICTIONARY.append(("rigshah", "rigshah", "רִגְשָׁה", "rigshah",
+    'A THRONG, a tumult &mdash; a crowd in noisy motion, here the wicked crowd. <span data-heb="מרגשת פעלי און">&lsquo;From the throng of the workers of iniquity&rsquo; (<em>mirigshat po&rsquo;alei aven</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P64(False, 2) + ', in a form found nowhere else; the shelf prints &lsquo;tumult&rsquo; (NWT&nbsp;1984, ASV) and &lsquo;insurrection&rsquo; (KJV).',
+    ("Psalms", 64, 2)))
+DICTIONARY_ES["rigshah"] = ("rigshah",
+    'UNA MUCHEDUMBRE, un tumulto &mdash;una multitud en movimiento ruidoso, aquí la multitud de los malvados. <span data-heb="מרגשת פעלי און">&laquo;De la muchedumbre de los que hacen iniquidad&raquo; (<em>mirigshat po&rsquo;alei aven</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P64(True, 2) + ', en una forma que no se halla en otro lugar; el estante imprime &laquo;conspiración&raquo; (RV60) y &laquo;tumulto&raquo; (TNM&nbsp;1987).')
+
+DICTIONARY.append(("tam", "tam", "תָּם", "tam",
+    'BLAMELESS, whole, upright &mdash; the one without fault, the adjective of <a href="dictionary.html#tom"><em>tom</em></a>. <span data-heb="במסתרים תם">&lsquo;In hiding at the blameless&rsquo; (<em>bammistarim tam</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P64(False, 4) + ', where the arrow is shot at him from the places of hiding; the shelf prints &lsquo;the perfect&rsquo; (ASV), &lsquo;someone blameless&rsquo; (NWT&nbsp;1984) and &lsquo;the upright&rsquo; (RV60).',
+    ("Psalms", 64, 4)))
+DICTIONARY_ES["tam"] = ("tam",
+    'ÍNTEGRO, completo, recto &mdash;el que no tiene falta, el adjetivo de <a href="dictionary.html#tom"><em>tom</em></a>. <span data-heb="במסתרים תם">&laquo;A escondidas contra el íntegro&raquo; (<em>bammistarim tam</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P64(True, 4) + ', donde se le dispara la flecha desde los lugares ocultos; el estante imprime &laquo;el íntegro&raquo; (RV60) y &laquo;alguien exento de culpa&raquo; (TNM&nbsp;1987).')
+
+DICTIONARY.append(("pitom", "pit&rsquo;om", "פִּתְאֹם", "pit&rsquo;om",
+    'SUDDENLY, all at once &mdash; the arrow that comes without warning. In ' + _P64(False, 4) + ' the wicked shoot suddenly at the blameless, and in ' + _P64(False, 7) + ' <span data-heb="חץ פתאום">&lsquo;with an arrow suddenly&rsquo; (<em>chets pit&rsquo;om</em>) stands in only one verse of the Hebrew Bible</span>, where God shoots at them with the same word.',
+    ("Psalms", 64, 7)))
+DICTIONARY_ES["pitom"] = ("pitom",
+    'DE REPENTE, de golpe &mdash;la flecha que llega sin aviso. En ' + _P64(True, 4) + ' los malvados disparan de repente contra el íntegro, y en ' + _P64(True, 7) + ' <span data-heb="חץ פתאום">&laquo;con una flecha de repente&raquo; (<em>chets pit&rsquo;om</em>) está en un solo versículo de la Biblia hebrea</span>, donde Dios les dispara con la misma palabra.')
+
+DICTIONARY.append(("kashal", "kashal", "כָּשַׁל", "kashal",
+    'TO STUMBLE, to totter &mdash; and, in the causative, to make fall. <span data-heb="ויכשילוהו עלימו לשונם">&lsquo;They are made to stumble, their own tongue against them&rsquo; (<em>vayyakhshiluhu alemo leshonam</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P64(False, 8) + ', the tongue that was a sword turned into the thing the wicked trip on.',
+    ("Psalms", 64, 8)))
+DICTIONARY_ES["kashal"] = ("kashal",
+    'TROPEZAR, tambalear &mdash;y, en la forma causativa, hacer caer. <span data-heb="ויכשילוהו עלימו לשונם">&laquo;Hechos tropezar, su propia lengua contra ellos&raquo; (<em>vayyakhshiluhu alemo leshonam</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P64(True, 8) + ', la lengua que era espada vuelta en aquello con lo que tropiezan los malvados.')
+
+_dict155_en("sod", add=' &#11088; ' + _P64(False, 2) + ': <span data-heb="תסתירני מסוד מרעים">&lsquo;hide me from the council of the evildoers&rsquo; (<em>tastireni missod mere&rsquo;im</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("sod", add=' &#11088; ' + _P64(True, 2) + ': <span data-heb="תסתירני מסוד מרעים">&laquo;escóndeme del consejo de los malhechores&raquo; (<em>tastireni missod mere&rsquo;im</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("pachad", add=' &#11088; ' + _P64(False, 1) + ': <span data-heb="מפחד אויב תצר חיי">&lsquo;guard my life from the dread of the enemy&rsquo; (<em>mippachad oyev titsor chayyai</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("pachad", add=' &#11088; ' + _P64(True, 1) + ': <span data-heb="מפחד אויב תצר חיי">&laquo;guarda mi vida del terror del enemigo&raquo; (<em>mippachad oyev titsor chayyai</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("aven", add=' &#11088; ' + _P64(False, 2) + ': <em>po&rsquo;alei aven</em>, &lsquo;workers of iniquity&rsquo;, in the throng that the speaker asks to be hidden from.')
+_dict155_es("aven", add=' &#11088; ' + _P64(True, 2) + ': <em>po&rsquo;alei aven</em>, &laquo;los que hacen iniquidad&raquo;, en la muchedumbre de la que el que habla pide esconderse.')
+_dict155_en("charev", add=' &#11088; ' + _P64(False, 3) + ': <span data-heb="שננו כחרב לשונם">&lsquo;who have sharpened their tongue like a sword&rsquo; (<em>shannenu kacherev leshonam</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("charev", add=' &#11088; ' + _P64(True, 3) + ': <span data-heb="שננו כחרב לשונם">&laquo;que han afilado su lengua como espada&raquo; (<em>shannenu kacherev leshonam</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("shanan", add=' &#11088; ' + _P64(False, 3) + ': the tongue sharpened like a sword, the verb of Psalm 64 and of Deuteronomy 6:7.')
+_dict155_es("shanan", add=' &#11088; ' + _P64(True, 3) + ': la lengua afilada como espada, el verbo del Salmo 64 y de Deuteronomio 6:7.')
+_dict155_en("chets", add=' &#11088; ' + _P64(False, 3) + ' and ' + _P64(False, 7) + ': <span data-heb="דרכו חצם">&lsquo;they have aimed their arrow&rsquo; (<em>darkhu chitsam</em>) stands in only one verse of the Hebrew Bible</span>, and the arrow God shoots back.')
+_dict155_es("chets", add=' &#11088; ' + _P64(True, 3) + ' y ' + _P64(True, 7) + ': <span data-heb="דרכו חצם">&laquo;han apuntado su flecha&raquo; (<em>darkhu chitsam</em>) está en un solo versículo de la Biblia hebrea</span>, y la flecha que Dios devuelve.')
+_dict155_en("moqesh", add=' &#11088; ' + _P64(False, 5) + ': <span data-heb="לטמון מוקשים">&lsquo;laying snares&rsquo; (<em>litmon moqeshim</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("moqesh", add=' &#11088; ' + _P64(True, 5) + ': <span data-heb="לטמון מוקשים">&laquo;tender trampas&raquo; (<em>litmon moqeshim</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("chafas", add=' &#11088; ' + _P64(False, 6) + ': <span data-heb="חפש מחפש">&lsquo;a diligent search&rsquo; (<em>chefes mechuppas</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("chafas", add=' &#11088; ' + _P64(True, 6) + ': <span data-heb="חפש מחפש">&laquo;una búsqueda diligente&raquo; (<em>chefes mechuppas</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("lev", add=' &#11088; ' + _P64(False, 6) + ': <span data-heb="וקרב איש ולב עמק">&lsquo;the inward part of a man and the heart are deep&rsquo; (<em>veqerev ish velev amoq</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("lev", add=' &#11088; ' + _P64(True, 6) + ': <span data-heb="וקרב איש ולב עמק">&laquo;lo íntimo del hombre y el corazón son profundos&raquo; (<em>veqerev ish velev amoq</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("nud", add=' &#11088; ' + _P64(False, 8) + ': <em>yitnoddedu</em>, &lsquo;shake their heads&rsquo;, the reaction of all who see the wicked fall.')
+_dict155_es("nud", add=' &#11088; ' + _P64(True, 8) + ': <em>yitnoddedu</em>, &laquo;mueven la cabeza&raquo;, la reacción de todos los que ven caer a los malvados.')
+_dict155_en("yare", add=' &#11088; ' + _P64(False, 9) + ': <span data-heb="וייראו כל אדם">&lsquo;and all mankind fear&rsquo; (<em>vayyir&rsquo;u kol adam</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("yare", add=' &#11088; ' + _P64(True, 9) + ': <span data-heb="וייראו כל אדם">&laquo;y todo el género humano teme&raquo; (<em>vayyir&rsquo;u kol adam</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("sakal", add=' &#11088; ' + _P64(False, 9) + ': <span data-heb="ומעשהו השכילו">&lsquo;and understand what he has done&rsquo; (<em>uma&rsquo;asehu hiskilu</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("sakal", add=' &#11088; ' + _P64(True, 9) + ': <span data-heb="ומעשהו השכילו">&laquo;y entiende lo que ha hecho&raquo; (<em>uma&rsquo;asehu hiskilu</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("chasah", add=' &#11088; ' + _P64(False, 10) + ': <span data-heb="ישמח צדיק ביהוה וחסה בו">&lsquo;the righteous rejoice in Jehovah and take refuge in him&rsquo; (<em>yismach tsaddiq baYhwh vechasah vo</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("chasah", add=' &#11088; ' + _P64(True, 10) + ': <span data-heb="ישמח צדיק ביהוה וחסה בו">&laquo;el justo se alegra en Jehová y se refugia en él&raquo; (<em>yismach tsaddiq baYhwh vechasah vo</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("yashar", add=' &#11088; ' + _P64(False, 10) + ': <span data-heb="ישרי לב">&lsquo;upright in heart&rsquo; (<em>yishrei-lev</em>) stands in eight verses of the Hebrew Bible</span>, this one among them.')
+_dict155_es("yashar", add=' &#11088; ' + _P64(True, 10) + ': <span data-heb="ישרי לב">&laquo;rectos de corazón&raquo; (<em>yishrei-lev</em>) está en ocho versículos de la Biblia hebrea</span>, este entre ellos.')
+_dict155_en("simchah", add=' &#11088; ' + _P64(False, 10) + ': the righteous rejoice in Jehovah.')
+_dict155_es("simchah", add=' &#11088; ' + _P64(True, 10) + ': el justo se alegra en Jehová.')
+
+CHRON_CHAPTERS["psalms64"] = dict(era='monarchy',
+    when="For the choirmaster, a psalm of David: hear my voice, God, in my complaint; guard my life from the dread of the enemy; hide me from the council of the evildoers, who have sharpened their tongue like a sword and aimed their arrow, a bitter word, to shoot in hiding at the blameless; they strengthen themselves in an evil matter and lay snares; who will see them? but God shoots at them with an arrow suddenly; their own tongue is against them; all mankind fear and declare the work of God; the righteous rejoice in Jehovah and take refuge in him.",
+    clock="Undated. The heading names David and gives no occasion; the evildoers are not named.")
+ART_SKIPPED['psalms64'] = ("Searched Wikimedia Commons on 2026-12-11 for art of Psalm 64 (archers shooting from hiding, the tongue like a sword, the arrow turned on the archers). One search matched nothing and the other returned an engraved volume of British painters and a sportsman's encyclopedia, and none illustrates this psalm. No image is recorded here.")
