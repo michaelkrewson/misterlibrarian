@@ -157,6 +157,15 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the forty-sixth batch (12-10): 17 entries, Golgotha to Eliakim
+
+- Threads 5404-5408 (Golgotha, Hamath, Kir, Zobah, Patmos), 5409-5413 (Shihor, Shur, Zacchaeus, Philemon, Sychar), 5414-5418 (Gibeah, Zorah, Seir, Naioth, Hanun), 5419-5420 (Lasea, Eliakim). Map 102, MT slugs as titles. Short batch: Baalath (garbled ISBE page), Nod (three unsigned sentences whose "land of Eden" contradicts the verse), Sela (Petra/rock, too tangled), Shebna (source-critical essay on Isaiah 22), and the multi-person pages Obadiah, Heli, Malachi were left out.
+- Two sources: Gibeah (ISBE Ewing + Judaica `gibeah-geba`, S. S. Brooks, 10.7 KB) and Seir (ISBE Ewing + Judaica `seir-mount`, Avi-Yonah). The other 15 are ISBE only. Signers: Masterman (Golgotha, Zorah), Christie (Hamath, Zobah), Pinches (Kir), Harry (Patmos), Kyle (Shihor), Conder (Shur), Kerr (Zacchaeus), Lewis (Philemon), Ewing (Sychar, Gibeah, Seir, Naioth), Dement (Hanun), Hunter (Eliakim); Lasea has no signer.
+- Judaica lookup lesson: the exact-slug scan misses compound slugs. `ej.py baal-gad` is the control (it returns a page). `gibeah-geba` and `seir-mount` hit; `calvary` returns a New Catholic Encyclopedia page (skipped, not Judaica). In batch 45 exact slugs and a few compounds (jahaz-jahzah, michmas, medeba-madaba, iturea, calah-nimrud) returned nothing; those entries were not retried with other guesses.
+- Checks that mattered: Jeremiah 2:18 in MT says "the Nile" where the older rendering has Sihor; John 19:17 says "in Hebrew"; Hebrews 13:12 "outside the gate"; 1 Kings 11:23's adversary is against Solomon; Judges 3:26 (Seirah) and Deuteronomy 2:4 for Seir; Origen is only the first mention of the Adam tradition.
+- Link traps: Zorah (Dan, reworded), Gibeah ("sun" in the quote and "Iron Age" both reworded), Neptune/Phoebe from batch 45. The Python 3.9 tokenizer rejected `g3.py` once with a bogus "non-UTF-8" error; a `# -*- coding: utf-8 -*-` first line fixed it.
+- Remaining ISBE-only candidates: baalath (garbled), bedan, beer, bochim, chimham, crescens, crispus, damaris, eden (long), gaash, heli, jeduthun, malachi (long), meribah, nod (thin), obadiah, philippi (long), quirinius, ramah (long), sela, shebna, tabitha, tarsus (long), zeresh. Most are very short ISBE pages.
+
 ## Source notes from the forty-fifth batch (12-10): 20 entries, Calah to Ibzan (all ISBE only)
 
 - Threads 5381-5385 (Calah, Etham, Hobab, Ituraea, Jahaz), 5386-5390 (Medeba, Michmash, Mysia, Narcissus, Neapolis), 5391-5395 (Nicopolis, Phoebe of Cenchreae, Publius, Rhegium, Samothrace), 5396-5400 (Sceva, Tertius, Tyrannus, Zebul, Ibzan). Map 101, MT slugs as titles; Phoebe's thread title is "Phoebe of Cenchreae" (the plain title "Phoebe" is Saturn's moon, thread 3059).
