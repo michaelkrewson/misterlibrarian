@@ -72844,3 +72844,35 @@ CHRON_CHAPTERS["psalms45"] = dict(era='monarchy',
     when="For the choirmaster, upon the Lilies, of the sons of Korah, a maskil, a song of loves: my heart overflows with a good word, my tongue the pen of a swift scribe; you are fairer than the sons of men; gird your sword upon your thigh, ride on for truth and meekness and righteousness; your throne, O God, is forever and ever; you have loved righteousness, therefore God, your God, has anointed you with the oil of gladness; myrrh and aloes and cassia are your garments; the queen stands at your right hand in gold of Ophir; hear, daughter, forget your father's house, for he is your lord; the daughter of Tyre with a gift; all glorious is the king's daughter within; in embroidered garments she is brought to the king; in place of your fathers will be your sons; I will cause your name to be remembered in all generations.",
     clock="Undated. The heading gives the sons of Korah and no king; the Hebrew text names no wedding, and the king and his bride are not named.")
 ART_SKIPPED['psalms45'] = ("Searched Wikimedia Commons on 2026-12-11 for art of Psalm 45 (the royal wedding, the king and the queen in gold of Ophir; a wedding procession). One search matched nothing and the other returned scanned library books (an exposition of the Song of Solomon, a recital book), and none illustrates this psalm. No image is recorded here.")
+
+# --- Psalms 47 ------------------------------------------------------------------------------------------------
+def _P47(es, v=1, txt=None):
+    return '<a href="psalms-47.%shtml#v47-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 47:%d' % ('Salmo' if es else 'Psalm', v)))
+
+assert not any(_d[0] == "zamar" for _d in DICTIONARY) and "zamar" not in DICTIONARY_ES
+
+DICTIONARY.append(("zamar", "zamar", "זָמַר", "zammeru",
+    'TO SING PRAISE, to make music &mdash; the verb of psalms (<em>mizmor</em>, &lsquo;a psalm&rsquo;, is from it). ' + _P47(False, 6) + ' (now on these pages): <em>zammeru</em>, &lsquo;sing praises&rsquo;, four times in one verse, and <span data-heb="זמרו משכיל">&lsquo;sing praises <em>maskil</em>&rsquo; stands in one verse of the Hebrew Bible</span> (' + _P47(False, 7) + ').',
+    ("Psalms", 47, 6)))
+DICTIONARY_ES["zamar"] = ("zammeru",
+    'CANTAR ALABANZA, hacer música &mdash;el verbo de los salmos (<em>mizmor</em>, &laquo;salmo&raquo;, viene de él). ' + _P47(True, 6) + ' (ya en estas páginas): <em>zammeru</em>, &laquo;canten&raquo;, cuatro veces en un versículo, y <span data-heb="זמרו משכיל">&laquo;canten <em>maskil</em>&raquo; está en un solo versículo de la Biblia hebrea</span> (' + _P47(True, 7) + ').')
+
+_dict155_en('teruah', add=' &#11088; ' + _P47(False, 5) + ' (now on these pages): <span data-heb="עלה אלהים בתרועה">&lsquo;God has gone up with a shout&rsquo; stands in one verse of the Hebrew Bible</span>, and the horn with it.')
+_dict155_es('teruah', add=' &#11088; ' + _P47(True, 5) + ' (ya en estas páginas): <span data-heb="עלה אלהים בתרועה">&laquo;Dios ha subido con aclamación&raquo; está en un solo versículo de la Biblia hebrea</span>, y el cuerno con ella.')
+_dict155_en('shofar', add=' &#11088; ' + _P47(False, 5) + ' (now on these pages): <span data-heb="בקול שופר">&lsquo;with the sound of the horn&rsquo; stands in four verses of the Hebrew Bible</span>, this one among them.')
+_dict155_es('shofar', add=' &#11088; ' + _P47(True, 5) + ' (ya en estas páginas): <span data-heb="בקול שופר">&laquo;con sonido de cuerno&raquo; está en cuatro versículos de la Biblia hebrea</span>, este entre ellos.')
+_dict155_en('elyon', add=' &#11088; ' + _P47(False, 2) + ' (now on these pages): <span data-heb="יהוה עליון נורא">&lsquo;Jehovah Most High is awesome&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('elyon', add=' &#11088; ' + _P47(True, 2) + ' (ya en estas páginas): <span data-heb="יהוה עליון נורא">&laquo;Jehová el Altísimo es temible&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('melekh', add=' &#11088; ' + _P47(False, 7) + ' (now on these pages): <span data-heb="כי מלך כל הארץ אלהים">&lsquo;for God is king of all the earth&rsquo; stands in one verse of the Hebrew Bible</span>, and <span data-heb="מלך גדול על כל הארץ">&lsquo;a great king over all the earth&rsquo; stands in one verse of the Hebrew Bible</span> (' + _P47(False, 2) + ').')
+_dict155_es('melekh', add=' &#11088; ' + _P47(True, 7) + ' (ya en estas páginas): <span data-heb="כי מלך כל הארץ אלהים">&laquo;porque Dios es rey de toda la tierra&raquo; está en un solo versículo de la Biblia hebrea</span>, y <span data-heb="מלך גדול על כל הארץ">&laquo;rey grande sobre toda la tierra&raquo; está en un solo versículo de la Biblia hebrea</span> (' + _P47(True, 2) + ').')
+_dict155_en('nachalah', add=' &#11088; ' + _P47(False, 4) + ' (now on these pages): <span data-heb="יבחר לנו את נחלתנו">&lsquo;he chooses our inheritance for us&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('nachalah', add=' &#11088; ' + _P47(True, 4) + ' (ya en estas páginas): <span data-heb="יבחר לנו את נחלתנו">&laquo;escoge para nosotros nuestra heredad&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('gaon', add=' &#11088; ' + _P47(False, 4) + ' (now on these pages): <span data-heb="גאון יעקב אשר אהב">&lsquo;the pride of Jacob, whom he loves&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('gaon', add=' &#11088; ' + _P47(True, 4) + ' (ya en estas páginas): <span data-heb="גאון יעקב אשר אהב">&laquo;el orgullo de Jacob, a quien ama&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('maskil', add=' &#11088; ' + _P47(False, 7) + ' (now on these pages): <em>zammeru maskil</em>, where the word can be an adverb (&lsquo;with insight&rsquo;) or a noun (&lsquo;a maskil&rsquo;).')
+_dict155_es('maskil', add=' &#11088; ' + _P47(True, 7) + ' (ya en estas páginas): <em>zammeru maskil</em>, donde la palabra puede ser un adverbio (&laquo;con inteligencia&raquo;) o un sustantivo (&laquo;un maskil&raquo;).')
+
+ART_SKIPPED["psalms47"] = "Searched Wikimedia Commons on 2026-12-11 for art of Psalm 47 (clap your hands, God has gone up with a shout); the search returned no picture that fit the psalm, so the page carries none."
+CHRON_CHAPTERS["psalms47"] = dict(era='monarchy',
+    when='&ldquo;All you peoples, clap your hands&rdquo;: Jehovah Most High is awesome, a great king over all the earth; he subdues peoples under us and chooses our inheritance, the pride of Jacob whom he loves. God has gone up with a shout, Jehovah with the sound of the horn; sing praises, four times, to our King, with insight. God reigns over the nations and sits on his holy throne; the nobles of the peoples are gathered, the people of the God of Abraham, for the shields of the earth belong to God.',
+    clock='The heading says &ldquo;of the sons of Korah&rdquo; and the psalm names no event; the ascent with a shout and the horn recalls the bringing up of the ark, but the psalm does not say it. It is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
