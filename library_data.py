@@ -73437,6 +73437,87 @@ CHRON_CHAPTERS["psalms60"] = dict(era='monarchy',
     when='&ldquo;God, you have cast us off, you have broken through us&rdquo;: a miktam of David, to teach, headed by his fight with Aram-naharaim and Aram-zobah and Joab&rsquo;s return to strike Edom in the Valley of Salt, in twelve verses. The land quakes and God has made his people drink the wine of reeling; a banner is given to those who fear him; then God speaks in his holiness, dividing Shechem and measuring the valley of Succoth, claiming Gilead, Manasseh, Ephraim and Judah, and throwing his sandal over Edom; and the psalm ends asking who will lead the speaker to Edom, since the salvation of a human is vain and in God there is valor.',
     clock='The heading sets it at David&rsquo;s wars with Aram and Edom (<a href="2-samuel-8.html#v8-13">2 Samuel 8:13</a>), in his reign; the three accounts of the Valley of Salt give different commanders and numbers, and the psalm itself names no event beyond its heading. Psalm 108 repeats its second half.')
 
+# --- Psalm 66 -------------------------------------------------------------------------------------------------
+def _P66(es, v=1, txt=None):
+    return '<a href="psalms-66.%shtml#v66-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 66:%d' % ('Salmo' if es else 'Psalm', v)))
+
+for _s in ('muaqah', 'revayah', 'qetoret', 'nora'):
+    assert _s not in [_d[0] for _d in DICTIONARY] and _s not in DICTIONARY_ES, _s
+
+DICTIONARY.append(("muaqah", "mu&rsquo;aqah", "מוּעָקָה", "mu&rsquo;aqah",
+    'A BURDEN, a pressure &mdash; something heavy laid on the loins. <span data-heb="מועקה">The word stands in only one verse of the Hebrew Bible</span>, ' + _P66(False, 11) + ', where God, who has brought his people into the net, lays a burden on their loins; the shelf prints &lsquo;affliction&rsquo; (KJV), &lsquo;a sore burden&rsquo; (ASV) and &lsquo;pressure on our hips&rsquo; (NWT&nbsp;1984).',
+    ("Psalms", 66, 11)))
+DICTIONARY_ES["muaqah"] = ("muaqah",
+    'UNA CARGA, una presión &mdash;algo pesado puesto sobre los lomos. <span data-heb="מועקה">La palabra está en un solo versículo de la Biblia hebrea</span>, ' + _P66(True, 11) + ', donde Dios, que ha metido a su pueblo en la red, pone una carga sobre sus lomos; el estante imprime &laquo;pesada carga&raquo; (RV60) y &laquo;presión sobre nuestras caderas&raquo; (TNM&nbsp;1987).')
+
+DICTIONARY.append(("revayah", "revayah", "רְוָיָה", "revayah",
+    'ABUNDANCE, saturation &mdash; what is drunk until the thirst is gone, and so fullness of relief. <span data-heb="ותוציאנו לרויה">&lsquo;You brought us out to abundance&rsquo; (<em>vatotsi&rsquo;enu larevayah</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P66(False, 12) + ', after fire and water; the shelf prints &lsquo;a wealthy place&rsquo; (KJV, ASV), &lsquo;relief&rsquo; (NWT&nbsp;1984) and &lsquo;the place of abundance&rsquo; (NIV).',
+    ("Psalms", 66, 12)))
+DICTIONARY_ES["revayah"] = ("revayah",
+    'ABUNDANCIA, saturación &mdash;lo que se bebe hasta que se acaba la sed, y así plenitud de alivio. <span data-heb="ותוציאנו לרויה">&laquo;Nos sacaste a la abundancia&raquo; (<em>vatotsi&rsquo;enu larevayah</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P66(True, 12) + ', después del fuego y del agua; el estante imprime &laquo;a abundancia&raquo; (RV60) y &laquo;solaz&raquo; (TNM&nbsp;1987).')
+
+DICTIONARY.append(("qetoret", "qetoret", "קְטֹרֶת", "qetoret",
+    'SMOKE OF SACRIFICE, incense &mdash; what rises from the altar. <span data-heb="קטרת אילים">&lsquo;The smoke of rams&rsquo; (<em>qetoret ellim</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P66(False, 15) + ', in the vow of burnt offerings of fatlings; the shelf prints &lsquo;incense of rams&rsquo; (KJV, ASV) and &lsquo;sacrificial smoke of rams&rsquo; (NWT&nbsp;1984).',
+    ("Psalms", 66, 15)))
+DICTIONARY_ES["qetoret"] = ("qetoret",
+    'HUMO DE SACRIFICIO, incienso &mdash;lo que sube del altar. <span data-heb="קטרת אילים">&laquo;El humo de carneros&raquo; (<em>qetoret ellim</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P66(True, 15) + ', en el voto de holocaustos de animales engordados; el estante imprime &laquo;sahumerio de carneros&raquo; (RV60) y &laquo;humo de sacrificio de carneros&raquo; (TNM&nbsp;1987).')
+
+DICTIONARY.append(("nora", "nora", "נוֹרָא", "nora",
+    'AWESOME, to be feared &mdash; the participle of <a href="dictionary.html#yare"><em>yare</em></a>, what inspires reverence and dread. <span data-heb="מה נורא מעשיך">&lsquo;How awesome are your works&rsquo; (<em>mah-nora ma&rsquo;asekha</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P66(False, 3) + ', and <span data-heb="נורא עלילה">&lsquo;awesome in deed&rsquo; (<em>nora alilah</em>) in only one</span>, ' + _P66(False, 5) + '. The shelf prints &lsquo;terrible&rsquo; (KJV, ASV), &lsquo;fear-inspiring&rsquo; (NWT) and &lsquo;awesome&rsquo; (NIV).',
+    ("Psalms", 66, 3)))
+DICTIONARY_ES["nora"] = ("nora",
+    'ASOMBROSO, digno de temor &mdash;el participio de <a href="dictionary.html#yare"><em>yare</em></a>, lo que inspira reverencia y espanto. <span data-heb="מה נורא מעשיך">&laquo;¡Qué asombrosas son tus obras!&raquo; (<em>mah-nora ma&rsquo;asekha</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P66(True, 3) + ', y <span data-heb="נורא עלילה">&laquo;asombroso en su obrar&raquo; (<em>nora alilah</em>) en uno solo</span>, ' + _P66(True, 5) + '. El estante imprime &laquo;asombrosas&raquo; (RV60), &laquo;inspiradoras de temor&raquo; (TNM&nbsp;1987) y &laquo;temible&raquo; (RV60).')
+
+_dict155_en("teruah", add=' &#11088; ' + _P66(False, 1) + ': <span data-heb="הריעו לאלהים כל הארץ">&lsquo;shout to God, all the earth&rsquo; (<em>hari&rsquo;u lElohim kol-ha&rsquo;arets</em>) stands in only one verse of the Hebrew Bible</span>, with the same shout to Jehovah in Psalm 98:4 and 100:1.')
+_dict155_es("teruah", add=' &#11088; ' + _P66(True, 1) + ': <span data-heb="הריעו לאלהים כל הארץ">&laquo;aclamen a Dios, toda la tierra&raquo; (<em>hari&rsquo;u lElohim kol-ha&rsquo;arets</em>) está en un solo versículo de la Biblia hebrea</span>, con el mismo grito a Jehová en los Salmos 98:4 y 100:1.')
+_dict155_en("zamar", add=' &#11088; ' + _P66(False, 2) + ' and ' + _P66(False, 4) + ': <span data-heb="זמרו כבוד שמו">&lsquo;sing the glory of his name&rsquo; (<em>zammeru khevod shemo</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("zamar", add=' &#11088; ' + _P66(True, 2) + ' y ' + _P66(True, 4) + ': <span data-heb="זמרו כבוד שמו">&laquo;canten la gloria de su nombre&raquo; (<em>zammeru khevod shemo</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("kavod", add=' &#11088; ' + _P66(False, 2) + ': <span data-heb="שימו כבוד תהלתו">&lsquo;make his praise glorious&rsquo; (<em>simu khavod tehillato</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("kavod", add=' &#11088; ' + _P66(True, 2) + ': <span data-heb="שימו כבוד תהלתו">&laquo;hagan gloriosa su alabanza&raquo; (<em>simu khavod tehillato</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("kachash", add=' &#11088; ' + _P66(False, 3) + ': <span data-heb="יכחשו">&lsquo;will cringe&rsquo; (<em>yekhachashu</em>) stands in four verses of the Hebrew Bible</span>, with Deuteronomy 33:29, Psalm 18:44 and Psalm 81:15.')
+_dict155_es("kachash", add=' &#11088; ' + _P66(True, 3) + ': <span data-heb="יכחשו">&laquo;se encogerán&raquo; (<em>yekhachashu</em>) está en cuatro versículos de la Biblia hebrea</span>, con Deuteronomio 33:29, el Salmo 18:44 y el Salmo 81:15.')
+_dict155_en("alilah", add=' &#11088; ' + _P66(False, 5) + ': <span data-heb="נורא עלילה">&lsquo;awesome in deed&rsquo; (<em>nora alilah</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("alilah", add=' &#11088; ' + _P66(True, 5) + ': <span data-heb="נורא עלילה">&laquo;asombroso en su obrar&raquo; (<em>nora alilah</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("yabbashah", add=' &#11088; ' + _P66(False, 6) + ': <span data-heb="הפך ים ליבשה">&lsquo;he turned the sea into dry land&rsquo; (<em>hafakh yam leyabbashah</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("yabbashah", add=' &#11088; ' + _P66(True, 6) + ': <span data-heb="הפך ים ליבשה">&laquo;convirtió el mar en tierra seca&raquo; (<em>hafakh yam leyabbashah</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("nahar", add=' &#11088; ' + _P66(False, 6) + ': <span data-heb="בנהר יעברו ברגל">&lsquo;they crossed the river on foot&rsquo; (<em>bannahar ya&rsquo;avru varagel</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("nahar", add=' &#11088; ' + _P66(True, 6) + ': <span data-heb="בנהר יעברו ברגל">&laquo;cruzaron el río a pie&raquo; (<em>bannahar ya&rsquo;avru varagel</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("yam", add=' &#11088; ' + _P66(False, 6) + ': the sea turned into dry land, recalled as the people&rsquo;s own crossing.')
+_dict155_es("yam", add=' &#11088; ' + _P66(True, 6) + ': el mar vuelto tierra seca, recordado como el cruce del propio pueblo.')
+_dict155_en("sorer", add=' &#11088; ' + _P66(False, 7) + ': <span data-heb="הסוררים אל">&lsquo;let the rebellious not exalt themselves&rsquo; (<em>hassorerim al-yarumu</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("sorer", add=' &#11088; ' + _P66(True, 7) + ': <span data-heb="הסוררים אל">&laquo;que los rebeldes no se enaltezcan&raquo; (<em>hassorerim al-yarumu</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("mot", add=' &#11088; ' + _P66(False, 9) + ': <span data-heb="למוט רגלנו">&lsquo;has not let our foot slip&rsquo; (<em>lamot raglenu</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("mot", add=' &#11088; ' + _P66(True, 9) + ': <span data-heb="למוט רגלנו">&laquo;no ha dejado que resbalara nuestro pie&raquo; (<em>lamot raglenu</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("tsaraf", add=' &#11088; ' + _P66(False, 10) + ': <span data-heb="צרפתנו כצרף כסף">&lsquo;you have refined us as silver is refined&rsquo; (<em>tserafetanu khitsraf kesef</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("tsaraf", add=' &#11088; ' + _P66(True, 10) + ': <span data-heb="צרפתנו כצרף כסף">&laquo;nos has refinado como se refina la plata&raquo; (<em>tserafetanu khitsraf kesef</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("bachan", add=' &#11088; ' + _P66(False, 10) + ': <span data-heb="כי בחנתנו אלהים">&lsquo;for you have tested us, God&rsquo; (<em>ki-vechantanu Elohim</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("bachan", add=' &#11088; ' + _P66(True, 10) + ': <span data-heb="כי בחנתנו אלהים">&laquo;porque nos has probado, oh Dios&raquo; (<em>ki-vechantanu Elohim</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("metsudah", add=' &#11088; ' + _P66(False, 11) + ': <span data-heb="הבאתנו במצודה">&lsquo;you brought us into the net&rsquo; (<em>havetanu vammetsudah</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("metsudah", add=' &#11088; ' + _P66(True, 11) + ': <span data-heb="הבאתנו במצודה">&laquo;nos metiste en la red&raquo; (<em>havetanu vammetsudah</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("olah", add=' &#11088; ' + _P66(False, 13) + ' and ' + _P66(False, 15) + ': <span data-heb="אבוא ביתך בעולות">&lsquo;I will come into your house with burnt offerings&rsquo; (<em>avo veitekha ve&rsquo;olot</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("olah", add=' &#11088; ' + _P66(True, 13) + ' y ' + _P66(True, 15) + ': <span data-heb="אבוא ביתך בעולות">&laquo;entraré en tu casa con holocaustos&raquo; (<em>avo veitekha ve&rsquo;olot</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("neder", add=' &#11088; ' + _P66(False, 13) + ': <span data-heb="אשלם לך נדרי">&lsquo;I will pay you my vows&rsquo; (<em>ashallem lekha nedarai</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("neder", add=' &#11088; ' + _P66(True, 13) + ': <span data-heb="אשלם לך נדרי">&laquo;te pagaré mis votos&raquo; (<em>ashallem lekha nedarai</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("patsah", add=' &#11088; ' + _P66(False, 14) + ': <span data-heb="אשר פצו שפתי">&lsquo;which my lips uttered&rsquo; (<em>asher patsu sefatai</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("patsah", add=' &#11088; ' + _P66(True, 14) + ': <span data-heb="אשר פצו שפתי">&laquo;que pronunciaron mis labios&raquo; (<em>asher patsu sefatai</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("attud", add=' &#11088; ' + _P66(False, 15) + ': <span data-heb="אעשה בקר עם עתודים">&lsquo;I will make bulls with goats&rsquo; (<em>e&rsquo;eseh vaqar im attudim</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("attud", add=' &#11088; ' + _P66(True, 15) + ': <span data-heb="אעשה בקר עם עתודים">&laquo;haré toros con machos cabríos&raquo; (<em>e&rsquo;eseh vaqar im attudim</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("sapar", add=' &#11088; ' + _P66(False, 16) + ': <span data-heb="לכו שמעו ואספרה">&lsquo;come, hear, and I will tell&rsquo; (<em>lekhu-shim&rsquo;u va&rsquo;asapperah</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("sapar", add=' &#11088; ' + _P66(True, 16) + ': <span data-heb="לכו שמעו ואספרה">&laquo;vengan, oigan, y contaré&raquo; (<em>lekhu-shim&rsquo;u va&rsquo;asapperah</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("tefillah", add=' &#11088; ' + _P66(False, 19) + ' and ' + _P66(False, 20) + ': <span data-heb="ברוך אלהים אשר לא הסיר תפלתי">&lsquo;blessed be God, who has not turned away my prayer&rsquo; stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("tefillah", add=' &#11088; ' + _P66(True, 19) + ' y ' + _P66(True, 20) + ': <span data-heb="ברוך אלהים אשר לא הסיר תפלתי">&laquo;bendito sea Dios, que no ha apartado mi oración&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("chesed", add=' &#11088; ' + _P66(False, 20) + ': <em>vechasdo me&rsquo;ittti</em>, &lsquo;nor his kindness from me&rsquo;, the last words of the psalm.')
+_dict155_es("chesed", add=' &#11088; ' + _P66(True, 20) + ': <em>vechasdo me&rsquo;itti</em>, &laquo;ni su bondad de mí&raquo;, las últimas palabras del salmo.')
+_dict155_en("mizmor", add=' &#11088; ' + _P66(False, 1) + ': <span data-heb="שיר מזמור">&lsquo;a song, a psalm&rsquo; (<em>shir mizmor</em>) stands in four verses of the Hebrew Bible</span>, with Psalms 48:1, 83:1 and 88:1.')
+_dict155_es("mizmor", add=' &#11088; ' + _P66(True, 1) + ': <span data-heb="שיר מזמור">&laquo;canción, salmo&raquo; (<em>shir mizmor</em>) está en cuatro versículos de la Biblia hebrea</span>, con los Salmos 48:1, 83:1 y 88:1.')
+_dict155_en("selah", add=' &#11088; ' + _P66(False, 4) + ', ' + _P66(False, 7) + ' and ' + _P66(False, 15) + ': three Selahs in one psalm.')
+_dict155_es("selah", add=' &#11088; ' + _P66(True, 4) + ', ' + _P66(True, 7) + ' y ' + _P66(True, 15) + ': tres Selah en un solo salmo.')
+
+CHRON_CHAPTERS["psalms66"] = dict(era='monarchy',
+    when="For the choirmaster, a song, a psalm: shout to God, all the earth; how awesome are your works; come and see, he turned the sea into dry land, they crossed the river on foot; bless our God, who has set our soul in life; you have tested us, you have refined us as silver, you brought us into the net, we went through fire and through water, and you brought us out to abundance; I will come into your house with burnt offerings and pay my vows; come, hear, all who fear God, and I will tell what he has done for my soul; God has heard; blessed be God, who has not turned away my prayer.",
+    clock="Undated. The heading names no author and gives no occasion; the crossing of the sea and the river is recalled, not dated.")
+ART_SKIPPED['psalms66'] = ("Searched Wikimedia Commons on 2026-12-11 for art of Psalm 66 (the crossing of the sea and the river on dry land). The results were scanned travel books (the Holy Land and Syria; a journey across the desert), and none illustrates this psalm itself; the crossing of the sea is better shown on the Exodus pages. No image is recorded here.")
+
 # --- Psalms 65 ------------------------------------------------------------------------------------------------
 def _P65(es, v=1, txt=None):
     return '<a href="psalms-65.%shtml#v65-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 65:%d' % ('Salmo' if es else 'Psalm', v)))
@@ -73445,14 +73526,11 @@ def _swap65(s, old, new):
     assert s.count(old) == 1, (old[:70], s.count(old))
     return s.replace(old, new)
 
-assert not any(_d[0] in ("nora", "peleg") for _d in DICTIONARY)
-assert not any(k in DICTIONARY_ES for k in ("nora", "peleg"))
+assert not any(_d[0] == "peleg" for _d in DICTIONARY)
+assert "peleg" not in DICTIONARY_ES
 
-DICTIONARY.append(("nora", "nora", "נוֹרָא", "nora",
-    'AWESOME, to be feared &mdash; the participle of <em>yare</em>, &lsquo;to fear&rsquo;, said of the things God does that make people afraid. ' + _P65(False, 5) + ' (now on these pages): <em>nora&rsquo;ot betzedeq ta&rsquo;anenu</em>, &lsquo;with awesome things, in righteousness, you answer us&rsquo;, and in verse 8 those at the ends are afraid, <span data-heb="וייראו ישבי קצות">&lsquo;and those who live at the ends are afraid&rsquo; stands in one verse of the Hebrew Bible</span>. Rashi says whom the awesome deeds fall on: &lsquo;by performing awesome deeds upon the heathens&rsquo;. &#9888; The shelf prints &lsquo;terrible things&rsquo; (<span class="tag t-kjv">KJV</span>), &lsquo;awesome and righteous deeds&rsquo; (<span class="tag t-niv">NIV</span>), &lsquo;fear-inspiring things&rsquo; (<span class="tag t-nwt">NWT&nbsp;1984</span>) and &lsquo;dread deeds&rsquo; (<span class="tag t-tlb">TLB</span>).',
-    ("Psalms", 65, 5)))
-DICTIONARY_ES["nora"] = ("norá",
-    'ASOMBROSO, que se ha de temer &mdash;el participio de <em>yare</em>, &laquo;temer&raquo;, dicho de las cosas que Dios hace y que hacen temer a la gente. ' + _P65(True, 5) + ' (ya en estas p&aacute;ginas): <em>nora&rsquo;&oacute;t betz&eacute;deq ta&rsquo;an&eacute;nu</em>, &laquo;con cosas asombrosas, en justicia, nos respondes&raquo;, y en el versículo 8 los de los confines temen, <span data-heb="וייראו ישבי קצות">&laquo;y los que viven en los confines temen&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>. Rashi dice sobre qui&eacute;nes caen las obras asombrosas: &laquo;haciendo obras asombrosas sobre los paganos&raquo;. &#9888; El estante: <span class="tag t-rv60">RV60</span> &laquo;tremendas cosas&raquo;, <span class="tag t-nvi">NVI</span> &laquo;asombrosas obras de justicia&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;cosas inspiradoras de temor&raquo;, <span class="tag t-tnm">TNM&nbsp;2019</span> &laquo;impresionantes actos de justicia&raquo;.')
+_dict155_en('nora', add=' &#11088; ' + _P65(False, 5) + ' (now on these pages): <em>nora&rsquo;ot betzedeq ta&rsquo;anenu</em>, &lsquo;with awesome things, in righteousness, you answer us&rsquo;, and in verse 8 those at the ends are afraid, <span data-heb="וייראו ישבי קצות">&lsquo;and those who live at the ends are afraid&rsquo; stands in one verse of the Hebrew Bible</span>; Rashi says whom the awesome deeds fall on, &lsquo;by performing awesome deeds upon the heathens&rsquo;.')
+_dict155_es('nora', add=' &#11088; ' + _P65(True, 5) + ' (ya en estas p&aacute;ginas): <em>nora&rsquo;&oacute;t betz&eacute;deq ta&rsquo;an&eacute;nu</em>, &laquo;con cosas asombrosas, en justicia, nos respondes&raquo;, y en el vers&iacute;culo 8 los de los confines temen, <span data-heb="וייראו ישבי קצות">&laquo;y los que viven en los confines temen&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>; Rashi dice sobre qui&eacute;nes caen las obras asombrosas, &laquo;haciendo obras asombrosas sobre los paganos&raquo;.')
 
 DICTIONARY.append(("peleg", "peleg", "פֶּלֶג", "peleg",
     'A STREAM, a channel of water &mdash; water divided and led, as a canal. ' + _P65(False, 9) + ' (now on these pages): <span data-heb="פלג אלהים">&lsquo;the stream of God&rsquo; (<em>peleg Elohim</em>) stands in one verse of the Hebrew Bible</span>, &lsquo;full of water&rsquo;, in a psalm that waters the earth; the plural is the &lsquo;streams of water&rsquo; of <a href="psalms-1.html#v1-3">Psalm 1:3</a> (now on these pages). &#9888; The shelf prints &lsquo;the river of God&rsquo; (<span class="tag t-kjv">KJV</span>, <span class="tag t-asv">ASV</span>, <span class="tag t-douay">Douay</span>), &lsquo;The streams of God&rsquo; (<span class="tag t-niv">NIV</span>) and &lsquo;The stream from God&rsquo; (<span class="tag t-nwt">NWT&nbsp;1984</span>).',
