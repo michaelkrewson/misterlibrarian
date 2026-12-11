@@ -73262,3 +73262,12 @@ ART_SKIPPED["psalms59"] = "Searched Wikimedia Commons on 2026-12-11 for art of P
 CHRON_CHAPTERS["psalms59"] = dict(era='monarchy',
     when='&ldquo;Deliver me from my enemies, my God&rdquo;, with the heading that places it when Saul sent and they watched the house to put David to death: they lie in wait for my soul, not for my transgression; rouse yourself, Jehovah God of hosts, awake to visit all the nations. They return at evening, they growl like a dog and go around the city; you laugh at them. Do not kill them, lest my people forget; consume them, that they may know that God rules in Jacob. But I will sing of your strength in the morning; O my strength, to you I will sing praises, for God is my high refuge.',
     clock='The heading ties the psalm to the night of 1 Samuel 19:11, when Saul sent men to watch David&rsquo;s house; the psalm itself names no one. On that heading it is filed with David&rsquo;s time under Saul.')
+
+# --- Psalms 70 ------------------------------------------------------------------------------------------------
+def _P70(es, v=1, txt=None):
+    return '<a href="psalms-70.%shtml#v70-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 70:%d' % ('Salmo' if es else 'Psalm', v)))
+
+ART_SKIPPED["psalms70"] = "Searched Wikimedia Commons on 2026-12-11 for art of Psalm 70 (the poor and needy man who prays for haste, a cry for help at the end of a night). Nothing turned up that illustrates this psalm, so it is left without art; the verses it repeats from Psalm 40 stand on that page."
+CHRON_CHAPTERS["psalms70"] = dict(era='monarchy',
+    when='For the leader, of David, to bring to remembrance: five verses that repeat Psalm 40:13&ndash;17 with small changes &mdash; &lsquo;O God, to deliver me; Jehovah, make haste to my help&rsquo;, a prayer that those who seek his soul be ashamed and turned back, that those who seek God rejoice and say &lsquo;God be great&rsquo;, and the poor and needy man&rsquo;s last cry, &lsquo;Jehovah, do not delay&rsquo;.',
+    clock='The heading names David and the direction &lsquo;to bring to remembrance&rsquo; and gives no occasion. The psalm is not dated, and it is filed here under the monarchy as an undated psalm, beside Psalms 38 and 40.')
