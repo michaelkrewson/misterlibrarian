@@ -72907,6 +72907,130 @@ CHRON_CHAPTERS["psalms48"] = dict(era='monarchy',
     when='A song of the sons of Korah about the city of God: Mount Zion, fair in height and the joy of all the earth, where God is known as a refuge; the kings met by appointment, saw, and fled like ships of Tarshish broken by an east wind; the singers who heard have now seen, and the people are told to walk around Zion, count her towers and tell a later generation, ending that this God will lead us <em>al mut</em>.',
     clock='The heading names the sons of Korah and gives no king or battle. The psalm is not dated, and it is filed here under the monarchy as an undated psalm, as Psalms 38 and 46 are.')
 
+# --- Psalm 50 -------------------------------------------------------------------------------------------------
+def _P50(es, v=1, txt=None):
+    return '<a href="psalms-50.%shtml#v50-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 50:%d' % ('Salmo' if es else 'Psalm', v)))
+
+for _s in ('dofi', 'attud', 'chalats', 'ziz'):
+    assert _s not in [_d[0] for _d in DICTIONARY] and _s not in DICTIONARY_ES, _s
+
+DICTIONARY.append(("dofi", "dofi", "דֹּפִי", "dofi",
+    'A FAULT, a blemish, a slander &mdash; the thing one puts on another. <span data-heb="בבן אמך תתן דפי">&lsquo;Against your mother&rsquo;s son you put a fault&rsquo; (<em>beven-immekha titten-dofi</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P50(False, 20) + ', where the wicked sit and speak against a brother; the shelf prints &lsquo;slanderest&rsquo; (KJV, ASV), &lsquo;give away a fault&rsquo; (NWT&nbsp;1984) and &lsquo;reveal the faults&rsquo; (NWT&nbsp;2013).',
+    ("Psalms", 50, 20)))
+DICTIONARY_ES["dofi"] = ("dofi",
+    'UNA FALTA, una tacha, una calumnia &mdash;lo que se pone sobre otro. <span data-heb="בבן אמך תתן דפי">&laquo;Contra el hijo de tu madre pones tacha&raquo; (<em>beven-immekha titten-dofi</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P50(True, 20) + ', donde los malvados se sientan y hablan contra un hermano; el estante imprime &laquo;ponías infamia&raquo; (RV60) y &laquo;divulgas una falta&raquo; (TNM&nbsp;1987).')
+
+DICTIONARY.append(("attud", "attud", "עַתּוּד", "attud",
+    'A HE-GOAT, a male goat &mdash; the leader of a flock, used in sacrifice. In ' + _P50(False, 9) + ' the he-goats are the animals Jehovah says he will not take from the pens, and in ' + _P50(False, 13) + ' <span data-heb="דם עתודים">&lsquo;the blood of he-goats&rsquo; (<em>dam attudim</em>) stands in only one verse of the Hebrew Bible</span>, where the idea that God drinks it is the thing rejected.',
+    ("Psalms", 50, 9)))
+DICTIONARY_ES["attud"] = ("attud",
+    'UN MACHO CABRÍO, un chivo &mdash;el que guía el rebaño, usado en sacrificio. En ' + _P50(True, 9) + ' los machos cabríos son los animales que Jehová dice que no tomará de los apriscos, y en ' + _P50(True, 13) + ' <span data-heb="דם עתודים">&laquo;sangre de machos cabríos&raquo; (<em>dam attudim</em>) está en un solo versículo de la Biblia hebrea</span>, donde la idea de que Dios la bebe es lo que se rechaza.')
+
+DICTIONARY.append(("chalats", "chalats", "חָלַץ", "chalats",
+    'TO RESCUE, to draw out, to strip off &mdash; to pull someone free. <span data-heb="אחלצך ותכבדני">&lsquo;I will rescue you, and you will honor me&rsquo; (<em>achalletskha utekhabbedeni</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P50(False, 15) + ', the promise that follows the call in the day of trouble; the shelf prints &lsquo;deliver&rsquo; (KJV, ASV), &lsquo;rescue&rsquo; (NWT) and &lsquo;libraré&rsquo; (RV60).',
+    ("Psalms", 50, 15)))
+DICTIONARY_ES["chalats"] = ("chalats",
+    'RESCATAR, sacar, quitar &mdash;sacar a alguien de un apuro. <span data-heb="אחלצך ותכבדני">&laquo;Te rescataré, y tú me honrarás&raquo; (<em>achalletskha utekhabbedeni</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P50(True, 15) + ', la promesa que sigue a la invocación en el día de angustia; el estante imprime &laquo;libraré&raquo; (RV60, TNM&nbsp;1987).')
+
+DICTIONARY.append(("ziz", "ziz", "זִיז", "ziz",
+    'WHAT MOVES, a swarming thing &mdash; a rare word for the small creatures of the field. <span data-heb="זיז שדי">&lsquo;What moves in the field&rsquo; (<em>ziz sadai</em>) stands in two verses of the Hebrew Bible</span>: ' + _P50(False, 11) + ' and Psalm 80:14 (not yet on these pages). The shelf prints &lsquo;the wild beasts of the field&rsquo; (KJV, ASV), &lsquo;animal throngs&rsquo; (NWT&nbsp;1984) and &lsquo;the countless animals&rsquo; (NWT&nbsp;2013).',
+    ("Psalms", 50, 11)))
+DICTIONARY_ES["ziz"] = ("ziz",
+    'LO QUE SE MUEVE, una cosa que pulula &mdash;una palabra rara para las criaturas pequeñas del campo. <span data-heb="זיז שדי">&laquo;Lo que se mueve en el campo&raquo; (<em>ziz sadai</em>) está en dos versículos de la Biblia hebrea</span>: ' + _P50(True, 11) + ' y el Salmo 80:14 (todavía no en estas páginas). El estante imprime &laquo;todo lo que se mueve en los campos&raquo; (RV60) y &laquo;los tropeles de animales&raquo; (TNM&nbsp;1987).')
+
+_dict155_en("todah", add=' &#11088; ' + _P50(False, 14) + ' and ' + _P50(False, 23) + ': <span data-heb="זבח תודה">&lsquo;a sacrifice of thanksgiving&rsquo; (<em>zevach todah</em>) stands in three verses of the Hebrew Bible</span>, with Leviticus 22:29 and Psalm 116:17.')
+_dict155_es("todah", add=' &#11088; ' + _P50(True, 14) + ' y ' + _P50(True, 23) + ': <span data-heb="זבח תודה">&laquo;sacrificio de acción de gracias&raquo; (<em>zevach todah</em>) está en tres versículos de la Biblia hebrea</span>, con Levítico 22:29 y el Salmo 116:17.')
+_dict155_en("zevach", add=' &#11088; ' + _P50(False, 5) + ' and ' + _P50(False, 8) + ': the covenant made over sacrifice, and the sacrifices Jehovah does not reprove.')
+_dict155_es("zevach", add=' &#11088; ' + _P50(True, 5) + ' y ' + _P50(True, 8) + ': el pacto hecho sobre sacrificio, y los sacrificios que Jehová no reprende.')
+_dict155_en("chasid", add=' &#11088; ' + _P50(False, 5) + ': <span data-heb="אספו לי חסידי">&lsquo;gather to me my faithful ones&rsquo; (<em>isfu-li chasidai</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("chasid", add=' &#11088; ' + _P50(True, 5) + ': <span data-heb="אספו לי חסידי">&laquo;reúnanme a mis fieles&raquo; (<em>isfu-li chasidai</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("olah", add=' &#11088; ' + _P50(False, 8) + ': the burnt offerings that are continually before Jehovah, and for which he does not reprove.')
+_dict155_es("olah", add=' &#11088; ' + _P50(True, 8) + ': los holocaustos que están continuamente delante de Jehová, y por los que no reprende.')
+_dict155_en("shofet", add=' &#11088; ' + _P50(False, 6) + ': <span data-heb="כי אלהים שפט הוא">&lsquo;for God himself is judge&rsquo; (<em>ki-Elohim shofet hu</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("shofet", add=' &#11088; ' + _P50(True, 6) + ': <span data-heb="כי אלהים שפט הוא">&laquo;porque Dios mismo es juez&raquo; (<em>ki-Elohim shofet hu</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("tevel", add=' &#11088; ' + _P50(False, 12) + ': <span data-heb="תבל ומלאה">&lsquo;the world and its fullness&rsquo; (<em>tevel umelo&rsquo;ah</em>) stands in two verses of the Hebrew Bible</span>, with Psalm 89:12.')
+_dict155_es("tevel", add=' &#11088; ' + _P50(True, 12) + ': <span data-heb="תבל ומלאה">&laquo;el mundo y su plenitud&raquo; (<em>tevel umelo&rsquo;ah</em>) está en dos versículos de la Biblia hebrea</span>, con el Salmo 89:12.')
+_dict155_en("chok", add=' &#11088; ' + _P50(False, 16) + ': <span data-heb="לספר חקי">&lsquo;to recount my statutes&rsquo; (<em>lesapper chuqqai</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("chok", add=' &#11088; ' + _P50(True, 16) + ': <span data-heb="לספר חקי">&laquo;recitar mis estatutos&raquo; (<em>lesapper chuqqai</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("musar", add=' &#11088; ' + _P50(False, 17) + ': <span data-heb="שנאת מוסר">&lsquo;you hate instruction&rsquo; (<em>sane&rsquo;ta musar</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("musar", add=' &#11088; ' + _P50(True, 17) + ': <span data-heb="שנאת מוסר">&laquo;aborreces la instrucción&raquo; (<em>sane&rsquo;ta musar</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("shalach", add=' &#11088; ' + _P50(False, 19) + ': <span data-heb="פיך שלחת ברעה">&lsquo;your mouth you send out for evil&rsquo; (<em>pikha shalachta vera&rsquo;ah</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("shalach", add=' &#11088; ' + _P50(True, 19) + ': <span data-heb="פיך שלחת ברעה">&laquo;tu boca sueltas para el mal&raquo; (<em>pikha shalachta vera&rsquo;ah</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("tsamad", add=' &#11088; ' + _P50(False, 19) + ': <span data-heb="ולשונך תצמיד מרמה">&lsquo;your tongue you couple to deceit&rsquo; (<em>ulshonekha tatsmid mirmah</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("tsamad", add=' &#11088; ' + _P50(True, 19) + ': <span data-heb="ולשונך תצמיד מרמה">&laquo;tu lengua unces al engaño&raquo; (<em>ulshonekha tatsmid mirmah</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("natsal", add=' &#11088; ' + _P50(False, 22) + ': <em>ve&rsquo;ein matstil</em>, &lsquo;with none to rescue&rsquo;, the threat that closes the warning.')
+_dict155_es("natsal", add=' &#11088; ' + _P50(True, 22) + ': <em>ve&rsquo;ein matstil</em>, &laquo;sin que haya quien rescate&raquo;, la amenaza que cierra la advertencia.')
+_dict155_en("kavod", add=' &#11088; ' + _P50(False, 15) + ' and ' + _P50(False, 23) + ': <em>utekhabbedeni</em> and <em>yekhabbedanneni</em>, &lsquo;you will honor me&rsquo; and &lsquo;honors me&rsquo;, the reward of the call and the thanksgiving.')
+_dict155_es("kavod", add=' &#11088; ' + _P50(True, 15) + ' y ' + _P50(True, 23) + ': <em>utekhabbedeni</em> y <em>yekhabbedanneni</em>, &laquo;tú me honrarás&raquo; y &laquo;me honra&raquo;, el premio de la invocación y de la acción de gracias.')
+_dict155_en("tsarah", add=' &#11088; ' + _P50(False, 15) + ': <span data-heb="וקראני ביום צרה">&lsquo;and call on me in the day of trouble&rsquo; (<em>vekra&rsquo;eni beyom tsarah</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("tsarah", add=' &#11088; ' + _P50(True, 15) + ': <span data-heb="וקראני ביום צרה">&laquo;e invócame en el día de la angustia&raquo; (<em>vekra&rsquo;eni beyom tsarah</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("selah", add=' &#11088; ' + _P50(False, 6) + ': the Selah after the heavens declare his righteousness.')
+_dict155_es("selah", add=' &#11088; ' + _P50(True, 6) + ': el Selah después de que los cielos anuncian su justicia.')
+_dict155_en("asaf", add=' &#11088; ' + _P50(False, 1) + ': <span data-heb="מזמור לאסף">&lsquo;a psalm of Asaph&rsquo; (<em>mizmor le&rsquo;Asaf</em>) stands in seven verses of the Hebrew Bible</span>, with Psalm 73, 75, 76, 79, 82 and 83.')
+_dict155_es("asaf", add=' &#11088; ' + _P50(True, 1) + ': <span data-heb="מזמור לאסף">&laquo;salmo de Asaf&raquo; (<em>mizmor le&rsquo;Asaf</em>) está en siete versículos de la Biblia hebrea</span>, con los Salmos 73, 75, 76, 79, 82 y 83.')
+_dict155_en("eloah", add=' &#11088; ' + _P50(False, 22) + ': <span data-heb="שכחי אלוה">&lsquo;you who forget God&rsquo; (<em>shokhechei Eloah</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("eloah", add=' &#11088; ' + _P50(True, 22) + ': <span data-heb="שכחי אלוה">&laquo;los que olvidan a Dios&raquo; (<em>shokhechei Eloah</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("elyon", add=' &#11088; ' + _P50(False, 14) + ': <span data-heb="ושלם לעליון נדריך">&lsquo;pay your vows to the Most High&rsquo; (<em>ushallem le&rsquo;Elyon nedarekha</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("elyon", add=' &#11088; ' + _P50(True, 14) + ': <span data-heb="ושלם לעליון נדריך">&laquo;paga al Altísimo tus votos&raquo; (<em>ushallem le&rsquo;Elyon nedarekha</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("neder", add=' &#11088; ' + _P50(False, 14) + ': the vows paid to the Most High in place of a bull or a he-goat.')
+_dict155_es("neder", add=' &#11088; ' + _P50(True, 14) + ': los votos que se pagan al Altísimo en lugar de un toro o un macho cabrío.')
+_dict155_en("brit", add=' &#11088; ' + _P50(False, 5) + ' and ' + _P50(False, 16) + ': the covenant made over sacrifice, and the covenant the wicked take in their mouths.')
+_dict155_es("brit", add=' &#11088; ' + _P50(True, 5) + ' y ' + _P50(True, 16) + ': el pacto hecho sobre sacrificio, y el pacto que los malvados toman en la boca.')
+_dict155_en("charash", add=' &#11088; ' + _P50(False, 3) + ' and ' + _P50(False, 21) + ': <span data-heb="ואל יחרש">&lsquo;and does not keep silent&rsquo; (<em>ve&rsquo;al-yecharash</em>) stands in only one verse of the Hebrew Bible</span>, and the verb of <em>veheherashti</em>, &lsquo;and I was silent&rsquo;.')
+_dict155_es("charash", add=' &#11088; ' + _P50(True, 3) + ' y ' + _P50(True, 21) + ': <span data-heb="ואל יחרש">&laquo;y no guarda silencio&raquo; (<em>ve&rsquo;al-yecharash</em>) está en un solo versículo de la Biblia hebrea</span>, y el verbo de <em>veheherashti</em>, &laquo;y yo callé&raquo;.')
+_dict155_en("tamid", add=' &#11088; ' + _P50(False, 8) + ': the burnt offerings &lsquo;continually before me&rsquo;, not what Jehovah reproves.')
+_dict155_es("tamid", add=' &#11088; ' + _P50(True, 8) + ': los holocaustos &laquo;continuamente delante de mí&raquo;, no lo que Jehová reprende.')
+
+CHRON_CHAPTERS["psalms50"] = dict(era='monarchy',
+    when="A psalm of Asaph: God, God, Jehovah, has spoken and called the earth from the rising of the sun; out of Zion, the perfection of beauty, God shines forth; our God comes and does not keep silent; he calls the heavens and the earth to judge his people: gather my faithful ones who made my covenant over sacrifice; I do not reprove you for your sacrifices; every beast of the forest is mine; shall I eat the flesh of bulls? offer thanksgiving, pay your vows, call on me in the day of trouble; to the wicked God says, what right have you to recount my statutes, you hate instruction, you run with a thief; these things you have done, and I was silent; consider this, you who forget God; he who offers thanksgiving honors me.",
+    clock="Undated. The heading names Asaph and no occasion; the people addressed and the wicked are not named.")
+ART_SKIPPED['psalms50'] = ("Searched Wikimedia Commons on 2026-12-11 for art of Psalm 50 (God summoning the heavens and earth to judge his people; the cattle upon a thousand hills). The results were scanned library books (an essay collection, a poet's works, a history of painting, a history of Hereford cattle), and none illustrates this psalm. No image is recorded here.")
+
+
+# --- Psalms 53 ------------------------------------------------------------------------------------------------
+def _P53(es, v=1, txt=None):
+    return '<a href="psalms-53.%shtml#v53-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 53:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('naval', add=' &#11088; ' + _P53(False, 1) + ' (now on these pages): <span data-heb="אמר נבל בלבו">&lsquo;the fool says in his heart&rsquo; stands in two verses of the Hebrew Bible</span>, here and in <a href="psalms-14.html#v14-1">Psalm 14:1</a>.')
+_dict155_es('naval', add=' &#11088; ' + _P53(True, 1) + ' (ya en estas páginas): <span data-heb="אמר נבל בלבו">&laquo;dice el necio en su corazón&raquo; está en dos versículos de la Biblia hebrea</span>, aquí y en el <a href="psalms-14.es.html#v14-1">Salmo 14:1</a>.')
+_dict155_en('avel', add=' &#11088; ' + _P53(False, 1) + ' (now on these pages): <span data-heb="השחיתו והתעיבו">&lsquo;they have acted corruptly and made abominable&rsquo; stands in one verse of the Hebrew Bible</span>, with <em>avel</em> where Psalm 14 has <em>alilah</em>.')
+_dict155_es('avel', add=' &#11088; ' + _P53(True, 1) + ' (ya en estas páginas): <span data-heb="השחיתו והתעיבו">&laquo;se han corrompido y han hecho abominable&raquo; está en un solo versículo de la Biblia hebrea</span>, con <em>avel</em> donde el Salmo 14 tiene <em>alilah</em>.')
+_dict155_en('maskil', add=' &#11088; ' + _P53(False, 2) + ' (now on these pages): <span data-heb="היש משכיל">&lsquo;is there one who has insight&rsquo; stands in two verses of the Hebrew Bible</span>, and the heading word <em>maskil</em> at verse 1.')
+_dict155_es('maskil', add=' &#11088; ' + _P53(True, 2) + ' (ya en estas páginas): <span data-heb="היש משכיל">&laquo;¿hay alguno que tenga entendimiento?&raquo; está en dos versículos de la Biblia hebrea</span>, y la palabra de encabezado <em>maskil</em> en el versículo 1.')
+_dict155_en('pachad', add=' &#11088; ' + _P53(False, 5) + ' (now on these pages): <span data-heb="שם פחדו פחד">&lsquo;there they were in great dread&rsquo; stands in two verses of the Hebrew Bible</span>, and <span data-heb="לא היה פחד">&lsquo;where there was no dread&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('pachad', add=' &#11088; ' + _P53(True, 5) + ' (ya en estas páginas): <span data-heb="שם פחדו פחד">&laquo;allí se llenaron de gran pavor&raquo; está en dos versículos de la Biblia hebrea</span>, y <span data-heb="לא היה פחד">&laquo;donde no había pavor&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('shevut', add=' &#11088; ' + _P53(False, 6) + ' (now on these pages): <span data-heb="בשוב אלהים שבות עמו">&lsquo;when God brings back the captivity of his people&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('shevut', add=' &#11088; ' + _P53(True, 6) + ' (ya en estas páginas): <span data-heb="בשוב אלהים שבות עמו">&laquo;cuando Dios haga volver la cautividad de su pueblo&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('yeshuah', add=' &#11088; ' + _P53(False, 6) + ' (now on these pages): <span data-heb="ישעות ישראל">&lsquo;the salvations of Israel&rsquo; stands in one verse of the Hebrew Bible</span>, in the plural.')
+_dict155_es('yeshuah', add=' &#11088; ' + _P53(True, 6) + ' (ya en estas páginas): <span data-heb="ישעות ישראל">&laquo;las salvaciones de Israel&raquo; está en un solo versículo de la Biblia hebrea</span>, en plural.')
+
+ART_SKIPPED["psalms53"] = "Searched Wikimedia Commons on 2026-12-11 for art of Psalm 53 (the fool says in his heart there is no God); the searches returned no picture that fit the psalm, so the page carries none."
+CHRON_CHAPTERS["psalms53"] = dict(era='monarchy',
+    when='&ldquo;The fool says in his heart, There is no God&rdquo;: they have acted corruptly; God has looked down from heaven to see whether there is one who has insight, who seeks God, and finds that every one has fallen away, not even one who does good. Do they not know, those who eat my people as they eat bread? There they were in great dread where there was no dread, for God has scattered the bones of him who encamped against you. Oh that the salvations of Israel would come out of Zion; when God brings back the captivity of his people, let Jacob rejoice.',
+    clock='The heading says only &ldquo;of David&rdquo; and the psalm names no event. It is the twin of Psalm 14, with the divine name replaced by God in most places. It is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
+
+# --- Psalms 49 ------------------------------------------------------------------------------------------------
+def _P49(es, v=1, txt=None):
+    return '<a href="psalms-49.%shtml#v49-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 49:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('shachat', add=' &#11088; ' + _P49(False, 9) + ' (now on these pages): <span data-heb="לא יראה השחת">&lsquo;and not see the pit&rsquo; stands in one verse of the Hebrew Bible</span>, said of the rich man who wants to live on forever.')
+_dict155_es('shachat', add=' &#11088; ' + _P49(True, 9) + ' (ya en estas p&aacute;ginas): <span data-heb="לא יראה השחת">&laquo;y no vea el hoyo&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, dicho del rico que quiere vivir para siempre.')
+_dict155_en('sheol', add=' &#11088; ' + _P49(False, 15) + ' (now on these pages): <span data-heb="אך אלהים יפדה נפשי מיד שאול">&lsquo;But God will redeem my soul from the hand of Sheol&rsquo; stands in one verse of the Hebrew Bible</span>; the same letters, <em>miyyad She&rsquo;ol</em>, are also <em>miyyad Sha&rsquo;ul</em>, &lsquo;from the hand of Saul&rsquo;, in <a href="2-samuel-12.html#v12-7">2 Samuel 12:7</a> and <a href="psalms-18.html#v18-1">Psalm 18:1</a>.')
+_dict155_es('sheol', add=' &#11088; ' + _P49(True, 15) + ' (ya en estas p&aacute;ginas): <span data-heb="אך אלהים יפדה נפשי מיד שאול">&laquo;Pero Dios redimir&aacute; mi alma de la mano del Seol&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>; las mismas letras, <em>miyyad She&rsquo;ol</em>, son tambi&eacute;n <em>miyyad Sha&rsquo;ul</em>, &laquo;de la mano de Sa&uacute;l&raquo;, en <a href="2-samuel-12.es.html#v12-7">2 Samuel 12:7</a> y <a href="psalms-18.es.html#v18-1">Salmo 18:1</a>.')
+_dict155_en('kopher', add=' &#11088; ' + _P49(False, 7) + ' (now on these pages): <span data-heb="לא יתן לאלהים כפרו">&lsquo;he cannot give to God his ransom&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('kopher', add=' &#11088; ' + _P49(True, 7) + ' (ya en estas p&aacute;ginas): <span data-heb="לא יתן לאלהים כפרו">&laquo;no puede dar a Dios su rescate&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.')
+_dict155_en('padah', add=' &#11088; ' + _P49(False, 7) + ' (now on these pages): <span data-heb="אח לא פדה יפדה איש">&lsquo;A brother a man cannot redeem at all&rsquo; stands in one verse of the Hebrew Bible</span>, and in verse 15 the same verb is God&rsquo;s: &lsquo;God will redeem my soul&rsquo;.')
+_dict155_es('padah', add=' &#11088; ' + _P49(True, 7) + ' (ya en estas p&aacute;ginas): <span data-heb="אח לא פדה יפדה איש">&laquo;A un hermano, un hombre no puede redimirlo de ninguna manera&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, y en el vers&iacute;culo 15 el mismo verbo es de Dios: &laquo;Dios redimir&aacute; mi alma&raquo;.')
+_dict155_en('chidah', add=' &#11088; ' + _P49(False, 4) + ' (now on these pages): <span data-heb="אפתח בכנור חידתי">&lsquo;I will open my riddle on the harp&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('chidah', add=' &#11088; ' + _P49(True, 4) + ' (ya en estas p&aacute;ginas): <span data-heb="אפתח בכנור חידתי">&laquo;abrir&eacute; mi enigma con el arpa&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.')
+_dict155_en('mashal', add=' &#11088; ' + _P49(False, 4) + ' (now on these pages): <span data-heb="אטה למשל אזני">&lsquo;I will incline my ear to a proverb&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('mashal', add=' &#11088; ' + _P49(True, 4) + ' (ya en estas p&aacute;ginas): <span data-heb="אטה למשל אזני">&laquo;inclinar&eacute; mi o&iacute;do a un proverbio&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.')
+
+ART_SKIPPED["psalms49"] = "Searched Wikimedia Commons on 2026-12-11 for art of Psalm 49 (the rich man who cannot ransom his brother, death the shepherd of the sheep, the riddle on the harp). The hits were scanned books and nothing that illustrates this psalm, so it is left without art."
+CHRON_CHAPTERS["psalms49"] = dict(era='monarchy',
+    when='A wisdom psalm of the sons of Korah, a riddle on the harp: why fear when the rich trust in their wealth? A brother cannot be redeemed with money, the wise and the fool alike die and leave their wealth to others, death shepherds them like sheep to Sheol &mdash; but God will redeem my soul from the hand of Sheol, for he will take me; so do not fear when a man grows rich.',
+    clock='The heading names the sons of Korah and gives no king or occasion. The psalm is not dated, and it is filed here under the monarchy as an undated psalm, as Psalms 38, 46 and 48 are.')
+
 # --- Psalms 52 ------------------------------------------------------------------------------------------------
 def _P52(es, v=1, txt=None):
     return '<a href="psalms-52.%shtml#v52-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 52:%d' % ('Salmo' if es else 'Psalm', v)))
@@ -72996,126 +73120,3 @@ CHAPTER_ART["psalms52"] = [dict(
 CHRON_CHAPTERS["psalms52"] = dict(era='monarchy',
     when='&ldquo;Why do you boast in evil, mighty man?&rdquo;: a maskil of David, headed by Doeg the Edomite&rsquo;s report to Saul that David had come to the house of Ahimelech, in nine verses. The tongue is a sharpened razor that loves evil more than good, God will tear the man down and pluck his root from the land of the living, the righteous will see, fear and laugh, and the speaker is a luxuriant olive tree in the house of God who trusts the steadfast love of God and will wait for his name.',
     clock='The heading sets it at Doeg&rsquo;s report to Saul (1 Samuel 22:9&ndash;10), in the years David was a fugitive from Saul, before his reign; the psalm itself names no event beyond what its heading says.')
-
-# --- Psalm 50 -------------------------------------------------------------------------------------------------
-def _P50(es, v=1, txt=None):
-    return '<a href="psalms-50.%shtml#v50-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 50:%d' % ('Salmo' if es else 'Psalm', v)))
-
-for _s in ('dofi', 'attud', 'chalats', 'ziz'):
-    assert _s not in [_d[0] for _d in DICTIONARY] and _s not in DICTIONARY_ES, _s
-
-DICTIONARY.append(("dofi", "dofi", "דֹּפִי", "dofi",
-    'A FAULT, a blemish, a slander &mdash; the thing one puts on another. <span data-heb="בבן אמך תתן דפי">&lsquo;Against your mother&rsquo;s son you put a fault&rsquo; (<em>beven-immekha titten-dofi</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P50(False, 20) + ', where the wicked sit and speak against a brother; the shelf prints &lsquo;slanderest&rsquo; (KJV, ASV), &lsquo;give away a fault&rsquo; (NWT&nbsp;1984) and &lsquo;reveal the faults&rsquo; (NWT&nbsp;2013).',
-    ("Psalms", 50, 20)))
-DICTIONARY_ES["dofi"] = ("dofi",
-    'UNA FALTA, una tacha, una calumnia &mdash;lo que se pone sobre otro. <span data-heb="בבן אמך תתן דפי">&laquo;Contra el hijo de tu madre pones tacha&raquo; (<em>beven-immekha titten-dofi</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P50(True, 20) + ', donde los malvados se sientan y hablan contra un hermano; el estante imprime &laquo;ponías infamia&raquo; (RV60) y &laquo;divulgas una falta&raquo; (TNM&nbsp;1987).')
-
-DICTIONARY.append(("attud", "attud", "עַתּוּד", "attud",
-    'A HE-GOAT, a male goat &mdash; the leader of a flock, used in sacrifice. In ' + _P50(False, 9) + ' the he-goats are the animals Jehovah says he will not take from the pens, and in ' + _P50(False, 13) + ' <span data-heb="דם עתודים">&lsquo;the blood of he-goats&rsquo; (<em>dam attudim</em>) stands in only one verse of the Hebrew Bible</span>, where the idea that God drinks it is the thing rejected.',
-    ("Psalms", 50, 9)))
-DICTIONARY_ES["attud"] = ("attud",
-    'UN MACHO CABRÍO, un chivo &mdash;el que guía el rebaño, usado en sacrificio. En ' + _P50(True, 9) + ' los machos cabríos son los animales que Jehová dice que no tomará de los apriscos, y en ' + _P50(True, 13) + ' <span data-heb="דם עתודים">&laquo;sangre de machos cabríos&raquo; (<em>dam attudim</em>) está en un solo versículo de la Biblia hebrea</span>, donde la idea de que Dios la bebe es lo que se rechaza.')
-
-DICTIONARY.append(("chalats", "chalats", "חָלַץ", "chalats",
-    'TO RESCUE, to draw out, to strip off &mdash; to pull someone free. <span data-heb="אחלצך ותכבדני">&lsquo;I will rescue you, and you will honor me&rsquo; (<em>achalletskha utekhabbedeni</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P50(False, 15) + ', the promise that follows the call in the day of trouble; the shelf prints &lsquo;deliver&rsquo; (KJV, ASV), &lsquo;rescue&rsquo; (NWT) and &lsquo;libraré&rsquo; (RV60).',
-    ("Psalms", 50, 15)))
-DICTIONARY_ES["chalats"] = ("chalats",
-    'RESCATAR, sacar, quitar &mdash;sacar a alguien de un apuro. <span data-heb="אחלצך ותכבדני">&laquo;Te rescataré, y tú me honrarás&raquo; (<em>achalletskha utekhabbedeni</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P50(True, 15) + ', la promesa que sigue a la invocación en el día de angustia; el estante imprime &laquo;libraré&raquo; (RV60, TNM&nbsp;1987).')
-
-DICTIONARY.append(("ziz", "ziz", "זִיז", "ziz",
-    'WHAT MOVES, a swarming thing &mdash; a rare word for the small creatures of the field. <span data-heb="זיז שדי">&lsquo;What moves in the field&rsquo; (<em>ziz sadai</em>) stands in two verses of the Hebrew Bible</span>: ' + _P50(False, 11) + ' and Psalm 80:14 (not yet on these pages). The shelf prints &lsquo;the wild beasts of the field&rsquo; (KJV, ASV), &lsquo;animal throngs&rsquo; (NWT&nbsp;1984) and &lsquo;the countless animals&rsquo; (NWT&nbsp;2013).',
-    ("Psalms", 50, 11)))
-DICTIONARY_ES["ziz"] = ("ziz",
-    'LO QUE SE MUEVE, una cosa que pulula &mdash;una palabra rara para las criaturas pequeñas del campo. <span data-heb="זיז שדי">&laquo;Lo que se mueve en el campo&raquo; (<em>ziz sadai</em>) está en dos versículos de la Biblia hebrea</span>: ' + _P50(True, 11) + ' y el Salmo 80:14 (todavía no en estas páginas). El estante imprime &laquo;todo lo que se mueve en los campos&raquo; (RV60) y &laquo;los tropeles de animales&raquo; (TNM&nbsp;1987).')
-
-_dict155_en("todah", add=' &#11088; ' + _P50(False, 14) + ' and ' + _P50(False, 23) + ': <span data-heb="זבח תודה">&lsquo;a sacrifice of thanksgiving&rsquo; (<em>zevach todah</em>) stands in three verses of the Hebrew Bible</span>, with Leviticus 22:29 and Psalm 116:17.')
-_dict155_es("todah", add=' &#11088; ' + _P50(True, 14) + ' y ' + _P50(True, 23) + ': <span data-heb="זבח תודה">&laquo;sacrificio de acción de gracias&raquo; (<em>zevach todah</em>) está en tres versículos de la Biblia hebrea</span>, con Levítico 22:29 y el Salmo 116:17.')
-_dict155_en("zevach", add=' &#11088; ' + _P50(False, 5) + ' and ' + _P50(False, 8) + ': the covenant made over sacrifice, and the sacrifices Jehovah does not reprove.')
-_dict155_es("zevach", add=' &#11088; ' + _P50(True, 5) + ' y ' + _P50(True, 8) + ': el pacto hecho sobre sacrificio, y los sacrificios que Jehová no reprende.')
-_dict155_en("chasid", add=' &#11088; ' + _P50(False, 5) + ': <span data-heb="אספו לי חסידי">&lsquo;gather to me my faithful ones&rsquo; (<em>isfu-li chasidai</em>) stands in only one verse of the Hebrew Bible</span>.')
-_dict155_es("chasid", add=' &#11088; ' + _P50(True, 5) + ': <span data-heb="אספו לי חסידי">&laquo;reúnanme a mis fieles&raquo; (<em>isfu-li chasidai</em>) está en un solo versículo de la Biblia hebrea</span>.')
-_dict155_en("olah", add=' &#11088; ' + _P50(False, 8) + ': the burnt offerings that are continually before Jehovah, and for which he does not reprove.')
-_dict155_es("olah", add=' &#11088; ' + _P50(True, 8) + ': los holocaustos que están continuamente delante de Jehová, y por los que no reprende.')
-_dict155_en("shofet", add=' &#11088; ' + _P50(False, 6) + ': <span data-heb="כי אלהים שפט הוא">&lsquo;for God himself is judge&rsquo; (<em>ki-Elohim shofet hu</em>) stands in only one verse of the Hebrew Bible</span>.')
-_dict155_es("shofet", add=' &#11088; ' + _P50(True, 6) + ': <span data-heb="כי אלהים שפט הוא">&laquo;porque Dios mismo es juez&raquo; (<em>ki-Elohim shofet hu</em>) está en un solo versículo de la Biblia hebrea</span>.')
-_dict155_en("tevel", add=' &#11088; ' + _P50(False, 12) + ': <span data-heb="תבל ומלאה">&lsquo;the world and its fullness&rsquo; (<em>tevel umelo&rsquo;ah</em>) stands in two verses of the Hebrew Bible</span>, with Psalm 89:12.')
-_dict155_es("tevel", add=' &#11088; ' + _P50(True, 12) + ': <span data-heb="תבל ומלאה">&laquo;el mundo y su plenitud&raquo; (<em>tevel umelo&rsquo;ah</em>) está en dos versículos de la Biblia hebrea</span>, con el Salmo 89:12.')
-_dict155_en("chok", add=' &#11088; ' + _P50(False, 16) + ': <span data-heb="לספר חקי">&lsquo;to recount my statutes&rsquo; (<em>lesapper chuqqai</em>) stands in only one verse of the Hebrew Bible</span>.')
-_dict155_es("chok", add=' &#11088; ' + _P50(True, 16) + ': <span data-heb="לספר חקי">&laquo;recitar mis estatutos&raquo; (<em>lesapper chuqqai</em>) está en un solo versículo de la Biblia hebrea</span>.')
-_dict155_en("musar", add=' &#11088; ' + _P50(False, 17) + ': <span data-heb="שנאת מוסר">&lsquo;you hate instruction&rsquo; (<em>sane&rsquo;ta musar</em>) stands in only one verse of the Hebrew Bible</span>.')
-_dict155_es("musar", add=' &#11088; ' + _P50(True, 17) + ': <span data-heb="שנאת מוסר">&laquo;aborreces la instrucción&raquo; (<em>sane&rsquo;ta musar</em>) está en un solo versículo de la Biblia hebrea</span>.')
-_dict155_en("shalach", add=' &#11088; ' + _P50(False, 19) + ': <span data-heb="פיך שלחת ברעה">&lsquo;your mouth you send out for evil&rsquo; (<em>pikha shalachta vera&rsquo;ah</em>) stands in only one verse of the Hebrew Bible</span>.')
-_dict155_es("shalach", add=' &#11088; ' + _P50(True, 19) + ': <span data-heb="פיך שלחת ברעה">&laquo;tu boca sueltas para el mal&raquo; (<em>pikha shalachta vera&rsquo;ah</em>) está en un solo versículo de la Biblia hebrea</span>.')
-_dict155_en("tsamad", add=' &#11088; ' + _P50(False, 19) + ': <span data-heb="ולשונך תצמיד מרמה">&lsquo;your tongue you couple to deceit&rsquo; (<em>ulshonekha tatsmid mirmah</em>) stands in only one verse of the Hebrew Bible</span>.')
-_dict155_es("tsamad", add=' &#11088; ' + _P50(True, 19) + ': <span data-heb="ולשונך תצמיד מרמה">&laquo;tu lengua unces al engaño&raquo; (<em>ulshonekha tatsmid mirmah</em>) está en un solo versículo de la Biblia hebrea</span>.')
-_dict155_en("natsal", add=' &#11088; ' + _P50(False, 22) + ': <em>ve&rsquo;ein matstil</em>, &lsquo;with none to rescue&rsquo;, the threat that closes the warning.')
-_dict155_es("natsal", add=' &#11088; ' + _P50(True, 22) + ': <em>ve&rsquo;ein matstil</em>, &laquo;sin que haya quien rescate&raquo;, la amenaza que cierra la advertencia.')
-_dict155_en("kavod", add=' &#11088; ' + _P50(False, 15) + ' and ' + _P50(False, 23) + ': <em>utekhabbedeni</em> and <em>yekhabbedanneni</em>, &lsquo;you will honor me&rsquo; and &lsquo;honors me&rsquo;, the reward of the call and the thanksgiving.')
-_dict155_es("kavod", add=' &#11088; ' + _P50(True, 15) + ' y ' + _P50(True, 23) + ': <em>utekhabbedeni</em> y <em>yekhabbedanneni</em>, &laquo;tú me honrarás&raquo; y &laquo;me honra&raquo;, el premio de la invocación y de la acción de gracias.')
-_dict155_en("tsarah", add=' &#11088; ' + _P50(False, 15) + ': <span data-heb="וקראני ביום צרה">&lsquo;and call on me in the day of trouble&rsquo; (<em>vekra&rsquo;eni beyom tsarah</em>) stands in only one verse of the Hebrew Bible</span>.')
-_dict155_es("tsarah", add=' &#11088; ' + _P50(True, 15) + ': <span data-heb="וקראני ביום צרה">&laquo;e invócame en el día de la angustia&raquo; (<em>vekra&rsquo;eni beyom tsarah</em>) está en un solo versículo de la Biblia hebrea</span>.')
-_dict155_en("selah", add=' &#11088; ' + _P50(False, 6) + ': the Selah after the heavens declare his righteousness.')
-_dict155_es("selah", add=' &#11088; ' + _P50(True, 6) + ': el Selah después de que los cielos anuncian su justicia.')
-_dict155_en("asaf", add=' &#11088; ' + _P50(False, 1) + ': <span data-heb="מזמור לאסף">&lsquo;a psalm of Asaph&rsquo; (<em>mizmor le&rsquo;Asaf</em>) stands in seven verses of the Hebrew Bible</span>, with Psalm 73, 75, 76, 79, 82 and 83.')
-_dict155_es("asaf", add=' &#11088; ' + _P50(True, 1) + ': <span data-heb="מזמור לאסף">&laquo;salmo de Asaf&raquo; (<em>mizmor le&rsquo;Asaf</em>) está en siete versículos de la Biblia hebrea</span>, con los Salmos 73, 75, 76, 79, 82 y 83.')
-_dict155_en("eloah", add=' &#11088; ' + _P50(False, 22) + ': <span data-heb="שכחי אלוה">&lsquo;you who forget God&rsquo; (<em>shokhechei Eloah</em>) stands in only one verse of the Hebrew Bible</span>.')
-_dict155_es("eloah", add=' &#11088; ' + _P50(True, 22) + ': <span data-heb="שכחי אלוה">&laquo;los que olvidan a Dios&raquo; (<em>shokhechei Eloah</em>) está en un solo versículo de la Biblia hebrea</span>.')
-_dict155_en("elyon", add=' &#11088; ' + _P50(False, 14) + ': <span data-heb="ושלם לעליון נדריך">&lsquo;pay your vows to the Most High&rsquo; (<em>ushallem le&rsquo;Elyon nedarekha</em>) stands in only one verse of the Hebrew Bible</span>.')
-_dict155_es("elyon", add=' &#11088; ' + _P50(True, 14) + ': <span data-heb="ושלם לעליון נדריך">&laquo;paga al Altísimo tus votos&raquo; (<em>ushallem le&rsquo;Elyon nedarekha</em>) está en un solo versículo de la Biblia hebrea</span>.')
-_dict155_en("neder", add=' &#11088; ' + _P50(False, 14) + ': the vows paid to the Most High in place of a bull or a he-goat.')
-_dict155_es("neder", add=' &#11088; ' + _P50(True, 14) + ': los votos que se pagan al Altísimo en lugar de un toro o un macho cabrío.')
-_dict155_en("brit", add=' &#11088; ' + _P50(False, 5) + ' and ' + _P50(False, 16) + ': the covenant made over sacrifice, and the covenant the wicked take in their mouths.')
-_dict155_es("brit", add=' &#11088; ' + _P50(True, 5) + ' y ' + _P50(True, 16) + ': el pacto hecho sobre sacrificio, y el pacto que los malvados toman en la boca.')
-_dict155_en("charash", add=' &#11088; ' + _P50(False, 3) + ' and ' + _P50(False, 21) + ': <span data-heb="ואל יחרש">&lsquo;and does not keep silent&rsquo; (<em>ve&rsquo;al-yecharash</em>) stands in only one verse of the Hebrew Bible</span>, and the verb of <em>veheherashti</em>, &lsquo;and I was silent&rsquo;.')
-_dict155_es("charash", add=' &#11088; ' + _P50(True, 3) + ' y ' + _P50(True, 21) + ': <span data-heb="ואל יחרש">&laquo;y no guarda silencio&raquo; (<em>ve&rsquo;al-yecharash</em>) está en un solo versículo de la Biblia hebrea</span>, y el verbo de <em>veheherashti</em>, &laquo;y yo callé&raquo;.')
-_dict155_en("tamid", add=' &#11088; ' + _P50(False, 8) + ': the burnt offerings &lsquo;continually before me&rsquo;, not what Jehovah reproves.')
-_dict155_es("tamid", add=' &#11088; ' + _P50(True, 8) + ': los holocaustos &laquo;continuamente delante de mí&raquo;, no lo que Jehová reprende.')
-
-CHRON_CHAPTERS["psalms50"] = dict(era='monarchy',
-    when="A psalm of Asaph: God, God, Jehovah, has spoken and called the earth from the rising of the sun; out of Zion, the perfection of beauty, God shines forth; our God comes and does not keep silent; he calls the heavens and the earth to judge his people: gather my faithful ones who made my covenant over sacrifice; I do not reprove you for your sacrifices; every beast of the forest is mine; shall I eat the flesh of bulls? offer thanksgiving, pay your vows, call on me in the day of trouble; to the wicked God says, what right have you to recount my statutes, you hate instruction, you run with a thief; these things you have done, and I was silent; consider this, you who forget God; he who offers thanksgiving honors me.",
-    clock="Undated. The heading names Asaph and no occasion; the people addressed and the wicked are not named.")
-ART_SKIPPED['psalms50'] = ("Searched Wikimedia Commons on 2026-12-11 for art of Psalm 50 (God summoning the heavens and earth to judge his people; the cattle upon a thousand hills). The results were scanned library books (an essay collection, a poet's works, a history of painting, a history of Hereford cattle), and none illustrates this psalm. No image is recorded here.")
-
-# --- Psalms 49 ------------------------------------------------------------------------------------------------
-def _P49(es, v=1, txt=None):
-    return '<a href="psalms-49.%shtml#v49-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 49:%d' % ('Salmo' if es else 'Psalm', v)))
-
-_dict155_en('shachat', add=' &#11088; ' + _P49(False, 9) + ' (now on these pages): <span data-heb="לא יראה השחת">&lsquo;and not see the pit&rsquo; stands in one verse of the Hebrew Bible</span>, said of the rich man who wants to live on forever.')
-_dict155_es('shachat', add=' &#11088; ' + _P49(True, 9) + ' (ya en estas p&aacute;ginas): <span data-heb="לא יראה השחת">&laquo;y no vea el hoyo&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, dicho del rico que quiere vivir para siempre.')
-_dict155_en('sheol', add=' &#11088; ' + _P49(False, 15) + ' (now on these pages): <span data-heb="אך אלהים יפדה נפשי מיד שאול">&lsquo;But God will redeem my soul from the hand of Sheol&rsquo; stands in one verse of the Hebrew Bible</span>; the same letters, <em>miyyad She&rsquo;ol</em>, are also <em>miyyad Sha&rsquo;ul</em>, &lsquo;from the hand of Saul&rsquo;, in <a href="2-samuel-12.html#v12-7">2 Samuel 12:7</a> and <a href="psalms-18.html#v18-1">Psalm 18:1</a>.')
-_dict155_es('sheol', add=' &#11088; ' + _P49(True, 15) + ' (ya en estas p&aacute;ginas): <span data-heb="אך אלהים יפדה נפשי מיד שאול">&laquo;Pero Dios redimir&aacute; mi alma de la mano del Seol&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>; las mismas letras, <em>miyyad She&rsquo;ol</em>, son tambi&eacute;n <em>miyyad Sha&rsquo;ul</em>, &laquo;de la mano de Sa&uacute;l&raquo;, en <a href="2-samuel-12.es.html#v12-7">2 Samuel 12:7</a> y <a href="psalms-18.es.html#v18-1">Salmo 18:1</a>.')
-_dict155_en('kopher', add=' &#11088; ' + _P49(False, 7) + ' (now on these pages): <span data-heb="לא יתן לאלהים כפרו">&lsquo;he cannot give to God his ransom&rsquo; stands in one verse of the Hebrew Bible</span>.')
-_dict155_es('kopher', add=' &#11088; ' + _P49(True, 7) + ' (ya en estas p&aacute;ginas): <span data-heb="לא יתן לאלהים כפרו">&laquo;no puede dar a Dios su rescate&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.')
-_dict155_en('padah', add=' &#11088; ' + _P49(False, 7) + ' (now on these pages): <span data-heb="אח לא פדה יפדה איש">&lsquo;A brother a man cannot redeem at all&rsquo; stands in one verse of the Hebrew Bible</span>, and in verse 15 the same verb is God&rsquo;s: &lsquo;God will redeem my soul&rsquo;.')
-_dict155_es('padah', add=' &#11088; ' + _P49(True, 7) + ' (ya en estas p&aacute;ginas): <span data-heb="אח לא פדה יפדה איש">&laquo;A un hermano, un hombre no puede redimirlo de ninguna manera&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, y en el vers&iacute;culo 15 el mismo verbo es de Dios: &laquo;Dios redimir&aacute; mi alma&raquo;.')
-_dict155_en('chidah', add=' &#11088; ' + _P49(False, 4) + ' (now on these pages): <span data-heb="אפתח בכנור חידתי">&lsquo;I will open my riddle on the harp&rsquo; stands in one verse of the Hebrew Bible</span>.')
-_dict155_es('chidah', add=' &#11088; ' + _P49(True, 4) + ' (ya en estas p&aacute;ginas): <span data-heb="אפתח בכנור חידתי">&laquo;abrir&eacute; mi enigma con el arpa&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.')
-_dict155_en('mashal', add=' &#11088; ' + _P49(False, 4) + ' (now on these pages): <span data-heb="אטה למשל אזני">&lsquo;I will incline my ear to a proverb&rsquo; stands in one verse of the Hebrew Bible</span>.')
-_dict155_es('mashal', add=' &#11088; ' + _P49(True, 4) + ' (ya en estas p&aacute;ginas): <span data-heb="אטה למשל אזני">&laquo;inclinar&eacute; mi o&iacute;do a un proverbio&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.')
-
-ART_SKIPPED["psalms49"] = "Searched Wikimedia Commons on 2026-12-11 for art of Psalm 49 (the rich man who cannot ransom his brother, death the shepherd of the sheep, the riddle on the harp). The hits were scanned books and nothing that illustrates this psalm, so it is left without art."
-CHRON_CHAPTERS["psalms49"] = dict(era='monarchy',
-    when='A wisdom psalm of the sons of Korah, a riddle on the harp: why fear when the rich trust in their wealth? A brother cannot be redeemed with money, the wise and the fool alike die and leave their wealth to others, death shepherds them like sheep to Sheol &mdash; but God will redeem my soul from the hand of Sheol, for he will take me; so do not fear when a man grows rich.',
-    clock='The heading names the sons of Korah and gives no king or occasion. The psalm is not dated, and it is filed here under the monarchy as an undated psalm, as Psalms 38, 46 and 48 are.')
-
-# --- Psalms 53 ------------------------------------------------------------------------------------------------
-def _P53(es, v=1, txt=None):
-    return '<a href="psalms-53.%shtml#v53-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 53:%d' % ('Salmo' if es else 'Psalm', v)))
-
-_dict155_en('naval', add=' &#11088; ' + _P53(False, 1) + ' (now on these pages): <span data-heb="אמר נבל בלבו">&lsquo;the fool says in his heart&rsquo; stands in two verses of the Hebrew Bible</span>, here and in <a href="psalms-14.html#v14-1">Psalm 14:1</a>.')
-_dict155_es('naval', add=' &#11088; ' + _P53(True, 1) + ' (ya en estas páginas): <span data-heb="אמר נבל בלבו">&laquo;dice el necio en su corazón&raquo; está en dos versículos de la Biblia hebrea</span>, aquí y en el <a href="psalms-14.es.html#v14-1">Salmo 14:1</a>.')
-_dict155_en('avel', add=' &#11088; ' + _P53(False, 1) + ' (now on these pages): <span data-heb="השחיתו והתעיבו">&lsquo;they have acted corruptly and made abominable&rsquo; stands in one verse of the Hebrew Bible</span>, with <em>avel</em> where Psalm 14 has <em>alilah</em>.')
-_dict155_es('avel', add=' &#11088; ' + _P53(True, 1) + ' (ya en estas páginas): <span data-heb="השחיתו והתעיבו">&laquo;se han corrompido y han hecho abominable&raquo; está en un solo versículo de la Biblia hebrea</span>, con <em>avel</em> donde el Salmo 14 tiene <em>alilah</em>.')
-_dict155_en('maskil', add=' &#11088; ' + _P53(False, 2) + ' (now on these pages): <span data-heb="היש משכיל">&lsquo;is there one who has insight&rsquo; stands in two verses of the Hebrew Bible</span>, and the heading word <em>maskil</em> at verse 1.')
-_dict155_es('maskil', add=' &#11088; ' + _P53(True, 2) + ' (ya en estas páginas): <span data-heb="היש משכיל">&laquo;¿hay alguno que tenga entendimiento?&raquo; está en dos versículos de la Biblia hebrea</span>, y la palabra de encabezado <em>maskil</em> en el versículo 1.')
-_dict155_en('pachad', add=' &#11088; ' + _P53(False, 5) + ' (now on these pages): <span data-heb="שם פחדו פחד">&lsquo;there they were in great dread&rsquo; stands in two verses of the Hebrew Bible</span>, and <span data-heb="לא היה פחד">&lsquo;where there was no dread&rsquo; stands in one verse of the Hebrew Bible</span>.')
-_dict155_es('pachad', add=' &#11088; ' + _P53(True, 5) + ' (ya en estas páginas): <span data-heb="שם פחדו פחד">&laquo;allí se llenaron de gran pavor&raquo; está en dos versículos de la Biblia hebrea</span>, y <span data-heb="לא היה פחד">&laquo;donde no había pavor&raquo; está en un solo versículo de la Biblia hebrea</span>.')
-_dict155_en('shevut', add=' &#11088; ' + _P53(False, 6) + ' (now on these pages): <span data-heb="בשוב אלהים שבות עמו">&lsquo;when God brings back the captivity of his people&rsquo; stands in one verse of the Hebrew Bible</span>.')
-_dict155_es('shevut', add=' &#11088; ' + _P53(True, 6) + ' (ya en estas páginas): <span data-heb="בשוב אלהים שבות עמו">&laquo;cuando Dios haga volver la cautividad de su pueblo&raquo; está en un solo versículo de la Biblia hebrea</span>.')
-_dict155_en('yeshuah', add=' &#11088; ' + _P53(False, 6) + ' (now on these pages): <span data-heb="ישעות ישראל">&lsquo;the salvations of Israel&rsquo; stands in one verse of the Hebrew Bible</span>, in the plural.')
-_dict155_es('yeshuah', add=' &#11088; ' + _P53(True, 6) + ' (ya en estas páginas): <span data-heb="ישעות ישראל">&laquo;las salvaciones de Israel&raquo; está en un solo versículo de la Biblia hebrea</span>, en plural.')
-
-ART_SKIPPED["psalms53"] = "Searched Wikimedia Commons on 2026-12-11 for art of Psalm 53 (the fool says in his heart there is no God); the searches returned no picture that fit the psalm, so the page carries none."
-CHRON_CHAPTERS["psalms53"] = dict(era='monarchy',
-    when='&ldquo;The fool says in his heart, There is no God&rdquo;: they have acted corruptly; God has looked down from heaven to see whether there is one who has insight, who seeks God, and finds that every one has fallen away, not even one who does good. Do they not know, those who eat my people as they eat bread? There they were in great dread where there was no dread, for God has scattered the bones of him who encamped against you. Oh that the salvations of Israel would come out of Zion; when God brings back the captivity of his people, let Jacob rejoice.',
-    clock='The heading says only &ldquo;of David&rdquo; and the psalm names no event. It is the twin of Psalm 14, with the divine name replaced by God in most places. It is filed here under the monarchy as an undated psalm, as Psalm 4 is.')

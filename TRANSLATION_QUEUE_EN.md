@@ -26,9 +26,9 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Everything else: ordered by how heavily the book is read, then chapter number** | |
-| 1 | Psalms 54 |  |
-| 2 | Psalms 55 |  |
-| 3 | Psalms 58 |  |
+| 1 | Psalms 54 | **IN PROGRESS (PR #1310)**  |
+| 2 | Psalms 55 | **IN PROGRESS (PR #1314)**  |
+| 3 | Psalms 58 | **IN PROGRESS (PR #1311)**  |
 | 4 | Psalms 59 |  |
 | 5 | Psalms 60 |  |
 | 6 | Psalms 64 |  |
