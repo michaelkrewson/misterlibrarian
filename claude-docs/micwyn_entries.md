@@ -165,7 +165,7 @@ Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn
 - Tacitus and Marcion were planned and dropped for that reason.
 - `ts.py` prints only six hits and matches the first word; for common words run an uncapped search before writing.
 - Reused threads: james to 4509, canaan to 4264 (Canaanites), gibeonites to 4648 (Gibeon). qohelet and qoheleth share one entry; great-sea maps to the Mediterranean.
-- Link traps fixed after publishing: "Mercury" in an ISBE article title linked to the element; "gold" and "earth" linked to the element and the planet.
+- Link traps fixed after publishing: "Mercury" in an ISBE article title linked to the element; "gold" linked to the element; the "Tiberius" of Tiberius Alexander linked to the emperor. "earth" was reworded in two entries but still links to the planet inside the 1 Kings 8:27 quotation in the First Temple entry.
 
 ## Source notes from the fifty-sixth batch (12-12): 20 entries, Amos to Eden
 
