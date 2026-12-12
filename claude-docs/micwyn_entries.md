@@ -157,6 +157,16 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the fifty-fifth batch (12-12): 20 entries, Baruch to the Gihon spring
+
+Threads 5714-5733. Two more MT pages map to existing entries instead of getting new ones: adoram -> 4898 (Adoniram) and sapphira -> 4676 (Ananias).
+- Two sources (ISBE + Judaica): Baruch, Jehu son of Hanani (Judaica Jehu + ISBE Hanani), Damascus, Salt Sea, On. Judaica only: Tarshish. The rest are ISBE only (Antiochus adds a second ISBE article, Abomination of Desolation; thin: Obadiah, Salem, Dionysius, Jehoshaphat, Gihon, Rephaim).
+- "Where the works differ": Baruch, Salt Sea, On.
+- The Judaica pages for Zion, Simon Magus and Antiochus are New Catholic Encyclopedia reprints and were not cited.
+- The ISBE scrape garbles the wadi name in "Elah, Vale of" ("ec CunT"); it is given as Wady es-Sunt.
+- ISBE pages for Tarshish, On (2), Salem (2), Mount of Olives, Salt Sea, Tabitha, Quirinius and Gibeonites are cross-references or other people; Quirinius and Gibeonites are still unwritten.
+- Some other unmapped MT slugs may already have entries under another name; check before writing.
+
 ## Source notes from the fifty-fourth batch (12-12): 18 entries, Asaiah to Hiram the bronze-worker
 
 All ISBE only (no Judaica pages exist for these subjects; the `magi` page on the Judaica site is actually the New Catholic Encyclopedia, so it is not cited). Threads 5664-5681.
