@@ -157,6 +157,15 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the fifty-sixth batch (12-12): 20 entries, Amos to Eden
+
+Threads 5756-5775. Six more MT slugs map to existing entries: jeremiah-person -> 4446, daniel-person -> 4692, shadrach-meshach-abednego -> 4776, chinnereth and chinneroth -> 5722; sodom shares the new Sodom and Gomorrah thread (5764).
+- Two sources (ISBE + Judaica): Amos, Joel, Nahum, Malachi, Obadiah, Hezekiah, Tabernacle, Babel, Rome, Syria, Josephus. Judaica only: Nabonidus, Qumran. ISBE only: Nehemiah, Zechariah, Sodom and Gomorrah (three ISBE articles), Ur, Cush, Phoenicia, Eden.
+- "Where the works differ": Amos, Nahum, Malachi, Hezekiah, Josephus.
+- The Judaica retry under "<name>-book" found Malachi and Obadiah; the Nehemiah, Ur, Zechariah, Paradise and Eden pages there are New Catholic Encyclopedia reprints and were not cited.
+- A title search missed "Hananiah, Mishael, and Azariah" (4776) for the Shadrach page: search the alternate names too, not only the MT title.
+- Auto-link traps fixed after publishing: a signer's name (Myra J. Siff, linked to the city Myra), the phrase "east of Eden" (the Steinbeck novel), and Teman in the Qumran Nabonidus text (Edom's Teman).
+
 ## Source notes from the fifty-fifth batch (12-12): 20 entries, Baruch to the Gihon spring
 
 Threads 5714-5733. Two more MT pages map to existing entries instead of getting new ones: adoram -> 4898 (Adoniram) and sapphira -> 4676 (Ananias).
