@@ -34,7 +34,7 @@ pm=f"""**Pashhur son of Malchiah** was a prince of Judah sent by King Zedekiah t
 
 ## In the Bible
 
-The word came to Jeremiah "when King Zedekiah sent to him Pashhur son of Malchiah, and Zephaniah son of Maaseiah, the priest".«mt:Jeremiah 21:1» A Pashhur is also named in Jeremiah 38:1.
+The word came to Jeremiah "when King Zedekiah sent to him Pashhur son of Malchiah".«mt:Jeremiah 21:1» A Pashhur is also named in Jeremiah 38:1.
 
 ## Pashhur son of Malchiah in the reference work
 
