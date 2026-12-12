@@ -157,6 +157,16 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the fifty-seventh batch (12-12): 20 entries, Quirinius to Qoheleth
+
+- Two sources: Quirinius (ISBE chronology article by W. P. Armstrong + Judaica "Judah the Galilean"), Judas the Galilean, Eben-ezer, Stoning (ISBE "Punishments" + Jewish Encyclopedia "Capital Punishment"), Red Sea, Arabia, Jerusalem, the First and Second Temples, Qoheleth.
+- ISBE only: Lydia, Jude, Hermes (thin), the Mediterranean, New Jerusalem, Meribah, Artemis, Sela, Egypt. Judaica only: Wilderness of Sin (thin).
+- encyclopedia.com pages that are New Catholic Encyclopedia reprints and were not cited: Egypt, Capital Punishment, Marcion, Tacitus. The Egypt page opens like a Judaica article; only the signature at the end shows it. Always check the tail of the page.
+- Tacitus and Marcion were planned and dropped for that reason.
+- `ts.py` prints only six hits and matches the first word; for common words run an uncapped search before writing.
+- Reused threads: james to 4509, canaan to 4264 (Canaanites), gibeonites to 4648 (Gibeon). qohelet and qoheleth share one entry; great-sea maps to the Mediterranean.
+- Link traps fixed after publishing: "Mercury" in an ISBE article title linked to the element; "gold" and "earth" linked to the element and the planet.
+
 ## Source notes from the fifty-sixth batch (12-12): 20 entries, Amos to Eden
 
 Threads 5756-5775. Six more MT slugs map to existing entries: jeremiah-person -> 4446, daniel-person -> 4692, shadrach-meshach-abednego -> 4776, chinnereth and chinneroth -> 5722; sodom shares the new Sodom and Gomorrah thread (5764).
