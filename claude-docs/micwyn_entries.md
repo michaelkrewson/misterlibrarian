@@ -157,6 +157,15 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the fifty-fourth batch (12-12): 18 entries, Asaiah to Hiram the bronze-worker
+
+All ISBE only (no Judaica pages exist for these subjects; the `magi` page on the Judaica site is actually the New Catholic Encyclopedia, so it is not cited). Threads 5664-5681.
+- Two-ISBE-page entries (a second matching article padded the lead): Asaiah (Asahiah, Huldah), Cushan (Cushan-rishathaim), Arza (Zimri, Tirzah), Euodia and Syntyche (Syntyche), Hiram the bronze-worker (Huram), Eshcol (both numbered pages).
+- Thin or single-source: En-eglaim, Hadad-rimmon, Shamir, Gomer, Demetrius, Magi, Carmel in Judah, Eleazar son of Dodo, Hananiah, Jason, Nadab, Eglon.
+- Judges 3, Habakkuk 3, Hosea 1/3, 2 Kings 22/23 have no verse anchors or no files; Cushan-rishathaim is paraphrased from Judges, not quoted.
+- Numbered ISBE URLs use `%28n%29`. Skipped on mismatch: Jason (1), Haran (2).
+- Tola links to 5465 (5464 is the undeleted duplicate).
+
 ## Source notes from the fifty-third batch (12-12): 19 entries, Artaxerxes to Philippi
 
 - Threads 5635-5639 (Artaxerxes, Matthias (apostle), Shebna, Jotham (son of Gideon), Ira the Jairite), 5640-5644 (Kamon, Maktesh, Nod (land of Cain), Fortunatus, Bedan), 5645-5649 (Hanamel, Bochim, Horesh, Tahpenes, Ishbi-benob), 5650-5653 (Bidkar, Betonim, Stoics, Philippi (Macedonia)). Map 109, MT slugs as titles. Thread IDs jumped from 5597 to 5635 because other sessions created threads. Thread 5464 (duplicate Tola) is still undeleted and unmapped.
