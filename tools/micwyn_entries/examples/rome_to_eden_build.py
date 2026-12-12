@@ -11,7 +11,7 @@ def cite(t,url): return f"«src:{t}|{url}»"
 NA='https://www.newadvent.org/cathen/'
 def pub(E):
     for n,t,s,body,pics in E:
-        build(body+(CREDIT if "«mt:" in body else ""),{},"",t,s,n,[{"search":a,"caption":b} for a,b in pics])
+        build(body+(CREDIT if "mistertranslation.com" in body or "«mt:" in body else ""),{},"",t,s,n,[{"search":a,"caption":b} for a,b in pics])
         j=open(n+".md").read(); print(n,len(j),j.count("[[picture"),len(pics),j.count("«"))
 
 def isb(w,t,who=None): return cite('International Standard Bible Encyclopedia (ed. J. Orr, 1939), "'+t+'"'+(' ('+who+')' if who else ''),'https://www.internationalstandardbible.com/'+w+'.html')
