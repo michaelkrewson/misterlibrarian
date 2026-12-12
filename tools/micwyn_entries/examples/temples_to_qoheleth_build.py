@@ -48,7 +48,7 @@ In the Gospels it had been under building for forty-six years.«mt:John 2:20» A
 
 ## Zerubbabel's house
 
-The returned exiles first set up the altar and then began the house.{jTe} Opposition from their neighbors stopped the work until the second year of Darius, when the prophets Haggai and Zechariah stirred up the builders, and it was finished about 515 BC.{jTe}{iT2} In later centuries it was desecrated by Antiochus and cleansed again under Judas Maccabeus, and when the Roman general Pompey conquered Jerusalem he entered the Holy of Holies, though he left everything undisturbed.{jTe}
+The returned exiles first set up the altar and then began the house.{jTe} Opposition from their neighbors stopped the work until the second year of Darius, when the prophets Haggai and Zechariah stirred up the builders, and it was finished in 515 BC.{jTe} In later centuries it was desecrated by Antiochus and cleansed again under Judas Maccabeus,{iT2} and when the Roman general Pompey conquered Jerusalem he entered the Holy of Holies, though he left everything undisturbed.{jTe}
 
 ## Herod's rebuilding
 

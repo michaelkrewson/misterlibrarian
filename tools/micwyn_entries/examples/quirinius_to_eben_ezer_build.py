@@ -50,7 +50,7 @@ When Quirinius came to take a census in AD 6, Judas and a Pharisee who joined hi
 
 ## His sons
 
-His teaching took hold, especially among the young.{jJg} Two of his sons led rebels and were crucified under the governor Tiberius Alexander (AD 46–48), and another son was one of the Jewish leaders in the war against Rome.{jJg}
+His teaching took hold, especially among the young.{jJg} Two of his sons led rebels and were crucified by the Roman governor of the years 46–48, and another son was one of the Jewish leaders in the war against Rome.{jJg}
 """
 
 iLy=isb('L/lydia-%282%29','Lydia (2)','S. F. Hunter')

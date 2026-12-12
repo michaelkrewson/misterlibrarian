@@ -62,7 +62,7 @@ se=f"""**Sela** is a Hebrew word for a rock or crag, used in the Bible both of n
 
 ## In the Bible
 
-The border of the Amorites is said to have run "from the Ascent of Scorpions, from the Rock and upward".{P("Judges",1)} Obadiah addresses Edom as "you who dwell in the clefts of the rock, whose seat is on high".{P("Obadiah",1)} According to 2 Kings 14:7, Amaziah of Judah took Sela after a victory in the Valley of Salt and renamed it Joktheel; the name also occurs in Isaiah 16:1.{iSe}
+The border of the Amorites is said to have run "from the Ascent of Scorpions, from the Rock and upward".{P("Judges",1)} Obadiah addresses Edom as "you who dwell in the clefts of the rock, whose seat is on high".{P("Obadiah",1)} According to 2 Kings 14:7, Amaziah of Judah took Sela after a victory in the Valley of Salt and renamed it Jokteel; the name also occurs in Isaiah 16:1.{iSe}
 
 ## Which rock
 
