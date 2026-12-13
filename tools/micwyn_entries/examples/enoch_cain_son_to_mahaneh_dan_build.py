@@ -60,7 +60,7 @@ hd=f"""**[Heldai, Tobijah, Jedaiah and Josiah son of Zephaniah](https://mistertr
 
 ## The gift from Babylon
 
-Zechariah was told to take from the exiles, from Heldai, Tobijah and Jedaiah, and to go the same day into the house of Josiah.«mt:Zechariah 6:10» With silver and gold he was to make crowns and set them on the head of Joshua son of Jehozadak.«mt:Zechariah 6:11» Tobijah and Jedaiah belonged to the party that had come from Babylon with the gift,{iTo}{iJe} and Josiah was the man at whose house in Jerusalem the prophet met them.{iJo}
+Zechariah was told to take from the exiles, from Heldai, Tobijah and Jedaiah, and to go the same day into the house of Josiah.«mt:Zechariah 6:10» From their gift he was to make crowns and set them on the head of Joshua son of Jehozadak.«mt:Zechariah 6:11» Tobijah and Jedaiah belonged to the party that had come from Babylon with the gift,{iTo}{iJe} and Josiah was the man at whose house in Jerusalem the prophet met them.{iJo}
 
 ## The memorial
 

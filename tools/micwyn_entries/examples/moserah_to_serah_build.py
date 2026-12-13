@@ -44,7 +44,7 @@ Gad's land is described as reaching "from Heshbon as far as Ramath-mizpeh, and B
 
 It may be the same as the Mizpah of Gilead.{iRm} W. Ewing thinks it probable that one place is meant by that Mizpah and Ramath-mizpeh: the place where Jacob and Laban parted and the home of Jephthah. It would then have lain north of Mahanaim. The site has not been fixed; Ewing mentions a ruin called Macfa, northwest of Jerash, as one that claims consideration.{iMz}
 """
-iRo=isb('R/rogelim','Rogelim'); jBz=ej('barzillai','Barzillai','Israel Moses Ta-Shma')
+iRo=isb('R/rogelim','Rogelim'); jBz=ej('barzillai','Barzillai','I. M. Ta-Shma')
 ro=f"""**Rogelim** was the home of Barzillai the Gileadite, who supported King David during Absalom's revolt.«mt:2 Samuel 17:27»{iRo}
 
 ## In the Bible
