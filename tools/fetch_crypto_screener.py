@@ -85,6 +85,7 @@ MARKETS_URL = ("https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd"
 CHART_URL = "https://api.coingecko.com/api/v3/coins/%s/market_chart?vs_currency=usd&days=%d"
 
 CHART_DAYS = 364          # under CoinGecko's public 365-day historical ceiling
+MARKETS_RETRY_WAIT_S = 65   # CoinGecko's free tier resets per minute
 MAX_SLOW_ATTEMPTS = 10    # a safety ceiling; the first 429 stops the run well before this
 SLOW_PACE_S = 3.5         # gap between per-coin historical calls — same pacing as the heat map
 SLOW_REFRESH_DAYS = 5     # how long a coin's cached series is trusted before it's due again
@@ -390,12 +391,27 @@ def _score_all(rows):
 
 def compute(skip_slow_crawl=False):
     ids_csv = ",".join(COIN_IDS.values())
-    try:
-        market = _get_json(MARKETS_URL % ids_csv)
-    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError,
-            ValueError) as exc:
-        print("  ! %s — %s" % (MARKETS_URL % ids_csv, exc), file=sys.stderr)
-        return None, None
+    # The Crypto Heat Map's step runs just before this one and its own slow crawl
+    # stops on CoinGecko's first 429, so the free tier is usually spent when this
+    # first call goes out: from 2026-11-22 to 2026-12-12 every run 429'd here and
+    # the board kept a three-week-old copy. One wait for the window to reset, then
+    # one retry (the workflow's runs are hours apart; a minute costs nothing).
+    market = None
+    for attempt in (1, 2):
+        try:
+            market = _get_json(MARKETS_URL % ids_csv)
+            break
+        except urllib.error.HTTPError as exc:
+            if exc.code == 429 and attempt == 1:
+                print("  ! coins/markets rate-limited — waiting %ds, then one retry"
+                      % MARKETS_RETRY_WAIT_S, file=sys.stderr)
+                time.sleep(MARKETS_RETRY_WAIT_S)
+                continue
+            print("  ! %s — %s" % (MARKETS_URL % ids_csv, exc), file=sys.stderr)
+            return None, None
+        except (urllib.error.URLError, TimeoutError, ValueError) as exc:
+            print("  ! %s — %s" % (MARKETS_URL % ids_csv, exc), file=sys.stderr)
+            return None, None
     if not isinstance(market, list) or not market:
         print("  ! coins/markets returned no rows", file=sys.stderr)
         return None, None
