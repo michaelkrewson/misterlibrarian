@@ -166,6 +166,8 @@ Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn
 - A scholar's given name can link (Oscar, Thomas, John, Benjamin): cite initials.
 - "anointed" links to the Anointed entry; reword.
 - Thin: hosah, tabbath, zereth-shahar, goiim-gilgal, shobach.
+- Two or more sources: davids-sons-in-jerusalem, mount-of-beatitudes, pliny-the-younger, shobi-son-of-nahash, solomons-dedication-prayer, tamar-south. One source: the other 14 (Tacitus New Catholic Encyclopedia; davids-ten-concubines and solomons-judgment Encyclopaedia Judaica; the rest ISBE). For Susanna and Hosah the outside source covers only the name or a namesake: the person rests on the Bible text.
+- Socoh (5569) is the Judah town; in 1 Kings 4:10 link the chapter instead.
 
 ## Source notes from the sixty-second batch (12-13): 20 entries, Aeneas to Serah
 

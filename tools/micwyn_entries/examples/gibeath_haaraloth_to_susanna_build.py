@@ -44,7 +44,7 @@ He appears in the roll of conquered kings, after the king of Dor: "[the king of 
 
 ## Which place
 
-G. F. Wright treats this as a third place of the name, a royal city associated with Dor and evidently on the maritime plain, and notes that Conder identifies it with Jiljuilieh, 30 miles south of Dor.{iGl2} The Septuagint reads *Galilee* at this point, where the Hebrew has [Gilgal](https://mistertranslation.com/joshua-12.html).{P("Joshua",12)}
+Israel's first camp after crossing the Jordan was called Gilgal, but G. F. Wright treats the king's town as a third and separate place of the name, a royal city associated with Dor and evidently on the maritime plain, and notes that Conder identifies it with Jiljuilieh, 30 miles south of Dor.{iGl2} The Septuagint reads *Galilee* at this point, where the Hebrew has [Gilgal](https://mistertranslation.com/joshua-12.html).{P("Joshua",12)}
 """
 iHs=isb('H/hosah','Hosah')
 ho=f"""**Hosah** was a doorkeeper whom David left with the ark of the covenant.«mt:1 Chronicles 16:38»
