@@ -157,6 +157,16 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the fifty-eighth batch (12-12): 20 entries, Adrammelech to the Valley of Beracah
+
+- Threads 5842-5861. Map 114. Examples: `adrammelech_to_kibroth_hattaavah_build.py`, `beautiful_gate_to_seven_churches_build.py`, `rephan_to_amram_build.py`, `polycarp_to_beracah_build.py`.
+- Reused: baal-peor -> 4712 (Peor), potiphars-wife -> 4511 (Potiphar, tells Genesis 39). river-of-egypt shares 5845 (Brook of Egypt); amram-jochebed -> 5856 (Amram; Jochebed is 4802).
+- Jewish Encyclopedia carries Aram-naharaim (`1701-aram-naharaim`): ISBE only redirects it to Syria, and that fetch had no text on it.
+- Catholic Encyclopedia (newadvent) covers Polycarp, Irenaeus and Justin Martyr, where ISBE and Judaica have no article. Attribute its judgments by author (Bacchus, Poncelet, Lebreton).
+- Judaica slugs can use "ben": `sheba-ben-bichri` exists, `sheba-son-of-bichri` does not.
+- Thin: Kibroth-hattaavah, Lehi, the Valley of Beracah, the Valley of Salt.
+- Link traps fixed: "Neapolis" (Justin's Flavia Neapolis linked to the Philippi seaport), "Cushan-rishathaim" (linked to Habakkuk's Cushan).
+
 ## Source notes from the fifty-seventh batch (12-12): 20 entries, Quirinius to Qoheleth
 
 - Two sources: Quirinius (ISBE chronology article by W. P. Armstrong + Judaica "Judah the Galilean"), Judas the Galilean, Eben-ezer, Stoning (ISBE "Punishments" + Jewish Encyclopedia "Capital Punishment"), Red Sea, Arabia, Jerusalem, the First and Second Temples, Qoheleth.
@@ -193,7 +203,7 @@ All ISBE only (no Judaica pages exist for these subjects; the `magi` page on the
 - Thin or single-source: En-eglaim, Hadad-rimmon, Shamir, Gomer, Demetrius, Magi, Carmel in Judah, Eleazar son of Dodo, Hananiah, Jason, Nadab, Eglon.
 - Judges 3, Habakkuk 3, Hosea 1/3, 2 Kings 22/23 have no verse anchors or no files; Cushan-rishathaim is paraphrased from Judges, not quoted.
 - Numbered ISBE URLs use `%28n%29`. Skipped on mismatch: Jason (1), Haran (2).
-- Tola links to 5465 (5464 is the undeleted duplicate).
+- Tola links to 5465 (5464 was a duplicate; removed 12-12).
 
 ## Source notes from the fifty-third batch (12-12): 19 entries, Artaxerxes to Philippi
 
