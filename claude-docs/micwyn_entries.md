@@ -157,6 +157,17 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the sixty-second batch (12-13): 20 entries, Aeneas to Serah
+
+- Threads 5968-5982, 5987, 5988, 5990-5992; map 118.
+- `reuse.py` carries a per-batch table: rewrite it (or run `all.py` on each name) for every batch, or the coverage check is skipped.
+- The linker excludes only the entry's own thread, so a title name that another entry holds (Ahimelech, Eliezer, Enoch, Zephaniah, Aijalon) links to the namesake. Fix: make the first mention an explicit link to the MT chapter and do not repeat the bare name, except where the other entry is the one meant.
+- Hyphenated names (Sela-hammahlekoth, Baal-shalishah) can link their first part to another entry.
+- ISBE "Gizrites" gives Kethibh and Qere the reverse of the Hebrew on 1 Samuel 27:8 (written Girzi, read Gizri). Follow the Hebrew.
+- `encyclopedia.com/.../enoch` is New Catholic Encyclopedia (J. Plastaras), not Encyclopaedia Judaica: check the footer before labelling.
+- Cainan: ISBE "Chronology of the Old Testament" (Edward Mack) carries the Septuagint insertion. Serah: Jewish Encyclopedia article 13435 (Bacher and Broydé).
+- Thin: aeneas, ahinoam-saul, beth-haggan, eliezer-son-of-dodavahu, ramath-mizpeh.
+
 ## Source notes from the sixty-first batch (12-13): 20 entries, Moab and Ammon to the Wise Woman of Abel
 
 - Threads 5939-5958; map 117. Six more pages mapped to existing entries: widow-of-nain 5064, widow-of-zarephath 5075, saph 5576 (Sibbecai), sons-of-rizpah 4724, wife-of-jeroboam 5913, jezreel-judah 4805 (its "Another Jezreel" section).
