@@ -11,7 +11,8 @@
 // files are served) picks that blog's map in agorai-redirects.json: an old entry URL
 // gets a 301 to its article. A blog in HOME moved whole, so its other pages (home,
 // tags, about) go to the matching place on Micwyn; images, feeds and sitemaps still
-// serve. The Ledger is not in HOME: its live boards stay here. West's BLOG has no map.
+// serve. The Ledger is not in HOME: its live boards stay here, except the Asset Board
+// (board.html), which 301s to Micwyn's own page since 2026-12-12. West's BLOG has no map.
 import MOVED from "./agorai-redirects.json";
 
 const AGORAI = "https://micwyn.com";

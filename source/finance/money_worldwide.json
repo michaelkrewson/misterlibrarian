@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 10:59 UTC",
+ "generated": "2026-12-13 02:25 UTC",
  "fx": {
   "base": "USD",
   "date": "2026-12-11",
@@ -78,7 +78,7 @@
     "usd_m3": 19186.620598526497,
     "broad_usd": 19186.620598526497,
     "broad_yoy_pct": 4.033554045253807,
-    "volatility_pct": 5.54509939173065,
+    "volatility_pct": 5.55471396207679,
     "turnover_usd": 2774400000000.0,
     "source": "European Central Bank BSI dataset (billions of euro → USD at today's rate)"
    },
@@ -101,7 +101,7 @@
     "usd_m3": 2874.898243657653,
     "broad_usd": 2874.898243657653,
     "broad_yoy_pct": 4.815261660556325,
-    "volatility_pct": 4.334780134619274,
+    "volatility_pct": 4.236845271279497,
     "turnover_usd": 556800000000.0
    },
    {
@@ -123,30 +123,8 @@
     "usd_m3": 1453.5321912387692,
     "broad_usd": 1453.5321912387692,
     "broad_yoy_pct": 3.878994856507889,
-    "volatility_pct": 6.915857868502558,
+    "volatility_pct": 6.928034157210716,
     "turnover_usd": 614400000000.0
-   },
-   {
-    "area": "Brazil",
-    "flag": "🇧🇷",
-    "currency": "BRL",
-    "source": "Banco Central do Brasil SGS API — série 1788 \"Base monetária restrita\" for M0 (the Bank's own definition: moeda em circulação e as reservas bancárias, currency in circulation + bank reserves — a single ready-made series, unlike Canada/Switzerland's two-series constructions) + Meios de pagamento M1/M2/M3 (thousands of reais)",
-    "m0": 438.019276,
-    "m0_date": "2026-10-01",
-    "usd_m0": 76.3458902271103,
-    "m1": 650.72489,
-    "m1_date": "2026-09-01",
-    "usd_m1": 113.42005647255677,
-    "m2": 7779.15191,
-    "m2_date": "2026-09-01",
-    "usd_m2": 1355.890734317536,
-    "m3": 14266.116876,
-    "m3_date": "2026-10-01",
-    "usd_m3": 2486.5558496156727,
-    "broad_usd": 2486.5558496156727,
-    "broad_yoy_pct": 8.686939895841505,
-    "volatility_pct": 16.41487668947492,
-    "turnover_usd": 86400000000.00002
    },
    {
     "area": "United Kingdom",
@@ -167,7 +145,7 @@
     "usd_m3": 4295.216191352346,
     "broad_usd": 4295.216191352346,
     "broad_yoy_pct": 3.9626252286292685,
-    "volatility_pct": 5.980937780546991,
+    "volatility_pct": 5.991366532710305,
     "turnover_usd": 979199999999.9999
    },
    {
@@ -189,7 +167,7 @@
     "usd_m3": 368.36529440840906,
     "broad_usd": 368.36529440840906,
     "broad_yoy_pct": 7.158175338761019,
-    "volatility_pct": 8.359771156344681,
+    "volatility_pct": 8.374026257132268,
     "turnover_usd": 124800000000.00002
    },
    {
@@ -211,7 +189,7 @@
     "usd_m3": null,
     "broad_usd": 53215.28006466485,
     "broad_yoy_pct": null,
-    "volatility_pct": 2.097100031481473,
+    "volatility_pct": 2.101156046608958,
     "turnover_usd": 816000000000.0
    },
    {
@@ -233,7 +211,7 @@
     "usd_m3": 3670.636658731876,
     "broad_usd": 3670.636658731876,
     "broad_yoy_pct": null,
-    "volatility_pct": 5.393154765081435,
+    "volatility_pct": 5.40271484814412,
     "turnover_usd": 182400000000.0
    },
    {
@@ -255,7 +233,7 @@
     "usd_m3": 10147.167493796525,
     "broad_usd": 10147.167493796525,
     "broad_yoy_pct": 0.6978010923988309,
-    "volatility_pct": 7.486621196381112,
+    "volatility_pct": 7.49876935761707,
     "turnover_usd": 1612800000000.0
    },
    {
@@ -277,7 +255,7 @@
     "usd_m3": 2295.5050307069123,
     "broad_usd": 2295.5050307069123,
     "broad_yoy_pct": 5.681886542741976,
-    "volatility_pct": 8.081617857631008,
+    "volatility_pct": 8.09700636806498,
     "turnover_usd": 585600000000.0
    },
    {
@@ -299,7 +277,7 @@
     "usd_m3": 314.41737834003993,
     "broad_usd": 314.41737834003993,
     "broad_yoy_pct": 6.858894396291215,
-    "volatility_pct": 5.5446775866228055,
+    "volatility_pct": 5.55426130948824,
     "turnover_usd": 67199999999.99999
    },
    {
@@ -321,7 +299,7 @@
     "usd_m3": 496.71185172393945,
     "broad_usd": 496.71185172393945,
     "broad_yoy_pct": null,
-    "volatility_pct": 9.293581618149004,
+    "volatility_pct": 9.309274549054603,
     "turnover_usd": null
    },
    {
@@ -343,7 +321,7 @@
     "usd_m3": 708.2159555589845,
     "broad_usd": 708.2159555589845,
     "broad_yoy_pct": null,
-    "volatility_pct": 3.3988367314671497,
+    "volatility_pct": 3.404750295060424,
     "turnover_usd": null
    },
    {
@@ -365,7 +343,7 @@
     "usd_m3": 247.2443917169974,
     "broad_usd": 247.2443917169974,
     "broad_yoy_pct": null,
-    "volatility_pct": 8.338503514184199,
+    "volatility_pct": 8.351134492043878,
     "turnover_usd": null
    },
    {
@@ -464,9 +442,9 @@
     "broad_usd": null
    }
   ],
-  "total_broad_usd_b": 125293.16719403947,
-  "n_resolved": 15,
-  "n_total": 20
+  "total_broad_usd_b": 122806.6113444238,
+  "n_resolved": 14,
+  "n_total": 19
  },
  "reserves_fx": {
   "rows": [
@@ -624,7 +602,7 @@
   "total_usd": 3226564198411.1255,
   "world_official_tonnes_estimate": 36600,
   "price_usd_oz": 3743.699951171875,
-  "price_as_of": "2026-12-12 10:55 UTC",
+  "price_as_of": "2026-12-13 02:20 UTC",
   "world_market_value_usd": 26030249799283.1,
   "source_note": "World Gold Council, compiled from IMF International Financial Statistics reporting; most recent WGC compilation as of early 2026 (Q4 2025 / Q1 2026 reporting round, per-country update cadence varies — several countries report only quarterly or annually). Tonnages are official-sector holdings only — they exclude private and unofficial holdings entirely."
  },
@@ -2003,17 +1981,17 @@
   "world_debt_usd_b": 120669.37616820235
  },
  "bitcoin": {
-  "price_usd": 47676.1015625,
-  "market_cap_usd": 959450107277.4642,
+  "price_usd": 47892.23828125,
+  "market_cap_usd": 963814682550.5413,
   "btc_rank": 16,
-  "volatility_pct": 40.735756791488015,
-  "turnover_usd": 25050898871.910503,
-  "broad_yoy_pct": 0.8167348342168936,
+  "volatility_pct": 40.735695990361904,
+  "turnover_usd": 16640500186.5369,
+  "broad_yoy_pct": 0.8167221517803731,
   "lineup": [
    {
-    "label": "Broad money — 15 economies with live data",
-    "usd": 125293167194039.47,
-    "note": "The 15 economies on the Money Supply page with a real, current figure today — a genuine floor under the true global figure, not the whole world's money supply."
+    "label": "Broad money — 14 economies with live data",
+    "usd": 122806611344423.8,
+    "note": "The 14 economies on the Money Supply page with a real, current figure today — a genuine floor under the true global figure, not the whole world's money supply."
    },
    {
     "label": "Gold — all above-ground supply",
@@ -2022,7 +2000,7 @@
    },
    {
     "label": "Bitcoin — total market cap",
-    "usd": 959450107277.4642,
+    "usd": 963814682550.5413,
     "note": "21 million coins, fixed by consensus rule — the fixed point this whole lineup is measured against."
    }
   ]
