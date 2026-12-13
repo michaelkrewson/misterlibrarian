@@ -705,3 +705,17 @@ This overrides anything earlier in this file about how to word quotations.
 - Verse numbers follow Mister Translation's current standard (English) numbering; check every anchor against the live page.
 - The 2026-12-07 rewrite edited the live text. The example build scripts predate it: to change a published entry, start from its live body (GET /api/v1/threads/<id>) and POST the body without "pictures".
 
+
+## Batch 64 (2026-12-13): the last four subjects
+
+Threads 6058 Kue, 6059 Ketef Hinnom, 6060 The Instruction of Amenemope, 6061 The Theodotos Inscription. Map 120. With these, every MT
+encyclopedia subject in `micwyn_stubs.json` points to a Micwyn entry.
+
+- Sources outside the usual set: Center for Online Judaic Studies (cojs.org), TheTorah.com, Biblical Archaeology Society sidebars,
+  Associates for Biblical Research, University of Michigan image database, City of David timeline, New Catholic Encyclopedia and
+  Encyclopaedia Judaica on encyclopedia.com.
+- Weakest: the Amenemope papyrus facts (EA 10474, copyist, 1888, 1923, length) rest on an unsigned Bible-notes page (deepbible.org)
+  and W. van den Dungen's maat.sofiatopia.org. The British Museum record refused the fetch and Playwright is not installed here.
+- Dropped from the old MT pages for lack of a source read: Theodotos stone's size and Rockefeller Museum location; Amenemope
+  papyrus "acquired at Thebes" (accounts differ: Akhmim or Thebes).
+- TheTorah.com pages give only the abstract and footnotes to a plain fetch of the Schipper article.
