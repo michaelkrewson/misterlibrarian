@@ -157,6 +157,17 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the sixtieth batch (12-12): 20 entries, Dalmanutha to the Forest of Ephraim
+
+- Threads 5904-5923; map 116. Three more pages were mapped to existing entries that already cover them: perez-uzzah to 5219 (Uzzah), zererah to 5180 (Zarethan), leshem to 5038 (Dan, city). Before writing an entry for a variant name or a second spelling, read the existing thread.
+- Many ISBE pages are one-line "See X" stubs. Follow the reference before judging a subject thin.
+- A long ISBE article can have a different signer for each numbered section: Jeroboam I is S. K. Mosiman, and W. Shaw Caldecott signs only Jeroboam II. Read the signer at the end of the section used.
+- Upper pool: ISBE "Fuller's Field, The" (Masterman) sets out three views; "Cistern; Well; Pool; Aqueduct" (Dickie) says the pool of Siloam.
+- Simeon Niger: ISBE "Simeon (2)" (Hunter), section (5). "Symeon" and "Niger" are stubs.
+- John of Patmos: ISBE "Revelation of John" (Orr), "Patmos" (Harry), "John the Apostle" (Iverach); Catholic Encyclopedia "Dionysius of Alexandria" (Chapman).
+- Thin: dalmanutha, simeon-niger, ethanim, forest-of-ephraim.
+- Link trap found: a bare birth name can link to a namesake (Eliakim pointed to Hezekiah's officer). Write "the future Jehoiakim".
+
 ## Source notes from the fifty-ninth batch (12-12): 20 entries, Abanah and Pharpar to Sibmah
 
 - Threads 5874-5893. Map 115. Examples: `abanah_to_rimmon_build.py`, `rock_of_rimmon_to_phoenix_build.py`, `naamah_to_horse_gate_build.py`, `captain_to_haran_build.py`.
