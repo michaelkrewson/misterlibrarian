@@ -715,7 +715,9 @@ encyclopedia subject in `micwyn_stubs.json` points to a Micwyn entry.
   Associates for Biblical Research, University of Michigan image database, City of David timeline, New Catholic Encyclopedia and
   Encyclopaedia Judaica on encyclopedia.com.
 - Weakest: the Amenemope papyrus facts (EA 10474, copyist, 1888, 1923, length) rest on an unsigned Bible-notes page (deepbible.org)
-  and W. van den Dungen's maat.sofiatopia.org. The British Museum record refused the fetch and Playwright is not installed here.
+  and W. van den Dungen's maat.sofiatopia.org. The British Museum record sits behind a Cloudflare bot check
+  (refused to plain fetches and to headed Chrome).
+- Kue rests on one source (Encyclopaedia Judaica, "Que"); the Bible Encyclopedia has no Kue article.
 - Dropped from the old MT pages for lack of a source read: Theodotos stone's size and Rockefeller Museum location; Amenemope
   papyrus "acquired at Thebes" (accounts differ: Akhmim or Thebes).
 - TheTorah.com pages give only the abstract and footnotes to a plain fetch of the Schipper article.
