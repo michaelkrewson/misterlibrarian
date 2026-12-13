@@ -157,6 +157,16 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the sixty-first batch (12-13): 20 entries, Moab and Ammon to the Wise Woman of Abel
+
+- Threads 5939-5958; map 117. Six more pages mapped to existing entries: widow-of-nain 5064, widow-of-zarephath 5075, saph 5576 (Sibbecai), sons-of-rizpah 4724, wife-of-jeroboam 5913, jezreel-judah 4805 (its "Another Jezreel" section).
+- Before drafting, check the remaining subjects against existing entry bodies; several are already covered. A word count on a whole thread page includes page chrome, so read the body.
+- Never cite an article from a search snippet of another Micwyn entry; open the article.
+- Junia: ISBE "Andronicus" (H. E. Jacobs) and Chrysostom, Homily 31 on Romans (newadvent.org/fathers/210231.htm). Do not put "New Advent" in a cite label: "Advent" auto-links.
+- "the sun set" auto-links the Sun entry.
+- Jailer: ISBE "Philippi" (M. N. Tod); "Jailor" is a stub.
+- Thin: bamoth-baal, eliezer, jonathan-son-of-shimeah, tishbe, titius-justus, heli.
+
 ## Source notes from the sixtieth batch (12-12): 20 entries, Dalmanutha to the Forest of Ephraim
 
 - Threads 5904-5923; map 116. Three more pages were mapped to existing entries that already cover them: perez-uzzah to 5219 (Uzzah), zererah to 5180 (Zarethan), leshem to 5038 (Dan, city). Before writing an entry for a variant name or a second spelling, read the existing thread.
