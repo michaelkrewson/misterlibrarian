@@ -81,7 +81,7 @@ ASSETS = [
     {"name": "NVIDIA",             "symbol": "NVDA",    "kind": "stock",  "country": "🇺🇸", "domain": "nvidia.com"},
     {"name": "Alphabet (Google)",  "symbol": "GOOGL",   "kind": "stock",  "country": "🇺🇸", "domain": "abc.xyz"},
     {"name": "Amazon",             "symbol": "AMZN",    "kind": "stock",  "country": "🇺🇸", "domain": "amazon.com"},
-    {"name": "Saudi Aramco",       "symbol": "2222.SR", "kind": "stock",  "country": "🇸🇦", "domain": "aramco.com"},
+    {"name": "Saudi Aramco",       "symbol": "2222.SR", "kind": "stock",  "country": "🇸🇦", "domain": "aramco.com", "cur": "SAR"},
     {"name": "Meta Platforms",     "symbol": "META",    "kind": "stock",  "country": "🇺🇸", "domain": "meta.com"},
     {"name": "Berkshire Hathaway", "symbol": "BRK-B",   "kind": "stock",  "country": "🇺🇸", "domain": "berkshirehathaway.com"},
     {"name": "Broadcom",           "symbol": "AVGO",    "kind": "stock",  "country": "🇺🇸", "domain": "broadcom.com"},
@@ -205,11 +205,62 @@ def _fast(symbol):
             g("previous_close", "previousClose"))
 
 
+# Currencies pegged to the dollar: used only when the live FX quote fails.
+PEGGED_USD = {"SAR": 1 / 3.75, "AED": 1 / 3.6725, "HKD": 1 / 7.8}
+
+
+def _currency(asset, symbol):
+    """The currency a symbol is quoted in, upper-case.
+
+    A listing outside the US carries its currency on its ASSETS row ("cur"), so a failed
+    read can never put it back in local money; the live read is only a cross-check there
+    and is what catches a row that was added without one.
+    """
+    known = (asset.get("cur") or "").upper()
+    try:
+        fi = yf.Ticker(symbol).fast_info
+        try:
+            live = fi["currency"]
+        except Exception:
+            live = getattr(fi, "currency", None)
+    except Exception:
+        live = None
+    live = (live or "").upper()
+    if known and live and live != known:
+        print(f"  ! {symbol}: Yahoo says {live}, the list says {known}; using {known}", file=sys.stderr)
+    return known or live or "USD"
+
+
+def _usd_rate(cur):
+    """Dollars per one unit of `cur`, or None if it cannot be had.
+
+    Aramco (2222.SR) quotes in riyals: before this its riyal market cap was ranked
+    against dollar ones, putting it at #2 with ~$6.5T instead of ~$1.7T.
+    """
+    if cur == "USD":
+        return 1.0
+    _, last, _ = _fast(f"{cur}USD=X")
+    if last and last > 0:
+        return last
+    return PEGGED_USD.get(cur)
+
+
 def one(asset, btc_circulating):
     """One board row, or None if it could not be priced."""
     sym = asset.get("px") or asset["symbol"]
     spark = _bars(sym)
     mcap, last, prev = _fast(sym)
+    cur = _currency(asset, sym)
+    if cur != "USD":
+        rate = _usd_rate(cur)
+        if rate is None:
+            print(f"  ! {asset['symbol']}: quoted in {cur}, no USD rate, dropped",
+                  file=sys.stderr)
+            return None
+        mcap = mcap * rate if mcap else mcap
+        last = last * rate if last else last
+        prev = prev * rate if prev else prev
+        spark = [x * rate for x in spark] if spark else spark
 
     price = last if last is not None else (spark[-1] if spark else None)
     if price is None:
