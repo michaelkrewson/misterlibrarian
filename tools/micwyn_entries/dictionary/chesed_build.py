@@ -1,7 +1,7 @@
 from dhead import *
 W='חסד'
 intro,md,N=every('*Chesed*','chesed','The list includes two verses where the same letters carry the sense of shame or reproach (Leviticus 20:17 and Proverbs 14:34) and two where they are part of a name (1 Kings 4:10 and 1 Chronicles 3:20). ')
-isL=isbd('L/lovingkindness','Lovingkindness'); isK=isbd('K/kindness','Kindness'); isM=isbd('M/mercy-merciful','Mercy; Merciful')
+isL=isbd('L/lovingkindness','Lovingkindness','W. L. Walker'); isK=isbd('K/kindness','Kindness'); isM=isbd('M/mercy-merciful','Mercy; Merciful','W. L. Walker')
 body=f"""**Chesed** (חֶסֶד, also written *hesed*) is a Hebrew noun for goodness and kindness, used of people toward one another and above all of God.«bdb»
 
 ## At a glance
@@ -9,7 +9,7 @@ body=f"""**Chesed** (חֶסֶד, also written *hesed*) is a Hebrew noun for good
 | | |
 |---|---|
 | Hebrew | חֶסֶד (*chesed*) |
-| Written in English | chesed, hesed, checed |
+| Written in English | chesed, hesed, checedh |
 | Part of speech | masculine noun |
 | Main meanings | goodness, kindness; a second word spelled the same means shame or reproach |
 | Verses in the Hebrew Bible | {N} (listed at the end of this entry) |
@@ -29,7 +29,7 @@ When Jehovah passes before Moses, the proclamation calls him "abundant in steadf
 
 ## The words that go with it
 
-*Chesed* is often joined to other words. The lexicon shows it paired repeatedly with *emet*, truth or faithfulness, and also standing beside compassion, justice and righteousness.«bdb» Micah asks what Jehovah requires: "to do justice, and to love kindness, and to walk modestly with your God".«mt:Micah 6:8»
+*Chesed* is often joined to other words. The lexicon shows it paired repeatedly with [*emet*](https://micwyn.com/t/4168), truth or faithfulness, and also standing beside compassion, justice and righteousness.«bdb» Micah asks what Jehovah requires: "to do justice, and to love kindness, and to walk modestly with your God".«mt:Micah 6:8»
 
 ## Loyalty owed to God
 
@@ -51,7 +51,7 @@ The origin is not certain. Klein relates the noun for kindness to *chasid*, "pio
 
 Jastrow's dictionary of rabbinic Hebrew and Aramaic gives grace, kindness, love and charity, with the plural *chasadim* for acts of kindness.«jastrow» It quotes a saying from the Talmud that charity is rewarded only in proportion to the kindness in it.«jastrow»
 
-## In Greek and the New Testament
+## In Greek
 
 In the New Testament "mercy" translates *eleos*, the word that usually stands for *chesed* in the Greek Old Testament, and it often appears beside grace, *charis*, in the greetings of the letters.{isM}
 """

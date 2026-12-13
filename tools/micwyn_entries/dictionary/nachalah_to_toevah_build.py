@@ -133,7 +133,7 @@ The noun comes from the root *kaved*.«klein»
 
 Jastrow gives importance, honor, respect and dignity, and quotes the Talmud's principle that human dignity is so important that it may even set aside a biblical rule.«jastrow»
 
-## In the New Testament
+## In Greek
 
 The Greek noun *doxa* in the great majority of cases represents *kavod*, so that the idea behind it stays Hebrew.{isG}
 """
