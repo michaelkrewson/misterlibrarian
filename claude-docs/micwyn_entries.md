@@ -166,6 +166,7 @@ Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn
 - Titles lengthened so a bare name does not auto-link the wrong thing: "Phoenix (harbor of Crete)", "Deborah (nurse of Rebekah)", "Haran son of Terah", "The House of Rimmon".
 - Three creates returned HTTP 500 (Naamah, Zeresh, Sibmah). Thread IDs stayed consecutive and search found nothing, so they were safe to retry once.
 - Link trap fixed: "vessels of silver, gold" linked both elements (Toi).
+- Michael, 12-12: every entry should link back to Mister Translation. An entry with no verse citation gets a last line "**In Mister Translation:** ..." linking the chapter notes that bring the subject up (added live to 5774 Josephus, 5768 Qumran, 5857-5859 and 5887). The example build files do not carry that line.
 
 ## Source notes from the fifty-eighth batch (12-12): 20 entries, Adrammelech to the Valley of Beracah
 
