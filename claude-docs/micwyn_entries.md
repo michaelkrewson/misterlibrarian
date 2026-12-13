@@ -721,3 +721,21 @@ encyclopedia subject in `micwyn_stubs.json` points to a Micwyn entry.
 - Dropped from the old MT pages for lack of a source read: Theodotos stone's size and Rockefeller Museum location; Amenemope
   papyrus "acquired at Thebes" (accounts differ: Akhmim or Thebes).
 - TheTorah.com pages give only the abstract and footnotes to a plain fetch of the Schipper article.
+
+## Dictionary batch 1 (2026-12-13): chesed, nachalah, mishpat, kavod, toevah (threads 6065-6069, map 121)
+
+3,101 English `dict/` entries; 15 now have a full Micwyn entry (10 pilot + these). Order: most chapter pages linking first. `dict/` pages
+are left whole (no pointer stubs), as in the pilot. Tools: `tools/micwyn_entries/dictionary/` (run from a copy in
+`~/.cache/micwyn_entries/<batch>/`; `head.py` and `common.py` sit beside them).
+
+- **Verse lists: use `vmap.py`, not `vconc.py`.** `vconc.py` links by Hebrew verse number, which is wrong on converted pages. `vmap.py`
+  matches each verse to the page by its Hebrew text (near-match fallback for written/read pairs).
+- Name verse-list files `vl_<word>.md`: a list named `<word>.md` is overwritten by the built entry and then nested inside the next build.
+- `mk.build` resolves `«cites»` only in the body: the "Every verse" intro goes in the body, only the list in `verses`.
+- Vowel filters must ignore cantillation marks. Review what a filter drops, and also what it keeps (homographs spelled alike with the same
+  vowels, e.g. nachalah "to the brook" Ezek 47:19, 48:28 and "sick" Isa 17:11).
+- Link traps: "Mechon Mamre" links to the place Mamre, book names in list headings link to people, "earth" links to the planet
+  (`nolink()` in `dhead.py`).
+- `map.sh` writes into the `ency:` block; dictionary keys need `~/.cache/micwyn_entries/mapdict.sh` (inserts after `dict: {`).
+- Not yet solved: the two most-linked subjects (setumah/petuchah, ketiv/qere) are scribal marks, not words, and need an
+  encyclopedia-style shape; Greek words need a lexicon source and concordance.

@@ -1,0 +1,39 @@
+import json,urllib.parse,sys,re
+from head import *
+sys.path.insert(0,"/Users/michaelkrewson/projects/misterlibrarian/.claude/worktrees/mt-entries-b6/tools/micwyn_entries")
+from mk import build, MAMRE
+def isbd(w,t,who=None): return cite('International Standard Bible Encyclopedia (ed. J. Orr, 1939), "'+t+'"'+(' ('+who+')' if who else ''),'https://www.internationalstandardbible.com/'+w+'.html')
+def lex(word):
+    u='https://www.sefaria.org/api/words/'+urllib.parse.quote(word)
+    return {'bdb':f'"{word}", Brown–Driver–Briggs lexicon, via Sefaria: {u}',
+            'klein':f'"{word}", E. Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*, via Sefaria: {u}',
+            'jastrow':f'"{word}", M. Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, via Sefaria: {u}',
+            'mamre':MAMRE}
+def every(word_md,name,extra,drop=()):
+    import vmap,shlex
+    a=shlex.split([l for l in open('lists.sh') if f'> vl_{name}.md' in l][0])
+    H,_=vmap.hits(re.compile(a[2]),re.compile(a[3]))
+    keep=[x for x in H if (x[0],x[1],x[2]) not in drop]; assert len(H)-len(keep)==len(drop)
+    md,linked,un=vmap.render(keep)
+    assert sum(int(x) for x in re.findall(r'\*\* \((\d+)\):',md))==len(keep), name
+    assert not [u for u in un if vmap.page(u.rsplit(' ',1)[0],int(u.rsplit(' ',1)[1].split(':')[0]))], (name,un)
+    intro=(f"\n## Every verse\n\n{word_md} stands as a noun in {len(keep)} verses of the Hebrew Bible. {extra}"
+           "They were found by searching the Masoretic text as published by Mechon Mamre for the noun's forms, with their prefixes and endings, and sorting out other words by their vowel points; each matched form was checked, not every verse.«mamre» "
+           "A linked reference opens that verse on Mister Translation and follows its numbering. A reference without a link is to a chapter not yet translated there, and follows the Hebrew numbering.\n")
+    return intro,md,len(keep)
+def nolink(body):
+    import os
+    R="/Users/michaelkrewson/projects/misterlibrarian/.claude/worktrees/mt-entries-b6/"
+    def book(m):
+        sl=re.sub(r"[^a-z0-9]+","-",m.group(1).lower()).strip("-")
+        u=f"https://mistertranslation.com/{sl}-1.html" if os.path.exists(R+sl+"-1.html") else "https://mechon-mamre.org/"
+        return f"- **[{m.group(1)}]({u})** ("
+    body=re.sub(r"^- \*\*([^*\[]+)\*\* \(",book,body,flags=re.M)
+    body=body.replace("Mechon Mamre","[Mechon Mamre](https://mechon-mamre.org/)")
+    for q,url in [("Judge of all the earth","genesis-18.html#v18-25"),("fullness of all the earth","isaiah-6.html#v6-3")]:
+        body=body.replace(q,q[:-5]+f"[earth](https://mistertranslation.com/{url})")
+    return body
+def pubd(slug,title,sub,body,fixed,intro,md):
+    build(body+intro,fixed,md+"\n"+CREDIT,title,sub,slug)
+    j=json.load(open(slug+".json")); j["body"]=nolink(j["body"]); json.dump(j,open(slug+".json","w"),ensure_ascii=False)
+    j=j["body"]; open(slug+".md","w").write(j); print(slug,len(j),"raw marks:",j.count("«"),"h2:",j.count("\n## "))
