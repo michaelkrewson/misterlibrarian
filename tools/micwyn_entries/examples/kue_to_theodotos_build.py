@@ -45,7 +45,7 @@ The export of Solomon's horses was "from Egypt, and from Kue: the king’s trade
 
 ## The word
 
-The Hebrew word read here as "from Kue" is *miqveh*, and according to the Encyclopaedia Judaica it was generally misunderstood.{jQ} The same letters also mean a gathering, and older versions divide: the King James Version has "linen yarn" and the American Standard Version "in droves".{P("1 Kings",10)}
+The Hebrew word read here as "from Kue" is *miqveh*, and according to the Encyclopaedia Judaica it was generally misunderstood.{jQ}
 
 ## The land
 
