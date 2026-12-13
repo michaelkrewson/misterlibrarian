@@ -15,6 +15,7 @@ LINES = {
     'polycarp': 'Polycarp comes up in the notes at ' + _l('1 Timothy 5:9', '1-timothy-5.html#v5-9') + ' and ' + _l('1 Timothy 6:10', '1-timothy-6.html#v6-10') + '.',
     'irenaeus': 'Irenaeus comes up in the notes at ' + _l('1 Timothy 4:3', '1-timothy-4.html#v4-3') + '.',
     'justin-martyr': 'Justin comes up in the notes at ' + _l('1 Thessalonians 5:26', '1-thessalonians-5.html#v5-26') + '.',
+    'pliny-the-younger': "Pliny's letter comes up in the notes at " + _l('1 Timothy 3:11', '1-timothy-3.html#v3-11') + '.',
     'marcion': 'Marcion comes up in the notes at ' + _l('1 Timothy 6:20', '1-timothy-6.html#v6-20') + '.',
 }
 

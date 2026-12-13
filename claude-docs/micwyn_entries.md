@@ -157,6 +157,16 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the sixty-third batch (12-13): 20 entries, Shobach to Tacitus
+
+- Threads 6003-6022; map 119.
+- Sources: Mount of Beatitudes has Catholic Encyclopedia 02369a (J. F. Fenlon; Karn Hattin) and EJ "Tabgha"; ISBE never uses the name. Pliny: New Catholic Encyclopedia (M. R. P. McGuire) and the Fordham sourcebook text of Letters 10.96-97; Tacitus: New Catholic Encyclopedia (W. R. F. Tongue). The Catholic Encyclopedia has no article under either Roman.
+- encyclopedia.com "david" is New Catholic Encyclopedia (F. Buck), not Encyclopaedia Judaica.
+- Hosah the doorkeeper has no outside source found: it rests on 1 Chronicles 16 alone (ISBE "Hosah" is the town).
+- A scholar's given name can link (Oscar, Thomas, John, Benjamin): cite initials.
+- "anointed" links to the Anointed entry; reword.
+- Thin: hosah, tabbath, zereth-shahar, goiim-gilgal, shobach.
+
 ## Source notes from the sixty-second batch (12-13): 20 entries, Aeneas to Serah
 
 - Threads 5968-5982, 5987, 5988, 5990-5992; map 118.
