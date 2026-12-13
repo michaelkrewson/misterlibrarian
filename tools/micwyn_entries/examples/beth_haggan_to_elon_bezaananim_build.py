@@ -42,7 +42,7 @@ The Septuagint, the Greek translation of the Old Testament, does insert a name b
 
 ## Another Cainan
 
-The same Greek name stands again in the next verse of Luke's list, for the man Mister Translation calls Kenan.«mt:Luke 3:37»{iCa} Kenan was a son of Enosh, the son of Seth.{iKe}
+The same Greek name stands again in the next verse of Luke's list, for Kenan, a son of Enosh and grandson of Seth.«mt:Luke 3:37»{iCa}{iKe}
 """
 iEl=isb('E/eliezer','Eliezer','S. F. Hunter')
 el=f"""**[Eliezer son of Dodavahu](https://mistertranslation.com/2-chronicles-20.html)** was a prophet from Mareshah who spoke against King Jehoshaphat of Judah over an alliance with the king of Israel.«mt:2 Chronicles 20:37»{iEl}
@@ -60,7 +60,7 @@ eo=f"""**Elon the Zebulunite** was one of the judges of Israel.«mt:Judges 12:11
 
 ## In the Bible
 
-Elon judged Israel for ten years. When he died he was buried in [Aijalon](https://mistertranslation.com/judges-12.html), in the land of Zebulun.«mt:Judges 12:11»«mt:Judges 12:12» The site of this Aijalon is unknown; it is a different town from the better-known Aijalon northwest of Jerusalem.{iAi}
+Elon judged Israel for ten years. When he died he was buried in [Aijalon](https://mistertranslation.com/judges-12.html), in the land of Zebulun.«mt:Judges 12:11»«mt:Judges 12:12» Its site is unknown; it is a different town from the better-known Aijalon northwest of Jerusalem.{iAi}
 
 ## The name
 

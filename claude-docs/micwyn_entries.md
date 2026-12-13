@@ -167,6 +167,9 @@ Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn
 - `encyclopedia.com/.../enoch` is New Catholic Encyclopedia (J. Plastaras), not Encyclopaedia Judaica: check the footer before labelling.
 - Cainan: ISBE "Chronology of the Old Testament" (Edward Mack) carries the Septuagint insertion. Serah: Jewish Encyclopedia article 13435 (Bacher and Broydé).
 - Thin: aeneas, ahinoam-saul, beth-haggan, eliezer-son-of-dodavahu, ramath-mizpeh.
+- map.sh's key list must end with a comma; without it `node --check` fails in the new worktree.
+- Also seen: a scholar's full name can link (Israel Moses Ta-Shma), so cite initials; 'Beeroth' links inside Beeroth-bene-jaakan.
+- A second source beyond ISBE: ahimelech-hittite (EJ), enoch-cain-son (New Catholic Encyclopedia), rogelim (EJ), serah (Jewish Encyclopedia). The other 16 rest on ISBE.
 
 ## Source notes from the sixty-first batch (12-13): 20 entries, Moab and Ammon to the Wise Woman of Abel
 
