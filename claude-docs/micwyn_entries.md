@@ -157,6 +157,16 @@ Text added to such a subject's `library_data.py` entry no longer shows on its pa
 entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
 Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
 
+## Source notes from the fifty-ninth batch (12-12): 20 entries, Abanah and Pharpar to Sibmah
+
+- Threads 5874-5893. Map 115. Examples: `abanah_to_rimmon_build.py`, `rock_of_rimmon_to_phoenix_build.py`, `naamah_to_horse_gate_build.py`, `captain_to_haran_build.py`.
+- Sources: two works for Abanah and Pharpar (ISBE + Jewish Encyclopedia), Rock of Etam and House of Rimmon (ISBE + Judaica), Deborah, Naamah and Haran (mostly ISBE, one Judaica point each). Marcion: Catholic Encyclopedia ("Marcionites", 09645c, J. Arendzen) only. The rest ISBE only.
+- Thin: Toi, Zeresh, Naamah, Haran, Salmone.
+- Planned and dropped: Serah and Susanna (ISBE gives one line or nothing, Judaica slugs fail); Tacitus and Pliny (encyclopedia.com pages are New Catholic Encyclopedia reprints and newadvent has no article).
+- Titles lengthened so a bare name does not auto-link the wrong thing: "Phoenix (harbor of Crete)", "Deborah (nurse of Rebekah)", "Haran son of Terah", "The House of Rimmon".
+- Three creates returned HTTP 500 (Naamah, Zeresh, Sibmah). Thread IDs stayed consecutive and search found nothing, so they were safe to retry once.
+- Link trap fixed: "vessels of silver, gold" linked both elements (Toi).
+
 ## Source notes from the fifty-eighth batch (12-12): 20 entries, Adrammelech to the Valley of Beracah
 
 - Threads 5842-5861. Map 114. Examples: `adrammelech_to_kibroth_hattaavah_build.py`, `beautiful_gate_to_seven_churches_build.py`, `rephan_to_amram_build.py`, `polycarp_to_beracah_build.py`.
