@@ -58,7 +58,7 @@ Solomon placed in the hall the two hundred large shields and three hundred other
 The same work calls the whole construction obscure and doubtful, saying that the few details given have baffled commentators.{iTa} It is disputed, for example, whether the count of forty-five, fifteen to a row, refers to the pillars or to side chambers; if it refers to the pillars, the Greek translation's reading of three rows instead of four is preferable.{iTa}
 """
 
-iVs=isb('S/salt-valley-of','Salt, Valley of')
+iVs=isb('S/salt-valley-of','Salt, Valley of','E. W. G. Masterman')
 vs=f"""**The Valley of Salt** was the scene of victories over Edom in the reigns of David and, later, of Amaziah.{iVs}
 
 ## In the Bible
@@ -81,7 +81,7 @@ John greets "the seven congregations in Asia" and is told to write what he sees 
 
 In his vision John sees seven stars and seven golden lampstands, and is told that "the seven stars are angels of the seven congregations, and the seven lampstands are seven congregations".{P("Revelation",1)} A letter follows for each church.{P("Revelation",2)}{P("Revelation",3)}
 
-Who the angels are has been variously understood. E. J. Banks notes that the word *angel* can mean a superhuman guardian or, in some passages, a human being.{iAn} He suggests that, the letters being figurative, the angels may be too, and may stand for the bishops who presided over the churches or be personifications of the churches themselves.{iAn}
+Who the angels are has been variously understood. E. J. Banks notes that the word *angel* can mean a superhuman guardian or, in some passages, a human being.{iAn} Banks suggests that, the letters being figurative, the angels may be too, and may stand for the bishops who presided over the churches or be personifications of the churches themselves.{iAn}
 """
 
 pub([("beautiful-gate","The Beautiful Gate","The temple gate where Peter and John healed a lame man",bg,[]),
