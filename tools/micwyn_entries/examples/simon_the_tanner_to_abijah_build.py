@@ -24,7 +24,7 @@ st=f"""**Simon the tanner** was the man in Joppa with whom the apostle Peter lod
 
 ## In the book of Acts
 
-Peter stayed "in Joppa for considerable days with a certain Simon, a tanner".«mt:Acts 9:43» Cornelius was told to send to Joppa for Peter: "this man is a guest with a certain Simon, a tanner, whose house is by the sea."«mt:Acts 10:5»«mt:Acts 10:6»«mt:Acts 10:32»
+Peter stayed "in Joppa for considerable days with a certain Simon, a tanner".«mt:Acts 9:43» Cornelius, a centurion at Caesarea, was told to send to Joppa for Peter: "this man is a guest with a certain Simon, a tanner, whose house is by the sea."«mt:Acts 10:1»«mt:Acts 10:5»«mt:Acts 10:6»«mt:Acts 10:32»
 
 ## A despised trade
 
@@ -76,7 +76,7 @@ A young Levite from Bethlehem in Judah, not named at first, came to the house of
 
 ## Moses or Manasseh
 
-The traditional Hebrew text calls Gershom the son of Manasseh, but the letter *nun* that turns the name *Moses* into *Manasseh* is written raised above the line.{iJo} Roberts quotes the reason given by Rashi: it was done out of honor for Moses, so that a descendant of his should not be seen serving images.{iJo} Balter likewise calls the added letter an apparent scribal insertion in deference to Moses.{jJo}
+The traditional Hebrew text calls Gershom the son of Manasseh, but the letter *nun* that turns the name *Moses* into *Manasseh* is written raised above the line.{iJo} Roberts quotes the reason given by Rashi, "Because of the honor of Moses was the nun written so as to alter the name", and explains that it was thought undesirable for a descendant of Moses to have anything to do with images.{iJo} Balter likewise calls the added letter an apparent scribal insertion in deference to Moses.{jJo}
 
 ## What the story shows
 

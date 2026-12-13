@@ -46,7 +46,7 @@ Michael Avi-Yonah gives the accepted identification as Deir Ghassana, about 16 m
 
 ## A second Zeredah
 
-The name also appears at 2 Chronicles 4:17, in the account of the casting of the Temple vessels. Avi-Yonah takes it there as a corruption of Zarethan, the name found in the parallel verse of Kings.{jZe}
+The name also appears at 2 Chronicles 4:17. Avi-Yonah takes it there as a corruption of Zarethan, the name found in the parallel verse of Kings.{jZe}
 """
 
 iJs=isb('J/jeshimon','Jeshimon','E. W. G. Masterman'); iJt=isb('J/judah-territory-of','Judah, Territory of','E. W. G. Masterman'); iJd=isb('J/judaea','Judaea','E. W. G. Masterman')

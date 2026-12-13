@@ -44,7 +44,7 @@ The Hellenists complained against the Hebrews that their widows were being overl
 
 ## Were they the first deacons?
 
-Many of the church Fathers saw in the Seven the origin of the office of deacon.{iDe} Herbert Thurston defends that view: the witness of the Fathers is early and unanimous, Irenaeus calling Stephen the first deacon, and the work of the Seven who served the tables resembles that of the later deacons.{nDe} Thurston notes that at Rome ancient tradition limited the number of deacons to seven.{nDe}
+Many of the church Fathers saw in the Seven the origin of the office of deacon.{iDe} Herbert Thurston defends that view: the witness of the Fathers is early and unanimous, Irenaeus calling Stephen the first deacon, and the work of the Seven who served the tables resembles that of the early deacons.{nDe} Thurston notes that at Rome ancient tradition limited the number of deacons to seven.{nDe}
 
 William Arthur Heidel points out on the other side that the Seven are not called deacons, that the qualifications asked of them are not those of the First Letter to Timothy, and that Stephen and Philip appear chiefly as preacher and evangelist.{iDe} Heidel concludes that they may be called the first deacons only in the sense that they were the earliest recorded helpers of the Twelve.{iDe}
 """
