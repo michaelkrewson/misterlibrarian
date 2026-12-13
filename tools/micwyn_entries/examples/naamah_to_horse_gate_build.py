@@ -11,6 +11,7 @@ NA='https://www.newadvent.org/cathen/'
 def pub(E):
     for n,t,s,body,pics in E:
         build(body+(CREDIT if "mistertranslation.com" in body or "«mt:" in body else ""),{},"",t,s,n,[{"search":a,"caption":b} for a,b in pics])
+        from linkback import splice; splice(n)
         j=open(n+".md").read(); print(n,len(j),j.count("[[picture"),len(pics),j.count("«"))
 
 def isb(w,t,who=None): return cite('International Standard Bible Encyclopedia (ed. J. Orr, 1939), "'+t+'"'+(' ('+who+')' if who else ''),'https://www.internationalstandardbible.com/'+w+'.html')
@@ -30,7 +31,7 @@ The name means *pleasantness*. Another woman called Naamah appears in Genesis, t
 
 ## In the Greek version
 
-An addition in the Greek translation of Kings calls her the daughter of Hanun son of Nahash, king of the Ammonites.{iNa}
+An addition in the Greek translation of Kings calls her the daughter of Ana son of Nahash, king of the Ammonites; the International Standard Bible Encyclopedia takes Ana to be Hanun.{iNa}
 """
 
 iZe=isb('Z/zeresh','Zeresh')

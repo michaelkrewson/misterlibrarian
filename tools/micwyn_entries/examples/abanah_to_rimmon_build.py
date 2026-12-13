@@ -11,6 +11,7 @@ NA='https://www.newadvent.org/cathen/'
 def pub(E):
     for n,t,s,body,pics in E:
         build(body+(CREDIT if "mistertranslation.com" in body or "«mt:" in body else ""),{},"",t,s,n,[{"search":a,"caption":b} for a,b in pics])
+        from linkback import splice; splice(n)
         j=open(n+".md").read(); print(n,len(j),j.count("[[picture"),len(pics),j.count("«"))
 
 def isb(w,t,who=None): return cite('International Standard Bible Encyclopedia (ed. J. Orr, 1939), "'+t+'"'+(' ('+who+')' if who else ''),'https://www.internationalstandardbible.com/'+w+'.html')
@@ -29,11 +30,11 @@ The first river appears as *Abanah* and as *Amanah*. C. H. Thomson judges Amanah
 
 ## The Barada
 
-The Abanah is identified with the stream the Greeks called Chrysorrhoas, the modern Nahr Barada.{iAb} It rises in the Anti-Lebanon, is more than doubled in volume by the water of the spring at Ain Fijeh, passes through a gorge to Damascus, and there fans out into many channels across the plain before losing itself in marshes about 18 miles east of the city.{iAb} Thomson calls its value to Damascus, as a source of fertility and of charm, inestimable.{iAb}
+The Abanah is identified with the stream the Greeks called Chrysorrhoas, the modern Nahr Barada.{iAb} It rises in the Antilebanon, is more than doubled in volume by the water of the spring at Ain Fijeh, passes through a gorge to Damascus, and there fans out into many channels across the plain before losing itself in marshes about 18 miles east of the city.{iAb} Thomson calls its value to Damascus, as a source of fertility and of charm, inestimable.{iAb}
 
 ## The Pharpar
 
-The second river flows from Mount Hermon south of Damascus, turns southeast and ends in the lakes of the plain.{jPh} Hirsch and Ochser report that Thomson identifies it with the Awaj, while G. A. Smith and Socin take it for the Sabirani, which joins the Awaj before reaching the lakes.{jPh}
+The second river flows from Mount Hermon south of Damascus, turns southeast and ends in the lakes of the plain.{jPh} Hirsch and Ochser report that W. M. Thomson, author of *The Land and the Book*, identifies it with the Awaj, while G. A. Smith and Socin take it for the Sabirani, which joins the Awaj before reaching the lakes.{jPh}
 """
 
 iKv=isb('K/kings-vale',"King's Vale",'E. W. G. Masterman')
