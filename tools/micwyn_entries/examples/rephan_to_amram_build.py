@@ -25,12 +25,12 @@ Amos warns Israel: "And you will carry Sikkuth your king, and Kiyyun your images
 
 ## The planet Saturn
 
-Max L. Margolis writes that the Hebrew word should be read *kewan*, the Assyrian name by which, at least in late Babylonian times, the planet Saturn was meant; he takes the vowels in the received text to have been modeled on a word of contempt.{iCh} On this reading Amos refers to a worship of Saturn that was in fashion in his day.{iCh}
+Max L. Margolis writes that the Hebrew word should be read *kewan*, the Assyrian name by which, at least in late Babylonian times, the planet Saturn was meant; Margolis takes the vowels in the received text to have been modeled on a word of contempt.{iCh} On this reading Amos refers to a worship of Saturn that was in fashion in his day.{iCh}
 
 E. W. Maunder judges the reference to Saturn certain, and offers two explanations of the difference between the names: that Rephan was an Egyptian name for the planet, used for that reason by the Greek translators, or that they misread the first letter of the word as *r* instead of *k*.{iAsg}
 """
 
-iJa=isb('J/james','James','under "James the son of Alpheus"'); iAl=isb('A/alphaeus','Alphaeus')
+iJa=isb('J/james','James','C. M. Kerr'); iAl=isb('A/alphaeus','Alphaeus','A. W. Fortune')
 ja=f"""**James the son of Alphaeus** was one of the twelve apostles. He appears in each of the New Testament's lists of them.«mt:Matthew 10:3»{iJa}
 
 ## In the lists
@@ -39,16 +39,16 @@ Matthew and Mark name him next to Thaddaeus,«mt:Matthew 10:3»«mt:Mark 3:18» 
 
 ## Questions of identity
 
-Levi the tax collector is also called "Levi son of Alphaeus".«mt:Mark 2:14» Some have concluded from this that Levi and James were brothers. The International Standard Bible Encyclopedia allows that this is possible;{iJa} its article on Alphaeus, however, judges it improbable, since the two are never paired as other brothers among the apostles are.{iAl}
+Levi the tax collector is also called "Levi son of Alphaeus".«mt:Mark 2:14» Some have concluded from this that Levi and James were brothers. C. M. Kerr, in the International Standard Bible Encyclopedia, allows that this is possible;{iJa} A. W. Fortune, in its article on Alphaeus, judges it improbable, since the two are never paired as other brothers among the apostles are.{iAl}
 
-He is generally identified with James the younger (or James the Less), whose mother Mary stood watching the crucifixion.«mt:Mark 15:40»{iJa} Many have further identified Alphaeus with the Clopas of John 19:25, a view found as early as Chrysostom, though it rests on several doubtful suppositions.{iAl} Attempts to identify this James with James the brother of Jesus go further still.{iJa}
+He is generally identified with James the younger (or James the Less), whose mother Mary stood watching the crucifixion.«mt:Mark 15:40»{iJa} Many have further identified Alphaeus with the Clopas of John 19:25, a view found as early as Chrysostom. Fortune finds that the steps of the argument cannot be proved, but concludes that it is quite probable the two are the same person.{iAl} Attempts to identify this James with James the brother of Jesus go further still.{iJa}
 
 ## Tradition
 
 Later writings record that James was of the tribe of Gad, and that he was stoned for preaching Christ and buried by the sanctuary in Jerusalem.{iJa}
 """
 
-iAb=isb('A/abel-beth-maacah','Abel-beth-maacah'); iBi=isb('B/bichri','Bichri')
+iAb=isb('A/abel-beth-maacah','Abel-beth-maacah','Willis J. Beecher'); iBi=isb('B/bichri','Bichri')
 jSh=ej('sheba-ben-bichri','Sheba ben Bichri','Harold Louis Ginsberg')
 sh=f"""**Sheba son of Bichri** was a Benjaminite who led a revolt against King David.«mt:2 Samuel 20:1»{jSh}
 
@@ -79,7 +79,7 @@ David singled out his family among the Levites (1 Chronicles 25:1), and its play
 The name appears in the headings of psalms, such as "For the leader, for Jeduthun"«mt:Psalms 39:1» and "For the leader, on Jeduthun".«mt:Psalms 62:1» How this use of the word is related to the man is obscure.{jJe}
 """
 
-iAm=isb('A/amram','Amram'); jJo=ej('jochebed','Jochebed','Nahum M. Sarna and S. David Sperling')
+iAm=isb('A/amram','Amram','Edward Mack'); jJo=ej('jochebed','Jochebed','Nahum M. Sarna and S. David Sperling')
 am=f"""**Amram** was a Levite, the son of Kohath and the father of Aaron, Moses and Miriam.«mt:Exodus 6:18»«mt:Numbers 26:59»{iAm}
 
 ## Family

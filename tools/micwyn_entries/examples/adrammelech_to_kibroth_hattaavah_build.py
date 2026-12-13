@@ -46,8 +46,8 @@ People from Asia were among those in Jerusalem at Pentecost,«mt:Acts 2:9» and 
 The first letter of Peter is addressed to exiles in several regions, Asia among them,{P("1 Peter",1)} and the book of Revelation to "the seven congregations in Asia".{P("Revelation",1)}
 """
 
-iPa=isb('P/paddan-aram','Paddan-aram'); jeA=cite('Jewish Encyclopedia, "Aram-naharaim" (M. Jastrow, Jr., and G. A. Barton)',JE+'1701-aram-naharaim')
-ar=f"""**Aram-naharaim**, literally *Aram of the two rivers*, is a Hebrew name for a region, somewhat ill-defined, in the lands around the upper Euphrates.«mt:Genesis 24:10»{jeA}
+iPa=isb('P/paddan-aram','Paddan-aram','W. M. Christie'); jeA=cite('Jewish Encyclopedia, "Aram-naharaim" (M. Jastrow, Jr., and G. A. Barton)',JE+'1701-aram-naharaim')
+ar=f"""**Aram-naharaim**, literally *Aram of the two rivers*, is a Hebrew name for a region, somewhat ill-defined, in the lands around the Euphrates.«mt:Genesis 24:10»{jeA}
 
 ## In the Bible
 

@@ -165,6 +165,8 @@ Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn
 - Catholic Encyclopedia (newadvent) covers Polycarp, Irenaeus and Justin Martyr, where ISBE and Judaica have no article. Attribute its judgments by author (Bacchus, Poncelet, Lebreton).
 - Judaica slugs can use "ben": `sheba-ben-bichri` exists, `sheba-son-of-bichri` does not.
 - Thin: Kibroth-hattaavah, Lehi, the Valley of Beracah, the Valley of Salt.
+- Sources: two works for Aram-naharaim, Sheba and Amram. ISBE only (12): Asia, Brook of Egypt, Kibroth-hattaavah, Beautiful Gate, Solomon's Portico, House of the Forest of Lebanon, Valley of Salt, Seven Churches, Rephan, James, Lehi, Beracah. Judaica only: Adrammelech, Jeduthun. Catholic Encyclopedia only: Polycarp, Irenaeus, Justin Martyr.
+- ISBE signers sit just before the last arrow link at the very end of the page, after the McClintock line, which can appear mid-article with more text following it. Read the whole tail.
 - Link traps fixed: "Neapolis" (Justin's Flavia Neapolis linked to the Philippi seaport), "Cushan-rishathaim" (linked to Habakkuk's Cushan).
 
 ## Source notes from the fifty-seventh batch (12-12): 20 entries, Quirinius to Qoheleth
