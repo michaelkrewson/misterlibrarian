@@ -28,7 +28,7 @@ of=f"""**Solomon's twelve officers** were the officials who supplied the king an
 
 - {L("The son of Hur",K)}: the hill country of Ephraim.«mt:1 Kings 4:8»
 - {L("The son of Deker",K)}: Makaz, Shaalbim, Beth-shemesh and Elon-beth-hanan.«mt:1 Kings 4:9»
-- {L("The son of Hesed",K)}: Arubboth, with Socoh and the land of Hepher.«mt:1 Kings 4:10»
+- {L("The son of Hesed",K)}: Arubboth, with {L("Socoh",K)} and the land of Hepher.«mt:1 Kings 4:10»
 - {L("The son of Abinadab",K)}: the heights of Dor; he married Solomon's daughter Taphath.«mt:1 Kings 4:11»
 - {L("Baana son of Ahilud",K)}: Taanach, Megiddo and Beth-shean.«mt:1 Kings 4:12»
 - {L("The son of Geber",K)}: Ramoth-gilead, the villages of Jair and the region of Argob.«mt:1 Kings 4:13»
