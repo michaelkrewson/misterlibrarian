@@ -73668,3 +73668,74 @@ CHRON_CHAPTERS["psalms68"] = dict(era='monarchy',
     when="For the choirmaster, of David, a psalm, a song: let God arise, let his enemies be scattered; sing to him who rides through the deserts, Yah is his name; a father of the fatherless and a judge of widows; when you went out before your people the earth shook, Sinai before God; a rain of abundance; the women who bring the news; the mountain of Bashan; the chariots of God; you went up on high, you led captives away, you received gifts among men; blessed be the Lord who day by day bears our load; ways out from death; they have seen your processions, God, into the sanctuary; little Benjamin, the princes of Judah, Zebulun and Naphtali; kings will bring gifts from your temple at Jerusalem; Cush will hasten to stretch out its hands; awesome is God from your sanctuaries.",
     clock="Undated. The heading names David; the processions into the sanctuary suggest the ark carried up to the house, but the text gives no occasion.")
 ART_SKIPPED['psalms68'] = ("Searched Wikimedia Commons on 2026-12-11 for art of Psalm 68 (God arising, the rider through the deserts, the ascent with captives and gifts). The only result was a scanned Bible-study course, and nothing illustrates this psalm itself; the ascent is better shown on the Ephesians and Acts pages. No image is recorded here.")
+
+# --- Psalm 72 -------------------------------------------------------------------------------------------------
+def _P72(es, v=1, txt=None):
+    return '<a href="psalms-72.%shtml#v72-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 72:%d' % ('Salmo' if es else 'Psalm', v)))
+
+for _s in ('zarzif', 'eshkar', 'yinnon', 'pissah'):
+    assert _s not in [_d[0] for _d in DICTIONARY] and _s not in DICTIONARY_ES, _s
+
+DICTIONARY.append(("zarzif", "zarzif", "זַרְזִיף", "zarzif",
+    'A SHOWER, a pouring rain &mdash; a word found nowhere else. <span data-heb="זרזיף">&lsquo;That water the earth&rsquo; (<em>zarzif arets</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P72(False, 6) + ', where the king&rsquo;s coming is like rain on mown grass.',
+    ("Psalms", 72, 6)))
+DICTIONARY_ES["zarzif"] = ("zarzif",
+    'UN AGUACERO, una lluvia que cae &mdash;una palabra que no se halla en otro lugar. <span data-heb="זרזיף">&laquo;Que riegan la tierra&raquo; (<em>zarzif arets</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P72(True, 6) + ', donde la venida del rey es como lluvia sobre la hierba segada.')
+
+DICTIONARY.append(("eshkar", "eshkar", "אֶשְׁכָּר", "eshkar",
+    'A GIFT, a tribute &mdash; what is brought to a ruler. In ' + _P72(False, 10) + ' the kings of Sheba and Seba present it, and the same word is used of the trade goods of <a href="ezekiel-27.html#v27-15">Ezekiel 27:15</a>.',
+    ("Psalms", 72, 10)))
+DICTIONARY_ES["eshkar"] = ("eshkar",
+    'UN DON, un tributo &mdash;lo que se le lleva a un gobernante. En ' + _P72(True, 10) + ' lo presentan los reyes de Sabá y de Seba, y la misma palabra se usa de las mercancías de <a href="ezekiel-27.es.html#v27-15">Ezequiel 27:15</a>.')
+
+DICTIONARY.append(("yinnon", "yinnon", "יִנּוֹן", "yinnon",
+    'MAY IT INCREASE, may it sprout &mdash; a verb found once, of a name that goes on. <span data-heb="ינון שמו">&lsquo;May his name increase&rsquo; (<em>yinnon shemo</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P72(False, 17) + '; a list in the Babylonian Talmud (Sanhedrin 98b) takes <em>Yinnon</em> as a name of the Messiah.',
+    ("Psalms", 72, 17)))
+DICTIONARY_ES["yinnon"] = ("yinnon",
+    'CREZCA, brote &mdash;un verbo que aparece una sola vez, de un nombre que sigue. <span data-heb="ינון שמו">&laquo;Crezca su nombre&raquo; (<em>yinnon shemo</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P72(True, 17) + '; una lista del Talmud de Babilonia (Sanedrín 98b) toma <em>Yinnon</em> como un nombre del Mesías.')
+
+DICTIONARY.append(("pissah", "pissah", "פִּסָּה", "pissah",
+    'ABUNDANCE (?) &mdash; a word found only once, usually taken as plenty. <span data-heb="פסת בר">&lsquo;Plenty of grain&rsquo; (<em>pissat bar</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P72(False, 16) + '; the shelf prints &lsquo;abundance&rsquo; (ASV), &lsquo;an handful of corn&rsquo; (KJV) and &lsquo;plenty of grain&rsquo; (NWT&nbsp;1984).',
+    ("Psalms", 72, 16)))
+DICTIONARY_ES["pissah"] = ("pissah",
+    'ABUNDANCIA (?) &mdash;una palabra que se halla una sola vez, que suele tomarse como plenitud. <span data-heb="פסת בר">&laquo;Abundancia de grano&raquo; (<em>pissat bar</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P72(True, 16) + '; el estante imprime &laquo;un puñado de grano&raquo; (RV60) y &laquo;abundancia de grano&raquo; (TNM&nbsp;1987).')
+
+_dict155_en("mishpat", add=' &#11088; ' + _P72(False, 1) + ': <span data-heb="משפטיך למלך">&lsquo;your judgments to the king&rsquo; (<em>mishpatekha lemelekh</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("mishpat", add=' &#11088; ' + _P72(True, 1) + ': <span data-heb="משפטיך למלך">&laquo;tus juicios al rey&raquo; (<em>mishpatekha lemelekh</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("tsedeq", add=' &#11088; ' + _P72(False, 2) + ': <span data-heb="ידין עמך בצדק">&lsquo;may he judge your people with righteousness&rsquo; (<em>yadin ammekha vetsedeq</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("tsedeq", add=' &#11088; ' + _P72(True, 2) + ': <span data-heb="ידין עמך בצדק">&laquo;que juzgue a tu pueblo con justicia&raquo; (<em>yadin ammekha vetsedeq</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("shalom", add=' &#11088; ' + _P72(False, 3) + ' and ' + _P72(False, 7) + ': <span data-heb="ישאו הרים שלום">&lsquo;may the mountains bear peace&rsquo; (<em>yis&rsquo;u harim shalom</em>) stands in only one verse of the Hebrew Bible</span>, and abundance of peace till the moon is no more.')
+_dict155_es("shalom", add=' &#11088; ' + _P72(True, 3) + ' y ' + _P72(True, 7) + ': <span data-heb="ישאו הרים שלום">&laquo;que los montes traigan paz&raquo; (<em>yis&rsquo;u harim shalom</em>) está en un solo versículo de la Biblia hebrea</span>, y abundancia de paz hasta que no haya luna.')
+_dict155_en("evyon", add=' &#11088; ' + _P72(False, 4) + ' and ' + _P72(False, 12) + ': <span data-heb="יציל אביון משוע">&lsquo;he delivers the needy when he cries out&rsquo; (<em>yatsil evyon meshavvea</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("evyon", add=' &#11088; ' + _P72(True, 4) + ' y ' + _P72(True, 12) + ': <span data-heb="יציל אביון משוע">&laquo;libra al necesitado cuando clama&raquo; (<em>yatsil evyon meshavvea</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("dal", add=' &#11088; ' + _P72(False, 13) + ': <span data-heb="יחס על דל ואביון">&lsquo;he has pity on the weak and the needy&rsquo; (<em>yachos al-dal ve&rsquo;evyon</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("dal", add=' &#11088; ' + _P72(True, 13) + ': <span data-heb="יחס על דל ואביון">&laquo;tiene compasión del débil y del necesitado&raquo; (<em>yachos al-dal ve&rsquo;evyon</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("dor", add=' &#11088; ' + _P72(False, 5) + ': <span data-heb="דור דורים">&lsquo;generation after generation&rsquo; (<em>dor dorim</em>) stands in three verses of the Hebrew Bible</span>, with Isaiah 51:8 and Psalm 102:24.')
+_dict155_es("dor", add=' &#11088; ' + _P72(True, 5) + ': <span data-heb="דור דורים">&laquo;de generación en generación&raquo; (<em>dor dorim</em>) está en tres versículos de la Biblia hebrea</span>, con Isaías 51:8 y el Salmo 102:24.')
+_dict155_en("yareach", add=' &#11088; ' + _P72(False, 7) + ': <span data-heb="עד בלי ירח">&lsquo;till the moon is no more&rsquo; (<em>ad-beli yareach</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("yareach", add=' &#11088; ' + _P72(True, 7) + ': <span data-heb="עד בלי ירח">&laquo;hasta que no haya luna&raquo; (<em>ad-beli yareach</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("yam", add=' &#11088; ' + _P72(False, 8) + ': <span data-heb="מים עד ים">&lsquo;from sea to sea&rsquo; (<em>miyam ad-yam</em>) stands in three verses of the Hebrew Bible</span>, with Amos 8:12 and Zechariah 9:10.')
+_dict155_es("yam", add=' &#11088; ' + _P72(True, 8) + ': <span data-heb="מים עד ים">&laquo;de mar a mar&raquo; (<em>miyam ad-yam</em>) está en tres versículos de la Biblia hebrea</span>, con Amós 8:12 y Zacarías 9:10.')
+_dict155_en("minchah", add=' &#11088; ' + _P72(False, 10) + ': the tribute the kings of Tarshish and the isles bring.')
+_dict155_es("minchah", add=' &#11088; ' + _P72(True, 10) + ': el tributo que traen los reyes de Tarsis y de las islas.')
+_dict155_en("padah", add=' &#11088; ' + _P72(False, 14) + ': the king redeems the life of the needy from oppression and violence.')
+_dict155_es("padah", add=' &#11088; ' + _P72(True, 14) + ': el rey redime la vida de los necesitados de la opresión y la violencia.')
+_dict155_en("chamas", add=' &#11088; ' + _P72(False, 14) + ': <span data-heb="מתוך ומחמס">&lsquo;from oppression and violence&rsquo; (<em>mittokh umechamas</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("chamas", add=' &#11088; ' + _P72(True, 14) + ': <span data-heb="מתוך ומחמס">&laquo;de la opresión y la violencia&raquo; (<em>mittokh umechamas</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("yaqar", add=' &#11088; ' + _P72(False, 14) + ': <span data-heb="וייקר דמם בעיניו">&lsquo;precious is their blood in his sight&rsquo; (<em>veyeiqar damam be&rsquo;einav</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("yaqar", add=' &#11088; ' + _P72(True, 14) + ': <span data-heb="וייקר דמם בעיניו">&laquo;preciosa es su sangre a sus ojos&raquo; (<em>veyeiqar damam be&rsquo;einav</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("shem", add=' &#11088; ' + _P72(False, 17) + ': <span data-heb="יהי שמו לעולם">&lsquo;may his name endure forever&rsquo; (<em>yehi shemo le&rsquo;olam</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("shem", add=' &#11088; ' + _P72(True, 17) + ': <span data-heb="יהי שמו לעולם">&laquo;permanezca su nombre para siempre&raquo; (<em>yehi shemo le&rsquo;olam</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("pele", add=' &#11088; ' + _P72(False, 18) + ': <span data-heb="עשה נפלאות לבדו">&lsquo;who alone does wonders&rsquo; (<em>oseh nifla&rsquo;ot levaddo</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("pele", add=' &#11088; ' + _P72(True, 18) + ': <span data-heb="עשה נפלאות לבדו">&laquo;el único que hace maravillas&raquo; (<em>oseh nifla&rsquo;ot levaddo</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("amen", add=' &#11088; ' + _P72(False, 19) + ': the doxology that closes Book II; <span data-heb="אמן ואמן">&lsquo;Amen and Amen&rsquo; stands in three verses of the Hebrew Bible</span>, with Psalm 41:13 and 89:52.')
+_dict155_es("amen", add=' &#11088; ' + _P72(True, 19) + ': la doxología que cierra el Libro II; <span data-heb="אמן ואמן">&laquo;Amén y Amén&raquo; está en tres versículos de la Biblia hebrea</span>, con el Salmo 41:13 y 89:52.')
+_dict155_en("kavod", add=' &#11088; ' + _P72(False, 19) + ': <span data-heb="וימלא כבודו את כל הארץ">&lsquo;may his glory fill the whole earth&rsquo; (<em>veyimmale khevodo et-kol ha&rsquo;arets</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("kavod", add=' &#11088; ' + _P72(True, 19) + ': <span data-heb="וימלא כבודו את כל הארץ">&laquo;que su gloria llene toda la tierra&raquo; (<em>veyimmale khevodo et-kol ha&rsquo;arets</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("kalah", add=' &#11088; ' + _P72(False, 20) + ': <span data-heb="כלו תפלות דוד בן ישי">&lsquo;the prayers of David son of Jesse are ended&rsquo; (<em>kallu tefillot David ben-Yishai</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("kalah", add=' &#11088; ' + _P72(True, 20) + ': <span data-heb="כלו תפלות דוד בן ישי">&laquo;las oraciones de David hijo de Isaí han terminado&raquo; (<em>kallu tefillot David ben-Yishai</em>) está en un solo versículo de la Biblia hebrea</span>.')
+
+CHRON_CHAPTERS["psalms72"] = dict(era='monarchy',
+    when="Of Solomon: God, give your judgments to the king and your righteousness to the king's son; may he judge your people with righteousness and your poor with justice, crush the oppressor, come down like rain on mown grass, have dominion from sea to sea; may the kings of Tarshish and Sheba bring gifts, all kings bow down; for he delivers the needy who cries out; so may he live, may there be plenty of grain, may his name endure as long as the sun; blessed be Jehovah God who alone does wonders; the prayers of David son of Jesse are ended.",
+    clock="Undated. The heading names Solomon; the psalm prays for the king and his son, with no occasion given.")
+ART_SKIPPED['psalms72'] = ("Searched Wikimedia Commons on 2026-12-14 for art of Psalm 72 (the kings of Sheba and Seba bringing gifts, gold of Sheba). The closest results were a fifteenth-century panel at the Metropolitan Museum showing the queen of Sheba bringing gifts to Solomon among two other scenes (the story of 1 Kings 10) and a children's book about Jesus, and none illustrates this psalm itself. No image is recorded here.")
