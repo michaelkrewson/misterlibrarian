@@ -44,6 +44,13 @@ MERGED = [
      "title": "hekhal", "note": "Heikhal is the same Hebrew word as hekhal, and its entry was folded into that one."},
     {"old": "dict/heikhal.es.html", "to": "https://mistertranslation.com/dict/hekhal.es.html",
      "title": "hekhal", "note": "Heikhal es la misma palabra hebrea que hekhal, y su entrada se unió a esa."},
+    # 2026-12-03 (0e101afc64) deleted yeleq's pages outright as a duplicate of the combined Joel 1:4 entry,
+    # with no stub; Search Console then reported them as 404s from the sitemap (2026-12-13). The combined
+    # entry has no Spanish page yet, so the Spanish stub points at the English one and says so.
+    {"old": "dict/yeleq.html", "to": "https://mistertranslation.com/dict/gazam.html",
+     "title": "gazam / yeleq / chasil", "note": "Yeleq is one of the three locust words of Joel 1:4, and its entry was folded into the one for all three."},
+    {"old": "dict/yeleq.es.html", "to": "https://mistertranslation.com/dict/gazam.html",
+     "title": "gazam / yeleq / chasil", "note": "Yeleq es una de las tres palabras para la langosta de Joel 1:4, y su entrada se unió a la de las tres, por ahora solo en inglés."},
 ]
 
 
