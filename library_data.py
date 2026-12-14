@@ -75275,6 +75275,33 @@ CHRON_CHAPTERS["psalms125"] = dict(era='monarchy',
     when='A song of ascents: those who trust in Jehovah compared to Mount Zion, the hills around Jerusalem compared to Jehovah around his people, a sceptre of wickedness that will not stay on the land of the righteous, and a prayer for the upright.',
     clock='The heading gives no author, event or date. It is filed with the undated songs of the monarchy among the fifteen songs of ascents; some readers connect the sceptre of wickedness with foreign rule after the exile, which the psalm does not say.')
 
+# --- Psalms 129 -----------------------------------------------------------------------------------------------
+def _P129(es, v=1, txt=None):
+    return '<a href="psalms-129.%shtml#v129-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 129:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('maalot', add=' &#11088; ' + _P129(False, 1) + ' (now on these pages): a song of ascents that asks all Israel to say its first line.')
+_dict155_es('maalot', add=' &#11088; ' + _P129(True, 1) + ' (ya en estas páginas): un cántico de las subidas que pide a todo Israel repetir su primera línea.')
+_dict155_en('neurim', add=' &#11088; ' + _P129(False, 1) + ' (now on these pages): Israel speaks of its own youth, &lsquo;much have they harassed me from my youth&rsquo;.')
+_dict155_es('neurim', add=' &#11088; ' + _P129(True, 1) + ' (ya en estas páginas): Israel habla de su propia juventud, «mucho me han hostigado desde mi juventud».')
+_dict155_en('berakhah', add=' &#11088; ' + _P129(False, 8) + ' (now on these pages): the harvest greeting that the grass on the roof never gets.')
+_dict155_es('berakhah', add=' &#11088; ' + _P129(True, 8) + ' (ya en estas páginas): el saludo de la siega que la hierba de la azotea nunca recibe.')
+
+CHRON_CHAPTERS["psalms129"] = dict(era='return',
+    when='&ldquo;Much have they harassed me from my youth&rdquo;: Israel looks back on long hostility it has survived and wishes its haters a barren harvest.',
+    clock='The psalm names no author, date or enemy. It is filed here after the return from exile with other songs of ascents; that placing is a convenience, not a finding.')
+CHAPTER_ART["psalms129"] = [dict(
+    file="bruegel-the-harvesters.jpg",
+    title="The Harvesters",   title_es="Los segadores",
+    artist="Pieter Bruegel the Elder",
+    year="1565",
+    location="The Metropolitan Museum of Art, New York",
+    location_es="Museo Metropolitano de Arte, Nueva York",
+    alt="A wide summer landscape of golden wheat: on the left, men mow with scythes and a path is cut through the tall grain; under a pear tree in the foreground, harvesters rest, eat and sleep beside sheaves, with a village, a church and the sea beyond.",
+    note="A full harvest, with reapers and binders at work: what verses 6 and 7 wish the haters of Zion may never have. The painting is not an illustration of the psalm.",
+    note_es="Una siega abundante, con segadores y atadores en plena faena: lo que los vers\u00edculos 6 y 7 desean que no tengan los que odian a Si\u00f3n. El cuadro no es una ilustraci\u00f3n del salmo.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder-_The_Harvesters_-_Google_Art_Project.jpg",
+)]
 # --- Psalms 131 -----------------------------------------------------------------------------------------------
 def _P131(es, v=1, txt=None):
     return '<a href="psalms-131.%shtml#v131-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 131:%d' % ('Salmo' if es else 'Psalm', v)))
@@ -75333,7 +75360,7 @@ CHAPTER_ART["isa3"] = [dict(
     file="judaea-capta-coin.jpg",
     title="Judaea Capta coin of Vespasian", title_es="Moneda Judaea Capta de Vespasiano",
     artist="Roman mint; photo CNG", year="c. 70",
-    location="Photo: Classical Numismatic Group", location_es="Foto: Classical Numismatic Group",
+    location="Auction photograph; present whereabouts not stated", location_es="Fotografía de subasta; paradero actual no indicado",
     alt="Two sides of a silver coin: a laurel-crowned head of an emperor, and a woman sitting on the ground beside a trophy of arms above the letters IVDAEA.",
     note="Rome’s image of a conquered Judaea, a woman sitting on the ground. It comes some eight centuries after Isaiah and only illustrates the gesture of verse 26.",
     note_es="La imagen romana de Judea vencida: una mujer sentada en el suelo. Es unos ocho siglos posterior a Isaías y solo ilustra el gesto del v. 26.",
