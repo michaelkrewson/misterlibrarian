@@ -74385,6 +74385,21 @@ CHRON_CHAPTERS["psalms88"] = dict(era='monarchy',
     when='A man at the edge of Sheol calls on the God of his salvation by day and night: counted with those who go down to the pit, far from his friends, he asks whether the dead can praise God, and ends in darkness.',
     clock='The heading names Heman the Ezrahite, a wise man of Solomon&rsquo;s day, and the sons of Korah, but no occasion. It is filed here under the monarchy.')
 
+# --- Psalms 94 ------------------------------------------------------------------------------------------------
+def _P94(es, v=1, txt=None):
+    return '<a href="psalms-94.%shtml#v94-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 94:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('naqam', add=' &#11088; ' + _P94(False, 1) + ' (now on these pages): <span data-heb="אל נקמות">&lsquo;God of vengeance&rsquo; stands in one verse of the Hebrew Bible</span>, where it is said twice.')
+_dict155_es('naqam', add=' &#11088; ' + _P94(True, 1) + ' (ya en estas p&aacute;ginas): <span data-heb="אל נקמות">&laquo;Dios de las venganzas&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, donde se dice dos veces.')
+_dict155_en('misgav', add=' &#11088; ' + _P94(False, 22) + ' (now on these pages): <em>misgav</em>, &lsquo;high refuge&rsquo;, with <em>tsur</em>, &lsquo;rock&rsquo;, in the same verse.')
+_dict155_es('misgav', add=' &#11088; ' + _P94(True, 22) + ' (ya en estas p&aacute;ginas): <em>misgav</em>, &laquo;alto refugio&raquo;, con <em>tsur</em>, &laquo;roca&raquo;, en el mismo vers&iacute;culo.')
+_dict155_en('chesed', add=' &#11088; ' + _P94(False, 18) + ' (now on these pages): steadfast love holds up the one whose foot is slipping.')
+_dict155_es('chesed', add=' &#11088; ' + _P94(True, 18) + ' (ya en estas p&aacute;ginas): la misericordia sostiene a aquel cuyo pie resbala.')
+
+ART_SKIPPED["psalms94"] = "No art searched out for Psalm 94 on 2026-12-14; the psalm has no narrative scene, so the page carries none."
+CHRON_CHAPTERS["psalms94"] = dict(era='monarchy',
+    when='&ldquo;Jehovah, God of vengeance, shine forth&rdquo;: a plea to the judge of the earth against the proud who crush his people and say that Jah does not see. The answer turns to them: he who planted the ear hears. Happy is the man Jah disciplines; Jehovah will not abandon his people; and he has been the speaker&rsquo;s high refuge and rock.',
+    clock='The psalm has no heading in the Hebrew, names no enemy and gives no date. It is filed here among the undated psalms of the monarchy, which is a shelving choice and not a claim about when it was written.')
 # --- Psalms 89 ------------------------------------------------------------------------------------------------
 def _P89(es, v=1, txt=None):
     return '<a href="psalms-89.%shtml#v89-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 89:%d' % ('Salmo' if es else 'Psalm', v)))
