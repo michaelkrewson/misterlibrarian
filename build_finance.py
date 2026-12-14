@@ -75,6 +75,39 @@ BITCOIN_ENTRY = "https://micwyn.com/t/1497/bitcoin"
 BTC_WORD = ('<a class="btc-word" href="%s" title="Bitcoin in Micwyn&#x27;s encyclopedia">Bitcoin</a>' % BITCOIN_ENTRY)
 BTC_ENTRY_LINE = ('  <p class="btc-entry-line">📖 <a href="%s">Bitcoin in Micwyn&#x27;s encyclopedia</a> ›</p>\n'
                   % BITCOIN_ENTRY)
+# The holders on the Treasuries and CEBE boards that have a Micwyn encyclopedia entry (Michael 2026-12-14: link what we
+# can). Keyed by the row's `name` exactly as the seed files spell it → (thread id, the entry's title). Only entries
+# checked to be about that same holder; a name without one stays plain text. More are requested on Micwyn: add each
+# here once its entry is published (find it on https://micwyn.com/s/encyclopedia).
+MICWYN_ENTRIES = {
+    "Strategy (MicroStrategy)": (1934, "Strategy Inc."),
+    "Strive Asset Management": (1936, "Strive Inc."),   # the listed parent (ASST) that holds the bitcoin
+    "Metaplanet": (3970, "Metaplanet"),
+    "Tesla": (3685, "Tesla, Inc."),
+    "Tether Holdings": (3938, "Tether"),
+    "United States": (3541, "United States"),
+    "China": (3569, "China"),
+    "United Kingdom": (3571, "United Kingdom"),
+    "Ukraine": (3877, "Ukraine"),
+    "India": (3492, "India"),
+}
+TREASURY_COMPANY_ENTRY = ("https://micwyn.com/t/1928", "Bitcoin treasury company")
+BITCOIN_ETF_ENTRY = ("https://micwyn.com/t/1985", "Bitcoin exchange-traded fund")
+
+
+def _entry_name(name):
+    """A holder's name, linked to its Micwyn encyclopedia entry when it has one (MICWYN_ENTRIES)."""
+    e = MICWYN_ENTRIES.get(name)
+    if not e:
+        return esc(name)
+    return (f'<a class="ent" href="https://micwyn.com/t/{e[0]}" '
+            f'title="{esc(e[1])} in Micwyn&#x27;s encyclopedia">{esc(name)}</a>')
+
+
+def _entries_line(*links):
+    """'📖 In Micwyn's encyclopedia: Bitcoin · Bitcoin treasury company ›' — BTC_ENTRY_LINE with more than one entry."""
+    parts = " · ".join(f'<a href="{href}">{esc(title)}</a>' for href, title in links)
+    return f'  <p class="btc-entry-line">📖 In Micwyn&#x27;s encyclopedia: {parts} ›</p>\n'
 SITE_URL = "https://ledger.m8k.io"
 BASE = ""
 # The top-left mark is now "m8k" (2026-10-10), linking to the m8k.io front door.
@@ -3904,14 +3937,14 @@ def build_crypto_screener(board):
 
 TREASURY_CATEGORIES = {
     "public":  {"title": "Public Companies", "file": "treasuries-public.html",
-                "icon": "🏢",
+                "icon": "🏢", "entry": "treasury_company",
                 "blurb": "Publicly traded companies holding Bitcoin on their own "
                          "balance sheet, disclosed in their own SEC/regulatory filings."},
     "mining":  {"title": "Mining Companies", "file": "treasuries-mining.html",
                 "icon": "⛏️",
                 "blurb": "Bitcoin miners that keep some or all of what they mine "
                          "instead of selling it immediately."},
-    "etf":     {"title": "ETFs", "file": "treasuries-etf.html", "icon": "📈",
+    "etf":     {"title": "ETFs", "file": "treasuries-etf.html", "icon": "📈", "entry": "etf",
                 "blurb": "Exchange-traded funds holding spot Bitcoin directly on "
                          "behalf of their shareholders."},
     "country": {"title": "Countries", "file": "treasuries-countries.html",
@@ -3972,7 +4005,7 @@ def treasury_row(r, rank, show_category=False):
     return f"""      <tr>
         <td class="rk">{rank}</td>
         <td class="as"><span class="asw">{treasury_mark(r)}<span class="nm">
-          <span class="n1">{esc(r['name'])}</span><span class="n2">{sub}</span></span></span>{cat_chip}</td>
+          <span class="n1">{_entry_name(r['name'])}</span><span class="n2">{sub}</span></span></span>{cat_chip}</td>
         <td class="mc">{_btc_amt(r['btc_holdings'])} BTC</td>
         <td class="px">{money_cap(r['value_usd'])}</td>
         <td class="pc">{r['pct_of_21m']:.3f}%</td>
@@ -4003,6 +4036,8 @@ TREASURY_CSS = """
   font-size:13px;color:#93a4bd;line-height:1.45}
 .pc{font-variant-numeric:tabular-nums;color:#a9b7c9;white-space:nowrap;text-align:right}
 .trscat{display:block;margin-top:2px;font-size:11px;color:#6e7d92}
+a.ent{color:inherit;text-decoration:underline dotted #5a6b80;text-underline-offset:3px}
+a.ent:hover,a.ent:focus{color:__ACCENT__;text-decoration-color:__ACCENT__}
 .ao{font-variant-numeric:tabular-nums;color:#5a6b80;font-size:12.5px;white-space:nowrap}
 .ao.v{color:#7f8fa6}
 .trsfresh{margin:20px 0 0;color:#5a6b80;font-size:12.5px;font-style:italic;line-height:1.6}
@@ -4171,7 +4206,7 @@ def build_treasuries_hub(board, cebe=None):
                  "countries, private companies and DeFi protocols, ranked by coins held.")
     body = f"""  <h1 class="btitle">{BB_COIN_SVG.replace("__ACCENT__", ACCENT)}Bitcoin Treasuries</h1>
   <p class="lede">{lede_html}</p>
-{BTC_ENTRY_LINE}  <p class="stamp">Updated {esc(board.get('generated', '—'))} · BTC ${_n(board.get('btc_price'))}</p>
+{_entries_line(("%s" % BITCOIN_ENTRY, "Bitcoin"), TREASURY_COMPANY_ENTRY, BITCOIN_ETF_ENTRY)}  <p class="stamp">Updated {esc(board.get('generated', '—'))} · BTC ${_n(board.get('btc_price'))}</p>
   <div class="trsboxes">
 {boxes}
   </div>{cebe_card}
@@ -4200,7 +4235,7 @@ def build_treasuries_category(board, category):
     body = f"""{kicker}
   <h1 class="btitle">{meta['icon']} {esc(meta['title'])}</h1>
   <p class="lede">{esc(meta['blurb'])}</p>
-  <p class="stamp">Updated {esc(board.get('generated', '—'))} · BTC ${_n(board.get('btc_price'))}
+{_entries_line({"treasury_company": TREASURY_COMPANY_ENTRY, "etf": BITCOIN_ETF_ENTRY}[meta["entry"]]) if meta.get("entry") else ""}  <p class="stamp">Updated {esc(board.get('generated', '—'))} · BTC ${_n(board.get('btc_price'))}
     <span class="dot">·</span><span class="hl">{_btc_amt(total.get('btc', 0))} BTC
     ({money_cap(total.get('value_usd', 0))}) across {total.get('count', 0)} holders</span></p>
   {_treasury_freshness_line(board)}
@@ -4398,7 +4433,7 @@ def cebe_row(r):
         <td class="rk">{r['rank']}</td>
         <td class="cbe-nm"><span class="asw">{cebe_mark(r)}<span class="nm">
           <span class="n1">{esc(r['ticker'])}</span>
-          <span class="cbe-sub">{esc(r['name'])}{(' · ' + sub) if sub else ''} · {where}</span>
+          <span class="cbe-sub">{_entry_name(r['name'])}{(' · ' + sub) if sub else ''} · {where}</span>
         </span></span></td>
         <td>{money_px(r['price'])}</td>
         <td>{_cbe_mnav_cell(r['mnav'])}</td>
@@ -4521,7 +4556,7 @@ def build_cebe(board):
   all belonged to you. It doesn't — debt and preferred stock sit ahead of common
   stock in line. <span class="cbe-hl">CEBE</span> answers the sharper question:
   what's actually left once they're paid? Click any column to sort.</p>
-{BTC_ENTRY_LINE}  <p class="stamp">Updated {esc(board.get('generated', '—'))} · BTC ${_n(board.get('btc_price'))}
+{_entries_line(("%s" % BITCOIN_ENTRY, "Bitcoin"), TREASURY_COMPANY_ENTRY)}  <p class="stamp">Updated {esc(board.get('generated', '—'))} · BTC ${_n(board.get('btc_price'))}
     <span class="dot">·</span><span class="hl">{len(rows)} companies priced</span></p>
 {table}
 {_cebe_methods_panel(board)}
