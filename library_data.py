@@ -74251,12 +74251,12 @@ _ency155_es('david', add=' &#11088; ' + _P86(True, 1) + ' (ya en estas p&aacute;
 
 CHAPTER_ART["psalms86"] = [dict(
     file="de-grebber-king-david-in-prayer.jpg",
-    title="King David in Prayer", title_es="El rey David en oraci&oacute;n",
+    title="The Penitent David Chooses Among Three Punishments", title_es="David arrepentido elige entre tres castigos",
     artist="Pieter de Grebber", year="c. 1635&ndash;1640",
-    location="", location_es="",
+    location="Museum Catharijneconvent, Utrecht", location_es="Museo Catharijneconvent, Utrecht",
     alt="A painting of an old, white-bearded man in a white robe and a gold-edged cloak, kneeling in the dark with his hand on his chest, while above him a winged youth in a cloud holds a skull, a sword and a few ears of grain.",
-    note="The psalm is &lsquo;A prayer of David&rsquo;. The painter shows him kneeling while an angel holds a sword, a skull and ears of grain, the things of the three punishments of 2 Samuel 24; the psalm itself does not name that occasion.",
-    note_es="El salmo es &laquo;Oraci&oacute;n de David&raquo;. El pintor lo muestra de rodillas mientras un &aacute;ngel sostiene una espada, una calavera y unas espigas, las cosas de los tres castigos de 2 Samuel 24; el salmo no nombra esa ocasi&oacute;n.",
+    note="The psalm is &lsquo;A prayer of David&rsquo;. The painting shows him kneeling while an angel holds a sword, a skull and ears of grain, the three punishments he is offered in 2 Samuel 24:13 and 1 Chronicles 21; the psalm itself does not name that occasion.",
+    note_es="El salmo es &laquo;Oraci&oacute;n de David&raquo;. La pintura lo muestra de rodillas mientras un &aacute;ngel sostiene una espada, una calavera y unas espigas, los tres castigos que se le ofrecen en 2 Samuel 24:13 y 1 Cr&oacute;nicas 21; el salmo no nombra esa ocasi&oacute;n.",
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:5201-king-david-in-prayer-pieter-de-grebber.jpg",
 )]
