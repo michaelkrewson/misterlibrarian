@@ -74065,6 +74065,19 @@ CHAPTER_ART["psalms78"] = [dict(file="dewet-israelites-manna.jpg",
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Jacob_Willemsz._de_Wet_(c.1610-c.1671)_-_The_Israelites_Gathering_Manna_in_the_Wilderness_-_290215_-_National_Trust.jpg")]
 
+# --- Psalms 87 ------------------------------------------------------------------------------------------------
+def _P87(es, v=1, txt=None):
+    return '<a href="psalms-87.%shtml#v87-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 87:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('maayan', add=' &#11088; ' + _P87(False, 7) + ' (now on these pages): <span data-heb="כל מעיני בך">&lsquo;all my springs are in you&rsquo; stands in one verse of the Hebrew Bible</span>, sung of Zion.')
+_dict155_es('maayan', add=' &#11088; ' + _P87(True, 7) + ' (ya en estas p&aacute;ginas): <span data-heb="כל מעיני בך">&laquo;todos mis manantiales est&aacute;n en ti&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, cantado de Si&oacute;n.')
+_dict155_en('elyon', add=' &#11088; ' + _P87(False, 5) + ' (now on these pages): <span data-heb="והוא יכוננה עליון">&lsquo;and the Most High himself will establish her&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('elyon', add=' &#11088; ' + _P87(True, 5) + ' (ya en estas p&aacute;ginas): <span data-heb="והוא יכוננה עליון">&laquo;y el Alt&iacute;simo mismo la establecer&aacute;&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.')
+
+ART_SKIPPED["psalms87"] = "Searched Wikimedia Commons on 2026-12-14 for art of Psalm 87 (Zion as mother of the nations, the gates of Zion). Nothing found that illustrates this psalm, so it is left without art."
+CHRON_CHAPTERS["psalms87"] = dict(era='monarchy',
+    when='A song of the sons of Korah: Jehovah loves the gates of Zion, glorious things are spoken of the city of God, and Rahab, Babylon, Philistia, Tyre and Cush are counted as born there; the singers and dancers say that all their springs are in her.',
+    clock='The heading names the sons of Korah and gives no occasion. The psalm is not dated, and it is filed here under the monarchy with the other psalms of the sons of Korah.')
 # --- Psalms 80 ------------------------------------------------------------------------------------------------
 def _P80(es, v=1, txt=None):
     return '<a href="psalms-80.%shtml#v80-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 80:%d' % ('Salmo' if es else 'Psalm', v)))
