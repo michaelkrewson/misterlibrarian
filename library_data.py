@@ -75191,3 +75191,49 @@ CHAPTER_ART["psalms124"] = [dict(
 CHRON_CHAPTERS["psalms124"] = dict(era='monarchy',
     when='&ldquo;If it had not been Jehovah who was for us&rdquo;: eight verses of thanks for a danger escaped. People rose against them, the waters nearly covered them, and they slipped away like a bird from a broken snare.',
     clock='The heading reads &ldquo;of David&rdquo;, and the psalm names no enemy and no event, so it cannot be dated from what it says. It is filed here under the monarchy, following the heading, which is a shelving choice.')
+
+# --- Psalms 122 ------------------------------------------------------------------------------------------------
+def _P122(es, v=1, txt=None):
+    return '<a href="psalms-122.%shtml#v122-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 122:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('maalot', add=' &#11088; ' + _P122(False, 1) + ' (now on these pages) is headed with it too: a song of arriving in Jerusalem.')
+_dict155_es('maalot', add=' &#11088; ' + _P122(True, 1) + ' (ya en estas páginas) también lo lleva por encabezado: un canto de llegada a Jerusalén.')
+_dict155_en('shalom', add=' &#11088; ' + _P122(False, 6) + ' (now on these pages): &lsquo;Ask for the peace of Jerusalem&rsquo;.')
+_dict155_es('shalom', add=' &#11088; ' + _P122(True, 6) + ' (ya en estas páginas): &laquo;Pidan la paz de Jerusalén&raquo;.')
+_dict155_en('shalvah', add=' &#11088; ' + _P122(False, 7) + ' (now on these pages) wishes it on the citadels of Jerusalem, beside <em>shalom</em>.')
+_dict155_es('shalvah', add=' &#11088; ' + _P122(True, 7) + ' (ya en estas páginas) la desea a las ciudadelas de Jerusalén, junto a <em>shalom</em>.')
+_dict155_en('kisse', add=' &#11088; ' + _P122(False, 5) + ' (now on these pages): thrones for judgment, those of David&rsquo;s house.')
+_dict155_es('kisse', add=' &#11088; ' + _P122(True, 5) + ' (ya en estas páginas): tronos para juicio, los de la casa de David.')
+_dict155_en('edut', add=' &#11088; ' + _P122(False, 4) + ' (now on these pages): the tribes go up as &lsquo;a testimony for Israel&rsquo;.')
+_dict155_es('edut', add=' &#11088; ' + _P122(True, 4) + ' (ya en estas páginas): las tribus suben como &laquo;testimonio para Israel&raquo;.')
+_dict155_en('chel', add=' &#11088; ' + _P122(False, 7) + ' (now on these pages): peace within the rampart.')
+_dict155_es('chel', add=' &#11088; ' + _P122(True, 7) + ' (ya en estas páginas): paz en el antemuro.')
+
+_dict155_en('shaar', add=' &#11088; ' + _P122(False, 2) + ' (now on these pages): a pilgrim&rsquo;s feet standing within Jerusalem&rsquo;s gates.')
+_dict155_es('shaar', add=' &#11088; ' + _P122(True, 2) + ' (ya en estas páginas): los pies de un peregrino dentro de las puertas de Jerusalén.')
+_dict155_en('armon', add=' &#11088; ' + _P122(False, 7) + ' (now on these pages): ease within your citadels, said to Jerusalem.')
+_dict155_es('armon', add=' &#11088; ' + _P122(True, 7) + ' (ya en estas páginas): tranquilidad en tus ciudadelas, dicho a Jerusalén.')
+_dict155_en('shevet', add=' &#11088; ' + _P122(False, 4) + ' (now on these pages): the tribes of Jah go up to Jerusalem.')
+_dict155_es('shevet', add=' &#11088; ' + _P122(True, 4) + ' (ya en estas páginas): las tribus de Jah suben a Jerusalén.')
+_dict155_en('shaal', add=' &#11088; ' + _P122(False, 6) + ' (now on these pages): &lsquo;Ask for the peace of Jerusalem&rsquo;.')
+_dict155_es('shaal', add=' &#11088; ' + _P122(True, 6) + ' (ya en estas páginas): &laquo;Pidan la paz de Jerusalén&raquo;.')
+_ency155_en('jerusalem', add=' &#11088; ' + _P122(False, 3) + ' (now on these pages) praises it as a city all joined together, where the tribes go up.')
+_ency155_es('jerusalem', add=' &#11088; ' + _P122(True, 3) + ' (ya en estas páginas) la alaba como ciudad toda unida, adonde suben las tribus.')
+
+CHRON_CHAPTERS["psalms122"] = dict(era='monarchy',
+    when="&ldquo;I was glad when they said to me&rdquo;: a song of ascents on arriving in Jerusalem, where the tribes go up and the thrones for judgment stand, with a wish for the city&rsquo;s peace.",
+    clock="Undated: the heading says &lsquo;of David&rsquo; and names no event. It stands among the songs of ascents, Psalms 120&ndash;134.")
+
+CHAPTER_ART["psalms122"] = [dict(
+    file="roberts-damascus-gate.jpg",
+    title="Gate of Damascus, Jerusalem, April 14th 1839", title_es="La puerta de Damasco, Jerusalén, 14 de abril de 1839",
+    artist="David Roberts (lithograph by Louis Haghe)",
+    year="1842",
+    location="Library of Congress",
+    location_es="Biblioteca del Congreso de Estados Unidos",
+    alt="A color lithograph of a tall crenellated city gate with two towers. A string of laden camels and their drivers comes down the track from the gate, and men sit resting on a bank to the right.",
+    note="The psalm speaks of feet standing within Jerusalem&rsquo;s gates. The gate Roberts drew is an Ottoman one, built some two thousand years and more after David&rsquo;s time.",
+    note_es="El salmo habla de pies que están dentro de las puertas de Jerusalén. La puerta que dibujó Roberts es otomana, construida más de dos mil años después del tiempo de David.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Gate_of_Damascus_Jerusalem_April_14th_1839_LCCN2002717453.jpg",
+)]
