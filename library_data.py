@@ -74064,6 +74064,41 @@ CHAPTER_ART["psalms78"] = [dict(file="dewet-israelites-manna.jpg",
     note_es="El Salmo 78:23-25 vuelve a contar aquella mañana: se abrieron las puertas del cielo y el hombre comió pan de los poderosos.",
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Jacob_Willemsz._de_Wet_(c.1610-c.1671)_-_The_Israelites_Gathering_Manna_in_the_Wilderness_-_290215_-_National_Trust.jpg")]
+
+# --- Psalms 87 ------------------------------------------------------------------------------------------------
+def _P87(es, v=1, txt=None):
+    return '<a href="psalms-87.%shtml#v87-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 87:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('maayan', add=' &#11088; ' + _P87(False, 7) + ' (now on these pages): <span data-heb="כל מעיני בך">&lsquo;all my springs are in you&rsquo; stands in one verse of the Hebrew Bible</span>, sung of Zion.')
+_dict155_es('maayan', add=' &#11088; ' + _P87(True, 7) + ' (ya en estas p&aacute;ginas): <span data-heb="כל מעיני בך">&laquo;todos mis manantiales est&aacute;n en ti&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, cantado de Si&oacute;n.')
+_dict155_en('elyon', add=' &#11088; ' + _P87(False, 5) + ' (now on these pages): <span data-heb="והוא יכוננה עליון">&lsquo;and the Most High himself will establish her&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('elyon', add=' &#11088; ' + _P87(True, 5) + ' (ya en estas p&aacute;ginas): <span data-heb="והוא יכוננה עליון">&laquo;y el Alt&iacute;simo mismo la establecer&aacute;&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.')
+
+ART_SKIPPED["psalms87"] = "Searched Wikimedia Commons on 2026-12-14 for art of Psalm 87 (Zion as mother of the nations, the gates of Zion). Nothing found that illustrates this psalm, so it is left without art."
+CHRON_CHAPTERS["psalms87"] = dict(era='monarchy',
+    when='A song of the sons of Korah: Jehovah loves the gates of Zion, glorious things are spoken of the city of God, and Rahab, Babylon, Philistia, Tyre and Cush are counted as born there; the singers and dancers say that all their springs are in her.',
+    clock='The heading names the sons of Korah and gives no occasion. The psalm is not dated, and it is filed here under the monarchy with the other psalms of the sons of Korah.')
+# --- Psalms 80 ------------------------------------------------------------------------------------------------
+def _P80(es, v=1, txt=None):
+    return '<a href="psalms-80.%shtml#v80-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 80:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('keruv', add=' &#11088; ' + _P80(False, 1) + ' (now on these pages): the one &lsquo;enthroned on the cherubim&rsquo; is asked to shine forth.')
+_dict155_es('keruv', add=' &#11088; ' + _P80(True, 1) + ' (ya en estas páginas): al &laquo;entronizado sobre los querubines&raquo; se le pide que resplandezca.')
+_dict155_en('shuv', add=' &#11088; ' + _P80(False, 3) + ' (now on these pages): the refrain <em>hashivenu</em>, &lsquo;restore us&rsquo;, three times, and in verse 14 God is asked to <em>turn back</em> himself.')
+_dict155_es('shuv', add=' &#11088; ' + _P80(True, 3) + ' (ya en estas páginas): el estribillo <em>hashivenu</em>, &laquo;restáuranos&raquo;, tres veces, y en el versículo 14 se pide a Dios que él mismo <em>vuelva</em>.')
+_dict155_en('ashan', add=' &#11088; ' + _P80(False, 4) + ' (now on these pages): <span data-heb="עד מתי עשנת">&lsquo;how long will you smoke&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('ashan', add=' &#11088; ' + _P80(True, 4) + ' (ya en estas páginas): <span data-heb="עד מתי עשנת">&laquo;¿hasta cuándo humearás?&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('dimah', add=' &#11088; ' + _P80(False, 5) + ' (now on these pages): <span data-heb="לחם דמעה">&lsquo;the bread of tears&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('dimah', add=' &#11088; ' + _P80(True, 5) + ' (ya en estas páginas): <span data-heb="לחם דמעה">&laquo;pan de lágrimas&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('shalish', add=' &#11088; ' + _P80(False, 5) + ' (now on these pages): tears drunk <em>shalish</em>, &lsquo;in a full measure&rsquo;.')
+_dict155_es('shalish', add=' &#11088; ' + _P80(True, 5) + ' (ya en estas páginas): lágrimas bebidas <em>shalish</em>, &laquo;en gran medida&raquo;.')
+_dict155_en('gefen', add=' &#11088; ' + _P80(False, 8) + ' (now on these pages): <span data-heb="גפן ממצרים">&lsquo;a vine from Egypt&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('gefen', add=' &#11088; ' + _P80(True, 8) + ' (ya en estas páginas): <span data-heb="גפן ממצרים">&laquo;una vid de Egipto&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+
+ART_SKIPPED["psalms80"] = "Searched Wikimedia Commons on 2026-12-14 for art of Psalm 80 (the vine from Egypt, the boar from the forest); the searches returned no picture that fit the psalm, so the page carries none."
+CHRON_CHAPTERS["psalms80"] = dict(era='monarchy',
+    when='&ldquo;Give ear, Shepherd of Israel&rdquo;: you who are enthroned on the cherubim, shine forth before Ephraim, Benjamin and Manasseh. Three times the refrain &ldquo;restore us; make your face shine.&rdquo; How long will you smoke against the prayer of your people? You pulled up a vine from Egypt and planted it, and it filled the land from the sea to the River; why have you broken its walls, so that the boar ravages it? Turn back and take note of this vine, let your hand be on the man of your right hand, and give us life.',
+    clock='The heading names Asaph and the tune &ldquo;Shoshannim&rdquo;; the psalm names the northern tribes and no king, and a defeat is implied but not dated. It is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
 def _P81(es, v=1, txt=None):
     return '<a href="psalms-81.%shtml#v81-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 81:%d' % ('Salmo' if es else 'Psalm', v)))
 
