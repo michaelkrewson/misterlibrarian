@@ -74752,6 +74752,30 @@ CHRON_CHAPTERS["psalms108"] = dict(era='monarchy',
     when='&ldquo;My heart is steadfast, God&rdquo;: a song of David made of the end of Psalm 57 and the second half of Psalm 60. The singer wakes the dawn with harp and lyre, gives thanks among the nations, and asks for rescue; God&rsquo;s word over Shechem, Gilead, Moab, Edom and Philistia is recalled; the prayer ends asking for help, for human salvation is vain.',
     clock='The heading names David. The two psalms it draws on have their own headings, set in the flight from Saul and in David&rsquo;s wars; when they were joined, the text does not say. It is filed here under the monarchy, by the heading.')
 
+# --- Psalms 112 -----------------------------------------------------------------------------------------------
+def _P112(es, v=1, txt=None):
+    return '<a href="psalms-112.%shtml#v112-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 112:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('qeren', add=' &#11088; ' + _P112(False, 9) + ' (now on these pages): the horn of the man who has given to the needy is lifted up in honor.')
+_dict155_es('qeren', add=' &#11088; ' + _P112(True, 9) + ' (ya en estas p&aacute;ginas): el cuerno del que ha dado a los necesitados es levantado con honra.')
+_dict155_en('chanan', add=' &#11088; ' + _P112(False, 5) + ' (now on these pages): <span data-heb="חונן ומלוה">&lsquo;is gracious and lends&rsquo; stands in two verses of the Hebrew Bible</span>.')
+_dict155_es('chanan', add=' &#11088; ' + _P112(True, 5) + ' (ya en estas p&aacute;ginas): <span data-heb="חונן ומלוה">&laquo;se compadece y presta&raquo; est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>.')
+
+CHAPTER_ART["psalms112"] = [dict(
+    file="rembrandt-beggars-alms-1648.jpg",
+    title="Beggars Receiving Alms at the Door of a House", title_es="Mendigos que reciben limosna a la puerta de una casa",
+    artist="Rembrandt van Rijn", year="1648",
+    location="National Gallery of Art, Washington", location_es="Galería Nacional de Arte, Washington",
+    alt="An etching: an old bearded man leaning from a doorway puts coins into the hand of a woman who carries a child on her back, with a bearded man and a boy beside her.",
+    alt_es="Un aguafuerte: un anciano con barba, asomado a una puerta, pone monedas en la mano de una mujer que lleva un niño a la espalda, junto a un hombre con barba y un muchacho.",
+    note="The man of verse 9 has given to the needy. The etching was not made for the psalm.",
+    note_es="El hombre del versículo 9 ha dado a los necesitados. El grabado no se hizo para este salmo.",
+    license="Public domain (CC0)",
+    source_url="https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn,_Beggars_Receiving_Alms_at_the_Door_of_a_House,_1648,_NGA_9926.jpg",
+)]
+CHRON_CHAPTERS["psalms112"] = dict(era='return',
+    when='&ldquo;Happy is the man who fears Jehovah&rdquo;: an acrostic in ten verses on the one who delights in the commandments. His offspring and house prosper, he is gracious and lends, bad news does not frighten him because he trusts Jehovah, he has given to the needy, and the wicked man who sees it melts away.',
+    clock='The psalm has no heading but the Hallelujah, names no event and gives no date. Many readers set the alphabetic wisdom psalms after the exile, and it is filed here on that reading, which is a shelving choice and not a claim the text makes.')
 # --- Psalms 104 ------------------------------------------------------------------------------------------------
 def _P104(es, v=1, txt=None):
     return '<a href="psalms-104.%shtml#v104-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 104:%d' % ('Salmo' if es else 'Psalm', v)))
@@ -74836,3 +74860,171 @@ CHAPTER_ART["psalms104"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Grove_of_Cedars,_Lebanon.png",
 )]
+
+# --- Psalms 111 ------------------------------------------------------------------------------------------------
+def _P111(es, v=1, txt=None):
+    return '<a href="psalms-111.%shtml#v111-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 111:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('padah', old='the others being Psalm 111:9 and Isaiah 50:2 (not yet on these pages).',
+    new='the others being ' + _P111(False, 9) + ' (now on these pages), &lsquo;he has sent redemption to his people&rsquo;, and Isaiah 50:2 (not yet on these pages).')
+_dict155_es('padah', old='los otros son el Salmo 111:9 e Isaías 50:2 (todavía no en estas páginas).',
+    new='los otros son el ' + _P111(True, 9) + ' (ya en estas páginas), &laquo;ha enviado redención a su pueblo&raquo;, e Isaías 50:2 (todavía no en estas páginas).')
+_dict155_en('piqqudim', old='and 111:7 (not yet on these pages)', new='and ' + _P111(False, 7, '111:7') + ' (now on these pages)')
+_dict155_es('piqqudim', old='y 111:7 (todavía no en estas páginas)', new='y ' + _P111(True, 7, '111:7') + ' (ya en estas páginas)')
+_dict155_en('hadar', old='before Jehovah (<a href="1-chronicles-16.html#v16-27">1 Chronicles 16:27</a>, now on these pages, and Psalm 96:6), put on by him (Psalm 104:1), his work (Psalm 111:3), set on a king (Psalm 21:6), and the dress he tells Job to put on (<a href="job-40.html#v40-10">Job 40:10</a>, now on these pages), none of the others yet on these pages.',
+    new='before Jehovah (<a href="1-chronicles-16.html#v16-27">1 Chronicles 16:27</a> and <a href="psalms-96.html#v96-6">Psalm 96:6</a>), put on by him (<a href="psalms-104.html#v104-1">Psalm 104:1</a>), his work (' + _P111(False, 3) + '), set on a king (<a href="psalms-21.html#v21-5">Psalm 21:5</a>), and the dress he tells Job to put on (<a href="job-40.html#v40-10">Job 40:10</a>), all now on these pages.')
+
+_dict155_es('hadar', old='delante de Jehová (<a href="1-chronicles-16.es.html#v16-27">1 Cr&oacute;nicas 16:27</a>, ya en estas páginas, y Salmo 96:6), puesto por él (Salmo 104:1), su obra (Salmo 111:3), puesto sobre un rey (Salmo 21:6) y el vestido que dice a Job que se ponga (<a href="job-40.es.html#v40-10">Job 40:10</a>, ya en estas páginas), ninguno de los otros todavía en estas páginas.',
+    new='delante de Jehová (<a href="1-chronicles-16.es.html#v16-27">1 Cr&oacute;nicas 16:27</a> y <a href="psalms-96.es.html#v96-6">Salmo 96:6</a>), puesto por él (<a href="psalms-104.es.html#v104-1">Salmo 104:1</a>), su obra (' + _P111(True, 3) + '), puesto sobre un rey (<a href="psalms-21.es.html#v21-5">Salmo 21:5</a>) y el vestido que dice a Job que se ponga (<a href="job-40.es.html#v40-10">Job 40:10</a>), todos ya en estas páginas.')
+
+_dict155_en('chanan', add=' &#11088; ' + _P111(False, 4) + ' (now on these pages): the adjective <em>channun</em>, gracious, in &lsquo;Jehovah is gracious and compassionate&rsquo;.')
+_dict155_es('chanan', add=' &#11088; ' + _P111(True, 4) + ' (ya en estas páginas): el adjetivo <em>jan&uacute;n</em>, clemente, en &laquo;clemente y compasivo es Jehová&raquo;.')
+_dict155_en('hallelu-yah', add=' ' + _P111(False, 1) + ' (now on these pages) opens with it, outside the alphabet that follows.')
+_dict155_es('hallelu-yah', add=' ' + _P111(True, 1) + ' (ya en estas páginas) empieza con ella, fuera del alfabeto que sigue.')
+_dict155_en('yirat-yhwh', add=' &#11088; ' + _P111(False, 10) + ' (now on these pages): the fear of Jehovah is &lsquo;the beginning of wisdom&rsquo;, and good insight belongs to those who act on it.')
+_dict155_es('yirat-yhwh', add=' &#11088; ' + _P111(True, 10) + ' (ya en estas páginas): el temor de Jehová es &laquo;el principio de la sabiduría&raquo;, y la buena perspicacia es de quienes obran según él.')
+_dict155_en('chokhmah', add=' &#11088; ' + _P111(False, 10) + ' (now on these pages): wisdom begins with the fear of Jehovah.')
+_dict155_es('chokhmah', add=' &#11088; ' + _P111(True, 10) + ' (ya en estas páginas): la sabiduría empieza con el temor de Jehová.')
+_dict155_en('reshit', add=' &#11088; ' + _P111(False, 10) + ' (now on these pages): <em>reshit chokhmah</em>, the beginning of wisdom.')
+_dict155_es('reshit', add=' &#11088; ' + _P111(True, 10) + ' (ya en estas páginas): <em>reshit jojm&aacute;</em>, el principio de la sabiduría.')
+_dict155_en('sod', add=' &#11088; ' + _P111(False, 1) + ' (now on these pages): thanks given in the <em>sod</em> of the upright and in the whole congregation.')
+_dict155_es('sod', add=' &#11088; ' + _P111(True, 1) + ' (ya en estas páginas): gracias dadas en el <em>sod</em> de los rectos y en la congregación entera.')
+_dict155_en('zekher', add=' &#11088; ' + _P111(False, 4) + ' (now on these pages): &lsquo;He has made a memorial for his wonders&rsquo;.')
+_dict155_es('zekher', add=' &#11088; ' + _P111(True, 4) + ' (ya en estas páginas): &laquo;Ha hecho un memorial de sus maravillas&raquo;.')
+_dict155_en('rachum', add=' &#11088; ' + _P111(False, 4) + ' (now on these pages) has the pair in the other order, <em>channun verachum</em>, gracious and compassionate.')
+_dict155_es('rachum', add=' &#11088; ' + _P111(True, 4) + ' (ya en estas páginas) tiene la pareja en el otro orden, <em>jan&uacute;n veraj&uacute;m</em>, clemente y compasivo.')
+_dict155_en('teref', add=' &#11088; ' + _P111(False, 5) + ' (now on these pages) uses it of the food God gives to those who fear him, and there this translation writes &lsquo;food&rsquo;.')
+_dict155_es('teref', add=' &#11088; ' + _P111(True, 5) + ' (ya en estas páginas) la usa del alimento que Dios da a los que le temen, y allí esta traducción pone &laquo;alimento&raquo;.')
+_dict155_en('nora', add=' &#11088; ' + _P111(False, 9) + ' (now on these pages): &lsquo;Holy and fearsome is his name&rsquo;.')
+_dict155_es('nora', add=' &#11088; ' + _P111(True, 9) + ' (ya en estas páginas): &laquo;Santo y temible es su nombre&raquo;.')
+_dict155_en('acrostic', add=' &#11088; ' + _P111(False, 1, 'Psalm 111') + ' (now on these pages) runs the alphabet at its tightest, one letter to each half-line.')
+
+assert 'acrostic' not in DICTIONARY_ES
+DICTIONARY_ES['acrostic'] = ('acr&oacute;stico',
+    'Un poema cuyas líneas o estrofas sucesivas empiezan con las letras sucesivas del ALFABETO HEBREO, veintid&oacute;s, de <em>&aacute;lef</em> a <em>tav</em>. Aparece en Lamentaciones 1 a 4, en los Salmos 25, 34, 37, 111, 112, 119 y 145, en Proverbios 31:10-31 y al comienzo de Nahúm. Una traducción no puede conservarlo sin reescribir el texto. &#11088; El ' + _P111(True, 1, 'Salmo 111') + ' (ya en estas páginas) recorre el alfabeto del modo más apretado, una letra por medio verso.')
+
+CHRON_CHAPTERS["psalms111"] = dict(era='monarchy',
+    when="&ldquo;Great are the works of Jehovah&rdquo;: an alphabetic hymn in twenty-two short lines, on wonders, food, covenant, inheritance and redemption, ending on the fear of Jehovah as the beginning of wisdom.",
+    clock="Undated: the psalm has no heading beyond &lsquo;Hallelujah&rsquo; and names no event. It stands here as one of a matched pair with Psalm 112.")
+
+CHAPTER_ART["psalms111"] = [dict(
+    file="poussin-manna-louvre.jpg",
+    title="The Israelites Gathering Manna", title_es="Los israelitas recogiendo el maná",
+    artist="Nicolas Poussin",
+    year="1638–1639",
+    location="Musée du Louvre, Paris",
+    location_es="Museo del Louvre, París",
+    alt="A wide, dim rocky valley full of people. Many kneel or stoop to gather food from the ground; a woman nurses an old woman in the left foreground; near the middle a bearded man in blue and red points upward, and tents stand in the distance.",
+    note="Verse 5 says God &ldquo;has given food to those who fear him&rdquo;. Readers often hear the manna in that line, and Poussin painted the Israelites gathering it.",
+    note_es="El versículo 5 dice que Dios &laquo;ha dado alimento a los que le temen&raquo;. Muchos lectores oyen en esa línea el maná, y Poussin pintó a los israelitas recogiéndolo.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Poussin_-_La_Manne,_1638-1639,_INV_7275_;_MR_2314.jpg",
+)]
+
+# --- Psalms 105 ------------------------------------------------------------------------------------------------
+def _P105(es, v=1, txt=None):
+    return '<a href="psalms-105.%shtml#v105-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 105:%d' % ('Salmo' if es else 'Psalm', v)))
+
+for _slug, _v, _en, _es in (
+    ('zakhar', 8, '‘he has remembered his covenant forever’, where Chronicles has ‘remember’', '«se ha acordado para siempre de su pacto», donde Crónicas tiene «recuerden»'),
+    ('navi', 15, '‘do my prophets no harm’', '«ni hagan mal a mis profetas»'),
+    ('matteh', 16, 'he broke every ‘staff of bread’', 'quebró todo «bastón de pan»'),
+    ('barzel', 18, 'Joseph’s neck went into iron', 'el cuello de José entró en el hierro'),
+    ('tsaraf', 19, 'the saying of Jehovah ‘refined’ Joseph', 'el dicho de Jehová «refinó» a José'),
+    ('arov', 31, 'the mixed swarm that came at a word', 'el enjambre mezclado que vino a una palabra'),
+    ('arbeh', 34, 'the locust, without number', 'la langosta, sin número'),
+    ('tsur', 41, 'he opened the rock and water ran like a river', 'abrió la roca y el agua corrió como un río'),
+    ('amal', 44, 'the peoples’ toil, taken over with their lands', 'el trabajo de los pueblos, recibido junto con sus tierras'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _P105(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _P105(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_ency155_en('joseph', add=' &#11088; ' + _P105(False, 17) + ' (now on these pages) retells his story: sold as a slave, fettered, tested by what Jehovah had said, then released and set over Egypt.')
+_ency155_es('joseph', add=' &#11088; ' + _P105(True, 17) + ' (ya en estas p&aacute;ginas) vuelve a contar su historia: vendido como esclavo, encadenado, probado por lo que Jehová había dicho, y luego soltado y puesto sobre Egipto.')
+_ency155_en('abraham', add=' &#11088; ' + _P105(False, 6) + ' (now on these pages) calls its hearers the seed of Abraham and says Jehovah remembered his covenant with him.')
+_ency155_es('abraham', add=' &#11088; ' + _P105(True, 6) + ' (ya en estas p&aacute;ginas) llama a sus oyentes descendientes de Abraham y dice que Jehová se acordó de su pacto con él.')
+
+CHAPTER_ART["psalms105"] = [dict(
+    file="martin-seventh-plague.jpg",
+    title="The Seventh Plague of Egypt", title_es="La séptima plaga de Egipto",
+    artist="John Martin", year="1823",
+    location="Museum of Fine Arts, Boston", location_es="Museo de Bellas Artes de Boston",
+    alt="Under a huge whirling black and white storm sky, a man in a red robe raises both arms and a rod on a terrace above a harbor, with a figure in white kneeling beside him, while crowds cower on the colonnaded buildings of an Egyptian city and pyramids stand beyond.",
+    note="The plague of hail, which the psalm tells in one verse: ‘He gave them hail for rain.’",
+    note_es="La plaga del granizo, que el salmo cuenta en un versículo: «Les dio granizo por lluvia».",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Martin,_John_-_The_Seventh_Plague_-_1823.jpg",
+)]
+CHRON_CHAPTERS["psalms105"] = dict(era='monarchy',
+    when='&ldquo;Give thanks to Jehovah, call on his name.&rdquo; A long retelling of the covenant with Abraham, the wandering patriarchs, Joseph sold and raised up, Israel in Egypt, the blows on the land, the departure with silver and gold, the cloud, the quail and the water from the rock, and the gift of the land so that the statutes might be kept.',
+    clock='No heading. Verses 1&ndash;15 stand in 1 Chronicles 16, in the song given to Asaph when David brought up the ark; that setting is why it is filed here under the monarchy. The psalm itself names no author or date.')
+_dict155_en('mashiach', old='as in Psalm 105:15.', new='as in ' + _P105(False, 15) + ' (now on these pages).')
+_dict155_es('mashiach', old='como en el Salmo 105:15.', new='como en el ' + _P105(True, 15) + ' (ya en estas p&aacute;ginas).')
+_dict155_en('yadah', old='here, 1 Chronicles 16:8 and Psalm 105:1.', new='here, 1 Chronicles 16:8 and ' + _P105(False, 1) + ' (now on these pages).')
+_dict155_es('yadah', old='1 Cr&oacute;nicas 16:8 y Salmo 105:1.', new='1 Cr&oacute;nicas 16:8 y ' + _P105(True, 1) + ' (ya en estas p&aacute;ginas).')
+
+# --- Psalms 113 ------------------------------------------------------------------------------------------------
+def _P113(es, v=1, txt=None):
+    return '<a href="psalms-113.%shtml#v113-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 113:%d' % ('Salmo' if es else 'Psalm', v)))
+
+assert not any(_d[0] == "ashpot" for _d in DICTIONARY)
+DICTIONARY.append(("ashpot", "ashpot", "אַשְׁפֹּת", "ashpot",
+    'THE ASH HEAP, the refuse tip outside a town, where someone with nothing might sit. ' + _P113(False, 7) + ' (now on these pages) says God lifts the needy from it, in words it shares with Hannah&rsquo;s prayer, <a href="1-samuel-2.html#v2-8">1 Samuel 2:8</a>. A related form names the Dung Gate of Jerusalem (Nehemiah 3:14). The <span class="tag t-kjv">KJV</span> reads &lsquo;dunghill&rsquo;.',
+    ("Psalms", 113, 7)))
+DICTIONARY_ES["ashpot"] = ("ashp&oacute;t",
+    'EL MULADAR, el basurero a las afueras de un pueblo, donde podía sentarse quien no tenía nada. ' + _P113(True, 7) + ' (ya en estas páginas) dice que Dios alza de allí al necesitado, con palabras que comparte con la oración de Ana, <a href="1-samuel-2.es.html#v2-8">1 Samuel 2:8</a>. Una forma emparentada da nombre a la puerta del Muladar de Jerusalén (Nehemías 3:14). La <span class="tag t-rv">RV&nbsp;1909</span> lee &laquo;estiércol&raquo;.')
+
+_ency155_en('hannah', add=' &#11088; ' + _P113(False, 7) + ' (now on these pages) has the line about the poor raised from the dust almost word for word.')
+_ency155_es('hannah', add=' &#11088; ' + _P113(True, 7) + ' (ya en estas páginas) tiene casi palabra por palabra la línea del pobre levantado del polvo.')
+_dict155_en('aqarah', add=' &#11088; ' + _P113(False, 9) + ' (now on these pages): God settles &lsquo;the barren woman of the house&rsquo; as a joyful mother of children.')
+_dict155_es('aqarah', add=' &#11088; ' + _P113(True, 9) + ' (ya en estas páginas): Dios asienta en su casa a la estéril, madre gozosa de hijos.')
+_dict155_en('dal', add=' &#11088; ' + _P113(False, 7) + ' (now on these pages): God raises the <em>dal</em> from the dust, as Hannah had prayed.')
+_dict155_es('dal', add=' &#11088; ' + _P113(True, 7) + ' (ya en estas páginas): Dios levanta del polvo al <em>dal</em>, como había orado Ana.')
+_dict155_en('nadiv', add=' &#11088; In the plural, <em>nedivim</em>, it means nobles: ' + _P113(False, 8) + ' (now on these pages) seats the needy among them.')
+_dict155_es('nadiv', add=' &#11088; En plural, <em>nedivim</em>, son los nobles: ' + _P113(True, 8) + ' (ya en estas páginas) sienta entre ellos al necesitado.')
+_dict155_en('shafal', add=' &#11088; ' + _P113(False, 6) + ' (now on these pages) uses the verb of God himself, who stoops low to look.')
+_dict155_es('shafal', add=' &#11088; ' + _P113(True, 6) + ' (ya en estas páginas) usa el verbo de Dios mismo, que se inclina para mirar.')
+_dict155_en('hallelu-yah', add=' ' + _P113(False, 1) + ' (now on these pages) opens the Hallel, Psalms 113&ndash;118, with it.')
+_dict155_es('hallelu-yah', add=' ' + _P113(True, 1) + ' (ya en estas páginas) abre con ella el Halel, los Salmos 113&ndash;118.')
+
+CHRON_CHAPTERS["psalms113"] = dict(era='monarchy',
+    when="&ldquo;Who is like Jehovah our God?&rdquo;: a hymn of praise, the first of the Hallel, on a God enthroned high who stoops to lift the poor and give the barren woman a home.",
+    clock="Undated: the psalm has no heading beyond &lsquo;Hallelujah&rsquo; and names no event. It shares a line with Hannah&rsquo;s prayer.")
+
+CHAPTER_ART["psalms113"] = [dict(
+    file="eeckhout-hannah-samuel-eli.jpg",
+    title="Hannah Presenting Her Son Samuel to the Priest Eli", title_es="Ana presenta a su hijo Samuel al sacerdote Elí",
+    artist="Gerbrand van den Eeckhout",
+    year="c. 1665",
+    location="Musée du Louvre, Paris",
+    location_es="Museo del Louvre, París",
+    alt="A woman kneels on a tiled floor, holding a small boy in a white tunic toward an old bearded priest who sits enthroned beneath a dark blue canopy. A man in a turban, two youths and cattle stand to the right.",
+    note="Verse 7 shares its words with the prayer Hannah made at the time of this scene (1 Samuel 1&ndash;2), and verse 9 tells of a barren woman made a joyful mother, as she was.",
+    note_es="El versículo 7 comparte sus palabras con la oración que Ana hizo en el momento de esta escena (1 Samuel 1&ndash;2), y el versículo 9 habla de una mujer estéril hecha madre gozosa, como ella.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Gerbrand_van_den_Eeckhout_-_Anna_toont_haar_zoon_Samu%C3%ABl_aan_de_priester_Eli.jpg",
+)]
+
+# --- Psalms 114 -----------------------------------------------------------------------------------------------
+def _P114(es, v=1, txt=None):
+    return '<a href="psalms-114.%shtml#v114-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 114:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('tsur', add=' &#11088; ' + _P114(False, 8) + ' (now on these pages): the one who turns the <em>tsur</em>, the rock, into a pool of water.')
+_dict155_es('tsur', add=' &#11088; ' + _P114(True, 8) + ' (ya en estas p&aacute;ginas): el que convierte el <em>tsur</em>, la roca, en un estanque de agua.')
+
+CHAPTER_ART["psalms114"] = [dict(
+    file="josh3-west-jordan-ark.jpg",
+    title="Joshua passing the River Jordan with the Ark of the Covenant",
+    title_es="Josué cruzando el río Jordán con el arca del pacto",
+    artist="Benjamin West", artist_es="Benjamin West", year="1800",
+    location="Art Gallery of New South Wales, Sydney", location_es="Galería de Arte de Nueva Gales del Sur, Sídney",
+    alt="Priests carry the golden ark on poles through shallow water under a column of light, while a commander on a white horse raises his arms and soldiers and people crowd the bank.",
+    alt_es="Unos sacerdotes llevan el arca dorada sobre varas por aguas poco profundas bajo una columna de luz, mientras un jefe en un caballo blanco alza los brazos y soldados y gente se agolpan en la orilla.",
+    note="Verse 3: the Jordan turned back. The painting illustrates the crossing told in Joshua 3.",
+    note_es="Versículo 3: el Jordán se volvió atrás. El cuadro ilustra el cruce contado en Josué 3.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Benjamin_West_-_Joshua_passing_the_River_Jordan_with_the_Ark_of_the_Covenant_-_Google_Art_Project.jpg",
+)]
+CHRON_CHAPTERS["psalms114"] = dict(era='monarchy',
+    when='&ldquo;When Israel went out from Egypt&rdquo;: eight verses on the exodus. Judah became God&rsquo;s sanctuary; the sea fled, the Jordan turned back, the mountains skipped; the poet asks them why, and calls the earth to tremble before the God of Jacob, who turns rock into water.',
+    clock='The psalm has no heading and gives no date. It looks back on the exodus and the crossing of the Jordan, and speaks of Judah and Israel side by side; many read it as a song of the kingdom period, others later. It is filed here under the monarchy, which is a shelving choice and not a claim the text makes.')
