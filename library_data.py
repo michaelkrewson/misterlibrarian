@@ -73669,6 +73669,34 @@ CHRON_CHAPTERS["psalms68"] = dict(era='monarchy',
     clock="Undated. The heading names David; the processions into the sanctuary suggest the ark carried up to the house, but the text gives no occasion.")
 ART_SKIPPED['psalms68'] = ("Searched Wikimedia Commons on 2026-12-11 for art of Psalm 68 (God arising, the rider through the deserts, the ascent with captives and gifts). The only result was a scanned Bible-study course, and nothing illustrates this psalm itself; the ascent is better shown on the Ephesians and Acts pages. No image is recorded here.")
 
+# --- Psalms 69 ------------------------------------------------------------------------------------------------
+def _P69(es, v=1, txt=None):
+    return '<a href="psalms-69.%shtml#v69-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 69:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('ratson', add=' &#11088; ' + _P69(False, 13) + ' (now on these pages): <span data-heb="עת רצון">&lsquo;a time of favor&rsquo; stands in two verses of the Hebrew Bible</span>, there and <a href="isaiah-49.html#v49-8">Isaiah 49:8</a>.')
+_dict155_es('ratson', add=' &#11088; ' + _P69(True, 13) + ' (ya en estas p&aacute;ginas): <span data-heb="עת רצון">&laquo;un tiempo de favor&raquo; est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, ese e <a href="isaiah-49.es.html#v49-8">Isa&iacute;as 49:8</a>.')
+_dict155_en('chinnam', add=' &#11088; ' + _P69(False, 4) + ' (now on these pages): <span data-heb="שנאי חנם">&lsquo;those who hate me without cause&rsquo; stands in two verses of the Hebrew Bible</span>, there and <a href="psalms-35.html#v35-19">Psalm 35:19</a>.')
+_dict155_es('chinnam', add=' &#11088; ' + _P69(True, 4) + ' (ya en estas p&aacute;ginas): <span data-heb="שנאי חנם">&laquo;los que me odian sin causa&raquo; est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, ese y <a href="psalms-35.es.html#v35-19">Salmo 35:19</a>.')
+_dict155_en('cherpah', add=' &#11088; ' + _P69(False, 7) + ' (now on these pages): <span data-heb="כי עליך נשאתי חרפה">&lsquo;on your account I have borne reproach&rsquo; stands in one verse of the Hebrew Bible</span>, and the word returns in verses 9, 10, 19 and 20 of the psalm.')
+_dict155_es('cherpah', add=' &#11088; ' + _P69(True, 7) + ' (ya en estas p&aacute;ginas): <span data-heb="כי עליך נשאתי חרפה">&laquo;por tu causa he sufrido afrenta&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, y la palabra vuelve en los vers&iacute;culos 9, 10, 19 y 20 del salmo.')
+_dict155_en('sefer', add=' &#11088; ' + _P69(False, 28) + ' (now on these pages): <span data-heb="מספר חיים">&lsquo;from the book of the living&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('sefer', add=' &#11088; ' + _P69(True, 28) + ' (ya en estas p&aacute;ginas): <span data-heb="מספר חיים">&laquo;del libro de los vivientes&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.')
+
+CHAPTER_ART["psalms69"] = [dict(
+    file="psalm69-scheerre-salvum-me-fac.jpg",
+    title="Salvum me fac: David in the water", title_es="Salvum me fac: David en el agua",
+    artist="School of Herman Scheerre",
+    year="early fifteenth century",
+    location="Illuminated initial in a Latin manuscript Bible", location_es="Inicial iluminada en una Biblia latina manuscrita",
+    alt="A manuscript page with a large decorated initial S on the left edge of two columns of Latin script. Inside the letter a crowned, white-bearded man, unclothed, stands waist-deep in a broad grey-green river with his hands together in prayer. On the bank at each side stands a group of young men in red and pink who point at him with open mouths. Behind them is a red and gold diapered sky, and foliage in blue and orange spills down the margin.",
+    note="The opening of this psalm in a Latin Bible, where it is numbered 68: the words beside the picture begin <em>Salvum me fac deus</em>, &ldquo;save me, O God, for the waters have come up to my soul.&rdquo; The painter puts the king in the river and the talkers of verse 12 on the banks.",
+    note_es="El comienzo de este salmo en una Biblia latina, donde lleva el n&uacute;mero 68: las palabras junto a la imagen empiezan <em>Salvum me fac deus</em>, &laquo;s&aacute;lvame, oh Dios, porque las aguas han llegado hasta mi alma&raquo;. El pintor pone al rey en el r&iacute;o y en las orillas a los que hablan de &eacute;l en el vers&iacute;culo 12.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Psalm-69-Biblia-Magna.png",
+)]
+CHRON_CHAPTERS["psalms69"] = dict(era='monarchy',
+    when='For the leader, upon the lilies, of David: a man in deep water with a parched throat, hated without cause, mocked for his zeal for God&rsquo;s house, given gall and vinegar, who asks that his enemies&rsquo; table become a trap and ends with a song that God will save Zion and build the cities of Judah.',
+    clock='The heading says &ldquo;of David&rdquo; and gives no occasion, and some read the closing lines, about rebuilding the cities of Judah, as later than David. The psalm is not dated, and it is filed here under the monarchy with the other psalms headed with his name.')
 # --- Psalm 72 -------------------------------------------------------------------------------------------------
 def _P72(es, v=1, txt=None):
     return '<a href="psalms-72.%shtml#v72-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 72:%d' % ('Salmo' if es else 'Psalm', v)))
