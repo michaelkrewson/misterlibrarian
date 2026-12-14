@@ -73959,3 +73959,17 @@ ART_SKIPPED["psalms75"] = "Searched Wikimedia Commons on 2026-12-14 for art of P
 CHRON_CHAPTERS["psalms75"] = dict(era='monarchy',
     when='&ldquo;We give thanks to you, O God, your name is near.&rdquo; God speaks: at the appointed time I will judge with uprightness; when the earth and its inhabitants melt, I set its pillars firm. The boasters are told not to lift the horn or speak with an insolent neck, for it is not from east, west or the wilderness that lifting comes: God is judge, bringing one low and lifting another. There is a cup in Jehovah&rsquo;s hand, foaming and mixed, and the wicked will drain it. The singer will declare it forever; the horns of the wicked are cut off, those of the righteous lifted up.',
     clock='The heading names Asaph and the tune &ldquo;Do Not Bring to Ruin&rdquo;; the psalm names no event. It is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
+
+# --- Psalms 82 ------------------------------------------------------------------------------------------------
+def _P82(es, v=1, txt=None):
+    return '<a href="psalms-82.%shtml#v82-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 82:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('elohim', add=' &#11088; ' + _P82(False, 6) + ' (now on these pages): <span data-heb="אני אמרתי אלהים אתם">&lsquo;I myself said, you are gods&rsquo; stands in one verse of the Hebrew Bible</span>, quoted in <a href="john-10.html#v10-34">John 10:34</a>; in ' + _P82(False, 1) + ' one word names both the judge and the judged, and readers divide over who the latter are.')
+_dict155_es('elohim', add=' &#11088; ' + _P82(True, 6) + ' (ya en estas p&aacute;ginas): <span data-heb="אני אמרתי אלהים אתם">&laquo;yo mismo dije: dioses son ustedes&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, citado en <a href="john-10.es.html#v10-34">Juan 10:34</a>; en ' + _P82(True, 1) + ' una sola palabra nombra al juez y a los juzgados, y los lectores se dividen sobre qui&eacute;nes son estos.')
+_dict155_en('elyon', add=' &#11088; ' + _P82(False, 6) + ' (now on these pages): <span data-heb="בני עליון">&lsquo;sons of the Most High&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('elyon', add=' &#11088; ' + _P82(True, 6) + ' (ya en estas p&aacute;ginas): <span data-heb="בני עליון">&laquo;hijos del Alt&iacute;simo&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.')
+
+ART_SKIPPED["psalms82"] = "Searched Wikimedia Commons on 2026-12-14 for art of Psalm 82 (God standing in the assembly, the unjust judges). No files matched, so the psalm is left without art."
+CHRON_CHAPTERS["psalms82"] = dict(era='monarchy',
+    when='A psalm of Asaph: God takes his stand in the assembly of God and judges in the midst of gods, charging them to do right by the poor and the fatherless; they walk in darkness and the foundations of the earth are shaken; though called gods and sons of the Most High, they will die like men, and the psalm ends by asking God to rise and judge the earth.',
+    clock='The heading names Asaph and gives no occasion. The psalm is not dated, and it is filed here under the monarchy with the other psalms headed with Asaph&rsquo;s name.')
