@@ -74203,3 +74203,63 @@ CHAPTER_ART["psalms79"] = [dict(
 CHRON_CHAPTERS["psalms79"] = dict(era='exile',
     when='&ldquo;God, nations have come into your inheritance&rdquo;: a psalm of Asaph in thirteen verses over Jerusalem in ruins. The temple is defiled, the dead are food for birds and beasts and unburied, the neighbors mock; the prayer asks how long, asks that God pour out his wrath on the nations that do not know him, forgive former iniquities and cover sins for his name&rsquo;s sake, avenge the blood poured out, hear the prisoner, and repay the reproach sevenfold, and ends with the flock of his pasture promising thanks from generation to generation.',
     clock='The psalm names no enemy and gives no date. It describes a ruined Jerusalem and a defiled temple, and many readers set it in the Babylonian exile (2 Kings 25); others place it at a later desecration. It is filed here in the exile on that reading, as Psalm 74 is.')
+
+# --- Psalms 86 ------------------------------------------------------------------------------------------------
+def _P86(es, v=1, txt=None):
+    return '<a href="psalms-86.%shtml#v86-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 86:%d' % ('Salmo' if es else 'Psalm', v)))
+
+assert not any(_d[0] == "zed" for _d in DICTIONARY)
+assert "zed" not in DICTIONARY_ES
+
+DICTIONARY.append(("zed", "zed", "זֵד", "zed",
+    'ARROGANT, presumptuous &mdash; the man who acts over the line out of pride. ' + _P86(False, 14) + ' (now on these pages): <span data-heb="זדים קמו עלי">&lsquo;arrogant men have risen up against me&rsquo; (<em>zedim qamu-alai</em>) stands in one verse of the Hebrew Bible</span>. <a href="psalms-54.html#v54-3">Psalm 54:3</a> has nearly the same line with <em>zarim</em>, &lsquo;strangers&rsquo;, one letter different. &#9888; The shelf prints &lsquo;the proud&rsquo; (<span class="tag t-kjv">KJV</span>, <span class="tag t-asv">ASV</span>), &lsquo;Arrogant foes&rsquo; (<span class="tag t-niv">NIV</span>), &lsquo;the presumptuous ones&rsquo; (<span class="tag t-nwt">NWT&nbsp;1984</span>) and &lsquo;the wicked&rsquo; (<span class="tag t-douay">Douay</span>).',
+    ("Psalms", 86, 14)))
+DICTIONARY_ES["zed"] = ("zed",
+    'SOBERBIO, presuntuoso &mdash;el que por orgullo se pasa de la raya. ' + _P86(True, 14) + ' (ya en estas p&aacute;ginas): <span data-heb="זדים קמו עלי">&laquo;soberbios se han levantado contra m&iacute;&raquo; (<em>zed&iacute;m qamu-al&aacute;i</em>) est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>. <a href="psalms-54.es.html#v54-3">Salmo 54:3</a> tiene casi la misma l&iacute;nea con <em>zar&iacute;m</em>, &laquo;extra&ntilde;os&raquo;, una sola letra de diferencia. &#9888; El estante: <span class="tag t-rv60">RV60</span> &laquo;los soberbios&raquo;, <span class="tag t-nvi">NVI</span> &laquo;Los insolentes&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;los presuntuosos&raquo;.')
+
+_dict155_en('tefillah', add=' &#11088; ' + _P86(False, 1) + ' (now on these pages): <span data-heb="תפלה לדוד">&lsquo;a prayer of David&rsquo; stands in two verses</span>.')
+_dict155_es('tefillah', add=' &#11088; ' + _P86(True, 1) + ' (ya en estas p&aacute;ginas): <span data-heb="תפלה לדוד">&laquo;oraci&oacute;n de David&raquo; est&aacute; en dos vers&iacute;culos</span>.')
+_dict155_en('evyon', add=' &#11088; ' + _P86(False, 1) + ' (now on these pages): <span data-heb="עני ואביון אני">&lsquo;I am poor and needy&rsquo; stands in one verse</span>.')
+_dict155_es('evyon', add=' &#11088; ' + _P86(True, 1) + ' (ya en estas p&aacute;ginas): <span data-heb="עני ואביון אני">&laquo;estoy afligido y necesitado&raquo; est&aacute; en un solo vers&iacute;culo</span>.')
+_dict155_en('chasid', add=' &#11088; ' + _P86(False, 2) + ' (now on these pages): <span data-heb="חסיד אני">&lsquo;I am loyal&rsquo; stands in two verses</span>, here and Jeremiah 3:12, where God says it of himself.')
+_dict155_es('chasid', add=' &#11088; ' + _P86(True, 2) + ' (ya en estas p&aacute;ginas): <span data-heb="חסיד אני">&laquo;soy leal&raquo; est&aacute; en dos vers&iacute;culos</span>, aqu&iacute; y Jerem&iacute;as 3:12, donde Dios lo dice de s&iacute; mismo.')
+_dict155_en('shamar', add=' &#11088; ' + _P86(False, 2) + ' (now on these pages): <span data-heb="שמרה נפשי">&lsquo;guard my soul&rsquo; stands in three verses</span>.')
+_dict155_es('shamar', add=' &#11088; ' + _P86(True, 2) + ' (ya en estas p&aacute;ginas): <span data-heb="שמרה נפשי">&laquo;guarda mi alma&raquo; est&aacute; en tres vers&iacute;culos</span>.')
+_dict155_en('chanan', add=' &#11088; ' + _P86(False, 3) + ' and ' + _P86(False, 16) + ' (now on these pages): &lsquo;be gracious to me&rsquo;, twice, the plea of one who calls all day long.')
+_dict155_es('chanan', add=' &#11088; ' + _P86(True, 3) + ' y ' + _P86(True, 16) + ' (ya en estas p&aacute;ginas): &laquo;ten piedad de m&iacute;&raquo;, dos veces, la s&uacute;plica del que clama todo el d&iacute;a.')
+_dict155_en('salach', add=' &#11088; ' + _P86(False, 5) + ' (now on these pages): <span data-heb="טוב וסלח">&lsquo;good and ready to forgive&rsquo; stands in one verse</span>, with the adjective <em>sallach</em>.')
+_dict155_es('salach', add=' &#11088; ' + _P86(True, 5) + ' (ya en estas p&aacute;ginas): <span data-heb="טוב וסלח">&laquo;bueno y perdonador&raquo; est&aacute; en un solo vers&iacute;culo</span>, con el adjetivo <em>sall&aacute;j</em>.')
+_dict155_en('tachanun', add=' &#11088; ' + _P86(False, 6) + ' (now on these pages): <span data-heb="תחנונותי">the form <em>tachanunotai</em>, &lsquo;my pleas&rsquo;, stands in one verse</span>.')
+_dict155_es('tachanun', add=' &#11088; ' + _P86(True, 6) + ' (ya en estas p&aacute;ginas): <span data-heb="תחנונותי">la forma <em>tajanunot&aacute;i</em>, &laquo;mis ruegos&raquo;, est&aacute; en un solo vers&iacute;culo</span>.')
+_dict155_en('pele', add=' &#11088; ' + _P86(False, 10) + ' (now on these pages): <span data-heb="ועשה נפלאות">&lsquo;and do wondrous things&rsquo; stands in one verse</span>.')
+_dict155_es('pele', add=' &#11088; ' + _P86(True, 10) + ' (ya en estas p&aacute;ginas): <span data-heb="ועשה נפלאות">&laquo;y haces maravillas&raquo; est&aacute; en un solo vers&iacute;culo</span>.')
+_dict155_en('yachad', add=' &#11088; ' + _P86(False, 11) + ' (now on these pages): the verb of the same root, <span data-heb="יחד לבבי">&lsquo;unite my heart&rsquo; (<em>yached levavi</em>), stands in one verse</span>.')
+_dict155_es('yachad', add=' &#11088; ' + _P86(True, 11) + ' (ya en estas p&aacute;ginas): el verbo de la misma ra&iacute;z, <span data-heb="יחד לבבי">&laquo;une mi coraz&oacute;n&raquo; (<em>yaj&eacute;d levav&iacute;</em>), est&aacute; en un solo vers&iacute;culo</span>.')
+_dict155_en('sheol', add=' &#11088; ' + _P86(False, 13) + ' (now on these pages): <span data-heb="משאול תחתיה">&lsquo;from the lowest Sheol&rsquo; stands in one verse</span>.')
+_dict155_es('sheol', add=' &#11088; ' + _P86(True, 13) + ' (ya en estas p&aacute;ginas): <span data-heb="משאול תחתיה">&laquo;del Seol m&aacute;s profundo&raquo; est&aacute; en un solo vers&iacute;culo</span>.')
+_dict155_en('arits', add=' &#11088; ' + _P86(False, 14) + ' (now on these pages): <span data-heb="ועדת עריצים">&lsquo;a company of ruthless men&rsquo; stands in one verse</span>.')
+_dict155_es('arits', add=' &#11088; ' + _P86(True, 14) + ' (ya en estas p&aacute;ginas): <span data-heb="ועדת עריצים">&laquo;una banda de violentos&raquo; est&aacute; en un solo vers&iacute;culo</span>.')
+_dict155_en('rachum', add=' &#11088; ' + _P86(False, 15) + ' (now on these pages): <span data-heb="אל רחום וחנון">&lsquo;a God merciful and gracious&rsquo; stands in two verses</span>, here and <a href="exodus-34.html#v34-6">Exodus 34:6</a>.')
+_dict155_es('rachum', add=' &#11088; ' + _P86(True, 15) + ' (ya en estas p&aacute;ginas): <span data-heb="אל רחום וחנון">&laquo;Dios misericordioso y clemente&raquo; est&aacute; en dos vers&iacute;culos</span>, aqu&iacute; y <a href="exodus-34.es.html#v34-6">&Eacute;xodo 34:6</a>.')
+_dict155_en('amah', add=' &#11088; ' + _P86(False, 16) + ' (now on these pages): <span data-heb="בן אמתך">&lsquo;the son of your maidservant&rsquo; stands in three verses</span>.')
+_dict155_es('amah', add=' &#11088; ' + _P86(True, 16) + ' (ya en estas p&aacute;ginas): <span data-heb="בן אמתך">&laquo;el hijo de tu sierva&raquo; est&aacute; en tres vers&iacute;culos</span>.')
+_dict155_en('adonai', add=' &#11088; ' + _P86(False, 3) + ' (now on these pages): <em>Adonai</em>, &lsquo;Lord&rsquo;, stands seven times in Psalm 86 beside the divine name four times.')
+_dict155_es('adonai', add=' &#11088; ' + _P86(True, 3) + ' (ya en estas p&aacute;ginas): <em>Adon&aacute;i</em>, &laquo;Se&ntilde;or&raquo;, aparece siete veces en el Salmo 86 junto al nombre divino cuatro veces.')
+
+_ency155_en('david', add=' &#11088; ' + _P86(False, 1) + ' (now on these pages): &lsquo;A prayer of David&rsquo;, the one psalm of his among those of the sons of Korah that surround it.')
+_ency155_es('david', add=' &#11088; ' + _P86(True, 1) + ' (ya en estas p&aacute;ginas): &laquo;Oraci&oacute;n de David&raquo;, el &uacute;nico salmo suyo entre los de los hijos de Cor&eacute; que lo rodean.')
+
+CHAPTER_ART["psalms86"] = [dict(
+    file="de-grebber-king-david-in-prayer.jpg",
+    title="King David in Prayer", title_es="El rey David en oraci&oacute;n",
+    artist="Pieter de Grebber", year="c. 1635&ndash;1640",
+    location="", location_es="",
+    alt="A painting of an old, white-bearded man in a white robe and a gold-edged cloak, kneeling in the dark with his hand on his chest, while above him a winged youth in a cloud holds a skull, a sword and a few ears of grain.",
+    note="The psalm is &lsquo;A prayer of David&rsquo;. The painter shows him kneeling while an angel holds a sword, a skull and ears of grain, the things of the three punishments of 2 Samuel 24; the psalm itself does not name that occasion.",
+    note_es="El salmo es &laquo;Oraci&oacute;n de David&raquo;. El pintor lo muestra de rodillas mientras un &aacute;ngel sostiene una espada, una calavera y unas espigas, las cosas de los tres castigos de 2 Samuel 24; el salmo no nombra esa ocasi&oacute;n.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:5201-king-david-in-prayer-pieter-de-grebber.jpg",
+)]
+CHRON_CHAPTERS["psalms86"] = dict(era='monarchy',
+    when='&ldquo;Incline your ear, Jehovah; answer me, for I am poor and needy&rdquo;: a prayer of David in seventeen verses. The speaker asks God to guard his loyal servant, to be gracious, to make his soul rejoice; confesses that there is none like God among the gods and that all nations will bow down; asks to be taught God&rsquo;s way and for an undivided heart; thanks him for delivering him from the lowest Sheol; lays out the arrogant who seek his life against the God merciful and gracious; and asks for a sign for good so that his haters will be ashamed.',
+    clock='The heading says &ldquo;of David&rdquo; and the psalm gives no event or date; it quotes Exodus 34:6 and shares lines with Psalms 25, 54 and Hezekiah&rsquo;s prayer. It is filed here under the monarchy as an undated psalm, as Psalm 65 is.')
