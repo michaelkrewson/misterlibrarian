@@ -74064,3 +74064,74 @@ CHAPTER_ART["psalms78"] = [dict(file="dewet-israelites-manna.jpg",
     note_es="El Salmo 78:23-25 vuelve a contar aquella mañana: se abrieron las puertas del cielo y el hombre comió pan de los poderosos.",
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Jacob_Willemsz._de_Wet_(c.1610-c.1671)_-_The_Israelites_Gathering_Manna_in_the_Wilderness_-_290215_-_National_Trust.jpg")]
+
+# --- Psalms 79 ------------------------------------------------------------------------------------------------
+def _P79(es, v=1, txt=None):
+    return '<a href="psalms-79.%shtml#v79-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 79:%d' % ('Salmo' if es else 'Psalm', v)))
+
+assert not any(_d[0] in ("iyyim", "shafakh", "qeles") for _d in DICTIONARY)
+assert not any(k in DICTIONARY_ES for k in ("iyyim", "shafakh", "qeles"))
+
+DICTIONARY.append(("iyyim", "iyyim", "עִיִּים", "iyyim",
+    'HEAPS OF RUINS, rubble &mdash; what a city becomes. ' + _P79(False, 1) + ' (now on these pages): <span data-heb="ירושלם לעיים">&lsquo;Jerusalem heaps of ruins&rsquo; stands in one verse of the Hebrew Bible</span>. &#9888; The shelf prints &lsquo;on heaps&rsquo; (<span class="tag t-kjv">KJV</span>), &lsquo;rubble&rsquo; (<span class="tag t-niv">NIV</span>) and &lsquo;a heap of ruins&rsquo; (<span class="tag t-nwt">NWT&nbsp;1984</span>), while the Greek and Latin read a shed for fruit (<span class="tag t-douay">Douay</span> &lsquo;a place to keep fruit&rsquo;).',
+    ("Psalms", 79, 1)))
+DICTIONARY_ES["iyyim"] = ("iyyím",
+    'MONTONES DE RUINAS, escombros &mdash;en lo que se convierte una ciudad. ' + _P79(True, 1) + ' (ya en estas p&aacute;ginas): <span data-heb="ירושלם לעיים">&laquo;Jerusal&eacute;n montones de ruinas&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>. &#9888; El estante: <span class="tag t-rv60">RV60</span> &laquo;escombros&raquo;, <span class="tag t-nvi">NVI</span> &laquo;en ruinas&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;un mont&oacute;n de ruinas&raquo;.')
+
+DICTIONARY.append(("shafakh", "shafakh", "שָׁפַךְ", "shafakh",
+    'TO POUR OUT &mdash; water, blood, wrath. ' + _P79(False, 3) + ' (now on these pages): the blood is poured out like water round Jerusalem, then the prayer asks God to pour out his wrath on the nations (79:6) and to avenge the blood that was poured out (79:10); <span data-heb="שפך חמתך">&lsquo;pour out your wrath&rsquo; stands in two verses of the Hebrew Bible</span>, the other being <a href="jeremiah-10.html#v10-25">Jeremiah 10:25</a>. &#9888; The shelf prints &lsquo;shed&rsquo; for the blood and &lsquo;pour out&rsquo; for the wrath (<span class="tag t-kjv">KJV</span>).',
+    ("Psalms", 79, 3)))
+DICTIONARY_ES["shafakh"] = ("shaf&aacute;kh",
+    'DERRAMAR &mdash;agua, sangre, furor. ' + _P79(True, 3) + ' (ya en estas p&aacute;ginas): la sangre se derrama como agua alrededor de Jerusal&eacute;n, luego la oraci&oacute;n pide a Dios que derrame su furor sobre las naciones (79:6) y que vengue la sangre derramada (79:10); <span data-heb="שפך חמתך">&laquo;derrama tu furor&raquo; est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, el otro <a href="jeremiah-10.es.html#v10-25">Jerem&iacute;as 10:25</a>. &#9888; El estante: <span class="tag t-rv60">RV60</span> &laquo;Derramaron su sangre&raquo; y &laquo;Derrama tu ira&raquo;.')
+
+DICTIONARY.append(("qeles", "qeles", "קֶלֶס", "qeles",
+    'MOCKERY, a byword &mdash; the thing said over someone. ' + _P79(False, 4) + ' (now on these pages): <span data-heb="לעג וקלס">&lsquo;a mockery and a derision&rsquo; (<em>la&rsquo;ag vaqeles</em>) stands in two verses of the Hebrew Bible</span>, here and <a href="psalms-44.html#v44-13">Psalm 44:13</a>. Rashi reads it as talk, &lsquo;to speak of them as for a byword&rsquo;. &#9888; The shelf prints &lsquo;derision&rsquo; (<span class="tag t-kjv">KJV</span>, <span class="tag t-asv">ASV</span>, <span class="tag t-niv">NIV</span>).',
+    ("Psalms", 79, 4)))
+DICTIONARY_ES["qeles"] = ("q&eacute;les",
+    'BURLA, refr&aacute;n &mdash;lo que se dice de alguien. ' + _P79(True, 4) + ' (ya en estas p&aacute;ginas): <span data-heb="לעג וקלס">&laquo;burla y escarnio&raquo; (<em>la&rsquo;&aacute;g vaq&eacute;les</em>) est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, aqu&iacute; y <a href="psalms-44.es.html#v44-13">Salmo 44:13</a>. Rashi lo lee como habla, &laquo;hablar de ellos como de un refr&aacute;n&raquo;. &#9888; El estante: <span class="tag t-rv60">RV60</span> &laquo;Escarnecidos y burlados&raquo;, <span class="tag t-nvi">NVI</span> &laquo;la burla y el escarnio&raquo;.')
+
+_dict155_en('mizmor', add=' &#11088; ' + _P79(False, 1) + ' (now on these pages): <span data-heb="מזמור לאסף">&lsquo;a psalm of Asaph&rsquo; stands in seven verses</span>.')
+_dict155_es('mizmor', add=' &#11088; ' + _P79(True, 1) + ' (ya en estas p&aacute;ginas): <span data-heb="מזמור לאסף">&laquo;salmo de Asaf&raquo; est&aacute; en siete vers&iacute;culos</span>.')
+_dict155_en('nevelah', add=' &#11088; ' + _P79(False, 2) + ' (now on these pages): the <em>nivlah</em> of God&rsquo;s servants given to the birds, the curse of <a href="deuteronomy-28.html#v28-26">Deuteronomy 28:26</a> carried out.')
+_dict155_es('nevelah', add=' &#11088; ' + _P79(True, 2) + ' (ya en estas p&aacute;ginas): la <em>nivl&aacute;h</em> de los siervos de Dios dada a las aves, la maldici&oacute;n de <a href="deuteronomy-28.es.html#v28-26">Deuteronomio 28:26</a> cumplida.')
+_dict155_en('chasid', add=' &#11088; ' + _P79(False, 2) + ' (now on these pages): <span data-heb="בשר חסידיך">&lsquo;the flesh of your loyal ones&rsquo; stands in one verse</span>.')
+_dict155_es('chasid', add=' &#11088; ' + _P79(True, 2) + ' (ya en estas p&aacute;ginas): <span data-heb="בשר חסידיך">&laquo;la carne de tus leales&raquo; est&aacute; en un solo vers&iacute;culo</span>.')
+_dict155_en('cherpah', add=' &#11088; ' + _P79(False, 4) + ' and ' + _P79(False, 12) + ' (now on these pages): Israel has become a <em>cherpah</em> to its neighbors and asks that the reproach go back into their bosom.')
+_dict155_es('cherpah', add=' &#11088; ' + _P79(True, 4) + ' y ' + _P79(True, 12) + ' (ya en estas p&aacute;ginas): Israel ha llegado a ser una <em>jerp&aacute;h</em> para sus vecinos y pide que la afrenta vuelva a su seno.')
+_dict155_en('naveh', add=' &#11088; ' + _P79(False, 7) + ' (now on these pages): <span data-heb="נוהו השמו">&lsquo;laid waste his habitation&rsquo; stands in two verses</span>, here and Jeremiah 10:25.')
+_dict155_es('naveh', add=' &#11088; ' + _P79(True, 7) + ' (ya en estas p&aacute;ginas): <span data-heb="נוהו השמו">&laquo;han asolado su morada&raquo; est&aacute; en dos vers&iacute;culos</span>, aqu&iacute; y Jerem&iacute;as 10:25.')
+_dict155_en('nachalah', add=' &#11088; ' + _P79(False, 1) + ' (now on these pages): <span data-heb="באו גוים בנחלתך">&lsquo;nations have come into your inheritance&rsquo; stands in one verse</span>.')
+_dict155_es('nachalah', add=' &#11088; ' + _P79(True, 1) + ' (ya en estas p&aacute;ginas): <span data-heb="באו גוים בנחלתך">&laquo;las naciones han entrado en tu herencia&raquo; est&aacute; en un solo vers&iacute;culo</span>.')
+_dict155_en('avon', add=' &#11088; ' + _P79(False, 8) + ' (now on these pages): <span data-heb="עונת ראשנים">&lsquo;former iniquities&rsquo; stands in one verse</span>.')
+_dict155_es('avon', add=' &#11088; ' + _P79(True, 8) + ' (ya en estas p&aacute;ginas): <span data-heb="עונת ראשנים">&laquo;iniquidades pasadas&raquo; est&aacute; en un solo vers&iacute;culo</span>.')
+_dict155_en('kaphar', add=' &#11088; ' + _P79(False, 9) + ' (now on these pages): <span data-heb="וכפר על חטאתינו">&lsquo;and cover our sins&rsquo; stands in one verse</span>.')
+_dict155_es('kaphar', add=' &#11088; ' + _P79(True, 9) + ' (ya en estas p&aacute;ginas): <span data-heb="וכפר על חטאתינו">&laquo;y cubre nuestros pecados&raquo; est&aacute; en un solo vers&iacute;culo</span>.')
+_dict155_en('naqam', add=' &#11088; ' + _P79(False, 10) + ' (now on these pages): <span data-heb="נקמת דם">&lsquo;the avenging of blood&rsquo; stands in one verse</span>.')
+_dict155_es('naqam', add=' &#11088; ' + _P79(True, 10) + ' (ya en estas p&aacute;ginas): <span data-heb="נקמת דם">&laquo;la venganza de la sangre&raquo; est&aacute; en un solo vers&iacute;culo</span>.')
+
+for _e in ENCYCLOPEDIA:
+    if _e["slug"] == "asaph":
+        _e["desc"] = _e["desc"] + ' &#11088; ' + _P79(False, 1) + ' (now on these pages): &lsquo;A psalm of Asaph&rsquo; heads the lament over Jerusalem&rsquo;s ruins.'
+        _e["refs"] = list(_e.get("refs", [])) + [("Psalms", 79, 1)]
+    if _e["slug"] == "jerusalem":
+        _e["desc"] = _e["desc"] + ' &#11088; ' + _P79(False, 1) + ' (now on these pages): the nations have made Jerusalem heaps of ruins and no one is left to bury the dead.'
+        _e["refs"] = list(_e.get("refs", [])) + [("Psalms", 79, 1)]
+_n, _s = ENCYCLOPEDIA_ES["asaph"]
+ENCYCLOPEDIA_ES["asaph"] = (_n, _s + ' &#11088; ' + _P79(True, 1) + ' (ya en estas p&aacute;ginas): &laquo;Salmo de Asaf&raquo; encabeza el lamento por las ruinas de Jerusal&eacute;n.')
+_n, _s = ENCYCLOPEDIA_ES["jerusalem"]
+ENCYCLOPEDIA_ES["jerusalem"] = (_n, _s + ' &#11088; ' + _P79(True, 1) + ' (ya en estas p&aacute;ginas): las naciones han convertido a Jerusal&eacute;n en montones de ruinas y no queda quien entierre a los muertos.')
+
+CHAPTER_ART["psalms79"] = [dict(
+    file="tissot-flight-of-the-prisoners.jpg",
+    title="The Flight of the Prisoners", title_es="La huida de los prisioneros",
+    artist="James Tissot", year="c. 1896&ndash;1902",
+    location="Jewish Museum, New York", location_es="Museo Jud&iacute;o, Nueva York",
+    alt="A painting of a long column of captives, many carrying bundles on their heads, winding away from a burning walled city on a hill, with armed soldiers standing in the foreground.",
+    note="The &lsquo;prisoner&rsquo; whose groaning Psalm 79:11 brings before God, pictured as the march out of burning Jerusalem that 2 Kings 25 reports. The psalm itself names no enemy and no date.",
+    note_es="El &laquo;preso&raquo; cuyo gemido el Salmo 79:11 lleva ante Dios, pintado como la marcha fuera de la Jerusal&eacute;n en llamas que cuenta 2 Reyes 25. El salmo no nombra enemigo ni fecha.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Tissot_The_Flight_of_the_Prisoners.jpg",
+)]
+CHRON_CHAPTERS["psalms79"] = dict(era='exile',
+    when='&ldquo;God, nations have come into your inheritance&rdquo;: a psalm of Asaph in thirteen verses over Jerusalem in ruins. The temple is defiled, the dead are food for birds and beasts and unburied, the neighbors mock; the prayer asks how long, asks that God pour out his wrath on the nations that do not know him, forgive former iniquities and cover sins for his name&rsquo;s sake, avenge the blood poured out, hear the prisoner, and repay the reproach sevenfold, and ends with the flock of his pasture promising thanks from generation to generation.',
+    clock='The psalm names no enemy and gives no date. It describes a ruined Jerusalem and a defiled temple, and many readers set it in the Babylonian exile (2 Kings 25); others place it at a later desecration. It is filed here in the exile on that reading, as Psalm 74 is.')
