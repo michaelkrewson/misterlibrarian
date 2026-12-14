@@ -27,13 +27,13 @@ the library stays connected whichever order we take.
 |--:|---------|------------------------|
 | | **Everything else: ordered by how heavily the book is read, then chapter number** | |
 | 1 | Psalms 85 | **IN PROGRESS (PR #1385)**  |
-| 2 | Psalms 86 |  |
+| 2 | Psalms 86 | **IN PROGRESS (PR #1387)**  |
 | 3 | Psalms 88 |  |
 | 4 | Psalms 89 |  |
 | 5 | Psalms 92 |  |
 | 6 | Psalms 94 |  |
 | 7 | Psalms 97 |  |
-| 8 | Psalms 99 |  |
+| 8 | Psalms 99 | **IN PROGRESS (PR #1388)**  |
 | 9 | Psalms 101 |  |
 | 10 | Psalms 102 |  |
 | 11 | Psalms 104 |  |
