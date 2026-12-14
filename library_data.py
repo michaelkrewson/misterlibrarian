@@ -74668,6 +74668,65 @@ _dict155_es('tefillah', add=' &#11088; ' + _P102(True, 1) + ' (ya en estas pági
 _dict155_en('dor', add=' &#11088; ' + _P102(False, 24) + ' (now on these pages): God&rsquo;s years go on &lsquo;generation after generation&rsquo;.')
 _dict155_es('dor', add=' &#11088; ' + _P102(True, 24) + ' (ya en estas páginas): los años de Dios duran &laquo;de generación en generación&raquo;.')
 
+# --- Psalms 106 -----------------------------------------------------------------------------------------------
+def _P106(es, v=1, txt=None):
+    return '<a href="psalms-106.%shtml#v106-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 106:%d' % ('Salmo' if es else 'Psalm', v)))
+
+def _link106(es, slug, ref, v, ency=False):
+    lab = ('Salmo 106:' if es else 'Psalm 106:') + ref
+    if ency and es:
+        n, s = ENCYCLOPEDIA_ES[slug]; assert lab in s, slug; ENCYCLOPEDIA_ES[slug] = (n, s.replace(lab, _P106(es, v, lab), 1))
+    elif ency:
+        e = [x for x in ENCYCLOPEDIA if x['slug'] == slug][0]; assert lab in e['desc'], slug; e['desc'] = e['desc'].replace(lab, _P106(es, v, lab), 1)
+    elif es:
+        _dict155_es(slug, old=lab, new=_P106(es, v, lab))
+    else:
+        _dict155_en(slug, old=lab, new=_P106(es, v, lab))
+
+_dict155_en('amen', old=' (none of these yet on these pages). <span', new='. <span')
+_dict155_es('amen', old=' (ninguno de ellos todavía en estas páginas). <span', new='. <span')
+_dict155_en('atsab', old='Psalms 106:36 and 115:4, not yet on these pages', new='Psalms ' + _P106(False, 36, '106:36') + ' (now on these pages) and 115:4 (not yet on these pages)')
+_dict155_es('atsab', old='los Salmos 106:36 y 115:4, todavía no en estas páginas', new='los Salmos ' + _P106(True, 36, '106:36') + ' (ya en estas páginas) y 115:4 (todavía no en estas páginas)')
+for _slug, _ref, _v in [('tsamad', '28', 28), ('shedim', '37', 37), ('massekhah', '19-20', 19)]:
+    _link106(False, _slug, _ref, _v); _link106(True, _slug, _ref, _v)
+_dict155_en('chemdah', old='Psalm 106:24 and this one', new=_P106(False, 24) + ' and this one')
+_dict155_es('chemdah', old='Salmo 106:24 y este', new=_P106(True, 24) + ' y este')
+for _es in (False, True):
+    _link106(_es, 'phinehas', '30-31', 30, ency=True)
+    _link106(_es, 'baal-peor', '28', 28, ency=True)
+
+_dict155_en('perets', add=' &#11088; ' + _P106(False, 23) + ' (now on these pages): Moses <span data-heb="עמד בפרץ">&lsquo;stood in the breach&rsquo;, in two verses of the Hebrew Bible</span>.')
+_dict155_es('perets', add=' &#11088; ' + _P106(True, 23) + ' (ya en estas páginas): Moisés <span data-heb="עמד בפרץ">«se puso en la brecha», en dos versículos de la Biblia hebrea</span>.')
+_dict155_en('nacham', add=' &#11088; ' + _P106(False, 45) + ' (now on these pages): God remembers his covenant and relents.')
+_dict155_es('nacham', add=' &#11088; ' + _P106(True, 45) + ' (ya en estas páginas): Dios se acuerda de su pacto y se arrepiente.')
+_dict155_en('rachamim', add=' &#11088; ' + _P106(False, 46) + ' (now on these pages): captives are shown compassion by those who hold them.')
+_dict155_es('rachamim', add=' &#11088; ' + _P106(True, 46) + ' (ya en estas páginas): los cautivos reciben compasión de quienes los tienen.')
+_dict155_en('maggefah', add=' &#11088; ' + _P106(False, 30) + ' (now on these pages): <span data-heb="ותעצר המגפה">&lsquo;and the plague was checked&rsquo; stands in six verses of the Hebrew Bible</span>.')
+_dict155_es('maggefah', add=' &#11088; ' + _P106(True, 30) + ' (ya en estas páginas): <span data-heb="ותעצר המגפה">«y la plaga se detuvo» está en seis versículos de la Biblia hebrea</span>.')
+_dict155_en('moqesh', add=' &#11088; ' + _P106(False, 36) + ' (now on these pages): the idols became a snare.')
+_dict155_es('moqesh', add=' &#11088; ' + _P106(True, 36) + ' (ya en estas páginas): los ídolos se volvieron un lazo.')
+_dict155_en('taavah', add=' &#11088; ' + _P106(False, 14) + ' (now on these pages): &lsquo;they craved a craving in the wilderness&rsquo;.')
+_dict155_es('taavah', add=' &#11088; ' + _P106(True, 14) + ' (ya en estas páginas): «codiciaron una codicia en el desierto».')
+
+ENCYCLOPEDIA.append(dict(slug='dathan-and-abiram', name='Dathan and Abiram', kind='person', aliases=['Dathan', 'Abiram'], refs=[('Numbers', 16, 1), ('Deuteronomy', 11, 6), ('Psalms', 106, 17)], videos=[],
+    desc='Two brothers of the tribe of Reuben, sons of Eliab, who join the revolt against Moses and Aaron (<a href="numbers-16.html#v16-1">Numbers 16:1</a>). They refuse to come when Moses calls them, and the ground opens and swallows them with their households. <a href="deuteronomy-11.html#v11-6">Deuteronomy 11:6</a> recalls it, naming the two without Korah, and so does ' + _P106(False, 17) + '.'))
+ENCYCLOPEDIA_ES['dathan-and-abiram'] = ('Datán y Abiram',
+    'Dos hermanos de la tribu de Rubén, hijos de Eliab, que se unen a la revuelta contra Moisés y Aarón (<a href="numbers-16.es.html#v16-1">Números 16:1</a>). Se niegan a acudir cuando Moisés los llama, y la tierra se abre y los traga con sus casas. <a href="deuteronomy-11.es.html#v11-6">Deuteronomio 11:6</a> lo recuerda nombrando a los dos sin Coré, y lo mismo hace el ' + _P106(True, 17) + '.')
+
+CHAPTER_ART["psalms106"] = [dict(
+    file="tissot-flight-of-the-prisoners.jpg",
+    title="The Flight of the Prisoners", title_es="La huida de los prisioneros",
+    artist="James Tissot", year="c. 1896&ndash;1902",
+    location="Jewish Museum, New York", location_es="Museo Jud&iacute;o, Nueva York",
+    alt="A painting of a long column of captives, many carrying bundles on their heads, winding away from a burning walled city on a hill, with armed soldiers standing in the foreground.",
+    note="The psalm ends among captors: verse 46 speaks of those who held the people captive, and verse 47 asks to be gathered from the nations. Tissot painted the march out of burning Jerusalem that 2 Kings 25 reports; the psalm itself names no city.",
+    note_es="El salmo termina entre captores: el vers&iacute;culo 46 habla de los que ten&iacute;an cautivo al pueblo, y el 47 pide ser reunido de entre las naciones. Tissot pint&oacute; la marcha fuera de la Jerusal&eacute;n en llamas que cuenta 2 Reyes 25; el salmo mismo no nombra ciudad.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Tissot_The_Flight_of_the_Prisoners.jpg",
+)]
+CHRON_CHAPTERS["psalms106"] = dict(era='exile',
+    when='&ldquo;We have sinned with our fathers&rdquo;: Israel&rsquo;s history from Egypt to the land told as a confession, ending with a prayer to be gathered from among the nations and the doxology that closes the fourth book of the Psalms.',
+    clock='The psalm has no heading and names no author or date. The closing prayer to be gathered from the nations is commonly read as coming from the exile or after it, and it is filed here on that reading. Parts of it are also sung at 1 Chronicles 16, in David&rsquo;s day.')
 # --- Psalms 108 -----------------------------------------------------------------------------------------------
 def _P108(es, v=1, txt=None):
     return '<a href="psalms-108.%shtml#v108-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 108:%d' % ('Salmo' if es else 'Psalm', v)))
