@@ -75148,6 +75148,24 @@ CHRON_CHAPTERS["psalms120"] = dict(era='monarchy',
     when='A song of ascents: a prayer against a lying tongue from someone who says he lives among the tents of strangers, with one who hates peace, and who is himself for peace while they are for war.',
     clock='The heading gives no author, event or date. It is filed with the undated songs of the monarchy as the first of the fifteen songs of ascents.')
 
+# --- Psalms 123 -----------------------------------------------------------------------------------------------
+def _P123(es, v=1, txt=None):
+    return '<a href="psalms-123.%shtml#v123-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 123:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('maalot', add=' &#11088; ' + _P123(False, 1) + ' (now on these pages): a song of ascents that lifts its eyes to the one enthroned in the heavens.')
+_dict155_es('maalot', add=' &#11088; ' + _P123(True, 1) + ' (ya en estas páginas): un cántico de las subidas que alza los ojos al que se sienta en los cielos.')
+_dict155_en('chanan', add=' &#11088; ' + _P123(False, 3) + ' (now on these pages): &lsquo;show us favor, Jehovah, show us favor&rsquo;.')
+_dict155_es('chanan', add=' &#11088; ' + _P123(True, 3) + ' (ya en estas páginas): «muéstranos favor, Jehová, muéstranos favor».')
+_dict155_en('gevirah', add=' &#11088; ' + _P123(False, 2) + ' (now on these pages): a maid&rsquo;s eyes on the hand of her mistress.')
+_dict155_es('gevirah', add=' &#11088; ' + _P123(True, 2) + ' (ya en estas páginas): los ojos de una sierva en la mano de su señora.')
+_dict155_en('buz', add=' &#11088; ' + _P123(False, 3) + ' and ' + _P123(False, 4) + ' (now on these pages): a people filled to the full with contempt.')
+_dict155_es('buz', add=' &#11088; ' + _P123(True, 3) + ' y ' + _P123(True, 4) + ' (ya en estas páginas): un pueblo lleno hasta el colmo de desprecio.')
+
+CHRON_CHAPTERS["psalms123"] = dict(era='return',
+    when='&ldquo;To you I have lifted my eyes&rdquo;: a song of ascents from people who have had their fill of contempt and are waiting for favor.',
+    clock='The psalm names no author, date or enemy. It is filed here after the return from exile with other songs of ascents; that placing is a convenience, not a finding.')
+ART_SKIPPED["psalms123"] = "Commons searches for the Utrecht Psalter drawing and for a painting of a maid watching her mistress turned up no public-domain picture that belongs to this psalm."
+
 # --- Psalms 125 ------------------------------------------------------------------------------------------------
 def _P125(es, v=1):
     return '<a href="psalms-125.%shtml#v125-%d">%s 125:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
