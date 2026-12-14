@@ -73874,3 +73874,72 @@ CHAPTER_ART["psalms74"] = [dict(
 CHRON_CHAPTERS["psalms74"] = dict(era='exile',
     when='&ldquo;Why, God, have you cast us off for ever?&rdquo;: a maskil of Asaph in twenty-three verses over a ruined sanctuary. The enemy roars in the meeting place, sets up signs, breaks the carved work with hatchet and hammers and burns the dwelling of God&rsquo;s name; there is no prophet and no one who knows how long. Then God is called King from of old, who broke the sea, crushed Leviathan, split spring and torrent, set day and night, boundaries, summer and winter; and the psalm asks him to remember the taunts, to spare his turtledove, to look to the covenant and to rise and plead his cause.',
     clock='The psalm names no enemy and gives no date. It describes a burned sanctuary with no prophet, and many readers set it in the Babylonian exile (2 Kings 25:9); others place it at a later desecration. It is filed here in the exile on that reading, not on a heading.')
+
+# --- Psalm 76 -------------------------------------------------------------------------------------------------
+def _P76(es, v=1, txt=None):
+    return '<a href="psalms-76.%shtml#v76-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 76:%d' % ('Salmo' if es else 'Psalm', v)))
+
+for _s in ('reshef', 'naor', 'abbir', 'batsar'):
+    assert _s not in [_d[0] for _d in DICTIONARY] and _s not in DICTIONARY_ES, _s
+
+DICTIONARY.append(("reshef", "reshef", "רֶשֶׁף", "reshef",
+    'A FLAME, a burning bolt &mdash; also the flashing of an arrow. <span data-heb="רשפי קשת">&lsquo;The flaming shafts of the bow&rsquo; (<em>rishfei qashet</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P76(False, 3) + '; the shelf prints &lsquo;the arrows of the bow&rsquo; (ASV, KJV) and &lsquo;the flaming shafts of the bow&rsquo; (NWT&nbsp;1984).',
+    ("Psalms", 76, 3)))
+DICTIONARY_ES["reshef"] = ("reshef",
+    'UNA LLAMA, un proyectil ardiente &mdash;también el relampagueo de una flecha. <span data-heb="רשפי קשת">&laquo;Las saetas llameantes del arco&raquo; (<em>rishfei qashet</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P76(True, 3) + '; el estante imprime &laquo;las saetas del arco&raquo; (RV60) y &laquo;las saetas llameantes del arco&raquo; (TNM&nbsp;1987).')
+
+DICTIONARY.append(("naor", "na&rsquo;or", "נָאוֹר", "na&rsquo;or",
+    'RADIANT, resplendent &mdash; full of light. <span data-heb="נאור אתה אדיר">&lsquo;Radiant are you, majestic&rsquo; (<em>na&rsquo;or attah addir</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P76(False, 4) + '; the shelf prints &lsquo;glorious&rsquo; (ASV), &lsquo;more glorious&rsquo; (KJV), &lsquo;radiant with light&rsquo; (NIV) and &lsquo;enveloped with light&rsquo; (NWT&nbsp;1984).',
+    ("Psalms", 76, 4)))
+DICTIONARY_ES["naor"] = ("naor",
+    'RESPLANDECIENTE, radiante &mdash;lleno de luz. <span data-heb="נאור אתה אדיר">&laquo;Resplandeciente eres tú, majestuoso&raquo; (<em>na&rsquo;or attah addir</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P76(True, 4) + '; el estante imprime &laquo;glorioso&raquo; (RV60) y &laquo;envuelto en luz&raquo; (TNM&nbsp;1987).')
+
+DICTIONARY.append(("abbir", "abbir", "אַבִּיר", "abbir",
+    'STRONG, mighty &mdash; of a man, a bull or a horse. <span data-heb="אבירי לב">&lsquo;Stouthearted&rsquo; (<em>abbirei lev</em>) stands in two verses of the Hebrew Bible</span>: ' + _P76(False, 5) + ', of the warriors who sleep their sleep, and Isaiah 46:12.',
+    ("Psalms", 76, 5)))
+DICTIONARY_ES["abbir"] = ("abbir",
+    'FUERTE, poderoso &mdash;de un hombre, un toro o un caballo. <span data-heb="אבירי לב">&laquo;De corazón valiente&raquo; (<em>abbirei lev</em>) está en dos versículos de la Biblia hebrea</span>: ' + _P76(True, 5) + ', de los guerreros que duermen su sueño, e Isaías 46:12.')
+
+DICTIONARY.append(("batsar", "batsar", "בָּצַר", "batsar",
+    'TO CUT OFF &mdash; as grapes are cut from the vine at harvest. In ' + _P76(False, 12) + ' Jehovah cuts off the spirit of princes, <span data-heb="יבצר רוח נגידים">a line that stands in only one verse of the Hebrew Bible</span>.',
+    ("Psalms", 76, 12)))
+DICTIONARY_ES["batsar"] = ("batsar",
+    'CORTAR &mdash;como se cortan las uvas de la vid en la vendimia. En ' + _P76(True, 12) + ' Jehová corta el espíritu de los príncipes, <span data-heb="יבצר רוח נגידים">una línea que está en un solo versículo de la Biblia hebrea</span>.')
+
+_dict155_en('shalem', add=' &#11088; ' + _P76(False, 2) + ': <span data-heb="ויהי בשלם סוכו">&lsquo;his shelter is in Salem&rsquo; (<em>vayhi veshalem sukko</em>) stands in only one verse of the Hebrew Bible</span>, beside Zion.')
+_dict155_es('shalem', add=' &#11088; ' + _P76(True, 2) + ': <span data-heb="ויהי בשלם סוכו">&laquo;su refugio está en Salem&raquo; (<em>vayhi veshalem sukko</em>) está en un solo versículo de la Biblia hebrea</span>, junto a Sion.')
+_dict155_en('sukkah', add=' &#11088; ' + _P76(False, 2) + ': <em>sukko</em>, &lsquo;his shelter&rsquo;, in Salem, with his dwelling place in Zion.')
+_dict155_es('sukkah', add=' &#11088; ' + _P76(True, 2) + ': <em>sukko</em>, &laquo;su refugio&raquo;, en Salem, con su morada en Sion.')
+_dict155_en('magen', add=' &#11088; ' + _P76(False, 3) + ': <span data-heb="מגן וחרב ומלחמה">&lsquo;shield and sword and battle&rsquo; (<em>magen vecherev umilchamah</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es('magen', add=' &#11088; ' + _P76(True, 3) + ': <span data-heb="מגן וחרב ומלחמה">&laquo;escudo, espada y batalla&raquo; (<em>magen vecherev umilchamah</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('teref', add=' &#11088; ' + _P76(False, 4) + ': <span data-heb="מהררי טרף">&lsquo;from the mountains of prey&rsquo; (<em>meharerei taref</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es('teref', add=' &#11088; ' + _P76(True, 4) + ': <span data-heb="מהררי טרף">&laquo;desde los montes de presa&raquo; (<em>meharerei taref</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('chayil', add=' &#11088; ' + _P76(False, 5) + ': <span data-heb="אנשי חיל ידיהם">&lsquo;the men of valor &hellip; their hands&rsquo; (<em>anshei-chayil yedeihem</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es('chayil', add=' &#11088; ' + _P76(True, 5) + ': <span data-heb="אנשי חיל ידיהם">&laquo;los hombres de valor &hellip; sus manos&raquo; (<em>anshei-chayil yedeihem</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('gearah', add=' &#11088; ' + _P76(False, 6) + ': <span data-heb="מגערתך אלהי יעקב">&lsquo;at your rebuke, God of Jacob&rsquo; (<em>migga&rsquo;aratkha Elohei Ya&rsquo;aqov</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es('gearah', add=' &#11088; ' + _P76(True, 6) + ': <span data-heb="מגערתך אלהי יעקב">&laquo;a tu reprensión, oh Dios de Jacob&raquo; (<em>migga&rsquo;aratkha Elohei Ya&rsquo;aqov</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('sus', add=' &#11088; ' + _P76(False, 6) + ': <span data-heb="נרדם ורכב וסוס">&lsquo;both chariot and horse lay stunned&rsquo; (<em>nirdam verekhev vasus</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es('sus', add=' &#11088; ' + _P76(True, 6) + ': <span data-heb="נרדם ורכב וסוס">&laquo;carro y caballo quedaron aturdidos&raquo; (<em>nirdam verekhev vasus</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('radam', add=' &#11088; ' + _P76(False, 6) + ': <em>nirdam</em>, the deep sleep that falls on chariot and horse at the rebuke.')
+_dict155_es('radam', add=' &#11088; ' + _P76(True, 6) + ': <em>nirdam</em>, el sueño profundo que cae sobre carro y caballo ante la reprensión.')
+_dict155_en('nora', add=' &#11088; ' + _P76(False, 7) + ': <span data-heb="אתה נורא אתה">&lsquo;you&mdash;you are to be feared&rsquo; (<em>attah nora attah</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es('nora', add=' &#11088; ' + _P76(True, 7) + ': <span data-heb="אתה נורא אתה">&laquo;tú, tú eres temible&raquo; (<em>attah nora attah</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('amad', add=' &#11088; ' + _P76(False, 7) + ': <span data-heb="ומי יעמד לפניך">&lsquo;and who can stand before you&rsquo; (<em>umi-ya&rsquo;amod lefanekha</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es('amad', add=' &#11088; ' + _P76(True, 7) + ': <span data-heb="ומי יעמד לפניך">&laquo;¿y quién puede estar en pie delante de ti?&raquo; (<em>umi-ya&rsquo;amod lefanekha</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('shaqat', add=' &#11088; ' + _P76(False, 8) + ': <span data-heb="ארץ יראה ושקטה">&lsquo;the earth feared and was still&rsquo; (<em>erets yare&rsquo;ah veshaqatah</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es('shaqat', add=' &#11088; ' + _P76(True, 8) + ': <span data-heb="ארץ יראה ושקטה">&laquo;la tierra temió y quedó quieta&raquo; (<em>erets yare&rsquo;ah veshaqatah</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('anav', add=' &#11088; ' + _P76(False, 9) + ': <span data-heb="להושיע כל ענוי ארץ">&lsquo;to save all the humble of the earth&rsquo; (<em>lehoshia kol-anvei-erets</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es('anav', add=' &#11088; ' + _P76(True, 9) + ': <span data-heb="להושיע כל ענוי ארץ">&laquo;para salvar a todos los humildes de la tierra&raquo; (<em>lehoshia kol-anvei-erets</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('chemah', add=' &#11088; ' + _P76(False, 10) + ': <span data-heb="כי חמת אדם תודך">&lsquo;for the wrath of man will praise you&rsquo; (<em>ki-chamat adam todekka</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es('chemah', add=' &#11088; ' + _P76(True, 10) + ': <span data-heb="כי חמת אדם תודך">&laquo;porque la ira del hombre te alabará&raquo; (<em>ki-chamat adam todekka</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('sheerit', add=' &#11088; ' + _P76(False, 10) + ': <span data-heb="שארית חמת תחגר">&lsquo;with the remnant of wrath you will gird yourself&rsquo; (<em>she&rsquo;erit chemot tachgor</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es('sheerit', add=' &#11088; ' + _P76(True, 10) + ': <span data-heb="שארית חמת תחגר">&laquo;con el resto de la ira te ceñirás&raquo; (<em>she&rsquo;erit chemot tachgor</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('neder', add=' &#11088; ' + _P76(False, 11) + ': <span data-heb="נדרו ושלמו">&lsquo;make vows and pay them&rsquo; (<em>nidru veshallemu</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es('neder', add=' &#11088; ' + _P76(True, 11) + ': <span data-heb="נדרו ושלמו">&laquo;hagan votos y cúmplanlos&raquo; (<em>nidru veshallemu</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('nagid', add=' &#11088; ' + _P76(False, 12) + ': <span data-heb="יבצר רוח נגידים">&lsquo;he cuts off the spirit of princes&rsquo; (<em>yivtsor ruach negidim</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es('nagid', add=' &#11088; ' + _P76(True, 12) + ': <span data-heb="יבצר רוח נגידים">&laquo;él corta el espíritu de los príncipes&raquo; (<em>yivtsor ruach negidim</em>) está en un solo versículo de la Biblia hebrea</span>.')
+
+CHRON_CHAPTERS["psalms76"] = dict(era='monarchy',
+    when="For the choirmaster, with stringed instruments, a psalm of Asaph, a song: in Judah God is known, in Israel his name is great; his shelter is in Salem and his dwelling place in Zion; there he broke the flaming shafts of the bow; the stouthearted have been plundered; at your rebuke chariot and horse lay stunned; who can stand before you once you are angry; from heaven you made judgment heard; for the wrath of man will praise you; make vows to Jehovah your God and pay them; he cuts off the spirit of princes.",
+    clock="Undated. The heading names Asaph and no occasion; the Greek and Latin headings add a canticle against the Assyrians.")
+ART_SKIPPED['psalms76'] = ("Searched Wikimedia Commons on 2026-12-14 for art of Psalm 76 (the broken weapons and the stunned army at Jerusalem, often tied to the Assyrians). The results were scanned library books (a handbook of dates, a history of nations, a religious essay, a government memorandum), and none illustrates this psalm. No image is recorded here.")
