@@ -75537,6 +75537,47 @@ CHRON_CHAPTERS["psalms140"] = dict(era='monarchy',
     clock='The heading names David and no occasion. It is filed with David&rsquo;s reign on the strength of the heading; the psalm itself gives no date.')
 ART_SKIPPED["psalms140"] = "Two Wikimedia Commons searches on 2026-12-14 turned up no picture that could be confirmed to illustrate this psalm, so none is shown."
 
+# --- Isaiah 4 --------------------------------------------------------------------------------------------------
+def _I4(es, v=1):
+    return '<a href="isaiah-4.%shtml#v4-%d">%s 4:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
+
+_dict155_en('chuppah', old='at Isaiah 4:5 it is a canopy of glory over Zion (not yet on these pages)', new='at ' + _I4(False, 5) + ' it is a canopy of glory over Zion (now on these pages)')
+_dict155_es('chuppah', old='en Isa&iacute;as 4:5 es un dosel de gloria sobre Si&oacute;n (todav&iacute;a no en estas p&aacute;ginas)', new='en ' + _I4(True, 5) + ' es un dosel de gloria sobre Si&oacute;n (ya en estas p&aacute;ginas)')
+
+for _slug, _v, _en, _es in (
+    ('cherpah', 1, 'the reproach seven women ask one man to take away', 'la afrenta que siete mujeres piden a un hombre que les quite'),
+    ('tsemach', 2, '&lsquo;the sprout of Jehovah&rsquo;, beside the fruit of the land, for those who have escaped', '«el brote de Jehová», junto al fruto de la tierra, para los que hayan escapado'),
+    ('peletah', 2, 'the escaped of Israel', 'los escapados de Israel'),
+    ('qadosh', 3, 'those left in Jerusalem are called holy', 'a los que quedan en Jerusalén se les llama santos'),
+    ('bara', 5, 'Jehovah creates a cloud and fire over Mount Zion', 'Jehová crea una nube y un fuego sobre el monte Sión'),
+    ('sukkah', 6, 'a booth for shade from the heat', 'una enramada para dar sombra contra el calor'),
+    ('machseh', 6, 'a refuge from storm and rain', 'un refugio contra el aguacero y la lluvia'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I4(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I4(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_ency155_en('jerusalem', add=' &#11088; ' + _I4(False, 4) + ' (now on these pages): her bloodshed is rinsed away, and those left in her are called holy.')
+_ency155_es('jerusalem', add=' &#11088; ' + _I4(True, 4) + ' (ya en estas p&aacute;ginas): se enjuaga su sangre derramada, y a los que quedan en ella se les llama santos.')
+_ency155_en('zion', add=' &#11088; ' + _I4(False, 5) + ' (now on these pages): a cloud by day and fire by night over the whole mountain.')
+_ency155_es('zion', add=' &#11088; ' + _I4(True, 5) + ' (ya en estas p&aacute;ginas): una nube de día y un fuego de noche sobre todo el monte.')
+
+DICTIONARY_ES.setdefault('peletah', ('pletah', 'ESCAPE, liberaci&oacute;n, y por extensi&oacute;n los que escapan, los sobrevivientes. &#11088; ' + _I4(True, 2) + ' (ya en estas p&aacute;ginas): el fruto de la tierra es orgullo y esplendor para los escapados de Israel.'))
+
+CHAPTER_ART["isa4"] = [dict(
+    file="west-pillar-of-fire.jpg",
+    title="The Israelites Led by the Pillar of Fire by Night", title_es="Los israelitas guiados de noche por la columna de fuego",
+    artist="William West", year="1845",
+    location="Nottingham Museums", location_es="Museos de Nottingham",
+    alt="A night scene in a rocky gorge: a tall shaft of white light comes down from the clouds and a great crowd of people moves toward it beneath pale cliffs.",
+    note="A painting of the exodus, the scene verse 5 recalls when it sets cloud and fire over Zion.",
+    note_es="Una pintura del éxodo, la escena que el v. 5 recuerda al poner nube y fuego sobre Sión.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:William_West_(b.c.1793-1861)_-_The_Israelites_Led_by_the_Pillar_of_Fire_by_Night_-_NCM_1952-46_-_Nottingham_Museums.jpg",
+)]
+CHRON_CHAPTERS["isa4"] = dict(era='monarchy',
+    when='Seven women ask one man to take away their reproach; then the sprout of Jehovah gives beauty to the survivors, those left in Jerusalem are called holy after it is washed, and a cloud, a fire and a booth shelter Mount Zion.',
+    clock='The chapter names no king or year. It is filed under the monarchy with the early oracles about Judah and Jerusalem that open the book.')
+
 # --- Psalms 134 ------------------------------------------------------------------------------------------------
 def _P134(es, v=1, txt=None):
     return '<a href="psalms-134.%shtml#v134-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 134:%d' % ('Salmo' if es else 'Psalm', v)))
