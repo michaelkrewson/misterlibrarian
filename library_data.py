@@ -74355,6 +74355,36 @@ CHRON_CHAPTERS["psalms86"] = dict(era='monarchy',
     when='&ldquo;Incline your ear, Jehovah; answer me, for I am poor and needy&rdquo;: a prayer of David in seventeen verses. The speaker asks God to guard his loyal servant, to be gracious, to make his soul rejoice; confesses that there is none like God among the gods and that all nations will bow down; asks to be taught God&rsquo;s way and for an undivided heart; thanks him for delivering him from the lowest Sheol; lays out the arrogant who seek his life against the God merciful and gracious; and asks for a sign for good so that his haters will be ashamed.',
     clock='The heading says &ldquo;of David&rdquo; and the psalm gives no event or date; it quotes Exodus 34:6 and shares lines with Psalms 25, 54 and Hezekiah&rsquo;s prayer. It is filed here under the monarchy as an undated psalm, as Psalm 65 is.')
 
+# --- Psalms 88 ------------------------------------------------------------------------------------------------
+def _P88(es, v=1, txt=None):
+    return '<a href="psalms-88.%shtml#v88-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 88:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('sheol', add=' &#11088; ' + _P88(False, 3) + ' (now on these pages): <span data-heb="לשאול הגיעו">&lsquo;has reached Sheol&rsquo; stands in one verse of the Hebrew Bible</span>, said of the life of a man still praying.')
+_dict155_es('sheol', add=' &#11088; ' + _P88(True, 3) + ' (ya en estas p&aacute;ginas): <span data-heb="לשאול הגיעו">&laquo;ha llegado hasta el Seol&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, dicho de la vida de un hombre que todav&iacute;a ora.')
+_dict155_en('bor', add=' &#11088; ' + _P88(False, 4) + ' (now on these pages): <span data-heb="יורדי בור">&lsquo;those who go down to the pit&rsquo; stands in eleven verses of the Hebrew Bible</span>.')
+_dict155_es('bor', add=' &#11088; ' + _P88(True, 4) + ' (ya en estas p&aacute;ginas): <span data-heb="יורדי בור">&laquo;los que bajan a la fosa&raquo; est&aacute; en once vers&iacute;culos de la Biblia hebrea</span>.')
+_dict155_en('chesed', add=' &#11088; ' + _P88(False, 11) + ' (now on these pages): asked whether it will be recounted in the grave, beside <em>emunah</em>, faithfulness.')
+_dict155_es('chesed', add=' &#11088; ' + _P88(True, 11) + ' (ya en estas p&aacute;ginas): se pregunta si se contar&aacute; en la sepultura, junto a <em>emun&aacute;</em>, la fidelidad.')
+_dict155_en('selah', add=' &#11088; ' + _P88(False, 7) + ' (now on these pages): <em>selah</em> closes verses 7 and 10.')
+_dict155_es('selah', add=' &#11088; ' + _P88(True, 7) + ' (ya en estas p&aacute;ginas): <em>s&eacute;lah</em> cierra los vers&iacute;culos 7 y 10.')
+
+# older entries that said this psalm was not here yet
+for _i, _d in enumerate(DICTIONARY):
+    if _d[0] == "rephaim-shades":
+        DICTIONARY[_i] = _d[:4] + (_d[4].replace("Psalm 88:11 and Proverbs 2:18, not yet on these pages", _P88(False, 10) + " and Proverbs 2:18").replace("Psalm 88:11, not yet on these pages", _P88(False, 10) + ", now on these pages").replace("Psalm 88:11)", _P88(False, 10) + ")"),) + _d[5:]
+_n, _s = DICTIONARY_ES["rephaim-shades"][0], DICTIONARY_ES["rephaim-shades"][1]
+DICTIONARY_ES["rephaim-shades"] = (_n, _s.replace("Salmo 88:11 y Proverbios 2:18, todavía no en estas páginas", _P88(True, 10) + " y Proverbios 2:18").replace("Salmo 88:11, todavía no en estas páginas", _P88(True, 10) + ", ya en estas páginas")) + tuple(DICTIONARY_ES["rephaim-shades"][2:])
+for _e in ENCYCLOPEDIA:
+    if _e["slug"] == "abaddon-apollyon":
+        _e["desc"] = _e["desc"].replace("Job 31:12 and Psalm 88:11 — not yet on these pages;", "Job 31:12, not yet on these pages, and " + _P88(False, 11) + " (now on these pages);")
+_n, _s = ENCYCLOPEDIA_ES["abaddon-apollyon"]
+ENCYCLOPEDIA_ES["abaddon-apollyon"] = (_n, _s.replace("Job 31:12 y Salmo 88:11 — todavía no en estas páginas;", "Job 31:12, todavía no en estas páginas, y " + _P88(True, 11) + " (ya en estas páginas);"))
+
+ART_SKIPPED["psalms88"] = "No picture found for Psalm 88 that illustrates this psalm in particular, so the page carries none."
+CHRON_CHAPTERS["psalms88"] = dict(era='monarchy',
+    when='A man at the edge of Sheol calls on the God of his salvation by day and night: counted with those who go down to the pit, far from his friends, he asks whether the dead can praise God, and ends in darkness.',
+    clock='The heading names Heman the Ezrahite, a wise man of Solomon&rsquo;s day, and the sons of Korah, but no occasion. It is filed here under the monarchy.')
+
 # --- Psalms 89 ------------------------------------------------------------------------------------------------
 def _P89(es, v=1, txt=None):
     return '<a href="psalms-89.%shtml#v89-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 89:%d' % ('Salmo' if es else 'Psalm', v)))
