@@ -39,7 +39,7 @@ Klein connects the word with an Arabic verb meaning he gave a gift, and says the
 pub('minchah','Minchah (Hebrew word)','The Hebrew word for a gift, tribute and grain offering: what it means and every verse',body,'מנחה',intro,md)
 
 # olah
-intro,md,N=every('*Olah*',['5930a'],'occurs, as the burnt offering, in','Two other words spelled alike, for a stairway and for wrong, are left out. ')
+intro,md,N=every('*Olah*',['5930a'],'occurs, as the burnt offering, in','A word spelled alike that means a stairway is left out. ')
 body=f"""**Olah** (עֹלָה) is the Hebrew noun for the whole burnt offering, a sacrifice completely burned on the altar so that it "goes up" to God.«bdb»
 
 ## At a glance
@@ -77,7 +77,7 @@ David will not offer "burnt offerings for nothing", and pays for the oxen and th
 pub('olah','Olah (Hebrew word)','The Hebrew word for the whole burnt offering: what it means and every verse',body,'עלה',intro,md)
 
 # chattat
-intro,md,N=every('*Chattat*',['2403'],'occurs in')
+intro,md,N=every('*Chattat*',['2403b'],'occurs in','The rarer noun spelled almost alike, in Exodus 34:7 and Isaiah 5:18, is not counted. ')
 body=f"""**Chattat** (חַטָּאת) is the most ordinary Hebrew noun for sin, and also the name of the sacrifice offered for it, the sin offering.«bdb»«klein»
 
 ## At a glance
@@ -98,7 +98,7 @@ The word is used of wrongs against people, but much more often of sins against G
 
 ## What God does with it
 
-The lexicon gathers the pictures used for God's dealing with sin. He may visit punishment on it or keep watch over it. Or he may lift it away, pardon it, cover it over, blot it out, wash it away, or no longer remember it.«bdb» A psalm calls happy the one "whose transgression is lifted off, whose sin is covered",«mt:Psalms 32:1» and in the same psalm the speaker says, "My sin I made known to you".«mt:Psalms 32:5» The prayer after Nathan's visit to David asks, "cleanse me from my sin".«mt:Psalms 51:2»
+The lexicon gathers the pictures used for God's dealing with sin. He may visit punishment on it or keep watch over it. Or he may lift it away, pardon it, cover it over, blot it out, wash it away, or no longer remember it.«bdb» A psalm of confession says, "My sin I made known to you".«mt:Psalms 32:5» The prayer after Nathan's visit to David asks, "cleanse me from my sin".«mt:Psalms 51:2»
 
 ## The sin offering
 
@@ -106,11 +106,11 @@ As a sacrifice the *chattat* belongs to the priestly laws and to Ezekiel; in the
 
 ## On the Day of Atonement
 
-Sins are among what Aaron confesses over the live goat, "all their transgressions, all their sins", before it is sent away into the wilderness.«mt:Leviticus 16:21»
+Aaron lays both hands on the head of the live goat and confesses the people's sins over it before it is sent away into the wilderness.«mt:Leviticus 16:21»
 
 ## Words beside it
 
-It stands alongside the other chief words for wrongdoing, *avon*, iniquity, and *pesha*, revolt. All three appear together in the description of Jehovah "forgiving iniquity and transgression and sin".«mt:Exodus 34:7»
+It stands alongside the other chief words for wrongdoing, *avon*, iniquity, and *pesha*, revolt. All three appear together on the Day of Atonement, when Aaron confesses "all the iniquities of the children of Israel, all their transgressions, all their sins".«mt:Leviticus 16:21»
 
 ## Origin and later usage
 
@@ -120,7 +120,7 @@ pub('chattat',"Chattat (Hebrew word)",'The Hebrew word for sin and for the sin o
 
 # avon
 intro,md,N=every('*Avon*',['5771'],'occurs in')
-isI=isbd('I/iniquity','Iniquity')
+isI=isbd('I/iniquity','Iniquity','D. Miall Edwards')
 body=f"""**Avon** (עָוֺן) is a Hebrew noun that means iniquity, the guilt it brings, and the punishment that follows from it.«bdb»
 
 ## At a glance

@@ -35,6 +35,12 @@ def nolink(body):
     for q,w,url in [("a wind over the earth","earth","genesis-8.html#v8-1"),("humankind on the earth","earth","genesis-6.html#v6-6"),
                     ("works done under the sun","sun","ecclesiastes-1.html#v1-14")]:
         body=body.replace(q,q.replace(w,f"[{w}](https://mistertranslation.com/{url})"))
+    def anchor(m):
+        t=open(R+m.group(1)+".html",encoding="utf-8").read()
+        for a in (m.group(2),m.group(2).split("-",1)[1]):
+            if f'id="v{a}"' in t: return f"https://mistertranslation.com/{m.group(1)}.html#v{a}"
+        raise AssertionError(m.group(0))
+    body=re.sub(r"https://mistertranslation\.com/([a-z0-9-]+)\.html#v(\d+-\d+)",anchor,body)
     return body
 def pubd(slug,title,sub,body,fixed,intro,md):
     build(body+intro,fixed,md+"\n"+CREDIT,title,sub,slug)
