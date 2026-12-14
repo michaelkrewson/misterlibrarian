@@ -74100,6 +74100,21 @@ CHRON_CHAPTERS["psalms80"] = dict(era='monarchy',
     when='&ldquo;Give ear, Shepherd of Israel&rdquo;: you who are enthroned on the cherubim, shine forth before Ephraim, Benjamin and Manasseh. Three times the refrain &ldquo;restore us; make your face shine.&rdquo; How long will you smoke against the prayer of your people? You pulled up a vine from Egypt and planted it, and it filled the land from the sea to the River; why have you broken its walls, so that the boar ravages it? Turn back and take note of this vine, let your hand be on the man of your right hand, and give us life.',
     clock='The heading names Asaph and the tune &ldquo;Shoshannim&rdquo;; the psalm names the northern tribes and no king, and a defeat is implied but not dated. It is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
 
+# --- Psalms 93 ------------------------------------------------------------------------------------------------
+def _P93(es, v=1, txt=None):
+    return '<a href="psalms-93.%shtml#v93-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 93:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('tevel', add=' &#11088; ' + _P93(False, 1) + ' (now on these pages): <span data-heb="תכון תבל בל תמוט">&lsquo;the world is established, it will not be shaken&rsquo; stands in three verses of the Hebrew Bible</span>.')
+_dict155_es('tevel', add=' &#11088; ' + _P93(True, 1) + ' (ya en estas p&aacute;ginas): <span data-heb="תכון תבל בל תמוט">&laquo;el mundo est&aacute; afirmado, no ser&aacute; sacudido&raquo; est&aacute; en tres vers&iacute;culos de la Biblia hebrea</span>.')
+_dict155_en('edut', add=' &#11088; ' + _P93(False, 5) + ' (now on these pages): <span data-heb="עדתיך נאמנו מאד">&lsquo;your testimonies are very sure&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('edut', add=' &#11088; ' + _P93(True, 5) + ' (ya en estas p&aacute;ginas): <span data-heb="עדתיך נאמנו מאד">&laquo;tus testimonios son muy firmes&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.')
+_dict155_en('geut', add=' &#11088; ' + _P93(False, 1) + ' (now on these pages): <span data-heb="גאות לבש">&lsquo;he has clothed himself in majesty&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('geut', add=' &#11088; ' + _P93(True, 1) + ' (ya en estas p&aacute;ginas): <span data-heb="גאות לבש">&laquo;se ha vestido de majestad&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.')
+
+ART_SKIPPED["psalms93"] = "Searched Wikimedia Commons on 2026-12-14 for art of Psalm 93 (Jehovah enthroned above the roaring waters). Nothing found that illustrates this psalm, so it is left without art."
+CHRON_CHAPTERS["psalms93"] = dict(era='monarchy',
+    when='A short song without a heading: Jehovah reigns, clothed in majesty and strength; the world is established and his throne is from of old; the rivers lift up their voice, but he is mightier on high than the breakers of the sea; his testimonies are very sure and holiness befits his house.',
+    clock='The psalm has no heading and no occasion. It is not dated, and it is filed here under the monarchy with the other undated songs of the temple.')
 # --- Psalms 83 ------------------------------------------------------------------------------------------------
 def _P83(es, v=1, txt=None):
     return '<a href="psalms-83.%shtml#v83-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 83:%d' % ('Salmo' if es else 'Psalm', v)))
