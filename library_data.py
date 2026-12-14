@@ -74516,3 +74516,48 @@ CHAPTER_ART["psalms92"] = [dict(
 CHRON_CHAPTERS["psalms92"] = dict(era='monarchy',
     when='&ldquo;A psalm, a song for the sabbath day&rdquo;: it is good to give thanks to Jehovah, morning and night, with ten strings, harp and lyre. The wicked sprout like grass only to be destroyed, while the speaker&rsquo;s horn is raised and the righteous grow like a date palm and a cedar in Lebanon, planted in God&rsquo;s house and fruitful into old age.',
     clock='The heading assigns it to the sabbath and names no author, event or date. It is filed here under the monarchy as an undated psalm.')
+
+# --- Psalms 97 ------------------------------------------------------------------------------------------------
+def _P97(es, v=1, txt=None):
+    return '<a href="psalms-97.%shtml#v97-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 97:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('elyon', old='Psalms 83:19 and 97:9 (neither yet on these pages)', new='<a href="psalms-83.html#v83-18">Psalm 83:18</a> (83:19 in the Hebrew) and ' + _P97(False, 9) + ' (both now on these pages)')
+_dict155_es('elyon', old='los Salmos 83:19 y 97:9 (ninguno todavía en estas páginas)', new='el <a href="psalms-83.es.html#v83-18">Salmo 83:18</a> (83:19 en hebreo) y el ' + _P97(True, 9) + ' (los dos ya en estas páginas)')
+_dict155_en('adon', old='and Psalm 97:5 (not yet on these pages)', new='and ' + _P97(False, 5) + ' (now on these pages)')
+_dict155_es('adon', old='y el Salmo 97:5 (todavía no en estas páginas)', new='y el ' + _P97(True, 5) + ' (ya en estas páginas)')
+_dict155_en('zekher', old='with Psalm 97:12.', new='with ' + _P97(False, 12) + ' (now on these pages).')
+_dict155_es('zekher', old='con el Salmo 97:12.', new='con el ' + _P97(True, 12) + ' (ya en estas páginas).')
+_dict155_en('lahat', old='in Psalm 83:15, 97:3 and 104:4 (not yet on these pages)', new='in <a href="psalms-83.html#v83-14">Psalm 83:14</a> (83:15 in the Hebrew) and ' + _P97(False, 3) + ', both now on these pages, and in Psalm 104:4 (not yet on these pages)')
+_dict155_es('lahat', old='en los Salmos 83:15, 97:3 y 104:4 (todavía no en estas páginas)', new='en el <a href="psalms-83.es.html#v83-14">Salmo 83:14</a> (83:15 en hebreo) y el ' + _P97(True, 3) + ', los dos ya en estas páginas, y en el Salmo 104:4 (todavía no en estas páginas)')
+_dict155_en('dunag', old='and Psalm 97:5, where', new='and ' + _P97(False, 5) + ', where')
+_dict155_en('dunag', old='(Psalm 68:2 now on these pages, the other two not yet)', new='(all three now on these pages)')
+_dict155_es('dunag', old='y Salmo 97:5, donde', new='y ' + _P97(True, 5) + ', donde')
+_dict155_es('dunag', old='(el Salmo 68:2 ya en estas páginas, los otros dos todavía no en estas páginas)', new='(los tres ya en estas páginas)')
+
+_dict155_en('malakh', add=' &#11088; ' + _P97(False, 1) + ' (now on these pages): <span data-heb="תגל הארץ">&lsquo;let the earth rejoice&rsquo; stands in three verses of the Hebrew Bible</span>, here answering the cry <em>Jehovah malakh</em>.')
+_dict155_es('malakh', add=' &#11088; ' + _P97(True, 1) + ' (ya en estas páginas): <span data-heb="תגל הארץ">&laquo;gócese la tierra&raquo; está en tres versículos de la Biblia hebrea</span>, aquí en respuesta al grito <em>Jehová malakh</em>.')
+_dict155_en('araphel', add=' &#11088; ' + _P97(False, 2) + ' (now on these pages): <span data-heb="ענן וערפל">&lsquo;cloud and thick darkness&rsquo; stands in five verses of the Hebrew Bible</span>.')
+_dict155_es('araphel', add=' &#11088; ' + _P97(True, 2) + ' (ya en estas páginas): <span data-heb="ענן וערפל">&laquo;nube y densa oscuridad&raquo; está en cinco versículos de la Biblia hebrea</span>.')
+_dict155_en('elil', add=' &#11088; ' + _P97(False, 7) + ' (now on these pages): those who serve a carved image boast in <em>elilim</em>, and the gods are told to bow.')
+_dict155_es('elil', add=' &#11088; ' + _P97(True, 7) + ' (ya en estas páginas): los que sirven a una imagen tallada se jactan de <em>elilim</em>, y a los dioses se les manda postrarse.')
+_dict155_en('chul', add=' &#11088; ' + _P97(False, 4) + ' (now on these pages): the earth sees the lightning and writhes.')
+_dict155_es('chul', add=' &#11088; ' + _P97(True, 4) + ' (ya en estas páginas): la tierra ve el relámpago y se retuerce.')
+_dict155_en('zara', add=' &#11088; ' + _P97(False, 11) + ' (now on these pages): <span data-heb="אור זרע">&lsquo;light is sown&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('zara', add=' &#11088; ' + _P97(True, 11) + ' (ya en estas páginas): <span data-heb="אור זרע">&laquo;luz sembrada&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+
+CHAPTER_ART["psalms97"] = [dict(
+    file="dvorak-biblical-songs-1-psalm-97.jpg",
+    title="Biblical Songs, a page of the first song", title_es="Canciones bíblicas, una página de la primera canción",
+    artist="Antonín Dvořák", year="1890s",
+    location="Printed score, voice and piano", location_es="Partitura impresa, voz y piano",
+    alt="A printed page of music for voice and piano, with words in German, English and Czech under the notes, among them From His presence goeth fire and For His lightnings have lightened the world.",
+    note="Dvořák set lines of this psalm as the first of his <em>Biblical Songs</em>. This page carries verses 3 and 4: fire going before him, and lightnings lighting the world.",
+    note_es="Dvořák puso música a versos de este salmo en la primera de sus <em>Canciones bíblicas</em>. Esta página lleva los versículos 3 y 4: el fuego que va delante de él y los relámpagos que alumbran el mundo.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Dvorak%27s_Biblicke_Pisne_i-4.jpg",
+)]
+CHRON_CHAPTERS["psalms97"] = dict(era='monarchy',
+    when='Jehovah reigns: let the earth rejoice and the islands be glad. Cloud and thick darkness surround him, fire goes before him, the mountains melt like wax. Those who serve images are put to shame, Zion hears and is glad, and light is sown for the righteous.',
+    clock='The psalm has no heading and names no author, event or date. It is filed here under the monarchy with the other undated songs of Jehovah&rsquo;s reign.')
+_dict155_en('masas', old='(68:3; 97:5, neither yet on these pages)', new='(<a href="psalms-68.html#v68-2">68:2</a>, 68:3 in the Hebrew, and ' + _P97(False, 5) + ', both now on these pages)')
+_dict155_es('masas', old='(68:3; 97:5, ninguno todavía en estas páginas)', new='(<a href="psalms-68.es.html#v68-2">68:2</a>, 68:3 en hebreo, y ' + _P97(True, 5) + ', los dos ya en estas páginas)')
