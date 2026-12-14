@@ -73874,3 +73874,19 @@ CHAPTER_ART["psalms74"] = [dict(
 CHRON_CHAPTERS["psalms74"] = dict(era='exile',
     when='&ldquo;Why, God, have you cast us off for ever?&rdquo;: a maskil of Asaph in twenty-three verses over a ruined sanctuary. The enemy roars in the meeting place, sets up signs, breaks the carved work with hatchet and hammers and burns the dwelling of God&rsquo;s name; there is no prophet and no one who knows how long. Then God is called King from of old, who broke the sea, crushed Leviathan, split spring and torrent, set day and night, boundaries, summer and winter; and the psalm asks him to remember the taunts, to spare his turtledove, to look to the covenant and to rise and plead his cause.',
     clock='The psalm names no enemy and gives no date. It describes a burned sanctuary with no prophet, and many readers set it in the Babylonian exile (2 Kings 25:9); others place it at a later desecration. It is filed here in the exile on that reading, not on a heading.')
+
+# --- Psalms 75 ------------------------------------------------------------------------------------------------
+def _P75(es, v=1, txt=None):
+    return '<a href="psalms-75.%shtml#v75-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 75:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('qeren', add=' &#11088; ' + _P75(False, 4) + ' (now on these pages): the boasters are told <span data-heb="אל תרימו קרן">&lsquo;do not lift up the horn&rsquo;, which stands in one verse of the Hebrew Bible</span>; verse 10 cuts off the horns of the wicked and lifts those of the righteous.')
+_dict155_es('qeren', add=' &#11088; ' + _P75(True, 4) + ' (ya en estas páginas): a los jactanciosos se les dice <span data-heb="אל תרימו קרן">&laquo;no alcen el cuerno&raquo;, que está en un solo versículo de la Biblia hebrea</span>; el versículo 10 corta los cuernos de los malvados y ensalza los del justo.')
+_dict155_en('kos', add=' &#11088; ' + _P75(False, 8) + ' (now on these pages): <span data-heb="כוס ביד יהוה">&lsquo;a cup in the hand of Jehovah&rsquo; stands in one verse of the Hebrew Bible</span>, foaming and full of mixture, drained by the wicked of the earth.')
+_dict155_es('kos', add=' &#11088; ' + _P75(True, 8) + ' (ya en estas páginas): <span data-heb="כוס ביד יהוה">&laquo;una copa en la mano de Jehová&raquo; está en un solo versículo de la Biblia hebrea</span>, espumante y llena de mezcla, apurada por los malvados de la tierra.')
+_dict155_en('shafat', add=' &#11088; ' + _P75(False, 7) + ' (now on these pages): <span data-heb="אלהים שפט">&lsquo;God is judge&rsquo; stands in four verses of the Hebrew Bible</span>: he brings one low and lifts another.')
+_dict155_es('shafat', add=' &#11088; ' + _P75(True, 7) + ' (ya en estas páginas): <span data-heb="אלהים שפט">&laquo;Dios es juez&raquo; está en cuatro versículos de la Biblia hebrea</span>: a uno abate y a otro ensalza.')
+
+ART_SKIPPED["psalms75"] = "Searched Wikimedia Commons on 2026-12-14 for art of Psalm 75 (the cup in the hand of the Lord, the horns lifted up); the searches returned no picture that fit the psalm, so the page carries none."
+CHRON_CHAPTERS["psalms75"] = dict(era='monarchy',
+    when='&ldquo;We give thanks to you, O God, your name is near.&rdquo; God speaks: at the appointed time I will judge with uprightness; when the earth and its inhabitants melt, I set its pillars firm. The boasters are told not to lift the horn or speak with an insolent neck, for it is not from east, west or the wilderness that lifting comes: God is judge, bringing one low and lifting another. There is a cup in Jehovah&rsquo;s hand, foaming and mixed, and the wicked will drain it. The singer will declare it forever; the horns of the wicked are cut off, those of the righteous lifted up.',
+    clock='The heading names Asaph and the tune &ldquo;Do Not Bring to Ruin&rdquo;; the psalm names no event. It is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
