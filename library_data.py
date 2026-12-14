@@ -75028,3 +75028,34 @@ CHAPTER_ART["psalms114"] = [dict(
 CHRON_CHAPTERS["psalms114"] = dict(era='monarchy',
     when='&ldquo;When Israel went out from Egypt&rdquo;: eight verses on the exodus. Judah became God&rsquo;s sanctuary; the sea fled, the Jordan turned back, the mountains skipped; the poet asks them why, and calls the earth to tremble before the God of Jacob, who turns rock into water.',
     clock='The psalm has no heading and gives no date. It looks back on the exodus and the crossing of the Jordan, and speaks of Judah and Israel side by side; many read it as a song of the kingdom period, others later. It is filed here under the monarchy, which is a shelving choice and not a claim the text makes.')
+
+# --- Psalms 117 ------------------------------------------------------------------------------------------------
+def _P117(es, v=1, txt=None):
+    return '<a href="psalms-117.%shtml#v117-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 117:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('goy', add=' &#11088; ' + _P117(False, 1) + ' (now on these pages) calls all the <em>goyim</em> to praise Jehovah.')
+_dict155_es('goy', add=' &#11088; ' + _P117(True, 1) + ' (ya en estas páginas) llama a todos los <em>goyim</em> a alabar a Jehová.')
+_dict155_en('chesed', add=' &#11088; ' + _P117(False, 2) + ' (now on these pages): steadfast love &lsquo;is mighty over us&rsquo;.')
+_dict155_es('chesed', add=' &#11088; ' + _P117(True, 2) + ' (ya en estas páginas): el amor leal &laquo;es poderoso sobre nosotros&raquo;.')
+_dict155_en('emet', add=' &#11088; ' + _P117(False, 2) + ' (now on these pages): the truth of Jehovah is for ever.')
+_dict155_es('emet', add=' &#11088; ' + _P117(True, 2) + ' (ya en estas páginas): la verdad de Jehová es para siempre.')
+_dict155_en('hallelu-yah', add=' ' + _P117(False, 2) + ' (now on these pages) closes with it.')
+_dict155_es('hallelu-yah', add=' ' + _P117(True, 2) + ' (ya en estas páginas) termina con ella.')
+
+CHRON_CHAPTERS["psalms117"] = dict(era='monarchy',
+    when="&ldquo;Praise Jehovah, all nations&rdquo;: the shortest chapter in the Bible, a two-verse hymn of the Hallel that calls every people to praise.",
+    clock="Undated: the psalm has no heading and names no event. It stands in the Hallel, Psalms 113&ndash;118.")
+
+CHAPTER_ART["psalms117"] = [dict(
+    file="valentin-paul-writing-houston.jpg",
+    title="Saint Paul Writing His Epistles", title_es="San Pablo escribiendo sus epístolas",
+    artist="Attributed to Valentin de Boulogne",
+    year="c. 1618–1620",
+    location="Museum of Fine Arts, Houston",
+    location_es="Museo de Bellas Artes de Houston",
+    alt="A bearded man in a green tunic and a red cloak writes with a quill at a wooden table spread with open books, loose pages and a rolled scroll. A sword leans at his side against a dark background.",
+    note="Paul quotes this psalm&rsquo;s first verse in Romans 15:11, to show the nations praising God.",
+    note_es="Pablo cita el primer versículo de este salmo en Romanos 15:11, para mostrar a las naciones alabando a Dios.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Valentin_de_Boulogne_-_Saint_Paul_Writing_His_Epistles_-_BF.1991.4_-_Museum_of_Fine_Arts.jpg",
+)]
