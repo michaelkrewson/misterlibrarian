@@ -75078,3 +75078,38 @@ CHRON_CHAPTERS["psalms116"] = dict(era='return',
     clock='The psalm has no heading and names no date. Its Aramaic-type ending in verse 12 is often taken as a sign of a late date, and it is filed here after the return from exile on that ground alone.')
 
 ART_SKIPPED["psalms116"] = "Commons searches for the Utrecht Psalter drawing of this psalm, a cup of salvation and a Passover cup turned up no public-domain picture that belongs to it."
+# --- Psalms 117 ------------------------------------------------------------------------------------------------
+def _P117(es, v=1, txt=None):
+    return '<a href="psalms-117.%shtml#v117-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 117:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('goy', add=' &#11088; ' + _P117(False, 1) + ' (now on these pages) calls all the <em>goyim</em> to praise Jehovah.')
+_dict155_es('goy', add=' &#11088; ' + _P117(True, 1) + ' (ya en estas páginas) llama a todos los <em>goyim</em> a alabar a Jehová.')
+_dict155_en('chesed', add=' &#11088; ' + _P117(False, 2) + ' (now on these pages): steadfast love &lsquo;is mighty over us&rsquo;.')
+_dict155_es('chesed', add=' &#11088; ' + _P117(True, 2) + ' (ya en estas páginas): el amor leal &laquo;es poderoso sobre nosotros&raquo;.')
+_dict155_en('emet', add=' &#11088; ' + _P117(False, 2) + ' (now on these pages): the truth of Jehovah is for ever.')
+_dict155_es('emet', add=' &#11088; ' + _P117(True, 2) + ' (ya en estas páginas): la verdad de Jehová es para siempre.')
+_dict155_en('hallelu-yah', add=' ' + _P117(False, 2) + ' (now on these pages) closes with it.')
+_dict155_es('hallelu-yah', add=' ' + _P117(True, 2) + ' (ya en estas páginas) termina con ella.')
+
+_dict155_en('leom', add=' &#11088; ' + _P117(False, 1) + ' (now on these pages) calls the <em>ummim</em>, a rarer word for peoples, beside the <em>goyim</em>.')
+_dict155_es('leom', add=' &#11088; ' + _P117(True, 1) + ' (ya en estas páginas) llama a los <em>ummim</em>, una palabra menos común para pueblos, junto a los <em>goyim</em>.')
+
+_dict155_en('gibbor', add=' &#11088; The verb behind it, <em>gavar</em>, to prevail, is used of God&rsquo;s steadfast love at ' + _P117(False, 2) + ' (now on these pages).')
+_dict155_es('gibbor', add=' &#11088; El verbo que está detrás, <em>gavar</em>, prevalecer, se usa del amor leal de Dios en ' + _P117(True, 2) + ' (ya en estas páginas).')
+CHRON_CHAPTERS["psalms117"] = dict(era='monarchy',
+    when="&ldquo;Praise Jehovah, all nations&rdquo;: the shortest chapter in the Bible, a two-verse hymn of the Hallel that calls every people to praise.",
+    clock="Undated: the psalm has no heading and names no event. It stands in the Hallel, Psalms 113&ndash;118.")
+
+CHAPTER_ART["psalms117"] = [dict(
+    file="valentin-paul-writing-houston.jpg",
+    title="Saint Paul Writing His Epistles", title_es="San Pablo escribiendo sus epístolas",
+    artist="Attributed to Valentin de Boulogne",
+    year="c. 1618–1620",
+    location="Museum of Fine Arts, Houston",
+    location_es="Museo de Bellas Artes de Houston",
+    alt="A bearded man in a green tunic and a red cloak writes with a quill at a wooden table spread with open books, loose pages and a rolled scroll. A sword leans at his side against a dark background.",
+    note="Paul quotes this psalm&rsquo;s first verse in Romans 15:11, to show the nations praising God.",
+    note_es="Pablo cita el primer versículo de este salmo en Romanos 15:11, para mostrar a las naciones alabando a Dios.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Valentin_de_Boulogne_-_Saint_Paul_Writing_His_Epistles_-_BF.1991.4_-_Museum_of_Fine_Arts.jpg",
+)]
