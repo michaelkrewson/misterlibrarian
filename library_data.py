@@ -75055,3 +75055,24 @@ CHAPTER_ART["psalms114"] = [dict(
 CHRON_CHAPTERS["psalms114"] = dict(era='monarchy',
     when='&ldquo;When Israel went out from Egypt&rdquo;: eight verses on the exodus. Judah became God&rsquo;s sanctuary; the sea fled, the Jordan turned back, the mountains skipped; the poet asks them why, and calls the earth to tremble before the God of Jacob, who turns rock into water.',
     clock='The psalm has no heading and gives no date. It looks back on the exodus and the crossing of the Jordan, and speaks of Judah and Israel side by side; many read it as a song of the kingdom period, others later. It is filed here under the monarchy, which is a shelving choice and not a claim the text makes.')
+
+# --- Psalms 116 -----------------------------------------------------------------------------------------------
+def _P116(es, v=1, txt=None):
+    return '<a href="psalms-116.%shtml#v116-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 116:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('chevel', old='here and Psalm 116:3,', new='here and ' + _P116(False, 3) + ',')
+_dict155_es('chevel', old='este y el Salmo 116:3,', new='este y el ' + _P116(True, 3) + ',')
+_dict155_en('poterion', old='Psalm 116:13', new=_P116(False, 13))
+_dict155_es('poterion', old='Salmo 116:13', new=_P116(True, 13))
+_dict155_en('kos', add=' &#11088; ' + _P116(False, 13) + ' (now on these pages): <span data-heb="כוס ישועות">&lsquo;cup of salvation&rsquo; (<em>kos yeshu&rsquo;ot</em>) stands in one verse of the Hebrew Bible</span>, and the second word is plural.')
+_dict155_es('kos', add=' &#11088; ' + _P116(True, 13) + ' (ya en estas páginas): <span data-heb="כוס ישועות">«copa de salvación» (<em>kos yeshuot</em>) está en un solo versículo de la Biblia hebrea</span>, y la segunda palabra está en plural.')
+_dict155_en('yaqar', add=' &#11088; ' + _P116(False, 15) + ' (now on these pages): the death of God&rsquo;s loyal ones is <em>yaqar</em> in his eyes, costly and not let pass cheaply.')
+_dict155_es('yaqar', add=' &#11088; ' + _P116(True, 15) + ' (ya en estas páginas): la muerte de los leales de Dios es <em>yaqar</em> a sus ojos, costosa, y no se deja pasar barata.')
+_dict155_en('peti', add=' &#11088; ' + _P116(False, 6) + ' (now on these pages): &lsquo;Jehovah keeps the simple&rsquo;, the same people here as the ones guarded.')
+_dict155_es('peti', add=' &#11088; ' + _P116(True, 6) + ' (ya en estas páginas): «Jehová guarda a los simples», aquí la misma gente como objeto de su cuidado.')
+_dict155_en('neder', add=' &#11088; ' + _P116(False, 14) + ' and ' + _P116(False, 18) + ' (now on these pages): the same vow line twice, paid in front of all the people.')
+_dict155_es('neder', add=' &#11088; ' + _P116(True, 14) + ' y ' + _P116(True, 18) + ' (ya en estas páginas): la misma línea del voto dos veces, cumplido delante de todo el pueblo.')
+
+CHRON_CHAPTERS["psalms116"] = dict(era='return',
+    when='&ldquo;I love, because Jehovah hears&rdquo;: a thanksgiving for rescue from death, ending with vows paid in the courtyards of the temple in Jerusalem.',
+    clock='The psalm has no heading and names no date. Its Aramaic-type ending in verse 12 is often taken as a sign of a late date, and it is filed here after the return from exile on that ground alone.')
