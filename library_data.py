@@ -75076,3 +75076,5 @@ _dict155_es('neder', add=' &#11088; ' + _P116(True, 14) + ' y ' + _P116(True, 18
 CHRON_CHAPTERS["psalms116"] = dict(era='return',
     when='&ldquo;I love, because Jehovah hears&rdquo;: a thanksgiving for rescue from death, ending with vows paid in the courtyards of the temple in Jerusalem.',
     clock='The psalm has no heading and names no date. Its Aramaic-type ending in verse 12 is often taken as a sign of a late date, and it is filed here after the return from exile on that ground alone.')
+
+ART_SKIPPED["psalms116"] = "Commons searches for the Utrecht Psalter drawing of this psalm, a cup of salvation and a Passover cup turned up no public-domain picture that belongs to it."
