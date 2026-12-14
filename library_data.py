@@ -74794,6 +74794,10 @@ _dict155_en('hadar', old='before Jehovah (<a href="1-chronicles-16.html#v16-27">
 _dict155_es('hadar', old='delante de Jehová (<a href="1-chronicles-16.es.html#v16-27">1 Cr&oacute;nicas 16:27</a>, ya en estas páginas, y Salmo 96:6), puesto por él (Salmo 104:1), su obra (Salmo 111:3), puesto sobre un rey (Salmo 21:6) y el vestido que dice a Job que se ponga (<a href="job-40.es.html#v40-10">Job 40:10</a>, ya en estas páginas), ninguno de los otros todavía en estas páginas.',
     new='delante de Jehová (<a href="1-chronicles-16.es.html#v16-27">1 Cr&oacute;nicas 16:27</a> y <a href="psalms-96.es.html#v96-6">Salmo 96:6</a>), puesto por él (<a href="psalms-104.es.html#v104-1">Salmo 104:1</a>), su obra (' + _P111(True, 3) + '), puesto sobre un rey (<a href="psalms-21.es.html#v21-5">Salmo 21:5</a>) y el vestido que dice a Job que se ponga (<a href="job-40.es.html#v40-10">Job 40:10</a>), todos ya en estas páginas.')
 
+_dict155_en('chanan', add=' &#11088; ' + _P111(False, 4) + ' (now on these pages): the adjective <em>channun</em>, gracious, in &lsquo;Jehovah is gracious and compassionate&rsquo;.')
+_dict155_es('chanan', add=' &#11088; ' + _P111(True, 4) + ' (ya en estas páginas): el adjetivo <em>jan&uacute;n</em>, clemente, en &laquo;clemente y compasivo es Jehová&raquo;.')
+_dict155_en('hallelu-yah', add=' ' + _P111(False, 1) + ' (now on these pages) opens with it, outside the alphabet that follows.')
+_dict155_es('hallelu-yah', add=' ' + _P111(True, 1) + ' (ya en estas páginas) empieza con ella, fuera del alfabeto que sigue.')
 _dict155_en('yirat-yhwh', add=' &#11088; ' + _P111(False, 10) + ' (now on these pages): the fear of Jehovah is &lsquo;the beginning of wisdom&rsquo;, and good insight belongs to those who act on it.')
 _dict155_es('yirat-yhwh', add=' &#11088; ' + _P111(True, 10) + ' (ya en estas páginas): el temor de Jehová es &laquo;el principio de la sabiduría&raquo;, y la buena perspicacia es de quienes obran según él.')
 _dict155_en('chokhmah', add=' &#11088; ' + _P111(False, 10) + ' (now on these pages): wisdom begins with the fear of Jehovah.')
@@ -74824,12 +74828,12 @@ CHAPTER_ART["psalms111"] = [dict(
     file="poussin-manna-louvre.jpg",
     title="The Israelites Gathering Manna", title_es="Los israelitas recogiendo el maná",
     artist="Nicolas Poussin",
-    year="1638&ndash;1639",
-    location="Mus&eacute;e du Louvre, Paris",
+    year="1638–1639",
+    location="Musée du Louvre, Paris",
     location_es="Museo del Louvre, París",
     alt="A wide, dim rocky valley full of people. Many kneel or stoop to gather food from the ground; a woman nurses an old woman in the left foreground; near the middle a bearded man in blue and red points upward, and tents stand in the distance.",
-    note="Verse 5 says God &ldquo;has given food to those who fear him&rdquo;. Readers often hear the manna in that line, and Poussin painted the morning it was gathered.",
-    note_es="El versículo 5 dice que Dios &laquo;ha dado alimento a los que le temen&raquo;. Muchos lectores oyen en esa línea el maná, y Poussin pintó la mañana en que se recogió.",
+    note="Verse 5 says God &ldquo;has given food to those who fear him&rdquo;. Readers often hear the manna in that line, and Poussin painted the Israelites gathering it.",
+    note_es="El versículo 5 dice que Dios &laquo;ha dado alimento a los que le temen&raquo;. Muchos lectores oyen en esa línea el maná, y Poussin pintó a los israelitas recogiéndolo.",
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Poussin_-_La_Manne,_1638-1639,_INV_7275_;_MR_2314.jpg",
 )]
