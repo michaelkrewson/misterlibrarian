@@ -74204,6 +74204,25 @@ CHRON_CHAPTERS["psalms79"] = dict(era='exile',
     when='&ldquo;God, nations have come into your inheritance&rdquo;: a psalm of Asaph in thirteen verses over Jerusalem in ruins. The temple is defiled, the dead are food for birds and beasts and unburied, the neighbors mock; the prayer asks how long, asks that God pour out his wrath on the nations that do not know him, forgive former iniquities and cover sins for his name&rsquo;s sake, avenge the blood poured out, hear the prisoner, and repay the reproach sevenfold, and ends with the flock of his pasture promising thanks from generation to generation.',
     clock='The psalm names no enemy and gives no date. It describes a ruined Jerusalem and a defiled temple, and many readers set it in the Babylonian exile (2 Kings 25); others place it at a later desecration. It is filed here in the exile on that reading, as Psalm 74 is.')
 
+# --- Psalms 85 ------------------------------------------------------------------------------------------------
+def _P85(es, v=1, txt=None):
+    return '<a href="psalms-85.%shtml#v85-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 85:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('shevut', add=' &#11088; ' + _P85(False, 1) + ' (now on these pages): <span data-heb="רצית יהוה ארצך">&lsquo;you showed favor to your land&rsquo; stands in one verse of the Hebrew Bible</span>, and with it the captivity of Jacob brought back.')
+_dict155_es('shevut', add=' &#11088; ' + _P85(True, 1) + ' (ya en estas páginas): <span data-heb="רצית יהוה ארצך">&laquo;te has complacido en tu tierra&raquo; está en un solo versículo de la Biblia hebrea</span>, y con ello la cautividad de Jacob hecha volver.')
+_dict155_en('shuv', add=' &#11088; ' + _P85(False, 4) + ' (now on these pages): <em>shuvenu</em>, &lsquo;restore us&rsquo;; the root runs through the psalm.')
+_dict155_es('shuv', add=' &#11088; ' + _P85(True, 4) + ' (ya en estas páginas): <em>shuvenu</em>, &laquo;restáuranos&raquo;; la raíz recorre el salmo.')
+_dict155_en('chesed', add=' &#11088; ' + _P85(False, 10) + ' (now on these pages): <span data-heb="חסד ואמת נפגשו">&lsquo;steadfast love and truth have met&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('chesed', add=' &#11088; ' + _P85(True, 10) + ' (ya en estas páginas): <span data-heb="חסד ואמת נפגשו">&laquo;la misericordia y la verdad se han encontrado&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('tsedeq', add=' &#11088; ' + _P85(False, 10) + ' (now on these pages): <span data-heb="צדק ושלום נשקו">&lsquo;righteousness and peace have kissed&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('tsedeq', add=' &#11088; ' + _P85(True, 10) + ' (ya en estas páginas): <span data-heb="צדק ושלום נשקו">&laquo;la justicia y la paz se han besado&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('yevul', add=' &#11088; ' + _P85(False, 12) + ' (now on these pages): <span data-heb="וארצנו תתן יבולה">&lsquo;our land will give its yield&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('yevul', add=' &#11088; ' + _P85(True, 12) + ' (ya en estas páginas): <span data-heb="וארצנו תתן יבולה">&laquo;nuestra tierra dará su fruto&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+
+ART_SKIPPED["psalms85"] = "Searched Wikimedia Commons on 2026-12-14 for art of Psalm 85 (righteousness and peace kissing); the searches returned no picture that fit the psalm, so the page carries none."
+CHRON_CHAPTERS["psalms85"] = dict(era='return',
+    when='&ldquo;You showed favor to your land; you brought back the captivity of Jacob&rdquo;: you forgave and covered their sin and turned from your anger. Now: restore us; will you be angry forever; will you not give us life again? Let me hear what God will speak: peace to his people, salvation near to those who fear him, that glory may dwell in our land. Steadfast love and truth have met, righteousness and peace have kissed; truth sprouts from the earth and righteousness looks down from heaven, and our land will give its yield.',
+    clock='The heading names the sons of Korah; &ldquo;the captivity of Jacob&rdquo; brought back suggests the return from exile to many readers, but the psalm names no date and the phrase can also mean restored fortunes. It is filed here under the return, as an undated psalm.')
 # --- Psalms 99 ------------------------------------------------------------------------------------------------
 def _P99(es, v=1, txt=None):
     return '<a href="psalms-99.%shtml#v99-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 99:%d' % ('Salmo' if es else 'Psalm', v)))
