@@ -74429,7 +74429,6 @@ for _slug, _v, _en, _es in (
     ('shevet', 32, 'the rod for the sons&rsquo; transgression', 'la vara para la transgresión de los hijos'),
     ('zanach', 38, '&lsquo;but you have rejected and spurned&rsquo;, the turn of the psalm', '«pero tú has desechado y despreciado», el vuelco del salmo'),
     ('nezer', 39, 'the king&rsquo;s crown profaned to the ground', 'la corona del rey profanada hasta el suelo'),
-    ('tsur', 43, 'the &lsquo;edge&rsquo; of the king&rsquo;s sword turned back', 'el «filo» de la espada del rey vuelto atrás'),
     ('shav', 47, '&lsquo;for what emptiness have you created all the sons of man?&rsquo;', '«¿para qué vaciedad creaste a todos los hijos del hombre?»'),
     ('aqev', 51, 'the &lsquo;footsteps&rsquo; of the anointed one, followed by taunts', 'las «pisadas» del ungido, seguidas de afrentas'),
     ('amen', 52, '&lsquo;Amen and Amen&rsquo;, closing the third book of the Psalms', '«Amén y Amén», que cierra el tercer libro de los Salmos'),
@@ -74551,5 +74550,5 @@ CHAPTER_ART["psalms101"] = [dict(
     source_url="https://commons.wikimedia.org/wiki/File:Hendrick_ter_Brugghen_-_King_David_playing_the_harp_among_angels_-_M.Ob.529_MNW_-_National_Museum_in_Warsaw.jpg",
 )]
 CHRON_CHAPTERS["psalms101"] = dict(era='monarchy',
-    when='A psalm of David in eight verses: &ldquo;Of steadfast love and justice I will sing.&rdquo; The speaker vows to walk with integrity inside his house, to keep worthless things from his eyes, to silence the secret slanderer and refuse the proud, to choose the faithful as servants and turn out the deceitful, and morning by morning to cut off evildoers from the city of Jehovah.',
+    when='A psalm of David in eight verses: &ldquo;Of steadfast love and justice I will sing.&rdquo; The speaker vows to walk with integrity inside his house, to keep worthless things from his eyes, to destroy the secret slanderer and refuse the proud, to choose the faithful as servants and turn out the deceitful, and morning by morning to cut off evildoers from the city of Jehovah.',
     clock='Undated. The heading says &ldquo;of David&rdquo; and the psalm names no event; it speaks as one who has a household and a city to govern, and is filed here with the psalms of the monarchy.')
