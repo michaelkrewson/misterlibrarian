@@ -75274,3 +75274,72 @@ CHAPTER_ART["psalms125"] = [dict(
 CHRON_CHAPTERS["psalms125"] = dict(era='monarchy',
     when='A song of ascents: those who trust in Jehovah compared to Mount Zion, the hills around Jerusalem compared to Jehovah around his people, a sceptre of wickedness that will not stay on the land of the righteous, and a prayer for the upright.',
     clock='The heading gives no author, event or date. It is filed with the undated songs of the monarchy among the fifteen songs of ascents; some readers connect the sceptre of wickedness with foreign rule after the exile, which the psalm does not say.')
+
+# --- Psalms 131 -----------------------------------------------------------------------------------------------
+def _P131(es, v=1, txt=None):
+    return '<a href="psalms-131.%shtml#v131-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 131:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('ma-alot', add=' &#11088; ' + _P131(False, 1) + ' (now on these pages): <em>shir hamma&rsquo;alot leDavid</em>, the heading of this short psalm of the weaned child.')
+_dict155_es('ma-alot', add=' &#11088; ' + _P131(True, 1) + ' (ya en estas p&aacute;ginas): <em>shir hammaal&oacute;t leDavid</em>, el encabezado de este breve salmo del ni&ntilde;o destetado.')
+
+CHAPTER_ART["psalms131"] = [dict(
+    file="rembrandt-hannah-samuel-temple.jpg",
+    title="Hannah and Samuel in the Temple",
+    title_es="Ana y Samuel en el templo",
+    artist="Rembrandt or his studio", artist_es="Rembrandt o su taller", year="c. 1650",
+    location="Scottish National Gallery, Edinburgh", location_es="Galería Nacional de Escocia, Edimburgo",
+    alt="In a dark interior an older woman in a white veil and red skirt holds a book on her lap, and a small fair-haired child kneels close against her with hands together.",
+    alt_es="En un interior oscuro, una mujer mayor con velo blanco y falda roja sostiene un libro en el regazo, y un niño pequeño de pelo claro se arrodilla junto a ella con las manos juntas.",
+    note="Verse 2: a weaned child with its mother. Hannah brought Samuel to Jehovah’s house once he was weaned (1 Samuel 1:24).",
+    note_es="Versículo 2: un niño destetado con su madre. Ana llevó a Samuel a la casa de Jehová cuando lo hubo destetado (1 Samuel 1:24).",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Hannah_and_Samuel_in_the_temple,_Rembrandt_or_his_studio,_c._1650,_Scottish_National_Gallery,_Edinburgh.jpg",
+)]
+CHRON_CHAPTERS["psalms131"] = dict(era='monarchy',
+    when='&ldquo;My heart is not proud&rdquo;: three verses. The speaker has calmed and hushed their soul, like a weaned child with its mother, and tells Israel to hope in Jehovah.',
+    clock='The heading reads &ldquo;of David&rdquo;, and the psalm names no event, so it cannot be dated from what it says. It is filed here under the monarchy, following the heading, which is a shelving choice.')
+
+# --- Isaiah 3 --------------------------------------------------------------------------------------------------
+def _I3(es, v=1, txt=None):
+    return '<a href="isaiah-3.%shtml#v3-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 3:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
+
+_dict155_en('machalatzot', old='Isaiah 3:22 (not yet on these pages)', new=_I3(False, 22) + ' (now on these pages)')
+_dict155_es('machalatzot', old='Isaías 3:22 (aún no traducido a estas páginas)', new=_I3(True, 22) + ' (ya en estas p&aacute;ginas)')
+_dict155_en('qalah', old='Isaiah 3:5 (not yet on these pages)', new=_I3(False, 5) + ' (now on these pages)')
+_dict155_es('qalah', old='Isaías 3:5 (todavía no en estas páginas)', new=_I3(True, 5) + ' (ya en estas p&aacute;ginas)')
+_dict155_en('redid', old='Isaiah 3:23 (not yet on these pages)', new=_I3(False, 23) + ' (now on these pages)')
+
+for _slug, _v, _en, _es in (
+    ('qosem', 2, 'the diviner, listed among the props of society that Jehovah takes away', 'el adivino, contado entre los apoyos de la sociedad que Jehová quita'),
+    ('lachash', 3, 'the man skilled in whispered charms, and in verse 20 the charms worn as ornaments', 'el entendido en encantamientos susurrados, y en el versículo 20 los amuletos que se llevan como adorno'),
+    ('naar', 4, 'boys for princes', 'muchachos por príncipes'),
+    ('qatsin', 6, '‘you be our chief’, offered to any man who has a cloak', '«sé tú nuestro jefe», ofrecido a quien tenga un manto'),
+    ('riv', 13, 'Jehovah takes his stand to bring a case against the elders', 'Jehová se levanta a entablar pleito contra los ancianos'),
+    ('kerem', 14, 'the vineyard that its keepers have devoured', 'la viña que sus guardianes han devorado'),
+    ('baar', 14, '‘you have devoured the vineyard’, the verb that serves for burning and for grazing', '«han devorado la viña», el verbo que sirve para quemar y para pastar'),
+    ('nezem', 21, 'the nose rings in the list of finery', 'las argollas de nariz en la lista de galas'),
+    ('saq', 24, 'sackcloth in place of the rich robe', 'el saco en lugar del traje lujoso'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I3(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I3(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+_dict155_es('redid', add=' &#11088; ' + _I3(True, 23) + ' (ya en estas p&aacute;ginas): los chales que cierran la lista de galas de las hijas de Sión.')
+
+_ency155_en('jerusalem', add=' &#11088; ' + _I3(False, 8) + ' (now on these pages): Jerusalem has stumbled; its props, its leaders and its finery are taken away, and at the end it sits on the ground.')
+_ency155_es('jerusalem', add=' &#11088; ' + _I3(True, 8) + ' (ya en estas p&aacute;ginas): Jerusalén ha tropezado; se le quitan sus apoyos, sus jefes y sus galas, y al final se sienta en el suelo.')
+_ency155_en('sodom', add=' &#11088; ' + _I3(False, 9) + ' (now on these pages): Jerusalem declares its sin like Sodom and does not hide it.')
+_ency155_es('sodom', add=' &#11088; ' + _I3(True, 9) + ' (ya en estas p&aacute;ginas): Jerusalén publica su pecado como Sodoma y no lo oculta.')
+
+CHAPTER_ART["isa3"] = [dict(
+    file="judaea-capta-coin.jpg",
+    title="Judaea Capta coin of Vespasian", title_es="Moneda Judaea Capta de Vespasiano",
+    artist="Roman mint; photo CNG", year="c. 70",
+    location="Photo: Classical Numismatic Group", location_es="Foto: Classical Numismatic Group",
+    alt="Two sides of a silver coin: a laurel-crowned head of an emperor, and a woman sitting on the ground beside a trophy of arms above the letters IVDAEA.",
+    note="Rome’s image of a conquered Judaea, a woman sitting on the ground. It comes some eight centuries after Isaiah and only illustrates the gesture of verse 26.",
+    note_es="La imagen romana de Judea vencida: una mujer sentada en el suelo. Es unos ocho siglos posterior a Isaías y solo ilustra el gesto del v. 26.",
+    license="CC BY-SA 3.0",
+    source_url="https://commons.wikimedia.org/wiki/File:Vespasian._Judaea_Capta_commemorative_(CNG_303476).jpg",
+)]
+CHRON_CHAPTERS["isa3"] = dict(era='monarchy',
+    when='Jehovah takes away from Jerusalem and Judah every support, from bread and water to judges, prophets and captains; boys and women rule; he brings a case against the elders who have devoured the vineyard, and the finery of the daughters of Zion gives way to sackcloth and mourning.',
+    clock='The chapter names no king or year. It is filed under the monarchy with the early oracles about Judah and Jerusalem that open the book.')
