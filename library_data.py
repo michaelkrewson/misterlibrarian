@@ -75113,3 +75113,37 @@ CHAPTER_ART["psalms117"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Valentin_de_Boulogne_-_Saint_Paul_Writing_His_Epistles_-_BF.1991.4_-_Museum_of_Fine_Arts.jpg",
 )]
+
+# --- Psalms 120 ------------------------------------------------------------------------------------------------
+def _P120(es, v=1, txt=None):
+    return '<a href="psalms-120.%shtml#v120-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 120:%d' % ('Salmo' if es else 'Psalm', v)))
+
+for _slug, _v, _en, _es in (
+    ('tsarah', 1, '‘in my distress I called’, at the head of the songs of ascents', '«en mi angustia clamé», al frente de los cánticos de las subidas'),
+    ('sheqer', 2, 'the lip of falsehood the speaker prays to be delivered from', 'el labio mentiroso del que se pide ser librado'),
+    ('remiyah', 2, 'a ‘tongue of deceit’, named twice', 'una «lengua engañosa», nombrada dos veces'),
+    ('gur', 5, '‘woe to me, that I sojourn in Meshech’', '«¡ay de mí, que vivo como forastero en Mesec!»'),
+    ('shalom', 7, '‘I am peace’, literally, against those who are for war', '«yo soy paz», al pie de la letra, frente a los que están por la guerra'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _P120(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _P120(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+_dict155_en('rotem', old='It is also in Job 30:4 and Psalm 120:4 (neither yet on these pages).', new='It is also in Job 30:4 (not yet on these pages) and in ' + _P120(False, 4) + ' (now on these pages), where its coals go with a warrior&rsquo;s arrows.')
+_dict155_es('rotem', old='También está en Job 30:4 y en el Salmo 120:4 (ninguno de los dos todavía en estas páginas).', new='También está en Job 30:4 (todavía no en estas páginas) y en el ' + _P120(True, 4) + ' (ya en estas p&aacute;ginas), donde sus brasas acompañan las flechas de un guerrero.')
+
+_ency155_en('kedar', add=' &#11088; ' + _P120(False, 5) + ' (now on these pages): the speaker dwells beside the tents of Kedar, with one who hates peace.')
+_ency155_es('kedar', add=' &#11088; ' + _P120(True, 5) + ' (ya en estas p&aacute;ginas): el que habla vive junto a las tiendas de Cedar, con el que odia la paz.')
+
+CHAPTER_ART["psalms120"] = [dict(
+    file="retama-raetam-broom.jpg",
+    title="White broom in Wadi Rum", title_es="Retama blanca en Wadi Rum",
+    artist="Krzysztof Ziarnek, Kenraiz", year="2023",
+    location="Wadi Rum, Jordan", location_es="Wadi Rum, Jordania",
+    alt="Tall, thin-twigged green broom bushes and low desert plants on pale sand between red rock cliffs under a clear sky.",
+    note="The broom (rotem) whose burning coals the psalm sets beside a warrior’s arrows. A modern photograph of the plant.",
+    note_es="La retama (rotem), cuyas brasas el salmo pone junto a las flechas de un guerrero. Una fotografía moderna de la planta.",
+    license="CC BY-SA 4.0",
+    source_url="https://commons.wikimedia.org/wiki/File:Retama_raetam_kz25.jpg",
+)]
+CHRON_CHAPTERS["psalms120"] = dict(era='monarchy',
+    when='A song of ascents: a prayer against a lying tongue from someone who says he lives among the tents of strangers, with one who hates peace, and who is himself for peace while they are for war.',
+    clock='The heading gives no author, event or date. It is filed with the undated songs of the monarchy as the first of the fifteen songs of ascents.')
