@@ -97,7 +97,7 @@ DICTIONARY = [
      "<a href=\"deuteronomy-6.html#n6-6\">Deuteronomy 6:7</a>'s ‘you shall teach them diligently to your children’ is, in "
      "Hebrew, ‘you shall SHARPEN them into your sons’. ⭐ Searching the archived Hebrew Bible for the root's two written "
      "shapes turns up six verses, and the other five all sharpen a weapon: arrows at Isaiah 5:28, Psalm 45:6 and Psalm "
-     "120:4, and a TONGUE at <a href=\"psalms-64.html#v64-3\">Psalm 64:3</a> (64:4 in the Hebrew; ‘who have sharpened their tongue like a sword’) and Psalm 140:4. Deuteronomy 6:7 "
+     "120:4, and a TONGUE at <a href=\"psalms-64.html#v64-3\">Psalm 64:3</a> (64:4 in the Hebrew; ‘who have sharpened their tongue like a sword’) and <a href=\"psalms-140.html#v140-3\">Psalm 140:3</a> (140:4 in the Hebrew). Deuteronomy 6:7 "
      "is the only place in the Bible the verb points at a child. ⚠ No version on either shelf keeps the image; the "
      "renderings range from ‘teach them diligently’ (KJV, ASV) through ‘rehearse them continually’ (Geneva) and ‘impress "
      "them’ (NIV) to ‘inculcate’ (NWT) — all of them good guesses at the force of the word, all of them spending the "
@@ -18125,7 +18125,7 @@ DICTIONARY_ES = {
      "«las repetirás a tus hijos» de <a href=\"deuteronomy-6.es.html#n6-6\">Deuteronomio 6:7</a> es, en hebreo, «las "
      "AFILARÁS en tus hijos». ⭐ Buscar en la Biblia hebrea archivada las dos grafías de la raíz da seis versículos, y los "
      "otros cinco afilan todos un arma: flechas en Isaías 5:28, Salmo 45:6 y Salmo 120:4, y una LENGUA en el <a href=\"psalms-64.es.html#v64-3\">Salmo 64:3</a> (64:4 en el hebreo) "
-     "(«que afilaron su lengua como espada») y el Salmo 140:4. Deuteronomio 6:7 es el único lugar de la Biblia donde el "
+     "(«que afilaron su lengua como espada») y el <a href=\"psalms-140.es.html#v140-3\">Salmo 140:3</a> (140:4 en el hebreo). Deuteronomio 6:7 es el único lugar de la Biblia donde el "
      "verbo apunta a un hijo. ⚠ Ninguna versión de ninguno de los dos estantes conserva la imagen."),
     "mezuzah": ("mezuzá", "UN POSTE DE PUERTA —la jamba de un marco, y el nombre del pequeño estuche con escritura que se "
      "fija en ella en los hogares judíos, que es <a href=\"deuteronomy-6.es.html#n6-8\">Deuteronomio 6:9</a> obedecido "
@@ -75523,6 +75523,19 @@ CHAPTER_ART["psalms141"] = [dict(
 CHRON_CHAPTERS["psalms141"] = dict(era='monarchy',
     when='An evening prayer under David\u2019s name: ten verses asking for a guard on the mouth and the heart, a welcome for a good man\u2019s reproof, and escape from the nets of those who work iniquity.',
     clock='The heading says &ldquo;a psalm of David&rdquo; and names no occasion. The psalm mentions judges flung from a crag and bones at the mouth of Sheol, without saying whose or when.')
+
+# --- Psalms 140 -----------------------------------------------------------------------------------------------
+DICTIONARY.append(('akhshuv', 'akhshuv', 'עַכְשׁוּב', 'akhshuv',
+    'A SNAKE of uncertain kind, named in one verse of the Hebrew Bible: &lsquo;viper&rsquo;s venom is under their lips&rsquo; (<a href="psalms-140.html#v140-3">Psalm 140:3</a>). '
+    '<a href="romans-3.html#v3-13">Romans 3:13</a> quotes the line in Greek, where the creature is an asp. Shelf renderings differ: adder, viper, horned viper.',
+    ('Psalms', 140, 3)))
+DICTIONARY_ES["akhshuv"] = ("akhshuv",
+    'UNA SERPIENTE de especie incierta, nombrada en un solo vers&iacute;culo de la Biblia hebrea: &laquo;veneno de v&iacute;bora hay bajo sus labios&raquo; (<a href="psalms-140.es.html#v140-3">Salmo 140:3</a>). '
+    '<a href="romans-3.es.html#v3-13">Romanos 3:13</a> cita la l&iacute;nea en griego, donde el animal es un &aacute;spid. Las versiones var&iacute;an: &aacute;spid, v&iacute;bora, v&iacute;bora cornuda.')
+CHRON_CHAPTERS["psalms140"] = dict(era='monarchy',
+    when='A plea for rescue from violent people and sharp tongues, headed as a psalm of David.',
+    clock='The heading names David and no occasion. It is filed with David&rsquo;s reign on the strength of the heading; the psalm itself gives no date.')
+ART_SKIPPED["psalms140"] = "Two Wikimedia Commons searches on 2026-12-14 turned up no picture that could be confirmed to illustrate this psalm, so none is shown."
 
 # --- Psalms 134 ------------------------------------------------------------------------------------------------
 def _P134(es, v=1, txt=None):
