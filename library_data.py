@@ -75237,3 +75237,40 @@ CHAPTER_ART["psalms122"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Gate_of_Damascus_Jerusalem_April_14th_1839_LCCN2002717453.jpg",
 )]
+
+# --- Psalms 125 ------------------------------------------------------------------------------------------------
+def _P125(es, v=1):
+    return '<a href="psalms-125.%shtml#v125-%d">%s 125:%d</a>' % ('es.' if es else '', v, 'Salmo' if es else 'Psalm', v)
+
+for _slug, _v, _en, _es in (
+    ('batach', 1, '‘those who trust in Jehovah are like Mount Zion’', '«los que confían en Jehová son como el monte Sión»'),
+    ('mot', 1, 'the mountain which will not be shaken', 'el monte que no será sacudido'),
+    ('shevet', 3, 'the sceptre of wickedness, which will not rest on the lot of the righteous', 'el cetro de la maldad, que no reposará sobre el lote de los justos'),
+    ('nuach', 3, 'the sceptre of wickedness ‘will not rest’', 'el cetro de la maldad «no reposará»'),
+    ('goral', 3, 'the lot of the righteous: the share, named for the stone that was drawn for it', 'el lote de los justos: la porción, llamada como la piedra con que se sorteaba'),
+    ('yashar', 4, 'the upright in their hearts, set against the crooked paths of the next verse', 'los rectos en su corazón, frente a las sendas torcidas del versículo siguiente'),
+    ('aven', 5, 'the workers of aven, with whom the crooked are led off', 'los obradores de aven, con quienes se van los torcidos'),
+    ('shalom', 5, '‘Peace be upon Israel’, the last words, also at Psalm 128:6', '«¡Paz sobre Israel!», las últimas palabras, también en el Salmo 128:6'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _P125(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _P125(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_ency155_en('jerusalem', add=' &#11088; ' + _P125(False, 2) + ' (now on these pages): the mountains are all around her, as Jehovah is all around his people.')
+_ency155_es('jerusalem', add=' &#11088; ' + _P125(True, 2) + ' (ya en estas p&aacute;ginas): los montes la rodean, como Jehová rodea a su pueblo.')
+_ency155_en('zion', add=' &#11088; ' + _P125(False, 1) + ' (now on these pages): those who trust in Jehovah are like this mountain, which will not be shaken.')
+_ency155_es('zion', add=' &#11088; ' + _P125(True, 1) + ' (ya en estas p&aacute;ginas): los que confían en Jehová son como este monte, que no será sacudido.')
+
+CHAPTER_ART["psalms125"] = [dict(
+    file="cma-roberts-jerusalem-olivet.jpg",
+    title="Jerusalem from the Mount of Olives", title_es="Jerusalén desde el monte de los Olivos",
+    artist="David Roberts", year="1839",
+    location="Cleveland Museum of Art", location_es="Museo de Arte de Cleveland",
+    alt="A coloured print of a walled city with a domed building on a ridge, deep bare valleys and hills around it, and a group of people resting on a slope in the foreground.",
+    note="The psalm’s picture of hills around the city, drawn on the spot in April 1839; the title is the museum’s.",
+    note_es="La imagen del salmo, montes alrededor de la ciudad, dibujada en el lugar en abril de 1839; el título es el del museo.",
+    license="CC0",
+    source_url="https://commons.wikimedia.org/wiki/File:David_Roberts_-_Jerusalem_from_the_Mount_of_Olives_-_1927.124_-_Cleveland_Museum_of_Art.jpg",
+)]
+CHRON_CHAPTERS["psalms125"] = dict(era='monarchy',
+    when='A song of ascents: those who trust in Jehovah compared to Mount Zion, the hills around Jerusalem compared to Jehovah around his people, a sceptre of wickedness that will not stay on the land of the righteous, and a prayer for the upright.',
+    clock='The heading gives no author, event or date. It is filed with the undated songs of the monarchy among the fifteen songs of ascents; some readers connect the sceptre of wickedness with foreign rule after the exile, which the psalm does not say.')
