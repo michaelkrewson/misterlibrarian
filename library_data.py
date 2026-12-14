@@ -75274,3 +75274,27 @@ CHAPTER_ART["psalms125"] = [dict(
 CHRON_CHAPTERS["psalms125"] = dict(era='monarchy',
     when='A song of ascents: those who trust in Jehovah compared to Mount Zion, the hills around Jerusalem compared to Jehovah around his people, a sceptre of wickedness that will not stay on the land of the righteous, and a prayer for the upright.',
     clock='The heading gives no author, event or date. It is filed with the undated songs of the monarchy among the fifteen songs of ascents; some readers connect the sceptre of wickedness with foreign rule after the exile, which the psalm does not say.')
+
+# --- Psalms 131 -----------------------------------------------------------------------------------------------
+def _P131(es, v=1, txt=None):
+    return '<a href="psalms-131.%shtml#v131-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 131:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('ma-alot', add=' &#11088; ' + _P131(False, 1) + ' (now on these pages): <em>shir hamma&rsquo;alot leDavid</em>, the heading of this short psalm of the weaned child.')
+_dict155_es('ma-alot', add=' &#11088; ' + _P131(True, 1) + ' (ya en estas p&aacute;ginas): <em>shir hammaal&oacute;t leDavid</em>, el encabezado de este breve salmo del ni&ntilde;o destetado.')
+
+CHAPTER_ART["psalms131"] = [dict(
+    file="rembrandt-hannah-samuel-temple.jpg",
+    title="Hannah and Samuel in the Temple",
+    title_es="Ana y Samuel en el templo",
+    artist="Rembrandt or his studio", artist_es="Rembrandt o su taller", year="c. 1650",
+    location="Scottish National Gallery, Edinburgh", location_es="Galería Nacional de Escocia, Edimburgo",
+    alt="In a dark interior an older woman in a white veil and red skirt holds a book on her lap, and a small fair-haired child kneels close against her with hands together.",
+    alt_es="En un interior oscuro, una mujer mayor con velo blanco y falda roja sostiene un libro en el regazo, y un niño pequeño de pelo claro se arrodilla junto a ella con las manos juntas.",
+    note="Verse 2: a weaned child with its mother. Hannah brought Samuel to Jehovah’s house once he was weaned (1 Samuel 1:24).",
+    note_es="Versículo 2: un niño destetado con su madre. Ana llevó a Samuel a la casa de Jehová cuando lo hubo destetado (1 Samuel 1:24).",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Hannah_and_Samuel_in_the_temple,_Rembrandt_or_his_studio,_c._1650,_Scottish_National_Gallery,_Edinburgh.jpg",
+)]
+CHRON_CHAPTERS["psalms131"] = dict(era='monarchy',
+    when='&ldquo;My heart is not proud&rdquo;: three verses. The speaker has calmed and hushed their soul, like a weaned child with its mother, and tells Israel to hope in Jehovah.',
+    clock='The heading reads &ldquo;of David&rdquo;, and the psalm names no event, so it cannot be dated from what it says. It is filed here under the monarchy, following the heading, which is a shelving choice.')
