@@ -26,7 +26,7 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Everything else: ordered by how heavily the book is read, then chapter number** | |
-| 1 | Psalms 105 | **IN PROGRESS (PR #1414)**  |
+| 1 | Psalms 105 |  |
 | 2 | Psalms 109 | **IN PROGRESS (PR #1411)**  |
 | 3 | Psalms 112 | **IN PROGRESS (PR #1413)**  |
 | 4 | Psalms 114 | **IN PROGRESS (PR #1417)**  |
