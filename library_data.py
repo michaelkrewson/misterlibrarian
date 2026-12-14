@@ -75004,3 +75004,27 @@ CHAPTER_ART["psalms113"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Gerbrand_van_den_Eeckhout_-_Anna_toont_haar_zoon_Samu%C3%ABl_aan_de_priester_Eli.jpg",
 )]
+
+# --- Psalms 114 -----------------------------------------------------------------------------------------------
+def _P114(es, v=1, txt=None):
+    return '<a href="psalms-114.%shtml#v114-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 114:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('tsur', add=' &#11088; ' + _P114(False, 8) + ' (now on these pages): the one who turns the <em>tsur</em>, the rock, into a pool of water.')
+_dict155_es('tsur', add=' &#11088; ' + _P114(True, 8) + ' (ya en estas p&aacute;ginas): el que convierte el <em>tsur</em>, la roca, en un estanque de agua.')
+
+CHAPTER_ART["psalms114"] = [dict(
+    file="josh3-west-jordan-ark.jpg",
+    title="Joshua passing the River Jordan with the Ark of the Covenant",
+    title_es="Josué cruzando el río Jordán con el arca del pacto",
+    artist="Benjamin West", artist_es="Benjamin West", year="1800",
+    location="Art Gallery of New South Wales, Sydney", location_es="Galería de Arte de Nueva Gales del Sur, Sídney",
+    alt="Priests carry the golden ark on poles through shallow water under a column of light, while a commander on a white horse raises his arms and soldiers and people crowd the bank.",
+    alt_es="Unos sacerdotes llevan el arca dorada sobre varas por aguas poco profundas bajo una columna de luz, mientras un jefe en un caballo blanco alza los brazos y soldados y gente se agolpan en la orilla.",
+    note="Verse 3: the Jordan turned back. The painting illustrates the crossing told in Joshua 3.",
+    note_es="Versículo 3: el Jordán se volvió atrás. El cuadro ilustra el cruce contado en Josué 3.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Benjamin_West_-_Joshua_passing_the_River_Jordan_with_the_Ark_of_the_Covenant_-_Google_Art_Project.jpg",
+)]
+CHRON_CHAPTERS["psalms114"] = dict(era='monarchy',
+    when='&ldquo;When Israel went out from Egypt&rdquo;: eight verses on the exodus. Judah became God&rsquo;s sanctuary; the sea fled, the Jordan turned back, the mountains skipped; the poet asks them why, and calls the earth to tremble before the God of Jacob, who turns rock into water.',
+    clock='The psalm has no heading and gives no date. It looks back on the exodus and the crossing of the Jordan, and speaks of Judah and Israel side by side; many read it as a song of the kingdom period, others later. It is filed here under the monarchy, which is a shelving choice and not a claim the text makes.')
