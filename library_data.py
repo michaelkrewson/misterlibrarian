@@ -74864,3 +74864,62 @@ CHAPTER_ART["psalms109"] = [dict(
 CHRON_CHAPTERS["psalms109"] = dict(era='monarchy',
     when='&ldquo;God of my praise, do not keep silent&rdquo;: a man repaid with hatred for love asks God to act, with the longest curse in the Psalms and a plea from his own weakness.',
     clock='The heading names David and gives no occasion or date. It is filed here under the monarchy on the strength of that heading.')
+# --- Psalms 111 ------------------------------------------------------------------------------------------------
+def _P111(es, v=1, txt=None):
+    return '<a href="psalms-111.%shtml#v111-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 111:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('padah', old='the others being Psalm 111:9 and Isaiah 50:2 (not yet on these pages).',
+    new='the others being ' + _P111(False, 9) + ' (now on these pages), &lsquo;he has sent redemption to his people&rsquo;, and Isaiah 50:2 (not yet on these pages).')
+_dict155_es('padah', old='los otros son el Salmo 111:9 e Isaías 50:2 (todavía no en estas páginas).',
+    new='los otros son el ' + _P111(True, 9) + ' (ya en estas páginas), &laquo;ha enviado redención a su pueblo&raquo;, e Isaías 50:2 (todavía no en estas páginas).')
+_dict155_en('piqqudim', old='and 111:7 (not yet on these pages)', new='and ' + _P111(False, 7, '111:7') + ' (now on these pages)')
+_dict155_es('piqqudim', old='y 111:7 (todavía no en estas páginas)', new='y ' + _P111(True, 7, '111:7') + ' (ya en estas páginas)')
+_dict155_en('hadar', old='before Jehovah (<a href="1-chronicles-16.html#v16-27">1 Chronicles 16:27</a>, now on these pages, and Psalm 96:6), put on by him (Psalm 104:1), his work (Psalm 111:3), set on a king (Psalm 21:6), and the dress he tells Job to put on (<a href="job-40.html#v40-10">Job 40:10</a>, now on these pages), none of the others yet on these pages.',
+    new='before Jehovah (<a href="1-chronicles-16.html#v16-27">1 Chronicles 16:27</a> and <a href="psalms-96.html#v96-6">Psalm 96:6</a>), put on by him (<a href="psalms-104.html#v104-1">Psalm 104:1</a>), his work (' + _P111(False, 3) + '), set on a king (<a href="psalms-21.html#v21-5">Psalm 21:5</a>), and the dress he tells Job to put on (<a href="job-40.html#v40-10">Job 40:10</a>), all now on these pages.')
+
+_dict155_es('hadar', old='delante de Jehová (<a href="1-chronicles-16.es.html#v16-27">1 Cr&oacute;nicas 16:27</a>, ya en estas páginas, y Salmo 96:6), puesto por él (Salmo 104:1), su obra (Salmo 111:3), puesto sobre un rey (Salmo 21:6) y el vestido que dice a Job que se ponga (<a href="job-40.es.html#v40-10">Job 40:10</a>, ya en estas páginas), ninguno de los otros todavía en estas páginas.',
+    new='delante de Jehová (<a href="1-chronicles-16.es.html#v16-27">1 Cr&oacute;nicas 16:27</a> y <a href="psalms-96.es.html#v96-6">Salmo 96:6</a>), puesto por él (<a href="psalms-104.es.html#v104-1">Salmo 104:1</a>), su obra (' + _P111(True, 3) + '), puesto sobre un rey (<a href="psalms-21.es.html#v21-5">Salmo 21:5</a>) y el vestido que dice a Job que se ponga (<a href="job-40.es.html#v40-10">Job 40:10</a>), todos ya en estas páginas.')
+
+_dict155_en('chanan', add=' &#11088; ' + _P111(False, 4) + ' (now on these pages): the adjective <em>channun</em>, gracious, in &lsquo;Jehovah is gracious and compassionate&rsquo;.')
+_dict155_es('chanan', add=' &#11088; ' + _P111(True, 4) + ' (ya en estas páginas): el adjetivo <em>jan&uacute;n</em>, clemente, en &laquo;clemente y compasivo es Jehová&raquo;.')
+_dict155_en('hallelu-yah', add=' ' + _P111(False, 1) + ' (now on these pages) opens with it, outside the alphabet that follows.')
+_dict155_es('hallelu-yah', add=' ' + _P111(True, 1) + ' (ya en estas páginas) empieza con ella, fuera del alfabeto que sigue.')
+_dict155_en('yirat-yhwh', add=' &#11088; ' + _P111(False, 10) + ' (now on these pages): the fear of Jehovah is &lsquo;the beginning of wisdom&rsquo;, and good insight belongs to those who act on it.')
+_dict155_es('yirat-yhwh', add=' &#11088; ' + _P111(True, 10) + ' (ya en estas páginas): el temor de Jehová es &laquo;el principio de la sabiduría&raquo;, y la buena perspicacia es de quienes obran según él.')
+_dict155_en('chokhmah', add=' &#11088; ' + _P111(False, 10) + ' (now on these pages): wisdom begins with the fear of Jehovah.')
+_dict155_es('chokhmah', add=' &#11088; ' + _P111(True, 10) + ' (ya en estas páginas): la sabiduría empieza con el temor de Jehová.')
+_dict155_en('reshit', add=' &#11088; ' + _P111(False, 10) + ' (now on these pages): <em>reshit chokhmah</em>, the beginning of wisdom.')
+_dict155_es('reshit', add=' &#11088; ' + _P111(True, 10) + ' (ya en estas páginas): <em>reshit jojm&aacute;</em>, el principio de la sabiduría.')
+_dict155_en('sod', add=' &#11088; ' + _P111(False, 1) + ' (now on these pages): thanks given in the <em>sod</em> of the upright and in the whole congregation.')
+_dict155_es('sod', add=' &#11088; ' + _P111(True, 1) + ' (ya en estas páginas): gracias dadas en el <em>sod</em> de los rectos y en la congregación entera.')
+_dict155_en('zekher', add=' &#11088; ' + _P111(False, 4) + ' (now on these pages): &lsquo;He has made a memorial for his wonders&rsquo;.')
+_dict155_es('zekher', add=' &#11088; ' + _P111(True, 4) + ' (ya en estas páginas): &laquo;Ha hecho un memorial de sus maravillas&raquo;.')
+_dict155_en('rachum', add=' &#11088; ' + _P111(False, 4) + ' (now on these pages) has the pair in the other order, <em>channun verachum</em>, gracious and compassionate.')
+_dict155_es('rachum', add=' &#11088; ' + _P111(True, 4) + ' (ya en estas páginas) tiene la pareja en el otro orden, <em>jan&uacute;n veraj&uacute;m</em>, clemente y compasivo.')
+_dict155_en('teref', add=' &#11088; ' + _P111(False, 5) + ' (now on these pages) uses it of the food God gives to those who fear him, and there this translation writes &lsquo;food&rsquo;.')
+_dict155_es('teref', add=' &#11088; ' + _P111(True, 5) + ' (ya en estas páginas) la usa del alimento que Dios da a los que le temen, y allí esta traducción pone &laquo;alimento&raquo;.')
+_dict155_en('nora', add=' &#11088; ' + _P111(False, 9) + ' (now on these pages): &lsquo;Holy and fearsome is his name&rsquo;.')
+_dict155_es('nora', add=' &#11088; ' + _P111(True, 9) + ' (ya en estas páginas): &laquo;Santo y temible es su nombre&raquo;.')
+_dict155_en('acrostic', add=' &#11088; ' + _P111(False, 1, 'Psalm 111') + ' (now on these pages) runs the alphabet at its tightest, one letter to each half-line.')
+
+assert 'acrostic' not in DICTIONARY_ES
+DICTIONARY_ES['acrostic'] = ('acr&oacute;stico',
+    'Un poema cuyas líneas o estrofas sucesivas empiezan con las letras sucesivas del ALFABETO HEBREO, veintid&oacute;s, de <em>&aacute;lef</em> a <em>tav</em>. Aparece en Lamentaciones 1 a 4, en los Salmos 25, 34, 37, 111, 112, 119 y 145, en Proverbios 31:10-31 y al comienzo de Nahúm. Una traducción no puede conservarlo sin reescribir el texto. &#11088; El ' + _P111(True, 1, 'Salmo 111') + ' (ya en estas páginas) recorre el alfabeto del modo más apretado, una letra por medio verso.')
+
+CHRON_CHAPTERS["psalms111"] = dict(era='monarchy',
+    when="&ldquo;Great are the works of Jehovah&rdquo;: an alphabetic hymn in twenty-two short lines, on wonders, food, covenant, inheritance and redemption, ending on the fear of Jehovah as the beginning of wisdom.",
+    clock="Undated: the psalm has no heading beyond &lsquo;Hallelujah&rsquo; and names no event. It stands here as one of a matched pair with Psalm 112.")
+
+CHAPTER_ART["psalms111"] = [dict(
+    file="poussin-manna-louvre.jpg",
+    title="The Israelites Gathering Manna", title_es="Los israelitas recogiendo el maná",
+    artist="Nicolas Poussin",
+    year="1638–1639",
+    location="Musée du Louvre, Paris",
+    location_es="Museo del Louvre, París",
+    alt="A wide, dim rocky valley full of people. Many kneel or stoop to gather food from the ground; a woman nurses an old woman in the left foreground; near the middle a bearded man in blue and red points upward, and tents stand in the distance.",
+    note="Verse 5 says God &ldquo;has given food to those who fear him&rdquo;. Readers often hear the manna in that line, and Poussin painted the Israelites gathering it.",
+    note_es="El versículo 5 dice que Dios &laquo;ha dado alimento a los que le temen&raquo;. Muchos lectores oyen en esa línea el maná, y Poussin pintó a los israelitas recogiéndolo.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Poussin_-_La_Manne,_1638-1639,_INV_7275_;_MR_2314.jpg",
+)]
