@@ -74668,6 +74668,20 @@ _dict155_es('tefillah', add=' &#11088; ' + _P102(True, 1) + ' (ya en estas pági
 _dict155_en('dor', add=' &#11088; ' + _P102(False, 24) + ' (now on these pages): God&rsquo;s years go on &lsquo;generation after generation&rsquo;.')
 _dict155_es('dor', add=' &#11088; ' + _P102(True, 24) + ' (ya en estas páginas): los años de Dios duran &laquo;de generación en generación&raquo;.')
 
+# --- Psalms 108 -----------------------------------------------------------------------------------------------
+def _P108(es, v=1, txt=None):
+    return '<a href="psalms-108.%shtml#v108-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 108:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('kinnor', add=' &#11088; ' + _P108(False, 2) + ' (now on these pages): <em>hannevel vekhinnor</em>, &lsquo;harp and lyre&rsquo;, told to awake.')
+_dict155_es('kinnor', add=' &#11088; ' + _P108(True, 2) + ' (ya en estas p&aacute;ginas): <em>hannevel vekhinnor</em>, &laquo;arpa y lira&raquo;, a las que se manda despertar.')
+_dict155_en('chesed', add=' &#11088; ' + _P108(False, 4) + ' (now on these pages): steadfast love great <span data-heb="מעל שמים">&lsquo;above the heavens&rsquo;, a phrase that stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es('chesed', add=' &#11088; ' + _P108(True, 4) + ' (ya en estas p&aacute;ginas): el amor leal es grande <span data-heb="מעל שמים">&laquo;por encima de los cielos&raquo;, una frase que est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.')
+
+ART_SKIPPED["psalms108"] = "Psalm 108 joins parts of Psalms 57 and 60 and has no scene of its own; no art search was made for it on 2026-12-14, so the page carries none."
+CHRON_CHAPTERS["psalms108"] = dict(era='monarchy',
+    when='&ldquo;My heart is steadfast, God&rdquo;: a song of David made of the end of Psalm 57 and the second half of Psalm 60. The singer wakes the dawn with harp and lyre, gives thanks among the nations, and asks for rescue; God&rsquo;s word over Shechem, Gilead, Moab, Edom and Philistia is recalled; the prayer ends asking for help, for human salvation is vain.',
+    clock='The heading names David. The two psalms it draws on have their own headings, set in the flight from Saul and in David&rsquo;s wars; when they were joined, the text does not say. It is filed here under the monarchy, by the heading.')
+
 # --- Psalms 105 ------------------------------------------------------------------------------------------------
 def _P105(es, v=1, txt=None):
     return '<a href="psalms-105.%shtml#v105-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 105:%d' % ('Salmo' if es else 'Psalm', v)))
