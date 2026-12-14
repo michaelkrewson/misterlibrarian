@@ -69382,8 +69382,8 @@ _dict155_en('tsadaq', add=' &#11088; ' + _P143(False, 2) + ' (now on these pages
 DICTIONARY_ES["tsadaq"] = ("tsadáq",
     'SER JUSTO, tener la razón &mdash;la raíz de <em>tsedaqáh</em>, &laquo;justicia&raquo;, el sustantivo que le fue &laquo;contado&raquo; a Abram cuando creyó (15:6). Su aparición más sorprendente es la confesión de Judá: <em>tsadqáh mimmeni</em>, &laquo;ella es más justa que yo&raquo; (38:26), en forma comparativa, dicha en público por un patriarca sobre la viuda cananea que lo engañó. La misma raíz le da a Noé su descripción (&laquo;varón justo&raquo;, 6:9) y a Abraham su argumento en Sodoma (&laquo;¿barrerás al justo con el impío?&raquo;, 18:23). &#11088; ' + _P143(True, 2) + ' (ya en estas páginas) vuelve la raíz contra todos: <span data-heb="לא יצדק לפניך">&laquo;no será justo delante de ti&raquo; está en un solo versículo de la Biblia hebrea</span>, y Pablo construye sobre él <a href="romans-3.es.html#v3-20">Romanos 3:20</a> y <a href="galatians-2.es.html#v16">Gálatas 2:16</a>.')
 
-_dict155_en('chesed', add=' &#11088; ' + _P143(False, 8) + ' and ' + _P143(False, 12) + ' (now on these pages): the same word is to be heard in the morning and then to cut off enemies; <span data-heb="בבקר חסדך">&lsquo;in the morning your steadfast love&rsquo; stands in three verses of the Hebrew Bible</span>, with <a href="psalms-90.html#v90-14">Psalm 90:14</a> and Psalm 92:2 (92:3 in the Hebrew; not yet on these pages).')
-_dict155_es('chesed', add=' &#11088; ' + _P143(True, 8) + ' y ' + _P143(True, 12) + ' (ya en estas páginas): la misma palabra se pide para oírla por la mañana y luego para cortar a los enemigos; <span data-heb="בבקר חסדך">&laquo;por la mañana tu amor leal&raquo; está en tres versículos de la Biblia hebrea</span>, con el <a href="psalms-90.es.html#v90-14">Salmo 90:14</a> y el Salmo 92:2 (92:3 en el hebreo; todavía no en estas páginas).')
+_dict155_en('chesed', add=' &#11088; ' + _P143(False, 8) + ' and ' + _P143(False, 12) + ' (now on these pages): the same word is to be heard in the morning and then to cut off enemies; <span data-heb="בבקר חסדך">&lsquo;in the morning your steadfast love&rsquo; stands in three verses of the Hebrew Bible</span>, with <a href="psalms-90.html#v90-14">Psalm 90:14</a> and <a href="psalms-92.html#v92-2">Psalm 92:2</a> (92:3 in the Hebrew; now on these pages).')
+_dict155_es('chesed', add=' &#11088; ' + _P143(True, 8) + ' y ' + _P143(True, 12) + ' (ya en estas páginas): la misma palabra se pide para oírla por la mañana y luego para cortar a los enemigos; <span data-heb="בבקר חסדך">&laquo;por la mañana tu amor leal&raquo; está en tres versículos de la Biblia hebrea</span>, con el <a href="psalms-90.es.html#v90-14">Salmo 90:14</a> y el <a href="psalms-92.es.html#v92-2">Salmo 92:2</a> (92:3 en el hebreo; ya en estas páginas).')
 _dict155_en('emunah', add=' &#11088; ' + _P143(False, 1) + ' (now on these pages): &lsquo;in your faithfulness answer me, in your righteousness&rsquo;; the Greek and the Latin read &lsquo;truth&rsquo;.')
 _dict155_es('emunah', add=' &#11088; ' + _P143(True, 1) + ' (ya en estas páginas): &laquo;en tu fidelidad respóndeme, en tu justicia&raquo;; el griego y el latín leen &laquo;verdad&raquo;.')
 _dict155_en('tachanun', add=' &#11088; ' + _P143(False, 1) + ' (now on these pages): &lsquo;give ear to my supplications&rsquo;, plural again.')
@@ -72084,10 +72084,10 @@ ART_SKIPPED['psalms10'] = ("Searched Wikimedia Commons on 2026-12-10 for art of 
 # Appended to library_data.py for Psalm 9 (both languages).
 
 # ---- dictionary (EN)
-DICTIONARY.append(('higgaion', 'higgaion', 'הִגָּיוֹן', 'higgaion', 'A WORD OF UNCERTAIN SENSE beside <em>selah</em> &mdash; from the verb for murmuring or musing, and so a murmur, a musing or a sound of the strings. <span data-heb="הגיון">It stands in three verses of the Hebrew Bible</span>: <a href="psalms-9.html#v9-16">Psalm 9:16</a> (now on these pages), where it comes with <em>selah</em>, <a href="psalms-19.html#v19-14">Psalm 19:14</a> (Hebrew 19:15; now on these pages), &lsquo;the meditation of my heart&rsquo;, and Psalm 92:4 (not yet on these pages). &#9888; The shelf leaves the word as a word in Psalm 9 (<span class="tag t-kjv">KJV</span>, <span class="tag t-asv">ASV</span>, <span class="tag t-nwt">NWT&nbsp;1984</span>) and has &lsquo;meditation&rsquo; in Psalm 19.', ('Psalms', 9, 16)))
+DICTIONARY.append(('higgaion', 'higgaion', 'הִגָּיוֹן', 'higgaion', 'A WORD OF UNCERTAIN SENSE beside <em>selah</em> &mdash; from the verb for murmuring or musing, and so a murmur, a musing or a sound of the strings. <span data-heb="הגיון">It stands in three verses of the Hebrew Bible</span>: <a href="psalms-9.html#v9-16">Psalm 9:16</a> (now on these pages), where it comes with <em>selah</em>, <a href="psalms-19.html#v19-14">Psalm 19:14</a> (Hebrew 19:15; now on these pages), &lsquo;the meditation of my heart&rsquo;, and <a href="psalms-92.html#v92-3">Psalm 92:3</a> (92:4 in the Hebrew; now on these pages). &#9888; The shelf leaves the word as a word in Psalm 9 (<span class="tag t-kjv">KJV</span>, <span class="tag t-asv">ASV</span>, <span class="tag t-nwt">NWT&nbsp;1984</span>) and has &lsquo;meditation&rsquo; in Psalm 19.', ('Psalms', 9, 16)))
 
 # ---- dictionary (ES)
-DICTIONARY_ES['higgaion'] = ('higgaion', 'UNA PALABRA DE SENTIDO INCIERTO junto a <em>selah</em> &mdash; del verbo para murmurar o meditar, y así un murmullo, una reflexión o un sonido de las cuerdas. <span data-heb="הגיון">Está en tres versículos de la Biblia hebrea</span>: <a href="psalms-9.es.html#v9-16">Salmo 9:16</a> (ya en estas páginas), donde viene con <em>selah</em>, <a href="psalms-19.es.html#v19-14">Salmo 19:14</a> (19:15 hebreo; ya en estas páginas), &laquo;la meditación de mi corazón&raquo;, y Salmo 92:4 (todavía no en estas páginas). &#9888; El estante deja la palabra como palabra en el Salmo 9 (<span class="tag t-rv60">RV60</span>, <span class="tag t-nvi">NVI</span>).')
+DICTIONARY_ES['higgaion'] = ('higgaion', 'UNA PALABRA DE SENTIDO INCIERTO junto a <em>selah</em> &mdash; del verbo para murmurar o meditar, y así un murmullo, una reflexión o un sonido de las cuerdas. <span data-heb="הגיון">Está en tres versículos de la Biblia hebrea</span>: <a href="psalms-9.es.html#v9-16">Salmo 9:16</a> (ya en estas páginas), donde viene con <em>selah</em>, <a href="psalms-19.es.html#v19-14">Salmo 19:14</a> (19:15 hebreo; ya en estas páginas), &laquo;la meditación de mi corazón&raquo;, y <a href="psalms-92.es.html#v92-3">Salmo 92:3</a> (92:4 en el hebreo; ya en estas páginas). &#9888; El estante deja la palabra como palabra en el Salmo 9 (<span class="tag t-rv60">RV60</span>, <span class="tag t-nvi">NVI</span>).')
 
 # ---- extensions of existing entries
 _dict155_en('pala', add=' &#11088; <a href="psalms-9.html#v9-1">Psalm 9:1</a> (now on these pages): <span data-heb="אספרה כל נפלאותיך">&lsquo;I will tell of all your wonders&rsquo; stands in this one verse</span>.')
@@ -74384,3 +74384,61 @@ ART_SKIPPED["psalms88"] = "No picture found for Psalm 88 that illustrates this p
 CHRON_CHAPTERS["psalms88"] = dict(era='monarchy',
     when='A man at the edge of Sheol calls on the God of his salvation by day and night: counted with those who go down to the pit, far from his friends, he asks whether the dead can praise God, and ends in darkness.',
     clock='The heading names Heman the Ezrahite, a wise man of Solomon&rsquo;s day, and the sons of Korah, but no occasion. It is filed here under the monarchy.')
+
+# --- Psalms 92 ------------------------------------------------------------------------------------------------
+def _P92(es, v=1, txt=None):
+    return '<a href="psalms-92.%shtml#v92-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 92:%d' % ('Salmo' if es else 'Psalm', v)))
+
+assert not any(_d[0] in ("asor", "tamar", "kesil") for _d in DICTIONARY)
+assert not any(_s in DICTIONARY_ES for _s in ("asor", "tamar", "kesil"))
+
+DICTIONARY.append(("asor", "asor", "עָשׂוֹר", "asor",
+    'TEN, and in music an instrument or harp of ten strings, from <em>eser</em>, ten. ' + _P92(False, 3) + ' (now on these pages): <span data-heb="עלי עשור">&lsquo;upon the ten-stringed instrument&rsquo; (<em>alei-asor</em>) stands in one verse of the Hebrew Bible</span>. <a href="psalms-33.html#v33-2">Psalm 33:2</a> asks for music on &lsquo;the harp of ten strings&rsquo;.',
+    ("Psalms", 92, 3)))
+DICTIONARY_ES["asor"] = ("asor",
+    'DIEZ, y en la música un instrumento o arpa de diez cuerdas, de <em>éser</em>, diez. ' + _P92(True, 3) + ' (ya en estas páginas): <span data-heb="עלי עשור">&laquo;sobre el instrumento de diez cuerdas&raquo; (<em>aléi-asór</em>) está en un solo versículo de la Biblia hebrea</span>. <a href="psalms-33.es.html#v33-2">Salmo 33:2</a> pide música con &laquo;el arpa de diez cuerdas&raquo;.')
+
+DICTIONARY.append(("tamar", "tamar", "תָּמָר", "tamar",
+    'THE DATE PALM, tall, straight and fruitful; also a woman&rsquo;s name, Tamar. <a href="exodus-15.html#v15-27">Exodus 15:27</a> counts seventy of them at Elim. ' + _P92(False, 12) + ' (now on these pages): <span data-heb="צדיק כתמר יפרח">&lsquo;the righteous will flourish like the date palm&rsquo; stands in one verse of the Hebrew Bible</span>.',
+    ("Psalms", 92, 12)))
+DICTIONARY_ES["tamar"] = ("tamar",
+    'LA PALMERA datilera, alta, recta y fructífera; también un nombre de mujer, Tamar. <a href="exodus-15.es.html#v15-27">Éxodo 15:27</a> cuenta setenta en Elim. ' + _P92(True, 12) + ' (ya en estas páginas): <span data-heb="צדיק כתמר יפרח">&laquo;el justo florecerá como la palmera&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+
+DICTIONARY.append(("kesil", "kesil", "כְּסִיל", "kesil",
+    'THE FOOL of Proverbs and Ecclesiastes: not slow of mind so much as sure of himself and unwilling to learn. ' + _P92(False, 6) + ' (now on these pages): <span data-heb="וכסיל לא יבין">&lsquo;and a fool does not understand&rsquo; stands in one verse of the Hebrew Bible</span>, beside the brutish man. <a href="psalms-49.html#v49-10">Psalm 49:10</a> pairs the same two.',
+    ("Psalms", 92, 6)))
+DICTIONARY_ES["kesil"] = ("kesil",
+    'EL NECIO de Proverbios y Eclesiastés: no tanto torpe de entendimiento como seguro de sí y sin ganas de aprender. ' + _P92(True, 6) + ' (ya en estas páginas): <span data-heb="וכסיל לא יבין">&laquo;y el insensato no entiende&raquo; está en un solo versículo de la Biblia hebrea</span>, junto al hombre necio. <a href="psalms-49.es.html#v49-10">Salmo 49:10</a> une a los mismos dos.')
+
+_dict155_en('baar', add=' &#11088; ' + _P92(False, 6) + ' (now on these pages): <span data-heb="איש בער">&lsquo;a brutish man&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('baar', add=' &#11088; ' + _P92(True, 6) + ' (ya en estas páginas): <span data-heb="איש בער">&laquo;hombre necio&raquo; (<em>ish-báar</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('raanan', add=' &#11088; ' + _P92(False, 10) + ' and ' + _P92(False, 14) + ' (now on these pages): fresh oil on the speaker, and the old who are still full and luxuriant.')
+_dict155_es('raanan', add=' &#11088; ' + _P92(True, 10) + ' y ' + _P92(True, 14) + ' (ya en estas páginas): el aceite fresco del que habla, y los ancianos que siguen llenos de savia y frondosos.')
+_dict155_en('reem', add=' &#11088; ' + _P92(False, 10) + ' (now on these pages): &lsquo;my horn like that of the wild ox&rsquo;, strength raised up.')
+_dict155_es('reem', add=' &#11088; ' + _P92(True, 10) + ' (ya en estas páginas): &laquo;mi cuerno como el del toro salvaje&raquo;, la fuerza levantada.')
+_dict155_en('elyon', add=' &#11088; ' + _P92(False, 1) + ' (now on these pages): the psalm opens by singing to the name of the Most High.')
+_dict155_es('elyon', add=' &#11088; ' + _P92(True, 1) + ' (ya en estas páginas): el salmo empieza cantando al nombre del Altísimo.')
+_dict155_en('chesed', add=' &#11088; ' + _P92(False, 2) + ' (now on these pages): <span data-heb="להגיד בבקר חסדך">&lsquo;to declare your steadfast love in the morning&rsquo; stands in one verse</span>.')
+_dict155_es('chesed', add=' &#11088; ' + _P92(True, 2) + ' (ya en estas páginas): <span data-heb="להגיד בבקר חסדך">&laquo;anunciar por la mañana tu amor leal&raquo; está en un solo versículo</span>.')
+_dict155_en('yashar', add=' &#11088; ' + _P92(False, 15) + ' (now on these pages): <span data-heb="להגיד כי ישר יהוה">&lsquo;to declare that Jehovah is upright&rsquo; stands in one verse</span>.')
+_dict155_es('yashar', add=' &#11088; ' + _P92(True, 15) + ' (ya en estas páginas): <span data-heb="להגיד כי ישר יהוה">&laquo;para anunciar que Jehová es recto&raquo; está en un solo versículo</span>.')
+_dict155_en('chatzer', add=' &#11088; ' + _P92(False, 13) + ' (now on these pages): <span data-heb="בחצרות אלהינו">&lsquo;in the courts of our God&rsquo;</span>, where the righteous are planted like trees.')
+_dict155_es('chatzer', add=' &#11088; ' + _P92(True, 13) + ' (ya en estas páginas): <span data-heb="בחצרות אלהינו">&laquo;en los atrios de nuestro Dios&raquo;</span>, donde los justos están plantados como árboles.')
+
+_ency155_en('lebanon', add=' &#11088; ' + _P92(False, 12) + ' (now on these pages): the righteous grows tall &lsquo;like a cedar in Lebanon&rsquo;.')
+_ency155_es('lebanon', add=' &#11088; ' + _P92(True, 12) + ' (ya en estas páginas): el justo crece &laquo;como cedro en el Líbano&raquo;.')
+
+CHAPTER_ART["psalms92"] = [dict(
+    file="csontvary-pilgrimage-to-the-cedars.jpg",
+    title="Pilgrimage to the Cedars of Lebanon", title_es="Peregrinación a los cedros del Líbano",
+    artist="Tivadar Csontváry Kosztka", year="1907",
+    location="Hungarian National Gallery, Budapest", location_es="Galería Nacional Húngara, Budapest",
+    alt="A painting of an enormous cedar with a broad dark crown against a blue sky and pale mountains, a ring of dancers in white around its trunk, riders on horseback in a red foreground and a woman holding a child on a donkey.",
+    note="The psalm says the righteous will grow tall &lsquo;like a cedar in Lebanon&rsquo;. The painter shows one giant cedar of Lebanon with people gathered round it; the scene is his own and not an illustration of the psalm.",
+    note_es="El salmo dice que el justo crecerá &laquo;como cedro en el Líbano&raquo;. El pintor muestra un cedro gigante del Líbano con gente reunida a su alrededor; la escena es suya y no una ilustración del salmo.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Csontv%C3%A1ry_Kosztka,_Tivadar_-_Pilgrimage_to_the_Cedars_of_Lebanon_-_Google_Art_Project.jpg",
+)]
+CHRON_CHAPTERS["psalms92"] = dict(era='monarchy',
+    when='&ldquo;A psalm, a song for the sabbath day&rdquo;: it is good to give thanks to Jehovah, morning and night, with ten strings, harp and lyre. The wicked sprout like grass only to be destroyed, while the speaker&rsquo;s horn is raised and the righteous grow like a date palm and a cedar in Lebanon, planted in God&rsquo;s house and fruitful into old age.',
+    clock='The heading assigns it to the sabbath and names no author, event or date. It is filed here under the monarchy as an undated psalm.')
