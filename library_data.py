@@ -74482,10 +74482,10 @@ DICTIONARY.append(("kesil", "kesil", "כְּסִיל", "kesil",
     'THE FOOL of Proverbs and Ecclesiastes: not slow of mind so much as sure of himself and unwilling to learn. ' + _P92(False, 6) + ' (now on these pages): <span data-heb="וכסיל לא יבין">&lsquo;and a fool does not understand&rsquo; stands in one verse of the Hebrew Bible</span>, beside the brutish man. <a href="psalms-49.html#v49-10">Psalm 49:10</a> pairs the same two.',
     ("Psalms", 92, 6)))
 DICTIONARY_ES["kesil"] = ("kesil",
-    'EL NECIO de Proverbios y Eclesiastés: no tanto torpe de entendimiento como seguro de sí y sin ganas de aprender. ' + _P92(True, 6) + ' (ya en estas páginas): <span data-heb="וכסיל לא יבין">&laquo;y el insensato no entiende&raquo; está en un solo versículo de la Biblia hebrea</span>, junto al hombre necio. <a href="psalms-49.es.html#v49-10">Salmo 49:10</a> une a los mismos dos.')
+    'EL NECIO de Proverbios y Eclesiastés: no tanto torpe de entendimiento como seguro de sí y sin ganas de aprender. ' + _P92(True, 6) + ' (ya en estas páginas): <span data-heb="וכסיל לא יבין">&laquo;y el necio no entiende&raquo; está en un solo versículo de la Biblia hebrea</span>, junto al hombre bruto. <a href="psalms-49.es.html#v49-10">Salmo 49:10</a> une a los mismos dos.')
 
 _dict155_en('baar', add=' &#11088; ' + _P92(False, 6) + ' (now on these pages): <span data-heb="איש בער">&lsquo;a brutish man&rsquo; stands in one verse of the Hebrew Bible</span>.')
-_dict155_es('baar', add=' &#11088; ' + _P92(True, 6) + ' (ya en estas páginas): <span data-heb="איש בער">&laquo;hombre necio&raquo; (<em>ish-báar</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_es('baar', add=' &#11088; ' + _P92(True, 6) + ' (ya en estas páginas): <span data-heb="איש בער">&laquo;hombre bruto&raquo; (<em>ish-báar</em>) está en un solo versículo de la Biblia hebrea</span>.')
 _dict155_en('raanan', add=' &#11088; ' + _P92(False, 10) + ' and ' + _P92(False, 14) + ' (now on these pages): fresh oil on the speaker, and the old who are still full and luxuriant.')
 _dict155_es('raanan', add=' &#11088; ' + _P92(True, 10) + ' y ' + _P92(True, 14) + ' (ya en estas páginas): el aceite fresco del que habla, y los ancianos que siguen llenos de savia y frondosos.')
 _dict155_en('reem', add=' &#11088; ' + _P92(False, 10) + ' (now on these pages): &lsquo;my horn like that of the wild ox&rsquo;, strength raised up.')
