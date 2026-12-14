@@ -4375,7 +4375,7 @@ DICTIONARY = [
      "A bitter or poisonous plant, paired here with <em><a href=\"dictionary.html#laanah\">la&rsquo;anah</a></em>, wormwood &mdash; the same noun that ordinarily means HEAD, applied instead to whatever grows at the top of a stalk. <a href=\"jeremiah-23.html#v23-15\">Jeremiah 23:15</a> (already on these pages) pairs the same two words the other way round: Jehovah feeds the false prophets wormwood and gives them <em>mei-rosh</em>, &lsquo;rosh-water&rsquo;, to drink &mdash; the KJV&rsquo;s &lsquo;water of gall&rsquo;, rendered on these pages &lsquo;poisoned water&rsquo;. Conventionally identified with a bitter gourd or a poppy rather than a literal venom; the image is a taste that punishes, not a toxin that kills.",
      ("Deuteronomy", 29, 18)),
     ("sherirut", "sherirut", "שְׁרִרוּת", "sherirut",
-     "STUBBORNNESS &mdash; specifically of a heart set on its own way, always in the fixed phrase <em>sherirut libo/libam</em>, &lsquo;the stubbornness of his/their heart&rsquo;. Checked against the whole archived Hebrew Bible, the phrase itself stands in exactly eight verses: this one and seven in Jeremiah alone (3:17, 7:24, 9:13, 13:10, 16:12, <a href=\"jeremiah-18.html#v18-12\">18:12</a>, <a href=\"jeremiah-23.html#v23-17\">23:17</a> &mdash; the last two already on these pages) &mdash; and nowhere else in the whole Hebrew Bible. &#9888; Two further matches for the bare three-consonant string, Ezra 2:65 and Nehemiah 7:67, are a wholly different word (&lsquo;singers&rsquo;, from the root for singing) caught only by shared letters, not the word itself.",
+     "STUBBORNNESS &mdash; specifically of a heart set on its own way, always in the fixed phrase <em>sherirut libo/libam</em>, &lsquo;the stubbornness of his/their heart&rsquo;. Checked against the whole archived Hebrew Bible, the word stands in ten verses, counting both spellings: this one, Psalm 81:12, and eight in Jeremiah (3:17, 7:24, 9:14, 11:8, 13:10, 16:12, <a href=\"jeremiah-18.html#v18-12\">18:12</a>, <a href=\"jeremiah-23.html#v23-17\">23:17</a> &mdash; numbered as in English Bibles). &#9888; Two further matches for the bare three-consonant string, Ezra 2:65 and Nehemiah 7:67, are a wholly different word (&lsquo;singers&rsquo;, from the root for singing) caught only by shared letters, not the word itself.",
      ("Deuteronomy", 29, 19)),
     ("natash", "natash", "נָתַשׁ", "natash",
      "TO UPROOT, pluck up &mdash; a farmer's verb for tearing a plant out by the root, turned here against a whole nation torn from its own ground. The identical verb opens Jehovah's charge to Jeremiah at his commissioning: &ldquo;I have appointed you this day over the nations and over the kingdoms, to <a href=\"jeremiah-1.html#v10\">UPROOT</a> and to tear down, to destroy and to overthrow, to build and to plant&rdquo; (Jeremiah 1:10, already on these pages) &mdash; the same destructive verb that describes what already happened to Israel here becomes the verb attached to the man sent to warn Judah it is about to happen to them too.",
@@ -31486,7 +31486,7 @@ DICTIONARY_ES['rosh-poison'] = ('rosh',
     "Una planta amarga o venenosa, emparejada aquí con <em><a href=\"diccionario.html#laanah\">la'anah</a></em>, ajenjo —el mismo sustantivo que normalmente significa CABEZA, aplicado en cambio a lo que crece en la punta de un tallo. <a href=\"jeremiah-23.es.html#v23-15\">Jeremías 23:15</a> (ya en estas páginas) empareja las mismas dos palabras al revés: Jehová alimenta a los falsos profetas con ajenjo y les da a beber <em>mei-rosh</em>, «agua de rosh» —las «aguas de hiel» de la KJV, vertidas en estas páginas «agua envenenada». Identificada convencionalmente con una calabaza amarga o una amapola, no con un veneno literal; la imagen es un sabor que castiga, no una toxina que mata.")
 
 DICTIONARY_ES['sherirut'] = ('sherirut',
-    "TERQUEDAD —específicamente de un corazón empeñado en su propio camino, siempre en la frase fija <em>sherirut libo/libam</em>, «la terquedad de su corazón». Comprobado contra toda la Biblia hebrea archivada, la frase misma está en exactamente ocho versículos: este y siete en Jeremías (3:17, 7:24, 9:13, 13:10, 16:12, <a href=\"jeremiah-18.es.html#v18-12\">18:12</a>, <a href=\"jeremiah-23.es.html#v23-17\">23:17</a> —los dos últimos ya en estas páginas)— y en ningún otro lugar de toda la Biblia hebrea. ⚠️ Otras dos coincidencias con la misma cadena de tres consonantes, Esdras 2:65 y Nehemías 7:67, son una palabra completamente distinta («cantores», de la raíz de cantar) atrapada solo por compartir letras, no la palabra misma.")
+    "TERQUEDAD —específicamente de un corazón empeñado en su propio camino, siempre en la frase fija <em>sherirut libo/libam</em>, «la terquedad de su corazón». Comprobado contra toda la Biblia hebrea archivada, la palabra está en diez versículos, contando las dos grafías: este, el Salmo 81:12 y ocho en Jeremías (3:17, 7:24, 9:14, 11:8, 13:10, 16:12, <a href=\"jeremiah-18.es.html#v18-12\">18:12</a>, <a href=\"jeremiah-23.es.html#v23-17\">23:17</a> —numerados como en las Biblias castellanas—). ⚠️ Otras dos coincidencias con la misma cadena de tres consonantes, Esdras 2:65 y Nehemías 7:67, son una palabra completamente distinta («cantores», de la raíz de cantar) atrapada solo por compartir letras, no la palabra misma.")
 
 DICTIONARY_ES['natash'] = ('natash',
     "ARRANCAR de raíz —un verbo de labrador para sacar una planta entera, vuelto aquí contra una nación entera arrancada de su propia tierra. El verbo idéntico abre el encargo de Jehová a Jeremías en su nombramiento: «te he puesto hoy sobre naciones y sobre reinos, para ARRANCAR y derribar, para destruir y derrocar, para edificar y plantar» (<a href=\"jeremiah-1.es.html#v10\">Jeremías 1:10</a>, ya en estas páginas, todavía no en español) —el mismo verbo destructivo que aquí describe lo que ya le pasó a Israel se convierte en el verbo del hombre enviado a advertir a Judá que está a punto de pasarle a ella también.")
@@ -74203,3 +74203,53 @@ CHAPTER_ART["psalms79"] = [dict(
 CHRON_CHAPTERS["psalms79"] = dict(era='exile',
     when='&ldquo;God, nations have come into your inheritance&rdquo;: a psalm of Asaph in thirteen verses over Jerusalem in ruins. The temple is defiled, the dead are food for birds and beasts and unburied, the neighbors mock; the prayer asks how long, asks that God pour out his wrath on the nations that do not know him, forgive former iniquities and cover sins for his name&rsquo;s sake, avenge the blood poured out, hear the prisoner, and repay the reproach sevenfold, and ends with the flock of his pasture promising thanks from generation to generation.',
     clock='The psalm names no enemy and gives no date. It describes a ruined Jerusalem and a defiled temple, and many readers set it in the Babylonian exile (2 Kings 25); others place it at a later desecration. It is filed here in the exile on that reading, as Psalm 74 is.')
+def _P81(es, v=1, txt=None):
+    return '<a href="psalms-81.%shtml#v81-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 81:%d' % ('Salmo' if es else 'Psalm', v)))
+
+for _s in ('keseh', 'chittah', 'dud'):
+    assert _s not in [_d[0] for _d in DICTIONARY] and _s not in DICTIONARY_ES, _s
+
+DICTIONARY.append(("keseh", "keseh", "כֶּסֶה", "bakkeseh",
+    'THE FULL MOON &mdash; a rare word. It stands as <em>keseh</em> in ' + _P81(False, 3) + ', &lsquo;at the full moon, for the day of our feast&rsquo;, and with a final aleph, <em>kese</em>, in <a href="proverbs-7.html#v7-20">Proverbs 7:20</a>, &lsquo;on the day of the full moon he will come home&rsquo;.',
+    ("Psalms", 81, 3)))
+DICTIONARY_ES['keseh'] = ('keseh',
+    'LA LUNA LLENA &mdash; palabra rara. Aparece como <em>keseh</em> en el ' + _P81(True, 3) + ', &laquo;en la luna llena, para el día de nuestra fiesta&raquo;, y con álef final, <em>kese</em>, en <a href="proverbs-7.es.html#v7-20">Proverbios 7:20</a>.')
+DICTIONARY.append(("chittah", "chittah", "חִטָּה", "chittah",
+    'WHEAT &mdash; in ' + _P81(False, 16) + ' &lsquo;the fat of the wheat&rsquo; is the finest of it, a picture shared with the Song of Moses (<a href="deuteronomy-32.html#v32-14">Deuteronomy 32:14</a>).',
+    ("Psalms", 81, 16)))
+DICTIONARY_ES['chittah'] = ('jitá',
+    'TRIGO &mdash; en el ' + _P81(True, 16) + ' «la grosura del trigo» es lo mejor de él, imagen que comparte con el Cántico de Moisés (<a href="deuteronomy-32.es.html#v32-14">Deuteronomio 32:14</a>).')
+DICTIONARY.append(("dud", "dud", "דּוּד", "dud",
+    'A BASKET or a POT &mdash; in ' + _P81(False, 6) + ' the hands set free from the <em>dud</em> are those of forced laborers; the KJV reads &lsquo;pots&rsquo; and the ASV &lsquo;basket&rsquo;.',
+    ("Psalms", 81, 6)))
+DICTIONARY_ES['dud'] = ('dud',
+    'CESTO u OLLA &mdash; en el ' + _P81(True, 6) + ' las manos libres del <em>dud</em> son las de unos cargadores forzados; la RV60 lee «cestos» y la RV antigua «vasijas de barro».')
+
+_dict155_en("gittit", old='(Psalm 81:1 is not yet on these pages; <a href="psalms-84.html#v84-1">Psalm 84:1</a> is).', new="(" + _P81(False, 1) + " and <a href=\"psalms-84.html#v84-1\">Psalm 84:1</a> are both now on these pages).")
+_dict155_es("gittit", old='(el Salmo 81:1 todavía no está en estas páginas; el <a href="psalms-84.es.html#v84-1">Salmo 84:1</a> sí).', new="(el " + _P81(True, 1) + " y el <a href=\"psalms-84.es.html#v84-1\">Salmo 84:1</a> ya están en estas páginas).")
+for _slug, _v, _en, _es in (
+    ('tof', 2, '&lsquo;sound the tambourine&rsquo; in the call to the feast', '«toquen la pandereta» en la convocatoria a la fiesta'),
+    ('kinnor', 2, 'the &lsquo;sweet&rsquo; lyre beside the harp', 'la lira «agradable» junto al arpa'),
+    ('nevel', 2, 'the harp beside the sweet lyre', 'el arpa junto a la lira agradable'),
+    ('shofar', 3, 'blown at the new moon and the full moon', 'tocado en la luna nueva y en la llena'),
+    ('chodesh', 3, 'the new moon that opens the festival', 'la luna nueva que abre la fiesta'),
+    ('chok', 4, '&lsquo;a statute for Israel&rsquo;', '«estatuto para Israel»'),
+    ('edut', 5, 'the feast set as a &lsquo;testimony in Joseph&rsquo;', 'la fiesta puesta por «testimonio en José»'),
+    ('massah-meribah', 7, 'here it is God who tests Israel at the waters of Meribah', 'aquí es Dios quien prueba a Israel junto a las aguas de Meribá'),
+    ('zar', 9, '&lsquo;there shall be no strange god among you&rsquo;', '«no habrá en ti dios extraño»'),
+    ('nekhar', 9, '&lsquo;a foreign god&rsquo;, beside <em>el zar</em>', '«dios extranjero», junto a <em>el zar</em>'),
+    ('kachash', 15, 'those who hate Jehovah &lsquo;cringe before him&rsquo;', 'los que aborrecen a Jehová «se encogen ante él»'),
+    ('devash', 16, 'honey from the rock, offered and not yet taken', 'miel de la peña, ofrecida y aún no tomada'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _P81(False, _v) + ': ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _P81(True, _v) + ': ' + _es + '.')
+
+CHRON_CHAPTERS["psalms81"] = {'era': 'monarchy', 'when': 'For the choirmaster, upon the Gittith, of Asaph: sing out to God; blow the ram’s horn at the new and full moon; a statute from the going out over Egypt; I took his shoulder from the load; I tested you at Meribah; hear, my people, have no strange god; open your mouth wide; my people would not listen, and I let them go in their stubbornness; if only they would listen, honey from the rock would satisfy.', 'clock': 'Undated. A festival psalm that looks back to the exodus and the wilderness; the heading names Asaph and no occasion.'}
+CHAPTER_ART["psalms81"] = [dict(file="poussin-moses-water-rock.jpg",
+    title="Moses Striking Water from the Rock", title_es="Moisés hace brotar agua de la peña",
+    artist="Nicolas Poussin", year="1633–1635", location="Scottish National Gallery, Edinburgh", location_es="Galería Nacional de Escocia, Edimburgo",
+    alt="Moses raises his rod to a dark rock face while men, women and children crowd round to fill cups and jugs from the stream and drink; trees rise behind them and tents stand in the distance.",
+    note="Psalm 81:7 names the waters of Meribah, and turns the story round: there God says he tested Israel.",
+    note_es="El Salmo 81:7 nombra las aguas de Meribá y da la vuelta a la historia: allí Dios dice que probó a Israel.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_Mo%C3%AFse_faisant_jaillir_l%27eau_du_rocher.jpg")]
