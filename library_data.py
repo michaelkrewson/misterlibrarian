@@ -74396,7 +74396,7 @@ _dict155_es('misgav', add=' &#11088; ' + _P94(True, 22) + ' (ya en estas p&aacut
 _dict155_en('chesed', add=' &#11088; ' + _P94(False, 18) + ' (now on these pages): steadfast love holds up the one whose foot is slipping.')
 _dict155_es('chesed', add=' &#11088; ' + _P94(True, 18) + ' (ya en estas p&aacute;ginas): la misericordia sostiene a aquel cuyo pie resbala.')
 
-ART_SKIPPED["psalms94"] = "No art searched out for Psalm 94 on 2026-12-14; the psalm has no narrative scene, so the page carries none."
+ART_SKIPPED["psalms94"] = "Searched Wikimedia Commons for 'Psalm 94' on 2026-12-14; the results were music, books, psalter leaves and unrelated photos, with no picture of the psalm itself that fit, so the page carries none."
 CHRON_CHAPTERS["psalms94"] = dict(era='monarchy',
     when='&ldquo;Jehovah, God of vengeance, shine forth&rdquo;: a plea to the judge of the earth against the proud who crush his people and say that Jah does not see. The answer turns to them: he who planted the ear hears. Happy is the man Jah disciplines; Jehovah will not abandon his people; and he has been the speaker&rsquo;s high refuge and rock.',
     clock='The psalm has no heading in the Hebrew, names no enemy and gives no date. It is filed here among the undated psalms of the monarchy, which is a shelving choice and not a claim about when it was written.')
