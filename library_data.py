@@ -74582,3 +74582,8 @@ CHAPTER_ART["psalms102"] = [dict(
 CHRON_CHAPTERS["psalms102"] = dict(era='exile',
     when='&ldquo;A prayer of an afflicted one&rdquo;: a sufferer who cannot eat, alone like an owl among ruins, turns to the God who sits enthroned for ever and asks him to rise and have compassion on Zion, whose stones and dust her servants love; the earth and heavens will wear out like a garment, but he is the same.',
     clock='The heading names no author, event or date. The longing over Zion&rsquo;s stones and the hope that Jehovah will build her again are commonly read as coming from the exile in Babylon, and it is filed here on that reading.')
+
+_dict155_en('tefillah', add=' &#11088; ' + _P102(False, 1) + ' (now on these pages): &lsquo;A prayer of an afflicted one&rsquo;, the one psalm heading that names no person, only a condition.')
+_dict155_es('tefillah', add=' &#11088; ' + _P102(True, 1) + ' (ya en estas páginas): &laquo;Oración del afligido&raquo;, un encabezado que no nombra a nadie, solo un estado.')
+_dict155_en('dor', add=' &#11088; ' + _P102(False, 24) + ' (now on these pages): God&rsquo;s years go on &lsquo;generation after generation&rsquo;.')
+_dict155_es('dor', add=' &#11088; ' + _P102(True, 24) + ' (ya en estas páginas): los años de Dios duran &laquo;de generación en generación&raquo;.')
