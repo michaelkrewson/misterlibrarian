@@ -97,7 +97,7 @@ DICTIONARY = [
      "<a href=\"deuteronomy-6.html#n6-6\">Deuteronomy 6:7</a>'s ‘you shall teach them diligently to your children’ is, in "
      "Hebrew, ‘you shall SHARPEN them into your sons’. ⭐ Searching the archived Hebrew Bible for the root's two written "
      "shapes turns up six verses, and the other five all sharpen a weapon: arrows at Isaiah 5:28, Psalm 45:6 and Psalm "
-     "120:4, and a TONGUE at <a href=\"psalms-64.html#v64-3\">Psalm 64:3</a> (64:4 in the Hebrew; ‘who have sharpened their tongue like a sword’) and Psalm 140:4. Deuteronomy 6:7 "
+     "120:4, and a TONGUE at <a href=\"psalms-64.html#v64-3\">Psalm 64:3</a> (64:4 in the Hebrew; ‘who have sharpened their tongue like a sword’) and <a href=\"psalms-140.html#v140-3\">Psalm 140:3</a> (140:4 in the Hebrew). Deuteronomy 6:7 "
      "is the only place in the Bible the verb points at a child. ⚠ No version on either shelf keeps the image; the "
      "renderings range from ‘teach them diligently’ (KJV, ASV) through ‘rehearse them continually’ (Geneva) and ‘impress "
      "them’ (NIV) to ‘inculcate’ (NWT) — all of them good guesses at the force of the word, all of them spending the "
@@ -18125,7 +18125,7 @@ DICTIONARY_ES = {
      "«las repetirás a tus hijos» de <a href=\"deuteronomy-6.es.html#n6-6\">Deuteronomio 6:7</a> es, en hebreo, «las "
      "AFILARÁS en tus hijos». ⭐ Buscar en la Biblia hebrea archivada las dos grafías de la raíz da seis versículos, y los "
      "otros cinco afilan todos un arma: flechas en Isaías 5:28, Salmo 45:6 y Salmo 120:4, y una LENGUA en el <a href=\"psalms-64.es.html#v64-3\">Salmo 64:3</a> (64:4 en el hebreo) "
-     "(«que afilaron su lengua como espada») y el Salmo 140:4. Deuteronomio 6:7 es el único lugar de la Biblia donde el "
+     "(«que afilaron su lengua como espada») y el <a href=\"psalms-140.es.html#v140-3\">Salmo 140:3</a> (140:4 en el hebreo). Deuteronomio 6:7 es el único lugar de la Biblia donde el "
      "verbo apunta a un hijo. ⚠ Ninguna versión de ninguno de los dos estantes conserva la imagen."),
     "mezuzah": ("mezuzá", "UN POSTE DE PUERTA —la jamba de un marco, y el nombre del pequeño estuche con escritura que se "
      "fija en ella en los hogares judíos, que es <a href=\"deuteronomy-6.es.html#n6-8\">Deuteronomio 6:9</a> obedecido "
@@ -75380,6 +75380,25 @@ CHRON_CHAPTERS["isa3"] = dict(era='monarchy',
     when='Jehovah takes away from Jerusalem and Judah every support, from bread and water to judges, prophets and captains; boys and women rule; he brings a case against the elders who have devoured the vineyard, and the finery of the daughters of Zion gives way to sackcloth and mourning.',
     clock='The chapter names no king or year. It is filed under the monarchy with the early oracles about Judah and Jerusalem that open the book.')
 
+# --- Psalms 135 -----------------------------------------------------------------------------------------------
+def _P135(es, v=1, txt=None):
+    return '<a href="psalms-135.%shtml#v135-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 135:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('nacham', old='and Psalm 135:14 &mdash;', new='and ' + _P135(False, 14) + ' &mdash;')
+_dict155_en('mofet', old='Psalm 135:9)', new=_P135(False, 9) + ')')
+_dict155_en('segullah', add=' &#11088; ' + _P135(False, 4) + ' (now on these pages): &lsquo;Jah has chosen Jacob for himself, Israel for his treasured possession.&rsquo;')
+_dict155_es('segullah', add=' &#11088; ' + _P135(True, 4) + ' (ya en estas páginas): «Jah ha escogido a Jacob para sí, a Israel como su posesión atesorada».')
+_dict155_en('otsar', add=' &#11088; ' + _P135(False, 7) + ' (now on these pages): the storehouses the wind comes out of.')
+_dict155_es('otsar', add=' &#11088; ' + _P135(True, 7) + ' (ya en estas páginas): los depósitos de donde sale el viento.')
+_dict155_en('atsab', add=' &#11088; ' + _P135(False, 15) + ' (now on these pages): silver and gold, with mouths that do not speak.')
+_dict155_es('atsab', add=' &#11088; ' + _P135(True, 15) + ' (ya en estas páginas): plata y oro, con bocas que no hablan.')
+_dict155_en('zekher', add=' &#11088; ' + _P135(False, 13) + ' (now on these pages): <span data-heb="זכרך לדר ודר">&lsquo;your remembrance is from generation to generation&rsquo; stands in two verses of the Hebrew Bible</span>.')
+_dict155_es('zekher', add=' &#11088; ' + _P135(True, 13) + ' (ya en estas páginas): <span data-heb="זכרך לדר ודר">«tu memoria es de generación en generación» está en dos versículos de la Biblia hebrea</span>.')
+
+CHRON_CHAPTERS["psalms135"] = dict(era='return',
+    when='&ldquo;Praise the name of Jehovah&rdquo;: a hymn for those on duty in the temple courts, woven from lines of the law, the prophets and other psalms.',
+    clock='The psalm has no heading and names no date. It is filed here after the return from exile because so much of it is shared with older texts; that placing is a judgment, not a finding.')
+ART_SKIPPED["psalms135"] = "No public-domain picture was found that belongs to this hymn more than to the chapters whose lines it repeats."
 # --- Psalms 132 ------------------------------------------------------------------------------------------------
 def _P132(es, v=1, txt=None):
     return '<a href="psalms-132.%shtml#v132-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 132:%d' % ('Salmo' if es else 'Psalm', v)))
@@ -75504,3 +75523,57 @@ CHAPTER_ART["psalms141"] = [dict(
 CHRON_CHAPTERS["psalms141"] = dict(era='monarchy',
     when='An evening prayer under David\u2019s name: ten verses asking for a guard on the mouth and the heart, a welcome for a good man\u2019s reproof, and escape from the nets of those who work iniquity.',
     clock='The heading says &ldquo;a psalm of David&rdquo; and names no occasion. The psalm mentions judges flung from a crag and bones at the mouth of Sheol, without saying whose or when.')
+
+# --- Psalms 140 -----------------------------------------------------------------------------------------------
+DICTIONARY.append(('akhshuv', 'akhshuv', 'עַכְשׁוּב', 'akhshuv',
+    'A SNAKE of uncertain kind, named in one verse of the Hebrew Bible: &lsquo;viper&rsquo;s venom is under their lips&rsquo; (<a href="psalms-140.html#v140-3">Psalm 140:3</a>). '
+    '<a href="romans-3.html#v3-13">Romans 3:13</a> quotes the line in Greek, where the creature is an asp. Shelf renderings differ: adder, viper, horned viper.',
+    ('Psalms', 140, 3)))
+DICTIONARY_ES["akhshuv"] = ("akhshuv",
+    'UNA SERPIENTE de especie incierta, nombrada en un solo vers&iacute;culo de la Biblia hebrea: &laquo;veneno de v&iacute;bora hay bajo sus labios&raquo; (<a href="psalms-140.es.html#v140-3">Salmo 140:3</a>). '
+    '<a href="romans-3.es.html#v3-13">Romanos 3:13</a> cita la l&iacute;nea en griego, donde el animal es un &aacute;spid. Las versiones var&iacute;an: &aacute;spid, v&iacute;bora, v&iacute;bora cornuda.')
+CHRON_CHAPTERS["psalms140"] = dict(era='monarchy',
+    when='A plea for rescue from violent people and sharp tongues, headed as a psalm of David.',
+    clock='The heading names David and no occasion. It is filed with David&rsquo;s reign on the strength of the heading; the psalm itself gives no date.')
+ART_SKIPPED["psalms140"] = "Two Wikimedia Commons searches on 2026-12-14 turned up no picture that could be confirmed to illustrate this psalm, so none is shown."
+
+# --- Isaiah 4 --------------------------------------------------------------------------------------------------
+def _I4(es, v=1):
+    return '<a href="isaiah-4.%shtml#v4-%d">%s 4:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
+
+_dict155_en('chuppah', old='at Isaiah 4:5 it is a canopy of glory over Zion (not yet on these pages)', new='at ' + _I4(False, 5) + ' it is a canopy of glory over Zion (now on these pages)')
+_dict155_es('chuppah', old='en Isa&iacute;as 4:5 es un dosel de gloria sobre Si&oacute;n (todav&iacute;a no en estas p&aacute;ginas)', new='en ' + _I4(True, 5) + ' es un dosel de gloria sobre Si&oacute;n (ya en estas p&aacute;ginas)')
+
+for _slug, _v, _en, _es in (
+    ('cherpah', 1, 'the reproach seven women ask one man to take away', 'la afrenta que siete mujeres piden a un hombre que les quite'),
+    ('tsemach', 2, '&lsquo;the sprout of Jehovah&rsquo;, beside the fruit of the land, for those who have escaped', '«el brote de Jehová», junto al fruto de la tierra, para los que hayan escapado'),
+    ('peletah', 2, 'the escaped of Israel', 'los escapados de Israel'),
+    ('qadosh', 3, 'those left in Jerusalem are called holy', 'a los que quedan en Jerusalén se les llama santos'),
+    ('bara', 5, 'Jehovah creates a cloud and fire over Mount Zion', 'Jehová crea una nube y un fuego sobre el monte Sión'),
+    ('sukkah', 6, 'a booth for shade from the heat', 'una enramada para dar sombra contra el calor'),
+    ('machseh', 6, 'a refuge from storm and rain', 'un refugio contra el aguacero y la lluvia'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I4(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I4(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_ency155_en('jerusalem', add=' &#11088; ' + _I4(False, 4) + ' (now on these pages): her bloodshed is rinsed away, and those left in her are called holy.')
+_ency155_es('jerusalem', add=' &#11088; ' + _I4(True, 4) + ' (ya en estas p&aacute;ginas): se enjuaga su sangre derramada, y a los que quedan en ella se les llama santos.')
+_ency155_en('zion', add=' &#11088; ' + _I4(False, 5) + ' (now on these pages): a cloud by day and fire by night over the whole mountain.')
+_ency155_es('zion', add=' &#11088; ' + _I4(True, 5) + ' (ya en estas p&aacute;ginas): una nube de día y un fuego de noche sobre todo el monte.')
+
+DICTIONARY_ES.setdefault('peletah', ('pletah', 'ESCAPE, liberaci&oacute;n, y por extensi&oacute;n los que escapan, los sobrevivientes. &#11088; ' + _I4(True, 2) + ' (ya en estas p&aacute;ginas): el fruto de la tierra es orgullo y esplendor para los escapados de Israel.'))
+
+CHAPTER_ART["isa4"] = [dict(
+    file="west-pillar-of-fire.jpg",
+    title="The Israelites Led by the Pillar of Fire by Night", title_es="Los israelitas guiados de noche por la columna de fuego",
+    artist="William West", year="1845",
+    location="Nottingham Museums", location_es="Museos de Nottingham",
+    alt="A night scene in a rocky gorge: a tall shaft of white light comes down from the clouds and a great crowd of people moves toward it beneath pale cliffs.",
+    note="A painting of the exodus, the scene verse 5 recalls when it sets cloud and fire over Zion.",
+    note_es="Una pintura del éxodo, la escena que el v. 5 recuerda al poner nube y fuego sobre Sión.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:William_West_(b.c.1793-1861)_-_The_Israelites_Led_by_the_Pillar_of_Fire_by_Night_-_NCM_1952-46_-_Nottingham_Museums.jpg",
+)]
+CHRON_CHAPTERS["isa4"] = dict(era='monarchy',
+    when='Seven women ask one man to take away their reproach; then the sprout of Jehovah gives beauty to the survivors, those left in Jerusalem are called holy after it is washed, and a cloud, a fire and a booth shelter Mount Zion.',
+    clock='The chapter names no king or year. It is filed under the monarchy with the early oracles about Judah and Jerusalem that open the book.')
