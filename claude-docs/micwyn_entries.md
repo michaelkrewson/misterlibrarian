@@ -5,13 +5,28 @@ mistertranslation.com in a panel that slides in from the right. Mister Translati
 `dict/<slug>.html`) stay as the fallback inside that panel. Pilot: 10 encyclopedia + 10 dictionary entries, then rolled out to every English
 chapter page the same day. Read this whole file before writing or editing a Micwyn entry.
 
+## Dictionary words: two rules for every word moved or created (Michael, 2026-12-14)
+
+1. **Micwyn's page is for an English reader.** It is headed with the English spelling (**nefesh**), then one plain line of meaning
+   ("Life, a living being, the self; often translated “soul”."), then the Hebrew, smaller. Never open on Hebrew. In agorai
+   `functions/_lib/word_entries.js` give the word `en` (the spelling) and `gloss` (the plain line), and add `WORD_POINTERS` for the
+   Hebrew and other spellings; `/word/<en>` is then the page and a search for the spelling opens it.
+2. **The two entries do different jobs, so keep both.** This site's `dict/<slug>.html` says **why the chapters translate the word as they
+   do**; Micwyn's says **what the word means**. Never shorten, stub or replace this site's dictionary pages. On chapter pages the side
+   panel shows this site's entry whole, with a button to Micwyn's: add `"dict:<slug>": "https://micwyn.com/word/<en>"` to `OWN_FIRST`
+   in `ref-panel.js`, restamp its `?v=` on the English chapter pages, run `python3 tools/check_ref_panel.py`.
+
+Order: land agorai first (so the button has a page), then this repo. **State on 12-14: done for nefesh only, as the sample for Michael.
+Do not convert the other 34 or start new words until Michael is happy with it.** Those 34 still show Micwyn's short card in the panel and a
+Hebrew-headed page. Encyclopedia entries are unchanged.
+
 ## What a new chapter gets without any work, and what it does not
 
 - **Automatic:** `build.py` adds `ref-panel.js` to every English chapter page (`_refpanel_tag`). A click on an Encyclopedia or Dictionary
   link opens the panel. If the subject has a Micwyn entry the panel shows it; if not (HTTP 404 from Micwyn, or Micwyn down) it shows the
   site's own short entry. `tools/check_ref_panel.py` (run by `build.py` and by `.github/workflows/ref-panel-guard.yml`) fails if
-  `ref-panel.js` loses its tracking/Discuss code or a chapter page loses the tag. A stale-branch merge reverted `ref-panel.js` twice in one day; **after landing,
-  `git show origin/main:ref-panel.js | wc -c` must be 13,900+ bytes.**
+  `ref-panel.js` loses its tracking/Discuss code or a chapter page loses the tag. A stale-branch merge reverted `ref-panel.js` twice in one day; **after landing, check that
+  `git show origin/main:ref-panel.js` is the copy you committed and that the guard passes.**
 - **NOT automatic:** writing the Micwyn entry for a subject the new chapter introduces. The chapter checklist still creates the short entry
   (that is the fallback and stays). To also give a subject a full Micwyn entry, follow the steps below. Only subjects with a Micwyn entry
   and a mapping show the full text; every other subject shows the short one, which is fine.
