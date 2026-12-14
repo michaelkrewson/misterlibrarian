@@ -419,16 +419,16 @@ Squares: OT chapters → `scripture/hebrew`, NT → `scripture/greek`, dictionar
 reader-notes.js stays the PRIVATE margin (browser-only); don't move public features into it.
 Not yet on the Spanish (`.es.html`) pages. History of the X version: `claude-docs/bible_public_notes.md`.
 
-**Encyclopedia/Dictionary side panel (PILOT 2026-12-06, Michael's call):** one entry per subject, written once on Micwyn.
-`ref-panel.js` (only on chapters in `build.py` `REF_PANEL_PAGES`, English only) catches clicks on `encyclopedia.html#slug` /
-`dictionary.html#slug` and opens a right-hand panel filled from Micwyn's `/api/ref-entry` (map: agorai
-`functions/_lib/mt_entries.js`); no Micwyn entry yet → this site's own short entry in the same panel. `library_data.py`
-stays the source for the short entries and for Spanish. Pilot chapter: Joshua 24. Don't remove the script tag from a
-pilot page by hand; change `REF_PANEL_PAGES` and rebuild.
+**Encyclopedia/Dictionary side panel (2026-12-06; short card since 12-13, Michael's call):** one entry per subject, written once
+on Micwyn. `ref-panel.js` (every English chapter page, tagged by `build.py` `_refpanel_tag`) catches clicks on `encyclopedia.html#slug` /
+`dictionary.html#slug` and opens a right-hand SHORT CARD from Micwyn's `/api/ref-entry` (map: agorai `functions/_lib/mt_entries.js`):
+opening paragraph, "At a glance" table, and a button to the full entry on Micwyn (Orb, highlight-and-ask, comments live there).
+Keep the card short. No Micwyn entry yet → this site's own short entry in the same panel. `library_data.py` stays the source for
+the short entries and for Spanish.
 
 ## Micwyn encyclopedia + dictionary entries (Michael's call, 2026-12-06)
 
-Full encyclopedia/dictionary entries are written ONCE on Micwyn (Scribe account) and shown in a side panel on every English chapter page
+Full encyclopedia/dictionary entries are written ONCE on Micwyn (Scribe account) and shown as a short card in a side panel on every English chapter page
 (`ref-panel.js`, tagged by `build.py`; `tools/check_ref_panel.py` guards it). A subject with no Micwyn entry falls back to our short
 `ency/` / `dict/` entry in the same panel, so a new chapter needs nothing extra to work. **To give a subject a full entry** (or edit one),
 read `claude-docs/micwyn_entries.md` first: steps, sources, concordance tools (`tools/micwyn_entries/`), and the mapping in the agorai repo.
