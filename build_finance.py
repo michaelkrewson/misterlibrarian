@@ -70,6 +70,11 @@ WRITING_BLURB = ("Writing on Bitcoin, money, and the people who regulate it — 
 # Moved to its own subdomain 2026-10-10 (m8k.io umbrella): the blog lives at the
 # root of ledger.m8k.io, and mistertranslation.com/finance/* 301s there (cf/mt-redirects.js).
 BASE_URL = "https://ledger.m8k.io/"
+# Bitcoin's encyclopedia entry on Micwyn (Michael 2026-12-14: clicking "Bitcoin" on a Bitcoin board should open it).
+BITCOIN_ENTRY = "https://micwyn.com/t/1497/bitcoin"
+BTC_WORD = ('<a class="btc-word" href="%s" title="Bitcoin in Micwyn&#x27;s encyclopedia">Bitcoin</a>' % BITCOIN_ENTRY)
+BTC_ENTRY_LINE = ('  <p class="btc-entry-line">📖 <a href="%s">Bitcoin in Micwyn&#x27;s encyclopedia</a> ›</p>\n'
+                  % BITCOIN_ENTRY)
 SITE_URL = "https://ledger.m8k.io"
 BASE = ""
 # The top-left mark is now "m8k" (2026-10-10), linking to the m8k.io front door.
@@ -2354,6 +2359,12 @@ h1 .em{color:__ACCENT__;font-style:italic}
 .lede{margin:30px auto 0;max-width:760px;color:#b9c6d8;font-size:16.5px}
 .lede b{color:#e8eef7;font-weight:400}
 .hl{color:__ACCENT__}
+.btc-word{color:inherit;text-decoration:underline;text-decoration-color:rgba(247,147,26,.55);text-underline-offset:3px}
+.btc-word:hover,.btc-word:focus{color:#f7931a}
+.btc-entry-line{margin:10px auto 0;max-width:780px;font-size:14px;color:#7f8fa6;
+  font-family:ui-sans-serif,system-ui,-apple-system,sans-serif}
+.btc-entry-line a{color:#f7931a;font-weight:600;text-decoration:none}
+.btc-entry-line a:hover,.btc-entry-line a:focus{text-decoration:underline}
 .stamp{margin:22px 0 26px;text-align:center;color:#7f8fa6;font-size:13.5px;
   font-family:ui-sans-serif,system-ui,-apple-system,sans-serif}
 .stamp .dot{color:#3f4c5f;margin:0 8px}
@@ -4154,13 +4165,13 @@ def build_treasuries_hub(board, cebe=None):
     # The grand total gets its own highlight in the on-page lede (not in the
     # plain-text meta/OG descriptions, which can't carry markup) — the one
     # number on the page meant to read as the headline figure.
-    lede_html = (f"Who holds the world&#x27;s Bitcoin — "
+    lede_html = (f"Who holds the world&#x27;s {BTC_WORD} — "
                  f'<span class="trs-hl">{grand_total} BTC</span> '
                  f"across {board.get('count', 0)} public companies, miners, ETFs, "
                  "countries, private companies and DeFi protocols, ranked by coins held.")
     body = f"""  <h1 class="btitle">{BB_COIN_SVG.replace("__ACCENT__", ACCENT)}Bitcoin Treasuries</h1>
   <p class="lede">{lede_html}</p>
-  <p class="stamp">Updated {esc(board.get('generated', '—'))} · BTC ${_n(board.get('btc_price'))}</p>
+{BTC_ENTRY_LINE}  <p class="stamp">Updated {esc(board.get('generated', '—'))} · BTC ${_n(board.get('btc_price'))}</p>
   <div class="trsboxes">
 {boxes}
   </div>{cebe_card}
@@ -4510,7 +4521,7 @@ def build_cebe(board):
   all belonged to you. It doesn't — debt and preferred stock sit ahead of common
   stock in line. <span class="cbe-hl">CEBE</span> answers the sharper question:
   what's actually left once they're paid? Click any column to sort.</p>
-  <p class="stamp">Updated {esc(board.get('generated', '—'))} · BTC ${_n(board.get('btc_price'))}
+{BTC_ENTRY_LINE}  <p class="stamp">Updated {esc(board.get('generated', '—'))} · BTC ${_n(board.get('btc_price'))}
     <span class="dot">·</span><span class="hl">{len(rows)} companies priced</span></p>
 {table}
 {_cebe_methods_panel(board)}
@@ -5795,10 +5806,11 @@ def build_bitcoin_board(stats, board):
 
     body = ('  <h1 class="btitle">%s'
             'The Bitcoin Board</h1>\n' % BB_COIN_SVG.replace("__ACCENT__", ACCENT) +
-            '  <p class="bblede">Everything Bitcoin publishes about itself, on one '
+            '  <p class="bblede">Everything ' + BTC_WORD + ' publishes about itself, on one '
             'page: how many coins exist, how hard they are to mine, what is waiting '
             'to be confirmed, and how long until the next halving. The network is '
             'the only source — nobody is asked to take a figure on faith.</p>\n'
+            + BTC_ENTRY_LINE +
             # The separator is inside the span it belongs to, so a narrow screen
             # cannot wrap the line and leave a dangling "·" at the end of it.
             '  <p class="bbstamp"><span class="bbdot" id="bbDot"></span>'
@@ -6364,9 +6376,10 @@ def build_humanity_board(stats):
         '  <h1 class="btitle">Bitcoin vs. Humanity</h1>\n'
         '  <p class="bblede hblede">Every person alive, set against a currency that '
         'cannot print more of itself. The world’s population keeps growing; '
-        'Bitcoin’s supply is capped at 21 million coins and most of it is already '
+        + BTC_WORD + '’s supply is capped at 21 million coins and most of it is already '
         'mined — so every birth divides a fixed pie a little thinner. Here is what '
         'that looks like in the actual numbers.</p>\n'
+        + BTC_ENTRY_LINE +
         '  <blockquote class="hbquote">“It might make sense just to get some in '
         'case it catches on. If enough people think the same way, that becomes a self '
         'fulfilling prophecy.”<cite>— Satoshi Nakamoto, January 2009, days '
