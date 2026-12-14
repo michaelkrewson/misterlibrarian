@@ -74897,6 +74897,48 @@ CHAPTER_ART["psalms111"] = [dict(
     source_url="https://commons.wikimedia.org/wiki/File:Poussin_-_La_Manne,_1638-1639,_INV_7275_;_MR_2314.jpg",
 )]
 
+# --- Psalms 105 ------------------------------------------------------------------------------------------------
+def _P105(es, v=1, txt=None):
+    return '<a href="psalms-105.%shtml#v105-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 105:%d' % ('Salmo' if es else 'Psalm', v)))
+
+for _slug, _v, _en, _es in (
+    ('zakhar', 8, '‘he has remembered his covenant forever’, where Chronicles has ‘remember’', '«se ha acordado para siempre de su pacto», donde Crónicas tiene «recuerden»'),
+    ('navi', 15, '‘do my prophets no harm’', '«ni hagan mal a mis profetas»'),
+    ('matteh', 16, 'he broke every ‘staff of bread’', 'quebró todo «bastón de pan»'),
+    ('barzel', 18, 'Joseph’s neck went into iron', 'el cuello de José entró en el hierro'),
+    ('tsaraf', 19, 'the saying of Jehovah ‘refined’ Joseph', 'el dicho de Jehová «refinó» a José'),
+    ('arov', 31, 'the mixed swarm that came at a word', 'el enjambre mezclado que vino a una palabra'),
+    ('arbeh', 34, 'the locust, without number', 'la langosta, sin número'),
+    ('tsur', 41, 'he opened the rock and water ran like a river', 'abrió la roca y el agua corrió como un río'),
+    ('amal', 44, 'the peoples’ toil, taken over with their lands', 'el trabajo de los pueblos, recibido junto con sus tierras'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _P105(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _P105(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_ency155_en('joseph', add=' &#11088; ' + _P105(False, 17) + ' (now on these pages) retells his story: sold as a slave, fettered, tested by what Jehovah had said, then released and set over Egypt.')
+_ency155_es('joseph', add=' &#11088; ' + _P105(True, 17) + ' (ya en estas p&aacute;ginas) vuelve a contar su historia: vendido como esclavo, encadenado, probado por lo que Jehová había dicho, y luego soltado y puesto sobre Egipto.')
+_ency155_en('abraham', add=' &#11088; ' + _P105(False, 6) + ' (now on these pages) calls its hearers the seed of Abraham and says Jehovah remembered his covenant with him.')
+_ency155_es('abraham', add=' &#11088; ' + _P105(True, 6) + ' (ya en estas p&aacute;ginas) llama a sus oyentes descendientes de Abraham y dice que Jehová se acordó de su pacto con él.')
+
+CHAPTER_ART["psalms105"] = [dict(
+    file="martin-seventh-plague.jpg",
+    title="The Seventh Plague of Egypt", title_es="La séptima plaga de Egipto",
+    artist="John Martin", year="1823",
+    location="Museum of Fine Arts, Boston", location_es="Museo de Bellas Artes de Boston",
+    alt="Under a huge whirling black and white storm sky, a man in a red robe raises both arms and a rod on a terrace above a harbor, with a figure in white kneeling beside him, while crowds cower on the colonnaded buildings of an Egyptian city and pyramids stand beyond.",
+    note="The plague of hail, which the psalm tells in one verse: ‘He gave them hail for rain.’",
+    note_es="La plaga del granizo, que el salmo cuenta en un versículo: «Les dio granizo por lluvia».",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Martin,_John_-_The_Seventh_Plague_-_1823.jpg",
+)]
+CHRON_CHAPTERS["psalms105"] = dict(era='monarchy',
+    when='&ldquo;Give thanks to Jehovah, call on his name.&rdquo; A long retelling of the covenant with Abraham, the wandering patriarchs, Joseph sold and raised up, Israel in Egypt, the blows on the land, the departure with silver and gold, the cloud, the quail and the water from the rock, and the gift of the land so that the statutes might be kept.',
+    clock='No heading. Verses 1&ndash;15 stand in 1 Chronicles 16, in the song given to Asaph when David brought up the ark; that setting is why it is filed here under the monarchy. The psalm itself names no author or date.')
+_dict155_en('mashiach', old='as in Psalm 105:15.', new='as in ' + _P105(False, 15) + ' (now on these pages).')
+_dict155_es('mashiach', old='como en el Salmo 105:15.', new='como en el ' + _P105(True, 15) + ' (ya en estas p&aacute;ginas).')
+_dict155_en('yadah', old='here, 1 Chronicles 16:8 and Psalm 105:1.', new='here, 1 Chronicles 16:8 and ' + _P105(False, 1) + ' (now on these pages).')
+_dict155_es('yadah', old='1 Cr&oacute;nicas 16:8 y Salmo 105:1.', new='1 Cr&oacute;nicas 16:8 y ' + _P105(True, 1) + ' (ya en estas p&aacute;ginas).')
+
 # --- Psalms 113 ------------------------------------------------------------------------------------------------
 def _P113(es, v=1, txt=None):
     return '<a href="psalms-113.%shtml#v113-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 113:%d' % ('Salmo' if es else 'Psalm', v)))
