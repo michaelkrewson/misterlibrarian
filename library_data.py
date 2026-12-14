@@ -74677,7 +74677,18 @@ _dict155_es('kinnor', add=' &#11088; ' + _P108(True, 2) + ' (ya en estas p&aacut
 _dict155_en('chesed', add=' &#11088; ' + _P108(False, 4) + ' (now on these pages): steadfast love great <span data-heb="מעל שמים">&lsquo;above the heavens&rsquo;, a phrase that stands in only one verse of the Hebrew Bible</span>.')
 _dict155_es('chesed', add=' &#11088; ' + _P108(True, 4) + ' (ya en estas p&aacute;ginas): el amor leal es grande <span data-heb="מעל שמים">&laquo;por encima de los cielos&raquo;, una frase que est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.')
 
-ART_SKIPPED["psalms108"] = "Psalm 108 joins parts of Psalms 57 and 60 and has no scene of its own; no art search was made for it on 2026-12-14, so the page carries none."
+CHAPTER_ART["psalms108"] = [dict(
+    file="utrecht-psalter-107-harp.jpg",
+    title="Harp and lyre, from the Utrecht Psalter", title_es="Arpa y lira, del Salterio de Utrecht",
+    artist="Unknown artist", artist_es="Artista desconocido",
+    year="9th century", location="Utrecht University Library", location_es="Biblioteca de la Universidad de Utrecht",
+    alt="A brown pen drawing of a robed man seen from the side, carrying a framed harp and a lyre and holding a long shaft, with a building to his left and a row of spear points below.",
+    alt_es="Un dibujo a pluma en tinta parda: un hombre con túnica, de perfil, carga un arpa y una lira y sostiene una larga vara, con un edificio a la izquierda y una fila de puntas de lanza abajo.",
+    note="A detail from the drawing for this psalm, which the manuscript numbers 107, following the Latin. Verse 2 calls on harp and lyre to awake.",
+    note_es="Un detalle del dibujo de este salmo, que el manuscrito numera 107, según el latín. El versículo 2 manda despertar al arpa y a la lira.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Utrechts-Psalter_PSALM-107_psaltery_and_cithara.jpg",
+)]
 CHRON_CHAPTERS["psalms108"] = dict(era='monarchy',
     when='&ldquo;My heart is steadfast, God&rdquo;: a song of David made of the end of Psalm 57 and the second half of Psalm 60. The singer wakes the dawn with harp and lyre, gives thanks among the nations, and asks for rescue; God&rsquo;s word over Shechem, Gilead, Moab, Edom and Philistia is recalled; the prayer ends asking for help, for human salvation is vain.',
     clock='The heading names David. The two psalms it draws on have their own headings, set in the flight from Saul and in David&rsquo;s wars; when they were joined, the text does not say. It is filed here under the monarchy, by the heading.')
