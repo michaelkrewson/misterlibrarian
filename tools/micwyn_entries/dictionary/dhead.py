@@ -30,8 +30,11 @@ def nolink(body):
         return f"- **[{m.group(1)}]({u})** ("
     body=re.sub(r"^- \*\*([^*\[]+)\*\* \(",book,body,flags=re.M)
     body=body.replace("Mechon Mamre","[Mechon Mamre](https://mechon-mamre.org/)")
-    for q,url in [("Judge of all the earth","genesis-18.html#v18-25"),("fullness of all the earth","isaiah-6.html#v6-3")]:
+    for q,url in [("Judge of all the earth","genesis-18.html#v18-25"),("fullness of all the earth","isaiah-6.html#v6-3"),("dust returns to the earth","ecclesiastes-12.html#v12-7")]:
         body=body.replace(q,q[:-5]+f"[earth](https://mistertranslation.com/{url})")
+    for q,w,url in [("a wind over the earth","earth","genesis-8.html#v8-1"),("humankind on the earth","earth","genesis-6.html#v6-6"),
+                    ("works done under the sun","sun","ecclesiastes-1.html#v1-14")]:
+        body=body.replace(q,q.replace(w,f"[{w}](https://mistertranslation.com/{url})"))
     return body
 def pubd(slug,title,sub,body,fixed,intro,md):
     build(body+intro,fixed,md+"\n"+CREDIT,title,sub,slug)

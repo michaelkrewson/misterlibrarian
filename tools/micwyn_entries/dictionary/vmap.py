@@ -29,7 +29,7 @@ def locate(b,c,v,heb):
             return cc,(same or best)[0]
     import difflib
     for cc in (c,c-1,c+1):
-        near=sorted(((difflib.SequenceMatcher(None,h,p).ratio(),i) for i,p in page(b,cc) if i.split("-")[-1]==str(v)),reverse=True)
+        near=sorted(((difflib.SequenceMatcher(None,h,p).ratio(),i) for i,p in page(b,cc) if abs(int(i.split("-")[-1])-v)<=2),reverse=True)
         if near and near[0][0]>0.9: return cc,near[0][1]
     return None
 def hits(rx,vrx=None,nots=()):
