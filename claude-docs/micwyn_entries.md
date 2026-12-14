@@ -739,3 +739,16 @@ are left whole (no pointer stubs), as in the pilot. Tools: `tools/micwyn_entries
 - `map.sh` writes into the `ency:` block; dictionary keys need `~/.cache/micwyn_entries/mapdict.sh` (inserts after `dict: {`).
 - Not yet solved: the two most-linked subjects (setumah/petuchah, ketiv/qere) are scribal marks, not words, and need an
   encyclopedia-style shape; Greek words need a lexicon source and concordance.
+
+## Dictionary batch 2 (2026-12-13): 20 Hebrew words (threads 6097-6116, map 122)
+
+nasi shuv minchah olah chattat avon pesha nefesh ruach sheol darash nacham cherem ger goel paqad shalom mashal goral hevel. 35 of 3,101 done.
+
+- **Verse lists now come from the Open Scriptures Hebrew Bible** (`lemma.py`, data: `morphhb/wlc/*.xml` downloaded to
+  `~/.cache/micwyn_entries/oshb/`; CC BY 4.0, cited in each entry). Use it for every Hebrew word; no more spelling patterns.
+  Homographs share a Strong's number with a letter: check `5387a` (chief) vs `5387b` (vapour), `1350a/b`, `2764a/b`, `5930a/b`.
+- Builder: `ld.py` (`every`, `pub`); copy `head.py`, `common.py`, `dhead.py`, `vmap.py`, `lemma.py` into the batch folder.
+- Calibrating against batch 1 found 3 missed verses (Genesis 32:10 in chesed; Ezekiel 16:47, 23:36 in toevah), now fixed.
+- Link traps seen: the verb "lead" links to the metal; "earth" and "sun" in quotations link to astronomy; a heading
+  holding "soul" or "Israel" gets a link. `dhead.nolink()` lists the quotation fixes; reword headings and "lead".
+- The side panel is a short card: keep the first paragraph self-contained and the `## At a glance` table in every entry.
