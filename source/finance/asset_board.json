@@ -1,16 +1,21 @@
 {
- "generated": "2026-12-14 22:07 UTC",
+ "generated": "2026-12-14 22:52 UTC",
  "assets": [
   {
+   "chg_1y": -14.83,
+   "ath_date": "2026-01-29",
+   "daily_at": "2026-12-14",
+   "ath": 5318.3999,
+   "ath_off": -30.68,
    "name": "Gold",
    "symbol": "GOLD",
    "kind": "metal",
    "country": "🌐",
    "emoji": "🥇",
    "domain": null,
-   "market_cap": 25642963515199.91,
-   "price": 3688.0,
-   "change_pct": -0.91,
+   "market_cap": 25632533893379.74,
+   "price": 3686.5,
+   "change_pct": -0.95,
    "spark": [
     3969.6001,
     3940.3999,
@@ -41,11 +46,19 @@
     3801.8,
     3745.8,
     3743.7,
-    3688.0
+    3686.5
    ],
    "rank": 1
   },
   {
+   "chg_1y": 19.55,
+   "ath_date": "2026-11-27",
+   "employees": 167000,
+   "revenue": 478833999872,
+   "margin": 27.6,
+   "daily_at": "2026-12-14",
+   "ath": 358.54,
+   "ath_off": -7.22,
    "name": "Apple",
    "symbol": "AAPL",
    "kind": "stock",
@@ -90,6 +103,14 @@
    "rank": 2
   },
   {
+   "chg_1y": -13.81,
+   "ath_date": "2026-05-13",
+   "employees": 204757,
+   "revenue": 471097999360,
+   "margin": 50.0,
+   "daily_at": "2026-12-14",
+   "ath": 402.62,
+   "ath_off": -33.79,
    "name": "Alphabet (Google)",
    "symbol": "GOOGL",
    "kind": "stock",
@@ -134,6 +155,14 @@
    "rank": 3
   },
   {
+   "chg_1y": -10.52,
+   "ath_date": "2026-11-04",
+   "employees": 223000,
+   "revenue": 346444988416,
+   "margin": 41.2,
+   "daily_at": "2026-12-14",
+   "ath": 555.8,
+   "ath_off": -22.96,
    "name": "Microsoft",
    "symbol": "MSFT",
    "kind": "stock",
@@ -178,6 +207,14 @@
    "rank": 4
   },
   {
+   "chg_1y": -29.37,
+   "ath_date": "2026-10-06",
+   "employees": 42000,
+   "revenue": 361808003072,
+   "margin": 62.5,
+   "daily_at": "2026-12-14",
+   "ath": 239.24,
+   "ath_off": -48.33,
    "name": "NVIDIA",
    "symbol": "NVDA",
    "kind": "stock",
@@ -222,6 +259,14 @@
    "rank": 5
   },
   {
+   "chg_1y": 11.98,
+   "ath_date": "2026-08-03",
+   "employees": 1638000,
+   "revenue": 797455024128,
+   "margin": 16.9,
+   "daily_at": "2026-12-14",
+   "ath": 284.02,
+   "ath_off": -10.82,
    "name": "Amazon",
    "symbol": "AMZN",
    "kind": "stock",
@@ -266,15 +311,20 @@
    "rank": 6
   },
   {
+   "chg_1y": -31.5,
+   "ath_date": "2026-01-26",
+   "daily_at": "2026-12-14",
+   "ath": 115.08,
+   "ath_off": -63.48,
    "name": "Silver",
    "symbol": "SILVER",
    "kind": "metal",
    "country": "🌐",
    "emoji": "🥈",
    "domain": null,
-   "market_cap": 2366736945259.17,
-   "price": 42.064998626708984,
-   "change_pct": -2.91,
+   "market_cap": 2364767720615.095,
+   "price": 42.029998779296875,
+   "change_pct": -2.99,
    "spark": [
     50.72,
     49.587,
@@ -305,11 +355,19 @@
     45.467,
     43.903,
     43.292,
-    42.065
+    42.03
    ],
    "rank": 7
   },
   {
+   "chg_1y": 10.63,
+   "ath_date": "2022-05-16",
+   "employees": null,
+   "revenue": 514764075134,
+   "margin": 23.2,
+   "daily_at": "2026-12-14",
+   "ath": 10.2934,
+   "ath_off": -31.57,
    "name": "Saudi Aramco",
    "symbol": "2222.SR",
    "kind": "stock",
@@ -354,6 +412,14 @@
    "rank": 8
   },
   {
+   "chg_1y": 2.31,
+   "ath_date": "2025-08-12",
+   "employees": 66775,
+   "revenue": 241605001216,
+   "margin": 31.1,
+   "daily_at": "2026-12-14",
+   "ath": 790.0,
+   "ath_off": -16.56,
    "name": "Meta Platforms",
    "symbol": "META",
    "kind": "stock",
@@ -398,6 +464,14 @@
    "rank": 9
   },
   {
+   "chg_1y": 10.67,
+   "ath_date": "2026-10-05",
+   "employees": 76907,
+   "revenue": 149593634007,
+   "margin": 51.1,
+   "daily_at": "2026-12-14",
+   "ath": 485.8,
+   "ath_off": -33.47,
    "name": "TSMC",
    "symbol": "TSM",
    "kind": "stock",
@@ -442,6 +516,14 @@
    "rank": 10
   },
   {
+   "chg_1y": -3.28,
+   "ath_date": "2026-06-02",
+   "employees": null,
+   "revenue": 106530996224,
+   "margin": 42.7,
+   "daily_at": "2026-12-14",
+   "ath": 481.57,
+   "ath_off": -27.71,
    "name": "Broadcom",
    "symbol": "AVGO",
    "kind": "stock",
@@ -486,6 +568,14 @@
    "rank": 11
   },
   {
+   "chg_1y": -21.0,
+   "ath_date": "2025-12-16",
+   "employees": 134785,
+   "revenue": 103569997824,
+   "margin": 3.1,
+   "daily_at": "2026-12-14",
+   "ath": 489.88,
+   "ath_off": -25.99,
    "name": "Tesla",
    "symbol": "TSLA",
    "kind": "stock",
@@ -530,6 +620,14 @@
    "rank": 12
   },
   {
+   "chg_1y": 32.68,
+   "ath_date": "2026-11-13",
+   "employees": 50000,
+   "revenue": 86461997056,
+   "margin": 31.9,
+   "daily_at": "2026-12-14",
+   "ath": 1443.5,
+   "ath_off": -5.55,
    "name": "Eli Lilly",
    "symbol": "LLY",
    "kind": "stock",
@@ -574,6 +672,14 @@
    "rank": 13
   },
   {
+   "chg_1y": 12.38,
+   "ath_date": "2026-11-13",
+   "employees": 387800,
+   "revenue": 395362009088,
+   "margin": 19.5,
+   "daily_at": "2026-12-14",
+   "ath": 592.94,
+   "ath_off": -5.32,
    "name": "Berkshire Hathaway",
    "symbol": "BRK-B",
    "kind": "stock",
@@ -618,6 +724,14 @@
    "rank": 14
   },
   {
+   "chg_1y": 5.06,
+   "ath_date": "2026-05-19",
+   "employees": 2100000,
+   "revenue": 745178988544,
+   "margin": 2.8,
+   "daily_at": "2026-12-14",
+   "ath": 134.2,
+   "ath_off": -8.64,
    "name": "Walmart",
    "symbol": "WMT",
    "kind": "stock",
@@ -662,15 +776,20 @@
    "rank": 15
   },
   {
+   "chg_1y": -48.57,
+   "ath_date": "2025-10-06",
+   "daily_at": "2026-12-14",
+   "ath": 124752.5312,
+   "ath_off": -63.65,
    "name": "Bitcoin",
    "symbol": "BTC",
    "kind": "crypto",
    "country": "🌐",
    "emoji": "₿",
    "domain": null,
-   "market_cap": 933517177774.0825,
-   "price": 46384.671875,
-   "change_pct": -2.49,
+   "market_cap": 912674275301.38,
+   "price": 45349.0,
+   "change_pct": -4.67,
    "spark": [
     65305.0625,
     64855.8438,
@@ -701,11 +820,19 @@
     46930.4453,
     47602.0625,
     47585.7734,
-    46384.6719
+    45349.0
    ],
    "rank": 16
   },
   {
+   "chg_1y": 23.25,
+   "ath_date": "2026-12-09",
+   "employees": 34800,
+   "revenue": 45902999552,
+   "margin": 51.2,
+   "daily_at": "2026-12-14",
+   "ath": 439.72,
+   "ath_off": -2.51,
    "name": "Visa",
    "symbol": "V",
    "kind": "stock",
@@ -750,6 +877,14 @@
    "rank": 17
   },
   {
+   "chg_1y": -7.67,
+   "ath_date": "2026-08-12",
+   "employees": 322964,
+   "revenue": 190732992512,
+   "margin": 34.6,
+   "daily_at": "2026-12-14",
+   "ath": 365.18,
+   "ath_off": -19.47,
    "name": "JPMorgan Chase",
    "symbol": "JPM",
    "kind": "stock",
@@ -799,7 +934,7 @@
  "constants": {
   "gold_tonnes": 216265,
   "silver_tonnes": 1750000,
-  "btc_circulating": 20125553.12,
-  "btc_block_height": 980192
+  "btc_circulating": 20125565.62,
+  "btc_block_height": 980196
  }
 }
