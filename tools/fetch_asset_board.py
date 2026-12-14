@@ -50,6 +50,7 @@ from datetime import datetime, timezone
 
 try:
     import yfinance as yf
+    import pandas as pd
 except ImportError:  # pragma: no cover
     sys.exit("yfinance is required:  python3 -m pip install yfinance")
 
@@ -205,6 +206,62 @@ def _fast(symbol):
             g("previous_close", "previousClose"))
 
 
+def _long(symbol):
+    """(close a year ago, all-time-high close, its date) in the symbol's own currency, or None.
+
+    Plain closes (auto_adjust=False: split-adjusted, NOT dividend-adjusted), so "1 year" is
+    the price change a reader sees on any chart and the high is a price the asset really
+    closed at. A futures or ADR history only reaches back as far as Yahoo carries it (gold
+    from 2000, bitcoin from 2014); every all-time high on the board is far more recent.
+    """
+    try:
+        df = yf.Ticker(symbol).history(period="max", interval="1d", auto_adjust=False)
+    except Exception:
+        return None
+    if df is None or getattr(df, "empty", True) or "Close" not in df:
+        return None
+    col = df["Close"].dropna()
+    if len(col) < 2:
+        return None
+    last_day = col.index[-1]
+    year_ago = col[col.index <= last_day - pd.Timedelta(days=365)]
+    ago = float(year_ago.iloc[-1]) if len(year_ago) else None
+    top_day = col.idxmax()
+    return ago, float(col.max()), top_day.strftime("%Y-%m-%d")
+
+
+def _profile(symbol):
+    """A company's (employees, revenue over the last four quarters, profit margin %, revenue
+    currency) from Yahoo's profile; any may be None. Revenue is in `financialCurrency`, which
+    is not always the quote's (TSMC's ADR trades in dollars and reports in New Taiwan dollars).
+    """
+    try:
+        info = yf.Ticker(symbol).info or {}
+    except Exception:
+        return None
+    emp = info.get("fullTimeEmployees")
+    rev = info.get("totalRevenue")
+    margin = info.get("profitMargins")
+    return (int(emp) if emp else None,
+            float(rev) if rev else None,
+            round(float(margin) * 100, 1) if margin is not None else None,
+            (info.get("financialCurrency") or "USD").upper())
+
+
+# Once a day is plenty for a year's change, an all-time high and a company profile; the
+# hourly run keeps the day's figures from the last file (and keeps them on a failed read).
+DAILY_KEYS = ("chg_1y", "ath", "ath_date", "ath_off", "employees", "revenue", "margin", "daily_at")
+
+
+def _previous():
+    """The last board's rows by symbol, {} if there is none."""
+    try:
+        with open(OUT, encoding="utf-8") as fh:
+            return {r["symbol"]: r for r in json.load(fh).get("assets", [])}
+    except Exception:
+        return {}
+
+
 # Currencies pegged to the dollar: used only when the live FX quote fails.
 PEGGED_USD = {"SAR": 1 / 3.75, "AED": 1 / 3.6725, "HKD": 1 / 7.8}
 
@@ -245,12 +302,13 @@ def _usd_rate(cur):
     return PEGGED_USD.get(cur)
 
 
-def one(asset, btc_circulating):
+def one(asset, btc_circulating, prev_row=None, today=None):
     """One board row, or None if it could not be priced."""
     sym = asset.get("px") or asset["symbol"]
     spark = _bars(sym)
     mcap, last, prev = _fast(sym)
     cur = _currency(asset, sym)
+    last_local = last if last is not None else (spark[-1] if spark else None)
     if cur != "USD":
         rate = _usd_rate(cur)
         if rate is None:
@@ -281,7 +339,34 @@ def one(asset, btc_circulating):
     if not mcap or mcap <= 0:
         return None
 
+    daily = {k: prev_row[k] for k in DAILY_KEYS if prev_row and k in prev_row}
+    if daily.get("daily_at") != today:
+        long = _long(sym)
+        if long:
+            ago, top, top_day = long
+            daily["chg_1y"] = round((last_local - ago) / ago * 100.0, 2) if ago and last_local else None
+            daily["ath_local"], daily["ath_date"] = top, top_day
+        prof = _profile(sym) if asset["kind"] == "stock" else None
+        if prof:
+            emp, rev, margin, rcur = prof
+            rrate = _usd_rate(rcur) if rev else None
+            daily["employees"] = emp
+            daily["revenue"] = round(rev * rrate) if rev and rrate else None
+            daily["margin"] = margin
+        if long or prof:
+            daily["daily_at"] = today
+    # The all-time high in dollars (a fresh read replaces the kept one), never below today's
+    # price; and how far under it the price is now (0 at a new high).
+    fresh = daily.pop("ath_local", None)
+    if fresh is not None:
+        daily["ath"] = fresh * (rate if cur != "USD" else 1.0)
+    if price >= (daily.get("ath") or 0):
+        daily["ath"], daily["ath_date"] = price, today
+    daily["ath"] = round(daily["ath"], 4)
+    daily["ath_off"] = round((price - daily["ath"]) / daily["ath"] * 100.0, 2)
+
     return {
+        **daily,
         "name": asset["name"],
         "symbol": asset["symbol"],
         "kind": asset["kind"],
@@ -305,10 +390,12 @@ def compute():
               "BTC_CIRCULATING constant", file=sys.stderr)
         btc_circulating = float(BTC_CIRCULATING)
 
+    prev_rows = _previous()
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     rows = []
     for a in ASSETS:
         try:
-            r = one(a, btc_circulating)
+            r = one(a, btc_circulating, prev_rows.get(a["symbol"]), today)
         except Exception as exc:
             print(f"  ! {a['symbol']}: {exc}", file=sys.stderr)
             continue
