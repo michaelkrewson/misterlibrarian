@@ -69475,10 +69475,10 @@ def _P20(es, v):
 
 assert not any(_d[0] == "oded" for _d in DICTIONARY) and "oded" not in DICTIONARY_ES
 DICTIONARY.append(("oded", "oded", "עוֹדֵד", "oded",
-    'TO RAISE UP, to support &mdash; a rare verb for setting someone upright after a fall. ' + _P20(False, 8) + ' (now on these pages): <em>va&rsquo;anachnu qamnu vanit&rsquo;odad</em>, &lsquo;but we have risen and been set upright&rsquo;, said against the chariots and horses of the verse before; <span data-heb="נתעודד">the form <em>nit&rsquo;odad</em> stands in this verse alone</span>. <span data-heb-read="עודד">The verb stands in three verses of the Hebrew Bible by reading</span>: this one and Psalm 146:9 and 147:6 (not yet on these pages), where it is Jehovah who supports the widow and the humble. A man named Oded (2 Chronicles 15:1) has the same letters. &#9888; The shelf prints &lsquo;stand upright&rsquo;, &lsquo;stand firm&rsquo; and &lsquo;been restored&rsquo;.',
+    'TO RAISE UP, to support &mdash; a rare verb for setting someone upright after a fall. ' + _P20(False, 8) + ' (now on these pages): <em>va&rsquo;anachnu qamnu vanit&rsquo;odad</em>, &lsquo;but we have risen and been set upright&rsquo;, said against the chariots and horses of the verse before; <span data-heb="נתעודד">the form <em>nit&rsquo;odad</em> stands in this verse alone</span>. <span data-heb-read="עודד">The verb stands in three verses of the Hebrew Bible by reading</span>: this one and Psalm 146:9 and <a href=\"psalms-147.html#v147-6\">147:6</a> (the second now on these pages), where it is Jehovah who supports the widow and the humble. A man named Oded (2 Chronicles 15:1) has the same letters. &#9888; The shelf prints &lsquo;stand upright&rsquo;, &lsquo;stand firm&rsquo; and &lsquo;been restored&rsquo;.',
     ("Psalms", 20, 8)))
 DICTIONARY_ES["oded"] = ("odéd",
-    'LEVANTAR, sostener &mdash;un verbo raro para poner de pie a alguien tras una caída. ' + _P20(True, 8) + ' (ya en estas páginas): <em>vaanájnu qamnú vanitodád</em>, &laquo;pero nosotros nos hemos levantado y se nos ha puesto en pie&raquo;, dicho frente a los carros y caballos del versículo anterior; <span data-heb="נתעודד">la forma <em>nitodád</em> está solo en este versículo</span>. <span data-heb-read="עודד">El verbo está en tres versículos de la Biblia hebrea, por lectura</span>: este y el Salmo 146:9 y 147:6 (todavía no en estas páginas), donde es Jehová quien sostiene a la viuda y a los humildes. Un hombre llamado Oded (2 Crónicas 15:1) tiene las mismas letras. &#9888; El estante imprime &laquo;estamos en pie&raquo;, &laquo;nos mantenemos firmes&raquo; y &laquo;se nos restaure&raquo;.')
+    'LEVANTAR, sostener &mdash;un verbo raro para poner de pie a alguien tras una caída. ' + _P20(True, 8) + ' (ya en estas páginas): <em>vaanájnu qamnú vanitodád</em>, &laquo;pero nosotros nos hemos levantado y se nos ha puesto en pie&raquo;, dicho frente a los carros y caballos del versículo anterior; <span data-heb="נתעודד">la forma <em>nitodád</em> está solo en este versículo</span>. <span data-heb-read="עודד">El verbo está en tres versículos de la Biblia hebrea, por lectura</span>: este y el Salmo 146:9 y <a href=\"psalms-147.es.html#v147-6\">147:6</a> (el segundo ya en estas páginas), donde es Jehová quien sostiene a la viuda y a los humildes. Un hombre llamado Oded (2 Crónicas 15:1) tiene las mismas letras. &#9888; El estante imprime &laquo;estamos en pie&raquo;, &laquo;nos mantenemos firmes&raquo; y &laquo;se nos restaure&raquo;.')
 
 _dict155_en('sus', old='(Isaiah 31:1, Psalm 20:8, Psalm 33:17)', new='(Isaiah 31:1, ' + _P20(False, 7) + ', Psalm 33:17)')
 _dict155_es('sus', old='(Isaías 31:1, Salmo 20:8, Salmo 33:17)', new='(Isaías 31:1, ' + _P20(True, 7) + ', Salmo 33:17)')
@@ -75586,3 +75586,16 @@ CHAPTER_ART["isa4"] = [dict(
 CHRON_CHAPTERS["isa4"] = dict(era='monarchy',
     when='Seven women ask one man to take away their reproach; then the sprout of Jehovah gives beauty to the survivors, those left in Jerusalem are called holy after it is washed, and a cloud, a fire and a booth shelter Mount Zion.',
     clock='The chapter names no king or year. It is filed under the monarchy with the early oracles about Judah and Jerusalem that open the book.')
+
+# --- Psalms 147 -----------------------------------------------------------------------------------------------
+CHRON_CHAPTERS["psalms147"] = dict(era='return',
+    when='A hymn to the God who is building Jerusalem and gathering in Israel&rsquo;s outcasts, and who also sends snow and thaw.',
+    clock='The psalm has no heading and names no date. It is filed after the return from exile because of its talk of rebuilding and gathering; that placing is a judgment, not a finding.')
+for _slug, _v, _en, _es in [
+        ('imrah', 15, 'he sends his saying to the earth', '&Eacute;l env&iacute;a su dicho a la tierra'),
+        ('anav', 6, 'Jehovah upholds the humble', 'Jehov&aacute; sostiene a los humildes'),
+        ('chelev', 14, 'he satisfies you with the finest wheat (literally, the fat of wheat)', 'te sacia con lo mejor del trigo (literalmente, la grosura del trigo)'),
+        ('hallelu-yah', 1, 'Hallelujah, at both ends of the psalm', 'Aleluya, al principio y al final del salmo')]:
+    _dict155_en(_slug, add=' &#11088; <a href="psalms-147.html#v147-%d">Psalm 147:%d</a>: &lsquo;%s&rsquo;.' % (_v, _v, _en))
+    _dict155_es(_slug, add=' &#11088; <a href="psalms-147.es.html#v147-%d">Salmo 147:%d</a>: &laquo;%s&raquo;.' % (_v, _v, _es))
+ART_SKIPPED["psalms147"] = "No picture was found that belongs to this hymn in particular, so none is shown."
