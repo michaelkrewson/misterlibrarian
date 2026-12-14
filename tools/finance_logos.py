@@ -38,6 +38,10 @@ BOARD = os.path.join(ROOT, "source", "finance", "asset_board.json")
 TREASURIES_SEED = os.path.join(ROOT, "source", "finance", "treasuries_seed.json")
 CEBE_SEED = os.path.join(ROOT, "source", "finance", "cebe_seed.json")
 CRYPTO_BOARD = os.path.join(ROOT, "source", "finance", "crypto_heatmap.json")
+# The Crypto Screener's 32 coins (2026-12-13): several (PEPE, BONK, Lido, Tezos…) have
+# fallen out of the heat map's top 100, so their logos were never fetched and Micwyn's
+# /crypto/screener showed broken images. Same rows, same `id` + `image` fields.
+CRYPTO_SCREENER = os.path.join(ROOT, "source", "finance", "crypto_screener.json")
 IMGDIR = os.path.join(ROOT, "finance", "img")
 
 # Two sources, tried in order. Neither covers everything: Google 404s on
@@ -155,14 +159,19 @@ def fetch_crypto_logo(coin_id, url, imgdir, force=False):
 
 
 def fetch_crypto_logos(imgdir, force=False):
-    """Fetch every Crypto Heat Map coin's logo that's missing. Absent entirely
+    """Fetch every Crypto Heat Map and Crypto Screener coin's logo that's missing. Absent entirely
     (an older checkout, or the Crypto board not built yet) is fine — same
     "source file, no prior fetch needed" contract as the Treasuries/CEBE seeds."""
-    if not os.path.exists(CRYPTO_BOARD):
-        return 0
-    with open(CRYPTO_BOARD, encoding="utf-8") as fh:
-        crypto = json.load(fh)
-    rows = [r for r in crypto.get("rows", []) if r.get("id") and r.get("image")]
+    rows, seen = [], set()
+    for path in (CRYPTO_BOARD, CRYPTO_SCREENER):
+        if not os.path.exists(path):
+            continue
+        with open(path, encoding="utf-8") as fh:
+            crypto = json.load(fh)
+        for r in crypto.get("rows", []):
+            if r.get("id") and r.get("image") and r["id"] not in seen:
+                seen.add(r["id"])
+                rows.append(r)
     if not rows:
         return 0
     print(f"{len(rows)} crypto logo(s) -> finance/img/")
