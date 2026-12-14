@@ -74861,6 +74861,33 @@ CHAPTER_ART["psalms104"] = [dict(
     source_url="https://commons.wikimedia.org/wiki/File:Grove_of_Cedars,_Lebanon.png",
 )]
 
+# --- Psalms 109 -----------------------------------------------------------------------------------------------
+def _P109(es, v=1, txt=None):
+    return '<a href="psalms-109.%shtml#v109-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 109:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('satan', old='here and Psalm 109:4 (not yet on these pages).', new='here and ' + _P109(False, 4) + ' (now on these pages). ' + _P109(False, 6) + ' asks that <em>satan</em>, an adversary, stand at the wicked man&rsquo;s right hand.')
+_dict155_es('satan', old='aquí y el Salmo 109:4 (todavía no en estas páginas).', new='aquí y el ' + _P109(True, 4) + ' (ya en estas páginas). El ' + _P109(True, 6) + ' pide que <em>satan</em>, un adversario, esté a la derecha del malvado.')
+_dict155_en('episkope', old='Psalm 109:8', new=_P109(False, 8))
+_dict155_es('episkope', old='Salmo 109:8', new=_P109(True, 8))
+_dict155_en('tefillah', add=' &#11088; ' + _P109(False, 4) + ' (now on these pages): &lsquo;but I &mdash; I am prayer&rsquo;, two words with no verb.')
+_dict155_es('tefillah', add=' &#11088; ' + _P109(True, 4) + ' (ya en estas páginas): «pero yo —yo soy oración», dos palabras sin verbo.')
+_dict155_en('chesed', add=' &#11088; ' + _P109(False, 21) + ' (now on these pages): <span data-heb="כי טוב חסדך">&lsquo;because your steadfast love is good&rsquo; stands in three verses of the Hebrew Bible</span>.')
+_dict155_es('chesed', add=' &#11088; ' + _P109(True, 21) + ' (ya en estas páginas): <span data-heb="כי טוב חסדך">«porque tu amor leal es bueno» está en tres versículos de la Biblia hebrea</span>.')
+
+CHAPTER_ART["psalms109"] = [dict(
+    file='rembrandt-david-prayer.jpg',
+    title='David in Prayer', title_es='David en oraci&oacute;n',
+    artist='Rembrandt van Rijn', artist_es='Rembrandt van Rijn',
+    year='1652', location='Etching, Cleveland Museum of Art', location_es='Aguafuerte, Cleveland Museum of Art',
+    alt='A small dark etching of a figure kneeling at the side of a curtained bed. The person, seen from behind and the side in a long pale cloak, kneels on the step with hands raised close to the face, looking up into the shadowed canopy; heavy curtains fall from the top, a bedpost with a hanging cloth stands at the left, a book lies on a stool at the right, and a harp lies on the floor in the front.',
+    alt_es='Un peque&ntilde;o aguafuerte oscuro de una figura arrodillada junto a una cama con cortinas. La persona, vista de espaldas y de lado, con un largo manto p&aacute;lido, se arrodilla en el escal&oacute;n con las manos alzadas cerca del rostro, mirando hacia el dosel en sombra; pesadas cortinas caen desde arriba, a la izquierda hay un poste de la cama con una tela colgada, a la derecha un libro sobre un taburete, y en primer plano un arpa en el suelo.',
+    note='Psalm 109:4: &lsquo;but I &mdash; I am prayer&rsquo;. The psalm names David in its heading and says nothing of a bedchamber, a harp or a book; the room and the kneeling are Rembrandt&rsquo;s.',
+    note_es='Salmo 109:4: &laquo;pero yo &mdash;yo soy oraci&oacute;n&raquo;. El salmo nombra a David en su encabezado y no dice nada de una alcoba, un arpa o un libro; el cuarto y el arrodillarse son de Rembrandt.',
+    license='CC0',
+    source_url='https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_David_in_Prayer_-_1974.257_-_Cleveland_Museum_of_Art.jpg')]
+CHRON_CHAPTERS["psalms109"] = dict(era='monarchy',
+    when='&ldquo;God of my praise, do not keep silent&rdquo;: a man repaid with hatred for love asks God to act, with the longest curse in the Psalms and a plea from his own weakness.',
+    clock='The heading names David and gives no occasion or date. It is filed here under the monarchy on the strength of that heading.')
 # --- Psalms 111 ------------------------------------------------------------------------------------------------
 def _P111(es, v=1, txt=None):
     return '<a href="psalms-111.%shtml#v111-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 111:%d' % ('Salmo' if es else 'Psalm', v)))
