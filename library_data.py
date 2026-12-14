@@ -75625,6 +75625,74 @@ CHRON_CHAPTERS["psalms146"] = dict(era='return',
     when='The first of the five Hallelujah psalms that close the book: ten verses warning against trust in nobles and listing what Jehovah does for the oppressed, the hungry, the prisoner, the blind and the widow.',
     clock='The psalm has no heading and no date. It is commonly placed after the exile, with the other closing psalms of praise, but the text names no event.')
 
+# --- Isaiah 8 --------------------------------------------------------------------------------------------------
+def _I8(es, v=1):
+    return '<a href="isaiah-8.%shtml#v8-%d">%s 8:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
+
+def _sub8(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub8('(read in the Hebrew; not yet on these pages)', '(read in the Hebrew; ' + _I8(False, 14) + ', now on these pages)')
+_sub8('(leído en el hebreo; todavía no en estas páginas)', '(leído en el hebreo; ' + _I8(True, 14) + ', ya en estas páginas)')
+_sub8('(Isaiah 8:23, not yet on these pages)', '(<a href="isaiah-9.html#v9-1">Isaiah 9:1</a>, 8:23 in the Hebrew, now on these pages)')
+_sub8('(Isaías 8:23, todavía no en estas páginas)', '(<a href="isaiah-9.es.html#v9-1">Isaías 9:1</a>, 8:23 en el hebreo, ya en estas páginas)')
+_sub8('(Isaiah 8:6, not yet on these pages)', '(' + _I8(False, 6) + ', now on these pages)')
+_sub8('(Isaías 8:6, todavía no en estas páginas)', '(' + _I8(True, 6) + ', ya en estas páginas)')
+_sub8('A brother with a longer sign-name follows in Isaiah 8.', 'A brother with a longer sign-name, <a href="encyclopedia.html#maher-shalal-hash-baz">Maher-shalal-hash-baz</a>, follows at ' + _I8(False, 3) + ' (now on these pages).')
+_sub8('Un hermano con un nombre de señal más largo sigue en Isaías 8.', 'Un hermano con un nombre de señal más largo, <a href="enciclopedia.html#maher-shalal-hash-baz">Maher-salal-hasbaz</a>, sigue en ' + _I8(True, 3) + ' (ya en estas páginas).')
+_sub8('at 8:10 as a plain sentence, &lsquo;for God is with us&rsquo; (both not yet on these pages)', 'at 8:10 as a plain sentence, &lsquo;for God is with us&rsquo; (' + _I8(False, 8) + ' and ' + _I8(False, 10) + ', both now on these pages)')
+_sub8('«porque Dios está con nosotros» (ninguno de los dos todavía en estas páginas)', '«porque Dios está con nosotros» (' + _I8(True, 8) + ' y ' + _I8(True, 10) + ', los dos ya en estas páginas)')
+
+for _slug, _v, _en, _es in (
+    ('neviah', 3, 'Isaiah&rsquo;s wife is &lsquo;the prophetess&rsquo;', 'la mujer de Isaías es «la profetisa»'),
+    ('qesher', 12, '&lsquo;You are not to say &ldquo;Conspiracy!&rdquo; to everything that this people calls conspiracy&rsquo;', '«No llamen “¡Conspiración!” a todo lo que este pueblo llama conspiración»'),
+    ('miqdash', 14, 'Jehovah will be a sanctuary, and also a stone of striking', 'Jehová será un santuario, y también piedra de golpe'),
+    ('limmud', 16, 'the instruction is sealed among &lsquo;my disciples&rsquo;', 'la instrucción se sella entre «mis discípulos»'),
+    ('ot-umofet', 18, 'the prophet and his children are signs and portents in Israel', 'el profeta y sus hijos son señales y portentos en Israel'),
+    ('ov', 19, 'the mediums and spiritists &lsquo;who chirp and mutter&rsquo;', 'los médiums y espiritistas «que chillan y murmuran»'),
+    ('hagah', 19, 'the muttering of the mediums', 'el murmullo de los médiums'),
+    ('shachar', 20, 'for those who do not speak according to God&rsquo;s word there is no dawn', 'para quienes no hablan conforme a la palabra de Dios no hay amanecer'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I8(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I8(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+DICTIONARY_ES.setdefault('ot-umofet', ('se\u00f1al y portento', 'SE\u00d1AL Y PORTENTO: la pareja t\u00e9cnica para el mensaje actuado de un profeta, cuando \u00e9l mismo, su familia o lo que hace se vuelve el or\u00e1culo. &#11088; ' + _I8(True, 18) + ' (ya en estas p&aacute;ginas): el profeta y sus hijos son se\u00f1ales y portentos en Israel.'))
+DICTIONARY.append(('teudah', "te'udah", 'תְּעוּדָה', "te'udah", 'TESTIMONY, attestation &mdash; from the root of <em>ed</em>, witness. <span data-heb="תעודה">The word stands in three verses of the Hebrew Bible</span>: ' + _I8(False, 16) + ', where it is to be bound up; ' + _I8(False, 20) + ', &lsquo;to the instruction and to the testimony&rsquo;; and <a href="ruth-4.html#v4-7">Ruth 4:7</a>, where taking off a sandal is the way a deal was attested.', ('Isaiah', 8, 16)))
+DICTIONARY_ES['teudah'] = ('te\'udah', 'TESTIMONIO, atestación &mdash;de la ra&iacute;z de <em>ed</em>, testigo. <span data-heb="תעודה">La palabra está en tres versículos de la Biblia hebrea</span>: ' + _I8(True, 16) + ', donde se ha de atar; ' + _I8(True, 20) + ', «a la instrucción y al testimonio»; y <a href="ruth-4.es.html#v4-7">Rut 4:7</a>, donde quitarse la sandalia era el modo de atestiguar un trato.')
+
+ENCYCLOPEDIA.append({'slug': 'maher-shalal-hash-baz', 'name': 'Maher-shalal-hash-baz', 'kind': 'person', 'aliases': ['Maher-shalal-hash-baz'], 'refs': [('Isaiah', 8, 1), ('Isaiah', 8, 3)], 'videos': [], 'desc': 'Isaiah&rsquo;s second son, whose name means &lsquo;swift spoil, speedy plunder&rsquo;. The name is written and witnessed before the child is conceived (' + _I8(False, 1) + '), and then given to him: before he can say &lsquo;father&rsquo; and &lsquo;mother&rsquo;, Damascus and Samaria will be stripped (' + _I8(False, 4) + '). His brother is <a href="encyclopedia.html#shear-jashub">Shear-jashub</a>.'})
+ENCYCLOPEDIA_ES['maher-shalal-hash-baz'] = ('Maher-salal-hasbaz', 'El segundo hijo de Isaías, cuyo nombre significa «veloz despojo, rápida presa». El nombre se escribe y se atestigua antes de que el niño sea concebido (' + _I8(True, 1) + '), y luego se le pone: antes de que sepa decir «papá» y «mamá», Damasco y Samaria quedarán despojadas (' + _I8(True, 4) + '). Su hermano es <a href="enciclopedia.html#shear-jashub">Sear-jasub</a>.')
+ENCYCLOPEDIA.append({'slug': 'uriah-the-priest', 'name': 'Uriah the priest', 'kind': 'person', 'aliases': ['Uriah', 'Urijah'], 'refs': [('Isaiah', 8, 2)], 'videos': [], 'desc': 'One of the two witnesses to Isaiah&rsquo;s tablet (' + _I8(False, 2) + '). A priest of this name served King Ahaz and built an altar on the pattern of one the king saw in Damascus (2 Kings 16:10&ndash;16, not yet on these pages); he is probably the same man.'})
+ENCYCLOPEDIA_ES['uriah-the-priest'] = ('Urías el sacerdote', 'Uno de los dos testigos de la tabla de Isaías (' + _I8(True, 2) + '). Un sacerdote de este nombre sirvió al rey Acaz y construyó un altar según el modelo de uno que el rey vio en Damasco (2 Reyes 16:10&ndash;16, todavía no en estas páginas); probablemente es el mismo.')
+ENCYCLOPEDIA.append({'slug': 'zechariah-son-of-jeberechiah', 'name': 'Zechariah son of Jeberechiah', 'kind': 'person', 'aliases': ['Zechariah son of Jeberechiah', 'Zechariah'], 'refs': [('Isaiah', 8, 2)], 'videos': [], 'desc': 'The second witness to Isaiah&rsquo;s tablet (' + _I8(False, 2) + '). Nothing else certain is said of him. He is not the prophet Zechariah son of Berechiah, who lived two centuries later.'})
+ENCYCLOPEDIA_ES['zechariah-son-of-jeberechiah'] = ('Zacarías hijo de Jeberequías', 'El segundo testigo de la tabla de Isaías (' + _I8(True, 2) + '). No se dice de él nada más con seguridad. No es el profeta Zacarías hijo de Berequías, que vivió dos siglos después.')
+
+_ency155_en('siloam', add=' &#11088; ' + _I8(False, 6) + ' (now on these pages): the people refuse the gentle water and are sent the River.')
+_ency155_es('siloam', add=' &#11088; ' + _I8(True, 6) + ' (ya en estas p&aacute;ginas): el pueblo rechaza el agua mansa y le llega el Río.')
+
+CHAPTER_ART["isa8"] = [dict(
+    file="cma-roberts-siloam.jpg",
+    title="Lower Pool of Siloam, Valley of Jehoshaphat", title_es="Estanque inferior de Siloé, valle de Josafat",
+    artist="David Roberts", year="1839",
+    location="Cleveland Museum of Art", location_es="Museo de Arte de Cleveland",
+    alt="A stone water channel and pool at the foot of a steep valley in Jerusalem, with small figures resting beside it and houses climbing the slope opposite.",
+    note="The waters of Shiloah that verse 6 calls gentle, as an artist saw the lower pool in 1839.",
+    note_es="Las aguas de Siloé que el v. 6 llama mansas, tal como un artista vio el estanque inferior en 1839.",
+    license="CC0",
+    source_url="https://commons.wikimedia.org/wiki/File:David_Roberts_-_Lower_Pool_of_Siloam,_Valley_of_Jehoshaphat_-_1927.100_-_Cleveland_Museum_of_Art.jpg",
+)]
+CHRON_CHAPTERS["isa8"] = dict(era='monarchy',
+    when='Isaiah writes a sign-name before his second son is born; Assyria will sweep over Aram, Israel and into Judah; the testimony is sealed among his disciples.',
+    clock='The chapter continues the crisis of chapter 7, when Rezin of Aram and Pekah of Israel threatened Jerusalem in the reign of Ahaz, about 734 BC.')
+
 # --- Psalms 134 ------------------------------------------------------------------------------------------------
 def _P134(es, v=1, txt=None):
     return '<a href="psalms-134.%shtml#v134-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 134:%d' % ('Salmo' if es else 'Psalm', v)))
