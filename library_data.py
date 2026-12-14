@@ -74203,3 +74203,25 @@ CHAPTER_ART["psalms79"] = [dict(
 CHRON_CHAPTERS["psalms79"] = dict(era='exile',
     when='&ldquo;God, nations have come into your inheritance&rdquo;: a psalm of Asaph in thirteen verses over Jerusalem in ruins. The temple is defiled, the dead are food for birds and beasts and unburied, the neighbors mock; the prayer asks how long, asks that God pour out his wrath on the nations that do not know him, forgive former iniquities and cover sins for his name&rsquo;s sake, avenge the blood poured out, hear the prisoner, and repay the reproach sevenfold, and ends with the flock of his pasture promising thanks from generation to generation.',
     clock='The psalm names no enemy and gives no date. It describes a ruined Jerusalem and a defiled temple, and many readers set it in the Babylonian exile (2 Kings 25); others place it at a later desecration. It is filed here in the exile on that reading, as Psalm 74 is.')
+
+# --- Psalms 99 ------------------------------------------------------------------------------------------------
+def _P99(es, v=1, txt=None):
+    return '<a href="psalms-99.%shtml#v99-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 99:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('malakh', add=' &#11088; ' + _P99(False, 1) + ' (now on these pages): <span data-heb="ירגזו עמים">&lsquo;let the peoples tremble&rsquo; stands in one verse of the Hebrew Bible</span>, after the cry <em>Jehovah malakh</em>.')
+_dict155_es('malakh', add=' &#11088; ' + _P99(True, 1) + ' (ya en estas p&aacute;ginas): <span data-heb="ירגזו עמים">&laquo;tiemblen los pueblos&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, tras el grito <em>Jehov&aacute; malakh</em>.')
+_dict155_en('qadosh', add=' &#11088; ' + _P99(False, 9) + ' (now on these pages): <span data-heb="כי קדוש יהוה אלהינו">&lsquo;for holy is Jehovah our God&rsquo; stands in one verse of the Hebrew Bible</span>, closing a psalm that says &lsquo;holy is he&rsquo; at verses 3 and 5.')
+_dict155_es('qadosh', add=' &#11088; ' + _P99(True, 9) + ' (ya en estas p&aacute;ginas): <span data-heb="כי קדוש יהוה אלהינו">&laquo;porque santo es Jehov&aacute; nuestro Dios&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, al cierre de un salmo que dice &laquo;santo es &eacute;l&raquo; en los vers&iacute;culos 3 y 5.')
+_dict155_en('mishpat', add=' &#11088; ' + _P99(False, 4) + ' (now on these pages): <span data-heb="משפט אהב">&lsquo;loves justice&rsquo; stands in one verse of the Hebrew Bible</span> in this order, said of the strength of a king.')
+_dict155_es('mishpat', add=' &#11088; ' + _P99(True, 4) + ' (ya en estas p&aacute;ginas): <span data-heb="משפט אהב">&laquo;ama el juicio&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span> en este orden, dicho de la fuerza de un rey.')
+_dict155_en('edut', add=' &#11088; ' + _P99(False, 7) + ' (now on these pages): <span data-heb="שמרו עדתיו">&lsquo;they kept his testimonies&rsquo; stands in one verse of the Hebrew Bible</span>, said of those he spoke to from the cloud.')
+_dict155_es('edut', add=' &#11088; ' + _P99(True, 7) + ' (ya en estas p&aacute;ginas): <span data-heb="שמרו עדתיו">&laquo;guardaron sus testimonios&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, dicho de aquellos a quienes habl&oacute; desde la nube.')
+_dict155_en('nasa', add=' &#11088; ' + _P99(False, 8) + ' (now on these pages): <em>El nose</em>, &lsquo;a God who forgives&rsquo;, literally one who lifts away, set beside the punishing of their deeds.')
+_dict155_es('nasa', add=' &#11088; ' + _P99(True, 8) + ' (ya en estas p&aacute;ginas): <em>El nose</em>, &laquo;un Dios que perdona&raquo;, literalmente el que quita, puesto junto al castigo de sus obras.')
+_dict155_en('naqam', add=' &#11088; ' + _P99(False, 8) + ' (now on these pages): <span data-heb="ונקם על עלילותם">&lsquo;an avenger of their deeds&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('naqam', add=' &#11088; ' + _P99(True, 8) + ' (ya en estas p&aacute;ginas): <span data-heb="ונקם על עלילותם">&laquo;vengador de sus obras&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.')
+
+ART_SKIPPED["psalms99"] = "Searched Wikimedia Commons on 2026-12-14 for art of Psalm 99; the results were a modern street photograph and scans of whole psalters, none a picture of the psalm, so the page carries none."
+CHRON_CHAPTERS["psalms99"] = dict(era='monarchy',
+    when='Jehovah reigns and sits on the cherubim; he is great in Zion; holy is he. Moses, Aaron and Samuel called on him and were answered from the pillar of cloud; he forgave and he avenged their deeds. Bow down at his holy mountain.',
+    clock='The psalm has no heading. It looks back to Samuel and speaks of Zion and his holy mountain, but names no occasion; it is filed here under the monarchy with the other undated songs of the temple.')
