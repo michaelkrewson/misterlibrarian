@@ -74752,6 +74752,30 @@ CHRON_CHAPTERS["psalms108"] = dict(era='monarchy',
     when='&ldquo;My heart is steadfast, God&rdquo;: a song of David made of the end of Psalm 57 and the second half of Psalm 60. The singer wakes the dawn with harp and lyre, gives thanks among the nations, and asks for rescue; God&rsquo;s word over Shechem, Gilead, Moab, Edom and Philistia is recalled; the prayer ends asking for help, for human salvation is vain.',
     clock='The heading names David. The two psalms it draws on have their own headings, set in the flight from Saul and in David&rsquo;s wars; when they were joined, the text does not say. It is filed here under the monarchy, by the heading.')
 
+# --- Psalms 112 -----------------------------------------------------------------------------------------------
+def _P112(es, v=1, txt=None):
+    return '<a href="psalms-112.%shtml#v112-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 112:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('qeren', add=' &#11088; ' + _P112(False, 9) + ' (now on these pages): the horn of the man who has given to the needy is lifted up in honor.')
+_dict155_es('qeren', add=' &#11088; ' + _P112(True, 9) + ' (ya en estas p&aacute;ginas): el cuerno del que ha dado a los necesitados es levantado con honra.')
+_dict155_en('chanan', add=' &#11088; ' + _P112(False, 5) + ' (now on these pages): <span data-heb="חונן ומלוה">&lsquo;is gracious and lends&rsquo; stands in two verses of the Hebrew Bible</span>.')
+_dict155_es('chanan', add=' &#11088; ' + _P112(True, 5) + ' (ya en estas p&aacute;ginas): <span data-heb="חונן ומלוה">&laquo;se compadece y presta&raquo; est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>.')
+
+CHAPTER_ART["psalms112"] = [dict(
+    file="rembrandt-beggars-alms-1648.jpg",
+    title="Beggars Receiving Alms at the Door of a House", title_es="Mendigos que reciben limosna a la puerta de una casa",
+    artist="Rembrandt van Rijn", year="1648",
+    location="National Gallery of Art, Washington", location_es="Galería Nacional de Arte, Washington",
+    alt="An etching: an old bearded man leaning from a doorway puts coins into the hand of a woman who carries a child on her back, with a bearded man and a boy beside her.",
+    alt_es="Un aguafuerte: un anciano con barba, asomado a una puerta, pone monedas en la mano de una mujer que lleva un niño a la espalda, junto a un hombre con barba y un muchacho.",
+    note="The man of verse 9 has given to the needy. The etching was not made for the psalm.",
+    note_es="El hombre del versículo 9 ha dado a los necesitados. El grabado no se hizo para este salmo.",
+    license="Public domain (CC0)",
+    source_url="https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn,_Beggars_Receiving_Alms_at_the_Door_of_a_House,_1648,_NGA_9926.jpg",
+)]
+CHRON_CHAPTERS["psalms112"] = dict(era='return',
+    when='&ldquo;Happy is the man who fears Jehovah&rdquo;: an acrostic in ten verses on the one who delights in the commandments. His offspring and house prosper, he is gracious and lends, bad news does not frighten him because he trusts Jehovah, he has given to the needy, and the wicked man who sees it melts away.',
+    clock='The psalm has no heading but the Hallelujah, names no event and gives no date. Many readers set the alphabetic wisdom psalms after the exile, and it is filed here on that reading, which is a shelving choice and not a claim the text makes.')
 # --- Psalms 104 ------------------------------------------------------------------------------------------------
 def _P104(es, v=1, txt=None):
     return '<a href="psalms-104.%shtml#v104-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 104:%d' % ('Salmo' if es else 'Psalm', v)))
