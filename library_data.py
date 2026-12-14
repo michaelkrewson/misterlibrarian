@@ -75165,3 +75165,29 @@ CHRON_CHAPTERS["psalms123"] = dict(era='return',
     when='&ldquo;To you I have lifted my eyes&rdquo;: a song of ascents from people who have had their fill of contempt and are waiting for favor.',
     clock='The psalm names no author, date or enemy. It is filed here after the return from exile with other songs of ascents; that placing is a convenience, not a finding.')
 ART_SKIPPED["psalms123"] = "Commons searches for the Utrecht Psalter drawing and for a painting of a maid watching her mistress turned up no public-domain picture that belongs to this psalm."
+
+# --- Psalms 124 -----------------------------------------------------------------------------------------------
+def _P124(es, v=1, txt=None):
+    return '<a href="psalms-124.%shtml#v124-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 124:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('ma-alot', add=' &#11088; ' + _P124(False, 1) + ' (now on these pages): <em>shir hamma&rsquo;alot leDavid</em>, &lsquo;a song of ascents; of David&rsquo;, the heading of this psalm.')
+_dict155_es('ma-alot', add=' &#11088; ' + _P124(True, 1) + ' (ya en estas p&aacute;ginas): <em>shir hammaal&oacute;t leDavid</em>, &laquo;c&aacute;ntico de las subidas; de David&raquo;, el encabezado de este salmo.')
+_dict155_en('pach', add=' &#11088; ' + _P124(False, 7) + ' (now on these pages): the bird escapes the <em>pach</em> of the fowlers, and the snare itself is broken.')
+_dict155_es('pach', add=' &#11088; ' + _P124(True, 7) + ' (ya en estas p&aacute;ginas): el p&aacute;jaro escapa del <em>pach</em> de los cazadores, y la trampa misma queda rota.')
+
+CHAPTER_ART["psalms124"] = [dict(
+    file="bruegel-winter-bird-trap-1565.jpg",
+    title="Winter Landscape with Skaters and Bird Trap",
+    title_es="Paisaje invernal con patinadores y trampa para pájaros",
+    artist="Pieter Bruegel the Elder", artist_es="Pieter Bruegel el Viejo", year="1565",
+    location="Royal Museums of Fine Arts of Belgium, Brussels", location_es="Museos Reales de Bellas Artes de Bélgica, Bruselas",
+    alt="A snowy village with people skating on a frozen river; at the right, small birds feed in the snow beside a wooden board propped up as a trap.",
+    alt_es="Un pueblo nevado con gente que patina sobre un río helado; a la derecha, unos pajarillos comen en la nieve junto a un tablón apoyado a modo de trampa.",
+    note="Verse 7: the fowlers’ snare. In the painting the trap at the right is still set; in the psalm it is already broken.",
+    note_es="Versículo 7: la trampa de los cazadores. En el cuadro la trampa de la derecha sigue armada; en el salmo ya está rota.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Bruegel,_Pieter_(I)_-_Winterlandschap_met_schaatsers_en_vogelknip,_1565.jpg",
+)]
+CHRON_CHAPTERS["psalms124"] = dict(era='monarchy',
+    when='&ldquo;If it had not been Jehovah who was for us&rdquo;: eight verses of thanks for a danger escaped. People rose against them, the waters nearly covered them, and they slipped away like a bird from a broken snare.',
+    clock='The heading reads &ldquo;of David&rdquo;, and the psalm names no enemy and no event, so it cannot be dated from what it says. It is filed here under the monarchy, following the heading, which is a shelving choice.')
