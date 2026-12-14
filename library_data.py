@@ -74896,3 +74896,43 @@ CHAPTER_ART["psalms111"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Poussin_-_La_Manne,_1638-1639,_INV_7275_;_MR_2314.jpg",
 )]
+
+# --- Psalms 113 ------------------------------------------------------------------------------------------------
+def _P113(es, v=1, txt=None):
+    return '<a href="psalms-113.%shtml#v113-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 113:%d' % ('Salmo' if es else 'Psalm', v)))
+
+assert not any(_d[0] == "ashpot" for _d in DICTIONARY)
+DICTIONARY.append(("ashpot", "ashpot", "אַשְׁפֹּת", "ashpot",
+    'THE ASH HEAP, the refuse tip outside a town, where someone with nothing might sit. ' + _P113(False, 7) + ' (now on these pages) says God lifts the needy from it, in words taken from Hannah&rsquo;s prayer, <a href="1-samuel-2.html#v2-8">1 Samuel 2:8</a>. A related form names the Dung Gate of Jerusalem (Nehemiah 3:14). The <span class="tag t-kjv">KJV</span> reads &lsquo;dunghill&rsquo;.',
+    ("Psalms", 113, 7)))
+DICTIONARY_ES["ashpot"] = ("ashp&oacute;t",
+    'EL MULADAR, el basurero a las afueras de un pueblo, donde podía sentarse quien no tenía nada. ' + _P113(True, 7) + ' (ya en estas páginas) dice que Dios alza de allí al necesitado, con palabras tomadas de la oración de Ana, <a href="1-samuel-2.es.html#v2-8">1 Samuel 2:8</a>. Una forma emparentada da nombre a la puerta del Muladar de Jerusalén (Nehemías 3:14). La <span class="tag t-rv">RV&nbsp;1909</span> lee &laquo;estiércol&raquo;.')
+
+_dict155_en('aqarah', add=' &#11088; ' + _P113(False, 9) + ' (now on these pages): God settles &lsquo;the barren woman of the house&rsquo; as a joyful mother of children.')
+_dict155_es('aqarah', add=' &#11088; ' + _P113(True, 9) + ' (ya en estas páginas): Dios asienta en su casa a la estéril, madre gozosa de hijos.')
+_dict155_en('dal', add=' &#11088; ' + _P113(False, 7) + ' (now on these pages): God raises the <em>dal</em> from the dust, as Hannah had prayed.')
+_dict155_es('dal', add=' &#11088; ' + _P113(True, 7) + ' (ya en estas páginas): Dios levanta del polvo al <em>dal</em>, como había orado Ana.')
+_dict155_en('nadiv', add=' &#11088; In the plural, <em>nedivim</em>, it means nobles: ' + _P113(False, 8) + ' (now on these pages) seats the needy among them.')
+_dict155_es('nadiv', add=' &#11088; En plural, <em>nedivim</em>, son los nobles: ' + _P113(True, 8) + ' (ya en estas páginas) sienta entre ellos al necesitado.')
+_dict155_en('shafal', add=' &#11088; ' + _P113(False, 6) + ' (now on these pages) uses the verb of God himself, who stoops low to look.')
+_dict155_es('shafal', add=' &#11088; ' + _P113(True, 6) + ' (ya en estas páginas) usa el verbo de Dios mismo, que se inclina para mirar.')
+_dict155_en('hallelu-yah', add=' ' + _P113(False, 1) + ' (now on these pages) opens the Hallel, Psalms 113&ndash;118, with it.')
+_dict155_es('hallelu-yah', add=' ' + _P113(True, 1) + ' (ya en estas páginas) abre con ella el Halel, los Salmos 113&ndash;118.')
+
+CHRON_CHAPTERS["psalms113"] = dict(era='monarchy',
+    when="&ldquo;Who is like Jehovah our God?&rdquo;: a hymn of praise, the first of the Hallel, on a God enthroned high who stoops to lift the poor and give the barren woman a home.",
+    clock="Undated: the psalm has no heading beyond &lsquo;Hallelujah&rsquo; and names no event. It quotes Hannah&rsquo;s prayer.")
+
+CHAPTER_ART["psalms113"] = [dict(
+    file="eeckhout-hannah-samuel-eli.jpg",
+    title="Hannah Presenting Her Son Samuel to the Priest Eli", title_es="Ana presenta a su hijo Samuel al sacerdote Elí",
+    artist="Gerbrand van den Eeckhout",
+    year="c. 1665",
+    location="Musée du Louvre, Paris",
+    location_es="Museo del Louvre, París",
+    alt="A woman kneels on a tiled floor, holding a small boy in a white tunic toward an old bearded priest who sits enthroned beneath a dark blue canopy. A man in a turban, two youths and cattle stand to the right.",
+    note="Verse 7 comes from the prayer Hannah made at the time of this scene (1 Samuel 1&ndash;2), and verse 9 tells of a barren woman made a joyful mother, as she was.",
+    note_es="El versículo 7 viene de la oración que Ana hizo en el momento de esta escena (1 Samuel 1&ndash;2), y el versículo 9 habla de una mujer estéril hecha madre gozosa, como ella.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Gerbrand_van_den_Eeckhout_-_Anna_toont_haar_zoon_Samu%C3%ABl_aan_de_priester_Eli.jpg",
+)]
