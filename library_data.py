@@ -74668,6 +74668,65 @@ _dict155_es('tefillah', add=' &#11088; ' + _P102(True, 1) + ' (ya en estas pági
 _dict155_en('dor', add=' &#11088; ' + _P102(False, 24) + ' (now on these pages): God&rsquo;s years go on &lsquo;generation after generation&rsquo;.')
 _dict155_es('dor', add=' &#11088; ' + _P102(True, 24) + ' (ya en estas páginas): los años de Dios duran &laquo;de generación en generación&raquo;.')
 
+# --- Psalms 106 -----------------------------------------------------------------------------------------------
+def _P106(es, v=1, txt=None):
+    return '<a href="psalms-106.%shtml#v106-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 106:%d' % ('Salmo' if es else 'Psalm', v)))
+
+def _link106(es, slug, ref, v, ency=False):
+    lab = ('Salmo 106:' if es else 'Psalm 106:') + ref
+    if ency and es:
+        n, s = ENCYCLOPEDIA_ES[slug]; assert lab in s, slug; ENCYCLOPEDIA_ES[slug] = (n, s.replace(lab, _P106(es, v, lab), 1))
+    elif ency:
+        e = [x for x in ENCYCLOPEDIA if x['slug'] == slug][0]; assert lab in e['desc'], slug; e['desc'] = e['desc'].replace(lab, _P106(es, v, lab), 1)
+    elif es:
+        _dict155_es(slug, old=lab, new=_P106(es, v, lab))
+    else:
+        _dict155_en(slug, old=lab, new=_P106(es, v, lab))
+
+_dict155_en('amen', old=' (none of these yet on these pages). <span', new='. <span')
+_dict155_es('amen', old=' (ninguno de ellos todavía en estas páginas). <span', new='. <span')
+_dict155_en('atsab', old='Psalms 106:36 and 115:4, not yet on these pages', new='Psalms ' + _P106(False, 36, '106:36') + ' (now on these pages) and 115:4 (not yet on these pages)')
+_dict155_es('atsab', old='los Salmos 106:36 y 115:4, todavía no en estas páginas', new='los Salmos ' + _P106(True, 36, '106:36') + ' (ya en estas páginas) y 115:4 (todavía no en estas páginas)')
+for _slug, _ref, _v in [('tsamad', '28', 28), ('shedim', '37', 37), ('massekhah', '19-20', 19)]:
+    _link106(False, _slug, _ref, _v); _link106(True, _slug, _ref, _v)
+_dict155_en('chemdah', old='Psalm 106:24 and this one', new=_P106(False, 24) + ' and this one')
+_dict155_es('chemdah', old='Salmo 106:24 y este', new=_P106(True, 24) + ' y este')
+for _es in (False, True):
+    _link106(_es, 'phinehas', '30-31', 30, ency=True)
+    _link106(_es, 'baal-peor', '28', 28, ency=True)
+
+_dict155_en('perets', add=' &#11088; ' + _P106(False, 23) + ' (now on these pages): Moses <span data-heb="עמד בפרץ">&lsquo;stood in the breach&rsquo;, in two verses of the Hebrew Bible</span>.')
+_dict155_es('perets', add=' &#11088; ' + _P106(True, 23) + ' (ya en estas páginas): Moisés <span data-heb="עמד בפרץ">«se puso en la brecha», en dos versículos de la Biblia hebrea</span>.')
+_dict155_en('nacham', add=' &#11088; ' + _P106(False, 45) + ' (now on these pages): God remembers his covenant and relents.')
+_dict155_es('nacham', add=' &#11088; ' + _P106(True, 45) + ' (ya en estas páginas): Dios se acuerda de su pacto y se arrepiente.')
+_dict155_en('rachamim', add=' &#11088; ' + _P106(False, 46) + ' (now on these pages): captives are shown compassion by those who hold them.')
+_dict155_es('rachamim', add=' &#11088; ' + _P106(True, 46) + ' (ya en estas páginas): los cautivos reciben compasión de quienes los tienen.')
+_dict155_en('maggefah', add=' &#11088; ' + _P106(False, 30) + ' (now on these pages): <span data-heb="ותעצר המגפה">&lsquo;and the plague was checked&rsquo; stands in six verses of the Hebrew Bible</span>.')
+_dict155_es('maggefah', add=' &#11088; ' + _P106(True, 30) + ' (ya en estas páginas): <span data-heb="ותעצר המגפה">«y la plaga se detuvo» está en seis versículos de la Biblia hebrea</span>.')
+_dict155_en('moqesh', add=' &#11088; ' + _P106(False, 36) + ' (now on these pages): the idols became a snare.')
+_dict155_es('moqesh', add=' &#11088; ' + _P106(True, 36) + ' (ya en estas páginas): los ídolos se volvieron un lazo.')
+_dict155_en('taavah', add=' &#11088; ' + _P106(False, 14) + ' (now on these pages): &lsquo;they craved a craving in the wilderness&rsquo;.')
+_dict155_es('taavah', add=' &#11088; ' + _P106(True, 14) + ' (ya en estas páginas): «codiciaron una codicia en el desierto».')
+
+ENCYCLOPEDIA.append(dict(slug='dathan-and-abiram', name='Dathan and Abiram', kind='person', aliases=['Dathan', 'Abiram'], refs=[('Numbers', 16, 1), ('Deuteronomy', 11, 6), ('Psalms', 106, 17)], videos=[],
+    desc='Two brothers of the tribe of Reuben, sons of Eliab, who join the revolt against Moses and Aaron (<a href="numbers-16.html#v16-1">Numbers 16:1</a>). They refuse to come when Moses calls them, and the ground opens and swallows them with their households. <a href="deuteronomy-11.html#v11-6">Deuteronomy 11:6</a> recalls it, naming the two without Korah, and so does ' + _P106(False, 17) + '.'))
+ENCYCLOPEDIA_ES['dathan-and-abiram'] = ('Datán y Abiram',
+    'Dos hermanos de la tribu de Rubén, hijos de Eliab, que se unen a la revuelta contra Moisés y Aarón (<a href="numbers-16.es.html#v16-1">Números 16:1</a>). Se niegan a acudir cuando Moisés los llama, y la tierra se abre y los traga con sus casas. <a href="deuteronomy-11.es.html#v11-6">Deuteronomio 11:6</a> lo recuerda nombrando a los dos sin Coré, y lo mismo hace el ' + _P106(True, 17) + '.')
+
+CHAPTER_ART["psalms106"] = [dict(
+    file="tissot-flight-of-the-prisoners.jpg",
+    title="The Flight of the Prisoners", title_es="La huida de los prisioneros",
+    artist="James Tissot", year="c. 1896&ndash;1902",
+    location="Jewish Museum, New York", location_es="Museo Jud&iacute;o, Nueva York",
+    alt="A painting of a long column of captives, many carrying bundles on their heads, winding away from a burning walled city on a hill, with armed soldiers standing in the foreground.",
+    note="The psalm ends among captors: verse 46 speaks of those who held the people captive, and verse 47 asks to be gathered from the nations. Tissot painted the march out of burning Jerusalem that 2 Kings 25 reports; the psalm itself names no city.",
+    note_es="El salmo termina entre captores: el vers&iacute;culo 46 habla de los que ten&iacute;an cautivo al pueblo, y el 47 pide ser reunido de entre las naciones. Tissot pint&oacute; la marcha fuera de la Jerusal&eacute;n en llamas que cuenta 2 Reyes 25; el salmo mismo no nombra ciudad.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Tissot_The_Flight_of_the_Prisoners.jpg",
+)]
+CHRON_CHAPTERS["psalms106"] = dict(era='exile',
+    when='&ldquo;We have sinned with our fathers&rdquo;: Israel&rsquo;s history from Egypt to the land told as a confession, ending with a prayer to be gathered from among the nations and the doxology that closes the fourth book of the Psalms.',
+    clock='The psalm has no heading and names no author or date. The closing prayer to be gathered from the nations is commonly read as coming from the exile or after it, and it is filed here on that reading. Parts of it are also sung at 1 Chronicles 16, in David&rsquo;s day.')
 # --- Psalms 108 -----------------------------------------------------------------------------------------------
 def _P108(es, v=1, txt=None):
     return '<a href="psalms-108.%shtml#v108-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 108:%d' % ('Salmo' if es else 'Psalm', v)))
@@ -74692,3 +74751,88 @@ CHAPTER_ART["psalms108"] = [dict(
 CHRON_CHAPTERS["psalms108"] = dict(era='monarchy',
     when='&ldquo;My heart is steadfast, God&rdquo;: a song of David made of the end of Psalm 57 and the second half of Psalm 60. The singer wakes the dawn with harp and lyre, gives thanks among the nations, and asks for rescue; God&rsquo;s word over Shechem, Gilead, Moab, Edom and Philistia is recalled; the prayer ends asking for help, for human salvation is vain.',
     clock='The heading names David. The two psalms it draws on have their own headings, set in the flight from Saul and in David&rsquo;s wars; when they were joined, the text does not say. It is filed here under the monarchy, by the heading.')
+
+# --- Psalms 104 ------------------------------------------------------------------------------------------------
+def _P104(es, v=1, txt=None):
+    return '<a href="psalms-104.%shtml#v104-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 104:%d' % ('Salmo' if es else 'Psalm', v)))
+
+assert not any(_d[0] in ("hallelu-yah", "siach", "qinyan", "ofi") for _d in DICTIONARY)
+assert not any(_s in DICTIONARY_ES for _s in ("hallelu-yah", "siach", "qinyan", "ofi"))
+
+DICTIONARY.append(("hallelu-yah", "halelu-Yah", "הַלְלוּ-יָהּ", "halelu-yah",
+    'HALLELUJAH: two words, <em>halelu</em>, &lsquo;praise&rsquo;, said to a group, and <em>Yah</em>, the short form of the name Jehovah. In the order of the Hebrew Bible the first place it stands is ' + _P104(False, 35) + ' (now on these pages), at the end of a psalm one person has sung to his own soul. It closes <a href="psalms-148.html#v148-14">Psalm 148:14</a> and <a href="psalms-150.html#v150-6">Psalm 150:6</a>, and the Greek of <a href="revelation-19.html#v1">Revelation 19:1</a> takes it over untranslated.',
+    ("Psalms", 104, 35)))
+DICTIONARY_ES["hallelu-yah"] = ("hal&eacute;lu-Yah",
+    'ALELUYA: dos palabras, <em>halelu</em>, &laquo;alaben&raquo;, dicho a un grupo, y <em>Yah</em>, la forma corta del nombre Jehov&aacute;. En el orden de la Biblia hebrea el primer lugar donde est&aacute; es ' + _P104(True, 35) + ' (ya en estas páginas), al final de un salmo que una persona le ha cantado a su propia alma. Cierra <a href="psalms-148.es.html#v148-14">Salmo 148:14</a> y <a href="psalms-150.es.html#v150-6">Salmo 150:6</a>, y el griego de <a href="revelation-19.es.html#v1">Apocalipsis 19:1</a> la toma sin traducirla.')
+
+DICTIONARY.append(("siach", "siach", "שִׂיחַ", "siach",
+    'WHAT ONE TURNS OVER in the mind or pours out: a complaint, an anxiety, a musing. Hannah speaks out of it (<a href="1-samuel-1.html#v16">1 Samuel 1:16</a>), the psalmist asks God to hear him in it (<a href="psalms-64.html#v64-1">Psalm 64:1</a>), and <a href="psalms-102.html#v102-1">Psalm 102</a> is headed as the prayer of one who pours it out. ' + _P104(False, 34) + ' (now on these pages) turns it the other way: may my musing be pleasing to him.',
+    ("Psalms", 104, 34)))
+DICTIONARY_ES["siach"] = ("s&iacute;aj",
+    'LO QUE UNO DA VUELTAS en la mente o derrama: una queja, una angustia, una meditaci&oacute;n. Ana habla desde ah&iacute; (<a href="1-samuel-1.es.html#v16">1 Samuel 1:16</a>), el salmista pide a Dios que lo oiga en ello (<a href="psalms-64.es.html#v64-1">Salmo 64:1</a>), y el <a href="psalms-102.es.html#v102-1">Salmo 102</a> se titula como la oraci&oacute;n del que lo derrama. ' + _P104(True, 34) + ' (ya en estas páginas) lo vuelve al rev&eacute;s: que le sea grato lo que medito.')
+
+DICTIONARY.append(("qinyan", "qinyan", "קִנְיָן", "qinyan",
+    'WHAT HAS BEEN ACQUIRED, and so is owned: property, goods. It is from <em>qanah</em>, to get or own, and also to create, the verb behind &lsquo;Maker of heaven and earth&rsquo; (<a href="genesis-14.html#v14-19">Genesis 14:19</a>). ' + _P104(False, 24) + ' (now on these pages) says the earth is full of God&rsquo;s <em>qinyan</em>, rendered &lsquo;your creatures&rsquo;: what he made and therefore owns. <a href="proverbs-4.html#v4-7">Proverbs 4:7</a> uses the same form of what a person acquires.',
+    ("Psalms", 104, 24)))
+DICTIONARY_ES["qinyan"] = ("qiny&aacute;n",
+    'LO ADQUIRIDO, y por eso propio: posesiones, bienes. Viene de <em>qan&aacute;</em>, adquirir o poseer, y tambi&eacute;n crear, el verbo detr&aacute;s de &laquo;Hacedor del cielo y de la tierra&raquo; (<a href="genesis-14.es.html#v14-19">G&eacute;nesis 14:19</a>). ' + _P104(True, 24) + ' (ya en estas páginas) dice que la tierra est&aacute; llena del <em>qiny&aacute;n</em> de Dios, traducido &laquo;tus criaturas&raquo;: lo que hizo y por eso le pertenece. <a href="proverbs-4.es.html#v4-7">Proverbios 4:7</a> usa la misma forma para lo que adquiere una persona.')
+
+DICTIONARY.append(("ofi", "&lsquo;ofi", "עֳפִי", "&lsquo;ofi",
+    'FOLIAGE, or branches. <span data-heb="עפאים">The plural <em>ofayim</em> stands in one verse of the Hebrew Bible</span>, ' + _P104(False, 12) + ' (now on these pages), where the birds give voice from among them. A related Aramaic word is used of the great tree in <a href="daniel-4.html#v4-12">Daniel 4:12</a>. The Greek read &lsquo;rocks&rsquo;.',
+    ("Psalms", 104, 12)))
+DICTIONARY_ES["ofi"] = ("&lsquo;of&iacute;",
+    'FOLLAJE, o ramas. <span data-heb="עפאים">El plural <em>ofayim</em> está en un solo versículo de la Biblia hebrea</span>, ' + _P104(True, 12) + ' (ya en estas páginas), donde las aves dan voces desde ellas. Una palabra aramea emparentada se usa del gran árbol de <a href="daniel-4.es.html#v4-12">Daniel 4:12</a>. El griego leyó &laquo;rocas&raquo;.')
+
+_dict155_en('hod', add=' &#11088; ' + _P104(False, 1) + ' (now on these pages): God has clothed himself with it.')
+_dict155_es('hod', add=' &#11088; ' + _P104(True, 1) + ' (ya en estas páginas): Dios se ha vestido de él.')
+_dict155_en('tehom', add=' &#11088; ' + _P104(False, 6) + ' (now on these pages): the deep covers the earth like a garment until God rebukes it.')
+_dict155_es('tehom', add=' &#11088; ' + _P104(True, 6) + ' (ya en estas páginas): el abismo cubre la tierra como un vestido hasta que Dios lo reprende.')
+_dict155_en('mot', add=' &#11088; ' + _P104(False, 5) + ' (now on these pages): the earth, founded on its bases, will not be shaken.')
+_dict155_es('mot', add=' &#11088; ' + _P104(True, 5) + ' (ya en estas páginas): la tierra, fundada sobre sus bases, no será sacudida.')
+_dict155_en('pere', add=' &#11088; ' + _P104(False, 11) + ' (now on these pages): the wild donkeys quench their thirst at God&rsquo;s springs.')
+_dict155_en('yael', add=' &#11088; ' + _P104(False, 18) + ' (now on these pages): the high mountains are theirs.')
+_dict155_es('yael', add=' &#11088; ' + _P104(True, 18) + ' (ya en estas páginas): los montes altos son suyos.')
+_dict155_en('chasidah', add=' &#11088; ' + _P104(False, 17) + ' (now on these pages): the junipers are her house.')
+_dict155_es('chasidah', add=' &#11088; ' + _P104(True, 17) + ' (ya en estas páginas): los enebros son su casa.')
+_dict155_en('berosh', add=' &#11088; ' + _P104(False, 17) + ' (now on these pages): the stork&rsquo;s home.')
+_dict155_es('berosh', add=' &#11088; ' + _P104(True, 17) + ' (ya en estas páginas): la casa de la cigüeña.')
+_dict155_en('moed', add=' &#11088; ' + _P104(False, 19) + ' (now on these pages): the moon was made for appointed times.')
+_dict155_es('moed', add=' &#11088; ' + _P104(True, 19) + ' (ya en estas páginas): la luna fue hecha para los tiempos señalados.')
+_dict155_en('sabar', add=' &#11088; ' + _P104(False, 27) + ' (now on these pages): every creature looks to God with hope for its food.')
+_dict155_es('sabar', add=' &#11088; ' + _P104(True, 27) + ' (ya en estas páginas): todo ser viviente espera en Dios su comida.')
+_dict155_en('ruach', add=' &#11088; ' + _P104(False, 30) + ' (now on these pages): God sends out his breath and creatures are created; in the verse before, he gathers theirs in.')
+_dict155_es('ruach', add=' &#11088; ' + _P104(True, 30) + ' (ya en estas páginas): Dios envía su aliento y los seres son creados; en el versículo anterior recoge el de ellos.')
+_dict155_en('bara', add=' &#11088; ' + _P104(False, 30) + ' (now on these pages): creation goes on with each new generation of creatures.')
+_dict155_es('bara', add=' &#11088; ' + _P104(True, 30) + ' (ya en estas páginas): la creación sigue con cada nueva generación de seres.')
+_dict155_en('zamar', add=' &#11088; ' + _P104(False, 33) + ' (now on these pages): &lsquo;I will make music to my God while I still am&rsquo;.')
+_dict155_es('zamar', add=' &#11088; ' + _P104(True, 33) + ' (ya en estas páginas): &laquo;haré música a mi Dios mientras yo exista&raquo;.')
+
+_dict155_en('livyatan', old='Isaiah 27:1 and Psalm 104:26 are not yet on these pages, and', new='Isaiah 27:1 is not yet on these pages; ' + _P104(False, 26) + ' now is, and')
+_dict155_es('livyatan', old='Isaías 27:1 y Salmo 104:26 todavía no están en estas páginas, y', new='Isaías 27:1 todavía no está en estas páginas; ' + _P104(True, 26) + ' ya está, y')
+_dict155_en('sachaq', old='the other being Psalm 104:26 (not yet on these pages)', new='the other being ' + _P104(False, 26) + ' (now on these pages)')
+_dict155_es('sachaq', old='el otro el Salmo 104:26 (todavía no en estas páginas)', new='el otro el ' + _P104(True, 26) + ' (ya en estas páginas)')
+_dict155_en('shafan', old='Psalm 104:18 (not yet on these pages)', new=_P104(False, 18) + ' (now on these pages)')
+_dict155_es('shafan', old='Salmo 104:18 (todav&iacute;a no en estas p&aacute;ginas)', new=_P104(True, 18) + ' (ya en estas p&aacute;ginas)')
+_dict155_en('lahat', old='in Psalm 104:4 (not yet on these pages)', new='in ' + _P104(False, 4) + ' (now on these pages)')
+_dict155_es('lahat', old='en el Salmo 104:4 (todavía no en estas páginas)', new='en el ' + _P104(True, 4) + ' (ya en estas páginas)')
+
+_ency155_en('lebanon', add=' &#11088; ' + _P104(False, 16) + ' (now on these pages): its cedars are &lsquo;the trees of Jehovah&rsquo;, planted by him.')
+_ency155_es('lebanon', add=' &#11088; ' + _P104(True, 16) + ' (ya en estas páginas): sus cedros son &laquo;los árboles de Jehová&raquo;, plantados por él.')
+
+CHRON_CHAPTERS["psalms104"] = dict(era='monarchy',
+    when="&ldquo;Bless Jehovah, O my soul&rdquo;: a hymn on the made world &mdash; light and sky, the deep put behind its boundary, springs, crops, lions by night and people by day, the great sea and Leviathan, and every creature waiting for its food.",
+    clock="Undated: the psalm has no heading and names no event. It is placed beside Psalm 103, whose opening and closing words it shares.")
+
+CHAPTER_ART["psalms104"] = [dict(
+    file="fenn-cedars-lebanon-grove.jpg",
+    title="In the Grove of Cedars, Lebanon", title_es="En el bosque de cedros del Líbano",
+    artist="Harry Fenn and others",
+    year="1881",
+    location="Published in Picturesque Palestine, Sinai, and Egypt (New York: D. Appleton, 1881)",
+    location_es="Publicado en Picturesque Palestine, Sinai, and Egypt (Nueva York: D. Appleton, 1881)",
+    alt="A black-and-white engraving of old cedar trees on a stony hilltop. Thick, knotted trunks divide low down and spread wide branches across the top of the picture; younger trees stand behind them, and snow-covered mountains show in the distance.",
+    note="The psalm calls the cedars of Lebanon &ldquo;the trees of Jehovah&rdquo;, which he planted (verse 16). This nineteenth-century engraving shows the surviving grove, high up below snow-covered peaks.",
+    note_es="El salmo llama a los cedros del Líbano &laquo;los árboles de Jehová&raquo;, que él plantó (versículo 16). Este grabado del siglo XIX muestra el bosque que sobrevive, en lo alto, bajo cumbres nevadas.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Grove_of_Cedars,_Lebanon.png",
+)]
