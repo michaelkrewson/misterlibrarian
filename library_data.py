@@ -74727,3 +74727,16 @@ CHAPTER_ART["psalms106"] = [dict(
 CHRON_CHAPTERS["psalms106"] = dict(era='exile',
     when='&ldquo;We have sinned with our fathers&rdquo;: Israel&rsquo;s history from Egypt to the land told as a confession, ending with a prayer to be gathered from among the nations and the doxology that closes the fourth book of the Psalms.',
     clock='The psalm has no heading and names no author or date. The closing prayer to be gathered from the nations is commonly read as coming from the exile or after it, and it is filed here on that reading. Parts of it are also sung at 1 Chronicles 16, in David&rsquo;s day.')
+# --- Psalms 108 -----------------------------------------------------------------------------------------------
+def _P108(es, v=1, txt=None):
+    return '<a href="psalms-108.%shtml#v108-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 108:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('kinnor', add=' &#11088; ' + _P108(False, 2) + ' (now on these pages): <em>hannevel vekhinnor</em>, &lsquo;harp and lyre&rsquo;, told to awake.')
+_dict155_es('kinnor', add=' &#11088; ' + _P108(True, 2) + ' (ya en estas p&aacute;ginas): <em>hannevel vekhinnor</em>, &laquo;arpa y lira&raquo;, a las que se manda despertar.')
+_dict155_en('chesed', add=' &#11088; ' + _P108(False, 4) + ' (now on these pages): steadfast love great <span data-heb="מעל שמים">&lsquo;above the heavens&rsquo;, a phrase that stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es('chesed', add=' &#11088; ' + _P108(True, 4) + ' (ya en estas p&aacute;ginas): el amor leal es grande <span data-heb="מעל שמים">&laquo;por encima de los cielos&raquo;, una frase que est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>.')
+
+ART_SKIPPED["psalms108"] = "Psalm 108 joins parts of Psalms 57 and 60 and has no scene of its own; no art search was made for it on 2026-12-14, so the page carries none."
+CHRON_CHAPTERS["psalms108"] = dict(era='monarchy',
+    when='&ldquo;My heart is steadfast, God&rdquo;: a song of David made of the end of Psalm 57 and the second half of Psalm 60. The singer wakes the dawn with harp and lyre, gives thanks among the nations, and asks for rescue; God&rsquo;s word over Shechem, Gilead, Moab, Edom and Philistia is recalled; the prayer ends asking for help, for human salvation is vain.',
+    clock='The heading names David. The two psalms it draws on have their own headings, set in the flight from Saul and in David&rsquo;s wars; when they were joined, the text does not say. It is filed here under the monarchy, by the heading.')
