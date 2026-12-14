@@ -73973,3 +73973,24 @@ ART_SKIPPED["psalms82"] = "Searched Wikimedia Commons on 2026-12-14 for art of P
 CHRON_CHAPTERS["psalms82"] = dict(era='monarchy',
     when='A psalm of Asaph: God takes his stand in the assembly of God and judges in the midst of gods, charging them to do right by the poor and the fatherless; they walk in darkness and the foundations of the earth are shaken; though called gods and sons of the Most High, they will die like men, and the psalm ends by asking God to rise and judge the earth.',
     clock='The heading names Asaph and gives no occasion. The psalm is not dated, and it is filed here under the monarchy with the other psalms headed with Asaph&rsquo;s name.')
+# --- Psalms 77 ------------------------------------------------------------------------------------------------
+def _P77(es, v=1, txt=None):
+    return '<a href="psalms-77.%shtml#v77-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 77:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('tsarah', add=' &#11088; ' + _P77(False, 2) + ' (now on these pages): <span data-heb="ביום צרתי">&lsquo;in the day of my distress&rsquo; stands in three verses of the Hebrew Bible</span>.')
+_dict155_es('tsarah', add=' &#11088; ' + _P77(True, 2) + ' (ya en estas páginas): <span data-heb="ביום צרתי">&laquo;en el día de mi angustia&raquo; está en tres versículos de la Biblia hebrea</span>.')
+_dict155_en('zanach', add=' &#11088; ' + _P77(False, 7) + ' (now on these pages): <span data-heb="הלעולמים יזנח">&lsquo;will he cast off forever?&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('zanach', add=' &#11088; ' + _P77(True, 7) + ' (ya en estas páginas): <span data-heb="הלעולמים יזנח">&laquo;¿desechará para siempre?&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('chesed', add=' &#11088; ' + _P77(False, 8) + ' (now on these pages): <span data-heb="האפס לנצח חסדו">&lsquo;has his steadfast love ceased for good?&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('chesed', add=' &#11088; ' + _P77(True, 8) + ' (ya en estas páginas): <span data-heb="האפס לנצח חסדו">&laquo;¿ha cesado para siempre su misericordia?&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('pele', add=' &#11088; ' + _P77(False, 14) + ' (now on these pages): <span data-heb="אתה האל עשה פלא">&lsquo;you are the God who does wonders&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('pele', add=' &#11088; ' + _P77(True, 14) + ' (ya en estas páginas): <span data-heb="אתה האל עשה פלא">&laquo;tú eres el Dios que hace maravillas&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('tehom', add=' &#11088; ' + _P77(False, 16) + ' (now on these pages): <span data-heb="אף ירגזו תהמות">&lsquo;the very depths trembled&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('tehom', add=' &#11088; ' + _P77(True, 16) + ' (ya en estas páginas): <span data-heb="אף ירגזו תהמות">&laquo;los mismos abismos temblaron&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('raam', add=' &#11088; ' + _P77(False, 18) + ' (now on these pages): <span data-heb="קול רעמך בגלגל">&lsquo;the voice of your thunder was in the whirlwind&rsquo; stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('raam', add=' &#11088; ' + _P77(True, 18) + ' (ya en estas páginas): <span data-heb="קול רעמך בגלגל">&laquo;la voz de tu trueno estaba en el torbellino&raquo; está en un solo versículo de la Biblia hebrea</span>.')
+
+ART_SKIPPED["psalms77"] = "Searched Wikimedia Commons on 2026-12-14 for art of Psalm 77 (the way through the sea, the waters saw you); the searches returned no picture that fit the psalm, so the page carries none."
+CHRON_CHAPTERS["psalms77"] = dict(era='monarchy',
+    when='&ldquo;My voice to God, and I will cry out&rdquo;: in the day of distress, a sleepless night and a soul that refuses comfort. Has the Lord cast off forever, has his steadfast love ceased, has God forgotten to be gracious? The wound is the changing of the right hand of the Most High. Then the turn: I will remember the deeds of Jah, the God who does wonders; the waters saw you and writhed, your way was through the sea and your footprints were not known; you led your people like a flock by the hand of Moses and Aaron.',
+    clock='The heading names Jeduthun and Asaph; the psalm names no event of its own time, only the exodus of the past. It is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
