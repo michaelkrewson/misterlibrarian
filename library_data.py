@@ -75380,6 +75380,69 @@ CHRON_CHAPTERS["isa3"] = dict(era='monarchy',
     when='Jehovah takes away from Jerusalem and Judah every support, from bread and water to judges, prophets and captains; boys and women rule; he brings a case against the elders who have devoured the vineyard, and the finery of the daughters of Zion gives way to sackcloth and mourning.',
     clock='The chapter names no king or year. It is filed under the monarchy with the early oracles about Judah and Jerusalem that open the book.')
 
+# --- Psalms 132 ------------------------------------------------------------------------------------------------
+def _P132(es, v=1, txt=None):
+    return '<a href="psalms-132.%shtml#v132-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 132:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('chasid', add=' &#11088; ' + _P132(False, 9) + ' (now on these pages): asks that God&rsquo;s loyal ones shout for joy; verse 16 says they will.')
+_dict155_es('chasid', add=' &#11088; ' + _P132(True, 9) + ' (ya en estas páginas): pide que los leales de Dios griten de gozo; el versículo 16 dice que lo harán.')
+_dict155_en('qeren', add=' &#11088; ' + _P132(False, 17) + ' (now on these pages): a horn made to sprout for David.')
+_dict155_es('qeren', add=' &#11088; ' + _P132(True, 17) + ' (ya en estas páginas): un cuerno que se hace brotar para David.')
+_dict155_en('ner', add=' &#11088; ' + _P132(False, 17) + ' (now on these pages): a lamp set in order for the anointed one.')
+_dict155_es('ner', add=' &#11088; ' + _P132(True, 17) + ' (ya en estas páginas): una lámpara puesta en orden para el ungido.')
+_dict155_en('nezer', add=' &#11088; ' + _P132(False, 18) + ' (now on these pages): the crown that blossoms on David&rsquo;s anointed.')
+_dict155_es('nezer', add=' &#11088; ' + _P132(True, 18) + ' (ya en estas páginas): la corona que florece sobre el ungido de David.')
+_dict155_en('hypopodion', add=' &#11088; ' + _P132(False, 7) + ' (now on these pages): &lsquo;the footstool of his feet&rsquo;, where the worshippers bow.')
+_dict155_es('hypopodion', add=' &#11088; ' + _P132(True, 7) + ' (ya en estas páginas): &laquo;el estrado de sus pies&raquo;, donde se postran los que adoran.')
+_dict155_en('menuchah', add=' &#11088; ' + _P132(False, 14) + ' (now on these pages): &lsquo;This is my resting place forever and ever&rsquo;, said of Zion.')
+_dict155_es('menuchah', add=' &#11088; ' + _P132(True, 14) + ' (ya en estas páginas): &laquo;Este es mi lugar de reposo por siempre jamás&raquo;, dicho de Sión.')
+_dict155_en('mashiach', add=' &#11088; ' + _P132(False, 10) + ' (now on these pages): &lsquo;your anointed&rsquo;, the king of David&rsquo;s line.')
+_dict155_es('mashiach', add=' &#11088; ' + _P132(True, 10) + ' (ya en estas páginas): &laquo;tu ungido&raquo;, el rey de la línea de David.')
+_dict155_en('aron', add=' &#11088; ' + _P132(False, 8) + ' (now on these pages): &lsquo;the ark of your strength&rsquo;.')
+_dict155_es('aron', add=' &#11088; ' + _P132(True, 8) + ' (ya en estas páginas): &laquo;el arca de tu fortaleza&raquo;.')
+_dict155_en('edut', add=' &#11088; ' + _P132(False, 12) + ' (now on these pages): &lsquo;my testimony that I will teach them&rsquo;.')
+_dict155_es('edut', add=' &#11088; ' + _P132(True, 12) + ' (ya en estas páginas): &laquo;mi testimonio que yo les enseñaré&raquo;.')
+_dict155_en('kisse', add=' &#11088; ' + _P132(False, 11) + ' (now on these pages): a descendant set on David&rsquo;s throne.')
+_dict155_es('kisse', add=' &#11088; ' + _P132(True, 11) + ' (ya en estas páginas): un descendiente puesto en el trono de David.')
+_dict155_en('mishkan', add=' &#11088; ' + _P132(False, 5) + ' (now on these pages): dwellings sought for the Mighty One of Jacob.')
+_dict155_es('mishkan', add=' &#11088; ' + _P132(True, 5) + ' (ya en estas páginas): moradas que se buscan para el Fuerte de Jacob.')
+_dict155_en('tsemach', add=' &#11088; ' + _P132(False, 17) + ' (now on these pages): the verb of this noun: a horn made to sprout.')
+_dict155_es('tsemach', add=' &#11088; ' + _P132(True, 17) + ' (ya en estas páginas): el verbo de este sustantivo: un cuerno que se hace brotar.')
+_dict155_en('tsedeq', add=' &#11088; ' + _P132(False, 9) + ' (now on these pages): priests clothed with righteousness.')
+_dict155_es('tsedeq', add=' &#11088; ' + _P132(True, 9) + ' (ya en estas páginas): sacerdotes vestidos de justicia.')
+_dict155_en('evyon', add=' &#11088; ' + _P132(False, 15) + ' (now on these pages): Zion&rsquo;s needy satisfied with bread.')
+_dict155_es('evyon', add=' &#11088; ' + _P132(True, 15) + ' (ya en estas páginas): los necesitados de Sión saciados de pan.')
+_dict155_en('bachar', add=' &#11088; ' + _P132(False, 13) + ' (now on these pages): Jehovah has chosen Zion.')
+_dict155_es('bachar', add=' &#11088; ' + _P132(True, 13) + ' (ya en estas páginas): Jehová ha escogido a Sión.')
+
+DICTIONARY.append(('avir', 'avir', 'אָבִיר', 'avir',
+    'MIGHTY ONE &mdash; a title of God in the phrase <em>avir Ya&rsquo;aqov</em>, &lsquo;the Mighty One of Jacob&rsquo;. ' + _P132(False, 2) + ' and ' + _P132(False, 5) + ': David vows to find dwellings for him. It is also in Jacob&rsquo;s blessing of Joseph (<a href="genesis-49.html#v49-24">Genesis 49:24</a>) and twice in Isaiah (<a href="isaiah-49.html#v49-26">49:26</a>; <a href="isaiah-60.html#v60-16">60:16</a>).',
+    ('Genesis', 49, 24)))
+DICTIONARY_ES['avir'] = ('avir', 'EL FUERTE &mdash; un título de Dios en la expresión <em>avir Ya&rsquo;aqov</em>, &laquo;el Fuerte de Jacob&raquo;. ' + _P132(True, 2) + ' y ' + _P132(True, 5) + ': David hace voto de hallarle moradas. Está también en la bendición de Jacob a José (<a href="genesis-49.es.html#v49-24">Génesis 49:24</a>) y dos veces en Isaías (<a href="isaiah-49.es.html#v49-26">49:26</a>; <a href="isaiah-60.es.html#v60-16">60:16</a>).')
+
+_ency155_en('kiriath-jearim', add=' &#11088; ' + _P132(False, 6) + ' (now on these pages) speaks of finding it &lsquo;in the fields of Jaar&rsquo;, which many take to mean this town.')
+_ency155_es('kiriath-jearim', add=' &#11088; ' + _P132(True, 6) + ' (ya en estas páginas) habla de hallarla &laquo;en los campos de Jaar&raquo;, que muchos entienden de esta villa.')
+_ency155_en('david', add=' &#11088; ' + _P132(False, 1) + ' (now on these pages) recalls his vow to find a place for the ark, and God&rsquo;s oath to him.')
+_ency155_es('david', add=' &#11088; ' + _P132(True, 1) + ' (ya en estas páginas) recuerda su voto de hallar un lugar para el arca, y el juramento de Dios a él.')
+
+CHRON_CHAPTERS["psalms132"] = dict(era='monarchy',
+    when="&ldquo;Remember, Jehovah, for David&rdquo;: a song of ascents that recalls David&rsquo;s vow to house the ark and answers it with God&rsquo;s oath to David and choice of Zion.",
+    clock="Undated: the heading names no author or event. It speaks of David in the third person and stands among the songs of ascents, Psalms 120&ndash;134.")
+
+CHAPTER_ART["psalms132"] = [dict(
+    file="tissot-david-dancing-before-the-ark.jpg",
+    title="David dancing before the ark", title_es="David danza delante del arca",
+    artist="James Tissot", year="1900",
+    location="John Rylands Library, Manchester (Special Collections R16279)",
+    location_es="Biblioteca John Rylands, Mánchester (Colecciones Especiales R16279)",
+    alt="A pen-and-ink sketch. In the center a barefoot figure in a loose, flying robe whirls on one leg with his arms raised over his head. Behind him hangs a draped tent or canopy with a pointed top; to the left a woman holds up two small cymbals and a man beside her plays a long horn; to the right more figures press forward.",
+    alt_es="Un boceto a pluma. En el centro una figura descalza con una túnica suelta gira sobre una pierna con los brazos en alto. Detrás cuelga una tienda o dosel de punta; a la izquierda una mujer alza dos pequeños címbalos y un hombre a su lado toca un cuerno largo; a la derecha se agolpan más figuras.",
+    note="Psalm 132:8. The psalm asks Jehovah to rise to his resting place with the ark. Tissot sketched the day David brought it up, as told in 2 Samuel 6; the psalm itself names no dancing.",
+    note_es="Salmo 132:8. El salmo pide a Jehová que se levante hacia su lugar de reposo con el arca. Tissot dibujó el día en que David la subió, como lo cuenta 2 Samuel 6; el salmo mismo no nombra ninguna danza.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Tissot_Drawing_296_David_dancing_before_the_ark_2_Samuel_6_14_for_Brunoff_283_David_danse_devant_l%27arche.jpg",
+)]
+
 # --- Psalms 137 -----------------------------------------------------------------------------------------------
 def _P137(es, v=1, txt=None):
     return '<a href="psalms-137.%shtml#v137-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 137:%d' % ('Salmo' if es else 'Psalm', v)))
