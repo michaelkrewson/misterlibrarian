@@ -29,7 +29,7 @@ the library stays connected whichever order we take.
 | 1 | Psalms 115 | **IN PROGRESS (PR #1420)**  |
 | 2 | Psalms 123 | **IN PROGRESS (PR #1425)**  |
 | 3 | Psalms 124 | **IN PROGRESS (PR #1426)**  |
-| 4 | Psalms 125 |  |
+| 4 | Psalms 125 | **IN PROGRESS (PR #1427)**  |
 | 5 | Psalms 129 |  |
 | 6 | Psalms 131 |  |
 | 7 | Psalms 132 |  |
