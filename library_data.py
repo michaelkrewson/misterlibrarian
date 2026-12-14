@@ -74099,3 +74099,21 @@ ART_SKIPPED["psalms80"] = "Searched Wikimedia Commons on 2026-12-14 for art of P
 CHRON_CHAPTERS["psalms80"] = dict(era='monarchy',
     when='&ldquo;Give ear, Shepherd of Israel&rdquo;: you who are enthroned on the cherubim, shine forth before Ephraim, Benjamin and Manasseh. Three times the refrain &ldquo;restore us; make your face shine.&rdquo; How long will you smoke against the prayer of your people? You pulled up a vine from Egypt and planted it, and it filled the land from the sea to the River; why have you broken its walls, so that the boar ravages it? Turn back and take note of this vine, let your hand be on the man of your right hand, and give us life.',
     clock='The heading names Asaph and the tune &ldquo;Shoshannim&rdquo;; the psalm names the northern tribes and no king, and a defeat is implied but not dated. It is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
+
+# --- Psalms 83 ------------------------------------------------------------------------------------------------
+def _P83(es, v=1, txt=None):
+    return '<a href="psalms-83.%shtml#v83-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 83:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('charash', add=' &#11088; ' + _P83(False, 1) + ' (now on these pages): <em>al-techerash</em>, &lsquo;do not be silent&rsquo;, asked of God.')
+_dict155_es('charash', add=' &#11088; ' + _P83(True, 1) + ' (ya en estas páginas): <em>al-techerash</em>, &laquo;no calles&raquo;, pedido a Dios.')
+_dict155_en('zeroa', add=' &#11088; ' + _P83(False, 8) + ' (now on these pages): Assyria as <span data-heb="זרוע לבני לוט">&lsquo;an arm for the sons of Lot&rsquo;, which stands in one verse of the Hebrew Bible</span>.')
+_dict155_es('zeroa', add=' &#11088; ' + _P83(True, 8) + ' (ya en estas páginas): Asiria como <span data-heb="זרוע לבני לוט">&laquo;un brazo para los hijos de Lot&raquo;, que está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en('nachal', add=' &#11088; ' + _P83(False, 9) + ' (now on these pages): <span data-heb="נחל קישון">&lsquo;the torrent Kishon&rsquo; stands in five verses of the Hebrew Bible</span>.')
+_dict155_es('nachal', add=' &#11088; ' + _P83(True, 9) + ' (ya en estas páginas): <span data-heb="נחל קישון">&laquo;el torrente Cisón&raquo; está en cinco versículos de la Biblia hebrea</span>.')
+_dict155_en('elyon', add=' &#11088; ' + _P83(False, 18) + ' (now on these pages): <span data-heb="עליון על כל הארץ">&lsquo;Most High over all the earth&rsquo; stands in two verses of the Hebrew Bible</span>.')
+_dict155_es('elyon', add=' &#11088; ' + _P83(True, 18) + ' (ya en estas páginas): <span data-heb="עליון על כל הארץ">&laquo;Altísimo sobre toda la tierra&raquo; está en dos versículos de la Biblia hebrea</span>.')
+
+ART_SKIPPED["psalms83"] = "Searched Wikimedia Commons on 2026-12-14 for art of Psalm 83 (the confederacy against Israel, Sisera at the Kishon); the searches returned no picture that fit the psalm, so the page carries none."
+CHRON_CHAPTERS["psalms83"] = dict(era='monarchy',
+    when='&ldquo;O God, do not keep quiet&rdquo;: your enemies are in an uproar and plot to wipe out the name of Israel; Edom and the Ishmaelites, Moab and the Hagrites, Gebal, Ammon and Amalek, Philistia and Tyre make a covenant, and Assyria has joined them. Do to them as to Midian, Sisera and Jabin; make them like whirling dust and stubble; fill their faces with shame that they may seek your name, and know that you alone, Jehovah, are Most High over all the earth.',
+    clock='The heading names Asaph; the psalm names a list of peoples but no king and no battle of its own time. It is not dated, and it is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
