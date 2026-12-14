@@ -73144,10 +73144,10 @@ DICTIONARY_ES["geber"] = ("g&eacute;ver",
     'UN HOMBRE FUERTE &mdash;el var&oacute;n visto como el que tiene fuerza, y la ra&iacute;z de <em>gibb&oacute;r</em>, &laquo;poderoso&raquo;. ' + _P52(True, 7) + ' (ya en estas p&aacute;ginas): <span data-heb="הנה הגבר">&laquo;mira &mdash;el hombre fuerte&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, los justos se&ntilde;alando al hombre que no puso a Dios por su fortaleza, y responde al <em>gibb&oacute;r</em> del vers&iacute;culo 1, &laquo;poderoso&raquo;, dicho del mismo jactancioso. Las dos formas est&aacute;n tambi&eacute;n en las dos versiones de una misma l&iacute;nea, <em>gibb&oacute;r tam&iacute;m</em> en <a href="2-samuel-22.es.html#v22-26">2 Samuel 22:26</a> y <em>g&eacute;ver tam&iacute;m</em> en <a href="psalms-18.es.html#v18-25">Salmo 18:25</a> (ambos ya en estas p&aacute;ginas). &#9888; El estante: <span class="tag t-rv60">RV60</span> &laquo;el hombre que no puso a Dios&raquo;, <span class="tag t-nvi">NVI</span> &laquo;al hombre que no busc&oacute; refugio en Dios&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;el hombre f&iacute;sicamente capacitado&raquo;.')
 
 DICTIONARY.append(("remiyah", "remiyah", "רְמִיָּה", "remiyyah",
-    'DECEIT &mdash; a word for treacherous dealing, kin to <em><a href="dictionary.html#mirmah">mirmah</a></em>. ' + _P52(False, 2) + ' (now on these pages): <span data-heb="עשה רמיה">&lsquo;working deceit&rsquo; stands in two verses of the Hebrew Bible</span>, here and Psalm 101:7 (not yet on these pages), and in the psalm it is the razor, or the tongue, that works it; verse 4 then calls the tongue <em>lashon mirmah</em>, &lsquo;deceitful tongue&rsquo;, two words of one root. &#9888; The shelf prints &lsquo;working deceitfully&rsquo; (<span class="tag t-kjv">KJV</span>, <span class="tag t-asv">ASV</span>, <span class="tag t-nwt">NWT&nbsp;1984</span>) and &lsquo;thou hast wrought deceit&rsquo; (<span class="tag t-douay">Douay</span>).',
+    'DECEIT &mdash; a word for treacherous dealing, kin to <em><a href="dictionary.html#mirmah">mirmah</a></em>. ' + _P52(False, 2) + ' (now on these pages): <span data-heb="עשה רמיה">&lsquo;working deceit&rsquo; stands in two verses of the Hebrew Bible</span>, here and <a href="psalms-101.html#v101-7">Psalm 101:7</a> (now on these pages), and in the psalm it is the razor, or the tongue, that works it; verse 4 then calls the tongue <em>lashon mirmah</em>, &lsquo;deceitful tongue&rsquo;, two words of one root. &#9888; The shelf prints &lsquo;working deceitfully&rsquo; (<span class="tag t-kjv">KJV</span>, <span class="tag t-asv">ASV</span>, <span class="tag t-nwt">NWT&nbsp;1984</span>) and &lsquo;thou hast wrought deceit&rsquo; (<span class="tag t-douay">Douay</span>).',
     ("Psalms", 52, 2)))
 DICTIONARY_ES["remiyah"] = ("remiyy&aacute;h",
-    'ENGA&Ntilde;O &mdash;una palabra para el trato traicionero, pariente de <em><a href="diccionario.html#mirmah">mirm&aacute;h</a></em>. ' + _P52(True, 2) + ' (ya en estas p&aacute;ginas): <span data-heb="עשה רמיה">&laquo;haciendo enga&ntilde;o&raquo; est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, aqu&iacute; y Salmo 101:7 (todav&iacute;a no en estas p&aacute;ginas), y en el salmo es la navaja, o la lengua, la que lo hace; el vers&iacute;culo 4 llama luego a la lengua <em>lash&oacute;n mirm&aacute;h</em>, &laquo;lengua enga&ntilde;osa&raquo;, dos palabras de una ra&iacute;z. &#9888; El estante: <span class="tag t-rv60">RV60</span> &laquo;hace enga&ntilde;o&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;obra enga&ntilde;osamente&raquo;.')
+    'ENGA&Ntilde;O &mdash;una palabra para el trato traicionero, pariente de <em><a href="diccionario.html#mirmah">mirm&aacute;h</a></em>. ' + _P52(True, 2) + ' (ya en estas p&aacute;ginas): <span data-heb="עשה רמיה">&laquo;haciendo enga&ntilde;o&raquo; est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, aqu&iacute; y <a href="psalms-101.es.html#v101-7">Salmo 101:7</a> (ya en estas p&aacute;ginas), y en el salmo es la navaja, o la lengua, la que lo hace; el vers&iacute;culo 4 llama luego a la lengua <em>lash&oacute;n mirm&aacute;h</em>, &laquo;lengua enga&ntilde;osa&raquo;, dos palabras de una ra&iacute;z. &#9888; El estante: <span class="tag t-rv60">RV60</span> &laquo;hace enga&ntilde;o&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;obra enga&ntilde;osamente&raquo;.')
 
 _dict155_en('havvah', add=' &#11088; ' + _P52(False, 2) + ' (now on these pages): <span data-heb="הוות תחשב">&lsquo;ruinous things your tongue plans&rsquo; (<em>havvot tachshov</em>) stands in one verse</span>, and the singular comes back at 52:7, <span data-heb="בהותו">&lsquo;by his ruinous things&rsquo; (<em>behavvato</em>), one verse</span>: the strong man made himself strong by what the tongue planned. <a href="psalms-5.html#v5-9">Psalm 5:9</a> (now on these pages): &lsquo;their inward part is ruin&rsquo;.')
 _dict155_es('havvah', add=' &#11088; ' + _P52(True, 2) + ' (ya en estas p&aacute;ginas): <span data-heb="הוות תחשב">&laquo;cosas ruinosas planea tu lengua&raquo; (<em>havv&oacute;t tajsh&oacute;v</em>) est&aacute; en un solo vers&iacute;culo</span>, y el singular vuelve en 52:7, <span data-heb="בהותו">&laquo;con sus cosas ruinosas&raquo; (<em>behavvat&oacute;</em>), un solo vers&iacute;culo</span>: el hombre fuerte se hizo fuerte con lo que la lengua planeaba. <a href="psalms-5.es.html#v5-9">Salmo 5:9</a> (ya en estas p&aacute;ginas): &laquo;su interior es ruina&raquo;.')
@@ -74516,3 +74516,40 @@ CHAPTER_ART["psalms92"] = [dict(
 CHRON_CHAPTERS["psalms92"] = dict(era='monarchy',
     when='&ldquo;A psalm, a song for the sabbath day&rdquo;: it is good to give thanks to Jehovah, morning and night, with ten strings, harp and lyre. The wicked sprout like grass only to be destroyed, while the speaker&rsquo;s horn is raised and the righteous grow like a date palm and a cedar in Lebanon, planted in God&rsquo;s house and fruitful into old age.',
     clock='The heading assigns it to the sabbath and names no author, event or date. It is filed here under the monarchy as an undated psalm.')
+
+# --- Psalms 101 -----------------------------------------------------------------------------------------------
+def _P101(es, v=1, txt=None):
+    return '<a href="psalms-101.%shtml#v101-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 101:%d' % ('Salmo' if es else 'Psalm', v)))
+
+for _slug, _v, _en, _es in (
+    ('chesed', 1, '‘steadfast love and justice’, the two things the speaker sings before saying how his house will be run', '«amor leal y justicia», las dos cosas que se cantan antes de decir cómo se regirá la casa'),
+    ('mishpat', 1, 'justice beside steadfast love at the head of a ruler’s vows', 'la justicia junto al amor leal al frente de los votos de un gobernante'),
+    ('tamim', 2, 'the ‘blameless way’, studied by the speaker and walked by his servant', 'el «camino intachable», que el que habla estudia y su servidor recorre'),
+    ('tom', 2, '‘in the integrity of my heart’ within the house', '«con la integridad de mi corazón» dentro de la casa'),
+    ('beliyaal', 3, 'a ‘worthless thing’ not to be set before the eyes', 'una «cosa que no vale» que no se ha de poner ante los ojos'),
+    ('davaq', 3, 'the doing of those who swerve ‘shall not cling to me’', 'el proceder de los que se desvían «no se me pegará»'),
+    ('seter', 5, 'slander of a neighbor done ‘in secret’', 'la calumnia contra el prójimo hecha «en secreto»'),
+    ('tsamat', 5, '‘him I will destroy’, and again in the last verse', '«a ese lo destruiré», y de nuevo en el último versículo'),
+    ('sheqer', 7, 'no speaker of lies stands before his eyes', 'ningún mentiroso se mantiene ante sus ojos'),
+    ('karat', 8, 'to cut off the workers of iniquity from Jehovah’s city', 'cortar de la ciudad de Jehová a los que hacen iniquidad'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _P101(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _P101(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_ency155_en('david', add=' &#11088; ' + _P101(False, 1) + ' (now on these pages): a psalm of David in which the speaker vows how he will run his house and the city of Jehovah.')
+_ency155_es('david', add=' &#11088; ' + _P101(True, 1) + ' (ya en estas p&aacute;ginas): un salmo de David en el que se promete cómo se regirán su casa y la ciudad de Jehová.')
+
+CHAPTER_ART["psalms101"] = [dict(
+    file="terbrugghen-david-harp-angels.jpg",
+    title="King David Playing the Harp among Angels", title_es="El rey David tocando el arpa entre ángeles",
+    artist="Hendrick ter Brugghen", year="1628",
+    location="National Museum in Warsaw", location_es="Museo Nacional de Varsovia",
+    alt="An old, white-bearded king in a crown and a heavy gold and red cloak plays a large harp and looks out at the viewer, while winged young angels lean in around him and an open music book lies on a table.",
+    note="The psalm is headed with David’s name and opens, ‘to you, Jehovah, I will make music.’",
+    note_es="El salmo lleva el nombre de David y empieza: «a ti, Jehová, haré música».",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Hendrick_ter_Brugghen_-_King_David_playing_the_harp_among_angels_-_M.Ob.529_MNW_-_National_Museum_in_Warsaw.jpg",
+)]
+CHRON_CHAPTERS["psalms101"] = dict(era='monarchy',
+    when='A psalm of David in eight verses: &ldquo;Of steadfast love and justice I will sing.&rdquo; The speaker vows to walk with integrity inside his house, to keep worthless things from his eyes, to silence the secret slanderer and refuse the proud, to choose the faithful as servants and turn out the deceitful, and morning by morning to cut off evildoers from the city of Jehovah.',
+    clock='Undated. The heading says &ldquo;of David&rdquo; and the psalm names no event; it speaks as one who has a household and a city to govern, and is filed here with the psalms of the monarchy.')
