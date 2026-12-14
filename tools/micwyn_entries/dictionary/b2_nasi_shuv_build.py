@@ -1,7 +1,7 @@
 from ld import *
 W='נשיא'
 intro,md,N=every('*Nasi*',['5387a'],'occurs, in the sense of a chief or prince, in','The word spelled the same way that means mist or vapour is left out. ')
-isP=isbd('P/prince','Prince')
+isP=isbd('P/prince','Prince','William Baur')
 body=f"""**Nasi** (נָשִׂיא) is a Hebrew noun for a chief or prince: the head of a tribe or clan, a ruler, and in the book of Ezekiel the coming leader of Israel.«bdb»
 
 ## At a glance
@@ -48,7 +48,7 @@ pub('nasi','Nasi (Hebrew word)','The Hebrew word for a chief or prince: what it 
 from ld import *
 W='שוב'
 intro,md,N=every('The verb *shuv*',['7725'],'occurs in')
-isR=isbd('R/repentance','Repentance')
+isR=isbd('R/repentance','Repentance','Byron H. Dement')
 body=f"""**Shuv** (שׁוּב) is the Hebrew verb for turning back and returning: going back to a place or a person, giving something back, and turning from a way of life, so that it is also the chief word for repentance.«bdb»{isR}
 
 ## At a glance

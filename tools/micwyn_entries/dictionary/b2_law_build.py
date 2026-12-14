@@ -78,7 +78,7 @@ In later Hebrew the word comes to mean a convert to Judaism, a proselyte.«klein
 pub('ger','Ger (Hebrew word)','The Hebrew word for a resident stranger or sojourner: what it means and every verse',body,'גר',intro,md)
 
 # goel
-intro,md,N=every('The verb *gaal*, with *goel*,',['1350a'],'occurs, in the sense of redeeming, in','A second verb spelled the same way, meaning to defile, is left out. ')
+intro,md,N=every('The verb *gaal*, with *goel*,',['1350a','1350b'],'occurs, in the sense of redeeming, in','The count takes in the noun for redemption in Isaiah 63:4. A second verb spelled the same way, meaning to defile, is left out. ')
 isG=isbd('G/goel','Goel','Arthur L. Breslich')
 body=f"""**Goel** (גֹּאֵל) is the Hebrew word for a redeemer: the near relative who had the right and duty to act for a kinsman, and, by extension, God as the redeemer of his people. It is the participle of the verb *gaal*, to redeem.«bdb»{isG}
 
@@ -180,7 +180,7 @@ The part of speech and meanings follow the Brown–Driver–Briggs lexicon.«bdb
 
 ## Asking after someone
 
-To ask about a person's *shalom* is to ask how he is, and the word was the common friendly greeting and farewell.{isP} Joseph "asked after their peace" and then asked whether their father was well.«mt:Genesis 43:27» At Haran Jacob asks, "Is he well?"«mt:Genesis 29:6» David sends his young son to "look after your brothers' welfare".«mt:1 Samuel 17:18» The elders of Bethlehem ask Samuel, "Is your coming peace?"«mt:1 Samuel 16:4»
+To ask about a person's *shalom* is to ask how he is, and the word was the common friendly greeting and farewell.{isP} Joseph "asked after their peace" and then asked whether their father was well.«mt:Genesis 43:27» At Haran Jacob asks, "Is he well?"«mt:Genesis 29:6» Jesse sends David to the army to "look after your brothers' welfare".«mt:1 Samuel 17:18» The elders of Bethlehem ask Samuel, "Is your coming peace?"«mt:1 Samuel 16:4»
 
 ## Friendship and quiet
 
@@ -196,7 +196,7 @@ Peace from enemies, with the prosperity it brought, was the great desire of the 
 
 ## Origin and later usage
 
-Klein traces the noun to the root *shalah*, and lists related words for completeness, welfare and peace in Aramaic, Arabic, Ugaritic and Akkadian. In Hebrew it remains the most common greeting.«klein» Jastrow quotes a rabbinic saying on the greatness of peace, since the priestly blessing ends with it.«jastrow»
+Klein traces the noun to the root *shalah*, and lists related words for completeness, welfare and peace in Aramaic, Arabic, Ugaritic and Akkadian. In Hebrew it remains the most common greeting.«klein» Jastrow quotes a rabbinic saying on the greatness of peace: all benedictions, good tidings and consolations close with it.«jastrow»
 """
 pub('shalom','Shalom (Hebrew word)','The Hebrew word for peace, welfare and wholeness: what it means and every verse',body,'שלום',intro,md)
 

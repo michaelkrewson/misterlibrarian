@@ -159,7 +159,7 @@ It is used as well of consulting other gods and the dead.«bdb» Ahaziah sends t
 
 ## Seeking God
 
-In prayer and worship it means to seek God himself.«bdb» Deuteronomy promises that from exile "you will seek Jehovah your God, and you will find him".«mt:Deuteronomy 4:29» Amos gives the word of Jehovah, "Seek me, and live",«mt:Amos 5:4» and Isaiah urges, "Seek Jehovah while he can be found".«mt:Isaiah 55:6»
+In prayer and worship it means to seek God himself.«bdb» Deuteronomy promises the exiles that they will find Jehovah "if you search for him with all your heart and all your soul".«mt:Deuteronomy 4:29» Amos gives the word of Jehovah, "Seek me, and live",«mt:Amos 5:4» and Isaiah urges, "Seek Jehovah while he can be found".«mt:Isaiah 55:6»
 
 ## Investigating and requiring
 
@@ -198,7 +198,7 @@ The same verb says that God was sorry. Before the flood "Jehovah regretted that 
 
 ## God does not change his mind
 
-Other passages deny that God regrets as people do. Balaam says, "God is not a man, that he should lie, nor a son of man, that he should relent".«mt:Numbers 23:19» Samuel tells Saul that the one who is Israel's strength "is not a human, that he should regret".«mt:1 Samuel 15:29» The word is used of people too: God avoids taking Israel by the Philistine road, "lest the people change their minds when they see war".«mt:Exodus 13:17»
+Other passages deny that God regrets as people do. Balaam says, "God is not a man, that he should lie, nor a son of man, that he should relent".«mt:Numbers 23:19» Samuel tells Saul that "the Everlasting One of Israel will not lie and will not regret; for he is not a human, that he should regret".«mt:1 Samuel 15:29» The word is used of people too: God avoids taking Israel by the Philistine road, "lest the people change their minds when they see war".«mt:Exodus 13:17»
 
 ## Origin and later usage
 

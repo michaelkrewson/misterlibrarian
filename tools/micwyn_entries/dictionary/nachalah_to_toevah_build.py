@@ -45,7 +45,7 @@ Jastrow's dictionary of rabbinic Hebrew and Aramaic gives inheritance and right 
 pubd('nachalah','Nachalah (Hebrew word)','The Hebrew word for an inheritance, above all land: what it means and every verse',body,lex('נחלה'),intro,md)
 
 # mishpat
-intro,md,N=every('*Mishpat*','mishpat','Forms of the related participle, meaning *judge*, are left out. ')
+intro,md,N=every('*Mishpat*','mishpat','Forms of the related participle, meaning *judge*, are left out. The list includes one place name, En-mishpat (Genesis 14:7). ')
 isJ=isbd('J/judging-judgment','Judging; Judgment','H. E. Jacobs')
 body=f"""**Mishpat** (מִשְׁפָּט) is a Hebrew noun for judgment in all its stages and for the justice a judgment ought to give; it also means a legal ruling, a person's due, and a custom or manner.«bdb»
 
