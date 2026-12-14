@@ -75379,3 +75379,23 @@ CHAPTER_ART["isa3"] = [dict(
 CHRON_CHAPTERS["isa3"] = dict(era='monarchy',
     when='Jehovah takes away from Jerusalem and Judah every support, from bread and water to judges, prophets and captains; boys and women rule; he brings a case against the elders who have devoured the vineyard, and the finery of the daughters of Zion gives way to sackcloth and mourning.',
     clock='The chapter names no king or year. It is filed under the monarchy with the early oracles about Judah and Jerusalem that open the book.')
+
+# --- Psalms 135 -----------------------------------------------------------------------------------------------
+def _P135(es, v=1, txt=None):
+    return '<a href="psalms-135.%shtml#v135-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 135:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('nacham', old='and Psalm 135:14 &mdash;', new='and ' + _P135(False, 14) + ' &mdash;')
+_dict155_en('mofet', old='Psalm 135:9)', new=_P135(False, 9) + ')')
+_dict155_en('segullah', add=' &#11088; ' + _P135(False, 4) + ' (now on these pages): &lsquo;Jah has chosen Jacob for himself, Israel for his treasured possession.&rsquo;')
+_dict155_es('segullah', add=' &#11088; ' + _P135(True, 4) + ' (ya en estas páginas): «Jah ha escogido a Jacob para sí, a Israel como su posesión atesorada».')
+_dict155_en('otsar', add=' &#11088; ' + _P135(False, 7) + ' (now on these pages): the storehouses the wind comes out of.')
+_dict155_es('otsar', add=' &#11088; ' + _P135(True, 7) + ' (ya en estas páginas): los depósitos de donde sale el viento.')
+_dict155_en('atsab', add=' &#11088; ' + _P135(False, 15) + ' (now on these pages): silver and gold, with mouths that do not speak.')
+_dict155_es('atsab', add=' &#11088; ' + _P135(True, 15) + ' (ya en estas páginas): plata y oro, con bocas que no hablan.')
+_dict155_en('zekher', add=' &#11088; ' + _P135(False, 13) + ' (now on these pages): <span data-heb="זכרך לדר ודר">&lsquo;your remembrance is from generation to generation&rsquo; stands in two verses of the Hebrew Bible</span>.')
+_dict155_es('zekher', add=' &#11088; ' + _P135(True, 13) + ' (ya en estas páginas): <span data-heb="זכרך לדר ודר">«tu memoria es de generación en generación» está en dos versículos de la Biblia hebrea</span>.')
+
+CHRON_CHAPTERS["psalms135"] = dict(era='return',
+    when='&ldquo;Praise the name of Jehovah&rdquo;: a hymn for those on duty in the temple courts, woven from lines of the law, the prophets and other psalms.',
+    clock='The psalm has no heading and names no date. It is filed here after the return from exile because so much of it is shared with older texts; that placing is a judgment, not a finding.')
+ART_SKIPPED["psalms135"] = "No public-domain picture was found that belongs to this hymn more than to the chapters whose lines it repeats."
