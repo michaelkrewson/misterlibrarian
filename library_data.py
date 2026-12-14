@@ -73697,6 +73697,77 @@ CHAPTER_ART["psalms69"] = [dict(
 CHRON_CHAPTERS["psalms69"] = dict(era='monarchy',
     when='For the leader, upon the lilies, of David: a man in deep water with a parched throat, hated without cause, mocked for his zeal for God&rsquo;s house, given gall and vinegar, who asks that his enemies&rsquo; table become a trap and ends with a song that God will save Zion and build the cities of Judah.',
     clock='The heading says &ldquo;of David&rdquo; and gives no occasion, and some read the closing lines, about rebuilding the cities of Judah, as later than David. The psalm is not dated, and it is filed here under the monarchy with the other psalms headed with his name.')
+# --- Psalm 72 -------------------------------------------------------------------------------------------------
+def _P72(es, v=1, txt=None):
+    return '<a href="psalms-72.%shtml#v72-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 72:%d' % ('Salmo' if es else 'Psalm', v)))
+
+for _s in ('zarzif', 'eshkar', 'yinnon', 'pissah'):
+    assert _s not in [_d[0] for _d in DICTIONARY] and _s not in DICTIONARY_ES, _s
+
+DICTIONARY.append(("zarzif", "zarzif", "זַרְזִיף", "zarzif",
+    'A SHOWER, a pouring rain &mdash; a word found nowhere else. <span data-heb="זרזיף">&lsquo;That water the earth&rsquo; (<em>zarzif arets</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P72(False, 6) + ', where the king&rsquo;s coming is like rain on mown grass.',
+    ("Psalms", 72, 6)))
+DICTIONARY_ES["zarzif"] = ("zarzif",
+    'UN AGUACERO, una lluvia que cae &mdash;una palabra que no se halla en otro lugar. <span data-heb="זרזיף">&laquo;Que riegan la tierra&raquo; (<em>zarzif arets</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P72(True, 6) + ', donde la venida del rey es como lluvia sobre la hierba segada.')
+
+DICTIONARY.append(("eshkar", "eshkar", "אֶשְׁכָּר", "eshkar",
+    'A GIFT, a tribute &mdash; what is brought to a ruler. In ' + _P72(False, 10) + ' the kings of Sheba and Seba present it, and the same word is used of the trade goods of <a href="ezekiel-27.html#v27-15">Ezekiel 27:15</a>.',
+    ("Psalms", 72, 10)))
+DICTIONARY_ES["eshkar"] = ("eshkar",
+    'UN DON, un tributo &mdash;lo que se le lleva a un gobernante. En ' + _P72(True, 10) + ' lo presentan los reyes de Sabá y de Seba, y la misma palabra se usa de las mercancías de <a href="ezekiel-27.es.html#v27-15">Ezequiel 27:15</a>.')
+
+DICTIONARY.append(("yinnon", "yinnon", "יִנּוֹן", "yinnon",
+    'MAY IT INCREASE, may it sprout &mdash; a verb found once, of a name that goes on. <span data-heb="ינון שמו">&lsquo;May his name increase&rsquo; (<em>yinnon shemo</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P72(False, 17) + '; a list in the Babylonian Talmud (Sanhedrin 98b) takes <em>Yinnon</em> as a name of the Messiah.',
+    ("Psalms", 72, 17)))
+DICTIONARY_ES["yinnon"] = ("yinnon",
+    'CREZCA, brote &mdash;un verbo que aparece una sola vez, de un nombre que sigue. <span data-heb="ינון שמו">&laquo;Crezca su nombre&raquo; (<em>yinnon shemo</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P72(True, 17) + '; una lista del Talmud de Babilonia (Sanedrín 98b) toma <em>Yinnon</em> como un nombre del Mesías.')
+
+DICTIONARY.append(("pissah", "pissah", "פִּסָּה", "pissah",
+    'ABUNDANCE (?) &mdash; a word found only once, usually taken as plenty. <span data-heb="פסת בר">&lsquo;Plenty of grain&rsquo; (<em>pissat bar</em>) stands in only one verse of the Hebrew Bible</span>, ' + _P72(False, 16) + '; the shelf prints &lsquo;abundance&rsquo; (ASV), &lsquo;an handful of corn&rsquo; (KJV) and &lsquo;plenty of grain&rsquo; (NWT&nbsp;1984).',
+    ("Psalms", 72, 16)))
+DICTIONARY_ES["pissah"] = ("pissah",
+    'ABUNDANCIA (?) &mdash;una palabra que se halla una sola vez, que suele tomarse como plenitud. <span data-heb="פסת בר">&laquo;Abundancia de grano&raquo; (<em>pissat bar</em>) está en un solo versículo de la Biblia hebrea</span>, ' + _P72(True, 16) + '; el estante imprime &laquo;un puñado de grano&raquo; (RV60) y &laquo;abundancia de grano&raquo; (TNM&nbsp;1987).')
+
+_dict155_en("mishpat", add=' &#11088; ' + _P72(False, 1) + ': <span data-heb="משפטיך למלך">&lsquo;your judgments to the king&rsquo; (<em>mishpatekha lemelekh</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("mishpat", add=' &#11088; ' + _P72(True, 1) + ': <span data-heb="משפטיך למלך">&laquo;tus juicios al rey&raquo; (<em>mishpatekha lemelekh</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("tsedeq", add=' &#11088; ' + _P72(False, 2) + ': <span data-heb="ידין עמך בצדק">&lsquo;may he judge your people with righteousness&rsquo; (<em>yadin ammekha vetsedeq</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("tsedeq", add=' &#11088; ' + _P72(True, 2) + ': <span data-heb="ידין עמך בצדק">&laquo;que juzgue a tu pueblo con justicia&raquo; (<em>yadin ammekha vetsedeq</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("shalom", add=' &#11088; ' + _P72(False, 3) + ' and ' + _P72(False, 7) + ': <span data-heb="ישאו הרים שלום">&lsquo;may the mountains bear peace&rsquo; (<em>yis&rsquo;u harim shalom</em>) stands in only one verse of the Hebrew Bible</span>, and abundance of peace till the moon is no more.')
+_dict155_es("shalom", add=' &#11088; ' + _P72(True, 3) + ' y ' + _P72(True, 7) + ': <span data-heb="ישאו הרים שלום">&laquo;que los montes traigan paz&raquo; (<em>yis&rsquo;u harim shalom</em>) está en un solo versículo de la Biblia hebrea</span>, y abundancia de paz hasta que no haya luna.')
+_dict155_en("evyon", add=' &#11088; ' + _P72(False, 4) + ' and ' + _P72(False, 12) + ': <span data-heb="יציל אביון משוע">&lsquo;he delivers the needy when he cries out&rsquo; (<em>yatsil evyon meshavvea</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("evyon", add=' &#11088; ' + _P72(True, 4) + ' y ' + _P72(True, 12) + ': <span data-heb="יציל אביון משוע">&laquo;libra al necesitado cuando clama&raquo; (<em>yatsil evyon meshavvea</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("dal", add=' &#11088; ' + _P72(False, 13) + ': <span data-heb="יחס על דל ואביון">&lsquo;he has pity on the weak and the needy&rsquo; (<em>yachos al-dal ve&rsquo;evyon</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("dal", add=' &#11088; ' + _P72(True, 13) + ': <span data-heb="יחס על דל ואביון">&laquo;tiene compasión del débil y del necesitado&raquo; (<em>yachos al-dal ve&rsquo;evyon</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("dor", add=' &#11088; ' + _P72(False, 5) + ': <span data-heb="דור דורים">&lsquo;generation after generation&rsquo; (<em>dor dorim</em>) stands in three verses of the Hebrew Bible</span>, with Isaiah 51:8 and Psalm 102:24.')
+_dict155_es("dor", add=' &#11088; ' + _P72(True, 5) + ': <span data-heb="דור דורים">&laquo;de generación en generación&raquo; (<em>dor dorim</em>) está en tres versículos de la Biblia hebrea</span>, con Isaías 51:8 y el Salmo 102:24.')
+_dict155_en("yareach", add=' &#11088; ' + _P72(False, 7) + ': <span data-heb="עד בלי ירח">&lsquo;till the moon is no more&rsquo; (<em>ad-beli yareach</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("yareach", add=' &#11088; ' + _P72(True, 7) + ': <span data-heb="עד בלי ירח">&laquo;hasta que no haya luna&raquo; (<em>ad-beli yareach</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("yam", add=' &#11088; ' + _P72(False, 8) + ': <span data-heb="מים עד ים">&lsquo;from sea to sea&rsquo; (<em>miyam ad-yam</em>) stands in three verses of the Hebrew Bible</span>, with Amos 8:12 and Zechariah 9:10.')
+_dict155_es("yam", add=' &#11088; ' + _P72(True, 8) + ': <span data-heb="מים עד ים">&laquo;de mar a mar&raquo; (<em>miyam ad-yam</em>) está en tres versículos de la Biblia hebrea</span>, con Amós 8:12 y Zacarías 9:10.')
+_dict155_en("minchah", add=' &#11088; ' + _P72(False, 10) + ': the tribute the kings of Tarshish and the isles bring.')
+_dict155_es("minchah", add=' &#11088; ' + _P72(True, 10) + ': el tributo que traen los reyes de Tarsis y de las islas.')
+_dict155_en("padah", add=' &#11088; ' + _P72(False, 14) + ': the king redeems the life of the needy from oppression and violence.')
+_dict155_es("padah", add=' &#11088; ' + _P72(True, 14) + ': el rey redime la vida de los necesitados de la opresión y la violencia.')
+_dict155_en("chamas", add=' &#11088; ' + _P72(False, 14) + ': <span data-heb="מתוך ומחמס">&lsquo;from oppression and violence&rsquo; (<em>mittokh umechamas</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("chamas", add=' &#11088; ' + _P72(True, 14) + ': <span data-heb="מתוך ומחמס">&laquo;de la opresión y la violencia&raquo; (<em>mittokh umechamas</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("yaqar", add=' &#11088; ' + _P72(False, 14) + ': <span data-heb="וייקר דמם בעיניו">&lsquo;precious is their blood in his sight&rsquo; (<em>veyeiqar damam be&rsquo;einav</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("yaqar", add=' &#11088; ' + _P72(True, 14) + ': <span data-heb="וייקר דמם בעיניו">&laquo;preciosa es su sangre a sus ojos&raquo; (<em>veyeiqar damam be&rsquo;einav</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("shem", add=' &#11088; ' + _P72(False, 17) + ': <span data-heb="יהי שמו לעולם">&lsquo;may his name endure forever&rsquo; (<em>yehi shemo le&rsquo;olam</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("shem", add=' &#11088; ' + _P72(True, 17) + ': <span data-heb="יהי שמו לעולם">&laquo;permanezca su nombre para siempre&raquo; (<em>yehi shemo le&rsquo;olam</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("pele", add=' &#11088; ' + _P72(False, 18) + ': <span data-heb="עשה נפלאות לבדו">&lsquo;who alone does wonders&rsquo; (<em>oseh nifla&rsquo;ot levaddo</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("pele", add=' &#11088; ' + _P72(True, 18) + ': <span data-heb="עשה נפלאות לבדו">&laquo;el único que hace maravillas&raquo; (<em>oseh nifla&rsquo;ot levaddo</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("amen", add=' &#11088; ' + _P72(False, 19) + ': the doxology that closes Book II; <span data-heb="אמן ואמן">&lsquo;Amen and Amen&rsquo; stands in three verses of the Hebrew Bible</span>, with Psalm 41:13 and 89:52.')
+_dict155_es("amen", add=' &#11088; ' + _P72(True, 19) + ': la doxología que cierra el Libro II; <span data-heb="אמן ואמן">&laquo;Amén y Amén&raquo; está en tres versículos de la Biblia hebrea</span>, con el Salmo 41:13 y 89:52.')
+_dict155_en("kavod", add=' &#11088; ' + _P72(False, 19) + ': <span data-heb="וימלא כבודו את כל הארץ">&lsquo;may his glory fill the whole earth&rsquo; (<em>veyimmale khevodo et-kol ha&rsquo;arets</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("kavod", add=' &#11088; ' + _P72(True, 19) + ': <span data-heb="וימלא כבודו את כל הארץ">&laquo;que su gloria llene toda la tierra&raquo; (<em>veyimmale khevodo et-kol ha&rsquo;arets</em>) está en un solo versículo de la Biblia hebrea</span>.')
+_dict155_en("kalah", add=' &#11088; ' + _P72(False, 20) + ': <span data-heb="כלו תפלות דוד בן ישי">&lsquo;the prayers of David son of Jesse are ended&rsquo; (<em>kallu tefillot David ben-Yishai</em>) stands in only one verse of the Hebrew Bible</span>.')
+_dict155_es("kalah", add=' &#11088; ' + _P72(True, 20) + ': <span data-heb="כלו תפלות דוד בן ישי">&laquo;las oraciones de David hijo de Isaí han terminado&raquo; (<em>kallu tefillot David ben-Yishai</em>) está en un solo versículo de la Biblia hebrea</span>.')
+
+CHRON_CHAPTERS["psalms72"] = dict(era='monarchy',
+    when="Of Solomon: God, give your judgments to the king and your righteousness to the king's son; may he judge your people with righteousness and your poor with justice, crush the oppressor, come down like rain on mown grass, have dominion from sea to sea; may the kings of Tarshish and Sheba bring gifts, all kings bow down; for he delivers the needy who cries out; so may he live, may there be plenty of grain, may his name endure as long as the sun; blessed be Jehovah God who alone does wonders; the prayers of David son of Jesse are ended.",
+    clock="Undated. The heading names Solomon; the psalm prays for the king and his son, with no occasion given.")
+ART_SKIPPED['psalms72'] = ("Searched Wikimedia Commons on 2026-12-14 for art of Psalm 72 (the kings of Sheba and Seba bringing gifts, gold of Sheba). The closest results were a fifteenth-century panel at the Metropolitan Museum showing the queen of Sheba bringing gifts to Solomon among two other scenes (the story of 1 Kings 10) and a children's book about Jesus, and none illustrates this psalm itself. No image is recorded here.")
+
 # --- Psalms 71 ------------------------------------------------------------------------------------------------
 def _P71(es, v=1, txt=None):
     return '<a href="psalms-71.%shtml#v71-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 71:%d' % ('Salmo' if es else 'Psalm', v)))
@@ -73726,3 +73797,80 @@ ART_SKIPPED["psalms71"] = "Searched Wikimedia Commons on 2026-12-14 for art of P
 CHRON_CHAPTERS["psalms71"] = dict(era='monarchy',
     when='&ldquo;In you, Jehovah, I have taken refuge&rdquo;: deliver me from the hand of the wicked, for you are my hope from my youth; from the womb I have leaned on you. Do not cast me off in old age, when my strength fails, though enemies say God has forsaken me. I will hope continually and declare your righteousness, though I do not know its numbers; even to old age and gray hair do not forsake me, until I declare your arm to a generation. You will bring me up again from the depths of the earth. I will praise you with the <em>nevel</em> and the lyre, Holy One of Israel.',
     clock='The psalm has no heading in the Hebrew and names no event; it speaks of old age. It is filed here under the monarchy with the psalms of David&rsquo;s book, as an undated psalm, as Psalm 4 is.')
+
+# --- Psalms 74 ------------------------------------------------------------------------------------------------
+def _P74(es, v=1, txt=None):
+    return '<a href="psalms-74.%shtml#v74-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 74:%d' % ('Salmo' if es else 'Psalm', v)))
+
+assert not any(_d[0] in ("tziyyim", "qardom") for _d in DICTIONARY)
+assert not any(k in DICTIONARY_ES for k in ("tziyyim", "qardom"))
+
+DICTIONARY.append(("tziyyim", "tziyyim", "צִיִּים", "tziyyim",
+    'DESERT CREATURES, companies, ships &mdash; one spelling for several things, so the reader goes by the context. ' + _P74(False, 14) + ' (now on these pages): <span data-heb="לעם לציים">&lsquo;to the people of the desert&rsquo; (<em>le&rsquo;am letziyyim</em>) stands in one verse of the Hebrew Bible</span>, where God gives Leviathan as food; Rashi reads <em>tziyyim</em> there as &lsquo;companies&rsquo;. &#9888; The shelf prints &lsquo;the people inhabiting the wilderness&rsquo; (<span class="tag t-kjv">KJV</span>, <span class="tag t-asv">ASV</span>) and &lsquo;the creatures of the desert&rsquo; (<span class="tag t-niv">NIV</span>).',
+    ("Psalms", 74, 14)))
+DICTIONARY_ES["tziyyim"] = ("tziyyím",
+    'CRIATURAS DEL DESIERTO, compa&ntilde;&iacute;as, naves &mdash;una sola grafía para varias cosas, de modo que el lector se gu&iacute;a por el contexto. ' + _P74(True, 14) + ' (ya en estas p&aacute;ginas): <span data-heb="לעם לציים">&laquo;al pueblo del desierto&raquo; (<em>le&rsquo;&aacute;m letziyy&iacute;m</em>) est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, donde Dios da a Leviat&aacute;n por comida; Rashi lee ah&iacute; <em>tziyy&iacute;m</em> como &laquo;compa&ntilde;&iacute;as&raquo;. &#9888; El estante: <span class="tag t-rv60">RV60</span> &laquo;a los moradores del desierto&raquo;, <span class="tag t-nvi">NVI</span> &laquo;a las fieras del desierto&raquo;.')
+
+DICTIONARY.append(("qardom", "qardom", "קַרְדֹּם", "qardom",
+    'AN AXE &mdash; the tool for felling trees. ' + _P74(False, 5) + ' (now on these pages): <em>qardummot</em>, the axes raised &lsquo;in a thicket of trees&rsquo;, <span data-heb="בסבך עץ">words that stand in one verse</span>; the same plural is in <a href="judges-9.html#v9-48">Judges 9:48</a>, where Abimelech takes an axe to cut boughs (now on these pages). &#9888; The shelf prints &lsquo;axes&rsquo; (<span class="tag t-kjv">KJV</span>, <span class="tag t-asv">ASV</span>, <span class="tag t-niv">NIV</span>, <span class="tag t-nwt">NWT&nbsp;1984</span>).',
+    ("Psalms", 74, 5)))
+DICTIONARY_ES["qardom"] = ("qardóm",
+    'UN HACHA &mdash;la herramienta para talar &aacute;rboles. ' + _P74(True, 5) + ' (ya en estas p&aacute;ginas): <em>qardumm&oacute;t</em>, las hachas alzadas &laquo;en un bosque espeso&raquo;, <span data-heb="בסבך עץ">palabras que est&aacute;n en un solo vers&iacute;culo</span>; el mismo plural est&aacute; en <a href="judges-9.es.html#v9-48">Jueces 9:48</a>, donde Abim&eacute;lec toma un hacha para cortar ramas (ya en estas p&aacute;ginas). &#9888; El estante: <span class="tag t-rv60">RV60</span> &laquo;El hacha&raquo;, <span class="tag t-nvi">NVI</span> &laquo;sus hachas&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;hachas&raquo;.')
+
+_dict155_en('zanach', add=' &#11088; ' + _P74(False, 1) + ' (now on these pages): <span data-heb="למה אלהים זנחת לנצח">&lsquo;why, God, have you cast us off for ever?&rsquo; stands in one verse</span>.')
+_dict155_es('zanach', add=' &#11088; ' + _P74(True, 1) + ' (ya en estas p&aacute;ginas): <span data-heb="למה אלהים זנחת לנצח">&laquo;&iquest;por qu&eacute;, oh Dios, nos has desechado para siempre?&raquo; est&aacute; en un solo vers&iacute;culo</span>.')
+_dict155_en('ashan', add=' &#11088; ' + _P74(False, 1) + ' (now on these pages): <span data-heb="יעשן אפך">&lsquo;your anger smokes&rsquo; stands in one verse</span>; <em>af</em> is both anger and nostril.')
+_dict155_es('ashan', add=' &#11088; ' + _P74(True, 1) + ' (ya en estas p&aacute;ginas): <span data-heb="יעשן אפך">&laquo;humea tu ira&raquo; est&aacute; en un solo vers&iacute;culo</span>; <em>af</em> es a la vez ira y nariz.')
+_dict155_en('qanah', add=' &#11088; ' + _P74(False, 2) + ' (now on these pages): <span data-heb="קנית קדם">&lsquo;you acquired of old&rsquo; stands in one verse</span>, beside &lsquo;you redeemed&rsquo;, the two verbs of <a href="exodus-15.html#v15-16">Exodus 15:16</a> and <a href="exodus-15.html#v15-13">15:13</a>.')
+_dict155_es('qanah', add=' &#11088; ' + _P74(True, 2) + ' (ya en estas p&aacute;ginas): <span data-heb="קנית קדם">&laquo;adquiriste de antiguo&raquo; est&aacute; en un solo vers&iacute;culo</span>, junto a &laquo;redimiste&raquo;, los dos verbos de <a href="exodus-15.es.html#v15-16">&Eacute;xodo 15:16</a> y <a href="exodus-15.es.html#v15-13">15:13</a>.')
+_dict155_en('shevet', add=' &#11088; ' + _P74(False, 2) + ' (now on these pages): <span data-heb="שבט נחלתך">&lsquo;the tribe of your inheritance&rsquo; stands in one verse</span>; the old versions read <em>shevet</em> there as &lsquo;rod&rsquo;.')
+_dict155_es('shevet', add=' &#11088; ' + _P74(True, 2) + ' (ya en estas p&aacute;ginas): <span data-heb="שבט נחלתך">&laquo;la tribu de tu herencia&raquo; est&aacute; en un solo vers&iacute;culo</span>; las versiones antiguas leen ah&iacute; <em>sh&eacute;vet</em> como &laquo;vara&raquo;.')
+_dict155_en('moed', add=' &#11088; ' + _P74(False, 4) + ' and ' + _P74(False, 8) + ' (now on these pages): the <em>mo&rsquo;ed</em> is the meeting place where adversaries roar, and <span data-heb="מועדי אל">&lsquo;the meeting places of God&rsquo; stands in one verse</span>.')
+_dict155_es('moed', add=' &#11088; ' + _P74(True, 4) + ' y ' + _P74(True, 8) + ' (ya en estas p&aacute;ginas): el <em>mo&rsquo;&eacute;d</em> es el lugar de reuni&oacute;n donde rugen los adversarios, y <span data-heb="מועדי אל">&laquo;los lugares de reuni&oacute;n de Dios&raquo; est&aacute; en un solo vers&iacute;culo</span>.')
+_dict155_en('ot', add=' &#11088; ' + _P74(False, 4) + ' and ' + _P74(False, 9) + ' (now on these pages): the enemy sets up <em>ototam</em> as signs while <span data-heb="אותתינו">&lsquo;our signs&rsquo; (<em>ototeinu</em>) stands in one verse</span>.')
+_dict155_es('ot', add=' &#11088; ' + _P74(True, 4) + ' y ' + _P74(True, 9) + ' (ya en estas p&aacute;ginas): el enemigo pone sus <em>otot&aacute;m</em> como se&ntilde;ales mientras <span data-heb="אותתינו">&laquo;nuestras se&ntilde;ales&raquo; (<em>otot&eacute;inu</em>) est&aacute; en un solo vers&iacute;culo</span>.')
+_dict155_en('mishkan', add=' &#11088; ' + _P74(False, 7) + ' (now on these pages): <span data-heb="משכן שמך">&lsquo;the dwelling of your name&rsquo; stands in one verse</span>.')
+_dict155_es('mishkan', add=' &#11088; ' + _P74(True, 7) + ' (ya en estas p&aacute;ginas): <span data-heb="משכן שמך">&laquo;la morada de tu nombre&raquo; est&aacute; en un solo vers&iacute;culo</span>.')
+_dict155_en('navi', add=' &#11088; ' + _P74(False, 9) + ' (now on these pages): <span data-heb="אין עוד נביא">&lsquo;there is no longer any prophet&rsquo; stands in one verse</span>.')
+_dict155_es('navi', add=' &#11088; ' + _P74(True, 9) + ' (ya en estas p&aacute;ginas): <span data-heb="אין עוד נביא">&laquo;ya no hay profeta&raquo; est&aacute; en un solo vers&iacute;culo</span>.')
+_dict155_en('naval', add=' &#11088; ' + _P74(False, 18) + ' and ' + _P74(False, 22) + ' (now on these pages): the &lsquo;foolish people&rsquo; who spurn God&rsquo;s name and the fool who taunts all day long.')
+_dict155_es('naval', add=' &#11088; ' + _P74(True, 18) + ' y ' + _P74(True, 22) + ' (ya en estas p&aacute;ginas): el &laquo;pueblo necio&raquo; que desprecia el nombre de Dios y el necio que afrenta todo el d&iacute;a.')
+_dict155_en('tannin', add=' &#11088; ' + _P74(False, 13) + ' (now on these pages): <span data-heb="ראשי תנינים">&lsquo;the heads of the great sea-beasts&rsquo; stands in one verse</span>.')
+_dict155_es('tannin', add=' &#11088; ' + _P74(True, 13) + ' (ya en estas p&aacute;ginas): <span data-heb="ראשי תנינים">&laquo;las cabezas de las grandes bestias marinas&raquo; est&aacute; en un solo vers&iacute;culo</span>.')
+_dict155_en('livyatan', old='Isaiah 27:1, Psalm 74:14 and Psalm 104:26 are not yet on these pages.', new='Isaiah 27:1 and Psalm 104:26 are not yet on these pages, and ' + _P74(False, 14) + ' now is.')
+_dict155_es('livyatan', old='Isaías 27:1, Salmo 74:14 y Salmo 104:26 todavía no están en estas páginas.', new='Isaías 27:1 y Salmo 104:26 todavía no están en estas páginas, y ' + _P74(True, 14) + ' ya está.')
+_dict155_en('tor', add=' &#11088; ' + _P74(False, 19) + ' (now on these pages): &lsquo;the life of your turtledove&rsquo;, set against the wild beast.')
+_dict155_es('tor', add=' &#11088; ' + _P74(True, 19) + ' (ya en estas p&aacute;ginas): &laquo;la vida de tu t&oacute;rtola&raquo;, puesta frente a la fiera.')
+_dict155_en('chamas', add=' &#11088; ' + _P74(False, 20) + ' (now on these pages): <span data-heb="נאות חמס">&lsquo;homes of violence&rsquo; stands in one verse</span>.')
+_dict155_es('chamas', add=' &#11088; ' + _P74(True, 20) + ' (ya en estas p&aacute;ginas): <span data-heb="נאות חמס">&laquo;moradas de violencia&raquo; est&aacute; en un solo vers&iacute;culo</span>.')
+_dict155_en('riv', add=' &#11088; ' + _P74(False, 22) + ' (now on these pages): <span data-heb="קומה אלהים ריבה ריבך">&lsquo;rise, God, plead your cause&rsquo; stands in one verse</span>.')
+_dict155_es('riv', add=' &#11088; ' + _P74(True, 22) + ' (ya en estas p&aacute;ginas): <span data-heb="קומה אלהים ריבה ריבך">&laquo;lev&aacute;ntate, oh Dios, defiende tu causa&raquo; est&aacute; en un solo vers&iacute;culo</span>.')
+_dict155_en('maskil', add=' &#11088; ' + _P74(False, 1) + ' (now on these pages): <span data-heb="משכיל לאסף">&lsquo;a maskil of Asaph&rsquo; stands in two verses</span>.')
+_dict155_es('maskil', add=' &#11088; ' + _P74(True, 1) + ' (ya en estas p&aacute;ginas): <span data-heb="משכיל לאסף">&laquo;masquil de Asaf&raquo; est&aacute; en dos vers&iacute;culos</span>.')
+
+for _e in ENCYCLOPEDIA:
+    if _e["slug"] == "asaph":
+        _e["desc"] = _e["desc"] + ' &#11088; ' + _P74(False, 1) + ' (now on these pages): &lsquo;A maskil of Asaph&rsquo; heads the lament over the ruined sanctuary.'
+        _e["refs"] = list(_e.get("refs", [])) + [("Psalms", 74, 1)]
+    if _e["slug"] == "zion":
+        _e["desc"] = _e["desc"] + ' &#11088; ' + _P74(False, 2) + ' (now on these pages): &lsquo;this Mount Zion, where you have dwelt&rsquo;, asked to be remembered among its ruins.'
+        _e["refs"] = list(_e.get("refs", [])) + [("Psalms", 74, 2)]
+_n, _s = ENCYCLOPEDIA_ES["asaph"]
+ENCYCLOPEDIA_ES["asaph"] = (_n, _s + ' &#11088; ' + _P74(True, 1) + ' (ya en estas p&aacute;ginas): &laquo;Masquil de Asaf&raquo; encabeza el lamento por el santuario en ruinas.')
+_n, _s = ENCYCLOPEDIA_ES["zion"]
+ENCYCLOPEDIA_ES["zion"] = (_n, _s + ' &#11088; ' + _P74(True, 2) + ' (ya en estas p&aacute;ginas): &laquo;este monte Si&oacute;n, donde has habitado&raquo;, que se pide recordar entre sus ruinas.')
+
+CHAPTER_ART["psalms74"] = [dict(
+    file="tissot-chaldees-destroy-brazen-sea.jpg",
+    title="The Chaldees destroy the brazen sea", title_es="Los caldeos destruyen el mar de bronce",
+    artist="James Tissot", year="c. 1896&ndash;1902",
+    location="Jewish Museum, New York", location_es="Museo Jud&iacute;o, Nueva York",
+    alt="A painting of soldiers breaking up temple furnishings with hammers: men stand inside a great basin carried on bronze oxen and swing at its rim, others strike a fallen bronze pillar on the steps before tall columns, and one bends over a bronze bowl.",
+    note="The psalm&rsquo;s axes and hammers in the holy place (74:6) painted as the Babylonian breaking-up of the temple bronze, which 2 Kings 25:13 reports. The psalm itself names no enemy and no date.",
+    note_es="Las hachas y los martillos del salmo en el lugar santo (74:6), pintados como el desmantelamiento babil&oacute;nico del bronce del templo que cuenta 2 Reyes 25:13. El salmo no nombra enemigo ni fecha.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Tissot,_James_%E2%80%94_The_Chaldees_Destroy_the_Brazen_Sea_%E2%80%94_c._1896-1902_%E2%80%94_Jewish_Museum,_New_York_(official_online_image)_uploaded_by_Mattes.jpg",
+)]
+CHRON_CHAPTERS["psalms74"] = dict(era='exile',
+    when='&ldquo;Why, God, have you cast us off for ever?&rdquo;: a maskil of Asaph in twenty-three verses over a ruined sanctuary. The enemy roars in the meeting place, sets up signs, breaks the carved work with hatchet and hammers and burns the dwelling of God&rsquo;s name; there is no prophet and no one who knows how long. Then God is called King from of old, who broke the sea, crushed Leviathan, split spring and torrent, set day and night, boundaries, summer and winter; and the psalm asks him to remember the taunts, to spare his turtledove, to look to the covenant and to rise and plead his cause.',
+    clock='The psalm names no enemy and gives no date. It describes a burned sanctuary with no prophet, and many readers set it in the Babylonian exile (2 Kings 25:9); others place it at a later desecration. It is filed here in the exile on that reading, not on a heading.')
