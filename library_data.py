@@ -75309,6 +75309,15 @@ def _P131(es, v=1, txt=None):
 _dict155_en('ma-alot', add=' &#11088; ' + _P131(False, 1) + ' (now on these pages): <em>shir hamma&rsquo;alot leDavid</em>, the heading of this short psalm of the weaned child.')
 _dict155_es('ma-alot', add=' &#11088; ' + _P131(True, 1) + ' (ya en estas p&aacute;ginas): <em>shir hammaal&oacute;t leDavid</em>, el encabezado de este breve salmo del ni&ntilde;o destetado.')
 
+_dict155_en('pele', add=' &#11088; ' + _P131(False, 1) + ' (now on these pages): <em>nifla&rsquo;ot mimmenni</em>, &lsquo;things too wonderful for me&rsquo;, that the speaker does not go about among.')
+_dict155_es('pele', add=' &#11088; ' + _P131(True, 1) + ' (ya en estas p&aacute;ginas): <em>nifla&rsquo;ot mimmenni</em>, &laquo;cosas demasiado maravillosas para m&iacute;&raquo;, entre las que quien habla no anda.')
+_dict155_en('damam', add=' &#11088; ' + _P131(False, 2) + ' (now on these pages): <em>domamti</em>, the speaker has hushed their soul.')
+_dict155_es('damam', add=' &#11088; ' + _P131(True, 2) + ' (ya en estas p&aacute;ginas): <em>domamti</em>, quien habla ha acallado su alma.')
+_dict155_en('gamal', add=' &#11088; ' + _P131(False, 2) + ' (now on these pages): <em>gamul</em>, the weaned child, from the same root.')
+_dict155_es('gamal', add=' &#11088; ' + _P131(True, 2) + ' (ya en estas p&aacute;ginas): <em>gamul</em>, el ni&ntilde;o destetado, de la misma ra&iacute;z.')
+_dict155_en('yachal', add=' &#11088; ' + _P131(False, 3) + ' (now on these pages): <em>yachel Yisra&rsquo;el</em>, &lsquo;Israel, hope&rsquo;, in Jehovah.')
+_dict155_es('yachal', add=' &#11088; ' + _P131(True, 3) + ' (ya en estas p&aacute;ginas): <em>yachel Yisrael</em>, &laquo;Israel, ten esperanza&raquo;, en Jehov&aacute;.')
+
 CHAPTER_ART["psalms131"] = [dict(
     file="rembrandt-hannah-samuel-temple.jpg",
     title="Hannah and Samuel in the Temple",
@@ -75317,8 +75326,8 @@ CHAPTER_ART["psalms131"] = [dict(
     location="Scottish National Gallery, Edinburgh", location_es="Galería Nacional de Escocia, Edimburgo",
     alt="In a dark interior an older woman in a white veil and red skirt holds a book on her lap, and a small fair-haired child kneels close against her with hands together.",
     alt_es="En un interior oscuro, una mujer mayor con velo blanco y falda roja sostiene un libro en el regazo, y un niño pequeño de pelo claro se arrodilla junto a ella con las manos juntas.",
-    note="Verse 2: a weaned child with its mother. Hannah brought Samuel to Jehovah’s house once he was weaned (1 Samuel 1:24).",
-    note_es="Versículo 2: un niño destetado con su madre. Ana llevó a Samuel a la casa de Jehová cuando lo hubo destetado (1 Samuel 1:24).",
+    note="Verse 2: a weaned child with its mother. The picture is usually titled for Hannah and Samuel; Hannah brought Samuel to Jehovah’s house once he was weaned (1 Samuel 1:24).",
+    note_es="Versículo 2: un niño destetado con su madre. El cuadro suele titularse por Ana y Samuel; Ana llevó a Samuel a la casa de Jehová cuando lo hubo destetado (1 Samuel 1:24).",
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Hannah_and_Samuel_in_the_temple,_Rembrandt_or_his_studio,_c._1650,_Scottish_National_Gallery,_Edinburgh.jpg",
 )]
