@@ -29,7 +29,7 @@ the library stays connected whichever order we take.
 | 1 | Psalms 115 | **IN PROGRESS (PR #1420)**  |
 | 2 | Psalms 142 | **IN PROGRESS (PR #1442)**  |
 | 3 | Psalms 146 | **IN PROGRESS (PR #1447)**  |
-| 4 | Psalms 147 |  |
+| 4 | Psalms 147 | **IN PROGRESS (PR #1448)**  |
 | 5 | Isaiah 8 | **IN PROGRESS (PR #1443)**  |
 | 6 | Isaiah 10 |  |
 | 7 | Isaiah 13 |  |
