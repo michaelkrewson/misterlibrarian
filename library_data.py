@@ -76064,3 +76064,64 @@ CHRON_CHAPTERS["isa10"] = dict(era='monarchy',
     when='Woe to those who write crooked decrees; then Assyria, the rod of God&rsquo;s anger, boasts of its conquests, marches on Jerusalem, and is cut down like a forest.',
     clock='Isaiah prophesied in the eighth century BC. The boast of verses 9 to 11 lists Carchemish, taken in 717 BC, as already fallen, so it looks back from after that date. Which campaign the march of verses 28 to 32 describes, if it describes a particular one, is disputed; the chapter gives no date.')
 ART_SKIPPED["isa10"] = "No freely licensed picture that shows something this chapter itself names was sourced for it."
+
+# --- Isaiah 16 -------------------------------------------------------------------------------------------------
+def _I16(es, v=1, txt=None):
+    return '<a href="isaiah-16.%shtml#v16-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 16:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
+
+def _ency16(slug, old_en, new_en, old_es, new_es):
+    _ency15(slug, old_en, new_en, old_es, new_es)
+
+_ency16('kir-hareseth', '(Isaiah 16:7, 11; Jeremiah 48:31, 36, not yet on these pages)', '(' + _I16(False, 7, 'Isaiah 16:7, 11') + ', now on these pages; Jeremiah 48:31, 36, not yet)',
+        '(Isaías 16:7, 11; Jeremías 48:31, 36, todavía no en estas páginas)', '(' + _I16(True, 7, 'Isaías 16:7, 11') + ', ya en estas páginas; Jeremías 48:31, 36, todavía no)')
+_ency16('jazer', 'Isaiah 16:8-9 and Jeremiah 48:32 both remember Jazer for its vines.', _I16(False, 8, 'Isaiah 16:8-9') + ' (now on these pages) and Jeremiah 48:32 both remember Jazer for its vines.',
+        'Isaías 16:8-9 y Jeremías 48:32 recuerdan a Jazer por sus viñas.', _I16(True, 8, 'Isaías 16:8-9') + ' (ya en estas páginas) y Jeremías 48:32 recuerdan a Jazer por sus viñas.')
+_ency16('sibmah', '(Isaiah 16:8-9; Jeremiah 48:32, neither yet on these pages)', '(' + _I16(False, 8, 'Isaiah 16:8-9') + ', now on these pages; Jeremiah 48:32, not yet)',
+        '(Isaías 16:8-9; Jeremías 48:32, ninguno todavía en estas páginas)', '(' + _I16(True, 8, 'Isaías 16:8-9') + ', ya en estas páginas; Jeremías 48:32, todavía no)')
+
+_dict155_en('qalah', old='Isaiah 16:14 uses it of the glory of Moab made light', new=_I16(False, 14) + ' (now on these pages) uses it of the glory of Moab made light')
+_dict155_en('qalah', old='(Isaiah 16:14, Jeremiah 6:14 and 8:11, none yet on these pages)', new='(Jeremiah 6:14 and 8:11, neither yet on these pages)')
+_dict155_es('qalah', old='Isaías 16:14 la usa de la gloria de Moab hecha liviana', new=_I16(True, 14) + ' (ya en estas páginas) la usa de la gloria de Moab hecha liviana')
+_dict155_es('qalah', old='(Isaías 16:14, Jeremías 6:14 y 8:11, ninguno todavía en estas páginas)', new='(Jeremías 6:14 y 8:11, ninguno todavía en estas páginas)')
+_dict155_en('sakhir', old='rests on Isaiah 16:14', new='rests on ' + _I16(False, 14))
+_dict155_es('sakhir', old='se apoya en Isaías 16:14', new='se apoya en ' + _I16(True, 14))
+
+for _slug, _v in (('sela', 1), ('arnon', 2), ('kir-hareseth', 7), ('heshbon', 8), ('sibmah', 8), ('jazer', 8), ('elealeh', 9)):
+    for _e in ENCYCLOPEDIA:
+        if _e['slug'] == _slug and ('Isaiah', 16, _v) not in _e['refs']:
+            _e['refs'] = list(_e['refs']) + [('Isaiah', 16, _v)]
+
+for _slug, _v, _en, _es in (
+    ('chesed', 5, 'a throne established in steadfast love', 'un trono establecido en amor leal'),
+    ('gaon', 6, 'the pride of Moab', 'la soberbia de Moab'),
+    ('kinnor', 11, 'the prophet&rsquo;s or God&rsquo;s insides moan for Moab like a lyre', 'las entrañas gimen por Moab como una lira'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I16(False, _v) + ' (now on these pages): ' + _en + '.')
+    assert _slug in DICTIONARY_ES, _slug
+    _dict155_es(_slug, add=' &#11088; ' + _I16(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+DICTIONARY.append(('hedad', 'hedad', 'הֵידָד', 'hedad', 'The shout that goes with treading grapes, and also a cry raised in battle. It stands in five verses of the Hebrew Bible: ' + _I16(False, 9) + ' and ' + _I16(False, 10) + ', Jeremiah 25:30, 48:33 and 51:14. In Isaiah 16 the treaders&rsquo; shout is stopped in the vineyards of Moab.', ('Isaiah', 16, 9)))
+DICTIONARY_ES['hedad'] = ('hedad', 'El grito que acompaña la pisa de la uva, y también un grito de batalla. Está en cinco versículos de la Biblia hebrea: ' + _I16(True, 9) + ' e ' + _I16(True, 10) + ', Jeremías 25:30, 48:33 y 51:14. En Isaías 16 se hace callar el grito de los pisadores en las viñas de Moab.')
+
+assert 'sela' not in ENCYCLOPEDIA_ES
+ENCYCLOPEDIA_ES['sela'] = ('Sela', '«La Peña», el peñasco: a la vez un sustantivo hebreo común y el nombre de una fortaleza de Edom. La burla de Abdías juega con los dos sentidos (Abdías 1:3): «tú que moras en las hendiduras de la peña». Edom era un país de gargantas y refugios excavados en arenisca roja al sudeste del mar Muerto. &#9888; A menudo se imagina Sela como Petra, pero la ciudad nabatea es posterior; la Sela edomita fue probablemente una cumbre fortificada cercana (suele identificarse con Umm el-Biyara, sobre la hondonada de Petra, o con es-Sela, más al norte). Amasías de Judá tomó una «Sela» y la llamó Jocteel (2 Reyes 14:7). &#11088; ' + _I16(True, 1) + ' (ya en estas páginas): desde Sela se envía el cordero al monte de la hija de Sion.')
+for _e in ENCYCLOPEDIA:
+    if _e['slug'] == 'sela':
+        _e['desc'] = _e['desc'] + ' &#11088; ' + _I16(False, 1) + ' (now on these pages): from Sela the lamb is sent to the mountain of the daughter of Zion.'
+
+CHAPTER_ART["isa16"] = [dict(
+    file="roberts-petra-lower-end.jpg",
+    title="Petra, the lower end of the valley", title_es="Petra, el extremo inferior del valle",
+    artist="David Roberts", artist_es="David Roberts", year="1839", year_es="1839",
+    location="Cleveland Museum of Art", location_es="Museo de Arte de Cleveland",
+    alt="A colour lithograph of pale sandstone cliffs cut with doorways above a shallow valley, with a small group of men resting by a stream in the foreground.",
+    alt_es="Litograf&iacute;a en color de riscos claros de arenisca con puertas excavadas sobre un valle poco profundo, y un peque&ntilde;o grupo de hombres que descansa junto a un arroyo en primer plano.",
+    note="Isaiah 16:1. Where Sela was is not certain; one proposal puts it at the flat-topped height above the basin of Petra. Roberts drew the ruins as they stood in 1839, long after the prophet.",
+    note_es="Isa&iacute;as 16:1. No se sabe con certeza d&oacute;nde estaba Sela; una propuesta la sit&uacute;a en la altura de cima plana sobre la hondonada de Petra. Roberts dibuj&oacute; las ruinas tal como estaban en 1839, mucho despu&eacute;s del profeta.",
+    license="CC0",
+    source_url="https://commons.wikimedia.org/wiki/File:David_Roberts_-_Petra,_Lower_End_of_the_Valley,_Viewing_the_Acropolis_-_1927.79_-_Cleveland_Museum_of_Art.tif",
+)]
+
+CHRON_CHAPTERS["isa16"] = dict(era='monarchy',
+    when='Moab is urged to shelter the outcasts, or to seek shelter from Judah; its pride is named, its vineyards are wept over, and a term of three years is set for its glory.',
+    clock='The chapter names no king and no year. It calls its earlier part a word spoken in time past and gives the last word three years. It is filed under the monarchy, in the lifetime of Isaiah, whose book it stands in.')
