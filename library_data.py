@@ -75614,10 +75614,10 @@ CHAPTER_ART["psalms146"] = [dict(
     title="Elijah and the Widow of Zarephath", title_es="El\u00edas y la viuda de Sarepta",
     artist="Bernardo Strozzi", artist_es="Bernardo Strozzi", year="1630s", year_es="d\u00e9cada de 1630",
     location="Kunsthistorisches Museum, Vienna", location_es="Museo de Historia del Arte, Viena",
-    alt="An old bearded man with a staff speaks and gestures to a young woman who holds a pot, while a child between them holds out a small round object.",
-    alt_es="Un anciano barbado con un bast\u00f3n habla y gesticula ante una mujer joven que sostiene una vasija, mientras un ni\u00f1o entre ambos muestra un peque\u00f1o objeto redondo.",
+    alt="An old bearded man with a staff speaks and gestures to a young woman who holds a pot, while a child between them holds up a small cup-like bowl.",
+    alt_es="Un anciano barbado con un bast\u00f3n habla y gesticula ante una mujer joven que sostiene una vasija, mientras un ni\u00f1o entre ambos sostiene en alto un peque\u00f1o cuenco.",
     note="Verses 7 and 9: bread for the hungry, and the sojourner, the widow and the orphan together at one table (<a href='1-kings-17.html#v17-9'>1 Kings 17</a>).",
-    note_es="Vers\u00edculos 7 y 9: pan para el hambriento, y el forastero, la viuda y el hu\u00e9rfano juntos a una mesa (<a href='1-kings-17.es.html#v17-9'>1 Reyes 17</a>).",
+    note_es="Vers\u00edculos 7 y 9: pan para el hambriento, y el extranjero, la viuda y el hu\u00e9rfano juntos a una mesa (<a href='1-kings-17.es.html#v17-9'>1 Reyes 17</a>).",
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Bernardo_Strozzi_-_Prophet_Elijah_and_the_Widow_of_Sarepta_-_WGA21919.jpg",
 )]
@@ -75744,3 +75744,69 @@ CHAPTER_ART["psalms134"] = [dict(
     license="CC0",
     source_url="https://commons.wikimedia.org/wiki/File:David_Roberts_-_Jerusalem_from_the_Mount_of_Olives_-_1927.124_-_Cleveland_Museum_of_Art.jpg",
 )]
+
+# --- Isaiah 13 -------------------------------------------------------------------------------------------------
+def _I13(es, v=1, txt=None):
+    return '<a href="isaiah-13.%shtml#v13-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 13:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
+
+_dict155_en('shagal', old="Isaiah 13:16 and Jeremiah 3:2 (neither yet on these pages), and ", new=_I13(False, 16) + " (now on these pages), Jeremiah 3:2 (not yet), and ")
+_dict155_es('shagal', old="Isaías 13:16 y Jeremías 3:2 (ninguno de los dos todavía en estas páginas), y ", new=_I13(True, 16) + " (ya en estas páginas), Jeremías 3:2 (todavía no), y ")
+_dict155_en('masas', old="Isaiah 13:7 (not yet on these pages)", new=_I13(False, 7) + " (now on these pages)")
+_dict155_es('masas', old="Isaías 13:7 (todavía no en estas páginas)", new=_I13(True, 7) + " (ya en estas páginas)")
+_dict155_en('tsir', old="(Isaiah 13:8; 21:3)", new="(" + _I13(False, 8) + "; 21:3)")
+_dict155_es('tsir', old="(Isaías 13:8; 21:3)", new="(" + _I13(True, 8) + "; 21:3)")
+_dict155_en('arits', old="Isaiah 13:11 and 29:5 (not yet on these pages)", new=_I13(False, 11) + " (now on these pages) and 29:5 (not yet)")
+_dict155_es('arits', old="Isa&iacute;as 13:11 y 29:5 (todav&iacute;a no en estas p&aacute;ginas)", new=_I13(True, 11) + " (ya en estas p&aacute;ginas) y 29:5 (todav&iacute;a no)")
+_dict155_en('ketem', old="Isaiah 13:12 (not yet on these pages)", new=_I13(False, 12) + " (now on these pages)")
+_dict155_es('ketem', old="Isaías 13:12 (todavía no en estas páginas)", new=_I13(True, 12) + " (ya en estas páginas)")
+_dict155_en('haphakh', old="Isaiah 13:19)", new=_I13(False, 19) + ")")
+_dict155_es('haphakh', old="Isaías 13:19)", new=_I13(True, 19) + ")")
+
+for _slug, _v, _en, _es in (
+    ('massa', 1, 'the burden of Babylon that Isaiah saw', 'la carga de Babilonia que vio Isaías'),
+    ('nes', 2, 'a banner raised on a bare mountain to call an army', 'un estandarte levantado en un monte pelado para llamar a un ejército'),
+    ('shaddai', 6, 'destruction from the Destroyer, a play on <em>shod</em> and <em>Shaddai</em>', 'destrucción del Destructor, un juego entre <em>shod</em> y <em>Shaddai</em>'),
+    ('yom-yhwh', 6, 'the day of Jehovah is near', 'el día de Jehová está cerca'),
+    ('kesil', 10, 'the plural, the constellations that will not give light', 'el plural, las constelaciones que no darán luz'),
+    ('gaon', 11, 'a stop put to the pride of the insolent', 'el fin de la soberbia de los insolentes'),
+    ('paz', 12, 'a mortal scarcer than fine gold', 'un mortal más difícil de hallar que el oro fino'),
+    ('olal', 16, 'the little children of Babylon', 'los pequeñitos de Babilonia'),
+    ('yaanah', 21, 'the daughters of the ostrich live in the ruins', 'las hijas del avestruz viven en las ruinas'),
+    ('seirim', 21, 'goat-demons dance there', 'los demonios cabríos danzan allí'),
+    ('tannim', 22, 'jackals call out in the pleasure palaces', 'los chacales aúllan en los palacios de placer'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I13(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I13(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_es13 = [open(_p, encoding='utf8').read() for _p in ()]
+for _s in ('shagal','masas','tsir','arits','ketem','haphakh','massa','nes','shaddai','yom-yhwh','kesil','gaon','paz','olal','yaanah','seirim','tannim','dictionary-almanah'):
+    _s = _s.replace('dictionary-', '')
+    assert _s in DICTIONARY_ES or _s == 'tsevi', 'no DICTIONARY_ES ' + _s
+if not any(_t[0] == 'tsevi' for _t in DICTIONARY):
+    DICTIONARY.append(('tsevi', 'tsevi', 'צְבִי', 'tsevi', 'Two words spelled alike: BEAUTY or glory, and the GAZELLE. Isaiah 13 has both: the hunted gazelle (' + _I13(False, 14) + ') and Babylon, the beauty of kingdoms (' + _I13(False, 19) + ').', ('Isaiah', 13, 14)))
+    DICTIONARY_ES['tsevi'] = ('tsevi', 'Dos palabras que se escriben igual: HERMOSURA o gloria, y la GACELA. Isa&iacute;as 13 tiene las dos: la gacela perseguida (' + _I13(True, 14) + ') y Babilonia, la hermosura de los reinos (' + _I13(True, 19) + ').')
+
+_ency155_en('media', add=' &#11088; ' + _I13(False, 17) + ' (now on these pages): Jehovah stirs up the Medes against Babylon.')
+_ency155_es('media', add=' &#11088; ' + _I13(True, 17) + ' (ya en estas p&aacute;ginas): Jehov&aacute; incita a los medos contra Babilonia.')
+_ency155_en('babylon', add=' &#11088; ' + _I13(False, 19) + ' (now on these pages): the beauty of kingdoms, to be as when God overthrew Sodom and Gomorrah.')
+_ency155_es('babylon', add=' &#11088; ' + _I13(True, 19) + ' (ya en estas p&aacute;ginas): la hermosura de los reinos, que acabar&aacute; como Sodoma y Gomorra cuando Dios las derroc&oacute;.')
+_ency155_en('chaldeans', add=' &#11088; ' + _I13(False, 19) + ' (now on these pages): the pride of the Chaldeans brought down.')
+_ency155_es('chaldeans', add=' &#11088; ' + _I13(True, 19) + ' (ya en estas p&aacute;ginas): el orgullo de los caldeos abatido.')
+_ency155_en('ophir', add=' &#11088; ' + _I13(False, 12) + ' (now on these pages): the human scarcer than the gold of Ophir.')
+_ency155_es('ophir', add=' &#11088; ' + _I13(True, 12) + ' (ya en estas p&aacute;ginas): el ser humano, m&aacute;s escaso que el oro de Ofir.')
+
+CHAPTER_ART["isa13"] = [dict(
+    file="babylon-ruins-matson.jpg",
+    title="The ruins of Babylon", title_es="Las ruinas de Babilonia",
+    artist="Matson Photograph Collection", artist_es="Colecci&oacute;n fotogr&aacute;fica Matson", year="1932",
+    location="Library of Congress", location_es="Biblioteca del Congreso",
+    alt="A black and white photograph of a wide hollow filled with broken brick walls and mounds, with scrub in the foreground and a line of palm trees on the horizon.",
+    alt_es="Fotograf&iacute;a en blanco y negro de una amplia hondonada llena de muros de ladrillo rotos y mont&iacute;culos, con matorrales en primer plano y una l&iacute;nea de palmeras en el horizonte.",
+    note="Verses 19 and 20: the remains of the city the chapter calls the beauty of kingdoms, photographed about twenty-five centuries after its height.",
+    note_es="Vers&iacute;culos 19 y 20: los restos de la ciudad que el cap&iacute;tulo llama la hermosura de los reinos, fotografiados unos veinticinco siglos despu&eacute;s de su apogeo.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Iraq._Babylon_%27the_great.%27_Various_views_of_the_crumbling_ruins._General_view_of_the_present_remains_LOC_matpc.16069.jpg",
+)]
+CHRON_CHAPTERS["isa13"] = dict(era='monarchy',
+    when='The first of the burdens against the nations: an army is mustered, the day of Jehovah shakes heaven and earth, and the Medes are stirred up against Babylon, which is left empty.',
+    clock='The heading gives the oracle to Isaiah son of Amoz, in the eighth century BC, and it is filed there. Many scholars date it, or its final form, to the sixth century, when Babylon ruled; Babylon fell to Cyrus in 539 BC.')
