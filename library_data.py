@@ -47393,7 +47393,7 @@ DICTIONARY.extend([
      'DREAD, terror, sudden fear &mdash; the trembling that falls on people. &ldquo;Terror and dread fall upon them&rdquo;, sings Moses of the nations (<a href="exodus-15.html#v15-16">Exodus 15:16</a>, now on these pages), and Jehovah promises to put &ldquo;the dread of you and the fear of you on the peoples&rdquo; (<a href="deuteronomy-2.html#v2-25">Deuteronomy 2:25</a>, now on these pages). As a divine title it is <a href="dictionary.html#pachad-yitzchak">Pachad Yitzchak</a>, &ldquo;the Fear of Isaac&rdquo;. ⭐ <span data-heb="פחד יהוה">&ldquo;The dread of Jehovah&rdquo; stands in seven verses of the Hebrew Bible</span>, the first of them <a href="1-samuel-11.html#v11-7">1 Samuel 11:7</a> (now on these pages), where it falls on the people and &ldquo;they came out as one man&rdquo; behind Saul; the others are three in Isaiah 2 and three in Chronicles, none yet on these pages.',
      ("1 Samuel", 11, 7)),
     ("teshuah", "teshu&rsquo;ah", "תְּשׁוּעָה", "teshuah",
-     'SALVATION in its plainest sense: rescue, victory, deliverance from an enemy &mdash; a noun from <a href="dictionary.html#yasha">yasha</a>, &ldquo;to save&rdquo;, the root of <a href="dictionary.html#moshia">moshia</a>, &ldquo;one who saves&rdquo;. Samson, parched after the jawbone, says to Jehovah: &ldquo;You have given this great salvation by the hand of your servant&rdquo; (<a href="judges-15.html#v15-18">Judges 15:18</a>, now on these pages). ⭐ <a href="1-samuel-11.html#v11-9">1 Samuel 11:9</a> and 13 (now on these pages): the besieged men of Jabesh, who had asked for seven days in case there was no one to save them, are told &ldquo;Tomorrow, by the time the sun is hot, you shall have salvation&rdquo;, and after the battle Saul says &ldquo;today Jehovah has worked salvation in Israel&rdquo;. The Psalms turn the word against kings: &ldquo;do not trust in princes, in a son of man, in whom there is no salvation&rdquo; (Psalm 146:3, not yet on these pages).',
+     'SALVATION in its plainest sense: rescue, victory, deliverance from an enemy &mdash; a noun from <a href="dictionary.html#yasha">yasha</a>, &ldquo;to save&rdquo;, the root of <a href="dictionary.html#moshia">moshia</a>, &ldquo;one who saves&rdquo;. Samson, parched after the jawbone, says to Jehovah: &ldquo;You have given this great salvation by the hand of your servant&rdquo; (<a href="judges-15.html#v15-18">Judges 15:18</a>, now on these pages). ⭐ <a href="1-samuel-11.html#v11-9">1 Samuel 11:9</a> and 13 (now on these pages): the besieged men of Jabesh, who had asked for seven days in case there was no one to save them, are told &ldquo;Tomorrow, by the time the sun is hot, you shall have salvation&rdquo;, and after the battle Saul says &ldquo;today Jehovah has worked salvation in Israel&rdquo;. The Psalms turn the word against kings: &ldquo;do not trust in nobles, in a son of man, in whom there is no salvation&rdquo; (<a href="psalms-146.html#v146-3">Psalm 146:3</a>, now on these pages).',
      ("1 Samuel", 11, 9)),
     ("chadash", "chadash", "חָדָשׁ / חִדֵּשׁ", "chadash",
      'NEW &mdash; and as a verb, chiddesh, TO RENEW, make new again; the same root gives <em>chodesh</em>, the new moon and so the month. &ldquo;A new king arose over Egypt, who did not know Joseph&rdquo; (<a href="exodus-1.html#v8">Exodus 1:8</a>, now on these pages). ⭐ <a href="1-samuel-11.html#v11-14">1 Samuel 11:14</a> (now on these pages): after Jabesh, Samuel says &ldquo;let us go to Gilgal, and renew the kingship there&rdquo;, and the people make Saul king at Gilgal, his third making after the anointing and the choosing at Mizpah; &ldquo;renew&rdquo; is the word that joins the accounts. The verb is also the prayer &ldquo;renew a steadfast spirit within me&rdquo; (Psalm 51:10) and &ldquo;renew our days as of old&rdquo; (Lamentations 5:21), neither yet on these pages.',
@@ -47406,7 +47406,7 @@ DICTIONARY_ES["natach"] = ("natach",
 DICTIONARY_ES["pachad"] = ("pajad",
     'PAVOR, terror, miedo repentino &mdash; el temblor que cae sobre la gente. «Caiga sobre ellos temblor y espanto», canta Moisés de las naciones (<a href="exodus-15.es.html#v15-16">Éxodo 15:16</a>, ya en estas páginas), y Jehová promete poner «tu terror y tu temor sobre los pueblos» (<a href="deuteronomy-2.es.html#v2-25">Deuteronomio 2:25</a>, ya en estas páginas). Como título divino es <a href="diccionario.html#pachad-yitzchak">Pajad Yitsjak</a>, «el Temor de Isaac». ⭐ <span data-heb="פחד יהוה">«El pavor de Jehová» aparece en siete versículos de la Biblia hebrea</span>, el primero <a href="1-samuel-11.es.html#v11-7">1 Samuel 11:7</a> (ya en estas páginas), donde cae sobre el pueblo y «salieron como un solo hombre» detrás de Saúl; los otros son tres en Isaías 2 y tres en Crónicas, ninguno todavía en estas páginas.')
 DICTIONARY_ES["teshuah"] = ("teshuá",
-    'SALVACIÓN en su sentido más llano: rescate, victoria, liberación de un enemigo &mdash; un sustantivo de <a href="diccionario.html#yasha">yasha</a>, «salvar», la raíz de <a href="diccionario.html#moshia">moshía</a>, «el que salva». Sansón, sediento después de la quijada, dice a Jehová: «Tú has dado esta gran salvación por mano de tu siervo» (<a href="judges-15.es.html#v15-18">Jueces 15:18</a>, ya en estas páginas). ⭐ <a href="1-samuel-11.es.html#v11-9">1 Samuel 11:9</a> y 13 (ya en estas páginas): a los sitiados de Jabes, que habían pedido siete días por si no había quien los salvara, se les dice «Mañana, cuando caliente el sol, tendrán salvación», y después de la batalla Saúl dice «hoy Jehová ha obrado salvación en Israel». Los Salmos vuelven la palabra contra los reyes: «no confíen en príncipes, en hijo de hombre, en quien no hay salvación» (Salmo 146:3, todavía no en estas páginas).')
+    'SALVACIÓN en su sentido más llano: rescate, victoria, liberación de un enemigo &mdash; un sustantivo de <a href="diccionario.html#yasha">yasha</a>, «salvar», la raíz de <a href="diccionario.html#moshia">moshía</a>, «el que salva». Sansón, sediento después de la quijada, dice a Jehová: «Tú has dado esta gran salvación por mano de tu siervo» (<a href="judges-15.es.html#v15-18">Jueces 15:18</a>, ya en estas páginas). ⭐ <a href="1-samuel-11.es.html#v11-9">1 Samuel 11:9</a> y 13 (ya en estas páginas): a los sitiados de Jabes, que habían pedido siete días por si no había quien los salvara, se les dice «Mañana, cuando caliente el sol, tendrán salvación», y después de la batalla Saúl dice «hoy Jehová ha obrado salvación en Israel». Los Salmos vuelven la palabra contra los reyes: «no confíen en los nobles, en un hijo de hombre, en quien no hay salvación» (<a href="psalms-146.es.html#v146-3">Salmo 146:3</a>, ya en estas páginas).')
 DICTIONARY_ES["chadash"] = ("jadash",
     'NUEVO &mdash; y como verbo, <em>jiddesh</em>, RENOVAR, hacer nuevo otra vez; de la misma raíz sale <em>jodesh</em>, la luna nueva y por tanto el mes. «Y se levantó sobre Egipto un nuevo rey, que no conocía a José» (<a href="exodus-1.es.html#v8">Éxodo 1:8</a>). ⭐ <a href="1-samuel-11.es.html#v11-14">1 Samuel 11:14</a> (ya en estas páginas): después de Jabes, Samuel dice «vayamos a Gilgal, y renovemos allí el reino», y el pueblo hace rey a Saúl en Gilgal, por tercera vez después de la unción y de la elección en Mizpá; «renovar» es la palabra que une los relatos. El verbo es también la súplica «renueva un espíritu firme dentro de mí» (Salmo 51:10) y «renueva nuestros días como antes» (Lamentaciones 5:21), ninguno todavía en estas páginas.')
 
@@ -69475,10 +69475,10 @@ def _P20(es, v):
 
 assert not any(_d[0] == "oded" for _d in DICTIONARY) and "oded" not in DICTIONARY_ES
 DICTIONARY.append(("oded", "oded", "עוֹדֵד", "oded",
-    'TO RAISE UP, to support &mdash; a rare verb for setting someone upright after a fall. ' + _P20(False, 8) + ' (now on these pages): <em>va&rsquo;anachnu qamnu vanit&rsquo;odad</em>, &lsquo;but we have risen and been set upright&rsquo;, said against the chariots and horses of the verse before; <span data-heb="נתעודד">the form <em>nit&rsquo;odad</em> stands in this verse alone</span>. <span data-heb-read="עודד">The verb stands in three verses of the Hebrew Bible by reading</span>: this one and Psalm 146:9 and 147:6 (not yet on these pages), where it is Jehovah who supports the widow and the humble. A man named Oded (2 Chronicles 15:1) has the same letters. &#9888; The shelf prints &lsquo;stand upright&rsquo;, &lsquo;stand firm&rsquo; and &lsquo;been restored&rsquo;.',
+    'TO RAISE UP, to support &mdash; a rare verb for setting someone upright after a fall. ' + _P20(False, 8) + ' (now on these pages): <em>va&rsquo;anachnu qamnu vanit&rsquo;odad</em>, &lsquo;but we have risen and been set upright&rsquo;, said against the chariots and horses of the verse before; <span data-heb="נתעודד">the form <em>nit&rsquo;odad</em> stands in this verse alone</span>. <span data-heb-read="עודד">The verb stands in three verses of the Hebrew Bible by reading</span>: this one, <a href="psalms-146.html#v146-9">Psalm 146:9</a> and <a href=\"psalms-147.html#v147-6\">147:6</a> (both now on these pages), where it is Jehovah who supports the widow and the humble. A man named Oded (2 Chronicles 15:1) has the same letters. &#9888; The shelf prints &lsquo;stand upright&rsquo;, &lsquo;stand firm&rsquo; and &lsquo;been restored&rsquo;.',
     ("Psalms", 20, 8)))
 DICTIONARY_ES["oded"] = ("odéd",
-    'LEVANTAR, sostener &mdash;un verbo raro para poner de pie a alguien tras una caída. ' + _P20(True, 8) + ' (ya en estas páginas): <em>vaanájnu qamnú vanitodád</em>, &laquo;pero nosotros nos hemos levantado y se nos ha puesto en pie&raquo;, dicho frente a los carros y caballos del versículo anterior; <span data-heb="נתעודד">la forma <em>nitodád</em> está solo en este versículo</span>. <span data-heb-read="עודד">El verbo está en tres versículos de la Biblia hebrea, por lectura</span>: este y el Salmo 146:9 y 147:6 (todavía no en estas páginas), donde es Jehová quien sostiene a la viuda y a los humildes. Un hombre llamado Oded (2 Crónicas 15:1) tiene las mismas letras. &#9888; El estante imprime &laquo;estamos en pie&raquo;, &laquo;nos mantenemos firmes&raquo; y &laquo;se nos restaure&raquo;.')
+    'LEVANTAR, sostener &mdash;un verbo raro para poner de pie a alguien tras una caída. ' + _P20(True, 8) + ' (ya en estas páginas): <em>vaanájnu qamnú vanitodád</em>, &laquo;pero nosotros nos hemos levantado y se nos ha puesto en pie&raquo;, dicho frente a los carros y caballos del versículo anterior; <span data-heb="נתעודד">la forma <em>nitodád</em> está solo en este versículo</span>. <span data-heb-read="עודד">El verbo está en tres versículos de la Biblia hebrea, por lectura</span>: este, el <a href="psalms-146.es.html#v146-9">Salmo 146:9</a> y <a href=\"psalms-147.es.html#v147-6\">147:6</a> (los dos ya en estas páginas), donde es Jehová quien sostiene a la viuda y a los humildes. Un hombre llamado Oded (2 Crónicas 15:1) tiene las mismas letras. &#9888; El estante imprime &laquo;estamos en pie&raquo;, &laquo;nos mantenemos firmes&raquo; y &laquo;se nos restaure&raquo;.')
 
 _dict155_en('sus', old='(Isaiah 31:1, Psalm 20:8, Psalm 33:17)', new='(Isaiah 31:1, ' + _P20(False, 7) + ', Psalm 33:17)')
 _dict155_es('sus', old='(Isaías 31:1, Salmo 20:8, Salmo 33:17)', new='(Isaías 31:1, ' + _P20(True, 7) + ', Salmo 33:17)')
@@ -75586,3 +75586,227 @@ CHAPTER_ART["isa4"] = [dict(
 CHRON_CHAPTERS["isa4"] = dict(era='monarchy',
     when='Seven women ask one man to take away their reproach; then the sprout of Jehovah gives beauty to the survivors, those left in Jerusalem are called holy after it is washed, and a cloud, a fire and a booth shelter Mount Zion.',
     clock='The chapter names no king or year. It is filed under the monarchy with the early oracles about Judah and Jerusalem that open the book.')
+
+# --- Psalms 146 -----------------------------------------------------------------------------------------------
+def _P146(es, v=1, txt=None):
+    return '<a href="psalms-146.%shtml#v146-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 146:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('nadiv', add=' &#11088; ' + _P146(False, 3) + ' (now on these pages): do not trust in <em>nedivim</em>, nobles.')
+_dict155_es('nadiv', add=' &#11088; ' + _P146(True, 3) + ' (ya en estas p&aacute;ginas): no confiar en los <em>nedivim</em>, los nobles.')
+_dict155_en('ashrei', add=' &#11088; ' + _P146(False, 5) + ' (now on these pages): happy the one whose help is the God of Jacob.')
+_dict155_es('ashrei', add=' &#11088; ' + _P146(True, 5) + ' (ya en estas p&aacute;ginas): dichoso quien tiene por ayuda al Dios de Jacob.')
+_dict155_en('emet', add=' &#11088; ' + _P146(False, 6) + ' (now on these pages): the maker of heaven and earth is <em>shomer emet</em>, keeping faith forever.')
+_dict155_es('emet', add=' &#11088; ' + _P146(True, 6) + ' (ya en estas p&aacute;ginas): el hacedor de cielos y tierra es <em>shomer emet</em>, guarda fidelidad para siempre.')
+_dict155_en('ger', add=' &#11088; ' + _P146(False, 9) + ' (now on these pages): Jehovah keeps the <em>gerim</em> safe, with the orphan and the widow.')
+_dict155_es('ger', add=' &#11088; ' + _P146(True, 9) + ' (ya en estas p&aacute;ginas): Jehov&aacute; guarda a los <em>gerim</em>, con el hu&eacute;rfano y la viuda.')
+_dict155_en('zamar', add=' &#11088; ' + _P146(False, 2) + ' (now on these pages): <em>azammerah lelohai be&rsquo;odi</em>, music to God while the singer still is.')
+_dict155_es('zamar', add=' &#11088; ' + _P146(True, 2) + ' (ya en estas p&aacute;ginas): <em>azammerah lelohai be&rsquo;odi</em>, m&uacute;sica a Dios mientras el cantor exista.')
+
+for _i, _t in enumerate(DICTIONARY):
+    if _t[0] == 'almanah':
+        DICTIONARY[_i] = _t[:4] + (_t[4].replace('and Psalm 146:9 (not yet on these pages) gives it to ', 'and ' + _P146(False, 9) + ' (now on these pages) gives it to '),) + _t[5:]
+if 'almanah' in DICTIONARY_ES:
+    _d = DICTIONARY_ES['almanah']
+    DICTIONARY_ES['almanah'] = (_d[0], _d[1].replace('el Salmo 146:9 (todav\u00eda no en estas p\u00e1ginas)', 'el ' + _P146(True, 9) + ' (ya en estas p\u00e1ginas)'))
+
+CHAPTER_ART["psalms146"] = [dict(
+    file="strozzi-elijah-widow-sarepta.jpg",
+    title="Elijah and the Widow of Zarephath", title_es="El\u00edas y la viuda de Sarepta",
+    artist="Bernardo Strozzi", artist_es="Bernardo Strozzi", year="1630s", year_es="d\u00e9cada de 1630",
+    location="Kunsthistorisches Museum, Vienna", location_es="Museo de Historia del Arte, Viena",
+    alt="An old bearded man with a staff speaks and gestures to a young woman who holds a pot, while a child between them holds up a small cup-like bowl.",
+    alt_es="Un anciano barbado con un bast\u00f3n habla y gesticula ante una mujer joven que sostiene una vasija, mientras un ni\u00f1o entre ambos sostiene en alto un peque\u00f1o cuenco.",
+    note="Verses 7 and 9: bread for the hungry, and the sojourner, the widow and the orphan together at one table (<a href='1-kings-17.html#v17-9'>1 Kings 17</a>).",
+    note_es="Vers\u00edculos 7 y 9: pan para el hambriento, y el extranjero, la viuda y el hu\u00e9rfano juntos a una mesa (<a href='1-kings-17.es.html#v17-9'>1 Reyes 17</a>).",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Bernardo_Strozzi_-_Prophet_Elijah_and_the_Widow_of_Sarepta_-_WGA21919.jpg",
+)]
+CHRON_CHAPTERS["psalms146"] = dict(era='return',
+    when='The first of the five Hallelujah psalms that close the book: ten verses warning against trust in nobles and listing what Jehovah does for the oppressed, the hungry, the prisoner, the blind and the widow.',
+    clock='The psalm has no heading and no date. It is commonly placed after the exile, with the other closing psalms of praise, but the text names no event.')
+
+# --- Psalms 147 -----------------------------------------------------------------------------------------------
+CHRON_CHAPTERS["psalms147"] = dict(era='return',
+    when='A hymn to the God who is building Jerusalem and gathering in Israel&rsquo;s outcasts, and who also sends snow and thaw.',
+    clock='The psalm has no heading and names no date. It is filed after the return from exile because of its talk of rebuilding and gathering; that placing is a judgment, not a finding.')
+for _slug, _v, _en, _es in [
+        ('imrah', 15, 'he sends his saying to the earth', '&Eacute;l env&iacute;a su dicho a la tierra'),
+        ('anav', 6, 'Jehovah upholds the humble', 'Jehov&aacute; sostiene a los humildes'),
+        ('chelev', 14, 'he satisfies you with the finest wheat (literally, the fat of wheat)', 'te sacia con lo mejor del trigo (literalmente, la grosura del trigo)'),
+        ('hallelu-yah', 1, 'Hallelujah, at both ends of the psalm', 'Aleluya, al principio y al final del salmo')]:
+    _dict155_en(_slug, add=' &#11088; <a href="psalms-147.html#v147-%d">Psalm 147:%d</a>: &lsquo;%s&rsquo;.' % (_v, _v, _en))
+    _dict155_es(_slug, add=' &#11088; <a href="psalms-147.es.html#v147-%d">Salmo 147:%d</a>: &laquo;%s&raquo;.' % (_v, _v, _es))
+ART_SKIPPED["psalms147"] = "No picture was found that belongs to this hymn in particular, so none is shown."
+# --- Isaiah 8 --------------------------------------------------------------------------------------------------
+def _I8(es, v=1):
+    return '<a href="isaiah-8.%shtml#v8-%d">%s 8:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
+
+def _sub8(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub8('(read in the Hebrew; not yet on these pages)', '(read in the Hebrew; ' + _I8(False, 14) + ', now on these pages)')
+_sub8('(leído en el hebreo; todavía no en estas páginas)', '(leído en el hebreo; ' + _I8(True, 14) + ', ya en estas páginas)')
+_sub8('(Isaiah 8:23, not yet on these pages)', '(<a href="isaiah-9.html#v9-1">Isaiah 9:1</a>, 8:23 in the Hebrew, now on these pages)')
+_sub8('(Isaías 8:23, todavía no en estas páginas)', '(<a href="isaiah-9.es.html#v9-1">Isaías 9:1</a>, 8:23 en el hebreo, ya en estas páginas)')
+_sub8('(Isaiah 8:6, not yet on these pages)', '(' + _I8(False, 6) + ', now on these pages)')
+_sub8('(Isaías 8:6, todavía no en estas páginas)', '(' + _I8(True, 6) + ', ya en estas páginas)')
+_sub8('A brother with a longer sign-name follows in Isaiah 8.', 'A brother with a longer sign-name, <a href="encyclopedia.html#maher-shalal-hash-baz">Maher-shalal-hash-baz</a>, follows at ' + _I8(False, 3) + ' (now on these pages).')
+_sub8('Un hermano con un nombre de señal más largo sigue en Isaías 8.', 'Un hermano con un nombre de señal más largo, <a href="enciclopedia.html#maher-shalal-hash-baz">Maher-salal-hasbaz</a>, sigue en ' + _I8(True, 3) + ' (ya en estas páginas).')
+_sub8('at 8:10 as a plain sentence, &lsquo;for God is with us&rsquo; (both not yet on these pages)', 'at 8:10 as a plain sentence, &lsquo;for God is with us&rsquo; (' + _I8(False, 8) + ' and ' + _I8(False, 10) + ', both now on these pages)')
+_sub8('«porque Dios está con nosotros» (ninguno de los dos todavía en estas páginas)', '«porque Dios está con nosotros» (' + _I8(True, 8) + ' y ' + _I8(True, 10) + ', los dos ya en estas páginas)')
+
+for _slug, _v, _en, _es in (
+    ('neviah', 3, 'Isaiah&rsquo;s wife is &lsquo;the prophetess&rsquo;', 'la mujer de Isaías es «la profetisa»'),
+    ('qesher', 12, '&lsquo;You are not to say &ldquo;Conspiracy!&rdquo; to everything that this people calls conspiracy&rsquo;', '«No llamen “¡Conspiración!” a todo lo que este pueblo llama conspiración»'),
+    ('miqdash', 14, 'Jehovah will be a sanctuary, and also a stone of striking', 'Jehová será un santuario, y también piedra de golpe'),
+    ('limmud', 16, 'the instruction is sealed among &lsquo;my disciples&rsquo;', 'la instrucción se sella entre «mis discípulos»'),
+    ('ot-umofet', 18, 'the prophet and his children are signs and portents in Israel', 'el profeta y sus hijos son señales y portentos en Israel'),
+    ('ov', 19, 'the mediums and spiritists &lsquo;who chirp and mutter&rsquo;', 'los médiums y espiritistas «que chillan y murmuran»'),
+    ('hagah', 19, 'the muttering of the mediums', 'el murmullo de los médiums'),
+    ('shachar', 20, 'for those who do not speak according to God&rsquo;s word there is no dawn', 'para quienes no hablan conforme a la palabra de Dios no hay amanecer'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I8(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I8(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+DICTIONARY_ES.setdefault('ot-umofet', ('se\u00f1al y portento', 'SE\u00d1AL Y PORTENTO: la pareja t\u00e9cnica para el mensaje actuado de un profeta, cuando \u00e9l mismo, su familia o lo que hace se vuelve el or\u00e1culo. &#11088; ' + _I8(True, 18) + ' (ya en estas p&aacute;ginas): el profeta y sus hijos son se\u00f1ales y portentos en Israel.'))
+DICTIONARY.append(('teudah', "te'udah", 'תְּעוּדָה', "te'udah", 'TESTIMONY, attestation &mdash; from the root of <em>ed</em>, witness. <span data-heb="תעודה">The word stands in three verses of the Hebrew Bible</span>: ' + _I8(False, 16) + ', where it is to be bound up; ' + _I8(False, 20) + ', &lsquo;to the instruction and to the testimony&rsquo;; and <a href="ruth-4.html#v4-7">Ruth 4:7</a>, where taking off a sandal is the way a deal was attested.', ('Isaiah', 8, 16)))
+DICTIONARY_ES['teudah'] = ('te\'udah', 'TESTIMONIO, atestación &mdash;de la ra&iacute;z de <em>ed</em>, testigo. <span data-heb="תעודה">La palabra está en tres versículos de la Biblia hebrea</span>: ' + _I8(True, 16) + ', donde se ha de atar; ' + _I8(True, 20) + ', «a la instrucción y al testimonio»; y <a href="ruth-4.es.html#v4-7">Rut 4:7</a>, donde quitarse la sandalia era el modo de atestiguar un trato.')
+
+ENCYCLOPEDIA.append({'slug': 'maher-shalal-hash-baz', 'name': 'Maher-shalal-hash-baz', 'kind': 'person', 'aliases': ['Maher-shalal-hash-baz'], 'refs': [('Isaiah', 8, 1), ('Isaiah', 8, 3)], 'videos': [], 'desc': 'Isaiah&rsquo;s second son, whose name means &lsquo;swift spoil, speedy plunder&rsquo;. The name is written and witnessed before the child is conceived (' + _I8(False, 1) + '), and then given to him: before he can say &lsquo;father&rsquo; and &lsquo;mother&rsquo;, Damascus and Samaria will be stripped (' + _I8(False, 4) + '). His brother is <a href="encyclopedia.html#shear-jashub">Shear-jashub</a>.'})
+ENCYCLOPEDIA_ES['maher-shalal-hash-baz'] = ('Maher-salal-hasbaz', 'El segundo hijo de Isaías, cuyo nombre significa «veloz despojo, rápida presa». El nombre se escribe y se atestigua antes de que el niño sea concebido (' + _I8(True, 1) + '), y luego se le pone: antes de que sepa decir «papá» y «mamá», Damasco y Samaria quedarán despojadas (' + _I8(True, 4) + '). Su hermano es <a href="enciclopedia.html#shear-jashub">Sear-jasub</a>.')
+ENCYCLOPEDIA.append({'slug': 'uriah-the-priest', 'name': 'Uriah the priest', 'kind': 'person', 'aliases': ['Uriah', 'Urijah'], 'refs': [('Isaiah', 8, 2)], 'videos': [], 'desc': 'One of the two witnesses to Isaiah&rsquo;s tablet (' + _I8(False, 2) + '). A priest of this name served King Ahaz and built an altar on the pattern of one the king saw in Damascus (2 Kings 16:10&ndash;16, not yet on these pages); he is probably the same man.'})
+ENCYCLOPEDIA_ES['uriah-the-priest'] = ('Urías el sacerdote', 'Uno de los dos testigos de la tabla de Isaías (' + _I8(True, 2) + '). Un sacerdote de este nombre sirvió al rey Acaz y construyó un altar según el modelo de uno que el rey vio en Damasco (2 Reyes 16:10&ndash;16, todavía no en estas páginas); probablemente es el mismo.')
+ENCYCLOPEDIA.append({'slug': 'zechariah-son-of-jeberechiah', 'name': 'Zechariah son of Jeberechiah', 'kind': 'person', 'aliases': ['Zechariah son of Jeberechiah', 'Zechariah'], 'refs': [('Isaiah', 8, 2)], 'videos': [], 'desc': 'The second witness to Isaiah&rsquo;s tablet (' + _I8(False, 2) + '). Nothing else certain is said of him. He is not the prophet Zechariah son of Berechiah, who lived two centuries later.'})
+ENCYCLOPEDIA_ES['zechariah-son-of-jeberechiah'] = ('Zacarías hijo de Jeberequías', 'El segundo testigo de la tabla de Isaías (' + _I8(True, 2) + '). No se dice de él nada más con seguridad. No es el profeta Zacarías hijo de Berequías, que vivió dos siglos después.')
+
+_ency155_en('siloam', add=' &#11088; ' + _I8(False, 6) + ' (now on these pages): the people refuse the gentle water and are sent the River.')
+_ency155_es('siloam', add=' &#11088; ' + _I8(True, 6) + ' (ya en estas p&aacute;ginas): el pueblo rechaza el agua mansa y le llega el Río.')
+
+CHAPTER_ART["isa8"] = [dict(
+    file="cma-roberts-siloam.jpg",
+    title="Lower Pool of Siloam, Valley of Jehoshaphat", title_es="Estanque inferior de Siloé, valle de Josafat",
+    artist="David Roberts", year="1839",
+    location="Cleveland Museum of Art", location_es="Museo de Arte de Cleveland",
+    alt="A stone water channel and pool at the foot of a steep valley in Jerusalem, with small figures resting beside it and houses climbing the slope opposite.",
+    note="The waters of Shiloah that verse 6 calls gentle, as an artist saw the lower pool in 1839.",
+    note_es="Las aguas de Siloé que el v. 6 llama mansas, tal como un artista vio el estanque inferior en 1839.",
+    license="CC0",
+    source_url="https://commons.wikimedia.org/wiki/File:David_Roberts_-_Lower_Pool_of_Siloam,_Valley_of_Jehoshaphat_-_1927.100_-_Cleveland_Museum_of_Art.jpg",
+)]
+CHRON_CHAPTERS["isa8"] = dict(era='monarchy',
+    when='Isaiah writes a sign-name before his second son is born; Assyria will sweep over Aram, Israel and into Judah; the testimony is sealed among his disciples.',
+    clock='The chapter continues the crisis of chapter 7, when Rezin of Aram and Pekah of Israel threatened Jerusalem in the reign of Ahaz, about 734 BC.')
+
+# --- Psalms 134 ------------------------------------------------------------------------------------------------
+def _P134(es, v=1, txt=None):
+    return '<a href="psalms-134.%shtml#v134-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 134:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('maalot', add=' &#11088; ' + _P134(False, 1) + ' (now on these pages): is the last of the fifteen psalms under this heading.')
+_dict155_es('maalot', add=' &#11088; ' + _P134(True, 1) + ' (ya en estas páginas): es el último de los quince salmos con este encabezado.')
+_dict155_en('berakhah', add=' &#11088; ' + _P134(False, 3) + ' (now on these pages): the verb of this noun, in the blessing from Zion that closes the songs of ascents.')
+_dict155_es('berakhah', add=' &#11088; ' + _P134(True, 3) + ' (ya en estas páginas): el verbo de este sustantivo, en la bendición desde Sión que cierra los cánticos de las subidas.')
+_dict155_en('amad', add=' &#11088; ' + _P134(False, 1) + ' (now on these pages): those who &lsquo;stand&rsquo;, that is, serve, in the house by night.')
+_dict155_es('amad', add=' &#11088; ' + _P134(True, 1) + ' (ya en estas páginas): los que &laquo;están de pie&raquo;, es decir, sirven, de noche en la casa.')
+_dict155_en('qodesh', add=' &#11088; ' + _P134(False, 2) + ' (now on these pages): hands lifted to the holy place, or in holiness.')
+_dict155_es('qodesh', add=' &#11088; ' + _P134(True, 2) + ' (ya en estas páginas): manos alzadas hacia el lugar santo, o en santidad.')
+_dict155_en('yad', add=' &#11088; ' + _P134(False, 2) + ' (now on these pages): &lsquo;Lift up your hands&rsquo;.')
+_dict155_es('yad', add=' &#11088; ' + _P134(True, 2) + ' (ya en estas páginas): &laquo;Alcen las manos&raquo;.')
+_dict155_en('shamayim', add=' &#11088; ' + _P134(False, 3) + ' (now on these pages): &lsquo;maker of heaven and earth&rsquo;.')
+_dict155_es('shamayim', add=' &#11088; ' + _P134(True, 3) + ' (ya en estas páginas): &laquo;hacedor de los cielos y la tierra&raquo;.')
+_dict155_en('nasa', add=' &#11088; ' + _P134(False, 2) + ' (now on these pages): the verb of lifting the hands.')
+_dict155_es('nasa', add=' &#11088; ' + _P134(True, 2) + ' (ya en estas páginas): el verbo de alzar las manos.')
+_ency155_en('zion', add=' &#11088; ' + _P134(False, 3) + ' (now on these pages): a blessing from Zion in the name of the maker of heaven and earth.')
+_ency155_es('zion', add=' &#11088; ' + _P134(True, 3) + ' (ya en estas páginas): una bendición desde Sión de parte del que hizo los cielos y la tierra.')
+_dict155_en('hineh', old='Psalm 134:1 (not yet on these pages) opens the same way.', new=_P134(False, 1) + ' (now on these pages) opens the same way.')
+_dict155_es('hineh', old='el Salmo 134:1 (todav&iacute;a no en estas p&aacute;ginas) abre igual.', new='el ' + _P134(True, 1, 'Salmo 134:1') + ' (ya en estas páginas) abre igual.')
+
+CHRON_CHAPTERS["psalms134"] = dict(era='monarchy',
+    when="&ldquo;Lift up your hands&rdquo;: the last song of ascents, a call to those serving in the house by night and a blessing from Zion.",
+    clock="Undated: the heading names no author or event. It closes the songs of ascents, Psalms 120&ndash;134.")
+
+CHAPTER_ART["psalms134"] = [dict(
+    file="roberts-jerusalem-mount-of-olives.jpg",
+    title="Jerusalem from the Mount of Olives", title_es="Jerusalén desde el monte de los Olivos",
+    artist="David Roberts (color lithograph)", year="1839",
+    location="Cleveland Museum of Art", location_es="Museo de Arte de Cleveland",
+    alt="A color print of Jerusalem seen across a deep valley. The walled city lies on the far ridge, with a large domed building near its near wall and slender towers behind. In the foreground a group of people in striped and colored robes rest on the hillside.",
+    alt_es="Una estampa en color de Jerusalén vista desde el otro lado de un valle profundo. La ciudad amurallada se extiende sobre la loma, con un gran edificio de cúpula junto a la muralla y torres esbeltas detrás. En primer plano un grupo de personas con túnicas de colores descansa en la ladera.",
+    note="Psalm 134:3 blesses &lsquo;from Zion&rsquo;. Roberts drew the city as he saw it in 1839; the domed building is the Dome of the Rock, raised on the temple hill many centuries after the psalms.",
+    note_es="El Salmo 134:3 bendice &laquo;desde Sión&raquo;. Roberts dibujó la ciudad como la vio en 1839; el edificio de la cúpula es la Cúpula de la Roca, levantada en el monte del templo muchos siglos después de los salmos.",
+    license="CC0",
+    source_url="https://commons.wikimedia.org/wiki/File:David_Roberts_-_Jerusalem_from_the_Mount_of_Olives_-_1927.124_-_Cleveland_Museum_of_Art.jpg",
+)]
+
+# --- Isaiah 13 -------------------------------------------------------------------------------------------------
+def _I13(es, v=1, txt=None):
+    return '<a href="isaiah-13.%shtml#v13-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 13:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
+
+_dict155_en('shagal', old="Isaiah 13:16 and Jeremiah 3:2 (neither yet on these pages), and ", new=_I13(False, 16) + " (now on these pages), Jeremiah 3:2 (not yet), and ")
+_dict155_es('shagal', old="Isaías 13:16 y Jeremías 3:2 (ninguno de los dos todavía en estas páginas), y ", new=_I13(True, 16) + " (ya en estas páginas), Jeremías 3:2 (todavía no), y ")
+_dict155_en('masas', old="Isaiah 13:7 (not yet on these pages)", new=_I13(False, 7) + " (now on these pages)")
+_dict155_es('masas', old="Isaías 13:7 (todavía no en estas páginas)", new=_I13(True, 7) + " (ya en estas páginas)")
+_dict155_en('tsir', old="(Isaiah 13:8; 21:3)", new="(" + _I13(False, 8) + "; 21:3)")
+_dict155_es('tsir', old="(Isaías 13:8; 21:3)", new="(" + _I13(True, 8) + "; 21:3)")
+_dict155_en('arits', old="Isaiah 13:11 and 29:5 (not yet on these pages)", new=_I13(False, 11) + " (now on these pages) and 29:5 (not yet)")
+_dict155_es('arits', old="Isa&iacute;as 13:11 y 29:5 (todav&iacute;a no en estas p&aacute;ginas)", new=_I13(True, 11) + " (ya en estas p&aacute;ginas) y 29:5 (todav&iacute;a no)")
+_dict155_en('ketem', old="Isaiah 13:12 (not yet on these pages)", new=_I13(False, 12) + " (now on these pages)")
+_dict155_es('ketem', old="Isaías 13:12 (todavía no en estas páginas)", new=_I13(True, 12) + " (ya en estas páginas)")
+_dict155_en('haphakh', old="Isaiah 13:19)", new=_I13(False, 19) + ")")
+_dict155_es('haphakh', old="Isaías 13:19)", new=_I13(True, 19) + ")")
+
+for _slug, _v, _en, _es in (
+    ('massa', 1, 'the burden of Babylon that Isaiah saw', 'la carga de Babilonia que vio Isaías'),
+    ('nes', 2, 'a banner raised on a bare mountain to call an army', 'un estandarte levantado en un monte pelado para llamar a un ejército'),
+    ('shaddai', 6, 'destruction from the Destroyer, a play on <em>shod</em> and <em>Shaddai</em>', 'destrucción del Destructor, un juego entre <em>shod</em> y <em>Shaddai</em>'),
+    ('yom-yhwh', 6, 'the day of Jehovah is near', 'el día de Jehová está cerca'),
+    ('kesil', 10, 'the plural, the constellations that will not give light', 'el plural, las constelaciones que no darán luz'),
+    ('gaon', 11, 'a stop put to the pride of the insolent', 'el fin de la soberbia de los insolentes'),
+    ('paz', 12, 'a mortal scarcer than fine gold', 'un mortal más difícil de hallar que el oro fino'),
+    ('olal', 16, 'the little children of Babylon', 'los pequeñitos de Babilonia'),
+    ('yaanah', 21, 'the daughters of the ostrich live in the ruins', 'las hijas del avestruz viven en las ruinas'),
+    ('seirim', 21, 'goat-demons dance there', 'los demonios cabríos danzan allí'),
+    ('tannim', 22, 'jackals call out in the pleasure palaces', 'los chacales aúllan en los palacios de placer'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I13(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I13(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_es13 = [open(_p, encoding='utf8').read() for _p in ()]
+for _s in ('shagal','masas','tsir','arits','ketem','haphakh','massa','nes','shaddai','yom-yhwh','kesil','gaon','paz','olal','yaanah','seirim','tannim','dictionary-almanah'):
+    _s = _s.replace('dictionary-', '')
+    assert _s in DICTIONARY_ES or _s == 'tsevi', 'no DICTIONARY_ES ' + _s
+if not any(_t[0] == 'tsevi' for _t in DICTIONARY):
+    DICTIONARY.append(('tsevi', 'tsevi', 'צְבִי', 'tsevi', 'Two words spelled alike: BEAUTY or glory, and the GAZELLE. Isaiah 13 has both: the hunted gazelle (' + _I13(False, 14) + ') and Babylon, the beauty of kingdoms (' + _I13(False, 19) + ').', ('Isaiah', 13, 14)))
+    DICTIONARY_ES['tsevi'] = ('tsevi', 'Dos palabras que se escriben igual: HERMOSURA o gloria, y la GACELA. Isa&iacute;as 13 tiene las dos: la gacela perseguida (' + _I13(True, 14) + ') y Babilonia, la hermosura de los reinos (' + _I13(True, 19) + ').')
+
+_ency155_en('media', add=' &#11088; ' + _I13(False, 17) + ' (now on these pages): Jehovah stirs up the Medes against Babylon.')
+_ency155_es('media', add=' &#11088; ' + _I13(True, 17) + ' (ya en estas p&aacute;ginas): Jehov&aacute; incita a los medos contra Babilonia.')
+_ency155_en('babylon', add=' &#11088; ' + _I13(False, 19) + ' (now on these pages): the beauty of kingdoms, to be as when God overthrew Sodom and Gomorrah.')
+_ency155_es('babylon', add=' &#11088; ' + _I13(True, 19) + ' (ya en estas p&aacute;ginas): la hermosura de los reinos, que acabar&aacute; como Sodoma y Gomorra cuando Dios las derroc&oacute;.')
+_ency155_en('chaldeans', add=' &#11088; ' + _I13(False, 19) + ' (now on these pages): the pride of the Chaldeans brought down.')
+_ency155_es('chaldeans', add=' &#11088; ' + _I13(True, 19) + ' (ya en estas p&aacute;ginas): el orgullo de los caldeos abatido.')
+_ency155_en('ophir', add=' &#11088; ' + _I13(False, 12) + ' (now on these pages): the human scarcer than the gold of Ophir.')
+_ency155_es('ophir', add=' &#11088; ' + _I13(True, 12) + ' (ya en estas p&aacute;ginas): el ser humano, m&aacute;s escaso que el oro de Ofir.')
+
+CHAPTER_ART["isa13"] = [dict(
+    file="babylon-ruins-matson.jpg",
+    title="The ruins of Babylon", title_es="Las ruinas de Babilonia",
+    artist="Matson Photograph Collection", artist_es="Colecci&oacute;n fotogr&aacute;fica Matson", year="1932",
+    location="Library of Congress", location_es="Biblioteca del Congreso",
+    alt="A black and white photograph of a wide hollow filled with broken brick walls and mounds, with scrub in the foreground and a line of palm trees on the horizon.",
+    alt_es="Fotograf&iacute;a en blanco y negro de una amplia hondonada llena de muros de ladrillo rotos y mont&iacute;culos, con matorrales en primer plano y una l&iacute;nea de palmeras en el horizonte.",
+    note="Verses 19 and 20: the remains of the city the chapter calls the beauty of kingdoms, photographed about twenty-five centuries after its height.",
+    note_es="Vers&iacute;culos 19 y 20: los restos de la ciudad que el cap&iacute;tulo llama la hermosura de los reinos, fotografiados unos veinticinco siglos despu&eacute;s de su apogeo.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Iraq._Babylon_%27the_great.%27_Various_views_of_the_crumbling_ruins._General_view_of_the_present_remains_LOC_matpc.16069.jpg",
+)]
+CHRON_CHAPTERS["isa13"] = dict(era='monarchy',
+    when='The first of the burdens against the nations: an army is mustered, the day of Jehovah shakes heaven and earth, and the Medes are stirred up against Babylon, which is left empty.',
+    clock='The heading gives the oracle to Isaiah son of Amoz, in the eighth century BC, and it is filed there. Many scholars date it, or its final form, to the sixth century, when Babylon ruled; Babylon fell to Cyrus in 539 BC.')

@@ -13,7 +13,7 @@ Exit 1 on any failure; prints what is missing.
 import glob, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MARKERS = ["refpanel/", "function shortCard", "Read the full entry, ask or comment", "shown-micwyn", "to-micwyn", "short-entry"]
+MARKERS = ["refpanel/", "function shortCard", "Read the full entry, ask or comment", "shown-micwyn", "to-micwyn", "short-entry", "OWN_FIRST"]
 
 
 def problems():
