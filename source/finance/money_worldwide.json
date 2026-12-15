@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 21:12 UTC",
+ "generated": "2026-12-15 04:12 UTC",
  "fx": {
   "base": "USD",
   "date": "2026-12-14",
@@ -78,7 +78,7 @@
     "usd_m3": 19069.423935480725,
     "broad_usd": 19069.423935480725,
     "broad_yoy_pct": 4.033554045253807,
-    "volatility_pct": 5.583256575662616,
+    "volatility_pct": 5.594148547234864,
     "turnover_usd": 2774400000000.0,
     "source": "European Central Bank BSI dataset (billions of euro → USD at today's rate)"
    },
@@ -101,7 +101,7 @@
     "usd_m3": 2860.5436893203887,
     "broad_usd": 2860.5436893203887,
     "broad_yoy_pct": 4.815261660556325,
-    "volatility_pct": 4.2544257643396834,
+    "volatility_pct": 4.262666102140555,
     "turnover_usd": 556800000000.0
    },
    {
@@ -123,30 +123,8 @@
     "usd_m3": 1443.2691974345641,
     "broad_usd": 1443.2691974345641,
     "broad_yoy_pct": 3.878994856507889,
-    "volatility_pct": 6.960252290245962,
+    "volatility_pct": 6.966947904525562,
     "turnover_usd": 614400000000.0
-   },
-   {
-    "area": "Brazil",
-    "flag": "🇧🇷",
-    "currency": "BRL",
-    "source": "Banco Central do Brasil SGS API — série 1788 \"Base monetária restrita\" for M0 (the Bank's own definition: moeda em circulação e as reservas bancárias, currency in circulation + bank reserves — a single ready-made series, unlike Canada/Switzerland's two-series constructions) + Meios de pagamento M1/M2/M3 (thousands of reais)",
-    "m0": 438.019276,
-    "m0_date": "2026-10-01",
-    "usd_m0": 75.97247003729078,
-    "m1": 650.72489,
-    "m1_date": "2026-09-01",
-    "usd_m1": 112.86530049431964,
-    "m2": 7779.15191,
-    "m2_date": "2026-09-01",
-    "usd_m2": 1349.2588517908246,
-    "m3": 14266.116876,
-    "m3_date": "2026-10-01",
-    "usd_m3": 2474.3936997658484,
-    "broad_usd": 2474.3936997658484,
-    "broad_yoy_pct": 8.686939895841505,
-    "volatility_pct": 16.318566970363836,
-    "turnover_usd": 86400000000.00002
    },
    {
     "area": "United Kingdom",
@@ -167,7 +145,7 @@
     "usd_m3": 4267.348515080907,
     "broad_usd": 4267.348515080907,
     "broad_yoy_pct": 3.9626252286292685,
-    "volatility_pct": 6.0246490255253216,
+    "volatility_pct": 6.035864053730733,
     "turnover_usd": 979199999999.9999
    },
    {
@@ -189,7 +167,7 @@
     "usd_m3": 364.63911966767853,
     "broad_usd": 364.63911966767853,
     "broad_yoy_pct": 7.158175338761019,
-    "volatility_pct": 8.43376202557944,
+    "volatility_pct": 8.446930428269484,
     "turnover_usd": 124800000000.00002
    },
    {
@@ -211,30 +189,8 @@
     "usd_m3": null,
     "broad_usd": 53124.6264196055,
     "broad_yoy_pct": null,
-    "volatility_pct": 2.109510003732313,
+    "volatility_pct": 2.113621393953673,
     "turnover_usd": 816000000000.0
-   },
-   {
-    "area": "India",
-    "flag": "🇮🇳",
-    "currency": "INR",
-    "source": "Reserve Bank of India — Weekly Statistical Supplement: \"Reserve Money: Components and Sources\" for M0, \"Money Stock: Components and Sources\" for M3 (M1 has no row of its own there — derived by summing that same table's own component rows: Currency with the Public + Demand Deposits with Banks + 'Other' Deposits with the RBI, the RBI's own textbook M1 definition). Not RBI's DBIE portal (a JS app with no confirmed keyless API) — these are separate, permanent, server-rendered WSS release pages, crawled for the latest release each time. No M2 published (needs post office savings-bank data RBI doesn't report on this cadence). ₹ Crore.",
-    "m0": 54916.49,
-    "m0_date": "Nov 30, 2026",
-    "usd_m0": 595.6881440503308,
-    "m1": 81150.89,
-    "m1_date": "Nov 30, 2026",
-    "usd_m1": 880.2569693025274,
-    "m2": null,
-    "m2_date": null,
-    "usd_m2": null,
-    "m3": 339240.24,
-    "m3_date": "Nov 30, 2026",
-    "usd_m3": 3679.7943377806705,
-    "broad_usd": 3679.7943377806705,
-    "broad_yoy_pct": null,
-    "volatility_pct": 5.403910592162226,
-    "turnover_usd": 182400000000.0
    },
    {
     "area": "Japan",
@@ -255,7 +211,7 @@
     "usd_m3": 10105.167109408783,
     "broad_usd": 10105.167109408783,
     "broad_yoy_pct": 0.6978010923988309,
-    "volatility_pct": 7.492564073524549,
+    "volatility_pct": 7.504275949861674,
     "turnover_usd": 1612800000000.0
    },
    {
@@ -277,7 +233,7 @@
     "usd_m3": 2278.534370946822,
     "broad_usd": 2278.534370946822,
     "broad_yoy_pct": 5.681886542741976,
-    "volatility_pct": 8.129431401401598,
+    "volatility_pct": 8.144742471224612,
     "turnover_usd": 585600000000.0
    },
    {
@@ -299,7 +255,7 @@
     "usd_m3": 312.48599542531616,
     "broad_usd": 312.48599542531616,
     "broad_yoy_pct": 6.858894396291215,
-    "volatility_pct": 5.583112580268492,
+    "volatility_pct": 5.5940063131061954,
     "turnover_usd": 67199999999.99999
    },
    {
@@ -321,7 +277,7 @@
     "usd_m3": 493.11653555305816,
     "broad_usd": 493.11653555305816,
     "broad_yoy_pct": null,
-    "volatility_pct": 9.328283220702986,
+    "volatility_pct": 9.337220383676993,
     "turnover_usd": null
    },
    {
@@ -343,7 +299,7 @@
     "usd_m3": 706.6892755408422,
     "broad_usd": 706.6892755408422,
     "broad_yoy_pct": null,
-    "volatility_pct": 3.4111271972483217,
+    "volatility_pct": 3.4173517257611112,
     "turnover_usd": null
    },
    {
@@ -365,7 +321,7 @@
     "usd_m3": 245.99742461637516,
     "broad_usd": 245.99742461637516,
     "broad_yoy_pct": null,
-    "volatility_pct": 8.364442379472179,
+    "volatility_pct": 8.380482218651748,
     "turnover_usd": null
    },
    {
@@ -464,9 +420,9 @@
     "broad_usd": null
    }
   ],
-  "total_broad_usd_b": 124958.82962562748,
-  "n_resolved": 15,
-  "n_total": 20
+  "total_broad_usd_b": 118804.64158808097,
+  "n_resolved": 13,
+  "n_total": 18
  },
  "reserves_fx": {
   "rows": [
@@ -533,99 +489,99 @@
     "country": "United States",
     "flag": "🇺🇸",
     "tonnes": 8133,
-    "usd": 963090571022.9401
+    "usd": 971405712093.3269
    },
    {
     "country": "Germany",
     "flag": "🇩🇪",
     "tonnes": 3355,
-    "usd": 397291142970.85504
+    "usd": 400721279241.745
    },
    {
     "country": "Italy",
     "flag": "🇮🇹",
     "tonnes": 2452,
-    "usd": 290360024609.39984
+    "usd": 292866937913.78796
    },
    {
     "country": "France",
     "flag": "🇫🇷",
     "tonnes": 2437,
-    "usd": 288583760184.79095
+    "usd": 291075337559.503
    },
    {
     "country": "China",
     "flag": "🇨🇳",
     "tonnes": 2313,
-    "usd": 273899974274.69083
+    "usd": 276264774630.747
    },
    {
     "country": "Russia",
     "flag": "🇷🇺",
     "tonnes": 2299,
-    "usd": 272242127478.38916
+    "usd": 274592614300.08096
    },
    {
     "country": "Switzerland",
     "flag": "🇨🇭",
     "tonnes": 1040,
-    "usd": 123154333439.5497
+    "usd": 124217624563.76
    },
    {
     "country": "India",
     "flag": "🇮🇳",
     "tonnes": 880,
-    "usd": 104207512910.3882
+    "usd": 105107220784.71999
    },
    {
     "country": "Japan",
     "flag": "🇯🇵",
     "tonnes": 846,
-    "usd": 100181313547.94139
+    "usd": 101046259981.674
    },
    {
     "country": "Turkey",
     "flag": "🇹🇷",
     "tonnes": 635,
-    "usd": 75195193975.10966
+    "usd": 75844414998.06499
    },
    {
     "country": "Netherlands",
     "flag": "🇳🇱",
     "tonnes": 612,
-    "usd": 72471588524.04271
+    "usd": 73097294454.828
    },
    {
     "country": "Poland",
     "flag": "🇵🇱",
     "tonnes": 582,
-    "usd": 68919059674.82492
+    "usd": 69514093746.258
    },
    {
     "country": "Taiwan",
     "flag": "🇹🇼",
     "tonnes": 424,
-    "usd": 50209074402.277954
+    "usd": 50642570014.456
    },
    {
     "country": "Uzbekistan",
     "flag": "🇺🇿",
     "tonnes": 416,
-    "usd": 49261733375.81988
+    "usd": 49687049825.504
    },
    {
     "country": "Portugal",
     "flag": "🇵🇹",
     "tonnes": 383,
-    "usd": 45353951641.68032
+    "usd": 45745529046.076996
    }
   ],
   "total_tonnes": 26807,
-  "total_usd": 3174421362032.7007,
+  "total_usd": 3201828713154.5327,
   "world_official_tonnes_estimate": 36600,
-  "price_usd_oz": 3683.199951171875,
-  "price_as_of": "2026-12-14 21:08 UTC",
-  "world_market_value_usd": 25609588385869.438,
+  "price_usd_oz": 3715.0,
+  "price_as_of": "2026-12-15 04:08 UTC",
+  "world_market_value_usd": 25830696707963.035,
   "source_note": "World Gold Council, compiled from IMF International Financial Statistics reporting; most recent WGC compilation as of early 2026 (Q4 2025 / Q1 2026 reporting round, per-country update cadence varies — several countries report only quarterly or annually). Tonnages are official-sector holdings only — they exclude private and unofficial holdings entirely."
  },
  "debt_gdp": {
@@ -2003,26 +1959,26 @@
   "world_debt_usd_b": 120669.37616820235
  },
  "bitcoin": {
-  "price_usd": 46303.80859375,
-  "market_cap_usd": 931888891778.4551,
+  "price_usd": 44626.44140625,
+  "market_cap_usd": 898137116914.2333,
   "btc_rank": 16,
-  "volatility_pct": 40.74073066430213,
-  "turnover_usd": 22524159266.52849,
-  "broad_yoy_pct": 0.8166863890249657,
+  "volatility_pct": 40.82082924897081,
+  "turnover_usd": 25581122674.40204,
+  "broad_yoy_pct": 0.8166808093663505,
   "lineup": [
    {
-    "label": "Broad money — 15 economies with live data",
-    "usd": 124958829625627.48,
-    "note": "The 15 economies on the Money Supply page with a real, current figure today — a genuine floor under the true global figure, not the whole world's money supply."
+    "label": "Broad money — 13 economies with live data",
+    "usd": 118804641588080.97,
+    "note": "The 13 economies on the Money Supply page with a real, current figure today — a genuine floor under the true global figure, not the whole world's money supply."
    },
    {
     "label": "Gold — all above-ground supply",
-    "usd": 25609588385869.438,
+    "usd": 25830696707963.035,
     "note": "Every ounce ever mined, at today's price — not just central-bank reserves, and deliberately NOT added into the money-supply bar above it."
    },
    {
     "label": "Bitcoin — total market cap",
-    "usd": 931888891778.4551,
+    "usd": 898137116914.2333,
     "note": "21 million coins, fixed by consensus rule — the fixed point this whole lineup is measured against."
    }
   ]
