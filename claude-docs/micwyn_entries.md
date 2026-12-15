@@ -17,7 +17,7 @@ chapter page the same day. Read this whole file before writing or editing a Micw
 
 **Publishing the queue (Mac sessions only: the Scribe key and the agorai deploy are there).** `tools/micwyn_entries/queue/` holds
 entries written by chapter sessions (see its README). For each: check the sources, add "Every verse" from the Strong's number
-(`dictionary/lemma.py`), publish with `publish.py`, add the word to agorai `mt_entries.js` (`dict:`) and `word_entries.js`, land,
+(`dictionary/lemma.py`, saved to a file), build with `queue/build_queue.py <file> <outdir> <every-verse.md>`, publish with `publish.py`, add the word to agorai `mt_entries.js` (`dict:`) and `word_entries.js`, land,
 then `git mv` the file into `queue/done/`. **Publish the queue before starting older words.**
 
 ## What a new chapter gets without any work, and what it does not
@@ -34,7 +34,7 @@ then `git mv` the file into `queue/done/`. **Publish the queue before starting o
 
 ## Which subjects get a full entry
 
-Do not write one for every name. Write one when the chapter you are shipping makes the subject central (a person, place or Hebrew word
+This paragraph is about ENCYCLOPEDIA names; every new Hebrew or Aramaic dictionary word gets one (the queue, above). Do not write one for every name. Write one when the chapter you are shipping makes the subject central (a person, place or Hebrew word
 that readers will click), and when you can source every claim. The 20 done so far: Aaron, Joshua, Eleazar, Phinehas, Isaac, Jacob,
 Abraham, Balaam, Joseph, Moses, and (added 12-06, converting older short entries) Esau, Terah, Nahor, then the most-linked subjects: Jesus (4193), David (4194), Jehovah (4195), Paul (4196), Philistines (4197), then Pharisees (4199), Saul (4200), Judah (4201), Peter (4202), Solomon (4203), then Amorites (4205), Benjamin (4206), Reuben (4207), Timothy (4208), John the Baptist (4209), then Elijah (4213), Gad (4210), Ammon (4212), Satan (3284, an older entry mapped as it stood), Samuel (4214), then Ephraim and Manasseh (4215), Hittites (4216), Joab (4217), Amalek (4218), Pharaoh of the Exodus (4219); brit, torah, emet, tamim, qadosh, qanna, ed, chok, sefer, yam-suf. Check
 `functions/_lib/mt_entries.js` in the agorai repo for the current list before starting.
@@ -700,7 +700,8 @@ Ids 4499-4518; map-only: nathan->4426, pilate->4400, zadok->4403. Examples: phin
 ## Tracking (GoatCounter on mistertranslation)
 
 `ref-panel.js` sends events at `refpanel/<event>/<kind>/<slug>`: `open`, `shown-micwyn`, `shown-own`, `end` (scrolled to the bottom),
-`to-micwyn-top`, `to-micwyn-end`, `to-micwyn-foot`, `short-entry`. A re-check of the numbers was planned for about 2026-12-27: opens vs
+`to-micwyn-top`, `to-micwyn-end`, `to-micwyn-foot`, `short-entry`. Since 12-14 dictionary words fire `shown-own-first` and
+`to-micwyn-own` instead of `shown-micwyn`, so count those separately at the ~12-27 check. A re-check of the numbers was planned for about 2026-12-27: opens vs
 `end` vs click-throughs, to decide whether a truncated entry with a "continue on Micwyn" button would do better than the full panel.
 
 ## Known loose ends (2026-12-06)
