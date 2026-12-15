@@ -27,8 +27,8 @@ the library stays connected whichever order we take.
 |--:|---------|------------------------|
 | | **Everything else: ordered by how heavily the book is read, then chapter number** | |
 | 1 | Psalms 115 | **IN PROGRESS (PR #1420)**  |
-| 2 | Isaiah 22 | **IN PROGRESS (PR #1465)**  |
-| 3 | Isaiah 23 | **IN PROGRESS (PR #1467)**  |
+| 2 | Isaiah 21 | **IN PROGRESS (PR #1464)**  |
+| 3 | Isaiah 22 | **IN PROGRESS (PR #1465)**  |
 | 4 | Isaiah 27 |  |
 | 5 | Isaiah 28 |  |
 | 6 | Isaiah 29 |  |

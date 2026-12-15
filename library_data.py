@@ -9963,7 +9963,7 @@ ENCYCLOPEDIA = [
          coords=(31.13, 33.80, 1.0), approx=True,
          modern="Disputed; either the Wadi el-Arish or a branch of the Nile, Egypt/Sinai",
          refs=[("Joshua", 13, 3)], videos=[],
-         desc="&lsquo;The Shihor, which is before Egypt&rsquo; opens this chapter's list of unconquered land at its southernmost point (<a href=\"joshua-13.html#v13-3\">Joshua 13:3</a>). &#9888; <strong>The rest of the Bible does not agree with itself on which water this is, and the two witnesses pull in opposite directions.</strong> 1 Chronicles 13:5 (not yet on these pages) appears to equate it outright with the <a href=\"encyclopedia.html#brook-of-egypt\">Brook of Egypt</a> &mdash; &lsquo;from Shihor the brook of Egypt&rsquo; &mdash; the same seasonal Wadi el-Arish that already marks Canaan's southern corner in <a href=\"numbers-34.html#n34-3\">Numbers 34:5</a> (already on these pages). Isaiah 23:3 (not yet on these pages) pulls the other way, pairing &lsquo;the seed of Shihor&rsquo; with &lsquo;the harvest of the Nile&rsquo; in synonymous parallelism &mdash; which reads as though Shihor and the Nile name the same river. This translation does not decide between the two; the identifications place Israel's southern horizon at noticeably different distances from Egypt proper, and the Bible's own two mentions of the name outside this chapter do not settle which is meant."),
+         desc="&lsquo;The Shihor, which is before Egypt&rsquo; opens this chapter's list of unconquered land at its southernmost point (<a href=\"joshua-13.html#v13-3\">Joshua 13:3</a>). &#9888; <strong>The rest of the Bible does not agree with itself on which water this is, and the two witnesses pull in opposite directions.</strong> 1 Chronicles 13:5 (not yet on these pages) appears to equate it outright with the <a href=\"encyclopedia.html#brook-of-egypt\">Brook of Egypt</a> &mdash; &lsquo;from Shihor the brook of Egypt&rsquo; &mdash; the same seasonal Wadi el-Arish that already marks Canaan's southern corner in <a href=\"numbers-34.html#n34-3\">Numbers 34:5</a> (already on these pages). <a href=\"isaiah-23.html#v23-3\">Isaiah 23:3</a> (now on these pages) pulls the other way, pairing &lsquo;the seed of Shihor&rsquo; with &lsquo;the harvest of the Nile&rsquo; in synonymous parallelism &mdash; which reads as though Shihor and the Nile name the same river. This translation does not decide between the two; the identifications place Israel's southern horizon at noticeably different distances from Egypt proper, and the Bible's own two mentions of the name outside this chapter do not settle which is meant."),
     dict(slug="gebal", name="Gebal (Byblos)", kind="place", aliases=["Gebal", "Gebalites", "Byblos"],
          coords=(34.1230, 35.6481, 0.3),
          modern="Byblos (Jbeil), Lebanon",
@@ -32498,7 +32498,7 @@ ENCYCLOPEDIA_ES["zaphon"] = ("Zafón", "Un pueblo en el reparto de Gad en el val
 ENCYCLOPEDIA_ES["medeba"] = ("Medeba", "El límite norte del reino destrozado de Sejón en la balada burlesca de <a href=\"numbers-21.es.html#v21-27\">Números 21:30</a> (ya en estas páginas, sin enlazar allí), ahora el punto de partida de toda la frontera sur de Rubén en este capítulo (<a href=\"joshua-13.es.html#v13-9\">Josué 13:9</a>). &#9733; No se queda rubenita: la elegía de Isaías por Moab tiene a la nación aullando «sobre Nebo, y sobre Medeba» (Isaías 15:2, todavía no en estas páginas), y se informa que la estela de Mesa, del siglo IX, se abre con el propio rey de Moab atribuyendo a Quemós haberle devuelto exactamente esta meseta. El pueblo moderno conserva el nombre sin interrupción, y hoy es famoso por un mapa en mosaico de Tierra Santa del siglo sexto hallado dentro de una de sus iglesias.")
 ENCYCLOPEDIA_ES["beth-baal-meon"] = ("Bet-baal-meón", "Uno de los pueblos que Rubén reconstruye y renombra, allí simplemente Baal-meón &mdash;«cambiados sus nombres» (<a href=\"numbers-32.es.html#n32-39\">Números 32:38</a>, ya en estas páginas, sin enlazar)&mdash;, y Bet-baal-meón una vez que el reparto se formaliza aquí (<a href=\"joshua-13.es.html#v13-17\">Josué 13:17</a>). &#9733; Ezequiel vuelve a escribir Baal-meón en el mismo oráculo que lo agrupa con <a href=\"enciclopedia.html#kiriathaim\">Quiriataim</a> y <a href=\"enciclopedia.html#beth-jeshimoth\">Bet-jesimot</a> (<a href=\"ezekiel-25.es.html#v25-9\">Ezequiel 25:9</a>, ya en estas páginas), mientras que la elegía de Jeremías por Moab lo llama Bet-meón (Jeremías 48:23, todavía no en estas páginas); se informa que la estela de Mesa, del siglo IX, también lo nombra, entre los pueblos que su rey dice haber reconstruido. Varias formas del nombre para un pueblo pequeño de la meseta; el sitio moderno, Main, es hoy conocido sobre todo por sus aguas termales.")
 ENCYCLOPEDIA_ES["hamath"] = ("Hamat", "Una ciudad importante sobre el Orontes en Siria, muy al norte de cualquier lugar que Israel llegue a ocupar, cuyo nombre vuelve como la fórmula fija para el horizonte más septentrional del reino &mdash;«hasta Lebo-hamat» marca la frontera norte ideal en <a href=\"numbers-13.es.html#n13-21\">Números 13</a> y otra vez aquí (<a href=\"joshua-13.es.html#v13-5\">Josué 13:5</a>). &#9888; <strong>Las dos decisiones previas de esta traducción sobre la frase no concuerdan entre sí.</strong> En Números 13 este proyecto pesó la evidencia y adoptó explícitamente la lectura minoritaria, imprimiendo el nombre de lugar Lebo-hamat en vez del sustantivo común «la entrada de Hamat» &mdash;pero Números 34:8 (ya en estas páginas) todavía imprime «la entrada de Hamat» sin ninguna nota que revise la elección, una inconsistencia que este capítulo no hereda en silencio: sigue la decisión razonada tomada en Números 13 en vez del valor por defecto no examinado que quedó en Números 34. La ciudad misma sobrevive sin interrupción como la moderna Hama.")
-ENCYCLOPEDIA_ES["shihor"] = ("El Sihor", "«El Sihor, que está delante de Egipto» abre la lista de tierra sin conquistar de este capítulo en su punto más meridional (<a href=\"joshua-13.es.html#v13-3\">Josué 13:3</a>). &#9888; <strong>El resto de la Biblia no concuerda consigo misma sobre cuál agua es esta, y los dos testigos tiran en direcciones opuestas.</strong> 1 Crónicas 13:5 (todavía no en estas páginas) parece igualarlo sin más con el <a href=\"enciclopedia.html#brook-of-egypt\">Arroyo de Egipto</a> &mdash;«desde el Sihor, el arroyo de Egipto»&mdash;, el mismo Wadi el-Arish estacional que ya marca la esquina sur de Canaán en <a href=\"numbers-34.es.html#n34-3\">Números 34:5</a> (ya en estas páginas). Isaías 23:3 (todavía no en estas páginas) tira en el otro sentido, emparejando «la semilla del Sihor» con «la cosecha del Nilo» en paralelismo sinónimo &mdash;lo que se lee como si el Sihor y el Nilo nombraran el mismo río. Esta traducción no decide entre los dos; las identificaciones colocan el horizonte sur de Israel a distancias notablemente distintas de Egipto propiamente dicho, y las dos únicas menciones bíblicas del nombre fuera de este capítulo no zanjan cuál se quiere decir.")
+ENCYCLOPEDIA_ES["shihor"] = ("El Sihor", "«El Sihor, que está delante de Egipto» abre la lista de tierra sin conquistar de este capítulo en su punto más meridional (<a href=\"joshua-13.es.html#v13-3\">Josué 13:3</a>). &#9888; <strong>El resto de la Biblia no concuerda consigo misma sobre cuál agua es esta, y los dos testigos tiran en direcciones opuestas.</strong> 1 Crónicas 13:5 (todavía no en estas páginas) parece igualarlo sin más con el <a href=\"enciclopedia.html#brook-of-egypt\">Arroyo de Egipto</a> &mdash;«desde el Sihor, el arroyo de Egipto»&mdash;, el mismo Wadi el-Arish estacional que ya marca la esquina sur de Canaán en <a href=\"numbers-34.es.html#n34-3\">Números 34:5</a> (ya en estas páginas). <a href=\"isaiah-23.es.html#v23-3\">Isaías 23:3</a> (ya en estas páginas) tira en el otro sentido, emparejando «la semilla del Sihor» con «la cosecha del Nilo» en paralelismo sinónimo &mdash;lo que se lee como si el Sihor y el Nilo nombraran el mismo río. Esta traducción no decide entre los dos; las identificaciones colocan el horizonte sur de Israel a distancias notablemente distintas de Egipto propiamente dicho, y las dos únicas menciones bíblicas del nombre fuera de este capítulo no zanjan cuál se quiere decir.")
 ENCYCLOPEDIA_ES["gebal"] = ("Gebal (Biblos)", "«La tierra de los guiblitas» nombra una de las ciudades portuarias habitadas sin interrupción más antiguas del mundo &mdash;Gebal, conocida por los griegos como Biblos, en la costa fenicia al norte de Sidón, nombrada aquí entre la tierra todavía sin conquistar en la vejez de Josué (<a href=\"joshua-13.es.html#v13-5\">Josué 13:5</a>). Sus artesanos ayudan después a cortar y labrar la madera para el templo de Salomón (1 Reyes 5:18, todavía no en estas páginas), y el lamento de Ezequiel por Tiro nombra a sus «ancianos y hombres hábiles» como los calafateadores de los propios barcos de Tiro (Ezequiel 27:9, todavía no en estas páginas).")
 ENCYCLOPEDIA_ES["misrephoth-maim"] = ("Misrefot-maim", "El límite norte de la persecución de Israel tras la batalla en las aguas de Merom (<a href=\"joshua-11.es.html#v11-8\">Josué 11:8</a>, ya en estas páginas, sin enlazar), ahora el borde norte de la tierra que este capítulo admite que sigue sin conquistar (<a href=\"joshua-13.es.html#v13-6\">Josué 13:6</a>). El nombre probablemente significa «quemas de agua» o «lugar de fundición junto al agua» &mdash;las lecturas difieren, y ningún sitio está identificado con seguridad.")
 
@@ -76303,60 +76303,46 @@ CHRON_CHAPTERS["isa24"] = dict(era='monarchy',
     clock='The chapter names no king, nation or year. It stands in the book of Isaiah son of Amoz, of the eighth century BC, and it is filed there. Many scholars date chapters 24 to 27 much later, after the exile.')
 ART_SKIPPED["isa24"] = "No freely licensed picture that shows something this chapter itself names was sourced for it."
 
-# --- Isaiah 21 -------------------------------------------------------------------------------------------------
-def _I21(es, v=1, txt=None):
-    return '<a href="isaiah-21.%shtml#v21-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 21:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
+# --- Isaiah 23 -------------------------------------------------------------------------------------------------
+def _I23(es, v=1, txt=None):
+    return '<a href="isaiah-23.%shtml#v23-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 23:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
 
-_dict155_en('pallatsut', old='Job 21:6 and Isaiah 21:4.', new='Job 21:6 and ' + _I21(False, 4) + '.')
-_dict155_es('pallatsut', old='Job 21:6 e Isaías 21:4.', new='Job 21:6 e ' + _I21(True, 4) + '.')
-_dict155_en('sakhir', old='is used of ONE year at Isaiah 21:16.', new='is used of ONE year at ' + _I21(False, 16) + '.')
-_dict155_es('sakhir', old='se usa de UN año en Isaías 21:16.', new='se usa de UN año en ' + _I21(True, 16) + '.')
-_dict155_en('massa', add=' &#11088; ' + _I21(False, 1) + ' (now on these pages): three short burdens in one chapter, on the wilderness of the sea, on Dumah and on Arabia.')
-_dict155_es('massa', add=' &#11088; ' + _I21(True, 1) + ' (ya en estas p&aacute;ginas): tres cargas breves en un cap&iacute;tulo, sobre el desierto del mar, sobre Duma y sobre Arabia.')
+for _slug, _v in (('tyre', 1), ('tarshish', 1), ('kittim', 1), ('sidon', 2), ('shihor', 3), ('egypt', 5), ('canaan', 11), ('chaldeans', 13), ('assyria', 13)):
+    _hit = [_e for _e in ENCYCLOPEDIA if _e['slug'] == _slug]
+    assert _hit, _slug
+    if ('Isaiah', 23, _v) not in _hit[0]['refs']:
+        _hit[0]['refs'] = list(_hit[0]['refs']) + [('Isaiah', 23, _v)]
 
-for _slug, _v in (('negev', 1), ('elam', 2), ('media', 2), ('babylon', 9), ('seir', 11), ('arabia', 13), ('kedar', 16)):
-    for _e in ENCYCLOPEDIA:
-        if _e['slug'] == _slug and ('Isaiah', 21, _v) not in _e['refs']:
-            _e['refs'] = list(_e['refs']) + [('Isaiah', 21, _v)]
+for _slug, _v, _en, _es in (
+    ('tyre', 1, 'the lament over Tyre, forgotten seventy years and then back at its trade', 'el lamento por Tiro, olvidada setenta a&ntilde;os y despu&eacute;s de vuelta a su comercio'),
+    ('tarshish', 1, 'the ships of Tarshish are told that their stronghold is devastated', 'se dice a las naves de Tarsis que su fortaleza ha sido devastada'),
+    ('sidon', 4, 'Sidon is told to be ashamed, for the sea says it has reared no children', 'se dice a Sid&oacute;n que se averg&uuml;ence, porque el mar dice que no ha criado hijos'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _I23(False, _v) + ' (now on these pages): ' + _en + '.')
+    _enc_l4_es(_slug, ' &#11088; ' + _I23(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
 
-assert not any(_e['slug'] in ('dumah', 'dedan', 'tema') for _e in ENCYCLOPEDIA)
-ENCYCLOPEDIA.extend([
-    {'slug': 'dumah', 'name': 'Dumah', 'kind': 'place', 'aliases': ['Dumah'], 'coords': (29.81, 39.87, 1.0), 'approx': True,
-     'modern': 'Usually identified with Dumat al-Jandal in northern Saudi Arabia', 'refs': [('Isaiah', 21, 11)], 'videos': [],
-     'desc': 'A name in the list of Ishmael&rsquo;s sons (Genesis 25:14) and of an oasis in northern Arabia. ' + _I21(False, 11) + ' (now on these pages) heads a short oracle with it, but the voice in that oracle calls from Seir, the country of Edom, so the name there may be a play on Edom; it also sounds like a word for silence. A town of the same name in the hills of Judah (Joshua 15:52) is a different place.'},
-    {'slug': 'dedan', 'name': 'Dedan', 'kind': 'place', 'aliases': ['Dedan', 'Dedanites'], 'coords': (26.65, 37.92, 1.0), 'approx': True,
-     'modern': 'The oasis of al-Ula in northwestern Saudi Arabia', 'refs': [('Isaiah', 21, 13), ('Jeremiah', 25, 23)], 'videos': [],
-     'desc': 'An oasis people and town on the caravan road through northwestern Arabia. Genesis 10:7 names a Dedan among the descendants of Cush, and Genesis 25:3 one among Abraham&rsquo;s. ' + _I21(False, 13) + ' (now on these pages) speaks to the caravans of Dedanites, lodging in the thickets, and Jeremiah 25:23 names Dedan beside Tema.'},
-    {'slug': 'tema', 'name': 'Tema', 'kind': 'place', 'aliases': ['Tema'], 'coords': (27.63, 38.54, 0.5), 'approx': False,
-     'modern': 'Tayma, in northwestern Saudi Arabia', 'refs': [('Isaiah', 21, 14), ('Jeremiah', 25, 23)], 'videos': [],
-     'desc': 'An oasis town in northwestern Arabia, and a name in the list of Ishmael&rsquo;s sons (Genesis 25:15). ' + _I21(False, 14) + ' (now on these pages) has its people meeting a fugitive with bread.'},
-])
-ENCYCLOPEDIA_ES['dumah'] = ('Duma', 'Un nombre de la lista de los hijos de Ismael (Génesis 25:14) y de un oasis del norte de Arabia. ' + _I21(True, 11) + ' (ya en estas páginas) encabeza con él un oráculo breve, pero la voz que llama en ese oráculo lo hace desde Seir, el país de Edom, así que allí el nombre puede ser un juego con Edom; además suena a una palabra para silencio. Un pueblo del mismo nombre en los montes de Judá (Josué 15:52) es otro lugar.')
-ENCYCLOPEDIA_ES['dedan'] = ('Dedán', 'Un pueblo y una localidad de oasis en la ruta de caravanas del noroeste de Arabia. Génesis 10:7 nombra un Dedán entre los descendientes de Cus, y Génesis 25:3 otro entre los de Abraham. ' + _I21(True, 13) + ' (ya en estas páginas) habla a las caravanas de dedanitas, que pasan la noche en los matorrales, y Jeremías 25:23 nombra a Dedán junto a Temá.')
-ENCYCLOPEDIA_ES['tema'] = ('Temá', 'Un pueblo de oasis del noroeste de Arabia, y un nombre de la lista de los hijos de Ismael (Génesis 25:15). En ' + _I21(True, 14) + ' (ya en estas páginas) sus habitantes reciben con pan a un fugitivo.')
+for _slug, _v, _en, _es in (
+    ('massa', 1, 'the burden of Tyre', 'la carga de Tiro'),
+    ('kenaani', 8, 'Tyre&rsquo;s traders, literally her Canaanites, are the honored of the earth', 'los negociantes de Tiro, literalmente sus cananeos, son los honrados de la tierra'),
+    ('zonah', 15, 'the song of the prostitute, applied to Tyre', 'la canci&oacute;n de la prostituta, aplicada a Tiro'),
+    ('etnan', 18, 'Tyre&rsquo;s wage is to be holy to Jehovah', 'la paga de Tiro ser&aacute; santa para Jehov&aacute;'),
+):
+    assert _slug in DICTIONARY_ES, _slug
+    _dict155_en(_slug, add=' &#11088; ' + _I23(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I23(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
 
-assert 'arabia' not in ENCYCLOPEDIA_ES
-ENCYCLOPEDIA_ES['arabia'] = ('Arabia', 'La tierra al sur y al este de Israel, de desiertos, oasis y rutas de caravanas. En ' + _I21(True, 13) + ' (ya en estas páginas) un oráculo sobre Arabia nombra a los de Dedán y de Temá. En tiempos de Pablo, «Arabia» designaba sobre todo el reino de los nabateos, con su capital en Petra (Gálatas 1:17).')
-for _e in ENCYCLOPEDIA:
-    if _e['slug'] == 'arabia':
-        _e['desc'] = _e['desc'] + ' &#11088; ' + _I21(False, 13) + ' (now on these pages): the oracle on Arabia, with Dedan and Tema.'
-
-DICTIONARY.append(('nesheph', 'neshef', 'נֶשֶׁף', 'neshef', 'TWILIGHT, the dim hour, usually after sunset and sometimes before dawn. As a noun it stands in twelve verses of the Hebrew Bible: the hour when four lepers go to the camp of Aram (2 Kings 7:5), when David strikes the raiders (1 Samuel 30:17), and in ' + _I21(False, 4) + ' the hour longed for that has turned to trembling.', ('Isaiah', 21, 4)))
-DICTIONARY_ES['nesheph'] = ('néshef', 'CREPÚSCULO, la hora en penumbra, por lo común después de la puesta del sol y a veces antes del alba. Como sustantivo está en doce versículos de la Biblia hebrea: la hora en que cuatro leprosos van al campamento de Aram (2 Reyes 7:5), en que David hiere a los merodeadores (1 Samuel 30:17), y en ' + _I21(True, 4) + ' la hora anhelada que se ha vuelto temblor.')
-
-CHAPTER_ART["isa21"] = [dict(
-    file="ashurbanipal-arabs-camels.jpg",
-    title="Assyrians pursue Arabs on camels", title_es="Los asirios persiguen a árabes en camellos",
-    artist="Assyrian sculptors (photo: Anthony Huan)", artist_es="Escultores asirios (foto: Anthony Huan)", year="c. 660&ndash;650 BC", year_es="hacia 660&ndash;650 a.&nbsp;C.",
-    location="British Museum, London; from the North Palace at Nineveh", location_es="Museo Británico, Londres; del Palacio Norte de Nínive",
-    alt="A stone relief: two men ride one running camel, the rear one drawing a bow backwards at Assyrian soldiers who follow with bow and spear; a fallen man lies under the camel.",
-    alt_es="Un relieve de piedra: dos hombres montan un camello a la carrera, el de atrás tensa un arco hacia los soldados asirios que los siguen con arco y lanza; un hombre caído yace bajo el camello.",
-    note="Isaiah 21:13&ndash;17. Arab archers in flight, carved for King Ashurbanipal. It shows a campaign of his, not the one the prophet speaks of.",
-    note_es="Isaías 21:13&ndash;17. Arqueros árabes en fuga, esculpidos para el rey Asurbanipal. Muestra una campaña suya, no la que anuncia el profeta.",
-    license="CC BY-SA 2.0",
-    source_url="https://commons.wikimedia.org/wiki/File:Assyrians_pursue_Arabs_on_camelback._Ashurbanipal,_North_Palace_of_Nineveh._660-650_BCE.jpg",
+CHAPTER_ART["isa23"] = [dict(
+    file="roberts-tyre.jpg",
+    title="Sur or Tsor, ancient Tyre, from the isthmus", title_es="Sur o Tsor, la antigua Tiro, desde el istmo",
+    artist="David Roberts", artist_es="David Roberts", year="1839", year_es="1839",
+    location="Cleveland Museum of Art", location_es="Museo de Arte de Cleveland",
+    alt="A lithograph of the town of Tyre on its headland, with the sea on both sides, two square towers on the sandy neck of land, travelers with camels, and fallen columns in the foreground.",
+    alt_es="Litograf&iacute;a de la ciudad de Tiro en su promontorio, con el mar a ambos lados, dos torres cuadradas en la lengua de arena, viajeros con camellos y columnas ca&iacute;das en primer plano.",
+    note="Tyre as it looked in 1839, long joined to the mainland. The picture does not show the city of Isaiah&rsquo;s day.",
+    note_es="Tiro como se ve&iacute;a en 1839, unida ya a tierra firme. La imagen no muestra la ciudad de la &eacute;poca de Isa&iacute;as.",
+    license="CC0",
+    source_url="https://commons.wikimedia.org/wiki/File:David_Roberts_-_Sur_or_Tsor,_Ancient_Tyre_from_the_Isthmus_-_1927.135_-_Cleveland_Museum_of_Art.tif",
 )]
-
-CHRON_CHAPTERS["isa21"] = dict(era='monarchy',
-    when='A watchman reports that Babylon has fallen; a voice from Seir asks how much night is left; fugitives in Arabia need water and bread, and Kedar is given a year.',
-    clock='The chapter names no king. It gives Kedar a year counted like a hired man’s, without saying from when. It is filed under the monarchy, in the lifetime of Isaiah, whose book it stands in.')
+CHRON_CHAPTERS["isa23"] = dict(era='monarchy',
+    when='Isaiah&rsquo;s oracle against Tyre: the port is devastated, the city is forgotten for seventy years and then goes back to its trade.',
+    clock='The chapter is not dated and names no attacking king. Verses 15 and 17 speak of seventy years without saying when they begin. Which events it has in view is disputed.')
