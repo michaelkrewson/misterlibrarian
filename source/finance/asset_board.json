@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-15 10:07 UTC",
+ "generated": "2026-12-15 11:08 UTC",
  "assets": [
   {
    "chg_1y": -14.89,
    "ath": 5318.3999,
    "ath_date": "2026-01-29",
-   "ath_off": -29.97,
+   "ath_off": -30.02,
    "daily_at": "2026-12-15",
    "name": "Gold",
    "symbol": "GOLD",
@@ -13,9 +13,9 @@
    "country": "🌐",
    "emoji": "🥇",
    "domain": null,
-   "market_cap": 25896054992357.617,
-   "price": 3724.39990234375,
-   "change_pct": -0.01,
+   "market_cap": 25876587722983.633,
+   "price": 3721.60009765625,
+   "change_pct": -0.09,
    "spark": [
     3940.3999,
     4073.0,
@@ -46,7 +46,7 @@
     3745.8,
     3743.7,
     3689.6001,
-    3724.3999
+    3721.6001
    ],
    "rank": 1
   },
@@ -314,7 +314,7 @@
    "chg_1y": -31.55,
    "ath": 115.08,
    "ath_date": "2026-01-26",
-   "ath_off": -62.67,
+   "ath_off": -62.73,
    "daily_at": "2026-12-15",
    "name": "Silver",
    "symbol": "SILVER",
@@ -322,9 +322,9 @@
    "country": "🌐",
    "emoji": "🥈",
    "domain": null,
-   "market_cap": 2417093077876.947,
-   "price": 42.959999084472656,
-   "change_pct": 0.67,
+   "market_cap": 2413154628588.798,
+   "price": 42.88999938964844,
+   "change_pct": 0.5,
    "spark": [
     49.587,
     52.12,
@@ -355,7 +355,7 @@
     43.903,
     43.292,
     41.73,
-    42.96
+    42.89
    ],
    "rank": 7
   },
@@ -779,7 +779,7 @@
    "chg_1y": -47.03,
    "ath": 124752.5312,
    "ath_date": "2025-10-06",
-   "ath_off": -63.94,
+   "ath_off": -63.63,
    "daily_at": "2026-12-15",
    "name": "Bitcoin",
    "symbol": "BTC",
@@ -787,9 +787,9 @@
    "country": "🌐",
    "emoji": "₿",
    "domain": null,
-   "market_cap": 905354793982.4192,
-   "price": 44984.8203125,
-   "change_pct": -1.54,
+   "market_cap": 913250973183.4961,
+   "price": 45377.140625,
+   "change_pct": -0.68,
    "spark": [
     64855.8438,
     64893.9453,
@@ -820,7 +820,7 @@
     47602.0625,
     47585.7734,
     45696.6406,
-    44984.8203
+    45377.1406
    ],
    "rank": 16
   },
@@ -841,7 +841,7 @@
    "domain": "visa.com",
    "market_cap": 799206425169.9917,
    "price": 428.69000244140625,
-   "change_pct": -0.17,
+   "change_pct": -0.15,
    "spark": [
     424.7238,
     419.6432,
@@ -934,7 +934,7 @@
  "constants": {
   "gold_tonnes": 216265,
   "silver_tonnes": 1750000,
-  "btc_circulating": 20125784.38,
-  "btc_block_height": 980266
+  "btc_circulating": 20125793.75,
+  "btc_block_height": 980269
  }
 }
