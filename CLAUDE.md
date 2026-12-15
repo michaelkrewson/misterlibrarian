@@ -479,6 +479,9 @@ from `CHAPTERS` and orders it by demand (the order is a judgment kept in `tools/
 4. **Grow the library** for this chapter, all five parts — a missing one fails silently, no
    build error:
    - `DICTIONARY` (English) — new/extended terms this chapter's notes lean on
+   - **Each NEW Hebrew or Aramaic word also gets its Micwyn entry, in the same PR** (Michael, 2026-12-14): write
+     `tools/micwyn_entries/queue/<slug>.md`, format and rules in `tools/micwyn_entries/queue/README.md`. You write it; you do not
+     publish it. Greek words: not yet.
    - `DICTIONARY_ES` — the **same slugs**, no exceptions; the Spanish site is a first-class
      page, not a courtesy translation
    - `ENCYCLOPEDIA` — do this chapter's people/places exist *at all* yet?

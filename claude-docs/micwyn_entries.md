@@ -7,18 +7,18 @@ chapter page the same day. Read this whole file before writing or editing a Micw
 
 ## Dictionary words: two rules for every word moved or created (Michael, 2026-12-14)
 
-1. **Micwyn's page is for an English reader.** It is headed with the English spelling (**nefesh**), then one plain line of meaning
-   ("Life, a living being, the self; often translated “soul”."), then the Hebrew, smaller. Never open on Hebrew. In agorai
-   `functions/_lib/word_entries.js` give the word `en` (the spelling) and `gloss` (the plain line), and add `WORD_POINTERS` for the
-   Hebrew and other spellings; `/word/<en>` is then the page and a search for the spelling opens it.
-2. **The two entries do different jobs, so keep both.** This site's `dict/<slug>.html` says **why the chapters translate the word as they
-   do**; Micwyn's says **what the word means**. Never shorten, stub or replace this site's dictionary pages. On chapter pages the side
-   panel shows this site's entry whole, with a button to Micwyn's: add `"dict:<slug>": "https://micwyn.com/word/<en>"` to `OWN_FIRST`
-   in `ref-panel.js`, restamp its `?v=` on the English chapter pages, run `python3 tools/check_ref_panel.py`.
+1. **Micwyn's page is for an English reader.** Headed with the English spelling, then one plain line of meaning, then the Hebrew,
+   smaller, then the whole entry. In agorai `functions/_lib/word_entries.js` every word has `en` and `gloss` (a test fails without
+   them), `at: "<en>-hebrew"` when the spelling is also an ordinary English word (River Avon, "ed", a Brit), and `WORD_POINTERS`
+   for other spellings.
+2. **The two entries do different jobs, so keep both.** This site's `dict/<slug>.html` says **why the chapters translate the word as
+   they do**; Micwyn's says **what the word means**. Never shorten, stub or replace this site's dictionary pages. The side panel does
+   this by itself: for any dictionary word that has a Micwyn entry it shows ours whole, with a button to Micwyn. Nothing to add here.
 
-Order: land agorai first (so the button has a page), then this repo. **State on 12-14: done for nefesh only, as the sample for Michael.
-Do not convert the other 34 or start new words until Michael is happy with it.** Those 34 still show Micwyn's short card in the panel and a
-Hebrew-headed page. Encyclopedia entries are unchanged.
+**Publishing the queue (Mac sessions only: the Scribe key and the agorai deploy are there).** `tools/micwyn_entries/queue/` holds
+entries written by chapter sessions (see its README). For each: check the sources, add "Every verse" from the Strong's number
+(`dictionary/lemma.py`), publish with `publish.py`, add the word to agorai `mt_entries.js` (`dict:`) and `word_entries.js`, land,
+then `git mv` the file into `queue/done/`. **Publish the queue before starting older words.**
 
 ## What a new chapter gets without any work, and what it does not
 
