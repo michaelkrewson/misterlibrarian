@@ -75907,6 +75907,52 @@ CHRON_CHAPTERS["isa15"] = dict(era='monarchy',
     when='A lament over Moab: Ar and Kir are devastated in a night, the towns of the plateau mourn, and fugitives take the roads south.',
     clock='The chapter names no king and no year, and several occasions have been proposed. It is filed under the monarchy, in the lifetime of Isaiah, whose book it stands in.')
 
+# --- Psalms 142 ------------------------------------------------------------------------------------------------
+def _P142(es, v=1, txt=None):
+    return '<a href="psalms-142.%shtml#v142-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 142:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('maskil', add=' &#11088; ' + _P142(False, 1) + ' (now on these pages): headed a maskil of David, from the cave.')
+_dict155_es('maskil', add=' &#11088; ' + _P142(True, 1) + ' (ya en estas páginas): encabezado como masquil de David, desde la cueva.')
+_dict155_en('siach', add=' &#11088; ' + _P142(False, 2) + ' (now on these pages): a complaint poured out before God.')
+_dict155_es('siach', add=' &#11088; ' + _P142(True, 2) + ' (ya en estas páginas): una queja derramada delante de Dios.')
+_dict155_en('chanan', add=' &#11088; ' + _P142(False, 1) + ' (now on these pages): the voice that pleads for favor.')
+_dict155_es('chanan', add=' &#11088; ' + _P142(True, 1) + ' (ya en estas páginas): la voz que suplica su favor.')
+_dict155_en('machseh', add=' &#11088; ' + _P142(False, 5) + ' (now on these pages): &lsquo;You are my refuge&rsquo;.')
+_dict155_es('machseh', add=' &#11088; ' + _P142(True, 5) + ' (ya en estas páginas): &laquo;Tú eres mi refugio&raquo;.')
+_dict155_en('gamal', add=' &#11088; ' + _P142(False, 7) + ' (now on these pages): God will deal bountifully with the one brought out.')
+_dict155_es('gamal', add=' &#11088; ' + _P142(True, 7) + ' (ya en estas páginas): Dios tratará con generosidad al que ha sido sacado.')
+_dict155_en('tsarah', add=' &#11088; ' + _P142(False, 2) + ' (now on these pages): the distress declared before him.')
+_dict155_es('tsarah', add=' &#11088; ' + _P142(True, 2) + ' (ya en estas páginas): la angustia declarada delante de él.')
+_dict155_en('nefesh', add=' &#11088; ' + _P142(False, 7) + ' (now on these pages): &lsquo;Bring my soul out of confinement&rsquo;.')
+_dict155_es('nefesh', add=' &#11088; ' + _P142(True, 7) + ' (ya en estas páginas): &laquo;Saca mi alma del encierro&raquo;.')
+_dict155_en('pach', add=' &#11088; ' + _P142(False, 3) + ' (now on these pages): a trap hidden on the path.')
+_dict155_es('pach', add=' &#11088; ' + _P142(True, 3) + ' (ya en estas páginas): una trampa escondida en el camino.')
+_dict155_en('rinnah', add=' &#11088; ' + _P142(False, 6) + ' (now on these pages): &lsquo;Attend to my ringing cry&rsquo;.')
+_dict155_es('rinnah', add=' &#11088; ' + _P142(True, 6) + ' (ya en estas páginas): &laquo;Atiende a mi clamor&raquo;.')
+_ency155_en('david', add=' &#11088; ' + _P142(False, 1) + ' (now on these pages) is headed as his prayer in the cave.')
+_ency155_es('david', add=' &#11088; ' + _P142(True, 1) + ' (ya en estas páginas) se titula como su oración en la cueva.')
+_ency155_en('adullam', add=' &#11088; ' + _P142(False, 1) + ' (now on these pages) is headed &lsquo;when he was in the cave&rsquo;, without saying whether Adullam is meant.')
+_ency155_es('adullam', add=' &#11088; ' + _P142(True, 1) + ' (ya en estas páginas) se titula &laquo;cuando estaba en la cueva&raquo;, sin decir si es Adulam.')
+_dict155_en('ataf', old='Psalm 142:3 (not yet on these pages)', new=_P142(False, 3) + ' (now on these pages)')
+_dict155_es('ataf', old='el Salmo 142:3 (todavía no en estas páginas)', new='el ' + _P142(True, 3) + ' (ya en estas páginas)')
+
+CHRON_CHAPTERS["psalms142"] = dict(era='monarchy',
+    when="&ldquo;When he was in the cave&rdquo;: a prayer of one hunted and alone, asking to be brought out.",
+    clock="The heading places it in David&rsquo;s flight, without saying which cave. The psalm itself names no place or person.")
+
+CHAPTER_ART["psalms142"] = [dict(
+    file="dore-david-saul-cave.jpg",
+    title="David Shows Saul How He Spared His Life", title_es="David muestra a Sa&uacute;l c&oacute;mo le perdon&oacute; la vida",
+    artist="Gustave Dor&eacute;", artist_es="Gustave Dor&eacute;", year="1866",
+    location="Wood engraving for the Dor&eacute; Bible (illustrating 1 Samuel 24)", location_es="Grabado en madera para la Biblia de Dor&eacute; (ilustra 1 Samuel 24)",
+    alt="A dark engraving of a rocky gorge. A long column of armed men files along the top of a high cliff. Far below, in front of a cave mouth, a man in a pale robe holds up a scrap of cloth.",
+    alt_es="Un grabado oscuro de una garganta rocosa. Una larga columna de hombres armados desfila por lo alto de un acantilado. Muy abajo, ante la boca de una cueva, un hombre con t&uacute;nica p&aacute;lida sostiene un trozo de tela.",
+    note="Psalm 142:1. The heading puts the prayer in a cave and does not say which. Dor&eacute; drew the cave of 1 Samuel 24, one of the two stories; the psalm tells nothing of Saul&rsquo;s robe.",
+    note_es="Salmo 142:1. El encabezado pone la oraci&oacute;n en una cueva y no dice cu&aacute;l. Dor&eacute; dibuj&oacute; la cueva de 1 Samuel 24, uno de los dos relatos; el salmo no cuenta nada del manto de Sa&uacute;l.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:074.David_Shows_Saul_How_He_Spared_His_Life.jpg",
+)]
+
 # --- Isaiah 17 ------------------------------------------------------------------------------------------------
 def _I17(es, v=1):
     return '<a href="isaiah-17.%shtml#v17-%d">%s 17:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
