@@ -30,9 +30,9 @@ the library stays connected whichever order we take.
 | 2 | Psalms 147 | **IN PROGRESS (PR #1448)**  |
 | 3 | Isaiah 10 | **IN PROGRESS (PR #1450)**  |
 | 4 | Isaiah 13 | **IN PROGRESS (PR #1451)**  |
-| 5 | Isaiah 15 |  |
+| 5 | Isaiah 15 | **IN PROGRESS (PR #1454)**  |
 | 6 | Isaiah 16 |  |
-| 7 | Isaiah 17 |  |
+| 7 | Isaiah 17 | **IN PROGRESS (PR #1455)**  |
 | 8 | Isaiah 18 |  |
 | 9 | Isaiah 19 |  |
 | 10 | Isaiah 20 |  |
