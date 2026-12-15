@@ -76268,3 +76268,73 @@ CHAPTER_ART["isa19"] = [dict(
 CHRON_CHAPTERS["isa19"] = dict(era='monarchy',
     when='Isaiah speaks of Egypt: its gods tremble, its cities fight one another and the Nile fails; then Egypt turns to Jehovah, and a highway joins it to Assyria.',
     clock='The chapter gives no date of its own.')
+
+# --- Isaiah 22 ------------------------------------------------------------------------------------------------
+def _I22(es, v=1, t=None):
+    return '<a href="isaiah-22.%shtml#v22-%d">%s</a>' % ('es.' if es else '', v, t or '%s 22:%d' % ('Isa&iacute;as' if es else 'Isaiah', v))
+
+def _sub22(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub22('Isaiah 22:20 (not yet on these pages)', _I22(False, 20) + ' (now on these pages)')
+_sub22('Isa&iacute;as 22:20 (todav&iacute;a no en estas p&aacute;ginas)', _I22(True, 20) + ' (ya en estas p&aacute;ginas)')
+_sub22('Isaiah 22:15&ndash;19 (not yet on these pages)', _I22(False, 15, 'Isaiah 22:15&ndash;19') + ' (now on these pages)')
+_sub22('Isa&iacute;as 22:15&ndash;19 (todav&iacute;a no en estas p&aacute;ginas)', _I22(True, 15, 'Isa&iacute;as 22:15&ndash;19') + ' (ya en estas p&aacute;ginas)')
+_sub22('(Isaiah 22:19, not yet on these pages)', '(' + _I22(False, 19) + ', now on these pages)')
+_sub22('(Isaías 22:19, todavía no en estas páginas)', '(' + _I22(True, 19) + ', ya en estas páginas)')
+_sub22('(Isaiah 22:23, 25)', '(' + _I22(False, 23, 'Isaiah 22:23, 25') + ')')
+_sub22('(Isaías 22:23, 25)', '(' + _I22(True, 23, 'Isaías 22:23, 25') + ')')
+_sub22('The Judges passages are now on these pages; the Isaiah 22 and Ezra 9 verses are not yet.', 'The Judges and Isaiah passages are now on these pages; Ezra 9 is not yet.')
+_sub22('Los pasajes de Jueces ya están en estas páginas; los de Isaías 22 y Esdras 9, todavía no.', 'Los pasajes de Jueces e Isaías ya están en estas páginas; Esdras 9, todavía no.')
+
+for _slug, _v, _en, _es in (
+    ('massa', 25, 'the burden on the peg is cut off, the same word that heads the chapter', 'la carga de la estaca queda cortada, la misma palabra que encabeza el capítulo'),
+    ('qorchah', 12, 'Jehovah calls for a shaved head, and finds feasting', 'Jehová llama a raparse la cabeza, y halla fiesta'),
+    ('mehumah', 5, 'a day of tumult, trampling and confusion in the Valley of Vision', 'un día de tumulto, pisoteo y confusión en el valle de la visión'),
+    ('yated', 23, 'Eliakim is driven in as a peg in a sure place', 'a Eliaquim lo clavan como una estaca en lugar firme'),
+    ('kaphar', 14, 'an oath that the iniquity will not be atoned for', 'un juramento de que la maldad no será expiada'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I22(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I22(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+if 'kir' not in ENCYCLOPEDIA_ES:
+    ENCYCLOPEDIA_ES['kir'] = ('Kir', '\u26a0 NADIE SABE D&Oacute;NDE QUEDA, y por eso no tiene marca en el atlas. A Kir se la nombra cuatro veces: Am&oacute;s 1:5 manda all&iacute; desterrados a los arameos; Am&oacute;s 9:7 dice que de all&iacute; los TRAJO Dios; 2 Reyes 16:9 cuenta que Tiglat-pileser III deport&oacute; all&iacute; a Damasco en 732 a.&nbsp;C.; e Isa&iacute;as 22:6 pone a Kir junto a Elam en un llamamiento de tropas. Se la ha propuesto en Mesopotamia, en Media o en el &Eacute;ufrates medio, y ninguna propuesta pasa de ser una inferencia a partir de esos cuatro vers&iacute;culos. El nombre significa simplemente &laquo;muro&raquo; o &laquo;ciudad&raquo;. El punto teol&oacute;gico no depende de la geograf&iacute;a: a Aram se lo devuelve a su propio comienzo.')
+
+for _slug, _v, _en, _es in (
+    ('shebna', 16, 'his rock-cut tomb is rebuked and his post given away', 'se le reprocha su sepulcro en la roca y se da a otro su puesto'),
+    ('eliakim', 22, 'the key of the house of David is laid on his shoulder', 'se le pone sobre el hombro la llave de la casa de David'),
+    ('elam', 6, 'Elam takes up the quiver against the Valley of Vision', 'Elam toma la aljaba contra el valle de la visión'),
+    ('kir', 6, 'Kir uncovers the shield', 'Kir desnuda el escudo'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _I22(False, _v) + ' (now on these pages): ' + _en + '.')
+    _ency155_es(_slug, add=' &#11088; ' + _I22(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+    for _e in ENCYCLOPEDIA:
+        if _e['slug'] == _slug and ('Isaiah', 22, _v) not in _e['refs']:
+            _e['refs'] = list(_e['refs']) + [('Isaiah', 22, _v)]
+for _e in ENCYCLOPEDIA:
+    if _e['slug'] == 'shebna': _e['refs'] += [('Isaiah', 22, 15)]
+    if _e['slug'] == 'eliakim': _e['refs'] += [('Isaiah', 22, 20)]
+
+CHAPTER_ART["isa22"] = [dict(
+    file="silwan-steward-lintel.jpg",
+    title="Tomb lintel of an official &lsquo;over the house&rsquo;", title_es="Dintel de la tumba de un funcionario &laquo;sobre la casa&raquo;",
+    artist="Unknown carver; photo by Mustafaa", artist_es="Grabador desconocido; foto de Mustafaa",
+    year="c. 700 BC", year_es="hacia 700 a. C.",
+    location="British Museum, London", location_es="Museo Brit&aacute;nico, Londres",
+    alt="A long, broken limestone block with lines of ancient Hebrew letters picked out in white and a deep rectangular cut toward its right end.",
+    note="Found at Silwan, it is inscribed for an official &lsquo;over the house&rsquo;, the post of verse 15, whose name is broken off. That it was Shebna&rsquo;s is only a proposal.",
+    note_es="Hallado en Silw&aacute;n, est&aacute; inscrito para un funcionario &laquo;sobre la casa&raquo;, el cargo del v. 15, cuyo nombre est&aacute; roto. Que fuera el de Sebna es solo una propuesta.",
+    license="CC BY-SA 3.0",
+    source_url="https://commons.wikimedia.org/wiki/File:Silwan-inscr.jpg",
+)]
+CHRON_CHAPTERS["isa22"] = dict(era='monarchy',
+    when='Jerusalem crowds its rooftops and feasts instead of mourning; then Shebna, the steward, is told he will be thrown out and Eliakim given his key.',
+    clock='The chapter gives no date and names no king. Shebna and Eliakim appear together in the days of Hezekiah (2 Kings 19:2).')
