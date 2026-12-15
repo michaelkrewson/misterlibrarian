@@ -76203,3 +76203,68 @@ CHAPTER_ART["isa20"] = [dict(
 CHRON_CHAPTERS["isa20"] = dict(era='monarchy',
     when='Assyria takes Ashdod for Sargon, and Isaiah walks stripped and barefoot as a sign to those who hoped in Egypt and Cush.',
     clock='The first verse dates the chapter by the capture of Ashdod, which Sargon&rsquo;s inscriptions record and which is usually dated to 712 or 711 BC. Verse 3 speaks of three years.')
+
+# --- Isaiah 19 ------------------------------------------------------------------------------------------------
+def _I19(es, v=1):
+    return '<a href="isaiah-19.%shtml#v19-%d">%s 19:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
+
+def _sub19(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub19('<em>shatoteha</em>, &lsquo;her pillars&rsquo;, is in Isaiah 19:10 (not yet on these pages).',
+       '<em>shatoteha</em>, is in ' + _I19(False, 10) + ' (now on these pages), printed there &lsquo;her foundations&rsquo;.')
+_sub19('<em>shatoteha</em>, &laquo;sus columnas&raquo;, está en Isaías 19:10 (todavía no en estas páginas).',
+       '<em>shatoteha</em>, está en ' + _I19(True, 10) + ' (ya en estas páginas), impresa allí «sus fundamentos».')
+_sub19('Isaiah 19:15, of Egypt (not yet on these pages)', _I19(False, 15) + ', of Egypt (now on these pages)')
+_sub19('Isaías 19:15, de Egipto (todavía no en estas páginas)', _I19(True, 15) + ', de Egipto (ya en estas páginas)')
+_sub19('and Isaiah 19:19 promises one to Jehovah inside Egypt.', 'and ' + _I19(False, 19) + ' (now on these pages) promises one to Jehovah at the border of Egypt.')
+
+for _slug, _v, _en, _es in (
+    ('massa', 1, 'the heading &lsquo;The burden of Egypt&rsquo;', 'el encabezado «Carga de Egipto»'),
+    ('elil', 1, 'the worthless things of Egypt tremble before Jehovah', 'las cosas sin valor de Egipto tiemblan ante Jehová'),
+    ('ov', 3, 'Egypt inquires of mediums when its counsel fails', 'Egipto consulta a los médiums cuando le falla el consejo'),
+    ('pinnah', 13, '&lsquo;the corner of her tribes&rsquo; has led Egypt astray', '«la esquina de sus tribus» ha extraviado a Egipto'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I19(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I19(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+if 'on-heliopolis' not in ENCYCLOPEDIA_ES:
+    ENCYCLOPEDIA_ES['on-heliopolis'] = ('On (Heli&oacute;polis)', 'El antiguo centro del culto egipcio al sol, donde el suegro de Jos&eacute; serv&iacute;a como sacerdote (41:45): <em>Iunu</em> en egipcio, HELI&Oacute;POLIS, &laquo;ciudad del sol&raquo;, en griego, en el v&eacute;rtice del delta, dentro de la actual El Cairo. Fue uno de los establecimientos religiosos m&aacute;s antiguos y prestigiosos de Egipto, sede de la En&eacute;ada y del sacerdocio de Ra; un sacerdote de On era un arist&oacute;crata de ese mundo religioso, y eso da la medida del matrimonio que arregla el fara&oacute;n. Casi nada de la ciudad queda en pie salvo un obelisco de Sesostris I (hacia 1950 a.&nbsp;C.), que Jos&eacute; habr&iacute;a visto. Jerem&iacute;as la llama Bet-semes, &laquo;casa del sol&raquo; (43:13). &#11088; <a href="ezekiel-30.es.html#v30-17">Ezequiel 30:17</a> (ya en estas p&aacute;ginas): los j&oacute;venes de Av&eacute;n, puntuado como &laquo;maldad&raquo;, caen a espada.')
+
+for _slug, _en, _es in (
+    ('egypt', _I19(False, 25) + ' (now on these pages): after judgment on Egypt, Jehovah calls it &lsquo;my people&rsquo;.', _I19(True, 25) + ' (ya en estas p&aacute;ginas): despu&eacute;s del juicio sobre Egipto, Jehov&aacute; lo llama &laquo;mi pueblo&raquo;.'),
+    ('zoan', _I19(False, 11) + ' (now on these pages): the princes of Zoan are called utter fools.', _I19(True, 11) + ' (ya en estas p&aacute;ginas): a los pr&iacute;ncipes de Zo&aacute;n se los llama necios.'),
+    ('assyria', _I19(False, 23) + ' (now on these pages): a highway joins Egypt and Assyria, and the two worship together.', _I19(True, 23) + ' (ya en estas p&aacute;ginas): una calzada une Egipto y Asiria, y los dos adoran juntos.'),
+    ('on-heliopolis', _I19(False, 18) + ' (now on these pages): one city is called &lsquo;City of Destruction&rsquo;; some Hebrew witnesses read &lsquo;city of the sun&rsquo;.', _I19(True, 18) + ' (ya en estas p&aacute;ginas): una ciudad se llama &laquo;Ciudad de Destrucci&oacute;n&raquo;; algunos testigos hebreos leen &laquo;ciudad del sol&raquo;.'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _en)
+    _ency155_es(_slug, add=' &#11088; ' + _es)
+
+if not any(_e['slug'] == 'memphis' for _e in ENCYCLOPEDIA):
+    ENCYCLOPEDIA.append(dict(slug='memphis', name='Noph (Memphis)', kind='place', aliases=['Noph', 'Memphis'], coords=(29.85, 31.25, 0.08), approx=True,
+        refs=[('Jeremiah', 2, 16), ('Isaiah', 19, 13), ('Ezekiel', 30, 13), ('Ezekiel', 30, 16)], videos=[],
+        desc='A great city of Egypt, the MEMPHIS of the Greeks. UNESCO describes the site as the capital of the Old Kingdom of Egypt, with tombs, temples and pyramids. The Hebrew calls it <em>Noph</em>, and in Hosea 9:6 (not yet on these pages) <em>Moph</em>. The prophets name it when they speak of Egypt: <a href="jeremiah-2.html#v2-16">Jeremiah 2:16</a>, ' + _I19(False, 13) + ', <a href="ezekiel-30.html#v30-13">Ezekiel 30:13</a> and <a href="ezekiel-30.html#v30-16">30:16</a>. Jeremiah 44:1 and 46:14, 19 (not yet on these pages) name it too.'))
+    ENCYCLOPEDIA_ES['memphis'] = ('Nof (Menfis)', 'Una gran ciudad de Egipto, la MENFIS de los griegos. La UNESCO describe el sitio como la capital del Imperio Antiguo de Egipto, con tumbas, templos y pir&aacute;mides. El hebreo la llama <em>Nof</em>, y en Oseas 9:6 (todav&iacute;a no en estas p&aacute;ginas) <em>Mof</em>. Los profetas la nombran cuando hablan de Egipto: <a href="jeremiah-2.es.html#v2-16">Jerem&iacute;as 2:16</a>, ' + _I19(True, 13) + ', <a href="ezekiel-30.es.html#v30-13">Ezequiel 30:13</a> y <a href="ezekiel-30.es.html#v30-16">30:16</a>. Jerem&iacute;as 44:1 y 46:14, 19 (todav&iacute;a no en estas p&aacute;ginas) tambi&eacute;n la nombran.')
+
+CHAPTER_ART["isa19"] = [dict(
+    file="roberts-obelisk-heliopolis.jpg",
+    title="Obelisk of On", title_es="El obelisco de On",
+    artist="David Roberts", year="1838", year_es="1838",
+    location="Scan from Wikimedia Commons", location_es="Reproducción de Wikimedia Commons",
+    alt="A tall obelisk carved with hieroglyphs stands on a sandy plain, with small groups of people at its foot, palms and ruins to the left and faint pyramids on the horizon.",
+    note="The obelisk of Heliopolis, the &lsquo;city of the sun&rsquo; that some Hebrew witnesses read in verse 18. It is not the pillar of verse 19.",
+    note_es="El obelisco de Heli&oacute;polis, la &laquo;ciudad del sol&raquo; que algunos testigos hebreos leen en el v. 18. No es la columna del v. 19.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:David_Roberts_Obelisk_of_On.jpg",
+)]
+CHRON_CHAPTERS["isa19"] = dict(era='monarchy',
+    when='Isaiah speaks of Egypt: its gods tremble, its cities fight one another and the Nile fails; then Egypt turns to Jehovah, and a highway joins it to Assyria.',
+    clock='The chapter gives no date of its own.')
