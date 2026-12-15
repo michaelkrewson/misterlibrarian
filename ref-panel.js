@@ -8,9 +8,9 @@
 // back in the panel. Micwyn answers at /api/ref-entry; a subject with no Micwyn entry yet (404), or
 // Micwyn not answering, shows this site's own short entry (ency/<slug>.html, dict/<slug>.html).
 //
-// EXCEPT the words in OWN_FIRST (2026-12-14, Michael's call, nefesh only so far). This site's dictionary
-// entry says why the chapter translates the word as it does; Micwyn's says what the word means. The panel
-// shows ours whole, with a button to Micwyn's. Never shorten or replace this site's dictionary pages.
+// DICTIONARY words are different (2026-12-14, Michael's call). This site's dictionary entry says why the chapters translate
+// the word as they do; Micwyn's says what the word means. So the panel shows OURS whole, with a button to Micwyn's page.
+// Never shorten or replace this site's dictionary pages. The short card above is for Encyclopedia subjects.
 //
 // English chapter pages only (build.py _refpanel_tag). Places go to the atlas as before (their links
 // are atlas/<slug>.html, not caught here). Ctrl/Cmd/middle click, and the panel's own "Short entry"
@@ -20,7 +20,6 @@
   if ((document.documentElement.lang || "").toLowerCase().indexOf("es") === 0) return;
   var API = "https://micwyn.com/api/ref-entry";
   var LINK = /(?:^|\/)(encyclopedia|dictionary)\.html#([a-z0-9]+(?:-[a-z0-9]+)*)$|(?:^|\/)(ency|dict)\/([a-z0-9]+(?:-[a-z0-9]+)*)\.html$/;
-  var OWN_FIRST = { "dict:nefesh": "https://micwyn.com/word/nefesh" };
   var cache = {};
   var panel, shade, bodyEl, titleEl, subEl, footEl, lastFocus, cur = "";
 
@@ -187,7 +186,7 @@
   }
 
   // Fallback: this site's own short entry, from its page.
-  function showOwn(kind, slug, shortHref, name, fullHref) {
+  function showOwn(kind, slug, shortHref, name, fullHref, ifMissing) {
     var page = (kind === "ency" ? "ency/" : "dict/") + slug + ".html";
     return fetch(page).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (txt) {
       var doc = new DOMParser().parseFromString(txt, "text/html");
@@ -195,7 +194,7 @@
       if (!card) throw 0;
       var head = card.querySelector(".ehead,.dhead");
       // A dictionary head holds the term, the Hebrew and the transliteration: English leads, Hebrew sits beneath.
-      // Only for the OWN_FIRST words: other heads (Greek above all) keep their whole heading.
+      // Only for a word with a Micwyn entry (fullHref): other heads (Greek above all) keep their whole heading.
       var term = fullHref && head && head.querySelector(".dterm"), heb = fullHref && head && head.querySelector(".dheb");
       titleEl.textContent = term ? term.textContent.trim() : head ? head.textContent.trim() : name;
       if (head) head.remove();
@@ -220,7 +219,7 @@
       }
       bodyEl.scrollTop = 0;
       foot(links);
-    }).catch(function () { location.href = shortHref; });
+    }).catch(function () { if (ifMissing) ifMissing(); else location.href = shortHref; });
   }
 
   function load(kind, slug, shortHref, name) {
@@ -232,11 +231,11 @@
     cur = kind + "/" + slug;
     track("open");
     var key = kind + ":" + slug;
-    if (OWN_FIRST[key]) { track("shown-own-first"); showOwn(kind, slug, shortHref, name, OWN_FIRST[key]); return; }
-    var got = cache[key] || (cache[key] = fetch(API + "?kind=" + kind + "&slug=" + encodeURIComponent(slug) + "&lang=en")
+    var got = cache[key] || (cache[key] = fetch(API + "?kind=" + kind + "&slug=" + encodeURIComponent(slug) + "&lang=en&v=2")
       .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }));
     got.then(function (d) {
-      if (d && d.html) { track("shown-micwyn"); showMicwyn(d, shortHref); }
+      if (d && d.html && kind === "dict") { track("shown-own-first"); showOwn(kind, slug, shortHref, name, d.url, function () { showMicwyn(d, shortHref); }); }
+      else if (d && d.html) { track("shown-micwyn"); showMicwyn(d, shortHref); }
       else { track("shown-own"); delete cache[key]; showOwn(kind, slug, shortHref, name); }
     });
   }
