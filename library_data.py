@@ -76346,3 +76346,61 @@ CHAPTER_ART["isa23"] = [dict(
 CHRON_CHAPTERS["isa23"] = dict(era='monarchy',
     when='Isaiah&rsquo;s oracle against Tyre: the port is devastated, the city is forgotten for seventy years and then goes back to its trade.',
     clock='The chapter is not dated and names no attacking king. Verses 15 and 17 speak of seventy years without saying when they begin. Which events it has in view is disputed.')
+
+# --- Isaiah 21 -------------------------------------------------------------------------------------------------
+def _I21(es, v=1, txt=None):
+    return '<a href="isaiah-21.%shtml#v21-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 21:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
+
+_dict155_en('pallatsut', old='Job 21:6 and Isaiah 21:4.', new='Job 21:6 and ' + _I21(False, 4) + '.')
+_dict155_es('pallatsut', old='Job 21:6 e Isaías 21:4.', new='Job 21:6 e ' + _I21(True, 4) + '.')
+_dict155_en('sakhir', old='is used of ONE year at Isaiah 21:16.', new='is used of ONE year at ' + _I21(False, 16) + '.')
+_dict155_es('sakhir', old='se usa de UN año en Isaías 21:16.', new='se usa de UN año en ' + _I21(True, 16) + '.')
+_dict155_en('massa', add=' &#11088; ' + _I21(False, 1) + ' (now on these pages): three short burdens in one chapter, on the wilderness of the sea, on Dumah and on Arabia.')
+_dict155_es('massa', add=' &#11088; ' + _I21(True, 1) + ' (ya en estas p&aacute;ginas): tres cargas breves en un cap&iacute;tulo, sobre el desierto del mar, sobre Duma y sobre Arabia.')
+
+for _slug, _v in (('negev', 1), ('elam', 2), ('media', 2), ('babylon', 9), ('seir', 11), ('arabia', 13), ('kedar', 16)):
+    for _e in ENCYCLOPEDIA:
+        if _e['slug'] == _slug and ('Isaiah', 21, _v) not in _e['refs']:
+            _e['refs'] = list(_e['refs']) + [('Isaiah', 21, _v)]
+
+assert not any(_e['slug'] in ('dumah', 'dedan', 'tema') for _e in ENCYCLOPEDIA)
+ENCYCLOPEDIA.extend([
+    {'slug': 'dumah', 'name': 'Dumah', 'kind': 'place', 'aliases': ['Dumah'], 'coords': (29.81, 39.87, 1.0), 'approx': True,
+     'modern': 'Usually identified with Dumat al-Jandal in northern Saudi Arabia', 'refs': [('Isaiah', 21, 11)], 'videos': [],
+     'desc': 'A name in the list of Ishmael&rsquo;s sons (Genesis 25:14) and of an oasis in northern Arabia. ' + _I21(False, 11) + ' (now on these pages) heads a short oracle with it, but the voice in that oracle calls from Seir, the country of Edom, so the name there may be a play on Edom; it also sounds like a word for silence. A town of the same name in the hills of Judah (Joshua 15:52) is a different place.'},
+    {'slug': 'dedan', 'name': 'Dedan', 'kind': 'place', 'aliases': ['Dedan', 'Dedanites'], 'coords': (26.65, 37.92, 1.0), 'approx': True,
+     'modern': 'The oasis of al-Ula in northwestern Saudi Arabia', 'refs': [('Isaiah', 21, 13), ('Jeremiah', 25, 23)], 'videos': [],
+     'desc': 'An oasis people and town on the caravan road through northwestern Arabia. Genesis 10:7 names a Dedan among the descendants of Cush, and Genesis 25:3 one among Abraham&rsquo;s. ' + _I21(False, 13) + ' (now on these pages) speaks to the caravans of Dedanites, lodging in the thickets, and Jeremiah 25:23 names Dedan beside Tema.'},
+    {'slug': 'tema', 'name': 'Tema', 'kind': 'place', 'aliases': ['Tema'], 'coords': (27.63, 38.54, 0.5), 'approx': False,
+     'modern': 'Tayma, in northwestern Saudi Arabia', 'refs': [('Isaiah', 21, 14), ('Jeremiah', 25, 23)], 'videos': [],
+     'desc': 'An oasis town in northwestern Arabia, and a name in the list of Ishmael&rsquo;s sons (Genesis 25:15). ' + _I21(False, 14) + ' (now on these pages) has its people meeting a fugitive with bread.'},
+])
+ENCYCLOPEDIA_ES['dumah'] = ('Duma', 'Un nombre de la lista de los hijos de Ismael (Génesis 25:14) y de un oasis del norte de Arabia. ' + _I21(True, 11) + ' (ya en estas páginas) encabeza con él un oráculo breve, pero la voz que llama en ese oráculo lo hace desde Seir, el país de Edom, así que allí el nombre puede ser un juego con Edom; además suena a una palabra para silencio. Un pueblo del mismo nombre en los montes de Judá (Josué 15:52) es otro lugar.')
+ENCYCLOPEDIA_ES['dedan'] = ('Dedán', 'Un pueblo y una localidad de oasis en la ruta de caravanas del noroeste de Arabia. Génesis 10:7 nombra un Dedán entre los descendientes de Cus, y Génesis 25:3 otro entre los de Abraham. ' + _I21(True, 13) + ' (ya en estas páginas) habla a las caravanas de dedanitas, que pasan la noche en los matorrales, y Jeremías 25:23 nombra a Dedán junto a Temá.')
+ENCYCLOPEDIA_ES['tema'] = ('Temá', 'Un pueblo de oasis del noroeste de Arabia, y un nombre de la lista de los hijos de Ismael (Génesis 25:15). En ' + _I21(True, 14) + ' (ya en estas páginas) sus habitantes reciben con pan a un fugitivo.')
+
+assert 'arabia' not in ENCYCLOPEDIA_ES
+ENCYCLOPEDIA_ES['arabia'] = ('Arabia', 'La tierra al sur y al este de Israel, de desiertos, oasis y rutas de caravanas. En ' + _I21(True, 13) + ' (ya en estas páginas) un oráculo sobre Arabia nombra a los de Dedán y de Temá. En tiempos de Pablo, «Arabia» designaba sobre todo el reino de los nabateos, con su capital en Petra (Gálatas 1:17).')
+for _e in ENCYCLOPEDIA:
+    if _e['slug'] == 'arabia':
+        _e['desc'] = _e['desc'] + ' &#11088; ' + _I21(False, 13) + ' (now on these pages): the oracle on Arabia, with Dedan and Tema.'
+
+DICTIONARY.append(('nesheph', 'neshef', 'נֶשֶׁף', 'neshef', 'TWILIGHT, the dim hour, usually after sunset and sometimes before dawn. As a noun it stands in twelve verses of the Hebrew Bible: the hour when four lepers go to the camp of Aram (2 Kings 7:5), when David strikes the raiders (1 Samuel 30:17), and in ' + _I21(False, 4) + ' the hour longed for that has turned to trembling.', ('Isaiah', 21, 4)))
+DICTIONARY_ES['nesheph'] = ('néshef', 'CREPÚSCULO, la hora en penumbra, por lo común después de la puesta del sol y a veces antes del alba. Como sustantivo está en doce versículos de la Biblia hebrea: la hora en que cuatro leprosos van al campamento de Aram (2 Reyes 7:5), en que David hiere a los merodeadores (1 Samuel 30:17), y en ' + _I21(True, 4) + ' la hora anhelada que se ha vuelto temblor.')
+
+CHAPTER_ART["isa21"] = [dict(
+    file="ashurbanipal-arabs-camels.jpg",
+    title="Assyrians pursue Arabs on camels", title_es="Los asirios persiguen a árabes en camellos",
+    artist="Assyrian sculptors (photo: Anthony Huan)", artist_es="Escultores asirios (foto: Anthony Huan)", year="c. 660&ndash;650 BC", year_es="hacia 660&ndash;650 a.&nbsp;C.",
+    location="British Museum, London; from the North Palace at Nineveh", location_es="Museo Británico, Londres; del Palacio Norte de Nínive",
+    alt="A stone relief: two men ride one running camel, the rear one drawing a bow backwards at Assyrian soldiers who follow with bow and spear; a fallen man lies under the camel.",
+    alt_es="Un relieve de piedra: dos hombres montan un camello a la carrera, el de atrás tensa un arco hacia los soldados asirios que los siguen con arco y lanza; un hombre caído yace bajo el camello.",
+    note="Isaiah 21:13&ndash;17. Arab archers in flight, carved for King Ashurbanipal. It shows a campaign of his, not the one the prophet speaks of.",
+    note_es="Isaías 21:13&ndash;17. Arqueros árabes en fuga, esculpidos para el rey Asurbanipal. Muestra una campaña suya, no la que anuncia el profeta.",
+    license="CC BY-SA 2.0",
+    source_url="https://commons.wikimedia.org/wiki/File:Assyrians_pursue_Arabs_on_camelback._Ashurbanipal,_North_Palace_of_Nineveh._660-650_BCE.jpg",
+)]
+
+CHRON_CHAPTERS["isa21"] = dict(era='monarchy',
+    when='A watchman reports that Babylon has fallen; a voice from Seir asks how much night is left; fugitives in Arabia need water and bread, and Kedar is given a year.',
+    clock='The chapter names no king. It gives Kedar a year counted like a hired man’s, without saying from when. It is filed under the monarchy, in the lifetime of Isaiah, whose book it stands in.')
