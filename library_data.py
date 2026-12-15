@@ -35414,8 +35414,8 @@ _add11('apeitheo',
     ''' ⭐ <a href="romans-11.html#v11-30">Romans 11:30</a>&ndash;<a href="romans-11.html#v11-32">32</a> has the verb and its noun four times in three verses: &lsquo;you once disobeyed God &hellip; by their disobedience &hellip; these also have now been disobedient &hellip; God shut up all together into disobedience.&rsquo;''',
     ''' ⭐ <a href="romans-11.es.html#v11-30">Romanos 11:30</a>&ndash;<a href="romans-11.es.html#v11-32">32</a> tiene el verbo y su sustantivo cuatro veces en tres versículos: «ustedes antes desobedecieron a Dios &hellip; por la desobediencia de ellos &hellip; estos también han sido ahora desobedientes &hellip; Dios encerró a todos juntos en la desobediencia».''')
 _add11('diatheke',
-    ''' ⭐ <a href="romans-11.html#v11-27">Romans 11:27</a> has &lsquo;the covenant from me for them&rsquo; without the adjective &lsquo;new,&rsquo; the first clause of Isaiah 59:21 in the Greek, with &lsquo;when I take away their sins&rsquo; from Isaiah 27:9.''',
-    ''' ⭐ <a href="romans-11.es.html#v11-27">Romanos 11:27</a> tiene «el pacto de parte mía para ellos» sin el adjetivo «nuevo», la primera cláusula de Isaías 59:21 en el griego, con «cuando yo quite sus pecados» de Isaías 27:9.''')
+    ''' ⭐ <a href="romans-11.html#v11-27">Romans 11:27</a> has &lsquo;the covenant from me for them&rsquo; without the adjective &lsquo;new,&rsquo; the first clause of Isaiah 59:21 in the Greek, with &lsquo;when I take away their sins&rsquo; from <a href=\"isaiah-27.html#v27-9\">Isaiah 27:9</a>.''',
+    ''' ⭐ <a href="romans-11.es.html#v11-27">Romanos 11:27</a> tiene «el pacto de parte mía para ellos» sin el adjetivo «nuevo», la primera cláusula de Isaías 59:21 en el griego, con «cuando yo quite sus pecados» de <a href=\"isaiah-27.es.html#v27-9\">Isaías 27:9</a>.''')
 _add11('chrematizo',
     ''' ⭐ The noun <em>chrēmatismos</em>, &lsquo;divine answer,&rsquo; stands in one verse of the New Testament, <a href="romans-11.html#v11-4">Romans 11:4</a>, the answer given to Elijah.''',
     ''' ⭐ El sustantivo <em>chrēmatismós</em>, «respuesta divina», está en un versículo del Nuevo Testamento, <a href="romans-11.es.html#v11-4">Romanos 11:4</a>, la respuesta dada a Elías.''')
@@ -71287,12 +71287,12 @@ _ency155_es('mordecai', add=' &#11088; <a href="esther-3.es.html#v3-2">Ester 3:2
 # Appended to library_data.py for Job 3 (both languages).
 
 # ---- dictionary (EN)
-DICTIONARY.append(('livyatan', 'livyatan (Leviathan)', 'לִוְיָתָן', 'livyatan', 'LEVIATHAN, the sea monster &mdash; <span data-heb="לויתן">the word stands in five verses of the Hebrew Bible</span>: Isaiah 27:1, Psalm 74:14, Psalm 104:26, <a href="job-3.html#v3-8">Job 3:8</a> (now on these pages) and Job 40:25 (the first verse of the Leviathan chapter, 41:1 in English Bibles); the others are not yet on these pages. In Job 3:8 the cursers of the day are those ready to rouse him. &#9888; The shelf prints the name (<span class="tag t-asv">ASV</span>, <span class="tag t-nwt">NWT&nbsp;1984</span>, <span class="tag t-niv">NIV</span>) but <span class="tag t-kjv">KJV</span> has &lsquo;raise up their mourning&rsquo; and <span class="tag t-gnv">Geneva</span> &lsquo;renew their mourning&rsquo;.', ('Job', 3, 8)))
+DICTIONARY.append(('livyatan', 'livyatan (Leviathan)', 'לִוְיָתָן', 'livyatan', 'LEVIATHAN, the sea monster &mdash; <span data-heb="לויתן">the word stands in five verses of the Hebrew Bible</span>: <a href=\"isaiah-27.html#v27-1\">Isaiah 27:1</a>, Psalm 74:14, Psalm 104:26, <a href="job-3.html#v3-8">Job 3:8</a> (now on these pages) and Job 40:25 (the first verse of the Leviathan chapter, 41:1 in English Bibles); the others are not yet on these pages. In Job 3:8 the cursers of the day are those ready to rouse him. &#9888; The shelf prints the name (<span class="tag t-asv">ASV</span>, <span class="tag t-nwt">NWT&nbsp;1984</span>, <span class="tag t-niv">NIV</span>) but <span class="tag t-kjv">KJV</span> has &lsquo;raise up their mourning&rsquo; and <span class="tag t-gnv">Geneva</span> &lsquo;renew their mourning&rsquo;.', ('Job', 3, 8)))
 DICTIONARY.append(('rogez', 'rogez', 'רֹגֶז', 'rogez', 'AGITATION, turmoil, trouble &mdash; the word the wicked cease from, <span data-heb="חדלו רגז">&lsquo;cease from agitation&rsquo; stands in this one verse</span>, <a href="job-3.html#v3-17">Job 3:17</a> (now on these pages), and the last word of Job&rsquo;s first speech, <span data-heb="ויבא רגז">&lsquo;and agitation came&rsquo; stands in this one verse</span>, <a href="job-3.html#v3-26">Job 3:26</a>. &#9888; The shelf prints &lsquo;troubling&rsquo; (<span class="tag t-kjv">KJV</span>), &lsquo;turmoil&rsquo; (<span class="tag t-niv">NIV</span>), &lsquo;agitation&rsquo; (<span class="tag t-nwt">NWT&nbsp;1984</span>) and &lsquo;tumult&rsquo; (<span class="tag t-drb">Douay</span>).', ('Job', 3, 17)))
 DICTIONARY.append(('shaagah', 'sheagah (roaring)', 'שְׁאָגָה', 'sha&rsquo;agotai', 'A ROARING, the cry of a lion, said of a man in pain &mdash; <span data-heb="שאגתי">&lsquo;my roarings&rsquo; stands in four verses of the Hebrew Bible</span>: <a href="psalms-22.html#v22-2">Psalm 22:2</a> and <a href="psalms-32.html#v32-3">Psalm 32:3</a> (both now on these pages), Psalm 38:9 (not yet on these pages) and <a href="job-3.html#v3-24">Job 3:24</a> (now on these pages). &#9888; The shelf prints &lsquo;roarings&rsquo; (<span class="tag t-kjv">KJV</span>), &lsquo;roaring cries&rsquo; (<span class="tag t-nwt">NWT&nbsp;1984</span>) and &lsquo;groans&rsquo; (<span class="tag t-niv">NIV</span>, <span class="tag t-tlb">TLB</span>).', ('Job', 3, 24)))
 
 # ---- dictionary (ES)
-DICTIONARY_ES['livyatan'] = ('livyatan', 'LEVIATÁN, el monstruo marino &mdash; <span data-heb="לויתן">la palabra está en cinco versículos de la Biblia hebrea</span>: Isaías 27:1, Salmo 74:14, Salmo 104:26, <a href="job-3.es.html#v3-8">Job 3:8</a> (ya en estas páginas) y Job 40:25 (el primer versículo del capítulo de Leviatán, 41:1 en las Biblias en español); los demás todavía no en estas páginas. En Job 3:8 los que maldicen el día son los listos para despertarlo. &#9888; El estante imprime el nombre (<span class="tag t-rv60">RV60</span>, <span class="tag t-nvi">NVI</span>, <span class="tag t-tnm">TNM&nbsp;1987</span>) pero la <span class="tag t-rv">RV&nbsp;1909</span> tiene &laquo;levantar su llanto&raquo;.')
+DICTIONARY_ES['livyatan'] = ('livyatan', 'LEVIATÁN, el monstruo marino &mdash; <span data-heb="לויתן">la palabra está en cinco versículos de la Biblia hebrea</span>: <a href=\"isaiah-27.es.html#v27-1\">Isaías 27:1</a>, Salmo 74:14, Salmo 104:26, <a href="job-3.es.html#v3-8">Job 3:8</a> (ya en estas páginas) y Job 40:25 (el primer versículo del capítulo de Leviatán, 41:1 en las Biblias en español); los demás todavía no en estas páginas. En Job 3:8 los que maldicen el día son los listos para despertarlo. &#9888; El estante imprime el nombre (<span class="tag t-rv60">RV60</span>, <span class="tag t-nvi">NVI</span>, <span class="tag t-tnm">TNM&nbsp;1987</span>) pero la <span class="tag t-rv">RV&nbsp;1909</span> tiene &laquo;levantar su llanto&raquo;.')
 DICTIONARY_ES['rogez'] = ('rogez', 'AGITACIÓN, turbación, aflicción &mdash; la palabra de la que cesan los impíos, <span data-heb="חדלו רגז">&laquo;cesan de agitación&raquo; está en este único versículo</span>, <a href="job-3.es.html#v3-17">Job 3:17</a> (ya en estas páginas), y la última palabra del primer discurso de Job, <span data-heb="ויבא רגז">&laquo;y vino la agitación&raquo; está en este único versículo</span>, <a href="job-3.es.html#v3-26">Job 3:26</a>. &#9888; El estante imprime &laquo;perturbar&raquo; (<span class="tag t-rv60">RV60</span>), &laquo;afán&raquo; (<span class="tag t-nvi">NVI</span>) y &laquo;agitación&raquo; (<span class="tag t-tnm">TNM&nbsp;1987</span>).')
 DICTIONARY_ES['shaagah'] = ('sha&rsquo;agotai', 'UN RUGIDO, el grito de un león, dicho de un hombre en dolor &mdash; <span data-heb="שאגתי">&laquo;mis rugidos&raquo; está en cuatro versículos de la Biblia hebrea</span>: <a href="psalms-22.es.html#v22-2">Salmo 22:2</a> y <a href="psalms-32.es.html#v32-3">Salmo 32:3</a> (ambos ya en estas páginas), Salmo 38:9 (todavía no en estas páginas) y <a href="job-3.es.html#v3-24">Job 3:24</a> (ya en estas páginas). &#9888; El estante imprime &laquo;gemidos&raquo; (<span class="tag t-rv60">RV60</span>), &laquo;quejidos&raquo; (<span class="tag t-nvi">NVI</span>) y &laquo;rugientes lloros&raquo; (<span class="tag t-tnm">TNM&nbsp;1987</span>).')
 
@@ -71475,8 +71475,8 @@ DICTIONARY.append(("hiqdim", "hiqdim", "הִקְדִּים", "hiqdim",
 DICTIONARY_ES["hiqdim"] = ("hiqdim",
     'ADELANTARSE, ir antes que alguien &mdash;de <em>qedem</em>, &laquo;el frente, el oriente, lo antiguo&raquo;. En ' + _J41(True, 11) + ' Jehová pregunta <em>mi hiqdimani va&rsquo;ashallem</em>, &laquo;¿quién se me ha adelantado, para que yo pague?&raquo;, el versículo que Pablo cita en <a href="romans-11.es.html#v11-35">Romanos 11:35</a>. El estante imprime &laquo;me ha dado a mí primero&raquo; (RV60), &laquo;me ha anticipado&raquo; (RV 1909), &laquo;tiene alguna cuenta que cobrarme&raquo; (NVI) y &laquo;me ha dado algo primero&raquo; (TNM&nbsp;1987).')
 
-_dict155_en("livyatan", old='and Job 40:25 (the first verse of the Leviathan chapter, 41:1 in English Bibles); the others are not yet on these pages.', new='and Job 40:25 (the first verse of the Leviathan chapter, which is ' + _J41(False, 1) + ' in English Bibles and now on these pages); Isaiah 27:1, Psalm 74:14 and Psalm 104:26 are not yet on these pages.')
-_dict155_es("livyatan", old='y Job 40:25 (el primer versículo del capítulo de Leviatán, 41:1 en las Biblias en español); los demás todavía no en estas páginas.', new='y Job 40:25 (el primer versículo del capítulo de Leviatán, que es ' + _J41(True, 1) + ' en las Biblias en español y ya está en estas páginas); Isaías 27:1, Salmo 74:14 y Salmo 104:26 todavía no están en estas páginas.')
+_dict155_en("livyatan", old='and Job 40:25 (the first verse of the Leviathan chapter, 41:1 in English Bibles); the others are not yet on these pages.', new='and Job 40:25 (the first verse of the Leviathan chapter, which is ' + _J41(False, 1) + ' in English Bibles and now on these pages); <a href=\"isaiah-27.html#v27-1\">Isaiah 27:1</a>, Psalm 74:14 and Psalm 104:26 are not yet on these pages.')
+_dict155_es("livyatan", old='y Job 40:25 (el primer versículo del capítulo de Leviatán, 41:1 en las Biblias en español); los demás todavía no en estas páginas.', new='y Job 40:25 (el primer versículo del capítulo de Leviatán, que es ' + _J41(True, 1) + ' en las Biblias en español y ya está en estas páginas); <a href=\"isaiah-27.es.html#v27-1\">Isaías 27:1</a>, Salmo 74:14 y Salmo 104:26 todavía no están en estas páginas.')
 _dict155_en("livyatan", add=' &#11088; ' + _J41(False, 1) + ': <em>timshokh livyatan bechakkah</em>, &lsquo;can you draw out Leviathan with a hook?&rsquo;, the first of the questions of the Leviathan speech; ' + _J41(False, 34) + ' ends it with &lsquo;king over all the sons of pride&rsquo;.')
 _dict155_es("livyatan", add=' &#11088; ' + _J41(True, 1) + ': <em>timshokh livyatan bechakkah</em>, &laquo;¿sacarás a Leviatán con un anzuelo?&raquo;, la primera de las preguntas del discurso de Leviatán; ' + _J41(True, 34) + ' lo termina con &laquo;rey sobre todos los hijos del orgullo&raquo;.')
 _dict155_en("tzelatzal", old='once a fish-harpoon (Job 40:31; all now on these pages)', new='once a fish-harpoon (' + _J41(False, 7, 'Job 41:7') + ', 40:31 in the Hebrew, now on these pages)')
@@ -73837,8 +73837,8 @@ _dict155_en('naval', add=' &#11088; ' + _P74(False, 18) + ' and ' + _P74(False, 
 _dict155_es('naval', add=' &#11088; ' + _P74(True, 18) + ' y ' + _P74(True, 22) + ' (ya en estas p&aacute;ginas): el &laquo;pueblo necio&raquo; que desprecia el nombre de Dios y el necio que afrenta todo el d&iacute;a.')
 _dict155_en('tannin', add=' &#11088; ' + _P74(False, 13) + ' (now on these pages): <span data-heb="ראשי תנינים">&lsquo;the heads of the great sea-beasts&rsquo; stands in one verse</span>.')
 _dict155_es('tannin', add=' &#11088; ' + _P74(True, 13) + ' (ya en estas p&aacute;ginas): <span data-heb="ראשי תנינים">&laquo;las cabezas de las grandes bestias marinas&raquo; est&aacute; en un solo vers&iacute;culo</span>.')
-_dict155_en('livyatan', old='Isaiah 27:1, Psalm 74:14 and Psalm 104:26 are not yet on these pages.', new='Isaiah 27:1 and Psalm 104:26 are not yet on these pages, and ' + _P74(False, 14) + ' now is.')
-_dict155_es('livyatan', old='Isaías 27:1, Salmo 74:14 y Salmo 104:26 todavía no están en estas páginas.', new='Isaías 27:1 y Salmo 104:26 todavía no están en estas páginas, y ' + _P74(True, 14) + ' ya está.')
+_dict155_en('livyatan', old='<a href=\"isaiah-27.html#v27-1\">Isaiah 27:1</a>, Psalm 74:14 and Psalm 104:26 are not yet on these pages.', new='<a href=\"isaiah-27.html#v27-1\">Isaiah 27:1</a> and Psalm 104:26 are not yet on these pages, and ' + _P74(False, 14) + ' now is.')
+_dict155_es('livyatan', old='<a href=\"isaiah-27.es.html#v27-1\">Isaías 27:1</a>, Salmo 74:14 y Salmo 104:26 todavía no están en estas páginas.', new='<a href=\"isaiah-27.es.html#v27-1\">Isaías 27:1</a> y Salmo 104:26 todavía no están en estas páginas, y ' + _P74(True, 14) + ' ya está.')
 _dict155_en('tor', add=' &#11088; ' + _P74(False, 19) + ' (now on these pages): &lsquo;the life of your turtledove&rsquo;, set against the wild beast.')
 _dict155_es('tor', add=' &#11088; ' + _P74(True, 19) + ' (ya en estas p&aacute;ginas): &laquo;la vida de tu t&oacute;rtola&raquo;, puesta frente a la fiera.')
 _dict155_en('chamas', add=' &#11088; ' + _P74(False, 20) + ' (now on these pages): <span data-heb="נאות חמס">&lsquo;homes of violence&rsquo; stands in one verse</span>.')
@@ -74831,8 +74831,8 @@ _dict155_es('bara', add=' &#11088; ' + _P104(True, 30) + ' (ya en estas páginas
 _dict155_en('zamar', add=' &#11088; ' + _P104(False, 33) + ' (now on these pages): &lsquo;I will make music to my God while I still am&rsquo;.')
 _dict155_es('zamar', add=' &#11088; ' + _P104(True, 33) + ' (ya en estas páginas): &laquo;haré música a mi Dios mientras yo exista&raquo;.')
 
-_dict155_en('livyatan', old='Isaiah 27:1 and Psalm 104:26 are not yet on these pages, and', new='Isaiah 27:1 is not yet on these pages; ' + _P104(False, 26) + ' now is, and')
-_dict155_es('livyatan', old='Isaías 27:1 y Salmo 104:26 todavía no están en estas páginas, y', new='Isaías 27:1 todavía no está en estas páginas; ' + _P104(True, 26) + ' ya está, y')
+_dict155_en('livyatan', old='<a href=\"isaiah-27.html#v27-1\">Isaiah 27:1</a> and Psalm 104:26 are not yet on these pages, and', new='<a href=\"isaiah-27.html#v27-1\">Isaiah 27:1</a> is not yet on these pages; ' + _P104(False, 26) + ' now is, and')
+_dict155_es('livyatan', old='<a href=\"isaiah-27.es.html#v27-1\">Isaías 27:1</a> y Salmo 104:26 todavía no están en estas páginas, y', new='<a href=\"isaiah-27.es.html#v27-1\">Isaías 27:1</a> todavía no está en estas páginas; ' + _P104(True, 26) + ' ya está, y')
 _dict155_en('sachaq', old='the other being Psalm 104:26 (not yet on these pages)', new='the other being ' + _P104(False, 26) + ' (now on these pages)')
 _dict155_es('sachaq', old='el otro el Salmo 104:26 (todavía no en estas páginas)', new='el otro el ' + _P104(True, 26) + ' (ya en estas páginas)')
 _dict155_en('shafan', old='Psalm 104:18 (not yet on these pages)', new=_P104(False, 18) + ' (now on these pages)')
@@ -75970,8 +75970,8 @@ def _sub17(old, new):
 
 _sub17('Isaiah 17:11 uses it of a harvest (not yet on these pages).', _I17(False, 11) + ' uses it of a harvest (now on these pages).')
 _sub17('Isaías 17:11 lo usa de una cosecha (todavía no en estas páginas).', _I17(True, 11) + ' lo usa de una cosecha (ya en estas páginas).')
-_sub17('Isaiah 17:8 and 27:9 and 2 Chronicles 14:4 and 34:4, 7 (none yet on these pages) also have the word.', _I17(False, 8) + ' (now on these pages), Isaiah 27:9 and 2 Chronicles 14:4 and 34:4, 7 (not yet on these pages) also have the word.')
-_sub17('También tienen la palabra Isaías 17:8 y 27:9 y 2 Crónicas 14:4 y 34:4, 7 (ninguno todavía en estas páginas).', 'También tienen la palabra ' + _I17(True, 8) + ' (ya en estas páginas), Isaías 27:9 y 2 Crónicas 14:4 y 34:4, 7 (todavía no en estas páginas).')
+_sub17('Isaiah 17:8 and 27:9 and 2 Chronicles 14:4 and 34:4, 7 (none yet on these pages) also have the word.', _I17(False, 8) + ' (now on these pages), <a href=\"isaiah-27.html#v27-9\">Isaiah 27:9</a> and 2 Chronicles 14:4 and 34:4, 7 (not yet on these pages) also have the word.')
+_sub17('También tienen la palabra Isaías 17:8 y 27:9 y 2 Crónicas 14:4 y 34:4, 7 (ninguno todavía en estas páginas).', 'También tienen la palabra ' + _I17(True, 8) + ' (ya en estas páginas), <a href=\"isaiah-27.es.html#v27-9\">Isaías 27:9</a> y 2 Crónicas 14:4 y 34:4, 7 (todavía no en estas páginas).')
 _sub17('Isaiah 17:6, <em>gleanings left', _I17(False, 6) + ', <em>gleanings left')
 _sub17('(of these, Micah’s is now on these pages)', '(of these, Isaiah’s and Micah’s are now on these pages)')
 _sub17('Isaías 17:6, <em>quedarán rebuscos', _I17(True, 6) + ', <em>quedarán rebuscos')
@@ -76523,3 +76523,60 @@ CHAPTER_ART["isa28"] = [dict(
 CHRON_CHAPTERS["isa28"] = dict(era='monarchy',
     when='A woe on Ephraim&rsquo;s drunkards, then a word to the rulers of Jerusalem who trust a covenant with death, a stone laid in Zion and the parable of the farmer.',
     clock='The chapter gives no date. It speaks of Ephraim as still standing with its crown, and of rulers in Jerusalem. When its parts were spoken is disputed.')
+
+# --- Isaiah 27 -------------------------------------------------------------
+def _I27(es, v):
+    return '<a href="isaiah-27.%shtml#v27-%d">%s 27:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
+
+DICTIONARY.append(('chavat', 'chavat', 'חָבַט', 'chavat', 'TO BEAT OUT, to beat off. It is the work of getting olives down or grain out with a stick: <a href="deuteronomy-24.html#v24-20">Deuteronomy 24:20</a> of the olive tree, <a href="judges-6.html#v11">Judges 6:11</a> of Gideon beating out wheat in a winepress, <a href="ruth-2.html#v2-17">Ruth 2:17</a> of what Ruth had gleaned. &#11088; ' + _I27(False, 12) + ': Jehovah beats out from the River to the Wadi of Egypt, and the exiles are picked up one by one.', ('Isaiah', 27, 12)))
+DICTIONARY_ES['chavat'] = ('chavat', 'VAREAR, desgranar a golpes. Es el trabajo de bajar aceitunas o sacar el grano con un palo: <a href="deuteronomy-24.es.html#v24-20">Deuteronomio 24:20</a> del olivo, <a href="judges-6.es.html#v11">Jueces 6:11</a> de Gede&oacute;n sacudiendo trigo en un lagar, <a href="ruth-2.es.html#v2-17">Rut 2:17</a> de lo que Rut hab&iacute;a espigado. &#11088; ' + _I27(True, 12) + ': Jehov&aacute; varea desde el R&iacute;o hasta el torrente de Egipto, y los desterrados son recogidos uno por uno.')
+
+for _slug, _en, _es in [
+    ('tannin', ' &#11088; ' + _I27(False, 1) + ': the great sea-beast in the sea, to be killed.',
+               ' &#11088; ' + _I27(True, 1) + ': la gran bestia marina del mar, que ha de morir.'),
+    ('kerem', ' &#11088; ' + _I27(False, 2) + ': &lsquo;a vineyard of wine&rsquo;, sung over again.',
+              ' &#11088; ' + _I27(True, 2) + ': &laquo;una vi&ntilde;a de vino&raquo;, cantada de nuevo.'),
+    ('chemah-fury', ' &#11088; ' + _I27(False, 4) + ': &lsquo;Fury I have none.&rsquo;',
+                    ' &#11088; ' + _I27(True, 4) + ': &laquo;No tengo furor&raquo;.'),
+    ('shamir-shayit', ' &#11088; ' + _I27(False, 4) + ': now the enemy that would be burned.',
+                      ' &#11088; ' + _I27(True, 4) + ': ahora el enemigo que ser&iacute;a quemado.'),
+    ('maoz', ' &#11088; ' + _I27(False, 5) + ': let the enemy take hold of it and make peace.',
+             ' &#11088; ' + _I27(True, 5) + ': que el enemigo se aferre a ella y haga la paz.'),
+    ('kaphar', ' &#11088; ' + _I27(False, 9) + ': Jacob&rsquo;s iniquity atoned for, and the altar stones crushed.',
+               ' &#11088; ' + _I27(True, 9) + ': expiada la iniquidad de Jacob, y trituradas las piedras del altar.'),
+    ('asherah', ' &#11088; ' + _I27(False, 9) + ': Asherah poles and incense altars rise no more.',
+                ' &#11088; ' + _I27(True, 9) + ': los postes de Asera y los altares de incienso no se levantan m&aacute;s.'),
+    ('shibbolet', ' &#11088; ' + _I27(False, 12) + ': the flow of the River, in a harvest picture.',
+                  ' &#11088; ' + _I27(True, 12) + ': la corriente del R&iacute;o, en una imagen de cosecha.'),
+    ('shofar', ' &#11088; ' + _I27(False, 13) + ': a great horn calls home those lost in Assyria and Egypt.',
+               ' &#11088; ' + _I27(True, 13) + ': un gran cuerno llama a casa a los perdidos en Asiria y Egipto.'),
+]:
+    _dict155_en(_slug, add=_en); _dict155_es(_slug, add=_es)
+
+for _slug, _v in (('assyria', 13), ('egypt', 12), ('jerusalem', 13), ('euphrates', 12)):
+    _hit = [_e for _e in ENCYCLOPEDIA if _e['slug'] == _slug]
+    assert _hit, _slug
+    if ('Isaiah', 27, _v) not in _hit[0]['refs']:
+        _hit[0]['refs'] = list(_hit[0]['refs']) + [('Isaiah', 27, _v)]
+
+CHRON_CHAPTERS["isa27"] = dict(era='monarchy',
+    when='Leviathan is killed, Jehovah sings over his vineyard again, a fortified city lies empty, and a great horn calls the lost home from Assyria and Egypt.',
+    clock='The chapter names no king or year. It stands in the book of Isaiah son of Amoz, of the eighth century BC, and it is filed there. Many scholars date chapters 24 to 27 much later, after the exile.')
+CHAPTER_ART["isa27"] = [dict(
+    file="dore-leviathan.jpg",
+    title="The Destruction of Leviathan", title_es="La destrucci&oacute;n de Leviat&aacute;n",
+    artist="Gustave Dor&eacute;", artist_es="Gustave Dor&eacute;", year="1865", year_es="1865",
+    location="engraving for an illustrated Bible", location_es="grabado para una Biblia ilustrada",
+    alt="An engraving of a robed figure in the sky holding a sword above a huge coiling sea serpent in high waves.",
+    alt_es="Grabado de una figura con t&uacute;nica en el cielo que sostiene una espada sobre una enorme serpiente marina enroscada entre grandes olas.",
+    note="Dor&eacute;&rsquo;s reading of verse 1. The human shape of the one who strikes is the artist&rsquo;s choice; the verse describes none.",
+    note_es="La lectura que Dor&eacute; hace del vers&iacute;culo 1. La figura humana del que hiere es elecci&oacute;n del artista; el vers&iacute;culo no describe ninguna.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:122.The_Destruction_of_Leviathan.jpg",
+)]
+
+# older entries that called this chapter unpublished
+_dict155_en('chamman', old=' and 2 Chronicles 14:4 and 34:4, 7 (not yet on these pages)', new=' (now on these pages) and 2 Chronicles 14:4 and 34:4, 7 (not yet)')
+_dict155_es('chamman', old=' y 2 Crónicas 14:4 y 34:4, 7 (todavía no en estas páginas)', new=' (ya en estas páginas) y 2 Crónicas 14:4 y 34:4, 7 (todavía no)')
+_dict155_en('livyatan', old='</a> is not yet on these pages; ', new='</a> now is; ')
+_dict155_es('livyatan', old='</a> todavía no está en estas páginas; ', new='</a> ya está; ')
