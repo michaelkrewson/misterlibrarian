@@ -1,7 +1,7 @@
 ---
 slug: teudah
 english: teudah
-also: te'udah, tu'dah
+also: te'udah
 gloss: Testimony or attestation: something confirmed by a witness.
 hebrew: תְּעוּדָה
 strongs: 8584
@@ -18,7 +18,7 @@ subtitle: The testimony that is bound up, and the custom that sealed a deal
 | English spellings | teudah, te'udah |
 | Part of speech | noun, feminine |
 | Main meanings | testimony, attestation, a prophet's charge |
-| Related word | *ed*, witness |
+| Related verb | *he'id*, he affirmed solemnly |
 
 ## Meanings
 
@@ -26,7 +26,7 @@ Brown, Driver and Briggs give "testimony, attestation". They separate two uses: 
 
 ## Origin
 
-Klein explains the noun as formed from *he'id*, "he affirmed solemnly", a verb from the root *ud*, and compares its shape with *tevunah*, understanding.«klein» It belongs to the same family as *ed*, witness.
+Klein explains the noun as formed from *he'id*, "he affirmed solemnly", a verb from the root *ud*, and compares its shape with *tevunah*, understanding.«klein»
 
 ## In Isaiah
 
@@ -34,7 +34,7 @@ Isaiah is told, "Bind up the testimony; seal the instruction among my disciples.
 
 ## In Ruth
 
-The book of Ruth uses the word for a legal custom: "a man drew off his sandal and gave it to his neighbour; and this was the attestation in Israel."«mt:Ruth 4:7» The gesture confirmed a redemption or an exchange.
+The book of Ruth uses the word for a legal custom: "a man drew off his sandal and gave it to his neighbour; and this was the attestation in Israel."«mt:Ruth 4:7» The verse says the custom concerned redeeming and exchanging, to confirm any matter.«mt:Ruth 4:7»
 
 ## Modern Hebrew
 
