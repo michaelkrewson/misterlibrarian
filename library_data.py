@@ -75811,6 +75811,148 @@ CHRON_CHAPTERS["isa13"] = dict(era='monarchy',
     when='The first of the burdens against the nations: an army is mustered, the day of Jehovah shakes heaven and earth, and the Medes are stirred up against Babylon, which is left empty.',
     clock='The heading gives the oracle to Isaiah son of Amoz, in the eighth century BC, and it is filed there. Many scholars date it, or its final form, to the sixth century, when Babylon ruled; Babylon fell to Cyrus in 539 BC.')
 
+# --- Isaiah 15 -------------------------------------------------------------------------------------------------
+def _I15(es, v=1, txt=None):
+    return '<a href="isaiah-15.%shtml#v15-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 15:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
+
+for _slug, _name, _v, _aliases, _coords, _en, _es, _esname in (
+    ('ar-moab', 'Ar of Moab', 1, ['Ar of Moab'], None,
+     'A city or district of <a href="encyclopedia.html#moab">Moab</a>, near the Arnon. An old song says a fire from Heshbon devoured it (<a href="numbers-21.html#v21-28">Numbers 21:28</a>). ' + _I15(False, 1) + ' has it devastated in a night. Its site is not known.',
+     'Una ciudad o comarca de <a href="enciclopedia.html#moab">Moab</a>, junto al Arn&oacute;n. Un antiguo cantar dice que la devor&oacute; un fuego salido de Hesb&oacute;n (<a href="numbers-21.es.html#v21-28">N&uacute;meros 21:28</a>). En ' + _I15(True, 1) + ' es devastada en una noche. No se sabe d&oacute;nde estaba.', 'Ar de Moab'),
+    ('nebo', 'Nebo', 2, ['Nebo'], (31.771, 35.711, 0.3),
+     'A town on the Moabite plateau that Reuben rebuilt (<a href="numbers-32.html#v32-38">Numbers 32:38</a>). ' + _I15(False, 2) + ' has Moab wailing over it. The mountain where Moses died bears the same name. The town is often placed at Khirbet al-Mukhayyat, near Medaba.',
+     'Un pueblo de la meseta de Moab que Rub&eacute;n reedific&oacute; (<a href="numbers-32.es.html#v32-38">N&uacute;meros 32:38</a>). En ' + _I15(True, 2) + ' Moab gime por &eacute;l. El monte donde muri&oacute; Mois&eacute;s lleva el mismo nombre. El pueblo suele situarse en Jirbet al-Mujayyat, cerca de M&aacute;daba.', 'Nebo'),
+    ('elealeh', 'Elealeh', 4, ['Elealeh'], (31.822, 35.812, 0.3),
+     'A town near <a href="encyclopedia.html#heshbon">Heshbon</a>, asked for by Gad and Reuben (<a href="numbers-32.html#v32-3">Numbers 32:3</a>). ' + _I15(False, 4) + ' hears it crying out with Heshbon. It is usually identified with el-&lsquo;Al.',
+     'Un pueblo cercano a <a href="enciclopedia.html#heshbon">Hesb&oacute;n</a>, que Gad y Rub&eacute;n pidieron (<a href="numbers-32.es.html#v32-3">N&uacute;meros 32:3</a>). En ' + _I15(True, 4) + ' clama junto con Hesb&oacute;n. Suele identificarse con el-&lsquo;Al.', 'Elealé'),
+    ('luhith', 'Luhith', 5, ['Luhith'], None,
+     'A place in Moab known for its ascent, which fugitives climb weeping (' + _I15(False, 5) + '; Jeremiah 48:5, not yet on these pages). Its site is not known.',
+     'Un lugar de Moab conocido por su cuesta, que los fugitivos suben llorando (' + _I15(True, 5) + '; Jerem&iacute;as 48:5, todav&iacute;a no en estas p&aacute;ginas). No se sabe d&oacute;nde estaba.', 'Luhit'),
+    ('horonaim', 'Horonaim', 5, ['Horonaim'], None,
+     'A town in Moab on the road the fugitives take (' + _I15(False, 5) + '). The Mesha Stele is reported to mention it. Its site is not known.',
+     'Un pueblo de Moab en el camino de los que huyen (' + _I15(True, 5) + '). Se informa que la estela de Mesa lo menciona. No se sabe d&oacute;nde estaba.', 'Horonaim'),
+    ('nimrim', 'Waters of Nimrim', 6, ['waters of Nimrim', 'Waters of Nimrim'], None,
+     'Waters in Moab that become desolate places (' + _I15(False, 6) + '; Jeremiah 48:34, not yet on these pages). Some place them in the Wadi en-Numeira, south-east of the Dead Sea; others farther north near <a href="encyclopedia.html#beth-nimrah">Beth-nimrah</a>.',
+     'Aguas de Moab que quedan hechas desolaciones (' + _I15(True, 6) + '; Jerem&iacute;as 48:34, todav&iacute;a no en estas p&aacute;ginas). Unos las sit&uacute;an en el Wadi en-Numeira, al sudeste del mar Muerto; otros m&aacute;s al norte, junto a <a href="enciclopedia.html#beth-nimrah">Bet-nimra</a>.', 'Aguas de Nimrim'),
+    ('eglaim', 'Eglaim', 8, ['Eglaim'], None,
+     'A place on the border of Moab, named only at ' + _I15(False, 8) + '. It is spelled differently from En-eglaim of <a href="ezekiel-47.html#v47-10">Ezekiel 47:10</a>. Its site is not known.',
+     'Un lugar en la frontera de Moab, nombrado solo en ' + _I15(True, 8) + '. Se escribe distinto de En-eglaim de <a href="ezekiel-47.es.html#v47-10">Ezequiel 47:10</a>. No se sabe d&oacute;nde estaba.', 'Eglaim'),
+    ('beer-elim', 'Beer-elim', 8, ['Beer-elim'], None,
+     'A place where the wailing of Moab reaches (' + _I15(False, 8) + '), named only there. Some connect it with the well of <a href="numbers-21.html#v21-16">Numbers 21:16</a>. Its site is not known.',
+     'Un lugar hasta donde llega el gemido de Moab (' + _I15(True, 8) + '), nombrado solo ah&iacute;. Algunos lo relacionan con el pozo de <a href="numbers-21.es.html#v21-16">N&uacute;meros 21:16</a>. No se sabe d&oacute;nde estaba.', 'Beer-elim'),
+    ('dimon', 'Dimon', 9, ['Dimon'], None,
+     'A Moabite place whose waters are full of blood (' + _I15(False, 9) + '). The name sounds like <em>dam</em>, blood. Many take it for <a href="encyclopedia.html#dibon">Dibon</a> respelled; others for a separate town.',
+     'Un lugar de Moab cuyas aguas est&aacute;n llenas de sangre (' + _I15(True, 9) + '). El nombre suena como <em>dam</em>, sangre. Muchos lo toman por <a href="enciclopedia.html#dibon">Dib&oacute;n</a> escrito de otro modo; otros, por un pueblo distinto.', 'Dimón'),
+):
+    if not any(_e['slug'] == _slug for _e in ENCYCLOPEDIA):
+        _d = dict(slug=_slug, name=_name, kind='place', aliases=_aliases, desc=_en, refs=[('Isaiah', 15, _v)], videos=[])
+        if _coords: _d.update(coords=_coords, approx=True)
+        ENCYCLOPEDIA.append(_d)
+        ENCYCLOPEDIA_ES[_slug] = (_esname, _es)
+
+for _e in ENCYCLOPEDIA:
+    if _e['slug'] == 'kir-hareseth':
+        _e['aliases'] = list(_e.get('aliases') or []) + ['Kir of Moab']
+        _e['refs'] = list(_e['refs']) + [('Isaiah', 15, 1)]
+for _slug, _v in (('moab', 1), ('dibon', 2), ('medeba', 2), ('heshbon', 4), ('jahaz', 4), ('zoar', 5)):
+    for _e in ENCYCLOPEDIA:
+        if _e['slug'] == _slug and ('Isaiah', 15, _v) not in _e['refs']:
+            _e['refs'] = list(_e['refs']) + [('Isaiah', 15, _v)]
+
+def _one15(s, a, c):
+    assert a in s, a
+    return s.replace(a, c, 1)
+def _ency15(slug, old_en, new_en, old_es, new_es):
+    for _e in ENCYCLOPEDIA:
+        if _e['slug'] == slug: _e['desc'] = _one15(_e['desc'], old_en, new_en)
+    _n, _s = ENCYCLOPEDIA_ES[slug]
+    ENCYCLOPEDIA_ES[slug] = (_n, _one15(_s, old_es, new_es))
+
+_ency15('jahaz', 'Isaiah 15:4; Jeremiah 48:34, neither yet on these pages', _I15(False, 4) + ', now on these pages; Jeremiah 48:34, not yet',
+        'Isaías 15:4; Jeremías 48:34, ninguno todavía en estas páginas', _I15(True, 4) + ', ya en estas páginas; Jeremías 48:34, todavía no')
+_ency15('beth-nimrah', 'Isaiah 15:6; Jeremiah 48:34, neither yet on these pages', _I15(False, 6) + ', now on these pages; Jeremiah 48:34, not yet',
+        'Isaías 15:6; Jeremías 48:34, ninguno todavía en estas páginas', _I15(True, 6) + ', ya en estas páginas; Jeremías 48:34, todavía no')
+_ency15('medeba', 'Isaiah 15:2, not yet on these pages', _I15(False, 2) + ', now on these pages',
+        'Isaías 15:2, todavía no en estas páginas', _I15(True, 2) + ', ya en estas páginas')
+_ency15('medeba', 'upon Nebo, and upon Medeba', 'over Nebo and over Medeba', 'sobre Nebo, y sobre Medeba', 'por Nebo y por Medeba')
+_ency155_en('moab', add=' &#11088; ' + _I15(False, 1) + ' (now on these pages): the lament over Moab, devastated in a night.')
+_ency155_es('moab', add=' &#11088; ' + _I15(True, 1) + ' (ya en estas p&aacute;ginas): el lamento por Moab, devastada en una noche.')
+_ency155_en('kir-hareseth', add=' &#11088; ' + _I15(False, 1) + ' (now on these pages): Kir of Moab, usually taken to be this city, devastated in a night.')
+_ency155_es('kir-hareseth', add=' &#11088; ' + _I15(True, 1) + ' (ya en estas p&aacute;ginas): Kir de Moab, que suele identificarse con esta ciudad, devastada en una noche.')
+
+for _slug, _v, _en, _es in (
+    ('massa', 1, 'the burden of Moab', 'la carga de Moab'),
+    ('qorchah', 2, 'baldness on every head in Moab', 'calvicie en todas las cabezas de Moab'),
+    ('saq', 3, 'sackcloth in the streets of Moab', 'saco en las calles de Moab'),
+    ('shever', 5, 'a cry of ruin on the road to Horonaim', 'un grito de quebranto en el camino de Horonaim'),
+    ('peletah', 9, 'a lion for those of Moab who escape', 'un le&oacute;n para los de Moab que escapen'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I15(False, _v) + ' (now on these pages): ' + _en + '.')
+    assert _slug in DICTIONARY_ES, _slug
+    _dict155_es(_slug, add=' &#11088; ' + _I15(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHAPTER_ART["isa15"] = [dict(
+    file="kerak-matson.jpg",
+    title="Kerak, usually identified with Kir of Moab", title_es="Kerak, que suele identificarse con Kir de Moab",
+    artist="Matson Photograph Collection", artist_es="Colecci&oacute;n fotogr&aacute;fica Matson", year="c. 1900", year_es="h. 1900",
+    location="Library of Congress", location_es="Biblioteca del Congreso",
+    alt="A black and white photograph of a walled town on a steep ridge, with winding paths below and a man crouching on the stony slope in the foreground.",
+    alt_es="Fotograf&iacute;a en blanco y negro de un pueblo amurallado sobre una cresta empinada, con senderos que serpentean abajo y un hombre en cuclillas en la ladera pedregosa del primer plano.",
+    note="Verse 1: Kir of Moab. The picture is one half of a stereo photograph.",
+    note_es="Vers&iacute;culo 1: Kir de Moab. La imagen es una mitad de una fotograf&iacute;a estereosc&oacute;pica.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:East_of_the_Jordan_and_Dead_Sea._General_view_of_Kerak_(Kir_of_Moab)_LOC_matpc.01692.jpg",
+)]
+CHRON_CHAPTERS["isa15"] = dict(era='monarchy',
+    when='A lament over Moab: Ar and Kir are devastated in a night, the towns of the plateau mourn, and fugitives take the roads south.',
+    clock='The chapter names no king and no year, and several occasions have been proposed. It is filed under the monarchy, in the lifetime of Isaiah, whose book it stands in.')
+
+# --- Psalms 142 ------------------------------------------------------------------------------------------------
+def _P142(es, v=1, txt=None):
+    return '<a href="psalms-142.%shtml#v142-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 142:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('maskil', add=' &#11088; ' + _P142(False, 1) + ' (now on these pages): headed a maskil of David, from the cave.')
+_dict155_es('maskil', add=' &#11088; ' + _P142(True, 1) + ' (ya en estas páginas): encabezado como masquil de David, desde la cueva.')
+_dict155_en('siach', add=' &#11088; ' + _P142(False, 2) + ' (now on these pages): a complaint poured out before God.')
+_dict155_es('siach', add=' &#11088; ' + _P142(True, 2) + ' (ya en estas páginas): una queja derramada delante de Dios.')
+_dict155_en('chanan', add=' &#11088; ' + _P142(False, 1) + ' (now on these pages): the voice that pleads for favor.')
+_dict155_es('chanan', add=' &#11088; ' + _P142(True, 1) + ' (ya en estas páginas): la voz que suplica su favor.')
+_dict155_en('machseh', add=' &#11088; ' + _P142(False, 5) + ' (now on these pages): &lsquo;You are my refuge&rsquo;.')
+_dict155_es('machseh', add=' &#11088; ' + _P142(True, 5) + ' (ya en estas páginas): &laquo;Tú eres mi refugio&raquo;.')
+_dict155_en('gamal', add=' &#11088; ' + _P142(False, 7) + ' (now on these pages): God will deal bountifully with the one brought out.')
+_dict155_es('gamal', add=' &#11088; ' + _P142(True, 7) + ' (ya en estas páginas): Dios tratará con generosidad al que ha sido sacado.')
+_dict155_en('tsarah', add=' &#11088; ' + _P142(False, 2) + ' (now on these pages): the distress declared before him.')
+_dict155_es('tsarah', add=' &#11088; ' + _P142(True, 2) + ' (ya en estas páginas): la angustia declarada delante de él.')
+_dict155_en('nefesh', add=' &#11088; ' + _P142(False, 7) + ' (now on these pages): &lsquo;Bring my soul out of confinement&rsquo;.')
+_dict155_es('nefesh', add=' &#11088; ' + _P142(True, 7) + ' (ya en estas páginas): &laquo;Saca mi alma del encierro&raquo;.')
+_dict155_en('pach', add=' &#11088; ' + _P142(False, 3) + ' (now on these pages): a trap hidden on the path.')
+_dict155_es('pach', add=' &#11088; ' + _P142(True, 3) + ' (ya en estas páginas): una trampa escondida en el camino.')
+_dict155_en('rinnah', add=' &#11088; ' + _P142(False, 6) + ' (now on these pages): &lsquo;Attend to my ringing cry&rsquo;.')
+_dict155_es('rinnah', add=' &#11088; ' + _P142(True, 6) + ' (ya en estas páginas): &laquo;Atiende a mi clamor&raquo;.')
+_ency155_en('david', add=' &#11088; ' + _P142(False, 1) + ' (now on these pages) is headed as his prayer in the cave.')
+_ency155_es('david', add=' &#11088; ' + _P142(True, 1) + ' (ya en estas páginas) se titula como su oración en la cueva.')
+_ency155_en('adullam', add=' &#11088; ' + _P142(False, 1) + ' (now on these pages) is headed &lsquo;when he was in the cave&rsquo;, without saying whether Adullam is meant.')
+_ency155_es('adullam', add=' &#11088; ' + _P142(True, 1) + ' (ya en estas páginas) se titula &laquo;cuando estaba en la cueva&raquo;, sin decir si es Adulam.')
+_dict155_en('ataf', old='Psalm 142:3 (not yet on these pages)', new=_P142(False, 3) + ' (now on these pages)')
+_dict155_es('ataf', old='el Salmo 142:3 (todavía no en estas páginas)', new='el ' + _P142(True, 3) + ' (ya en estas páginas)')
+
+CHRON_CHAPTERS["psalms142"] = dict(era='monarchy',
+    when="&ldquo;When he was in the cave&rdquo;: a prayer of one hunted and alone, asking to be brought out.",
+    clock="The heading places it in David&rsquo;s flight, without saying which cave. The psalm itself names no place or person.")
+
+CHAPTER_ART["psalms142"] = [dict(
+    file="dore-david-saul-cave.jpg",
+    title="David Shows Saul How He Spared His Life", title_es="David muestra a Sa&uacute;l c&oacute;mo le perdon&oacute; la vida",
+    artist="Gustave Dor&eacute;", artist_es="Gustave Dor&eacute;", year="1866",
+    location="Wood engraving for the Dor&eacute; Bible (illustrating 1 Samuel 24)", location_es="Grabado en madera para la Biblia de Dor&eacute; (ilustra 1 Samuel 24)",
+    alt="A dark engraving of a rocky gorge. A long column of armed men files along the top of a high cliff. Far below, in front of a cave mouth, a man in a pale robe holds up a scrap of cloth.",
+    alt_es="Un grabado oscuro de una garganta rocosa. Una larga columna de hombres armados desfila por lo alto de un acantilado. Muy abajo, ante la boca de una cueva, un hombre con t&uacute;nica p&aacute;lida sostiene un trozo de tela.",
+    note="Psalm 142:1. The heading puts the prayer in a cave and does not say which. Dor&eacute; drew the cave of 1 Samuel 24, one of the two stories; the psalm tells nothing of Saul&rsquo;s robe.",
+    note_es="Salmo 142:1. El encabezado pone la oraci&oacute;n en una cueva y no dice cu&aacute;l. Dor&eacute; dibuj&oacute; la cueva de 1 Samuel 24, uno de los dos relatos; el salmo no cuenta nada del manto de Sa&uacute;l.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:074.David_Shows_Saul_How_He_Spared_His_Life.jpg",
+)]
+
 # --- Isaiah 10 -------------------------------------------------------------
 def _I10(es, v, lab=None):
     return '<a href="isaiah-10.%shtml#v10-%d">%s</a>' % ('es.' if es else '', v, lab or ('%s 10:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
