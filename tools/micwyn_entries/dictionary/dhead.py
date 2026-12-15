@@ -33,7 +33,13 @@ def nolink(body):
     for q,url in [("Judge of all the earth","genesis-18.html#v18-25"),("fullness of all the earth","isaiah-6.html#v6-3"),("dust returns to the earth","ecclesiastes-12.html#v12-7")]:
         body=body.replace(q,q[:-5]+f"[earth](https://mistertranslation.com/{url})")
     for q,w,url in [("a wind over the earth","earth","genesis-8.html#v8-1"),("humankind on the earth","earth","genesis-6.html#v6-6"),
-                    ("works done under the sun","sun","ecclesiastes-1.html#v1-14")]:
+                    ("works done under the sun","sun","ecclesiastes-1.html#v1-14"),
+                    ("The earth was filled with violence","earth","genesis-6.html#v6-11"),("the earth is filled with violence","earth","genesis-6.html#v6-13"),
+                    ("his soul hates","soul","psalms-11.html#v11-5"),("the kings of the earth","earth","psalms-2.html#v2-2"),
+                    ("An altar of earth","earth","exodus-20.html#v20-24"),("heights of the earth","earth","deuteronomy-32.html#v32-13"),
+                    ("rod of iron","iron","psalms-2.html#v2-9"),("horns of iron","iron","1-kings-22.html#v22-11"),
+                    ("until the sun went down","sun","exodus-17.html#v17-12"),
+                    ("articles of silver","silver","exodus-12.html#v12-35"),("articles of gold","gold","exodus-12.html#v12-35")]:
         body=body.replace(q,q.replace(w,f"[{w}](https://mistertranslation.com/{url})"))
     def anchor(m):
         t=open(R+m.group(1)+".html",encoding="utf-8").read()

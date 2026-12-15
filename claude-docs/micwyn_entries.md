@@ -768,3 +768,22 @@ nasi shuv minchah olah chattat avon pesha nefesh ruach sheol darash nacham chere
 - Link traps seen: the verb "lead" links to the metal; "earth" and "sun" in quotations link to astronomy; a heading
   holding "soul" or "Israel" gets a link. `dhead.nolink()` lists the quotation fixes; reword headings and "lead".
 - The side panel is a short card: keep the first paragraph self-contained and the `## At a glance` table in every entry.
+
+## Dictionary batch 3 (2026-12-15): 20 Hebrew words (threads 6531, 6537-6560, map 142)
+
+mashiach nagid malakh shevet qeren karat shaal chazaq aman emunah tsalach kaphar shelamim bamah selah shaar ashrei berakhah chamas ratson. 55 of 3,138 done.
+Builders: `tools/micwyn_entries/dictionary/b3_g1..g4_build.py` (copy `head/common/dhead/vmap/lemma/ld/sef.py` beside them; run without `-I` so `ld` imports).
+
+- **Check every quotation before publishing**: `qcheck.py` asserts each quoted string before an `«mt:»` cite is inside that verse's MT wording.
+  An advisor read found unsupported sentences the build did not catch ("oldest use", "commonest use", a claim a lexicon never made),
+  so state only what the cited source says and say "also"/"often" rather than superlatives.
+- **Sefaria's BDB is incomplete for some words**: kaphar (only the root note and the pitch verb), berakhah (only two place names; the
+  blessing sense is in the entry for the verb `ברך`, cited through `cites={'bdb': ...}`) and ashrei (the entry is cut off). Source
+  those from Klein and Jastrow and do not cite BDB for what it does not show.
+- **Autolinks come at publish time**: publish one canary (chamas), `curl -sL https://micwyn.com/t/<id>/<slug>-hebrew-word` and list the `/t/` links.
+  Quotations with earth, soul, iron, sun, silver, gold were linked to those topics; `dhead.nolink()` now covers them. Names (Moses, Israel,
+  Jerusalem) and "anointed" are accepted. A non-quoted "earth" in an opening line also links: reword it.
+- **English-word collisions** (checked against the English `words` table): aman, karat, chamas and shaal are other things in English
+  (a surname, a gold measure, a plural, a tree) and get `at: "<name>-hebrew"`; berakhah, emunah, nagid, selah and mashiach are the same
+  word and keep the plain address like chesed and nefesh.
+- Two verses MT has not translated were never quoted (Isaiah 45:1, 2 Kings 20:5 and others); `verses.py` crashes on a missing chapter page, so run each chapter separately.
