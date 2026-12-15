@@ -62,6 +62,14 @@ subtitle: One short line about the word
   jewishencyclopedia.com, encyclopedia.com (Encyclopaedia Judaica).
 - Never invent a quotation. If a source does not say it, leave it out.
 - Quote verses in this site's wording, only from chapters already translated here. Write "Jehovah", never "the LORD".
-  Follow English verse numbering.
+  Follow English verse numbering. Cite a verse as `«mt:Genesis 2:7»` right after the quotation; do not list it under Sources.
 - Do not write the "Every verse" list; it is generated at publishing.
 - The fuller recipe, with worked examples: `claude-docs/micwyn_entries.md`.
+
+## Check your file before you commit it
+
+```bash
+python3 tools/micwyn_entries/queue/build_queue.py tools/micwyn_entries/queue/<slug>.md /tmp
+```
+
+It publishes nothing. It stops with a message if a field, a source line or a citation is wrong.
