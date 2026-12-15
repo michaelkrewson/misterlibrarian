@@ -75704,3 +75704,43 @@ CHAPTER_ART["isa8"] = [dict(
 CHRON_CHAPTERS["isa8"] = dict(era='monarchy',
     when='Isaiah writes a sign-name before his second son is born; Assyria will sweep over Aram, Israel and into Judah; the testimony is sealed among his disciples.',
     clock='The chapter continues the crisis of chapter 7, when Rezin of Aram and Pekah of Israel threatened Jerusalem in the reign of Ahaz, about 734 BC.')
+
+# --- Psalms 134 ------------------------------------------------------------------------------------------------
+def _P134(es, v=1, txt=None):
+    return '<a href="psalms-134.%shtml#v134-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 134:%d' % ('Salmo' if es else 'Psalm', v)))
+
+_dict155_en('maalot', add=' &#11088; ' + _P134(False, 1) + ' (now on these pages): is the last of the fifteen psalms under this heading.')
+_dict155_es('maalot', add=' &#11088; ' + _P134(True, 1) + ' (ya en estas páginas): es el último de los quince salmos con este encabezado.')
+_dict155_en('berakhah', add=' &#11088; ' + _P134(False, 3) + ' (now on these pages): the verb of this noun, in the blessing from Zion that closes the songs of ascents.')
+_dict155_es('berakhah', add=' &#11088; ' + _P134(True, 3) + ' (ya en estas páginas): el verbo de este sustantivo, en la bendición desde Sión que cierra los cánticos de las subidas.')
+_dict155_en('amad', add=' &#11088; ' + _P134(False, 1) + ' (now on these pages): those who &lsquo;stand&rsquo;, that is, serve, in the house by night.')
+_dict155_es('amad', add=' &#11088; ' + _P134(True, 1) + ' (ya en estas páginas): los que &laquo;están de pie&raquo;, es decir, sirven, de noche en la casa.')
+_dict155_en('qodesh', add=' &#11088; ' + _P134(False, 2) + ' (now on these pages): hands lifted to the holy place, or in holiness.')
+_dict155_es('qodesh', add=' &#11088; ' + _P134(True, 2) + ' (ya en estas páginas): manos alzadas hacia el lugar santo, o en santidad.')
+_dict155_en('yad', add=' &#11088; ' + _P134(False, 2) + ' (now on these pages): &lsquo;Lift up your hands&rsquo;.')
+_dict155_es('yad', add=' &#11088; ' + _P134(True, 2) + ' (ya en estas páginas): &laquo;Alcen las manos&raquo;.')
+_dict155_en('shamayim', add=' &#11088; ' + _P134(False, 3) + ' (now on these pages): &lsquo;maker of heaven and earth&rsquo;.')
+_dict155_es('shamayim', add=' &#11088; ' + _P134(True, 3) + ' (ya en estas páginas): &laquo;hacedor de los cielos y la tierra&raquo;.')
+_dict155_en('nasa', add=' &#11088; ' + _P134(False, 2) + ' (now on these pages): the verb of lifting the hands.')
+_dict155_es('nasa', add=' &#11088; ' + _P134(True, 2) + ' (ya en estas páginas): el verbo de alzar las manos.')
+_ency155_en('zion', add=' &#11088; ' + _P134(False, 3) + ' (now on these pages): a blessing from Zion in the name of the maker of heaven and earth.')
+_ency155_es('zion', add=' &#11088; ' + _P134(True, 3) + ' (ya en estas páginas): una bendición desde Sión de parte del que hizo los cielos y la tierra.')
+_dict155_en('hineh', old='Psalm 134:1 (not yet on these pages) opens the same way.', new=_P134(False, 1) + ' (now on these pages) opens the same way.')
+_dict155_es('hineh', old='el Salmo 134:1 (todav&iacute;a no en estas p&aacute;ginas) abre igual.', new='el ' + _P134(True, 1, 'Salmo 134:1') + ' (ya en estas páginas) abre igual.')
+
+CHRON_CHAPTERS["psalms134"] = dict(era='monarchy',
+    when="&ldquo;Lift up your hands&rdquo;: the last song of ascents, a call to those serving in the house by night and a blessing from Zion.",
+    clock="Undated: the heading names no author or event. It closes the songs of ascents, Psalms 120&ndash;134.")
+
+CHAPTER_ART["psalms134"] = [dict(
+    file="roberts-jerusalem-mount-of-olives.jpg",
+    title="Jerusalem from the Mount of Olives", title_es="Jerusalén desde el monte de los Olivos",
+    artist="David Roberts (color lithograph)", year="1839",
+    location="Cleveland Museum of Art", location_es="Museo de Arte de Cleveland",
+    alt="A color print of Jerusalem seen across a deep valley. The walled city lies on the far ridge, with a large domed building near its near wall and slender towers behind. In the foreground a group of people in striped and colored robes rest on the hillside.",
+    alt_es="Una estampa en color de Jerusalén vista desde el otro lado de un valle profundo. La ciudad amurallada se extiende sobre la loma, con un gran edificio de cúpula junto a la muralla y torres esbeltas detrás. En primer plano un grupo de personas con túnicas de colores descansa en la ladera.",
+    note="Psalm 134:3 blesses &lsquo;from Zion&rsquo;. Roberts drew the city as he saw it in 1839; the domed building is the Dome of the Rock, raised on the temple hill many centuries after the psalms.",
+    note_es="El Salmo 134:3 bendice &laquo;desde Sión&raquo;. Roberts dibujó la ciudad como la vio en 1839; el edificio de la cúpula es la Cúpula de la Roca, levantada en el monte del templo muchos siglos después de los salmos.",
+    license="CC0",
+    source_url="https://commons.wikimedia.org/wiki/File:David_Roberts_-_Jerusalem_from_the_Mount_of_Olives_-_1927.124_-_Cleveland_Museum_of_Art.jpg",
+)]
