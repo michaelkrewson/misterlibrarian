@@ -69475,10 +69475,10 @@ def _P20(es, v):
 
 assert not any(_d[0] == "oded" for _d in DICTIONARY) and "oded" not in DICTIONARY_ES
 DICTIONARY.append(("oded", "oded", "עוֹדֵד", "oded",
-    'TO RAISE UP, to support &mdash; a rare verb for setting someone upright after a fall. ' + _P20(False, 8) + ' (now on these pages): <em>va&rsquo;anachnu qamnu vanit&rsquo;odad</em>, &lsquo;but we have risen and been set upright&rsquo;, said against the chariots and horses of the verse before; <span data-heb="נתעודד">the form <em>nit&rsquo;odad</em> stands in this verse alone</span>. <span data-heb-read="עודד">The verb stands in three verses of the Hebrew Bible by reading</span>: this one, <a href="psalms-146.html#v146-9">Psalm 146:9</a> (now on these pages) and 147:6 (not yet), where it is Jehovah who supports the widow and the humble. A man named Oded (2 Chronicles 15:1) has the same letters. &#9888; The shelf prints &lsquo;stand upright&rsquo;, &lsquo;stand firm&rsquo; and &lsquo;been restored&rsquo;.',
+    'TO RAISE UP, to support &mdash; a rare verb for setting someone upright after a fall. ' + _P20(False, 8) + ' (now on these pages): <em>va&rsquo;anachnu qamnu vanit&rsquo;odad</em>, &lsquo;but we have risen and been set upright&rsquo;, said against the chariots and horses of the verse before; <span data-heb="נתעודד">the form <em>nit&rsquo;odad</em> stands in this verse alone</span>. <span data-heb-read="עודד">The verb stands in three verses of the Hebrew Bible by reading</span>: this one, <a href="psalms-146.html#v146-9">Psalm 146:9</a> and <a href=\"psalms-147.html#v147-6\">147:6</a> (both now on these pages), where it is Jehovah who supports the widow and the humble. A man named Oded (2 Chronicles 15:1) has the same letters. &#9888; The shelf prints &lsquo;stand upright&rsquo;, &lsquo;stand firm&rsquo; and &lsquo;been restored&rsquo;.',
     ("Psalms", 20, 8)))
 DICTIONARY_ES["oded"] = ("odéd",
-    'LEVANTAR, sostener &mdash;un verbo raro para poner de pie a alguien tras una caída. ' + _P20(True, 8) + ' (ya en estas páginas): <em>vaanájnu qamnú vanitodád</em>, &laquo;pero nosotros nos hemos levantado y se nos ha puesto en pie&raquo;, dicho frente a los carros y caballos del versículo anterior; <span data-heb="נתעודד">la forma <em>nitodád</em> está solo en este versículo</span>. <span data-heb-read="עודד">El verbo está en tres versículos de la Biblia hebrea, por lectura</span>: este, el <a href="psalms-146.es.html#v146-9">Salmo 146:9</a> (ya en estas páginas) y 147:6 (todavía no), donde es Jehová quien sostiene a la viuda y a los humildes. Un hombre llamado Oded (2 Crónicas 15:1) tiene las mismas letras. &#9888; El estante imprime &laquo;estamos en pie&raquo;, &laquo;nos mantenemos firmes&raquo; y &laquo;se nos restaure&raquo;.')
+    'LEVANTAR, sostener &mdash;un verbo raro para poner de pie a alguien tras una caída. ' + _P20(True, 8) + ' (ya en estas páginas): <em>vaanájnu qamnú vanitodád</em>, &laquo;pero nosotros nos hemos levantado y se nos ha puesto en pie&raquo;, dicho frente a los carros y caballos del versículo anterior; <span data-heb="נתעודד">la forma <em>nitodád</em> está solo en este versículo</span>. <span data-heb-read="עודד">El verbo está en tres versículos de la Biblia hebrea, por lectura</span>: este, el <a href="psalms-146.es.html#v146-9">Salmo 146:9</a> y <a href=\"psalms-147.es.html#v147-6\">147:6</a> (los dos ya en estas páginas), donde es Jehová quien sostiene a la viuda y a los humildes. Un hombre llamado Oded (2 Crónicas 15:1) tiene las mismas letras. &#9888; El estante imprime &laquo;estamos en pie&raquo;, &laquo;nos mantenemos firmes&raquo; y &laquo;se nos restaure&raquo;.')
 
 _dict155_en('sus', old='(Isaiah 31:1, Psalm 20:8, Psalm 33:17)', new='(Isaiah 31:1, ' + _P20(False, 7) + ', Psalm 33:17)')
 _dict155_es('sus', old='(Isaías 31:1, Salmo 20:8, Salmo 33:17)', new='(Isaías 31:1, ' + _P20(True, 7) + ', Salmo 33:17)')
@@ -75614,10 +75614,10 @@ CHAPTER_ART["psalms146"] = [dict(
     title="Elijah and the Widow of Zarephath", title_es="El\u00edas y la viuda de Sarepta",
     artist="Bernardo Strozzi", artist_es="Bernardo Strozzi", year="1630s", year_es="d\u00e9cada de 1630",
     location="Kunsthistorisches Museum, Vienna", location_es="Museo de Historia del Arte, Viena",
-    alt="An old bearded man with a staff speaks and gestures to a young woman who holds a pot, while a child between them holds out a small round object.",
-    alt_es="Un anciano barbado con un bast\u00f3n habla y gesticula ante una mujer joven que sostiene una vasija, mientras un ni\u00f1o entre ambos muestra un peque\u00f1o objeto redondo.",
+    alt="An old bearded man with a staff speaks and gestures to a young woman who holds a pot, while a child between them holds up a small cup-like bowl.",
+    alt_es="Un anciano barbado con un bast\u00f3n habla y gesticula ante una mujer joven que sostiene una vasija, mientras un ni\u00f1o entre ambos sostiene en alto un peque\u00f1o cuenco.",
     note="Verses 7 and 9: bread for the hungry, and the sojourner, the widow and the orphan together at one table (<a href='1-kings-17.html#v17-9'>1 Kings 17</a>).",
-    note_es="Vers\u00edculos 7 y 9: pan para el hambriento, y el forastero, la viuda y el hu\u00e9rfano juntos a una mesa (<a href='1-kings-17.es.html#v17-9'>1 Reyes 17</a>).",
+    note_es="Vers\u00edculos 7 y 9: pan para el hambriento, y el extranjero, la viuda y el hu\u00e9rfano juntos a una mesa (<a href='1-kings-17.es.html#v17-9'>1 Reyes 17</a>).",
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Bernardo_Strozzi_-_Prophet_Elijah_and_the_Widow_of_Sarepta_-_WGA21919.jpg",
 )]
@@ -75625,6 +75625,18 @@ CHRON_CHAPTERS["psalms146"] = dict(era='return',
     when='The first of the five Hallelujah psalms that close the book: ten verses warning against trust in nobles and listing what Jehovah does for the oppressed, the hungry, the prisoner, the blind and the widow.',
     clock='The psalm has no heading and no date. It is commonly placed after the exile, with the other closing psalms of praise, but the text names no event.')
 
+# --- Psalms 147 -----------------------------------------------------------------------------------------------
+CHRON_CHAPTERS["psalms147"] = dict(era='return',
+    when='A hymn to the God who is building Jerusalem and gathering in Israel&rsquo;s outcasts, and who also sends snow and thaw.',
+    clock='The psalm has no heading and names no date. It is filed after the return from exile because of its talk of rebuilding and gathering; that placing is a judgment, not a finding.')
+for _slug, _v, _en, _es in [
+        ('imrah', 15, 'he sends his saying to the earth', '&Eacute;l env&iacute;a su dicho a la tierra'),
+        ('anav', 6, 'Jehovah upholds the humble', 'Jehov&aacute; sostiene a los humildes'),
+        ('chelev', 14, 'he satisfies you with the finest wheat (literally, the fat of wheat)', 'te sacia con lo mejor del trigo (literalmente, la grosura del trigo)'),
+        ('hallelu-yah', 1, 'Hallelujah, at both ends of the psalm', 'Aleluya, al principio y al final del salmo')]:
+    _dict155_en(_slug, add=' &#11088; <a href="psalms-147.html#v147-%d">Psalm 147:%d</a>: &lsquo;%s&rsquo;.' % (_v, _v, _en))
+    _dict155_es(_slug, add=' &#11088; <a href="psalms-147.es.html#v147-%d">Salmo 147:%d</a>: &laquo;%s&raquo;.' % (_v, _v, _es))
+ART_SKIPPED["psalms147"] = "No picture was found that belongs to this hymn in particular, so none is shown."
 # --- Isaiah 8 --------------------------------------------------------------------------------------------------
 def _I8(es, v=1):
     return '<a href="isaiah-8.%shtml#v8-%d">%s 8:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
@@ -75732,3 +75744,125 @@ CHAPTER_ART["psalms134"] = [dict(
     license="CC0",
     source_url="https://commons.wikimedia.org/wiki/File:David_Roberts_-_Jerusalem_from_the_Mount_of_Olives_-_1927.124_-_Cleveland_Museum_of_Art.jpg",
 )]
+
+# --- Isaiah 13 -------------------------------------------------------------------------------------------------
+def _I13(es, v=1, txt=None):
+    return '<a href="isaiah-13.%shtml#v13-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 13:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
+
+_dict155_en('shagal', old="Isaiah 13:16 and Jeremiah 3:2 (neither yet on these pages), and ", new=_I13(False, 16) + " (now on these pages), Jeremiah 3:2 (not yet), and ")
+_dict155_es('shagal', old="Isaías 13:16 y Jeremías 3:2 (ninguno de los dos todavía en estas páginas), y ", new=_I13(True, 16) + " (ya en estas páginas), Jeremías 3:2 (todavía no), y ")
+_dict155_en('masas', old="Isaiah 13:7 (not yet on these pages)", new=_I13(False, 7) + " (now on these pages)")
+_dict155_es('masas', old="Isaías 13:7 (todavía no en estas páginas)", new=_I13(True, 7) + " (ya en estas páginas)")
+_dict155_en('tsir', old="(Isaiah 13:8; 21:3)", new="(" + _I13(False, 8) + "; 21:3)")
+_dict155_es('tsir', old="(Isaías 13:8; 21:3)", new="(" + _I13(True, 8) + "; 21:3)")
+_dict155_en('arits', old="Isaiah 13:11 and 29:5 (not yet on these pages)", new=_I13(False, 11) + " (now on these pages) and 29:5 (not yet)")
+_dict155_es('arits', old="Isa&iacute;as 13:11 y 29:5 (todav&iacute;a no en estas p&aacute;ginas)", new=_I13(True, 11) + " (ya en estas p&aacute;ginas) y 29:5 (todav&iacute;a no)")
+_dict155_en('ketem', old="Isaiah 13:12 (not yet on these pages)", new=_I13(False, 12) + " (now on these pages)")
+_dict155_es('ketem', old="Isaías 13:12 (todavía no en estas páginas)", new=_I13(True, 12) + " (ya en estas páginas)")
+_dict155_en('haphakh', old="Isaiah 13:19)", new=_I13(False, 19) + ")")
+_dict155_es('haphakh', old="Isaías 13:19)", new=_I13(True, 19) + ")")
+
+for _slug, _v, _en, _es in (
+    ('massa', 1, 'the burden of Babylon that Isaiah saw', 'la carga de Babilonia que vio Isaías'),
+    ('nes', 2, 'a banner raised on a bare mountain to call an army', 'un estandarte levantado en un monte pelado para llamar a un ejército'),
+    ('shaddai', 6, 'destruction from the Destroyer, a play on <em>shod</em> and <em>Shaddai</em>', 'destrucción del Destructor, un juego entre <em>shod</em> y <em>Shaddai</em>'),
+    ('yom-yhwh', 6, 'the day of Jehovah is near', 'el día de Jehová está cerca'),
+    ('kesil', 10, 'the plural, the constellations that will not give light', 'el plural, las constelaciones que no darán luz'),
+    ('gaon', 11, 'a stop put to the pride of the insolent', 'el fin de la soberbia de los insolentes'),
+    ('paz', 12, 'a mortal scarcer than fine gold', 'un mortal más difícil de hallar que el oro fino'),
+    ('olal', 16, 'the little children of Babylon', 'los pequeñitos de Babilonia'),
+    ('yaanah', 21, 'the daughters of the ostrich live in the ruins', 'las hijas del avestruz viven en las ruinas'),
+    ('seirim', 21, 'goat-demons dance there', 'los demonios cabríos danzan allí'),
+    ('tannim', 22, 'jackals call out in the pleasure palaces', 'los chacales aúllan en los palacios de placer'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I13(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I13(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_es13 = [open(_p, encoding='utf8').read() for _p in ()]
+for _s in ('shagal','masas','tsir','arits','ketem','haphakh','massa','nes','shaddai','yom-yhwh','kesil','gaon','paz','olal','yaanah','seirim','tannim','dictionary-almanah'):
+    _s = _s.replace('dictionary-', '')
+    assert _s in DICTIONARY_ES or _s == 'tsevi', 'no DICTIONARY_ES ' + _s
+if not any(_t[0] == 'tsevi' for _t in DICTIONARY):
+    DICTIONARY.append(('tsevi', 'tsevi', 'צְבִי', 'tsevi', 'Two words spelled alike: BEAUTY or glory, and the GAZELLE. Isaiah 13 has both: the hunted gazelle (' + _I13(False, 14) + ') and Babylon, the beauty of kingdoms (' + _I13(False, 19) + ').', ('Isaiah', 13, 14)))
+    DICTIONARY_ES['tsevi'] = ('tsevi', 'Dos palabras que se escriben igual: HERMOSURA o gloria, y la GACELA. Isa&iacute;as 13 tiene las dos: la gacela perseguida (' + _I13(True, 14) + ') y Babilonia, la hermosura de los reinos (' + _I13(True, 19) + ').')
+
+_ency155_en('media', add=' &#11088; ' + _I13(False, 17) + ' (now on these pages): Jehovah stirs up the Medes against Babylon.')
+_ency155_es('media', add=' &#11088; ' + _I13(True, 17) + ' (ya en estas p&aacute;ginas): Jehov&aacute; incita a los medos contra Babilonia.')
+_ency155_en('babylon', add=' &#11088; ' + _I13(False, 19) + ' (now on these pages): the beauty of kingdoms, to be as when God overthrew Sodom and Gomorrah.')
+_ency155_es('babylon', add=' &#11088; ' + _I13(True, 19) + ' (ya en estas p&aacute;ginas): la hermosura de los reinos, que acabar&aacute; como Sodoma y Gomorra cuando Dios las derroc&oacute;.')
+_ency155_en('chaldeans', add=' &#11088; ' + _I13(False, 19) + ' (now on these pages): the pride of the Chaldeans brought down.')
+_ency155_es('chaldeans', add=' &#11088; ' + _I13(True, 19) + ' (ya en estas p&aacute;ginas): el orgullo de los caldeos abatido.')
+_ency155_en('ophir', add=' &#11088; ' + _I13(False, 12) + ' (now on these pages): the human scarcer than the gold of Ophir.')
+_ency155_es('ophir', add=' &#11088; ' + _I13(True, 12) + ' (ya en estas p&aacute;ginas): el ser humano, m&aacute;s escaso que el oro de Ofir.')
+
+CHAPTER_ART["isa13"] = [dict(
+    file="babylon-ruins-matson.jpg",
+    title="The ruins of Babylon", title_es="Las ruinas de Babilonia",
+    artist="Matson Photograph Collection", artist_es="Colecci&oacute;n fotogr&aacute;fica Matson", year="1932",
+    location="Library of Congress", location_es="Biblioteca del Congreso",
+    alt="A black and white photograph of a wide hollow filled with broken brick walls and mounds, with scrub in the foreground and a line of palm trees on the horizon.",
+    alt_es="Fotograf&iacute;a en blanco y negro de una amplia hondonada llena de muros de ladrillo rotos y mont&iacute;culos, con matorrales en primer plano y una l&iacute;nea de palmeras en el horizonte.",
+    note="Verses 19 and 20: the remains of the city the chapter calls the beauty of kingdoms, photographed about twenty-five centuries after its height.",
+    note_es="Vers&iacute;culos 19 y 20: los restos de la ciudad que el cap&iacute;tulo llama la hermosura de los reinos, fotografiados unos veinticinco siglos despu&eacute;s de su apogeo.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Iraq._Babylon_%27the_great.%27_Various_views_of_the_crumbling_ruins._General_view_of_the_present_remains_LOC_matpc.16069.jpg",
+)]
+CHRON_CHAPTERS["isa13"] = dict(era='monarchy',
+    when='The first of the burdens against the nations: an army is mustered, the day of Jehovah shakes heaven and earth, and the Medes are stirred up against Babylon, which is left empty.',
+    clock='The heading gives the oracle to Isaiah son of Amoz, in the eighth century BC, and it is filed there. Many scholars date it, or its final form, to the sixth century, when Babylon ruled; Babylon fell to Cyrus in 539 BC.')
+
+# --- Isaiah 17 ------------------------------------------------------------------------------------------------
+def _I17(es, v=1):
+    return '<a href="isaiah-17.%shtml#v17-%d">%s 17:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
+
+def _sub17(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub17('Isaiah 17:11 uses it of a harvest (not yet on these pages).', _I17(False, 11) + ' uses it of a harvest (now on these pages).')
+_sub17('Isaías 17:11 lo usa de una cosecha (todavía no en estas páginas).', _I17(True, 11) + ' lo usa de una cosecha (ya en estas páginas).')
+_sub17('Isaiah 17:8 and 27:9 and 2 Chronicles 14:4 and 34:4, 7 (none yet on these pages) also have the word.', _I17(False, 8) + ' (now on these pages), Isaiah 27:9 and 2 Chronicles 14:4 and 34:4, 7 (not yet on these pages) also have the word.')
+_sub17('También tienen la palabra Isaías 17:8 y 27:9 y 2 Crónicas 14:4 y 34:4, 7 (ninguno todavía en estas páginas).', 'También tienen la palabra ' + _I17(True, 8) + ' (ya en estas páginas), Isaías 27:9 y 2 Crónicas 14:4 y 34:4, 7 (todavía no en estas páginas).')
+_sub17('Isaiah 17:6, <em>gleanings left', _I17(False, 6) + ', <em>gleanings left')
+_sub17('(of these, Micah’s is now on these pages)', '(of these, Isaiah’s and Micah’s are now on these pages)')
+_sub17('Isaías 17:6, <em>quedarán rebuscos', _I17(True, 6) + ', <em>quedarán rebuscos')
+_sub17('(de estos, el de Miqueas ya está en estas páginas)', '(de estos, los de Isaías y Miqueas ya están en estas páginas)')
+_sub17('antes de que sepa decir «papá» y «mamá»', 'antes de que sepa decir «padre mío» y «madre mía»')
+
+for _slug, _v, _en, _es in (
+    ('massa', 1, 'the heading &lsquo;The burden of Damascus&rsquo;', 'el encabezado «Carga de Damasco»'),
+    ('asherah', 8, 'on that day people will no longer gaze at the Asherah poles their own fingers made', 'aquel día la gente ya no contemplará las Aserás que hicieron sus propios dedos'),
+    ('hoy', 12, 'the cry over the roar of many peoples', 'el grito sobre el bramido de muchos pueblos'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I17(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I17(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _en, _es in (
+    ('damascus', _I17(False, 1) + ' (now on these pages): an oracle that Damascus will cease to be a city and become a heap.', _I17(True, 1) + ' (ya en estas p&aacute;ginas): un or&aacute;culo de que Damasco dejar&aacute; de ser ciudad y ser&aacute; un mont&oacute;n.'),
+    ('aram', _I17(False, 3) + ' (now on these pages): Aram and Ephraim, allies against Judah, are given one fate.', _I17(True, 3) + ' (ya en estas p&aacute;ginas): Aram y Efra&iacute;n, aliados contra Jud&aacute;, reciben una misma suerte.'),
+    ('valley-of-rephaim', _I17(False, 5) + ' (now on these pages): gleaning ears in this valley is the picture of how little will be left of Jacob.', _I17(True, 5) + ' (ya en estas p&aacute;ginas): rebuscar espigas en este valle es la imagen de lo poco que quedar&aacute; de Jacob.'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _en)
+    _ency155_es(_slug, add=' &#11088; ' + _es)
+
+CHAPTER_ART["isa17"] = [dict(
+    file="lojacono-olive-harvest.jpg",
+    title="Olive Harvest", title_es="La cosecha de aceitunas",
+    artist="Francesco Lojacono", year="before 1915", year_es="antes de 1915",
+    location="Wikimedia Commons", location_es="Wikimedia Commons",
+    alt="Two old olive trees in a reaped field, with pickers on tall ladders reaching into the upper branches and others gathering below; the sea lies on the horizon.",
+    note="Verses 5 and 6 in one field: the grain is cut, and the last olives are up in the top branches. The painting shows Sicily, not the valley of Rephaim.",
+    note_es="Los vv. 5 y 6 en un solo campo: la mies está segada y las últimas aceitunas quedan en las ramas altas. El cuadro muestra Sicilia, no el valle de Refaím.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Francesco_Lojacono_Olive_harvest.jpg",
+)]
+CHRON_CHAPTERS["isa17"] = dict(era='monarchy',
+    when='Isaiah speaks against Damascus and against Ephraim, which had joined it; Jacob will be thinned to gleanings, and a roaring host of nations will be gone by morning.',
+    clock='The pairing of Aram and Ephraim points to their alliance in the reign of Ahaz, about 734 BC. Assyria took Damascus about 732 BC.')
