@@ -195,7 +195,8 @@
       if (!card) throw 0;
       var head = card.querySelector(".ehead,.dhead");
       // A dictionary head holds the term, the Hebrew and the transliteration: English leads, Hebrew sits beneath.
-      var term = head && head.querySelector(".dterm"), heb = head && head.querySelector('[lang="he"],.dheb');
+      // Only for the OWN_FIRST words: other heads (Greek above all) keep their whole heading.
+      var term = fullHref && head && head.querySelector(".dterm"), heb = fullHref && head && head.querySelector(".dheb");
       titleEl.textContent = term ? term.textContent.trim() : head ? head.textContent.trim() : name;
       if (head) head.remove();
       subEl.textContent = (kind === "ency" ? "Encyclopedia" : "Dictionary") + (heb ? " · " + heb.textContent.trim() : "");
