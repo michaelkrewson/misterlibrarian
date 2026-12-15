@@ -75952,3 +75952,59 @@ CHAPTER_ART["psalms142"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:074.David_Shows_Saul_How_He_Spared_His_Life.jpg",
 )]
+
+# --- Isaiah 17 ------------------------------------------------------------------------------------------------
+def _I17(es, v=1):
+    return '<a href="isaiah-17.%shtml#v17-%d">%s 17:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
+
+def _sub17(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub17('Isaiah 17:11 uses it of a harvest (not yet on these pages).', _I17(False, 11) + ' uses it of a harvest (now on these pages).')
+_sub17('Isaías 17:11 lo usa de una cosecha (todavía no en estas páginas).', _I17(True, 11) + ' lo usa de una cosecha (ya en estas páginas).')
+_sub17('Isaiah 17:8 and 27:9 and 2 Chronicles 14:4 and 34:4, 7 (none yet on these pages) also have the word.', _I17(False, 8) + ' (now on these pages), Isaiah 27:9 and 2 Chronicles 14:4 and 34:4, 7 (not yet on these pages) also have the word.')
+_sub17('También tienen la palabra Isaías 17:8 y 27:9 y 2 Crónicas 14:4 y 34:4, 7 (ninguno todavía en estas páginas).', 'También tienen la palabra ' + _I17(True, 8) + ' (ya en estas páginas), Isaías 27:9 y 2 Crónicas 14:4 y 34:4, 7 (todavía no en estas páginas).')
+_sub17('Isaiah 17:6, <em>gleanings left', _I17(False, 6) + ', <em>gleanings left')
+_sub17('(of these, Micah’s is now on these pages)', '(of these, Isaiah’s and Micah’s are now on these pages)')
+_sub17('Isaías 17:6, <em>quedarán rebuscos', _I17(True, 6) + ', <em>quedarán rebuscos')
+_sub17('(de estos, el de Miqueas ya está en estas páginas)', '(de estos, los de Isaías y Miqueas ya están en estas páginas)')
+_sub17('antes de que sepa decir «papá» y «mamá»', 'antes de que sepa decir «padre mío» y «madre mía»')
+
+for _slug, _v, _en, _es in (
+    ('massa', 1, 'the heading &lsquo;The burden of Damascus&rsquo;', 'el encabezado «Carga de Damasco»'),
+    ('asherah', 8, 'on that day people will no longer gaze at the Asherah poles their own fingers made', 'aquel día la gente ya no contemplará las Aserás que hicieron sus propios dedos'),
+    ('hoy', 12, 'the cry over the roar of many peoples', 'el grito sobre el bramido de muchos pueblos'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I17(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I17(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _en, _es in (
+    ('damascus', _I17(False, 1) + ' (now on these pages): an oracle that Damascus will cease to be a city and become a heap.', _I17(True, 1) + ' (ya en estas p&aacute;ginas): un or&aacute;culo de que Damasco dejar&aacute; de ser ciudad y ser&aacute; un mont&oacute;n.'),
+    ('aram', _I17(False, 3) + ' (now on these pages): Aram and Ephraim, allies against Judah, are given one fate.', _I17(True, 3) + ' (ya en estas p&aacute;ginas): Aram y Efra&iacute;n, aliados contra Jud&aacute;, reciben una misma suerte.'),
+    ('valley-of-rephaim', _I17(False, 5) + ' (now on these pages): gleaning ears in this valley is the picture of how little will be left of Jacob.', _I17(True, 5) + ' (ya en estas p&aacute;ginas): rebuscar espigas en este valle es la imagen de lo poco que quedar&aacute; de Jacob.'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _en)
+    _ency155_es(_slug, add=' &#11088; ' + _es)
+
+CHAPTER_ART["isa17"] = [dict(
+    file="lojacono-olive-harvest.jpg",
+    title="Olive Harvest", title_es="La cosecha de aceitunas",
+    artist="Francesco Lojacono", year="before 1915", year_es="antes de 1915",
+    location="Offered for sale by Koller Auctions", location_es="Ofrecido en subasta por Koller Auktionen",
+    alt="Two old olive trees in a dry field, with pickers on tall ladders reaching into the upper branches and others gathering below; a line of blue lies on the horizon.",
+    note="Pickers climb to the top branches, where verse 6 leaves a few olives. This is an Italian painter&rsquo;s scene, not the valley of Rephaim.",
+    note_es="Los recolectores suben hasta las ramas altas, donde el v. 6 deja unas pocas aceitunas. Es una escena de un pintor italiano, no el valle de Refaím.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Francesco_Lojacono_Olive_harvest.jpg",
+)]
+CHRON_CHAPTERS["isa17"] = dict(era='monarchy',
+    when='Isaiah speaks against Damascus and against Ephraim, which had joined it; Jacob will be thinned to gleanings, and a roaring host of nations will be gone by morning.',
+    clock='The pairing of Aram and Ephraim points to their alliance in the reign of Ahaz, about 734 BC. Assyria took Damascus about 732 BC.')
