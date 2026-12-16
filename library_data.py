@@ -77230,48 +77230,67 @@ CHAPTER_ART["isa36"] = [dict(
 CHRON_CHAPTERS["isa36"] = dict(era='monarchy',
     when='The Assyrian envoy Rabshakeh stands at the upper pool and speaks to the wall of Jerusalem: trust, deliverance, an offer of a land like their own, and the gods of the nations set beside Jehovah.',
     clock='The chapter dates itself to the fourteenth year of King Hezekiah. How that year fits the rest of his reign is not settled here.')
-# --- Isaiah 42 -------------------------------------------------------------------------------------------------
-def _I42(es, v=1, txt=None):
-    return '<a href="isaiah-42.%shtml#v42-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 42:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
+# --- Isaiah 45 ------------------------------------------------------------------------------------------------
+def _I45(es, v=1, t=None):
+    return '<a href="isaiah-45.%shtml#v45-%d">%s</a>' % ('es.' if es else '', v, t or '%s 45:%d' % ('Isa&iacute;as' if es else 'Isaiah', v))
 
-_dict155_en('torah', add=' &#11088; ' + _I42(False, 4) + ', ' + _I42(False, 21, '21') + ' and ' + _I42(False, 24, '24') + ' (now on these pages): the islands wait for the servant&rsquo;s teaching, Jehovah is pleased to make teaching great, and Jacob would not listen to his teaching.')
-_dict155_es('torah', add=' &#11088; ' + _I42(True, 4) + ', ' + _I42(True, 21, '21') + ' y ' + _I42(True, 24, '24') + ' (ya en estas p&aacute;ginas): las islas esperan la ense&ntilde;anza del siervo, Jehov&aacute; se complace en engrandecer la ense&ntilde;anza, y Jacob no quiso escuchar su ense&ntilde;anza.')
-_dict155_en('pesel', add=' &#11088; ' + _I42(False, 8) + ' and ' + _I42(False, 17, '17') + ' (now on these pages): praise is not given to the carved images (<em>pesilim</em>, plural), and those who trust in the carved image (<em>pesel</em>, singular) are turned back in shame.')
-_dict155_es('pesel', add=' &#11088; ' + _I42(True, 8) + ' y ' + _I42(True, 17, '17') + ' (ya en estas p&aacute;ginas): la alabanza no se da a las im&aacute;genes talladas (<em>pesilim</em>, plural), y los que conf&iacute;an en la imagen tallada (<em>pesel</em>, singular) se vuelven atr&aacute;s avergonzados.')
-_dict155_en('massekhah', add=' &#11088; ' + _I42(False, 17) + ' (now on these pages): &lsquo;You are our gods&rsquo;, said to the one molten image.')
-_dict155_es('massekhah', add=' &#11088; ' + _I42(True, 17) + ' (ya en estas p&aacute;ginas): &laquo;Ustedes son nuestros dioses&raquo;, dicho a la &uacute;nica imagen fundida.')
-_dict155_en('ivver', add=' &#11088; ' + _I42(False, 7) + ', ' + _I42(False, 16, '16') + ', ' + _I42(False, 18, '18') + ' and ' + _I42(False, 19, '19') + ' (now on these pages): blind eyes opened, the blind led by a way they did not know, the blind told to look, and the servant called blind.')
-_dict155_es('ivver', add=' &#11088; ' + _I42(True, 7) + ', ' + _I42(True, 16, '16') + ', ' + _I42(True, 18, '18') + ' y ' + _I42(True, 19, '19') + ' (ya en estas p&aacute;ginas): ojos ciegos abiertos, los ciegos llevados por un camino que no conoc&iacute;an, los ciegos a quienes se manda mirar, y el siervo llamado ciego.')
-_dict155_en('kavod', add=' &#11088; ' + _I42(False, 8) + ' and ' + _I42(False, 12, '12') + ' (now on these pages): &lsquo;my glory I will not give to another&rsquo;, and the islands told to give Jehovah glory.')
-_dict155_es('kavod', add=' &#11088; ' + _I42(True, 8) + ' y ' + _I42(True, 12, '12') + ' (ya en estas p&aacute;ginas): &laquo;mi gloria no se la dar&eacute; a otro&raquo;, y las islas a quienes se manda dar gloria a Jehov&aacute;.')
-_dict155_en('sela', add=' &#11088; ' + _I42(False, 11) + ' (now on these pages): the inhabitants of the crag are told to ring out; the <span class="tag t-asv">ASV</span> prints &lsquo;Sela&rsquo; and the Latin <em>petrae</em>, &lsquo;of the rock&rsquo;.')
-_dict155_es('sela', add=' &#11088; ' + _I42(True, 11) + ' (ya en estas p&aacute;ginas): a los habitantes del risco se les manda cantar con j&uacute;bilo; la <span class="tag t-rv60">RV60</span> imprime &laquo;Sela&raquo; y el latín <em>petrae</em>, &laquo;de la roca&raquo;.')
+def _sub45(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
 
-assert not any(_t[0] == 'meshullam' for _t in DICTIONARY)
-DICTIONARY.append(('meshullam', 'meshullam', 'מְשֻׁלָּם', 'meshullam', 'MADE WHOLE, PAID IN FULL &mdash; the passive participle of <em>shillem</em>, &lsquo;to make whole, to pay&rsquo;, from the root of <a href="dictionary.html#shalom">shalom</a>. &#9888; The same letters are a man&rsquo;s name, which BDB lists for many men, and in <a href="isaiah-42.html#v42-19">Isaiah 42:19</a> they stand for a word the shelf cannot agree on: the <span class="tag t-kjv">KJV</span> has &lsquo;he that is perfect&rsquo;, the <span class="tag t-asv">ASV</span> &lsquo;he that is at peace with me&rsquo;, the <span class="tag t-niv">NIV</span> &lsquo;the one in covenant with me&rsquo;, the <span class="tag t-nwt">NWT&nbsp;1984</span> &lsquo;the one rewarded&rsquo; and the Douay &lsquo;he that is sold&rsquo;, from the Latin <em>venundatus</em>. Klein lists two senses, &lsquo;wholehearted, sincere&rsquo; and &lsquo;paid&rsquo;, and Rashi reads &lsquo;paid&rsquo;. &#11088; ' + _I42(False, 19) + ' (now on these pages): &lsquo;Who is blind like the one made whole?&rsquo;, said beside the servant of Jehovah.', ('Isaiah', 42, 19)))
-DICTIONARY_ES['meshullam'] = ('meshull&aacute;m', 'HECHO &Iacute;NTEGRO, PAGADO POR COMPLETO &mdash;el participio pasivo de <em>shill&eacute;m</em>, &laquo;hacer &iacute;ntegro, pagar&raquo;, de la ra&iacute;z de <a href="diccionario.html#shalom">shalom</a>. &#9888; Las mismas letras son el nombre de un hombre, que BDB da para muchos, y en <a href="isaiah-42.es.html#v42-19">Isa&iacute;as 42:19</a> representan una palabra en la que el estante no se pone de acuerdo: la <span class="tag t-rv">RV&nbsp;1909</span> tiene &laquo;el perfecto&raquo;, la <span class="tag t-nvi">NVI</span> &laquo;m&aacute;s ciego que mi enviado&raquo;, la <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;el recompensado&raquo;, la <span class="tag t-rv60">RV60</span> &laquo;mi escogido&raquo; y la Vulgata &laquo;vendido&raquo;, del latín <em>venundatus</em>. Klein da dos sentidos, &laquo;de coraz&oacute;n entero, sincero&raquo; y &laquo;pagado&raquo;, y Rashi lee &laquo;pagado&raquo;. &#11088; ' + _I42(True, 19) + ' (ya en estas p&aacute;ginas): &laquo;&iquest;Qui&eacute;n es ciego como el hecho &iacute;ntegro?&raquo;, dicho junto al siervo de Jehov&aacute;.')
+_sub45('and Isaiah 45:9 (not yet), read in the Hebrew and the Greek', 'and ' + _I45(False, 9) + ' (now on these pages), read in the Hebrew and the Greek')
+_sub45('e Isaías 45:9 (todavía no), leídos en el hebreo y el griego', 'e ' + _I45(True, 9, 'Isaías 45:9') + ' (ya en estas páginas), leídos en el hebreo y el griego')
+
+_sub45('(Isaías 45:1, todavía no en estas páginas)', '(' + _I45(True, 1) + ', ya en estas páginas)')
+
+DICTIONARY.append(('kanah', 'kanah', 'כָּנָה', 'kanah',
+    'To give a title or an epithet: the verb of the honorary name. Its best-known use is God&rsquo;s word to Cyrus, &lsquo;I called you by your name; I gave you an honorary name, though you have not known me&rsquo; (' + _I45(False, 4) + ', <em>va&rsquo;akhannekha</em>, now on these pages). &#9888; <span data-heb-read="אכנך|אכנה|יכנה">The verb stands in four verses of the Hebrew Bible</span>: here, Isaiah 44:5 (not yet on these pages), and Job 32:21 and 32:22 (not yet on these pages); in Job it is the verb of flattering titles that the speaker refuses to give. The note on verses 4&ndash;6 sets out the sense.',
+    ('Isaiah', 45, 4)))
+DICTIONARY_ES['kanah'] = ('kanah',
+    'Dar un t&iacute;tulo o un sobrenombre: el verbo del nombre de honra. Su uso m&aacute;s conocido es la palabra de Dios a Ciro: &laquo;te llam&eacute; por tu nombre; te di un nombre de honra, aunque no me conoc&iacute;as&raquo; (' + _I45(True, 4) + ', <em>va&rsquo;akhannekha</em>, ya en estas p&aacute;ginas). &#9888; <span data-heb-read="אכנך|אכנה|יכנה">El verbo est&aacute; en cuatro vers&iacute;culos de la Biblia hebrea</span>: aqu&iacute;, Isa&iacute;as 44:5 (todav&iacute;a no en estas p&aacute;ginas), y Job 32:21 y 32:22 (todav&iacute;a no en estas p&aacute;ginas); en Job es el verbo de los t&iacute;tulos de adulaci&oacute;n que el que habla se niega a dar. La nota de los vers&iacute;culos 4&ndash;6 explica el sentido.')
+
+DICTIONARY_ES['ra-ah'] = ('ra&rsquo;ah', 'MAL, calamidad, da&ntilde;o: una palabra que cubre tanto la maldad moral COMO el desastre que trae, porque el hebreo suele nombrar con una sola palabra un acto y su consecuencia. &#9888; Es un hilo a trav&eacute;s de Jon&aacute;s: &laquo;su MALDAD ha subido delante de m&iacute;&raquo; de Nínive (1:2, su perversidad); &laquo;por causa de qui&eacute;n nos ha venido este MAL&raquo; (1:7, los marineros hablan de la calamidad de la tormenta); Dios ve que Nínive se vuelve de su &laquo;mal camino&raquo; y se arrepiente del &laquo;MAL&raquo; que dijo que har&iacute;a (3:10, los dos sentidos en un solo vers&iacute;culo); y &mdash;el aguij&oacute;n del libro&mdash; &laquo;fue MALO para Jon&aacute;s, un gran mal&raquo; (4:1) que Dios hubiera sido misericordioso. La misma palabra lleva el crimen, el castigo y la furia de Jon&aacute;s porque el castigo fue cancelado.')
+
+for _slug, _v, _en, _es in (
+    ('mashiach', 1, 'Jehovah says &lsquo;to his anointed, to Cyrus&rsquo;, a foreign king', 'Jehov&aacute; dice &laquo;a su ungido, a Ciro&raquo;, un rey extranjero'),
+    ('tohu', 18, 'he did not create the earth <em>tohu</em>, empty chaos; he formed it to be lived in', 'no cre&oacute; la tierra <em>tohu</em>, caos vac&iacute;o; la form&oacute; para ser habitada'),
+    ('yatsar', 9, 'the clay is asked whether it says to the one who forms it, &lsquo;What are you making?&rsquo;', 'se pregunta si el barro dice al que lo forma: &laquo;&iquest;Qu&eacute; haces?&raquo;'),
+    ('ra-ah', 7, 'Jehovah &lsquo;makes peace and creates calamity&rsquo;, the word set against peace', 'Jehov&aacute; &laquo;hace la paz y crea la calamidad&raquo;, la palabra puesta frente a la paz'),
+    ('seter', 19, 'Jehovah says he did not speak in secret, in a place of the land of darkness', 'Jehov&aacute; dice que no habl&oacute; en secreto, en un lugar de la tierra de tinieblas'),
+    ('moshia', 15, 'a God who hides himself, God of Israel, savior; and at verse 21 &lsquo;a righteous God and a savior&rsquo;', 'un Dios que se esconde, Dios de Israel, salvador; y en el vers&iacute;culo 21 &laquo;Dios justo y salvador&raquo;'),
+    ('chomer', 9, 'the clay speaks to its potter', 'el barro habla a su alfarero'),
+    ('shochad', 13, 'Cyrus will let the exiles go &lsquo;not for a price and not for a bribe&rsquo;', 'Ciro dejar&aacute; ir a los desterrados &laquo;no por precio ni por soborno&raquo;'),
+    ('tsedeq', 23, 'from Jehovah&rsquo;s mouth &lsquo;righteousness&rsquo; has gone out, a word that will not return', 'de la boca de Jehov&aacute; ha salido &laquo;justicia&raquo;, palabra que no volver&aacute;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I45(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I45(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_ency155_en('cyrus', add=' &#11088; ' + _I45(False, 1) + ' (now on these pages): Jehovah calls him &lsquo;his anointed&rsquo; and says he has grasped his right hand; at verse 4 he is called by name and given an honorary name, though he has not known Jehovah.')
+_ency155_es('cyrus', add=' &#11088; ' + _I45(True, 1) + ' (ya en estas p&aacute;ginas): Jehov&aacute; lo llama &laquo;su ungido&raquo; y dice que ha tomado su diestra; en el vers&iacute;culo 4 es llamado por su nombre y recibe un nombre de honra, aunque no conoce a Jehov&aacute;.')
 for _e in ENCYCLOPEDIA:
-    if _e['slug'] in ('kedar', 'sela') and ('Isaiah', 42, 11) not in _e['refs']:
-        _e['refs'] = list(_e['refs']) + [('Isaiah', 42, 11)]
+    if _e['slug'] == 'cyrus' and ('Isaiah', 45, 1) not in _e['refs']:
+        _e['refs'] = list(_e['refs']) + [('Isaiah', 45, 1)]
 
-CHRON_CHAPTERS["isa42"] = dict(era='exile',
-    when='A servant who will not cry out, break a crushed reed or put out a dim wick, a covenant of the people and a light of nations; Jehovah, who stretched out the heavens, declares new things before they sprout; a new song from the islands; a long silence ends in a cry like a woman in labor; the blind are led by a way they did not know; and a plundered people, blind and deaf, does not take the fire to heart.',
-    clock='&#9888; Dated as chapters 40 and 41 are: the traditional reading hears the eighth-century Isaiah speaking ahead of the exile, the critical reading a prophet of the exile itself. The chapter names no king and no date.')
-
-_dict155_en('pesilim', old='<em>Isaiah 42:8</em> and <em>2 Chronicles 33:22</em>, use the word for images of gods, and neither is yet on these pages.', new='<em>' + _I42(False, 8) + '</em> (now on these pages) and <em>2 Chronicles 33:22</em> (not yet), use the word for images of gods.')
-_dict155_es('pesilim', old='<em>Isaías 42:8</em> y <em>2 Crónicas 33:22</em>, la usan para imágenes de dioses, y ninguno está todavía en estas páginas.', new='<em>' + _I42(True, 8) + '</em> (ya en estas páginas) y <em>2 Crónicas 33:22</em> (todavía no), la usan para imágenes de dioses.')
-_dict155_en('ratsats', old='(2 Kings 18:21) and the &ldquo;bruised reed&rdquo; the servant will not break (Isaiah 42:3), neither yet on these pages.', new='(2 Kings 18:21, not yet on these pages) and the &ldquo;crushed reed&rdquo; the servant will not break (' + _I42(False, 3) + ', now on these pages).')
-_dict155_es('ratsats', old='(2 Reyes 18:21), y la «caña cascada» que el siervo no quebrará (Isaías 42:3), ninguno todavía en estas páginas.', new='(2 Reyes 18:21, todavía no en estas páginas), y la «caña cascada» que el siervo no quebrará (' + _I42(True, 3) + ', ya en estas páginas).')
-
-CHAPTER_ART["isa42"] = [dict(
-    file="ancient-oil-lamps-carlos.jpg",
-    title="Oil lamps of the Hellenistic and Herodian periods", title_es="L&aacute;mparas de aceite de los periodos helen&iacute;stico y herodiano",
-    artist="Gary Todd", artist_es="Gary Todd", year="Photograph, 2009, of clay lamps from the Levant", year_es="Fotograf&iacute;a de 2009 de l&aacute;mparas de barro del Levante",
-    location="Michael C. Carlos Museum, Atlanta", location_es="Museo Michael C. Carlos, Atlanta",
-    alt="Four small clay oil lamps hung against a green wall, each a round bowl with an open top and a pinched spout at one side where the wick lay.",
-    alt_es="Cuatro peque&ntilde;as l&aacute;mparas de barro colgadas de una pared verde, cada una un cuenco redondo con la boca abierta y un pico en un lado donde iba la mecha.",
-    note="Isaiah 42:3. Clay lamps of the kind that burned olive oil, each with a spout for the wick. These are later than Isaiah, from the Hellenistic and Herodian periods, and are shown only as the ordinary object behind &lsquo;a dimly burning wick he will not quench&rsquo;.",
-    note_es="Isa&iacute;as 42:3. L&aacute;mparas de barro que quemaban aceite de oliva, cada una con un pico para la mecha. Son posteriores a Isa&iacute;as, de los periodos helen&iacute;stico y herodiano, y se muestran solo como el objeto cotidiano detr&aacute;s de &laquo;una mecha de luz tenue no apagar&aacute;&raquo;.",
-    license="CC0 (public domain dedication)",
-    source_url="https://commons.wikimedia.org/wiki/File:Oil_Lamps,_Levant,_-9-10_Hellenistic,_-11-12_Herodian_(10450515293).jpg",
+CHAPTER_ART["isa45"] = [dict(
+    file="dore-cyrus-restores-vessels.jpg",
+    title="Cyrus Restores the Vessels of the Temple", title_es="Ciro devuelve los vasos del templo",
+    artist="Gustave Dor&eacute;", artist_es="Gustave Dor&eacute;",
+    year="1866",
+    location="Dor&eacute;&rsquo;s Bible illustrations, engraved by Pannemaker (Commons file)", location_es="Ilustraciones b&iacute;blicas de Dor&eacute;, grabadas por Pannemaker (archivo de Commons)",
+    alt="A black-and-white engraving of a crowded court under huge columns whose capitals are carved with bearded faces and wings. A king in long robes stands on a low step with both arms held out; men in caps and cloaks carry or lift large jars and pitchers toward the kneeling and crowding figures in the foreground, and a fallen vessel lies on the paving.",
+    alt_es="Un grabado en blanco y negro de un patio abarrotado bajo enormes columnas cuyos capiteles est&aacute;n tallados con rostros barbados y alas. Un rey con t&uacute;nica larga est&aacute; de pie en un escal&oacute;n bajo con los dos brazos extendidos; hombres con gorros y mantos llevan o alzan grandes jarras y c&aacute;ntaros hacia las figuras que se arrodillan y se apretujan en primer plano, y un vaso ca&iacute;do yace en el suelo.",
+    note='Not a picture of Isaiah 45, which has no scene. Dor&eacute; draws the king of that chapter, Cyrus, at the moment <a href="ezra-1.html#v7">Ezra 1:7&ndash;8</a> tells: the vessels of the house of Jehovah brought out and counted out to Sheshbazzar, the prince of Judah.',
+    note_es='No es una imagen de Isa&iacute;as 45, que no tiene escena. Dor&eacute; dibuja al rey de ese cap&iacute;tulo, Ciro, en el momento que cuenta <a href="ezra-1.es.html#v7">Esdras 1:7&ndash;8</a>: los vasos de la casa de Jehov&aacute; sacados y contados a Sesbasar, pr&iacute;ncipe de Jud&aacute;.',
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:104.Cyrus_Restores_the_Vessels_of_the_Temple.jpg",
 )]
+CHRON_CHAPTERS["isa45"] = dict(era='exile',
+    when='Jehovah calls Cyrus his anointed and gives him an honorary name, says he forms light and creates darkness, makes peace and creates calamity, tells the clay not to quarrel with the potter, and swears by himself that to him every knee shall bow.',
+    clock='&#9888; Disputed as for chapter 40: Cyrus took Babylon in 539 BC; the traditional reading hears the eighth-century Isaiah naming him ahead of time, the critical reading a prophet of the exile speaking as he rises. Josephus reports that Cyrus read his name in the book (<em>Antiquities</em> 11.5).')
