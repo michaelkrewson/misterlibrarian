@@ -77041,3 +77041,37 @@ CHAPTER_ART["isa37"] = [dict(
 CHRON_CHAPTERS["isa37"] = dict(era='monarchy',
     when='Hezekiah spreads Sennacherib&rsquo;s letter before Jehovah, Isaiah answers, and the angel of Jehovah strikes the camp of Assyria; the chapter runs beside 2 Kings 19.',
     clock='The days of Hezekiah, king of Judah, and Sennacherib, king of Assyria. The chapter ends with Sennacherib&rsquo;s death at the hands of his sons and Esarhaddon&rsquo;s reign.')
+# --- Isaiah 39 -------------------------------------------------------------------------------------------------
+def _I39(es, v=1, txt=None):
+    return '<a href="isaiah-39.%shtml#v39-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 39:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
+
+_dict155_en('saris', old='(Isaiah 39:7)', new='(' + _I39(False, 7) + ', now on these pages)')
+_dict155_es('saris', old='(Isaías 39:7)', new='(' + _I39(True, 7) + ', ya en estas páginas)')
+_dict155_en('emet', add=' &#11088; ' + _I39(False, 8) + ' (now on these pages): Hezekiah&rsquo;s answer, &lsquo;for there will be peace and truth in my days&rsquo;; the pair <em>shalom ve-emet</em> stands in four verses of the Hebrew Bible.')
+_dict155_es('emet', add=' &#11088; ' + _I39(True, 8) + ' (ya en estas p&aacute;ginas): la respuesta de Ezequ&iacute;as, &laquo;porque habr&aacute; paz y verdad en mis d&iacute;as&raquo;; la pareja <em>shalom ve-emet</em> est&aacute; en cuatro vers&iacute;culos de la Biblia hebrea.')
+for _e in ENCYCLOPEDIA:
+    if _e['slug'] == 'hezekiah' and ('Isaiah', 39, 1) not in _e['refs']:
+        _e['refs'] = list(_e['refs']) + [('Isaiah', 39, 1)]
+assert not any(_e['slug'] == 'merodach-baladan' for _e in ENCYCLOPEDIA)
+ENCYCLOPEDIA.append(
+    {'slug': 'merodach-baladan', 'name': 'Merodach-baladan', 'kind': 'person', 'aliases': ['Merodach-baladan', 'Merodachbaladan', 'Berodach-baladan', 'Marduk-Baladan'],
+     'refs': [('Isaiah', 39, 1)], 'videos': [],
+     'desc': 'King of <a href="encyclopedia.html#babylon">Babylon</a>, &lsquo;son of Baladan&rsquo;, who sends letters and a gift to <a href="encyclopedia.html#hezekiah">Hezekiah</a> after hearing that he had been sick and had grown strong again (' + _I39(False, 1) + ', now on these pages). The Hebrew spells the first half of his name with an <em>m</em> in Isaiah and with a <em>b</em> in 2 Kings 20:12 (not yet on these pages). The first half is the name of Marduk, the god of Babylon, as the <span class="tag t-niv">NIV</span>&rsquo;s &lsquo;Marduk-Baladan&rsquo; shows. Hezekiah shows his envoys everything in his house, and <a href="encyclopedia.html#isaiah">Isaiah</a> tells him that all of it will be carried to Babylon.'})
+ENCYCLOPEDIA_ES['merodach-baladan'] = ('Merodac-baladán', 'Rey de <a href="enciclopedia.html#babylon">Babilonia</a>, «hijo de Baladán», que envía cartas y un regalo a <a href="enciclopedia.html#hezekiah">Ezequías</a> al saber que había estado enfermo y se había fortalecido de nuevo (' + _I39(True, 1) + ', ya en estas páginas). El hebreo escribe la primera mitad de su nombre con una <em>m</em> en Isaías y con una <em>b</em> en 2 Reyes 20:12 (todavía no en estas páginas). La primera mitad es el nombre de Marduk, el dios de Babilonia, como muestra el «Marduk-Baladan» de la <span class="tag t-niv">NIV</span>. Ezequías les muestra a sus enviados todo lo que hay en su casa, e <a href="enciclopedia.html#isaiah">Isaías</a> le dice que todo será llevado a Babilonia.')
+
+CHRON_CHAPTERS["isa39"] = dict(era='monarchy',
+    when='Merodach-baladan of Babylon sends letters and a gift to Hezekiah, who shows the envoys everything in his house; Isaiah tells him it will all be carried to Babylon, and Hezekiah calls the word good.',
+    clock='The chapter says only &ldquo;at that time&rdquo;, after the sickness of the chapter before. It is filed under the monarchy, in the reign of Hezekiah, whom it names.')
+
+CHAPTER_ART["isa39"] = [dict(
+    file="merodach-baladan-kudurru.jpg",
+    title="Kudurru of Marduk-apla-iddina II", title_es="Kudurru de Marduk-apla-iddina II",
+    artist="Unknown photographer (glass slide)", artist_es="Fot&oacute;grafo desconocido (diapositiva de cristal)", year="Photograph of an ancient boundary stone; date unknown", year_es="Fotograf&iacute;a de un mojón antiguo; fecha desconocida",
+    location="Slide in the collection of KU Leuven (University of Louvain)", location_es="Diapositiva de la colecci&oacute;n de la KU Leuven (Universidad de Lovaina)",
+    alt="A black-and-white photograph of a carved boundary stone: a row of divine symbols on a ledge above two bearded figures in long robes, each holding a staff, facing one another.",
+    alt_es="Una fotograf&iacute;a en blanco y negro de un mojón tallado: una fila de s&iacute;mbolos divinos sobre una repisa, y debajo dos figuras barbadas con t&uacute;nicas largas, cada una con un bast&oacute;n, frente a frente.",
+    note="Isaiah 39:1. A boundary stone (kudurru) that the Commons record gives as showing Marduk-apla-iddina II, the Babylonian king whose name the Hebrew spells Merodach-baladan, with an official.",
+    note_es="Isa&iacute;as 39:1. Un mojón (kudurru) que el registro de Commons da como imagen de Marduk-apla-iddina II, el rey babil&oacute;nico cuyo nombre el hebreo escribe Merodac-baladán, con un oficial.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Kudurru_met_Marduk-Apla-Iddina_II_afgebeeld_als_koning_van_Babylon,_GD006463.jpg",
+)]
