@@ -76975,3 +76975,91 @@ CHAPTER_ART["isa33"] = [dict(
 CHRON_CHAPTERS["isa33"] = dict(era='monarchy',
     when='A despoiler is despoiled; the peoples flee at the sound of Jehovah rising; Lebanon, Sharon, Bashan and Carmel are stripped; the one who walks in righteousness lives on the heights; Zion is a tent that will not be moved beside a place of broad rivers.',
     clock='The chapter names no king and no nation and gives no date. It is filed under the monarchy, in the lifetime of Isaiah, whose book it stands in.')
+
+# --- Isaiah 38 -------------------------------------------------------------
+def _I38(es, v):
+    return '<a href="isaiah-38.%shtml#v38-%d">%s 38:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
+
+DICTIONARY.append(('demi', 'demi', 'דֳּמִי', 'demi', 'A STILLNESS, a pause &mdash; quiet, rest, silence. BDB lists the noun at ' + _I38(False, 10) + ', <a href="psalms-83.html#v83-1">Psalm 83:1</a> (&lsquo;do not be still&rsquo;, English numbering) and Isaiah 62:6&ndash;7 (not yet on these pages). In Hezekiah&rsquo;s <em>bidmi yamai</em>, &lsquo;in the middle of my days&rsquo;, BDB sets out the readings: quiet or an even tenor of life, a pause or noon-day, or an emendation. &#9888; Not the word for blood (<em>dam</em>), though the letters look alike. The shelf prints &lsquo;cutting off&rsquo;, &lsquo;noontide&rsquo;, &lsquo;prime&rsquo; and &lsquo;midst&rsquo;.', ('Isaiah', 38, 10)))
+DICTIONARY_ES['demi'] = ('demi', 'UNA QUIETUD, una pausa &mdash; reposo, silencio. BDB trae el sustantivo en ' + _I38(True, 10) + ', <a href="psalms-83.es.html#v83-1">Salmo 83:1</a> (&laquo;no te estés quieto&raquo;, numeraci&oacute;n en espa&ntilde;ol) e Isa&iacute;as 62:6&ndash;7 (todav&iacute;a no en estas p&aacute;ginas). En el <em>bidmi yamai</em> de Ezequ&iacute;as, &laquo;en la mitad de mis d&iacute;as&raquo;, BDB expone las lecturas: quietud o un curso parejo de vida, una pausa o el mediod&iacute;a, o una enmienda. &#9888; No es la palabra para sangre (<em>dam</em>), aunque las letras se parecen. El estante trae &laquo;mitad&raquo;, &laquo;medio&raquo; y &laquo;plenitud&raquo;.')
+
+DICTIONARY.append(('qafad', 'qafad', 'קָפַד', 'qippadti', 'TO ROLL UP &mdash; to draw together, gather, roll. <span data-heb="קפדתי">The form <em>qippadti</em> stands in one verse of the Hebrew Bible</span>, ' + _I38(False, 12) + ': &lsquo;I have rolled up my life like a weaver&rsquo;, where Klein records the intensive stem only here. &#9888; The same three consonants spell <a href="dictionary.html#qippod">qippod</a>, the porcupine of <a href="isaiah-34.html#v34-11">Isaiah 34:11</a>, which BDB says is named from rolling itself together. The shelf prints &lsquo;rolled up&rsquo; and &lsquo;cut off&rsquo;.', ('Isaiah', 38, 12)))
+DICTIONARY_ES['qafad'] = ('qafad', 'ENROLLAR &mdash; recoger, juntar, enrollar. <span data-heb="קפדתי">La forma <em>qippadti</em> est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, ' + _I38(True, 12) + ': &laquo;he enrollado mi vida como un tejedor&raquo;, donde Klein registra el tema intensivo solo aqu&iacute;. &#9888; Las mismas tres consonantes escriben <a href="diccionario.html#qippod">qippod</a>, el erizo de <a href="isaiah-34.es.html#v34-11">Isa&iacute;as 34:11</a>, que BDB dice que se llama as&iacute; por enrollarse sobre s&iacute; mismo. El estante trae &laquo;enroll&eacute;&raquo; y &laquo;cort&eacute;&raquo;.')
+
+DICTIONARY.append(('agur', 'agur', 'עָגוּר', 'agur', 'A BIRD OF UNCERTAIN NAME &mdash; BDB calls the identification very uncertain: &lsquo;crane&rsquo; on the authority of Saadia, though the crane&rsquo;s note does not suit; the lexicon&rsquo;s gloss is thrush, swallow or crane. It stands in ' + _I38(False, 14) + ' (<em>kesus agur</em>, &lsquo;like a swallow, a crane&rsquo;) and in Jeremiah 8:7 (not yet on these pages). &#9888; <em>Sus</em> is also the word for a horse (<a href="dictionary.html#sus">sus</a>); some scholars take <em>agur</em> as a gloss on it, or as an adjective meaning &lsquo;twittering&rsquo;. The shelf prints &lsquo;crane&rsquo;, &lsquo;swallow&rsquo;, &lsquo;swift&rsquo; and &lsquo;thrush&rsquo;.', ('Isaiah', 38, 14)))
+DICTIONARY_ES['agur'] = ('agur', 'UN AVE DE NOMBRE INCIERTO &mdash; BDB llama muy incierta la identificaci&oacute;n: &laquo;grulla&raquo; seg&uacute;n Saad&iacute;a, aunque el canto de la grulla no encaja; el l&eacute;xico da como glosa zorzal, golondrina o grulla. Est&aacute; en ' + _I38(True, 14) + ' (<em>kesus agur</em>, &laquo;como golondrina, como grulla&raquo;) y en Jerem&iacute;as 8:7 (todav&iacute;a no en estas p&aacute;ginas). &#9888; <em>Sus</em> es tambi&eacute;n la palabra para caballo (<a href="diccionario.html#sus">sus</a>); algunos estudiosos toman <em>agur</em> como glosa de ella, o como adjetivo que significa &laquo;que gorjea&raquo;. El estante trae &laquo;grulla&raquo;, &laquo;golondrina&raquo;, &laquo;vencejo&raquo; y &laquo;tordo&raquo;.')
+
+DICTIONARY.append(('develet', 'develet', 'דְּבֵלָה', 'develet', 'A CAKE OF PRESSED FIGS &mdash; a lump of figs pressed together, carried as food and used as a dressing. As food it is in <a href="1-samuel-25.html#v25-18">1 Samuel 25:18</a> and <a href="1-samuel-30.html#v30-12">30:12</a>; as a dressing it is the cure laid on Hezekiah&rsquo;s boil, ' + _I38(False, 21) + '. <span data-heb="דבלת תאנים">The phrase <em>develet te&rsquo;enim</em> stands in two verses</span>, this one and 2 Kings 20:7 (not yet on these pages). &#9888; The shelf prints &lsquo;cake&rsquo;, &lsquo;lump&rsquo;, &lsquo;poultice&rsquo; and &lsquo;ointment&rsquo;.', ('Isaiah', 38, 21)))
+DICTIONARY_ES['develet'] = ('develet', 'UNA TORTA DE HIGOS PRENSADOS &mdash; un bloque de higos apretados, llevado como alimento y usado como emplasto. Como alimento est&aacute; en <a href="1-samuel-25.es.html#v25-18">1 Samuel 25:18</a> y <a href="1-samuel-30.es.html#v30-12">30:12</a>; como emplasto es la cura puesta sobre la &uacute;lcera de Ezequ&iacute;as, ' + _I38(True, 21) + '. <span data-heb="דבלת תאנים">La frase <em>develet te&rsquo;enim</em> est&aacute; en dos vers&iacute;culos</span>, este y 2 Reyes 20:7 (todav&iacute;a no en estas p&aacute;ginas). &#9888; El estante trae &laquo;torta&raquo;, &laquo;masa&raquo;, &laquo;pasta&raquo; y &laquo;bloque&raquo;.')
+
+for _slug, _en, _es in [
+    ('chalah', ' &#11088; ' + _I38(False, 1) + ' and ' + _I38(False, 9) + ': Hezekiah sick to death, and recovered.',
+               ' &#11088; ' + _I38(True, 1) + ' y ' + _I38(True, 9) + ': Ezequ&iacute;as enfermo de muerte, y recuperado.'),
+    ('lev', ' &#11088; ' + _I38(False, 3) + ': &lsquo;with a whole heart&rsquo;, Hezekiah&rsquo;s plea.',
+            ' &#11088; ' + _I38(True, 3) + ': &laquo;con coraz&oacute;n entero&raquo;, el ruego de Ezequ&iacute;as.'),
+    ('emet', ' &#11088; ' + _I38(False, 3) + ', ' + _I38(False, 18) + ' and ' + _I38(False, 19) + ': walking in truth, and the truth the dead cannot hope for.',
+             ' &#11088; ' + _I38(True, 3) + ', ' + _I38(True, 18) + ' y ' + _I38(True, 19) + ': andar en verdad, y la verdad que los muertos no pueden esperar.'),
+    ('tefillah', ' &#11088; ' + _I38(False, 5) + ': &lsquo;I have heard your prayer, I have seen your tears&rsquo;.',
+                 ' &#11088; ' + _I38(True, 5) + ': &laquo;He o&iacute;do tu oraci&oacute;n, he visto tus l&aacute;grimas&raquo;.'),
+    ('maalot', ' &#11088; ' + _I38(False, 8) + ': the shadow turned back on the steps of Ahaz.',
+               ' &#11088; ' + _I38(True, 8) + ': la sombra vuelta atr&aacute;s en los escalones de Acaz.'),
+    ('paqad', ' &#11088; ' + _I38(False, 10) + ': the passive, &lsquo;I am deprived of the rest of my years&rsquo;.',
+              ' &#11088; ' + _I38(True, 10) + ': la pasiva, &laquo;se me priva del resto de mis a&ntilde;os&raquo;.'),
+    ('sheol', ' &#11088; ' + _I38(False, 10) + ' and ' + _I38(False, 18) + ': &lsquo;the gates of Sheol&rsquo;, and Sheol that does not give thanks.',
+              ' &#11088; ' + _I38(True, 10) + ' y ' + _I38(True, 18) + ': &laquo;las puertas del Seol&raquo;, y el Seol que no da gracias.'),
+    ('qippod', ' &#11088; <a href="isaiah-38.html#v38-12">Isaiah 38:12</a>: the same three consonants spell the verb &lsquo;to roll up&rsquo; (<a href="dictionary.html#qafad">qafad</a>).',
+               ' &#11088; <a href="isaiah-38.es.html#v38-12">Isa&iacute;as 38:12</a>: las mismas tres consonantes escriben el verbo &laquo;enrollar&raquo; (<a href="diccionario.html#qafad">qafad</a>).'),
+    ('shalam', ' &#11088; ' + _I38(False, 12) + ' and ' + _I38(False, 13) + ': &lsquo;from day to night you finish me off&rsquo;.',
+               ' &#11088; ' + _I38(True, 12) + ' y ' + _I38(True, 13) + ': &laquo;de d&iacute;a a noche me acabas&raquo;.'),
+    ('sus', ' &#11088; ' + _I38(False, 14) + ': <em>kesus agur</em>, &lsquo;like a swallow, a crane&rsquo;, where the word is not the horse.',
+            ' &#11088; ' + _I38(True, 14) + ': <em>kesus agur</em>, &laquo;como golondrina, como grulla&raquo;, donde la palabra no es el caballo.'),
+    ('yonah', ' &#11088; ' + _I38(False, 14) + ': &lsquo;I moan like a dove&rsquo;.',
+              ' &#11088; ' + _I38(True, 14) + ': &laquo;gimo como paloma&raquo;.'),
+    ('arav', ' &#11088; ' + _I38(False, 14) + ': &lsquo;be my surety&rsquo;, a sick king asks God to stand surety.',
+             ' &#11088; ' + _I38(True, 14) + ': &laquo;s&eacute; mi fiador&raquo;, un rey enfermo pide a Dios que salga fiador.'),
+    ('chashaq', ' &#11088; ' + _I38(False, 17) + ': &lsquo;you have held my soul back in love from the pit&rsquo;.',
+                ' &#11088; ' + _I38(True, 17) + ': &laquo;has retenido mi alma con amor lejos del hoyo&raquo;.'),
+    ('yadah', ' &#11088; ' + _I38(False, 18) + ' and ' + _I38(False, 19) + ': Sheol does not give thanks; the living does.',
+              ' &#11088; ' + _I38(True, 18) + ' y ' + _I38(True, 19) + ': el Seol no da gracias; el viviente s&iacute;.'),
+    ('bor', ' &#11088; ' + _I38(False, 18) + ': &lsquo;those who go down to the pit&rsquo;.',
+            ' &#11088; ' + _I38(True, 18) + ': &laquo;los que descienden al hoyo&raquo;.'),
+    ('sabar', ' &#11088; ' + _I38(False, 18) + ': the dead cannot look with hope for God&rsquo;s truth.',
+              ' &#11088; ' + _I38(True, 18) + ': los muertos no pueden mirar con esperanza la verdad de Dios.'),
+    ('nagan', ' &#11088; ' + _I38(False, 20) + ': &lsquo;we will play my songs on stringed instruments&rsquo;.',
+              ' &#11088; ' + _I38(True, 20) + ': &laquo;tocaremos mis cantos con instrumentos de cuerda&raquo;.'),
+    ('teenah', ' &#11088; ' + _I38(False, 21) + ': the cake of figs laid on the boil.',
+               ' &#11088; ' + _I38(True, 21) + ': la torta de higos puesta sobre la &uacute;lcera.'),
+    ('shechin', ' &#11088; ' + _I38(False, 21) + ': the boil on which Hezekiah&rsquo;s fig cake is laid.',
+                ' &#11088; ' + _I38(True, 21) + ': la &uacute;lcera sobre la que se pone la torta de higos de Ezequ&iacute;as.'),
+]:
+    _dict155_en(_slug, add=_en); _dict155_es(_slug, add=_es)
+
+for _slug, _en, _es in [
+    ('hezekiah', ' &#11088; ' + _I38(False, 1) + ' (now on these pages): sick to death, he turns his face to the wall, is given fifteen years, and writes a song.',
+                 ' &#11088; ' + _I38(True, 1) + ' (ya en estas p&aacute;ginas): enfermo de muerte, vuelve el rostro a la pared, recibe quince a&ntilde;os y escribe un canto.'),
+    ('ahaz', ' &#11088; ' + _I38(False, 8) + ' (now on these pages): the shadow goes back on the steps of Ahaz.',
+             ' &#11088; ' + _I38(True, 8) + ' (ya en estas p&aacute;ginas): la sombra retrocede en los escalones de Acaz.'),
+]:
+    _ency155_en(_slug, add=_en); _ency155_es(_slug, add=_es)
+
+for _slug, _v in (('hezekiah', 1), ('ahaz', 8), ('isaiah', 1)):
+    _hit = [_e for _e in ENCYCLOPEDIA if _e['slug'] == _slug]
+    assert _hit, _slug
+    if ('Isaiah', 38, _v) not in _hit[0]['refs']:
+        _hit[0]['refs'] = list(_hit[0]['refs']) + [('Isaiah', 38, _v)]
+
+CHRON_CHAPTERS["isa38"] = dict(era='monarchy',
+    when='Hezekiah told to put his house in order, a prayer to the wall, fifteen years added and the city promised, the shadow turned back ten steps on the steps of Ahaz, and the song written after the sickness.',
+    clock='The chapter names Hezekiah and gives no year. It is read with 2 Kings 20, where the same story stands without the song; the dating of his illness is reported here and not checked.')
+CHAPTER_ART["isa38"] = [dict(
+    file="luyken-shadow-turned-back-hezekiah.jpg",
+    title="Hezekiah, sick, is given a sign (2 Kings 20)", title_es="Ezequ&iacute;as, enfermo, recibe una se&ntilde;al (2 Reyes 20)",
+    artist="Jan Luyken (publisher Christoph Weigel)", artist_es="Jan Luyken (editor Christoph Weigel)", year="1708", year_es="1708",
+    location="Rijksmuseum", location_es="Rijksmuseum",
+    alt="An etching of a king lying ill in a curtained bed while a bearded prophet stands beside him with one arm stretched toward an arched doorway, where a sundial hangs on a column.",
+    alt_es="Aguafuerte de un rey enfermo en una cama con cortinas, y un profeta barbado a su lado con un brazo extendido hacia un portal con arcos, donde un reloj de sol cuelga de una columna.",
+    note="From a Bible-picture book of 1708, captioned in Dutch with the 2 Kings 20 reference. Isaiah 38 gives the sign as steps, not a sundial; the artist shows a dial.",
+    note_es="De un libro de im&aacute;genes b&iacute;blicas de 1708, con pie en holand&eacute;s y la referencia a 2 Reyes 20. Isa&iacute;as 38 da la se&ntilde;al como escalones, no como reloj de sol; el artista muestra un reloj.",
+    license="CC0 (Rijksmuseum, public domain)",
+    source_url="https://commons.wikimedia.org/wiki/File:Schaduw_op_zonnewijzer_teruggezet_voor_Hizkia,_RP-P-OB-45.371.jpg",
+)]
