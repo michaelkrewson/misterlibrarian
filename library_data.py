@@ -76851,3 +76851,98 @@ CHAPTER_ART["isa29"] = [dict(
 CHRON_CHAPTERS["isa29"] = dict(era='monarchy',
     when='A woe on Ariel, the city where David camped: a siege, a crowd like chaff and a dream, a people drunk without wine under a spirit of deep sleep, a sealed book, and a word that Jacob will not now be ashamed.',
     clock='The chapter names no king or year. It stands in the book of Isaiah son of Amoz, of the eighth century BC, and it is filed there. When it was spoken is disputed.')
+
+# --- Isaiah 34 -------------------------------------------------------------
+def _I34(es, v):
+    return '<a href="isaiah-34.%shtml#v34-%d">%s 34:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
+
+DICTIONARY.append(('nabel', 'nabel', 'נָבֵל', 'nabel', 'TO WITHER &mdash; to sink, droop and fall, as a leaf or flower does. <span data-heb-read="נבל">The verb, which BDB lists as one root with the sense &lsquo;wither and fall, fade&rsquo;, runs through</span> ' + _I34(False, 4) + ' three times in one verse: the host of heaven &lsquo;will wither, as a leaf withers from the vine, and as a shriveled fig from the fig tree&rsquo;. It is the verb of <a href="isaiah-1.html#v30">Isaiah 1:30</a>, <a href="isaiah-24.html#v24-4">24:4</a> and <a href="isaiah-40.html#v40-7">40:7</a>. &#9888; Not to be confused with <a href="dictionary.html#naval">naval</a>, &lsquo;fool&rsquo;, or <a href="dictionary.html#nevel">nevel</a>, &lsquo;jar&rsquo; and &lsquo;harp&rsquo;: the lexicons keep them as separate roots, though the three consonants are the same.', ('Isaiah', 34, 4)))
+DICTIONARY_ES['nabel'] = ('nabel', 'MARCHITARSE &mdash; caer, decaer y desplomarse, como lo hace una hoja o una flor. <span data-heb-read="נבל">El verbo, que BDB trae como una sola ra&iacute;z con el sentido &laquo;marchitarse y caer, desvanecerse&raquo;, recorre</span> ' + _I34(True, 4) + ' tres veces en un mismo vers&iacute;culo: el ej&eacute;rcito del cielo &laquo;se marchitar&aacute;, como se marchita la hoja de la vid, y como el higo seco de la higuera&raquo;. Es el verbo de <a href="isaiah-1.es.html#v30">Isa&iacute;as 1:30</a>, <a href="isaiah-24.es.html#v24-4">24:4</a> y <a href="isaiah-40.es.html#v40-7">40:7</a>. &#9888; No debe confundirse con <a href="diccionario.html#naval">naval</a>, &laquo;necio&raquo;, ni con <a href="diccionario.html#nevel">nevel</a>, &laquo;odre&raquo; y &laquo;arpa&raquo;: los l&eacute;xicos los mantienen como ra&iacute;ces distintas, aunque las tres consonantes son las mismas.')
+
+DICTIONARY.append(('chatsir', 'chatsir', 'חָצִיר', 'chatsir', 'GRASS &mdash; green herbage, the food of animals and the standing picture of what does not last: &lsquo;The grass withers, the flower fades&rsquo; (<a href="isaiah-40.html#v40-7">Isaiah 40:7</a>). &#9888; At ' + _I34(False, 13) + ', &lsquo;a dwelling of jackals, <em>chatsir</em> for the daughters of the ostrich&rsquo;, the same letters have long been read as &lsquo;court&rsquo; (<em>chatser</em>), and BDB gives the verse a separate entry, &lsquo;settled abode or haunt&rsquo;, as a variant of that word or a textual error. This page keeps &lsquo;grass&rsquo;, as the Hebrew is pointed; the neighbouring <a href="isaiah-35.html#v35-7">Isaiah 35:7</a> has the same word beside &lsquo;reed and papyrus&rsquo;.', ('Isaiah', 34, 13)))
+DICTIONARY_ES['chatsir'] = ('chatsir', 'HIERBA &mdash; el verdor que come el ganado y la imagen constante de lo que no dura: &laquo;La hierba se seca, y la flor se marchita&raquo; (<a href="isaiah-40.es.html#v40-7">Isa&iacute;as 40:7</a>). &#9888; En ' + _I34(True, 13) + ', &laquo;morada de chacales, <em>chatsir</em> para las hijas del avestruz&raquo;, las mismas letras se han le&iacute;do desde antiguo como &laquo;patio&raquo; (<em>chatser</em>), y BDB da al vers&iacute;culo una entrada aparte, &laquo;morada o refugio establecido&raquo;, como variante de esa palabra o error de texto. Esta p&aacute;gina conserva &laquo;hierba&raquo;, tal como est&aacute; puntuado el hebreo; <a href="isaiah-35.es.html#v35-7">Isa&iacute;as 35:7</a> tiene la misma palabra junto a &laquo;ca&ntilde;a y papiro&raquo;.')
+
+DICTIONARY.append(('lilit', 'lilit', 'לִילִית', 'lilit', 'LILITH &mdash; the name of a night creature. <span data-heb="לילית">It stands in one verse of the Hebrew Bible</span>, ' + _I34(False, 14) + ': &lsquo;yes, there Lilith will rest, and find for herself a place of repose&rsquo;, among the beasts of Edom&rsquo;s ruin. BDB calls her a female night-demon haunting desolate Edom, probably borrowed from the Babylonian <em>lilitu</em>; Klein calls her a wicked female demon and also gives &lsquo;night owl&rsquo;. &#9888; The versions disagree: &lsquo;screech owl&rsquo;, &lsquo;night-monster&rsquo;, &lsquo;night creatures&rsquo;, &lsquo;lamia&rsquo;. The Lilith of later Jewish legend is a different matter and is not checked here.', ('Isaiah', 34, 14)))
+DICTIONARY_ES['lilit'] = ('lilit', 'LILIT &mdash; el nombre de una criatura nocturna. <span data-heb="לילית">Est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, ' + _I34(True, 14) + ': &laquo;s&iacute;, all&iacute; reposar&aacute; Lilit, y hallar&aacute; para s&iacute; un lugar de descanso&raquo;, entre las bestias de la ruina de Edom. BDB la llama una demonia nocturna que ronda el desolado Edom, probablemente tomada del babil&oacute;nico <em>lilitu</em>; Klein la llama un demonio femenino perverso y da tambi&eacute;n &laquo;b&uacute;ho nocturno&raquo;. &#9888; Las versiones discrepan: &laquo;lechuza&raquo;, &laquo;monstruo nocturno&raquo;, &laquo;aves nocturnas&raquo;, &laquo;lamia&raquo;. La Lilit de la leyenda juda posterior es otra cosa y aqu&iacute; no se comprueba.')
+
+DICTIONARY.append(('qippoz', 'qippoz', 'קִפּוֹז', 'qippoz', 'AN ARROW-SNAKE, probably &mdash; the creature that nests in Edom&rsquo;s ruin and lays eggs. <span data-heb="קפוז">It stands in one verse of the Hebrew Bible</span>, ' + _I34(False, 15) + '. BDB gives &lsquo;arrow-snake&rsquo; for it, from an Arabic cognate, and Klein &lsquo;a kind of bird, probably arrowsnake&rsquo;; BDB notes that the snake does not brood its eggs and that an owl has been proposed. &#9888; The shelf prints &lsquo;great owl&rsquo;, &lsquo;owl&rsquo;, &lsquo;dart-snake&rsquo; and &lsquo;arrow snake&rsquo;. It stands beside <a href="dictionary.html#qippod">qippod</a>, the porcupine or hedgehog or bittern of verse 11, a different word.', ('Isaiah', 34, 15)))
+DICTIONARY_ES['qippoz'] = ('qippoz', 'UNA SERPIENTE FLECHA, probablemente &mdash; la criatura que anida en la ruina de Edom y pone huevos. <span data-heb="קפוז">Est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, ' + _I34(True, 15) + '. BDB da &laquo;serpiente flecha&raquo;, a partir de un cognado &aacute;rabe, y Klein &laquo;una clase de ave, probablemente serpiente flecha&raquo;; BDB anota que la serpiente no empolla sus huevos y que se ha propuesto un b&uacute;ho. &#9888; El estante trae &laquo;b&uacute;ho&raquo;, &laquo;cuclillo&raquo; y &laquo;culebra veloz&raquo;. Va junto a <a href="diccionario.html#qippod">qippod</a>, el erizo (o puercoespín, o avetoro) del vers&iacute;culo 11, que es otra palabra.')
+
+for _slug, _en, _es in [
+    ('cherem', ' &#11088; ' + _I34(False, 2) + ' and ' + _I34(False, 5) + ': the nations, and Edom, devoted to destruction.',
+               ' &#11088; ' + _I34(True, 2) + ' y ' + _I34(True, 5) + ': las naciones, y Edom, consagradas a la destrucci&oacute;n.'),
+    ('galal', ' &#11088; ' + _I34(False, 4) + ': the heavens &lsquo;rolled up like a scroll&rsquo;.',
+              ' &#11088; ' + _I34(True, 4) + ': los cielos &laquo;se enrollar&aacute;n como un rollo&raquo;.'),
+    ('sefer', ' &#11088; ' + _I34(False, 4) + ' and ' + _I34(False, 16) + ': the heavens rolled like a scroll, and &lsquo;the book of Jehovah&rsquo; to be read.',
+              ' &#11088; ' + _I34(True, 4) + ' y ' + _I34(True, 16) + ': los cielos enrollados como un rollo, y &laquo;el libro de Jehov&aacute;&raquo; que se ha de leer.'),
+    ('ravah', ' &#11088; ' + _I34(False, 5) + ' and ' + _I34(False, 7) + ': the sword drunk with its fill in the heavens, and the land drunk with blood.',
+              ' &#11088; ' + _I34(True, 5) + ' y ' + _I34(True, 7) + ': la espada embriagada en los cielos, y la tierra embriagada de sangre.'),
+    ('zevach', ' &#11088; ' + _I34(False, 6) + ': Jehovah&rsquo;s sacrifice in Bozrah, the feast turned round.',
+               ' &#11088; ' + _I34(True, 6) + ': el sacrificio de Jehov&aacute; en Bosra, el banquete al rev&eacute;s.'),
+    ('chelev', ' &#11088; ' + _I34(False, 6) + ' and ' + _I34(False, 7) + ': the sword and the dust made fat with fat.',
+               ' &#11088; ' + _I34(True, 6) + ' y ' + _I34(True, 7) + ': la espada y el polvo engordados de grasa.'),
+    ('reem', ' &#11088; ' + _I34(False, 7) + ': the wild oxen go down with the bulls.',
+             ' &#11088; ' + _I34(True, 7) + ': los toros salvajes bajan con los novillos.'),
+    ('naqam', ' &#11088; ' + _I34(False, 8) + ': &lsquo;a day of vengeance&rsquo;, with <em>shillumim</em>, repayments.',
+              ' &#11088; ' + _I34(True, 8) + ': &laquo;un d&iacute;a de venganza&raquo;, con <em>shillumim</em>, pagos.'),
+    ('shalam', ' &#11088; ' + _I34(False, 8) + ': &lsquo;a year of repayments&rsquo; (<em>shillumim</em>).',
+               ' &#11088; ' + _I34(True, 8) + ': &laquo;un a&ntilde;o de pagos&raquo; (<em>shillumim</em>).'),
+    ('riv', ' &#11088; ' + _I34(False, 8) + ': &lsquo;the lawsuit of Zion&rsquo;.',
+            ' &#11088; ' + _I34(True, 8) + ': &laquo;el pleito de Si&oacute;n&raquo;.'),
+    ('gofrit', ' &#11088; ' + _I34(False, 9) + ': Edom&rsquo;s dust turned to sulfur.',
+               ' &#11088; ' + _I34(True, 9) + ': el polvo de Edom vuelto azufre.'),
+    ('netsach', ' &#11088; ' + _I34(False, 10) + ': &lsquo;for ever and ever&rsquo; (<em>lenetsach netsachim</em>).',
+                ' &#11088; ' + _I34(True, 10) + ': &laquo;para siempre&raquo; (<em>lenetsach netsachim</em>).'),
+    ('qaat', ' &#11088; ' + _I34(False, 11) + ': the pelican that takes possession of the ruin.',
+             ' &#11088; ' + _I34(True, 11) + ': el pel&iacute;cano que toma posesi&oacute;n de la ruina.'),
+    ('qippod', ' &#11088; ' + _I34(False, 11) + ': the porcupine beside the pelican.',
+               ' &#11088; ' + _I34(True, 11) + ': el erizo junto al pel&iacute;cano.'),
+    ('qav', ' &#11088; ' + _I34(False, 11) + ' and ' + _I34(False, 17) + ': the line that measures the ruin, then divides it.',
+            ' &#11088; ' + _I34(True, 11) + ' y ' + _I34(True, 17) + ': el cordel que mide la ruina, y luego la reparte.'),
+    ('tohu', ' &#11088; ' + _I34(False, 11) + ': &lsquo;the line of formlessness&rsquo;, <em>tohu</em> beside <em>bohu</em>.',
+             ' &#11088; ' + _I34(True, 11) + ': &laquo;el cordel de lo informe&raquo;, <em>tohu</em> junto a <em>bohu</em>.'),
+    ('tannim', ' &#11088; ' + _I34(False, 13) + ' (now on these pages): &lsquo;a dwelling of jackals&rsquo; in Edom&rsquo;s ruin.',
+               ' &#11088; ' + _I34(True, 13) + ' (ya en estas p&aacute;ginas): &laquo;morada de chacales&raquo; en la ruina de Edom.'),
+    ('yaanah', ' &#11088; ' + _I34(False, 13) + ' (now on these pages): &lsquo;grass for the daughters of the ostrich&rsquo;.',
+               ' &#11088; ' + _I34(True, 13) + ' (ya en estas p&aacute;ginas): &laquo;hierba para las hijas del avestruz&raquo;.'),
+    ('seirim', ' &#11088; ' + _I34(False, 14) + ': the goat-demon that calls to its fellow.',
+               ' &#11088; ' + _I34(True, 14) + ': el demonio cabr&iacute;o que llama a su compa&ntilde;ero.'),
+    ('ruach', ' &#11088; ' + _I34(False, 16) + ': &lsquo;his spirit &mdash; it has gathered them&rsquo;.',
+              ' &#11088; ' + _I34(True, 16) + ': &laquo;su esp&iacute;ritu, &eacute;l las ha reunido&raquo;.'),
+    ('goral', ' &#11088; ' + _I34(False, 17) + ': Jehovah casts the lot for the creatures of the ruin.',
+              ' &#11088; ' + _I34(True, 17) + ': Jehov&aacute; echa la suerte a las criaturas de la ruina.'),
+]:
+    _dict155_en(_slug, add=_en); _dict155_es(_slug, add=_es)
+
+ENCYCLOPEDIA_ES['bozrah'] = ('Bosra', 'La ciudad principal del norte de EDOM, y la que los profetas nombran cuando quieren decir el poder de Edom: Am&oacute;s quema sus ciudadelas (1:12), Jerem&iacute;as 49:13 la declara desolaci&oacute;n, oprobio y ruina, e Isa&iacute;as 63:1 tiene a una figura que viene de Bosra con vestidos te&ntilde;idos de rojo. Es una de las ocho sedes reales de la lista de reyes edomitas de G&eacute;nesis 36:33. Se identifica con Buseirah, en el sur de Jordania, excavada en la d&eacute;cada de 1970. &#11088; ' + _I34(True, 6) + ': Jehov&aacute; tiene un sacrificio en Bosra, y una gran matanza en la tierra de Edom.')
+for _slug, _en, _es in [
+    ('edom', ' &#11088; ' + _I34(False, 5) + ' and ' + _I34(False, 6) + ' (now on these pages): the sword comes down on Edom, the people devoted to destruction, with a sacrifice in Bozrah.',
+             ' &#11088; ' + _I34(True, 5) + ' y ' + _I34(True, 6) + ' (ya en estas p&aacute;ginas): la espada desciende sobre Edom, el pueblo consagrado a la destrucci&oacute;n, con un sacrificio en Bosra.'),
+    ('bozrah', ' &#11088; ' + _I34(False, 6) + ' (now on these pages): &lsquo;Jehovah has a sacrifice in Bozrah&rsquo;.',
+               ' &#11088; ' + _I34(True, 6) + ' (ya en estas p&aacute;ginas): &laquo;Jehov&aacute; tiene un sacrificio en Bosra&raquo;.'),
+    ('zion', ' &#11088; ' + _I34(False, 8) + ' (now on these pages): &lsquo;the lawsuit of Zion&rsquo;.',
+             ' &#11088; ' + _I34(True, 8) + ' (ya en estas p&aacute;ginas): &laquo;el pleito de Si&oacute;n&raquo;.'),
+]:
+    _ency155_en(_slug, add=_en); _ency155_es(_slug, add=_es)
+
+for _slug, _v in (('edom', 5), ('bozrah', 6), ('zion', 8)):
+    _hit = [_e for _e in ENCYCLOPEDIA if _e['slug'] == _slug]
+    assert _hit, _slug
+    if ('Isaiah', 34, _v) not in _hit[0]['refs']:
+        _hit[0]['refs'] = list(_hit[0]['refs']) + [('Isaiah', 34, _v)]
+
+CHRON_CHAPTERS["isa34"] = dict(era='monarchy',
+    when='The nations summoned to hear a sentence; the heavens rolled up like a scroll; a sword drunk in the heavens comes down on Edom; a day of vengeance, a year of repayments; Edom&rsquo;s streams turned to pitch; the ruin given, by lot and line, to the creatures of the wild.',
+    clock='The chapter names no king or year. It stands in the book of Isaiah son of Amoz, of the eighth century BC, and it is filed there; some scholars place chapters 34 and 35 after the exile, which is reported here and not checked.')
+CHAPTER_ART["isa34"] = [dict(
+    file="roberts-petra-eastern-end-of-the-valley.jpg",
+    title="Petra, Eastern End of the Valley", title_es="Petra, extremo oriental del valle",
+    artist="David Roberts", artist_es="David Roberts", year="1839", year_es="1839",
+    location="Cleveland Museum of Art", location_es="Cleveland Museum of Art",
+    alt="A hand-coloured lithograph of tall rock-cut tomb facades carved into a pale cliff, with a small caravan of camels and riders on the dry ground in front.",
+    alt_es="Litograf&iacute;a coloreada a mano de altas fachadas de tumbas talladas en un risco p&aacute;lido, con una peque&ntilde;a caravana de camellos y jinetes en el suelo seco, al frente.",
+    note="Petra lay in the old country of Edom, and nineteenth-century travellers went there with Isaiah 34 and Jeremiah 49 in mind. The picture shows the rock and the emptiness, not Bozrah, and not the ruin the chapter describes.",
+    note_es="Petra estaba en el antiguo pa&iacute;s de Edom, y los viajeros del siglo XIX iban all&iacute; con Isa&iacute;as 34 y Jerem&iacute;as 49 en mente. La imagen muestra la roca y el vac&iacute;o, no Bosra, ni la ruina que describe el cap&iacute;tulo.",
+    license="CC0 (Cleveland Museum of Art Open Access)",
+    source_url="https://commons.wikimedia.org/wiki/File:David_Roberts_-_Petra,_Eastern_End_of_the_Valley_-_1927.127_-_Cleveland_Museum_of_Art.jpg",
+)]
