@@ -67532,7 +67532,7 @@ for _k, _v in _ENC19_ES.items():
     ENCYCLOPEDIA_ES[_k] = _v
 
 CHRON_CHAPTERS["2kgs19"] = dict(era="monarchy",
-    when="The reign of Hezekiah of Judah, in the time of Sennacherib of Assyria; the book dates the campaign in 2 Kings 18:13 (not yet on these pages).",
+    when="The reign of Hezekiah of Judah, in the time of Sennacherib of Assyria; the book dates the campaign in <a href=\"2-kings-18.html#v18-13\">2 Kings 18:13</a> (now on these pages).",
     clock="This chapter gives no dates. Dates for Sennacherib&rsquo;s campaign and death come from sources outside the Bible that are not checked here.")
 
 CHAPTER_ART["2kgs19"] = [dict(
@@ -77429,6 +77429,89 @@ CHAPTER_ART["isa42"] = [dict(
     license="CC0 (public domain dedication)",
     source_url="https://commons.wikimedia.org/wiki/File:Oil_Lamps,_Levant,_-9-10_Hellenistic,_-11-12_Herodian_(10450515293).jpg",
 )]
+
+# --- 2 Kings 18 ------------------------------------------------------------------------------------------------
+def _K18(es, v=1, txt=None):
+    return '<a href="2-kings-18.%shtml#v18-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 18:%d' % ('2 Reyes' if es else '2 Kings', v)))
+
+for _slug, _v in (('hezekiah', 1), ('ahaz', 1), ('sennacherib', 13), ('assyria', 9), ('samaria', 9), ('philistines', 8), ('gaza', 8), ('lachish', 14), ('rabshakeh', 17), ('upper-pool', 17), ('eliakim', 18), ('shebna', 18), ('egypt', 21), ('hamath', 34), ('arpad', 34)):
+    _hit = [_e for _e in ENCYCLOPEDIA if _e['slug'] == _slug]
+    assert _hit, _slug
+    assert _slug in ENCYCLOPEDIA_ES, _slug
+    if ('2 Kings', 18, _v) not in _hit[0]['refs']:
+        _hit[0]['refs'] = list(_hit[0]['refs']) + [('2 Kings', 18, _v)]
+
+for _slug, _v, _en, _es in (
+    ('hezekiah', 4, 'he takes away the high places, breaks the standing stones, cuts down the Asherah and crushes the bronze serpent', 'quita los lugares altos, rompe las piedras alzadas, corta la Asera y desmenuza la serpiente de bronce'),
+    ('sennacherib', 13, 'in Hezekiah&rsquo;s fourteenth year he goes up against all the fortified cities of Judah and takes them', 'en el a&ntilde;o catorce de Ezequ&iacute;as sube contra todas las ciudades fortificadas de Jud&aacute; y las toma'),
+    ('lachish', 14, 'Hezekiah sends to the king of Assyria at Lachish: &lsquo;I have sinned&rsquo;', 'Ezequ&iacute;as env&iacute;a a Laquis al rey de Asiria: &laquo;He faltado&raquo;'),
+    ('rabshakeh', 17, 'the king of Assyria sends him with the Tartan and the Rab-saris, from Lachish, with a weighty force', 'el rey de Asiria lo env&iacute;a con el Tart&aacute;n y el Rabsaris, desde Laquis, con una fuerza de peso'),
+    ('upper-pool', 17, 'the three officers take their stand at the conduit of the upper pool, on the highway of the Fuller&rsquo;s Field', 'los tres oficiales se ponen de pie ante el acueducto del estanque de arriba, en la calzada del Campo del Lavandero'),
+    ('eliakim', 18, 'Eliakim son of Hilkiah, who is over the household, goes out to the three officers', 'Eliaquim hijo de Hilc&iacute;as, el que est&aacute; sobre la casa, sale a los tres oficiales'),
+    ('shebna', 18, 'Shebna the scribe goes out with Eliakim and Joah', 'Sebna el escriba sale con Eliaquim y Joa'),
+    ('hamath', 34, 'the envoy asks where the gods of Hamath and Arpad are', 'el enviado pregunta d&oacute;nde est&aacute;n los dioses de Hamat y de Arfad'),
+    ('arpad', 34, 'named again beside Hamath, with Sepharvaim, Hena and Ivvah', 'nombrada otra vez junto a Hamat, con Sefarvaim, Hena e Iva'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _K18(False, _v) + ' (now on these pages): ' + _en + '.')
+    _enc_l4_es(_slug, ' &#11088; ' + _K18(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+def _encold2(_slug, _oen, _nen, _oes, _nes):
+    for _e in ENCYCLOPEDIA:
+        if _e['slug'] == _slug:
+            _e['desc'] = _one155(_e['desc'], _oen, _nen)
+    _n, _d = ENCYCLOPEDIA_ES[_slug]
+    ENCYCLOPEDIA_ES[_slug] = (_n, _one155(_d, _oes, _nes))
+_encold2('hezekiah', 'His earlier reign and his illness are in chapters not yet on these pages (2 Kings 18 and 20).', 'His earlier reign is at ' + _K18(False, 1, '2 Kings 18') + ' (now on these pages), and his illness is told at <a href=\"isaiah-38.html\">Isaiah 38</a> (now on these pages) and 2 Kings 20 (not yet on these pages).',
+         'Su reinado anterior y su enfermedad est&aacute;n en cap&iacute;tulos todav&iacute;a no en estas p&aacute;ginas (2 Reyes 18 y 20).', 'Su reinado anterior est&aacute; en ' + _K18(True, 1, '2 Reyes 18') + ' (ya en estas p&aacute;ginas), y su enfermedad se cuenta en <a href=\"isaiah-38.es.html\">Isa&iacute;as 38</a> (ya en estas p&aacute;ginas) y en 2 Reyes 20 (todav&iacute;a no en estas p&aacute;ginas).')
+_encold2('rabshakeh', '(now on these pages) and in 2 Kings 18:17&ndash;37 (not yet).', '(now on these pages) and in ' + _K18(False, 17, '2 Kings 18:17&ndash;37') + ' (now on these pages).',
+         '(ya en estas p&aacute;ginas) y en 2 Reyes 18:17&ndash;37 (todav&iacute;a no).', '(ya en estas p&aacute;ginas) y en ' + _K18(True, 17, '2 Reyes 18:17&ndash;37') + ' (ya en estas p&aacute;ginas).')
+_encold2('upper-pool', ', now on these pages; 2 Kings 18:17, not yet)', ', now on these pages; ' + _K18(False, 17) + ', also now on these pages)',
+         ', ya en estas páginas; 2 Reyes 18:17, todavía no)', ', ya en estas páginas; ' + _K18(True, 17) + ', también ya en estas páginas)')
+
+_dict155_en('ratsats', old='(2 Kings 18:21, not yet on these pages)', new='(' + _K18(False, 21) + ', now on these pages)')
+_dict155_es('ratsats', old='(2 Reyes 18:21, todavía no en estas páginas)', new='(' + _K18(True, 21) + ', ya en estas páginas)')
+_encold2('queen-of-sheba', 'the army of Assyria (2 Kings 18:17, not yet on these pages)', 'the army of Assyria (' + _K18(False, 17) + ', now on these pages)',
+         'el ejército de Asiria (2 Reyes 18:17, todavía no en estas páginas)', 'el ejército de Asiria (' + _K18(True, 17) + ', ya en estas páginas)')
+
+for _slug, _v, _en, _es in (
+    ('bamah', 4, 'Hezekiah takes away the high places', 'Ezequ&iacute;as quita los lugares altos'),
+    ('asherah', 4, 'he cuts down the Asherah', 'corta la Asera'),
+    ('nachash', 4, 'the bronze serpent Moses made is crushed, and called Nehushtan', 'la serpiente de bronce que hizo Mois&eacute;s es desmenuzada y llamada Nehust&aacute;n'),
+    ('batach', 5, '&lsquo;He trusted in Jehovah, Israel&rsquo;s God&rsquo;, said of Hezekiah before the envoy turns the verb against him', '&laquo;En Jehov&aacute;, Dios de Israel, puso su confianza&raquo;, dicho de Ezequ&iacute;as antes de que el enviado vuelva el verbo contra &eacute;l'),
+    ('dabaq', 6, '&lsquo;he clung to Jehovah&rsquo;, said of Hezekiah', '&laquo;se uni&oacute; a Jehov&aacute;&raquo;, dicho de Ezequ&iacute;as'),
+    ('arav', 23, 'the envoy&rsquo;s &lsquo;pledge&rsquo;, offered with two thousand horses', 'el &laquo;trato de prendas&raquo; del enviado, ofrecido con dos mil caballos'),
+    ('qaneh', 21, '&lsquo;the staff of this crushed reed&rsquo;, Egypt, in the envoy&rsquo;s mouth', '&laquo;el b&aacute;culo de esta ca&ntilde;a cascada&raquo;, Egipto, en boca del enviado'),
+    ('ratsats', 21, 'Egypt is the staff of &lsquo;this crushed reed&rsquo; that pierces the hand that leans on it', 'Egipto es el b&aacute;culo de &laquo;esta ca&ntilde;a cascada&raquo; que traspasa la mano que se apoya en ella'),
+    ('mizbeach', 22, 'the envoy says Hezekiah has taken away Jehovah&rsquo;s altars', 'el enviado dice que Ezequ&iacute;as ha quitado los altares de Jehov&aacute;'),
+    ('mazkir', 18, 'Joah son of Asaph is the recorder who goes out with Eliakim and Shebna', 'Joa hijo de Asaf es el cronista que sale con Eliaquim y Sebna'),
+    ('berakhah', 31, '&lsquo;Make with me a blessing&rsquo;, the great king&rsquo;s offer', '&laquo;Hagan conmigo una bendici&oacute;n&raquo;, la oferta del gran rey'),
+    ('tirosh', 32, '&lsquo;land of grain and new wine, land of bread and vineyards&rsquo;, the land promised in exile', '&laquo;tierra de grano y de vino nuevo, tierra de pan y vi&ntilde;as&raquo;, la tierra prometida en el destierro'),
+    ('sut', 32, '&lsquo;he will entice you&rsquo;, says the envoy of Hezekiah', '&laquo;los seducir&aacute;&raquo;, dice el enviado de Ezequ&iacute;as'),
+    ('natsal', 29, 'the verb of the envoy&rsquo;s challenge, from verse 29 to the question about Jehovah delivering Jerusalem', 'el verbo del desaf&iacute;o del enviado, desde el vers&iacute;culo 29 hasta la pregunta sobre Jehov&aacute; librando a Jerusal&eacute;n'),
+    ('kaved', 17, 'the king of Assyria sends the three officers with a weighty force', 'el rey de Asiria env&iacute;a a los tres oficiales con una fuerza de peso'),
+    ('chayil', 17, 'the army of Assyria is a weighty force', 'el ej&eacute;rcito de Asiria es una fuerza de peso'),
+):
+    assert _slug in DICTIONARY_ES, _slug
+    _dict155_en(_slug, add=' &#11088; ' + _K18(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _K18(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+_dict155_en('bittachon', old='2 Kings 18:19 (not yet) and ', new=_K18(False, 19) + ' (now on these pages) and ')
+_dict155_es('bittachon', old='2 Reyes 18:19 (todavía no) e ', new=_K18(True, 19) + ' (ya en estas páginas) e ')
+
+CHAPTER_ART["2kgs18"] = [dict(
+    file="lachish-archers-relief.jpg",
+    title="Assyrian archers, from the siege of Lachish relief", title_es="Arqueros asirios, del relieve del asedio de Laquis",
+    artist="Assyrian relief from Sennacherib&rsquo;s palace at Nineveh; photograph by Ywpark2003", artist_es="Relieve asirio del palacio de Senaquerib en N&iacute;nive; fotograf&iacute;a de Ywpark2003", year="about 700 BC", year_es="hacia el 700 a. C.",
+    location="British Museum", location_es="Museo Brit&aacute;nico",
+    alt="A weathered carved stone relief of rows of Assyrian soldiers drawing bows, in registers one above another.",
+    alt_es="Un relieve de piedra tallada y desgastada con filas de soldados asirios tensando arcos, en registros uno sobre otro.",
+    note="Verses 13&ndash;17: Sennacherib takes the fortified cities of Judah, and sends the Tartan, the Rab-saris and Rabshakeh from Lachish. The relief shows the siege of Lachish; its date is not read from the Bible text.",
+    note_es="Vers&iacute;culos 13&ndash;17: Senaquerib toma las ciudades fortificadas de Jud&aacute; y env&iacute;a al Tart&aacute;n, al Rabsaris y a Rabsaces desde Laquis. El relieve muestra el asedio de Laquis; su fecha no se lee en el texto b&iacute;blico.",
+    license="CC0 (public domain dedication)",
+    source_url="https://commons.wikimedia.org/wiki/File:Assyrian_Archers_and_Slingers_from_the_Siege_of_Lachish_Relief_British_Museum_124906.jpg",
+)]
+CHRON_CHAPTERS["2kgs18"] = dict(era='monarchy',
+    when='The reign of Hezekiah of Judah: his reforms and his trust in Jehovah, the fall of Samaria, Sennacherib&rsquo;s campaign against the fortified cities, the payment to Assyria, and the envoy at the upper pool.',
+    clock='The chapter dates itself by the years of Hoshea of Israel, and then to the fourteenth year of King Hezekiah. How those numbers fit together is not argued here.')
 # --- Isaiah 46 ------------------------------------------------------------------------------------------------
 def _I46(es, v=1, t=None):
     return '<a href="isaiah-46.%shtml#v46-%d">%s</a>' % ('es.' if es else '', v, t or '%s 46:%d' % ('Isa&iacute;as' if es else 'Isaiah', v))
