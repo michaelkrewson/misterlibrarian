@@ -49057,7 +49057,7 @@ DICTIONARY.extend([
      """MORSELS GULPED DOWN &mdash; or so the context suggests, since the sense of the word is uncertain. <span data-heb="מתלהמים">It stands in two verses of the Hebrew Bible</span>, <a href="proverbs-18.html#v18-8">Proverbs 18:8</a> (now on these pages) and its exact double (Proverbs 26:22, not yet on these pages), so there is no third passage to test it on. Because the words it describes &lsquo;go down into the inner rooms of the belly&rsquo;, most versions make them food: the ASV has &lsquo;dainty morsels&rsquo;, the NWT 1984 &lsquo;things to be swallowed greedily&rsquo;. The KJV has a different picture, &lsquo;wounds&rsquo;.""",
      ("Proverbs", 18, 8)),
     ("nisgav", "nisgav", "נִשְׂגָּב", "nisgav",
-     """SET ON HIGH &mdash; high out of reach, and so safe: a height no enemy can climb. ⭐ <a href="proverbs-18.html#v18-10">Proverbs 18:10&ndash;11</a> (now on these pages) uses it twice in a row: the righteous runs into the strong tower of Jehovah&rsquo;s name &lsquo;and is set on high&rsquo;, while the rich man&rsquo;s wealth is &lsquo;like a wall set on high &mdash; in his imagination&rsquo;. The psalmist uses it of knowledge he cannot climb to, &lsquo;it is high &mdash; I cannot reach it&rsquo; (<a href="psalms-139.html#v139-6">Psalm 139:6</a>, now on these pages). Elsewhere a psalm sets it beside the name again, &lsquo;his name alone is set on high&rsquo;, and Isaiah pictures a wall set on high whose breaking comes in an instant (Psalm 148:13 and Isaiah 30:13, not yet on these pages).""",
+     """SET ON HIGH &mdash; high out of reach, and so safe: a height no enemy can climb. ⭐ <a href="proverbs-18.html#v18-10">Proverbs 18:10&ndash;11</a> (now on these pages) uses it twice in a row: the righteous runs into the strong tower of Jehovah&rsquo;s name &lsquo;and is set on high&rsquo;, while the rich man&rsquo;s wealth is &lsquo;like a wall set on high &mdash; in his imagination&rsquo;. The psalmist uses it of knowledge he cannot climb to, &lsquo;it is high &mdash; I cannot reach it&rsquo; (<a href="psalms-139.html#v139-6">Psalm 139:6</a>, now on these pages). Elsewhere a psalm sets it beside the name again, &lsquo;his name alone is set on high&rsquo;, and Isaiah pictures a wall set on high whose breaking comes in an instant (Psalm 148:13 and <a href="isaiah-30.html#v30-13">Isaiah 30:13</a>, now on these pages).""",
      ("Proverbs", 18, 10)),
     ("ratson", "ratson", "רָצוֹן", "ratson",
      """GOODWILL, acceptance, pleasure &mdash; the favorable disposition of the one who receives a person; kept distinct in this translation from <em>chen</em>, favor. ⭐ <a href="proverbs-18.html#v18-22">Proverbs 18:22</a> (now on these pages): &lsquo;He who has found a wife has found good, and draws out goodwill from Jehovah&rsquo;. <span data-heb="ויפק רצון">That closing line stands in two verses of the Hebrew Bible</span>; the other is Wisdom&rsquo;s own promise, &lsquo;whoever finds me finds life, and draws out goodwill from Jehovah&rsquo; (<a href=\"proverbs-8.html#v8-35\">Proverbs 8:35</a>). The ASV has &lsquo;favor&rsquo;, the NWT 1984 &lsquo;goodwill&rsquo;.""",
@@ -49070,7 +49070,7 @@ DICTIONARY_ES["nirgan"] = ("nirgán",
 DICTIONARY_ES["mitlahamim"] = ("mitlahamim",
     """BOCADOS QUE SE TRAGAN CON AVIDEZ &mdash;o eso sugiere el contexto, porque el sentido de la palabra es incierto. <span data-heb="מתלהמים">Está en dos versículos de la Biblia hebrea</span>, <a href="proverbs-18.es.html#v18-8">Proverbios 18:8</a> (ya en estas páginas) y su doble exacto (Proverbios 26:22, todavía no en estas páginas), así que no hay un tercer pasaje con que probarla. Como las palabras que describe «bajan a las cámaras del vientre», la mayoría las hace comida: la RV60 tiene «bocados suaves», la TNM 1987 «cosas que han de tragarse vorazmente». La RV 1909 va por otro lado: «parecen blandas».""")
 DICTIONARY_ES["nisgav"] = ("nisgav",
-    """PUESTO EN ALTO &mdash;alto fuera de alcance, y por eso a salvo: una altura que ningún enemigo puede escalar. ⭐ <a href="proverbs-18.es.html#v18-10">Proverbios 18:10&ndash;11</a> (ya en estas páginas) lo usa dos veces seguidas: el justo corre a la torre fuerte del nombre de Jehová «y es puesto en alto», mientras los bienes del rico son «como muro puesto en alto, en su imaginación». El salmista lo usa del conocimiento al que no puede subir, «es alto — no puedo alcanzarlo» (<a href="psalms-139.es.html#v139-6">Salmo 139:6</a>, ya en estas páginas). En otro lugar un salmo lo pone otra vez junto al nombre, «solo su nombre es puesto en alto», e Isaías describe un muro puesto en alto cuya rotura llega en un instante (Salmo 148:13 e Isaías 30:13, todavía no en estas páginas).""")
+    """PUESTO EN ALTO &mdash;alto fuera de alcance, y por eso a salvo: una altura que ningún enemigo puede escalar. ⭐ <a href="proverbs-18.es.html#v18-10">Proverbios 18:10&ndash;11</a> (ya en estas páginas) lo usa dos veces seguidas: el justo corre a la torre fuerte del nombre de Jehová «y es puesto en alto», mientras los bienes del rico son «como muro puesto en alto, en su imaginación». El salmista lo usa del conocimiento al que no puede subir, «es alto — no puedo alcanzarlo» (<a href="psalms-139.es.html#v139-6">Salmo 139:6</a>, ya en estas páginas). En otro lugar un salmo lo pone otra vez junto al nombre, «solo su nombre es puesto en alto», e Isaías describe un muro puesto en alto cuya rotura llega en un instante (Salmo 148:13 e <a href="isaiah-30.es.html#v30-13">Isaías 30:13</a>, ya en estas páginas).""")
 DICTIONARY_ES["ratson"] = ("ratsón",
     """BENEVOLENCIA, aceptación, agrado &mdash;la disposición favorable de quien recibe a alguien; esta traducción la mantiene aparte de <em>jen</em>, el favor. ⭐ <a href="proverbs-18.es.html#v18-22">Proverbios 18:22</a> (ya en estas páginas): «El que ha hallado esposa ha hallado el bien, y obtiene benevolencia de Jehová». <span data-heb="ויפק רצון">Esa línea final está en dos versículos de la Biblia hebrea</span>; el otro es la promesa de la propia Sabiduría, «el que me halla, halla la vida, y obtiene benevolencia de Jehová» (<a href=\"proverbs-8.es.html#v8-35\">Proverbios 8:35</a>). La RV60 tiene «la benevolencia de Jehová», la TNM 1987 «buena voluntad».""")
 DICTIONARY_ES["armon"] = ("armón",
@@ -76580,6 +76580,97 @@ _dict155_en('chamman', old=' and 2 Chronicles 14:4 and 34:4, 7 (not yet on these
 _dict155_es('chamman', old=' y 2 Crónicas 14:4 y 34:4, 7 (todavía no en estas páginas)', new=' (ya en estas páginas) y 2 Crónicas 14:4 y 34:4, 7 (todavía no)')
 _dict155_en('livyatan', old='</a> is not yet on these pages; ', new='</a> now is; ')
 _dict155_es('livyatan', old='</a> todavía no está en estas páginas; ', new='</a> ya está; ')
+
+# --- Isaiah 30 -------------------------------------------------------------
+def _I30(es, v):
+    return '<a href="isaiah-30.%shtml#v30-%d">%s 30:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
+
+DICTIONARY.append(('chakah', 'chakah', 'חָכָה', 'chakah', 'TO WAIT, to wait for. The standard lexicons (BDB, Klein) give the simple Qal stem only here, in the participle <em>chokeh</em>, &lsquo;waiting&rsquo;, at ' + _I30(False, 18) + ', and it is Jehovah who waits: &lsquo;Jehovah waits to be gracious to you&rsquo;, and happy are all who wait for him. The same verb is used elsewhere in another stem, as in <a href="isaiah-8.html#v8-17">Isaiah 8:17</a>, where the prophet says he will wait for Jehovah. &#9888; A second waiting verb, <em>qavah</em>, is set beside it in that verse.', ('Isaiah', 30, 18)))
+DICTIONARY_ES['chakah'] = ('chakah', 'ESPERAR, aguardar. Los l&eacute;xicos habituales (BDB, Klein) dan el tronco simple (Qal) solo aqu&iacute;, en el participio <em>chokeh</em>, &laquo;esperando&raquo;, en ' + _I30(True, 18) + ', y es Jehov&aacute; quien espera: &laquo;Jehov&aacute; espera para tener piedad de ustedes&raquo;, y felices todos los que lo esperan. El mismo verbo se usa en otro tronco en otros lugares, como en <a href="isaiah-8.es.html#v8-17">Isa&iacute;as 8:17</a>, donde el profeta dice que esperar&aacute; a Jehov&aacute;. &#9888; Un segundo verbo de espera, <em>qavah</em>, se pone junto a &eacute;l en ese vers&iacute;culo.')
+
+for _slug, _en, _es in [
+    ('rahav', ' &#11088; ' + _I30(False, 7) + ': the noun is a nickname for Egypt, &lsquo;Rahab &mdash; they sit still&rsquo;.',
+             ' &#11088; ' + _I30(True, 7) + ': el sustantivo es un apodo de Egipto, &laquo;Rahab &mdash;ellos se quedan quietos&raquo;.'),
+    ('sorer', ' &#11088; ' + _I30(False, 1) + ': &lsquo;the stubborn sons&rsquo;, a whole people as the defiant son.',
+              ' &#11088; ' + _I30(True, 1) + ': &laquo;los hijos tercos&raquo;, todo un pueblo como el hijo rebelde.'),
+    ('massekhah', ' &#11088; ' + _I30(False, 1) + ' and ' + _I30(False, 22) + ': the covering spread in verse 1, the cast image of verse 22.',
+                  ' &#11088; ' + _I30(True, 1) + ' y ' + _I30(True, 22) + ': la cubierta tendida del vers&iacute;culo 1, la imagen fundida del 22.'),
+    ('maoz', ' &#11088; ' + _I30(False, 2) + ': they flee to the stronghold of Pharaoh.',
+             ' &#11088; ' + _I30(True, 2) + ': huyen a la fortaleza de Fara&oacute;n.'),
+    ('massa', ' &#11088; ' + _I30(False, 6) + ': &lsquo;the burden of the beasts of the Negev&rsquo;, and ' + _I30(False, 27) + ': the weight of smoke.',
+              ' &#11088; ' + _I30(True, 6) + ': &laquo;la carga de las bestias del N&eacute;guev&raquo;, y ' + _I30(True, 27) + ': el peso del humo.'),
+    ('negev', ' &#11088; ' + _I30(False, 6) + ': the caravan goes down through the Negev to Egypt.',
+              ' &#11088; ' + _I30(True, 6) + ': la caravana baja por el N&eacute;guev a Egipto.'),
+    ('behemah', ' &#11088; ' + _I30(False, 6) + ': the laden animals of the Negev caravan.',
+                ' &#11088; ' + _I30(True, 6) + ': los animales cargados de la caravana del N&eacute;guev.'),
+    ('saraf', ' &#11088; ' + _I30(False, 6) + ': the flying fiery serpent, among the dangers of the road.',
+              ' &#11088; ' + _I30(True, 6) + ': la serpiente ardiente voladora, entre los peligros del camino.'),
+    ('batach', ' &#11088; ' + _I30(False, 12) + ': they trust in extortion and what is crooked.',
+               ' &#11088; ' + _I30(True, 12) + ': conf&iacute;an en la extorsi&oacute;n y en lo torcido.'),
+    ('shever', ' &#11088; ' + _I30(False, 13) + ' and ' + _I30(False, 26) + ': the breaking of the wall and the pot, and the day Jehovah binds up his people&rsquo;s fracture.',
+               ' &#11088; ' + _I30(True, 13) + ' y ' + _I30(True, 26) + ': el quebranto del muro y de la vasija, y el d&iacute;a en que Jehov&aacute; venda la fractura de su pueblo.'),
+    ('shuv', ' &#11088; ' + _I30(False, 15) + ': &lsquo;in returning and rest you will be saved&rsquo;.',
+             ' &#11088; ' + _I30(True, 15) + ': &laquo;en volver y en reposo ser&aacute;n salvos&raquo;.'),
+    ('nachat', ' &#11088; ' + _I30(False, 15) + ': rest, set beside returning, as the way of rescue.',
+               ' &#11088; ' + _I30(True, 15) + ': el reposo, junto al volver, como camino de rescate.'),
+    ('qadosh', ' &#11088; ' + _I30(False, 11) + ', ' + _I30(False, 12) + ' and ' + _I30(False, 15) + ': &lsquo;the Holy One of Israel&rsquo;, whom the people ask to be taken out of their sight.',
+               ' &#11088; ' + _I30(True, 11) + ', ' + _I30(True, 12) + ' y ' + _I30(True, 15) + ': &laquo;el Santo de Israel&raquo;, a quien el pueblo pide que quiten de su vista.'),
+    ('tsur', ' &#11088; ' + _I30(False, 29) + ': pilgrims go up &lsquo;to the Rock of Israel&rsquo; with flutes.',
+             ' &#11088; ' + _I30(True, 29) + ': los peregrinos suben &laquo;a la Roca de Israel&raquo; con flautas.'),
+    ('sus', ' &#11088; ' + _I30(False, 16) + ': &lsquo;We will flee on horses&rsquo;, answered by &lsquo;so you will flee&rsquo;.',
+            ' &#11088; ' + _I30(True, 16) + ': &laquo;huiremos en caballos&raquo;, respondido por &laquo;por eso huir&aacute;n&raquo;.'),
+    ('qavah', ' &#11088; ' + _I30(False, 18) + ' has the other waiting verb, <em>chakah</em>, twice.',
+              ' &#11088; ' + _I30(True, 18) + ' tiene el otro verbo de espera, <em>chakah</em>, dos veces.'),
+    ('chanan', ' &#11088; ' + _I30(False, 18) + ' and ' + _I30(False, 19) + ': Jehovah waits to be gracious, and will be gracious at the sound of the cry.',
+               ' &#11088; ' + _I30(True, 18) + ' y ' + _I30(True, 19) + ': Jehov&aacute; espera para tener piedad, y tendr&aacute; piedad al o&iacute;r el clamor.'),
+    ('moreh', ' &#11088; ' + _I30(False, 20) + ': &lsquo;your Teacher&rsquo; will no longer hide.',
+              ' &#11088; ' + _I30(True, 20) + ': &laquo;tu Maestro&raquo; no se esconder&aacute; m&aacute;s.'),
+    ('shav', ' &#11088; ' + _I30(False, 28) + ': the nations sifted in a sieve of emptiness.',
+             ' &#11088; ' + _I30(True, 28) + ': las naciones cernidas en una criba de vac&iacute;o.'),
+    ('tof', ' &#11088; ' + _I30(False, 32) + ': timbrels and lyres beat time to the appointed staff.',
+            ' &#11088; ' + _I30(True, 32) + ': panderos y liras marcan el comp&aacute;s de la vara se&ntilde;alada.'),
+    ('kinnor', ' &#11088; ' + _I30(False, 32) + ': the lyre among the timbrels of the staff&rsquo;s strokes.',
+               ' &#11088; ' + _I30(True, 32) + ': la lira entre los panderos de los golpes de la vara.'),
+]:
+    _dict155_en(_slug, add=_en); _dict155_es(_slug, add=_es)
+
+ENCYCLOPEDIA.append({'slug': 'hanes', 'name': 'Hanes', 'kind': 'place', 'aliases': ['Hanes'], 'coords': (29.08, 30.93, 0.1),
+    'approx': True, 'modern': 'often identified with Ihnasya el-Medina (Heracleopolis) in middle Egypt; reported, not verified',
+    'refs': [('Isaiah', 30, 4)], 'videos': [],
+    'desc': 'A place in Egypt named in one verse of the Hebrew Bible: Judah&rsquo;s (or Pharaoh&rsquo;s) messengers &lsquo;reach Hanes&rsquo;, ' + _I30(False, 4) + ', set beside Zoan. It is often identified with a city in middle Egypt; that placing is reported here and not checked. &#9888; The site is not certain.'})
+ENCYCLOPEDIA_ES['hanes'] = ('Hanes', 'Lugar de Egipto nombrado en un solo vers&iacute;culo de la Biblia hebrea: los mensajeros de Jud&aacute; (o de Fara&oacute;n) &laquo;llegan a Hanes&raquo;, ' + _I30(True, 4) + ', junto a Zoan. Suele identificarse con una ciudad del Egipto medio; esa ubicaci&oacute;n se da aqu&iacute; como informada y no comprobada. &#9888; El sitio no es seguro.')
+
+for _slug, _en, _es in [
+    ('zoan', ' &#11088; ' + _I30(False, 4) + ' (now on these pages): &lsquo;his princes are in Zoan&rsquo;.',
+            ' &#11088; ' + _I30(True, 4) + ' (ya en estas p&aacute;ginas): &laquo;sus pr&iacute;ncipes est&aacute;n en Zoan&raquo;.'),
+    ('topheth', ' &#11088; ' + _I30(False, 33) + ' (now on these pages): Topheth &lsquo;has long been ready&rsquo; as a pyre, its fire fed by the breath of Jehovah.',
+                ' &#11088; ' + _I30(True, 33) + ' (ya en estas p&aacute;ginas): Tofet est&aacute; dispuesto desde hace tiempo como pira, avivada por el soplo de Jehov&aacute;.'),
+    ('egypt', ' &#11088; ' + _I30(False, 2) + ' (now on these pages): Judah goes down to Egypt for help without asking Jehovah.',
+              ' &#11088; ' + _I30(True, 2) + ' (ya en estas p&aacute;ginas): Jud&aacute; baja a Egipto por ayuda sin consultar a Jehov&aacute;.'),
+]:
+    _ency155_en(_slug, add=_en); _ency155_es(_slug, add=_es)
+
+for _slug, _v in (('zoan', 4), ('topheth', 33), ('egypt', 2), ('negev', 6), ('assyria', 31), ('zion', 19), ('jerusalem', 19)):
+    _hit = [_e for _e in ENCYCLOPEDIA if _e['slug'] == _slug]
+    assert _hit, _slug
+    if ('Isaiah', 30, _v) not in _hit[0]['refs']:
+        _hit[0]['refs'] = list(_hit[0]['refs']) + [('Isaiah', 30, _v)]
+
+CHRON_CHAPTERS["isa30"] = dict(era='monarchy',
+    when='Woe on the embassies that go down to Egypt; Egypt is nicknamed &lsquo;Rahab, who sits still&rsquo;; &lsquo;in returning and rest you will be saved&rsquo;; Jehovah waits to be gracious; the name of Jehovah comes from afar; Topheth is made ready.',
+    clock='The chapter names no king or year. It is commonly tied to Judah&rsquo;s search for Egyptian help against Assyria around 705&ndash;701 BC; that dating is reported here and not checked.')
+CHAPTER_ART["isa30"] = [dict(
+    file="tissot-valley-of-hinnom.jpg",
+    title="Valley of Hinnom", title_es="Valle de Hinn&oacute;n",
+    artist="James Tissot", artist_es="James Tissot", year="c. 1886&ndash;1894", year_es="h. 1886&ndash;1894",
+    location="Brooklyn Museum", location_es="Brooklyn Museum",
+    alt="A pen-and-ink drawing of a rocky path winding down a narrow valley between a cliff on the left and an olive-dotted slope on the right.",
+    alt_es="Dibujo a pluma de un sendero rocoso que baja por un valle estrecho entre un risco a la izquierda y una ladera con olivos a la derecha.",
+    note="The valley south of Jerusalem where Topheth lay (verse 33), as Tissot drew it from life; the drawing shows the landscape, not the pyre.",
+    note_es="El valle al sur de Jerusal&eacute;n donde estaba Tofet (vers&iacute;culo 33), tal como Tissot lo dibuj&oacute; del natural; el dibujo muestra el paisaje, no la pira.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Valley_of_Hinnom_(Vall%C3%A9e_de_Hinon)_-_James_Tissot.jpg",
+)]
 # --- Isaiah 31 ------------------------------------------------------------------------------------------------
 def _I31(es, v=1, t=None):
     return '<a href="isaiah-31.%shtml#v31-%d">%s</a>' % ('es.' if es else '', v, t or '%s 31:%d' % ('Isa&iacute;as' if es else 'Isaiah', v))
