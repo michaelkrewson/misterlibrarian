@@ -76975,3 +76975,69 @@ CHAPTER_ART["isa33"] = [dict(
 CHRON_CHAPTERS["isa33"] = dict(era='monarchy',
     when='A despoiler is despoiled; the peoples flee at the sound of Jehovah rising; Lebanon, Sharon, Bashan and Carmel are stripped; the one who walks in righteousness lives on the heights; Zion is a tent that will not be moved beside a place of broad rivers.',
     clock='The chapter names no king and no nation and gives no date. It is filed under the monarchy, in the lifetime of Isaiah, whose book it stands in.')
+# --- Isaiah 37 ------------------------------------------------------------------------------------------------
+def _I37(es, v=1, t=None):
+    return '<a href="isaiah-37.%shtml#v37-%d">%s</a>' % ('es.' if es else '', v, t or '%s 37:%d' % ('Isa&iacute;as' if es else 'Isaiah', v))
+
+def _sub37(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub37('Isaiah 37:32 (not yet on these pages)', _I37(False, 32) + ' (now on these pages)')
+_sub37('Isaías 37:32 (todavía no en estas páginas)', _I37(True, 32) + ' (ya en estas páginas)')
+_sub37('Isaiah 37:38 and 2 Kings 17:31 (not yet on these pages)', _I37(False, 38) + ' (now on these pages) and 2 Kings 17:31 (not yet on these pages)')
+_sub37('Isa&iacute;as 37:38 y 2 Reyes 17:31 (todav&iacute;a no en estas p&aacute;ginas)', _I37(True, 38) + ' (ya en estas p&aacute;ginas) y 2 Reyes 17:31 (todav&iacute;a no en estas p&aacute;ginas)')
+_sub37('Isaiah 37:38 and Ezra 4:2 (not yet on these pages)', _I37(False, 38) + ' (now on these pages) and Ezra 4:2 (not yet on these pages)')
+_sub37('Isa&iacute;as 37:38 y Esdras 4:2 (todav&iacute;a no en estas p&aacute;ginas)', _I37(True, 38) + ' (ya en estas p&aacute;ginas) y Esdras 4:2 (todav&iacute;a no en estas p&aacute;ginas)')
+
+for _slug, _v, _en, _es in (
+    ('sapiach', 30, 'the sign to Hezekiah: this year what grows of itself, with the second year&rsquo;s <em>shachis</em> beside it', 'la se&ntilde;al para Ezequ&iacute;as: este a&ntilde;o lo que crece solo, con el <em>shachis</em> del segundo a&ntilde;o junto a ello'),
+    ('tsava', 16, 'Hezekiah prays to Jehovah of armies, God of Israel, who sits upon the cherubim', 'Ezequ&iacute;as ora a Jehov&aacute; de los ej&eacute;rcitos, Dios de Israel, que se sienta sobre los querubines'),
+    ('ruach', 7, 'Jehovah puts a spirit in the king of Assyria, and he hears a report and returns to his own land', 'Jehov&aacute; pone un esp&iacute;ritu en el rey de Asiria, y &eacute;l oye un rumor y vuelve a su tierra'),
+    ('malakh', 36, 'the angel of Jehovah strikes a hundred and eighty-five thousand in the camp of Assyria', 'el &aacute;ngel de Jehov&aacute; hiere a ciento ochenta y cinco mil en el campamento de Asiria'),
+    ('charaf', 17, 'Hezekiah asks Jehovah to hear the words Sennacherib has sent to taunt the living God', 'Ezequ&iacute;as pide a Jehov&aacute; que oiga las palabras que Senaquerib ha enviado para injuriar al Dios viviente'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I37(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I37(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _v, _en, _es in (
+    ('hezekiah', 14, 'Hezekiah spreads Sennacherib&rsquo;s letter out before Jehovah and prays', 'Ezequ&iacute;as extiende la carta de Senaquerib delante de Jehov&aacute; y ora'),
+    ('sennacherib', 36, 'the angel of Jehovah strikes the camp of Assyria, and Sennacherib goes home to Nineveh', 'el &aacute;ngel de Jehov&aacute; hiere el campamento de Asiria, y Senaquerib vuelve a N&iacute;nive'),
+    ('eliakim', 2, 'Eliakim, who was over the household, is sent to Isaiah with Shebna the scribe', 'Eliaquim, que estaba sobre la casa, es enviado a Isa&iacute;as con Sebna el escriba'),
+    ('shebna', 2, 'Shebna is now the scribe, sent with Eliakim to Isaiah', 'Sebna es ahora el escriba, enviado con Eliaquim a Isa&iacute;as'),
+    ('rabshakeh', 8, 'Rabshakeh returns and finds the king of Assyria fighting against Libnah', 'Rabsaces regresa y halla al rey de Asiria combatiendo contra Libna'),
+    ('libnah', 8, 'the king of Assyria is found fighting against Libnah, having set out from Lachish', 'el rey de Asiria es hallado combatiendo contra Libna, tras haber salido de Laquis'),
+    ('nisroch', 38, 'Sennacherib is struck down by his sons as he bows in the house of Nisroch his god', 'Senaquerib es herido por sus hijos mientras se postra en la casa de Nisroc su dios'),
+    ('esarhaddon', 38, 'Esarhaddon his son reigns in his place', 'Esar-had&oacute;n su hijo reina en su lugar'),
+    ('ararat', 38, 'his sons escape to the land of Ararat', 'sus hijos huyen a tierra de Ararat'),
+    ('nineveh', 37, 'Sennacherib returns and dwells in Nineveh', 'Senaquerib vuelve y mora en N&iacute;nive'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _I37(False, _v) + ' (now on these pages): ' + _en + '.')
+    _ency155_es(_slug, add=' &#11088; ' + _I37(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+    for _e in ENCYCLOPEDIA:
+        if _e['slug'] == _slug and ('Isaiah', 37, _v) not in _e['refs']:
+            _e['refs'] = list(_e['refs']) + [('Isaiah', 37, _v)]
+
+CHAPTER_ART["isa37"] = [dict(
+    file="hezekiah-spreads-letter.jpg",
+    title="Hezekiah spreads the letter before Jehovah", title_es="Ezequ&iacute;as extiende la carta delante de Jehov&aacute;",
+    artist="Unknown illustrator", artist_es="Ilustrador desconocido",
+    year="1873",
+    location="Engraving from <em>The Story of the Bible from Genesis to Revelation</em>", location_es="Grabado de <em>The Story of the Bible from Genesis to Revelation</em>",
+    alt="A black-and-white engraving. A bearded king in a plain tunic kneels in a pillared hall with his face lifted and one hand open; the pages of a letter lie spread on the floor before him, and several men crouch behind him with their heads bowed in their hands.",
+    alt_es="Un grabado en blanco y negro. Un rey barbado con una t&uacute;nica sencilla est&aacute; de rodillas en una sala de columnas, con el rostro alzado y una mano abierta; las hojas de una carta est&aacute;n extendidas en el suelo ante &eacute;l, y varios hombres se agachan detr&aacute;s con la cabeza entre las manos.",
+    note="The picture of verse 14: the king takes the letter into the house of Jehovah and spreads it out before him. The engraver draws two sheets lying open on the floor.",
+    note_es="La imagen del vers&iacute;culo 14: el rey lleva la carta a la casa de Jehov&aacute; y la extiende delante de &eacute;l. El grabador dibuja dos hojas abiertas en el suelo.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:King_Hezekiah,_clouthed_in_sackcloth,_spreads_open_the_letter_before_the_Lord.jpg",
+)]
+CHRON_CHAPTERS["isa37"] = dict(era='monarchy',
+    when='Hezekiah spreads Sennacherib&rsquo;s letter before Jehovah, Isaiah answers, and the angel of Jehovah strikes the camp of Assyria; the chapter runs beside 2 Kings 19.',
+    clock='The days of Hezekiah, king of Judah, and Sennacherib, king of Assyria. The chapter ends with Sennacherib&rsquo;s death at the hands of his sons and Esarhaddon&rsquo;s reign.')
