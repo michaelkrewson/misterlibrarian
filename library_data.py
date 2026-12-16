@@ -76946,3 +76946,32 @@ CHAPTER_ART["isa34"] = [dict(
     license="CC0 (Cleveland Museum of Art Open Access)",
     source_url="https://commons.wikimedia.org/wiki/File:David_Roberts_-_Petra,_Eastern_End_of_the_Valley_-_1927.127_-_Cleveland_Museum_of_Art.jpg",
 )]
+
+# --- Isaiah 33 -------------------------------------------------------------------------------------------------
+def _I33(es, v=1, txt=None):
+    return '<a href="isaiah-33.%shtml#v33-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 33:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
+
+_dict155_en('shaanan', old='and Isaiah 33:20 and 37:29, Jeremiah 46:27 and 48:11, Amos 6:1 and Job 12:5 (none of these six yet on these pages).', new='and ' + _I33(False, 20) + ' (now on these pages), Isaiah 37:29, Jeremiah 46:27 and 48:11, Amos 6:1 and Job 12:5 (none of these five yet on these pages).')
+_dict155_es('shaanan', old='e Isaías 33:20 y 37:29, Jeremías 46:27 y 48:11, Amós 6:1 y Job 12:5 (ninguno de estos seis todavía en estas páginas).', new='e ' + _I33(True, 20) + ' (ya en estas páginas), Isaías 37:29, Jeremías 46:27 y 48:11, Amós 6:1 y Job 12:5 (ninguno de estos cinco todavía en estas páginas).')
+_dict155_en('bagad', add=' &#11088; ' + _I33(False, 1) + ' (now on these pages): the traitor and those who dealt treacherously, the root turned over three times in one verse.')
+_dict155_es('bagad', add=' &#11088; ' + _I33(True, 1) + ' (ya en estas p&aacute;ginas): el traidor y los que obraron con traici&oacute;n, la ra&iacute;z dada vuelta tres veces en un solo vers&iacute;culo.')
+assert not any(_t[0] == 'shadad' for _t in DICTIONARY)
+DICTIONARY.append(('shadad', 'shadad', 'שָׁדַד', 'shadad', 'TO DESPOIL &mdash; to ravage and carry off by force, and so to destroy. The despoiler and the despoiled share the root, and <a href="isaiah-33.html#v33-1">Isaiah 33:1</a> turns it inside out: <em>shodeid</em>, the one despoiling; <em>shadud</em>, despoiled; <em>tushad</em>, &lsquo;you will be despoiled&rsquo;. &#9888; The shelf is split: the <span class="tag t-kjv">KJV</span> prints &lsquo;spoil&rsquo;, the <span class="tag t-asv">ASV</span> and <span class="tag t-niv">NIV</span> &lsquo;destroy&rsquo;, and the <span class="tag t-nwt">NWT&nbsp;1984</span> &lsquo;despoil&rsquo;, which is the form that keeps the root audible. &#11088; ' + _I33(False, 1) + ' (now on these pages): a woe to the despoiler who has not yet been despoiled.', ('Isaiah', 33, 1)))
+DICTIONARY_ES['shadad'] = ('shadád', 'DESPOJAR &mdash;arrasar y llevarse por la fuerza, y as&iacute; destruir. El despojador y el despojado comparten la ra&iacute;z, y <a href="isaiah-33.es.html#v33-1">Isa&iacute;as 33:1</a> la da vuelta: <em>shodéid</em>, el que despoja; <em>shadúd</em>, despojado; <em>tushád</em>, &laquo;ser&aacute;s despojado&raquo;. &#9888; El estante se divide: la <span class="tag t-rv60">RV60</span> imprime &laquo;saqueas&raquo; y &laquo;saqueado&raquo;, la <span class="tag t-nvi">NVI</span> &laquo;destructor&raquo; y &laquo;destruido&raquo;, y la <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;despojando violentamente&raquo;. &#11088; ' + _I33(True, 1) + ' (ya en estas p&aacute;ginas): un ay al despojador que a&uacute;n no ha sido despojado.')
+
+CHAPTER_ART["isa33"] = [dict(
+    file="lachish-siege-engine.jpg",
+    title="Assyrian siege engine at the wall of Lachish", title_es="M&aacute;quina de asedio asiria ante la muralla de Laquis",
+    artist="Assyrian sculptors (photo: Osama Shukir Muhammed Amin)", artist_es="Escultores asirios (foto: Osama Shukir Muhammed Amin)", year="c. 700&ndash;692 BC", year_es="hacia 700&ndash;692 a.&nbsp;C.",
+    location="British Museum, London; wall relief from Nineveh, reign of Sennacherib", location_es="Museo Brit&aacute;nico, Londres; relieve de muro de N&iacute;nive, reinado de Senaquerib",
+    alt="A weathered stone relief of an Assyrian siege engine with a shielded attacker, beside a city wall with two crenellated towers; wheels and ladders show below.",
+    alt_es="Un relieve de piedra desgastado de una m&aacute;quina de asedio asiria con un atacante protegido, junto a una muralla con dos torres almenadas; abajo se ven ruedas y escaleras.",
+    note="Isaiah 33:18. A siege engine and a city wall with towers, from the Assyrian relief of the siege of Lachish. The verse asks, &ldquo;Where is the one who counted the towers?&rdquo;",
+    note_es="Isa&iacute;as 33:18. Una m&aacute;quina de asedio y una muralla con torres, del relieve asirio del asedio de Laquis. El vers&iacute;culo pregunta: &laquo;&iquest;D&oacute;nde est&aacute; el que contaba las torres?&raquo;",
+    license="CC BY-SA 4.0",
+    source_url="https://commons.wikimedia.org/wiki/File:Assyrian_siege-engine_attacking_the_city_wall_of_Lachish,_part_of_the_ascending_assaulting_wave._Detail_of_a_wall_relief_dating_back_to_the_reign_of_Sennacherib,_700-692_BCE._From_Nineveh,_Iraq,_currently_housed_in_the_British_Museum.jpg",
+)]
+
+CHRON_CHAPTERS["isa33"] = dict(era='monarchy',
+    when='A despoiler is despoiled; the peoples flee at the sound of Jehovah rising; Lebanon, Sharon, Bashan and Carmel are stripped; the one who walks in righteousness lives on the heights; Zion is a tent that will not be moved beside a place of broad rivers.',
+    clock='The chapter names no king and no nation and gives no date. It is filed under the monarchy, in the lifetime of Isaiah, whose book it stands in.')
