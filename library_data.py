@@ -77164,3 +77164,69 @@ CHAPTER_ART["isa39"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Kudurru_met_Marduk-Apla-Iddina_II_afgebeeld_als_koning_van_Babylon,_GD006463.jpg",
 )]
+
+# --- Isaiah 36 -------------------------------------------------------------------------------------------------
+def _I36(es, v=1, txt=None):
+    return '<a href="isaiah-36.%shtml#v36-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 36:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
+
+for _slug, _v in (('hezekiah', 1), ('sennacherib', 1), ('assyria', 1), ('rabshakeh', 2), ('lachish', 2), ('upper-pool', 2), ('eliakim', 3), ('shebna', 3), ('egypt', 6), ('hamath', 19), ('arpad', 19), ('samaria', 19)):
+    _hit = [_e for _e in ENCYCLOPEDIA if _e['slug'] == _slug]
+    assert _hit, _slug
+    assert _slug in ENCYCLOPEDIA_ES, _slug
+    if ('Isaiah', 36, _v) not in _hit[0]['refs']:
+        _hit[0]['refs'] = list(_hit[0]['refs']) + [('Isaiah', 36, _v)]
+
+for _slug, _v, _en, _es in (
+    ('rabshakeh', 2, 'the king of Assyria sends him from Lachish with a weighty force, and he stands at the upper pool', 'el rey de Asiria lo env&iacute;a desde Laquis con una fuerza de peso, y &eacute;l se detiene junto al estanque de arriba'),
+    ('upper-pool', 2, 'the envoy stands at the conduit of the upper pool, on the highway of the Fuller&rsquo;s Field', 'el enviado se detiene junto al acueducto del estanque de arriba, en la calzada del Campo del Lavandero'),
+    ('eliakim', 3, 'Eliakim son of Hilkiah, who is over the household, goes out to the envoy', 'Eliaquim hijo de Hilc&iacute;as, que est&aacute; sobre la casa, sale al enviado'),
+    ('shebna', 3, 'Shebna the scribe goes out with Eliakim and Joah', 'Sebna el escriba sale con Eliaquim y Joa'),
+    ('hamath', 19, 'the envoy asks where the gods of Hamath and Arpad are', 'el enviado pregunta d&oacute;nde est&aacute;n los dioses de Hamat y de Arfad'),
+    ('arpad', 19, 'named again beside Hamath: where are the gods of Hamath and Arpad?', 'nombrada otra vez junto a Hamat: &iquest;d&oacute;nde est&aacute;n los dioses de Hamat y de Arfad?'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _I36(False, _v) + ' (now on these pages): ' + _en + '.')
+    _enc_l4_es(_slug, ' &#11088; ' + _I36(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+def _encold(_slug, _oen, _nen, _oes, _nes):
+    for _e in ENCYCLOPEDIA:
+        if _e['slug'] == _slug:
+            _e['desc'] = _one155(_e['desc'], _oen, _nen)
+    _n, _d = ENCYCLOPEDIA_ES[_slug]
+    ENCYCLOPEDIA_ES[_slug] = (_n, _one155(_d, _oes, _nes))
+_encold('upper-pool', '(Isaiah 36:2; 2 Kings 18:17; neither yet on these pages)', '(' + _I36(False, 2) + ', now on these pages; 2 Kings 18:17, not yet)',
+        '(Isaías 36:2; 2 Reyes 18:17; ninguno todavía en estas páginas)', '(' + _I36(True, 2) + ', ya en estas páginas; 2 Reyes 18:17, todavía no)')
+_encold('rabshakeh', 'His speech at the wall is in 2 Kings 18:17&ndash;37 (not yet on these pages).', 'His speech at the wall is in ' + _I36(False, 2, 'Isaiah 36:2&ndash;22') + ' (now on these pages) and in 2 Kings 18:17&ndash;37 (not yet).',
+        'Su discurso ante el muro est&aacute; en 2 Reyes 18:17&ndash;37 (todav&iacute;a no en estas p&aacute;ginas).', 'Su discurso ante el muro est&aacute; en ' + _I36(True, 2, 'Isa&iacute;as 36:2&ndash;22') + ' (ya en estas p&aacute;ginas) y en 2 Reyes 18:17&ndash;37 (todav&iacute;a no).')
+
+for _slug, _v, _en, _es in (
+    ('batach', 4, 'the envoy&rsquo;s speech runs on the verb: &lsquo;What is this trust in which you trust?&rsquo;', 'el discurso del enviado corre sobre el verbo: &laquo;&iquest;Qu&eacute; es esta confianza con la que conf&iacute;as?&raquo;'),
+    ('ratsats', 6, 'Egypt is the staff of &lsquo;this crushed reed&rsquo; that pierces the hand that leans on it', 'Egipto es el b&aacute;culo de &laquo;esta ca&ntilde;a cascada&raquo; que traspasa la mano que se apoya en ella'),
+    ('qaneh', 6, '&lsquo;the staff of this crushed reed&rsquo;, Egypt, in the envoy&rsquo;s mouth', '&laquo;el b&aacute;culo de esta ca&ntilde;a cascada&raquo;, Egipto, en boca del enviado'),
+    ('mazkir', 3, 'Joah son of Asaph is the recorder who goes out with Eliakim and Shebna', 'Joa hijo de Asaf es el cronista que sale con Eliaquim y Sebna'),
+    ('sut', 18, '&lsquo;Lest Hezekiah entice you&rsquo;, says the envoy', '&laquo;No los seduzca Ezequ&iacute;as&raquo;, dice el enviado'),
+    ('natsal', 14, 'the verb of the envoy&rsquo;s challenge, eight times in verses 14&ndash;20, ending with Jehovah delivering Jerusalem', 'el verbo del desaf&iacute;o del enviado, ocho veces en los vers&iacute;culos 14&ndash;20, hasta Jehov&aacute; librando a Jerusal&eacute;n'),
+    ('tirosh', 17, '&lsquo;a land of grain and new wine, and a land of bread and vineyards&rsquo;, the land promised in exile', '&laquo;una tierra de grano y de vino nuevo, una tierra de pan y de vi&ntilde;as&raquo;, la tierra prometida en el destierro'),
+    ('kaved', 2, 'the king of Assyria sends Rabshakeh with a weighty force', 'el rey de Asiria env&iacute;a a Rabsaces con una fuerza de peso'),
+    ('chayil', 2, 'the army of Assyria is a weighty force', 'el ej&eacute;rcito de Asiria es una fuerza de peso'),
+):
+    assert _slug in DICTIONARY_ES, _slug
+    _dict155_en(_slug, add=' &#11088; ' + _I36(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I36(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+_dict155_en('bittachon', old='2 Kings 18:19 and Isaiah 36:4, where', new='2 Kings 18:19 (not yet) and ' + _I36(False, 4) + ' (now on these pages), where')
+_dict155_es('bittachon', old='2 Reyes 18:19 e Isaías 36:4, donde', new='2 Reyes 18:19 (todavía no) e ' + _I36(True, 4) + ' (ya en estas páginas), donde')
+
+CHAPTER_ART["isa36"] = [dict(
+    file="lachish-archers-relief.jpg",
+    title="Assyrian archers, from the siege of Lachish relief", title_es="Arqueros asirios, del relieve del asedio de Laquis",
+    artist="Assyrian relief from Sennacherib&rsquo;s palace at Nineveh; photograph by Ywpark2003", artist_es="Relieve asirio del palacio de Senaquerib en N&iacute;nive; fotograf&iacute;a de Ywpark2003", year="about 700 BC", year_es="hacia el 700 a. C.",
+    location="British Museum", location_es="Museo Brit&aacute;nico",
+    alt="A weathered carved stone relief of rows of Assyrian soldiers drawing bows, in registers one above another.",
+    alt_es="Un relieve de piedra tallada y desgastada con filas de soldados asirios tensando arcos, en registros uno sobre otro.",
+    note="Verses 1&ndash;2: Sennacherib takes the fortified cities of Judah and sends Rabshakeh from Lachish. The relief shows the siege of Lachish; its date is not read from the Bible text.",
+    note_es="Vers&iacute;culos 1&ndash;2: Senaquerib toma las ciudades fortificadas de Jud&aacute; y env&iacute;a a Rabsaces desde Laquis. El relieve muestra el asedio de Laquis; su fecha no se lee en el texto b&iacute;blico.",
+    license="CC0 (public domain dedication)",
+    source_url="https://commons.wikimedia.org/wiki/File:Assyrian_Archers_and_Slingers_from_the_Siege_of_Lachish_Relief_British_Museum_124906.jpg",
+)]
+CHRON_CHAPTERS["isa36"] = dict(era='monarchy',
+    when='The Assyrian envoy Rabshakeh stands at the upper pool and speaks to the wall of Jerusalem: trust, deliverance, an offer of a land like their own, and the gods of the nations set beside Jehovah.',
+    clock='The chapter dates itself to the fourteenth year of King Hezekiah. How that year fits the rest of his reign is not settled here.')
