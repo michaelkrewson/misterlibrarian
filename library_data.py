@@ -76787,3 +76787,67 @@ CHAPTER_ART["isa31"] = [dict(
 CHRON_CHAPTERS["isa31"] = dict(era='monarchy',
     when='Woe to those who go down to Egypt for help; Jehovah will come down like a lion and shield Jerusalem like flying birds, and Assyria will fall by a sword not of man.',
     clock='The chapter names no king and gives no date. Assyria is the threat and Egypt the help that is sought.')
+
+# --- Isaiah 29 -------------------------------------------------------------------------------------------------
+def _I29(es, v=1, txt=None):
+    return '<a href="isaiah-29.%shtml#v29-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 29:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
+
+for _slug, _v in (('zion', 8), ('lebanon', 17), ('david', 1), ('abraham', 22), ('jacob', 22), ('potter', 16)):
+    _hit = [_e for _e in ENCYCLOPEDIA if _e['slug'] == _slug]
+    assert _hit, _slug
+    if ('Isaiah', 29, _v) not in _hit[0]['refs']:
+        _hit[0]['refs'] = list(_hit[0]['refs']) + [('Isaiah', 29, _v)]
+
+for _slug, _v, _en, _es in (
+    ('zion', 8, 'the crowd of the nations that make war on Mount Zion will be like a dream', 'la multitud de las naciones que hacen guerra contra el monte de Si&oacute;n ser&aacute; como un sue&ntilde;o'),
+    ('lebanon', 17, 'Lebanon will turn into the orchard, and the orchard be reckoned as a forest', 'el L&iacute;bano se volver&aacute; huerto, y el huerto ser&aacute; estimado como bosque'),
+    ('david', 1, 'Ariel is the city where David camped', 'Ariel es la ciudad donde acamp&oacute; David'),
+    ('potter', 16, 'is the potter to be reckoned as the clay?', '&iquest;se ha de estimar al alfarero como al barro?'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _I29(False, _v) + ' (now on these pages): ' + _en + '.')
+    _enc_l4_es(_slug, ' &#11088; ' + _I29(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _v, _en, _es in (
+    ('pele', 14, 'wonder after wonder is to be done with this people, and the wisdom of their wise ones perishes', 'maravilla tras maravilla se har&aacute; con este pueblo, y la sabidur&iacute;a de sus sabios perece'),
+    ('yatsar', 16, 'the potter, and the thing formed that says, &lsquo;He has no understanding&rsquo;', 'el alfarero, y lo formado que dice: &laquo;No tiene entendimiento&raquo;'),
+    ('chomer', 16, 'is the potter to be reckoned as the clay?', '&iquest;se ha de estimar al alfarero como al barro?'),
+    ('tohu', 21, 'the righteous turned aside with emptiness', 'el justo desviado con vaciedad'),
+    ('anav', 19, 'the humble add joy upon joy in Jehovah', 'los humildes a&ntilde;aden alegr&iacute;a a su alegr&iacute;a en Jehov&aacute;'),
+    ('evyon', 19, 'the needy among men exult in the Holy One of Israel', 'los necesitados entre los hombres se regocijan en el Santo de Israel'),
+    ('paqad', 6, 'Ariel is visited with thunder, a shaking and a great sound', 'Ariel es visitada con trueno, sacudida y gran estruendo'),
+):
+    assert _slug in DICTIONARY_ES, _slug
+    _dict155_en(_slug, add=' &#11088; ' + _I29(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I29(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+_dict155_en('sefer', add=' &#11088; ' + _I29(False, 11, 'Isaiah 29:11&ndash;12') + ' (now on these pages): the sealed book is given to one who knows writing, and then to one who does not.')
+_dict155_es('sefer', add=' &#11088; ' + _I29(True, 11, 'Isa&iacute;as 29:11&ndash;12') + ' (ya en estas p&aacute;ginas): el libro sellado se da al que sabe escritura, y luego al que no.')
+
+# older entries that called this chapter unpublished
+_dict155_en('ov', old='Isaiah 29:4 and 1 Chronicles 10:13', new=_I29(False, 4) + ' (now on these pages) and 1 Chronicles 10:13')
+_dict155_es('ov', old='Isaías 29:4 y 1 Crónicas 10:13', new=_I29(True, 4) + ' (ya en estas páginas) y 1 Crónicas 10:13')
+_dict155_en('yidoni', old='Isaiah 29:4 and 1 Chronicles 10:13', new=_I29(False, 4) + ' (now on these pages) and 1 Chronicles 10:13')
+_dict155_es('yidoni', old='Isaías 29:4 y 1 Crónicas 10:13', new=_I29(True, 4) + ' (ya en estas páginas) y 1 Crónicas 10:13')
+_dict155_en('tardemah', old='and Isaiah 29:10, Job 4:13 and 33:15 (not yet on these pages)', new='and ' + _I29(False, 10) + ' (now on these pages), Job 4:13 and 33:15 (not yet)')
+_dict155_es('tardemah', old='y Isaías 29:10, Job 4:13 y 33:15 (todavía no en estas páginas)', new='y ' + _I29(True, 10) + ' (ya en estas páginas), Job 4:13 y 33:15 (todavía no)')
+_dict155_en('plasma', old='The question is built from Isaiah 29:16 and 45:9 (read in the Hebrew and the Greek; not yet on these pages): the first', new='The question is built from ' + _I29(False, 16) + ' (now on these pages) and Isaiah 45:9 (not yet), read in the Hebrew and the Greek: the first')
+_dict155_es('plasma', old='La pregunta está hecha de Isaías 29:16 y 45:9 (leídos en el hebreo y el griego; todavía no en estas páginas): las primeras', new='La pregunta está hecha de ' + _I29(True, 16) + ' (ya en estas páginas) e Isaías 45:9 (todavía no), leídos en el hebreo y el griego: las primeras')
+_dict155_en('katanyxis', old='The phrase is Isaiah 29:10 in the Greek Old Testament', new='The phrase is ' + _I29(False, 10) + ' in the Greek Old Testament')
+_dict155_es('katanyxis', old='La frase es Isaías 29:10 en el Antiguo Testamento griego', new='La frase es ' + _I29(True, 10) + ' en el Antiguo Testamento griego')
+_dict155_en('arits', old=' and 29:5 (not yet)', new=' and ' + _I29(False, 5, '29:5') + ' (now on these pages)')
+_dict155_es('arits', old=' y 29:5 (todav&iacute;a no)', new=' y ' + _I29(True, 5, '29:5') + ' (ya en estas p&aacute;ginas)')
+
+CHAPTER_ART["isa29"] = [dict(
+    file="potter-wheel-matson.jpg",
+    title="Potter at his wheel", title_es="Alfarero ante su torno",
+    artist="Matson Collection, Library of Congress", artist_es="Colecci&oacute;n Matson, Biblioteca del Congreso", year="1934&ndash;1939", year_es="1934&ndash;1939",
+    location="Library of Congress", location_es="Biblioteca del Congreso",
+    alt="A black and white photograph of a potter in a dim workshop, wearing a headcloth and shaping a tall jar, with finished jars standing in rows around him.",
+    alt_es="Fotograf&iacute;a en blanco y negro de un alfarero en un taller en penumbra, con un pa&ntilde;o en la cabeza, dando forma a una vasija alta, con vasijas terminadas en hileras a su alrededor.",
+    note="Verse 16: the potter and the thing formed. The photograph is far later than the text.",
+    note_es="Vers&iacute;culo 16: el alfarero y lo formado. La fotograf&iacute;a es muy posterior al texto.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Potter_at_his_wheel_LOC_matpc.04167.jpg",
+)]
+CHRON_CHAPTERS["isa29"] = dict(era='monarchy',
+    when='A woe on Ariel, the city where David camped: a siege, a crowd like chaff and a dream, a people drunk without wine under a spirit of deep sleep, a sealed book, and a word that Jacob will not now be ashamed.',
+    clock='The chapter names no king or year. It stands in the book of Isaiah son of Amoz, of the eighth century BC, and it is filed there. When it was spoken is disputed.')
