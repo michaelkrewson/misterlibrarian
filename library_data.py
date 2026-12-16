@@ -77247,8 +77247,6 @@ DICTIONARY_ES['tsulah'] = ('tsulah', 'LA PROFUNDIDAD DEL MAR &mdash; un abismo d
 DICTIONARY.append(('baddim', 'baddim', 'בַּדִּים', 'baddim', 'EMPTY TALK &mdash; idle boasting, and by extension the people who talk it. BDB lists the plural noun in Job 11:3 and Isaiah 16:6 for the talk, and for &lsquo;empty talkers&rsquo;, of false prophets, in ' + _I44(False, 25) + ' and Jeremiah 50:36. &#9888; The same two consonants (<em>bad</em>) head separate entries for linen, a part or separation (<em>levad</em>, &lsquo;alone&rsquo;) and a pole or bar; BDB and Klein keep them apart. The shelf prints &lsquo;liars&rsquo; and &lsquo;empty talkers&rsquo;.', ('Isaiah', 44, 25)))
 DICTIONARY_ES['baddim'] = ('baddim', 'PALABRER&Iacute;A VAC&Iacute;A &mdash; jactancia ociosa, y por extensi&oacute;n quienes la dicen. BDB trae el sustantivo plural en Job 11:3 e Isa&iacute;as 16:6 para la charla, y para los &laquo;charlatanes&raquo;, de falsos profetas, en ' + _I44(True, 25) + ' y Jerem&iacute;as 50:36. &#9888; Las mismas dos consonantes (<em>bad</em>) encabezan entradas separadas para lino, una parte o separaci&oacute;n (<em>levad</em>, &laquo;solo&raquo;) y una vara o barra; BDB y Klein las mantienen aparte. El estante trae &laquo;los de habla vac&iacute;a&raquo; y &laquo;los que dicen cosas vac&iacute;as&raquo;.')
 
-DICTIONARY.append(('kanah', 'kanah', 'כָּנָה', 'yekhaneh', 'TO GIVE A TITLE &mdash; to surname, to give an honorific. BDB lists it in Isaiah 44:5 and 45:4 (not yet on these pages) and Job 32:21&ndash;22 (not yet on these pages). In ' + _I44(False, 5) + ' the last of three speakers &lsquo;will take the name Israel as his title&rsquo;; BDB thinks the usual active reading hardly possible and suggests a passive. &#9888; Not <a href="dictionary.html#kana">kana</a>, &lsquo;to humble oneself&rsquo; (<em>kana&rsquo;</em>, ending in <em>ayin</em>); the two are separate roots. The shelf prints &lsquo;surname himself&rsquo;, &lsquo;betitle&rsquo; and &lsquo;adopt the name&rsquo;.', ('Isaiah', 44, 5)))
-DICTIONARY_ES['kanah'] = ('kanah', 'DAR UN T&Iacute;TULO &mdash; apellidar, dar un honor&iacute;fico. BDB lo trae en Isa&iacute;as 44:5 y 45:4 (todav&iacute;a no en estas p&aacute;ginas) y Job 32:21&ndash;22 (todav&iacute;a no en estas p&aacute;ginas). En ' + _I44(True, 5) + ' el &uacute;ltimo de tres que hablan &laquo;tomar&aacute; el nombre de Israel como t&iacute;tulo&raquo;; BDB juzga apenas posible la lectura activa usual y sugiere una pasiva. &#9888; No es <a href="diccionario.html#kana">kana</a>, &laquo;humillarse&raquo; (<em>kana&rsquo;</em>, terminada en <em>ayin</em>); son dos ra&iacute;ces distintas. El estante trae &laquo;se intitular&aacute;&raquo; y &laquo;adoptar&aacute; el nombre&raquo;.')
 
 for _slug, _en, _es in [
     ('eved-yehovah', ' &#11088; ' + _I44(False, 1) + ', ' + _I44(False, 2) + ' and ' + _I44(False, 21) + ': &lsquo;Jacob my servant&rsquo;, &lsquo;you are my servant&rsquo;.',
@@ -77260,7 +77258,7 @@ for _slug, _en, _es in [
     ('yatsaq', ' &#11088; ' + _I44(False, 3) + ': &lsquo;I will pour water on the thirsty &hellip; I will pour my spirit on your seed&rsquo;.',
                ' &#11088; ' + _I44(True, 3) + ': &laquo;derramar&eacute; agua sobre el sediento &hellip; derramar&eacute; mi esp&iacute;ritu sobre tu descendencia&raquo;.'),
     ('zera', ' &#11088; ' + _I44(False, 3) + ': &lsquo;my spirit on your seed, and my blessing on your offspring&rsquo;.',
-             ' &#11088; ' + _I44(True, 3) + ': &laquo;mi esp&iacute;ritu sobre tu descendencia, y mi bendici&oacute;n sobre tus vvstagosaacute;stagos&raquo;.'),
+             ' &#11088; ' + _I44(True, 3) + ': &laquo;mi esp&iacute;ritu sobre tu descendencia, y mi bendici&oacute;n sobre tus v&aacute;stagos&raquo;.'),
     ('goel', ' &#11088; ' + _I44(False, 6) + ', ' + _I44(False, 22) + ', ' + _I44(False, 23) + ' and ' + _I44(False, 24) + ': &lsquo;the King of Israel and his redeemer&rsquo;, &lsquo;I have redeemed you&rsquo;.',
              ' &#11088; ' + _I44(True, 6) + ', ' + _I44(True, 22) + ', ' + _I44(True, 23) + ' y ' + _I44(True, 24) + ': &laquo;el Rey de Israel y su redentor&raquo;, &laquo;yo te he redimido&raquo;.'),
     ('tsur', ' &#11088; ' + _I44(False, 8) + ': &lsquo;There is no Rock; I know none&rsquo;.',
@@ -77317,7 +77315,72 @@ CHAPTER_ART["isa44"] = [dict(
     alt="An engraving of a robed king standing on a step between enormous carved columns, arms spread, while kneeling men and standing servants receive and carry large vessels.",
     alt_es="Grabado de un rey con t&uacute;nica de pie en un escal&oacute;n entre enormes columnas talladas, con los brazos extendidos, mientras hombres arrodillados y sirvientes reciben y llevan grandes vasijas.",
     note="Dor&eacute;&rsquo;s plate for Ezra 1:1&ndash;11, the decree that Isaiah 44:28 is read as foretelling. The architecture is the artist&rsquo;s invention.",
-    note_es="LLamina deaacute;mina de Dor&eacute; para Esdras 1:1&ndash;11, el decreto que Isa&iacute;as 44:28 se lee como anuncio previo. La arquitectura es invenci&oacute;n del artista.",
+    note_es="L&aacute;mina de Dor&eacute; para Esdras 1:1&ndash;11, el decreto que Isa&iacute;as 44:28 se lee como anuncio previo. La arquitectura es invenci&oacute;n del artista.",
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:104.Cyrus_Restores_the_Vessels_of_the_Temple.jpg",
 )]
+
+# --- Isaiah 45 ------------------------------------------------------------------------------------------------
+def _I45(es, v=1, t=None):
+    return '<a href="isaiah-45.%shtml#v45-%d">%s</a>' % ('es.' if es else '', v, t or '%s 45:%d' % ('Isa&iacute;as' if es else 'Isaiah', v))
+
+def _sub45(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub45('and Isaiah 45:9 (not yet), read in the Hebrew and the Greek', 'and ' + _I45(False, 9) + ' (now on these pages), read in the Hebrew and the Greek')
+_sub45('e Isaías 45:9 (todavía no), leídos en el hebreo y el griego', 'e ' + _I45(True, 9, 'Isaías 45:9') + ' (ya en estas páginas), leídos en el hebreo y el griego')
+
+_sub45('(Isaías 45:1, todavía no en estas páginas)', '(' + _I45(True, 1) + ', ya en estas páginas)')
+
+DICTIONARY.append(('kanah', 'kanah', 'כָּנָה', 'kanah',
+    'To give a title or an epithet: the verb of the honorary name. Its best-known use is God&rsquo;s word to Cyrus, &lsquo;I called you by your name; I gave you an honorary name, though you have not known me&rsquo; (' + _I45(False, 4) + ', <em>va&rsquo;akhannekha</em>, now on these pages). &#9888; <span data-heb-read="אכנך|אכנה|יכנה">The verb stands in four verses of the Hebrew Bible</span>: here, <a href="isaiah-44.html#v44-5">Isaiah 44:5</a> (now on these pages), and Job 32:21 and 32:22 (not yet on these pages); in Job it is the verb of flattering titles that the speaker refuses to give. The note on verses 4&ndash;6 sets out the sense.',
+    ('Isaiah', 45, 4)))
+DICTIONARY_ES['kanah'] = ('kanah',
+    'Dar un t&iacute;tulo o un sobrenombre: el verbo del nombre de honra. Su uso m&aacute;s conocido es la palabra de Dios a Ciro: &laquo;te llam&eacute; por tu nombre; te di un nombre de honra, aunque no me conoc&iacute;as&raquo; (' + _I45(True, 4) + ', <em>va&rsquo;akhannekha</em>, ya en estas p&aacute;ginas). &#9888; <span data-heb-read="אכנך|אכנה|יכנה">El verbo est&aacute; en cuatro vers&iacute;culos de la Biblia hebrea</span>: aqu&iacute;, <a href="isaiah-44.es.html#v44-5">Isa&iacute;as 44:5</a> (ya en estas p&aacute;ginas), y Job 32:21 y 32:22 (todav&iacute;a no en estas p&aacute;ginas); en Job es el verbo de los t&iacute;tulos de adulaci&oacute;n que el que habla se niega a dar. La nota de los vers&iacute;culos 4&ndash;6 explica el sentido.')
+
+DICTIONARY_ES['ra-ah'] = ('ra&rsquo;ah', 'MAL, calamidad, da&ntilde;o: una palabra que cubre tanto la maldad moral COMO el desastre que trae, porque el hebreo suele nombrar con una sola palabra un acto y su consecuencia. &#9888; Es un hilo a trav&eacute;s de Jon&aacute;s: &laquo;su MALDAD ha subido delante de m&iacute;&raquo; de Nínive (1:2, su perversidad); &laquo;por causa de qui&eacute;n nos ha venido este MAL&raquo; (1:7, los marineros hablan de la calamidad de la tormenta); Dios ve que Nínive se vuelve de su &laquo;mal camino&raquo; y se arrepiente del &laquo;MAL&raquo; que dijo que har&iacute;a (3:10, los dos sentidos en un solo vers&iacute;culo); y &mdash;el aguij&oacute;n del libro&mdash; &laquo;fue MALO para Jon&aacute;s, un gran mal&raquo; (4:1) que Dios hubiera sido misericordioso. La misma palabra lleva el crimen, el castigo y la furia de Jon&aacute;s porque el castigo fue cancelado.')
+
+for _slug, _v, _en, _es in (
+    ('mashiach', 1, 'Jehovah says &lsquo;to his anointed, to Cyrus&rsquo;, a foreign king', 'Jehov&aacute; dice &laquo;a su ungido, a Ciro&raquo;, un rey extranjero'),
+    ('tohu', 18, 'he did not create the earth <em>tohu</em>, empty chaos; he formed it to be lived in', 'no cre&oacute; la tierra <em>tohu</em>, caos vac&iacute;o; la form&oacute; para ser habitada'),
+    ('yatsar', 9, 'the clay is asked whether it says to the one who forms it, &lsquo;What are you making?&rsquo;', 'se pregunta si el barro dice al que lo forma: &laquo;&iquest;Qu&eacute; haces?&raquo;'),
+    ('ra-ah', 7, 'Jehovah &lsquo;makes peace and creates calamity&rsquo;, the word set against peace', 'Jehov&aacute; &laquo;hace la paz y crea la calamidad&raquo;, la palabra puesta frente a la paz'),
+    ('seter', 19, 'Jehovah says he did not speak in secret, in a place of the land of darkness', 'Jehov&aacute; dice que no habl&oacute; en secreto, en un lugar de la tierra de tinieblas'),
+    ('moshia', 15, 'a God who hides himself, God of Israel, savior; and at verse 21 &lsquo;a righteous God and a savior&rsquo;', 'un Dios que se esconde, Dios de Israel, salvador; y en el vers&iacute;culo 21 &laquo;Dios justo y salvador&raquo;'),
+    ('chomer', 9, 'the clay speaks to its potter', 'el barro habla a su alfarero'),
+    ('shochad', 13, 'Cyrus will let the exiles go &lsquo;not for a price and not for a bribe&rsquo;', 'Ciro dejar&aacute; ir a los desterrados &laquo;no por precio ni por soborno&raquo;'),
+    ('tsedeq', 23, 'from Jehovah&rsquo;s mouth &lsquo;righteousness&rsquo; has gone out, a word that will not return', 'de la boca de Jehov&aacute; ha salido &laquo;justicia&raquo;, palabra que no volver&aacute;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I45(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I45(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_ency155_en('cyrus', add=' &#11088; ' + _I45(False, 1) + ' (now on these pages): Jehovah calls him &lsquo;his anointed&rsquo; and says he has grasped his right hand; at verse 4 he is called by name and given an honorary name, though he has not known Jehovah.')
+_ency155_es('cyrus', add=' &#11088; ' + _I45(True, 1) + ' (ya en estas p&aacute;ginas): Jehov&aacute; lo llama &laquo;su ungido&raquo; y dice que ha tomado su diestra; en el vers&iacute;culo 4 es llamado por su nombre y recibe un nombre de honra, aunque no conoce a Jehov&aacute;.')
+for _e in ENCYCLOPEDIA:
+    if _e['slug'] == 'cyrus' and ('Isaiah', 45, 1) not in _e['refs']:
+        _e['refs'] = list(_e['refs']) + [('Isaiah', 45, 1)]
+
+CHAPTER_ART["isa45"] = [dict(
+    file="dore-cyrus-restores-vessels.jpg",
+    title="Cyrus Restores the Vessels of the Temple", title_es="Ciro devuelve los vasos del templo",
+    artist="Gustave Dor&eacute;", artist_es="Gustave Dor&eacute;",
+    year="1866",
+    location="Dor&eacute;&rsquo;s Bible illustrations, engraved by Pannemaker (Commons file)", location_es="Ilustraciones b&iacute;blicas de Dor&eacute;, grabadas por Pannemaker (archivo de Commons)",
+    alt="A black-and-white engraving of a crowded court under huge columns whose capitals are carved with bearded faces and wings. A king in long robes stands on a low step with both arms held out; men in caps and cloaks carry or lift large jars and pitchers toward the kneeling and crowding figures in the foreground, and a fallen vessel lies on the paving.",
+    alt_es="Un grabado en blanco y negro de un patio abarrotado bajo enormes columnas cuyos capiteles est&aacute;n tallados con rostros barbados y alas. Un rey con t&uacute;nica larga est&aacute; de pie en un escal&oacute;n bajo con los dos brazos extendidos; hombres con gorros y mantos llevan o alzan grandes jarras y c&aacute;ntaros hacia las figuras que se arrodillan y se apretujan en primer plano, y un vaso ca&iacute;do yace en el suelo.",
+    note='Not a picture of Isaiah 45, which has no scene. Dor&eacute; draws the king of that chapter, Cyrus, at the moment <a href="ezra-1.html#v7">Ezra 1:7&ndash;8</a> tells: the vessels of the house of Jehovah brought out and counted out to Sheshbazzar, the prince of Judah.',
+    note_es='No es una imagen de Isa&iacute;as 45, que no tiene escena. Dor&eacute; dibuja al rey de ese cap&iacute;tulo, Ciro, en el momento que cuenta <a href="ezra-1.es.html#v7">Esdras 1:7&ndash;8</a>: los vasos de la casa de Jehov&aacute; sacados y contados a Sesbasar, pr&iacute;ncipe de Jud&aacute;.',
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:104.Cyrus_Restores_the_Vessels_of_the_Temple.jpg",
+)]
+CHRON_CHAPTERS["isa45"] = dict(era='exile',
+    when='Jehovah calls Cyrus his anointed and gives him an honorary name, says he forms light and creates darkness, makes peace and creates calamity, tells the clay not to quarrel with the potter, and swears by himself that to him every knee shall bow.',
+    clock='&#9888; Disputed as for chapter 40: Cyrus took Babylon in 539 BC; the traditional reading hears the eighth-century Isaiah naming him ahead of time, the critical reading a prophet of the exile speaking as he rises. Josephus reports that Cyrus read his name in the book (<em>Antiquities</em> 11.5).')
