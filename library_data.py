@@ -67532,7 +67532,7 @@ for _k, _v in _ENC19_ES.items():
     ENCYCLOPEDIA_ES[_k] = _v
 
 CHRON_CHAPTERS["2kgs19"] = dict(era="monarchy",
-    when="The reign of Hezekiah of Judah, in the time of Sennacherib of Assyria; the book dates the campaign in 2 Kings 18:13 (not yet on these pages).",
+    when="The reign of Hezekiah of Judah, in the time of Sennacherib of Assyria; the book dates the campaign in <a href=\"2-kings-18.html#v18-13\">2 Kings 18:13</a> (now on these pages).",
     clock="This chapter gives no dates. Dates for Sennacherib&rsquo;s campaign and death come from sources outside the Bible that are not checked here.")
 
 CHAPTER_ART["2kgs19"] = [dict(
@@ -77230,6 +77230,96 @@ CHAPTER_ART["isa36"] = [dict(
 CHRON_CHAPTERS["isa36"] = dict(era='monarchy',
     when='The Assyrian envoy Rabshakeh stands at the upper pool and speaks to the wall of Jerusalem: trust, deliverance, an offer of a land like their own, and the gods of the nations set beside Jehovah.',
     clock='The chapter dates itself to the fourteenth year of King Hezekiah. How that year fits the rest of his reign is not settled here.')
+
+# --- Isaiah 44 -------------------------------------------------------------
+def _I44(es, v):
+    return '<a href="isaiah-44.%shtml#v44-%d">%s 44:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
+
+DICTIONARY.append(('sagad', 'sagad', 'סָגַד', 'sagad', 'TO PROSTRATE ONESELF IN WORSHIP &mdash; a verb the Bible uses only of bowing to an idol. Klein records it in Isaiah 44:15, 17 and 19 and in Isaiah 46:6 (not yet on these pages); BDB says it occurs only in Isaiah 44 and 46, and suggests an Aramaic loan-word. In ' + _I44(False, 15) + ' it stands beside <em>hishtachavah</em>, &lsquo;bow down&rsquo;: &lsquo;he makes a god and bows down; he makes it a carved image and prostrates himself to it&rsquo;. &#9888; In verse 17 the written text (<em>ketiv</em>) is <em>yisgod</em> and the reading tradition (<em>qere</em>) is <em>yisgad</em>. The shelf prints &lsquo;bow down&rsquo;, &lsquo;prostrate himself&rsquo;, &lsquo;worship&rsquo; and &lsquo;fall down&rsquo;.', ('Isaiah', 44, 15)))
+DICTIONARY_ES['sagad'] = ('sagad', 'POSTRARSE EN ADORACI&Oacute;N &mdash; un verbo que la Biblia usa solo para inclinarse ante un &iacute;dolo. Klein lo registra en Isa&iacute;as 44:15, 17 y 19 y en Isa&iacute;as 46:6 (todav&iacute;a no en estas p&aacute;ginas); BDB dice que solo aparece en Isa&iacute;as 44 y 46, y sugiere un pr&eacute;stamo del arameo. En ' + _I44(True, 15) + ' va junto a <em>hishtachavah</em>, &laquo;postrarse&raquo;: &laquo;hace un dios y se postra; hace de ello una imagen tallada y se prosterna ante ella&raquo;. &#9888; En el verso 17 el texto escrito (<em>ketiv</em>) es <em>yisgod</em> y la lectura de la tradici&oacute;n (<em>qere</em>) es <em>yisgad</em>. El estante trae &laquo;se inclina&raquo;, &laquo;se prosterna&raquo; y &laquo;adora&raquo;.')
+
+DICTIONARY.append(('mechugah', 'mechugah', 'מְחוּגָה', 'mechugah', 'A COMPASS &mdash; a circle-instrument, from the root <em>chug</em>, &lsquo;circle&rsquo;. BDB lists it once, in ' + _I44(False, 13) + ', as the tool of carvers of idols (&lsquo;he shapes it with planes, and marks it with a compass&rsquo;), and Klein calls it a hapax legomenon there. The circle itself, <em>chug</em>, is at <a href="isaiah-40.html#v40-22">Isaiah 40:22</a>. &#9888; The shelf prints &lsquo;compass&rsquo; and &lsquo;compasses&rsquo;.', ('Isaiah', 44, 13)))
+DICTIONARY_ES['mechugah'] = ('mechugah', 'UN comp&aacute;s &mdash; un instrumento para trazar c&iacute;rculos, de la ra&iacute;z <em>chug</em>, &laquo;c&iacute;rculo&raquo;. BDB lo registra una sola vez, en ' + _I44(True, 13) + ', como herramienta de los que labran &iacute;dolos (&laquo;lo labra con cepillos, y lo traza con un comp&aacute;s&raquo;), y Klein lo llama hapax legomenon all&iacute;. El c&iacute;rculo mismo, <em>chug</em>, est&aacute; en <a href="isaiah-40.es.html#v40-22">Isa&iacute;as 40:22</a>. &#9888; El estante trae &laquo;comp&aacute;s&raquo;.')
+
+DICTIONARY.append(('tsulah', 'tsulah', 'צוּלָה', 'tsulah', 'THE DEEP OF THE SEA &mdash; an ocean depth. BDB lists the noun only at ' + _I44(False, 27) + ' (&lsquo;who says to the deep, &ldquo;Be dry&rdquo;&rsquo;), and Klein calls it a hapax legomenon. &#9888; Not the same as <em>metsulah</em>, which BDB lists as its own word. The shelf prints &lsquo;the deep&rsquo;, &lsquo;deep waters&rsquo; and &lsquo;watery deep&rsquo;.', ('Isaiah', 44, 27)))
+DICTIONARY_ES['tsulah'] = ('tsulah', 'LA PROFUNDIDAD DEL MAR &mdash; un abismo del oc&eacute;ano. BDB trae el sustantivo solo en ' + _I44(True, 27) + ' (&laquo;el que dice a la profundidad: &ldquo;S&eacute;cate&rdquo;&raquo;), y Klein lo llama hapax legomenon. &#9888; No es lo mismo que <em>metsulah</em>, que BDB trae como palabra aparte. El estante trae &laquo;profundidad acuosa&raquo; y &laquo;aguas profundas&raquo;.')
+
+DICTIONARY.append(('baddim', 'baddim', 'בַּדִּים', 'baddim', 'EMPTY TALK &mdash; idle boasting, and by extension the people who talk it. BDB lists the plural noun in Job 11:3 and Isaiah 16:6 for the talk, and for &lsquo;empty talkers&rsquo;, of false prophets, in ' + _I44(False, 25) + ' and Jeremiah 50:36. &#9888; The same two consonants (<em>bad</em>) head separate entries for linen, a part or separation (<em>levad</em>, &lsquo;alone&rsquo;) and a pole or bar; BDB and Klein keep them apart. The shelf prints &lsquo;liars&rsquo; and &lsquo;empty talkers&rsquo;.', ('Isaiah', 44, 25)))
+DICTIONARY_ES['baddim'] = ('baddim', 'PALABRER&Iacute;A VAC&Iacute;A &mdash; jactancia ociosa, y por extensi&oacute;n quienes la dicen. BDB trae el sustantivo plural en Job 11:3 e Isa&iacute;as 16:6 para la charla, y para los &laquo;charlatanes&raquo;, de falsos profetas, en ' + _I44(True, 25) + ' y Jerem&iacute;as 50:36. &#9888; Las mismas dos consonantes (<em>bad</em>) encabezan entradas separadas para lino, una parte o separaci&oacute;n (<em>levad</em>, &laquo;solo&raquo;) y una vara o barra; BDB y Klein las mantienen aparte. El estante trae &laquo;los de habla vac&iacute;a&raquo; y &laquo;los que dicen cosas vac&iacute;as&raquo;.')
+
+
+for _slug, _en, _es in [
+    ('eved-yehovah', ' &#11088; ' + _I44(False, 1) + ', ' + _I44(False, 2) + ' and ' + _I44(False, 21) + ': &lsquo;Jacob my servant&rsquo;, &lsquo;you are my servant&rsquo;.',
+                     ' &#11088; ' + _I44(True, 1) + ', ' + _I44(True, 2) + ' y ' + _I44(True, 21) + ': &laquo;Jacob, mi siervo&raquo;, &laquo;mi siervo eres t&uacute;&raquo;.'),
+    ('yeshurun', ' &#11088; ' + _I44(False, 2) + ': &lsquo;Do not be afraid, Jacob my servant, and Jeshurun, whom I have chosen&rsquo;.',
+                 ' &#11088; ' + _I44(True, 2) + ': &laquo;No temas, Jacob, siervo m&iacute;o, y Jesur&uacute;n, a quien he elegido&raquo;.'),
+    ('yatsar', ' &#11088; ' + _I44(False, 2) + ' and ' + _I44(False, 24) + ': &lsquo;who formed you from the womb&rsquo;; ' + _I44(False, 9) + ', ' + _I44(False, 10) + ' and ' + _I44(False, 12) + ' use it of idol-making.',
+               ' &#11088; ' + _I44(True, 2) + ' y ' + _I44(True, 24) + ': &laquo;el que te form&oacute; desde el vientre&raquo;; ' + _I44(True, 9) + ', ' + _I44(True, 10) + ' y ' + _I44(True, 12) + ' lo usan para fabricar &iacute;dolos.'),
+    ('yatsaq', ' &#11088; ' + _I44(False, 3) + ': &lsquo;I will pour water on the thirsty &hellip; I will pour my spirit on your seed&rsquo;.',
+               ' &#11088; ' + _I44(True, 3) + ': &laquo;derramar&eacute; agua sobre el sediento &hellip; derramar&eacute; mi esp&iacute;ritu sobre tu descendencia&raquo;.'),
+    ('zera', ' &#11088; ' + _I44(False, 3) + ': &lsquo;my spirit on your seed, and my blessing on your offspring&rsquo;.',
+             ' &#11088; ' + _I44(True, 3) + ': &laquo;mi esp&iacute;ritu sobre tu descendencia, y mi bendici&oacute;n sobre tus v&aacute;stagos&raquo;.'),
+    ('goel', ' &#11088; ' + _I44(False, 6) + ', ' + _I44(False, 22) + ', ' + _I44(False, 23) + ' and ' + _I44(False, 24) + ': &lsquo;the King of Israel and his redeemer&rsquo;, &lsquo;I have redeemed you&rsquo;.',
+             ' &#11088; ' + _I44(True, 6) + ', ' + _I44(True, 22) + ', ' + _I44(True, 23) + ' y ' + _I44(True, 24) + ': &laquo;el Rey de Israel y su redentor&raquo;, &laquo;yo te he redimido&raquo;.'),
+    ('tsur', ' &#11088; ' + _I44(False, 8) + ': &lsquo;There is no Rock; I know none&rsquo;.',
+             ' &#11088; ' + _I44(True, 8) + ': &laquo;No hay Roca; no conozco ninguna&raquo;.'),
+    ('ed', ' &#11088; ' + _I44(False, 8) + ' and ' + _I44(False, 9) + ': &lsquo;you are my witnesses&rsquo;, and the idol-makers&rsquo; own witnesses &lsquo;do not see and do not know&rsquo;.',
+           ' &#11088; ' + _I44(True, 8) + ' y ' + _I44(True, 9) + ': &laquo;ustedes son mis testigos&raquo;, y los propios testigos de los fabricantes de &iacute;dolos &laquo;no ven ni saben&raquo;.'),
+    ('tohu', ' &#11088; ' + _I44(False, 9) + ': those who form carved images &lsquo;are all of them emptiness&rsquo;.',
+             ' &#11088; ' + _I44(True, 9) + ': los que forman im&aacute;genes talladas &laquo;son todos ellos vaciedad&raquo;.'),
+    ('pesel', ' &#11088; ' + _I44(False, 9) + ', ' + _I44(False, 10) + ', ' + _I44(False, 15) + ' and ' + _I44(False, 17) + ': the carved image made from a tree.',
+              ' &#11088; ' + _I44(True, 9) + ', ' + _I44(True, 10) + ', ' + _I44(True, 15) + ' y ' + _I44(True, 17) + ': la imagen tallada hecha de un &aacute;rbol.'),
+    ('charash', ' &#11088; ' + _I44(False, 11) + ', ' + _I44(False, 12) + ' and ' + _I44(False, 13) + ': the craftsmen, the ironsmith and the woodworker.',
+                ' &#11088; ' + _I44(True, 11) + ', ' + _I44(True, 12) + ' y ' + _I44(True, 13) + ': los artesanos, el herrero y el carpintero.'),
+    ('tavnit', ' &#11088; ' + _I44(False, 13) + ': the carved figure made &lsquo;in the likeness of a man&rsquo;.',
+               ' &#11088; ' + _I44(True, 13) + ': la figura tallada hecha &laquo;a semejanza de un hombre&raquo;.'),
+    ('toevah', ' &#11088; ' + _I44(False, 19) + ': &lsquo;the rest of it shall I make into an abomination?&rsquo;',
+               ' &#11088; ' + _I44(True, 19) + ': &laquo;&iquest;y del resto har&eacute; una abominaci&oacute;n?&raquo;'),
+    ('efer', ' &#11088; ' + _I44(False, 20) + ': &lsquo;He feeds on ashes&rsquo;.',
+             ' &#11088; ' + _I44(True, 20) + ': &laquo;Se alimenta de ceniza&raquo;.'),
+    ('machah', ' &#11088; ' + _I44(False, 22) + ': &lsquo;I have wiped out your transgressions like a thick cloud&rsquo;.',
+               ' &#11088; ' + _I44(True, 22) + ': &laquo;he borrado como una nube espesa tus transgresiones&raquo;.'),
+    ('rinnah', ' &#11088; ' + _I44(False, 23) + ': the mountains &lsquo;break out &hellip; with a ringing cry&rsquo;.',
+               ' &#11088; ' + _I44(True, 23) + ': los montes &laquo;prorrumpan &hellip; con grito de j&uacute;bilo&raquo;.'),
+    ('qosem', ' &#11088; ' + _I44(False, 25) + ': Jehovah &lsquo;makes diviners mad&rsquo;.',
+              ' &#11088; ' + _I44(True, 25) + ': Jehov&aacute; &laquo;enloquece a los adivinos&raquo;.'),
+    ('roeh', ' &#11088; ' + _I44(False, 28) + ': &lsquo;He is my shepherd&rsquo;, said of Cyrus.',
+             ' &#11088; ' + _I44(True, 28) + ': &laquo;Es mi pastor&raquo;, dicho de Ciro.'),
+]:
+    _dict155_en(_slug, add=_en); _dict155_es(_slug, add=_es)
+
+for _slug, _en, _es in [
+    ('cyrus', ' &#11088; ' + _I44(False, 28) + ' (now on these pages): &lsquo;He is my shepherd, and he will complete all that I desire&rsquo;; the name stands in the Hebrew of Isaiah at 44:28 and 45:1.',
+              ' &#11088; ' + _I44(True, 28) + ' (ya en estas p&aacute;ginas): &laquo;Es mi pastor, y cumplir&aacute; todo lo que yo quiero&raquo;; el nombre est&aacute; en el hebreo de Isa&iacute;as en 44:28 y 45:1.'),
+    ('jacob', ' &#11088; ' + _I44(False, 1) + ' and ' + _I44(False, 21) + ' (now on these pages): &lsquo;Jacob my servant&rsquo;.',
+              ' &#11088; ' + _I44(True, 1) + ' y ' + _I44(True, 21) + ' (ya en estas p&aacute;ginas): &laquo;Jacob, mi siervo&raquo;.'),
+    ('jerusalem', ' &#11088; ' + _I44(False, 26) + ' and ' + _I44(False, 28) + ' (now on these pages): &lsquo;She will be inhabited&rsquo;, &lsquo;She will be built&rsquo;.',
+                  ' &#11088; ' + _I44(True, 26) + ' y ' + _I44(True, 28) + ' (ya en estas p&aacute;ginas): &laquo;Ser&aacute; habitada&raquo;, &laquo;Ser&aacute; edificada&raquo;.'),
+]:
+    _ency155_en(_slug, add=_en); _ency155_es(_slug, add=_es)
+
+for _slug, _v in (('cyrus', 28), ('jacob', 1), ('jerusalem', 26), ('isaiah', 1)):
+    _hit = [_e for _e in ENCYCLOPEDIA if _e['slug'] == _slug]
+    assert _hit, _slug
+    if ('Isaiah', 44, _v) not in _hit[0]['refs']:
+        _hit[0]['refs'] = list(_hit[0]['refs']) + [('Isaiah', 44, _v)]
+
+CHRON_CHAPTERS["isa44"] = dict(era='exile',
+    when='Jacob my servant, Jeshurun, told not to be afraid; water poured on the thirsty and the spirit on their seed; Jehovah the first and the last, with no Rock besides; the long satire on the man who burns half a tree to cook his dinner and bows to the rest; transgressions wiped out like a cloud; and Cyrus named as the shepherd who will see Jerusalem built and the temple&rsquo;s foundation laid.',
+    clock='The chapter names Cyrus (verse 28) and no year. Babylon is not named here. The traditional reading hears the eighth-century Isaiah naming him ahead of time; the critical reading places a prophet of the exile; this page leaves the dating open and reports Cyrus&rsquo;s own decree from Ezra 1.')
+CHAPTER_ART["isa44"] = [dict(
+    file="dore-cyrus-restores-vessels.jpg",
+    title="Cyrus restores the vessels of the Temple (Ezra 1)", title_es="Ciro devuelve los vasos del Templo (Esdras 1)",
+    artist="Gustave Dor&eacute;", artist_es="Gustave Dor&eacute;", year="1866", year_es="1866",
+    location="Wikimedia Commons", location_es="Wikimedia Commons",
+    alt="An engraving of a robed king standing on a step between enormous carved columns, arms spread, while kneeling men and standing servants receive and carry large vessels.",
+    alt_es="Grabado de un rey con t&uacute;nica de pie en un escal&oacute;n entre enormes columnas talladas, con los brazos extendidos, mientras hombres arrodillados y sirvientes reciben y llevan grandes vasijas.",
+    note="Dor&eacute;&rsquo;s plate for Ezra 1:1&ndash;11, the decree that Isaiah 44:28 is read as foretelling. The architecture is the artist&rsquo;s invention.",
+    note_es="L&aacute;mina de Dor&eacute; para Esdras 1:1&ndash;11, el decreto que Isa&iacute;as 44:28 se lee como anuncio previo. La arquitectura es invenci&oacute;n del artista.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:104.Cyrus_Restores_the_Vessels_of_the_Temple.jpg",
+)]
+
 # --- Isaiah 45 ------------------------------------------------------------------------------------------------
 def _I45(es, v=1, t=None):
     return '<a href="isaiah-45.%shtml#v45-%d">%s</a>' % ('es.' if es else '', v, t or '%s 45:%d' % ('Isa&iacute;as' if es else 'Isaiah', v))
@@ -77251,10 +77341,10 @@ _sub45('e Isaías 45:9 (todavía no), leídos en el hebreo y el griego', 'e ' + 
 _sub45('(Isaías 45:1, todavía no en estas páginas)', '(' + _I45(True, 1) + ', ya en estas páginas)')
 
 DICTIONARY.append(('kanah', 'kanah', 'כָּנָה', 'kanah',
-    'To give a title or an epithet: the verb of the honorary name. Its best-known use is God&rsquo;s word to Cyrus, &lsquo;I called you by your name; I gave you an honorary name, though you have not known me&rsquo; (' + _I45(False, 4) + ', <em>va&rsquo;akhannekha</em>, now on these pages). &#9888; <span data-heb-read="אכנך|אכנה|יכנה">The verb stands in four verses of the Hebrew Bible</span>: here, Isaiah 44:5 (not yet on these pages), and Job 32:21 and 32:22 (not yet on these pages); in Job it is the verb of flattering titles that the speaker refuses to give. The note on verses 4&ndash;6 sets out the sense.',
+    'To give a title or an epithet: the verb of the honorary name. Its best-known use is God&rsquo;s word to Cyrus, &lsquo;I called you by your name; I gave you an honorary name, though you have not known me&rsquo; (' + _I45(False, 4) + ', <em>va&rsquo;akhannekha</em>, now on these pages). &#9888; <span data-heb-read="אכנך|אכנה|יכנה">The verb stands in four verses of the Hebrew Bible</span>: here, <a href="isaiah-44.html#v44-5">Isaiah 44:5</a> (now on these pages), and Job 32:21 and 32:22 (not yet on these pages); in Job it is the verb of flattering titles that the speaker refuses to give. The note on verses 4&ndash;6 sets out the sense.',
     ('Isaiah', 45, 4)))
 DICTIONARY_ES['kanah'] = ('kanah',
-    'Dar un t&iacute;tulo o un sobrenombre: el verbo del nombre de honra. Su uso m&aacute;s conocido es la palabra de Dios a Ciro: &laquo;te llam&eacute; por tu nombre; te di un nombre de honra, aunque no me conoc&iacute;as&raquo; (' + _I45(True, 4) + ', <em>va&rsquo;akhannekha</em>, ya en estas p&aacute;ginas). &#9888; <span data-heb-read="אכנך|אכנה|יכנה">El verbo est&aacute; en cuatro vers&iacute;culos de la Biblia hebrea</span>: aqu&iacute;, Isa&iacute;as 44:5 (todav&iacute;a no en estas p&aacute;ginas), y Job 32:21 y 32:22 (todav&iacute;a no en estas p&aacute;ginas); en Job es el verbo de los t&iacute;tulos de adulaci&oacute;n que el que habla se niega a dar. La nota de los vers&iacute;culos 4&ndash;6 explica el sentido.')
+    'Dar un t&iacute;tulo o un sobrenombre: el verbo del nombre de honra. Su uso m&aacute;s conocido es la palabra de Dios a Ciro: &laquo;te llam&eacute; por tu nombre; te di un nombre de honra, aunque no me conoc&iacute;as&raquo; (' + _I45(True, 4) + ', <em>va&rsquo;akhannekha</em>, ya en estas p&aacute;ginas). &#9888; <span data-heb-read="אכנך|אכנה|יכנה">El verbo est&aacute; en cuatro vers&iacute;culos de la Biblia hebrea</span>: aqu&iacute;, <a href="isaiah-44.es.html#v44-5">Isa&iacute;as 44:5</a> (ya en estas p&aacute;ginas), y Job 32:21 y 32:22 (todav&iacute;a no en estas p&aacute;ginas); en Job es el verbo de los t&iacute;tulos de adulaci&oacute;n que el que habla se niega a dar. La nota de los vers&iacute;culos 4&ndash;6 explica el sentido.')
 
 DICTIONARY_ES['ra-ah'] = ('ra&rsquo;ah', 'MAL, calamidad, da&ntilde;o: una palabra que cubre tanto la maldad moral COMO el desastre que trae, porque el hebreo suele nombrar con una sola palabra un acto y su consecuencia. &#9888; Es un hilo a trav&eacute;s de Jon&aacute;s: &laquo;su MALDAD ha subido delante de m&iacute;&raquo; de Nínive (1:2, su perversidad); &laquo;por causa de qui&eacute;n nos ha venido este MAL&raquo; (1:7, los marineros hablan de la calamidad de la tormenta); Dios ve que Nínive se vuelve de su &laquo;mal camino&raquo; y se arrepiente del &laquo;MAL&raquo; que dijo que har&iacute;a (3:10, los dos sentidos en un solo vers&iacute;culo); y &mdash;el aguij&oacute;n del libro&mdash; &laquo;fue MALO para Jon&aacute;s, un gran mal&raquo; (4:1) que Dios hubiera sido misericordioso. La misma palabra lleva el crimen, el castigo y la furia de Jon&aacute;s porque el castigo fue cancelado.')
 
@@ -77338,4 +77428,143 @@ CHAPTER_ART["isa42"] = [dict(
     note_es="Isa&iacute;as 42:3. L&aacute;mparas de barro que quemaban aceite de oliva, cada una con un pico para la mecha. Son posteriores a Isa&iacute;as, de los periodos helen&iacute;stico y herodiano, y se muestran solo como el objeto cotidiano detr&aacute;s de &laquo;una mecha de luz tenue no apagar&aacute;&raquo;.",
     license="CC0 (public domain dedication)",
     source_url="https://commons.wikimedia.org/wiki/File:Oil_Lamps,_Levant,_-9-10_Hellenistic,_-11-12_Herodian_(10450515293).jpg",
+)]
+
+# --- 2 Kings 18 ------------------------------------------------------------------------------------------------
+def _K18(es, v=1, txt=None):
+    return '<a href="2-kings-18.%shtml#v18-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 18:%d' % ('2 Reyes' if es else '2 Kings', v)))
+
+for _slug, _v in (('hezekiah', 1), ('ahaz', 1), ('sennacherib', 13), ('assyria', 9), ('samaria', 9), ('philistines', 8), ('gaza', 8), ('lachish', 14), ('rabshakeh', 17), ('upper-pool', 17), ('eliakim', 18), ('shebna', 18), ('egypt', 21), ('hamath', 34), ('arpad', 34)):
+    _hit = [_e for _e in ENCYCLOPEDIA if _e['slug'] == _slug]
+    assert _hit, _slug
+    assert _slug in ENCYCLOPEDIA_ES, _slug
+    if ('2 Kings', 18, _v) not in _hit[0]['refs']:
+        _hit[0]['refs'] = list(_hit[0]['refs']) + [('2 Kings', 18, _v)]
+
+for _slug, _v, _en, _es in (
+    ('hezekiah', 4, 'he takes away the high places, breaks the standing stones, cuts down the Asherah and crushes the bronze serpent', 'quita los lugares altos, rompe las piedras alzadas, corta la Asera y desmenuza la serpiente de bronce'),
+    ('sennacherib', 13, 'in Hezekiah&rsquo;s fourteenth year he goes up against all the fortified cities of Judah and takes them', 'en el a&ntilde;o catorce de Ezequ&iacute;as sube contra todas las ciudades fortificadas de Jud&aacute; y las toma'),
+    ('lachish', 14, 'Hezekiah sends to the king of Assyria at Lachish: &lsquo;I have sinned&rsquo;', 'Ezequ&iacute;as env&iacute;a a Laquis al rey de Asiria: &laquo;He faltado&raquo;'),
+    ('rabshakeh', 17, 'the king of Assyria sends him with the Tartan and the Rab-saris, from Lachish, with a weighty force', 'el rey de Asiria lo env&iacute;a con el Tart&aacute;n y el Rabsaris, desde Laquis, con una fuerza de peso'),
+    ('upper-pool', 17, 'the three officers take their stand at the conduit of the upper pool, on the highway of the Fuller&rsquo;s Field', 'los tres oficiales se ponen de pie ante el acueducto del estanque de arriba, en la calzada del Campo del Lavandero'),
+    ('eliakim', 18, 'Eliakim son of Hilkiah, who is over the household, goes out to the three officers', 'Eliaquim hijo de Hilc&iacute;as, el que est&aacute; sobre la casa, sale a los tres oficiales'),
+    ('shebna', 18, 'Shebna the scribe goes out with Eliakim and Joah', 'Sebna el escriba sale con Eliaquim y Joa'),
+    ('hamath', 34, 'the envoy asks where the gods of Hamath and Arpad are', 'el enviado pregunta d&oacute;nde est&aacute;n los dioses de Hamat y de Arfad'),
+    ('arpad', 34, 'named again beside Hamath, with Sepharvaim, Hena and Ivvah', 'nombrada otra vez junto a Hamat, con Sefarvaim, Hena e Iva'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _K18(False, _v) + ' (now on these pages): ' + _en + '.')
+    _enc_l4_es(_slug, ' &#11088; ' + _K18(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+def _encold2(_slug, _oen, _nen, _oes, _nes):
+    for _e in ENCYCLOPEDIA:
+        if _e['slug'] == _slug:
+            _e['desc'] = _one155(_e['desc'], _oen, _nen)
+    _n, _d = ENCYCLOPEDIA_ES[_slug]
+    ENCYCLOPEDIA_ES[_slug] = (_n, _one155(_d, _oes, _nes))
+_encold2('hezekiah', 'His earlier reign and his illness are in chapters not yet on these pages (2 Kings 18 and 20).', 'His earlier reign is at ' + _K18(False, 1, '2 Kings 18') + ' (now on these pages), and his illness is told at <a href=\"isaiah-38.html\">Isaiah 38</a> (now on these pages) and 2 Kings 20 (not yet on these pages).',
+         'Su reinado anterior y su enfermedad est&aacute;n en cap&iacute;tulos todav&iacute;a no en estas p&aacute;ginas (2 Reyes 18 y 20).', 'Su reinado anterior est&aacute; en ' + _K18(True, 1, '2 Reyes 18') + ' (ya en estas p&aacute;ginas), y su enfermedad se cuenta en <a href=\"isaiah-38.es.html\">Isa&iacute;as 38</a> (ya en estas p&aacute;ginas) y en 2 Reyes 20 (todav&iacute;a no en estas p&aacute;ginas).')
+_encold2('rabshakeh', '(now on these pages) and in 2 Kings 18:17&ndash;37 (not yet).', '(now on these pages) and in ' + _K18(False, 17, '2 Kings 18:17&ndash;37') + ' (now on these pages).',
+         '(ya en estas p&aacute;ginas) y en 2 Reyes 18:17&ndash;37 (todav&iacute;a no).', '(ya en estas p&aacute;ginas) y en ' + _K18(True, 17, '2 Reyes 18:17&ndash;37') + ' (ya en estas p&aacute;ginas).')
+_encold2('upper-pool', ', now on these pages; 2 Kings 18:17, not yet)', ', now on these pages; ' + _K18(False, 17) + ', also now on these pages)',
+         ', ya en estas páginas; 2 Reyes 18:17, todavía no)', ', ya en estas páginas; ' + _K18(True, 17) + ', también ya en estas páginas)')
+
+_dict155_en('ratsats', old='(2 Kings 18:21, not yet on these pages)', new='(' + _K18(False, 21) + ', now on these pages)')
+_dict155_es('ratsats', old='(2 Reyes 18:21, todavía no en estas páginas)', new='(' + _K18(True, 21) + ', ya en estas páginas)')
+_encold2('queen-of-sheba', 'the army of Assyria (2 Kings 18:17, not yet on these pages)', 'the army of Assyria (' + _K18(False, 17) + ', now on these pages)',
+         'el ejército de Asiria (2 Reyes 18:17, todavía no en estas páginas)', 'el ejército de Asiria (' + _K18(True, 17) + ', ya en estas páginas)')
+
+for _slug, _v, _en, _es in (
+    ('bamah', 4, 'Hezekiah takes away the high places', 'Ezequ&iacute;as quita los lugares altos'),
+    ('asherah', 4, 'he cuts down the Asherah', 'corta la Asera'),
+    ('nachash', 4, 'the bronze serpent Moses made is crushed, and called Nehushtan', 'la serpiente de bronce que hizo Mois&eacute;s es desmenuzada y llamada Nehust&aacute;n'),
+    ('batach', 5, '&lsquo;He trusted in Jehovah, Israel&rsquo;s God&rsquo;, said of Hezekiah before the envoy turns the verb against him', '&laquo;En Jehov&aacute;, Dios de Israel, puso su confianza&raquo;, dicho de Ezequ&iacute;as antes de que el enviado vuelva el verbo contra &eacute;l'),
+    ('dabaq', 6, '&lsquo;he clung to Jehovah&rsquo;, said of Hezekiah', '&laquo;se uni&oacute; a Jehov&aacute;&raquo;, dicho de Ezequ&iacute;as'),
+    ('arav', 23, 'the envoy&rsquo;s &lsquo;pledge&rsquo;, offered with two thousand horses', 'el &laquo;trato de prendas&raquo; del enviado, ofrecido con dos mil caballos'),
+    ('qaneh', 21, '&lsquo;the staff of this crushed reed&rsquo;, Egypt, in the envoy&rsquo;s mouth', '&laquo;el b&aacute;culo de esta ca&ntilde;a cascada&raquo;, Egipto, en boca del enviado'),
+    ('ratsats', 21, 'Egypt is the staff of &lsquo;this crushed reed&rsquo; that pierces the hand that leans on it', 'Egipto es el b&aacute;culo de &laquo;esta ca&ntilde;a cascada&raquo; que traspasa la mano que se apoya en ella'),
+    ('mizbeach', 22, 'the envoy says Hezekiah has taken away Jehovah&rsquo;s altars', 'el enviado dice que Ezequ&iacute;as ha quitado los altares de Jehov&aacute;'),
+    ('mazkir', 18, 'Joah son of Asaph is the recorder who goes out with Eliakim and Shebna', 'Joa hijo de Asaf es el cronista que sale con Eliaquim y Sebna'),
+    ('berakhah', 31, '&lsquo;Make with me a blessing&rsquo;, the great king&rsquo;s offer', '&laquo;Hagan conmigo una bendici&oacute;n&raquo;, la oferta del gran rey'),
+    ('tirosh', 32, '&lsquo;land of grain and new wine, land of bread and vineyards&rsquo;, the land promised in exile', '&laquo;tierra de grano y de vino nuevo, tierra de pan y vi&ntilde;as&raquo;, la tierra prometida en el destierro'),
+    ('sut', 32, '&lsquo;he will entice you&rsquo;, says the envoy of Hezekiah', '&laquo;los seducir&aacute;&raquo;, dice el enviado de Ezequ&iacute;as'),
+    ('natsal', 29, 'the verb of the envoy&rsquo;s challenge, from verse 29 to the question about Jehovah delivering Jerusalem', 'el verbo del desaf&iacute;o del enviado, desde el vers&iacute;culo 29 hasta la pregunta sobre Jehov&aacute; librando a Jerusal&eacute;n'),
+    ('kaved', 17, 'the king of Assyria sends the three officers with a weighty force', 'el rey de Asiria env&iacute;a a los tres oficiales con una fuerza de peso'),
+    ('chayil', 17, 'the army of Assyria is a weighty force', 'el ej&eacute;rcito de Asiria es una fuerza de peso'),
+):
+    assert _slug in DICTIONARY_ES, _slug
+    _dict155_en(_slug, add=' &#11088; ' + _K18(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _K18(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+_dict155_en('bittachon', old='2 Kings 18:19 (not yet) and ', new=_K18(False, 19) + ' (now on these pages) and ')
+_dict155_es('bittachon', old='2 Reyes 18:19 (todavía no) e ', new=_K18(True, 19) + ' (ya en estas páginas) e ')
+
+CHAPTER_ART["2kgs18"] = [dict(
+    file="lachish-archers-relief.jpg",
+    title="Assyrian archers, from the siege of Lachish relief", title_es="Arqueros asirios, del relieve del asedio de Laquis",
+    artist="Assyrian relief from Sennacherib&rsquo;s palace at Nineveh; photograph by Ywpark2003", artist_es="Relieve asirio del palacio de Senaquerib en N&iacute;nive; fotograf&iacute;a de Ywpark2003", year="about 700 BC", year_es="hacia el 700 a. C.",
+    location="British Museum", location_es="Museo Brit&aacute;nico",
+    alt="A weathered carved stone relief of rows of Assyrian soldiers drawing bows, in registers one above another.",
+    alt_es="Un relieve de piedra tallada y desgastada con filas de soldados asirios tensando arcos, en registros uno sobre otro.",
+    note="Verses 13&ndash;17: Sennacherib takes the fortified cities of Judah, and sends the Tartan, the Rab-saris and Rabshakeh from Lachish. The relief shows the siege of Lachish; its date is not read from the Bible text.",
+    note_es="Vers&iacute;culos 13&ndash;17: Senaquerib toma las ciudades fortificadas de Jud&aacute; y env&iacute;a al Tart&aacute;n, al Rabsaris y a Rabsaces desde Laquis. El relieve muestra el asedio de Laquis; su fecha no se lee en el texto b&iacute;blico.",
+    license="CC0 (public domain dedication)",
+    source_url="https://commons.wikimedia.org/wiki/File:Assyrian_Archers_and_Slingers_from_the_Siege_of_Lachish_Relief_British_Museum_124906.jpg",
+)]
+CHRON_CHAPTERS["2kgs18"] = dict(era='monarchy',
+    when='The reign of Hezekiah of Judah: his reforms and his trust in Jehovah, the fall of Samaria, Sennacherib&rsquo;s campaign against the fortified cities, the payment to Assyria, and the envoy at the upper pool.',
+    clock='The chapter dates itself by the years of Hoshea of Israel, and then to the fourteenth year of King Hezekiah. How those numbers fit together is not argued here.')
+# --- Isaiah 47 -------------------------------------------------------------------------------------------------
+def _I47(es, v=1, txt=None):
+    return '<a href="isaiah-47.%shtml#v47-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 47:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
+
+_dict155_en('afar', add=' &#11088; ' + _I47(False, 1) + ' (now on these pages): Babylon is told to sit in the dust.')
+_dict155_es('afar', add=' &#11088; ' + _I47(True, 1) + ' (ya en estas p&aacute;ginas): a Babilonia se le manda sentarse en el polvo.')
+_dict155_en('anog', add=' &#11088; ' + _I47(False, 1) + ' (now on these pages): the daughter of Babylon will no longer be called <em>tender and delicate</em>.')
+_dict155_es('anog', add=' &#11088; ' + _I47(True, 1) + ' (ya en estas p&aacute;ginas): a la hija de Babilonia ya no la llamar&aacute;n <em>tierna y delicada</em>.')
+_dict155_en('ervah', add=' &#11088; ' + _I47(False, 3) + ' (now on these pages): Babylon&rsquo;s nakedness uncovered and her shame seen.')
+_dict155_es('ervah', add=' &#11088; ' + _I47(True, 3) + ' (ya en estas p&aacute;ginas): la desnudez de Babilonia al descubierto y su verg&uuml;enza vista.')
+_dict155_en('goel', add=' &#11088; ' + _I47(False, 4) + ' (now on these pages): &lsquo;Our redeemer&rsquo;, spoken in the middle of a judgment on Babylon.')
+_dict155_es('goel', add=' &#11088; ' + _I47(True, 4) + ' (ya en estas p&aacute;ginas): &laquo;Nuestro redentor&raquo;, dicho en medio de un juicio sobre Babilonia.')
+_dict155_en('qadosh', add=' &#11088; ' + _I47(False, 4) + ' (now on these pages): &lsquo;the Holy One of Israel&rsquo;, named as the redeemer.')
+_dict155_es('qadosh', add=' &#11088; ' + _I47(True, 4) + ' (ya en estas p&aacute;ginas): &laquo;el Santo de Israel&raquo;, nombrado como el redentor.')
+_dict155_en('gevirah', add=' &#11088; ' + _I47(False, 5) + ' and ' + _I47(False, 7, '7') + ' (now on these pages): Babylon, who was called &lsquo;mistress of kingdoms&rsquo;.')
+_dict155_es('gevirah', add=' &#11088; ' + _I47(True, 5) + ' y ' + _I47(True, 7, '7') + ' (ya en estas p&aacute;ginas): Babilonia, a quien llamaban &laquo;se&ntilde;ora de reinos&raquo;.')
+_dict155_en('shachar', add=' &#11088; ' + _I47(False, 11) + ' (now on these pages): a word of disputed sense in the verse, read as &lsquo;dawn&rsquo;, &lsquo;pray&rsquo; or &lsquo;charm&rsquo;.')
+_dict155_es('shachar', add=' &#11088; ' + _I47(True, 11) + ' (ya en estas p&aacute;ginas): una palabra de sentido discutido en el vers&iacute;culo, le&iacute;da como &laquo;alba&raquo;, &laquo;rogar&raquo; o &laquo;conjuro&raquo;.')
+_dict155_en('shoah', add=' &#11088; ' + _I47(False, 11) + ' (now on these pages): ruin that comes suddenly, which Babylon will not know.')
+DICTIONARY_ES['shoah'] = ("sho'ah", 'RUINA, devastaci&oacute;n, una cat&aacute;strofe repentina y rugiente &mdash;de una ra&iacute;z que significa caer en ruina, quedar desolado. Nombra una tormenta que golpea &laquo;como torbellino&raquo; (Proverbios 1:27), la desolaci&oacute;n de los imp&iacute;os (<a href="psalms-35.es.html#v35-8">Salmo 35:8</a>) y el vac&iacute;o por el que camina Job (Job 30:3, 38:27). &#9888; Sofon&iacute;as 1:15 la empareja con su propio eco, <em>sho&rsquo;ah u-mesho&rsquo;ah</em>, &laquo;ruina y devastaci&oacute;n&raquo;. En el siglo XX el hebreo tom&oacute; <em>ha-Sho&rsquo;ah</em>, &laquo;la Cat&aacute;strofe&raquo;, como nombre del Holocausto, elegida porque dice una ruina abrumadora y repentina y no el &laquo;holocausto&raquo; griego, una ofrenda quemada. &#11088; <a href="psalms-35.es.html#v35-8">Salmo 35:8</a> (ya en estas p&aacute;ginas): <span data-heb="תבואהו שואה">&laquo;que le venga la ruina&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, dicho dos veces en el vers&iacute;culo, de modo que cae en la misma ruina que envi&oacute;. &#11088; ' + _I47(True, 11) + ' (ya en estas p&aacute;ginas): una ruina que llega de repente, que Babilonia no sabr&aacute;.')
+
+assert not any(_t[0] == 'adinah' for _t in DICTIONARY)
+DICTIONARY.append(('adinah', 'adinah', 'עֲדִינָה', 'adinah', 'PLEASURE-LOVER, THE LUXURIOUS ONE &mdash; a feminine adjective used as a noun, from <em>adin</em>, &lsquo;voluptuous&rsquo;. Klein calls it &ldquo;a hapax legomenon in the Bible&rdquo;, and BDB reads it as &lsquo;(thou) voluptuous one&rsquo;, said of Babylon personified. &#9888; The shelf renders it &lsquo;given to pleasures&rsquo; (<span class="tag t-kjv">KJV</span>), &lsquo;lover of pleasure&rsquo; (<span class="tag t-niv">NIV</span>) and &lsquo;delicate&rsquo; (Douay). The same letters are also a man&rsquo;s name in BDB, for returned exiles, and the word has no other use in the Bible. &#11088; ' + _I47(False, 8) + ' (now on these pages): &lsquo;Now hear this, you lover of pleasure, who sits secure&rsquo;.', ('Isaiah', 47, 8)))
+DICTIONARY_ES['adinah'] = ('adin&aacute;', 'LA AMANTE DEL PLACER, LA LUJOSA &mdash;un adjetivo femenino usado como sustantivo, de <em>ad&iacute;n</em>, &laquo;voluptuoso&raquo;. Klein lo llama &laquo;un hapax legomenon en la Biblia&raquo;, y BDB lo lee como &laquo;(t&uacute;) voluptuosa&raquo;, dicho de Babilonia personificada. &#9888; La estanter&iacute;a lo traduce &laquo;dada a los deleites&raquo; (<span class="tag t-rv60">RV60</span>) y de otras maneras. Las mismas letras son tambi&eacute;n un nombre de hombre en BDB, para exiliados que volvieron, y la palabra no tiene otro uso en la Biblia. &#11088; ' + _I47(True, 8) + ' (ya en estas p&aacute;ginas): &laquo;Ahora, pues, oye esto, amadora de deleites, que habitas segura&raquo;.')
+assert not any(_t[0] == 'chever' for _t in DICTIONARY)
+DICTIONARY.append(('chever', 'chever', 'חֶבֶר', 'chever', 'SPELL, CHARM &mdash; BDB lists the noun for a &lsquo;spell&rsquo;, as the object of the verb <em>chavar</em> (&lsquo;to tie a magic knot, to charm&rsquo;) at Deuteronomy 18:11 and Psalm 58:6, and &lsquo;alone, of Babylonian magic&rsquo; at Isaiah 47:9 and 12. &#9888; The same letters are also the noun for a company or band, as at Hosea 6:9, and for the Kenite Heber, husband of Jael; Klein lists &lsquo;charm, spell, magic&rsquo; as a separate word from &lsquo;company, band&rsquo;. &#11088; ' + _I47(False, 9) + ' and ' + _I47(False, 12, '12') + ' (now on these pages): the &lsquo;spells&rsquo; of Babylon, which will not save her.', ('Isaiah', 47, 9)))
+DICTIONARY_ES['chever'] = ('j&eacute;ver', 'CONJURO, ENCANTAMIENTO &mdash;BDB da el sustantivo para &laquo;conjuro&raquo;, como objeto del verbo <em>jav&aacute;r</em> (&laquo;hacer un nudo m&aacute;gico, encantar&raquo;) en Deuteronomio 18:11 y Salmo 58:6, y &laquo;solo, de la magia babil&oacute;nica&raquo; en Isa&iacute;as 47:9 y 12. &#9888; Las mismas letras son tambi&eacute;n el sustantivo para una compa&ntilde;&iacute;a o banda, como en Oseas 6:9, y para el quenita H&eacute;ber, marido de Jael; Klein da &laquo;encantamiento, conjuro, magia&raquo; como una palabra aparte de &laquo;compa&ntilde;&iacute;a, banda&raquo;. &#11088; ' + _I47(True, 9) + ' y ' + _I47(True, 12, '12') + ' (ya en estas p&aacute;ginas): los &laquo;conjuros&raquo; de Babilonia, que no la salvar&aacute;n.')
+for _e in ENCYCLOPEDIA:
+    if _e['slug'] in ('babylon', 'chaldeans') and ('Isaiah', 47, 1) not in _e['refs']:
+        _e['refs'] = list(_e['refs']) + [('Isaiah', 47, 1)]
+
+CHRON_CHAPTERS["isa47"] = dict(era='exile',
+    when='Babylon, the mistress of kingdoms, is told to come down from the throne and sit in the dust; the millstones, the uncovered legs and the vengeance on her; a redeemer named Jehovah of armies; the boast &lsquo;I am, and there is no one besides me&rsquo;; loss of children and widowhood in one day; sorcerers and star-gazers who cannot save, and a fire that burns them like stubble.',
+    clock='&#9888; Dated as chapters 40 to 46 are: the traditional reading hears the eighth-century Isaiah speaking ahead of the exile, the critical reading a prophet of the exile itself. The chapter names no king and no date.')
+
+_dict155_en('moshia', old="Babylon abandoned by her enchanters (Isaiah 47:15), and David's enemies crying out unanswered (Psalm 18:42; neither of the last two yet on these pages)", new="Babylon abandoned by her enchanters (" + _I47(False, 15) + "), and David's enemies crying out unanswered (<a href=\"psalms-18.html#v18-41\">Psalm 18:42</a>; both now on these pages)")
+_dict155_es('moshia', old='Babilonia abandonada por sus encantadores (Isaías 47:15) y los enemigos de David clamando sin respuesta (Salmo 18:42; ninguno de los dos últimos todavía en estas páginas)', new='Babilonia abandonada por sus encantadores (' + _I47(True, 15, 'Isaías 47:15') + ') y los enemigos de David clamando sin respuesta (<a href="psalms-18.es.html#v18-41">Salmo 18:42</a>; los dos ya en estas páginas)')
+_dict155_en('rechayim', old='at Isaiah 47:2 (not yet on these pages)', new='at ' + _I47(False, 2) + ' (now on these pages)')
+_dict155_es('rechayim', old='en Isaías 47:2 (todavía no en estas páginas)', new='en ' + _I47(True, 2, 'Isaías 47:2') + ' (ya en estas páginas)')
+_dict155_en('anog', old='and Isaiah 47:1 (not yet on these pages)', new='and ' + _I47(False, 1) + ' (now on these pages)')
+_dict155_es('anog', old='e Isaías 47:1 (todavía no en estas páginas)', new='e ' + _I47(True, 1, 'Isaías 47:1') + ' (ya en estas páginas)')
+_dict155_en('chasif', old='(Isaiah 47:2, not yet on these pages)', new='(' + _I47(False, 2) + ', now on these pages)')
+_dict155_es('chasif', old='(Isaías 47:2, todavía no en estas páginas)', new='(' + _I47(True, 2, 'Isaías 47:2') + ', ya en estas páginas)')
+
+CHAPTER_ART["isa47"] = [dict(
+    file="babylonian-astronomical-diary-bm.jpg",
+    title="Babylonian astronomical diary, 323&ndash;322 BC", title_es="Diario astron&oacute;mico babil&oacute;nico, 323&ndash;322 a.&nbsp;C.",
+    artist="Shaunnol", artist_es="Shaunnol", year="Photograph, 2006, of a clay tablet from Babylon", year_es="Fotograf&iacute;a de 2006 de una tablilla de barro de Babilonia",
+    location="British Museum, London", location_es="Museo Brit&aacute;nico, Londres",
+    alt="A small broken clay tablet, brown and cracked at one corner, its surface pressed with close horizontal rows of wedge-shaped cuneiform signs.",
+    alt_es="Una peque&ntilde;a tablilla de barro rota, marr&oacute;n y quebrada en una esquina, con la superficie marcada por filas horizontales muy juntas de signos cuneiformes.",
+    note="Isaiah 47:13. Babylon&rsquo;s astronomers kept nightly records of the sky and the weather on tablets like this one. This is later than Isaiah, from the years after Alexander, and is shown only as an example of the star-watching the verse names.",
+    note_es="Isa&iacute;as 47:13. Los astr&oacute;nomos de Babilonia llevaban registros nocturnos del cielo y del clima en tablillas como esta. Es posterior a Isa&iacute;as, de los a&ntilde;os despu&eacute;s de Alejandro, y se muestra solo como ejemplo de la observaci&oacute;n de las estrellas que nombra el vers&iacute;culo.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Babylonian_astronomical_diary_recording_the_death_of_Alexander_the_Great_(British_Museum).jpg",
 )]
