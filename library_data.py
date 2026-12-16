@@ -77737,3 +77737,62 @@ CHAPTER_ART["isa48"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Dore_Moses_Striking_the_Rock_in_Horeb.jpg",
 )]
+# --- 2 Kings 10 ------------------------------------------------------------------------------------------------
+def _K10(es, v=1, txt=None):
+    return '<a href="2-kings-10.%shtml#v10-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 10:%d' % ('2 Reyes' if es else '2 Kings', v)))
+
+for _slug, _v in (('jehu-son-of-nimshi', 1), ('ahab', 1), ('jezreel', 1), ('samaria', 1), ('elijah', 10), ('baal', 18), ('hazael', 32), ('ahaziah-judah', 13), ('gilead', 33), ('bashan', 33), ('aroer', 33), ('arnon', 33), ('bethel', 29), ('dan', 29), ('jeroboam', 29)):
+    _hit = [_e for _e in ENCYCLOPEDIA if _e['slug'] == _slug]
+    assert _hit, _slug
+    assert _slug in ENCYCLOPEDIA_ES, _slug
+    if ('2 Kings', 10, _v) not in _hit[0]['refs']:
+        _hit[0]['refs'] = list(_hit[0]['refs']) + [('2 Kings', 10, _v)]
+
+for _slug, _v, _en, _es in (
+    ('jehu-son-of-nimshi', 1, 'he writes to Samaria about Ahab&rsquo;s seventy sons, strikes down Ahaziah&rsquo;s brothers and the servants of Baal, and is told his sons will sit on the throne to the fourth generation (verse 30)', 'escribe a Samaria sobre los setenta hijos de Acab, hiere a los hermanos de Ocoz&iacute;as y a los siervos de Baal, y se le dice que sus hijos se sentar&aacute;n en el trono hasta la cuarta generaci&oacute;n (vers&iacute;culo 30)'),
+    ('baal', 18, 'Jehu gathers all the servants of Baal into the house of Baal, and then wipes Baal out of Israel', 'Jeh&uacute; re&uacute;ne a todos los siervos de Baal en la casa de Baal, y luego borra a Baal de Israel'),
+    ('hazael', 32, 'in those days Jehovah begins to cut off parts of Israel, and Hazael strikes the whole territory east of the Jordan', 'en aquellos d&iacute;as Jehov&aacute; comienza a cortar partes de Israel, y Hazael hiere todo el territorio al este del Jord&aacute;n'),
+    ('ahaziah-judah', 13, 'Jehu meets his brothers at Beth-eked and has forty-two of them cut down', 'Jeh&uacute; se topa con sus hermanos en Bet-equed y manda degollar a cuarenta y dos de ellos'),
+    ('elijah', 10, 'Jehu says Jehovah has done what he spoke by the hand of his servant Elijah', 'Jeh&uacute; dice que Jehov&aacute; ha hecho lo que habl&oacute; por mano de su siervo El&iacute;as'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _K10(False, _v) + ' (now on these pages): ' + _en + '.')
+    _enc_l4_es(_slug, ' &#11088; ' + _K10(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+def _encold3(_slug, _oen, _nen, _oes, _nes):
+    for _e in ENCYCLOPEDIA:
+        if _e['slug'] == _slug:
+            _e['desc'] = _one155(_e['desc'], _oen, _nen)
+    _n, _d = ENCYCLOPEDIA_ES[_slug]
+    ENCYCLOPEDIA_ES[_slug] = (_n, _one155(_d, _oes, _nes))
+_encold3('baal', '(2 Kings 10:27, not yet on these pages)', '(' + _K10(False, 27) + ', now on these pages)', '(2 Reyes 10:27, todavía no en estas páginas)', '(' + _K10(True, 27) + ', ya en estas páginas)')
+_encold3('jehu-son-of-nimshi', 'goes on in 2 Kings 10 (not yet on these pages).', 'goes on in ' + _K10(False, 1, '2 Kings 10') + ' (now on these pages).', 'sigue en 2 Reyes 10 (todavía no en estas páginas).', 'sigue en ' + _K10(True, 1, '2 Reyes 10') + ' (ya en estas páginas).')
+
+for _slug, _v, _en, _es in (
+    ('omen', 1, 'the tutors of Ahab&rsquo;s sons, to whom Jehu writes', 'los ayos de los hijos de Acab, a quienes escribe Jeh&uacute;'),
+    ('dud', 7, 'the seventy heads are put in baskets and sent to Jezreel', 'las setenta cabezas se ponen en canastas y se env&iacute;an a Jezreel'),
+    ('aqad', 12, '<em>Beth-eked</em>, where Jehu meets Ahaziah&rsquo;s brothers, is built on this root', None),
+    ('gevirah', 13, 'Ahaziah&rsquo;s brothers come down to ask after &lsquo;the queen mother&rsquo;s sons&rsquo;', 'los hermanos de Ocoz&iacute;as bajan a preguntar por &laquo;los hijos de la reina madre&raquo;'),
+    ('yashar', 30, 'Jehovah tells Jehu he has done well in &lsquo;doing what is straight in my sight&rsquo;', 'Jehov&aacute; dice a Jeh&uacute; que ha obrado bien &laquo;al hacer lo recto a mis ojos&raquo;'),
+    ('qinah', 16, 'Jehu: &lsquo;watch my zeal for Jehovah&rsquo;', 'Jeh&uacute;: &laquo;mira mi celo por Jehov&aacute;&raquo;'),
+    ('ratsim', 25, 'the runners and the officers are sent in to strike down the servants of Baal', 'los corredores y los oficiales entran a herir a los siervos de Baal'),
+    ('shalish', 25, 'the runners and the officers are sent in to strike down the servants of Baal', 'los corredores y los oficiales entran a herir a los siervos de Baal'),
+    ('matzevah', 26, 'the standing stones of the house of Baal are brought out and burned, and Baal&rsquo;s standing stone is pulled down', 'las piedras alzadas de la casa de Baal se sacan y se queman, y la piedra alzada de Baal se derriba'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _K10(False, _v) + ' (now on these pages): ' + _en + '.')
+    if _es: _dict155_es(_slug, add=' &#11088; ' + _K10(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHAPTER_ART["2kgs10"] = [dict(
+    file="black-obelisk-jehu-tribute.jpg",
+    title="Jehu of Israel bows before Shalmaneser III, from the Black Obelisk", title_es="Jeh&uacute; de Israel se postra ante Salmanasar III, del Obelisco Negro",
+    artist="Assyrian relief from Nimrud; photograph by Steven G. Johnson", artist_es="Relieve asirio de Nimrud; fotograf&iacute;a de Steven G. Johnson", year="about 825 BC", year_es="hacia el 825 a. C.",
+    location="British Museum", location_es="Museo Brit&aacute;nico",
+    alt="A panel of a dark carved stone obelisk. A man bows with his forehead to the ground before a bearded king who holds a cup, with a winged disc above them and attendants standing on either side; cuneiform lines run above and below the panel.",
+    alt_es="Un panel de un obelisco de piedra oscura tallada. Un hombre se inclina con la frente en el suelo ante un rey barbado que sostiene una copa, con un disco alado sobre ellos y asistentes de pie a ambos lados; l&iacute;neas cuneiformes recorren la parte superior e inferior del panel.",
+    note="Verses 29&ndash;36 (the end of Jehu&rsquo;s reign). The Assyrian inscription names the bowing king &lsquo;Jehu son of Omri&rsquo;, in an Assyrian record that the Bible text does not mention; the date and the identification come from that inscription, not from the verses here.",
+    note_es="Vers&iacute;culos 29&ndash;36 (el final del reinado de Jeh&uacute;). La inscripci&oacute;n asiria llama al rey que se inclina &laquo;Jeh&uacute; hijo de Omri&raquo;, en un registro asirio que el texto b&iacute;blico no menciona; la fecha y la identificaci&oacute;n vienen de esa inscripci&oacute;n, no de los vers&iacute;culos de aqu&iacute;.",
+    license="CC BY-SA 3.0",
+    source_url="https://commons.wikimedia.org/wiki/File:Jehu-on-Obelisk-of-Shalmaneser.jpg",
+)]
+CHRON_CHAPTERS["2kgs10"] = dict(era='monarchy',
+    when='Jehu, king of Israel, finishes what he began at Jezreel: the seventy sons of Ahab, the brothers of Ahaziah of Judah, the servants of Baal in the house of Baal, a throne promised to the fourth generation, and Hazael cutting off the lands east of the Jordan.',
+    clock='The chapter gives Jehu twenty-eight years in Samaria (verse 36) and does not date the events inside the reign.')
