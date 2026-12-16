@@ -77512,59 +77512,83 @@ CHAPTER_ART["2kgs18"] = [dict(
 CHRON_CHAPTERS["2kgs18"] = dict(era='monarchy',
     when='The reign of Hezekiah of Judah: his reforms and his trust in Jehovah, the fall of Samaria, Sennacherib&rsquo;s campaign against the fortified cities, the payment to Assyria, and the envoy at the upper pool.',
     clock='The chapter dates itself by the years of Hoshea of Israel, and then to the fourteenth year of King Hezekiah. How those numbers fit together is not argued here.')
-# --- Isaiah 47 -------------------------------------------------------------------------------------------------
-def _I47(es, v=1, txt=None):
-    return '<a href="isaiah-47.%shtml#v47-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 47:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
+# --- Isaiah 46 ------------------------------------------------------------------------------------------------
+def _I46(es, v=1, t=None):
+    return '<a href="isaiah-46.%shtml#v46-%d">%s</a>' % ('es.' if es else '', v, t or '%s 46:%d' % ('Isa&iacute;as' if es else 'Isaiah', v))
 
-_dict155_en('afar', add=' &#11088; ' + _I47(False, 1) + ' (now on these pages): Babylon is told to sit in the dust.')
-_dict155_es('afar', add=' &#11088; ' + _I47(True, 1) + ' (ya en estas p&aacute;ginas): a Babilonia se le manda sentarse en el polvo.')
-_dict155_en('anog', add=' &#11088; ' + _I47(False, 1) + ' (now on these pages): the daughter of Babylon will no longer be called <em>tender and delicate</em>.')
-_dict155_es('anog', add=' &#11088; ' + _I47(True, 1) + ' (ya en estas p&aacute;ginas): a la hija de Babilonia ya no la llamar&aacute;n <em>tierna y delicada</em>.')
-_dict155_en('ervah', add=' &#11088; ' + _I47(False, 3) + ' (now on these pages): Babylon&rsquo;s nakedness uncovered and her shame seen.')
-_dict155_es('ervah', add=' &#11088; ' + _I47(True, 3) + ' (ya en estas p&aacute;ginas): la desnudez de Babilonia al descubierto y su verg&uuml;enza vista.')
-_dict155_en('goel', add=' &#11088; ' + _I47(False, 4) + ' (now on these pages): &lsquo;Our redeemer&rsquo;, spoken in the middle of a judgment on Babylon.')
-_dict155_es('goel', add=' &#11088; ' + _I47(True, 4) + ' (ya en estas p&aacute;ginas): &laquo;Nuestro redentor&raquo;, dicho en medio de un juicio sobre Babilonia.')
-_dict155_en('qadosh', add=' &#11088; ' + _I47(False, 4) + ' (now on these pages): &lsquo;the Holy One of Israel&rsquo;, named as the redeemer.')
-_dict155_es('qadosh', add=' &#11088; ' + _I47(True, 4) + ' (ya en estas p&aacute;ginas): &laquo;el Santo de Israel&raquo;, nombrado como el redentor.')
-_dict155_en('gevirah', add=' &#11088; ' + _I47(False, 5) + ' and ' + _I47(False, 7, '7') + ' (now on these pages): Babylon, who was called &lsquo;mistress of kingdoms&rsquo;.')
-_dict155_es('gevirah', add=' &#11088; ' + _I47(True, 5) + ' y ' + _I47(True, 7, '7') + ' (ya en estas p&aacute;ginas): Babilonia, a quien llamaban &laquo;se&ntilde;ora de reinos&raquo;.')
-_dict155_en('shachar', add=' &#11088; ' + _I47(False, 11) + ' (now on these pages): a word of disputed sense in the verse, read as &lsquo;dawn&rsquo;, &lsquo;pray&rsquo; or &lsquo;charm&rsquo;.')
-_dict155_es('shachar', add=' &#11088; ' + _I47(True, 11) + ' (ya en estas p&aacute;ginas): una palabra de sentido discutido en el vers&iacute;culo, le&iacute;da como &laquo;alba&raquo;, &laquo;rogar&raquo; o &laquo;conjuro&raquo;.')
-_dict155_en('shoah', add=' &#11088; ' + _I47(False, 11) + ' (now on these pages): ruin that comes suddenly, which Babylon will not know.')
-DICTIONARY_ES['shoah'] = ("sho'ah", 'RUINA, devastaci&oacute;n, una cat&aacute;strofe repentina y rugiente &mdash;de una ra&iacute;z que significa caer en ruina, quedar desolado. Nombra una tormenta que golpea &laquo;como torbellino&raquo; (Proverbios 1:27), la desolaci&oacute;n de los imp&iacute;os (<a href="psalms-35.es.html#v35-8">Salmo 35:8</a>) y el vac&iacute;o por el que camina Job (Job 30:3, 38:27). &#9888; Sofon&iacute;as 1:15 la empareja con su propio eco, <em>sho&rsquo;ah u-mesho&rsquo;ah</em>, &laquo;ruina y devastaci&oacute;n&raquo;. En el siglo XX el hebreo tom&oacute; <em>ha-Sho&rsquo;ah</em>, &laquo;la Cat&aacute;strofe&raquo;, como nombre del Holocausto, elegida porque dice una ruina abrumadora y repentina y no el &laquo;holocausto&raquo; griego, una ofrenda quemada. &#11088; <a href="psalms-35.es.html#v35-8">Salmo 35:8</a> (ya en estas p&aacute;ginas): <span data-heb="תבואהו שואה">&laquo;que le venga la ruina&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, dicho dos veces en el vers&iacute;culo, de modo que cae en la misma ruina que envi&oacute;. &#11088; ' + _I47(True, 11) + ' (ya en estas p&aacute;ginas): una ruina que llega de repente, que Babilonia no sabr&aacute;.')
+def _sub46(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
 
-assert not any(_t[0] == 'adinah' for _t in DICTIONARY)
-DICTIONARY.append(('adinah', 'adinah', 'עֲדִינָה', 'adinah', 'PLEASURE-LOVER, THE LUXURIOUS ONE &mdash; a feminine adjective used as a noun, from <em>adin</em>, &lsquo;voluptuous&rsquo;. Klein calls it &ldquo;a hapax legomenon in the Bible&rdquo;, and BDB reads it as &lsquo;(thou) voluptuous one&rsquo;, said of Babylon personified. &#9888; The shelf renders it &lsquo;given to pleasures&rsquo; (<span class="tag t-kjv">KJV</span>), &lsquo;lover of pleasure&rsquo; (<span class="tag t-niv">NIV</span>) and &lsquo;delicate&rsquo; (Douay). The same letters are also a man&rsquo;s name in BDB, for returned exiles, and the word has no other use in the Bible. &#11088; ' + _I47(False, 8) + ' (now on these pages): &lsquo;Now hear this, you lover of pleasure, who sits secure&rsquo;.', ('Isaiah', 47, 8)))
-DICTIONARY_ES['adinah'] = ('adin&aacute;', 'LA AMANTE DEL PLACER, LA LUJOSA &mdash;un adjetivo femenino usado como sustantivo, de <em>ad&iacute;n</em>, &laquo;voluptuoso&raquo;. Klein lo llama &laquo;un hapax legomenon en la Biblia&raquo;, y BDB lo lee como &laquo;(t&uacute;) voluptuosa&raquo;, dicho de Babilonia personificada. &#9888; La estanter&iacute;a lo traduce &laquo;dada a los deleites&raquo; (<span class="tag t-rv60">RV60</span>) y de otras maneras. Las mismas letras son tambi&eacute;n un nombre de hombre en BDB, para exiliados que volvieron, y la palabra no tiene otro uso en la Biblia. &#11088; ' + _I47(True, 8) + ' (ya en estas p&aacute;ginas): &laquo;Ahora, pues, oye esto, amadora de deleites, que habitas segura&raquo;.')
-assert not any(_t[0] == 'chever' for _t in DICTIONARY)
-DICTIONARY.append(('chever', 'chever', 'חֶבֶר', 'chever', 'SPELL, CHARM &mdash; BDB lists the noun for a &lsquo;spell&rsquo;, as the object of the verb <em>chavar</em> (&lsquo;to tie a magic knot, to charm&rsquo;) at Deuteronomy 18:11 and Psalm 58:6, and &lsquo;alone, of Babylonian magic&rsquo; at Isaiah 47:9 and 12. &#9888; The same letters are also the noun for a company or band, as at Hosea 6:9, and for the Kenite Heber, husband of Jael; Klein lists &lsquo;charm, spell, magic&rsquo; as a separate word from &lsquo;company, band&rsquo;. &#11088; ' + _I47(False, 9) + ' and ' + _I47(False, 12, '12') + ' (now on these pages): the &lsquo;spells&rsquo; of Babylon, which will not save her.', ('Isaiah', 47, 9)))
-DICTIONARY_ES['chever'] = ('j&eacute;ver', 'CONJURO, ENCANTAMIENTO &mdash;BDB da el sustantivo para &laquo;conjuro&raquo;, como objeto del verbo <em>jav&aacute;r</em> (&laquo;hacer un nudo m&aacute;gico, encantar&raquo;) en Deuteronomio 18:11 y Salmo 58:6, y &laquo;solo, de la magia babil&oacute;nica&raquo; en Isa&iacute;as 47:9 y 12. &#9888; Las mismas letras son tambi&eacute;n el sustantivo para una compa&ntilde;&iacute;a o banda, como en Oseas 6:9, y para el quenita H&eacute;ber, marido de Jael; Klein da &laquo;encantamiento, conjuro, magia&raquo; como una palabra aparte de &laquo;compa&ntilde;&iacute;a, banda&raquo;. &#11088; ' + _I47(True, 9) + ' y ' + _I47(True, 12, '12') + ' (ya en estas p&aacute;ginas): los &laquo;conjuros&raquo; de Babilonia, que no la salvar&aacute;n.')
-for _e in ENCYCLOPEDIA:
-    if _e['slug'] in ('babylon', 'chaldeans') and ('Isaiah', 47, 1) not in _e['refs']:
-        _e['refs'] = list(_e['refs']) + [('Isaiah', 47, 1)]
+_sub46('of the warriors who sleep their sleep, and Isaiah 46:12.', 'of the warriors who sleep their sleep, and ' + _I46(False, 12) + ' (now on these pages).')
+_sub46('de los guerreros que duermen su sueño, e Isaías 46:12.', 'de los guerreros que duermen su sueño, e ' + _I46(True, 12) + ' (ya en estas páginas).')
 
-CHRON_CHAPTERS["isa47"] = dict(era='exile',
-    when='Babylon, the mistress of kingdoms, is told to come down from the throne and sit in the dust; the millstones, the uncovered legs and the vengeance on her; a redeemer named Jehovah of armies; the boast &lsquo;I am, and there is no one besides me&rsquo;; loss of children and widowhood in one day; sorcerers and star-gazers who cannot save, and a fire that burns them like stubble.',
-    clock='&#9888; Dated as chapters 40 to 46 are: the traditional reading hears the eighth-century Isaiah speaking ahead of the exile, the critical reading a prophet of the exile itself. The chapter names no king and no date.')
+_sub46('and Isaiah 46:4, 48:12 and 52:6 (those three not yet on these pages);', _I46(False, 4) + ' and <a href="isaiah-52.html#v52-6">52:6</a> (both now on these pages), and Isaiah 48:12 (not yet on these pages);')
+_sub46('e Isaías 46:4, 48:12 y 52:6 (esos tres todavía no en estas páginas);', _I46(True, 4) + ' y <a href="isaiah-52.es.html#v52-6">52:6</a> (ambos ya en estas páginas), e Isaías 48:12 (todavía no en estas páginas);')
+_sub46('Isaiah 46:1 and Psalms <a href="psalms-106.html#v106-36">', _I46(False, 1) + ' (now on these pages) and Psalms <a href="psalms-106.html#v106-36">')
+_sub46('Isaías 46:1 y los Salmos <a href="psalms-106.es.html#v106-36">', _I46(True, 1) + ' (ya en estas páginas) y los Salmos <a href="psalms-106.es.html#v106-36">')
 
-_dict155_en('moshia', old="Babylon abandoned by her enchanters (Isaiah 47:15), and David's enemies crying out unanswered (Psalm 18:42; neither of the last two yet on these pages)", new="Babylon abandoned by her enchanters (" + _I47(False, 15) + "), and David's enemies crying out unanswered (<a href=\"psalms-18.html#v18-41\">Psalm 18:42</a>; both now on these pages)")
-_dict155_es('moshia', old='Babilonia abandonada por sus encantadores (Isaías 47:15) y los enemigos de David clamando sin respuesta (Salmo 18:42; ninguno de los dos últimos todavía en estas páginas)', new='Babilonia abandonada por sus encantadores (' + _I47(True, 15, 'Isaías 47:15') + ') y los enemigos de David clamando sin respuesta (<a href="psalms-18.es.html#v18-41">Salmo 18:42</a>; los dos ya en estas páginas)')
-_dict155_en('rechayim', old='at Isaiah 47:2 (not yet on these pages)', new='at ' + _I47(False, 2) + ' (now on these pages)')
-_dict155_es('rechayim', old='en Isaías 47:2 (todavía no en estas páginas)', new='en ' + _I47(True, 2, 'Isaías 47:2') + ' (ya en estas páginas)')
-_dict155_en('anog', old='and Isaiah 47:1 (not yet on these pages)', new='and ' + _I47(False, 1) + ' (now on these pages)')
-_dict155_es('anog', old='e Isaías 47:1 (todavía no en estas páginas)', new='e ' + _I47(True, 1, 'Isaías 47:1') + ' (ya en estas páginas)')
-_dict155_en('chasif', old='(Isaiah 47:2, not yet on these pages)', new='(' + _I47(False, 2) + ', now on these pages)')
-_dict155_es('chasif', old='(Isaías 47:2, todavía no en estas páginas)', new='(' + _I47(True, 2, 'Isaías 47:2') + ', ya en estas páginas)')
+DICTIONARY.append(('ayit', 'ayit', 'עַיִט', 'ayit',
+    'A BIRD OF PREY, a swooper: the bird that comes down on the carcasses Abram drives away (<a href="genesis-15.html#v15-11">Genesis 15:11</a>), the bird of prey of the mountains (<a href="isaiah-18.html#v18-6">Isaiah 18:6</a>), the one that has not known the path to hidden things (<a href="job-28.html#v28-7">Job 28:7</a>), and the &lsquo;birds of every wing&rsquo; (<a href="ezekiel-39.html#v39-4">Ezekiel 39:4</a>). &#9888; <span data-heb-read="עיט">The bird stands in six verses of the Hebrew Bible</span>, counted by reading the hits: those four, Jeremiah 12:9 (not yet on these pages) and ' + _I46(False, 11) + ', where it is a single bird called from the east, set beside &lsquo;the man of my counsel&rsquo;. The verse does not name the one it means; the shelf has &lsquo;ravenous bird&rsquo; (KJV, ASV) and &lsquo;bird of prey&rsquo; (NIV, NWT), and the note at verse 11 sets out the readings.',
+    ('Isaiah', 46, 11)))
+DICTIONARY_ES['ayit'] = ('ayit',
+    'UN AVE DE RAPI&Ntilde;A, que se lanza en picada: el ave que baja sobre los cad&aacute;veres que Abram ahuyenta (<a href="genesis-15.es.html#v15-11">G&eacute;nesis 15:11</a>), el ave de rapi&ntilde;a de los montes (<a href="isaiah-18.es.html#v18-6">Isa&iacute;as 18:6</a>), la que no ha conocido la senda de las cosas ocultas (<a href="job-28.es.html#v28-7">Job 28:7</a>) y las &laquo;aves de toda ala&raquo; (<a href="ezekiel-39.es.html#v39-4">Ezequiel 39:4</a>). &#9888; <span data-heb-read="עיט">El ave est&aacute; en seis vers&iacute;culos de la Biblia hebrea</span>, contados leyendo los resultados: esos cuatro, Jerem&iacute;as 12:9 (todav&iacute;a no en estas p&aacute;ginas) e ' + _I46(True, 11) + ', donde es un ave sola llamada desde el oriente, puesta junto al &laquo;hombre de mi consejo&raquo;. El vers&iacute;culo no nombra a quien se refiere; la estanter&iacute;a tiene &laquo;al ave&raquo; (RV 1909, RV60) y &laquo;ave de rapi&ntilde;a&raquo; (NVI, TNM), y la nota del vers&iacute;culo 11 expone las lecturas.')
 
-CHAPTER_ART["isa47"] = [dict(
-    file="babylonian-astronomical-diary-bm.jpg",
-    title="Babylonian astronomical diary, 323&ndash;322 BC", title_es="Diario astron&oacute;mico babil&oacute;nico, 323&ndash;322 a.&nbsp;C.",
-    artist="Shaunnol", artist_es="Shaunnol", year="Photograph, 2006, of a clay tablet from Babylon", year_es="Fotograf&iacute;a de 2006 de una tablilla de barro de Babilonia",
-    location="British Museum, London", location_es="Museo Brit&aacute;nico, Londres",
-    alt="A small broken clay tablet, brown and cracked at one corner, its surface pressed with close horizontal rows of wedge-shaped cuneiform signs.",
-    alt_es="Una peque&ntilde;a tablilla de barro rota, marr&oacute;n y quebrada en una esquina, con la superficie marcada por filas horizontales muy juntas de signos cuneiformes.",
-    note="Isaiah 47:13. Babylon&rsquo;s astronomers kept nightly records of the sky and the weather on tablets like this one. This is later than Isaiah, from the years after Alexander, and is shown only as an example of the star-watching the verse names.",
-    note_es="Isa&iacute;as 47:13. Los astr&oacute;nomos de Babilonia llevaban registros nocturnos del cielo y del clima en tablillas como esta. Es posterior a Isa&iacute;as, de los a&ntilde;os despu&eacute;s de Alejandro, y se muestra solo como ejemplo de la observaci&oacute;n de las estrellas que nombra el vers&iacute;culo.",
-    license="Public domain",
-    source_url="https://commons.wikimedia.org/wiki/File:Babylonian_astronomical_diary_recording_the_death_of_Alexander_the_Great_(British_Museum).jpg",
+for _slug, _v, _en, _es in (
+    ('karaa', 1, 'Bel crouches and Nebo stoops, and verse 2 has them stoop and crouch together', 'Bel se agacha y Nebo se encorva, y el vers&iacute;culo 2 los hace encorvarse y agacharse juntos'),
+    ('massa', 1, 'the idols are the load, &lsquo;a burden for the weary animal&rsquo;, and in verse 2 they could not rescue the burden', 'los &iacute;dolos son la carga, &laquo;una carga para el animal cansado&raquo;, y en el vers&iacute;culo 2 no pudieron librar la carga'),
+    ('nefesh', 2, 'the idols&rsquo; own <em>nefesh</em> goes into captivity', 'la propia <em>nefesh</em> de los &iacute;dolos va al cautiverio'),
+    ('malat', 4, 'the gods could not rescue the burden (verse 2), and Jehovah says &lsquo;I will rescue&rsquo;', 'los dioses no pudieron librar la carga (vers&iacute;culo 2), y Jehov&aacute; dice &laquo;yo librar&eacute;&raquo;'),
+    ('nasa', 4, 'the verb of bearing is turned around: Israel is borne from the womb, and Jehovah says &lsquo;I will bear&rsquo;', 'el verbo de llevar se da la vuelta: Israel es llevado desde la matriz, y Jehov&aacute; dice &laquo;yo llevar&eacute;&raquo;'),
+    ('efes', 9, '<em>ve&rsquo;efes kamoni</em>, &lsquo;there is none like me&rsquo;', '<em>ve&rsquo;efes kamoni</em>, &laquo;no hay nadie como yo&raquo;'),
+    ('zakhar', 9, '&lsquo;Remember the former things from of old&rsquo;, the reverse of 43:18', '&laquo;Acu&eacute;rdense de las cosas primeras, de antiguo&raquo;, lo contrario de 43:18'),
+    ('etsah', 10, '&lsquo;My counsel shall stand&rsquo;, and in verse 11 &lsquo;the man of my counsel&rsquo;', '&laquo;Mi consejo se cumplir&aacute;&raquo;, y en el vers&iacute;culo 11 &laquo;el hombre de mi consejo&raquo;'),
+    ('yatsar', 11, '<em>yatsarti</em>, &lsquo;I have formed it&rsquo;, said of a plan', '<em>yatsarti</em>, &laquo;lo he formado&raquo;, dicho de un plan'),
+    ('moshia', 7, 'the idol &lsquo;does not save him&rsquo; from his distress', 'el &iacute;dolo &laquo;no lo salva&raquo; de su angustia'),
+    ('qarav', 13, '&lsquo;I have brought my righteousness near&rsquo;', '&laquo;He acercado mi justicia&raquo;'),
+    ('tsedeq', 13, 'righteousness brought near to those far from it, beside salvation in Zion', 'la justicia acercada a los que est&aacute;n lejos de ella, junto a la salvaci&oacute;n en Sion'),
+    ('teshuah', 13, '&lsquo;my salvation will not delay&rsquo;', '&laquo;mi salvaci&oacute;n no tardar&aacute;&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I46(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I46(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _v, _en, _es in (
+    ('babylon', 1, 'Bel and Nebo, the gods of Babylon, crouch and stoop, and go into captivity with the load they could not rescue', 'Bel y Nebo, los dioses de Babilonia, se agachan y se encorvan, y van al cautiverio con la carga que no pudieron librar'),
+    ('cyrus', 11, 'a bird of prey is called from the east, &lsquo;the man of my counsel&rsquo;; the verse does not name him, and the book names Cyrus at 45:1', 'se llama del oriente a un ave de rapi&ntilde;a, &laquo;el hombre de mi consejo&raquo;; el vers&iacute;culo no lo nombra, y el libro nombra a Ciro en 45:1'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _I46(False, _v) + ' (now on these pages): ' + _en + '.')
+    _ency155_es(_slug, add=' &#11088; ' + _I46(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+ENCYCLOPEDIA.append(dict(slug='nebo-god', name='Nebo', kind='people', aliases=['Nebo'], refs=[('Isaiah', 46, 1)], videos=[],
+    desc='A god of Babylon, named beside <a href="encyclopedia.html#bel">Bel</a> at ' + _I46(False, 1) + ': &lsquo;Nebo stoops.&rsquo; Rashi reads the verse as being about &lsquo;the deities of Babylon&rsquo;. This is not the place of the same name, the town Reuben rebuilt or the mountain east of the Jordan, for which see <a href="encyclopedia.html#nebo">Nebo</a>.'))
+ENCYCLOPEDIA_ES['nebo-god'] = ('Nebo',
+    'Un dios de Babilonia, nombrado junto a <a href="enciclopedia.html#bel">Bel</a> en ' + _I46(True, 1) + ': &laquo;Nebo se encorva&raquo;. Rashi lee el vers&iacute;culo como sobre &laquo;las deidades de Babilonia&raquo;. No es el lugar del mismo nombre, la ciudad que reedific&oacute; Rub&eacute;n o el monte al este del Jord&aacute;n, para lo cual v&eacute;ase <a href="enciclopedia.html#nebo">Nebo</a>.')
+
+ENCYCLOPEDIA.append(dict(slug='bel', name='Bel', kind='people', aliases=['Bel'], refs=[('Isaiah', 46, 1)], videos=[],
+    desc='A god of Babylon, named beside Nebo at ' + _I46(False, 1) + ': &lsquo;Bel crouches, Nebo stoops.&rsquo; Rashi reads the verse as being about &lsquo;the deities of Babylon&rsquo;, whom he says squatted and soiled themselves, &lsquo;an expression of ridicule of the idols&rsquo;. Jeremiah 50:2, where Bel is put to shame and Merodach is dismayed, and Jeremiah 51:44, where Bel is punished in Babylon, name him as well (neither yet on these pages). The Hebrew of Isaiah 46 says that the gods stoop and are carried off on animals; the shelf&rsquo;s &lsquo;broken&rsquo; and &lsquo;destroyed&rsquo; (Douay) go beyond it. See also <a href="encyclopedia.html#babylon">Babylon</a>, <a href="encyclopedia.html#nebo">Nebo</a> and <a href="dictionary.html#karaa"><em>kara&rsquo;</em></a>.'))
+ENCYCLOPEDIA_ES['bel'] = ('Bel',
+    'Un dios de Babilonia, nombrado junto a Nebo en ' + _I46(True, 1) + ': &laquo;Bel se agacha, Nebo se encorva&raquo;. Rashi lee el vers&iacute;culo como sobre &laquo;las deidades de Babilonia&raquo;, que seg&uacute;n &eacute;l se agacharon y se ensuciaron, &laquo;una expresi&oacute;n de burla contra los &iacute;dolos&raquo;. Jerem&iacute;as 50:2, donde Bel es avergonzado y Merodac es abatido, y Jerem&iacute;as 51:44, donde Bel es castigado en Babilonia, lo nombran tambi&eacute;n (ninguno todav&iacute;a en estas p&aacute;ginas). El hebreo de Isa&iacute;as 46 dice que los dioses se encorvan y son llevados en animales; el &laquo;roto&raquo; y &laquo;destruido&raquo; (Douay) de la estanter&iacute;a van m&aacute;s all&aacute;. V&eacute;anse tambi&eacute;n <a href="enciclopedia.html#babylon">Babilonia</a>, <a href="enciclopedia.html#nebo">Nebo</a> y <a href="diccionario.html#karaa"><em>kara&rsquo;</em></a>.')
+
+CHAPTER_ART["isa46"] = [dict(
+    file="nimrud-removal-of-enemy-gods.jpg",
+    title="Assyrian soldiers carry off the statues of a conquered people&rsquo;s gods", title_es="Soldados asirios se llevan las estatuas de los dioses de un pueblo vencido",
+    artist="Zunkir", artist_es="Zunkir",
+    year="8th century BC (panel); photographed 2019",
+    location="Wall panel from the Central Palace, Nimrud (photograph)", location_es="Panel mural del Palacio Central de Nimrud (fotograf&iacute;a)",
+    alt="A pale stone relief of a line of helmeted soldiers in short kilts marching in profile, each lifting a hand to the shoulder. Above their heads, held up on poles and platforms, are carved figures of gods: a seated figure on a throne in the middle, a figure with a pointed cap on the left, and a worn figure on the right. A band of cuneiform writing runs along the top edge.",
+    alt_es="Un relieve de piedra clara con una fila de soldados con casco y faldellines cortos que marchan de perfil, cada uno con una mano levantada al hombro. Sobre sus cabezas, sostenidas en varas y plataformas, hay figuras talladas de dioses: una figura sentada en un trono en el centro, una con gorro puntiagudo a la izquierda y una figura desgastada a la derecha. Una franja de escritura cuneiforme corre por el borde superior.",
+    note="Not a picture of Babylon or of Bel and Nebo. It is an Assyrian panel, cut for another empire, in which soldiers carry off the statues of the gods of a defeated enemy; the Commons description dates the campaign it records to 745 BC. It shows what verse 7 describes, a god borne on other people&rsquo;s shoulders, and what verse 1 says has come to Bel and Nebo.",
+    note_es="No es una imagen de Babilonia ni de Bel y Nebo. Es un panel asirio, hecho para otro imperio, en el que soldados se llevan las estatuas de los dioses de un enemigo vencido; la descripci&oacute;n de Commons fecha la campa&ntilde;a que registra en el 745 a.&nbsp;C. Muestra lo que describe el vers&iacute;culo 7, un dios llevado sobre los hombros de otros, y lo que el vers&iacute;culo 1 dice que ha llegado a Bel y Nebo.",
+    license="CC BY-SA 4.0",
+    source_url="https://commons.wikimedia.org/wiki/File:Nimrud_Central_Palace_-_removal_of_enemy_gods.jpg",
 )]
+CHRON_CHAPTERS["isa46"] = dict(era='exile',
+    when='The gods of Babylon crouch and are carried off on animals, while Jehovah says he has carried Israel from the womb to gray hair; the idol-makers weigh out gold and hire a goldsmith, the former things and the end are declared, a bird of prey is called from the east, and righteousness is brought near to the far.',
+    clock='&#9888; Disputed as for chapter 40: the traditional reading hears the eighth-century Isaiah speaking ahead of Babylon&rsquo;s fall, the critical reading a prophet of the exile speaking as it comes. Cyrus took Babylon in 539 BC; the chapter does not name him.')

@@ -27,7 +27,7 @@ the library stays connected whichever order we take.
 |--:|---------|------------------------|
 | | **Everything else: ordered by how heavily the book is read, then chapter number** | |
 | 1 | Psalms 115 | **IN PROGRESS (PR #1420)**  |
-| 2 | Isaiah 46 | **IN PROGRESS (PR #1487)**  |
+| 2 | Isaiah 47 | **IN PROGRESS (PR #1488)**  |
 | 3 | Isaiah 48 |  |
 | 4 | Isaiah 50 |  |
 | 5 | Isaiah 51 |  |
