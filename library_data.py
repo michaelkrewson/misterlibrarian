@@ -76716,3 +76716,74 @@ CHAPTER_ART["isa32"] = [dict(
 CHRON_CHAPTERS["isa32"] = dict(era='monarchy',
     when='A king reigns in righteousness; a fool is no longer called noble; women at ease are told they will tremble in a year; a city of joy is left to wild donkeys until the spirit is poured out and the wilderness is an orchard.',
     clock='The chapter names no king and gives only a count, a year and some days, for the women at ease. It is filed under the monarchy, in the lifetime of Isaiah, whose book it stands in.')
+# --- Isaiah 31 ------------------------------------------------------------------------------------------------
+def _I31(es, v=1, t=None):
+    return '<a href="isaiah-31.%shtml#v31-%d">%s</a>' % ('es.' if es else '', v, t or '%s 31:%d' % ('Isa&iacute;as' if es else 'Isaiah', v))
+
+def _sub31(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub31('a lion makes over its prey (Isaiah 31:4)', 'a lion makes over its prey (' + _I31(False, 4) + ')')
+_sub31('el ruido bajo que hace un león sobre su presa (Isaías 31:4)', 'el ruido bajo que hace un león sobre su presa (' + _I31(True, 4) + ')')
+_sub31("supported by Isaiah 31:5, where Jehovah 'protects and delivers, PASSES OVER and rescues' Jerusalem as a bird over its nest", 'supported by ' + _I31(False, 5) + ", where Jehovah is said to shield Jerusalem like flying birds: 'shielding and delivering, passing over and rescuing'")
+_sub31('apoyada en Isaías 31:5, donde Jehová «protege y libra, PASA POR ' 'ENCIMA y rescata» a Jerusalén como un ave sobre su nido', 'apoyada en ' + _I31(True, 5) + ', donde se dice que Jehová escuda a Jerusalén como aves que vuelan: «escudando y librando, pasando de largo y rescatando»')
+_sub31('(Isaiah 31:1, ', '(' + _I31(False, 1) + ', ')
+_sub31('(Isaías 31:1, ', '(' + _I31(True, 1) + ', ')
+_sub31('it stands at Isaiah 31:8, where', 'it stands at ' + _I31(False, 8) + ', where')
+_sub31('está en Isaías 31:8, donde', 'está en ' + _I31(True, 8) + ', donde')
+
+for _slug, _v, _en, _es in (
+    ('hoy', 1, 'the woe is on those who go down to Egypt for help', 'el ay es para los que bajan a Egipto por ayuda'),
+    ('hagah', 4, 'the lion growls over its prey', 'el león gruñe sobre su presa'),
+    ('kefir', 4, 'the lion, the young lion too, is not dismayed by a full band of shepherds', 'el león, el leoncillo también, no se asusta de una cuadrilla completa de pastores'),
+    ('chatat', 4, 'the lion is not dismayed at the shepherds&rsquo; voice, and in verse 9 Assyria&rsquo;s princes are dismayed at the banner', 'el león no se asusta de la voz de los pastores, y en el versículo 9 los príncipes de Asiria se espantan ante el estandarte'),
+    ('tsava', 4, 'Jehovah of armies comes down to make war over Mount Zion', 'Jehová de los ejércitos desciende a hacer guerra sobre el monte Sión'),
+    ('ruach', 3, 'Egypt&rsquo;s horses are flesh, and not spirit', 'los caballos de Egipto son carne, y no espíritu'),
+    ('pesach', 5, 'the verb is said of Jehovah shielding Jerusalem: passing over and rescuing', 'el verbo se dice de Jehová que escuda a Jerusalén: pasando de largo y rescatando'),
+    ('sarah-revolt', 6, 'the sons of Israel are told to return to the one against whom they have gone deep in revolt', 'a los hijos de Israel se les dice que vuelvan a aquel contra quien se han rebelado hasta lo hondo'),
+    ('elil', 7, 'each man rejects his worthless things of silver and of gold', 'cada uno rechaza sus cosas sin valor de plata y de oro'),
+    ('cherev', 8, 'Assyria falls by a sword not of man', 'Asiria cae a espada que no es de hombre'),
+    ('mas', 8, 'Assyria&rsquo;s young men will become forced labor', 'los jóvenes de Asiria serán para trabajos forzados'),
+    ('nes', 9, 'Assyria&rsquo;s princes are dismayed at the banner', 'los príncipes de Asiria se espantan ante el estandarte'),
+    ('sela', 9, 'Assyria&rsquo;s crag passes away from terror', 'la peña de Asiria pasa a causa del terror'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I31(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I31(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+DICTIONARY.append(('ezrah', 'ezrah', 'עֶזְרָה', 'ezrah', 'HELP, assistance &mdash; the noun of <em>azar</em>, to help. In ' + _I31(False, 1) + ' it is what those who go down to Egypt are after (<em>le&rsquo;ezrah</em>, &lsquo;for help&rsquo;), and verses 2 and 3 run the root three more times: <em>ezrat</em>, &lsquo;the help of&rsquo;, and <em>ozer</em> and <em>azur</em>, the one who helps and the one helped. &#11088; <a href="isaiah-10.html#v10-3">Isaiah 10:3</a> (now on these pages): &lsquo;To whom will you flee for help&rsquo;. &#11088; <a href="isaiah-20.html#v20-6">Isaiah 20:6</a> (now on these pages): &lsquo;where we fled for help, to be delivered from the king of Assyria&rsquo;. &#11088; <a href="psalms-46.html#v46-1">Psalm 46:1</a> (now on these pages): &lsquo;a help in troubles&rsquo;. &#11088; <a href="nahum-3.html#v3-9">Nahum 3:9</a> (now on these pages): &lsquo;Put and the Libyans were your help&rsquo;. &#11088; The related noun <em>ezer</em> is the &lsquo;help&rsquo; of <a href="dictionary.html#ezer-kenegdo">ezer kenegdo</a>, and of <a href="psalms-121.html#v121-1">Psalm 121:1</a>, &lsquo;from where will my help come?&rsquo; and <a href="psalms-124.html#v124-8">Psalm 124:8</a>, &lsquo;Our help is in the name of Jehovah&rsquo;.', ('Isaiah', 31, 1)))
+DICTIONARY_ES['ezrah'] = ('ezrah', 'AYUDA, auxilio &mdash;el sustantivo de <em>azar</em>, ayudar. En ' + _I31(True, 1) + ' es lo que buscan los que bajan a Egipto (<em>le&rsquo;ezrah</em>, &laquo;por ayuda&raquo;), y los versículos 2 y 3 repiten la raíz tres veces más: <em>ezrat</em>, &laquo;la ayuda de&raquo;, y <em>ozer</em> y <em>azur</em>, el que ayuda y el ayudado. &#11088; <a href="isaiah-10.es.html#v10-3">Isaías 10:3</a> (ya en estas páginas): &laquo;¿A quién huirán en busca de ayuda?&raquo;. &#11088; <a href="isaiah-20.es.html#v20-6">Isaías 20:6</a> (ya en estas páginas): &laquo;adonde huimos a pedir auxilio para ser librados del rey de Asiria&raquo;. &#11088; <a href="psalms-46.es.html#v46-1">Salmo 46:1</a> (ya en estas páginas): &laquo;una ayuda en las angustias&raquo;. &#11088; <a href="nahum-3.es.html#v3-9">Nahúm 3:9</a> (ya en estas páginas): &laquo;Fut y los libios eran tu auxilio&raquo;. &#11088; El sustantivo emparentado <em>ezer</em> es la &laquo;ayuda&raquo; de <a href="diccionario.html#ezer-kenegdo">ezer kenegdo</a>, y del <a href="psalms-121.es.html#v121-1">Salmo 121:1</a>, &laquo;¿de dónde vendrá mi ayuda?&raquo;, y del <a href="psalms-124.es.html#v124-8">Salmo 124:8</a>, &laquo;Nuestra ayuda está en el nombre de Jehová&raquo;.')
+
+for _slug, _v, _en, _es in (
+    ('egypt', 1, 'those who go down to Egypt for help are met with woe', 'los que bajan a Egipto por ayuda reciben un ay'),
+    ('assyria', 8, 'Assyria falls by a sword not of man', 'Asiria cae a espada que no es de hombre'),
+    ('zion', 4, 'Jehovah of armies comes down to make war over Mount Zion and its hill', 'Jehová de los ejércitos desciende a hacer guerra sobre el monte Sión y su colina'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _I31(False, _v) + ' (now on these pages): ' + _en + '.')
+    _ency155_es(_slug, add=' &#11088; ' + _I31(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+    for _e in ENCYCLOPEDIA:
+        if _e['slug'] == _slug and ('Isaiah', 31, _v) not in _e['refs']:
+            _e['refs'] = list(_e['refs']) + [('Isaiah', 31, _v)]
+
+CHAPTER_ART["isa31"] = [dict(
+    file="ashurbanipal-lion-hunt-relief.jpg",
+    title="An Assyrian king faces a lion", title_es="Un rey asirio frente a un le&oacute;n",
+    artist="Unknown Assyrian sculptor; photo by Zunkir", artist_es="Escultor asirio desconocido; foto de Zunkir",
+    year="c. 645&ndash;635 BC", year_es="hacia 645&ndash;635 a. C.",
+    location="North Palace, Nineveh (Room C)", location_es="Palacio del Norte, N&iacute;nive (sala C)",
+    alt="A limestone relief: a bearded king in a long fringed robe grips an upright lion by the throat while an attendant behind him holds a bow and arrows.",
+    note="Assyria&rsquo;s own picture of a lion and the men sent against it: the king wins. In verse 4 the lion is not dismayed by the shepherds called out against it.",
+    note_es="La propia imagen de Asiria de un le&oacute;n y los hombres enviados contra &eacute;l: gana el rey. En el vers&iacute;culo 4 el le&oacute;n no se asusta de los pastores convocados contra &eacute;l.",
+    license="CC BY-SA 4.0",
+    source_url="https://commons.wikimedia.org/wiki/File:Lion_Hunt_of_Ashurbanipal_-_king_standing_killing_lion.jpg",
+)]
+CHRON_CHAPTERS["isa31"] = dict(era='monarchy',
+    when='Woe to those who go down to Egypt for help; Jehovah will come down like a lion and shield Jerusalem like flying birds, and Assyria will fall by a sword not of man.',
+    clock='The chapter names no king and gives no date. Assyria is the threat and Egypt the help that is sought.')
