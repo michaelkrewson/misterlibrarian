@@ -77530,8 +77530,8 @@ def _sub46(old, new):
 _sub46('of the warriors who sleep their sleep, and Isaiah 46:12.', 'of the warriors who sleep their sleep, and ' + _I46(False, 12) + ' (now on these pages).')
 _sub46('de los guerreros que duermen su sueño, e Isaías 46:12.', 'de los guerreros que duermen su sueño, e ' + _I46(True, 12) + ' (ya en estas páginas).')
 
-_sub46('and Isaiah 46:4, 48:12 and 52:6 (those three not yet on these pages);', _I46(False, 4) + ' and <a href="isaiah-52.html#v52-6">52:6</a> (both now on these pages), and Isaiah 48:12 (not yet on these pages);')
-_sub46('e Isaías 46:4, 48:12 y 52:6 (esos tres todavía no en estas páginas);', _I46(True, 4) + ' y <a href="isaiah-52.es.html#v52-6">52:6</a> (ambos ya en estas páginas), e Isaías 48:12 (todavía no en estas páginas);')
+_sub46('and Isaiah 46:4, 48:12 and 52:6 (those three not yet on these pages);', _I46(False, 4) + ' and <a href="isaiah-52.html#v52-6">52:6</a> (both now on these pages), and <a href="isaiah-48.html#v48-12">Isaiah 48:12</a> (now on these pages);')
+_sub46('e Isaías 46:4, 48:12 y 52:6 (esos tres todavía no en estas páginas);', _I46(True, 4) + ' y <a href="isaiah-52.es.html#v52-6">52:6</a> (ambos ya en estas páginas), e <a href="isaiah-48.es.html#v48-12">Isaías 48:12</a> (ya en estas páginas);')
 _sub46('Isaiah 46:1 and Psalms <a href="psalms-106.html#v106-36">', _I46(False, 1) + ' (now on these pages) and Psalms <a href="psalms-106.html#v106-36">')
 _sub46('Isaías 46:1 y los Salmos <a href="psalms-106.es.html#v106-36">', _I46(True, 1) + ' (ya en estas páginas) y los Salmos <a href="psalms-106.es.html#v106-36">')
 
