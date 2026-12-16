@@ -77648,53 +77648,63 @@ CHAPTER_ART["isa47"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Babylonian_astronomical_diary_recording_the_death_of_Alexander_the_Great_(British_Museum).jpg",
 )]
-# --- Isaiah 50 -------------------------------------------------------------------------------------------------
-def _I50(es, v=1, txt=None):
-    return '<a href="isaiah-50.%shtml#v50-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 50:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
 
-_dict155_en('keritut', old="and Isaiah 50:1, where he asks Zion's children to produce their mother's (neither yet on these pages)", new="and " + _I50(False, 1) + ", where he asks Zion's children to produce their mother's (the Isaiah verse now on these pages, the Jeremiah verse not yet)")
-_dict155_es('keritut', old="e Isaías 50:1, donde pide a los hijos de Sion que presenten la de su madre (ninguno todavía en estas páginas)", new="e " + _I50(True, 1, 'Isaías 50:1') + ", donde pide a los hijos de Sion que presenten la de su madre (el versículo de Isaías ya en estas páginas, el de Jeremías todavía no)")
-_dict155_en('challamish', old="Isaiah 50:7, Psalm 114:8 (not yet on these pages) and", new=_I50(False, 7) + " (now on these pages), Psalm 114:8 (not yet on these pages) and")
-_dict155_es('challamish', old="Isaías 50:7, Salmo 114:8 (todavía no en estas páginas) y", new=_I50(True, 7, 'Isaías 50:7') + " (ya en estas páginas), Salmo 114:8 (todavía no en estas páginas) y")
-_dict155_en('padah', old="and Isaiah 50:2 (not yet on these pages)", new="and " + _I50(False, 2) + " (now on these pages)")
-_dict155_es('padah', old="e Isaías 50:2 (todavía no en estas páginas)", new="e " + _I50(True, 2, 'Isaías 50:2') + " (ya en estas páginas)")
-_dict155_en('keritut', add=' &#11088; ' + _I50(False, 1) + ' (now on these pages): Jehovah is asked for the certificate and says none was written; the people were sold for their own iniquities.')
-_dict155_es('keritut', add=' &#11088; ' + _I50(True, 1) + ' (ya en estas p&aacute;ginas): se pide a Jehov&aacute; la carta y &eacute;l dice que ninguna fue escrita; el pueblo fue vendido por sus propias iniquidades.')
-_dict155_en('limmud', add=' &#11088; ' + _I50(False, 4) + ' (now on these pages): the speaker has &lsquo;the tongue of the taught&rsquo; and an ear wakened &lsquo;as the taught&rsquo;.')
-_dict155_es('limmud', add=' &#11088; ' + _I50(True, 4) + ' (ya en estas p&aacute;ginas): el que habla tiene &laquo;la lengua de los ense&ntilde;ados&raquo; y un o&iacute;do despertado &laquo;como los ense&ntilde;ados&raquo;.')
-_dict155_en('kalam', add=' &#11088; ' + _I50(False, 6) + ' and ' + _I50(False, 7, '7') + ' (now on these pages): &lsquo;shame and spit&rsquo;, and then &lsquo;I have not been disgraced&rsquo;.')
-_dict155_es('kalam', add=' &#11088; ' + _I50(True, 6) + ' y ' + _I50(True, 7, '7') + ' (ya en estas p&aacute;ginas): &laquo;la verg&uuml;enza y el escupitajo&raquo;, y luego &laquo;no he sido humillado&raquo;.')
-_dict155_en('bosh', add=' &#11088; ' + _I50(False, 7) + ' (now on these pages): &lsquo;I know that I will not be ashamed&rsquo;, said by one who set his face like flint.')
-_dict155_es('bosh', add=' &#11088; ' + _I50(True, 7) + ' (ya en estas p&aacute;ginas): &laquo;s&eacute; que no ser&eacute; avergonzado&raquo;, dicho por quien puso su rostro como pedernal.')
-_dict155_en('riv', add=' &#11088; ' + _I50(False, 8) + ' (now on these pages): &lsquo;who will contend with me?&rsquo;, a lawsuit with the opponent left unnamed.')
-_dict155_es('riv', add=' &#11088; ' + _I50(True, 8) + ' (ya en estas p&aacute;ginas): &laquo;&iquest;qui&eacute;n pleitear&aacute; conmigo?&raquo;, un pleito con el adversario sin nombre.')
-_dict155_en('shalach', add=' &#11088; ' + _I50(False, 1) + ' (now on these pages): the mother &lsquo;was sent away&rsquo;, the verb of the written divorce in Deuteronomy 24:1.')
-_dict155_es('shalach', add=' &#11088; ' + _I50(True, 1) + ' (ya en estas p&aacute;ginas): la madre &laquo;fue despedida&raquo;, el verbo del divorcio escrito de Deuteronomio 24:1.')
-_dict155_en('eved-yehovah', add=' &#11088; ' + _I50(False, 10) + ' (now on these pages): &lsquo;the voice of his servant&rsquo;, after a speaker who never says who he is.')
-_dict155_es('eved-yehovah', add=' &#11088; ' + _I50(True, 10) + ' (ya en estas p&aacute;ginas): &laquo;la voz de su siervo&raquo;, despu&eacute;s de un hablante que nunca dice qui&eacute;n es.')
-_dict155_en('tsadaq', add=' &#11088; ' + _I50(False, 8) + ' (now on these pages): &lsquo;He who declares me righteous is near&rsquo;, and in verse 9 the opposite verdict, &lsquo;declare me guilty&rsquo;.')
-_dict155_es('tsadaq', add=' &#11088; ' + _I50(True, 8) + ' (ya en estas p&aacute;ginas): &laquo;Cercano est&aacute; el que me declara justo&raquo;, y en el vers&iacute;culo 9 el veredicto contrario, &laquo;declararme culpable&raquo;.')
+# --- 2 Kings 10 ------------------------------------------------------------------------------------------------
+def _K10(es, v=1, txt=None):
+    return '<a href="2-kings-10.%shtml#v10-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 10:%d' % ('2 Reyes' if es else '2 Kings', v)))
 
-assert not any(_t[0] == 'nosheh' for _t in DICTIONARY)
-DICTIONARY.append(('nosheh', 'nosheh', 'נֹשֶׁה', 'nosheh', 'CREDITOR &mdash; the participle of <em>nashah</em>, &lsquo;to lend, to be a creditor&rsquo; (BDB), which Klein glosses &lsquo;to be a creditor, claim a debt, exact payment&rsquo;. BDB lists the noun at Exodus 22:24, <a href="2-kings-4.html#v4-1">2 Kings 4:1</a>, <a href="isaiah-24.html#v24-2">Isaiah 24:2</a>, Isaiah 50:1 and Psalm 109:11. &#9888; Klein lists a second verb with the same consonants, <em>nashah</em>, &lsquo;to forget&rsquo;; only the context tells them apart. &#11088; ' + _I50(False, 1) + ' (now on these pages): &lsquo;which of my creditors is it to whom I sold you?&rsquo;, a question with no creditor behind it. &#11088; <a href="2-kings-4.html#v4-1">2 Kings 4:1</a>: the creditor who has come &lsquo;to take my two children for himself as slaves&rsquo;.', ('Isaiah', 50, 1)))
-DICTIONARY_ES['nosheh'] = ('nosh&eacute;', 'ACREEDOR &mdash;el participio de <em>nash&aacute;</em>, &laquo;prestar, ser acreedor&raquo; (BDB), que Klein glosa &laquo;ser acreedor, reclamar una deuda, exigir pago&raquo;. BDB da el sustantivo en &Eacute;xodo 22:24, <a href="2-kings-4.es.html#v4-1">2 Reyes 4:1</a>, <a href="isaiah-24.es.html#v24-2">Isa&iacute;as 24:2</a>, Isa&iacute;as 50:1 y Salmo 109:11. &#9888; Klein da un segundo verbo con las mismas consonantes, <em>nash&aacute;</em>, &laquo;olvidar&raquo;; solo el contexto los distingue. &#11088; ' + _I50(True, 1) + ' (ya en estas p&aacute;ginas): &laquo;&iquest;cu&aacute;l de mis acreedores es aquel a quien los vend&iacute;?&raquo;, una pregunta sin acreedor detr&aacute;s. &#11088; <a href="2-kings-4.es.html#v4-1">2 Reyes 4:1</a>: el acreedor que ha venido &laquo;para tomar a mis dos ni&ntilde;os como esclavos suyos&raquo;.')
-assert not any(_t[0] == 'laut' for _t in DICTIONARY)
-DICTIONARY.append(('laut', "la'ut", 'לָעוּת', "la'ut", 'A VERB USED ONCE, OF UNCERTAIN SENSE &mdash; BDB calls <em>la&rsquo;ut</em> &lsquo;vb. very dub.; only in&rsquo; Isaiah 50:4, &lsquo;usually to help&rsquo; (from an Aramaic or Arabic word), and says the text is &lsquo;prob. corrupt&rsquo;; its conjectures are &lsquo;in its time&rsquo; (the Greek and one modern editor), &lsquo;teach&rsquo;, &lsquo;answer&rsquo; and &lsquo;revive&rsquo;. Rashi, following Menahem, ties it to <em>et</em>, &lsquo;time&rsquo;. &#11088; ' + _I50(False, 4) + ' (now on these pages): &lsquo;to know how to sustain the weary with a word&rsquo;.', ('Isaiah', 50, 4)))
-DICTIONARY_ES['laut'] = ("la&rsquo;&uacute;t", 'UN VERBO USADO UNA SOLA VEZ, DE SENTIDO INCIERTO &mdash;BDB llama a <em>la&rsquo;&uacute;t</em> &laquo;vb. muy dudoso; solo en&raquo; Isa&iacute;as 50:4, &laquo;por lo general ayudar&raquo; (de una palabra aramea o &aacute;rabe), y dice que el texto est&aacute; &laquo;probablemente corrupto&raquo;; sus conjeturas son &laquo;en su tiempo&raquo; (el griego y un editor moderno), &laquo;ense&ntilde;ar&raquo;, &laquo;responder&raquo; y &laquo;reanimar&raquo;. Rashi, siguiendo a Menajem, lo une a <em>et</em>, &laquo;tiempo&raquo;. &#11088; ' + _I50(True, 4) + ' (ya en estas p&aacute;ginas): &laquo;para saber sostener al cansado con una palabra&raquo;.')
+for _slug, _v in (('jehu-son-of-nimshi', 1), ('ahab', 1), ('jezreel', 1), ('samaria', 1), ('elijah', 10), ('baal', 18), ('hazael', 32), ('ahaziah-judah', 13), ('gilead', 33), ('bashan', 33), ('aroer', 33), ('arnon', 33), ('bethel', 29), ('dan', 29), ('jeroboam', 29)):
+    _hit = [_e for _e in ENCYCLOPEDIA if _e['slug'] == _slug]
+    assert _hit, _slug
+    assert _slug in ENCYCLOPEDIA_ES, _slug
+    if ('2 Kings', 10, _v) not in _hit[0]['refs']:
+        _hit[0]['refs'] = list(_hit[0]['refs']) + [('2 Kings', 10, _v)]
 
-CHRON_CHAPTERS["isa50"] = dict(era='exile',
-    when='Jehovah asks for the certificate of severance and names no creditor; he came and called and none answered, and his hand is not too short; the heavens are clothed in sackcloth; and an unnamed voice speaks of the tongue of the taught, the ear opened, the back given to the strikers, the face set like flint, the one who declares righteous who is near, and those who light their own fires.',
-    clock='&#9888; Dated as chapters 40 to 49 are: the traditional reading hears the eighth-century Isaiah speaking ahead of the exile, the critical reading a prophet of the exile itself. The chapter names no king and no date.')
+for _slug, _v, _en, _es in (
+    ('jehu-son-of-nimshi', 1, 'he writes to Samaria about Ahab&rsquo;s seventy sons, strikes down Ahaziah&rsquo;s brothers and the servants of Baal, and is told his sons will sit on the throne to the fourth generation (verse 30)', 'escribe a Samaria sobre los setenta hijos de Acab, hiere a los hermanos de Ocoz&iacute;as y a los siervos de Baal, y se le dice que sus hijos se sentar&aacute;n en el trono hasta la cuarta generaci&oacute;n (vers&iacute;culo 30)'),
+    ('baal', 18, 'Jehu gathers all the servants of Baal into the house of Baal, and then wipes Baal out of Israel', 'Jeh&uacute; re&uacute;ne a todos los siervos de Baal en la casa de Baal, y luego borra a Baal de Israel'),
+    ('hazael', 32, 'in those days Jehovah begins to cut off parts of Israel, and Hazael strikes the whole territory east of the Jordan', 'en aquellos d&iacute;as Jehov&aacute; comienza a cortar partes de Israel, y Hazael hiere todo el territorio al este del Jord&aacute;n'),
+    ('ahaziah-judah', 13, 'Jehu meets his brothers at Beth-eked and has forty-two of them cut down', 'Jeh&uacute; se topa con sus hermanos en Bet-equed y manda degollar a cuarenta y dos de ellos'),
+    ('elijah', 10, 'Jehu says Jehovah has done what he spoke by the hand of his servant Elijah', 'Jeh&uacute; dice que Jehov&aacute; ha hecho lo que habl&oacute; por mano de su siervo El&iacute;as'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _K10(False, _v) + ' (now on these pages): ' + _en + '.')
+    _enc_l4_es(_slug, ' &#11088; ' + _K10(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
 
-CHAPTER_ART["isa50"] = [dict(
-    file="assyrian-loan-tablet-met.jpg",
-    title="Cuneiform tablet: loan of silver, Assyrian, about the 7th century BC", title_es="Tablilla cuneiforme: pr&eacute;stamo de plata, asiria, hacia el siglo VII a.&nbsp;C.",
-    artist="Unknown scribe (photographed by the Metropolitan Museum of Art)", artist_es="Escriba desconocido (fotografiada por el Museo Metropolitano de Arte)", year="ca. 7th century BC", year_es="hacia el siglo VII a.&nbsp;C.",
-    location="Metropolitan Museum of Art, New York", location_es="Museo Metropolitano de Arte, Nueva York",
-    alt="A small rectangular clay tablet, reddish brown, its surface pressed with rows of wedge-shaped cuneiform signs, photographed against a pale blue-green background.",
-    alt_es="Una peque&ntilde;a tablilla rectangular de barro, marr&oacute;n rojizo, con la superficie marcada por filas de signos cuneiformes en forma de cu&ntilde;a, fotografiada sobre un fondo azul verdoso p&aacute;lido.",
-    note="Isaiah 50:1. A clay record of a loan of silver, the kind of document a creditor held. This one is Assyrian and about the time of Isaiah or a little later, and is shown only as an example of the debt paper the verse asks about.",
-    note_es="Isa&iacute;as 50:1. Un registro de barro de un pr&eacute;stamo de plata, el tipo de documento que guardaba un acreedor. Este es asirio y de la &eacute;poca de Isa&iacute;as o un poco posterior, y se muestra solo como ejemplo del papel de deuda por el que pregunta el vers&iacute;culo.",
-    license="CC0 (public domain dedication)",
-    source_url="https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_loan_of_silver_MET_vs54_117_27b.jpg",
+def _encold3(_slug, _oen, _nen, _oes, _nes):
+    for _e in ENCYCLOPEDIA:
+        if _e['slug'] == _slug:
+            _e['desc'] = _one155(_e['desc'], _oen, _nen)
+    _n, _d = ENCYCLOPEDIA_ES[_slug]
+    ENCYCLOPEDIA_ES[_slug] = (_n, _one155(_d, _oes, _nes))
+_encold3('baal', '(2 Kings 10:27, not yet on these pages)', '(' + _K10(False, 27) + ', now on these pages)', '(2 Reyes 10:27, todavía no en estas páginas)', '(' + _K10(True, 27) + ', ya en estas páginas)')
+_encold3('jehu-son-of-nimshi', 'goes on in 2 Kings 10 (not yet on these pages).', 'goes on in ' + _K10(False, 1, '2 Kings 10') + ' (now on these pages).', 'sigue en 2 Reyes 10 (todavía no en estas páginas).', 'sigue en ' + _K10(True, 1, '2 Reyes 10') + ' (ya en estas páginas).')
+
+for _slug, _v, _en, _es in (
+    ('omen', 1, 'the tutors of Ahab&rsquo;s sons, to whom Jehu writes', 'los ayos de los hijos de Acab, a quienes escribe Jeh&uacute;'),
+    ('dud', 7, 'the seventy heads are put in baskets and sent to Jezreel', 'las setenta cabezas se ponen en canastas y se env&iacute;an a Jezreel'),
+    ('aqad', 12, '<em>Beth-eked</em>, where Jehu meets Ahaziah&rsquo;s brothers, is built on this root', None),
+    ('gevirah', 13, 'Ahaziah&rsquo;s brothers come down to ask after &lsquo;the queen mother&rsquo;s sons&rsquo;', 'los hermanos de Ocoz&iacute;as bajan a preguntar por &laquo;los hijos de la reina madre&raquo;'),
+    ('yashar', 30, 'Jehovah tells Jehu he has done well in &lsquo;doing what is straight in my sight&rsquo;', 'Jehov&aacute; dice a Jeh&uacute; que ha obrado bien &laquo;al hacer lo recto a mis ojos&raquo;'),
+    ('qinah', 16, 'Jehu: &lsquo;watch my zeal for Jehovah&rsquo;', 'Jeh&uacute;: &laquo;mira mi celo por Jehov&aacute;&raquo;'),
+    ('ratsim', 25, 'the runners and the officers are sent in to strike down the servants of Baal', 'los corredores y los oficiales entran a herir a los siervos de Baal'),
+    ('shalish', 25, 'the runners and the officers are sent in to strike down the servants of Baal', 'los corredores y los oficiales entran a herir a los siervos de Baal'),
+    ('matzevah', 26, 'the standing stones of the house of Baal are brought out and burned, and Baal&rsquo;s standing stone is pulled down', 'las piedras alzadas de la casa de Baal se sacan y se queman, y la piedra alzada de Baal se derriba'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _K10(False, _v) + ' (now on these pages): ' + _en + '.')
+    if _es: _dict155_es(_slug, add=' &#11088; ' + _K10(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHAPTER_ART["2kgs10"] = [dict(
+    file="black-obelisk-jehu-tribute.jpg",
+    title="Jehu of Israel bows before Shalmaneser III, from the Black Obelisk", title_es="Jeh&uacute; de Israel se postra ante Salmanasar III, del Obelisco Negro",
+    artist="Assyrian relief from Nimrud; photograph by Steven G. Johnson", artist_es="Relieve asirio de Nimrud; fotograf&iacute;a de Steven G. Johnson", year="about 825 BC", year_es="hacia el 825 a. C.",
+    location="British Museum", location_es="Museo Brit&aacute;nico",
+    alt="A panel of a dark carved stone obelisk. A man bows with his forehead to the ground before a bearded king who holds a cup, with a winged disc above them and attendants standing on either side; cuneiform lines run above and below the panel.",
+    alt_es="Un panel de un obelisco de piedra oscura tallada. Un hombre se inclina con la frente en el suelo ante un rey barbado que sostiene una copa, con un disco alado sobre ellos y asistentes de pie a ambos lados; l&iacute;neas cuneiformes recorren la parte superior e inferior del panel.",
+    note="Verses 29&ndash;36 (the end of Jehu&rsquo;s reign). The Assyrian inscription names the bowing king &lsquo;Jehu son of Omri&rsquo;, in an Assyrian record that the Bible text does not mention; the date and the identification come from that inscription, not from the verses here.",
+    note_es="Vers&iacute;culos 29&ndash;36 (el final del reinado de Jeh&uacute;). La inscripci&oacute;n asiria llama al rey que se inclina &laquo;Jeh&uacute; hijo de Omri&raquo;, en un registro asirio que el texto b&iacute;blico no menciona; la fecha y la identificaci&oacute;n vienen de esa inscripci&oacute;n, no de los vers&iacute;culos de aqu&iacute;.",
+    license="CC BY-SA 3.0",
+    source_url="https://commons.wikimedia.org/wiki/File:Jehu-on-Obelisk-of-Shalmaneser.jpg",
 )]
+CHRON_CHAPTERS["2kgs10"] = dict(era='monarchy',
+    when='Jehu, king of Israel, finishes what he began at Jezreel: the seventy sons of Ahab, the brothers of Ahaziah of Judah, the servants of Baal in the house of Baal, a throne promised to the fourth generation, and Hazael cutting off the lands east of the Jordan.',
+    clock='The chapter gives Jehu twenty-eight years in Samaria (verse 36) and does not date the events inside the reign.')
