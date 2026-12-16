@@ -76671,3 +76671,48 @@ CHAPTER_ART["isa30"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Valley_of_Hinnom_(Vall%C3%A9e_de_Hinon)_-_James_Tissot.jpg",
 )]
+
+# --- Isaiah 32 -------------------------------------------------------------------------------------------------
+def _I32(es, v=1, txt=None):
+    return '<a href="isaiah-32.%shtml#v32-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 32:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
+
+_dict155_en('ayeph', old='this one and Isaiah 32:2 (not yet on these pages).', new='this one and ' + _I32(False, 2) + ' (now on these pages).')
+_dict155_es('ayeph', old='este e Isaías 32:2 (todavía no en estas páginas).', new='este e ' + _I32(True, 2) + ' (ya en estas páginas).')
+_dict155_en('nadiv', add=' &#11088; ' + _I32(False, 5) + ' (now on these pages): the fool will no more be called noble, and in verse 8 the noble plans noble things and stands on them.')
+_dict155_es('nadiv', add=' &#11088; ' + _I32(True, 5) + ' (ya en estas p&aacute;ginas): al necio ya no se le llamar&aacute; noble, y en el vers&iacute;culo 8 el noble planea cosas nobles y se sostiene en ellas.')
+_dict155_en('naval', add=' &#11088; ' + _I32(False, 6) + ' (now on these pages): a fool speaks folly (<em>naval</em> and <em>nevalah</em>), godless toward Jehovah and withholding drink from the thirsty.')
+_dict155_es('naval', add=' &#11088; ' + _I32(True, 6) + ' (ya en estas p&aacute;ginas): el necio habla necedad (<em>nabal</em> y <em>nebal&aacute;</em>), imp&iacute;o ante Jehov&aacute; y negando la bebida al sediento.')
+_dict155_en('pere', add=' &#11088; ' + _I32(False, 14) + ' (now on these pages): a joy of wild donkeys, a pasture of flocks, is what the emptied city becomes.')
+DICTIONARY_ES['pere'] = ('pére', 'El asno salvaje de la estepa: indomable, sin amo, en su casa en el desierto (Job 39:5-8 canta su libertad). «Un asno salvaje de hombre» (16:12) es el oráculo de libertad de Ismael, no un insulto. &#11088; <a href="psalms-104.es.html#v104-11">Salmo 104:11</a> (ya en estas páginas): los asnos salvajes apagan su sed en las fuentes de Dios. &#11088; ' + _I32(True, 14) + ' (ya en estas p&aacute;ginas): alegr&iacute;a de asnos salvajes, pastizal de reba&ntilde;os, es lo que llega a ser la ciudad vaciada.')
+
+DICTIONARY.append(('shaanan', 'shaanan', 'שַׁאֲנָן', 'sha&rsquo;anan', 'AT EASE, quiet, secure &mdash; and in several verses too much so. In Isaiah 32 the feminine plural <em>sha&rsquo;ananot</em> names the complacent women of verses <a href="isaiah-32.html#v32-9">9</a> and <a href="isaiah-32.html#v32-11">11</a> and then, in <a href="isaiah-32.html#v32-18">verse 18</a>, the resting places of a people who really are at ease. <span data-heb-read="שאננ">The root stands in fifteen verses of the Hebrew Bible</span>: Isaiah 32:9, 11 and 18; <a href="jeremiah-30.html#v30-10">Jeremiah 30:10</a>; <a href="zechariah-1.html#v15">Zechariah 1:15</a>; <a href="psalms-123.html#v123-4">Psalm 123:4</a>; <a href="job-3.html#v3-18">Job 3:18</a>; <a href="proverbs-1.html#v33">Proverbs 1:33</a>; <a href="2-kings-19.html#v19-28">2 Kings 19:28</a>; and Isaiah 33:20 and 37:29, Jeremiah 46:27 and 48:11, Amos 6:1 and Job 12:5 (none of these six yet on these pages). The suffixed form of 2 Kings 19:28 is read &lsquo;your arrogance&rsquo;, and Brown, Driver and Briggs list a proposal that it means &lsquo;your uproar&rsquo; instead.', ('Isaiah', 32, 9)))
+DICTIONARY_ES['shaanan'] = ('shaanán', 'TRANQUILO, quieto, seguro &mdash;y en varios versículos demasiado. En Isaías 32 el plural femenino <em>sha&rsquo;ananót</em> nombra a las mujeres despreocupadas de los versículos <a href="isaiah-32.es.html#v32-9">9</a> y <a href="isaiah-32.es.html#v32-11">11</a> y luego, en el <a href="isaiah-32.es.html#v32-18">versículo 18</a>, los lugares de reposo de un pueblo que de verdad está tranquilo. <span data-heb-read="שאננ">La raíz está en quince versículos de la Biblia hebrea</span>: Isaías 32:9, 11 y 18; <a href="jeremiah-30.es.html#v30-10">Jeremías 30:10</a>; <a href="zechariah-1.es.html#v15">Zacarías 1:15</a>; <a href="psalms-123.es.html#v123-4">Salmo 123:4</a>; <a href="job-3.es.html#v3-18">Job 3:18</a>; <a href="proverbs-1.es.html#v33">Proverbios 1:33</a>; <a href="2-kings-19.es.html#v19-28">2 Reyes 19:28</a>; e Isaías 33:20 y 37:29, Jeremías 46:27 y 48:11, Amós 6:1 y Job 12:5 (ninguno de estos seis todavía en estas páginas). La forma con sufijo de 2 Reyes 19:28 se lee «tu arrogancia», y Brown, Driver y Briggs recogen la propuesta de que significa «tu alboroto».')
+
+for _slug, _v in ():
+    for _e in ENCYCLOPEDIA:
+        if _e['slug'] == _slug and ('Isaiah', 32, _v) not in _e['refs']:
+            _e['refs'] = list(_e['refs']) + [('Isaiah', 32, _v)]
+
+assert not any(_e['slug'] == 'ophel' for _e in ENCYCLOPEDIA)
+ENCYCLOPEDIA.append(
+    {'slug': 'ophel', 'name': 'Ophel', 'kind': 'place', 'aliases': ['Ophel'], 'coords': (31.7745, 35.2365, 0.05), 'approx': True,
+     'modern': 'The southern end of the eastern hill of ancient Jerusalem, south of the Temple Mount', 'refs': [('Isaiah', 32, 14), ('Micah', 4, 8)], 'videos': [],
+     'desc': 'A mound or hill. In Jerusalem it was a fortified rise at the southern end of the eastern hill, with a wall of its own; Brown, Driver and Briggs list Nehemiah 3:26&ndash;27 and 11:21 and 2 Chronicles 27:3 and 33:14 (none of them yet on these pages) beside ' + _I32(False, 14) + ' (now on these pages) and <a href="micah-4.html#v4-8">Micah 4:8</a>, &ldquo;Ophel of Daughter Zion&rdquo;. In <a href="2-kings-5.html#v5-24">2 Kings 5:24</a> the same word is a hill at Samaria, where Gehazi takes what Naaman&rsquo;s servants carry.'})
+ENCYCLOPEDIA_ES['ophel'] = ('Ofel', 'Un montículo o colina. En Jerusalén era una elevación fortificada en el extremo sur de la colina oriental, con una muralla propia; Brown, Driver y Briggs enumeran Nehemías 3:26–27 y 11:21 y 2 Crónicas 27:3 y 33:14 (ninguno todavía en estas páginas) junto a ' + _I32(True, 14) + ' (ya en estas páginas) y <a href="micah-4.es.html#v4-8">Miqueas 4:8</a>, «Ofel de la hija de Sion». En <a href="2-kings-5.es.html#v5-24">2 Reyes 5:24</a> la misma palabra es una colina de Samaria, donde Giezi toma lo que llevan los siervos de Naamán.')
+
+CHAPTER_ART["isa32"] = [dict(
+    file="ashurbanipal-hunts-wild-asses.jpg",
+    title="Ashurbanipal hunts wild asses", title_es="Asurbanipal caza asnos salvajes",
+    artist="Assyrian sculptors (photo: Osama Shukir Muhammed Amin)", artist_es="Escultores asirios (foto: Osama Shukir Muhammed Amin)", year="c. 645&ndash;635 BC", year_es="hacia 645&ndash;635 a.&nbsp;C.",
+    location="British Museum, London; from Room S of the North Palace at Nineveh", location_es="Museo Británico, Londres; de la Sala S del Palacio Norte de Nínive",
+    alt="A stone relief of a galloping wild ass, two arrows in its body, with a hound at its belly and the tail of another animal behind it.",
+    alt_es="Un relieve de piedra de un asno salvaje al galope, con dos flechas clavadas, y un perro de caza bajo su vientre y la cola de otro animal detrás.",
+    note="Isaiah 32:14. A wild ass run down by arrows and a hound, from a hunt carved for King Ashurbanipal. The verse leaves the emptied city to such animals, &ldquo;a joy of wild donkeys&rdquo;.",
+    note_es="Isaías 32:14. Un asno salvaje acosado por flechas y un perro de caza, de una cacería esculpida para el rey Asurbanipal. El versículo deja la ciudad vaciada a tales animales, «alegría de asnos salvajes».",
+    license="CC BY-SA 4.0",
+    source_url="https://commons.wikimedia.org/wiki/File:Detail._Ashurbanipal_hunts_wild_asses._Alabaster-bas_relief._From_Room_S,_North_Palace_at_Nineveh,_Iraq,_645-635_BCE._British_Museum.jpg",
+)]
+
+CHRON_CHAPTERS["isa32"] = dict(era='monarchy',
+    when='A king reigns in righteousness; a fool is no longer called noble; women at ease are told they will tremble in a year; a city of joy is left to wild donkeys until the spirit is poured out and the wilderness is an orchard.',
+    clock='The chapter names no king and gives only a count, a year and some days, for the women at ease. It is filed under the monarchy, in the lifetime of Isaiah, whose book it stands in.')
