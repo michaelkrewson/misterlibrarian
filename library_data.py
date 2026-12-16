@@ -77648,3 +77648,92 @@ CHAPTER_ART["isa47"] = [dict(
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:Babylonian_astronomical_diary_recording_the_death_of_Alexander_the_Great_(British_Museum).jpg",
 )]
+
+# --- Isaiah 48 -------------------------------------------------------------
+def _I48(es, v):
+    return '<a href="isaiah-48.%shtml#v48-%d">%s 48:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
+
+DICTIONARY.append(('chatam', 'chatam', 'חָטַם', 'echetam', 'TO HOLD IN, to restrain &mdash; BDB lists it once, in ' + _I48(False, 9) + ': &lsquo;for my praise I hold it in for you, so as not to cut you off&rsquo;, in parallel with &lsquo;I lengthen my anger&rsquo;. <span data-heb="אחטם">The form <em>echetam</em> stands in one verse of the Hebrew Bible</span>. BDB ties the verb to words for a nose and for a camel&rsquo;s halter in Arabic, Aramaic and later Hebrew; anger is also &lsquo;nose&rsquo; (<a href="dictionary.html#af">af</a>). &#9888; Not the Hebrew for &lsquo;seal&rsquo; (that is <em>chatam</em> with a tav; this one has a tet). The shelf prints &lsquo;refrain&rsquo;, &lsquo;hold it back&rsquo;, &lsquo;restrain myself&rsquo; and &lsquo;bridle&rsquo;.', ('Isaiah', 48, 9)))
+DICTIONARY_ES['chatam'] = ('chatam', 'CONTENER, refrenar &mdash; BDB lo trae una sola vez, en ' + _I48(True, 9) + ': &laquo;por mi alabanza la contengo por ti, para no cortarte&raquo;, en paralelo con &laquo;alargo mi ira&raquo;. <span data-heb="אחטם">La forma <em>echetam</em> est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>. BDB vincula el verbo con palabras para una nariz y para el cabestro de un camello en &aacute;rabe, arameo y hebreo posterior; la ira es tambi&eacute;n &laquo;nariz&raquo; (<a href="diccionario.html#af">af</a>). El estante trae &laquo;reprimir&raquo;, &laquo;contener&raquo;, &laquo;refrenarse&raquo; y &laquo;dar largas&raquo;.')
+
+for _slug, _en, _es in [
+    ('emet', ' &#11088; ' + _I48(False, 1) + ': they swear by the name of Jehovah, &lsquo;but not in truth, and not in righteousness&rsquo;.',
+             ' &#11088; ' + _I48(True, 1) + ': juran por el nombre de Jehov&aacute;, &laquo;pero no en verdad ni en justicia&raquo;.'),
+    ('samakh', ' &#11088; ' + _I48(False, 2) + ': they &lsquo;lean on the God of Israel&rsquo;.',
+               ' &#11088; ' + _I48(True, 2) + ': se &laquo;apoyan en el Dios de Israel&raquo;.'),
+    ('nechoshet', ' &#11088; ' + _I48(False, 4) + ': &lsquo;your forehead bronze&rsquo;.',
+                  ' &#11088; ' + _I48(True, 4) + ': &laquo;tu frente de bronce&raquo;.'),
+    ('barzel', ' &#11088; ' + _I48(False, 4) + ': &lsquo;your neck is an iron sinew&rsquo;.',
+               ' &#11088; ' + _I48(True, 4) + ': &laquo;tu cerviz es un tend&oacute;n de hierro&raquo;.'),
+    ('pesel', ' &#11088; ' + _I48(False, 5) + ': &lsquo;my carved image and my cast image commanded them&rsquo;.',
+              ' &#11088; ' + _I48(True, 5) + ': &laquo;mi imagen tallada y mi imagen fundida las ordenaron&raquo;.'),
+    ('nesekh', ' &#11088; ' + _I48(False, 5) + ': spelled like <em>nesekh</em>, &lsquo;my cast image&rsquo;.',
+               ' &#11088; ' + _I48(True, 5) + ': se escribe como <em>nesekh</em>, &laquo;mi imagen fundida&raquo;.'),
+    ('bagad', ' &#11088; ' + _I48(False, 8) + ': &lsquo;you would deal very treacherously&rsquo;, the doubled form.',
+              ' &#11088; ' + _I48(True, 8) + ': &laquo;obrar&iacute;as con gran traici&oacute;n&raquo;, la forma doblada.'),
+    ('af', ' &#11088; ' + _I48(False, 9) + ': &lsquo;I lengthen my anger&rsquo;, the nose lengthened.',
+           ' &#11088; ' + _I48(True, 9) + ': &laquo;alargo mi ira&raquo;, la nariz alargada.'),
+    ('tehillah', ' &#11088; ' + _I48(False, 9) + ': &lsquo;for my praise I hold it in for you&rsquo;.',
+                 ' &#11088; ' + _I48(True, 9) + ': &laquo;por mi alabanza la contengo por ti&raquo;.'),
+    ('tsaraf', ' &#11088; ' + _I48(False, 10) + ': &lsquo;I have refined you, but not as silver&rsquo;.',
+               ' &#11088; ' + _I48(True, 10) + ': &laquo;te he refinado, pero no como a plata&raquo;.'),
+    ('bachar', ' &#11088; ' + _I48(False, 10) + ': &lsquo;I have chosen you in the furnace of affliction&rsquo;, where other versions print &lsquo;tested&rsquo;.',
+               ' &#11088; ' + _I48(True, 10) + ': &laquo;te he escogido en el horno de la aflicci&oacute;n&raquo;, donde otras versiones traen &laquo;probado&raquo;.'),
+    ('oni', ' &#11088; ' + _I48(False, 10) + ': the &lsquo;furnace of affliction&rsquo;.',
+            ' &#11088; ' + _I48(True, 10) + ': el &laquo;horno de la aflicci&oacute;n&raquo;.'),
+    ('chol', ' &#11088; ' + _I48(False, 11) + ': &lsquo;for how could it be profaned?&rsquo;',
+             ' &#11088; ' + _I48(True, 11) + ': &laquo;porque &iquest;c&oacute;mo ser&iacute;a profanado?&raquo;'),
+    ('kavod', ' &#11088; ' + _I48(False, 11) + ': &lsquo;my glory I will not give to another&rsquo;.',
+              ' &#11088; ' + _I48(True, 11) + ': &laquo;mi gloria no la dar&eacute; a otro&raquo;.'),
+    ('ruach', ' &#11088; ' + _I48(False, 16) + ': &lsquo;the Lord Jehovah has sent me, and his spirit&rsquo;, a clause the shelf reads four ways.',
+              ' &#11088; ' + _I48(True, 16) + ': &laquo;el Se&ntilde;or Jehov&aacute; me ha enviado, y su esp&iacute;ritu&raquo;, una cl&aacute;usula que el estante lee de varias maneras.'),
+    ('goel', ' &#11088; ' + _I48(False, 17) + ' and ' + _I48(False, 20) + ': &lsquo;your redeemer&rsquo;, &lsquo;Jehovah has redeemed his servant Jacob&rsquo;.',
+             ' &#11088; ' + _I48(True, 17) + ' y ' + _I48(True, 20) + ': &laquo;tu redentor&raquo;, &laquo;Jehov&aacute; ha redimido a su siervo Jacob&raquo;.'),
+    ('qadosh', ' &#11088; ' + _I48(False, 17) + ': &lsquo;the Holy One of Israel&rsquo;.',
+               ' &#11088; ' + _I48(True, 17) + ': &laquo;el Santo de Israel&raquo;.'),
+    ('nahar', ' &#11088; ' + _I48(False, 18) + ': &lsquo;your peace would have been like a river&rsquo;.',
+              ' &#11088; ' + _I48(True, 18) + ': &laquo;tu paz habr&iacute;a sido como un r&iacute;o&raquo;.'),
+    ('shalom', ' &#11088; ' + _I48(False, 18) + ' and ' + _I48(False, 22) + ': peace like a river, and &lsquo;no peace for the wicked&rsquo;.',
+               ' &#11088; ' + _I48(True, 18) + ' y ' + _I48(True, 22) + ': paz como un r&iacute;o, y &laquo;no hay paz para los malvados&raquo;.'),
+    ('rinnah', ' &#11088; ' + _I48(False, 20) + ': &lsquo;with a ringing cry declare it&rsquo;.',
+               ' &#11088; ' + _I48(True, 20) + ': &laquo;con voz de j&uacute;bilo an&uacute;ncienlo&raquo;.'),
+    ('eved-yehovah', ' &#11088; ' + _I48(False, 20) + ': &lsquo;Jehovah has redeemed his servant Jacob&rsquo;.',
+                     ' &#11088; ' + _I48(True, 20) + ': &laquo;Jehov&aacute; ha redimido a su siervo Jacob&raquo;.'),
+    ('tsur', ' &#11088; ' + _I48(False, 21) + ': &lsquo;he split the rock, and water gushed out&rsquo;.',
+             ' &#11088; ' + _I48(True, 21) + ': &laquo;parti&oacute; la roca, y man&oacute; el agua&raquo;.'),
+]:
+    _dict155_en(_slug, add=_en); _dict155_es(_slug, add=_es)
+
+for _slug, _en, _es in [
+    ('babylon', ' &#11088; ' + _I48(False, 14) + ' and ' + _I48(False, 20) + ' (now on these pages): the man Jehovah loves does his pleasure on Babylon; the cry to go out from it.',
+                ' &#11088; ' + _I48(True, 14) + ' y ' + _I48(True, 20) + ' (ya en estas p&aacute;ginas): el hombre a quien Jehov&aacute; ama hace su voluntad contra Babilonia; el grito de salir de ella.'),
+    ('chaldeans', ' &#11088; ' + _I48(False, 14) + ' and ' + _I48(False, 20) + ' (now on these pages): &lsquo;his arm will be on the Chaldeans&rsquo;; &lsquo;flee from the Chaldeans&rsquo;.',
+                  ' &#11088; ' + _I48(True, 14) + ' y ' + _I48(True, 20) + ' (ya en estas p&aacute;ginas): &laquo;su brazo estar&aacute; sobre los caldeos&raquo;; &laquo;huyan de los caldeos&raquo;.'),
+    ('jacob', ' &#11088; ' + _I48(False, 1) + ', ' + _I48(False, 12) + ' and ' + _I48(False, 20) + ' (now on these pages): &lsquo;house of Jacob&rsquo;, &lsquo;his servant Jacob&rsquo;.',
+              ' &#11088; ' + _I48(True, 1) + ', ' + _I48(True, 12) + ' y ' + _I48(True, 20) + ' (ya en estas p&aacute;ginas): &laquo;casa de Jacob&raquo;, &laquo;su siervo Jacob&raquo;.'),
+    ('jerusalem', ' &#11088; ' + _I48(False, 2) + ' (now on these pages): they take their name from the holy city.',
+                  ' &#11088; ' + _I48(True, 2) + ' (ya en estas p&aacute;ginas): toman su nombre de la ciudad santa.'),
+]:
+    _ency155_en(_slug, add=_en); _ency155_es(_slug, add=_es)
+
+for _slug, _v in (('babylon', 14), ('chaldeans', 14), ('jacob', 1), ('jerusalem', 2), ('judah', 1), ('isaiah', 1)):
+    _hit = [_e for _e in ENCYCLOPEDIA if _e['slug'] == _slug]
+    assert _hit, _slug
+    if ('Isaiah', 48, _v) not in _hit[0]['refs']:
+        _hit[0]['refs'] = list(_hit[0]['refs']) + [('Isaiah', 48, _v)]
+
+CHRON_CHAPTERS["isa48"] = dict(era='exile',
+    when='A people who bear the name of Israel without truth; the former things declared long ago so that no idol could take the credit; a refining that is not for silver; an unnamed man loved by Jehovah and sent against Babylon; a peace that would have been a river; the cry to go out from Babylon; water split from the rock; and the closing line, &ldquo;no peace for the wicked&rdquo;.',
+    clock='The chapter names no king and no year, and does not name Cyrus. Babylon and the Chaldeans are the target of the loved man (verse 14) and the people are told to leave them (verse 20). The traditional reading hears the eighth-century Isaiah; the critical reading places a prophet of the exile; this page leaves the dating open.')
+CHAPTER_ART["isa48"] = [dict(
+    file="dore-moses-striking-rock-horeb.jpg",
+    title="Moses striking the rock in Horeb (Exodus 17)", title_es="Mois&eacute;s golpeando la roca en Horeb (&Eacute;xodo 17)",
+    artist="Gustave Dor&eacute;", artist_es="Gustave Dor&eacute;", year="1865", year_es="1865",
+    location="Wikimedia Commons", location_es="Wikimedia Commons",
+    alt="An engraving of a crowd in a rocky ravine drinking from a stream, with some raising their arms and a small figure on a ledge at the upper left.",
+    alt_es="Grabado de una multitud en una quebrada rocosa que bebe de un arroyo, algunos con los brazos alzados y una figura peque&ntilde;a en una repisa arriba a la izquierda.",
+    note="Dor&eacute;&rsquo;s plate for the water from the rock at Horeb, the event Isaiah 48:21 looks back on. Isaiah says the rock was split; Exodus 17:6 says it was struck.",
+    note_es="L&aacute;mina de Dor&eacute; para el agua de la roca en Horeb, el hecho al que mira atr&aacute;s Isa&iacute;as 48:21. Isa&iacute;as dice que la roca fue partida; &Eacute;xodo 17:6 dice que fue golpeada.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Dore_Moses_Striking_the_Rock_in_Horeb.jpg",
+)]
