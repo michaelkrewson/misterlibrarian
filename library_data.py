@@ -77512,3 +77512,83 @@ CHAPTER_ART["2kgs18"] = [dict(
 CHRON_CHAPTERS["2kgs18"] = dict(era='monarchy',
     when='The reign of Hezekiah of Judah: his reforms and his trust in Jehovah, the fall of Samaria, Sennacherib&rsquo;s campaign against the fortified cities, the payment to Assyria, and the envoy at the upper pool.',
     clock='The chapter dates itself by the years of Hoshea of Israel, and then to the fourteenth year of King Hezekiah. How those numbers fit together is not argued here.')
+# --- Isaiah 46 ------------------------------------------------------------------------------------------------
+def _I46(es, v=1, t=None):
+    return '<a href="isaiah-46.%shtml#v46-%d">%s</a>' % ('es.' if es else '', v, t or '%s 46:%d' % ('Isa&iacute;as' if es else 'Isaiah', v))
+
+def _sub46(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub46('of the warriors who sleep their sleep, and Isaiah 46:12.', 'of the warriors who sleep their sleep, and ' + _I46(False, 12) + ' (now on these pages).')
+_sub46('de los guerreros que duermen su sueño, e Isaías 46:12.', 'de los guerreros que duermen su sueño, e ' + _I46(True, 12) + ' (ya en estas páginas).')
+
+_sub46('and Isaiah 46:4, 48:12 and 52:6 (those three not yet on these pages);', _I46(False, 4) + ' and <a href="isaiah-52.html#v52-6">52:6</a> (both now on these pages), and Isaiah 48:12 (not yet on these pages);')
+_sub46('e Isaías 46:4, 48:12 y 52:6 (esos tres todavía no en estas páginas);', _I46(True, 4) + ' y <a href="isaiah-52.es.html#v52-6">52:6</a> (ambos ya en estas páginas), e Isaías 48:12 (todavía no en estas páginas);')
+_sub46('Isaiah 46:1 and Psalms <a href="psalms-106.html#v106-36">', _I46(False, 1) + ' (now on these pages) and Psalms <a href="psalms-106.html#v106-36">')
+_sub46('Isaías 46:1 y los Salmos <a href="psalms-106.es.html#v106-36">', _I46(True, 1) + ' (ya en estas páginas) y los Salmos <a href="psalms-106.es.html#v106-36">')
+
+DICTIONARY.append(('ayit', 'ayit', 'עַיִט', 'ayit',
+    'A BIRD OF PREY, a swooper: the bird that comes down on the carcasses Abram drives away (<a href="genesis-15.html#v15-11">Genesis 15:11</a>), the bird of prey of the mountains (<a href="isaiah-18.html#v18-6">Isaiah 18:6</a>), the one that has not known the path to hidden things (<a href="job-28.html#v28-7">Job 28:7</a>), and the &lsquo;birds of every wing&rsquo; (<a href="ezekiel-39.html#v39-4">Ezekiel 39:4</a>). &#9888; <span data-heb-read="עיט">The bird stands in six verses of the Hebrew Bible</span>, counted by reading the hits: those four, Jeremiah 12:9 (not yet on these pages) and ' + _I46(False, 11) + ', where it is a single bird called from the east, set beside &lsquo;the man of my counsel&rsquo;. The verse does not name the one it means; the shelf has &lsquo;ravenous bird&rsquo; (KJV, ASV) and &lsquo;bird of prey&rsquo; (NIV, NWT), and the note at verse 11 sets out the readings.',
+    ('Isaiah', 46, 11)))
+DICTIONARY_ES['ayit'] = ('ayit',
+    'UN AVE DE RAPI&Ntilde;A, que se lanza en picada: el ave que baja sobre los cad&aacute;veres que Abram ahuyenta (<a href="genesis-15.es.html#v15-11">G&eacute;nesis 15:11</a>), el ave de rapi&ntilde;a de los montes (<a href="isaiah-18.es.html#v18-6">Isa&iacute;as 18:6</a>), la que no ha conocido la senda de las cosas ocultas (<a href="job-28.es.html#v28-7">Job 28:7</a>) y las &laquo;aves de toda ala&raquo; (<a href="ezekiel-39.es.html#v39-4">Ezequiel 39:4</a>). &#9888; <span data-heb-read="עיט">El ave est&aacute; en seis vers&iacute;culos de la Biblia hebrea</span>, contados leyendo los resultados: esos cuatro, Jerem&iacute;as 12:9 (todav&iacute;a no en estas p&aacute;ginas) e ' + _I46(True, 11) + ', donde es un ave sola llamada desde el oriente, puesta junto al &laquo;hombre de mi consejo&raquo;. El vers&iacute;culo no nombra a quien se refiere; la estanter&iacute;a tiene &laquo;al ave&raquo; (RV 1909, RV60) y &laquo;ave de rapi&ntilde;a&raquo; (NVI, TNM), y la nota del vers&iacute;culo 11 expone las lecturas.')
+
+for _slug, _v, _en, _es in (
+    ('karaa', 1, 'Bel crouches and Nebo stoops, and verse 2 has them stoop and crouch together', 'Bel se agacha y Nebo se encorva, y el vers&iacute;culo 2 los hace encorvarse y agacharse juntos'),
+    ('massa', 1, 'the idols are the load, &lsquo;a burden for the weary animal&rsquo;, and in verse 2 they could not rescue the burden', 'los &iacute;dolos son la carga, &laquo;una carga para el animal cansado&raquo;, y en el vers&iacute;culo 2 no pudieron librar la carga'),
+    ('nefesh', 2, 'the idols&rsquo; own <em>nefesh</em> goes into captivity', 'la propia <em>nefesh</em> de los &iacute;dolos va al cautiverio'),
+    ('malat', 4, 'the gods could not rescue the burden (verse 2), and Jehovah says &lsquo;I will rescue&rsquo;', 'los dioses no pudieron librar la carga (vers&iacute;culo 2), y Jehov&aacute; dice &laquo;yo librar&eacute;&raquo;'),
+    ('nasa', 4, 'the verb of bearing is turned around: Israel is borne from the womb, and Jehovah says &lsquo;I will bear&rsquo;', 'el verbo de llevar se da la vuelta: Israel es llevado desde la matriz, y Jehov&aacute; dice &laquo;yo llevar&eacute;&raquo;'),
+    ('efes', 9, '<em>ve&rsquo;efes kamoni</em>, &lsquo;there is none like me&rsquo;', '<em>ve&rsquo;efes kamoni</em>, &laquo;no hay nadie como yo&raquo;'),
+    ('zakhar', 9, '&lsquo;Remember the former things from of old&rsquo;, the reverse of 43:18', '&laquo;Acu&eacute;rdense de las cosas primeras, de antiguo&raquo;, lo contrario de 43:18'),
+    ('etsah', 10, '&lsquo;My counsel shall stand&rsquo;, and in verse 11 &lsquo;the man of my counsel&rsquo;', '&laquo;Mi consejo se cumplir&aacute;&raquo;, y en el vers&iacute;culo 11 &laquo;el hombre de mi consejo&raquo;'),
+    ('yatsar', 11, '<em>yatsarti</em>, &lsquo;I have formed it&rsquo;, said of a plan', '<em>yatsarti</em>, &laquo;lo he formado&raquo;, dicho de un plan'),
+    ('moshia', 7, 'the idol &lsquo;does not save him&rsquo; from his distress', 'el &iacute;dolo &laquo;no lo salva&raquo; de su angustia'),
+    ('qarav', 13, '&lsquo;I have brought my righteousness near&rsquo;', '&laquo;He acercado mi justicia&raquo;'),
+    ('tsedeq', 13, 'righteousness brought near to those far from it, beside salvation in Zion', 'la justicia acercada a los que est&aacute;n lejos de ella, junto a la salvaci&oacute;n en Sion'),
+    ('teshuah', 13, '&lsquo;my salvation will not delay&rsquo;', '&laquo;mi salvaci&oacute;n no tardar&aacute;&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I46(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I46(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _v, _en, _es in (
+    ('babylon', 1, 'Bel and Nebo, the gods of Babylon, crouch and stoop, and go into captivity with the load they could not rescue', 'Bel y Nebo, los dioses de Babilonia, se agachan y se encorvan, y van al cautiverio con la carga que no pudieron librar'),
+    ('cyrus', 11, 'a bird of prey is called from the east, &lsquo;the man of my counsel&rsquo;; the verse does not name him, and the book names Cyrus at 45:1', 'se llama del oriente a un ave de rapi&ntilde;a, &laquo;el hombre de mi consejo&raquo;; el vers&iacute;culo no lo nombra, y el libro nombra a Ciro en 45:1'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _I46(False, _v) + ' (now on these pages): ' + _en + '.')
+    _ency155_es(_slug, add=' &#11088; ' + _I46(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+ENCYCLOPEDIA.append(dict(slug='nebo-god', name='Nebo', kind='people', aliases=['Nebo'], refs=[('Isaiah', 46, 1)], videos=[],
+    desc='A god of Babylon, named beside <a href="encyclopedia.html#bel">Bel</a> at ' + _I46(False, 1) + ': &lsquo;Nebo stoops.&rsquo; Rashi reads the verse as being about &lsquo;the deities of Babylon&rsquo;. This is not the place of the same name, the town Reuben rebuilt or the mountain east of the Jordan, for which see <a href="encyclopedia.html#nebo">Nebo</a>.'))
+ENCYCLOPEDIA_ES['nebo-god'] = ('Nebo',
+    'Un dios de Babilonia, nombrado junto a <a href="enciclopedia.html#bel">Bel</a> en ' + _I46(True, 1) + ': &laquo;Nebo se encorva&raquo;. Rashi lee el vers&iacute;culo como sobre &laquo;las deidades de Babilonia&raquo;. No es el lugar del mismo nombre, la ciudad que reedific&oacute; Rub&eacute;n o el monte al este del Jord&aacute;n, para lo cual v&eacute;ase <a href="enciclopedia.html#nebo">Nebo</a>.')
+
+ENCYCLOPEDIA.append(dict(slug='bel', name='Bel', kind='people', aliases=['Bel'], refs=[('Isaiah', 46, 1)], videos=[],
+    desc='A god of Babylon, named beside Nebo at ' + _I46(False, 1) + ': &lsquo;Bel crouches, Nebo stoops.&rsquo; Rashi reads the verse as being about &lsquo;the deities of Babylon&rsquo;, whom he says squatted and soiled themselves, &lsquo;an expression of ridicule of the idols&rsquo;. Jeremiah 50:2, where Bel is put to shame and Merodach is dismayed, and Jeremiah 51:44, where Bel is punished in Babylon, name him as well (neither yet on these pages). The Hebrew of Isaiah 46 says that the gods stoop and are carried off on animals; the shelf&rsquo;s &lsquo;broken&rsquo; and &lsquo;destroyed&rsquo; (Douay) go beyond it. See also <a href="encyclopedia.html#babylon">Babylon</a>, <a href="encyclopedia.html#nebo">Nebo</a> and <a href="dictionary.html#karaa"><em>kara&rsquo;</em></a>.'))
+ENCYCLOPEDIA_ES['bel'] = ('Bel',
+    'Un dios de Babilonia, nombrado junto a Nebo en ' + _I46(True, 1) + ': &laquo;Bel se agacha, Nebo se encorva&raquo;. Rashi lee el vers&iacute;culo como sobre &laquo;las deidades de Babilonia&raquo;, que seg&uacute;n &eacute;l se agacharon y se ensuciaron, &laquo;una expresi&oacute;n de burla contra los &iacute;dolos&raquo;. Jerem&iacute;as 50:2, donde Bel es avergonzado y Merodac es abatido, y Jerem&iacute;as 51:44, donde Bel es castigado en Babilonia, lo nombran tambi&eacute;n (ninguno todav&iacute;a en estas p&aacute;ginas). El hebreo de Isa&iacute;as 46 dice que los dioses se encorvan y son llevados en animales; el &laquo;roto&raquo; y &laquo;destruido&raquo; (Douay) de la estanter&iacute;a van m&aacute;s all&aacute;. V&eacute;anse tambi&eacute;n <a href="enciclopedia.html#babylon">Babilonia</a>, <a href="enciclopedia.html#nebo">Nebo</a> y <a href="diccionario.html#karaa"><em>kara&rsquo;</em></a>.')
+
+CHAPTER_ART["isa46"] = [dict(
+    file="nimrud-removal-of-enemy-gods.jpg",
+    title="Assyrian soldiers carry off the statues of a conquered people&rsquo;s gods", title_es="Soldados asirios se llevan las estatuas de los dioses de un pueblo vencido",
+    artist="Zunkir", artist_es="Zunkir",
+    year="8th century BC (panel); photographed 2019",
+    location="Wall panel from the Central Palace, Nimrud (photograph)", location_es="Panel mural del Palacio Central de Nimrud (fotograf&iacute;a)",
+    alt="A pale stone relief of a line of helmeted soldiers in short kilts marching in profile, each lifting a hand to the shoulder. Above their heads, held up on poles and platforms, are carved figures of gods: a seated figure on a throne in the middle, a figure with a pointed cap on the left, and a worn figure on the right. A band of cuneiform writing runs along the top edge.",
+    alt_es="Un relieve de piedra clara con una fila de soldados con casco y faldellines cortos que marchan de perfil, cada uno con una mano levantada al hombro. Sobre sus cabezas, sostenidas en varas y plataformas, hay figuras talladas de dioses: una figura sentada en un trono en el centro, una con gorro puntiagudo a la izquierda y una figura desgastada a la derecha. Una franja de escritura cuneiforme corre por el borde superior.",
+    note="Not a picture of Babylon or of Bel and Nebo. It is an Assyrian panel, cut for another empire, in which soldiers carry off the statues of the gods of a defeated enemy; the Commons description dates the campaign it records to 745 BC. It shows what verse 7 describes, a god borne on other people&rsquo;s shoulders, and what verse 1 says has come to Bel and Nebo.",
+    note_es="No es una imagen de Babilonia ni de Bel y Nebo. Es un panel asirio, hecho para otro imperio, en el que soldados se llevan las estatuas de los dioses de un enemigo vencido; la descripci&oacute;n de Commons fecha la campa&ntilde;a que registra en el 745 a.&nbsp;C. Muestra lo que describe el vers&iacute;culo 7, un dios llevado sobre los hombros de otros, y lo que el vers&iacute;culo 1 dice que ha llegado a Bel y Nebo.",
+    license="CC BY-SA 4.0",
+    source_url="https://commons.wikimedia.org/wiki/File:Nimrud_Central_Palace_-_removal_of_enemy_gods.jpg",
+)]
+CHRON_CHAPTERS["isa46"] = dict(era='exile',
+    when='The gods of Babylon crouch and are carried off on animals, while Jehovah says he has carried Israel from the womb to gray hair; the idol-makers weigh out gold and hire a goldsmith, the former things and the end are declared, a bird of prey is called from the east, and righteousness is brought near to the far.',
+    clock='&#9888; Disputed as for chapter 40: the traditional reading hears the eighth-century Isaiah speaking ahead of Babylon&rsquo;s fall, the critical reading a prophet of the exile speaking as it comes. Cyrus took Babylon in 539 BC; the chapter does not name him.')
