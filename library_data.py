@@ -78817,6 +78817,74 @@ CHAPTER_ART["ezra3"] = [dict(
     note_es='&#9888; Una escena imaginada del siglo XIX, no una prueba. Dor&eacute; la titul&oacute; &laquo;Se comienza a reedificar el templo&raquo; y puso debajo la referencia Esdras 1:1&ndash;11; el altar de piedra, los canteros y el carro de piedra encaja con ' + _E3(True, 2, 'Esdras 3:2') + ' y ' + _E3(True, 7, '3:7') + ', pero la l&aacute;mina no muestra las trompetas, los c&iacute;mbalos ni el llanto de los vers&iacute;culos 10 a 13.',
     license='Public domain',
     source_url='https://commons.wikimedia.org/wiki/File:105.The_Rebuilding_of_the_Temple_Is_Begun.jpg')]
+
+# --- Amos 3 ------------------------------------------------------------------------------------------------
+def _A3(es, v=1, t=None):
+    return '<a href="amos-3.%shtml#v3-%d">%s</a>' % ('es.' if es else '', v, t or '%s 3:%d' % ('Am&oacute;s' if es else 'Amos', v))
+
+def _sub3(old, new, only):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if _e[0] == only and old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    if only in DICTIONARY_ES and old in DICTIONARY_ES[only][1]:
+        _n, _s = DICTIONARY_ES[only]; DICTIONARY_ES[only] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub3("Amos 3:14, not yet on these pages)", _A3(False, 14) + ", now on these pages)", 'mizbeach')
+_sub3("Amós 3:14, todavía no en estas páginas)", _A3(True, 14) + ", ya en estas páginas)", 'mizbeach')
+_sub3("the lion tears at Amos 3:4.", "the lion tears at " + _A3(False, 4) + ".", 'teref')
+_sub3("The snare-sense is Amos 3:5, <em>does a bird fall into a trap on the ground when there is no snare for it?</em> (not yet on these pages)", "The snare-sense is " + _A3(False, 5) + ", <em>does a bird fall into a trap on the ground when there is no snare for it?</em> (now on these pages)", 'lakad')
+_sub3("El sentido de lazo es Amós 3:5, <em>¿cae un ave en una trampa en tierra sin que haya lazo para ella?</em> (todavía no en estas páginas)", "El sentido de lazo es " + _A3(True, 5) + ", <em>¿cae un ave en una trampa en tierra sin que haya lazo para ella?</em> (ya en estas páginas)", 'lakad')
+_sub3("perish (Amos 3:15, not yet on these pages)", "perish (" + _A3(False, 15) + ", now on these pages)", 'shen')
+_sub3("(Amós 3:15, todavía no en estas páginas)", "(" + _A3(True, 15) + ", ya en estas páginas)", 'shen')
+
+DICTIONARY.append(('nekochah', 'nekochah', 'נְכֹחָה', 'nekochah',
+    'WHAT IS STRAIGHT &mdash; a feminine noun that BDB glosses &lsquo;straightness, rectitude, honesty&rsquo;, from what lies straight in front of one. <span data-heb="נכחה">The form <em>nekochah</em> stands in two verses of the Hebrew Bible</span>: ' + _A3(False, 10) + ', where those who store up violence and destruction &lsquo;do not know how to do <em>nekochah</em>&rsquo;, and <a href="isaiah-59.html#v59-14">Isaiah 59:14</a>, where &lsquo;straightness cannot enter&rsquo; the public square. In both it is something that is lacking: the people of Samaria do not know how to do it, and in Isaiah it is shut out. In Amos the versions have &lsquo;right&rsquo; (KJV, ASV, Geneva, NIV), &lsquo;the right thing&rsquo; (Douay) and &lsquo;what is straightforward&rsquo; (NWT 1984), and in Isaiah the KJV has &lsquo;equity&rsquo;. Related forms with other endings stand at <a href="isaiah-30.html#v30-10">Isaiah 30:10</a>, &lsquo;what is right&rsquo;, and <a href="isaiah-57.html#v57-2">Isaiah 57:2</a>, &lsquo;straight ahead&rsquo;.',
+    ('Amos', 3, 10)))
+DICTIONARY_ES['nekochah'] = ('nekochah',
+    'LO QUE ES DERECHO &mdash; un sustantivo femenino que BDB glosa &laquo;derechura, rectitud, honradez&raquo;, de lo que est&aacute; derecho delante de uno. <span data-heb="נכחה">La forma <em>nekochah</em> est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>: ' + _A3(True, 10) + ', donde los que atesoran violencia y destrucci&oacute;n &laquo;no saben hacer <em>nekochah</em>&raquo;, e <a href="isaiah-59.es.html#v59-14">Isa&iacute;as 59:14</a>, donde &laquo;la rectitud no puede entrar&raquo; en la plaza. En ambos es algo que falta: la gente de Samaria no sabe hacerlo, y en Isa&iacute;as se le cierra la puerta. En Am&oacute;s las versiones tienen &laquo;lo recto&raquo; (RV 1909, RV60), &laquo;actuar con rectitud&raquo; (NVI) y &laquo;lo que tiene derechura&raquo; (TNM 1987). Formas relacionadas con otras terminaciones est&aacute;n en <a href="isaiah-30.es.html#v30-10">Isa&iacute;as 30:10</a>, &laquo;lo recto&raquo;, e <a href="isaiah-57.es.html#v57-2">Isa&iacute;as 57:2</a>, &laquo;derecho hacia adelante&raquo;.')
+
+for _slug, _v, _en, _es in (
+    ('yada', 2, '&lsquo;you only have I known of all the families of the ground&rsquo;, said by Jehovah to the whole family he brought up from Egypt', '&laquo;solo a ustedes he conocido de todas las familias del suelo&raquo;, dicho por Jehov&aacute; a toda la familia que sac&oacute; de Egipto'),
+    ('paqad', 2, '&lsquo;therefore I will visit upon you all your iniquities&rsquo;, and again in verse 14 for the revolts of Israel and the altars of Bethel', '&laquo;por eso visitar&eacute; sobre ustedes todas sus iniquidades&raquo;, y otra vez en el vers&iacute;culo 14 por las rebeliones de Israel y los altares de Betel'),
+    ('mishpachah', 1, '&lsquo;the whole family that I brought up from the land of Egypt&rsquo;, and in verse 2 the families of the ground', '&laquo;toda la familia que hice subir de la tierra de Egipto&raquo;, y en el vers&iacute;culo 2 las familias del suelo'),
+    ('sod', 7, '&lsquo;the Lord Jehovah does nothing unless he has uncovered his counsel to his servants the prophets&rsquo;', '&laquo;el Se&ntilde;or Jehov&aacute; no hace cosa alguna sin haber descubierto su consejo a sus siervos los profetas&raquo;'),
+    ('navi', 8, '&lsquo;the Lord Jehovah has spoken &mdash; who will not prophesy?&rsquo;', '&laquo;el Se&ntilde;or Jehov&aacute; ha hablado: &iquest;qui&eacute;n no profetizar&aacute;?&raquo;'),
+    ('shaag', 4, '&lsquo;does a lion roar in the forest when it has no prey?&rsquo;, and in verse 8 &lsquo;a lion has roared &mdash; who will not fear?&rsquo;', '&laquo;&iquest;ruge el le&oacute;n en el bosque cuando no tiene presa?&raquo;, y en el vers&iacute;culo 8 &laquo;ha rugido un le&oacute;n: &iquest;qui&eacute;n no temer&aacute;?&raquo;'),
+    ('kefir', 4, '&lsquo;does a young lion give out his voice from his den unless he has caught something?&rsquo;', '&laquo;&iquest;da el leoncillo su voz desde su guarida si no ha capturado algo?&raquo;'),
+    ('pach', 5, '&lsquo;does a bird fall into a trap on the ground when there is no lure for it?&rsquo;', '&laquo;&iquest;cae un ave en la trampa de la tierra cuando no hay cebo para ella?&raquo;'),
+    ('moqesh', 5, '&lsquo;when there is no lure for it&rsquo;', '&laquo;cuando no hay cebo para ella&raquo;'),
+    ('shofar', 6, '&lsquo;if the horn is blown in a city, do the people not tremble?&rsquo;', '&laquo;si se toca el cuerno en una ciudad, &iquest;no tiembla el pueblo?&raquo;'),
+    ('charad', 6, '&lsquo;do the people not tremble?&rsquo;, when the horn is blown in a city', '&laquo;&iquest;no tiembla el pueblo?&raquo;, cuando se toca el cuerno en una ciudad'),
+    ('armon', 9, '&lsquo;proclaim it over the citadels in Ashdod, and over the citadels in the land of Egypt&rsquo;, and (verse 11) &lsquo;your citadels will be plundered&rsquo;', '&laquo;procl&aacute;menlo sobre las ciudadelas de Asdod, y sobre las ciudadelas de la tierra de Egipto&raquo;, y (vers&iacute;culo 11) &laquo;tus ciudadelas ser&aacute;n saqueadas&raquo;'),
+    ('mehumah', 9, '&lsquo;see the many uproars within her&rsquo;, said of Samaria', '&laquo;vean los muchos alborotos dentro de ella&raquo;, dicho de Samaria'),
+    ('chamas', 10, '&lsquo;those who store up violence and destruction in their citadels&rsquo;', '&laquo;los que atesoran violencia y destrucci&oacute;n en sus ciudadelas&raquo;'),
+    ('tsar', 11, '&lsquo;an adversary &mdash; and all around the land!&rsquo;, with no verb', '&laquo;&iexcl;un adversario, y alrededor de la tierra!&raquo;, sin verbo'),
+    ('oz', 11, '&lsquo;he will bring down your strength from you&rsquo;', '&laquo;har&aacute; bajar de ti tu fortaleza&raquo;'),
+    ('eres', 12, '&lsquo;on the corner of a bed and on a Damascus couch&rsquo;', '&laquo;en el borde de una cama y en un div&aacute;n de Damasco&raquo;'),
+    ('pesha', 14, '&lsquo;on the day I visit the revolts of Israel upon him&rsquo;', '&laquo;el d&iacute;a en que yo visite las rebeliones de Israel sobre &eacute;l&raquo;'),
+    ('qeren', 14, '&lsquo;the horns of the altar will be cut off, and fall to the ground&rsquo;', '&laquo;los cuernos del altar ser&aacute;n cortados y caer&aacute;n a tierra&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _A3(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _A3(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _v, _en, _es in (
+    ('damascus', 12, 'the couch of Damascus on which the rescued sit, in the sentence on Samaria', 'el div&aacute;n de Damasco en que se sientan los rescatados, en la sentencia sobre Samaria'),
+    ('bethel', 14, '&lsquo;I will visit the altars of Bethel too; and the horns of the altar will be cut off&rsquo;', '&laquo;visitar&eacute; tambi&eacute;n los altares de Betel; y los cuernos del altar ser&aacute;n cortados&raquo;'),
+    ('samaria', 9, '&lsquo;gather on the mountains of Samaria, and see the many uproars within her&rsquo;', '&laquo;re&uacute;nanse sobre los montes de Samaria, y vean los muchos alborotos dentro de ella&raquo;'),
+    ('ashdod', 9, 'the citadels of Ashdod, told with those of Egypt to gather and watch', 'las ciudadelas de Asdod, convocadas con las de Egipto a reunirse y mirar'),
+    ('egypt', 9, 'the citadels of Egypt called to see what goes on in Samaria, and in verse 1 the family brought up from the land', 'las ciudadelas de Egipto convocadas a ver lo que pasa en Samaria, y en el vers&iacute;culo 1 la familia sacada de la tierra'),
+    ('ahab', 15, 'the &lsquo;houses of ivory&rsquo; that will perish, as in the house of ivory he built', 'las &laquo;casas de marfil&raquo; que perecer&aacute;n, como la casa de marfil que &eacute;l edific&oacute;'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _A3(False, _v) + ' (now on these pages): ' + _en + '.')
+    _ency155_es(_slug, add=' &#11088; ' + _A3(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHRON_CHAPTERS["amos3"] = dict(era='monarchy',
+    when='A chapter of questions and a verdict: the whole family brought up from Egypt, and &lsquo;you only have I known&rsquo;; seven questions with obvious answers &mdash; two walking, a lion, a trap, a horn, and a city that suffers evil &mdash; and the statement that Jehovah does nothing without uncovering his counsel to his servants the prophets; the citadels of Ashdod and Egypt told to watch what goes on in Samaria; a shepherd saving two legs and a piece of an ear; and the altars of Bethel and the houses of ivory struck on the day Jehovah visits the revolts of Israel.',
+    clock='&asymp;760 BC, the same reign-dates as Amos 1 and 2: Uzziah in Judah and Jeroboam II in Israel, two years before the earthquake. The chapter is addressed to the northern kingdom and names Samaria and Bethel; the date is given by the book&rsquo;s opening verse, not by this chapter.')
+
+ART_SKIPPED['amos3'] = ("Checked the site's own art folder on 2026-12-17; Wikimedia Commons was searched once for Assyrian lion-relief scans and returned only whole-book scans. The two Assyrian lion-hunt reliefs already on the site are used for Nahum 2 and Isaiah 31, and the chapter's other scenes (a trap, a horn in a city, a shepherd with two legs and an ear, a couch, houses of ivory) have no matching image already on the site. No image is recorded here.")
+
 # --- Ezra 4 ---------------------------------------------------------------------------------------------------
 def _E4(es, v=1, t=None):
     return '<a href="ezra-4.%shtml#v4-%d">%s</a>' % ('es.' if es else '', v, t or '%s 4:%d' % ('Esdras' if es else 'Ezra', v))
