@@ -79092,3 +79092,61 @@ CHAPTER_ART["qoh10"] = [dict(
 CHRON_CHAPTERS["qoh10"] = dict(era='monarchy',
     when='Dead flies in the perfumer’s oil and a little folly dearer than wisdom; the heart at the right and at the left; the ruler’s spirit and an error from before the ruler; folly set high and servants on horses; the pit, the wall, the stones, the blunt iron and the serpent; the words of the wise and the fool; the land whose king is a boy and the land whose king is a son of free men; the sinking beam; bread, wine and silver; and the bird that carries the voice.',
     clock='Undated. Filed with the other chapters of Ecclesiastes under the monarchy because the book presents its speaker as a son of David, king in Jerusalem (1:1); the chapter itself names no king and gives no year. Its verse numbers are the same as the Hebrew.')
+# --- Job 6 --------------------------------------------------------------------------------------------------------
+def _J6(es, v=1, txt=None):
+    return '<a href="job-6.%shtml#v6-%d">%s</a>' % ('es.' if es else '', v, txt or ('Job 6:%d' % v))
+
+# new Hebrew word
+DICTIONARY.append(('rir', 'rir', 'רִיר', 'rir', 'SLIME, SPITTLE &mdash; a rare noun for a slimy fluid, which BDB lists at two verses: ' + _J6(False, 6) + ' (now on these pages), where the question is whether there is any taste in the <em>rir</em> of <em>challamut</em>, and <a href="1-samuel-21.html#v21-13">1 Samuel 21:13</a> (21:14 in the Hebrew), where David, feigning madness before Achish, lets his <em>rir</em> run down his beard. &#9888; <em>Challamut</em> is read two ways: BDB gives purslane, a plant with a thick, slimy juice, and notes that the older English versions took it as the white of an egg. &#11088; The shelf: &lsquo;the white of an egg&rsquo; (KJV, ASV, Geneva), &lsquo;the sap of the mallow&rsquo; (NIV), &lsquo;the slimy juice of marshmallow&rsquo; (NWT 1984) and &lsquo;the juice of a mallow&rsquo; (NWT 2013); in Spanish, &lsquo;la clara del huevo&rsquo; (RV 1909, RV60), &lsquo;la clara de huevo&rsquo; (NVI), &lsquo;el jugo viscoso del malvavisco&rsquo; (TNM 1987) and &lsquo;el jugo de malva&rsquo; (TNM 2019).', ('Job', 6, 6)))
+DICTIONARY_ES['rir'] = ('rir', 'BABA, SALIVA &mdash;un sustantivo raro para un l&iacute;quido viscoso, que BDB enumera en dos vers&iacute;culos: ' + _J6(True, 6) + ' (ya en estas p&aacute;ginas), donde la pregunta es si hay alg&uacute;n sabor en el <em>rir</em> de <em>challamut</em>, y <a href="1-samuel-21.es.html#v21-13">1 Samuel 21:13</a> (21:14 en el hebreo), donde David, fingi&eacute;ndose loco ante Aquis, deja correr su <em>rir</em> por la barba. &#9888; <em>Challamut</em> se lee de dos maneras: BDB da verdolaga, una planta de jugo espeso y viscoso, y anota que las versiones inglesas antiguas lo tomaron por la clara de un huevo. &#11088; El estante: &laquo;la clara del huevo&raquo; (RV 1909, RV60), &laquo;la clara de huevo&raquo; (NVI), &laquo;el jugo viscoso del malvavisco&raquo; (TNM 1987) y &laquo;el jugo de malva&raquo; (TNM 2019); en ingl&eacute;s, &laquo;the white of an egg&raquo; (KJV, ASV, Geneva) y &laquo;the sap of the mallow&raquo; (NIV).')
+
+# existing entries: flip the "not yet" claims
+_dict155_en('tafel', old='and at Job 6:6 (not yet on these pages), of food eaten without salt.', new='and at ' + _J6(False, 6) + ' (now on these pages), of food eaten without salt.')
+_dict155_es('tafel', old='y en Job 6:6 (todavía no en estas páginas), de la comida sin sal.', new='y en ' + _J6(True, 6) + ' (ya en estas p&aacute;ginas), de la comida sin sal.')
+_dict155_en('alam', old='and Job 6:16 uses it of snow hiding itself in a streambed.', new='and ' + _J6(False, 16) + ' (now on these pages) uses it of snow hiding itself in a streambed.')
+_dict155_es('alam', old='y Job 6:16 lo usa de la nieve que se esconde en un cauce.', new='y ' + _J6(True, 16) + ' (ya en estas p&aacute;ginas) lo usa de la nieve que se esconde en un cauce.')
+
+# new star lines
+def _star(slug, en, es):
+    _dict155_en(slug, add=' &#11088; ' + en); _dict155_es(slug, add=' &#11088; ' + es)
+_star('havvah', _J6(False, 2) + ' and ' + _J6(False, 30, '30') + ' (now on these pages): the chapter opens on <em>havvati</em>, &lsquo;my calamity&rsquo;, and closes on <em>havvot</em>, &lsquo;calamities&rsquo;.',
+ _J6(True, 2) + ' y ' + _J6(True, 30, '30') + ' (ya en estas p&aacute;ginas): el cap&iacute;tulo se abre con <em>havvati</em>, &laquo;mi calamidad&raquo;, y se cierra con <em>havvot</em>, &laquo;calamidades&raquo;.')
+_star('kaas', _J6(False, 2) + ' (now on these pages): Job answers Eliphaz with the same noun, <em>ka&rsquo;asi</em>, &lsquo;my vexation&rsquo;, and asks that it be weighed.',
+ _J6(True, 2) + ' (ya en estas p&aacute;ginas): Job responde a Elifaz con el mismo sustantivo, <em>ka&rsquo;asi</em>, &laquo;mi disgusto&raquo;, y pide que se pese.')
+_star('shaddai', _J6(False, 4) + ' (now on these pages): &lsquo;the arrows of Shaddai are with me&rsquo;, the one verse in the Hebrew Bible with that phrase.',
+ _J6(True, 4) + ' (ya en estas p&aacute;ginas): &laquo;las flechas de Shaddai est&aacute;n conmigo&raquo;, el &uacute;nico vers&iacute;culo de la Biblia hebrea con esa frase.')
+_star('pere', _J6(False, 5) + ' (now on these pages): &lsquo;does a wild ass bray over fresh grass?&rsquo;',
+ _J6(True, 5) + ' (ya en estas p&aacute;ginas): &laquo;&iquest;rebuzna el asno salvaje sobre la hierba tierna?&raquo;')
+_star('kachad', _J6(False, 10) + ' (now on these pages): &lsquo;I have not denied the words of the Holy One&rsquo;.',
+ _J6(True, 10) + ' (ya en estas p&aacute;ginas): &laquo;no he negado las palabras del Santo&raquo;.')
+_star('qadosh', _J6(False, 10) + ' (now on these pages): &lsquo;the words of the Holy One&rsquo;, with the singular, after the plural &lsquo;holy ones&rsquo; of Eliphaz.',
+ _J6(True, 10) + ' (ya en estas p&aacute;ginas): &laquo;las palabras del Santo&raquo;, con el singular, despu&eacute;s del plural &laquo;santos&raquo; de Elifaz.')
+_star('koach', _J6(False, 12) + ' (now on these pages): &lsquo;is my strength the strength of stones?&rsquo;',
+ _J6(True, 12) + ' (ya en estas p&aacute;ginas): &laquo;&iquest;es mi fuerza la fuerza de las piedras?&raquo;')
+_star('nechoshet', _J6(False, 12) + ' (now on these pages): &lsquo;is my flesh bronze?&rsquo;',
+ _J6(True, 12) + ' (ya en estas p&aacute;ginas): &laquo;&iquest;es de bronce mi carne?&raquo;')
+_star('tushiyyah', _J6(False, 13) + ' (now on these pages): &lsquo;a sound result has been driven from me&rsquo;.',
+ _J6(True, 13) + ' (ya en estas p&aacute;ginas): &laquo;un resultado s&oacute;lido ha sido echado lejos de m&iacute;&raquo;.')
+_star('chesed', _J6(False, 14) + ' (now on these pages): kindness from a friend, and the fear of Shaddai.',
+ _J6(True, 14) + ' (ya en estas p&aacute;ginas): la bondad de un amigo, y el temor de Shaddai.')
+_star('bagad', _J6(False, 15) + ' (now on these pages): &lsquo;my brothers have been treacherous like a winter stream&rsquo;.',
+ _J6(True, 15) + ' (ya en estas p&aacute;ginas): &laquo;mis hermanos han traicionado como un arroyo de invierno&raquo;.')
+_star('nachal', _J6(False, 15) + ' (now on these pages): the winter stream that runs with ice and is a dry bed in the heat.',
+ _J6(True, 15) + ' (ya en estas p&aacute;ginas): el arroyo de invierno que corre con el hielo y es un lecho seco con el calor.')
+_star('tohu', _J6(False, 18) + ' (now on these pages): the caravans &lsquo;go up into the waste and are lost&rsquo;.',
+ _J6(True, 18) + ' (ya en estas p&aacute;ginas): las caravanas &laquo;suben al vac&iacute;o y se pierden&raquo;.')
+_star('tikvah', _J6(False, 8) + ' and ' + _J6(False, 19, '19') + ' (now on these pages): <em>tikvati</em>, &lsquo;my hope&rsquo;, and <em>qivvu</em>, &lsquo;they hoped for them&rsquo;, from the same root.',
+ _J6(True, 8) + ' y ' + _J6(True, 19, '19') + ' (ya en estas p&aacute;ginas): <em>tikvati</em>, &laquo;mi esperanza&raquo;, y <em>qivvu</em>, &laquo;esperaron por ellas&raquo;, de la misma ra&iacute;z.')
+_star('shagah', _J6(False, 24) + ' (now on these pages): &lsquo;make me understand where I have gone wrong&rsquo;.',
+ _J6(True, 24) + ' (ya en estas p&aacute;ginas): &laquo;h&aacute;ganme entender en qu&eacute; me he equivocado&raquo;.')
+_star('yakach', _J6(False, 25) + ' and ' + _J6(False, 26, '26') + ' (now on these pages): the root three times, &lsquo;what does your reproving reprove?&rsquo;',
+ _J6(True, 25) + ' y ' + _J6(True, 26, '26') + ' (ya en estas p&aacute;ginas): la ra&iacute;z tres veces, &laquo;&iquest;qu&eacute; reprende el reprender de ustedes?&raquo;')
+_star('yatom', _J6(False, 27) + ' (now on these pages): &lsquo;even over an orphan you would throw&rsquo;.',
+ _J6(True, 27) + ' (ya en estas p&aacute;ginas): &laquo;hasta sobre un hu&eacute;rfano ustedes echar&iacute;an&raquo;.')
+_star('kazav', _J6(False, 28) + ' (now on these pages): &lsquo;to your faces would I lie?&rsquo;',
+ _J6(True, 28) + ' (ya en estas p&aacute;ginas): &laquo;&iquest;les mentir&iacute;a yo en su cara?&raquo;')
+
+CHRON_CHAPTERS["job6"] = dict(era='patriarchs',
+    when='Job answers Eliphaz: if only his vexation could be weighed, for the arrows of Shaddai are with him. A wild ass does not bray over grass; what he refuses to touch is what he is given. He asks God to crush him, and says his strength is not the strength of stones. His brothers have been like a winter stream, full of ice and dry in the heat, and the caravans of Tema and Sheba came to it and were ashamed. Teach me, and I will be silent; face me, for to your faces would I lie?',
+    clock='Undated. The book gives no date and names no king; this is Job&rsquo;s answer in the first round of speeches with the friends.')
+ART_SKIPPED['job6'] = ("Checked the site's own art folder on 2026-12-17; Wikimedia Commons was not searched for this chapter. The Job plates already on the site illustrate the visions and the heavenly court, and none shows what this chapter says (a winter stream that runs dry, a caravan that turns aside into the waste). No image is recorded here.")
