@@ -78357,3 +78357,82 @@ CHRON_CHAPTERS["isa62"] = dict(era='return',
     clock='&#9888; Disputed as for chapters 56 to 66: the setting is read from the book&rsquo;s own sequence, as a prophet speaking to a community back in the land, and the critical reading dates it after the return while the traditional reading keeps it with Isaiah himself. The chapter names no king and no date.')
 
 ART_SKIPPED['isa62'] = ("Searched Wikimedia Commons on 2026-12-17 for an Assyrian relief of a watchman on a city wall (verse 6), for an ancient bride and bridegroom (verses 4 and 5), for an ancient highway cleared of stones (verse 10), and for old engravings of the walls of Zion. The hits were scans of old books and journals, English country roads and church music, and nothing that shows what the chapter describes. No image is recorded here.")
+
+# --- Amos 2 ------------------------------------------------------------------------------------------------
+def _A2(es, v=1, t=None):
+    return '<a href="amos-2.%shtml#v2-%d">%s</a>' % ('es.' if es else '', v, t or '%s 2:%d' % ('Am&oacute;s' if es else 'Amos', v))
+
+def _sub2(old, new, only=None):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4] and (only is None or _e[0] == only): DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _d in (DICTIONARY_ES,):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s and (only is None or _k == only): _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub2('a bow (Amos 2:15)', 'a bow (' + _A2(False, 15) + ')')
+_sub2('el arco (Amós 2:15)', 'el arco (' + _A2(True, 15) + ')')
+_sub2('Amos 2:8 has Israel', _A2(False, 8) + ' has Israel')
+_sub2('Amós 2:8 tiene a Israel', _A2(True, 8) + ' tiene a Israel')
+_sub2('(Amos 2:6 and 8:6, not yet on these pages)', '(' + _A2(False, 6) + ', now on these pages, and 8:6, not yet)')
+_sub2('(Amós 2:6 y 8:6, todavía no en estas páginas)', '(' + _A2(True, 6) + ', ya en estas páginas, y 8:6, todavía no)')
+_sub2('and Amos 2:1, where Moab&rsquo;s crime', 'and ' + _A2(False, 1) + ', where Moab&rsquo;s crime')
+_sub2('(neither yet on these pages)', '(the second now on these pages; the first not yet)', 'sid')
+_sub2('y Amós 2:1, donde el crimen de Moab', 'y ' + _A2(True, 1) + ', donde el crimen de Moab')
+_sub2('(ninguno todavía en estas páginas)', '(el segundo ya en estas páginas; el primero todavía no)', 'sid')
+
+DICTIONARY.append(('uq', 'uq (he-iq)', 'עוּק', 'uq',
+    'TO PRESS &mdash; a verb Klein lists as a hapax legomenon, found only in ' + _A2(False, 13) + ', where it is said twice in one verse in the form <em>me&rsquo;iq</em>: <em>hineh anokhi me&rsquo;iq tachteikhem</em>, &lsquo;I am pressing down beneath you&rsquo;, and the cart that is <em>me&rsquo;iq</em> when it is full of cut grain. <span data-heb="מעיק">The form <em>me&rsquo;iq</em> stands in one verse of the Hebrew Bible</span>. Klein gives &lsquo;to press, oppress&rsquo; for the root; BDB marks the Hebrew of the verse as dubious and offers &lsquo;totter&rsquo; for the verb in Amos. The versions split on the picture: the KJV, ASV and Geneva have the cart <em>pressed</em>, the NIV &lsquo;crushes&rsquo;, the TLB &lsquo;creaks&rsquo;, and the Douay a wagon that is &lsquo;laden&rsquo;. Whether the ground gives way under the cart or the cart under its load, the verse puts Israel in the place of the grain.',
+    ('Amos', 2, 13)))
+DICTIONARY_ES['uq'] = ('uq (he-iq)',
+    'APRETAR &mdash; un verbo que Klein registra como h&aacute;pax, hallado solo en ' + _A2(True, 13) + ', donde se dice dos veces en un solo vers&iacute;culo en la forma <em>me&rsquo;iq</em>: <em>hineh anokhi me&rsquo;iq tachteikhem</em>, &laquo;yo estoy apretando debajo de ustedes&raquo;, y la carreta que est&aacute; <em>me&rsquo;iq</em> cuando va llena de gavillas. <span data-heb="מעיק">La forma <em>me&rsquo;iq</em> est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>. Klein da &laquo;apretar, oprimir&raquo; para la ra&iacute;z; BDB marca el hebreo del vers&iacute;culo como dudoso y ofrece &laquo;tambalearse&raquo; para el verbo en Am&oacute;s. Las versiones se dividen en la imagen: la KJV, la ASV y la Ginebra tienen la carreta <em>apretada</em>, la NIV &laquo;aplasta&raquo;, la TLB &laquo;cruje&raquo; y la Douay un carro que est&aacute; &laquo;cargado&raquo;. Ya ceda el suelo bajo la carreta o la carreta bajo su carga, el vers&iacute;culo pone a Israel en el lugar del grano.')
+
+DICTIONARY.append(('amir', 'amir', 'עָמִיר', 'amir',
+    'CUT GRAIN &mdash; a swath or row of fallen grain, or in Klein&rsquo;s word &lsquo;a small sheaf&rsquo;. It is the load of the cart in ' + _A2(False, 13) + ', the grain that falls behind the reaper in <a href="jeremiah-9.html#v9-22">Jeremiah 9:22</a> (English numbering), the sheaves brought to the threshing floor in <a href="micah-4.html#v4-12">Micah 4:12</a>, and the thing that burns in <a href="zechariah-12.html#v12-6">Zechariah 12:6</a>, where the leaders of Judah are &lsquo;like a torch of fire among cut grain&rsquo;. <span data-heb="עמיר">The word <em>amir</em> stands in four verses of the Hebrew Bible</span>. Three of the four are about harvest and one about fire, and in all of them the grain is the thing being handled by something stronger.',
+    ('Amos', 2, 13)))
+DICTIONARY_ES['amir'] = ('amir',
+    'GAVILLAS &mdash; una hilera de grano ca&iacute;do, o en palabras de Klein &laquo;una gavilla peque&ntilde;a&raquo;. Es la carga de la carreta en ' + _A2(True, 13) + ', el grano que cae detr&aacute;s del segador en <a href="jeremiah-9.es.html#v9-22">Jerem&iacute;as 9:22</a> (numeraci&oacute;n inglesa), las gavillas llevadas a la era en <a href="micah-4.es.html#v4-12">Miqueas 4:12</a> y lo que arde en <a href="zechariah-12.es.html#v12-6">Zacar&iacute;as 12:6</a>, donde los jefes de Jud&aacute; son &laquo;como una antorcha de fuego entre gavillas&raquo;. <span data-heb="עמיר">La palabra <em>amir</em> est&aacute; en cuatro vers&iacute;culos de la Biblia hebrea</span>. Tres de los cuatro hablan de cosecha y uno de fuego, y en todos el grano es lo que manejan manos m&aacute;s fuertes.')
+
+DICTIONARY.append(('anash', 'anash', 'עָנַשׁ', 'anash',
+    'TO FINE &mdash; to lay a penalty on someone, in Klein&rsquo;s words &lsquo;to punish, fine&rsquo;, and BDB&rsquo;s noun <em>onesh</em> is &lsquo;fine, penalty, indemnity&rsquo;. In the law it is a payment set by a court: the elders of <a href="deuteronomy-22.html#v22-19">Deuteronomy 22:19</a> fine a man a hundred shekels, and in <a href="exodus-21.html#v21-22">Exodus 21:22</a> the husband of a woman hurt in a fight sets the sum and the judges pay it out. In ' + _A2(False, 8) + ' the verb comes as a passive plural, <em>yein anushim</em>, &lsquo;the wine of those who have been fined&rsquo;, and the sentence says it is drunk in the house of their God: the money the court took is turned into drink. <span data-heb="ענושים">The word <em>anushim</em> stands in one verse of the Hebrew Bible</span>. The versions read it as &lsquo;the condemned&rsquo; (KJV, ASV), &lsquo;those who have been fined&rsquo; (NIV) and &lsquo;the wine of those who had been fined&rsquo; (NWT 1984).',
+    ('Amos', 2, 8)))
+DICTIONARY_ES['anash'] = ('anash',
+    'MULTAR &mdash; poner una pena a alguien; Klein da &laquo;castigar, multar&raquo;, y el sustantivo <em>onesh</em> de BDB es &laquo;multa, pena, indemnizaci&oacute;n&raquo;. En la ley es un pago fijado por un tribunal: los ancianos de <a href="deuteronomy-22.es.html#v22-19">Deuteronomio 22:19</a> multan a un hombre con cien siclos, y en <a href="exodus-21.es.html#v21-22">&Eacute;xodo 21:22</a> el marido de la mujer herida en una pelea fija la suma y los jueces la pagan. En ' + _A2(True, 8) + ' el verbo viene como pasivo plural, <em>yein anushim</em>, &laquo;el vino de los multados&raquo;, y la frase dice que se bebe en la casa de su dios: el dinero que el tribunal tom&oacute; se vuelve bebida. <span data-heb="ענושים">La palabra <em>anushim</em> est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>. Las versiones la leen &laquo;los condenados&raquo; (KJV, ASV), &laquo;los que han sido multados&raquo; (NIV) y &laquo;el vino de los que han sido multados&raquo; (NWT 1984).')
+
+DICTIONARY_ES['tzaddiq'] = ('tzaddiq',
+    'JUSTO &mdash; y no primero como elogio moral sino como veredicto de TRIBUNAL: el que tiene la raz&oacute;n, la parte a favor de quien falla el juez. Su opuesto, RASHA, es la parte culpable. As&iacute; la confesi&oacute;n del fara&oacute;n es lenguaje legal vuelto contra s&iacute; mismo: &laquo;Jehov&aacute; es el TZADDIQ, y yo y mi pueblo somos los RESHA&rsquo;IM&raquo; (&Eacute;xodo 9:27), la sentencia que pronuncia un juez, dicha por el acusado. &#9888; El mismo par lleva el argumento de Abraham en Sodoma: &laquo;&iquest;vas a barrer al JUSTO con el MALVADO?&hellip; &iquest;no har&aacute; justicia el Juez de toda la tierra?&raquo; (G&eacute;nesis 18:23&ndash;25). No&eacute; es llamado TZADDIQ (G&eacute;nesis 6:9), y Habacuc 2:4 &mdash;&laquo;el JUSTO vivir&aacute; por su fidelidad&raquo;&mdash; es el vers&iacute;culo sobre el que Pablo construye Romanos. &#11088; <a href="ezekiel-18.es.html#v18-5">Ezequiel 18:5</a> (ya en estas p&aacute;ginas): el primer caso del cap&iacute;tulo, un hombre que es justo. &#11088; <a href="ecclesiastes-7.es.html#v7-16">Eclesiast&eacute;s 7:16</a> (ya en estas p&aacute;ginas): &laquo;no seas demasiado justo&raquo;.')
+
+for _slug, _v, _en, _es in (
+    ('tzaddiq', 6, '<em>al-kasef tzaddiq</em>, &lsquo;they sell the righteous for silver&rsquo;, the same word as in the courtroom verdict', '<em>al-kasef tzaddiq</em>, &laquo;venden al justo por plata&raquo;, la misma palabra del veredicto del tribunal'),
+    ('evyon', 6, '&lsquo;the needy for a pair of sandals&rsquo;, sold by those who sit in judgment', '&laquo;el necesitado por un par de sandalias&raquo;, vendido por los que se sientan a juzgar'),
+    ('naal', 6, '&lsquo;a pair of sandals&rsquo;, the price, and in verse 7 the poor are trampled', '&laquo;un par de sandalias&raquo;, el precio, y en el vers&iacute;culo 7 se pisa a los pobres'),
+    ('shaaf', 7, '<em>hasho&rsquo;afim</em>, &lsquo;they who pant after the dust of the earth on the head of the poor&rsquo;', '<em>hasho&rsquo;afim</em>, &laquo;los que anhelan el polvo de la tierra sobre la cabeza de los pobres&raquo;'),
+    ('anav', 7, '&lsquo;turn aside the way of the humble&rsquo;', '&laquo;tuercen el camino de los humildes&raquo;'),
+    ('chaval', 8, '&lsquo;garments taken in pledge&rsquo;, spread beside every altar', '&laquo;ropas tomadas en prenda&raquo;, extendidas junto a todo altar'),
+    ('mizbeach', 8, 'every altar has a pledged garment spread beside it', 'junto a todo altar hay una ropa en prenda extendida'),
+    ('nazir', 11, '&lsquo;I raised up nazirites from your young men&rsquo;, and in verse 12 they are made to drink wine', '&laquo;levant&eacute; nazireos de sus j&oacute;venes&raquo;, y en el vers&iacute;culo 12 se les hace beber vino'),
+    ('torah', 4, '&lsquo;they have rejected the instruction of Jehovah&rsquo;, said of Judah', '&laquo;han rechazado la instrucci&oacute;n de Jehov&aacute;&raquo;, dicho de Jud&aacute;'),
+    ('kazav', 4, '&lsquo;their lies made them wander&rsquo;, the lies their fathers walked after', '&laquo;sus mentiras los hicieron errar&raquo;, las mentiras tras las que anduvieron sus padres'),
+    ('armon', 2, '&lsquo;it will eat the citadels of Kerioth&rsquo; and (verse 5) &lsquo;the citadels of Jerusalem&rsquo;', '&laquo;consumir&aacute; las ciudadelas de Queriot&raquo; y (vers&iacute;culo 5) &laquo;las ciudadelas de Jerusal&eacute;n&raquo;'),
+    ('teruah', 2, '&lsquo;Moab will die in tumult, with shouting and the sound of the horn&rsquo;', '&laquo;Moab morir&aacute; en tumulto, con gritos y sonido de cuerno&raquo;'),
+    ('taphas', 15, '&lsquo;he who handles the bow will not stand&rsquo;', '&laquo;el que maneja el arco no se mantendr&aacute; en pie&raquo;'),
+    ('gibbor', 16, '&lsquo;the one stout of heart among the mighty will flee naked in that day&rsquo;', '&laquo;el de coraz&oacute;n fuerte entre los valientes huir&aacute; desnudo aquel d&iacute;a&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _A2(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _A2(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _v, _en, _es in (
+    ('moab', 1, 'three revolts and four, and the burning of the bones of the king of Edom into lime; the fire falls on Kerioth (verse 2)', 'tres rebeliones y cuatro, y el quemar los huesos del rey de Edom hasta hacerlos cal; el fuego cae sobre Queriot (vers&iacute;culo 2)'),
+    ('judah', 4, 'rejecting the instruction of Jehovah, and the fire that eats the citadels of Jerusalem (verse 5)', 'rechazar la instrucci&oacute;n de Jehov&aacute;, y el fuego que consume las ciudadelas de Jerusal&eacute;n (vers&iacute;culo 5)'),
+    ('amorites', 9, '&lsquo;it was I who destroyed the Amorite before them, whose height was like the height of cedars&rsquo;', '&laquo;fui yo quien destruy&oacute; al amorreo delante de ellos, cuya altura era como la altura de los cedros&raquo;'),
+    ('egypt', 10, '&lsquo;it was I who brought you up from the land of Egypt&rsquo;, and led them forty years in the wilderness', '&laquo;fui yo quien los hice subir de la tierra de Egipto&raquo;, y los llev&eacute; cuarenta a&ntilde;os por el desierto'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _A2(False, _v) + ' (now on these pages): ' + _en + '.')
+    _ency155_es(_slug, add=' &#11088; ' + _A2(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHRON_CHAPTERS["amos2"] = dict(era='monarchy',
+    when='The sentences on Moab, Judah and Israel: Moab for burning the bones of the king of Edom into lime, Judah for rejecting the instruction of Jehovah, and Israel at length &mdash; the righteous sold for silver and the needy for a pair of sandals, the poor trampled, a man and his father going to the same girl, garments taken in pledge spread beside every altar, and the nazirites made to drink wine. Jehovah answers with what he did for them: the Amorite destroyed, the exodus, the forty years &mdash; and a cart pressing down on its cut grain, a day when the swift, the strong and the one stout of heart cannot flee.',
+    clock='&asymp;760 BC, the same reign-dates as Amos 1: Uzziah in Judah and Jeroboam II in Israel, two years before the earthquake. The sentences on Moab and Judah are the last two of the foreign-and-neighbor series that began in chapter 1, and the sentence on Israel is the one the series was heading for.')
+
+ART_SKIPPED['amos2'] = ("Checked the site's own art folder on 2026-12-17; Wikimedia Commons was not searched for this chapter. The one Moab image on the site, the Mesha Stele, is already used for 2 Kings 3 and shows nothing this chapter says. The chapter's own scenes (a pair of sandals as a price, a cart pressed down under cut grain, bones burned for lime) have no matching image already on the site. No image is recorded here.")
