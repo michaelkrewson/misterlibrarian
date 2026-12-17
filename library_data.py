@@ -78436,3 +78436,35 @@ CHRON_CHAPTERS["amos2"] = dict(era='monarchy',
     clock='&asymp;760 BC, the same reign-dates as Amos 1: Uzziah in Judah and Jeroboam II in Israel, two years before the earthquake. The sentences on Moab and Judah are the last two of the foreign-and-neighbor series that began in chapter 1, and the sentence on Israel is the one the series was heading for.')
 
 ART_SKIPPED['amos2'] = ("Checked the site's own art folder on 2026-12-17; Wikimedia Commons was not searched for this chapter. The one Moab image on the site, the Mesha Stele, is already used for 2 Kings 3 and shows nothing this chapter says. The chapter's own scenes (a pair of sandals as a price, a cart pressed down under cut grain, bones burned for lime) have no matching image already on the site. No image is recorded here.")
+
+# --- Ecclesiastes 6 --------------------------------------------------------------------------------------------
+def _Q6(es, v=1, txt=None):
+    return '<a href="ecclesiastes-6.%shtml#v6-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 6:%d' % ('Eclesiast&eacute;s' if es else 'Ecclesiastes', v)))
+
+for _slug, _v, _en, _es in (
+    ('hevel', 2, 'the rich man whose riches a foreign man eats: &ldquo;this is vapor, and an evil sickness it is&rdquo;; the miscarriage comes &ldquo;in vapor&rdquo; (verse 4), and verse 12 has &ldquo;the days of his life of vapor&rdquo;', 'el rico cuyas riquezas come un extranjero: &laquo;esto es vapor, y una enfermedad mala&raquo;; el aborto viene &laquo;en vapor&raquo; (vers&iacute;culo 4), y el vers&iacute;culo 12 tiene &laquo;los d&iacute;as de su vida de vapor&raquo;'),
+    ('nefesh', 3, 'the soul that is not satisfied with the good (verse 3), the soul that is not filled (verse 7), and the walking of the soul set against the sight of the eyes (verse 9)', 'el alma que no se sacia del bien (vers&iacute;culo 3), el alma que no se llena (vers&iacute;culo 7) y el andar del alma frente a la vista de los ojos (vers&iacute;culo 9)'),
+    ('amal', 7, 'all the toil of man is for his mouth, and yet the soul is not filled', 'todo el trabajo del hombre es por su boca, y aun as&iacute; el alma no se llena'),
+    ('nachat', 5, 'the miscarriage has not seen the sun, and there is more rest for it than for the man of verses 1&ndash;3', 'el aborto no ha visto el sol, y hay m&aacute;s descanso para &eacute;l que para el hombre de los vers&iacute;culos 1&ndash;3'),
+    ('nokhri', 2, 'God does not give the rich man power to eat from his riches, and a foreign man (<em>ish nokhri</em>) eats them', 'Dios no da al rico poder para comer de sus riquezas, y un hombre extranjero (<em>ish nokhri</em>) las come'),
+    ('tsel', 12, 'God or the man &ldquo;makes&rdquo; the days of his life of vapor &ldquo;like a shadow&rdquo;', 'Dios o el hombre &laquo;hace&raquo; los d&iacute;as de su vida de vapor &laquo;como una sombra&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _Q6(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _Q6(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHAPTER_ART["qoh6"] = [dict(
+    file="holbein-dance-of-death-councillor.jpg",
+    title="The Councillor (from the Dance of Death)", title_es="El consejero (de la Danza de la Muerte)",
+    artist="Hans Holbein the Younger", artist_es="Hans Holbein el Joven",
+    year="ca. 1526, published 1538", year_es="h. 1526, publicado en 1538",
+    location="The Metropolitan Museum of Art, New York", location_es="Museo Metropolitano de Arte, Nueva York",
+    alt="A small woodcut in fine crosshatched lines. A man in a fur-trimmed gown and fur cap stands at the centre, turned toward a ragged, kneeling man at the right who holds his hat and touches the other man's sleeve. At the left a bearded man in a cap and doublet stands with his hands open. A small winged demon perches on the central man's shoulder, and a skeleton crouches at their feet holding an hourglass, with a spade lying on the ground.",
+    alt_es="Un peque&ntilde;o grabado en madera de l&iacute;neas finas entrecruzadas. Un hombre con t&uacute;nica forrada de piel y gorro de piel est&aacute; de pie en el centro, vuelto hacia un hombre harapiento y arrodillado a la derecha, que sostiene su sombrero y toca la manga del otro. A la izquierda un hombre barbado con gorro y jub&oacute;n est&aacute; de pie con las manos abiertas. Un peque&ntilde;o demonio alado se posa en el hombro del hombre central, y un esqueleto se agacha a sus pies con un reloj de arena, con una pala en el suelo.",
+    note="Verses 8&ndash;12. Designed by Holbein in the 1520s and published in 1538 as one of the Dance of Death series. It is not a picture of Ecclesiastes, which tells no scene; it is a sixteenth-century picture of a man of standing, a poor man at his sleeve, and death waiting among them, close to the poor man of verse 8 and the questions of verses 11&ndash;12 about what is good for man and what will be after him.",
+    note_es="Vers&iacute;culos 8&ndash;12. Dise&ntilde;ado por Holbein en la d&eacute;cada de 1520 y publicado en 1538 como una de las l&aacute;minas de la serie de la Danza de la Muerte. No es una imagen de Eclesiast&eacute;s, que no cuenta ninguna escena; es una imagen del siglo XVI de un hombre de posici&oacute;n, un pobre junto a su manga y la muerte esperando entre ellos, cercana al pobre del vers&iacute;culo 8 y a las preguntas de los vers&iacute;culos 11&ndash;12 sobre lo que es bueno para el hombre y lo que ser&aacute; despu&eacute;s de &eacute;l.",
+    license="CC0",
+    source_url="https://commons.wikimedia.org/wiki/File:The_Councillor,_from_The_Dance_of_Death_MET_DP-23037-001.jpg",
+)]
+CHRON_CHAPTERS["qoh6"] = dict(era='monarchy',
+    when='An evil under the sun: riches given and the power to eat them not given, so that a foreign man eats them; a man with a hundred, many years and no burial, for whom the miscarriage is better; toil for the mouth and a soul not filled; what the poor man knows; the sight of the eyes and the walking of the soul; what has been is named already; words that multiply vapor; and who knows what is good for man, or what will be after him under the sun.',
+    clock='Undated. Filed with the other chapters of Ecclesiastes under the monarchy because the book presents its speaker as a son of David, king in Jerusalem (1:1); the chapter itself names no king and gives no year. Its verse numbers are the same as the Hebrew.')
