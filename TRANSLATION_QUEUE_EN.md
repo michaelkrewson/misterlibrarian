@@ -26,36 +26,36 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Everything else: ordered by how heavily the book is read, then chapter number** | |
-| 1 | Job 7 |  |
-| 2 | Job 8 |  |
-| 3 | Job 9 |  |
-| 4 | Job 10 |  |
-| 5 | Job 11 |  |
-| 6 | Job 12 |  |
-| 7 | Job 13 |  |
-| 8 | Job 15 |  |
-| 9 | Job 16 |  |
-| 10 | Job 17 |  |
-| 11 | Job 18 |  |
-| 12 | Job 20 |  |
-| 13 | Job 21 |  |
-| 14 | Job 22 |  |
-| 15 | Job 23 |  |
-| 16 | Job 24 |  |
-| 17 | Job 25 |  |
-| 18 | Job 26 |  |
-| 19 | Job 27 |  |
-| 20 | Job 29 |  |
-| 21 | Job 30 |  |
-| 22 | Job 31 |  |
-| 23 | Job 32 |  |
-| 24 | Job 33 |  |
-| 25 | Job 34 |  |
-| 26 | Job 35 |  |
-| 27 | Job 36 |  |
-| 28 | Job 37 |  |
-| 29 | Job 39 |  |
-| 30 | Ecclesiastes 10 | **IN PROGRESS (PR #1517)**  |
+| 1 | Job 6 | **IN PROGRESS (PR #1518)**  |
+| 2 | Job 7 |  |
+| 3 | Job 8 |  |
+| 4 | Job 9 |  |
+| 5 | Job 10 |  |
+| 6 | Job 11 |  |
+| 7 | Job 12 |  |
+| 8 | Job 13 |  |
+| 9 | Job 15 |  |
+| 10 | Job 16 |  |
+| 11 | Job 17 |  |
+| 12 | Job 18 |  |
+| 13 | Job 20 |  |
+| 14 | Job 21 |  |
+| 15 | Job 22 |  |
+| 16 | Job 23 |  |
+| 17 | Job 24 |  |
+| 18 | Job 25 |  |
+| 19 | Job 26 |  |
+| 20 | Job 27 |  |
+| 21 | Job 29 |  |
+| 22 | Job 30 |  |
+| 23 | Job 31 |  |
+| 24 | Job 32 |  |
+| 25 | Job 33 |  |
+| 26 | Job 34 |  |
+| 27 | Job 35 |  |
+| 28 | Job 36 |  |
+| 29 | Job 37 |  |
+| 30 | Job 39 |  |
 | 31 | Jeremiah 3 |  |
 | 32 | Jeremiah 4 |  |
 | 33 | Jeremiah 5 |  |
