@@ -78035,68 +78035,62 @@ CHAPTER_ART["2kgs11"] = [dict(
 CHRON_CHAPTERS["2kgs11"] = dict(era='monarchy',
     when='Athaliah destroys the seed of the kingdom in Judah when her son Ahaziah is dead; Jehosheba hides the child Joash six years in the house of Jehovah, and in the seventh year Jehoiada the priest crowns him, Athaliah is put to death, and the house of Baal is pulled down.',
     clock='The chapter gives six years of hiding and a seventh year for the coup, and a king of seven; it does not date these years against the kings of Israel.')
-# --- Isaiah 57 -------------------------------------------------------------------------------------------------
-def _I57(es, v=1, txt=None):
-    return '<a href="isaiah-57.%shtml#v57-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 57:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
+# --- Isaiah 59 ------------------------------------------------------------------------------------------------
+def _I59(es, v=1, t=None):
+    return '<a href="isaiah-59.%shtml#v59-%d">%s</a>' % ('es.' if es else '', v, t or '%s 59:%d' % ('Isa&iacute;as' if es else 'Isaiah', v))
 
-_X57 = [
-    ('chesed', 1, '&lsquo;men of steadfast love&rsquo; are gathered away, and no one takes it to heart', '&laquo;hombres de amor leal&raquo; son recogidos, y nadie lo pone en su coraz&oacute;n'),
-    ('onen', 3, '&lsquo;sons of a woman soothsayer&rsquo;, the feminine form, called to come near', '&laquo;hijos de una agorera&raquo;, la forma femenina, llamados a acercarse'),
-    ('zanah', 3, '&lsquo;seed of an adulterer, and she played the whore&rsquo;, a masculine noun and a feminine verb in one line', '&laquo;simiente de un ad&uacute;ltero, y ella se prostituy&oacute;&raquo;, un sustantivo masculino y un verbo femenino en una sola l&iacute;nea'),
-    ('pesha', 4, '&lsquo;children of transgression&rsquo;, said of those who mock', '&laquo;hijos de la transgresi&oacute;n&raquo;, dicho de los que se burlan'),
-    ('zera', 4, '&lsquo;seed of falsehood&rsquo;, answering the &lsquo;seed of an adulterer&rsquo; of verse 3', '&laquo;simiente de la falsedad&raquo;, que responde a la &laquo;simiente de un ad&uacute;ltero&raquo; del vers&iacute;culo 3'),
-    ('nachal', 5, '&lsquo;in the wadis&rsquo;, where the children are slaughtered, and verse 6 has the smooth stones of the wadi', '&laquo;en los arroyos&raquo;, donde se degüella a los ni&ntilde;os, y el vers&iacute;culo 6 tiene las piedras lisas del arroyo'),
-    ('chelek', 6, '&lsquo;your portion&rsquo; is the smooth stones of the wadi', '&laquo;tu porci&oacute;n&raquo; son las piedras lisas del arroyo'),
-    ('goral', 6, '&lsquo;they, they are your lot&rsquo;, said of the stones', '&laquo;ellas, ellas son tu suerte&raquo;, dicho de las piedras'),
-    ('nesekh', 6, 'a drink offering poured out to the smooth stones', 'una libaci&oacute;n derramada a las piedras lisas'),
-    ('minchah', 6, 'a grain offering brought to the smooth stones', 'una ofrenda de grano llevada a las piedras lisas'),
-    ('nacham', 6, '&lsquo;Shall I console myself over these things?&rsquo;, a question that can also mean &lsquo;shall I relent&rsquo;', '&laquo;&iquest;Voy a consolarme por estas cosas?&raquo;, una pregunta que puede significar tambi&eacute;n &laquo;&iquest;cambiar&eacute; de parecer?&raquo;'),
-    ('zikkaron', 8, 'a memorial set behind the door and the doorpost', 'un memorial puesto detr&aacute;s de la puerta y de la jamba'),
-    ('yad', 8, '&lsquo;you saw a hand&rsquo;, a phrase BDB says most commentators take as a euphemism, though it has no support in Hebrew usage', '&laquo;viste una mano&raquo;, una frase que BDB dice que la mayor&iacute;a de los comentaristas toman como eufemismo, aunque no tiene apoyo en el uso hebreo'),
-    ('melekh', 9, '&lsquo;to the king with oil&rsquo;, a word that the same three consonants also spell as Molech', '&laquo;al rey con aceite&raquo;, una palabra que las mismas tres consonantes escriben tambi&eacute;n como Moloc'),
-    ('tsir', 9, '&lsquo;your envoys&rsquo; sent far off and down to Sheol', '&laquo;tus enviados&raquo; mandados lejos y hasta el Seol'),
-    ('sheol', 9, 'the woman&rsquo;s envoys, or her affairs, brought down to Sheol', 'los enviados de la mujer, o sus asuntos, bajados hasta el Seol'),
-    ('tsedeq', 12, '&lsquo;I will declare your righteousness&rsquo;, said of one whose works will not profit her', '&laquo;yo publicar&eacute; tu justicia&raquo;, dicho de alguien cuyas obras no le aprovechar&aacute;n'),
-    ('hevel', 13, 'a vapor that takes the collection away', 'un vapor que se lleva la colecci&oacute;n'),
-    ('chasah', 13, '&lsquo;he who takes refuge in me&rsquo; will inherit the land', '&laquo;el que se refugia en m&iacute;&raquo; heredar&aacute; la tierra'),
-    ('qadosh', 15, 'the name of the High and Lofty One, and the place where he dwells', 'el nombre del Alto y Sublime, y el lugar donde habita'),
-    ('shafal', 15, '&lsquo;lowly in spirit&rsquo;, with whom the High and Lofty One dwells', '&laquo;humilde de esp&iacute;ritu&raquo;, con quien habita el Alto y Sublime'),
-    ('riv', 16, '&lsquo;I will not contend forever&rsquo;', '&laquo;no contender&eacute; para siempre&raquo;'),
-    ('ataf', 16, '&lsquo;the spirit would faint before me&rsquo;; the same verb stands at Psalm 102:1', '&laquo;decaer&iacute;a ante m&iacute; el esp&iacute;ritu&raquo;; el mismo verbo est&aacute; en el Salmo 102:1'),
-    ('neshama', 16, '&lsquo;the breaths that I have made&rsquo;, in the plural', '&laquo;los alientos que yo he hecho&raquo;, en plural'),
-    ('betsa', 17, '&lsquo;unjust gain&rsquo; as the reason for Jehovah&rsquo;s anger', '&laquo;ganancia injusta&raquo; como raz&oacute;n del enojo de Jehov&aacute;'),
-    ('rapha', 18, '&lsquo;I will heal him&rsquo;, said again in verse 19', '&laquo;lo sanar&eacute;&raquo;, dicho otra vez en el vers&iacute;culo 19'),
-    ('nachah', 18, '&lsquo;I will lead him&rsquo;', '&laquo;lo guiar&eacute;&raquo;'),
-    ('shalom', 19, '&lsquo;peace, peace, to the far and to the near&rsquo;, and verse 21 closes: &lsquo;There is no peace, says my God, for the wicked&rsquo;', '&laquo;paz, paz al lejano y al cercano&raquo;, y el vers&iacute;culo 21 cierra: &laquo;No hay paz, dice mi Dios, para los imp&iacute;os&raquo;'),
-]
-for _s, _v, _en, _es in _X57:
-    _dict155_en(_s, add=' &#11088; ' + _I57(False, _v) + ' (now on these pages): ' + _en + '.')
-    _dict155_es(_s, add=' &#11088; ' + _I57(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+def _sub59(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
 
-for _sl in ('mishkav', 'yaash', 'chashah', 'shovav'):
-    assert not any(_t[0] == _sl for _t in DICTIONARY)
-DICTIONARY.append(('mishkav', 'mishkav', 'מִשְׁכָּב', 'mishkav', 'BED, COUCH &mdash; the noun for a place of lying, which BDB lists as &lsquo;couch, bed&rsquo; (37 times), &lsquo;as place of copulation&rsquo; at Genesis 49:4, Isaiah 57:7, 57:8 (twice) and Proverbs 7:17, and &lsquo;as place of burial&rsquo; at Isaiah 57:2, Ezekiel 32:25 and 2 Chronicles 16:14. &#11088; ' + _I57(False, 2) + ' (now on these pages): the righteous &lsquo;rest on their beds&rsquo;, a grave, and in verses 7 and 8 the same noun is the bed of the idolatress.', ('Isaiah', 57, 2)))
-DICTIONARY_ES['mishkav'] = ('mishc&aacute;v', 'CAMA, LECHO &mdash;el sustantivo para un lugar donde se yace, que BDB da como &laquo;lecho, cama&raquo; (37 veces), &laquo;como lugar de c&oacute;pula&raquo; en G&eacute;nesis 49:4, Isa&iacute;as 57:7, 57:8 (dos veces) y Proverbios 7:17, y &laquo;como lugar de sepultura&raquo; en Isa&iacute;as 57:2, Ezequiel 32:25 y 2 Cr&oacute;nicas 16:14. &#11088; ' + _I57(True, 2) + ' (ya en estas p&aacute;ginas): los justos &laquo;descansan en sus camas&raquo;, una tumba, y en los vers&iacute;culos 7 y 8 el mismo sustantivo es la cama de la id&oacute;latra.')
-DICTIONARY.append(('yaash', 'yaash', 'יָאַשׁ', 'yaash', 'TO DESPAIR &mdash;a verb BDB says is not found in the basic stem; the niphal gives &lsquo;despair&rsquo; (1 Samuel 27:1), and the participle <em>no&rsquo;ash</em> is a cry, &lsquo;desperate! = there is no hope!&rsquo;, at Jeremiah 2:25, 18:12 and Isaiah 57:10. &#11088; ' + _I57(False, 10) + ' (now on these pages): the woman wearied by her long road still did not say it.', ('Isaiah', 57, 10)))
-DICTIONARY_ES['yaash'] = ('yaash', 'DESESPERAR &mdash;un verbo que BDB dice que no se halla en la forma b&aacute;sica; el nifal da &laquo;desesperar&raquo; (1 Samuel 27:1), y el participio <em>no&rsquo;&aacute;sh</em> es un grito, &laquo;&iexcl;desesperado! = &iexcl;no hay esperanza!&raquo;, en Jerem&iacute;as 2:25, 18:12 e Isa&iacute;as 57:10. &#11088; ' + _I57(True, 10) + ' (ya en estas p&aacute;ginas): la mujer cansada de su largo camino todav&iacute;a no lo dijo.')
-DICTIONARY.append(('chashah', 'chashah', 'חָשָׁה', 'chashah', 'TO BE SILENT, STILL &mdash;a verb BDB calls chiefly poetic and late; of Jehovah it is his silence at iniquity, &lsquo;overlooking it&rsquo;, at Isaiah 65:6 and 57:11, and he &lsquo;has been silent&rsquo; at Isaiah 42:14. &#11088; ' + _I57(False, 11) + ' (now on these pages): the participle <em>machsheh</em>, &lsquo;keeping silent&rsquo;, as the reason the people do not fear him.', ('Isaiah', 57, 11)))
-DICTIONARY_ES['chashah'] = ('jash&aacute;', 'ESTAR CALLADO, QUIETO &mdash;un verbo que BDB llama principalmente po&eacute;tico y tard&iacute;o; de Jehov&aacute; es su silencio ante la iniquidad, &laquo;pas&aacute;ndola por alto&raquo;, en Isa&iacute;as 65:6 y 57:11, y &laquo;ha guardado silencio&raquo; en Isa&iacute;as 42:14. &#11088; ' + _I57(True, 11) + ' (ya en estas p&aacute;ginas): el participio <em>majsh&eacute;</em>, &laquo;guardando silencio&raquo;, como la raz&oacute;n por la que el pueblo no lo teme.')
-DICTIONARY.append(('shovav', 'shovav', 'שׁוֹבָב', 'shovav', 'WAYWARD, BACKTURNING &mdash; an adjective BDB glosses &lsquo;backturning, recusant, apostate&rsquo;, found at Isaiah 57:17 and, in the plural, Jeremiah 3:14 and 3:22. &#11088; ' + _I57(False, 17) + ' (now on these pages): &lsquo;he went on, wayward, in the way of his heart&rsquo;.', ('Isaiah', 57, 17)))
-DICTIONARY_ES['shovav'] = ('shov&aacute;v', 'REBELDE, QUE SE VUELVE ATR&Aacute;S &mdash;un adjetivo que BDB glosa &laquo;el que se vuelve atr&aacute;s, recusante, ap&oacute;stata&raquo;, en Isa&iacute;as 57:17 y, en plural, Jerem&iacute;as 3:14 y 3:22. &#11088; ' + _I57(True, 17) + ' (ya en estas p&aacute;ginas): &laquo;sigui&oacute;, rebelde, en el camino de su coraz&oacute;n&raquo;.')
 
-CHRON_CHAPTERS["isa57"] = dict(era='exile',
-    when='The righteous are gathered away and rest on their beds; sons of a soothsayer are called to account for worship under every leafy tree, with children slaughtered in the wadis, a bed on the high mountain and offerings to smooth stones; Jehovah says he has kept silent and that she did not fear him; a road is to be built for his people; the High and Lofty One dwells with the crushed; and there is no peace for the wicked.',
-    clock='&#9888; Dated as chapters 40 to 56 are: the traditional reading hears the eighth-century Isaiah, the critical reading a prophet of the exile or just after. The chapter names no king and no date.')
+_sub59('in the Greek of Isaiah 59:17 he &lsquo;put on righteousness as a breastplate, and set a helmet of salvation on his head&rsquo; (not yet on these pages)', 'in the Greek of ' + _I59(False, 17) + ' he &lsquo;put on righteousness as a breastplate, and set a helmet of salvation on his head&rsquo; (now on these pages)')
+_sub59('en el griego de Isaías 59:17 «se vistió de justicia como de coraza, y se puso el casco de salvación en la cabeza» (todavía no en estas páginas)', 'en el griego de ' + _I59(True, 17) + ' «se vistió de justicia como de coraza, y se puso el casco de salvación en la cabeza» (ya en estas páginas)')
+_sub59('at <a href="isaiah-11.html#v11-8">11:8</a> and 59:5 (not yet on these pages)', 'at <a href="isaiah-11.html#v11-8">11:8</a> and ' + _I59(False, 5, '59:5') + ' (now on these pages)')
+_sub59('en <a href="isaiah-11.es.html#v11-8">11:8</a> y 59:5 (todavía no en estas páginas)', 'en <a href="isaiah-11.es.html#v11-8">11:8</a> y ' + _I59(True, 5, '59:5') + ' (ya en estas páginas)')
 
-CHAPTER_ART["isa57"] = [dict(
-    file="judean-pillar-figurine-met.jpg",
-    title="Judean pillar figurine: nude female figure, about the 8th to 7th century BC", title_es="Figurilla juda&iacute;ta de pilar: figura femenina desnuda, hacia los siglos VIII a VII a.&nbsp;C.",
-    artist="Unknown maker (photographed by the Metropolitan Museum of Art)", artist_es="Autor desconocido (fotografiada por el Museo Metropolitano de Arte)", year="ca. 8th&ndash;7th century BC", year_es="hacia los siglos VIII&ndash;VII a.&nbsp;C.",
-    location="Metropolitan Museum of Art, New York", location_es="Museo Metropolitano de Arte, Nueva York",
-    alt="A terracotta figurine of a woman on a plain pillar-shaped base, her hands held under her breasts, photographed upright against a grey background.",
-    alt_es="Una figurilla de terracota de una mujer sobre una base lisa en forma de pilar, con las manos bajo los pechos, fotografiada de pie sobre un fondo gris.",
-    note="Isaiah 57:8. A Judean clay figurine of the kind found in houses of the eighth and seventh centuries BC. It is shown only as an example of the household images of the period, not as the &lsquo;memorial&rsquo; the verse names, which the Hebrew does not describe.",
-    note_es="Isa&iacute;as 57:8. Una figurilla juda&iacute;ta de barro del tipo que se halla en casas de los siglos VIII y VII a.&nbsp;C. Se muestra solo como ejemplo de las im&aacute;genes dom&eacute;sticas de la &eacute;poca, no como el &laquo;memorial&raquo; que nombra el vers&iacute;culo, que el hebreo no describe.",
-    license="CC0 (public domain dedication)",
-    source_url="https://commons.wikimedia.org/wiki/File:Nude_female_figure_(Judean_pillar_figurine)_MET_DP-42289-001.jpg",
-)]
+for _slug, _v, _en, _es in (
+    ('kaved', 1, '&lsquo;his ear is not too heavy to hear&rsquo;, the verb of weight said of God&rsquo;s hearing', '&laquo;ni su o&iacute;do demasiado pesado para o&iacute;r&raquo;, el verbo del peso dicho del o&iacute;do de Dios'),
+    ('avon', 2, '&lsquo;your iniquities have been separating you from your God&rsquo;; in verse 12 &lsquo;our iniquities, we know them&rsquo;', '&laquo;sus iniquidades han estado separ&aacute;ndolos de su Dios&raquo;; en el vers&iacute;culo 12 &laquo;nuestras iniquidades, las conocemos&raquo;'),
+    ('chattat', 2, '&lsquo;your sins have hidden his face from you&rsquo;; in verse 12 the sins &lsquo;testify against us&rsquo;', '&laquo;sus pecados han ocultado su rostro de ustedes&raquo;; en el vers&iacute;culo 12 los pecados &laquo;testifican contra nosotros&raquo;'),
+    ('gaal-defile', 3, '<em>neg&rsquo;alu</em>, &lsquo;your palms are defiled with blood&rsquo;, the same verb as here but in the passive; the root is separate in the lexicons from <em>ga&rsquo;al</em>, to redeem, which stands in verse 20 as the redeemer who comes to Zion', '<em>neg&rsquo;al&uacute;</em>, &laquo;sus palmas est&aacute;n contaminadas de sangre&raquo;, el mismo verbo que aqu&iacute; pero en pasiva; los l&eacute;xicos separan esta ra&iacute;z de <em>ga&rsquo;al</em>, redimir, que est&aacute; en el vers&iacute;culo 20 como el redentor que viene a Sion'),
+    ('kachash', 13, '&lsquo;transgressing and denying Jehovah&rsquo;, the verb of lying, turned on God himself', '&laquo;transgredir y negar a Jehov&aacute;&raquo;, el verbo de la mentira, vuelto contra Dios mismo'),
+    ('pesha', 12, '&lsquo;our transgressions are many before you&rsquo;; in verse 20 the redeemer comes to &lsquo;those in Jacob who turn from transgression&rsquo;', '&laquo;nuestras transgresiones son muchas delante de ti&raquo;; en el vers&iacute;culo 20 el redentor viene a &laquo;los de Jacob que se vuelven de la transgresi&oacute;n&raquo;'),
+    ('aven', 4, '&lsquo;they give birth to wickedness&rsquo;, and in verse 6 their works are &lsquo;works of wickedness&rsquo;', '&laquo;dan a luz maldad&raquo;, y en el vers&iacute;culo 6 sus obras son &laquo;obras de maldad&raquo;'),
+    ('amal', 4, '&lsquo;they conceive trouble&rsquo;, the first half of the pregnancy picture, with the birth of wickedness after it', '&laquo;conciben aflicci&oacute;n&raquo;, la primera mitad de la imagen del embarazo, con el parto de la maldad despu&eacute;s'),
+    ('tsifoni', 5, '&lsquo;the webs of a spider&rsquo; are woven beside the viper&rsquo;s eggs', '&laquo;telas de ara&ntilde;a&raquo; tejidas junto a los huevos de la v&iacute;bora'),
+    ('shalom', 8, '&lsquo;the way of peace they have not known&rsquo;, and &lsquo;everyone who treads on them does not know peace&rsquo;', '&laquo;el camino de la paz no lo han conocido&raquo;, y &laquo;todo el que pisa por ellas no conoce la paz&raquo;'),
+    ('mishpat', 9, '&lsquo;justice is far from us&rsquo;, and in verse 14 &lsquo;justice is driven back&rsquo;; in verse 15 Jehovah sees &lsquo;that there was no justice&rsquo;', '&laquo;el derecho est&aacute; lejos de nosotros&raquo;, y en el vers&iacute;culo 14 &laquo;el derecho es echado atr&aacute;s&raquo;; en el vers&iacute;culo 15 Jehov&aacute; ve &laquo;que no hubiera derecho&raquo;'),
+    ('tzedaqah', 9, '&lsquo;righteousness does not overtake us&rsquo;, and in verse 17 Jehovah puts on righteousness as a coat of mail', '&laquo;la justicia no nos alcanza&raquo;, y en el vers&iacute;culo 17 Jehov&aacute; se pone la justicia como coraza'),
+    ('qavah', 9, '&lsquo;we hope for light&rsquo; and in verse 11 &lsquo;we hope for justice, and there is none&rsquo;', '&laquo;esperamos la luz&raquo; y en el vers&iacute;culo 11 &laquo;esperamos el derecho, y no lo hay&raquo;'),
+    ('rechov', 14, '&lsquo;truth has stumbled in the public square&rsquo;, the open space where cases were heard', '&laquo;la verdad ha tropezado en la plaza&raquo;, el espacio abierto donde se o&iacute;an los casos'),
+    ('emunah', 14, '&lsquo;truth has stumbled in the public square&rsquo;, and in verse 15 &lsquo;truth is missing&rsquo;', '&laquo;la verdad ha tropezado en la plaza&raquo;, y en el vers&iacute;culo 15 &laquo;la verdad falta&raquo;'),
+    ('paga', 16, '<em>maftia</em>, &lsquo;no one to intercede&rsquo;, the verb of meeting and pleading', '<em>maftia</em>, &laquo;quien intercediera&raquo;, el verbo de encontrar e interceder'),
+    ('zeroa', 16, '&lsquo;his own arm saved for him&rsquo;, the arm that acts when no one else will', '&laquo;su propio brazo le salv&oacute;&raquo;, el brazo que act&uacute;a cuando nadie m&aacute;s lo hace'),
+    ('shiryon', 17, '&lsquo;he put on righteousness like a coat of mail&rsquo;, the armor of Jehovah himself', '&laquo;se puso la justicia como coraza&raquo;, la armadura del mismo Jehov&aacute;'),
+    ('naqam', 17, '&lsquo;garments of vengeance for clothing&rsquo;, put on beside the coat of mail', '&laquo;vestiduras de venganza por ropa&raquo;, puestas junto a la coraza'),
+    ('qinah-jealousy', 17, '&lsquo;wrapped himself in zeal like a robe&rsquo;', '&laquo;se envolvi&oacute; de celo como de manto&raquo;'),
+    ('gemul', 18, '&lsquo;according to their deeds, so he will repay&rsquo;, recompense named three times in the verse', '&laquo;conforme a sus obras, as&iacute; devolver&aacute;&raquo;, la represalia nombrada tres veces en el vers&iacute;culo'),
+    ('goel', 20, '&lsquo;a redeemer will come to Zion&rsquo;, the one who redeems, in Paul&rsquo;s Greek the one who rescues', '&laquo;vendr&aacute; un redentor a Sion&raquo;, el que redime, en el griego de Pablo el que libra'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I59(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I59(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _v, _en, _es in (
+    ('zion', 20, 'the place the redeemer comes to', 'el lugar al que viene el redentor'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _I59(False, _v) + ' (now on these pages): ' + _en + '.')
+    _ency155_es(_slug, add=' &#11088; ' + _I59(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHRON_CHAPTERS["isa59"] = dict(era='return',
+    when='A chapter of a hand not too short to save and iniquities that separate; a people who hatch viper eggs and weave spiders&rsquo; webs, a confession in the first person plural, and a Jehovah who sees that no one intercedes, so that his own arm saves; he puts on righteousness as a coat of mail, a redeemer comes to Zion, and a covenant is given of the spirit and the words in the mouth.',
+    clock='&#9888; Disputed as for chapters 56 to 66: the setting is read from the book&rsquo;s own sequence, as a prophet speaking to a community back in the land, and the critical reading dates it after the return while the traditional reading keeps it with Isaiah himself. The chapter names no king and no date.')
+
+ART_SKIPPED['isa59'] = ("Searched Wikimedia Commons on 2026-12-17 for an engraving of the armor of God or a breastplate and helmet (verse 17), for viper eggs or a spider&rsquo;s web in an old print (verses 5 and 6), and for Isaiah illustrations. The hits were scans of old books, modern photographs of a spider web, a viper egg and a military aircraft, and generic portraits of the prophet Isaiah; none shows anything the chapter describes. No image is recorded here.")
