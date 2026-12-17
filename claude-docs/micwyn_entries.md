@@ -800,3 +800,26 @@ Builders: `tools/micwyn_entries/dictionary/b4_g1..g4_build.py` (same helpers as 
   Canary was tsava; only names, "Bible" and the topics anointed, planet and thanksgiving linked, all accepted.
 - **English-word collisions**: massa (a form of "master"), moed (the Mishnah order), musar (an obsolete musette player), yare (an old English adjective) and zakhar (a Russian given name) get `at: "<name>-hebrew"`; qinah (alternative form of kinnah) and mitzvah (the borrowed word, same meaning) keep the plain address.
 - Where MT has no page for a book or verse (Job, Amos, Jeremiah 35, Numbers 1, Judges 4:2), the verse was never quoted.
+
+## The word queue, first publish (2026-12-17): 46 words from `queue/` (threads 6814-6860)
+
+The 43 words Q queued, plus darkemon, netinim and tirshata from Nehemiah 3, were published from the Mac and moved to `queue/done/`.
+The thread ids are in `queue/done/published_2026-12-17.txt`. The Mac helpers are in `queue/mac/`: run `lexgather.py`, `lexcheck.py`
+and the quote check, then `qbuild.py` to build the payloads and `pubq.sh <slugs>` to publish them. `pubq.sh` publishes each word once
+and stops at the first error. The helpers have absolute paths to a worktree; point them at yours.
+
+What the checks caught in queued files (tell the chapter builders):
+- **Wording that is not the translation's, cited as `«mt:»`.** Two entries had a "How the versions read it" section that quoted
+  other Bibles ("garments of glowing colors", "seeing vain things"); a lexicon gloss was quoted as the verse ("dreaming (?), lying
+  down…"); a verse was paraphrased ("who sits secure, who says in her heart"). Quote the chapter page only.
+- **Verses quoted and credited to a lexicon** («bdb», «by») with "(Isaiah 24:1)" in brackets. The wording was the translation's,
+  so the cite is now `«mt:…»`.
+- **Claims credited to BDB where Sefaria's word API has no BDB entry** (darkemon, tirshata). Sefaria's readable BDB page,
+  `api/v3/texts/BDB,_<vocalized word>`, sometimes has the text; tirshata's did, darkemon's is only a headline. Cite only what the page shows.
+- **Strong's numbers shared by two words** narrowed the verse list: chamutz 2556b, nabel 5034b, baqaq 1238b, tsavvar 6677a.
+  Check `lemma.py` output for letters before building (`queue/mac/` has no automatic check for this).
+- `verses.py` misses verses on older chapter pages (`id="v1"` and not `id="v1-1"`); `queue/mac/vv.py` reads both.
+- OSHB places Psalm 70:2 (Hebrew) badly against Mechon Mamre; `qbuild.py` adds Psalm 70:1 by hand for ezrah.
+- **English collisions** (`agorai-dict` `words`): demi, gome, nata and sagad get `at: "<name>-hebrew"`. The English page `nethinim`
+  points to netinim (`WORD_POINTERS`).
+- One 500 on create (nosheh); a D1 check showed nothing had been made, and the retry was clean.

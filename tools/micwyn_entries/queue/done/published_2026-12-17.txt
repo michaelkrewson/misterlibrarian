@@ -41,3 +41,6 @@ tsavvar 6853
 tsevi 6854
 tsulah 6856
 yaash 6857
+darkemon 6858
+netinim 6859
+tirshata 6860
