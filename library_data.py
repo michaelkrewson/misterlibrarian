@@ -77796,53 +77796,76 @@ CHAPTER_ART["2kgs10"] = [dict(
 CHRON_CHAPTERS["2kgs10"] = dict(era='monarchy',
     when='Jehu, king of Israel, finishes what he began at Jezreel: the seventy sons of Ahab, the brothers of Ahaziah of Judah, the servants of Baal in the house of Baal, a throne promised to the fourth generation, and Hazael cutting off the lands east of the Jordan.',
     clock='The chapter gives Jehu twenty-eight years in Samaria (verse 36) and does not date the events inside the reign.')
-# --- Isaiah 50 -------------------------------------------------------------------------------------------------
-def _I50(es, v=1, txt=None):
-    return '<a href="isaiah-50.%shtml#v50-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 50:%d' % ('Isa&iacute;as' if es else 'Isaiah', v)))
+# --- Isaiah 51 ------------------------------------------------------------------------------------------------
+def _I51(es, v=1, t=None):
+    return '<a href="isaiah-51.%shtml#v51-%d">%s</a>' % ('es.' if es else '', v, t or '%s 51:%d' % ('Isa&iacute;as' if es else 'Isaiah', v))
 
-_dict155_en('keritut', old="and Isaiah 50:1, where he asks Zion's children to produce their mother's (neither yet on these pages)", new="and " + _I50(False, 1) + ", where he asks Zion's children to produce their mother's (the Isaiah verse now on these pages, the Jeremiah verse not yet)")
-_dict155_es('keritut', old="e Isaías 50:1, donde pide a los hijos de Sion que presenten la de su madre (ninguno todavía en estas páginas)", new="e " + _I50(True, 1, 'Isaías 50:1') + ", donde pide a los hijos de Sion que presenten la de su madre (el versículo de Isaías ya en estas páginas, el de Jeremías todavía no)")
-_dict155_en('challamish', old="Isaiah 50:7, Psalm 114:8 (not yet on these pages) and", new=_I50(False, 7) + " (now on these pages), Psalm 114:8 (not yet on these pages) and")
-_dict155_es('challamish', old="Isaías 50:7, Salmo 114:8 (todavía no en estas páginas) y", new=_I50(True, 7, 'Isaías 50:7') + " (ya en estas páginas), Salmo 114:8 (todavía no en estas páginas) y")
-_dict155_en('padah', old="and Isaiah 50:2 (not yet on these pages)", new="and " + _I50(False, 2) + " (now on these pages)")
-_dict155_es('padah', old="e Isaías 50:2 (todavía no en estas páginas)", new="e " + _I50(True, 2, 'Isaías 50:2') + " (ya en estas páginas)")
-_dict155_en('keritut', add=' &#11088; ' + _I50(False, 1) + ' (now on these pages): Jehovah is asked for the certificate and says none was written; the people were sold for their own iniquities.')
-_dict155_es('keritut', add=' &#11088; ' + _I50(True, 1) + ' (ya en estas p&aacute;ginas): se pide a Jehov&aacute; la carta y &eacute;l dice que ninguna fue escrita; el pueblo fue vendido por sus propias iniquidades.')
-_dict155_en('limmud', add=' &#11088; ' + _I50(False, 4) + ' (now on these pages): the speaker has &lsquo;the tongue of the taught&rsquo; and an ear wakened &lsquo;as the taught&rsquo;.')
-_dict155_es('limmud', add=' &#11088; ' + _I50(True, 4) + ' (ya en estas p&aacute;ginas): el que habla tiene &laquo;la lengua de los ense&ntilde;ados&raquo; y un o&iacute;do despertado &laquo;como los ense&ntilde;ados&raquo;.')
-_dict155_en('kalam', add=' &#11088; ' + _I50(False, 6) + ' and ' + _I50(False, 7, '7') + ' (now on these pages): &lsquo;shame and spit&rsquo;, and then &lsquo;I have not been disgraced&rsquo;.')
-_dict155_es('kalam', add=' &#11088; ' + _I50(True, 6) + ' y ' + _I50(True, 7, '7') + ' (ya en estas p&aacute;ginas): &laquo;la verg&uuml;enza y el escupitajo&raquo;, y luego &laquo;no he sido humillado&raquo;.')
-_dict155_en('bosh', add=' &#11088; ' + _I50(False, 7) + ' (now on these pages): &lsquo;I know that I will not be ashamed&rsquo;, said by one who set his face like flint.')
-_dict155_es('bosh', add=' &#11088; ' + _I50(True, 7) + ' (ya en estas p&aacute;ginas): &laquo;s&eacute; que no ser&eacute; avergonzado&raquo;, dicho por quien puso su rostro como pedernal.')
-_dict155_en('riv', add=' &#11088; ' + _I50(False, 8) + ' (now on these pages): &lsquo;who will contend with me?&rsquo;, a lawsuit with the opponent left unnamed.')
-_dict155_es('riv', add=' &#11088; ' + _I50(True, 8) + ' (ya en estas p&aacute;ginas): &laquo;&iquest;qui&eacute;n pleitear&aacute; conmigo?&raquo;, un pleito con el adversario sin nombre.')
-_dict155_en('shalach', add=' &#11088; ' + _I50(False, 1) + ' (now on these pages): the mother &lsquo;was sent away&rsquo;, the verb of the written divorce in Deuteronomy 24:1.')
-_dict155_es('shalach', add=' &#11088; ' + _I50(True, 1) + ' (ya en estas p&aacute;ginas): la madre &laquo;fue despedida&raquo;, el verbo del divorcio escrito de Deuteronomio 24:1.')
-_dict155_en('eved-yehovah', add=' &#11088; ' + _I50(False, 10) + ' (now on these pages): &lsquo;the voice of his servant&rsquo;, after a speaker who never says who he is.')
-_dict155_es('eved-yehovah', add=' &#11088; ' + _I50(True, 10) + ' (ya en estas p&aacute;ginas): &laquo;la voz de su siervo&raquo;, despu&eacute;s de un hablante que nunca dice qui&eacute;n es.')
-_dict155_en('tsadaq', add=' &#11088; ' + _I50(False, 8) + ' (now on these pages): &lsquo;He who declares me righteous is near&rsquo;, and in verse 9 the opposite verdict, &lsquo;declare me guilty&rsquo;.')
-_dict155_es('tsadaq', add=' &#11088; ' + _I50(True, 8) + ' (ya en estas p&aacute;ginas): &laquo;Cercano est&aacute; el que me declara justo&raquo;, y en el vers&iacute;culo 9 el veredicto contrario, &laquo;declararme culpable&raquo;.')
+def _sub51(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
 
-assert not any(_t[0] == 'nosheh' for _t in DICTIONARY)
-DICTIONARY.append(('nosheh', 'nosheh', 'נֹשֶׁה', 'nosheh', 'CREDITOR &mdash; the participle of <em>nashah</em>, &lsquo;to lend, to be a creditor&rsquo; (BDB), which Klein glosses &lsquo;to be a creditor, claim a debt, exact payment&rsquo;. BDB lists the noun at Exodus 22:24, <a href="2-kings-4.html#v4-1">2 Kings 4:1</a>, <a href="isaiah-24.html#v24-2">Isaiah 24:2</a>, Isaiah 50:1 and Psalm 109:11. &#9888; Klein lists a second verb with the same consonants, <em>nashah</em>, &lsquo;to forget&rsquo;; only the context tells them apart. &#11088; ' + _I50(False, 1) + ' (now on these pages): &lsquo;which of my creditors is it to whom I sold you?&rsquo;, a question with no creditor behind it. &#11088; <a href="2-kings-4.html#v4-1">2 Kings 4:1</a>: the creditor who has come &lsquo;to take my two children for himself as slaves&rsquo;.', ('Isaiah', 50, 1)))
-DICTIONARY_ES['nosheh'] = ('nosh&eacute;', 'ACREEDOR &mdash;el participio de <em>nash&aacute;</em>, &laquo;prestar, ser acreedor&raquo; (BDB), que Klein glosa &laquo;ser acreedor, reclamar una deuda, exigir pago&raquo;. BDB da el sustantivo en &Eacute;xodo 22:24, <a href="2-kings-4.es.html#v4-1">2 Reyes 4:1</a>, <a href="isaiah-24.es.html#v24-2">Isa&iacute;as 24:2</a>, Isa&iacute;as 50:1 y Salmo 109:11. &#9888; Klein da un segundo verbo con las mismas consonantes, <em>nash&aacute;</em>, &laquo;olvidar&raquo;; solo el contexto los distingue. &#11088; ' + _I50(True, 1) + ' (ya en estas p&aacute;ginas): &laquo;&iquest;cu&aacute;l de mis acreedores es aquel a quien los vend&iacute;?&raquo;, una pregunta sin acreedor detr&aacute;s. &#11088; <a href="2-kings-4.es.html#v4-1">2 Reyes 4:1</a>: el acreedor que ha venido &laquo;para tomar a mis dos ni&ntilde;os como esclavos suyos&raquo;.')
-assert not any(_t[0] == 'laut' for _t in DICTIONARY)
-DICTIONARY.append(('laut', "la'ut", 'לָעוּת', "la'ut", 'A VERB USED ONCE, OF UNCERTAIN SENSE &mdash; BDB calls <em>la&rsquo;ut</em> &lsquo;vb. very dub.; only in&rsquo; Isaiah 50:4, &lsquo;usually to help&rsquo; (from an Aramaic or Arabic word), and says the text is &lsquo;prob. corrupt&rsquo;; its conjectures are &lsquo;in its time&rsquo; (the Greek and one modern editor), &lsquo;teach&rsquo;, &lsquo;answer&rsquo; and &lsquo;revive&rsquo;. Rashi, following Menahem, ties it to <em>et</em>, &lsquo;time&rsquo;. &#11088; ' + _I50(False, 4) + ' (now on these pages): &lsquo;to know how to sustain the weary with a word&rsquo;.', ('Isaiah', 50, 4)))
-DICTIONARY_ES['laut'] = ("la&rsquo;&uacute;t", 'UN VERBO USADO UNA SOLA VEZ, DE SENTIDO INCIERTO &mdash;BDB llama a <em>la&rsquo;&uacute;t</em> &laquo;vb. muy dudoso; solo en&raquo; Isa&iacute;as 50:4, &laquo;por lo general ayudar&raquo; (de una palabra aramea o &aacute;rabe), y dice que el texto est&aacute; &laquo;probablemente corrupto&raquo;; sus conjeturas son &laquo;en su tiempo&raquo; (el griego y un editor moderno), &laquo;ense&ntilde;ar&raquo;, &laquo;responder&raquo; y &laquo;reanimar&raquo;. Rashi, siguiendo a Menajem, lo une a <em>et</em>, &laquo;tiempo&raquo;. &#11088; ' + _I50(True, 4) + ' (ya en estas p&aacute;ginas): &laquo;para saber sostener al cansado con una palabra&raquo;.')
+_sub51('Genesis 7:11</a>, Isaiah 51:10 and Amos 7:4.', 'Genesis 7:11</a>, ' + _I51(False, 10) + ' (now on these pages) and Amos 7:4.')
+_sub51('Génesis 7:11</a>, Isaías 51:10 y Amós 7:4.', 'Génesis 7:11</a>, ' + _I51(True, 10) + ' (ya en estas páginas) y Amós 7:4.')
+_sub51("'the cup of staggering,' Isaiah 51:17;", "'the cup of staggering,' " + _I51(False, 17) + ";")
+_sub51("«la copa del aturdimiento», Isaías 51:17;", "«la copa del aturdimiento», " + _I51(True, 17) + ";")
+_sub51('(Isaiah 51:10), &lsquo;the depths of the waters&rsquo;', '(' + _I51(False, 10) + '), &lsquo;the depths of the waters&rsquo;')
+_sub51('(Isaías 51:10), &laquo;las profundidades de las aguas&raquo;', '(' + _I51(True, 10) + '), &laquo;las profundidades de las aguas&raquo;')
+_sub51('with Isaiah 51:8 and Psalm 102:24.', 'with ' + _I51(False, 8) + ' and Psalm 102:24.')
+_sub51('con Isaías 51:8 y el Salmo 102:24.', 'con ' + _I51(True, 8) + ' y el Salmo 102:24.')
+_sub51('and Isaiah 51:17 and 51:22 (not yet on these pages), where', _I51(False, 17) + ' and ' + _I51(False, 22, '51:22') + ' (both now on these pages), where')
+_sub51('e Isa&iacute;as 51:17 y 51:22 (todav&iacute;a no en estas p&aacute;ginas), donde', _I51(True, 17) + ' y ' + _I51(True, 22, '51:22') + ' (ambos ya en estas p&aacute;ginas), donde')
 
-CHRON_CHAPTERS["isa50"] = dict(era='exile',
-    when='Jehovah asks for the certificate of severance and names no creditor; he came and called and none answered, and his hand is not too short; the heavens are clothed in sackcloth; and an unnamed voice speaks of the tongue of the taught, the ear opened, the back given to the strikers, the face set like flint, the one who declares righteous who is near, and those who light their own fires.',
-    clock='&#9888; Dated as chapters 40 to 49 are: the traditional reading hears the eighth-century Isaiah speaking ahead of the exile, the critical reading a prophet of the exile itself. The chapter names no king and no date.')
+DICTIONARY.append(('nata', 'nata', 'נָטַע', 'nata',
+    'TO PLANT &mdash; a tree, a vine, a garden, and by stretching, to fix or establish. The object is usually a vineyard or an orchard (<a href="genesis-2.html#v2-8">Genesis 2:8</a>, the garden in Eden; <a href="genesis-9.html#v9-20">Genesis 9:20</a>, Noah&rsquo;s vineyard), and the verb is turned on a people (<a href="psalms-80.html#v80-15">Psalm 80:15</a>, the stock that Jehovah&rsquo;s right hand planted; <a href="isaiah-5.html#v5-2">Isaiah 5:2</a>, the choice vine) and on the body (<a href="psalms-94.html#v94-9">Psalm 94:9</a>, &lsquo;He who planted the ear&rsquo;). BDB lists the infinitive at ' + _I51(False, 16) + ', where the words in the mouth and the shadow of the hand are given &lsquo;to plant the heavens and lay the foundation of the earth&rsquo;: the verb of vineyards is set beside the verb of foundations, and the heavens are the thing planted. <span data-heb="לנטע שמים">The phrase &lsquo;to plant the heavens&rsquo; (<em>lintoa shamayim</em>) stands in one verse of the Hebrew Bible</span>, this one. The noun is <em>neta</em>, a plantation or a plant. &#9888; Not the same word as <em>netser</em>, the branch of <a href="isaiah-11.html#v11-1">Isaiah 11:1</a>.',
+    ('Isaiah', 51, 16)))
+DICTIONARY_ES['nata'] = ('nata',
+    'PLANTAR &mdash; un &aacute;rbol, una vid, un huerto, y por extensi&oacute;n fijar o establecer. El objeto suele ser una vi&ntilde;a o un huerto (<a href="genesis-2.es.html#v2-8">G&eacute;nesis 2:8</a>, el huerto en Ed&eacute;n; <a href="genesis-9.es.html#v9-20">G&eacute;nesis 9:20</a>, la vi&ntilde;a de No&eacute;), y el verbo se aplica a un pueblo (<a href="psalms-80.es.html#v80-15">Salmo 80:15</a>, el tronco que plant&oacute; la diestra de Jehov&aacute;; <a href="isaiah-5.es.html#v5-2">Isa&iacute;as 5:2</a>, la vid escogida) y al cuerpo (<a href="psalms-94.es.html#v94-9">Salmo 94:9</a>, &laquo;El que plant&oacute; el o&iacute;do&raquo;). BDB registra el infinitivo en ' + _I51(True, 16) + ', donde las palabras en la boca y la sombra de la mano se dan &laquo;para plantar los cielos y fundar la tierra&raquo;: el verbo de las vi&ntilde;as se pone junto al verbo de los cimientos, y los cielos son lo plantado. <span data-heb="לנטע שמים">La frase &laquo;plantar los cielos&raquo; (<em>lintoa shamayim</em>) est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, este. El sustantivo es <em>neta</em>, una plantaci&oacute;n o una planta. &#9888; No es la misma palabra que <em>netser</em>, el retoño de <a href="isaiah-11.es.html#v11-1">Isa&iacute;as 11:1</a>.')
 
-CHAPTER_ART["isa50"] = [dict(
-    file="assyrian-loan-tablet-met.jpg",
-    title="Cuneiform tablet: loan of silver, Assyrian, about the 7th century BC", title_es="Tablilla cuneiforme: pr&eacute;stamo de plata, asiria, hacia el siglo VII a.&nbsp;C.",
-    artist="Unknown scribe (photographed by the Metropolitan Museum of Art)", artist_es="Escriba desconocido (fotografiada por el Museo Metropolitano de Arte)", year="ca. 7th century BC", year_es="hacia el siglo VII a.&nbsp;C.",
-    location="Metropolitan Museum of Art, New York", location_es="Museo Metropolitano de Arte, Nueva York",
-    alt="A small rectangular clay tablet, reddish brown, its surface pressed with rows of wedge-shaped cuneiform signs, photographed against a pale blue-green background.",
-    alt_es="Una peque&ntilde;a tablilla rectangular de barro, marr&oacute;n rojizo, con la superficie marcada por filas de signos cuneiformes en forma de cu&ntilde;a, fotografiada sobre un fondo azul verdoso p&aacute;lido.",
-    note="Isaiah 50:1. A clay record of a loan of silver, the kind of document a creditor held. This one is Assyrian and about the time of Isaiah or a little later, and is shown only as an example of the debt paper the verse asks about.",
-    note_es="Isa&iacute;as 50:1. Un registro de barro de un pr&eacute;stamo de plata, el tipo de documento que guardaba un acreedor. Este es asirio y de la &eacute;poca de Isa&iacute;as o un poco posterior, y se muestra solo como ejemplo del papel de deuda por el que pregunta el vers&iacute;culo.",
-    license="CC0 (public domain dedication)",
-    source_url="https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_loan_of_silver_MET_vs54_117_27b.jpg",
-)]
+for _slug, _v, _en, _es in (
+    ('chatzav', 1, '&lsquo;the rock from which you were hewn&rsquo;, said of a people&rsquo;s origin; verse 9 turns the same verb on Rahab, &lsquo;who hewed Rahab in pieces&rsquo;', '&laquo;la roca de la que fueron cortados&raquo;, dicho del origen de un pueblo; el vers&iacute;culo 9 vuelve el mismo verbo contra Rahab, &laquo;quien cort&oacute; en pedazos a Rahab&raquo;'),
+    ('naqar', 1, '<em>nuqqartem</em>, &lsquo;you were dug&rsquo;, the pit of the same verse, said of the quarry the people came from', '<em>nuqqartem</em>, &laquo;fueron excavados&raquo;, el pozo del mismo vers&iacute;culo, dicho de la cantera de la que sali&oacute; el pueblo'),
+    ('tsur', 1, 'a rock the people were hewn from, named in the next verse as Abraham', 'una roca de la que el pueblo fue cortado, nombrada en el vers&iacute;culo siguiente como Abraham'),
+    ('bor', 1, '&lsquo;the hollow of the pit from which you were dug&rsquo;; and in verse 14 the bowed-down one &lsquo;will not die in the pit&rsquo;', '&laquo;el hueco del pozo del que fueron excavados&raquo;; y en el vers&iacute;culo 14 el encorvado &laquo;no morir&aacute; en el foso&raquo;'),
+    ('echad', 2, '&lsquo;he was one when I called him&rsquo;, Abraham as the single man the many came from', '&laquo;uno era cuando lo llam&eacute;&raquo;, Abraham como el hombre solo del que vinieron muchos'),
+    ('torah', 4, '&lsquo;teaching will go out from me&rsquo;, and in verse 7 &lsquo;the people with my teaching in their heart&rsquo;', '&laquo;de m&iacute; saldr&aacute; ense&ntilde;anza&raquo;, y en el vers&iacute;culo 7 &laquo;el pueblo con mi ense&ntilde;anza en su coraz&oacute;n&raquo;'),
+    ('mishpat', 4, '&lsquo;my justice I will make rest as a light for the peoples&rsquo;', '&laquo;mi justicia la har&eacute; reposar como luz para los pueblos&raquo;'),
+    ('tsedeq', 1, '<em>tsedeq</em> and its feminine meet in one verse: &lsquo;you who pursue righteousness&rsquo;, and in verses 5, 6 and 8 &lsquo;my righteousness&rsquo; is near, will not be shattered, will be forever', '<em>tsedeq</em> y su femenino se encuentran en un solo vers&iacute;culo: &laquo;ustedes que persiguen la justicia&raquo;, y en los vers&iacute;culos 5, 6 y 8 &laquo;mi justicia&raquo; est&aacute; cerca, no ser&aacute; quebrantada, ser&aacute; para siempre'),
+    ('teshuah', 5, '&lsquo;my salvation has gone out&rsquo;, and in verses 6 and 8 it is &lsquo;forever&rsquo; and &lsquo;to generation after generation&rsquo;', '&laquo;mi salvaci&oacute;n ha salido&raquo;, y en los vers&iacute;culos 6 y 8 es &laquo;para siempre&raquo; y &laquo;de generaci&oacute;n en generaci&oacute;n&raquo;'),
+    ('zeroa', 9, '&lsquo;Awake, awake, put on strength, arm of Jehovah&rsquo;, the arm addressed as a sleeper; verse 5 had &lsquo;my arms will judge the peoples&rsquo;', '&laquo;Despierta, despierta, v&iacute;stete de fuerza, brazo de Jehov&aacute;&raquo;, el brazo tratado como un durmiente; el vers&iacute;culo 5 dec&iacute;a &laquo;mis brazos juzgar&aacute;n a los pueblos&raquo;'),
+    ('tannin', 9, '&lsquo;who pierced the sea-beast&rsquo;, said with Rahab of the victory at the beginning', '&laquo;quien traspas&oacute; a la bestia marina&raquo;, dicho junto con Rahab de la victoria del principio'),
+    ('tehom', 10, '&lsquo;the waters of the great deep&rsquo;, the sea dried up for the crossing', '&laquo;las aguas del gran abismo&raquo;, el mar secado para la traves&iacute;a'),
+    ('padah', 11, '<em>peduyei</em>, &lsquo;the ransomed of Jehovah&rsquo;, who return to Zion, in the same words as <a href="isaiah-35.html#v35-10">Isaiah 35:10</a>', '<em>peduyei</em>, &laquo;los rescatados de Jehov&aacute;&raquo;, que vuelven a Sion, con las mismas palabras de <a href="isaiah-35.es.html#v35-10">Isa&iacute;as 35:10</a>'),
+    ('goel', 10, '<em>ge&rsquo;ulim</em>, &lsquo;the redeemed&rsquo;, who cross the sea-bed as a road', '<em>ge&rsquo;ul&iacute;m</em>, &laquo;los redimidos&raquo;, que cruzan el fondo del mar como un camino'),
+    ('menachem', 12, '&lsquo;I, I am he who comforts you&rsquo;, and in verse 3 Jehovah &lsquo;has comforted Zion&rsquo;; in verse 19 the question is &lsquo;how shall I comfort you?&rsquo;', '&laquo;Yo, yo soy el que los consuela&raquo;, y en el vers&iacute;culo 3 Jehov&aacute; &laquo;ha consolado a Sion&raquo;; en el vers&iacute;culo 19 la pregunta es &laquo;&iquest;c&oacute;mo te consolar&eacute;?&raquo;'),
+    ('enosh', 12, '&lsquo;a mortal who dies&rsquo;, set against the God who comforts', '&laquo;un mortal que muere&raquo;, puesto frente al Dios que consuela'),
+    ('raga', 15, '&lsquo;who stirs up the sea so that its waves roar&rsquo;, the verb as stir, the other of its two senses', '&laquo;que agita el mar para que rujan sus olas&raquo;, el verbo como agitar, el otro de sus dos sentidos'),
+    ('kos', 17, '&lsquo;the cup of his fury&rsquo; drained by Jerusalem, and taken from her hand in verse 22 to be put into the hand of her tormentors', '&laquo;la copa de su furia&raquo; apurada por Jerusal&eacute;n, y quitada de su mano en el vers&iacute;culo 22 para ponerla en la mano de sus atormentadores'),
+    ('tarelah', 17, '&lsquo;the cup of staggering&rsquo;, drunk in verse 17 and taken away in verse 22', '&laquo;la copa de aturdimiento&raquo;, bebida en el vers&iacute;culo 17 y quitada en el vers&iacute;culo 22'),
+    ('nud', 19, '<em>yanud</em>, &lsquo;who will grieve for you?&rsquo;, the verb of shaking the head, asked of the devastated city', '<em>yanud</em>, &laquo;&iquest;qui&eacute;n se lamentar&aacute; por ti?&raquo;, el verbo de mover la cabeza, dicho de la ciudad devastada'),
+    ('riv', 22, '&lsquo;your God who contends for his people&rsquo;, the God who pleads the case', '&laquo;tu Dios, que contiende por su pueblo&raquo;, el Dios que lleva la causa'),
+    ('shikkor', 21, '&lsquo;drunk but not with wine&rsquo;, said of the afflicted one', '&laquo;ebria pero no de vino&raquo;, dicho de la afligida'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I51(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I51(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _v, _en, _es in (
+    ('abraham', 2, 'named as the father to look to, &lsquo;one when I called him&rsquo;, with Sarah beside him', 'nombrado como el padre al que hay que mirar, &laquo;uno era cuando lo llam&eacute;&raquo;, con Sara a su lado'),
+    ('sarah', 2, 'the one &lsquo;who writhed to give birth to you&rsquo;, named beside Abraham as the pit the people were dug from', 'la &laquo;que se retorci&oacute; para darlos a luz&raquo;, nombrada junto a Abraham como el pozo del que fue excavado el pueblo'),
+    ('zion', 3, 'comforted, her wilderness made like Eden; the ransomed come to her singing (verse 11), and she is told &lsquo;You are my people&rsquo; (verse 16)', 'consolada, su desierto hecho como Ed&eacute;n; los rescatados llegan a ella cantando (vers&iacute;culo 11), y se le dice &laquo;Pueblo m&iacute;o eres t&uacute;&raquo; (vers&iacute;culo 16)'),
+    ('jerusalem', 17, 'told to rouse herself and stand, having drunk the cup of staggering; in verse 22 the cup is taken from her hand', 'a quien se le dice que se despierte y se ponga en pie, habiendo bebido la copa del aturdimiento; en el vers&iacute;culo 22 la copa es quitada de su mano'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _I51(False, _v) + ' (now on these pages): ' + _en + '.')
+    _ency155_es(_slug, add=' &#11088; ' + _I51(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHRON_CHAPTERS["isa51"] = dict(era='exile',
+    when='Those who pursue righteousness are told to look to the rock they were hewn from, Abraham and Sarah; the arm of Jehovah is told to awake as in the days of Rahab, the ransomed return to Zion with singing, and Jerusalem, drunk from the cup of staggering, is told to rise as the cup is taken from her hand.',
+    clock='&#9888; Disputed as for chapter 40: the traditional reading hears the eighth-century Isaiah speaking ahead of Babylon&rsquo;s fall, the critical reading a prophet of the exile speaking as it comes. The chapter names no king and no date.')
+
+ART_SKIPPED['isa51'] = ("Searched Wikimedia Commons on 2026-12-16 for an Assyrian or Babylonian relief or seal of a god killing a sea-dragon (for Rahab and the sea-beast of verse 9), for an Assyrian hunting scene with a net (verse 20), and for an ancient rock-cut quarry (verse 1). The hits were scans of old books, an unrelated winged-genius relief, and photographs of quarries in other lands, and no image fits the chapter without a stretch. No image is recorded here.")
