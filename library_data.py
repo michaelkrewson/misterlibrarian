@@ -77919,3 +77919,55 @@ CHAPTER_ART["isa50"] = [dict(
     license="CC0 (public domain dedication)",
     source_url="https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_loan_of_silver_MET_vs54_117_27b.jpg",
 )]
+
+# --- 2 Kings 11 ------------------------------------------------------------------------------------------------
+def _K11(es, v=1, txt=None):
+    return '<a href="2-kings-11.%shtml#v11-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 11:%d' % ('2 Reyes' if es else '2 Kings', v)))
+
+for _slug, _v in (('athaliah', 1), ('ahaziah-judah', 2), ('baal', 18), ('david', 10)):
+    _hit = [_e for _e in ENCYCLOPEDIA if _e['slug'] == _slug]
+    assert _hit, _slug
+    assert _slug in ENCYCLOPEDIA_ES, _slug
+    if ('2 Kings', 11, _v) not in _hit[0]['refs']:
+        _hit[0]['refs'] = list(_hit[0]['refs']) + [('2 Kings', 11, _v)]
+
+for _slug, _v, _en, _es in (
+    ('athaliah', 1, 'she destroys all the seed of the kingdom when her son is dead; the boy Joash is hidden six years, and in the seventh she cries &lsquo;Conspiracy!&rsquo; and is put to death at the king&rsquo;s house (verses 14&ndash;16, 20)', 'destruye toda la descendencia del reino cuando su hijo ha muerto; el ni&ntilde;o Jo&aacute;s est&aacute; escondido seis a&ntilde;os, y en el s&eacute;ptimo ella grita &laquo;&iexcl;Conspiraci&oacute;n!&raquo; y le dan muerte en la casa del rey (vers&iacute;culos 14&ndash;16, 20)'),
+    ('ahaziah-judah', 2, 'his mother destroys the royal seed when he is dead, and his sister Jehosheba steals his son Joash away and hides him', 'su madre destruye la descendencia real cuando &eacute;l ha muerto, y su hermana Jehoseba roba a su hijo Jo&aacute;s y lo esconde'),
+    ('baal', 18, 'the people of the land pull down the house of Baal, break its altars and images, and kill Mattan its priest', 'el pueblo del pa&iacute;s derriba la casa de Baal, rompe sus altares e im&aacute;genes y mata a Mat&aacute;n, su sacerdote'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _K11(False, _v) + ' (now on these pages): ' + _en + '.')
+    _enc_l4_es(_slug, ' &#11088; ' + _K11(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+def _encold4(_slug, _oen, _nen, _oes, _nes):
+    for _e in ENCYCLOPEDIA:
+        if _e['slug'] == _slug:
+            _e['desc'] = _one155(_e['desc'], _oen, _nen)
+    _n, _d = ENCYCLOPEDIA_ES[_slug]
+    ENCYCLOPEDIA_ES[_slug] = (_n, _one155(_d, _oes, _nes))
+_encold4('athaliah', '2 Kings 11:1 (not yet on these pages) has her', _K11(False, 1, '2 Kings 11:1') + ' (now on these pages) has her', '2 Reyes 11:1 (todavía no en estas páginas) la hace', _K11(True, 1, '2 Reyes 11:1') + ' (ya en estas páginas) la hace')
+_dict155_en('yehi-hamelekh', 'and 2 Kings 11:12 and 2 Chronicles 23:11, for Joash (not yet on these pages).', 'and ' + _K11(False, 12, '2 Kings 11:12') + ' (now on these pages) and 2 Chronicles 23:11 (not yet on these pages), for Joash.')
+_dict155_es('yehi-hamelekh', 'y 2 Reyes 11:12 y 2 Crónicas 23:11, por Joás (todavía no en estas páginas).', 'y ' + _K11(True, 12, '2 Reyes 11:12') + ' (ya en estas páginas) y 2 Crónicas 23:11 (todavía no en estas páginas), por Joás.')
+
+for _slug, _v, _en, _es in (
+    ('ratsim', 4, 'Jehoiada sends for the captains &lsquo;with the Carites and the runners&rsquo;, and the runners stand around the king with their weapons in their hands (verse 11)', 'Joiada manda llamar a los capitanes &laquo;junto con los carios y los corredores&raquo;, y los corredores se detienen alrededor del rey con las armas en la mano (vers&iacute;culo 11)'),
+    ('shelet', 10, 'the priest gives the captains &lsquo;the spear and the shields that had been King David&rsquo;s&rsquo;, kept in the house of Jehovah', 'el sacerdote da a los capitanes &laquo;la lanza y los escudos del rey David&raquo;, guardados en la casa de Jehov&aacute;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _K11(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _K11(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHAPTER_ART["2kgs11"] = [dict(
+    file="tissot-athaliah-joash.jpg",
+    title="Athaliah and Joash (2 Kings 11:14), pen-and-ink sketch", title_es="Atal&iacute;a y Jo&aacute;s (2 Reyes 11:14), boceto a pluma",
+    artist="James Tissot", artist_es="James Tissot", year="1901", year_es="1901",
+    location="John Rylands Library, Manchester (sketch for the Brunoff Old Testament of 1904)", location_es="Biblioteca John Rylands, M&aacute;nchester (boceto para el Antiguo Testamento de Brunoff, 1904)",
+    alt="A pen-and-ink drawing of a crowded hall. In the foreground a woman with her arms raised cries out while a bearded man in a cap reaches to seize her. Behind them a figure sits on a high seat at the top of three round steps, with crowds of men, banners and trumpets around him.",
+    alt_es="Un dibujo a pluma de un sal&oacute;n lleno de gente. En primer plano una mujer con los brazos en alto grita mientras un hombre barbado con gorro extiende la mano para sujetarla. Detr&aacute;s, una figura se sienta en un alto asiento sobre tres escalones redondos, rodeada de hombres, estandartes y trompetas.",
+    note="Verses 13&ndash;16. The sketch is Tissot&rsquo;s own reading of the scene and is labelled in the series with 2 Kings 11:14; the figures are small and the details (the pillar, the runners, the horses&rsquo; entrance) are not shown, so it should be read as an illustration and not as a record.",
+    note_es="Vers&iacute;culos 13&ndash;16. El boceto es la lectura que hace Tissot de la escena y en la serie lleva la etiqueta 2 Reyes 11:14; las figuras son peque&ntilde;as y no se muestran los detalles (la columna, los corredores, la entrada de los caballos), as&iacute; que debe leerse como ilustraci&oacute;n y no como registro.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Tissot_Drawing_354_Athaliah_and_Joash_2_Kings_11_14_for_Brunoff_326_Athalie_et_Joas.jpg",
+)]
+CHRON_CHAPTERS["2kgs11"] = dict(era='monarchy',
+    when='Athaliah destroys the seed of the kingdom in Judah when her son Ahaziah is dead; Jehosheba hides the child Joash six years in the house of Jehovah, and in the seventh year Jehoiada the priest crowns him, Athaliah is put to death, and the house of Baal is pulled down.',
+    clock='The chapter gives six years of hiding and a seventh year for the coup, and a king of seven; it does not date these years against the kings of Israel.')
