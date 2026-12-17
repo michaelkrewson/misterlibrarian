@@ -78871,3 +78871,21 @@ CHRON_CHAPTERS["ezra4"] = dict(era='return',
     clock='The chapter is arranged by topic, not by calendar. Verses 1 to 5 run from Cyrus to the reign of Darius; verses 6 to 23 name Ahasuerus and Artaxerxes and give no year for either; verse 24 comes back to the second year of Darius. ⚠ The kings of verses 6 to 23 are not dated by the text, and the chapter does not say how long the work stood still under them.')
 
 ART_SKIPPED["ezra4"] = ("Searched Wikimedia Commons on 2026-12-17 for a Persian king in an Achaemenid relief (Artaxerxes, Persepolis), for Aramaic letters on papyrus (Elephantine, imperial Aramaic), and went back over the Dor&eacute; plates for Ezra. The hits were scans of old books, a potsherd and a tomb relief of Xerxes, and the Dor&eacute; plates show other chapters of Ezra (the vessels restored, the temple begun, Ezra praying and reading); none shows a refused offer, a letter or an order to stop the work. No image is recorded.")
+
+# --- Ecclesiastes 8 --------------------------------------------------------------------------------------------
+CHAPTER_ART["qoh8"] = [dict(
+    file="holbein-dance-of-death-king.jpg",
+    title="The King (from the Dance of Death)", title_es="El rey (de la Danza de la Muerte)",
+    artist="Hans Holbein the Younger", artist_es="Hans Holbein el Joven",
+    year="ca. 1526, published 1538", year_es="h. 1526, publicado en 1538",
+    location="The Metropolitan Museum of Art, New York", location_es="Museo Metropolitano de Arte, Nueva York",
+    alt="A small woodcut in fine black lines. A king in a wide plumed hat sits at the centre of a long table under a canopy, in front of a hanging scattered with small leaf-shaped marks. Plates and an hourglass stand on the table. At the left a courtier in a long coat holds a plate and a cup; at the right a ragged skeleton bends forward, pouring from a jug into a bowl, with two attendants behind it.",
+    alt_es="Un peque&ntilde;o grabado en madera de l&iacute;neas negras finas. Un rey con un ancho sombrero de plumas est&aacute; sentado en el centro de una larga mesa bajo un dosel, delante de un tapiz salpicado de peque&ntilde;as marcas en forma de hoja. Sobre la mesa hay platos y un reloj de arena. A la izquierda un cortesano de abrigo largo sostiene un plato y una copa; a la derecha un esqueleto harapiento se inclina hacia delante y vierte de una jarra en un cuenco, con dos criados detr&aacute;s.",
+    note="Verses 2&ndash;4 and 8. Designed by Holbein in the 1520s and published in 1538 as one of the Dance of Death series. It is not a picture of Ecclesiastes, which tells no scene; it is a sixteenth-century picture of a king at table with his court around him, an hourglass on the board and death among the servants, close to the word of the king that is dominion (verse 4) and the verse that says no man has dominion in the day of death (verse 8).",
+    note_es="Vers&iacute;culos 2&ndash;4 y 8. Dise&ntilde;ado por Holbein en la d&eacute;cada de 1520 y publicado en 1538 como una de las l&aacute;minas de la serie de la Danza de la Muerte. No es una imagen de Eclesiast&eacute;s, que no cuenta ninguna escena; es una imagen del siglo XVI de un rey a la mesa con su corte alrededor, un reloj de arena sobre la tabla y la muerte entre los criados, cercana a la palabra del rey que es dominio (vers&iacute;culo 4) y al vers&iacute;culo que dice que ning&uacute;n hombre tiene dominio en el d&iacute;a de la muerte (vers&iacute;culo 8).",
+    license="CC0",
+    source_url="https://commons.wikimedia.org/wiki/File:The_King,_from_The_Dance_of_Death_MET_DP-19849-001.jpg",
+)]
+CHRON_CHAPTERS["qoh8"] = dict(era='monarchy',
+    when='A question about the wise man, then the king: his mouth, his word and his dominion, and the questions no one can ask him; time and judgment, and no dominion over the breath or the day of death; the wicked buried and the decree not carried out; a vapor on the earth; praise of joy; and the work of God that man cannot find.',
+    clock='Undated. Filed with the other chapters of Ecclesiastes under the monarchy because the book presents its speaker as a son of David, king in Jerusalem (1:1); the chapter itself names no king and gives no year. Its verse numbers are the same as the Hebrew.')
