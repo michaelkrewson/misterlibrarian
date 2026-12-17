@@ -22,7 +22,7 @@ subtitle: The wayward, the backturning
 
 ## Where it is used
 
-The lexicon lists it once in the singular, Isaiah 57:17, and in the plural "backturning children" of Jeremiah 3:14 and 3:22.«bdb» At Jeremiah 50:6 it records a written form of the word that the Greek version and commentators read differently.«bdb»
+The lexicon lists it once in the singular, Isaiah 57:17, and in the plural "backturning" children of Jeremiah 3:14 and 3:22.«bdb» At Jeremiah 50:6 it records a written form of the word that the Greek version and commentators read differently.«bdb»
 
 ## A name with the same letters
 

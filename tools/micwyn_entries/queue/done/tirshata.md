@@ -22,7 +22,7 @@ subtitle: The Persian title of the governor of Judea
 
 ## Meanings
 
-Klein gives the word as the title of the Persian governor of Judea, applied to Nehemiah, and says that it is always spelled with the article.«klein» BDB gives "title of Persian governor in Judaea", and reports that some read it as meaning "His Excellency" and others as "the feared, revered one", with the reading of the vowels disputed.«bdb» BDB lists its places as Ezra 2:63, Nehemiah 7:65 and 7:69 in the Hebrew numbering, and, "of Nehemiah", Nehemiah 8:9 and 10:1.«bdb»
+Klein gives the word as the title of the Persian governor of Judea, applied to Nehemiah, and says that it is always spelled with the article.«klein» BDB gives "title of Persian governor in Judaea", and reports that some read it as meaning "His Excellency" and others as "the feared, revered", with the reading of the vowels disputed.«bdb» BDB lists its places as Ezra 2:63, Nehemiah 7:65 and 7:69 in the Hebrew numbering, and, "of Nehemiah", Nehemiah 8:9 and 10:1.«bdb»
 
 ## The Tirshata who rules on the priests
 
@@ -33,5 +33,5 @@ In the register of those who came up, some priestly houses looked for their regi
 At the reading of the law the Hebrew names him: "And Nehemiah, he is the Tirshatha, and Ezra the priest, the scribe, and the Levites who caused the people to understand, said to all the people, 'This day is holy to Jehovah your God; do not mourn, and do not weep.'"«mt:Nehemiah 8:9»
 
 ## Sources
-- bdb: Brown, Driver and Briggs, on Sefaria | https://www.sefaria.org/api/words/%D7%AA%D7%A8%D7%A9%D7%AA%D7%90
+- bdb: Brown, Driver and Briggs, "תִּרְשָׁתָא", on Sefaria | https://www.sefaria.org/BDB%2C_%D7%AA%D6%B4%D6%BC%D7%A8%D6%B0%D7%A9%D6%B8%D7%81%D7%AA%D6%B8%D7%90
 - klein: Klein, A Comprehensive Etymological Dictionary of the Hebrew Language, on Sefaria | https://www.sefaria.org/api/words/%D7%AA%D7%A8%D7%A9%D7%AA%D7%90

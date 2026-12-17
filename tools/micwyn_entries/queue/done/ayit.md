@@ -30,7 +30,7 @@ Brown, Driver and Briggs list the word in Genesis 15:11, Job 28:7, Isaiah 18:6, 
 
 ## In Isaiah 46:11
 
-In Isaiah 46:11 the word is used of a single bird, and Brown, Driver and Briggs read it figuratively, of an invader, in parallel with "the man of my counsel".«bdb» The verse says: "calling a bird of prey from the east, from a far country the man of my counsel."«mt:Isaiah 46:11» In Jeremiah 12:9 they read the figure as one for the enemies of Judah in the second use, and for Judah itself in the first.«bdb»
+In Isaiah 46:11 the word is used of a single bird, and Brown, Driver and Briggs read it figuratively, of an invader, in parallel with "the man of my counsel".«bdb»«mt:Isaiah 46:11» The verse says: "calling a bird of prey from the east, from a far country the man of my counsel."«mt:Isaiah 46:11» In Jeremiah 12:9 they read the figure as one for the enemies of Judah in the second use, and for Judah itself in the first.«bdb»
 
 ## Later Jewish usage
 

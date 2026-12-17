@@ -29,7 +29,7 @@ The dictionary of Ben-Yehuda compares an Arabic verb with a wide range of senses
 
 ## Where it is used
 
-It can be said of the whole earth: "Jehovah is emptying the earth and laying it waste" (Isaiah 24:1).«by» It can also be said of a plan: "I will empty out the counsel of Judah and Jerusalem in this place" (Jeremiah 19:7).«by»
+It can be said of the whole earth: "Jehovah is emptying the earth and laying it waste".«mt:Isaiah 24:1»«by» It can also be said of a plan: "I will empty out the counsel of Judah and Jerusalem in this place".«mt:Jeremiah 19:7»«by»
 
 ## Sources
 - klein: Klein, A Comprehensive Etymological Dictionary of the Hebrew Language, on Sefaria | https://www.sefaria.org/api/words/%D7%91%D6%B8%D6%BC%D7%A7%D6%B7%D7%A7

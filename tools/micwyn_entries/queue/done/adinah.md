@@ -24,7 +24,7 @@ subtitle: The "voluptuous one" of Isaiah 47:8, a word that stands only once
 
 Klein glosses the word "voluptuous, luxurious", and notes that it occurs in the Bible only at Isaiah 47:8, in the feminine; for later Hebrew he adds "delicate, dainty".«klein» Brown, Driver and Briggs list the adjective *adin* as "voluptuous" and take the feminine form in Isaiah 47:8 as a noun addressed to Babylon.«bdb»
 
-The verse addresses her in two clauses: "Now hear this, you lover of pleasure, who sits secure, who says in her heart, 'I am, and there is no one besides me.'"«mt:Isaiah 47:8»
+The verse addresses her in two clauses: "Now hear this, you lover of pleasure, who sit in security, who say in your heart, “I am, and there is no one besides me.”"«mt:Isaiah 47:8»
 
 ## The same letters as a man's name
 
