@@ -26,97 +26,97 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Everything else: ordered by how heavily the book is read, then chapter number** | |
-| 1 | Job 8 | **IN PROGRESS (PR #1522)**  |
-| 2 | Job 9 |  |
-| 3 | Job 10 |  |
-| 4 | Job 11 |  |
-| 5 | Job 12 |  |
-| 6 | Job 13 |  |
-| 7 | Job 15 |  |
-| 8 | Job 16 |  |
-| 9 | Job 17 |  |
-| 10 | Job 18 |  |
-| 11 | Job 20 |  |
-| 12 | Job 21 |  |
-| 13 | Job 22 |  |
-| 14 | Job 23 |  |
-| 15 | Job 24 |  |
-| 16 | Job 25 |  |
-| 17 | Job 26 |  |
-| 18 | Job 27 |  |
-| 19 | Job 29 |  |
-| 20 | Job 30 |  |
-| 21 | Job 31 |  |
-| 22 | Job 32 |  |
-| 23 | Job 33 |  |
-| 24 | Job 34 |  |
-| 25 | Job 35 |  |
-| 26 | Job 36 |  |
-| 27 | Job 37 |  |
-| 28 | Job 39 |  |
-| 29 | Jeremiah 3 |  |
-| 30 | Jeremiah 4 |  |
-| 31 | Jeremiah 5 |  |
-| 32 | Jeremiah 6 |  |
-| 33 | Jeremiah 8 |  |
-| 34 | Jeremiah 11 |  |
-| 35 | Jeremiah 12 |  |
-| 36 | Jeremiah 13 |  |
-| 37 | Jeremiah 14 |  |
-| 38 | Jeremiah 15 |  |
-| 39 | Jeremiah 16 |  |
-| 40 | Jeremiah 34 |  |
-| 41 | Jeremiah 35 |  |
-| 42 | Jeremiah 36 |  |
-| 43 | Jeremiah 37 |  |
-| 44 | Jeremiah 38 |  |
-| 45 | Jeremiah 39 |  |
-| 46 | Jeremiah 40 |  |
-| 47 | Jeremiah 41 |  |
-| 48 | Jeremiah 42 |  |
-| 49 | Jeremiah 43 |  |
-| 50 | Jeremiah 44 |  |
-| 51 | Jeremiah 45 |  |
-| 52 | Jeremiah 46 |  |
-| 53 | Jeremiah 47 |  |
-| 54 | Jeremiah 48 |  |
-| 55 | Jeremiah 49 |  |
-| 56 | Jeremiah 50 |  |
-| 57 | Jeremiah 51 |  |
-| 58 | Jeremiah 52 |  |
-| 59 | Nehemiah 5 |  |
-| 60 | Nehemiah 6 |  |
-| 61 | Nehemiah 7 |  |
-| 62 | Nehemiah 9 |  |
-| 63 | Nehemiah 10 |  |
-| 64 | Nehemiah 11 |  |
-| 65 | Nehemiah 12 |  |
-| 66 | Nehemiah 13 |  |
-| 67 | Esther 8 |  |
-| 68 | Esther 9 |  |
-| 69 | Esther 10 |  |
-| 70 | 2 Kings 13 |  |
-| 71 | 2 Kings 14 |  |
-| 72 | 2 Kings 15 |  |
-| 73 | 2 Kings 16 |  |
-| 74 | 2 Kings 17 |  |
-| 75 | 2 Kings 20 |  |
-| 76 | 2 Kings 21 |  |
-| 77 | 2 Kings 23 |  |
-| 78 | 2 Kings 24 |  |
-| 79 | 2 Kings 25 |  |
-| 80 | Hosea 2 |  |
-| 81 | Hosea 3 |  |
-| 82 | Hosea 4 |  |
-| 83 | Hosea 5 |  |
-| 84 | Hosea 7 |  |
-| 85 | Hosea 8 |  |
-| 86 | Hosea 9 |  |
-| 87 | Hosea 10 |  |
-| 88 | Hosea 12 |  |
-| 89 | Hosea 13 |  |
-| 90 | Hosea 14 |  |
-| 91 | Amos 4 | **IN PROGRESS (PR #1521)**  |
+| 1 | Job 7 | **IN PROGRESS (PR #1519)**  |
+| 2 | Job 8 | **IN PROGRESS (PR #1522)**  |
+| 3 | Job 9 |  |
+| 4 | Job 10 |  |
+| 5 | Job 11 |  |
+| 6 | Job 12 |  |
+| 7 | Job 13 |  |
+| 8 | Job 15 |  |
+| 9 | Job 16 |  |
+| 10 | Job 17 |  |
+| 11 | Job 18 |  |
+| 12 | Job 20 |  |
+| 13 | Job 21 |  |
+| 14 | Job 22 |  |
+| 15 | Job 23 |  |
+| 16 | Job 24 |  |
+| 17 | Job 25 |  |
+| 18 | Job 26 |  |
+| 19 | Job 27 |  |
+| 20 | Job 29 |  |
+| 21 | Job 30 |  |
+| 22 | Job 31 |  |
+| 23 | Job 32 |  |
+| 24 | Job 33 |  |
+| 25 | Job 34 |  |
+| 26 | Job 35 |  |
+| 27 | Job 36 |  |
+| 28 | Job 37 |  |
+| 29 | Job 39 |  |
+| 30 | Jeremiah 3 |  |
+| 31 | Jeremiah 4 |  |
+| 32 | Jeremiah 5 |  |
+| 33 | Jeremiah 6 |  |
+| 34 | Jeremiah 8 |  |
+| 35 | Jeremiah 11 |  |
+| 36 | Jeremiah 12 |  |
+| 37 | Jeremiah 13 |  |
+| 38 | Jeremiah 14 |  |
+| 39 | Jeremiah 15 |  |
+| 40 | Jeremiah 16 |  |
+| 41 | Jeremiah 34 |  |
+| 42 | Jeremiah 35 |  |
+| 43 | Jeremiah 36 |  |
+| 44 | Jeremiah 37 |  |
+| 45 | Jeremiah 38 |  |
+| 46 | Jeremiah 39 |  |
+| 47 | Jeremiah 40 |  |
+| 48 | Jeremiah 41 |  |
+| 49 | Jeremiah 42 |  |
+| 50 | Jeremiah 43 |  |
+| 51 | Jeremiah 44 |  |
+| 52 | Jeremiah 45 |  |
+| 53 | Jeremiah 46 |  |
+| 54 | Jeremiah 47 |  |
+| 55 | Jeremiah 48 |  |
+| 56 | Jeremiah 49 |  |
+| 57 | Jeremiah 50 |  |
+| 58 | Jeremiah 51 |  |
+| 59 | Jeremiah 52 |  |
+| 60 | Nehemiah 5 |  |
+| 61 | Nehemiah 6 |  |
+| 62 | Nehemiah 7 |  |
+| 63 | Nehemiah 9 |  |
+| 64 | Nehemiah 10 |  |
+| 65 | Nehemiah 11 |  |
+| 66 | Nehemiah 12 |  |
+| 67 | Nehemiah 13 |  |
+| 68 | Esther 8 |  |
+| 69 | Esther 9 |  |
+| 70 | Esther 10 |  |
+| 71 | 2 Kings 13 |  |
+| 72 | 2 Kings 14 |  |
+| 73 | 2 Kings 15 |  |
+| 74 | 2 Kings 16 |  |
+| 75 | 2 Kings 17 |  |
+| 76 | 2 Kings 20 |  |
+| 77 | 2 Kings 21 |  |
+| 78 | 2 Kings 23 |  |
+| 79 | 2 Kings 24 |  |
+| 80 | 2 Kings 25 |  |
+| 81 | Hosea 2 |  |
+| 82 | Hosea 3 |  |
+| 83 | Hosea 4 |  |
+| 84 | Hosea 5 |  |
+| 85 | Hosea 7 |  |
+| 86 | Hosea 8 |  |
+| 87 | Hosea 9 |  |
+| 88 | Hosea 10 |  |
+| 89 | Hosea 12 |  |
+| 90 | Hosea 13 |  |
+| 91 | Hosea 14 |  |
 | 92 | Amos 6 |  |
 | 93 | Amos 7 |  |
 | 94 | Amos 8 |  |
