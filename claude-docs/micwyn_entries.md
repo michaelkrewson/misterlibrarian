@@ -787,3 +787,16 @@ Builders: `tools/micwyn_entries/dictionary/b3_g1..g4_build.py` (copy `head/commo
   (a surname, a gold measure, a plural, a tree) and get `at: "<name>-hebrew"`; berakhah, emunah, nagid, selah and mashiach are the same
   word and keep the plain address like chesed and nefesh.
 - Two verses MT has not translated were never quoted (Isaiah 45:1, 2 Kings 20:5 and others); `verses.py` crashes on a missing chapter page, so run each chapter separately.
+
+## Dictionary batch 4 (2026-12-16): 20 Hebrew words (threads 6742-6761)
+
+tsava massa moed cherpah riv chayil anav qinah padah yare zakhar beliyaal matteh tzedaqah tsedeq kaved musar mitzvah almanah zevach. 75 of 3,138 done.
+Builders: `tools/micwyn_entries/dictionary/b4_g1..g4_build.py` (same helpers as batch 3). `qcheck.py` now globs `b4_g*_build.py`; change the glob per batch.
+
+- **An advisor read before publishing caught real errors again**: an Isaiah 31:4 paraphrase the verse did not say (the verse text is cut at about 420 characters by `vq.py`; read the whole verse with `verses.py`),
+  a *tsedeq* verse filed under *tzedaqah* (Isaiah 45:8 "let the skies pour down righteousness" is *tsedeq* in BDB), singular verses filed under a plural heading, and a lexicon quotation that was not in the source text.
+  Second checks worth keeping: every quoted string cited to «bdb»/«klein»/«jastrow» must be a substring of the gathered `w_<slug>.txt`; list every «mt:» cite that has no checked quotation.
+- **New nolink phrases** (dhead.py): the meek/humble of the earth, from all the earth, burden of earth, one nation in the earth, redeem my soul, the heavens and the earth were finished, the sun of righteousness, with silver / with gold, keeps his soul.
+  Canary was tsava; only names, "Bible" and the topics anointed, planet and thanksgiving linked, all accepted.
+- **English-word collisions**: massa (a form of "master"), moed (the Mishnah order), musar (an obsolete musette player), yare (an old English adjective) and zakhar (a Russian given name) get `at: "<name>-hebrew"`; qinah (alternative form of kinnah) and mitzvah (the borrowed word, same meaning) keep the plain address.
+- Where MT has no page for a book or verse (Job, Amos, Jeremiah 35, Numbers 1, Judges 4:2), the verse was never quoted.
