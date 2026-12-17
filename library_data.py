@@ -78159,3 +78159,56 @@ CHAPTER_ART["isa57"] = [dict(
     license="CC0 (public domain dedication)",
     source_url="https://commons.wikimedia.org/wiki/File:Nude_female_figure_(Judean_pillar_figurine)_MET_DP-42289-001.jpg",
 )]
+
+# --- 2 Kings 12 ------------------------------------------------------------------------------------------------
+def _K12(es, v=1, txt=None):
+    return '<a href="2-kings-12.%shtml#v12-%d">%s</a>' % ('es.' if es else '', v, txt or ('%s 12:%d' % ('2 Reyes' if es else '2 Kings', v)))
+
+for _slug, _v in (('hazael', 17), ('gath', 17), ('beersheba', 1), ('jehoshaphat-king-of-judah', 18), ('jehoram-judah', 18), ('ahaziah-judah', 18), ('jehu-son-of-nimshi', 1)):
+    _hit = [_e for _e in ENCYCLOPEDIA if _e['slug'] == _slug]
+    assert _hit, _slug
+    assert _slug in ENCYCLOPEDIA_ES, _slug
+    if ('2 Kings', 12, _v) not in _hit[0]['refs']:
+        _hit[0]['refs'] = list(_hit[0]['refs']) + [('2 Kings', 12, _v)]
+
+for _slug, _v, _en, _es in (
+    ('hazael', 17, 'he fights at Gath and takes it, sets his face toward going up against Jerusalem, and withdraws when Jehoash sends him the holy things and the gold of the house of Jehovah and the king&rsquo;s house (verse 18)', 'pelea en Gat y la toma, pone su rostro para subir contra Jerusal&eacute;n, y se aleja cuando Jeho&aacute;s le env&iacute;a las cosas santas y el oro de la casa de Jehov&aacute; y de la casa del rey (vers&iacute;culo 18)'),
+    ('gath', 17, 'Hazael of Aram fights against Gath and takes it', 'Hazael de Aram pelea contra Gat y la toma'),
+    ('jehoshaphat-king-of-judah', 18, 'Jehoash of Judah sends Hazael the holy things that Jehoshaphat, Jehoram and Ahaziah had made holy', 'Jeho&aacute;s de Jud&aacute; env&iacute;a a Hazael las cosas santas que Josafat, Joram y Ocoz&iacute;as hab&iacute;an consagrado'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _K12(False, _v) + ' (now on these pages): ' + _en + '.')
+    _enc_l4_es(_slug, ' &#11088; ' + _K12(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_dict155_en('kohen-gadol', '2 Kings 12:11 (not yet on these pages) has him come up', _K12(False, 10, '2 Kings 12:10') + ' (now on these pages; Hebrew 12:11) has him come up')
+_dict155_es('kohen-gadol', '2 Reyes 12:11 (todav&iacute;a no en estas p&aacute;ginas) lo hace subir', _K12(True, 10, '2 Reyes 12:10') + ' (ya en estas p&aacute;ginas; hebreo 12:11) lo hace subir')
+_dict155_en('bedeq', '(2 Kings 12, Hebrew verses 6&ndash;9, not yet on these pages)', '(' + _K12(False, 5, '2 Kings 12') + ', Hebrew verses 6&ndash;9, English verses 5&ndash;8, now on these pages)')
+_dict155_es('bedeq', '(2 Reyes 12, vers&iacute;culos hebreos 6&ndash;9, todav&iacute;a no en estas p&aacute;ginas)', '(' + _K12(True, 5, '2 Reyes 12') + ', vers&iacute;culos hebreos 6&ndash;9, vers&iacute;culos 5&ndash;8 en la numeraci&oacute;n espa&ntilde;ola, ya en estas p&aacute;ginas)')
+
+for _slug, _v, _en, _es in (
+    ('bedeq', 5, 'the priests are to repair the breaches of the house, and by the twenty-third year they have not (verse 6)', 'los sacerdotes han de reparar las brechas de la casa, y al a&ntilde;o veintitr&eacute;s no lo han hecho (vers&iacute;culo 6)'),
+    ('chazaq', 5, 'the verb of the repair, &lsquo;to strengthen&rsquo;, runs through the chapter (verses 5&ndash;8, 12 and 14)', 'el verbo de la reparaci&oacute;n, &laquo;fortalecer&raquo;, recorre el cap&iacute;tulo (vers&iacute;culos 5&ndash;8, 12 y 14)'),
+    ('aron', 9, 'Jehoiada takes one chest and bores a hole in its door', 'Joiada toma un solo cofre y le horada un agujero en la puerta'),
+    ('asham', 16, 'money for guilt and money for sins is not brought into the house of Jehovah; it is for the priests', 'el dinero por culpa y el dinero por pecados no se trae a la casa de Jehov&aacute;; es de los sacerdotes'),
+    ('qesher', 20, 'Joash&rsquo;s servants rise and make a conspiracy against him', 'los siervos de Jo&aacute;s se levantan y hacen una conspiraci&oacute;n contra &eacute;l'),
+    ('yashar', 2, 'Jehoash does what is straight in the eyes of Jehovah all his days, since Jehoiada instructed him', 'Jeho&aacute;s obra con rectitud ante los ojos de Jehov&aacute; todos sus d&iacute;as, desde que Joiada lo instruy&oacute;'),
+    ('bamah', 3, 'only the high places were not taken away', 'solo los lugares altos no fueron quitados'),
+    ('nefesh', 4, '&lsquo;each man&rsquo;s money of persons by his assessment&rsquo;', '&laquo;el dinero de cada hombre por personas seg&uacute;n su tasaci&oacute;n&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _K12(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _K12(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHAPTER_ART["2kgs12"] = [dict(
+    file="moller-joash-repairs-temple.jpg",
+    title="Joash Repairs the Temple", title_es="Jo&aacute;s repara el templo",
+    artist="Anton M&ouml;ller", artist_es="Anton M&ouml;ller", year="1602", year_es="1602",
+    location="National Museum, Gdańsk (one of four panels painted for the Tax Office in the Main Town Hall)", location_es="Museo Nacional de Gdańsk (uno de cuatro paneles pintados para la oficina de impuestos del Ayuntamiento Principal)",
+    alt="A painted half-circle panel in a gold and black frame. Workmen on tall wooden scaffolds build a large arched hall in the background, while in the foreground men in red and purple robes crouch, haul timbers and talk around a stone floor; a small inscription on the frame ends with a chapter number.",
+    alt_es="Un panel pintado en semic&iacute;rculo, con marco dorado y negro. Obreros en altos andamios de madera construyen un gran sal&oacute;n con arcos al fondo, mientras en primer plano hombres con t&uacute;nicas rojas y moradas se agachan, arrastran vigas y conversan sobre un suelo de piedra; una peque&ntilde;a inscripci&oacute;n del marco termina con un n&uacute;mero de cap&iacute;tulo.",
+    note="Verses 11&ndash;14. The lunette is titled Joash Repairs the Temple, and the label on its frame names the Chronicles parallel (2 Chronicles 24), not Kings; it is a painter of 1602 imagining the work with the scaffolds and builders of his own day, so it shows the idea of the repair and not what the house looked like.",
+    note_es="Vers&iacute;culos 11&ndash;14. El luneto se titula Jo&aacute;s repara el templo, y la etiqueta de su marco nombra el pasaje paralelo de Cr&oacute;nicas (2 Cr&oacute;nicas 24), no el de Reyes; es un pintor de 1602 que imagina la obra con los andamios y los alba&ntilde;iles de su &eacute;poca, as&iacute; que muestra la idea de la reparaci&oacute;n y no c&oacute;mo era la casa.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Anton_M%C3%B6ller_Odbudowa_Swi%C4%85tyni.jpg",
+)]
+CHRON_CHAPTERS["2kgs12"] = dict(era='monarchy',
+    when='Jehoash of Judah reigns forty years; the repair of the house of Jehovah is arranged and then taken out of the priests&rsquo; hands, Hazael of Aram takes Gath and is bought off from Jerusalem, and the king&rsquo;s servants strike him down at Beth-millo.',
+    clock='The chapter begins in the seventh year of Jehu and gives the king forty years; the priests have not repaired the breaches by his twenty-third year (verse 6), and no other event inside the reign is dated.')
