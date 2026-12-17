@@ -78285,3 +78285,75 @@ CHAPTER_ART["2kgs12"] = [dict(
 CHRON_CHAPTERS["2kgs12"] = dict(era='monarchy',
     when='Jehoash of Judah reigns forty years; the repair of the house of Jehovah is arranged and then taken out of the priests&rsquo; hands, Hazael of Aram takes Gath and is bought off from Jerusalem, and the king&rsquo;s servants strike him down at Beth-millo.',
     clock='The chapter begins in the seventh year of Jehu and gives the king forty years; the priests have not repaired the breaches by his twenty-third year (verse 6), and no other event inside the reign is dated.')
+# --- Isaiah 62 ------------------------------------------------------------------------------------------------
+def _I62(es, v=1, t=None):
+    return '<a href="isaiah-62.%shtml#v62-%d">%s</a>' % ('es.' if es else '', v, t or '%s 62:%d' % ('Isa&iacute;as' if es else 'Isaiah', v))
+
+def _sub62(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+
+
+_sub62('this one and Isaiah 62:12 (not yet on these pages)', 'this one and ' + _I62(False, 12) + ' (now on these pages)')
+_sub62('este e Isaías 62:12 (todavía no en estas páginas)', 'este e ' + _I62(True, 12) + ' (ya en estas páginas)')
+_sub62('here and Isaiah 62:5. &#11088;', 'here and ' + _I62(False, 5) + '. &#11088;')
+_sub62('este e Isaías 62:5. &#11088;', 'este e ' + _I62(True, 5) + '. &#11088;')
+_sub62('over the bride at Isaiah 62:5, and God&rsquo;s over Jerusalem at 65:19 and <a href="zephaniah-3.html#v3-17">Zephaniah 3:17</a> (now on these pages; the other two not yet)', 'over the bride at ' + _I62(False, 5) + ', and God&rsquo;s over Jerusalem at <a href="isaiah-65.html#v65-19">65:19</a> and <a href="zephaniah-3.html#v3-17">Zephaniah 3:17</a> (all three now on these pages)')
+_sub62('sobre la novia en Isaías 62:5, y la de Dios sobre Jerusalén en 65:19 y <a href="zephaniah-3.es.html#v3-17">Sofonías 3:17</a> (ya en estas páginas; los otros dos todavía no)', 'sobre la novia en ' + _I62(True, 5) + ', y la de Dios sobre Jerusalén en <a href="isaiah-65.es.html#v65-19">65:19</a> y <a href="zephaniah-3.es.html#v3-17">Sofonías 3:17</a> (los tres ya en estas páginas)')
+_sub62('and Isaiah 62:6&ndash;7 (not yet on these pages)', 'and ' + _I62(False, 6, 'Isaiah 62:6&ndash;7') + ' (now on these pages)')
+_sub62('e Isa&iacute;as 62:6&ndash;7 (todav&iacute;a no en estas p&aacute;ginas)', 'e ' + _I62(True, 6, 'Isa&iacute;as 62:6&ndash;7') + ' (ya en estas p&aacute;ginas)')
+
+DICTIONARY.append(('mesillah', 'mesillah', 'מְסִלָּה', 'mesillah',
+    'A HIGHWAY &mdash; a raised, prepared public road, and in BDB&rsquo;s words never a street inside a city. It is the road of <a href="numbers-20.html#v20-19">Numbers 20:19</a>, where Israel asks to go up &lsquo;by the highway&rsquo;, and the road Isaiah says will exist for a remnant (<a href="isaiah-11.html#v11-16">Isaiah 11:16</a>) and between Egypt and Assyria (<a href="isaiah-19.html#v19-23">Isaiah 19:23</a>). The verbs that go with it are verbs of building: &lsquo;make level&rsquo; in <a href="isaiah-40.html#v40-3">Isaiah 40:3</a> and &lsquo;cast up&rsquo;, <em>sollu</em>, in ' + _I62(False, 10) + ', where the highway is also cleared of stones. &#9888; A different word from the road of <a href="isaiah-35.html#v35-8">Isaiah 35:8</a>, which is <em>maslul</em>, and from <em>derekh</em>, the ordinary way, which stands beside it in the same verse.',
+    ('Isaiah', 62, 10)))
+DICTIONARY_ES['mesillah'] = ('mesillah',
+    'UNA CALZADA &mdash; un camino p&uacute;blico elevado y preparado, y seg&uacute;n BDB nunca una calle dentro de una ciudad. Es el camino de <a href="numbers-20.es.html#v20-19">N&uacute;meros 20:19</a>, donde Israel pide subir &laquo;por la calzada&raquo;, y el camino que Isa&iacute;as dice que habr&aacute; para un remanente (<a href="isaiah-11.es.html#v11-16">Isa&iacute;as 11:16</a>) y entre Egipto y Asiria (<a href="isaiah-19.es.html#v19-23">Isa&iacute;as 19:23</a>). Los verbos que lo acompa&ntilde;an son verbos de construir: &laquo;allanar&raquo; en <a href="isaiah-40.es.html#v40-3">Isa&iacute;as 40:3</a> y &laquo;construir&raquo;, <em>sollu</em>, en ' + _I62(True, 10) + ', donde la calzada se limpia tambi&eacute;n de piedras. &#9888; Es una palabra distinta del camino de <a href="isaiah-35.es.html#v35-8">Isa&iacute;as 35:8</a>, que es <em>maslul</em>, y de <em>derekh</em>, el camino ordinario, que est&aacute; junto a ella en el mismo vers&iacute;culo.')
+
+ENCYCLOPEDIA.append(dict(slug="hephzibah", name="Hephzibah", kind="person", aliases=["Hephzibah", "Hephzi-bah"],
+    refs=[("Isaiah", 62, 4)],
+    desc='A name that means &lsquo;my delight is in her&rsquo; (<em>chefzi-vah</em>), given twice in the Hebrew Bible: to the mother of King Manasseh of Judah (2 Kings 21:1, not yet on these pages), and to Zion in ' + _I62(False, 4) + ', where the old name &lsquo;Forsaken&rsquo; is taken away and the land is called <em>be&rsquo;ulah</em>, &lsquo;married&rsquo;. The Hebrew words are the same in both verses (<a href="dictionary.html#chafets">chafets</a>).', videos=[]))
+ENCYCLOPEDIA_ES['hephzibah'] = ('Hefsiba',
+    'Un nombre que significa &laquo;mi deleite est&aacute; en ella&raquo; (<em>chefzi-vah</em>), dado dos veces en la Biblia hebrea: a la madre del rey Manas&eacute;s de Jud&aacute; (2 Reyes 21:1, todav&iacute;a no en estas p&aacute;ginas), y a Si&oacute;n en ' + _I62(True, 4) + ', donde se quita el nombre viejo &laquo;Abandonada&raquo; y la tierra se llama <em>be&rsquo;ulah</em>, &laquo;casada&raquo;. Las palabras hebreas son las mismas en los dos vers&iacute;culos (<a href="diccionario.html#chafets">chafets</a>).')
+
+for _slug, _v, _en, _es in (
+    ('azav', 4, '<em>azuvah</em>, &lsquo;Forsaken&rsquo;, the name taken away from Zion; in verse 12 she is &lsquo;a city not forsaken&rsquo;', '<em>azuvah</em>, &laquo;Abandonada&raquo;, el nombre que se le quita a Si&oacute;n; en el vers&iacute;culo 12 es &laquo;ciudad no abandonada&raquo;'),
+    ('chafets', 4, '<em>chefzi-vah</em>, &lsquo;my delight is in her&rsquo;, the new name for Zion, and &lsquo;Jehovah delights in you&rsquo;', '<em>chefzi-vah</em>, &laquo;mi deleite est&aacute; en ella&raquo;, el nombre nuevo de Si&oacute;n, y &laquo;Jehov&aacute; se deleita en ti&raquo;'),
+    ('baal', 4, '<em>be&rsquo;ulah</em>, &lsquo;married&rsquo;, said of Zion&rsquo;s land, and the verb of verse 5, &lsquo;your sons will marry you&rsquo;', '<em>be&rsquo;ulah</em>, &laquo;casada&raquo;, dicho de la tierra de Si&oacute;n, y el verbo del vers&iacute;culo 5, &laquo;tus hijos se casar&aacute;n contigo&raquo;'),
+    ('tsedeq', 1, '&lsquo;until her righteousness goes out like brightness&rsquo;, and in verse 2 the nations see it', '&laquo;hasta que salga su justicia como el resplandor&raquo;, y en el vers&iacute;culo 2 las naciones la ven'),
+    ('yeshuah', 1, '&lsquo;her salvation like a torch that burns&rsquo;, and in verse 11 &lsquo;your salvation comes&rsquo;', '&laquo;su salvaci&oacute;n como una antorcha que arde&raquo;, y en el vers&iacute;culo 11 &laquo;tu salvaci&oacute;n viene&raquo;'),
+    ('tiferet', 3, '<em>ateret tiferet</em>, &lsquo;a crown of beauty in the hand of Jehovah&rsquo;', '<em>ateret tiferet</em>, &laquo;corona de hermosura en la mano de Jehov&aacute;&raquo;'),
+    ('shamar', 6, '<em>shomerim</em>, &lsquo;watchmen&rsquo;, appointed on the walls of Jerusalem and told not to be silent', '<em>shomerim</em>, &laquo;centinelas&raquo;, puestos en los muros de Jerusal&eacute;n y a quienes se manda no callar'),
+    ('tsofeh', 6, 'the watchmen of verse 6 are <em>shomerim</em>, another word; they are posted to speak, not to see', 'los centinelas del vers&iacute;culo 6 son <em>shomerim</em>, otra palabra; est&aacute;n puestos para hablar, no para ver'),
+    ('mazkir', 6, '<em>hamazkirim</em>, &lsquo;you who remind Jehovah&rsquo;, from the same root as the recorder', '<em>hamazkirim</em>, &laquo;ustedes, los que hacen recordar a Jehov&aacute;&raquo;, de la misma ra&iacute;z que el cronista'),
+    ('demi', 6, '&lsquo;give him no rest&rsquo; in verse 7, with <em>domi</em> twice in the two verses', '&laquo;no le den descanso&raquo; en el vers&iacute;culo 7, con <em>domi</em> dos veces en los dos vers&iacute;culos'),
+    ('tehillah', 7, '&lsquo;until he makes Jerusalem a praise in the earth&rsquo;', '&laquo;hasta que ponga a Jerusal&eacute;n por alabanza en la tierra&raquo;'),
+    ('zeroa', 8, '&lsquo;Jehovah has sworn by his right hand and by his strong arm&rsquo;', '&laquo;Jehov&aacute; ha jurado por su diestra y por su brazo fuerte&raquo;'),
+    ('sis', 5, '&lsquo;your God will rejoice over you&rsquo;, as a bridegroom over a bride', '&laquo;tu Dios se regocijar&aacute; por ti&raquo;, como el novio por la novia'),
+    ('kallah', 5, '&lsquo;as a bridegroom rejoices over a bride&rsquo;, said of Jehovah and Zion', '&laquo;como el novio se regocija por la novia&raquo;, dicho de Jehov&aacute; y Si&oacute;n'),
+    ('nes', 10, '<em>harimu nes</em>, &lsquo;lift up a banner over the peoples&rsquo;', '<em>harimu nes</em>, &laquo;levanten una bandera sobre los pueblos&raquo;'),
+    ('goel', 12, '<em>ge&rsquo;ulei Yehovah</em>, &lsquo;the redeemed of Jehovah&rsquo;, the holy people', '<em>ge&rsquo;ulei Yehovah</em>, &laquo;los redimidos de Jehov&aacute;&raquo;, el pueblo santo'),
+    ('darash', 12, '<em>derushah</em>, &lsquo;Sought Out&rsquo;, the new name of the city', '<em>derushah</em>, &laquo;Buscada&raquo;, el nombre nuevo de la ciudad'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I62(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I62(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _v, _en, _es in (
+    ('zion', 1, 'the vow not to be silent for her sake; she is a crown in Jehovah&rsquo;s hand (verse 3) and is renamed Hephzibah and Beulah (verse 4)', 'el voto de no callar por amor de ella; es corona en la mano de Jehov&aacute; (vers&iacute;culo 3) y se llama de nuevo Hefsiba y Beula (vers&iacute;culo 4)'),
+    ('jerusalem', 6, 'watchmen on her walls who do not rest, until she is made &lsquo;a praise in the earth&rsquo;', 'centinelas en sus muros que no descansan, hasta que sea puesta &laquo;por alabanza en la tierra&raquo;'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _I62(False, _v) + ' (now on these pages): ' + _en + '.')
+    _ency155_es(_slug, add=' &#11088; ' + _I62(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHRON_CHAPTERS["isa62"] = dict(era='return',
+    when='A chapter of Zion renamed: the vow not to be silent until her righteousness goes out like brightness, the crown in the hand of Jehovah, Forsaken and Desolate replaced by &lsquo;My Delight Is in Her&rsquo; and &lsquo;Married&rsquo;, watchmen on the walls who give Jehovah no rest, an oath that the enemy will not eat her grain, a road cleared of stones, and the last names, the holy people, the redeemed, Sought Out, a city not forsaken.',
+    clock='&#9888; Disputed as for chapters 56 to 66: the setting is read from the book&rsquo;s own sequence, as a prophet speaking to a community back in the land, and the critical reading dates it after the return while the traditional reading keeps it with Isaiah himself. The chapter names no king and no date.')
+
+ART_SKIPPED['isa62'] = ("Searched Wikimedia Commons on 2026-12-17 for an Assyrian relief of a watchman on a city wall (verse 6), for an ancient bride and bridegroom (verses 4 and 5), for an ancient highway cleared of stones (verse 10), and for old engravings of the walls of Zion. The hits were scans of old books and journals, English country roads and church music, and nothing that shows what the chapter describes. No image is recorded here.")
