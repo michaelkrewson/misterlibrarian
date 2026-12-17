@@ -34,7 +34,7 @@ The commonest use is figurative. Grass is the type of what does not last. Of the
 
 ## A second word, or a mistake
 
-BDB gives a separate entry for *chatsir* in Isaiah 34:13 and 35:7: a settled abode or haunt, said to be a form of *chatser*, a court or enclosure, or a textual error for it.«bdb» In Isaiah 34:13 the ruin becomes "a dwelling of jackals, grass for the daughters of the ostrich," which BDB would read as a haunt for ostriches; BDB takes Isaiah 35:7 the same way, as an abode or home of reeds and rushes, though it notes that others put that verse under the grass sense, and that two scholars think the verse damaged and would emend it to match 34:13.«bdb» The site's wording of 35:7 keeps the grass: "in the abode of jackals, where they lay, grass will be reed and papyrus."«mt:Isaiah 35:7»
+BDB gives a separate entry for *chatsir* in Isaiah 34:13 and 35:7: a settled abode or haunt, said to be a form of *chatser*, a court or enclosure, or a textual error for it.«bdb» In Isaiah 34:13 the ruin becomes "a dwelling of jackals, grass for the daughters of the ostrich",«mt:Isaiah 34:13» which BDB would read as a haunt for ostriches; BDB takes Isaiah 35:7 the same way, as an abode or home of reeds and rushes, though it notes that others put that verse under the grass sense, and that two scholars think the verse damaged and would emend it to match 34:13.«bdb» The site's wording of 35:7 keeps the grass: "in the abode of jackals, where they lay, grass will be reed and papyrus."«mt:Isaiah 35:7»
 
 ## Sources
 - bdb: Brown, Driver and Briggs, on Sefaria | https://www.sefaria.org/api/words/%D7%97%D7%A6%D7%99%D7%A8
