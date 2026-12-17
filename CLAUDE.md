@@ -421,7 +421,8 @@ Not yet on the Spanish (`.es.html`) pages. History of the X version: `claude-doc
 
 **Encyclopedia/Dictionary side panel (2026-12-06; short card since 12-13, Michael's call):** one entry per subject, written once
 on Micwyn. `ref-panel.js` (every English chapter page, tagged by `build.py` `_refpanel_tag`) catches clicks on `encyclopedia.html#slug` /
-`dictionary.html#slug` and opens a right-hand SHORT CARD from Micwyn's `/api/ref-entry` (map: agorai `functions/_lib/mt_entries.js`):
+`dictionary.html#slug` and opens a right-hand panel using Micwyn's `/api/ref-entry` (map: agorai `functions/_lib/mt_entries.js`).
+**Dictionary words (2026-12-14): this site's own entry, whole, with a button to Micwyn's.** Encyclopedia: a SHORT CARD from Micwyn:
 opening paragraph, "At a glance" table, and a button to the full entry on Micwyn (Orb, highlight-and-ask, comments live there).
 Keep the card short. No Micwyn entry yet → this site's own short entry in the same panel. `library_data.py` stays the source for
 the short entries and for Spanish.
@@ -479,6 +480,9 @@ from `CHAPTERS` and orders it by demand (the order is a judgment kept in `tools/
 4. **Grow the library** for this chapter, all five parts — a missing one fails silently, no
    build error:
    - `DICTIONARY` (English) — new/extended terms this chapter's notes lean on
+   - **Each NEW Hebrew or Aramaic word also gets its Micwyn entry, in the same PR** (Michael, 2026-12-14): write
+     `tools/micwyn_entries/queue/<slug>.md`, format and rules in `tools/micwyn_entries/queue/README.md`. You write it; you do not
+     publish it. Greek words: not yet.
    - `DICTIONARY_ES` — the **same slugs**, no exceptions; the Spanish site is a first-class
      page, not a courtesy translation
    - `ENCYCLOPEDIA` — do this chapter's people/places exist *at all* yet?

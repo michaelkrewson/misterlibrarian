@@ -5,13 +5,28 @@ mistertranslation.com in a panel that slides in from the right. Mister Translati
 `dict/<slug>.html`) stay as the fallback inside that panel. Pilot: 10 encyclopedia + 10 dictionary entries, then rolled out to every English
 chapter page the same day. Read this whole file before writing or editing a Micwyn entry.
 
+## Dictionary words: two rules for every word moved or created (Michael, 2026-12-14)
+
+1. **Micwyn's page is for an English reader.** Headed with the English spelling, then one plain line of meaning, then the Hebrew,
+   smaller, then the whole entry. In agorai `functions/_lib/word_entries.js` every word has `en` and `gloss` (a test fails without
+   them), `at: "<en>-hebrew"` when the spelling is also an ordinary English word (River Avon, "ed", a Brit), and `WORD_POINTERS`
+   for other spellings.
+2. **The two entries do different jobs, so keep both.** This site's `dict/<slug>.html` says **why the chapters translate the word as
+   they do**; Micwyn's says **what the word means**. Never shorten, stub or replace this site's dictionary pages. The side panel does
+   this by itself: for any dictionary word that has a Micwyn entry it shows ours whole, with a button to Micwyn. Nothing to add here.
+
+**Publishing the queue (Mac sessions only: the Scribe key and the agorai deploy are there).** `tools/micwyn_entries/queue/` holds
+entries written by chapter sessions (see its README). For each: check the sources, add "Every verse" from the Strong's number
+(`dictionary/lemma.py`, saved to a file), build with `queue/build_queue.py <file> <outdir> <every-verse.md>`, publish with `publish.py`, add the word to agorai `mt_entries.js` (`dict:`) and `word_entries.js`, land,
+then `git mv` the file into `queue/done/`. **Publish the queue before starting older words.**
+
 ## What a new chapter gets without any work, and what it does not
 
 - **Automatic:** `build.py` adds `ref-panel.js` to every English chapter page (`_refpanel_tag`). A click on an Encyclopedia or Dictionary
   link opens the panel. If the subject has a Micwyn entry the panel shows it; if not (HTTP 404 from Micwyn, or Micwyn down) it shows the
   site's own short entry. `tools/check_ref_panel.py` (run by `build.py` and by `.github/workflows/ref-panel-guard.yml`) fails if
-  `ref-panel.js` loses its tracking/Discuss code or a chapter page loses the tag. A stale-branch merge reverted `ref-panel.js` twice in one day; **after landing,
-  `git show origin/main:ref-panel.js | wc -c` must be 13,900+ bytes.**
+  `ref-panel.js` loses its tracking/Discuss code or a chapter page loses the tag. A stale-branch merge reverted `ref-panel.js` twice in one day; **after landing, check that
+  `git show origin/main:ref-panel.js` is the copy you committed and that the guard passes.**
 - **NOT automatic:** writing the Micwyn entry for a subject the new chapter introduces. The chapter checklist still creates the short entry
   (that is the fallback and stays). To also give a subject a full Micwyn entry, follow the steps below. Only subjects with a Micwyn entry
   and a mapping show the full text; every other subject shows the short one, which is fine.
@@ -19,7 +34,7 @@ chapter page the same day. Read this whole file before writing or editing a Micw
 
 ## Which subjects get a full entry
 
-Do not write one for every name. Write one when the chapter you are shipping makes the subject central (a person, place or Hebrew word
+This paragraph is about ENCYCLOPEDIA names; every new Hebrew or Aramaic dictionary word gets one (the queue, above). Do not write one for every name. Write one when the chapter you are shipping makes the subject central (a person, place or Hebrew word
 that readers will click), and when you can source every claim. The 20 done so far: Aaron, Joshua, Eleazar, Phinehas, Isaac, Jacob,
 Abraham, Balaam, Joseph, Moses, and (added 12-06, converting older short entries) Esau, Terah, Nahor, then the most-linked subjects: Jesus (4193), David (4194), Jehovah (4195), Paul (4196), Philistines (4197), then Pharisees (4199), Saul (4200), Judah (4201), Peter (4202), Solomon (4203), then Amorites (4205), Benjamin (4206), Reuben (4207), Timothy (4208), John the Baptist (4209), then Elijah (4213), Gad (4210), Ammon (4212), Satan (3284, an older entry mapped as it stood), Samuel (4214), then Ephraim and Manasseh (4215), Hittites (4216), Joab (4217), Amalek (4218), Pharaoh of the Exodus (4219); brit, torah, emet, tamim, qadosh, qanna, ed, chok, sefer, yam-suf. Check
 `functions/_lib/mt_entries.js` in the agorai repo for the current list before starting.
@@ -685,7 +700,8 @@ Ids 4499-4518; map-only: nathan->4426, pilate->4400, zadok->4403. Examples: phin
 ## Tracking (GoatCounter on mistertranslation)
 
 `ref-panel.js` sends events at `refpanel/<event>/<kind>/<slug>`: `open`, `shown-micwyn`, `shown-own`, `end` (scrolled to the bottom),
-`to-micwyn-top`, `to-micwyn-end`, `to-micwyn-foot`, `short-entry`. A re-check of the numbers was planned for about 2026-12-27: opens vs
+`to-micwyn-top`, `to-micwyn-end`, `to-micwyn-foot`, `short-entry`. Since 12-14 dictionary words fire `shown-own-first` and
+`to-micwyn-own` instead of `shown-micwyn`, so count those separately at the ~12-27 check. A re-check of the numbers was planned for about 2026-12-27: opens vs
 `end` vs click-throughs, to decide whether a truncated entry with a "continue on Micwyn" button would do better than the full panel.
 
 ## Known loose ends (2026-12-06)
@@ -752,3 +768,35 @@ nasi shuv minchah olah chattat avon pesha nefesh ruach sheol darash nacham chere
 - Link traps seen: the verb "lead" links to the metal; "earth" and "sun" in quotations link to astronomy; a heading
   holding "soul" or "Israel" gets a link. `dhead.nolink()` lists the quotation fixes; reword headings and "lead".
 - The side panel is a short card: keep the first paragraph self-contained and the `## At a glance` table in every entry.
+
+## Dictionary batch 3 (2026-12-15): 20 Hebrew words (threads 6531, 6537-6560, map 142)
+
+mashiach nagid malakh shevet qeren karat shaal chazaq aman emunah tsalach kaphar shelamim bamah selah shaar ashrei berakhah chamas ratson. 55 of 3,138 done.
+Builders: `tools/micwyn_entries/dictionary/b3_g1..g4_build.py` (copy `head/common/dhead/vmap/lemma/ld/sef.py` beside them; run without `-I` so `ld` imports).
+
+- **Check every quotation before publishing**: `qcheck.py` asserts each quoted string before an `«mt:»` cite is inside that verse's MT wording.
+  An advisor read found unsupported sentences the build did not catch ("oldest use", "commonest use", a claim a lexicon never made),
+  so state only what the cited source says and say "also"/"often" rather than superlatives.
+- **Sefaria's BDB is incomplete for some words**: kaphar (only the root note and the pitch verb), berakhah (only two place names; the
+  blessing sense is in the entry for the verb `ברך`, cited through `cites={'bdb': ...}`) and ashrei (the entry is cut off). Source
+  those from Klein and Jastrow and do not cite BDB for what it does not show.
+- **Autolinks come at publish time**: publish one canary (chamas), `curl -sL https://micwyn.com/t/<id>/<slug>-hebrew-word` and list the `/t/` links.
+  Quotations with earth, soul, iron, sun, silver, gold were linked to those topics; `dhead.nolink()` now covers them. Names (Moses, Israel,
+  Jerusalem) and "anointed" are accepted. A non-quoted "earth" in an opening line also links: reword it.
+- **English-word collisions** (checked against the English `words` table): aman, karat, chamas and shaal are other things in English
+  (a surname, a gold measure, a plural, a tree) and get `at: "<name>-hebrew"`; berakhah, emunah, nagid, selah and mashiach are the same
+  word and keep the plain address like chesed and nefesh.
+- Two verses MT has not translated were never quoted (Isaiah 45:1, 2 Kings 20:5 and others); `verses.py` crashes on a missing chapter page, so run each chapter separately.
+
+## Dictionary batch 4 (2026-12-16): 20 Hebrew words (threads 6742-6761)
+
+tsava massa moed cherpah riv chayil anav qinah padah yare zakhar beliyaal matteh tzedaqah tsedeq kaved musar mitzvah almanah zevach. 75 of 3,138 done.
+Builders: `tools/micwyn_entries/dictionary/b4_g1..g4_build.py` (same helpers as batch 3). `qcheck.py` now globs `b4_g*_build.py`; change the glob per batch.
+
+- **An advisor read before publishing caught real errors again**: an Isaiah 31:4 paraphrase the verse did not say (the verse text is cut at about 420 characters by `vq.py`; read the whole verse with `verses.py`),
+  a *tsedeq* verse filed under *tzedaqah* (Isaiah 45:8 "let the skies pour down righteousness" is *tsedeq* in BDB), singular verses filed under a plural heading, and a lexicon quotation that was not in the source text.
+  Second checks worth keeping: every quoted string cited to «bdb»/«klein»/«jastrow» must be a substring of the gathered `w_<slug>.txt`; list every «mt:» cite that has no checked quotation.
+- **New nolink phrases** (dhead.py): the meek/humble of the earth, from all the earth, burden of earth, one nation in the earth, redeem my soul, the heavens and the earth were finished, the sun of righteousness, with silver / with gold, keeps his soul.
+  Canary was tsava; only names, "Bible" and the topics anointed, planet and thanksgiving linked, all accepted.
+- **English-word collisions**: massa (a form of "master"), moed (the Mishnah order), musar (an obsolete musette player), yare (an old English adjective) and zakhar (a Russian given name) get `at: "<name>-hebrew"`; qinah (alternative form of kinnah) and mitzvah (the borrowed word, same meaning) keep the plain address.
+- Where MT has no page for a book or verse (Job, Amos, Jeremiah 35, Numbers 1, Judges 4:2), the verse was never quoted.

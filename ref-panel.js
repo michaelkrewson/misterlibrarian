@@ -8,6 +8,10 @@
 // back in the panel. Micwyn answers at /api/ref-entry; a subject with no Micwyn entry yet (404), or
 // Micwyn not answering, shows this site's own short entry (ency/<slug>.html, dict/<slug>.html).
 //
+// DICTIONARY words are different (2026-12-14, Michael's call). This site's dictionary entry says why the chapters translate
+// the word as they do; Micwyn's says what the word means. So the panel shows OURS whole, with a button to Micwyn's page.
+// Never shorten or replace this site's dictionary pages. The short card above is for Encyclopedia subjects.
+//
 // English chapter pages only (build.py _refpanel_tag). Places go to the atlas as before (their links
 // are atlas/<slug>.html, not caught here). Ctrl/Cmd/middle click, and the panel's own "Short entry"
 // link, still open the old page.
@@ -182,16 +186,19 @@
   }
 
   // Fallback: this site's own short entry, from its page.
-  function showOwn(kind, slug, shortHref, name) {
+  function showOwn(kind, slug, shortHref, name, fullHref, ifMissing) {
     var page = (kind === "ency" ? "ency/" : "dict/") + slug + ".html";
     return fetch(page).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (txt) {
       var doc = new DOMParser().parseFromString(txt, "text/html");
       var card = doc.querySelector(kind === "ency" ? ".eentry" : ".dentry");
       if (!card) throw 0;
       var head = card.querySelector(".ehead,.dhead");
-      titleEl.textContent = head ? head.textContent.trim() : name;
+      // A dictionary head holds the term, the Hebrew and the transliteration: English leads, Hebrew sits beneath.
+      // Only for a word with a Micwyn entry (fullHref): other heads (Greek above all) keep their whole heading.
+      var term = fullHref && head && head.querySelector(".dterm"), heb = fullHref && head && head.querySelector(".dheb");
+      titleEl.textContent = term ? term.textContent.trim() : head ? head.textContent.trim() : name;
       if (head) head.remove();
-      subEl.textContent = kind === "ency" ? "Encyclopedia" : "Dictionary";
+      subEl.textContent = (kind === "ency" ? "Encyclopedia" : "Dictionary") + (heb ? " · " + heb.textContent.trim() : "");
       bodyEl.innerHTML = "";
       // Links inside the entry are relative to ency/ or dict/; point them at the right page from here.
       card.querySelectorAll("a[href]").forEach(function (a) {
@@ -200,8 +207,19 @@
       });
       var root = clean(card.innerHTML);
       while (root.firstChild) bodyEl.appendChild(root.firstChild);
-      foot([["Open the entry's page", shortHref]]);
-    }).catch(function () { location.href = shortHref; });
+      var links = [["Open the entry's page", shortHref]];
+      if (fullHref) {
+        var more = document.createElement("p");
+        more.className = "rp-more";
+        more.innerHTML = '<a class="rp-go" target="_blank" rel="noopener">Read the full dictionary entry on Micwyn ↗</a>';
+        more.firstChild.href = fullHref;
+        more.firstChild.addEventListener("click", function () { track("to-micwyn-own"); });
+        bodyEl.appendChild(more);
+        links.unshift(["Full entry on Micwyn ↗", fullHref, true, "to-micwyn-own"]);   // the foot stays in view over a long entry
+      }
+      bodyEl.scrollTop = 0;
+      foot(links);
+    }).catch(function () { if (ifMissing) ifMissing(); else location.href = shortHref; });
   }
 
   function load(kind, slug, shortHref, name) {
@@ -213,10 +231,11 @@
     cur = kind + "/" + slug;
     track("open");
     var key = kind + ":" + slug;
-    var got = cache[key] || (cache[key] = fetch(API + "?kind=" + kind + "&slug=" + encodeURIComponent(slug) + "&lang=en")
+    var got = cache[key] || (cache[key] = fetch(API + "?kind=" + kind + "&slug=" + encodeURIComponent(slug) + "&lang=en&v=2")
       .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }));
     got.then(function (d) {
-      if (d && d.html) { track("shown-micwyn"); showMicwyn(d, shortHref); }
+      if (d && d.html && kind === "dict") { track("shown-own-first"); showOwn(kind, slug, shortHref, name, d.url, function () { showMicwyn(d, shortHref); }); }
+      else if (d && d.html) { track("shown-micwyn"); showMicwyn(d, shortHref); }
       else { track("shown-own"); delete cache[key]; showOwn(kind, slug, shortHref, name); }
     });
   }
