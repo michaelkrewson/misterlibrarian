@@ -78593,3 +78593,21 @@ CHAPTER_ART["ezra2"] = [dict(
     note_es='&#9888; No es una imagen de las ofrendas del 538 a.&nbsp;C. El museo cataloga esta pieza como un d&aacute;rico con el rey, la moneda persa que el hebreo llama <em>darkemon</em> en <a href="ezra-2.es.html#v2-69">Esdras 2:69</a>, y la fecha en el siglo IV a.&nbsp;C., mucho despu&eacute;s del registro. La fotograf&iacute;a en blanco y negro no muestra el metal.',
     license='CC0',
     source_url='https://commons.wikimedia.org/wiki/File:Daric_with_king_MET_me_52_127_1.jpg')]
+
+# --- Psalms 115 --------------------------------------------------------------------------------------------
+CHAPTER_ART["psalms115"] = [dict(
+    file="lairesse-jeroboam-golden-calf.jpg",
+    title="King Jeroboam Making Sacrifice to the Golden Calf (Jeroboam's Sin)", title_es="El rey Jeroboam ofrece sacrificio al becerro de oro (el pecado de Jeroboam)",
+    artist="Gerard de Lairesse", artist_es="Gerard de Lairesse",
+    year="between 1656 and 1711", year_es="entre 1656 y 1711",
+    location="Statens Museum for Kunst, Copenhagen (KMSsp308)", location_es="Statens Museum for Kunst, Copenhague (KMSsp308)",
+    alt="A grayscale photograph of a crowded oil painting. At the upper left a tall stone column topped by a small calf stands beside a plain building. In the centre a crowned king in a long robe lifts his face and hands toward the calf beside a smoking altar, with a priest at his side, and thick smoke rises at the right. In front a crowd of men, women and children kneels, reaches out or looks on, with jars, baskets and firewood on the ground.",
+    alt_es="Una fotograf&iacute;a en escala de grises de una pintura al &oacute;leo muy poblada. Arriba a la izquierda una alta columna de piedra coronada por un peque&ntilde;o becerro se alza junto a un edificio sencillo. En el centro un rey coronado, con t&uacute;nica larga, alza el rostro y las manos hacia el becerro junto a un altar humeante, con un sacerdote a su lado, y a la derecha sube un humo espeso. Delante, una multitud de hombres, mujeres y ni&ntilde;os se arrodilla, extiende las manos o mira, con jarras, cestas y le&ntilde;a en el suelo.",
+    note="Verses 4&ndash;8. A Dutch painter&rsquo;s picture of Jeroboam&rsquo;s sacrifice to the golden calf (1 Kings 12&ndash;13), made centuries after the psalm. The psalm itself names no scene; the painting shows what it describes, a gold image raised up and a crowd turned toward it, and the figures at the altar who, in the psalm&rsquo;s words, become like what they made.",
+    note_es="Vers&iacute;culos 4&ndash;8. La imagen que un pintor holand&eacute;s hizo del sacrificio de Jeroboam al becerro de oro (1 Reyes 12&ndash;13), siglos despu&eacute;s del salmo. El salmo mismo no nombra ninguna escena; la pintura muestra lo que &eacute;l describe, una imagen de oro alzada y una multitud vuelta hacia ella, y las figuras junto al altar que, en palabras del salmo, llegan a ser como lo que hicieron.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:Gerard_de_Lairesse,_Jeroboam_ofrer_til_guldkalven,_,_KMSsp308,_Statens_Museum_for_Kunst.jpg",
+)]
+CHRON_CHAPTERS["psalms115"] = dict(era='monarchy',
+    when='&ldquo;Not to us, Jehovah, not to us&rdquo;: eighteen verses. The glory goes to Jehovah&rsquo;s name; the nations ask where their God is, and the answer is a God in the heavens who has done what he pleased, set against idols of silver and gold that cannot speak, see, hear or walk. Three groups are told to trust, a blessing is promised, the heavens are Jehovah&rsquo;s, the dead do not praise, and the living will.',
+    clock='The psalm has no heading and gives no date. It is one of the Hallel psalms, 113 to 118, sung at the festivals, and it speaks of the houses of Israel and of Aaron and of those who fear Jehovah; the text gives no occasion. It is filed here under the monarchy, which is a shelving choice and not a claim the text makes. Its verse numbers are the same as the Hebrew.')
