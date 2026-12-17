@@ -79368,3 +79368,82 @@ CHRON_CHAPTERS["job7"] = dict(era='patriarchs',
     when='Job turns from the friends to God: life is a term of service for a hired worker, with months of emptiness and nights of tossing, and his days are swifter than a weaver&rsquo;s shuttle. My life is wind; the eye that sees me will not see me. He will not hold back his mouth. Am I the sea, or a sea-beast, that you set a guard over me? What is a mortal, that you attend to him every morning? Watcher of mankind, why have you made me your target? You will seek me, and I will not be.',
     clock='Undated. The book gives no date and names no king; this is Job&rsquo;s answer to the first speech of Eliphaz.')
 ART_SKIPPED['job7'] = ("Checked the site's own art folder on 2026-12-17; Wikimedia Commons was not searched for this chapter. The Job plates already on the site illustrate the visions and the heavenly court, and none shows what this chapter says (a weaver's shuttle, a sea held behind doors, a man set up as a target). No image is recorded here.")
+
+# --- Amos 6 ------------------------------------------------------------------------------------------------
+def _A6(es, v=1, t=None):
+    return '<a href="amos-6.%shtml#v6-%d">%s</a>' % ('es.' if es else '', v, t or '%s 6:%d' % ('Am&oacute;s' if es else 'Amos', v))
+
+_dict155_en('hoy', old='this one and Amos 6:1 (not yet on these pages)', new='this one and ' + _A6(False, 1) + ' (now on these pages)')
+_dict155_es('hoy', old='este y Am&oacute;s 6:1 (todav&iacute;a no en estas p&aacute;ginas)', new='este y ' + _A6(True, 1) + ' (ya en estas p&aacute;ginas)')
+_dict155_en('has', old='Amos 6:10 and 8:3 (not yet on these pages)', new=_A6(False, 10) + ' (now on these pages) and Amos 8:3 (not yet on these pages)')
+_dict155_es('has', old='Am&oacute;s 6:10 y 8:3 (todav&iacute;a no en estas p&aacute;ginas)', new=_A6(True, 10) + ' (ya en estas p&aacute;ginas) y Am&oacute;s 8:3 (todav&iacute;a no en estas p&aacute;ginas)')
+_dict155_en('shaanan', old='Jeremiah 46:27 and 48:11, Amos 6:1 and Job 12:5 (none of these five yet on these pages)', new='Jeremiah 46:27 and 48:11 and Job 12:5 (none of these four yet on these pages), and ' + _A6(False, 1) + ' (now on these pages)')
+_dict155_es('shaanan', old='Jeremías 46:27 y 48:11, Amós 6:1 y Job 12:5 (ninguno de estos cinco todavía en estas páginas)', new='Jeremías 46:27 y 48:11 y Job 12:5 (ninguno de estos cuatro todavía en estas páginas), y ' + _A6(True, 1) + ' (ya en estas páginas)')
+_dict155_en('marbeq', old='(Amos 6:4), and Malachi', new='(' + _A6(False, 4) + '), and Malachi')
+_dict155_en('marbeq', old='Jeremiah 46:21 and Amos 6:4 are not yet on these pages.', new='Jeremiah 46:21 is not yet on these pages, and Amos 6:4 is (now on these pages).')
+_dict155_es('marbeq', old='(Amós 6:4), y el', new='(' + _A6(True, 4) + '), y el')
+_dict155_es('marbeq', old='Jeremías 46:21 y Amós 6:4 todavía no están en estas páginas.', new='Jeremías 46:21 todavía no está en estas páginas, y Amós 6:4 sí (ya en estas páginas).')
+for _e in ENCYCLOPEDIA:
+    if _e["slug"] == 'calno':
+        assert "the Calneh of Amos 6:2" in _e["desc"]
+        _e["desc"] = _e["desc"].replace("the Calneh of Amos 6:2", "the Calneh of " + _A6(False, 2) + " (now on these pages)")
+_n_, _s_ = ENCYCLOPEDIA_ES['calno']
+assert "la Calne de Am&oacute;s 6:2" in _s_
+ENCYCLOPEDIA_ES['calno'] = (_n_, _s_.replace("la Calne de Am&oacute;s 6:2", "la Calne de " + _A6(True, 2) + " (ya en estas p&aacute;ginas)"))
+
+DICTIONARY.append(('marzeach', 'marzeach', 'מַרזֵחַ', 'marzeach',
+    'A CRY OF REVELRY, OR OF MOURNING &mdash; and so the gathering where it is raised. BDB glosses it &lsquo;cry, cry of joy, revelry&rsquo; and lists &lsquo;mourning cry&rsquo; and &lsquo;perhaps feast cry&rsquo; as the two senses it cannot choose between; Klein gives &lsquo;cry; banquet, revelry&rsquo;. <span data-heb="מרזח">The word stands in two verses of the Hebrew Bible</span>: <em>bet marzeach</em>, the house that Jeremiah is told not to enter (Jeremiah 16:5, not yet on these pages), and here, <em>marzeach seruchim</em>, &lsquo;the revelry of the sprawlers&rsquo; that passes away when they go into exile at the head of the exiles (' + _A6(False, 7) + ', now on these pages). At Amos 6:7 the KJV has &lsquo;banquet&rsquo;, the ASV &lsquo;revelry&rsquo;, the NIV &lsquo;feasting and lounging&rsquo; and the Geneva &lsquo;sorrow&rsquo;, so the versions split on the same two senses.',
+    ('Amos', 6, 7)))
+DICTIONARY_ES['marzeach'] = ('marzeach',
+    'UN GRITO DE JARANA, O DE DUELO &mdash; y as&iacute; la reuni&oacute;n donde se alza. BDB lo glosa &laquo;grito, grito de alegr&iacute;a, jarana&raquo; y da &laquo;grito de duelo&raquo; y &laquo;quiz&aacute; grito de fiesta&raquo; como los dos sentidos entre los que no puede escoger; Klein da &laquo;grito; banquete, jarana&raquo;. <span data-heb="מרזח">La palabra est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>: <em>bet marzeach</em>, la casa en la que Jerem&iacute;as recibe la orden de no entrar (Jerem&iacute;as 16:5, todav&iacute;a no en estas p&aacute;ginas), y aqu&iacute;, <em>marzeach seruchim</em>, &laquo;la jarana de los que se arrellanan&raquo; que pasa cuando van al destierro a la cabeza de los desterrados (' + _A6(True, 7) + ', ya en estas p&aacute;ginas). En Am&oacute;s 6:7 la RV 1909 tiene &laquo;clamor&raquo;, la RV60 &laquo;duelo&raquo;, la NVI &laquo;banquete&raquo; y la TNM &laquo;jarana&raquo;, de modo que las versiones se reparten entre los dos sentidos.')
+
+ENCYCLOPEDIA.append({'slug': 'karnaim', 'name': 'Karnaim', 'kind': 'place', 'aliases': ['Karnaim', 'Karnayim', 'Ashteroth-karnaim'], 'coords': None,
+    'approx': True, 'modern': 'location not settled; reported, not verified',
+    'refs': [('Amos', 6, 13), ('Genesis', 14, 5)], 'videos': [],
+    'desc': 'A place name, or a dual noun meaning &lsquo;two horns&rsquo;: the same consonants spell both. As a town it stands in Genesis, in the name Ashteroth-karnaim, where Chedorlaomer strikes the Rephaim (<a href="genesis-14.html#v14-5">Genesis 14:5</a>, now on these pages). In ' + _A6(False, 13) + ' (now on these pages) the people who rejoice &lsquo;in a thing of nothing&rsquo; ask whether they have not taken <em>karnayim</em> by their own strength: the NIV reads the town (&lsquo;take Karnaim&rsquo;, beside &lsquo;the conquest of Lo Debar&rsquo;) and the KJV the horns (&lsquo;taken to us horns&rsquo;). This translation prints the words and says so in the note. &#9888; The site of the town is not settled and is not asserted here.'})
+ENCYCLOPEDIA_ES['karnaim'] = ('Carnaim', 'Un nombre de lugar, o un sustantivo dual que significa &laquo;dos cuernos&raquo;: las mismas consonantes escriben ambos. Como pueblo est&aacute; en G&eacute;nesis, en el nombre Astarot-carnaim, donde Quedorlaomer golpea a los refa&iacute;tas (<a href="genesis-14.es.html#v14-5">G&eacute;nesis 14:5</a>, ya en estas p&aacute;ginas). En ' + _A6(True, 13) + ' (ya en estas p&aacute;ginas) los que se alegran &laquo;en cosa de nada&raquo; preguntan si no han tomado <em>karnayim</em> con su propia fuerza: la NVI lee el pueblo (&laquo;Carnayin&raquo;, junto a &laquo;la conquista de Lo Debar&raquo;) y la RV 1909 y la RV60 evitan los cuernos (&laquo;nos hemos adquirido potencia&raquo;, &laquo;hemos adquirido poder&raquo;). Esta traducci&oacute;n imprime las palabras y lo dice en la nota. &#9888; El sitio del pueblo no est&aacute; resuelto y aqu&iacute; no se afirma.')
+
+for _slug, _v, _en, _es in (
+    ('shaanan', 1, '&lsquo;woe to the ones at ease in Zion&rsquo;, and again <em>sha&rsquo;anan</em> in the plural, with the one cry <em>hoy</em>', '&laquo;ay de los que est&aacute;n tranquilos en Si&oacute;n&raquo;'),
+    ('goy', 1, '&lsquo;the named ones of the first of the nations&rsquo;, and at verse 14 &lsquo;I am raising up against you a nation&rsquo;, unnamed', '&laquo;los nombrados del primero de las naciones&raquo;, y en el vers&iacute;culo 14 &laquo;yo levanto contra ustedes una naci&oacute;n&raquo;, sin nombre'),
+    ('chamas', 3, '&lsquo;bring the seat of violence near&rsquo;, said to the ones who put the evil day far away', '&laquo;acercan el asiento de la violencia&raquo;, dicho a los que alejan el d&iacute;a malo'),
+    ('shen', 4, '&lsquo;beds of ivory&rsquo;', '&laquo;camas de marfil&raquo;'),
+    ('nevel', 5, '&lsquo;who strum at the sound of the harp&rsquo;', '&laquo;que rasguean al son del arpa&raquo;'),
+    ('shemen', 6, '&lsquo;the first of the oils&rsquo;', '&laquo;lo primero de los aceites&raquo;'),
+    ('shever', 6, '&lsquo;they are not sickened by the breaking of Joseph&rsquo;', '&laquo;no se enferman por el quebrantamiento de Jos&eacute;&raquo;'),
+    ('gaon', 8, '&lsquo;I loathe the pride of Jacob&rsquo;', '&laquo;aborrezco el orgullo de Jacob&raquo;'),
+    ('armon', 8, '&lsquo;and I hate his citadels&rsquo;', '&laquo;y odio sus ciudadelas&raquo;'),
+    ('nefesh', 8, '&lsquo;the Lord Jehovah has sworn by his own soul&rsquo;', '&laquo;el Se&ntilde;or Jehov&aacute; ha jurado por su propia alma&raquo;'),
+    ('dod', 10, '&lsquo;his uncle will lift him up&rsquo;, the one who burns him', '&laquo;lo levantar&aacute; su t&iacute;o&raquo;, el que lo quema'),
+    ('bayit', 11, '&lsquo;the great house&rsquo; struck into fragments, &lsquo;and the little house&rsquo; into cracks', '&laquo;la casa grande&raquo; hecha fragmentos y &laquo;la casa peque&ntilde;a&raquo; hecha grietas'),
+    ('sela', 12, '&lsquo;do horses run on a crag?&rsquo;', '&laquo;&iquest;corren los caballos sobre la pe&ntilde;a?&raquo;'),
+    ('sus', 12, '&lsquo;do horses run on a crag?&rsquo;', '&laquo;&iquest;corren los caballos sobre la pe&ntilde;a?&raquo;'),
+    ('laanah', 12, '&lsquo;the fruit of righteousness into wormwood&rsquo;', '&laquo;el fruto de la justicia en ajenjo&raquo;'),
+    ('rosh-poison', 12, '&lsquo;you have turned justice into poison&rsquo;', '&laquo;han convertido el derecho en veneno&raquo;'),
+    ('qeren', 13, '&lsquo;have we not by our own strength taken horns for ourselves?&rsquo;', '&laquo;&iquest;no hemos tomado cuernos para nosotros con nuestra propia fuerza?&raquo;'),
+    ('aravah', 14, '&lsquo;to the brook of the Arabah&rsquo;, the far end of the oppressor&rsquo;s line', '&laquo;hasta el torrente del Arab&aacute;&raquo;, el extremo de la l&iacute;nea del opresor'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _A6(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _A6(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _v, _en, _es in (
+    ('zion', 1, '&lsquo;woe to the ones at ease in Zion&rsquo;, set in one line with the mountain of Samaria', '&laquo;ay de los que est&aacute;n tranquilos en Si&oacute;n&raquo;, puesta en una misma l&iacute;nea con el monte de Samaria'),
+    ('samaria', 1, '&lsquo;and to those who feel secure on the mountain of Samaria&rsquo;', '&laquo;y de los que se sienten seguros en el monte de Samaria&raquo;'),
+    ('calno', 2, '&lsquo;cross over to Calneh and see&rsquo;', '&laquo;pasen a Calné y vean&raquo;'),
+    ('hamath', 2, '&lsquo;Hamath the great&rsquo;, and at verse 14 &lsquo;from Lebo-hamath to the brook of the Arabah&rsquo;', '&laquo;Hamat la grande&raquo;, y en el vers&iacute;culo 14 &laquo;desde Lebo-hamat hasta el torrente del Arab&aacute;&raquo;'),
+    ('gath', 2, '&lsquo;go down to Gath of the Philistines&rsquo;, a city missing from the oracle of Amos 1:6&ndash;8', '&laquo;bajen a Gat de los filisteos&raquo;, una ciudad que falta en el or&aacute;culo de Am&oacute;s 1:6&ndash;8'),
+    ('lo-debar', 13, '&lsquo;you who rejoice in a thing of nothing&rsquo;, which may also be read as Lo-debar', '&laquo;ustedes que se alegran en cosa de nada&raquo;, que tambi&eacute;n puede leerse como Lo-debar'),
+    ('jeroboam-ii', 14, '&lsquo;from Lebo-hamath to the brook of the Arabah&rsquo;, the two ends of the border he restored, given here to the oppressor', '&laquo;desde Lebo-hamat hasta el torrente del Arab&aacute;&raquo;, los dos extremos de la frontera que &eacute;l restaur&oacute;, dados aqu&iacute; al opresor'),
+    ('arabah', 14, '&lsquo;to the brook of the Arabah&rsquo;', '&laquo;hasta el torrente del Arab&aacute;&raquo;'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _A6(False, _v) + ' (now on these pages): ' + _en + '.')
+    if _slug in ENCYCLOPEDIA_ES:
+        _ency155_es(_slug, add=' &#11088; ' + _A6(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHRON_CHAPTERS["amos6"] = dict(era='monarchy',
+    when='A woe to the comfortable of Zion and Samaria: a look at three cities, beds of ivory, lambs and calves, music like David&rsquo;s, wine from bowls and the first of the oils, and no grief for the breaking of Joseph. An oath by his own soul against the pride of Jacob; ten men left in one house and dying; a relative with the bones, and &lsquo;Hush!&rsquo;. Two questions about horses on a crag and oxen, justice turned to poison, a boast in a thing of nothing, and a nation raised up to oppress them from Lebo-hamath to the brook of the Arabah.',
+    clock='&asymp;760 BC, the same reign-dates as Amos 1 to 5: Uzziah in Judah and Jeroboam II in Israel, two years before the earthquake. The date comes from the book&rsquo;s opening verse and not from this chapter; the line &lsquo;from Lebo-hamath to the Arabah&rsquo; is the same one that 2 Kings 14:25 gives for the border Jeroboam II restored.')
+
+ART_SKIPPED['amos6'] = ("No Commons search was run for this chapter, and none of the images already on the site was checked against it. The site does hold Assyrian ivories from Nimrud, but they are carvings of sphinxes and not beds or furniture, and nothing in them says anything about this chapter's lambs, bowls or houses. No image is recorded here.")
+
+ENCYCLOPEDIA_ES['jeroboam-ii'] = ('Jeroboam II', 'Rey de Israel durante cuarenta y un a&ntilde;os (aproximadamente 793-753 a.&nbsp;C.) y el gobernante bajo el cual predicaron Am&oacute;s y Oseas. 2 Reyes 14:23-29 le dedica cuatro vers&iacute;culos: hizo lo malo, y restaur&oacute; los l&iacute;mites de Israel desde Lebo-hamat hasta el mar del Arab&aacute; &mdash;lo m&aacute;s grande que el reino del norte lleg&oacute; a ser. Esa combinaci&oacute;n es todo el escenario de Am&oacute;s: un pa&iacute;s rico, en expansi&oacute;n y victorioso en la guerra, al que se le dice que est&aacute; acabado. &#9888; No debe confundirse con JEROBOAM HIJO DE NEBAT, el rey muy distinto que parti&oacute; el reino dos siglos antes y puso los becerros en Bet-el y en Dan; este es su sucesor lejano, y la Biblia los distingue solo por el patron&iacute;mico: &laquo;hijo de Joas&raquo;. &#11088; ' + _A6(True, 14) + ' (ya en estas p&aacute;ginas): &laquo;desde Lebo-hamat hasta el torrente del Arab&aacute;&raquo;, los dos extremos de la frontera que &eacute;l restaur&oacute;, dados aqu&iacute; al opresor.')
