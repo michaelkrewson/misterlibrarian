@@ -78094,3 +78094,75 @@ CHRON_CHAPTERS["isa59"] = dict(era='return',
     clock='&#9888; Disputed as for chapters 56 to 66: the setting is read from the book&rsquo;s own sequence, as a prophet speaking to a community back in the land, and the critical reading dates it after the return while the traditional reading keeps it with Isaiah himself. The chapter names no king and no date.')
 
 ART_SKIPPED['isa59'] = ("Searched Wikimedia Commons on 2026-12-17 for an engraving of the armor of God or a breastplate and helmet (verse 17), for viper eggs or a spider&rsquo;s web in an old print (verses 5 and 6), and for Isaiah illustrations. The hits were scans of old books, modern photographs of a spider web, a viper egg and a military aircraft, and generic portraits of the prophet Isaiah; none shows anything the chapter describes. No image is recorded here.")
+
+
+# --- Isaiah 63 -------------------------------------------------------------
+def _I63(es, v):
+    return '<a href="isaiah-63.%shtml#v63-%d">%s 63:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
+
+DICTIONARY.append(('chamutz', 'chamutz', 'חָמוּץ', 'chamutz', 'RED, STAINED &mdash; a word Klein lists as a hapax, found only in ' + _I63(False, 1) + ', of the garments of the figure who comes from Edom: <em>chamutz begadim</em>, &lsquo;stained garments&rsquo;. <span data-heb="חמוץ בגדים">The words <em>chamutz begadim</em> stand in one verse of the Hebrew Bible</span>. It is not the <em>chamots</em> of <a href="isaiah-1.html#v1-17">Isaiah 1:17</a>, &lsquo;the oppressed&rsquo;, which Klein also lists as a hapax, and BDB&rsquo;s verb <em>chamets</em> covers both being sour and being red. The versions agree on the picture and not on the word: the KJV, ASV and Douay have &lsquo;dyed garments&rsquo;, the Geneva &lsquo;red garments&rsquo;, the NIV &lsquo;garments stained crimson&rsquo; and the NWT 1984 &lsquo;garments of glowing colors&rsquo;. The next verse asks why the clothing is <em>adom</em>, &lsquo;red&rsquo;, a sound like <em>Edom</em>.', ('Isaiah', 63, 1)))
+DICTIONARY_ES['chamutz'] = ('chamutz', 'ROJO, TE&Ntilde;IDO &mdash; una palabra que Klein registra como h&aacute;pax, hallada solo en ' + _I63(True, 1) + ', de las ropas de la figura que viene de Edom: <em>chamutz begadim</em>, &laquo;vestidos te&ntilde;idos&raquo;. <span data-heb="חמוץ בגדים">Las palabras <em>chamutz begadim</em> est&aacute;n en un vers&iacute;culo de la Biblia hebrea</span>. No es el <em>chamots</em> de <a href="isaiah-1.es.html#v1-17">Isa&iacute;as 1:17</a>, &laquo;el oprimido&raquo;, que Klein tambi&eacute;n registra como h&aacute;pax, y el verbo <em>chamets</em> de BDB abarca tanto estar agrio como estar rojo. Las versiones coinciden en la imagen y no en la palabra: la RV 1909 tiene &laquo;vestidos bermejos&raquo;, la RV60 &laquo;vestidos rojos&raquo;, la NVI &laquo;ropas te&ntilde;idas de rojo&raquo; y la TNM 1987 &laquo;prendas de vestir de colores relumbrantes&raquo;. El vers&iacute;culo siguiente pregunta por qu&eacute; la ropa es <em>adom</em>, &laquo;roja&raquo;, un sonido como <em>Edom</em>.')
+
+for _slug, _en, _es in [
+    ('purah', ' &#11088; ' + _I63(False, 3) + ' (now on these pages): &lsquo;I have trodden the winepress alone&rsquo;; Klein says <em>nitsham</em>, what spatters, is the juice of the grapes and, figuratively, blood, found only at verses 3 and 6.',
+              ' &#11088; ' + _I63(True, 3) + ' (ya en estas p&aacute;ginas): &laquo;He pisado el lagar yo solo&raquo;; Klein dice que <em>nitsham</em>, lo que salpica, es el jugo de las uvas y, en sentido figurado, la sangre, hallado solo en los vers&iacute;culos 3 y 6.'),
+    ('hitappeq', ' &#11088; ' + _I63(False, 15) + ' (now on these pages): the zeal and compassions of Jehovah &lsquo;are restrained toward me&rsquo; (ASV), the same verb as Joseph&rsquo;s at <a href="genesis-43.html#v43-31">Genesis 43:31</a>; <a href="isaiah-64.html#v64-12">Isaiah 64:12</a> asks it of Jehovah again.',
+                 ' &#11088; ' + _I63(True, 15) + ' (ya en estas p&aacute;ginas): el celo y las compasiones de Jehov&aacute; se han &laquo;restringido&raquo; para con el que ora (TNM 1987), el mismo verbo que el de Jos&eacute; en <a href="genesis-43.es.html#v43-31">G&eacute;nesis 43:31</a>; <a href="isaiah-64.es.html#v64-12">Isa&iacute;as 64:12</a> se lo pregunta otra vez a Jehov&aacute;.'),
+    ('nazal', ' &#11088; ' + _I63(False, 19) + ': <em>harim nazollu</em>, &lsquo;the mountains flowed&rsquo;, the last line of the Hebrew chapter (English Isaiah 64:1); the KJV has &lsquo;flow down&rsquo; and the ASV &lsquo;quake&rsquo;.',
+              ' &#11088; ' + _I63(True, 19) + ': <em>harim nazollu</em>, &laquo;los montes fluyeron&raquo;, la &uacute;ltima l&iacute;nea del cap&iacute;tulo hebreo (Isa&iacute;as 64:1 en espa&ntilde;ol); la RV 1909 tiene &laquo;se escurriesen los montes&raquo;.'),
+    ('naqam', ' &#11088; ' + _I63(False, 4) + ' (now on these pages): &lsquo;a day of vengeance was in my heart, and the year of my redeemed had come&rsquo;, the pair of <a href="isaiah-34.html#v34-8">Isaiah 34:8</a> and <a href="isaiah-61.html#v61-2">61:2</a>.',
+              ' &#11088; ' + _I63(True, 4) + ' (ya en estas p&aacute;ginas): &laquo;un d&iacute;a de venganza estaba en mi coraz&oacute;n, y el a&ntilde;o de mis redimidos hab&iacute;a llegado&raquo;, la pareja de <a href="isaiah-34.es.html#v34-8">Isa&iacute;as 34:8</a> y <a href="isaiah-61.es.html#v61-2">61:2</a>.'),
+    ('goel', ' &#11088; ' + _I63(False, 16) + ' (now on these pages): &lsquo;our Redeemer from of old is your name&rsquo;, said by those who say Abraham does not know them and Israel does not recognize them.',
+             ' &#11088; ' + _I63(True, 16) + ' (ya en estas p&aacute;ginas): &laquo;nuestro Redentor desde la antig&uuml;edad es tu nombre&raquo;, dicho por los que dicen que Abraham no los conoce ni Israel los reconoce.'),
+    ('zeroa', ' &#11088; ' + _I63(False, 5) + ' and ' + _I63(False, 12) + ' (now on these pages): &lsquo;my own arm saved for me&rsquo;, and the &lsquo;glorious arm&rsquo; that went at the right hand of Moses.',
+              ' &#11088; ' + _I63(True, 5) + ' y ' + _I63(True, 12) + ' (ya en estas p&aacute;ginas): &laquo;mi propio brazo me salv&oacute;&raquo;, y el &laquo;brazo glorioso&raquo; que iba a la diestra de Mois&eacute;s.'),
+    ('samakh', ' &#11088; ' + _I63(False, 5) + ' (now on these pages): &lsquo;my fury, it upheld me&rsquo;, where <a href="isaiah-59.html#v59-16">Isaiah 59:16</a> has &lsquo;his righteousness, it upheld him&rsquo;.',
+               ' &#11088; ' + _I63(True, 5) + ' (ya en estas p&aacute;ginas): &laquo;mi furor, &eacute;l me sostuvo&raquo;, donde <a href="isaiah-59.es.html#v59-16">Isa&iacute;as 59:16</a> tiene &laquo;su justicia, ella lo sostuvo&raquo;.'),
+    ('chemah-fury', ' &#11088; ' + _I63(False, 3) + ', ' + _I63(False, 5) + ' and ' + _I63(False, 6) + ' (now on these pages): the treader of the peoples treads them &lsquo;in my fury&rsquo; and is upheld by it.',
+                    ' &#11088; ' + _I63(True, 3) + ', ' + _I63(True, 5) + ' y ' + _I63(True, 6) + ' (ya en estas p&aacute;ginas): el que pisa a los pueblos los pisa &laquo;en mi furor&raquo; y es sostenido por &eacute;l.'),
+    ('panim', ' &#11088; ' + _I63(False, 9) + ' (now on these pages): <em>malakh panav</em>, &lsquo;the angel of his presence&rsquo; (KJV, ASV, NIV and Douay), literally the angel of his face.',
+              ' &#11088; ' + _I63(True, 9) + ' (ya en estas p&aacute;ginas): <em>malakh panav</em>, &laquo;el ángel de su presencia&raquo; (NVI), literalmente el &aacute;ngel de su rostro.'),
+    ('malakh', ' &#11088; ' + _I63(False, 9) + ' (now on these pages): &lsquo;the angel of his presence saved them&rsquo;, where the NWT 1984 has &lsquo;his own personal messenger&rsquo;.',
+               ' &#11088; ' + _I63(True, 9) + ' (ya en estas p&aacute;ginas): &laquo;el &aacute;ngel de su presencia los salv&oacute;&raquo;, donde la TNM 1987 tiene &laquo;su propio mensajero personal&raquo;.'),
+    ('qodesh', ' &#11088; ' + _I63(False, 10) + ' and ' + _I63(False, 11) + ' (now on these pages): <em>ruach qodsho</em>, &lsquo;his holy spirit&rsquo;, the two verses where the Hebrew Bible has the phrase.',
+               ' &#11088; ' + _I63(True, 10) + ' y ' + _I63(True, 11) + ' (ya en estas p&aacute;ginas): <em>ruach qodsho</em>, &laquo;su santo esp&iacute;ritu&raquo;, los dos vers&iacute;culos donde la Biblia hebrea tiene la frase.'),
+    ('tehom', ' &#11088; ' + _I63(False, 13) + ' (now on these pages): the people led &lsquo;through the deeps&rsquo;, as a horse in the wilderness.',
+              ' &#11088; ' + _I63(True, 13) + ' (ya en estas p&aacute;ginas): el pueblo conducido &laquo;por los abismos&raquo;, como un caballo en el desierto.'),
+    ('miqdash', ' &#11088; ' + _I63(False, 18) + ' (now on these pages): &lsquo;our adversaries have trodden down thy sanctuary&rsquo;, with the verb of verse 6.',
+                ' &#11088; ' + _I63(True, 18) + ' (ya en estas p&aacute;ginas): &laquo;nuestros enemigos han hollado tu santuario&raquo;, con el verbo del vers&iacute;culo 6.'),
+]:
+    _dict155_en(_slug, add=_en); _dict155_es(_slug, add=_es)
+
+for _slug, _en, _es in [
+    ('edom', ' &#11088; ' + _I63(False, 1) + ' (now on these pages): a figure comes &lsquo;from Edom, from Bozrah&rsquo; in garments stained red; the text does not say who he is.',
+             ' &#11088; ' + _I63(True, 1) + ' (ya en estas p&aacute;ginas): una figura viene &laquo;de Edom, de Bosra&raquo; con vestidos teñidos de rojo; el texto no dice quién es.'),
+    ('bozrah', ' &#11088; ' + _I63(False, 1) + ' (now on these pages): the figure with garments stained red comes from Bozrah, as <a href="isaiah-34.html#v34-6">Isaiah 34:6</a> puts Jehovah&rsquo;s sacrifice there.',
+               ' &#11088; ' + _I63(True, 1) + ' (ya en estas p&aacute;ginas): la figura de vestidos te&ntilde;idos de rojo viene de Bosra, como <a href="isaiah-34.es.html#v34-6">Isa&iacute;as 34:6</a> pone all&iacute; el sacrificio de Jehov&aacute;.'),
+    ('moses', ' &#11088; ' + _I63(False, 11) + ' and ' + _I63(False, 12) + ' (now on these pages): the people remember &lsquo;the days of Moses&rsquo; and the arm that went at his right hand.',
+              ' &#11088; ' + _I63(True, 11) + ' y ' + _I63(True, 12) + ' (ya en estas p&aacute;ginas): se recuerdan &laquo;los d&iacute;as de Mois&eacute;s&raquo; y el brazo que iba a su diestra.'),
+    ('abraham', ' &#11088; ' + _I63(False, 16) + ' (now on these pages): &lsquo;Abraham does not know us&rsquo; (ASV, NIV and others: &lsquo;knoweth us not&rsquo;), said in a prayer to Jehovah as Father.',
+                ' &#11088; ' + _I63(True, 16) + ' (ya en estas p&aacute;ginas): &laquo;Abraham no nos conoce&raquo;, dicho en una oraci&oacute;n a Jehov&aacute; como Padre.'),
+]:
+    _ency155_en(_slug, add=_en); _ency155_es(_slug, add=_es)
+
+for _slug, _v in (('edom', 1), ('bozrah', 1), ('moses', 11), ('abraham', 16), ('isaiah', 1)):
+    _hit = [_e for _e in ENCYCLOPEDIA if _e['slug'] == _slug]
+    assert _hit, _slug
+    if ('Isaiah', 63, _v) not in _hit[0]['refs']:
+        _hit[0]['refs'] = list(_hit[0]['refs']) + [('Isaiah', 63, _v)]
+
+CHRON_CHAPTERS["isa63"] = dict(era='exile',
+    when='A figure coming from Edom and Bozrah in garments stained red who says he trod the winepress of the peoples alone; a day of vengeance and a year of his redeemed; the speaker who recalls the steadfast love of Jehovah and the angel of his presence; the rebellion, the grieved holy spirit, and the memory of Moses and the sea; and a prayer &mdash; look down from heaven, you are our Father, why do you make us wander, the sanctuary trampled, if only you would rend the heavens and come down.',
+    clock='Undated. The chapter names no king and no year. A sanctuary has been trampled (verse 18) and the people speak as ones who are no longer ruled as they were; this site files the chapter with the exile, as it does Isaiah 58 and 60, and does not fix the occasion. &#9888; The traditional reading hears the Isaiah of the eighth century, and the critical reading a prophet during or after the exile; the text itself fixes neither.')
+CHAPTER_ART["isa63"] = [dict(
+    file="wierix-christ-in-the-winepress.jpg",
+    title="Christ in the Wine Press", title_es="Cristo en el lagar",
+    artist="Hieronymus Wierix", artist_es="Hieronymus Wierix", year="before 1619", year_es="antes de 1619",
+    location="Metropolitan Museum of Art, New York", location_es="Metropolitan Museum of Art, Nueva York",
+    alt="An engraving of a man in a crown of thorns standing in a large wooden vat of grapes beneath a cross that acts as the beam of a press, with a bearded figure in clouds above turning the screw and angels below catching the flow in a chalice.",
+    alt_es="Grabado de un hombre con corona de espinas de pie en una gran tina de uvas bajo una cruz que hace de viga de un lagar, con una figura barbada entre nubes que gira el tornillo y &aacute;ngeles abajo que recogen el flujo en un c&aacute;liz.",
+    note="A Flemish engraving whose Latin caption quotes verse 3 (&ldquo;I trod the winepress alone&rdquo;) and cites Isaiah 63. It is a later Christian reading of the winepress image, not the picture the verse itself draws: in the Hebrew the one who treads is a warrior coming from Edom whose clothes are stained, and nothing in the chapter mentions a cross or a chalice. The engraver turns the treader into Christ and the press into the cross, a reading of the verse that goes back to the church fathers and that this page does not adopt.",
+    note_es="Grabado flamenco cuya leyenda latina cita el vers&iacute;culo 3 (&laquo;He pisado yo solo el lagar&raquo;) y remite a Isa&iacute;as 63. Es una lectura cristiana posterior de la imagen del lagar, no el cuadro que dibuja el vers&iacute;culo: en el hebreo el que pisa es un guerrero que viene de Edom con la ropa manchada, y nada en el cap&iacute;tulo menciona una cruz ni un c&aacute;liz. El grabador convierte al que pisa en Cristo y el lagar en la cruz, una lectura del vers&iacute;culo que se remonta a los padres de la Iglesia y que esta p&aacute;gina no adopta.",
+    license="CC0",
+    source_url="https://commons.wikimedia.org/wiki/File:Christ_in_the_Wine_Press_MET_DP168503.jpg",
+)]
