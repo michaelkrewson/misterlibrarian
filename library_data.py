@@ -79218,51 +79218,105 @@ CHRON_CHAPTERS["amos4"] = dict(era='monarchy',
     clock='&asymp;760 BC, the same reign-dates as Amos 1 to 3: Uzziah in Judah and Jeroboam II in Israel, two years before the earthquake. The chapter speaks to the northern kingdom (Samaria, Bethel, Gilgal); the date comes from the book&rsquo;s opening verse and not from this chapter.')
 
 ART_SKIPPED['amos4'] = ("Checked the site's own art folder on 2026-12-17; no Commons search was run for this chapter. The images already on the site for Bashan, Sodom and Gilgal do not show anything this chapter says (a woman who says 'bring, that we may drink', hooks, a burning stick snatched from the fire), and no image was found that could be verified as public domain. No image is recorded here.")
-# --- Job 7 --------------------------------------------------------------------------------------------------------
-def _JOB7(es, v=1, txt=None):
-    return '<a href="job-7.%shtml#v7-%d">%s</a>' % ('es.' if es else '', v, txt or ('Job 7:%d' % v))
+# --- Ezra 6 ---------------------------------------------------------------------------------------------------
+def _E6(es, v=1, t=None):
+    return '<a href="ezra-6.%shtml#v6-%d">%s</a>' % ('es.' if es else '', v, t or '%s 6:%d' % ('Esdras' if es else 'Ezra', v))
 
-def _star(slug, en, es):
-    _dict155_en(slug, add=' &#11088; ' + en); _dict155_es(slug, add=' &#11088; ' + es)
+import html as _html6, re as _re6
+def _enc6(s):
+    return _html6.unescape(s).encode('ascii', 'xmlcharrefreplace').decode()
+def _flip6(kind, slug, pat, new):
+    """Rewrite one claim inside an existing library entry; pattern is checked against the unescaped text."""
+    pat = _html6.unescape(pat); n = 0
+    if kind == 'dict_en':
+        for i, e in enumerate(DICTIONARY):
+            if e[0] == slug:
+                s = _html6.unescape(e[4]); s2 = _re6.sub(pat, new, s, count=1); assert s2 != s, (slug, pat)
+                DICTIONARY[i] = e[:4] + (_enc6(s2),) + e[5:]; n += 1
+    elif kind == 'dict_es':
+        a = DICTIONARY_ES[slug]; s = _html6.unescape(a[1]); s2 = _re6.sub(pat, new, s, count=1); assert s2 != s, (slug, pat)
+        DICTIONARY_ES[slug] = (a[0], _enc6(s2)); n += 1
+    elif kind == 'ency_en':
+        for e in ENCYCLOPEDIA:
+            if e['slug'] == slug:
+                s = _html6.unescape(e['desc']); s2 = _re6.sub(pat, new, s, count=1); assert s2 != s, (slug, pat)
+                e['desc'] = _enc6(s2); n += 1
+    elif kind == 'ency_es':
+        a = ENCYCLOPEDIA_ES[slug]; s = _html6.unescape(a[1]); s2 = _re6.sub(pat, new, s, count=1); assert s2 != s, (slug, pat)
+        ENCYCLOPEDIA_ES[slug] = (a[0], _enc6(s2)); n += 1
+    assert n == 1, (kind, slug)
 
-# new Hebrew word
-DICTIONARY.append(('natsar', 'natsar', 'נָצַר', 'natsar', 'TO GUARD, WATCH, KEEP &mdash; the verb of a sentry and of a keeper of a charge, and its participle <em>notser</em> is the one who does the watching. &#9888; It is not a hostile word. <a href="deuteronomy-32.html#v32-10">Deuteronomy 32:10</a> (now on these pages) uses it of Jehovah finding Israel in a desert land: &lsquo;he guarded him as the pupil of his eye&rsquo; (<em>yitsrehu</em>); <a href="psalms-119.html#v119-2">Psalm 119:2</a> (now on these pages) uses the participle of those who &lsquo;keep&rsquo; his testimonies. BDB glosses the verb &lsquo;watch, guard, keep&rsquo;. &#11088; @@J20@@ (now on these pages): <em>notser ha-adam</em>, &lsquo;watcher of mankind&rsquo;, the participle turned on the sufferer, in the one verse of the Hebrew Bible with that phrase. The shelf: &lsquo;watcher of men&rsquo; (ASV), &lsquo;watcher of mankind&rsquo; (TLB), &lsquo;the Observer of mankind&rsquo; (NWT 1984), &lsquo;preserver of men&rsquo; (KJV, Geneva) and &lsquo;keeper of men&rsquo; (Douay); in Spanish, &lsquo;Guarda de los hombres&rsquo; (RV 1909, RV60), &lsquo;vigilante de los mortales&rsquo; (NVI) and &lsquo;el Observador de la humanidad&rsquo; (TNM 1987).'.replace('@@J20@@', _JOB7(False, 20)), ('Deuteronomy', 32, 10)))
-DICTIONARY_ES['natsar'] = ('natsar', 'GUARDAR, VIGILAR, CUSTODIAR &mdash;el verbo de un centinela y de quien guarda un encargo, y su participio <em>notser</em> es el que vigila. &#9888; No es una palabra hostil. <a href="deuteronomy-32.es.html#v32-10">Deuteronomio 32:10</a> (ya en estas p&aacute;ginas) la usa de Jehov&aacute; que encuentra a Israel en una tierra des&eacute;rtica: &laquo;lo guard&oacute; como la ni&ntilde;a de su ojo&raquo; (<em>yitsrehu</em>); <a href="psalms-119.es.html#v119-2">Salmo 119:2</a> (ya en estas p&aacute;ginas) usa el participio de quienes &laquo;guardan&raquo; sus testimonios. BDB define el verbo &laquo;vigilar, guardar, custodiar&raquo;. &#11088; @@J20@@ (ya en estas p&aacute;ginas): <em>notser ha-adam</em>, &laquo;vigilante de la humanidad&raquo;, el participio vuelto contra el que sufre, en el &uacute;nico vers&iacute;culo de la Biblia hebrea con esa frase. El estante: &laquo;Guarda de los hombres&raquo; (RV 1909, RV60), &laquo;vigilante de los mortales&raquo; (NVI) y &laquo;el Observador de la humanidad&raquo; (TNM 1987); en ingl&eacute;s, &laquo;watcher of men&raquo; (ASV), &laquo;the Observer of mankind&raquo; (NWT 1984), &laquo;preserver of men&raquo; (KJV, Geneva) y &laquo;keeper of men&raquo; (Douay).'.replace('@@J20@@', _JOB7(True, 20)))
+# --- flip claims written when Ezra 6 was still ahead ---
+_flip6('dict_en', 'asparna', r'\(now on these pages\), 6:8, 6:12, 6:13, 7:17, 7:21 and 7:26, none of the others yet on these pages',
+       '(now on these pages), ' + _E6(False, 8, '6:8') + ', ' + _E6(False, 12, '6:12') + ' and ' + _E6(False, 13, '6:13') + ' (now on these pages), and 7:17, 7:21 and 7:26 (not yet on these pages)')
+_flip6('dict_es', 'asparna', r'\(ya en estas p&aacute;ginas\), 6:8, 6:12, 6:13, 7:17, 7:21 y 7:26, ninguno de los dem&aacute;s todav&iacute;a en estas p&aacute;ginas',
+       '(ya en estas p&aacute;ginas), ' + _E6(True, 8, '6:8') + ', ' + _E6(True, 12, '6:12') + ' y ' + _E6(True, 13, '6:13') + ' (ya en estas p&aacute;ginas), y 7:17, 7:21 y 7:26 (todav&iacute;a no en estas p&aacute;ginas)')
+_flip6('ency_en', 'tattenai', r'Ezra 5:3, 5:6, 6:6 and 6:13, the last two not yet on these pages',
+       'Ezra 5:3, 5:6, ' + _E6(False, 6, '6:6') + ' and ' + _E6(False, 13, '6:13') + ', all four now on these pages')
+_flip6('ency_es', 'tattenai', r'Esdras 5:3, 5:6, 6:6 y 6:13, los dos &uacute;ltimos todav&iacute;a no en estas p&aacute;ginas',
+       'Esdras 5:3, 5:6, ' + _E6(True, 6, '6:6') + ' y ' + _E6(True, 13, '6:13') + ', los cuatro ya en estas p&aacute;ginas')
+_flip6('ency_en', 'shethar-bozenai', r'and Ezra 6:6 and 6:13 \(not yet on these pages\)',
+       'and ' + _E6(False, 6, 'Ezra 6:6') + ' and ' + _E6(False, 13, '6:13') + ' (now on these pages too)')
+_flip6('ency_es', 'shethar-bozenai', r'y Esdras 6:6 y 6:13 \(todav&iacute;a no en estas p&aacute;ginas\)',
+       'y ' + _E6(True, 6, 'Esdras 6:6') + ' y ' + _E6(True, 13, '6:13') + ' (tambi&eacute;n ya en estas p&aacute;ginas)')
 
-# existing entries: flip the 'not yet' claims
-_dict155_en('paqad', old='and the same verb at Job 7:18, &lsquo;that you attend to him every morning&rsquo;, turns the wonder into a complaint (not yet on these pages).', new='and the same verb at ' + _JOB7(False, 18) + ', &lsquo;that you attend to him every morning&rsquo;, turns the wonder into a complaint (now on these pages).')
-_dict155_es('paqad', old='y el mismo verbo en Job 7:18, &laquo;para que lo atiendas cada mañana&raquo;, vuelve el asombro una queja (todavía no en estas páginas).', new='y el mismo verbo en ' + _JOB7(True, 18) + ', &laquo;para que lo atiendas cada ma&ntilde;ana&raquo;, vuelve el asombro una queja (ya en estas p&aacute;ginas).')
-_dict155_en('biet', old='(Job 7:14), and Daniel of himself before the angel, &ldquo;I was terrified, and fell on my face&rdquo; (Daniel 8:17, both not yet on these pages).', new='(' + _JOB7(False, 14) + ', now on these pages), and Daniel of himself before the angel, &ldquo;I was terrified, and fell on my face&rdquo; (Daniel 8:17, not yet on these pages).')
-_dict155_es('biet', old='(Job 7:14), y Daniel de sí mismo ante el ángel, «me aterré, y caí sobre mi rostro» (Daniel 8:17, los dos todavía no en estas páginas).', new='(' + _JOB7(True, 14) + ', ya en estas p&aacute;ginas), y Daniel de s&iacute; mismo ante el &aacute;ngel, &laquo;me aterr&eacute;, y ca&iacute; sobre mi rostro&raquo; (Daniel 8:17, todav&iacute;a no en estas p&aacute;ginas).')
-_dict155_en('chanaq', old='in Job 7:15 (not yet on these pages).', new='in ' + _JOB7(False, 15) + ' (now on these pages).')
-_dict155_es('chanaq', old='en Job 7:15 (todavía no en estas páginas).', new='en ' + _JOB7(True, 15) + ' (ya en estas p&aacute;ginas).')
-_dict155_en('enosh', old='and Job 7:17 and 15:14, which do not (not yet on these pages).', new='and ' + _JOB7(False, 17) + ' (now on these pages) and Job 15:14 (not yet on these pages), which do not.')
-_dict155_es('enosh', old='y Job 7:17 y 15:14, que no (todavía no en estas páginas).', new='y ' + _JOB7(True, 17) + ' (ya en estas p&aacute;ginas) y Job 15:14 (todav&iacute;a no en estas p&aacute;ginas), que no.')
-# new star lines
-_star('tsava', '%s (now on these pages): <em>tsava</em> as a term of service, &lsquo;is there not a term of service for a mortal on earth?&rsquo;, the noun of &lsquo;all the days of my service&rsquo; at Job 14:14.' % _JOB7(False, 1), '%s (ya en estas p&aacute;ginas): <em>tsava</em> como tiempo de servicio, &laquo;&iquest;no tiene el mortal un tiempo de servicio sobre la tierra?&raquo;, el sustantivo de &laquo;todos los d&iacute;as de mi servicio&raquo; en Job 14:14.' % _JOB7(True, 1))
-_star('shav', '%s (now on these pages): <em>yarchei-shav</em>, &lsquo;months of emptiness&rsquo;, in the one verse of the Hebrew Bible with that phrase.' % _JOB7(False, 3), '%s (ya en estas p&aacute;ginas): <em>yarchei-shav</em>, &laquo;meses vac&iacute;os&raquo;, en el &uacute;nico vers&iacute;culo de la Biblia hebrea con esa frase.' % _JOB7(True, 3))
-_star('amal', '%s (now on these pages): <em>leilot amal</em>, &lsquo;nights of trouble&rsquo;.' % _JOB7(False, 3), '%s (ya en estas p&aacute;ginas): <em>leilot amal</em>, &laquo;noches de sufrimiento&raquo;.' % _JOB7(True, 3))
-_star('nadad', '%s (now on these pages): <em>nedudim</em>, the tossing of a night that will not end, &lsquo;I am full of tossing until the dawn&rsquo;.' % _JOB7(False, 4), '%s (ya en estas p&aacute;ginas): <em>nedudim</em>, el dar vueltas de una noche que no termina, &laquo;me lleno de vueltas hasta el alba&raquo;.' % _JOB7(True, 4))
-_star('rimmah', '%s (now on these pages): &lsquo;my flesh is clothed with maggots&rsquo;.' % _JOB7(False, 5), '%s (ya en estas p&aacute;ginas): &laquo;mi carne est&aacute; vestida de gusanos&raquo;.' % _JOB7(True, 5))
-_star('raga', '%s (now on these pages): the skin that <em>raga</em>, set hard, or stirred, and then runs.' % _JOB7(False, 5), '%s (ya en estas p&aacute;ginas): la piel que <em>raga</em>, se endureci&oacute; o se agit&oacute;, y luego supura.' % _JOB7(True, 5))
-_star('efes', '%s (now on these pages): &lsquo;they come to an end without hope&rsquo;, <em>be&rsquo;efes tikvah</em>.' % _JOB7(False, 6), '%s (ya en estas p&aacute;ginas): &laquo;se acaban sin esperanza&raquo;, <em>be&rsquo;efes tikvah</em>.' % _JOB7(True, 6))
-_star('tikvah', '%s (now on these pages): <em>be&rsquo;efes tikvah</em>, &lsquo;without hope&rsquo;, in a verse about a weaver&rsquo;s shuttle; the verb <em>yeqavveh</em>, &lsquo;waits&rsquo;, in verse 2 is from the same root.' % _JOB7(False, 6), '%s (ya en estas p&aacute;ginas): <em>be&rsquo;efes tikvah</em>, &laquo;sin esperanza&raquo;, en un vers&iacute;culo sobre una lanzadera de tejedor; el verbo <em>yeqavveh</em>, &laquo;espera&raquo;, del vers&iacute;culo 2 es de la misma ra&iacute;z.' % _JOB7(True, 6))
-_star('ruach', '%s (now on these pages): &lsquo;my life is wind&rsquo;, and Job asks God to remember it.' % _JOB7(False, 7), '%s (ya en estas p&aacute;ginas): &laquo;mi vida es viento&raquo;, y Job pide a Dios que lo recuerde.' % _JOB7(True, 7))
-_star('sheol', '%s (now on these pages): &lsquo;he who goes down to Sheol does not come up&rsquo;.' % _JOB7(False, 9), '%s (ya en estas p&aacute;ginas): &laquo;el que baja al Seol no sube&raquo;.' % _JOB7(True, 9))
-_star('tannin', '%s (now on these pages): &lsquo;Am I the sea, or a sea-beast, that you set a guard over me?&rsquo;, the singular.' % _JOB7(False, 12), '%s (ya en estas p&aacute;ginas): &laquo;&iquest;soy yo el mar, o un monstruo marino, para que pongas guardia sobre m&iacute;?&raquo;, en singular.' % _JOB7(True, 12))
-_star('shamar', '%s (now on these pages): the <em>mishmar</em>, the guard that Job says God has set over him.' % _JOB7(False, 12), '%s (ya en estas p&aacute;ginas): el <em>mishmar</em>, la guardia que Job dice que Dios ha puesto sobre &eacute;l.' % _JOB7(True, 12))
-_star('hevel', '%s (now on these pages): &lsquo;my days are a breath&rsquo;, after &lsquo;my life is wind&rsquo; in verse 7.' % _JOB7(False, 16), '%s (ya en estas p&aacute;ginas): &laquo;mis d&iacute;as son un soplo&raquo;, despu&eacute;s de &laquo;mi vida es viento&raquo; en el vers&iacute;culo 7.' % _JOB7(True, 16))
-_star('maas', '%s and %s (now on these pages): the skin that runs or is loathsome, and <em>ma&rsquo;asti</em>, &lsquo;I loathe it&rsquo;, with no object.' % (_JOB7(False, 5), _JOB7(False, 16, '16')), '%s y %s (ya en estas p&aacute;ginas): la piel que supura o es abominable, y <em>ma&rsquo;asti</em>, &laquo;lo aborrezco&raquo;, sin objeto.' % (_JOB7(True, 5), _JOB7(True, 16, '16')))
-_star('chadal', '%s (now on these pages): <em>chadal mimmenni</em>, &lsquo;let me alone&rsquo;.' % _JOB7(False, 16), '%s (ya en estas p&aacute;ginas): <em>chadal mimmenni</em>, &laquo;d&eacute;jame&raquo;.' % _JOB7(True, 16))
-_star('chata', '%s (now on these pages): <em>chatati</em>, &lsquo;if I have sinned, what do I do to you?&rsquo;, read as a concession.' % _JOB7(False, 20), '%s (ya en estas p&aacute;ginas): <em>chatati</em>, &laquo;si he pecado, &iquest;qu&eacute; te hago a ti?&raquo;, le&iacute;do como concesi&oacute;n.' % _JOB7(True, 20))
-_star('paga', '%s (now on these pages): <em>mifga</em>, &lsquo;a target&rsquo;, the noun from this root.' % _JOB7(False, 20), '%s (ya en estas p&aacute;ginas): <em>mifga</em>, &laquo;un blanco&raquo;, el sustantivo de esta ra&iacute;z.' % _JOB7(True, 20))
-_star('pesha', '%s (now on these pages): <em>pish&rsquo;i</em>, &lsquo;my transgression&rsquo;, asked to be lifted away.' % _JOB7(False, 21), '%s (ya en estas p&aacute;ginas): <em>pish&rsquo;i</em>, &laquo;mi transgresi&oacute;n&raquo;, que se pide que sea levantada.' % _JOB7(True, 21))
-_star('avon', '%s (now on these pages): <em>avoni</em>, &lsquo;my iniquity&rsquo;, asked to be let pass by.' % _JOB7(False, 21), '%s (ya en estas p&aacute;ginas): <em>avoni</em>, &laquo;mi iniquidad&raquo;, que se pide que se deje pasar.' % _JOB7(True, 21))
-_star('nasa', '%s (now on these pages): &lsquo;why do you not lift away my transgression?&rsquo;' % _JOB7(False, 21), '%s (ya en estas p&aacute;ginas): &laquo;&iquest;por qu&eacute; no levantas mi transgresi&oacute;n?&raquo;' % _JOB7(True, 21))
-_star('shachar', '%s (now on these pages): <em>veshichartani</em>, &lsquo;you will seek me&rsquo;, the last verb of the speech before &lsquo;and I am not&rsquo;.' % _JOB7(False, 21), '%s (ya en estas p&aacute;ginas): <em>veshichartani</em>, &laquo;t&uacute; me buscar&aacute;s&raquo;, el &uacute;ltimo verbo del discurso antes de &laquo;y yo no soy&raquo;.' % _JOB7(True, 21))
-_star('shaaf', '%s (now on these pages): the slave who <em>yish&rsquo;af</em>, &lsquo;pants&rsquo;, for the shadow.' % _JOB7(False, 2), '%s (ya en estas p&aacute;ginas): el esclavo que <em>yish&rsquo;af</em>, &laquo;jadea&raquo;, por la sombra.' % _JOB7(True, 2))
+# --- new Aramaic words (each also has a Micwyn queue file) ---
+DICTIONARY.append(('dikhrona', 'dikhrona', 'דִּכְרוֹנָה', 'dikhrona',
+    'MEMORANDUM, RECORD &mdash; an Aramaic noun from the root of <em>zakhar</em>, &lsquo;remember&rsquo;. <span data-heb="דכרונה"><em>Dikhrona</em> stands in one verse of the Hebrew Bible</span>, ' + _E6(False, 2) + ', where the scroll found at Ecbatana opens with it: &lsquo;A memorandum.&rsquo; It shares its root with the &lsquo;records&rsquo; of ' + '<a href="ezra-4.html#v4-15">Ezra 4:15</a>' + ', the books the governors told the king to search. This translation says &lsquo;memorandum&rsquo;. ⚠ The shelf: <span class="tag t-asv">ASV</span> and <span class="tag t-kjv">KJV</span> &lsquo;a record&rsquo;, <span class="tag t-nwt">NWT</span> and <span class="tag t-niv">NIV</span> &lsquo;a memorandum&rsquo;.',
+    ('Ezra', 6, 2)))
+DICTIONARY_ES['dikhrona'] = ('dikhrona',
+    'MEMOR&Aacute;NDUM, REGISTRO &mdash; un sustantivo arameo de la ra&iacute;z de <em>zakhar</em>, &laquo;recordar&raquo;. <span data-heb="דכרונה"><em>Dikhrona</em> est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>, ' + _E6(True, 2) + ', donde el rollo hallado en Ecbatana empieza con ella: &laquo;Un memor&aacute;ndum&raquo;. Comparte su ra&iacute;z con los &laquo;registros&raquo; de <a href="ezra-4.es.html#v4-15">Esdras 4:15</a>, los libros en que los gobernadores mandaron al rey a buscar. Esta traducci&oacute;n dice &laquo;memor&aacute;ndum&raquo;. ⚠ El estante: <span class="tag t-rv">RV 1909</span>, <span class="tag t-rv60">RV60</span> y <span class="tag t-nvi">NVI</span> &laquo;memoria&raquo;, <span class="tag t-tnm">TNM 1987</span> &laquo;memor&aacute;ndum&raquo;.')
 
-CHRON_CHAPTERS["job7"] = dict(era='patriarchs',
-    when='Job turns from the friends to God: life is a term of service for a hired worker, with months of emptiness and nights of tossing, and his days are swifter than a weaver&rsquo;s shuttle. My life is wind; the eye that sees me will not see me. He will not hold back his mouth. Am I the sea, or a sea-beast, that you set a guard over me? What is a mortal, that you attend to him every morning? Watcher of mankind, why have you made me your target? You will seek me, and I will not be.',
-    clock='Undated. The book gives no date and names no king; this is Job&rsquo;s answer to the first speech of Eliphaz.')
-ART_SKIPPED['job7'] = ("Checked the site's own art folder on 2026-12-17; Wikimedia Commons was not searched for this chapter. The Job plates already on the site illustrate the visions and the heavenly court, and none shows what this chapter says (a weaver's shuttle, a sea held behind doors, a man set up as a target). No image is recorded here.")
+DICTIONARY.append(('nevalu', 'nevalu', 'נְוָלוּ', 'nevalu',
+    'REFUSE HEAP, DUNGHILL &mdash; an Aramaic noun, perhaps a loan from an Assyrian word for &lsquo;ruin&rsquo;. <span data-heb="נולו"><em>Nevalu</em> stands in one verse of the Hebrew Bible</span>, ' + _E6(False, 11) + ': the house of the man who alters Darius&rsquo;s word &lsquo;shall be made a dunghill&rsquo;. The plural form <span data-heb="נולי"><em>nevali</em> stands in two verses of the Hebrew Bible</span>, <a href="daniel-2.html#v2-5">Daniel 2:5</a> and <a href="daniel-3.html#v3-29">Daniel 3:29</a>, both threats against houses. This translation says &lsquo;dunghill&rsquo;. ⚠ The shelf: <span class="tag t-asv">ASV</span> and <span class="tag t-kjv">KJV</span> &lsquo;dunghill&rsquo;, <span class="tag t-nwt">NWT</span> &lsquo;public privy&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;pile of rubble&rsquo;.',
+    ('Ezra', 6, 11)))
+DICTIONARY_ES['nevalu'] = ('nevalu',
+    'MULADAR, MONT&Oacute;N DE BASURA &mdash; un sustantivo arameo, quiz&aacute; pr&eacute;stamo de una palabra asiria para &laquo;ruina&raquo;. <span data-heb="נולו"><em>Nevalu</em> est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>, ' + _E6(True, 11) + ': la casa del hombre que altere la palabra de Dar&iacute;o &laquo;sea hecha muladar&raquo;. La forma plural <span data-heb="נולי"><em>nevali</em> est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, <a href="daniel-2.es.html#v2-5">Daniel 2:5</a> y <a href="daniel-3.es.html#v3-29">Daniel 3:29</a>, ambas amenazas contra casas. Esta traducci&oacute;n dice &laquo;muladar&raquo;. ⚠ El estante: <span class="tag t-rv">RV 1909</span> y <span class="tag t-rv60">RV60</span> &laquo;muladar&raquo;, <span class="tag t-tnm">TNM 1987</span> &laquo;excusado p&uacute;blico&raquo;.')
+
+# --- a new place ---
+ENCYCLOPEDIA.append(dict(slug="ecbatana", name="Ecbatana", kind="place", aliases=["Ecbatana", "Achmetha"],
+    coords=(34.8, 48.51, 0.15), approx=True, modern='Hamadan, Iran',
+    refs=[("Ezra", 6, 2)],
+    desc='A city in the province of Media where the scroll of Cyrus&rsquo;s decree is found (' + _E6(False, 2) + '). <span data-heb="אחמתא">The Aramaic name <em>Achmetha</em> stands in one verse of the Hebrew Bible</span>; the Greek form is Ecbatana. The verse calls the place a <em>birta</em>, a fortress or palace, &lsquo;in the province of Media&rsquo;. ⚠ The text does not say how the scroll came to be there, or why the search in Babylon found nothing.', videos=[]))
+ENCYCLOPEDIA_ES['ecbatana'] = ('Ecbatana',
+    'Una ciudad de la provincia de Media donde se halla el rollo del decreto de Ciro (' + _E6(True, 2) + '). <span data-heb="אחמתא">El nombre arameo <em>Achmetha</em> est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>; la forma griega es Ecbatana. El vers&iacute;culo llama al lugar una <em>birta</em>, una fortaleza o palacio, &laquo;en la provincia de Media&raquo;. ⚠ El texto no dice c&oacute;mo lleg&oacute; all&iacute; el rollo, ni por qu&eacute; la b&uacute;squeda en Babilonia no encontr&oacute; nada.')
+
+for _slug, _v, _en, _es in (
+    ('taam', 3, '<em>te&rsquo;em</em>, &lsquo;decree&rsquo;, again in the memorandum of Cyrus (verse 3) and in Darius&rsquo;s orders (verses 8, 11 and 12), and in verse 14 of both God and kings: the house is finished &lsquo;by the decree of the God of Israel and by the decree of Cyrus and Darius and Artaxerxes&rsquo;', '<em>te&rsquo;em</em>, &laquo;decreto&raquo;, otra vez en el memor&aacute;ndum de Ciro (vers&iacute;culo 3) y en las &oacute;rdenes de Dar&iacute;o (vers&iacute;culos 8, 11 y 12), y en el vers&iacute;culo 14 tanto de Dios como de reyes: la casa se termina &laquo;por el decreto del Dios de Israel y por el decreto de Ciro y de Dar&iacute;o y de Artajerjes&raquo;'),
+    ('galal', 4, '<em>even gelal</em>, &lsquo;stones of rolling&rsquo;, in Cyrus&rsquo;s memorandum: three courses of them and one of new timber', '<em>even gelal</em>, &laquo;piedras de rodar&raquo;, en el memor&aacute;ndum de Ciro: tres hileras de ellas y una de madera nueva'),
+    ('golah', 16, '<em>benei golata</em> in verse 16, &lsquo;the rest of the sons of the exile&rsquo;, and <em>benei hagolah</em> in verses 19 and 20, where they keep the Passover', '<em>benei golata</em> en el vers&iacute;culo 16, &laquo;los dem&aacute;s hijos del destierro&raquo;, y <em>benei hagolah</em> en los vers&iacute;culos 19 y 20, donde celebran la Pascua'),
+    ('chanukkah', 16, '<em>chanukkat bet</em>, &lsquo;the dedication of the house&rsquo;, in verses 16 and 17: a hundred bulls, two hundred rams, four hundred lambs and twelve he-goats', '<em>chanukkat bet</em>, &laquo;la dedicaci&oacute;n de la casa&raquo;, en los vers&iacute;culos 16 y 17: cien toros, doscientos carneros, cuatrocientos corderos y doce machos cabr&iacute;os'),
+):
+    _dict155_en(_slug, add=' ⭐ ' + _E6(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' ⭐ ' + _E6(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _v, _en, _es in (
+    ('darius-i', 1, 'orders the search in Babylon (verse 1), answers the governors with a letter of his own (verses 6&ndash;12) and sees the house finished in his sixth year (verse 15)', 'ordena la b&uacute;squeda en Babilonia (vers&iacute;culo 1), responde a los gobernadores con una carta propia (vers&iacute;culos 6&ndash;12) y ve terminada la casa en su a&ntilde;o sexto (vers&iacute;culo 15)'),
+    ('cyrus', 3, 'his first-year memorandum, found at Ecbatana, orders the house rebuilt sixty cubits high and its cost paid from the king&rsquo;s house', 'su memor&aacute;ndum del a&ntilde;o primero, hallado en Ecbatana, ordena reedificar la casa de sesenta codos de altura y pagar su costo de la casa del rey'),
+    ('haggai', 14, 'named with Zechariah in verse 14 as the prophets through whose prophesying the elders built and prospered', 'nombrado con Zacar&iacute;as en el vers&iacute;culo 14 como los profetas por cuya profec&iacute;a los ancianos edificaron y prosperaron'),
+    ('zechariah', 14, '&lsquo;Zechariah the son of Iddo&rsquo; again, with Haggai, through whose prophesying the elders built and prospered', '&laquo;Zacar&iacute;as hijo de Iddo&raquo; otra vez, con Hageo, por cuya profec&iacute;a los ancianos edificaron y prosperaron'),
+    ('nebuchadnezzar', 5, 'named in the memorandum of Cyrus as the king who took the vessels of gold and silver out of the temple and brought them to Babylon', 'nombrado en el memor&aacute;ndum de Ciro como el rey que sac&oacute; los utensilios de oro y de plata del templo y los llev&oacute; a Babilonia'),
+    ('artaxerxes', 14, 'named last among the kings by whose decree the house was finished; the text does not say which decree of his is meant', 'nombrado el &uacute;ltimo entre los reyes por cuyo decreto se termin&oacute; la casa; el texto no dice a cu&aacute;l decreto suyo se refiere'),
+    ('babylon', 1, '&lsquo;the house of the books, where the treasures were deposited, there in Babylon&rsquo;, where Darius orders the search for the decree of Cyrus', '&laquo;la casa de los libros, donde estaban depositados los tesoros, all&aacute; en Babilonia&raquo;, donde Dar&iacute;o ordena buscar el decreto de Ciro'),
+):
+    _ency155_en(_slug, add=' ⭐ ' + _E6(False, _v) + ' (now on these pages): ' + _en + '.')
+    try:
+        _ency155_es(_slug, add=' ⭐ ' + _E6(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+    except KeyError:
+        pass
+
+CHRON_CHAPTERS["ezra6"] = dict(era='return',
+    when='Darius has the archives searched; the scroll of Cyrus&rsquo;s decree is found at Ecbatana; Darius orders the governors beyond the River to stay away, to pay the cost from the tribute and to supply the priests; the governors obey, the house is finished on the third of Adar, the dedication is kept, and the Passover is kept on the fourteenth of the first month.',
+    clock='Cyrus&rsquo;s memorandum is dated to his first year; the house is finished on the third day of the month Adar, in the sixth year of Darius. Adar is the twelfth month, and the work resumed on the twenty-fourth day of the sixth month of Darius&rsquo;s second year (<a href="haggai-1.html#v1-15">Haggai 1:15</a>), about four and a half years earlier. The Passover that follows is on the fourteenth day of the first month; the text does not count the days between.')
+
+CHAPTER_ART["ezra6"] = [dict(
+    file='ezra6-cyrus-cylinder.jpg',
+    title='The Cyrus Cylinder', title_es='El Cilindro de Ciro',
+    artist='Babylonian scribes (unknown); photograph by Mike Peel', artist_es='Escribas babilonios (desconocidos); fotograf&iacute;a de Mike Peel',
+    year='about 539 BC (cylinder); photograph 2010', location='British Museum, London (via Wikimedia Commons)', location_es='Museo Brit&aacute;nico, Londres (v&iacute;a Wikimedia Commons)',
+    alt='A photograph of a baked-clay barrel about as long as a forearm, broken in the middle and lying on a clear stand. Its whole surface is covered in close rows of cuneiform wedge writing.',
+    alt_es='Una fotograf&iacute;a de un barril de arcilla cocida del largo de un antebrazo, roto por el medio y apoyado sobre un soporte transparente. Toda su superficie est&aacute; cubierta de filas apretadas de escritura cuneiforme.',
+    note='⚠ A clay record made for Cyrus after he took Babylon, written in Babylonian cuneiform. It is a different document from the Aramaic memorandum of ' + _E6(False, 3, 'Ezra 6:3') + ', and it does not mention Jerusalem or its house; it is here only as a picture of what a king&rsquo;s record looked like when it was written on a surface that could be stored.',
+    note_es='⚠ Un registro de arcilla hecho para Ciro despu&eacute;s de tomar Babilonia, escrito en cuneiforme babilonio. Es un documento distinto del memor&aacute;ndum arameo de ' + _E6(True, 3, 'Esdras 6:3') + ', y no menciona a Jerusal&eacute;n ni a su casa; est&aacute; aqu&iacute; solo como imagen de c&oacute;mo era un registro de un rey cuando se escrib&iacute;a sobre una superficie que pod&iacute;a guardarse.',
+    license='CC BY-SA 4.0',
+    source_url='https://commons.wikimedia.org/wiki/File:Cyrus_Cylinder_2.jpg')]
