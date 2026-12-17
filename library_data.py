@@ -79386,3 +79386,77 @@ CHAPTER_ART["job8"] = [dict(
 CHRON_CHAPTERS["job8"] = dict(era='patriarchs',
     when='Bildad the Shuhite answers Job: the words of his mouth are a mighty wind, and God does not pervert justice. If his sons sinned, God sent them into the hand of their transgression; if he is pure and upright, God would restore the dwelling of his righteousness. Ask the former generation. Papyrus does not rise without a marsh; so are the paths of all who forget God, whose trust is a spider&rsquo;s house, one rooted among stones whom his place disowns. God does not reject the blameless, until he has filled Job&rsquo;s mouth with laughter.',
     clock='Undated. The book gives no date and names no king; this is Bildad&rsquo;s first speech, in the first round of speeches with the friends.')
+# --- Ezra 7 ---------------------------------------------------------------------------------------------------
+def _E7(es, v=1, t=None):
+    return '<a href="ezra-7.%shtml#v7-%d">%s</a>' % ('es.' if es else '', v, t or '%s 7:%d' % ('Esdras' if es else 'Ezra', v))
+
+_flip6('dict_en', 'asparna', r'and 7:17, 7:21 and 7:26 \(not yet on these pages\)',
+       'and ' + _E7(False, 17, '7:17') + ', ' + _E7(False, 21, '7:21') + ' and ' + _E7(False, 26, '7:26') + ' (all seven now on these pages)')
+_flip6('dict_es', 'asparna', r'y 7:17, 7:21 y 7:26 \(todav&iacute;a no en estas p&aacute;ginas\)',
+       'y ' + _E7(True, 17, '7:17') + ', ' + _E7(True, 21, '7:21') + ' y ' + _E7(True, 26, '7:26') + ' (los siete ya en estas p&aacute;ginas)')
+
+DICTIONARY.append(('parshegen', 'parshegen', 'פַּרְשֶׁגֶן', 'parshegen',
+    'COPY &mdash; an Aramaic noun, a loanword from Persian, for the copy of an official letter. <span data-heb="פרשגן"><em>Parshegen</em> stands in four verses of the Hebrew Bible</span>, all in the Aramaic letters of Ezra: <a href="ezra-4.html#v4-11">Ezra 4:11</a>, <a href="ezra-4.html#v4-23">4:23</a>, <a href="ezra-5.html#v5-6">5:6</a> and ' + _E7(False, 11) + '. The Hebrew of Esther has a variant, <em>patshegen</em>, for the copy of the king&rsquo;s edict (3:14, 4:8 and 8:13). This translation says &lsquo;copy&rsquo;. ⚠ The shelf: <span class="tag t-asv">ASV</span> and <span class="tag t-kjv">KJV</span> &lsquo;the copy of the letter&rsquo;, <span class="tag t-douay">Douay</span> &lsquo;the copy of the letter of the edict&rsquo;.',
+    ('Ezra', 7, 11)))
+DICTIONARY_ES['parshegen'] = ('parshegen',
+    'COPIA &mdash; un sustantivo arameo, pr&eacute;stamo del persa, para la copia de una carta oficial. <span data-heb="פרשגן"><em>Parshegen</em> est&aacute; en cuatro vers&iacute;culos de la Biblia hebrea</span>, todos en las cartas arameas de Esdras: <a href="ezra-4.es.html#v4-11">Esdras 4:11</a>, <a href="ezra-4.es.html#v4-23">4:23</a>, <a href="ezra-5.es.html#v5-6">5:6</a> y ' + _E7(True, 11) + '. El hebreo de Ester tiene una variante, <em>patshegen</em>, para la copia del edicto del rey (3:14, 4:8 y 8:13). Esta traducci&oacute;n dice &laquo;copia&raquo;. ⚠ El estante: <span class="tag t-rv">RV 1909</span> &laquo;el traslado de la carta&raquo;, <span class="tag t-rv60">RV60</span> &laquo;la copia de la carta&raquo;.')
+
+DICTIONARY.append(('adrazda', 'adrazda', 'אַדְרַזְדָּא', 'adrazda',
+    'EXACTLY, DILIGENTLY &mdash; an Aramaic adverb, perhaps from a Persian word for &lsquo;firm&rsquo; or &lsquo;correct&rsquo;. <span data-heb="אדרזדא"><em>Adrazda</em> stands in one verse of the Hebrew Bible</span>, ' + _E7(False, 23) + ': whatever is by the decree of the God of heaven &lsquo;let it be done exactly for the house of the God of heaven&rsquo;. This translation says &lsquo;exactly&rsquo;. ⚠ The shelf gives a range: <span class="tag t-asv">ASV</span> &lsquo;exactly&rsquo;, <span class="tag t-kjv">KJV</span> &lsquo;diligently&rsquo;, <span class="tag t-nwt">NWT</span> &lsquo;with zeal&rsquo; and <span class="tag t-niv">NIV</span> &lsquo;with diligence&rsquo;.',
+    ('Ezra', 7, 23)))
+DICTIONARY_ES['adrazda'] = ('adrazda',
+    'EXACTAMENTE, CON DILIGENCIA &mdash; un adverbio arameo, quiz&aacute; de una palabra persa para &laquo;firme&raquo; o &laquo;correcto&raquo;. <span data-heb="אדרזדא"><em>Adrazda</em> est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>, ' + _E7(True, 23) + ': todo lo que es por el decreto del Dios del cielo &laquo;que se haga exactamente para la casa del Dios del cielo&raquo;. Esta traducci&oacute;n dice &laquo;exactamente&raquo;. ⚠ El estante da un abanico: <span class="tag t-rv">RV 1909</span> &laquo;prestamente&raquo;, <span class="tag t-rv60">RV60</span> &laquo;prontamente&raquo;, <span class="tag t-tnm">TNM 1987</span> &laquo;con celo&raquo; y <span class="tag t-nvi">NVI</span> &laquo;de inmediato&raquo;.')
+
+ENCYCLOPEDIA.append(dict(slug="ezra-the-scribe", name="Ezra the scribe", kind="person", aliases=["Ezra the scribe"],
+    refs=[("Ezra", 7, 1)],
+    desc='A priest of the line of Aaron, &lsquo;a ready scribe in the law of Moses&rsquo;, who goes up from Babylon to Jerusalem in the seventh year of Artaxerxes (' + _E7(False, 1) + ' to ' + _E7(False, 10, '10') + '). His father is named as Seraiah, and the verses give sixteen names back to Aaron. He had &lsquo;set his heart to seek the law of Jehovah and to do it, and to teach in Israel&rsquo;, and the king gives him a letter of authority (' + _E7(False, 12, 'verses 12&ndash;26') + '). From verse 27 the book speaks in his own voice, as &lsquo;I&rsquo;. ⚠ The book does not say in what year before Christ the seventh year of Artaxerxes falls; see the entry for Artaxerxes.', videos=[]))
+ENCYCLOPEDIA_ES['ezra-the-scribe'] = ('Esdras el escriba',
+    'Un sacerdote de la l&iacute;nea de Aar&oacute;n, &laquo;un escriba diligente en la ley de Mois&eacute;s&raquo;, que sube de Babilonia a Jerusal&eacute;n en el a&ntilde;o s&eacute;ptimo de Artajerjes (' + _E7(True, 1) + ' a ' + _E7(True, 10, '10') + '). Su padre se nombra como Sera&iacute;as, y los vers&iacute;culos dan diecis&eacute;is nombres hasta Aar&oacute;n. Hab&iacute;a &laquo;dispuesto su coraz&oacute;n para buscar la ley de Jehov&aacute; y para cumplirla, y para ense&ntilde;ar en Israel&raquo;, y el rey le da una carta de autoridad (' + _E7(True, 12, 'vers&iacute;culos 12&ndash;26') + '). Desde el vers&iacute;culo 27 el libro habla con su propia voz, como &laquo;yo&raquo;. ⚠ El libro no dice en qu&eacute; a&ntilde;o antes de Cristo cae el a&ntilde;o s&eacute;ptimo de Artajerjes; v&eacute;ase la entrada de Artajerjes.')
+
+for _slug, _v, _en, _es in (
+    ('mahir', 6, 'Ezra is &lsquo;a ready scribe in the law of Moses&rsquo;: <em>sofer mahir</em>, the same pair as the swift scribe of Psalm 45:1, and the third verse for the adjective', 'Esdras es &laquo;un escriba diligente en la ley de Mois&eacute;s&raquo;: <em>sofer mahir</em>, el mismo par que el escriba veloz del Salmo 45:1, y el tercer vers&iacute;culo para el adjetivo'),
+    ('chok', 10, '<em>chok umishpat</em>, &lsquo;statute and judgment&rsquo;: Ezra set his heart to teach them in Israel', '<em>chok umishpat</em>, &laquo;estatuto y juicio&raquo;: Esdras dispuso su coraz&oacute;n para ense&ntilde;arlos en Israel'),
+    ('darash', 10, 'Ezra &lsquo;had set his heart to seek (<em>lidrosh</em>) the law of Jehovah and to do it, and to teach&rsquo;', 'Esdras &laquo;hab&iacute;a dispuesto su coraz&oacute;n para buscar (<em>lidrosh</em>) la ley de Jehov&aacute; y para cumplirla, y para ense&ntilde;ar&raquo;'),
+    ('taam', 13, '<em>te&rsquo;em</em>, &lsquo;decree&rsquo;, in the king&rsquo;s letter: a decree that everyone willing may go (verse 13), a decree to the treasurers (verse 21), and &lsquo;the decree of the God of heaven&rsquo; (verse 23)', '<em>te&rsquo;em</em>, &laquo;decreto&raquo;, en la carta del rey: un decreto para que vaya todo el que quiera (vers&iacute;culo 13), un decreto a los tesoreros (vers&iacute;culo 21) y &laquo;el decreto del Dios del cielo&raquo; (vers&iacute;culo 23)'),
+    ('dat', 12, '<em>data</em>, &lsquo;law&rsquo;, in &lsquo;the law of the God of heaven&rsquo; (verses 12 and 21), &lsquo;the laws of your God&rsquo; (verse 25) and &lsquo;the law of your God and the law of the king&rsquo; (verse 26)', '<em>data</em>, &laquo;ley&raquo;, en &laquo;la ley del Dios del cielo&raquo; (vers&iacute;culos 12 y 21), &laquo;las leyes de tu Dios&raquo; (vers&iacute;culo 25) y &laquo;la ley de tu Dios y la ley del rey&raquo; (vers&iacute;culo 26)'),
+    ('ketiv-qere', 26, 'verse 26 has a written <em>lisheroshu</em> beside a read <em>lisheroshi</em>, &lsquo;to uprooting&rsquo;', 'el vers&iacute;culo 26 tiene un <em>lisheroshu</em> escrito junto a un <em>lisheroshi</em> le&iacute;do, &laquo;a desarraigo&raquo;'),
+    ('chesed', 28, 'Ezra says Jehovah &lsquo;has extended steadfast love to me before the king and his counselors&rsquo;', 'Esdras dice que Jehov&aacute; &laquo;extendi&oacute; amor leal hacia m&iacute; delante del rey y de sus consejeros&raquo;'),
+    ('yad', 6, '&lsquo;the hand of Jehovah his God upon him&rsquo; (verses 6, 9 and 28) and the law of his God &lsquo;in your hand&rsquo; (verses 14 and 25)', '&laquo;la mano de Jehov&aacute; su Dios sobre &eacute;l&raquo; (vers&iacute;culos 6, 9 y 28) y la ley de su Dios &laquo;en tu mano&raquo; (vers&iacute;culos 14 y 25)'),
+    ('netinim', 7, 'the Nethinim go up with Ezra (verse 7), and the king&rsquo;s letter frees them with the priests, Levites, singers and gatekeepers from tax, tribute and toll (verse 24)', 'los Netinim suben con Esdras (vers&iacute;culo 7), y la carta del rey los libra, con los sacerdotes, levitas, cantores y porteros, de impuesto, tributo y peaje (vers&iacute;culo 24)'),
+):
+    try:
+        _dict155_en(_slug, add=' ⭐ ' + _E7(False, _v) + ' (now on these pages): ' + _en + '.')
+        _dict155_es(_slug, add=' ⭐ ' + _E7(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+    except KeyError:
+        pass
+
+for _slug, _v, _en, _es in (
+    ('artaxerxes', 1, 'Ezra&rsquo;s line is placed &lsquo;in the reign of Artaxerxes king of Persia&rsquo; (verse 1), the king writes Ezra a letter in verses 12 to 26 as &lsquo;king of kings&rsquo;, and Ezra&rsquo;s going up is dated to his seventh year (verses 7 and 8); the book does not say which Artaxerxes this is', 'la l&iacute;nea de Esdras se sit&uacute;a &laquo;en el reinado de Artajerjes rey de Persia&raquo; (vers&iacute;culo 1), el rey escribe a Esdras una carta en los vers&iacute;culos 12 a 26 como &laquo;rey de reyes&raquo;, y la subida de Esdras se fecha en su a&ntilde;o s&eacute;ptimo (vers&iacute;culos 7 y 8); el libro no dice de cu&aacute;l Artajerjes se trata'),
+    ('aaron', 5, 'Ezra&rsquo;s sixteenth father, &lsquo;Aaron the priest, the head&rsquo;', 'el padre diecis&eacute;is de Esdras, &laquo;Aar&oacute;n el sacerdote, el principal&raquo;'),
+    ('eleazar', 5, 'named in Ezra&rsquo;s line as the son of Aaron and father of Phinehas', 'nombrado en la l&iacute;nea de Esdras como hijo de Aar&oacute;n y padre de Finees'),
+    ('phinehas', 5, 'named in Ezra&rsquo;s line as the son of Eleazar and father of Abishua', 'nombrado en la l&iacute;nea de Esdras como hijo de Eleazar y padre de Abis&uacute;a'),
+    ('zadok', 2, 'named in Ezra&rsquo;s line as the father of Shallum and the son of Ahitub', 'nombrado en la l&iacute;nea de Esdras como padre de Salum e hijo de Ahitob'),
+    ('babylon', 16, '&lsquo;all the province of Babylon&rsquo;, where Ezra may collect silver and gold, and the place from which he goes up on the first day of the first month (verses 9 and 16)', '&laquo;toda la provincia de Babilonia&raquo;, donde Esdras puede reunir plata y oro, y el lugar desde el cual sube el d&iacute;a uno del mes primero (vers&iacute;culos 9 y 16)'),
+    ('nethinim', 7, 'go up with Ezra in the seventh year of Artaxerxes, and are freed from tax, tribute and toll in the king&rsquo;s letter (verse 24)', 'suben con Esdras en el a&ntilde;o s&eacute;ptimo de Artajerjes, y quedan libres de impuesto, tributo y peaje en la carta del rey (vers&iacute;culo 24)'),
+):
+    _ency155_en(_slug, add=' ⭐ ' + _E7(False, _v) + ' (now on these pages): ' + _en + '.')
+    try:
+        _ency155_es(_slug, add=' ⭐ ' + _E7(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+    except KeyError:
+        pass
+
+CHRON_CHAPTERS["ezra7"] = dict(era='return',
+    when='Ezra, a priest and ready scribe of the line of Aaron, goes up from Babylon to Jerusalem; Artaxerxes&rsquo; letter lets everyone willing go, sends silver and gold, orders the treasurers beyond the River to supply the house, frees its servants from tax, tribute and toll, and appoints judges; Ezra blesses Jehovah and gathers heads out of Israel.',
+    clock='The going up is dated to the seventh year of Artaxerxes: it begins on day one of the first month, and Ezra reaches Jerusalem on day one of the fifth month, four months later. ⚠ The text gives no year before Christ, and does not say how many years separate this chapter from the dedication of the house in the sixth year of Darius (<a href="ezra-6.html#v6-15">Ezra 6:15</a>).')
+
+CHAPTER_ART["ezra7"] = [dict(
+    file='ezra7-codex-amiatinus-ezra.jpg',
+    title='Ezra the scribe, from the Codex Amiatinus', title_es='Esdras el escriba, del C&oacute;dice Amiatino',
+    artist='Anglo-Saxon painter (unknown)', artist_es='Pintor anglosaj&oacute;n (desconocido)',
+    year='before AD 716', location='Biblioteca Medicea Laurenziana, Florence (via Wikimedia Commons)', location_es='Biblioteca Medicea Laurenziana, Florencia (v&iacute;a Wikimedia Commons)',
+    alt='A framed manuscript painting of a bearded man with a halo sitting on a stool and writing in a large open book on his knee. Behind him stands an open cupboard with shelves of red-bound books, and a small table holds an inkwell. Two lines of Latin run across the top of the page.',
+    alt_es='Una pintura de manuscrito enmarcada de un hombre barbudo con halo sentado en un taburete y escribiendo en un gran libro abierto sobre su rodilla. Detr&aacute;s de &eacute;l hay un armario abierto con estantes de libros encuadernados en rojo, y una mesita sostiene un tintero. Dos l&iacute;neas de lat&iacute;n recorren la parte superior de la p&aacute;gina.',
+    note='⚠ A portrait made in northern England about eleven hundred years after the book&rsquo;s events, for the Latin Bible known as the Codex Amiatinus; the books on the shelves and the chair are the painter&rsquo;s own world, not Persia&rsquo;s. It is here as the long-standing picture of the man whom ' + _E7(False, 6, 'Ezra 7:6') + ' calls &lsquo;a ready scribe&rsquo;.',
+    note_es='⚠ Un retrato hecho en el norte de Inglaterra unos mil cien a&ntilde;os despu&eacute;s de los hechos del libro, para la Biblia latina conocida como el C&oacute;dice Amiatino; los libros de los estantes y la silla son del mundo del pintor, no de Persia. Est&aacute; aqu&iacute; como la imagen de larga tradici&oacute;n del hombre a quien ' + _E7(True, 6, 'Esdras 7:6') + ' llama &laquo;un escriba diligente&raquo;.',
+    license='Public domain',
+    source_url='https://commons.wikimedia.org/wiki/File:CodxAmiatinusFolio5rEzra.jpg')]
