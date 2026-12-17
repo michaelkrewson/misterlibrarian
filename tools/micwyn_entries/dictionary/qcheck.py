@@ -9,7 +9,7 @@ def verse(book,cv):
     r=subprocess.run(['python3',W+'/tools/micwyn_entries/verses.py',sl,cv],capture_output=True,text=True,cwd=W)
     return norm(r.stdout)
 bad=0;n=0
-for f in sorted(glob.glob('b3_g*_build.py')):
+for f in sorted(glob.glob('b4_g*_build.py')):
     s=open(f).read()
     for m in re.finditer(r'"([^"\n]{3,}?)"([.,;:!?]*)((?:«[a-z]+»)*)«mt:([^»]+)»',s):
         q,_,_,ref=m.groups(); mm=re.match(r'(.+) (\d+:\d+)$',ref); book,cv=mm.groups()
