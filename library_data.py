@@ -79010,3 +79010,67 @@ CHRON_CHAPTERS["job5"] = dict(era='patriarchs',
     clock='Undated. The book gives no date and names no king; this is the rest of the first speech of the first round with the friends.')
 
 ART_SKIPPED['job5'] = ("Checked the site's own art folder on 2026-12-17; Wikimedia Commons was not searched for this chapter. The Job plates already on the site illustrate the visions and the heavenly court, and none shows what this chapter says (a covenant with the stones of the field, a tent at peace, a stack of grain taken up in its season). No image is recorded here.")
+# --- Ezra 5 ---------------------------------------------------------------------------------------------------
+def _E5(es, v=1, t=None):
+    return '<a href="ezra-5.%shtml#v5-%d">%s</a>' % ('es.' if es else '', v, t or '%s 5:%d' % ('Esdras' if es else 'Ezra', v))
+
+DICTIONARY.append(('asparna', 'asparna', 'אָסְפַּרְנָא', 'asparna',
+    'DILIGENTLY, THOROUGHLY &mdash; an Aramaic adverb of uncertain origin. <span data-heb="אספרנא"><em>Asparna</em> stands in seven verses of the Hebrew Bible</span>, all in the Aramaic of Ezra: ' + _E5(False, 8) + ' (now on these pages), 6:8, 6:12, 6:13, 7:17, 7:21 and 7:26, none of the others yet on these pages. In Ezra 5:8 the governors report that the work on the house &lsquo;is being done diligently and prospers in their hands&rsquo;. This translation says &lsquo;diligently&rsquo;. ⚠ The shelf gives a range: <span class="tag t-kjv">KJV</span> &lsquo;goeth fast on&rsquo;, <span class="tag t-asv">ASV</span> &lsquo;with diligence&rsquo;, <span class="tag t-douay">Douay</span> &lsquo;carried on diligently&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;with diligence&rsquo; and <span class="tag t-nwt">NWT</span> &lsquo;being eagerly done&rsquo;.',
+    ('Ezra', 5, 8)))
+DICTIONARY_ES['asparna'] = ('asparna',
+    'CON DILIGENCIA, A FONDO &mdash; un adverbio arameo de origen incierto. <span data-heb="אספרנא"><em>Asparna</em> est&aacute; en siete vers&iacute;culos de la Biblia hebrea</span>, todos en el arameo de Esdras: ' + _E5(True, 8) + ' (ya en estas p&aacute;ginas), 6:8, 6:12, 6:13, 7:17, 7:21 y 7:26, ninguno de los dem&aacute;s todav&iacute;a en estas p&aacute;ginas. En Esdras 5:8 los gobernadores informan que la obra de la casa &laquo;se hace con diligencia y prospera en sus manos&raquo;. Esta traducci&oacute;n dice &laquo;con diligencia&raquo;. ⚠ El estante da un abanico: <span class="tag t-rv">RV 1909</span> &laquo;apriesa&raquo;, <span class="tag t-rv60">RV60</span> &laquo;de prisa&raquo;, <span class="tag t-nvi">NVI</span> &laquo;con esmero&raquo; y <span class="tag t-tnm">TNM 1987</span> &laquo;con intensidad&raquo;.')
+
+ENCYCLOPEDIA.append(dict(slug="tattenai", name="Tattenai", kind="person", aliases=["Tattenai", "Tatnai"],
+    refs=[("Ezra", 5, 3)],
+    desc='&lsquo;The governor beyond the River&rsquo; who comes up to Jerusalem and asks the builders &lsquo;Who gave you a decree to build this house?&rsquo; (' + _E5(False, 3) + ', now on these pages). <span data-heb-read="תתני">The name stands in four verses of the Hebrew Bible</span>: Ezra 5:3, 5:6, 6:6 and 6:13, the last two not yet on these pages. He always stands with Shethar-bozenai. In ' + _E5(False, 6) + ' the two of them send Darius a copy of their report.', videos=[]))
+ENCYCLOPEDIA_ES['tattenai'] = ('Tatenai',
+    '&laquo;El gobernador del otro lado del R&iacute;o&raquo; que sube a Jerusal&eacute;n y pregunta a los edificadores &laquo;&iquest;Qui&eacute;n les dio un decreto para edificar esta casa?&raquo; (' + _E5(True, 3) + ', ya en estas p&aacute;ginas). <span data-heb-read="תתני">El nombre est&aacute; en cuatro vers&iacute;culos de la Biblia hebrea</span>: Esdras 5:3, 5:6, 6:6 y 6:13, los dos &uacute;ltimos todav&iacute;a no en estas p&aacute;ginas. Siempre est&aacute; con Setar-bozenai. En ' + _E5(True, 6) + ' los dos env&iacute;an a Dar&iacute;o una copia de su informe.')
+
+ENCYCLOPEDIA.append(dict(slug="shethar-bozenai", name="Shethar-bozenai", kind="person", aliases=["Shethar-bozenai", "Shethar-boznai"],
+    refs=[("Ezra", 5, 3)],
+    desc='The companion of Tattenai, governor beyond the River. <span data-heb="שתר בוזני">The name stands in four verses of the Hebrew Bible</span>, the same four as Tattenai&rsquo;s: ' + _E5(False, 3) + ' and ' + _E5(False, 6, '5:6') + ' (now on these pages), and Ezra 6:6 and 6:13 (not yet on these pages). In Ezra 5:6 he and his companions, &lsquo;the Apharsachites&rsquo;, join in the letter to Darius.', videos=[]))
+ENCYCLOPEDIA_ES['shethar-bozenai'] = ('Setar-bozenai',
+    'El compa&ntilde;ero de Tatenai, gobernador del otro lado del R&iacute;o. <span data-heb="שתר בוזני">El nombre est&aacute; en cuatro vers&iacute;culos de la Biblia hebrea</span>, los mismos cuatro que el de Tatenai: ' + _E5(True, 3) + ' y ' + _E5(True, 6, '5:6') + ' (ya en estas p&aacute;ginas), y Esdras 6:6 y 6:13 (todav&iacute;a no en estas p&aacute;ginas). En Esdras 5:6 &eacute;l y sus compa&ntilde;eros, &laquo;los afarsaquitas&raquo;, se unen a la carta a Dar&iacute;o.')
+
+for _slug, _v, _en, _es in (
+    ('taam', 3, '<em>te&rsquo;em</em> asked after: &lsquo;Who gave you a decree to build this house?&rsquo; (verses 3 and 9), the decree Cyrus made (verse 13) and the decree the governors ask the king to look for (verse 17); and in verse 5 its definite form, <em>ta&rsquo;ma</em>, &lsquo;the report&rsquo; that must go to Darius', '<em>te&rsquo;em</em> como objeto de la pregunta: &laquo;&iquest;Qui&eacute;n les dio un decreto para edificar esta casa?&raquo; (vers&iacute;culos 3 y 9), el decreto que Ciro dio (vers&iacute;culo 13) y el decreto que los gobernadores piden al rey que busque (vers&iacute;culo 17); y en el vers&iacute;culo 5 su forma determinada, <em>ta&rsquo;ma</em>, &laquo;el informe&raquo; que debe ir a Dar&iacute;o'),
+    ('pechah', 3, 'Tattenai is <em>pachat avar nahara</em>, &lsquo;governor beyond the River&rsquo; (verses 3 and 6), and Sheshbazzar is the <em>pechah</em> whom Cyrus had made governor (verse 14)', 'Tatenai es <em>pachat avar nahara</em>, &laquo;gobernador del otro lado del R&iacute;o&raquo; (vers&iacute;culos 3 y 6), y Sesbasar es el <em>pechah</em> a quien Ciro hab&iacute;a puesto por gobernador (vers&iacute;culo 14)'),
+    ('ragaz', 12, '<em>hargizu</em>, the Aramaic form: &lsquo;our fathers provoked the God of heaven to anger&rsquo;, the elders&rsquo; reason for the exile', '<em>hargizu</em>, la forma aramea: &laquo;nuestros padres provocaron a ira al Dios del cielo&raquo;, la raz&oacute;n que dan los ancianos del destierro'),
+    ('galal', 8, '<em>even gelal</em>, &lsquo;stones of rolling&rsquo;, the great stones with which the house is being built', '<em>even gelal</em>, &laquo;piedras de rodar&raquo;, las grandes piedras con que se edifica la casa'),
+    ('ketiv-qere', 12, 'verse 12 has a written <em>kasdaya</em> beside a read <em>kasda&rsquo;ah</em>, &lsquo;the Chaldean&rsquo;, and verse 15 a written <em>elleh</em> beside a read <em>el</em>, &lsquo;these&rsquo;', 'el vers&iacute;culo 12 tiene un <em>kasdaya</em> escrito junto a un <em>kasda&rsquo;ah</em> le&iacute;do, &laquo;el caldeo&raquo;, y el vers&iacute;culo 15 un <em>elleh</em> escrito junto a un <em>el</em> le&iacute;do, &laquo;estos&raquo;'),
+):
+    _dict155_en(_slug, add=' ⭐ ' + _E5(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' ⭐ ' + _E5(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _v, _en, _es in (
+    ('zerubbabel', 2, 'named with Jeshua as rising to build when the prophets prophesy; in verse 16 the elders credit Sheshbazzar, not Zerubbabel, with laying the foundations', 'nombrado con Jes&uacute;a como quien se levanta a edificar cuando los profetas profetizan; en el vers&iacute;culo 16 los ancianos atribuyen a Sesbasar, no a Zorobabel, el haber puesto los fundamentos'),
+    ('joshua-highpriest', 2, 'Jeshua son of Jozadak rises with Zerubbabel to build the house of God', None),
+    ('zechariah', 1, '&lsquo;Zechariah the son of Iddo&rsquo; prophesies with Haggai to the Jews in Judah and Jerusalem', '&laquo;Zacar&iacute;as hijo de Iddo&raquo; profetiza con Hageo a los jud&iacute;os que estaban en Jud&aacute; y en Jerusal&eacute;n'),
+    ('haggai', 1, 'prophesies with Zechariah to the Jews in Judah and Jerusalem, and in verse 2 the prophets of God are with Zerubbabel and Jeshua, &lsquo;supporting them&rsquo;', None),
+    ('sheshbazzar', 14, 'the elders name him as the man to whom Cyrus gave the vessels, &lsquo;whom he had made governor&rsquo; (verse 14), and who &lsquo;laid the foundations of the house of God&rsquo; (verse 16)', None),
+    ('darius-i', 5, 'the king to whom Tattenai writes &lsquo;all peace&rsquo; (verse 7) and whose answer the work waits for (verse 5)', None),
+    ('cyrus', 13, 'called &lsquo;Cyrus king of Babylon&rsquo; in verse 13, where the elders say that in his first year he made a decree to build the house, and in verse 14 that he gave the vessels to Sheshbazzar', 'llamado &laquo;Ciro rey de Babilonia&raquo; en el vers&iacute;culo 13, donde los ancianos dicen que en su a&ntilde;o primero dio un decreto para edificar la casa, y en el 14 que entreg&oacute; los utensilios a Sesbasar'),
+    ('nebuchadnezzar', 12, 'named by the elders as the king into whose hand God gave the fathers who provoked him: he &lsquo;tore down this house and exiled the people to Babylon&rsquo;', 'nombrado por los ancianos como el rey en cuya mano Dios entreg&oacute; a los padres que lo provocaron: &laquo;derrib&oacute; esta casa y desterr&oacute; al pueblo a Babilonia&raquo;'),
+    ('first-temple', 11, 'the elders tell the governors that it was built and finished by &lsquo;a great king of Israel&rsquo;, whom they do not name', 'los ancianos dicen a los gobernadores que fue edificada y terminada por &laquo;un gran rey de Israel&raquo;, a quien no nombran'),
+    ('babylon', 17, '&lsquo;the house of the king&rsquo;s treasures there in Babylon&rsquo;, where the governors ask Darius to search for the decree of Cyrus', '&laquo;la casa de los tesoros del rey que est&aacute; all&aacute; en Babilonia&raquo;, donde los gobernadores piden a Dar&iacute;o que busque el decreto de Ciro'),
+):
+    _ency155_en(_slug, add=' ⭐ ' + _E5(False, _v) + ' (now on these pages): ' + _en + '.')
+    if _es:
+        _ency155_es(_slug, add=' ⭐ ' + _E5(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHRON_CHAPTERS["ezra5"] = dict(era='return',
+    when='The prophets Haggai and Zechariah prophesy, Zerubbabel and Jeshua rise and begin to build again, and Tattenai, governor beyond the River, comes to ask who gave a decree; the builders are not stopped while the governors write to Darius, the elders tell the history of the house, and the letter asks the king to search the archives.',
+    clock='The chapter dates nothing itself. <a href="haggai-1.html#v1-15">Haggai 1:15</a> dates the resumed work to the twenty-fourth day of the sixth month of the second year of Darius, and the governors&rsquo; letter comes after that; the text does not say how long after, or how long the king takes to answer.')
+
+CHAPTER_ART["ezra3"][0]['note'] = CHAPTER_ART["ezra3"][0]['note'].replace('cart of stone fits', 'cart of stone fit')
+CHAPTER_ART["ezra5"] = [dict(
+    file='ezra5-behistun-darius.jpg',
+    title='The Behistun relief of Darius I', title_es='El relieve de Behist&uacute;n de Dar&iacute;o I',
+    artist='Achaemenid sculptors (unknown)', artist_es='Escultores aquem&eacute;nidas (desconocidos)',
+    year='522&ndash;486 BC (reign of Darius I)', location='Behistun (Bisotun), Iran (via Wikimedia Commons)', location_es='Behist&uacute;n (Bisot&uacute;n), Ir&aacute;n (v&iacute;a Wikimedia Commons)',
+    alt='A photograph of a carved rock face. At the left stands a king with a tall headdress and a raised hand, with two attendants behind him holding a spear and a bow. Facing him is a line of nine men roped together at the neck, and above them hovers a winged figure in a ring. Panels of cuneiform writing fill the space around them.',
+    alt_es='Una fotograf&iacute;a de una pared de roca tallada. A la izquierda est&aacute; un rey con un tocado alto y una mano levantada, con dos servidores detr&aacute;s que sostienen una lanza y un arco. Frente a &eacute;l hay una fila de nueve hombres atados por el cuello, y sobre ellos flota una figura alada dentro de un c&iacute;rculo. Paneles de escritura cuneiforme llenan el espacio alrededor.',
+    note='⚠ A monument Darius had cut into a cliff in Persia to record his victories over rebels early in his reign; it has nothing to do with Jerusalem or the Jews. It is here only as a picture of the king to whom Tattenai writes &lsquo;all peace&rsquo; in ' + _E5(False, 7, 'Ezra 5:7') + '.',
+    note_es='⚠ Un monumento que Dar&iacute;o mand&oacute; tallar en un acantilado de Persia para recordar sus victorias sobre rebeldes al comienzo de su reinado; no tiene nada que ver con Jerusal&eacute;n ni con los jud&iacute;os. Est&aacute; aqu&iacute; solo como imagen del rey a quien Tatenai escribe &laquo;toda paz&raquo; en ' + _E5(True, 7, 'Esdras 5:7') + '.',
+    license='Public domain',
+    source_url='https://commons.wikimedia.org/wiki/File:Behistun_inscription_reliefs.jpg')]
