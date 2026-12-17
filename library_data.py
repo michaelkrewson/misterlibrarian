@@ -79386,3 +79386,30 @@ CHAPTER_ART["job8"] = [dict(
 CHRON_CHAPTERS["job8"] = dict(era='patriarchs',
     when='Bildad the Shuhite answers Job: the words of his mouth are a mighty wind, and God does not pervert justice. If his sons sinned, God sent them into the hand of their transgression; if he is pure and upright, God would restore the dwelling of his righteousness. Ask the former generation. Papyrus does not rise without a marsh; so are the paths of all who forget God, whose trust is a spider&rsquo;s house, one rooted among stones whom his place disowns. God does not reject the blameless, until he has filled Job&rsquo;s mouth with laughter.',
     clock='Undated. The book gives no date and names no king; this is Bildad&rsquo;s first speech, in the first round of speeches with the friends.')
+# --- Job 9 --------------------------------------------------------------------------------------------------------
+def _JOB9(es, v=1, txt=None):
+    return '<a href="job-9.%shtml#v9-%d">%s</a>' % ('es.' if es else '', v, txt or ('Job 9:%d' % v))
+
+def _star(slug, en, es):
+    _dict155_en(slug, add=' &#11088; ' + en); _dict155_es(slug, add=' &#11088; ' + es)
+
+# existing entries: flip the 'not yet' claims
+_dict155_en('kimah', old='Job 9:9 (not yet on these pages) has the name a third time.', new=_JOB9(False, 9) + ' (now on these pages) has the name a third time.')
+_dict155_es('kimah', old='Job 9:9 (todav&iacute;a no en estas p&aacute;ginas) tiene el nombre una tercera vez.', new=_JOB9(True, 9) + ' (ya en estas p&aacute;ginas) tiene el nombre una tercera vez.')
+_dict155_en('balag', old='Job 9:27 (not yet on these pages) and ', new=_JOB9(False, 27) + ' (now on these pages) and ')
+_dict155_es('balag', old='Job 9:27 (todav&iacute;a no en estas p&aacute;ginas) y ', new=_JOB9(True, 27) + ' (ya en estas p&aacute;ginas) y ')
+_dict155_en('maas', old='in Job 9:21 the same verb', new='in ' + _JOB9(False, 21) + ' (now on these pages) the same verb')
+_dict155_es('maas', old='en Job 9:21 el mismo verbo', new='en ' + _JOB9(True, 21) + ' (ya en estas p&aacute;ginas) el mismo verbo')
+# new star lines
+_star('yakach', '%s (now on these pages): <em>mokiach</em>, the one who decides between two parties, &lsquo;there is no arbiter between us&rsquo;; Job wants one, and there is none.' % _JOB9(False, 33), '%s (ya en estas p&aacute;ginas): <em>mokiach</em>, el que decide entre dos partes, &laquo;no hay entre nosotros un &aacute;rbitro&raquo;; Job quiere uno, y no lo hay.' % _JOB9(True, 33))
+_star('shuf', '%s (now on these pages): <em>yeshufeni</em>, &lsquo;bruises me&rsquo;, with a storm and for nothing.' % _JOB9(False, 17), '%s (ya en estas p&aacute;ginas): <em>yeshufeni</em>, &laquo;me magulla&raquo;, con una tempestad y de balde.' % _JOB9(True, 17))
+_star('chinnam', '%s (now on these pages): &lsquo;for nothing&rsquo;, <em>chinnam</em>, the wounds multiplied for no cause Job can name.' % _JOB9(False, 17), '%s (ya en estas p&aacute;ginas): &laquo;de balde&raquo;, <em>chinnam</em>, las heridas multiplicadas sin causa que Job pueda se&ntilde;alar.' % _JOB9(True, 17))
+_star('tam', '%s&ndash;%s (now on these pages): <em>tam</em>, &lsquo;blameless&rsquo;, said by Job of himself and then of both the blameless and the wicked, whom God brings to an end.' % (_JOB9(False, 20), _JOB9(False, 22, '22')), '%s&ndash;%s (ya en estas p&aacute;ginas): <em>tam</em>, &laquo;&iacute;ntegro&raquo;, dicho por Job de s&iacute; mismo y luego del &iacute;ntegro y del malvado, a quienes Dios acaba.' % (_JOB9(True, 20), _JOB9(True, 22, '22')))
+_star('bamah', '%s (now on these pages): <em>bamotei yam</em>, literally the &lsquo;high places&rsquo; of the sea, which God treads.' % _JOB9(False, 8), '%s (ya en estas p&aacute;ginas): <em>bamotei yam</em>, literalmente los &laquo;lugares altos&raquo; del mar, que Dios pisa.' % _JOB9(True, 8))
+_star('nesher', '%s (now on these pages): the eagle swooping on its food, one of three swift things in Job&rsquo;s days.' % _JOB9(False, 26), '%s (ya en estas p&aacute;ginas): el &aacute;guila que se lanza sobre su alimento, una de tres cosas veloces en los d&iacute;as de Job.' % _JOB9(True, 26))
+_star('cheres', '%s (now on these pages): <em>heres</em>, the sun, which God tells not to rise.' % _JOB9(False, 7), '%s (ya en estas p&aacute;ginas): <em>heres</em>, el sol, al que Dios dice que no salga.' % _JOB9(True, 7))
+
+CHRON_CHAPTERS["job9"] = dict(era='patriarchs',
+    when='Job answers Bildad: how can a mortal be righteous with God? One could not answer him one in a thousand. He removes the mountains, makes the Bear, Orion and the Pleiades, and passes by unseen; who can say to him, What are you doing? Job would not believe he had been heard, for he bruises with a storm. There is no arbiter between us. Let him take away his rod, and I would speak and not fear him.',
+    clock='Undated. The book gives no date and names no king; this is Job&rsquo;s answer to the first speech of Bildad.')
+ART_SKIPPED['job9'] = ("Checked the site's own art folder on 2026-12-17; Wikimedia Commons was not searched for this chapter. The Job plates already on the site illustrate the visions and the heavenly court, and none shows what this chapter says (the constellations, a storm that bruises, a missing arbiter). No image is recorded here.")
