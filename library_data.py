@@ -79074,3 +79074,21 @@ CHAPTER_ART["ezra5"] = [dict(
     note_es='⚠ Un monumento que Dar&iacute;o mand&oacute; tallar en un acantilado de Persia para recordar sus victorias sobre rebeldes al comienzo de su reinado; no tiene nada que ver con Jerusal&eacute;n ni con los jud&iacute;os. Est&aacute; aqu&iacute; solo como imagen del rey a quien Tatenai escribe &laquo;toda paz&raquo; en ' + _E5(True, 7, 'Esdras 5:7') + '.',
     license='Public domain',
     source_url='https://commons.wikimedia.org/wiki/File:Behistun_inscription_reliefs.jpg')]
+
+# --- Ecclesiastes 10 -------------------------------------------------------------------------------------------
+CHAPTER_ART["qoh10"] = [dict(
+    file="holbein-edward-vi-as-a-child.jpg",
+    title="Edward VI as a Child", title_es="Eduardo VI de niño",
+    artist="Hans Holbein the Younger", artist_es="Hans Holbein el Joven",
+    year="probably 1538", year_es="probablemente 1538",
+    location="National Gallery of Art, Washington", location_es="Galer&iacute;a Nacional de Arte, Washington",
+    alt="An oil portrait of a small child with a round, pale face, shown from the waist up behind a green velvet ledge. The child wears a wide red cap with gold ornaments and a tall white plume over a close white cap, and a red robe with gold bands and heavy gold-patterned sleeves with white ruffled cuffs. One hand is raised open, and the other holds a small gold object. On the ledge in front is a white plaque with eight lines of Latin verse.",
+    alt_es="Un retrato al &oacute;leo de un ni&ntilde;o peque&ntilde;o de cara redonda y p&aacute;lida, visto de la cintura para arriba detr&aacute;s de un borde de terciopelo verde. Lleva un ancho gorro rojo con adornos dorados y una alta pluma blanca sobre una cofia blanca ce&ntilde;ida, y una t&uacute;nica roja con franjas doradas y pesadas mangas de dibujos dorados con pu&ntilde;os blancos de volantes. Una mano est&aacute; levantada y abierta, y la otra sostiene un peque&ntilde;o objeto dorado. En el borde, delante, hay una placa blanca con ocho l&iacute;neas de verso en lat&iacute;n.",
+    note="Verse 16. Holbein painted Edward as a small child, probably in 1538, when he was the infant son and heir of Henry VIII; he became king in 1547 at the age of nine. It is not a picture of Ecclesiastes, which names no king and tells no scene; it is a sixteenth-century portrait of a child dressed as a king&rsquo;s heir, set beside the verse that says &ldquo;woe to you, land, whose king is a boy&rdquo; and the verse after it, &ldquo;happy are you, land, whose king is a son of free men&rdquo;.",
+    note_es="Vers&iacute;culo 16. Holbein pint&oacute; a Eduardo de ni&ntilde;o peque&ntilde;o, probablemente en 1538, cuando era el hijo peque&ntilde;o y heredero de Enrique VIII; lleg&oacute; a ser rey en 1547, a los nueve a&ntilde;os. No es una imagen de Eclesiast&eacute;s, que no nombra a ning&uacute;n rey ni cuenta ninguna escena; es un retrato del siglo XVI de un ni&ntilde;o vestido como heredero de un rey, puesto junto al vers&iacute;culo que dice &laquo;&iexcl;ay de ti, tierra, cuyo rey es un ni&ntilde;o!&raquo; y al que sigue, &laquo;&iexcl;feliz eres t&uacute;, tierra, cuyo rey es hijo de hombres libres!&raquo;.",
+    license="CC0",
+    source_url="https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger,_Edward_VI_as_a_Child,_probably_1538,_NGA_71.jpg",
+)]
+CHRON_CHAPTERS["qoh10"] = dict(era='monarchy',
+    when='Dead flies in the perfumer’s oil and a little folly dearer than wisdom; the heart at the right and at the left; the ruler’s spirit and an error from before the ruler; folly set high and servants on horses; the pit, the wall, the stones, the blunt iron and the serpent; the words of the wise and the fool; the land whose king is a boy and the land whose king is a son of free men; the sinking beam; bread, wine and silver; and the bird that carries the voice.',
+    clock='Undated. Filed with the other chapters of Ecclesiastes under the monarchy because the book presents its speaker as a son of David, king in Jerusalem (1:1); the chapter itself names no king and gives no year. Its verse numbers are the same as the Hebrew.')
