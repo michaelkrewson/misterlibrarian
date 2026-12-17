@@ -77919,3 +77919,62 @@ CHAPTER_ART["isa50"] = [dict(
     license="CC0 (public domain dedication)",
     source_url="https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_loan_of_silver_MET_vs54_117_27b.jpg",
 )]
+# --- Isaiah 59 ------------------------------------------------------------------------------------------------
+def _I59(es, v=1, t=None):
+    return '<a href="isaiah-59.%shtml#v59-%d">%s</a>' % ('es.' if es else '', v, t or '%s 59:%d' % ('Isa&iacute;as' if es else 'Isaiah', v))
+
+def _sub59(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+
+_sub59('in the Greek of Isaiah 59:17 he &lsquo;put on righteousness as a breastplate, and set a helmet of salvation on his head&rsquo; (not yet on these pages)', 'in the Greek of ' + _I59(False, 17) + ' he &lsquo;put on righteousness as a breastplate, and set a helmet of salvation on his head&rsquo; (now on these pages)')
+_sub59('en el griego de Isaías 59:17 «se vistió de justicia como de coraza, y se puso el casco de salvación en la cabeza» (todavía no en estas páginas)', 'en el griego de ' + _I59(True, 17) + ' «se vistió de justicia como de coraza, y se puso el casco de salvación en la cabeza» (ya en estas páginas)')
+_sub59('at <a href="isaiah-11.html#v11-8">11:8</a> and 59:5 (not yet on these pages)', 'at <a href="isaiah-11.html#v11-8">11:8</a> and ' + _I59(False, 5, '59:5') + ' (now on these pages)')
+_sub59('en <a href="isaiah-11.es.html#v11-8">11:8</a> y 59:5 (todavía no en estas páginas)', 'en <a href="isaiah-11.es.html#v11-8">11:8</a> y ' + _I59(True, 5, '59:5') + ' (ya en estas páginas)')
+
+for _slug, _v, _en, _es in (
+    ('kaved', 1, '&lsquo;his ear is not too heavy to hear&rsquo;, the verb of weight said of God&rsquo;s hearing', '&laquo;ni su o&iacute;do demasiado pesado para o&iacute;r&raquo;, el verbo del peso dicho del o&iacute;do de Dios'),
+    ('avon', 2, '&lsquo;your iniquities have been separating you from your God&rsquo;; in verse 12 &lsquo;our iniquities, we know them&rsquo;', '&laquo;sus iniquidades han estado separ&aacute;ndolos de su Dios&raquo;; en el vers&iacute;culo 12 &laquo;nuestras iniquidades, las conocemos&raquo;'),
+    ('chattat', 2, '&lsquo;your sins have hidden his face from you&rsquo;; in verse 12 the sins &lsquo;testify against us&rsquo;', '&laquo;sus pecados han ocultado su rostro de ustedes&raquo;; en el vers&iacute;culo 12 los pecados &laquo;testifican contra nosotros&raquo;'),
+    ('gaal-defile', 3, '<em>neg&rsquo;alu</em>, &lsquo;your palms are defiled with blood&rsquo;, the same verb as here but in the passive; the root is separate in the lexicons from <em>ga&rsquo;al</em>, to redeem, which stands in verse 20 as the redeemer who comes to Zion', '<em>neg&rsquo;al&uacute;</em>, &laquo;sus palmas est&aacute;n contaminadas de sangre&raquo;, el mismo verbo que aqu&iacute; pero en pasiva; los l&eacute;xicos separan esta ra&iacute;z de <em>ga&rsquo;al</em>, redimir, que est&aacute; en el vers&iacute;culo 20 como el redentor que viene a Sion'),
+    ('kachash', 13, '&lsquo;transgressing and denying Jehovah&rsquo;, the verb of lying, turned on God himself', '&laquo;transgredir y negar a Jehov&aacute;&raquo;, el verbo de la mentira, vuelto contra Dios mismo'),
+    ('pesha', 12, '&lsquo;our transgressions are many before you&rsquo;; in verse 20 the redeemer comes to &lsquo;those in Jacob who turn from transgression&rsquo;', '&laquo;nuestras transgresiones son muchas delante de ti&raquo;; en el vers&iacute;culo 20 el redentor viene a &laquo;los de Jacob que se vuelven de la transgresi&oacute;n&raquo;'),
+    ('aven', 4, '&lsquo;they give birth to wickedness&rsquo;, and in verse 6 their works are &lsquo;works of wickedness&rsquo;', '&laquo;dan a luz maldad&raquo;, y en el vers&iacute;culo 6 sus obras son &laquo;obras de maldad&raquo;'),
+    ('amal', 4, '&lsquo;they conceive trouble&rsquo;, the first half of the pregnancy picture, with the birth of wickedness after it', '&laquo;conciben aflicci&oacute;n&raquo;, la primera mitad de la imagen del embarazo, con el parto de la maldad despu&eacute;s'),
+    ('tsifoni', 5, '&lsquo;the webs of a spider&rsquo; are woven beside the viper&rsquo;s eggs', '&laquo;telas de ara&ntilde;a&raquo; tejidas junto a los huevos de la v&iacute;bora'),
+    ('shalom', 8, '&lsquo;the way of peace they have not known&rsquo;, and &lsquo;everyone who treads on them does not know peace&rsquo;', '&laquo;el camino de la paz no lo han conocido&raquo;, y &laquo;todo el que pisa por ellas no conoce la paz&raquo;'),
+    ('mishpat', 9, '&lsquo;justice is far from us&rsquo;, and in verse 14 &lsquo;justice is driven back&rsquo;; in verse 15 Jehovah sees &lsquo;that there was no justice&rsquo;', '&laquo;el derecho est&aacute; lejos de nosotros&raquo;, y en el vers&iacute;culo 14 &laquo;el derecho es echado atr&aacute;s&raquo;; en el vers&iacute;culo 15 Jehov&aacute; ve &laquo;que no hubiera derecho&raquo;'),
+    ('tzedaqah', 9, '&lsquo;righteousness does not overtake us&rsquo;, and in verse 17 Jehovah puts on righteousness as a coat of mail', '&laquo;la justicia no nos alcanza&raquo;, y en el vers&iacute;culo 17 Jehov&aacute; se pone la justicia como coraza'),
+    ('qavah', 9, '&lsquo;we hope for light&rsquo; and in verse 11 &lsquo;we hope for justice, and there is none&rsquo;', '&laquo;esperamos la luz&raquo; y en el vers&iacute;culo 11 &laquo;esperamos el derecho, y no lo hay&raquo;'),
+    ('rechov', 14, '&lsquo;truth has stumbled in the public square&rsquo;, the open space where cases were heard', '&laquo;la verdad ha tropezado en la plaza&raquo;, el espacio abierto donde se o&iacute;an los casos'),
+    ('emunah', 14, '&lsquo;truth has stumbled in the public square&rsquo;, and in verse 15 &lsquo;truth is missing&rsquo;', '&laquo;la verdad ha tropezado en la plaza&raquo;, y en el vers&iacute;culo 15 &laquo;la verdad falta&raquo;'),
+    ('paga', 16, '<em>maftia</em>, &lsquo;no one to intercede&rsquo;, the verb of meeting and pleading', '<em>maftia</em>, &laquo;quien intercediera&raquo;, el verbo de encontrar e interceder'),
+    ('zeroa', 16, '&lsquo;his own arm saved for him&rsquo;, the arm that acts when no one else will', '&laquo;su propio brazo le salv&oacute;&raquo;, el brazo que act&uacute;a cuando nadie m&aacute;s lo hace'),
+    ('shiryon', 17, '&lsquo;he put on righteousness like a coat of mail&rsquo;, the armor of Jehovah himself', '&laquo;se puso la justicia como coraza&raquo;, la armadura del mismo Jehov&aacute;'),
+    ('naqam', 17, '&lsquo;garments of vengeance for clothing&rsquo;, put on beside the coat of mail', '&laquo;vestiduras de venganza por ropa&raquo;, puestas junto a la coraza'),
+    ('qinah-jealousy', 17, '&lsquo;wrapped himself in zeal like a robe&rsquo;', '&laquo;se envolvi&oacute; de celo como de manto&raquo;'),
+    ('gemul', 18, '&lsquo;according to their deeds, so he will repay&rsquo;, recompense named three times in the verse', '&laquo;conforme a sus obras, as&iacute; devolver&aacute;&raquo;, la represalia nombrada tres veces en el vers&iacute;culo'),
+    ('goel', 20, '&lsquo;a redeemer will come to Zion&rsquo;, the one who redeems, in Paul&rsquo;s Greek the one who rescues', '&laquo;vendr&aacute; un redentor a Sion&raquo;, el que redime, en el griego de Pablo el que libra'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _I59(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _I59(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _v, _en, _es in (
+    ('zion', 20, 'the place the redeemer comes to', 'el lugar al que viene el redentor'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _I59(False, _v) + ' (now on these pages): ' + _en + '.')
+    _ency155_es(_slug, add=' &#11088; ' + _I59(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHRON_CHAPTERS["isa59"] = dict(era='return',
+    when='A chapter of a hand not too short to save and iniquities that separate; a people who hatch viper eggs and weave spiders&rsquo; webs, a confession in the first person plural, and a Jehovah who sees that no one intercedes, so that his own arm saves; he puts on righteousness as a coat of mail, a redeemer comes to Zion, and a covenant is given of the spirit and the words in the mouth.',
+    clock='&#9888; Disputed as for chapters 56 to 66: the setting is read from the book&rsquo;s own sequence, as a prophet speaking to a community back in the land, and the critical reading dates it after the return while the traditional reading keeps it with Isaiah himself. The chapter names no king and no date.')
+
+ART_SKIPPED['isa59'] = ("Searched Wikimedia Commons on 2026-12-17 for an engraving of the armor of God or a breastplate and helmet (verse 17), for viper eggs or a spider&rsquo;s web in an old print (verses 5 and 6), and for Isaiah illustrations. The hits were scans of old books, modern photographs of a spider web, a viper egg and a military aircraft, and generic portraits of the prophet Isaiah; none shows anything the chapter describes. No image is recorded here.")
