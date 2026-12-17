@@ -78506,3 +78506,90 @@ CHAPTER_ART["neh3"] = [dict(
     license="CC0 (public domain dedication)",
     source_url="https://commons.wikimedia.org/wiki/File:Herbouw_van_de_muren_van_Jeruzalem,_RP-P-OB-45.376.jpg",
 )]
+# --- Ezra 2 ---------------------------------------------------------------------------------------------------
+def _E2(es, v=1, t=None):
+    return '<a href="ezra-2.%shtml#v2-%d">%s</a>' % ('es.' if es else '', v, t or '%s 2:%d' % ('Esdras' if es else 'Ezra', v))
+
+def _sub2(old, new):
+    import html as _h
+    hit = 0
+    for _o in {old, _h.unescape(old)}:
+        for _i, _e in enumerate(DICTIONARY):
+            if _o in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(_o, new),) + _e[5:]; hit += 1
+        for _e in ENCYCLOPEDIA:
+            if _o in _e["desc"]: _e["desc"] = _e["desc"].replace(_o, new); hit += 1
+        for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+            for _k, (_n, _s) in list(_d.items()):
+                if _o in _s: _d[_k] = (_n, _s.replace(_o, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub2('(Nehemiah 7:29; Ezra 2:25 spells the first town Kiriath-arim; none of these yet on these pages)', '(Nehemiah 7:29, not yet on these pages; ' + _E2(False, 25) + ', now on these pages, spells the first town Kiriath-arim)')
+_sub2('(Nehem&iacute;as 7:29; Esdras 2:25 escribe la primera ciudad Quiriat-arim; ninguno todav&iacute;a en estas p&aacute;ginas)', '(Nehem&iacute;as 7:29, todav&iacute;a no en estas p&aacute;ginas; ' + _E2(True, 25) + ', ya en estas p&aacute;ginas, escribe la primera ciudad Quiriat-arim)')
+_sub2('(Ezra 2:3, not yet on these pages)', '(' + _E2(False, 3) + ', now on these pages)')
+_sub2('(Esdras 2:3, todav&iacute;a no en estas p&aacute;ginas)', '(' + _E2(True, 3) + ', ya en estas p&aacute;ginas)')
+_sub2('when Ezra 2:63 and Nehemiah 7:65 defer', 'when ' + _E2(False, 63) + ' (now on these pages) and Nehemiah 7:65 defer')
+_sub2('cuando Esdras 2:63 y Nehem&iacute;as 7:65 aplazan', 'cuando ' + _E2(True, 63) + ' (ya en estas p&aacute;ginas) y Nehem&iacute;as 7:65 aplazan')
+
+DICTIONARY.append(('netinim', 'netinim', 'נְתִינִים', 'netinim',
+    'THE GIVEN ONES &mdash; the temple servants of the lists of the return, from <em>natan</em>, &lsquo;to give&rsquo;. <span data-heb="הנתינים"><em>Hannetinim</em> stands in fifteen verses of the Hebrew Bible</span>, in 1 Chronicles 9:2 (not yet on these pages) and in Ezra and Nehemiah. ' + _E2(False, 43) + ' (now on these pages) lists thirty-five of their families, three to a verse, and verse 58 gives one total for them and for the ten families of Solomon&rsquo;s servants, three hundred ninety-two. &#9888; The Hebrew Bible does not say whom they descend from. The verb is the one of <a href="joshua-9.html#v9-27">Joshua 9:27</a>, where Joshua &lsquo;gave&rsquo; the Gibeonites to the altar, and that shared verb is as far as the text goes. The shelf prints <span class="tag t-kjv">KJV</span> &lsquo;Nethinims&rsquo;, <span class="tag t-asv">ASV</span> &lsquo;Nethinim&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;temple servants&rsquo; and <span class="tag t-tlb">TLB</span> &lsquo;Temple workers&rsquo;.',
+    ('Ezra', 2, 43)))
+DICTIONARY_ES['netinim'] = ('netinim',
+    'LOS DADOS &mdash; los siervos del templo de las listas del regreso, de <em>natan</em>, &laquo;dar&raquo;. <span data-heb="הנתינים"><em>Hannetinim</em> est&aacute; en quince vers&iacute;culos de la Biblia hebrea</span>, en 1 Cr&oacute;nicas 9:2 (todav&iacute;a no en estas p&aacute;ginas) y en Esdras y Nehem&iacute;as. ' + _E2(True, 43) + ' (ya en estas p&aacute;ginas) enumera treinta y cinco de sus familias, tres por vers&iacute;culo, y el vers&iacute;culo 58 da un solo total para ellos y para las diez familias de los siervos de Salom&oacute;n, trescientos noventa y dos. &#9888; La Biblia hebrea no dice de qui&eacute;n descienden. El verbo es el de <a href="joshua-9.es.html#v9-27">Josu&eacute; 9:27</a>, donde Josu&eacute; &laquo;dio&raquo; a los gabaonitas al altar, y ese verbo compartido es hasta donde llega el texto. El estante imprime <span class="tag t-rv">RV&nbsp;1909</span> &laquo;Nethineos&raquo;, <span class="tag t-rv60">RV60</span> &laquo;sirvientes del templo&raquo;, <span class="tag t-nvi">NVI</span> &laquo;servidores del Templo&raquo; y <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;netineos&raquo;.')
+
+DICTIONARY.append(('tirshata', 'tirshata', 'תִּרְשָׁתָא', 'tirshata',
+    'THE TIRSHATHA &mdash; the Persian title of the governor of Judea, always written with the article. <span data-heb="התרשתא">&lsquo;The Tirshatha&rsquo; stands in five verses of the Hebrew Bible</span>: ' + _E2(False, 63) + ' (now on these pages), where he rules that priests who could not find their register may not eat the most holy things until a priest stands up with Urim and Thummim; Nehemiah 7:65 and 7:69 in the Hebrew numbering (not yet on these pages); <a href="nehemiah-8.html#v8-9">Nehemiah 8:9</a>, where the Hebrew says of Nehemiah &lsquo;he is the Tirshatha&rsquo;; and Nehemiah 10:2 in the Hebrew (not yet on these pages). &#9888; Ezra 2:63 does not name the man who holds the title. The shelf prints <span class="tag t-kjv">KJV</span> &lsquo;the Tirshatha&rsquo;, <span class="tag t-asv">ASV</span> &lsquo;the governor&rsquo; and <span class="tag t-niv">NIV</span> &lsquo;The governor&rsquo;.',
+    ('Ezra', 2, 63)))
+DICTIONARY_ES['tirshata'] = ('tirshata',
+    'EL TIRSAT&Aacute; &mdash; el t&iacute;tulo persa del gobernador de Judea, escrito siempre con el art&iacute;culo. <span data-heb="התרשתא">&laquo;El Tirsat&aacute;&raquo; est&aacute; en cinco vers&iacute;culos de la Biblia hebrea</span>: ' + _E2(True, 63) + ' (ya en estas p&aacute;ginas), donde resuelve que los sacerdotes que no hallaron su registro no coman de las cosas sant&iacute;simas hasta que se levante un sacerdote con Urim y Tumim; Nehem&iacute;as 7:65 y 7:69 en la numeraci&oacute;n hebrea (todav&iacute;a no en estas p&aacute;ginas); <a href="nehemiah-8.es.html#v8-9">Nehem&iacute;as 8:9</a>, donde el hebreo dice de Nehem&iacute;as &laquo;&eacute;l es el Tirsat&aacute;&raquo;; y Nehem&iacute;as 10:2 en el hebreo (todav&iacute;a no en estas p&aacute;ginas). &#9888; Esdras 2:63 no nombra al hombre que tiene el t&iacute;tulo. El estante imprime <span class="tag t-rv">RV&nbsp;1909</span> &laquo;el Tirsatha&raquo;, <span class="tag t-rv60">RV60</span> &laquo;el gobernador&raquo;, <span class="tag t-nvi">NVI</span> &laquo;el gobernador&raquo; y <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;el Tirsat&aacute;&raquo;.')
+
+DICTIONARY.append(('darkemon', 'darkemon', 'דַּרְכְּמוֹן', 'darkemon',
+    'A DARIC &mdash; the gold coin the Hebrew calls <em>darkemon</em>, plural <em>darkemonim</em>. <span data-heb="דרכמונים|דרכמנים"><em>Darkemonim</em>, in this spelling and the shorter <em>darkemnim</em>, stands in four verses of the Hebrew Bible</span>: ' + _E2(False, 69) + ' (now on these pages), where some heads of the fathers&rsquo; houses give sixty-one thousand of them with five thousand minas of silver and a hundred priests&rsquo; tunics, and the three verses of Nehemiah 7:69&ndash;71 in the Hebrew numbering (not yet on these pages), in the copy where three lots of gifts come to forty-one thousand. A related spelling, <em>adarkonim</em>, stands in 1 Chronicles 29:7 and Ezra 8:27 (not yet on these pages). &#9888; The coin is generally said to be the Persian gold daric, struck from the reign of Darius I (reported, not checked here). The shelf prints <span class="tag t-asv">ASV</span> &lsquo;darics&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;darics&rsquo;, <span class="tag t-kjv">KJV</span> &lsquo;drams&rsquo; and <span class="tag t-nwt">NWT</span> &lsquo;drachmas&rsquo;, and the <span class="tag t-tlb">TLB</span> turns the gold into dollars.',
+    ('Ezra', 2, 69)))
+DICTIONARY_ES['darkemon'] = ('darkemon',
+    'UN D&Aacute;RICO &mdash; la moneda de oro que el hebreo llama <em>darkemon</em>, plural <em>darkemonim</em>. <span data-heb="דרכמונים|דרכמנים"><em>Darkemonim</em>, en esta graf&iacute;a y en la m&aacute;s corta <em>darkemnim</em>, est&aacute; en cuatro vers&iacute;culos de la Biblia hebrea</span>: ' + _E2(True, 69) + ' (ya en estas p&aacute;ginas), donde algunos jefes de las casas paternas dan sesenta y un mil de ellos con cinco mil minas de plata y cien t&uacute;nicas de sacerdotes, y los tres vers&iacute;culos de Nehem&iacute;as 7:69&ndash;71 en la numeraci&oacute;n hebrea (todav&iacute;a no en estas p&aacute;ginas), en la copia donde tres lotes de ofrendas suman cuarenta y un mil. Una graf&iacute;a emparentada, <em>adarkonim</em>, est&aacute; en 1 Cr&oacute;nicas 29:7 y Esdras 8:27 (todav&iacute;a no en estas p&aacute;ginas). &#9888; Se dice generalmente que la moneda es el d&aacute;rico persa de oro, acu&ntilde;ado desde el reinado de Dar&iacute;o I (referido, no comprobado aqu&iacute;). El estante imprime <span class="tag t-nvi">NVI</span> &laquo;d&aacute;ricos&raquo;, <span class="tag t-rv">RV&nbsp;1909</span> &laquo;dracmas&raquo;, <span class="tag t-rv60">RV60</span> &laquo;dracmas&raquo; y <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;dracmas&raquo;.')
+
+ENCYCLOPEDIA.append(dict(slug="hakkoz", name="Hakkoz", kind="person", aliases=["Hakkoz", "Koz"],
+    refs=[("Ezra", 2, 61)],
+    desc='A priestly house. <span data-heb="הקוץ">The name with the article, <em>haqqots</em>, stands in five verses of the Hebrew Bible</span>: 1 Chronicles 24:10, where it is named in the seventh place, Nehemiah 3:4, 3:21 and 7:63 (none of these yet on these pages), and ' + _E2(False, 61) + ' (now on these pages), where the sons of Hakkoz are one of three priestly houses, with Habaiah and Barzillai, whose register was not found and who were excluded from the priesthood as defiled in verse 62.', videos=[]))
+ENCYCLOPEDIA_ES['hakkoz'] = ('Cos',
+    'Una casa sacerdotal. <span data-heb="הקוץ">El nombre con el art&iacute;culo, <em>haqqots</em>, est&aacute; en cinco vers&iacute;culos de la Biblia hebrea</span>: 1 Cr&oacute;nicas 24:10, donde se nombra en el s&eacute;ptimo lugar, Nehem&iacute;as 3:4, 3:21 y 7:63 (ninguno de estos todav&iacute;a en estas p&aacute;ginas), y ' + _E2(True, 61) + ' (ya en estas p&aacute;ginas), donde los hijos de Cos son una de tres casas sacerdotales, con Haba&iacute;a y Barzilai, cuyo registro no se hall&oacute; y que fueron excluidas del sacerdocio como contaminadas en el vers&iacute;culo 62.')
+
+for _slug, _v, _en, _es in (
+    ('medinah', 1, '<em>bene hammedinah</em>, &lsquo;the sons of the province&rsquo;, the opening of the register of those who came up', '<em>bene hammedinah</em>, &laquo;los hijos de la provincia&raquo;, el comienzo del registro de los que subieron'),
+    ('nedavah', 68, '<em>hitnaddevu</em>, &lsquo;made freewill offerings&rsquo;, the heads of the fathers&rsquo; houses giving for the house of God', '<em>hitnaddevu</em>, &laquo;hicieron ofrendas voluntarias&raquo;, los jefes de las casas paternas dando para la casa de Dios'),
+    ('gaal-defile', 62, '<em>vayyigo&rsquo;alu</em>, &lsquo;excluded from the priesthood as defiled&rsquo;, the priests who could not find their register', '<em>vayyigo&rsquo;alu</em>, &laquo;excluidos del sacerdocio como contaminados&raquo;, los sacerdotes que no hallaron su registro'),
+    ('goel', 62, 'the verb of defiling in verse 62 has the same letters as <em>go&rsquo;el</em>, the redeemer, but is a different root', 'el verbo de contaminar del vers&iacute;culo 62 tiene las mismas letras que <em>go&rsquo;el</em>, el redentor, pero es otra ra&iacute;z'),
+    ('urim', 63, '&lsquo;until a priest stood up with Urim and Thummim&rsquo;, the ruling held open; the Hebrew repeats the preposition, <em>le&rsquo;urim ulethummim</em>', '&laquo;hasta que se levantara un sacerdote con Urim y Tumim&raquo;, la resoluci&oacute;n dejada abierta; el hebreo repite la preposici&oacute;n, <em>le&rsquo;urim ulethummim</em>'),
+    ('qahal', 64, '<em>kol haqqahal ke&rsquo;echad</em>, &lsquo;the whole assembly together&rsquo;, counted at 42,360', '<em>kol haqqahal ke&rsquo;echad</em>, &laquo;toda la asamblea junta&raquo;, contada en 42.360'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _E2(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _E2(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _v, _en, _es in (
+    ('zerubbabel', 2, 'named first in the register of those who came up, with ten others after him', 'nombrado primero en el registro de los que subieron, con otros diez despu&eacute;s de &eacute;l'),
+    ('mordecai', 2, 'a Mordecai among the leaders who came up with Zerubbabel; the register gives only the name', 'un Mardoqueo entre los jefes que subieron con Zorobabel; el registro da solo el nombre'),
+    ('tobiah', 60, 'a family of Tobiah among those who could not show whether they were of Israel, six hundred fifty-two with Delaiah and Nekoda; the register does not tie this family to the Tobiah of Nehemiah 2', 'una familia de Tob&iacute;as entre los que no pudieron mostrar si eran de Israel, seiscientos cincuenta y dos con Dela&iacute;a y Necoda; el registro no une a esta familia con el Tob&iacute;as de Nehem&iacute;as 2'),
+    ('barzillai-the-gileadite', 61, 'a priest who took a wife from his daughters and was called by their name; the register does not say he is the Barzillai of the Gileadite house of David&rsquo;s time', 'un sacerdote que tom&oacute; mujer de sus hijas y fue llamado por el nombre de ellas; el registro no dice que sea el Barzilai de la casa galaadita del tiempo de David'),
+    ('sisera', 53, 'the sons of Sisera among the Nethinim, with the sons of Barkos and Temah; the register does not say why the family has the name', 'los hijos de S&iacute;sara entre los netineos, con los hijos de Barcos y Tema; el registro no dice por qu&eacute; la familia tiene el nombre'),
+    ('asaph', 41, 'the sons of Asaph, one hundred twenty-eight, the only singers listed', 'los hijos de Asaf, ciento veintiocho, los &uacute;nicos cantores enumerados'),
+    ('anathoth', 23, 'the men of Anathoth, one hundred twenty-eight, counted among those who came up', 'los hombres de Anatot, ciento veintiocho, contados entre los que subieron'),
+    ('pashhur', 38, 'the sons of Pashhur, a priestly house of one thousand two hundred forty-seven; the register gives only the house, not the man of Jeremiah 20', 'los hijos de Pasur, una casa sacerdotal de mil doscientos cuarenta y siete; el registro da solo la casa, no al hombre de Jerem&iacute;as 20'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _E2(False, _v) + ' (now on these pages): ' + _en + '.')
+    _ency155_es(_slug, add=' &#11088; ' + _E2(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHRON_CHAPTERS["ezra2"] = dict(era='return',
+    when='The register of those who came up with Zerubbabel: thirty-three rows of families and towns, four priestly houses and seventy-four Levites, the singers and gatekeepers, the given ones and Solomon&rsquo;s servants, groups who could not show their descent, a total of 42,360 that the rows do not reach, the animals, the gifts for the house, and all Israel in their cities.',
+    clock='The first years of Persian rule, after the decree of Cyrus (538 BC) in Ezra 1; the chapter says only &lsquo;those who came with Zerubbabel&rsquo; and gives no date. &#9888; The same register stands again in Nehemiah 7, which Nehemiah says he found as &lsquo;the book of the genealogy of those who came up at the first&rsquo;; the two copies differ in numerals and in some names.')
+
+CHAPTER_ART["ezra2"] = [dict(
+    file='ezra2-achaemenid-daric-met.jpg',
+    title='A Persian daric: the king as an archer', title_es='Un d&aacute;rico persa: el rey como arquero',
+    artist='Achaemenid mint (photograph: Metropolitan Museum of Art)', artist_es='Ceca aquem&eacute;nida (fotograf&iacute;a: Metropolitan Museum of Art)',
+    year='ca. 4th century BC', location='Metropolitan Museum of Art, New York (52.127.1)', location_es='Metropolitan Museum of Art, Nueva York (52.127.1)',
+    alt='A black-and-white photograph of one small round coin on a grey ground. The coin shows a crowned figure kneeling and drawing a bow, with a quiver at the shoulder.',
+    alt_es='Una fotograf&iacute;a en blanco y negro de una peque&ntilde;a moneda redonda sobre un fondo gris. La moneda muestra una figura coronada arrodillada que tensa un arco, con una aljaba al hombro.',
+    note='&#9888; Not a picture of the gifts of 538 BC. The museum catalogues this as a daric with the king, the Persian coin the Hebrew calls <em>darkemon</em> in <a href="ezra-2.html#v2-69">Ezra 2:69</a>, and dates it to the 4th century BC, long after the register. The black-and-white photograph does not show the metal.',
+    note_es='&#9888; No es una imagen de las ofrendas del 538 a.&nbsp;C. El museo cataloga esta pieza como un d&aacute;rico con el rey, la moneda persa que el hebreo llama <em>darkemon</em> en <a href="ezra-2.es.html#v2-69">Esdras 2:69</a>, y la fecha en el siglo IV a.&nbsp;C., mucho despu&eacute;s del registro. La fotograf&iacute;a en blanco y negro no muestra el metal.',
+    license='CC0',
+    source_url='https://commons.wikimedia.org/wiki/File:Daric_with_king_MET_me_52_127_1.jpg')]
