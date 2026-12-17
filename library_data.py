@@ -79150,3 +79150,71 @@ CHRON_CHAPTERS["job6"] = dict(era='patriarchs',
     when='Job answers Eliphaz: if only his vexation could be weighed, for the arrows of Shaddai are with him. A wild ass does not bray over grass; what he refuses to touch is what he is given. He asks God to crush him, and says his strength is not the strength of stones. His brothers have been like a winter stream, full of ice and dry in the heat, and the caravans of Tema and Sheba came to it and were ashamed. Teach me, and I will be silent; face me, for to your faces would I lie?',
     clock='Undated. The book gives no date and names no king; this is Job&rsquo;s answer in the first round of speeches with the friends.')
 ART_SKIPPED['job6'] = ("Checked the site's own art folder on 2026-12-17; Wikimedia Commons was not searched for this chapter. The Job plates already on the site illustrate the visions and the heavenly court, and none shows what this chapter says (a winter stream that runs dry, a caravan that turns aside into the waste). No image is recorded here.")
+
+# --- Amos 4 ------------------------------------------------------------------------------------------------
+def _A4(es, v=1, t=None):
+    return '<a href="amos-4.%shtml#v4-%d">%s</a>' % ('es.' if es else '', v, t or '%s 4:%d' % ('Am&oacute;s' if es else 'Amos', v))
+
+_sub3('Amos 4:9 (neither yet on these pages)', _A4(False, 9) + ' (now on these pages; 2 Chronicles 6:28 not yet)', 'shiddafon')
+_sub3('Amós 4:9 (ninguno de los dos todavía en estas páginas)', _A4(True, 9) + ' (ya en estas páginas; 2 Crónicas 6:28 todavía no)', 'shiddafon')
+for _e in ENCYCLOPEDIA:
+    if _e["slug"] == 'bashan':
+        assert "(Amos 4:1) and mean something cutting" in _e["desc"]
+        _e["desc"] = _e["desc"].replace("(Amos 4:1) and mean something cutting", "(" + _A4(False, 1) + ") and mean something cutting")
+_n_, _s_ = ENCYCLOPEDIA_ES['bashan']
+assert "Samaria (Amós 4:1)" in _s_
+ENCYCLOPEDIA_ES['bashan'] = (_n_, _s_.replace("Samaria (Amós 4:1)", "Samaria (" + _A4(True, 1) + ")"))
+
+DICTIONARY.append(('yeraqon', 'yeraqon', 'יֵרָקוֹן', 'yeraqon',
+    'MILDEW, PALENESS &mdash; the second of the pair with <em>shiddafon</em>, &lsquo;blight&rsquo;. BDB glosses it &lsquo;mildew, paleness, lividness&rsquo; and Klein gives &lsquo;paleness&rsquo;, &lsquo;mildew&rsquo; and, in later Hebrew, &lsquo;jaundice&rsquo;: the green-yellow of a sick plant or a sick face. <span data-heb="שדפון">The pair <em>shiddafon</em> and <em>yeraqon</em> stands together in five verses of the Hebrew Bible</span>: <a href="deuteronomy-28.html#v28-22">Deuteronomy 28:22</a>, <a href="1-kings-8.html#v8-37">1 Kings 8:37</a>, 2 Chronicles 6:28 (not yet on these pages), <a href="haggai-2.html#v2-17">Haggai 2:17</a> and ' + _A4(False, 9) + ', where Jehovah says &lsquo;I struck you with blight and mildew&rsquo; and goes on, &lsquo;yet you did not return to me&rsquo;. The versions have &lsquo;mildew&rsquo; (KJV, ASV, Geneva, NIV, NWT 1984) and, for the Douay, &lsquo;a burning wind, and with mildew&rsquo;.',
+    ('Amos', 4, 9)))
+DICTIONARY_ES['yeraqon'] = ('yeraqon',
+    'A&Ntilde;UBLO, PALIDEZ &mdash; el segundo del par con <em>shiddafon</em>, &laquo;tiz&oacute;n&raquo;. BDB lo glosa &laquo;a&ntilde;ublo, palidez, lividez&raquo; y Klein da &laquo;palidez&raquo;, &laquo;a&ntilde;ublo&raquo; y, en el hebreo posterior, &laquo;ictericia&raquo;: el verde amarillento de una planta enferma o de un rostro enfermo. <span data-heb="שדפון">El par <em>shiddafon</em> y <em>yeraqon</em> est&aacute; junto en cinco vers&iacute;culos de la Biblia hebrea</span>: <a href="deuteronomy-28.es.html#v28-22">Deuteronomio 28:22</a>, <a href="1-kings-8.es.html#v8-37">1 Reyes 8:37</a>, 2 Cr&oacute;nicas 6:28 (todav&iacute;a no en estas p&aacute;ginas), <a href="haggai-2.es.html#v2-17">Hageo 2:17</a> y ' + _A4(True, 9) + ', donde Jehov&aacute; dice &laquo;los her&iacute; con tiz&oacute;n y a&ntilde;ublo&raquo; y sigue, &laquo;y no volvieron a m&iacute;&raquo;. La RV 1909 y la RV60 tienen &laquo;viento solano&raquo; y &laquo;oruga&raquo; para el par, la NVI &laquo;plagas y pestes&raquo; y la TNM 1987 &laquo;abrasamiento y tiz&oacute;n&raquo;.')
+
+DICTIONARY.append(('nikayon', 'nikayon', 'נִקָּיוֹן', 'nikayon',
+    'CLEANNESS, INNOCENCE &mdash; a noun for being clean of guilt, and in one verse the cleanness of the teeth. BDB lists it as &lsquo;innocency&rsquo; with three senses: freedom from guilt, freedom from punishment, and &lsquo;cleanness of teeth (physical sense)&rsquo;. <span data-heb="נקיון">This spelling of <em>nikayon</em> stands in three verses of the Hebrew Bible</span>, and the two that read it as innocence are <a href="psalms-26.html#v26-6">Psalm 26:6</a>, &lsquo;I will wash my hands in innocence&rsquo;, and <a href="psalms-73.html#v73-13">Psalm 73:13</a>, &lsquo;washed my hands in innocence&rsquo;. In ' + _A4(False, 6) + ' it is the first of the five disasters, <em>nikyon shinnayim</em>, &lsquo;cleanness of teeth&rsquo;, a mouth with nothing in it, said with <em>chosser lechem</em>, &lsquo;lack of bread&rsquo;. The KJV, ASV and NWT 1984 keep &lsquo;cleanness of teeth&rsquo;, the Douay has &lsquo;dulness of teeth&rsquo;, the NIV &lsquo;empty stomachs&rsquo; and the TLB &lsquo;hunger&rsquo;.',
+    ('Amos', 4, 6)))
+DICTIONARY_ES['nikayon'] = ('nikayon',
+    'LIMPIEZA, INOCENCIA &mdash; un sustantivo para estar limpio de culpa, y en un vers&iacute;culo la limpieza de los dientes. BDB lo registra como &laquo;inocencia&raquo; con tres sentidos: libertad de culpa, libertad de castigo y &laquo;limpieza de dientes (sentido f&iacute;sico)&raquo;. <span data-heb="נקיון">Esta graf&iacute;a de <em>nikayon</em> est&aacute; en tres vers&iacute;culos de la Biblia hebrea</span>, y los dos que lo leen como inocencia son <a href="psalms-26.es.html#v26-6">el Salmo 26:6</a>, &laquo;Lavar&eacute; mis manos en inocencia&raquo;, y <a href="psalms-73.es.html#v73-13">el Salmo 73:13</a>, &laquo;lavado mis manos en inocencia&raquo;. En ' + _A4(True, 6) + ' es el primero de los cinco desastres, <em>nikyon shinnayim</em>, &laquo;limpieza de dientes&raquo;, una boca sin nada, dicho junto con <em>chosser lechem</em>, &laquo;falta de pan&raquo;. La RV 1909 y la TNM 1987 conservan &laquo;limpieza de dientes&raquo;, la RV60 tiene &laquo;a diente limpio&raquo; y la NVI &laquo;hice pasar hambre&raquo;.')
+
+for _slug, _v, _en, _es in (
+    ('parah', 1, '&lsquo;cows of Bashan&rsquo;, feminine plural, the women of Samaria who oppress the poor and say &lsquo;bring, that we may drink&rsquo;', '&laquo;vacas de Bas&aacute;n&raquo;, plural femenino, las mujeres de Samaria que oprimen a los pobres y dicen &laquo;traigan, y beberemos&raquo;'),
+    ('ashaq', 1, '&lsquo;who oppress the poor, who crush the needy&rsquo;', '&laquo;que oprimen a los pobres, que quebrantan a los necesitados&raquo;'),
+    ('ratsats', 1, '&lsquo;who crush the needy&rsquo;, in the feminine participle', '&laquo;que quebrantan a los necesitados&raquo;, en participio femenino'),
+    ('dal', 1, '&lsquo;who oppress the poor&rsquo;', '&laquo;que oprimen a los pobres&raquo;'),
+    ('evyon', 1, '&lsquo;who crush the needy&rsquo;', '&laquo;que quebrantan a los necesitados&raquo;'),
+    ('qodesh', 2, '&lsquo;the Lord Jehovah has sworn by his holiness&rsquo;', '&laquo;el Se&ntilde;or Jehov&aacute; ha jurado por su santidad&raquo;'),
+    ('perets', 3, '&lsquo;you will go out through the breaches, each woman straight ahead&rsquo;', '&laquo;saldr&aacute;n por las brechas, cada una derecho hacia adelante&raquo;'),
+    ('armon', 3, '&lsquo;you will be thrown out to Harmon&rsquo;, a word one letter and a final <em>he</em> away from the citadel, and left as a name here', '&laquo;ser&aacute;n arrojadas a Harm&oacute;n&raquo;, una palabra a una letra y una <em>he</em> final de la ciudadela, y dejada aqu&iacute; como nombre'),
+    ('pesha', 4, '&lsquo;come to Bethel and revolt, to Gilgal and multiply revolt&rsquo;', '&laquo;vengan a Betel y reb&eacute;lense, a Gilgal y multipliquen la rebeli&oacute;n&raquo;'),
+    ('todah', 5, '&lsquo;burn a thanksgiving offering from what is leavened&rsquo;', '&laquo;quemen como ofrenda de gratitud lo leudado&raquo;'),
+    ('nedavah', 5, '&lsquo;call out freewill offerings, make them heard&rsquo;', '&laquo;proclamen ofrendas voluntarias, h&aacute;ganlas o&iacute;r&raquo;'),
+    ('shuv', 6, '&lsquo;yet you did not return to me&rsquo;, the refrain of verses 6, 8, 9, 10 and 11', '&laquo;y no volvieron a m&iacute;&raquo;, el estribillo de los vers&iacute;culos 6, 8, 9, 10 y 11'),
+    ('shiddafon', 9, '&lsquo;I struck you with blight and mildew&rsquo;', '&laquo;los her&iacute; con tiz&oacute;n y a&ntilde;ublo&raquo;'),
+    ('gazam', 9, '&lsquo;your many gardens and your vineyards and your fig trees and your olive trees the shearer ate&rsquo;', '&laquo;sus muchos huertos y sus vi&ntilde;as y sus higueras y sus olivos los comi&oacute; el esquilador&raquo;'),
+    ('dever', 10, '&lsquo;I sent among you a pestilence in the way of Egypt&rsquo;', '&laquo;envi&eacute; entre ustedes una peste por el camino de Egipto&raquo;'),
+    ('kun', 12, '<em>hikkon</em>, &lsquo;prepare to meet your God, Israel&rsquo;', '<em>hikkon</em>, &laquo;prep&aacute;rate para encontrarte con tu Dios, Israel&raquo;'),
+    ('yotser', 13, '&lsquo;he who forms mountains and creates wind&rsquo;', '&laquo;el que forma los montes y crea el viento&raquo;'),
+    ('siach', 13, '<em>mah-sicho</em>, &lsquo;what his thought is&rsquo;, declared to man', '<em>mah-sicho</em>, &laquo;cu&aacute;l es su pensamiento&raquo;, declarado al hombre'),
+    ('bamah', 13, '&lsquo;treads on the high places of the earth&rsquo;', '&laquo;pisa las alturas de la tierra&raquo;'),
+    ('shachar', 13, '&lsquo;who makes the dawn darkness&rsquo;, the reverse of Amos 5:8', '&laquo;el que hace del alba oscuridad&raquo;, el reverso de Am&oacute;s 5:8'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _A4(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _A4(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _v, _en, _es in (
+    ('bashan', 1, '&lsquo;cows of Bashan&rsquo; on the mountain of Samaria, who oppress the poor and say &lsquo;bring, that we may drink&rsquo;', '&laquo;vacas de Bas&aacute;n&raquo; en el monte de Samaria, que oprimen a los pobres y dicen &laquo;traigan, y beberemos&raquo;'),
+    ('samaria', 1, 'the mountain of Samaria, where the cows of Bashan live', 'el monte de Samaria, donde viven las vacas de Bas&aacute;n'),
+    ('bethel', 4, '&lsquo;come to Bethel and revolt&rsquo;, the call to worship turned into a charge', '&laquo;vengan a Betel y reb&eacute;lense&raquo;, la llamada al culto vuelta acusaci&oacute;n'),
+    ('gilgal', 4, '&lsquo;to Gilgal and multiply revolt&rsquo;', '&laquo;a Gilgal y multipliquen la rebeli&oacute;n&raquo;'),
+    ('sodom', 11, '&lsquo;I overthrew among you as God&rsquo;s overthrow of Sodom and Gomorrah&rsquo;, the fifth and last disaster', '&laquo;derroqu&eacute; entre ustedes como el derrocamiento de Sodoma y Gomorra por Dios&raquo;, el quinto y &uacute;ltimo desastre'),
+    ('egypt', 10, '&lsquo;a pestilence in the way of Egypt&rsquo;', '&laquo;una peste por el camino de Egipto&raquo;'),
+):
+    _ency155_en(_slug, add=' &#11088; ' + _A4(False, _v) + ' (now on these pages): ' + _en + '.')
+    _ency155_es(_slug, add=' &#11088; ' + _A4(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHRON_CHAPTERS["amos4"] = dict(era='monarchy',
+    when='The cows of Bashan, women who drink while the poor are crushed, and the sentence sworn by the holiness of Jehovah: hooks, fish-hooks, breaches in the wall, a throwing out to Harmon. A worship that is a list of ways to revolt &mdash; Bethel, Gilgal, sacrifices every morning, leaven burned for thanks, freewill offerings made heard. Then five disasters, each ending &lsquo;yet you did not return to me&rsquo;: cleanness of teeth, rain on one city and not another, blight and mildew and the shearer, pestilence and the sword, an overthrow like Sodom. And the command with no stated content, &lsquo;prepare to meet your God&rsquo;, and the hymn of the one who forms mountains and treads the high places.',
+    clock='&asymp;760 BC, the same reign-dates as Amos 1 to 3: Uzziah in Judah and Jeroboam II in Israel, two years before the earthquake. The chapter speaks to the northern kingdom (Samaria, Bethel, Gilgal); the date comes from the book&rsquo;s opening verse and not from this chapter.')
+
+ART_SKIPPED['amos4'] = ("Checked the site's own art folder on 2026-12-17; no Commons search was run for this chapter. The images already on the site for Bashan, Sodom and Gilgal do not show anything this chapter says (a woman who says 'bring, that we may drink', hooks, a burning stick snatched from the fire), and no image was found that could be verified as public domain. No image is recorded here.")
