@@ -77869,3 +77869,66 @@ CHRON_CHAPTERS["isa51"] = dict(era='exile',
     clock='&#9888; Disputed as for chapter 40: the traditional reading hears the eighth-century Isaiah speaking ahead of Babylon&rsquo;s fall, the critical reading a prophet of the exile speaking as it comes. The chapter names no king and no date.')
 
 ART_SKIPPED['isa51'] = ("Searched Wikimedia Commons on 2026-12-16 for an Assyrian or Babylonian relief or seal of a god killing a sea-dragon (for Rahab and the sea-beast of verse 9), for an Assyrian hunting scene with a net (verse 20), and for an ancient rock-cut quarry (verse 1). The hits were scans of old books, an unrelated winged-genius relief, and photographs of quarries in other lands, and no image fits the chapter without a stretch. No image is recorded here.")
+
+# --- Isaiah 56 -------------------------------------------------------------
+def _I56(es, v):
+    return '<a href="isaiah-56.%shtml#v56-%d">%s 56:%d</a>' % ('es.' if es else '', v, 'Isa&iacute;as' if es else 'Isaiah', v)
+
+DICTIONARY.append(('hozim', 'hozim', 'הֹזִים', 'hozim', 'RAVING or DREAMING &mdash; a word the Hebrew Bible has only once, in ' + _I56(False, 10) + ', of the watchmen who are &lsquo;dumb dogs&rsquo;: <em>hozim, shokhevim, ohavei lanum</em>, &lsquo;hozim, lying down, lovers of slumber&rsquo;. <span data-heb="הזים">The form <em>hozim</em> stands in one verse of the Hebrew Bible</span>, and Klein lists the verb as a hapax, &lsquo;to dream, rave&rsquo;. The versions guess: the KJV has &lsquo;sleeping&rsquo;, the ASV &lsquo;dreaming&rsquo;, the NIV &lsquo;lie around and dream&rsquo;, the NWT 1984 &lsquo;panting&rsquo;, the Douay &lsquo;seeing vain things&rsquo; and the Geneva &lsquo;lie and sleep&rsquo;. The word for the dogs themselves is <a href="dictionary.html#kelev">kelev</a>.', ('Isaiah', 56, 10)))
+DICTIONARY_ES['hozim'] = ('hozim', 'DESVARIAR o SO&Ntilde;AR &mdash; una palabra que la Biblia hebrea tiene una sola vez, en ' + _I56(True, 10) + ', de los atalayas que son &laquo;perros mudos&raquo;: <em>hozim, shokhevim, ohavei lanum</em>, &laquo;hozim, echados, amantes del sue&ntilde;o&raquo;. <span data-heb="הזים">La forma <em>hozim</em> est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>, y Klein registra el verbo como h&aacute;pax, &laquo;so&ntilde;ar, desvariar&raquo;. Las versiones adivinan: la RV 1909 y la RV60 tienen &laquo;so&ntilde;olientos&raquo;, la NVI &laquo;desvar&iacute;an&raquo; y la TNM 1987 &laquo;jadeantes&raquo;. La palabra de los perros mismos es <a href="diccionario.html#kelev">kelev</a>.')
+
+for _slug, _en, _es in [
+    ('yad', ' &#11088; ' + _I56(False, 5) + ': &lsquo;a monument and a name&rsquo;, <em>yad vashem</em>, promised to the eunuch in the house of Jehovah; BDB lists this verse with <a href="2-samuel-18.html#v18-18">2 Samuel 18:18</a> for <em>yad</em> as a monument. The NWT 1984 has &lsquo;a monument&rsquo;, the ASV and NIV &lsquo;a memorial&rsquo;, the KJV &lsquo;a place&rsquo;.',
+             ' &#11088; ' + _I56(True, 5) + ': &laquo;un monumento y un nombre&raquo;, <em>yad vashem</em>, prometido al eunuco en la casa de Jehov&aacute;; BDB pone este vers&iacute;culo con <a href="2-samuel-18.es.html#v18-18">2 Samuel 18:18</a> para <em>yad</em> como monumento. La TNM 1987 tiene &laquo;un monumento&raquo;, la RV 1909 y la RV60 &laquo;lugar&raquo;.'),
+    ('saris', ' &#11088; ' + _I56(False, 3) + ' and ' + _I56(False, 4) + ': the eunuch who fears he is &lsquo;a dry tree&rsquo; is told he will be given a name the NIV calls &lsquo;better than sons and daughters&rsquo;.',
+              ' &#11088; ' + _I56(True, 3) + ' y ' + _I56(True, 4) + ': al eunuco que teme ser &laquo;un &aacute;rbol seco&raquo; se le dice que se le dar&aacute; un nombre &laquo;mejor que el de hijos e hijas&raquo; (RV 1909 y RV60).'),
+    ('yavesh', ' &#11088; ' + _I56(False, 3) + ': the eunuch&rsquo;s complaint, &lsquo;I am a dry tree&rsquo; (the KJV, ASV and NWT 1984 all have &lsquo;a dry tree&rsquo;).',
+               ' &#11088; ' + _I56(True, 3) + ': la queja del eunuco, &laquo;yo soy un &aacute;rbol seco&raquo; (RV 1909 y RV60 tienen &laquo;&aacute;rbol seco&raquo;).'),
+    ('nekhar', ' &#11088; ' + _I56(False, 3) + ' and ' + _I56(False, 6) + ': the &lsquo;son of the stranger&rsquo; of the KJV, the &lsquo;foreigner&rsquo; of the ASV and NWT 1984, who has joined himself to Jehovah.',
+               ' &#11088; ' + _I56(True, 3) + ' y ' + _I56(True, 6) + ': el extranjero que se ha unido a Jehov&aacute; (&laquo;allegado&raquo; en la RV 1909).'),
+    ('sharet', ' &#11088; ' + _I56(False, 6) + ': the foreigners who join Jehovah &lsquo;to minister to him&rsquo; (ASV, NIV and NWT 1984; the KJV has &lsquo;to serve him&rsquo;).',
+               ' &#11088; ' + _I56(True, 6) + ': los extranjeros que se unen a Jehov&aacute; &laquo;para ministrarle&raquo; (RV 1909 y TNM 1987; la RV60 tiene &laquo;servirle&raquo;).'),
+    ('tefillah', ' &#11088; ' + _I56(False, 7) + ': &lsquo;my house will be called a house of prayer for all the peoples&rsquo; (the NWT 1984 has &lsquo;for all the peoples&rsquo;), the verse quoted at <a href="mark-11.html#v11-17">Mark 11:17</a>.',
+                 ' &#11088; ' + _I56(True, 7) + ': &laquo;mi casa ser&aacute; llamada casa de oraci&oacute;n para todos los pueblos&raquo;, el vers&iacute;culo citado en <a href="mark-11.es.html#v11-17">Marcos 11:17</a>.'),
+    ('tsofeh', ' &#11088; ' + _I56(False, 10) + ': &lsquo;His watchmen are blind&rsquo; (KJV and ASV), a watchman who cannot call out.',
+               ' &#11088; ' + _I56(True, 10) + ': &laquo;Sus atalayas son ciegos&raquo; (RV 1909 y RV60), un atalaya que no puede dar voces.'),
+    ('kelev', ' &#11088; ' + _I56(False, 10) + ' and ' + _I56(False, 11) + ': the watchmen are &lsquo;dumb dogs&rsquo; (KJV, ASV, Douay) that &lsquo;cannot bark&rsquo;, and the dogs are &lsquo;greedy&rsquo; (KJV and ASV).',
+              ' &#11088; ' + _I56(True, 10) + ' y ' + _I56(True, 11) + ': los atalayas son &laquo;perros mudos&raquo; que &laquo;no pueden ladrar&raquo; (RV 1909 y RV60), y los perros son &laquo;ansiosos&raquo; (RV 1909) o &laquo;comilones&raquo; (RV60).'),
+    ('ivver', ' &#11088; ' + _I56(False, 10) + ': the watchmen are &lsquo;blind&rsquo;.',
+              ' &#11088; ' + _I56(True, 10) + ': los atalayas son &laquo;ciegos&raquo;.'),
+    ('shekhar', ' &#11088; ' + _I56(False, 12) + ': &lsquo;we will fill ourselves with strong drink&rsquo; (KJV; the NIV has &lsquo;beer&rsquo;).',
+                ' &#11088; ' + _I56(True, 12) + ': &laquo;embriagu&eacute;monos de sidra&raquo; (RV 1909 y RV60; la NVI tiene &laquo;cerveza&raquo;).'),
+    ('betsa', ' &#11088; ' + _I56(False, 11) + ': the shepherds all turn to their own way, each to his <em>betsa</em>, his gain.',
+              ' &#11088; ' + _I56(True, 11) + ': los pastores se vuelven todos a su propio camino, cada uno a su <em>betsa</em>, su ganancia.'),
+    ('nadach', ' &#11088; ' + _I56(False, 8) + ': Jehovah &lsquo;who gathereth the outcasts of Israel&rsquo; (ASV).',
+               ' &#11088; ' + _I56(True, 8) + ': Jehov&aacute; &laquo;el que reúne a los dispersos de Israel&raquo; (RV60).'),
+    ('brit', ' &#11088; ' + _I56(False, 4) + ' and ' + _I56(False, 6) + ': eunuchs and foreigners who &lsquo;hold fast my covenant&rsquo; (ASV).',
+             ' &#11088; ' + _I56(True, 4) + ' y ' + _I56(True, 6) + ': eunucos y extranjeros que se aferran a mi pacto.'),
+    ('shabbat-noun', ' &#11088; ' + _I56(False, 2) + ', ' + _I56(False, 4) + ' and ' + _I56(False, 6) + ': the sabbath kept &lsquo;from profaning it&rsquo; (ASV), the first mark of the person Jehovah calls happy.',
+                     ' &#11088; ' + _I56(True, 2) + ', ' + _I56(True, 4) + ' y ' + _I56(True, 6) + ': el s&aacute;bado guardado &laquo;para no profanarlo&raquo;, la primera marca de la persona a quien Jehov&aacute; llama dichosa.'),
+]:
+    _dict155_en(_slug, add=_en); _dict155_es(_slug, add=_es)
+
+_ency155_en('ethiopian-eunuch', add=' &#11088; ' + _I56(False, 3) + '&ndash;5 (now on these pages): Jehovah promises the eunuch &lsquo;a monument and a name&rsquo; in his house. Acts does not cite that passage.')
+_ency155_es('ethiopian-eunuch', add=' &#11088; ' + _I56(True, 3) + '&ndash;5 (ya en estas p&aacute;ginas): Jehov&aacute; promete al eunuco &laquo;un monumento y un nombre&raquo; en su casa. Hechos no cita ese pasaje.')
+for _slug, _v in (('isaiah', 1), ('ethiopian-eunuch', 3)):
+    _hit = [_e for _e in ENCYCLOPEDIA if _e['slug'] == _slug]
+    assert _hit, _slug
+    if ('Isaiah', 56, _v) not in _hit[0]['refs']:
+        _hit[0]['refs'] = list(_hit[0]['refs']) + [('Isaiah', 56, _v)]
+
+CHRON_CHAPTERS["isa56"] = dict(era='return',
+    when='A command to keep justice and do righteousness because Jehovah&rsquo;s salvation is near; a blessing on the one who keeps the sabbath; the foreigner and the eunuch told not to fear that they will be shut out; a monument and a name &ldquo;better than sons and daughters&rdquo;; foreigners brought to the holy mountain and a house of prayer &ldquo;for all the peoples&rdquo;; and then beasts called in to devour, blind watchmen who are dogs that cannot bark, and shepherds who call for wine.',
+    clock='Undated. The chapter names no king and no year. It speaks of a house with walls and an altar, and of foreigners and eunuchs who are not sure they belong; this site files the chapter with the return, as it does the last chapter of the book. &#9888; The traditional reading hears the Isaiah of the eighth century, and the critical reading a prophet after the exile; the text itself fixes neither.')
+CHAPTER_ART["isa56"] = [dict(
+    file="temple-warning-inscription-soreg.jpg",
+    title="Temple Warning Inscription, from Herod's Temple, Jerusalem", title_es="Inscripci&oacute;n de advertencia del Templo de Herodes, Jerusal&eacute;n",
+    artist="Photograph by Yong Woo Park", artist_es="Fotograf&iacute;a de Yong Woo Park", year="Inscription c. 1st century BC &ndash; AD 70; photographed c. 2007", year_es="Inscripci&oacute;n c. siglo I a. C. &ndash; 70 d. C.; fotografiada c. 2007",
+    location="Istanbul Archaeology Museums", location_es="Museos Arqueol&oacute;gicos de Estambul",
+    alt="A photograph of a large tan limestone block on a museum pedestal, lit against a dark background. Seven lines of ancient Greek capital letters are carved across its face, worn and pitted with age but still legible in most places.",
+    alt_es="Fotograf&iacute;a de un gran bloque de piedra caliza color arena sobre un pedestal de museo, iluminado sobre fondo oscuro. Siete l&iacute;neas de may&uacute;sculas griegas antiguas est&aacute;n talladas en su cara, gastadas por el tiempo pero legibles en su mayor parte.",
+    note="&#9888; <strong>This stone is centuries later than Isaiah, and it belongs to a different temple.</strong> It stood on the balustrade in the court of Herod&rsquo;s temple and warned in Greek that no foreigner was to go inside it, on pain of death. Isaiah 56:6&ndash;7 describes foreigners brought to Jehovah&rsquo;s holy mountain and a house called &ldquo;a house of prayer for all the peoples&rdquo;. The inscription is a witness to the building, not to the verse: it shows the barrier standing in the first century, when Jesus quoted the verse in the temple (Mark 11:17). Isaiah says nothing about a balustrade. The stone was found in 1871 and is in Istanbul.",
+    note_es="&#9888; <strong>Esta piedra es siglos posterior a Isa&iacute;as, y pertenece a otro templo.</strong> Estuvo en la balaustrada del atrio del templo de Herodes y advert&iacute;a en griego que ning&uacute;n extranjero deb&iacute;a entrar m&aacute;s all&aacute;, bajo pena de muerte. Isa&iacute;as 56:6&ndash;7 describe a extranjeros llevados al santo monte de Jehov&aacute; y una casa llamada &laquo;casa de oraci&oacute;n para todos los pueblos&raquo;. La inscripci&oacute;n es testigo del edificio, no del vers&iacute;culo: muestra la barrera en pie en el siglo I, cuando Jes&uacute;s cit&oacute; el vers&iacute;culo en el templo (Marcos 11:17). Isa&iacute;as no dice nada de una balaustrada. La piedra fue hallada en 1871 y est&aacute; en Estambul.",
+    license="CC0",
+    source_url="https://commons.wikimedia.org/wiki/File:Temple_Warning_Inscription_from_Jerusalem_Istanbul_Archaeology_Museums.jpg",
+)]
