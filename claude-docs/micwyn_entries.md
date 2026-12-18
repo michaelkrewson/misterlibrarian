@@ -847,3 +847,11 @@ Planned but not written: nasa rachamim asham yashar shachar gevul sela terumah o
 - **A heading can autolink**: "Toil under the sun" linked the word *sun* to the Micwyn topic; the heading was renamed. Check headings as well as prose.
 - **English collisions**: amal (a given name) and baar (a surname) get `at: "<name>-hebrew"`; shofar, qahal and mizbeach already have English entries with the same meaning.
 - Neighbouring homographs sit in the gathered source files (yashar has BDB *shur*, shachar has Jastrow "to be black"): quote only the entry whose headword matches.
+
+## Dictionary batch 5b (2026-12-18): 8 Hebrew words (threads 6966-6973)
+
+yashar rachamim asham shachar gevul sela terumah olam. 167 of 3,138 done (154 + queue round 3's 5 + these 8).
+Builders: `dictionary/b5_g3_build.py`, `b5_g4_build.py`. Not written yet: nasa (609 verses), kanaf (85). `-hebrew` addresses: asham (a Jamaican dessert), olam (a form of ollamh), sela (plural of selo).
+Checks, run in this order from the scratch folder: `qcheck.py` (quote before each «mt:» cite), `seg.py` (every quote in the segment), `lq3.py` (quotes cited only to a lexicon must be in `w_<slug>.txt`; it splits on cite clusters, which the 5a check `lq.py` did not, so it skipped most paragraphs), `cl.py` (every «mt:» cite must be a verse in the word's own list).
+What the advisor read caught with the new checks: a verse quoted for a different Hebrew word (Psalm 78:15 is *tsur*, 78:16 is *sela*; Deuteronomy 32:8 and Psalm 74:17 are *gevulot*, a different noun); "from of old" / "the eternal God" in Micah 5:2 and Deuteronomy 33:27 are *qedem*; "uprightness" in Isaiah 26:7 is not *yashar* ("Upright One" is).
+Batch 5a was re-checked with these: baar's *brutish* section quotes verses of the second verb on purpose; shofar linked "moon" to the topic (Psalm 81:3), fixed with a nolink and `publish.py edit 6915`.
