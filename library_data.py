@@ -80210,26 +80210,59 @@ CHRON_CHAPTERS["job21"] = dict(era="patriarchs",
     clock="Undated. The book gives no date and names no king; this speech falls in the second of the three rounds with the friends.")
 
 ART_SKIPPED['job21'] = ("Checked the site's own art folder on 2026-12-18; Wikimedia Commons was not searched for this chapter. The Job plates already on the site illustrate the visions and the heavenly court, and none shows what this chapter says (a prosperous house with dancing children, a bull that does not fail, a mound over a grave). No image is recorded here.")
-# --- Job 20 -------------------------------------------------------------------------------------------------------
-def _JOB20(es, v=1, txt=None):
-    return '<a href="job-20.%shtml#v20-%d">%s</a>' % ('es.' if es else '', v, txt or ('Job 20:%d' % v))
+# --- Job 23 ---------------------------------------------------------------------------------------------------
+def _J23(es, v=1, t=None):
+    return '<a href="job-23.%shtml#v23-%d">%s</a>' % ('es.' if es else '', v, t or 'Job 23:%d' % v)
 
-def _star(slug, en, es):
-    _dict155_en(slug, add=' &#11088; ' + en); _dict155_es(slug, add=' &#11088; ' + es)
+DICTIONARY.append(('tekhunah', 'tekhunah', 'תְּכוּנָה', 'tekhunah',
+    'FIXED PLACE, ARRANGEMENT, PREPARATION &mdash; a feminine noun from the family of <em>kun</em>, &lsquo;to be firm, established&rsquo;. With the suffix, <em>tekhunato</em>, &lsquo;his fixed place&rsquo;, it is the object of Job&rsquo;s wish: &lsquo;If only I knew where I might find him &mdash; I would come to his fixed place!&rsquo; (' + _J23(False, 3) + ', now on these pages). <span data-heb="תכונתו">The form <em>tekhunato</em> stands in two verses of the Hebrew Bible</span>: this one and Ezekiel 43:11, where it belongs to the plan of the house. The plain form stands at Nahum 2:10, where the dictionaries give it the sense of a store or preparation. Versions differ on Job 23:3: the Reina-Valera has &lsquo;su silla&rsquo;, the NVI &lsquo;adonde &eacute;l habita&rsquo; and the TNM &lsquo;su mismo lugar fijo&rsquo;.',
+    ('Job', 23, 3)))
+DICTIONARY_ES['tekhunah'] = ('tekhunah',
+    'LUGAR FIJO, DISPOSICI&Oacute;N, PREPARACI&Oacute;N &mdash; un sustantivo femenino de la familia de <em>kun</em>, &laquo;estar firme, estar establecido&raquo;. Con el sufijo, <em>tekhunato</em>, &laquo;su lugar fijo&raquo;, es el objeto del deseo de Job: &laquo;&iexcl;Ojal&aacute; supiera d&oacute;nde hallarlo! Llegar&iacute;a hasta su lugar fijo&raquo; (' + _J23(True, 3) + ', ya en estas p&aacute;ginas). <span data-heb="תכונתו">La forma <em>tekhunato</em> est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>: este y Ezequiel 43:11, donde forma parte del plano de la casa. La forma simple est&aacute; en Nah&uacute;m 2:10, donde los diccionarios le dan el sentido de un tesoro o preparaci&oacute;n. Las versiones difieren en Job 23:3: la Reina-Valera tiene &laquo;su silla&raquo;, la NVI &laquo;adonde &eacute;l habita&raquo; y la TNM &laquo;su mismo lugar fijo&raquo;.')
 
-_star('chanaph', '%s (now on these pages): <em>chanef</em>, &lsquo;the godless&rsquo;, whose joy lasts only a moment.' % _JOB20(False, 5), '%s (ya en estas p&aacute;ginas): <em>chanef</em>, &laquo;el imp&iacute;o&raquo;, cuya alegr&iacute;a dura solo un momento.' % _JOB20(True, 5))
-_star('kachad', '%s (now on these pages): <em>yakhchidennah</em>, evil hidden under the tongue like a sweet.' % _JOB20(False, 12), '%s (ya en estas p&aacute;ginas): <em>yakhchidennah</em>, el mal escondido bajo la lengua como un dulce.' % _JOB20(True, 12))
-_star('peten', '%s (now on these pages): <em>merorat petanim</em>, &lsquo;the gall of cobras&rsquo;, and <em>rosh petanim</em>, &lsquo;the venom of cobras&rsquo;, at verse 16.' % _JOB20(False, 14), '%s (ya en estas p&aacute;ginas): <em>merorat petanim</em>, &laquo;la hiel de las cobras&raquo;, y <em>rosh petanim</em>, &laquo;el veneno de las cobras&raquo;, en el vers&iacute;culo 16.' % _JOB20(True, 14))
-_star('devash', '%s (now on these pages): <em>nahare nachale devash vechem&rsquo;ah</em>, the rivers of honey and curds he will not see.' % _JOB20(False, 17), '%s (ya en estas p&aacute;ginas): <em>nahare nachale devash vechem&rsquo;ah</em>, los r&iacute;os de miel y cuajada que no ver&aacute;.' % _JOB20(True, 17))
-_star('chemah', '%s (now on these pages): <em>chem&rsquo;ah</em>, curds, paired with honey in the rivers he will not see.' % _JOB20(False, 17), '%s (ya en estas p&aacute;ginas): <em>chem&rsquo;ah</em>, cuajada, junto a la miel en los r&iacute;os que no ver&aacute;.' % _JOB20(True, 17))
-_star('sarid', '%s (now on these pages): <em>ein sarid le&rsquo;ochlo</em>, &lsquo;nothing is left for his eating&rsquo;.' % _JOB20(False, 21), '%s (ya en estas p&aacute;ginas): <em>ein sarid le&rsquo;ochlo</em>, &laquo;nada queda para su comer&raquo;.' % _JOB20(True, 21))
-_star('chelek', '%s (now on these pages): <em>zeh chelek adam rasha</em>, &lsquo;this is the portion of a wicked man from God&rsquo;.' % _JOB20(False, 29), '%s (ya en estas p&aacute;ginas): <em>zeh chelek adam rasha</em>, &laquo;esta es la porci&oacute;n del hombre malvado de parte de Dios&raquo;.' % _JOB20(True, 29))
-_star('nachalah', '%s (now on these pages): <em>nachalat imro me&rsquo;el</em>, &lsquo;the inheritance of his word from God&rsquo;.' % _JOB20(False, 29), '%s (ya en estas p&aacute;ginas): <em>nachalat imro me&rsquo;el</em>, &laquo;la herencia de su palabra de parte de Dios&raquo;.' % _JOB20(True, 29))
+for _slug, _v, _en, _es in (
+    ('meri-rebellion', 2, '<em>meri sichi</em>, &lsquo;my complaint is rebellious&rsquo;, is Job&rsquo;s name for his own speech, where the Spanish NVI has &lsquo;amarga&rsquo; and the RV60 &lsquo;con amargura&rsquo;', '<em>meri sichi</em>, &laquo;mi queja es rebelde&raquo;, es el nombre que Job da a su propio hablar, donde la NVI tiene &laquo;amarga&raquo; y la RV60 &laquo;con amargura&raquo;'),
+    ('siach', 2, '<em>sichi</em>, &lsquo;my complaint&rsquo;, spelled without the yod it has in Job 7:13, 9:27 and 10:1', '<em>sichi</em>, &laquo;mi queja&raquo;, escrito sin la yod que tiene en Job 7:13, 9:27 y 10:1'),
+    ('yakach', 7, '<em>noakh</em>, &lsquo;could argue&rsquo;, is the verb of an upright man arguing with God in the court Job imagines (verse 7)', '<em>noakh</em>, &laquo;podr&iacute;a argumentar&raquo;, es el verbo de un hombre recto que argumenta con Dios en el tribunal que Job imagina (vers&iacute;culo 7)'),
+    ('atof', 9, '<em>ya&rsquo;tof</em>, &lsquo;he covers himself&rsquo;, is what God does on the right where Job cannot see him (verse 9)', '<em>ya&rsquo;tof</em>, &laquo;se cubre&raquo;, es lo que Dios hace a la derecha donde Job no puede verlo (vers&iacute;culo 9)'),
+    ('bachan', 10, '<em>bechananni</em>, &lsquo;when he has tested me&rsquo;, is Job&rsquo;s confidence that he will &lsquo;come out like gold&rsquo; (verse 10)', '<em>bechananni</em>, &laquo;cuando me haya probado&raquo;, es la confianza de Job de que &laquo;saldr&eacute; como el oro&raquo; (vers&iacute;culo 10)'),
+    ('mitzvah', 12, '<em>mitsvat sefatav</em>, &lsquo;the commandment of his lips&rsquo;, is what Job says he has not departed from (verse 12)', '<em>mitsvat sefatav</em>, &laquo;el mandamiento de sus labios&raquo;, es de lo que Job dice que no se ha apartado (vers&iacute;culo 12)'),
+    ('chok', 12, '<em>mechuqqi</em>, &lsquo;than my appointed portion&rsquo;, is what Job has treasured God&rsquo;s words above (verse 12), and <em>chuqqi</em>, &lsquo;my appointed portion&rsquo;, is what God will complete (verse 14)', '<em>mechuqqi</em>, &laquo;m&aacute;s que mi porci&oacute;n se&ntilde;alada&raquo;, es aquello por encima de lo cual Job ha atesorado las palabras de Dios (vers&iacute;culo 12), y <em>chuqqi</em>, &laquo;mi porci&oacute;n se&ntilde;alada&raquo;, es lo que Dios completar&aacute; (vers&iacute;culo 14)'),
+    ('taavah', 13, '<em>ivvetah</em>, &lsquo;desires&rsquo;, is said of God&rsquo;s soul: &lsquo;what his soul desires, that he does&rsquo; (verse 13)', '<em>ivvetah</em>, &laquo;desea&raquo;, se dice del alma de Dios: &laquo;lo que su alma desea, eso hace&raquo; (vers&iacute;culo 13)'),
+    ('bahal', 15, '<em>ebbahel</em>, &lsquo;I am terrified&rsquo;, and <em>hivhilani</em>, &lsquo;has terrified me&rsquo;, say it of Job and then of God as the one who does it (verses 15 and 16)', '<em>ebbahel</em>, &laquo;me lleno de terror&raquo;, y <em>hivhilani</em>, &laquo;me ha aterrado&raquo;, lo dicen de Job y luego de Dios como el que lo hace (vers&iacute;culos 15 y 16)'),
+    ('rakh', 16, '<em>herakh libbi</em>, &lsquo;has made my heart faint&rsquo;, is the causative of the word of the &lsquo;tender-hearted&rsquo; soldier of Deuteronomy 20:8 (verse 16)', '<em>herakh libbi</em>, &laquo;ha hecho desmayar mi coraz&oacute;n&raquo;, es el causativo de la palabra del soldado &laquo;tierno de coraz&oacute;n&raquo; de Deuteronomio 20:8 (vers&iacute;culo 16)'),
+    ('tsamat', 17, '<em>nitsmati</em>, &lsquo;I was cut off&rsquo;, is the verb of the last verse of the speech (verse 17)', '<em>nitsmati</em>, &laquo;fui cortado&raquo;, es el verbo del &uacute;ltimo vers&iacute;culo del discurso (vers&iacute;culo 17)'),
+):
+    try:
+        _dict155_en(_slug, add=' ⭐ ' + _J23(False, _v) + ' (now on these pages): ' + _en + '.')
+    except KeyError:
+        pass
+    try:
+        _dict155_es(_slug, add=' ⭐ ' + _J23(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+    except KeyError:
+        pass
 
-# art for this chapter: the Blake plate again (Job between his wife and friends)
-CHAPTER_ART["job20"] = [dict(CHAPTER_ART["job8"][0],
-    note="Blake&rsquo;s engraving of Job between his wife and three friends who point at him, the speakers of these chapters. The lines in its margins come from Job 13:15, 14:1&ndash;3, 19:21 and 23:10, so it is not a picture of a line of this chapter.",
-    note_es="El grabado de Blake de Job entre su esposa y tres amigos que lo se&ntilde;alan, los que hablan en estos cap&iacute;tulos. Las l&iacute;neas de sus m&aacute;rgenes vienen de Job 13:15, 14:1&ndash;3, 19:21 y 23:10, as&iacute; que no es una imagen de una l&iacute;nea de este cap&iacute;tulo.")]
-CHRON_CHAPTERS["job20"] = dict(era='patriarchs',
-    when='Zophar the Naamathite speaks the second time: my thoughts make me answer, I hear a rebuke that shames me. The joy of the godless is for a moment; he perishes like his own dung, and those who saw him say, Where is he? Evil is sweet in his mouth, but it turns to the gall of cobras. A bow of bronze pierces him, a fire not fanned eats him. This is the portion of a wicked man from God.',
-    clock='Undated. The book gives no date and names no king; this is the second speech of Zophar, in the second round of the friends&rsquo; speeches.')
+try:
+    _ency155_en('job-person', add=' ⭐ ' + _J23(False, 3) + ' (now on these pages): Job wishes to find God and come &lsquo;to his fixed place&rsquo; to set his case in order, goes forward, backward, left and right without finding him, and ends the speech terrified before the darkness.')
+except KeyError:
+    pass
+try:
+    _ency155_es('job-person', add=' ⭐ ' + _J23(True, 3) + ' (ya en estas p&aacute;ginas): Job desea hallar a Dios y llegar &laquo;hasta su lugar fijo&raquo; para poner en orden su caso, va hacia adelante, atr&aacute;s, a la izquierda y a la derecha sin encontrarlo, y termina el discurso aterrado ante la oscuridad.')
+except KeyError:
+    pass
+
+CHRON_CHAPTERS["job23"] = dict(era='patriarchs',
+    when='Job answers Eliphaz in the third round of speeches: if only he knew where to find God he would set his case in order before him; he goes forward, backward, left and right and does not find him; he is sure he will come out like gold, and yet he is terrified before the one who does what his soul desires.',
+    clock='Undated. The book gives no date and names no king; this is Job&rsquo;s answer in the third round of the speeches with the friends.')
+
+CHAPTER_ART["job23"] = [dict(
+    file='blake-job-despair.jpg',
+    title="Job's Despair", title_es='La desesperaci&oacute;n de Job',
+    artist='William Blake', artist_es='William Blake',
+    year='1825', location='Yale Center for British Art', location_es='Centro de Arte Brit&aacute;nico de Yale, New Haven',
+    alt='A black-and-white engraving, plate 8 of Blake\'s Illustrations of the Book of Job. Job, an old man with a long beard, sits on the ground with both arms raised and his face turned upward; two figures kneel bowed to the ground on either side of him, one hiding its face in its hands. Behind them are dark hills, a heavy cloud and a stone doorway.',
+    alt_es='Un grabado en blanco y negro, l&aacute;mina 8 de las Ilustraciones del Libro de Job de Blake. Job, un anciano de larga barba, est&aacute; sentado en el suelo con los dos brazos levantados y el rostro hacia arriba; a cada lado de &eacute;l hay una figura arrodillada e inclinada hasta el suelo, una de ellas ocultando el rostro entre las manos. Detr&aacute;s hay colinas oscuras, una nube pesada y una puerta de piedra.',
+    note='⚠ This plate illustrates <a href="job-3.html#v3-3">Job 3:3</a> and 3:7, not this chapter; it stands here for the darkness Job cannot get out from under in ' + _J23(False, 17, 'Job 23:17') + ', the same <em>ofel</em> as in <a href="job-3.html#v3-6">Job 3:6</a>.',
+    note_es='⚠ Esta l&aacute;mina ilustra <a href="job-3.es.html#v3-3">Job 3:3</a> y 3:7, no este cap&iacute;tulo; est&aacute; aqu&iacute; por la oscuridad de la que Job no puede salir en ' + _J23(True, 17, 'Job 23:17') + ', el mismo <em>ofel</em> de <a href="job-3.es.html#v3-6">Job 3:6</a>.',
+    license='CC0',
+    source_url='https://commons.wikimedia.org/wiki/File:William_Blake_-_Book_of_Job,_Plate_8,_Job%27s_Despair_-_B1978.43.1510_-_Yale_Center_for_British_Art.jpg')]
