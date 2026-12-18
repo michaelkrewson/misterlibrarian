@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 18:11 UTC",
+ "generated": "2026-12-18 01:11 UTC",
  "fx": {
   "base": "USD",
   "date": "2026-12-17",
@@ -533,99 +533,99 @@
     "country": "United States",
     "flag": "🇺🇸",
     "tonnes": 8133,
-    "usd": 974752694743.8556
+    "usd": 972294725433.1057
    },
    {
     "country": "Germany",
     "flag": "🇩🇪",
     "tonnes": 3355,
-    "usd": 402101966170.6179
+    "usd": 401088012274.44604
    },
    {
     "country": "Italy",
     "flag": "🇮🇹",
     "tonnes": 2452,
-    "usd": 293876012235.5753
+    "usd": 293134964559.4461
    },
    {
     "country": "France",
     "flag": "🇫🇷",
     "tonnes": 2437,
-    "usd": 292078238914.3952
+    "usd": 291341724564.1803
    },
    {
     "country": "China",
     "flag": "🇨🇳",
     "tonnes": 2313,
-    "usd": 277216646125.973
+    "usd": 276517607269.9833
    },
    {
     "country": "Russia",
     "flag": "🇷🇺",
     "tonnes": 2299,
-    "usd": 275538724359.53815
+    "usd": 274843916607.73514
    },
    {
     "country": "Switzerland",
     "flag": "🇨🇭",
     "tonnes": 1040,
-    "usd": 124645616935.1543
+    "usd": 124331306338.42738
    },
    {
     "country": "India",
     "flag": "🇮🇳",
     "tonnes": 880,
-    "usd": 105469368175.89978
+    "usd": 105203413055.5924
    },
    {
     "country": "Japan",
     "flag": "🇯🇵",
     "tonnes": 846,
-    "usd": 101394415314.55821
+    "usd": 101138735732.98997
    },
    {
     "country": "Turkey",
     "flag": "🇹🇷",
     "tonnes": 635,
-    "usd": 76105737263.29132
+    "usd": 75913826466.25134
    },
    {
     "country": "Netherlands",
     "flag": "🇳🇱",
     "tonnes": 612,
-    "usd": 73349151504.14848
+    "usd": 73164191806.84381
    },
    {
     "country": "Poland",
     "flag": "🇵🇱",
     "tonnes": 582,
-    "usd": 69753604861.78827
+    "usd": 69577711816.31224
    },
    {
     "country": "Taiwan",
     "flag": "🇹🇼",
     "tonnes": 424,
-    "usd": 50817059212.024445
+    "usd": 50688917199.51271
    },
    {
     "country": "Uzbekistan",
     "flag": "🇺🇿",
     "tonnes": 416,
-    "usd": 49858246774.06172
+    "usd": 49732522535.37096
    },
    {
     "country": "Portugal",
     "flag": "🇵🇹",
     "tonnes": 383,
-    "usd": 45903145467.46548
+    "usd": 45787394545.78624
    }
   ],
   "total_tonnes": 26807,
-  "total_usd": 3212860628058.347,
+  "total_usd": 3204758970205.9834,
   "world_official_tonnes_estimate": 36600,
-  "price_usd_oz": 3727.800048828125,
-  "price_as_of": "2026-12-17 18:08 UTC",
-  "world_market_value_usd": 25919696487001.1,
+  "price_usd_oz": 3718.39990234375,
+  "price_as_of": "2026-12-18 01:08 UTC",
+  "world_market_value_usd": 25854336505076.92,
   "source_note": "World Gold Council, compiled from IMF International Financial Statistics reporting; most recent WGC compilation as of early 2026 (Q4 2025 / Q1 2026 reporting round, per-country update cadence varies — several countries report only quarterly or annually). Tonnages are official-sector holdings only — they exclude private and unofficial holdings entirely."
  },
  "debt_gdp": {
@@ -2003,12 +2003,12 @@
   "world_debt_usd_b": 120669.37616820235
  },
  "bitcoin": {
-  "price_usd": 46266.9296875,
-  "market_cap_usd": 931202493104.0902,
+  "price_usd": 45166.2890625,
+  "market_cap_usd": 909055265936.4,
   "btc_rank": 16,
-  "volatility_pct": 41.05272990733233,
-  "turnover_usd": 32471889169.156292,
-  "broad_yoy_pct": 0.8166374432066387,
+  "volatility_pct": 40.86302739966128,
+  "turnover_usd": 30026545947.34743,
+  "broad_yoy_pct": 0.8166328785729222,
   "lineup": [
    {
     "label": "Broad money — 15 economies with live data",
@@ -2017,12 +2017,12 @@
    },
    {
     "label": "Gold — all above-ground supply",
-    "usd": 25919696487001.1,
+    "usd": 25854336505076.92,
     "note": "Every ounce ever mined, at today's price — not just central-bank reserves, and deliberately NOT added into the money-supply bar above it."
    },
    {
     "label": "Bitcoin — total market cap",
-    "usd": 931202493104.0902,
+    "usd": 909055265936.4,
     "note": "21 million coins, fixed by consensus rule — the fixed point this whole lineup is measured against."
    }
   ]
