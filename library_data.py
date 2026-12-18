@@ -79824,3 +79824,66 @@ CHAPTER_ART["job13"] = [dict(CHAPTER_ART["job8"][0],
 CHRON_CHAPTERS["job13"] = dict(era='patriarchs',
     when='Job answers Zophar again: what you know, I know also. You are plasterers of lies, physicians of nothing. I would speak to Shaddai and argue my case with God. Look, he will kill me; I will wait for him; only my ways I will argue to his face. I have set my case in order; I know that I shall be in the right. Do not terrify me; call, and I will answer. Why do you hide your face? You put my feet in the stocks; he wears away like rot, like a garment that a moth has eaten.',
     clock='Undated. The book gives no date and names no king; this continues Job&rsquo;s answer to the first speech of Zophar.')
+
+# --- Amos 8 ------------------------------------------------------------------------------------------------
+def _A8(es, v=1, t=None):
+    return '<a href="amos-8.%shtml#v8-%d">%s</a>' % ('es.' if es else '', v, t or '%s 8:%d' % ('Am&oacute;s' if es else 'Amos', v))
+
+_dict155_en('eiphah', old="'making the eiphah small,' Amos 8:5, not yet on these pages", new="'making the eiphah small,' " + _A8(False, 5) + ", now on these pages")
+_dict155_es('eiphah', old='Am&oacute;s 8:5, a&uacute;n no traducido a estas p&aacute;ginas', new=_A8(True, 5) + ', ya en estas p&aacute;ginas')
+_dict155_en('qorchah', old='Amos 8:10;', new=_A8(False, 10) + ' (now on these pages);')
+_dict155_es('qorchah', old='Amós 8:10;', new=_A8(True, 10) + ' (ya en estas p&aacute;ginas);')
+_dict155_en('yam', old='with Amos 8:12 and Zechariah 9:10', new='with ' + _A8(False, 12) + ' (now on these pages) and Zechariah 9:10')
+_dict155_es('yam', old='con Amós 8:12 y Zacarías 9:10', new='con ' + _A8(True, 12) + ' (ya en estas p&aacute;ginas) y Zacar&iacute;as 9:10')
+_dict155_en('has', old='and Amos 8:3 (not yet on these pages)', new='and ' + _A8(False, 3) + ' (now on these pages)')
+_dict155_es('has', old='y Am&oacute;s 8:3 (todav&iacute;a no en estas p&aacute;ginas)', new='y ' + _A8(True, 3) + ' (ya en estas p&aacute;ginas)')
+
+DICTIONARY.append(('qayits', 'qayits', 'קַיִץ', 'qayits',
+    'SUMMER, AND SUMMER FRUIT &mdash; the last fruit of the year, picked ripe. BDB gives &lsquo;summer, summer-fruit&rsquo;; Klein gives &lsquo;summer; summer fruit, ripe fruit&rsquo; for the first word of the spelling, and lists a second word of the same letters, &lsquo;awakening&rsquo;. In Amos 8:1&ndash;2 the word is the whole point of the vision: Amos is shown <em>kelub qayits</em>, a basket of summer fruit, and Jehovah answers with <em>qets</em>, &lsquo;end&rsquo;, a word one letter shorter (' + _A8(False, 2) + ', now on these pages). The same noun is the fruit that Ziba brings to David (<a href="2-samuel-16.html#v16-1">2 Samuel 16:1</a>, now on these pages) and the gatherings Micah compares himself to (<a href="micah-7.html#v7-1">Micah 7:1</a>, now on these pages). The KJV, ASV and NWT have &lsquo;summer fruit&rsquo;, the NIV &lsquo;ripe fruit&rsquo; and the Douay &lsquo;a hook to draw down the fruit&rsquo;. &#9888; The pun is in the Hebrew sound and cannot be kept in a translation that prints both words.',
+    ('Amos', 8, 1)))
+DICTIONARY_ES['qayits'] = ('qayits',
+    'VERANO, Y FRUTA DE VERANO &mdash; la &uacute;ltima fruta del a&ntilde;o, recogida madura. BDB da &laquo;verano, fruta de verano&raquo;; Klein da &laquo;verano; fruta de verano, fruta madura&raquo; para la primera palabra de esa grafía, y registra una segunda palabra con las mismas letras, &laquo;despertar&raquo;. En Am&oacute;s 8:1&ndash;2 la palabra es todo el sentido de la visi&oacute;n: a Am&oacute;s se le muestra <em>kelub qayits</em>, una canasta de fruta de verano, y Jehov&aacute; responde con <em>qets</em>, &laquo;fin&raquo;, una palabra con una letra menos (' + _A8(True, 2) + ', ya en estas p&aacute;ginas). El mismo sustantivo es la fruta que Siba lleva a David (<a href="2-samuel-16.es.html#v16-1">2 Samuel 16:1</a>, ya en estas p&aacute;ginas) y la recogida a la que Miqueas se compara (<a href="micah-7.es.html#v7-1">Miqueas 7:1</a>, ya en estas p&aacute;ginas). La RV 1909 y la RV60 tienen &laquo;fruta de verano&raquo;, la NVI &laquo;fruta madura&raquo; y la TNM &laquo;fruto del verano&raquo;. &#9888; El juego de palabras est&aacute; en el sonido hebreo y no se puede conservar en una traducci&oacute;n que imprime las dos palabras.')
+
+DICTIONARY.append(('kelub', 'kelub', 'כְּלוּב', 'kelub',
+    'A CAGE, OR A BASKET &mdash; a container with an open weave. BDB glosses it &lsquo;cage, basket, dog cage&rsquo; and Klein &lsquo;bird cage; basket&rsquo;. As a common noun it is found at Jeremiah 5:27, where houses full of deceit are &lsquo;like a cage full of birds&rsquo; (not yet on these pages), and twice in the fourth vision of Amos: <span data-heb="כלוב קיץ">the words <em>kelub qayits</em>, &lsquo;a basket of summer fruit&rsquo;, stand in two verses</span> (' + _A8(False, 1) + ', now on these pages). The other three verses that contain the same letters (1 Chronicles 2:9, 4:11 and 27:26) are forms of the name Chelub. The KJV, ASV and NWT have &lsquo;basket&rsquo; at Amos 8:1, the NIV &lsquo;basket of ripe fruit&rsquo;, and the Douay renders the word with &lsquo;a hook&rsquo;. &#9888; Which sense Amos&rsquo;s word carries, the open basket or a cage, is not settled; every English version on the shelf says basket.',
+    ('Amos', 8, 1)))
+DICTIONARY_ES['kelub'] = ('kelub',
+    'UNA JAULA, O UNA CANASTA &mdash; un recipiente de tejido abierto. BDB lo glosa &laquo;jaula, canasta, jaula de perros&raquo; y Klein &laquo;jaula de aves; canasta&raquo;. Como sustantivo com&uacute;n se halla en Jerem&iacute;as 5:27, donde las casas llenas de enga&ntilde;o son &laquo;como jaula llena de p&aacute;jaros&raquo; (todav&iacute;a no en estas p&aacute;ginas), y dos veces en la cuarta visi&oacute;n de Am&oacute;s: <span data-heb="כלוב קיץ">las palabras <em>kelub qayits</em>, &laquo;una canasta de fruta de verano&raquo;, est&aacute;n en dos vers&iacute;culos</span> (' + _A8(True, 1) + ', ya en estas p&aacute;ginas). Los otros tres vers&iacute;culos que contienen las mismas letras (1 Cr&oacute;nicas 2:9, 4:11 y 27:26) son formas del nombre Quelub. La RV 1909 y la RV60 tienen &laquo;canastillo&raquo; en Am&oacute;s 8:1, la NVI &laquo;canasta de fruta madura&raquo; y la TNM &laquo;cesta&raquo;. &#9888; No est&aacute; resuelto qu&eacute; sentido lleva la palabra de Am&oacute;s, la canasta abierta o la jaula; todas las versiones del estante dicen canasta.')
+
+for _slug, _v, _en, _es in (
+    ('qets', 2, '&lsquo;the end has come to my people Israel&rsquo;, the pun on <em>qayits</em>, summer fruit', '&laquo;ha llegado el fin a mi pueblo Israel&raquo;, el juego con <em>qayits</em>, fruta de verano'),
+    ('peger', 3, '&lsquo;many the corpses&rsquo;', '&laquo;muchos los cad&aacute;veres&raquo;'),
+    ('has', 3, '&lsquo;Hush!&rsquo;, ending a verse about the songs of the temple', '&laquo;&iexcl;Calla!&raquo;, al final de un vers&iacute;culo sobre los cantos del templo'),
+    ('shaaf', 4, '&lsquo;hear this, you who pant after the needy&rsquo;, the verb of Amos 2:7', '&laquo;oigan esto, los que jadean tras el necesitado&raquo;, el verbo de Am&oacute;s 2:7'),
+    ('shabbat-noun', 5, '&lsquo;and the sabbath, and we open the wheat&rsquo;', '&laquo;y el s&aacute;bado, y abriremos el trigo&raquo;'),
+    ('shever', 5, '&lsquo;we sell grain&rsquo;, the word spelled as the &lsquo;breaking&rsquo; of Joseph at 6:6', '&laquo;venderemos grano&raquo;, la palabra escrita como el &laquo;quebrantamiento&raquo; de Jos&eacute; en 6:6'),
+    ('mirmah', 5, '&lsquo;falsifying balances of deceit&rsquo;', '&laquo;falseando balanzas de enga&ntilde;o&raquo;'),
+    ('naal', 6, '&lsquo;the needy for a pair of sandals&rsquo;, as at 2:6', '&laquo;al necesitado por un par de sandalias&raquo;, como en 2:6'),
+    ('netsach', 7, '&lsquo;never will I forget any of their deeds&rsquo;', '&laquo;nunca olvidar&eacute; ninguna de sus obras&raquo;'),
+    ('yeor', 8, '&lsquo;like the Nile, and be tossed about, and sink like the Nile of Egypt&rsquo;', '&laquo;como el Nilo, y ser&aacute; agitada, y se hundir&aacute; como el Nilo de Egipto&raquo;'),
+    ('qinah', 10, '&lsquo;all your songs into a dirge&rsquo;', '&laquo;todos sus cantos en endecha&raquo;'),
+    ('yachid', 10, '&lsquo;like the mourning for an only one&rsquo;', '&laquo;como luto por un &uacute;nico&raquo;'),
+    ('shut', 12, '&lsquo;they will go to and fro to seek the word of Jehovah&rsquo;', '&laquo;ir&aacute;n de un lado a otro buscando la palabra de Jehov&aacute;&raquo;'),
+    ('asham', 14, '&lsquo;those who swear by the guilt of Samaria&rsquo;', '&laquo;los que juran por la culpa de Samaria&raquo;'),
+):
+    if _slug in [_d[0] for _d in DICTIONARY]:
+        _dict155_en(_slug, add=' &#11088; ' + _A8(False, _v) + ' (now on these pages): ' + _en + '.')
+    if _slug in DICTIONARY_ES:
+        _dict155_es(_slug, add=' &#11088; ' + _A8(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _v, _en, _es in (
+    ('dan-city', 14, '&lsquo;as your God lives, Dan!&rsquo;, sworn by the people of Samaria', '&laquo;&iexcl;Vive tu Dios, Dan!&raquo;, jurado por los de Samaria'),
+    ('beersheba', 14, '&lsquo;as the way of Beersheba lives!&rsquo;', '&laquo;&iexcl;Vive el camino de Beerseba!&raquo;'),
+    ('samaria', 14, '&lsquo;those who swear by the guilt of Samaria&rsquo;', '&laquo;los que juran por la culpa de Samaria&raquo;'),
+    ('river-of-egypt', 8, 'the land &lsquo;sinks like the Nile of Egypt&rsquo;, a different name from the border stream', 'la tierra &laquo;se hundir&aacute; como el Nilo de Egipto&raquo;, un nombre distinto del arroyo de la frontera'),
+):
+    if _slug in [_e["slug"] for _e in ENCYCLOPEDIA]:
+        _ency155_en(_slug, add=' &#11088; ' + _A8(False, _v) + ' (now on these pages): ' + _en + '.')
+    if _slug in ENCYCLOPEDIA_ES:
+        _ency155_es(_slug, add=' &#11088; ' + _A8(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHRON_CHAPTERS["amos8"] = dict(era='monarchy',
+    when='The fourth vision: a basket of summer fruit, and the end come to Israel. Songs of the temple turned to wailing and corpses thrown out in silence; the traders who wait for the new moon and sabbath to pass, shrink the ephah and falsify the balances, and buy the poor for a pair of sandals. Jehovah swears never to forget; the land rises and sinks like the Nile. The sun goes down at noon, festivals become mourning, and a famine comes of hearing the words of Jehovah, while those who swear by the guilt of Samaria, by Dan and by the way of Beersheba fall and do not rise again.',
+    clock='&asymp;760 BC, the same reign-dates as Amos 1 to 7: Uzziah in Judah and Jeroboam II in Israel, two years before the earthquake. The date comes from the book&rsquo;s opening verse and not from this chapter.')
+
+ART_SKIPPED['amos8'] = ("No Commons search was run for this chapter, and none of the images already on the site was checked against it. Nothing recorded on the site shows a basket of summer fruit, a balance or the Nile in flood at this period, and no image is recorded here.")
