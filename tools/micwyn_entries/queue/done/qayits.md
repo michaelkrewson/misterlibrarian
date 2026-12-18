@@ -22,11 +22,8 @@ subtitle: The summer fruit that sounds like "the end"
 
 ## In the Bible
 
-BDB gives "summer, summer-fruit".«bdb» Klein gives "summer; summer fruit, ripe fruit" for the first word spelled this way, and lists a second word of the same letters, "awakening".«klein» In Amos 8:1 and 8:2 Amos is shown *kelub qayits*, "a basket of summer fruit", and Jehovah answers with *qets*, "end", a word one letter shorter: "The end has come to my people Israel".«mt:Amos 8:1» «mt:Amos 8:2» The noun is also the summer fruit Ziba brings to David and the "gatherings of summer fruit" Micah compares himself to.«mt:2 Samuel 16:1» «mt:Micah 7:1»
+BDB gives "summer, summer-fruit".«bdb» Klein gives "summer" and "summer fruit, ripe fruit" for the first word spelled this way, and lists a second word of the same letters, "awakening".«klein» In Amos 8:1 and 8:2 Amos is shown *kelub qayits*, "a basket of summer fruit", and Jehovah answers with *qets*, "end", a word one letter shorter: "The end has come to my people Israel".«mt:Amos 8:2» The basket is "a basket of summer fruit".«mt:Amos 8:1» The noun is also the summer fruit Ziba brings to David and the "gatherings of summer fruit" Micah compares himself to.«mt:2 Samuel 16:1» «mt:Micah 7:1»
 
-## How the versions read it
-
-At Amos 8:1 the KJV, ASV and NWT have "a basket of summer fruit", the NIV "a basket of ripe fruit" and the Douay "a hook to draw down the fruit".«mt:Amos 8:1»
 
 ## Sources
 - klein: Klein, A Comprehensive Etymological Dictionary of the Hebrew Language, on Sefaria | https://www.sefaria.org/api/words/%D7%A7%D7%99%D7%A5

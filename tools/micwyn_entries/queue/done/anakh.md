@@ -24,9 +24,6 @@ subtitle: The plumb-line that appears only in Amos
 
 Klein gives "plummet, plumb-line (occurring in the Bible, Amos 7:7 and 8)".«klein» In the third vision the Lord is standing *al chomat anakh*, "on a wall of plumb-line", with *anakh* in his hand, and he tells Amos he is setting it in the midst of his people Israel.«mt:Amos 7:7» «mt:Amos 7:8» BDB, in Strong's numbering, gives the same sense.«bdb»
 
-## How the versions read it
-
-At Amos 7:7 the KJV has "a wall made by a plumbline", the ASV "beside a wall made by a plumb-line", the NIV "a wall that had been built true to plumb", the NWT "stationed on a wall" and the Douay "a plastered wall".«mt:Amos 7:7»
 
 ## Sources
 - klein: Klein, A Comprehensive Etymological Dictionary of the Hebrew Language, on Sefaria | https://www.sefaria.org/api/words/%D7%90%D7%A0%D7%9A

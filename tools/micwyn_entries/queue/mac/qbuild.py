@@ -33,7 +33,7 @@ def run(slug):
     if shown<n: extra="Where one verse of the translation holds two Hebrew verses, it is listed once. "
     assert n-shown<=3,(slug,n,shown)
     w=f"*{meta['english']}*"
-    VERB={"mevin":"bin"}
+    VERB={"mevin":"bin","meshomem":"shamem"}
     stands=f"is found in one verse of the Hebrew Bible." if n==1 else f"is found in {words(n)} verses of the Hebrew Bible."
     if slug in VERB: w=f"*{VERB[slug]}*"; stands=f"(of which *{meta['english']}* is the participle) is found in {words(n)} verses of the Hebrew Bible."
     intro=(f"\n\n## Every verse\n\nThe {'verb' if slug in VERB else 'word'} {w} {stands} {extra}"
