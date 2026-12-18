@@ -79583,6 +79583,72 @@ CHAPTER_ART["job10"] = [dict(
 CHRON_CHAPTERS["job10"] = dict(era='patriarchs',
     when='Job&rsquo;s answer to Bildad goes on: his soul is weary of his life, and he will say to God, do not condemn me. Why does God contend with him, search for his iniquity, reject the toil of his hands? God shaped him like clay, poured him out like milk and curdled him like cheese, clothed him with skin and flesh and screened him with bones and sinews, and guarded his spirit; and now, wicked or righteous, Job cannot lift his head, and God hunts him like a lion. Why did God bring him out of the womb? Let God cease, that he may brighten a little before he goes to the land of darkness and deep shadow.',
     clock='Undated. The book gives no date and names no king; this is the second half of Job&rsquo;s first answer to Bildad, in the first round of speeches with the friends.')
+
+# --- Amos 7 ------------------------------------------------------------------------------------------------
+def _A7(es, v=1, t=None):
+    return '<a href="amos-7.%shtml#v7-%d">%s</a>' % ('es.' if es else '', v, t or '%s 7:%d' % ('Am&oacute;s' if es else 'Amos', v))
+
+_dict155_en('tehom', old='and Amos 7:4.', new='and ' + _A7(False, 4) + ' (now on these pages).')
+_dict155_es('tehom', old='y Amós 7:4.', new='y ' + _A7(True, 4) + ' (ya en estas p&aacute;ginas).')
+_dict155_en('bene-ha-neviim', old='Amos 7:14, not yet on these pages', new=_A7(False, 14) + ', now on these pages')
+_dict155_es('bene-ha-neviim', old='Amós 7:14, todavía no en estas páginas', new=_A7(True, 14) + ', ya en estas p&aacute;ginas')
+for _e in ENCYCLOPEDIA:
+    if _e["slug"] == 'bethel':
+        _e["desc"] = _e["desc"].replace("(Amos 7:13, not yet on these pages)", "(" + _A7(False, 13) + ", now on these pages)")
+_n_, _s_ = ENCYCLOPEDIA_ES['bethel']
+assert "(Amós 7:13, todavía no en estas páginas)" in _s_
+ENCYCLOPEDIA_ES['bethel'] = (_n_, _s_.replace("(Amós 7:13, todavía no en estas páginas)", "(" + _A7(True, 13) + ", ya en estas p&aacute;ginas)"))
+
+DICTIONARY.append(('anakh', 'anakh', 'אֲנָךְ', 'anakh',
+    'A PLUMB-LINE &mdash; and the one word in this chapter that the Bible uses nowhere else. Klein gives &lsquo;plummet, plumb-line&rsquo; and says it occurs in the Bible only at Amos 7:7 and 8; BDB, in Strong&rsquo;s numbering, gives the same sense. <span data-heb="אנך">The word stands in two verses of the Hebrew Bible</span>, both in the third vision: the Lord is standing <em>al chomat anakh</em>, &lsquo;on a wall of plumb-line&rsquo;, with <em>anakh</em> in his hand, and he says he is setting it in the midst of his people Israel (' + _A7(False, 7) + ', now on these pages). The versions split on what the wall is: the KJV has &lsquo;a wall made by a plumbline&rsquo;, the NIV &lsquo;a wall that had been built true to plumb&rsquo;, the NWT &lsquo;stationed on a wall&rsquo; and the Douay &lsquo;a plastered wall&rsquo;. &#9888; Whether the line is for building or for pulling down is not said in the Hebrew.',
+    ('Amos', 7, 7)))
+DICTIONARY_ES['anakh'] = ('anakh',
+    'UNA PLOMADA &mdash; y la &uacute;nica palabra de este cap&iacute;tulo que la Biblia no usa en ning&uacute;n otro lugar. Klein da &laquo;plomada, plomo&raquo; y dice que aparece en la Biblia solo en Am&oacute;s 7:7 y 8; BDB, en la numeraci&oacute;n de Strong, da el mismo sentido. <span data-heb="אנך">La palabra est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, ambos en la tercera visi&oacute;n: el Se&ntilde;or est&aacute; <em>al chomat anakh</em>, &laquo;sobre un muro de plomada&raquo;, con <em>anakh</em> en la mano, y dice que la pone en medio de su pueblo Israel (' + _A7(True, 7) + ', ya en estas p&aacute;ginas). Las versiones se reparten sobre qu&eacute; es el muro: la RV 1909 y la RV60 tienen &laquo;un muro hecho a plomo&raquo;, la NVI &laquo;un muro construido a plomo&raquo;. &#9888; El hebreo no dice si la l&iacute;nea es para construir o para derribar.')
+
+DICTIONARY.append(('chozeh', 'chozeh', 'חֹזֶה', 'choseh',
+    'A SEER &mdash; one who sees a vision. BDB treats the verb <em>chazah</em> as &lsquo;to see as a seer in the ecstatic state&rsquo; and gives the noun as &lsquo;seer&rsquo;; it is the near neighbour of the <em>ro&rsquo;eh</em> of the seer entry on these pages. The word is used of Gad, &lsquo;David&rsquo;s seer&rsquo; (2 Samuel 24:11, now on these pages), and here it is Amaziah&rsquo;s title for Amos: <em>choseh, lekh berach-lekha</em>, &lsquo;seer, go, flee&rsquo; (' + _A7(False, 12) + ', now on these pages). It is not the <em>navi</em>, &lsquo;prophet&rsquo;, which Amos picks up in the next verse and refuses (' + _A7(False, 14) + ', now on these pages). The KJV and ASV have &lsquo;O thou seer&rsquo;, the NIV &lsquo;you seer&rsquo;, the NWT &lsquo;O visionary&rsquo; and the TLB &lsquo;you prophet, you&rsquo;. &#9888; The two words for seer are close in meaning and the Hebrew does not set a line between them.',
+    ('Amos', 7, 12)))
+DICTIONARY_ES['chozeh'] = ('chozeh',
+    'UN VIDENTE &mdash; el que ve una visi&oacute;n. BDB trata el verbo <em>chazah</em> como &laquo;ver como vidente en estado de &eacute;xtasis&raquo; y da el sustantivo como &laquo;vidente&raquo;; es el vecino cercano del <em>ro&rsquo;eh</em> de la entrada del vidente en estas p&aacute;ginas. La palabra se usa de Gad, &laquo;el vidente de David&raquo; (2 Samuel 24:11, ya en estas p&aacute;ginas), y aqu&iacute; es el t&iacute;tulo que Amas&iacute;as da a Am&oacute;s: <em>choseh, lekh berach-lekha</em>, &laquo;vidente, vete, huye&raquo; (' + _A7(True, 12) + ', ya en estas p&aacute;ginas). No es el <em>navi</em>, &laquo;profeta&raquo;, que Am&oacute;s recoge en el vers&iacute;culo siguiente y rechaza (' + _A7(True, 14) + ', ya en estas p&aacute;ginas). La RV 1909 y la NVI tienen &laquo;vidente&raquo;. &#9888; Las dos palabras para vidente se parecen mucho en el sentido y el hebreo no marca una l&iacute;nea entre ellas.')
+
+ENCYCLOPEDIA.append({'slug': 'amaziah-priest-of-bethel', 'name': 'Amaziah, priest of Bethel', 'kind': 'person',
+    'aliases': ['Amaziah', 'Amatsyah', 'Amaziah priest of Bethel'], 'coords': None, 'approx': False, 'modern': '',
+    'refs': [('Amos', 7, 10), ('Amos', 7, 17)], 'videos': [],
+    'desc': 'The priest of the king&rsquo;s sanctuary at Bethel (' + _A7(False, 10) + ', now on these pages), the only person in the book of Amos who answers Amos to his face. He sends word to the king that Amos &lsquo;has conspired against you&rsquo;, quotes him as saying that Jeroboam will die by the sword and Israel go into exile, and tells him: &lsquo;Seer, go, flee to the land of Judah&rsquo; (' + _A7(False, 12) + '). Amos answers that he is no prophet and no prophet&rsquo;s son, and that Jehovah took him from behind the flock (' + _A7(False, 14) + '). Then comes the sentence on the priest himself: his wife a prostitute in the city, his sons and daughters fallen by the sword, his land divided by the line, and his death on unclean ground (' + _A7(False, 17) + '). &#9888; The Bible tells nothing more of him, and no reply of his is recorded. The sanctuary he serves is the one Jeroboam, son of Nebat, set up (1 Kings 12:32, now on these pages); the king who hears the report is Jeroboam II (<a href="amos-1.html#v1">Amos 1:1</a>).'})
+ENCYCLOPEDIA_ES['amaziah-priest-of-bethel'] = ('Amas&iacute;as, sacerdote de Betel', 'El sacerdote del santuario del rey en Betel (' + _A7(True, 10) + ', ya en estas p&aacute;ginas), la &uacute;nica persona del libro de Am&oacute;s que responde a Am&oacute;s a la cara. Manda decir al rey que Am&oacute;s &laquo;ha conspirado contra ti&raquo;, lo cita diciendo que Jeroboam morir&aacute; a espada e Israel ir&aacute; al destierro, y le dice: &laquo;Vidente, vete, huye a la tierra de Jud&aacute;&raquo; (' + _A7(True, 12) + '). Am&oacute;s responde que no es profeta ni hijo de profeta, y que Jehov&aacute; lo tom&oacute; de detr&aacute;s del reba&ntilde;o (' + _A7(True, 14) + '). Luego viene la sentencia sobre el propio sacerdote: su mujer ramera en la ciudad, sus hijos e hijas ca&iacute;dos a espada, su tierra repartida con cuerda y su muerte en tierra inmunda (' + _A7(True, 17) + '). &#9888; La Biblia no dice m&aacute;s de &eacute;l, y no se registra respuesta suya. El santuario que sirve es el que levant&oacute; Jeroboam, hijo de Nabat (1 Reyes 12:32, ya en estas p&aacute;ginas); el rey que oye el informe es Jeroboam II (<a href="amos-1.es.html#v1">Am&oacute;s 1:1</a>).')
+
+for _slug, _v, _en, _es in (
+    ('navi', 14, '&lsquo;I am no prophet, and no prophet&rsquo;s son am I&rsquo;', '&laquo;no soy profeta, ni soy hijo de profeta&raquo;'),
+    ('roeh-seer', 12, '&lsquo;seer, go, flee to the land of Judah&rsquo;, said with the word <em>choseh</em>', '&laquo;vidente, vete, huye a la tierra de Jud&aacute;&raquo;, dicho con la palabra <em>choseh</em>'),
+    ('nacham', 3, '&lsquo;Jehovah relented over this: It will not be&rsquo;, and again at verse 6', '&laquo;Jehov&aacute; se arrepinti&oacute; de esto: No ser&aacute;&raquo;, y otra vez en el vers&iacute;culo 6'),
+    ('rib', 4, '&lsquo;calling to contend by fire&rsquo;', '&laquo;llamando a contender con fuego&raquo;'),
+    ('shiqmah', 14, '&lsquo;a herdsman, and one who tends sycamore figs&rsquo;', '&laquo;boyero, y cuidador de higos sic&oacute;moros&raquo;'),
+    ('chevel', 17, '&lsquo;your land will be divided by the line&rsquo;', '&laquo;tu tierra ser&aacute; repartida con cuerda&raquo;'),
+    ('miqdash', 13, '&lsquo;a king&rsquo;s sanctuary&rsquo;, said by the priest of Bethel', '&laquo;santuario del rey&raquo;, dicho por el sacerdote de Betel'),
+    ('arbeh', 1, '&lsquo;he was forming locusts&rsquo;, in the first of four visions (a different word, <em>gobai</em>)', '&laquo;formaba langostas&raquo;, en la primera de cuatro visiones (otra palabra, <em>gobai</em>)'),
+):
+    if _slug in [_d[0] for _d in DICTIONARY]:
+        _dict155_en(_slug, add=' &#11088; ' + _A7(False, _v) + ' (now on these pages): ' + _en + '.')
+    if _slug in DICTIONARY_ES:
+        _dict155_es(_slug, add=' &#11088; ' + _A7(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _v, _en, _es in (
+    ('isaac', 9, '&lsquo;the high places of Isaac&rsquo;, with Isaac spelled with a sin as in verse 16', '&laquo;los lugares altos de Isaac&raquo;, con Isaac escrito con sin como en el vers&iacute;culo 16'),
+    ('tekoa', 12, '&lsquo;go, flee to the land of Judah&rsquo;, said to the man of Tekoa', '&laquo;vete, huye a la tierra de Jud&aacute;&raquo;, dicho al hombre de Tecoa'),
+    ('bethel', 13, '&lsquo;it is a king&rsquo;s sanctuary, and it is a house of the kingdom&rsquo;', '&laquo;es santuario del rey, y es casa del reino&raquo;'),
+    ('jeroboam-ii', 9, '&lsquo;I will rise against the house of Jeroboam with the sword&rsquo;, and at verse 11 the priest&rsquo;s report that Jeroboam himself will die by it', '&laquo;me levantar&eacute; contra la casa de Jeroboam con espada&raquo;, y en el vers&iacute;culo 11 el informe del sacerdote de que el propio Jeroboam morir&aacute; por ella'),
+    ('gad-prophet', 12, '&lsquo;seer&rsquo;, the title the priest of Bethel gives Amos, is the one Gad carries as &lsquo;David&rsquo;s seer&rsquo;', '&laquo;vidente&raquo;, el t&iacute;tulo que el sacerdote de Betel da a Am&oacute;s, es el que Gad lleva como &laquo;el vidente de David&raquo;'),
+):
+    if _slug in [_e["slug"] for _e in ENCYCLOPEDIA]:
+        _ency155_en(_slug, add=' &#11088; ' + _A7(False, _v) + ' (now on these pages): ' + _en + '.')
+    if _slug in ENCYCLOPEDIA_ES:
+        _ency155_es(_slug, add=' &#11088; ' + _A7(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHRON_CHAPTERS["amos7"] = dict(era='monarchy',
+    when='Three visions of Jehovah&rsquo;s sentence on Israel: locusts after the king&rsquo;s mowings, a fire that devours the great deep, and a plumb-line set in the midst of the people; the first two turned back at Amos&rsquo;s plea, the third not. Amaziah, priest of Bethel, reports Amos to the king and tells him to flee to Judah and eat bread there; Amos answers that he is no prophet and no prophet&rsquo;s son but a herdsman taken from behind the flock, and gives the priest his own sentence.',
+    clock='&asymp;760 BC, the same reign-dates as Amos 1 to 6: Uzziah in Judah and Jeroboam II in Israel, two years before the earthquake. The date comes from the book&rsquo;s opening verse and not from this chapter; the Jeroboam named at verses 9&ndash;11 is the second of that name, the son of Joash.')
+
+ART_SKIPPED['amos7'] = ("No Commons search was run for this chapter, and none of the images already on the site was checked against it. Nothing recorded on the site shows a plumb-line, a locust swarm or the sanctuary at Bethel, and no image is recorded here.")
 # --- Job 12 -------------------------------------------------------------------------------------------------------
 def _JOB12(es, v=1, txt=None):
     return '<a href="job-12.%shtml#v12-%d">%s</a>' % ('es.' if es else '', v, txt or ('Job 12:%d' % v))
