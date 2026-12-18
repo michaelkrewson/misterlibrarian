@@ -22,7 +22,7 @@ subtitle: A word found once, of which the lexicon is not sure
 
 ## Meanings
 
-The standard lexicon gives "error" and puts a question mark after it, adding the Latin *si vera lectio*, "if it is the true reading", so that both the sense and the reading are marked as uncertain.«bdb» It compares a root that means to rove or wander in Ethiopic, and to commit error in Arabic.«blb» Strong's takes it as the feminine of an unused noun meaning bluster, and gives "folly", which is how the King James Version renders it.«blb»
+The standard lexicon gives "error" and puts a question mark after it, adding the Latin *si vera lectio* (if the reading is right), so that both the sense and the reading are marked as uncertain.«bdb» It compares a root that means to rove or wander in Ethiopic, and to commit error in Arabic.«blb» Strong's takes it as the feminine of an unused noun meaning bluster, and gives "folly", which is how the King James Version renders it.«blb»
 
 ## In Job 4
 

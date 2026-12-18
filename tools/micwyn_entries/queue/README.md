@@ -73,3 +73,9 @@ python3 tools/micwyn_entries/queue/build_queue.py tools/micwyn_entries/queue/<sl
 ```
 
 It publishes nothing. It stops with a message if a field, a source line or a citation is wrong.
+
+## Do not write "How the versions read it"
+
+Never add a section that quotes other Bibles (KJV, ASV, NIV, Douay, Geneva, NWT) and cite it `«mt:»`. The cite means "this is the
+chapter page's wording", so the check fails and the Mac session has to delete the section. Two queue rounds had them. Quote this site's
+wording only. Also: write `Psalms` (not `Psalm`) in a cite, and never quote a verse whose chapter page does not exist yet.

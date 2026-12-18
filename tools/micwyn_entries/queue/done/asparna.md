@@ -8,7 +8,7 @@ strongs: 629
 title: Asparna (Aramaic word)
 subtitle: An adverb of the Persian-period orders, with a disputed origin
 ---
-**Asparna** (אָסְפַּרְנָא) is a Biblical Aramaic adverb that means "thoroughly" or "with diligence".«bdb2» It stands only in the Aramaic parts of the Book of Ezra.«bdb2»
+**Asparna** (אָסְפַּרְנָא) is a Biblical Aramaic adverb that means "thoroughly" or "with (all) diligence".«bdb2» It stands only in the Aramaic parts of the Book of Ezra.«bdb2»
 
 ## At a glance
 

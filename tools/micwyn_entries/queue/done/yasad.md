@@ -8,7 +8,7 @@ strongs: 3245
 title: Yasad (Hebrew word)
 subtitle: The verb for founding, in four forms in one chapter
 ---
-**Yasad** (יָסַד) is the Hebrew verb "to found, fix, establish, lay a foundation".«bdb» It is used in the active and in several passive and intensive forms, and a related noun, *yesud*, means "a beginning, foundation".«bdb»
+**Yasad** (יָסַד) is the Hebrew verb "to found, fix, establish, lay foundation".«bdb» It is used in the active and in several passive and intensive forms, and a related noun, *yesud*, means "a beginning, foundation".«bdb»
 
 ## At a glance
 
@@ -22,7 +22,7 @@ subtitle: The verb for founding, in four forms in one chapter
 
 ## Meanings
 
-The Augmented Strong's entry on Sefaria, which follows Brown, Driver and Briggs, lists for the basic stem "to found, establish, begin", for the Niphal "to fix or seat themselves close together, sit in conclave" and "to be founded", for the Piel "to found" and "to establish, appoint, ordain", and for the Pual and the Hophal "to be founded" and "to be laid".«bdb» Brown, Driver and Briggs add that the Aramaic cognate perhaps meant "fix firm" or "close", and that in Hebrew the verb usually means to fix firm so as to found.«bdb2» Klein glosses the Qal "he founded, established", the Niphal and the Pual "was founded, was established", and the Piel "he founded, established" and, in later Hebrew, "he composed, wrote".«klein»
+The Augmented Strong's entry on Sefaria, which follows Brown, Driver and Briggs, lists for the basic stem "to found, establish, begin", for the Niphal "to fix or seat themselves close together, sit in conclave" and "to be founded", for the Piel "to found" and "to establish, appoint, ordain", and for the Pual and the Hophal "to be founded" and "be laid".«bdb» Brown, Driver and Briggs add that the Aramaic cognate perhaps meant "fix firm" or "close", and that in Hebrew the verb usually means to fix firm so as to found.«bdb2» Klein glosses the Qal "he founded, established", the Niphal and the Pual "was founded, was established", and the Piel "he founded, established" and, in later Hebrew, "he composed, wrote".«klein»
 
 ## One chapter, four forms
 

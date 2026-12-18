@@ -3,8 +3,8 @@ import os,re,sys,json,glob
 from dhead import nolink, CREDIT
 from mk import build
 import lemma, vmap
-Q="/Users/michaelkrewson/projects/misterlibrarian/.claude/worktrees/dict-queue-1217/tools/micwyn_entries/queue/"
-KEYS={"chamutz":["2556b"],"nabel":["5034b"],"baqaq":["1238b"],"tsavvar":["6677a"]}
+Q="/Users/michaelkrewson/projects/misterlibrarian/.claude/worktrees/dict-queue-1217b/tools/micwyn_entries/queue/"
+KEYS={"marzeach":["4797","4798"],"chamutz":["2556b"],"nabel":["5034b"],"baqaq":["1238b"],"tsavvar":["6677a"]}
 OSHB="Open Scriptures Hebrew Bible (the Westminster Leningrad Codex with each word tagged by dictionary form, CC BY 4.0): https://github.com/openscriptures/morphhb"
 NUM="zero one two three four five six seven eight nine ten eleven twelve".split()
 def words(n): return NUM[n] if n<len(NUM) else f"{n:,}"
@@ -33,8 +33,10 @@ def run(slug):
     if shown<n: extra="Where one verse of the translation holds two Hebrew verses, it is listed once. "
     assert n-shown<=3,(slug,n,shown)
     w=f"*{meta['english']}*"
+    VERB={"mevin":"bin"}
     stands=f"is found in one verse of the Hebrew Bible." if n==1 else f"is found in {words(n)} verses of the Hebrew Bible."
-    intro=(f"\n\n## Every verse\n\nThe word {w} {stands} {extra}"
+    if slug in VERB: w=f"*{VERB[slug]}*"; stands=f"(of which *{meta['english']}* is the participle) is found in {words(n)} verses of the Hebrew Bible."
+    intro=(f"\n\n## Every verse\n\nThe {'verb' if slug in VERB else 'word'} {w} {stands} {extra}"
            "The list follows the Open Scriptures Hebrew Bible, which tags every word of the Hebrew text with its dictionary form.«oshb» "
            "A linked reference opens that verse on Mister Translation and follows its numbering. A reference without a link is to a chapter not yet translated there, and follows the Hebrew numbering.\n")
     fixed["oshb"]=OSHB
