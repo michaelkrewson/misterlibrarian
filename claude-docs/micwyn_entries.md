@@ -830,3 +830,15 @@ yasad adrazda amir anash asparna dikhrona kelach marzeach metsiltayim mevin muts
 Ids: `queue/done/published_2026-12-17b.txt`. Helpers: `queue/mac/` (`qbuild.py` now takes `KEYS` for words split over two Strong's numbers, marzeach 4797+4798, and `VERB` for a participle whose list is its verb, mevin under *bin*; `seg.py` checks every quotation before every `«mt:»` cite).
 What the checks caught: five files had a "How the versions read it" section quoting other Bibles as `«mt:»` (removed); "Psalm" instead of "Psalms" in cites; verses quoted from chapters not yet translated (Jeremiah 16:5); BDB said to offer "totter" for uq, which the source does not show; "preserver of men" credited to Blueletter; quotes of lexicon glosses that were really our own wording.
 `-hebrew` addresses: amir (the English name), rir (initialism), uq (University of Queensland). The advisor read caught marzeach's second Strong's number (4798) and the mevin list being the whole verb.
+
+## Dictionary batch 5a (2026-12-17): 10 Hebrew words (threads 6912-6921)
+
+amal batach shochad shofar gillulim mizbeach qadash qahal baar chelek. 154 of 3,138 done.
+Builders: `tools/micwyn_entries/dictionary/b5_g1_build.py`, `b5_g2_build.py` (same helpers). `qcheck.py` globs `b5_g*_build.py`. `seg.py` checks every quote before every «mt:» cite is in that verse.
+Planned but not written: nasa rachamim asham yashar shachar gevul sela terumah olam kanaf (batch 5b). Panim (1,889 verses) is skipped for now.
+
+- **Checks that were vacuous**: the `.md` output has no « » marks, so check lexicon quotes against the builder source, not the `.md`.
+  A quote in a lexicon-only sentence must be a substring of `w_<slug>.txt`. Two failed (mizbeach "a place where to sacrifice", chelek "I am your portion", which is MT wording).
+- **A heading can autolink**: "Toil under the sun" linked the word *sun* to the Micwyn topic; the heading was renamed. Check headings as well as prose.
+- **English collisions**: amal (a given name) and baar (a surname) get `at: "<name>-hebrew"`; shofar, qahal and mizbeach already have English entries with the same meaning.
+- Neighbouring homographs sit in the gathered source files (yashar has BDB *shur*, shachar has Jastrow "to be black"): quote only the entry whose headword matches.
