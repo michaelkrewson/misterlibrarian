@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 07:59 UTC",
+ "generated": "2026-12-18 14:13 UTC",
  "fx": {
   "base": "USD",
   "date": "2026-12-17",
@@ -237,6 +237,28 @@
     "turnover_usd": 585600000000.0
    },
    {
+    "area": "Denmark",
+    "flag": "🇩🇰",
+    "currency": "DKK",
+    "source": "Danmarks Nationalbank — table DNMNOGL \"Key figures for the MFI sector\" on the api.statbank.dk PxWebAPI instance it shares with Statistics Denmark (a different dialect from Norway's SSB PxWebAPI: metadata lives at a \"tableinfo\" endpoint and the data query is a plain GET with variable-name params, not a POST json-stat2 body — the earlier note's blocker was the wrong request shape, not a missing endpoint). SEKTORNAT pinned to \"all sectors domestic and foreign\" (the headline total, not a sector breakdown). No M0 published in this table. DKK million.",
+    "m0": null,
+    "m0_date": null,
+    "usd_m0": null,
+    "m1": 1715.1253000000002,
+    "m1_date": "2026M10",
+    "usd_m1": 245.7340391999542,
+    "m2": 1967.8491999999999,
+    "m2_date": "2026M10",
+    "usd_m2": 281.9429766748811,
+    "m3": 2172.1839,
+    "m3_date": "2026M10",
+    "usd_m3": 311.2189667029629,
+    "broad_usd": 311.2189667029629,
+    "broad_yoy_pct": 6.858894396291215,
+    "volatility_pct": 5.543275526166366,
+    "turnover_usd": 67199999999.99999
+   },
+   {
     "area": "Sweden",
     "flag": "🇸🇪",
     "currency": "SEK",
@@ -398,9 +420,9 @@
     "broad_usd": null
    }
   ],
-  "total_broad_usd_b": 118289.76689193716,
-  "n_resolved": 12,
-  "n_total": 17
+  "total_broad_usd_b": 118600.98585864012,
+  "n_resolved": 13,
+  "n_total": 18
  },
  "reserves_fx": {
   "rows": [
@@ -467,99 +489,99 @@
     "country": "United States",
     "flag": "🇺🇸",
     "tonnes": 8133,
-    "usd": 964031931837.8458
+    "usd": 956161297437.3484
    },
    {
     "country": "Germany",
     "flag": "🇩🇪",
     "tonnes": 3355,
-    "usd": 397679470222.05493
+    "usd": 394432700467.5155
    },
    {
     "country": "Italy",
     "flag": "🇮🇹",
     "tonnes": 2452,
-    "usd": 290643833378.3841
+    "usd": 288270933396.825
    },
    {
     "country": "France",
     "flag": "🇫🇷",
     "tonnes": 2437,
-    "usd": 288865832766.363
+    "usd": 286507448893.9896
    },
    {
     "country": "China",
     "flag": "🇨🇳",
     "tonnes": 2313,
-    "usd": 274167694373.65518
+    "usd": 271929310337.21713
    },
    {
     "country": "Russia",
     "flag": "🇷🇺",
     "tonnes": 2299,
-    "usd": 272508227135.76877
+    "usd": 270283391467.90405
    },
    {
     "country": "Switzerland",
     "flag": "🇨🇭",
     "tonnes": 1040,
-    "usd": 123274709100.1303
+    "usd": 122268258863.2537
    },
    {
     "country": "India",
     "flag": "🇮🇳",
     "tonnes": 880,
-    "usd": 104309369238.57178
+    "usd": 103457757499.6762
    },
    {
     "country": "Japan",
     "flag": "🇯🇵",
     "tonnes": 846,
-    "usd": 100279234517.9906
+    "usd": 99460525959.91599
    },
    {
     "country": "Turkey",
     "flag": "🇹🇷",
     "tonnes": 635,
-    "usd": 75268692575.56032
+    "usd": 74654177286.69817
    },
    {
     "country": "Netherlands",
     "flag": "🇳🇱",
     "tonnes": 612,
-    "usd": 72542424970.46129
+    "usd": 71950167715.6839
    },
    {
     "country": "Poland",
     "flag": "🇵🇱",
     "tonnes": 582,
-    "usd": 68986423746.41907
+    "usd": 68423198710.013115
    },
    {
     "country": "Taiwan",
     "flag": "🇹🇼",
     "tonnes": 424,
-    "usd": 50258150633.13004
+    "usd": 49847828613.480354
    },
    {
     "country": "Uzbekistan",
     "flag": "🇺🇿",
     "tonnes": 416,
-    "usd": 49309883640.05212
+    "usd": 48907303545.301476
    },
    {
     "country": "Portugal",
     "flag": "🇵🇹",
     "tonnes": 383,
-    "usd": 45398282293.605675
+    "usd": 45027637639.06362
    }
   ],
   "total_tonnes": 26807,
-  "total_usd": 3177524160429.993,
+  "total_usd": 3151581937833.886,
   "world_official_tonnes_estimate": 36600,
-  "price_usd_oz": 3686.800048828125,
-  "price_as_of": "2026-12-18 07:56 UTC",
-  "world_market_value_usd": 25634620157249.69,
+  "price_usd_oz": 3656.699951171875,
+  "price_as_of": "2026-12-18 14:08 UTC",
+  "world_market_value_usd": 25425331733713.04,
   "source_note": "World Gold Council, compiled from IMF International Financial Statistics reporting; most recent WGC compilation as of early 2026 (Q4 2025 / Q1 2026 reporting round, per-country update cadence varies — several countries report only quarterly or annually). Tonnages are official-sector holdings only — they exclude private and unofficial holdings entirely."
  },
  "debt_gdp": {
@@ -1937,26 +1959,26 @@
   "world_debt_usd_b": 120669.37616820235
  },
  "bitcoin": {
-  "price_usd": 44745.1484375,
-  "market_cap_usd": 900583785053.6329,
+  "price_usd": 43975.76171875,
+  "market_cap_usd": 885102767394.0121,
   "btc_rank": 16,
-  "volatility_pct": 40.851240589758774,
-  "turnover_usd": 29601071517.592564,
-  "broad_yoy_pct": 0.8166285671710836,
+  "volatility_pct": 40.871250832706416,
+  "turnover_usd": 27117118675.87134,
+  "broad_yoy_pct": 0.8166245098045715,
   "lineup": [
    {
-    "label": "Broad money — 12 economies with live data",
-    "usd": 118289766891937.17,
-    "note": "The 12 economies on the Money Supply page with a real, current figure today — a genuine floor under the true global figure, not the whole world's money supply."
+    "label": "Broad money — 13 economies with live data",
+    "usd": 118600985858640.12,
+    "note": "The 13 economies on the Money Supply page with a real, current figure today — a genuine floor under the true global figure, not the whole world's money supply."
    },
    {
     "label": "Gold — all above-ground supply",
-    "usd": 25634620157249.69,
+    "usd": 25425331733713.04,
     "note": "Every ounce ever mined, at today's price — not just central-bank reserves, and deliberately NOT added into the money-supply bar above it."
    },
    {
     "label": "Bitcoin — total market cap",
-    "usd": 900583785053.6329,
+    "usd": 885102767394.0121,
     "note": "21 million coins, fixed by consensus rule — the fixed point this whole lineup is measured against."
    }
   ]
