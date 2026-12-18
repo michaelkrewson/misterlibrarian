@@ -26,7 +26,7 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Everything else: ordered by how heavily the book is read, then chapter number** | |
-| 1 | Job 21 | **IN PROGRESS (PR #1546)**  |
+| 1 | Job 20 | **IN PROGRESS (PR #1548)**  |
 | 2 | Job 22 | **IN PROGRESS (PR #1547)**  |
 | 3 | Job 23 | **IN PROGRESS (PR #1549)**  |
 | 4 | Job 24 |  |
