@@ -63331,9 +63331,9 @@ DICTIONARY_ES["evel"] = ("evel",
 
 # ---------- flips ----------
 _dict60_en("shifat", old='(Job 22:11; 38:34), of camels (Isaiah 60:6) and of horses (Ezekiel 26:10), none of them yet on these pages, and',
-    new='(Job 22:11; 38:34, not yet on these pages), of camels (<a href="isaiah-60.html#v60-6">Isaiah 60:6</a>, now on these pages) and of horses (Ezekiel 26:10, not yet on these pages), and')
+    new='(<a href="job-22.html#v22-11">Job 22:11</a>, now on these pages; <a href="job-38.html#v38-34">38:34</a>, now on these pages), of camels (<a href="isaiah-60.html#v60-6">Isaiah 60:6</a>, now on these pages) and of horses (Ezekiel 26:10, not yet on these pages), and')
 _dict60_es("shifat", old='(Job 22:11; 38:34), de camellos (Isaías 60:6) y de caballos (Ezequiel 26:10), ninguno todavía en estas páginas, y',
-    new='(Job 22:11; 38:34, todavía no en estas páginas), de camellos (<a href="isaiah-60.es.html#v60-6">Isaías 60:6</a>, ya en estas páginas) y de caballos (Ezequiel 26:10, todavía no en estas páginas), y')
+    new='(<a href="job-22.es.html#v22-11">Job 22:11</a>, ya en estas páginas; <a href="job-38.es.html#v38-34">38:34</a>, ya en estas páginas), de camellos (<a href="isaiah-60.es.html#v60-6">Isaías 60:6</a>, ya en estas páginas) y de caballos (Ezequiel 26:10, todavía no en estas páginas), y')
 _dict60_en("senuah", old='two are Isaiah 60:15 and Proverbs 30:23 (neither yet on these pages), where',
     new='two are <a href="isaiah-60.html#v60-15">Isaiah 60:15</a> (now on these pages) and <a href="proverbs-30.html#v30-23">Proverbs 30:23</a> (now on these pages), where')
 _dict60_es("senuah", old='dos son Isa&iacute;as 60:15 y Proverbios 30:23 (ninguno todav&iacute;a en estas p&aacute;ginas), donde',
@@ -80289,3 +80289,11 @@ CHAPTER_ART["job20"] = [dict(CHAPTER_ART["job8"][0],
 CHRON_CHAPTERS["job20"] = dict(era='patriarchs',
     when='Zophar the Naamathite speaks the second time: my thoughts make me answer, I hear a rebuke that shames me. The joy of the godless is for a moment; he perishes like his own dung, and those who saw him say, Where is he? Evil is sweet in his mouth, but it turns to the gall of cobras. A bow of bronze pierces him, a fire not fanned eats him. This is the portion of a wicked man from God.',
     clock='Undated. The book gives no date and names no king; this is the second speech of Zophar, in the second round of the friends&rsquo; speeches.')
+
+# --- Job 22 ----------------------------------------------------------------------------------------------------
+CHAPTER_ART["job22"] = [dict(CHAPTER_ART["job8"][0],
+    note="Blake&rsquo;s engraving of Job between his wife and three friends who point at him. One of the three is Eliphaz, whose third speech this is, and the pointing fits the charges of verses 6&ndash;9. The lines in its margins come from Job 13:15, 14:1&ndash;3, 19:21 and 23:10, so it is not a picture of a line of this chapter, and nothing in the chapter describes the figures.",
+    note_es="El grabado de Blake de Job entre su esposa y tres amigos que lo se&ntilde;alan. Uno de los tres es Elifaz, cuyo tercer discurso es este, y el gesto de se&ntilde;alar cuadra con las acusaciones de los vers&iacute;culos 6&ndash;9. Las l&iacute;neas de sus m&aacute;rgenes vienen de Job 13:15, 14:1&ndash;3, 19:21 y 23:10, as&iacute; que no es una imagen de una l&iacute;nea de este cap&iacute;tulo, y nada en el cap&iacute;tulo describe a las figuras.")]
+CHRON_CHAPTERS["job22"] = dict(era='patriarchs',
+    when='Eliphaz the Temanite speaks the third time. Can a man profit God? Is Shaddai delighted that you are righteous? Is not your evil great? You take pledges from your brother for nothing, and strip the clothes from the naked. Traps are all around you, and sudden dread dismays you. Will you keep the old way that men of iniquity have trodden? Make yourself known to him, please, and be at peace; if you return to Shaddai, you will be built up, and light will shine on your ways.',
+    clock='Undated. The book gives no date and names no king; this is the third speech of Eliphaz the Temanite, the opening of the third round of the friends&rsquo; speeches.')
