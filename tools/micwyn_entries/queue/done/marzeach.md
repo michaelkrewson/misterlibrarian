@@ -22,11 +22,8 @@ subtitle: The cry that can mean a feast or a funeral
 
 ## In the Bible
 
-BDB glosses it "cry, cry of joy, revelry", with "mourning cry" and "perhaps feast cry" as the two senses it cannot decide between.«bdb» Klein gives "cry; banquet, revelry" and notes that it occurs in the Bible only in Jeremiah 16:5 and Amos 6:7.«klein» In Jeremiah 16:5 it is the *bet marzeach*, "the house of *marzeach*", a house that Jeremiah is told not to enter.«mt:Jeremiah 16:5» In Amos 6:7 it is *marzeach seruchim*, "the revelry of the sprawlers", which will pass away when the comfortable go into exile at the head of the exiles.«mt:Amos 6:7»
+BDB glosses it "cry, cry of joy, revelry", with "mourning cry" and "perhaps feast cry" as the two senses it cannot decide between.«bdb» Klein gives "cry; banquet, revelry" and notes that it occurs in the Bible only in Jeremiah 16:5 and Amos 6:7.«klein» In Jeremiah 16:5 it stands in the phrase *bet marzeach*, the house of *marzeach*. In Amos 6:7 it is *marzeach seruchim*, "the revelry of the sprawlers", which will pass away when the comfortable go into exile at the head of the exiles.«mt:Amos 6:7»
 
-## How the versions read it
-
-At Amos 6:7 the KJV has "the banquet of them that stretched themselves", the ASV "the revelry", the NIV "your feasting and lounging will end", the Geneva "the sorrow of them that stretched themselves" and the Douay "the faction of the luxurious ones".«mt:Amos 6:7»
 
 ## Sources
 - klein: Klein, A Comprehensive Etymological Dictionary of the Hebrew Language, on Sefaria | https://www.sefaria.org/api/words/%D7%9E%D7%A8%D7%96%D7%97

@@ -22,11 +22,8 @@ subtitle: Innocence, and the cleanness of an empty mouth
 
 ## In the Bible
 
-BDB lists the word as "innocency" with three senses: freedom from guilt, freedom from punishment, and "cleanness of teeth (physical sense)".«bdb» Klein gives "cleanness, purity, innocence".«klein» It is "innocence" in Psalm 26:6, "I will wash my hands in innocence", and in Psalm 73:13.«mt:Psalm 26:6»«mt:Psalm 73:13» In Amos 4:6 it stands in *nikyon shinnayim*, "cleanness of teeth", the first of the five disasters, beside "lack of bread".«mt:Amos 4:6»
+BDB lists the word as "innocency" with three senses: freedom from guilt, freedom from punishment, and "cleanness of teeth (physical sense)".«bdb» Klein gives "cleanness, purity, innocence".«klein» It is "innocence" in Psalm 26:6, "I will wash my hands in innocence", and in Psalm 73:13.«mt:Psalms 26:6»«mt:Psalms 73:13» In Amos 4:6 it stands in *nikyon shinnayim*, "cleanness of teeth", the first of the five disasters, beside "lack of bread".«mt:Amos 4:6»
 
-## How the versions read it
-
-The KJV, ASV and NWT 1984 keep "cleanness of teeth", the Douay has "dulness of teeth", the NIV "empty stomachs" and the TLB "hunger".«mt:Amos 4:6»
 
 ## Sources
 - klein: Klein, A Comprehensive Etymological Dictionary of the Hebrew Language, on Sefaria | https://www.sefaria.org/api/words/%D7%A0%D7%A7%D7%99%D7%95%D7%9F

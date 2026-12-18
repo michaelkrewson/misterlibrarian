@@ -823,3 +823,10 @@ What the checks caught in queued files (tell the chapter builders):
 - **English collisions** (`agorai-dict` `words`): demi, gome, nata and sagad get `at: "<name>-hebrew"`. The English page `nethinim`
   points to netinim (`WORD_POINTERS`).
 - One 500 on create (nosheh); a D1 check showed nothing had been made, and the retry was clean.
+
+## The word queue, second publish (2026-12-17): 23 words (threads 6880-6902)
+
+yasad adrazda amir anash asparna dikhrona kelach marzeach metsiltayim mevin mutshav natsar nekochah nevalu nikayon parshegen rir rishyon shemets tohalah tsammim uq yeraqon.
+Ids: `queue/done/published_2026-12-17b.txt`. Helpers: `queue/mac/` (`qbuild.py` now takes `KEYS` for words split over two Strong's numbers, marzeach 4797+4798, and `VERB` for a participle whose list is its verb, mevin under *bin*; `seg.py` checks every quotation before every `«mt:»` cite).
+What the checks caught: five files had a "How the versions read it" section quoting other Bibles as `«mt:»` (removed); "Psalm" instead of "Psalms" in cites; verses quoted from chapters not yet translated (Jeremiah 16:5); BDB said to offer "totter" for uq, which the source does not show; "preserver of men" credited to Blueletter; quotes of lexicon glosses that were really our own wording.
+`-hebrew` addresses: amir (the English name), rir (initialism), uq (University of Queensland). The advisor read caught marzeach's second Strong's number (4798) and the mevin list being the whole verb.

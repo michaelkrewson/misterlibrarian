@@ -22,11 +22,8 @@ subtitle: A verb the Bible uses once, for a cart pressed down under its load
 
 ## In the Bible
 
-The verse reads: "Look, I am *me'iq* beneath you, as the cart is *me'iq* that is full of cut grain."«mt:Amos 2:13» Klein lists the verb as meaning "to press, oppress" and as a hapax legomenon, found only in Amos 2:13.«klein» BDB treats the Hebrew of the verse as doubtful and offers "totter" for the verb.«bdb»
+The verse reads: "Look — I am pressing down beneath you, as the cart presses down that is full of cut grain."«mt:Amos 2:13» The Hebrew uses the same verb, *me'iq* and *ta'iq*, for both. Klein lists the verb as meaning "to press, oppress" and as a hapax legomenon, found only in Amos 2:13.«klein»
 
-## How the versions read it
-
-The versions split on the picture: the KJV, ASV and Geneva have the cart "pressed", the NIV "crushes", the TLB "creaks", and the Douay a wagon that is "laden".«mt:Amos 2:13» Whether the ground gives way under the cart or the cart under its load, the verse sets Israel in the place of the grain.
 
 ## Sources
 - klein: Klein, A Comprehensive Etymological Dictionary of the Hebrew Language, on Sefaria | https://www.sefaria.org/api/words/%D7%A2%D7%95%D7%A7

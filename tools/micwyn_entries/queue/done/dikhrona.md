@@ -26,7 +26,7 @@ The Augmented Strong's entry on Sefaria glosses the noun "record, memorandum".«
 
 ## Origin
 
-Brown, Driver and Briggs compare the Hebrew *zikkaron*, "memorial", and derive both from the root *zakhar*, "to remember".«bdb2» They also cite the word in Nabataean and Palmyrene inscriptions.«bdb2»
+Brown, Driver and Briggs compare the Hebrew *zikkaron* and the root *zakhar*, to remember.«bdb2» They also cite the word in Nabataean and Palmyrene inscriptions.«bdb2»
 
 ## Sources
 - bdb: Brown, Driver and Briggs (Augmented Strong's), on Sefaria | https://www.sefaria.org/api/words/%D7%93%D6%B4%D6%BC%D7%9B%D6%B0%D7%A8%D7%95%D6%B9%D7%A0%D6%B8%D7%94
