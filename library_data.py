@@ -80179,3 +80179,34 @@ CHAPTER_ART["job18"] = [dict(CHAPTER_ART["job8"][0],
 CHRON_CHAPTERS["job18"] = dict(era='patriarchs',
     when='Bildad the Shuhite speaks the second time. How long will you put an end to words? Why are we counted as animals in your eyes? He tears his soul in his anger. The light of the wicked will be put out. His own feet send him into a net, and a trap seizes him by the heel. Terrors terrify him on every side, and what he trusts in is torn from his tent and marches him to the king of terrors. His roots dry up beneath and his branches are cut off above; his memory perishes from the earth, and he has no offspring and no posterity. Such are the dwellings of the unjust, and this is the place of him who has not known God.',
     clock='Undated. The book gives no date and names no king; this is the second speech of Bildad the Shuhite, in the second round of the friends&rsquo; speeches.')
+# --- Job 21 ------------------------------------------------------------------------------------------------
+def _J21(es, v=1, t=None):
+    return '<a href="job-21.%shtml#v21-%d">%s</a>' % ('es.' if es else '', v, t or 'Job 21:%d' % v)
+
+for _slug, _v, _en, _es in (
+    ('sheol', 13, '&lsquo;in a moment they go down to Sheol&rsquo;, said of the wicked who spend their days in good', '&laquo;en un momento descienden al Seol&raquo;, dicho de los imp&iacute;os que gastan sus d&iacute;as en bien'),
+    ('shaddai', 15, '&lsquo;What is Shaddai, that we should serve him?&rsquo;, the question of the wicked', '&laquo;&iquest;Qu&eacute; es Shaddai, para que le sirvamos?&raquo;, la pregunta de los imp&iacute;os'),
+    ('ketiv-qere', 13, 'the verb of &lsquo;they spend their days&rsquo; is written one way and read another', 'el verbo de &laquo;gastan sus d&iacute;as&raquo; se escribe de una manera y se lee de otra'),
+    ('pallatsut', 6, '&lsquo;shuddering takes hold of my flesh&rsquo;', '&laquo;el estremecimiento toma mi carne&raquo;'),
+    ('hevel', 34, '&lsquo;So how do you comfort me with a breath&rsquo;', '&laquo;&iquest;C&oacute;mo, pues, me consuelan con un soplo?&raquo;'),
+    ('ner', 17, '&lsquo;How often is the lamp of the wicked put out?&rsquo;, asked back at Bildad', '&laquo;&iexcl;Cu&aacute;ntas veces se apaga la l&aacute;mpara de los imp&iacute;os!&raquo;, devuelta a Bildad'),
+    ('rimmah', 26, '&lsquo;the maggot covers them both&rsquo;', '&laquo;el gusano los cubre a los dos&raquo;'),
+    ('nadiv', 28, '&lsquo;Where is the house of the noble?&rsquo;', '&laquo;&iquest;D&oacute;nde est&aacute; la casa del noble?&raquo;'),
+    ('shalom', 9, '&lsquo;Their houses are peace, free from fear&rsquo;', '&laquo;Sus casas est&aacute;n en paz, libres de temor&raquo;'),
+    ('shevet', 9, '&lsquo;the rod of God is not upon them&rsquo;', '&laquo;la vara de Dios no est&aacute; sobre ellos&raquo;'),
+    ('chamas', 27, '&lsquo;the schemes by which you wrong me&rsquo;', '&laquo;las tramas con que me agravian&raquo;'),
+    ('qever', 32, '&lsquo;he is carried to the graves&rsquo;', '&laquo;es llevado a los sepulcros&raquo;'),
+    ('paga', 15, '&lsquo;what do we gain if we meet with him?&rsquo;', '&laquo;&iquest;qu&eacute; ganamos si nos encontramos con &eacute;l?&raquo;'),
+    ('nachal', 33, '&lsquo;the clods of the valley are sweet to him&rsquo;', '&laquo;los terrones del valle le son dulces&raquo;'),
+    ('afar', 26, '&lsquo;together they lie down in the dust&rsquo;', '&laquo;juntos se acuestan en el polvo&raquo;'),
+):
+    if _slug in [_d[0] for _d in DICTIONARY]:
+        _dict155_en(_slug, add=' &#11088; ' + _J21(False, _v) + ' (now on these pages): ' + _en + '.')
+    if _slug in DICTIONARY_ES:
+        _dict155_es(_slug, add=' &#11088; ' + _J21(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHRON_CHAPTERS["job21"] = dict(era="patriarchs",
+    when="Job answers Zophar in the second round of speeches: he asks why the wicked live, grow old and prosper, with their children, their herds and their dancing, and says they tell God to depart from them; the lamp of the wicked is hardly ever put out, one man dies at ease and another in bitterness, both lie in the dust, and the friends&rsquo; comfort is a breath.",
+    clock="Undated. The book gives no date and names no king; this speech falls in the second of the three rounds with the friends.")
+
+ART_SKIPPED['job21'] = ("Checked the site's own art folder on 2026-12-18; Wikimedia Commons was not searched for this chapter. The Job plates already on the site illustrate the visions and the heavenly court, and none shows what this chapter says (a prosperous house with dancing children, a bull that does not fail, a mound over a grave). No image is recorded here.")
