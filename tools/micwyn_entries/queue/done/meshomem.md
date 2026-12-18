@@ -22,11 +22,11 @@ subtitle: The participle of shamem, for one held in horror
 
 ## Meanings
 
-The Augmented Strong's entry on Sefaria glosses the verb *shamem* "to be desolate, be appalled, stun, stupefy".«bdb» Brown, Driver and Briggs open the verb with "be desolated, appalled (connexion of meanings not clear)".«bdb2» Klein glosses the Qal "was desolated, was deserted" and "was appalled, was horrified".«klein» So one root says of a land that it lies waste and of a person that he is struck with horror.
+The Augmented Strong's entry on Sefaria glosses the verb *shamem* "to be desolate, be appalled, stun, stupefy".«bdb» Brown, Driver and Briggs open the verb with "be desolated" and "appalled".«bdb2» Klein glosses the Qal "was desolated, was deserted" and "was appalled, was horrified".«klein» So one root says of a land that it lies waste and of a person that he is struck with horror.
 
 ## In the Bible
 
-Brown, Driver and Briggs list this form under the Polel (*Pōʿ*) participle, and give two uses. The first is "I sat appalled" in Ezra 9:3, "cf. v 4".«bdb2» In the chapter Ezra tears his garment and his robe, pulls out hair from his head and his beard, "and I sat down appalled", and then "I sat appalled until the evening offering".«mt:Ezra 9:3»«mt:Ezra 9:4» The second use is transitive, "appalling, causing horror", in the phrases of Daniel, "the abomination that desolates" and "the transgression that desolates".«bdb2»«mt:Daniel 11:31»«mt:Daniel 8:13» The same participle is the verb of a man who is stunned and of a thing that stuns, and the context fixes which.
+Brown, Driver and Briggs list this form under the Polel (*Pōʿ*) participle, and give two uses. The first is "I sat appalled" in Ezra 9:3, "cf. v 4".«bdb2» In the chapter Ezra tears his garment and his robe, pulls out hair from his head and his beard, "I sat down appalled",«mt:Ezra 9:3» and then "I sat appalled until the evening offering".«mt:Ezra 9:4» The second use is transitive, "appalling, causing horror", in the phrases of Daniel, "the abomination that desolates" and "the transgression that desolates".«bdb2»«mt:Daniel 11:31»«mt:Daniel 8:13» The same participle is the verb of a man who is stunned and of a thing that stuns, and the context fixes which.
 
 ## Related forms
 
