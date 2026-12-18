@@ -80003,26 +80003,80 @@ CHAPTER_ART["job16"] = [dict(CHAPTER_ART["job8"][0],
 CHRON_CHAPTERS["job16"] = dict(era='patriarchs',
     when='Job answers Eliphaz: I have heard many things like these; troublesome comforters, all of you. God has made me weary; he has torn me, shaken me apart, set me up as a target, and his archers surround me. I have sewn sackcloth over my skin, although there is no violence in my hands and my prayer is pure. O earth, do not cover my blood. Even now my witness is in the heavens. Let him argue for a man with God. The years of number are coming, and I go the path by which I shall not return.',
     clock='Undated. The book gives no date and names no king; this is Job&rsquo;s answer to the speech of Eliphaz in the second round.')
-# --- Job 17 -------------------------------------------------------------------------------------------------------
-def _JOB17(es, v=1, txt=None):
-    return '<a href="job-17.%shtml#v17-%d">%s</a>' % ('es.' if es else '', v, txt or ('Job 17:%d' % v))
+# --- Ezra 10 --------------------------------------------------------------------------------------------------
+def _E10(es, v=1, t=None):
+    return '<a href="ezra-10.%shtml#v10-%d">%s</a>' % ('es.' if es else '', v, t or '%s 10:%d' % ('Esdras' if es else 'Ezra', v))
 
-def _star(slug, en, es):
-    _dict155_en(slug, add=' &#11088; ' + en); _dict155_es(slug, add=' &#11088; ' + es)
+_flip6('dict_en', 'todah', r'Ezra 10:11 \(not yet on these pages\) has the plural', _E10(False, 11) + ' (now on these pages) has the plural')
+_flip6('dict_es', 'todah', r'Esdras 10:11 \(todav&iacute;a no en estas p&aacute;ginas\) tiene el plural', _E10(True, 11) + ' (ya en estas p&aacute;ginas) tiene el plural')
+_flip6('dict_en', 'tiqvah', r'another at Ezra 10:15', 'another at ' + _E10(False, 15))
+_flip6('dict_es', 'tiqvah', r'otro en Esdras 10:15', 'otro en ' + _E10(True, 15))
+CHRON_CHAPTERS["ezra9"]['clock'] = CHRON_CHAPTERS["ezra9"]['clock'].replace('Ezra 10:9 (not yet on these pages) dates', _E10(False, 9) + ' (now on these pages) dates')
 
-_dict155_en('nataq', old='(17:11)', new='(' + _JOB17(False, 11, '17:11') + ')')
-_dict155_es('nataq', old='(17:11)', new='(' + _JOB17(True, 11, '17:11') + ')')
+DICTIONARY.append(('raad', 'raad', 'רָעַד', 'ra\'ad',
+    'TO TREMBLE, TREMBLING &mdash; the root of the nouns <em>ra&rsquo;ad</em> and <em>re&rsquo;adah</em>, and of the Hiphil participle <em>mar&rsquo;idim</em>, &lsquo;trembling&rsquo;, which says of the people in the square of the house of God that they sat &lsquo;trembling over the matter and from the rains&rsquo; (' + _E10(False, 9) + ', now on these pages). <span data-heb="מרעידים">The form <em>mar&rsquo;idim</em> stands in one verse of the Hebrew Bible</span>. It is not the verb of those who tremble at the commandment, <a href="dictionary.html#charad"><em>charad</em></a>, which Ezra 10 has in verse 3: the English is the same for two different roots. The singular participle <em>mar&rsquo;id</em> is the one of <a href="daniel-10.html#v10-11">Daniel 10:11</a>, &lsquo;I stood trembling&rsquo;, and the noun <em>re&rsquo;adah</em> stands in <a href="psalms-2.html#v2-11">Psalm 2:11</a>, &lsquo;rejoice with trembling&rsquo;.',
+    ('Ezra', 10, 9)))
+DICTIONARY_ES['raad'] = ('ra\'ad',
+    'TEMBLAR, TEMBLOR &mdash; la ra&iacute;z de los sustantivos <em>ra&rsquo;ad</em> y <em>re&rsquo;adah</em>, y del participio Hiphil <em>mar&rsquo;idim</em>, &laquo;temblando&raquo;, que dice del pueblo en la plaza de la casa de Dios que se sent&oacute; &laquo;temblando por el asunto y por las lluvias&raquo; (' + _E10(True, 9) + ', ya en estas p&aacute;ginas). <span data-heb="מרעידים">La forma <em>mar&rsquo;idim</em> est&aacute; en un vers&iacute;culo de la Biblia hebrea</span>. No es el verbo de los que tiemblan ante el mandamiento, <a href="diccionario.html#charad"><em>charad</em></a>, que Esdras 10 tiene en el vers&iacute;culo 3: el espa&ntilde;ol es el mismo para dos ra&iacute;ces distintas. El participio singular <em>mar&rsquo;id</em> es el de <a href="daniel-10.es.html#v10-11">Daniel 10:11</a>, &laquo;me puse de pie temblando&raquo;, y el sustantivo <em>re&rsquo;adah</em> est&aacute; en <a href="psalms-2.es.html#v2-11">Salmo 2:11</a>, &laquo;al&eacute;grense con temblor&raquo;.')
 
-_star('arav', '%s (now on these pages): <em>arveni</em>, &lsquo;be my surety&rsquo;, said to God himself, in a form that stands in only one other verse, Isaiah 38:14.' % _JOB17(False, 3), '%s (ya en estas p&aacute;ginas): <em>arveni</em>, &laquo;s&eacute; mi fiador&raquo;, dicho a Dios mismo, en una forma que est&aacute; en un solo vers&iacute;culo m&aacute;s, Isa&iacute;as 38:14.' % _JOB17(True, 3))
-_star('mashal', '%s (now on these pages): <em>limshol ammim</em>, &lsquo;a byword of the peoples&rsquo;, in the same consonants that name the king as &lsquo;ruler of peoples&rsquo; at Psalm 105:20.' % _JOB17(False, 6), '%s (ya en estas p&aacute;ginas): <em>limshol ammim</em>, &laquo;proverbio de los pueblos&raquo;, con las mismas consonantes que nombran al rey como &laquo;gobernante de los pueblos&raquo; en el Salmo 105:20.' % _JOB17(True, 6))
-_star('tikvah', '%s (now on these pages): <em>akavveh</em>, &lsquo;if I hope&rsquo;, and then <em>tikvati</em> twice in verse 15, &lsquo;where then is my hope?&rsquo;.' % _JOB17(False, 13), '%s (ya en estas p&aacute;ginas): <em>akavveh</em>, &laquo;si espero&raquo;, y luego <em>tikvati</em> dos veces en el vers&iacute;culo 15, &laquo;&iquest;d&oacute;nde est&aacute;, pues, mi esperanza?&raquo;.' % _JOB17(True, 13))
-_star('sheol', '%s (now on these pages): &lsquo;Sheol is my house&rsquo;, with the couch spread in the darkness, and the bars of Sheol at verse 16.' % _JOB17(False, 13), '%s (ya en estas p&aacute;ginas): &laquo;el Seol es mi casa&raquo;, con el lecho tendido en la oscuridad, y los barrotes del Seol en el vers&iacute;culo 16.' % _JOB17(True, 13))
-_star('qever', '%s (now on these pages): <em>qevarim li</em>, &lsquo;graves for me&rsquo;, in the plural.' % _JOB17(False, 1), '%s (ya en estas p&aacute;ginas): <em>qevarim li</em>, &laquo;para m&iacute; hay sepulcros&raquo;, en plural.' % _JOB17(True, 1))
+for _slug, _v, _en, _es in (
+    ('maal', 2, '<em>ma&rsquo;alnu be&rsquo;lohenu</em>, &lsquo;we have been unfaithful to our God&rsquo;, is Shecaniah&rsquo;s confession (verse 2); Ezra says &lsquo;you have been unfaithful&rsquo; (verse 10), and the exile&rsquo;s unfaithfulness is what he mourns in the chamber of Jehohanan (verse 6)', '<em>ma&rsquo;alnu be&rsquo;lohenu</em>, &laquo;hemos sido infieles a nuestro Dios&raquo;, es la confesi&oacute;n de Secan&iacute;as (vers&iacute;culo 2); Esdras dice &laquo;ustedes han sido infieles&raquo; (vers&iacute;culo 10), y la infidelidad del destierro es lo que llora en la c&aacute;mara de Jehohan&aacute;n (vers&iacute;culo 6)'),
+    ('charad', 3, '<em>haharedim</em>, &lsquo;those who tremble at the commandment of our God&rsquo;, is the group whose counsel the covenant follows (verse 3); the &lsquo;trembling&rsquo; of the square in verse 9 is a different root, <a href="dictionary.html#raad"><em>ra&rsquo;ad</em></a>', '<em>haharedim</em>, &laquo;los que tiemblan ante el mandamiento de nuestro Dios&raquo;, es el grupo cuyo consejo sigue el pacto (vers&iacute;culo 3); el &laquo;temblando&raquo; de la plaza en el vers&iacute;culo 9 es otra ra&iacute;z, <a href="diccionario.html#raad"><em>ra&rsquo;ad</em></a>'),
+    ('cherem', 8, '<em>yacharam</em>, &lsquo;would be devoted&rsquo;, is the penalty for anyone who does not come within three days: all his property, and separation from the assembly of the exile (verse 8)', '<em>yacharam</em>, &laquo;ser&iacute;an consagrados al anatema&raquo;, es el castigo para quien no venga dentro de tres d&iacute;as: todos sus bienes, y la separaci&oacute;n de la asamblea del destierro (vers&iacute;culo 8)'),
+    ('miqveh', 2, '<em>yesh miqveh</em>, &lsquo;there is hope&rsquo;, is what Shecaniah says to Ezra after the confession (verse 2)', '<em>yesh miqveh</em>, &laquo;hay esperanza&raquo;, es lo que Secan&iacute;as le dice a Esdras despu&eacute;s de la confesi&oacute;n (vers&iacute;culo 2)'),
+    ('todah', 11, '<em>tenu todah</em>, &lsquo;make confession&rsquo;, is Ezra&rsquo;s call to the assembly, the plural of Joshua&rsquo;s word to Achan (verse 11)', '<em>tenu todah</em>, &laquo;hagan confesi&oacute;n&raquo;, es el llamado de Esdras a la asamblea, el plural de la palabra de Josu&eacute; a Ac&aacute;n (vers&iacute;culo 11)'),
+    ('asham', 19, '<em>ashmatam</em>, &lsquo;their guilt&rsquo;, is the word for which a ram of the flock is given (verse 19), and Ezra says that the people are &lsquo;adding to the guilt of Israel&rsquo; (verse 10)', '<em>ashmatam</em>, &laquo;su culpa&raquo;, es la palabra por la cual se da un carnero del reba&ntilde;o (vers&iacute;culo 19), y Esdras dice que el pueblo est&aacute; &laquo;aumentando la culpa de Israel&raquo; (vers&iacute;culo 10)'),
+    ('ketiv-qere', 2, 'the written text and the reading tradition differ in this chapter at verse 2 (Olam written, Elam read), verse 29 (Jeremoth written, Ramoth read), verse 35 (Cheluhi written, Cheluhu read), verse 37 (Jaasu written, Jaasai read) and verse 44 (the first verb of the last clause)', 'el texto escrito y la tradici&oacute;n de lectura difieren en este cap&iacute;tulo en el vers&iacute;culo 2 (Olam escrito, Elam le&iacute;do), el vers&iacute;culo 29 (Jeremot escrito, Ramot le&iacute;do), el vers&iacute;culo 35 (Queluhi escrito, Queluhu le&iacute;do), el vers&iacute;culo 37 (Jasu escrito, Jasai le&iacute;do) y el vers&iacute;culo 44 (el primer verbo de la &uacute;ltima cl&aacute;usula)'),
+):
+    try:
+        _dict155_en(_slug, add=' ⭐ ' + _E10(False, _v) + ' (now on these pages): ' + _en + '.')
+    except KeyError:
+        pass
+    try:
+        _dict155_es(_slug, add=' ⭐ ' + _E10(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+    except KeyError:
+        pass
 
-# art for this chapter: the Blake plate again (Job between his wife and friends)
-CHAPTER_ART["job17"] = [dict(CHAPTER_ART["job8"][0],
-    note="Blake&rsquo;s engraving of Job between his wife and three friends who point at him, the mockers of verse 2. The lines in its margins come from Job 13:15, 14:1&ndash;3, 19:21 and 23:10, so it is not a picture of a line of this chapter.",
-    note_es="El grabado de Blake de Job entre su esposa y tres amigos que lo se&ntilde;alan, los burladores del vers&iacute;culo 2. Las l&iacute;neas de sus m&aacute;rgenes vienen de Job 13:15, 14:1&ndash;3, 19:21 y 23:10, as&iacute; que no es una imagen de una l&iacute;nea de este cap&iacute;tulo.")]
-CHRON_CHAPTERS["job17"] = dict(era='patriarchs',
-    when='Job goes on answering Eliphaz: my spirit is broken, my days are snuffed out; graves are for me. Surely mockers are with me. Be my surety with yourself; who is there that will strike hands with me? He has set me up as a byword of the peoples. If I hope, Sheol is my house; to the pit I have called, You are my father; to the maggot, My mother and my sister. Where then is my hope?',
-    clock='Undated. The book gives no date and names no king; this is the end of Job&rsquo;s answer to the speech of Eliphaz in the second round.')
+ENCYCLOPEDIA.append(dict(slug="shecaniah", name="Shecaniah son of Jehiel", kind="person", aliases=["Shecaniah", "Shechaniah", "Shekaniah"],
+    refs=[("Ezra", 10, 2)],
+    desc='A man &lsquo;of the sons of Elam&rsquo; who answers Ezra after the great weeping: &lsquo;We have been unfaithful to our God, and have given a home to foreign women&hellip; but even now there is hope for Israel&rsquo;, and who proposes the covenant to send out the women and &lsquo;those born of them&rsquo; (' + _E10(False, 2) + ' to ' + _E10(False, 4, '10:4') + ', now on these pages). The text does not say whether his father Jehiel is the Jehiel named among the sons of Elam in verse 26.', videos=[]))
+ENCYCLOPEDIA_ES['shecaniah'] = ('Secan&iacute;as hijo de Jehiel',
+    'Un hombre &laquo;de los hijos de Elam&raquo; que responde a Esdras despu&eacute;s del gran llanto: &laquo;Hemos sido infieles a nuestro Dios, y hemos dado morada a mujeres extranjeras&hellip; pero aun ahora hay esperanza para Israel&raquo;, y que propone el pacto de echar fuera a las mujeres y a &laquo;los nacidos de ellas&raquo; (' + _E10(True, 2) + ' a ' + _E10(True, 4, '10:4') + ', ya en estas p&aacute;ginas). El texto no dice si su padre Jehiel es el Jehiel nombrado entre los hijos de Elam en el vers&iacute;culo 26.')
+ENCYCLOPEDIA.append(dict(slug="jeshua-son-of-jozadak", name="Jeshua son of Jozadak", kind="person", aliases=["Jeshua", "Joshua son of Jehozadak"],
+    refs=[("Ezra", 3, 2)],
+    desc='The priest who stands up with his brothers the priests and with Zerubbabel to build the altar (' + _E10(False, 2, 'Ezra 3:2').replace('ezra-10.html#v10-2', 'ezra-3.html#v3-2') + ', now on these pages). Four of &lsquo;the sons of Jeshua son of Jozadak and his brothers&rsquo; &mdash; Maaseiah, Eliezer, Jarib and Gedaliah &mdash; are the first names in the list of priests who had given a home to foreign women (' + _E10(False, 18) + ', now on these pages).', videos=[]))
+ENCYCLOPEDIA_ES['jeshua-son-of-jozadak'] = ('Jes&uacute;a hijo de Josadac',
+    'El sacerdote que se levanta con sus hermanos los sacerdotes y con Zorobabel para edificar el altar (' + _E10(True, 2, 'Esdras 3:2').replace('ezra-10.es.html#v10-2', 'ezra-3.es.html#v3-2') + ', ya en estas p&aacute;ginas). Cuatro de &laquo;los hijos de Jes&uacute;a hijo de Josadac y sus hermanos&raquo; &mdash; Maas&iacute;as, Eliezer, Jarib y Gedal&iacute;as &mdash; son los primeros nombres de la lista de sacerdotes que hab&iacute;an dado morada a mujeres extranjeras (' + _E10(True, 18) + ', ya en estas p&aacute;ginas).')
+
+for _slug, _v, _en, _es in (
+    ('ezra-the-scribe', 1, 'the great weeping gathers round him as he prays and confesses (verse 1); he makes the leaders swear (verse 5), goes to the chamber of Jehohanan and neither eats nor drinks (verse 6), speaks to the assembly in the square (verses 10 and 11), and sits down with the heads of fathers&rsquo; houses to inquire into the cases (verse 16)', 'el gran llanto se junta a su alrededor mientras ora y confiesa (vers&iacute;culo 1); hace jurar a los jefes (vers&iacute;culo 5), va a la c&aacute;mara de Jehohan&aacute;n y no come ni bebe (vers&iacute;culo 6), habla a la asamblea en la plaza (vers&iacute;culos 10 y 11), y se sienta con los jefes de casas paternas a inquirir sobre los casos (vers&iacute;culo 16)'),
+    ('eliashib', 6, 'the father of Jehohanan, whose chamber Ezra goes to (verse 6), and a name in the lists of verses 24, 27 and 36; the text does not say whether the Eliashib of verse 6 is the high priest of Nehemiah 3', 'el padre de Jehohan&aacute;n, a cuya c&aacute;mara va Esdras (vers&iacute;culo 6), y un nombre en las listas de los vers&iacute;culos 24, 27 y 36; el texto no dice si el Eliasib del vers&iacute;culo 6 es el sumo sacerdote de Nehem&iacute;as 3'),
+    ('elam', 2, 'the family of Shecaniah, who speaks to Ezra (verse 2), and six names of the sons of Elam among the laymen (verse 26)', 'la familia de Secan&iacute;as, que habla a Esdras (vers&iacute;culo 2), y seis nombres de los hijos de Elam entre los laicos (vers&iacute;culo 26)'),
+    ('nebo', 43, 'seven names of the sons of Nebo close the list of laymen (verse 43)', 'siete nombres de los hijos de Nebo cierran la lista de los laicos (vers&iacute;culo 43)'),
+    ('pashhur', 22, 'six names of the sons of Pashhur among the priests (verse 22)', 'seis nombres de los hijos de Pasur entre los sacerdotes (vers&iacute;culo 22)'),
+    ('jerusalem', 7, 'the proclamation calls all the sons of the exile to gather at Jerusalem within three days (verses 7 and 9)', 'el preg&oacute;n llama a todos los hijos del destierro a reunirse en Jerusal&eacute;n dentro de tres d&iacute;as (vers&iacute;culos 7 y 9)'),
+):
+    try:
+        _ency155_en(_slug, add=' ⭐ ' + _E10(False, _v) + ' (now on these pages): ' + _en + '.')
+    except KeyError:
+        pass
+    try:
+        _ency155_es(_slug, add=' ⭐ ' + _E10(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+    except KeyError:
+        pass
+
+CHRON_CHAPTERS["ezra10"] = dict(era='return',
+    when='A great assembly weeps with Ezra at the house of God; Shecaniah proposes a covenant to send out the foreign women and those born of them; a proclamation gathers the sons of the exile in the rain, the cases are examined from the first day of the tenth month to the first day of the first, and the book ends on the names of the men and a clause about sons.',
+    clock='⚠ The chapter gives no year. ' + _E10(False, 9, 'Ezra 10:9') + ' dates the assembly to the twentieth day of the ninth month; the inquiry sits on the first day of the tenth month (verse 16) and finishes by the first day of the first month (verse 17). Ezra 7:9 puts the arrival at Jerusalem on the first day of the fifth month, so the assembly comes a little over four months later if it is the same year.')
+
+CHAPTER_ART["ezra10"] = [dict(
+    file='ezra10-assembly-in-rain.jpg',
+    title='The assembly in the rain', title_es='La asamblea bajo la lluvia',
+    artist='Jim Padgett, for Sweet Publishing (Sweet Media)', artist_es='Jim Padgett, para Sweet Publishing (Sweet Media)',
+    year='1984', location='Illustration on Wikimedia Commons, &ldquo;Book of Ezra Chapter 10-2&rdquo;', location_es='Ilustraci&oacute;n en Wikimedia Commons, &laquo;Book of Ezra Chapter 10-2&raquo;',
+    alt='A close crowd of bearded men, women and a child in headbands and head-cloths, all looking to the right, with thin blue lines of rain falling behind them.',
+    alt_es='Una multitud cercana de hombres barbados, mujeres y un ni&ntilde;o con cintas y pa&ntilde;os en la cabeza, todos mirando hacia la derecha, con finas l&iacute;neas azules de lluvia cayendo detr&aacute;s.',
+    note='⚠ A modern illustration, not an ancient image: it shows the people of ' + _E10(False, 9, 'Ezra 10:9') + ' gathered at Jerusalem in the rain.',
+    note_es='⚠ Una ilustraci&oacute;n moderna, no una imagen antigua: muestra al pueblo de ' + _E10(True, 9, 'Esdras 10:9') + ' reunido en Jerusal&eacute;n bajo la lluvia.',
+    license='CC BY-SA 3.0',
+    source_url='https://commons.wikimedia.org/wiki/File:Book_of_Ezra_Chapter_10-2_(Bible_Illustrations_by_Sweet_Media).jpg')]
