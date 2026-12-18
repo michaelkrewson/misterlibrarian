@@ -79973,3 +79973,33 @@ CHAPTER_ART["job15"] = [dict(CHAPTER_ART["job4"][0],
 CHRON_CHAPTERS["job15"] = dict(era='patriarchs',
     when='Eliphaz the Temanite speaks for the second time and opens the second round. He asks whether a wise man should answer with knowledge that is wind, says Job&rsquo;s iniquity teaches his mouth and his mouth condemns him, and asks whether Job was born the first man or listens in the council of God. What is a mortal, that he should be pure, and one born of woman, that he should be righteous? God puts no trust in his holy ones. What the wise have told from their fathers is that the wicked man writhes all his days, hears a sound of dread and does not trust that he will return from darkness, because he stretched out his hand against God; his wealth will not stand and his branch will not be green. They conceive trouble and give birth to iniquity.',
     clock='Undated. The book gives no date and names no king; this is the second speech of Eliphaz the Temanite, the opening of the second round of the friends&rsquo; speeches.')
+# --- Job 16 -------------------------------------------------------------------------------------------------------
+def _JOB16(es, v=1, txt=None):
+    return '<a href="job-16.%shtml#v16-%d">%s</a>' % ('es.' if es else '', v, txt or ('Job 16:%d' % v))
+
+def _star(slug, en, es):
+    _dict155_en(slug, add=' &#11088; ' + en); _dict155_es(slug, add=' &#11088; ' + es)
+
+_dict155_en('mattarah', old='(Job 16:12, not yet on these pages)', new='(' + _JOB16(False, 12) + ', now on these pages)')
+_dict155_es('mattarah', old='(Job 16:12, todavía no en estas páginas)', new='(' + _JOB16(True, 12) + ', ya en estas p&aacute;ginas)')
+
+_star('nacham', '%s (now on these pages): <em>menachamei amal</em>, &lsquo;troublesome comforters&rsquo;, Job&rsquo;s name for the friends who came to console him.' % _JOB16(False, 2), '%s (ya en estas p&aacute;ginas): <em>menachamei amal</em>, &laquo;consoladores molestos&raquo;, el nombre que Job da a los amigos que vinieron a consolarlo.' % _JOB16(True, 2))
+_star('ruach', '%s (now on these pages): <em>divrei-ruach</em>, &lsquo;words of wind&rsquo;, the charge Bildad made, handed back.' % _JOB16(False, 3), '%s (ya en estas p&aacute;ginas): <em>divrei-ruach</em>, &laquo;palabras de viento&raquo;, la acusaci&oacute;n de Bildad, devuelta.' % _JOB16(True, 3))
+_star('kachash', '%s (now on these pages): <em>kachashi</em>, &lsquo;my leanness&rsquo;, the body&rsquo;s own testimony.' % _JOB16(False, 8), '%s (ya en estas p&aacute;ginas): <em>kachashi</em>, &laquo;mi flacura&raquo;, el testimonio del propio cuerpo.' % _JOB16(True, 8))
+_star('tsar', '%s (now on these pages): the adversary who sharpens his eyes on Job.' % _JOB16(False, 9), '%s (ya en estas p&aacute;ginas): el adversario que aguza los ojos contra Job.' % _JOB16(True, 9))
+_star('perets', '%s (now on these pages): <em>peretz al-penei-faretz</em>, &lsquo;breach upon breach&rsquo;, with God as the one who breaches.' % _JOB16(False, 14), '%s (ya en estas p&aacute;ginas): <em>peretz al-penei-faretz</em>, &laquo;brecha tras brecha&raquo;, con Dios como el que abre la brecha.' % _JOB16(True, 14))
+_star('saq', '%s (now on these pages): <em>saq tafarti</em>, &lsquo;I have sewn sackcloth&rsquo; over his skin.' % _JOB16(False, 15), '%s (ya en estas p&aacute;ginas): <em>saq tafarti</em>, &laquo;he cosido tela de saco&raquo; sobre su piel.' % _JOB16(True, 15))
+_star('qeren', '%s (now on these pages): &lsquo;I have rolled my horn in the dust&rsquo;.' % _JOB16(False, 15), '%s (ya en estas p&aacute;ginas): &laquo;he revolcado mi cuerno en el polvo&raquo;.' % _JOB16(True, 15))
+_star('chamas', '%s (now on these pages): &lsquo;there is no violence in my hands&rsquo;, in the phrase it shares with Isaiah 53:9.' % _JOB16(False, 17), '%s (ya en estas p&aacute;ginas): &laquo;no hay violencia en mis manos&raquo;, en la frase que comparte con Isa&iacute;as 53:9.' % _JOB16(True, 17))
+_star('tsalmavet', '%s (now on these pages): the deep shadow on Job&rsquo;s eyelids.' % _JOB16(False, 16), '%s (ya en estas p&aacute;ginas): la sombra profunda sobre los p&aacute;rpados de Job.' % _JOB16(True, 16))
+_star('ed', '%s (now on these pages): &lsquo;my witness is in the heavens&rsquo;, said in Hebrew and again in Aramaic.' % _JOB16(False, 19), '%s (ya en estas p&aacute;ginas): &laquo;mi testigo est&aacute; en los cielos&raquo;, dicho en hebreo y otra vez en arameo.' % _JOB16(True, 19))
+_star('melits', '%s (now on these pages): <em>melitzai re&rsquo;ai</em>, &lsquo;my friends are my scoffers&rsquo;, a word that can also mean an interpreter.' % _JOB16(False, 20), '%s (ya en estas p&aacute;ginas): <em>melitzai re&rsquo;ai</em>, &laquo;mis amigos son mis burladores&raquo;, una palabra que tambi&eacute;n puede significar int&eacute;rprete.' % _JOB16(True, 20))
+_star('yakach', '%s (now on these pages): <em>veyokhach legever im-eloah</em>, &lsquo;let him argue for a man with God&rsquo;.' % _JOB16(False, 21), '%s (ya en estas p&aacute;ginas): <em>veyokhach legever im-eloah</em>, &laquo;que &eacute;l argumente por un hombre con Dios&raquo;.' % _JOB16(True, 21))
+
+# art for this chapter: the Blake plate again (Job between his wife and friends)
+CHAPTER_ART["job16"] = [dict(CHAPTER_ART["job8"][0],
+    note="Blake&rsquo;s engraving of Job between his wife and three friends who point at him, the friends of verse 2, the troublesome comforters. The lines in its margins come from Job 13:15, 14:1&ndash;3, 19:21 and 23:10, so it is not a picture of a line of this chapter.",
+    note_es="El grabado de Blake de Job entre su esposa y tres amigos que lo se&ntilde;alan, los amigos del vers&iacute;culo 2, los consoladores molestos. Las l&iacute;neas de sus m&aacute;rgenes vienen de Job 13:15, 14:1&ndash;3, 19:21 y 23:10, as&iacute; que no es una imagen de una l&iacute;nea de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["job16"] = dict(era='patriarchs',
+    when='Job answers Eliphaz: I have heard many things like these; troublesome comforters, all of you. God has made me weary; he has torn me, shaken me apart, set me up as a target, and his archers surround me. I have sewn sackcloth over my skin, although there is no violence in my hands and my prayer is pure. O earth, do not cover my blood. Even now my witness is in the heavens. Let him argue for a man with God. The years of number are coming, and I go the path by which I shall not return.',
+    clock='Undated. The book gives no date and names no king; this is Job&rsquo;s answer to the speech of Eliphaz in the second round.')
