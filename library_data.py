@@ -79887,3 +79887,81 @@ CHRON_CHAPTERS["amos8"] = dict(era='monarchy',
     clock='&asymp;760 BC, the same reign-dates as Amos 1 to 7: Uzziah in Judah and Jeroboam II in Israel, two years before the earthquake. The date comes from the book&rsquo;s opening verse and not from this chapter.')
 
 ART_SKIPPED['amos8'] = ("No Commons search was run for this chapter, and none of the images already on the site was checked against it. Nothing recorded on the site shows a basket of summer fruit, a balance or the Nile in flood at this period, and no image is recorded here.")
+# --- Ezra 9 ---------------------------------------------------------------------------------------------------
+def _E9(es, v=1, t=None):
+    return '<a href="ezra-9.%shtml#v9-%d">%s</a>' % ('es.' if es else '', v, t or '%s 9:%d' % ('Esdras' if es else 'Ezra', v))
+
+_flip6('dict_en', 'yated', r'and Ezra 9:8 calls the returned remnant', 'and ' + _E9(False, 8) + ' calls the returned remnant')
+_flip6('dict_en', 'yated', r'The Judges and Isaiah passages are now on these pages; Ezra 9 is not yet\.', 'The Judges, Isaiah and Ezra passages are now on these pages.')
+_flip6('dict_es', 'yated', r'y Esdras 9:8 llama al resto que volvi&oacute;', 'y ' + _E9(True, 8) + ' llama al resto que volvi&oacute;')
+_flip6('dict_es', 'yated', r'Los pasajes de Jueces e Isa&iacute;as ya est&aacute;n en estas p&aacute;ginas; Esdras 9, todav&iacute;a no\.', 'Los pasajes de Jueces, Isa&iacute;as y Esdras ya est&aacute;n en estas p&aacute;ginas.')
+_flip6('ency_en', 'ezra-the-scribe', r'&lsquo;I&rsquo; returns at Ezra 9:1 \(not yet on these pages\)', '&lsquo;I&rsquo; returns at ' + _E9(False, 1) + ' (now on these pages)')
+_flip6('ency_es', 'ezra-the-scribe', r'el &laquo;yo&raquo; vuelve en Esdras 9:1 \(todav&iacute;a no en estas p&aacute;ginas\)', 'el &laquo;yo&raquo; vuelve en ' + _E9(True, 1) + ' (ya en estas p&aacute;ginas)')
+
+DICTIONARY.append(('meshomem', 'meshomem', 'מְשׁוֹמֵם', 'meshomem',
+    'APPALLED, STUNNED &mdash; the participle of <em>shamem</em>, &lsquo;to be laid waste, to be struck dumb&rsquo;, in a form that says a person is held in the state. <span data-heb="משומם">The form <em>meshomem</em> stands in two verses of the Hebrew Bible</span>, ' + _E9(False, 3) + ' and ' + _E9(False, 4, '9:4') + ' (now on these pages): Ezra tears his clothes and pulls out hair, &lsquo;and I sat down <em>meshomem</em>&rsquo;, and he sits so &lsquo;until the evening offering&rsquo;. The same root says of a land that it is desolate and of a person that he is appalled, and the shelf varies from &lsquo;confounded&rsquo; and &lsquo;astonied&rsquo; to &lsquo;appalled&rsquo; and &lsquo;stunned&rsquo;. This translation keeps &lsquo;appalled&rsquo; in both verses, so the whole stretch from the report to the evening reads as one posture.',
+    ('Ezra', 9, 3)))
+DICTIONARY_ES['meshomem'] = ('meshomem',
+    'AT&Oacute;NITO, ATURDIDO &mdash; el participio de <em>shamem</em>, &laquo;quedar asolado, quedar mudo&raquo;, en una forma que dice que la persona se mantiene en ese estado. <span data-heb="משומם">La forma <em>meshomem</em> est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, ' + _E9(True, 3) + ' y ' + _E9(True, 4, '9:4') + ' (ya en estas p&aacute;ginas): Esdras rasga su ropa y se arranca pelo, &laquo;y me sent&eacute; <em>meshomem</em>&raquo;, y as&iacute; est&aacute; sentado &laquo;hasta la ofrenda de la tarde&raquo;. La misma ra&iacute;z dice de una tierra que est&aacute; desolada y de una persona que est&aacute; at&oacute;nita, y la estanter&iacute;a var&iacute;a desde &laquo;confuso&raquo; y &laquo;at&oacute;nito&raquo; hasta &laquo;aturdido&raquo; y &laquo;angustiado&raquo;. Esta traducci&oacute;n mantiene &laquo;at&oacute;nito&raquo; en los dos vers&iacute;culos, de modo que todo el tramo desde el informe hasta la tarde se lee como una sola postura.')
+
+for _slug, _v, _en, _es in (
+    ('maal', 2, '<em>ma&rsquo;al</em>, &lsquo;unfaithfulness&rsquo;, is the fault the princes report: &lsquo;the hand of the princes and the rulers has been first in this unfaithfulness&rsquo; (verse 2), and it stands again in &lsquo;the unfaithfulness of the exile&rsquo; (verse 4)', '<em>ma&rsquo;al</em>, &laquo;infidelidad&raquo;, es la falta que informan los pr&iacute;ncipes: &laquo;la mano de los pr&iacute;ncipes y de los gobernantes ha sido la primera en esta infidelidad&raquo; (vers&iacute;culo 2), y est&aacute; otra vez en &laquo;la infidelidad del destierro&raquo; (vers&iacute;culo 4)'),
+    ('charad', 4, '&lsquo;everyone who trembled at the words of the God of Israel&rsquo; gathers to Ezra while he sits appalled (verse 4)', '&laquo;todos los que temblaban ante las palabras del Dios de Israel&raquo; se re&uacute;nen con Esdras mientras &eacute;l est&aacute; sentado at&oacute;nito (vers&iacute;culo 4)'),
+    ('kalam', 6, '<em>boshti venichlamti</em>, &lsquo;I am ashamed and humiliated&rsquo;, opens the prayer (verse 6)', '<em>boshti venichlamti</em>, &laquo;tengo verg&uuml;enza y me siento humillado&raquo;, abre la oraci&oacute;n (vers&iacute;culo 6)'),
+    ('bosh', 6, 'Ezra is &lsquo;ashamed and humiliated to lift my face&rsquo; to God (verse 6)', 'a Esdras le da &laquo;verg&uuml;enza y se siente humillado para levantar mi rostro&raquo; hacia Dios (vers&iacute;culo 6)'),
+    ('michyah', 8, '<em>michyah</em>, &lsquo;reviving&rsquo;, is what God gives in bondage: &lsquo;a little reviving&rsquo; (verse 8), then &lsquo;a reviving&rsquo; to raise up the house of God (verse 9)', '<em>michyah</em>, &laquo;vida nueva&raquo;, es lo que Dios da en la servidumbre: &laquo;un poco de vida nueva&raquo; (vers&iacute;culo 8), y luego &laquo;vida nueva&raquo; para levantar la casa de Dios (vers&iacute;culo 9)'),
+    ('peletah', 8, '<em>peleitah</em> stands four times in the prayer: the remnant that escaped (verses 8 and 15), a remnant such as this (verse 13), and &lsquo;no remnant and no one who escapes&rsquo; (verse 14)', '<em>peleitah</em> est&aacute; cuatro veces en la oraci&oacute;n: el remanente que escap&oacute; (vers&iacute;culos 8 y 15), un remanente como este (vers&iacute;culo 13), y &laquo;sin remanente ni quien escape&raquo; (vers&iacute;culo 14)'),
+    ('chesed', 9, '<em>vayyat aleinu chesed</em>, &lsquo;he extended steadfast love to us before the kings of Persia&rsquo; (verse 9), said in the same breath as &lsquo;we are slaves&rsquo;', '<em>vayyat aleinu chesed</em>, &laquo;extendi&oacute; amor leal hacia nosotros delante de los reyes de Persia&raquo; (vers&iacute;culo 9), dicho en el mismo aliento que &laquo;esclavos somos&raquo;'),
+    ('niddah', 11, '<em>eretz niddah</em>, &lsquo;an unclean land&rsquo;, is the phrase of the commandment the prayer quotes &lsquo;by the hand of your servants the prophets&rsquo; (verse 11); it stands in one verse of the Hebrew Bible', '<em>eretz niddah</em>, &laquo;una tierra inmunda&raquo;, es la frase del mandamiento que la oraci&oacute;n cita &laquo;por mano de tus siervos los profetas&raquo; (vers&iacute;culo 11); est&aacute; en un vers&iacute;culo de la Biblia hebrea'),
+    ('minchah', 4, '<em>minchat ha&rsquo;erev</em>, &lsquo;the evening offering&rsquo;, names the hour at which Ezra rises from his fast and kneels (verses 4 and 5)', '<em>minchat ha&rsquo;erev</em>, &laquo;la ofrenda de la tarde&raquo;, nombra la hora en que Esdras se levanta de su ayuno y se arrodilla (vers&iacute;culos 4 y 5)'),
+    ('zera', 2, '<em>zera haqodesh</em>, &lsquo;the holy seed&rsquo;, with the article, stands in one verse, where it has mingled with the peoples of the lands (verse 2)', '<em>zera haqodesh</em>, &laquo;la simiente santa&raquo;, con art&iacute;culo, est&aacute; en un vers&iacute;culo, donde se ha mezclado con los pueblos de las tierras (vers&iacute;culo 2)'),
+    ('toevah', 1, 'the princes report that the people have not separated &lsquo;in keeping with their abominations&rsquo; (verse 1); the prayer speaks of &lsquo;their abominations&rsquo; again (verse 11) and of &lsquo;the peoples of these abominations&rsquo; (verse 14)', 'los pr&iacute;ncipes informan que el pueblo no se ha separado &laquo;conforme a sus abominaciones&raquo; (vers&iacute;culo 1); la oraci&oacute;n habla otra vez de &laquo;sus abominaciones&raquo; (vers&iacute;culo 11) y de &laquo;los pueblos de estas abominaciones&raquo; (vers&iacute;culo 14)'),
+    ('asham', 6, '<em>ashmatenu</em>, &lsquo;our guilt&rsquo;, has &lsquo;grown great up to the heavens&rsquo; (verse 6), and Ezra says &lsquo;great guilt&rsquo; of the fathers and of themselves (verses 7 and 13) and &lsquo;our guilt&rsquo; before God (verse 15)', '<em>ashmatenu</em>, &laquo;nuestra culpa&raquo;, ha &laquo;crecido hasta los cielos&raquo; (vers&iacute;culo 6), y Esdras dice &laquo;gran culpa&raquo; de los padres y de ellos mismos (vers&iacute;culos 7 y 13) y &laquo;nuestra culpa&raquo; delante de Dios (vers&iacute;culo 15)'),
+    ('avon', 6, '&lsquo;our iniquities have multiplied above our head&rsquo; (verse 6); God &lsquo;held back short of our iniquity&rsquo; (verse 13)', '&laquo;nuestras iniquidades se han multiplicado por encima de nuestra cabeza&raquo; (vers&iacute;culo 6); Dios &laquo;se qued&oacute; corto en cuanto a nuestra iniquidad&raquo; (vers&iacute;culo 13)'),
+):
+    try:
+        _dict155_en(_slug, add=' ⭐ ' + _E9(False, _v) + ' (now on these pages): ' + _en + '.')
+    except KeyError:
+        pass
+    try:
+        _dict155_es(_slug, add=' ⭐ ' + _E9(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+    except KeyError:
+        pass
+
+for _slug, _v, _en, _es in (
+    ('ezra-the-scribe', 3, 'the princes come to him with the report of the peoples of the lands (verses 1 and 2); he tears his garment and his robe, sits appalled until the evening offering, and then kneels and prays for the rest of the chapter (verses 3 to 15)', 'los pr&iacute;ncipes vienen a &eacute;l con el informe sobre los pueblos de las tierras (vers&iacute;culos 1 y 2); rasga su vestido y su manto, se sienta at&oacute;nito hasta la ofrenda de la tarde, y luego se arrodilla y ora el resto del cap&iacute;tulo (vers&iacute;culos 3 a 15)'),
+    ('canaanite', 1, 'the first of the eight names in the princes&rsquo; report of the peoples whose abominations the people have not separated from (verse 1)', 'el primero de los ocho nombres en el informe de los pr&iacute;ncipes sobre los pueblos de cuyas abominaciones el pueblo no se ha separado (vers&iacute;culo 1)'),
+    ('hittites', 1, 'named in the princes&rsquo; list of eight (verse 1)', 'nombrados en la lista de ocho de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('perizzites', 1, 'named in the princes&rsquo; list of eight (verse 1)', 'nombrados en la lista de ocho de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('jebusites', 1, 'named in the princes&rsquo; list of eight (verse 1)', 'nombrados en la lista de ocho de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('amorites', 1, 'named last in the princes&rsquo; list of eight (verse 1)', 'nombrados al final de la lista de ocho de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('ammon', 1, 'the Ammonite is one of the eight names in the princes&rsquo; report (verse 1)', 'el amonita es uno de los ocho nombres en el informe de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('moab', 1, 'the Moabite is one of the eight names in the princes&rsquo; report (verse 1)', 'el moabita es uno de los ocho nombres en el informe de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('egypt', 1, 'the Egyptian is one of the eight names in the princes&rsquo; report (verse 1)', 'el egipcio es uno de los ocho nombres en el informe de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('jerusalem', 9, 'the prayer thanks God for &lsquo;a fence in Judah and in Jerusalem&rsquo; (verse 9)', 'la oraci&oacute;n da gracias a Dios por &laquo;un vallado en Jud&aacute; y en Jerusal&eacute;n&raquo; (vers&iacute;culo 9)'),
+    ('persia', 9, '&lsquo;before the kings of Persia&rsquo;, God has extended steadfast love to the slaves who are Israel (verse 9)', '&laquo;delante de los reyes de Persia&raquo;, Dios ha extendido amor leal a los esclavos que son Israel (vers&iacute;culo 9)'),
+):
+    try:
+        _ency155_en(_slug, add=' ⭐ ' + _E9(False, _v) + ' (now on these pages): ' + _en + '.')
+    except KeyError:
+        pass
+    try:
+        _ency155_es(_slug, add=' ⭐ ' + _E9(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+    except KeyError:
+        pass
+
+CHRON_CHAPTERS["ezra9"] = dict(era='return',
+    when='The princes report that the people, the priests and the Levites have not separated from the peoples of the lands; Ezra tears his clothes and sits appalled until the evening offering, then kneels and confesses the guilt of the whole people, quoting the commandment about the land and about daughters and sons, and ends with no request.',
+    clock='⚠ The chapter gives no month or year: it begins &lsquo;when these things were finished&rsquo;, after the arrival and the weighing of Ezra 8:32 to 36, and names only one hour, the evening offering. Ezra 7:9 puts the arrival on the first day of the fifth month; Ezra 10:9 (not yet on these pages) dates the assembly that follows to the twentieth day of the ninth month.')
+
+CHAPTER_ART["ezra9"] = [dict(
+    file='ezra9-kneeling-prayer.jpg',
+    title='Ezra kneels in prayer', title_es='Esdras de rodillas en oraci&oacute;n',
+    artist='Jim Padgett, for Sweet Publishing (Sweet Media)', artist_es='Jim Padgett, para Sweet Publishing (Sweet Media)',
+    year='1984', location='Illustration on Wikimedia Commons, &ldquo;Book of Ezra Chapter 9-3&rdquo;', location_es='Ilustraci&oacute;n en Wikimedia Commons, &laquo;Book of Ezra Chapter 9-3&raquo;',
+    alt='A bearded man in a torn blue robe kneels with both arms spread wide and his face lifted, against a green and yellow background.',
+    alt_es='Un hombre barbado, con una t&uacute;nica azul rasgada, est&aacute; de rodillas con ambos brazos extendidos y el rostro alzado, sobre un fondo verde y amarillo.',
+    note='⚠ A modern illustration, not an ancient image: it shows the posture of ' + _E9(False, 5, 'Ezra 9:5') + ', knees on the ground, palms spread, the garment and the robe torn.',
+    note_es='⚠ Una ilustraci&oacute;n moderna, no una imagen antigua: muestra la postura de ' + _E9(True, 5, 'Esdras 9:5') + ', rodillas en el suelo, palmas extendidas, el vestido y el manto rasgados.',
+    license='CC BY-SA 3.0',
+    source_url='https://commons.wikimedia.org/wiki/File:Book_of_Ezra_Chapter_9-3_(Bible_Illustrations_by_Sweet_Media).jpg')]
