@@ -1,5 +1,5 @@
 import re,subprocess,glob,sys,functools
-W="/Users/michaelkrewson/projects/misterlibrarian/.claude/worktrees/mt-entries-b6"
+W="/Users/michaelkrewson/projects/misterlibrarian/.claude/worktrees/dict-queue-1217b"
 def norm(t): 
     t=t.replace('’',"'").replace('‘',"'").replace('“','"').replace('”','"').replace(' ',' ')
     t=re.sub(r'\s+([,.;:!?])',r'\1',t); t=re.sub(r'\s+',' ',t); return t.lower()
@@ -9,7 +9,7 @@ def verse(book,cv):
     r=subprocess.run(['python3',W+'/tools/micwyn_entries/verses.py',sl,cv],capture_output=True,text=True,cwd=W)
     return norm(r.stdout)
 bad=0;n=0
-for f in sorted(glob.glob('b4_g*_build.py')):
+for f in sorted(glob.glob('b5_g*_build.py')):
     s=open(f).read()
     for m in re.finditer(r'"([^"\n]{3,}?)"([.,;:!?]*)((?:«[a-z]+»)*)«mt:([^»]+)»',s):
         q,_,_,ref=m.groups(); mm=re.match(r'(.+) (\d+:\d+)$',ref); book,cv=mm.groups()
