@@ -79824,33 +79824,81 @@ CHAPTER_ART["job13"] = [dict(CHAPTER_ART["job8"][0],
 CHRON_CHAPTERS["job13"] = dict(era='patriarchs',
     when='Job answers Zophar again: what you know, I know also. You are plasterers of lies, physicians of nothing. I would speak to Shaddai and argue my case with God. Look, he will kill me; I will wait for him; only my ways I will argue to his face. I have set my case in order; I know that I shall be in the right. Do not terrify me; call, and I will answer. Why do you hide your face? You put my feet in the stocks; he wears away like rot, like a garment that a moth has eaten.',
     clock='Undated. The book gives no date and names no king; this continues Job&rsquo;s answer to the first speech of Zophar.')
-# --- Job 16 -------------------------------------------------------------------------------------------------------
-def _JOB16(es, v=1, txt=None):
-    return '<a href="job-16.%shtml#v16-%d">%s</a>' % ('es.' if es else '', v, txt or ('Job 16:%d' % v))
+# --- Ezra 9 ---------------------------------------------------------------------------------------------------
+def _E9(es, v=1, t=None):
+    return '<a href="ezra-9.%shtml#v9-%d">%s</a>' % ('es.' if es else '', v, t or '%s 9:%d' % ('Esdras' if es else 'Ezra', v))
 
-def _star(slug, en, es):
-    _dict155_en(slug, add=' &#11088; ' + en); _dict155_es(slug, add=' &#11088; ' + es)
+_flip6('dict_en', 'yated', r'and Ezra 9:8 calls the returned remnant', 'and ' + _E9(False, 8) + ' calls the returned remnant')
+_flip6('dict_en', 'yated', r'The Judges and Isaiah passages are now on these pages; Ezra 9 is not yet\.', 'The Judges, Isaiah and Ezra passages are now on these pages.')
+_flip6('dict_es', 'yated', r'y Esdras 9:8 llama al resto que volvi&oacute;', 'y ' + _E9(True, 8) + ' llama al resto que volvi&oacute;')
+_flip6('dict_es', 'yated', r'Los pasajes de Jueces e Isa&iacute;as ya est&aacute;n en estas p&aacute;ginas; Esdras 9, todav&iacute;a no\.', 'Los pasajes de Jueces, Isa&iacute;as y Esdras ya est&aacute;n en estas p&aacute;ginas.')
+_flip6('ency_en', 'ezra-the-scribe', r'&lsquo;I&rsquo; returns at Ezra 9:1 \(not yet on these pages\)', '&lsquo;I&rsquo; returns at ' + _E9(False, 1) + ' (now on these pages)')
+_flip6('ency_es', 'ezra-the-scribe', r'el &laquo;yo&raquo; vuelve en Esdras 9:1 \(todav&iacute;a no en estas p&aacute;ginas\)', 'el &laquo;yo&raquo; vuelve en ' + _E9(True, 1) + ' (ya en estas p&aacute;ginas)')
 
-_dict155_en('mattarah', old='(Job 16:12, not yet on these pages)', new='(' + _JOB16(False, 12) + ', now on these pages)')
-_dict155_es('mattarah', old='(Job 16:12, todavía no en estas páginas)', new='(' + _JOB16(True, 12) + ', ya en estas p&aacute;ginas)')
+DICTIONARY.append(('meshomem', 'meshomem', 'מְשׁוֹמֵם', 'meshomem',
+    'APPALLED, STUNNED &mdash; the participle of <em>shamem</em>, &lsquo;to be laid waste, to be struck dumb&rsquo;, in a form that says a person is held in the state. <span data-heb="משומם">The form <em>meshomem</em> stands in two verses of the Hebrew Bible</span>, ' + _E9(False, 3) + ' and ' + _E9(False, 4, '9:4') + ' (now on these pages): Ezra tears his clothes and pulls out hair, &lsquo;and I sat down <em>meshomem</em>&rsquo;, and he sits so &lsquo;until the evening offering&rsquo;. The same root says of a land that it is desolate and of a person that he is appalled, and the shelf varies from &lsquo;confounded&rsquo; and &lsquo;astonied&rsquo; to &lsquo;appalled&rsquo; and &lsquo;stunned&rsquo;. This translation keeps &lsquo;appalled&rsquo; in both verses, so the whole stretch from the report to the evening reads as one posture.',
+    ('Ezra', 9, 3)))
+DICTIONARY_ES['meshomem'] = ('meshomem',
+    'AT&Oacute;NITO, ATURDIDO &mdash; el participio de <em>shamem</em>, &laquo;quedar asolado, quedar mudo&raquo;, en una forma que dice que la persona se mantiene en ese estado. <span data-heb="משומם">La forma <em>meshomem</em> est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, ' + _E9(True, 3) + ' y ' + _E9(True, 4, '9:4') + ' (ya en estas p&aacute;ginas): Esdras rasga su ropa y se arranca pelo, &laquo;y me sent&eacute; <em>meshomem</em>&raquo;, y as&iacute; est&aacute; sentado &laquo;hasta la ofrenda de la tarde&raquo;. La misma ra&iacute;z dice de una tierra que est&aacute; desolada y de una persona que est&aacute; at&oacute;nita, y la estanter&iacute;a var&iacute;a desde &laquo;confuso&raquo; y &laquo;at&oacute;nito&raquo; hasta &laquo;aturdido&raquo; y &laquo;angustiado&raquo;. Esta traducci&oacute;n mantiene &laquo;at&oacute;nito&raquo; en los dos vers&iacute;culos, de modo que todo el tramo desde el informe hasta la tarde se lee como una sola postura.')
 
-_star('nacham', '%s (now on these pages): <em>menachamei amal</em>, &lsquo;troublesome comforters&rsquo;, Job&rsquo;s name for the friends who came to console him.' % _JOB16(False, 2), '%s (ya en estas p&aacute;ginas): <em>menachamei amal</em>, &laquo;consoladores molestos&raquo;, el nombre que Job da a los amigos que vinieron a consolarlo.' % _JOB16(True, 2))
-_star('ruach', '%s (now on these pages): <em>divrei-ruach</em>, &lsquo;words of wind&rsquo;, the charge Bildad made, handed back.' % _JOB16(False, 3), '%s (ya en estas p&aacute;ginas): <em>divrei-ruach</em>, &laquo;palabras de viento&raquo;, la acusaci&oacute;n de Bildad, devuelta.' % _JOB16(True, 3))
-_star('kachash', '%s (now on these pages): <em>kachashi</em>, &lsquo;my leanness&rsquo;, the body&rsquo;s own testimony.' % _JOB16(False, 8), '%s (ya en estas p&aacute;ginas): <em>kachashi</em>, &laquo;mi flacura&raquo;, el testimonio del propio cuerpo.' % _JOB16(True, 8))
-_star('tsar', '%s (now on these pages): the adversary who sharpens his eyes on Job.' % _JOB16(False, 9), '%s (ya en estas p&aacute;ginas): el adversario que aguza los ojos contra Job.' % _JOB16(True, 9))
-_star('perets', '%s (now on these pages): <em>peretz al-penei-faretz</em>, &lsquo;breach upon breach&rsquo;, with God as the one who breaches.' % _JOB16(False, 14), '%s (ya en estas p&aacute;ginas): <em>peretz al-penei-faretz</em>, &laquo;brecha tras brecha&raquo;, con Dios como el que abre la brecha.' % _JOB16(True, 14))
-_star('saq', '%s (now on these pages): <em>saq tafarti</em>, &lsquo;I have sewn sackcloth&rsquo; over his skin.' % _JOB16(False, 15), '%s (ya en estas p&aacute;ginas): <em>saq tafarti</em>, &laquo;he cosido tela de saco&raquo; sobre su piel.' % _JOB16(True, 15))
-_star('qeren', '%s (now on these pages): &lsquo;I have rolled my horn in the dust&rsquo;.' % _JOB16(False, 15), '%s (ya en estas p&aacute;ginas): &laquo;he revolcado mi cuerno en el polvo&raquo;.' % _JOB16(True, 15))
-_star('chamas', '%s (now on these pages): &lsquo;there is no violence in my hands&rsquo;, in the phrase it shares with Isaiah 53:9.' % _JOB16(False, 17), '%s (ya en estas p&aacute;ginas): &laquo;no hay violencia en mis manos&raquo;, en la frase que comparte con Isa&iacute;as 53:9.' % _JOB16(True, 17))
-_star('tsalmavet', '%s (now on these pages): the deep shadow on Job&rsquo;s eyelids.' % _JOB16(False, 16), '%s (ya en estas p&aacute;ginas): la sombra profunda sobre los p&aacute;rpados de Job.' % _JOB16(True, 16))
-_star('ed', '%s (now on these pages): &lsquo;my witness is in the heavens&rsquo;, said in Hebrew and again in Aramaic.' % _JOB16(False, 19), '%s (ya en estas p&aacute;ginas): &laquo;mi testigo est&aacute; en los cielos&raquo;, dicho en hebreo y otra vez en arameo.' % _JOB16(True, 19))
-_star('melits', '%s (now on these pages): <em>melitzai re&rsquo;ai</em>, &lsquo;my friends are my scoffers&rsquo;, a word that can also mean an interpreter.' % _JOB16(False, 20), '%s (ya en estas p&aacute;ginas): <em>melitzai re&rsquo;ai</em>, &laquo;mis amigos son mis burladores&raquo;, una palabra que tambi&eacute;n puede significar int&eacute;rprete.' % _JOB16(True, 20))
-_star('yakach', '%s (now on these pages): <em>veyokhach legever im-eloah</em>, &lsquo;let him argue for a man with God&rsquo;.' % _JOB16(False, 21), '%s (ya en estas p&aacute;ginas): <em>veyokhach legever im-eloah</em>, &laquo;que &eacute;l argumente por un hombre con Dios&raquo;.' % _JOB16(True, 21))
+for _slug, _v, _en, _es in (
+    ('maal', 2, '<em>ma&rsquo;al</em>, &lsquo;unfaithfulness&rsquo;, is the fault the princes report: &lsquo;the hand of the princes and the rulers has been first in this unfaithfulness&rsquo; (verse 2), and it stands again in &lsquo;the unfaithfulness of the exile&rsquo; (verse 4)', '<em>ma&rsquo;al</em>, &laquo;infidelidad&raquo;, es la falta que informan los pr&iacute;ncipes: &laquo;la mano de los pr&iacute;ncipes y de los gobernantes ha sido la primera en esta infidelidad&raquo; (vers&iacute;culo 2), y est&aacute; otra vez en &laquo;la infidelidad del destierro&raquo; (vers&iacute;culo 4)'),
+    ('charad', 4, '&lsquo;everyone who trembled at the words of the God of Israel&rsquo; gathers to Ezra while he sits appalled (verse 4)', '&laquo;todos los que temblaban ante las palabras del Dios de Israel&raquo; se re&uacute;nen con Esdras mientras &eacute;l est&aacute; sentado at&oacute;nito (vers&iacute;culo 4)'),
+    ('kalam', 6, '<em>boshti venichlamti</em>, &lsquo;I am ashamed and humiliated&rsquo;, opens the prayer (verse 6)', '<em>boshti venichlamti</em>, &laquo;tengo verg&uuml;enza y me siento humillado&raquo;, abre la oraci&oacute;n (vers&iacute;culo 6)'),
+    ('bosh', 6, 'Ezra is &lsquo;ashamed and humiliated to lift my face&rsquo; to God (verse 6)', 'a Esdras le da &laquo;verg&uuml;enza y se siente humillado para levantar mi rostro&raquo; hacia Dios (vers&iacute;culo 6)'),
+    ('michyah', 8, '<em>michyah</em>, &lsquo;reviving&rsquo;, is what God gives in bondage: &lsquo;a little reviving&rsquo; (verse 8), then &lsquo;a reviving&rsquo; to raise up the house of God (verse 9)', '<em>michyah</em>, &laquo;vida nueva&raquo;, es lo que Dios da en la servidumbre: &laquo;un poco de vida nueva&raquo; (vers&iacute;culo 8), y luego &laquo;vida nueva&raquo; para levantar la casa de Dios (vers&iacute;culo 9)'),
+    ('peletah', 8, '<em>peleitah</em> stands four times in the prayer: the remnant that escaped (verses 8 and 15), a remnant such as this (verse 13), and &lsquo;no remnant and no one who escapes&rsquo; (verse 14)', '<em>peleitah</em> est&aacute; cuatro veces en la oraci&oacute;n: el remanente que escap&oacute; (vers&iacute;culos 8 y 15), un remanente como este (vers&iacute;culo 13), y &laquo;sin remanente ni quien escape&raquo; (vers&iacute;culo 14)'),
+    ('chesed', 9, '<em>vayyat aleinu chesed</em>, &lsquo;he extended steadfast love to us before the kings of Persia&rsquo; (verse 9), said in the same breath as &lsquo;we are slaves&rsquo;', '<em>vayyat aleinu chesed</em>, &laquo;extendi&oacute; amor leal hacia nosotros delante de los reyes de Persia&raquo; (vers&iacute;culo 9), dicho en el mismo aliento que &laquo;esclavos somos&raquo;'),
+    ('niddah', 11, '<em>eretz niddah</em>, &lsquo;an unclean land&rsquo;, is the phrase of the commandment the prayer quotes &lsquo;by the hand of your servants the prophets&rsquo; (verse 11); it stands in one verse of the Hebrew Bible', '<em>eretz niddah</em>, &laquo;una tierra inmunda&raquo;, es la frase del mandamiento que la oraci&oacute;n cita &laquo;por mano de tus siervos los profetas&raquo; (vers&iacute;culo 11); est&aacute; en un vers&iacute;culo de la Biblia hebrea'),
+    ('minchah', 4, '<em>minchat ha&rsquo;erev</em>, &lsquo;the evening offering&rsquo;, names the hour at which Ezra rises from his fast and kneels (verses 4 and 5)', '<em>minchat ha&rsquo;erev</em>, &laquo;la ofrenda de la tarde&raquo;, nombra la hora en que Esdras se levanta de su ayuno y se arrodilla (vers&iacute;culos 4 y 5)'),
+    ('zera', 2, '<em>zera haqodesh</em>, &lsquo;the holy seed&rsquo;, with the article, stands in one verse, where it has mingled with the peoples of the lands (verse 2)', '<em>zera haqodesh</em>, &laquo;la simiente santa&raquo;, con art&iacute;culo, est&aacute; en un vers&iacute;culo, donde se ha mezclado con los pueblos de las tierras (vers&iacute;culo 2)'),
+    ('toevah', 1, 'the princes report that the people have not separated &lsquo;in keeping with their abominations&rsquo; (verse 1); the prayer speaks of &lsquo;their abominations&rsquo; again (verse 11) and of &lsquo;the peoples of these abominations&rsquo; (verse 14)', 'los pr&iacute;ncipes informan que el pueblo no se ha separado &laquo;conforme a sus abominaciones&raquo; (vers&iacute;culo 1); la oraci&oacute;n habla otra vez de &laquo;sus abominaciones&raquo; (vers&iacute;culo 11) y de &laquo;los pueblos de estas abominaciones&raquo; (vers&iacute;culo 14)'),
+    ('asham', 6, '<em>ashmatenu</em>, &lsquo;our guilt&rsquo;, has &lsquo;grown great up to the heavens&rsquo; (verse 6), and Ezra says &lsquo;great guilt&rsquo; of the fathers and of themselves (verses 7 and 13) and &lsquo;our guilt&rsquo; before God (verse 15)', '<em>ashmatenu</em>, &laquo;nuestra culpa&raquo;, ha &laquo;crecido hasta los cielos&raquo; (vers&iacute;culo 6), y Esdras dice &laquo;gran culpa&raquo; de los padres y de ellos mismos (vers&iacute;culos 7 y 13) y &laquo;nuestra culpa&raquo; delante de Dios (vers&iacute;culo 15)'),
+    ('avon', 6, '&lsquo;our iniquities have multiplied above our head&rsquo; (verse 6); God &lsquo;held back short of our iniquity&rsquo; (verse 13)', '&laquo;nuestras iniquidades se han multiplicado por encima de nuestra cabeza&raquo; (vers&iacute;culo 6); Dios &laquo;se qued&oacute; corto en cuanto a nuestra iniquidad&raquo; (vers&iacute;culo 13)'),
+):
+    try:
+        _dict155_en(_slug, add=' ⭐ ' + _E9(False, _v) + ' (now on these pages): ' + _en + '.')
+    except KeyError:
+        pass
+    try:
+        _dict155_es(_slug, add=' ⭐ ' + _E9(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+    except KeyError:
+        pass
 
-# art for this chapter: the Blake plate again (Job between his wife and friends)
-CHAPTER_ART["job16"] = [dict(CHAPTER_ART["job8"][0],
-    note="Blake&rsquo;s engraving of Job between his wife and three friends who point at him, the friends of verse 2, the troublesome comforters. The lines in its margins come from Job 13:15, 14:1&ndash;3, 19:21 and 23:10, so it is not a picture of a line of this chapter.",
-    note_es="El grabado de Blake de Job entre su esposa y tres amigos que lo se&ntilde;alan, los amigos del vers&iacute;culo 2, los consoladores molestos. Las l&iacute;neas de sus m&aacute;rgenes vienen de Job 13:15, 14:1&ndash;3, 19:21 y 23:10, as&iacute; que no es una imagen de una l&iacute;nea de este cap&iacute;tulo.")]
-CHRON_CHAPTERS["job16"] = dict(era='patriarchs',
-    when='Job answers Eliphaz: I have heard many things like these; troublesome comforters, all of you. God has made me weary; he has torn me, shaken me apart, set me up as a target, and his archers surround me. I have sewn sackcloth over my skin, although there is no violence in my hands and my prayer is pure. O earth, do not cover my blood. Even now my witness is in the heavens. Let him argue for a man with God. The years of number are coming, and I go the path by which I shall not return.',
-    clock='Undated. The book gives no date and names no king; this is Job&rsquo;s answer to the speech of Eliphaz in the second round.')
+for _slug, _v, _en, _es in (
+    ('ezra-the-scribe', 3, 'the princes come to him with the report of the peoples of the lands (verses 1 and 2); he tears his garment and his robe, sits appalled until the evening offering, and then kneels and prays for the rest of the chapter (verses 3 to 15)', 'los pr&iacute;ncipes vienen a &eacute;l con el informe sobre los pueblos de las tierras (vers&iacute;culos 1 y 2); rasga su vestido y su manto, se sienta at&oacute;nito hasta la ofrenda de la tarde, y luego se arrodilla y ora el resto del cap&iacute;tulo (vers&iacute;culos 3 a 15)'),
+    ('canaanite', 1, 'the first of the eight names in the princes&rsquo; report of the peoples whose abominations the people have not separated from (verse 1)', 'el primero de los ocho nombres en el informe de los pr&iacute;ncipes sobre los pueblos de cuyas abominaciones el pueblo no se ha separado (vers&iacute;culo 1)'),
+    ('hittites', 1, 'named in the princes&rsquo; list of eight (verse 1)', 'nombrados en la lista de ocho de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('perizzites', 1, 'named in the princes&rsquo; list of eight (verse 1)', 'nombrados en la lista de ocho de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('jebusites', 1, 'named in the princes&rsquo; list of eight (verse 1)', 'nombrados en la lista de ocho de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('amorites', 1, 'named last in the princes&rsquo; list of eight (verse 1)', 'nombrados al final de la lista de ocho de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('ammon', 1, 'the Ammonite is one of the eight names in the princes&rsquo; report (verse 1)', 'el amonita es uno de los ocho nombres en el informe de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('moab', 1, 'the Moabite is one of the eight names in the princes&rsquo; report (verse 1)', 'el moabita es uno de los ocho nombres en el informe de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('egypt', 1, 'the Egyptian is one of the eight names in the princes&rsquo; report (verse 1)', 'el egipcio es uno de los ocho nombres en el informe de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('jerusalem', 9, 'the prayer thanks God for &lsquo;a fence in Judah and in Jerusalem&rsquo; (verse 9)', 'la oraci&oacute;n da gracias a Dios por &laquo;un vallado en Jud&aacute; y en Jerusal&eacute;n&raquo; (vers&iacute;culo 9)'),
+    ('persia', 9, '&lsquo;before the kings of Persia&rsquo;, God has extended steadfast love to the slaves who are Israel (verse 9)', '&laquo;delante de los reyes de Persia&raquo;, Dios ha extendido amor leal a los esclavos que son Israel (vers&iacute;culo 9)'),
+):
+    try:
+        _ency155_en(_slug, add=' ⭐ ' + _E9(False, _v) + ' (now on these pages): ' + _en + '.')
+    except KeyError:
+        pass
+    try:
+        _ency155_es(_slug, add=' ⭐ ' + _E9(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+    except KeyError:
+        pass
+
+CHRON_CHAPTERS["ezra9"] = dict(era='return',
+    when='The princes report that the people, the priests and the Levites have not separated from the peoples of the lands; Ezra tears his clothes and sits appalled until the evening offering, then kneels and confesses the guilt of the whole people, quoting the commandment about the land and about daughters and sons, and ends with no request.',
+    clock='⚠ The chapter gives no month or year: it begins &lsquo;when these things were finished&rsquo;, after the arrival and the weighing of Ezra 8:32 to 36, and names only one hour, the evening offering. Ezra 7:9 puts the arrival on the first day of the fifth month; Ezra 10:9 (not yet on these pages) dates the assembly that follows to the twentieth day of the ninth month.')
+
+CHAPTER_ART["ezra9"] = [dict(
+    file='ezra9-kneeling-prayer.jpg',
+    title='Ezra kneels in prayer', title_es='Esdras de rodillas en oraci&oacute;n',
+    artist='Jim Padgett, for Sweet Publishing (Sweet Media)', artist_es='Jim Padgett, para Sweet Publishing (Sweet Media)',
+    year='1984', location='Illustration on Wikimedia Commons, &ldquo;Book of Ezra Chapter 9-3&rdquo;', location_es='Ilustraci&oacute;n en Wikimedia Commons, &laquo;Book of Ezra Chapter 9-3&raquo;',
+    alt='A bearded man in a torn blue robe kneels with both arms spread wide and his face lifted, against a green and yellow background.',
+    alt_es='Un hombre barbado, con una t&uacute;nica azul rasgada, est&aacute; de rodillas con ambos brazos extendidos y el rostro alzado, sobre un fondo verde y amarillo.',
+    note='⚠ A modern illustration, not an ancient image: it shows the posture of ' + _E9(False, 5, 'Ezra 9:5') + ', knees on the ground, palms spread, the garment and the robe torn.',
+    note_es='⚠ Una ilustraci&oacute;n moderna, no una imagen antigua: muestra la postura de ' + _E9(True, 5, 'Esdras 9:5') + ', rodillas en el suelo, palmas extendidas, el vestido y el manto rasgados.',
+    license='CC BY-SA 3.0',
+    source_url='https://commons.wikimedia.org/wiki/File:Book_of_Ezra_Chapter_9-3_(Bible_Illustrations_by_Sweet_Media).jpg')]
