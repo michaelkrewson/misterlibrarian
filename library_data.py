@@ -80148,3 +80148,26 @@ CHAPTER_ART["ezra10"] = [dict(
     note_es='⚠ Una ilustraci&oacute;n moderna, no una imagen antigua: muestra al pueblo de ' + _E10(True, 9, 'Esdras 10:9') + ' reunido en Jerusal&eacute;n bajo la lluvia.',
     license='CC BY-SA 3.0',
     source_url='https://commons.wikimedia.org/wiki/File:Book_of_Ezra_Chapter_10-2_(Bible_Illustrations_by_Sweet_Media).jpg')]
+# --- Job 17 -------------------------------------------------------------------------------------------------------
+def _JOB17(es, v=1, txt=None):
+    return '<a href="job-17.%shtml#v17-%d">%s</a>' % ('es.' if es else '', v, txt or ('Job 17:%d' % v))
+
+def _star(slug, en, es):
+    _dict155_en(slug, add=' &#11088; ' + en); _dict155_es(slug, add=' &#11088; ' + es)
+
+_dict155_en('nataq', old='(17:11)', new='(' + _JOB17(False, 11, '17:11') + ')')
+_dict155_es('nataq', old='(17:11)', new='(' + _JOB17(True, 11, '17:11') + ')')
+
+_star('arav', '%s (now on these pages): <em>arveni</em>, &lsquo;be my surety&rsquo;, said to God himself, in a form that stands in only one other verse, Isaiah 38:14.' % _JOB17(False, 3), '%s (ya en estas p&aacute;ginas): <em>arveni</em>, &laquo;s&eacute; mi fiador&raquo;, dicho a Dios mismo, en una forma que est&aacute; en un solo vers&iacute;culo m&aacute;s, Isa&iacute;as 38:14.' % _JOB17(True, 3))
+_star('mashal', '%s (now on these pages): <em>limshol ammim</em>, &lsquo;a byword of the peoples&rsquo;, in the same consonants that name the king as &lsquo;ruler of peoples&rsquo; at Psalm 105:20.' % _JOB17(False, 6), '%s (ya en estas p&aacute;ginas): <em>limshol ammim</em>, &laquo;proverbio de los pueblos&raquo;, con las mismas consonantes que nombran al rey como &laquo;gobernante de los pueblos&raquo; en el Salmo 105:20.' % _JOB17(True, 6))
+_star('tikvah', '%s (now on these pages): <em>akavveh</em>, &lsquo;if I hope&rsquo;, and then <em>tikvati</em> twice in verse 15, &lsquo;where then is my hope?&rsquo;.' % _JOB17(False, 13), '%s (ya en estas p&aacute;ginas): <em>akavveh</em>, &laquo;si espero&raquo;, y luego <em>tikvati</em> dos veces en el vers&iacute;culo 15, &laquo;&iquest;d&oacute;nde est&aacute;, pues, mi esperanza?&raquo;.' % _JOB17(True, 13))
+_star('sheol', '%s (now on these pages): &lsquo;Sheol is my house&rsquo;, with the couch spread in the darkness, and the bars of Sheol at verse 16.' % _JOB17(False, 13), '%s (ya en estas p&aacute;ginas): &laquo;el Seol es mi casa&raquo;, con el lecho tendido en la oscuridad, y los barrotes del Seol en el vers&iacute;culo 16.' % _JOB17(True, 13))
+_star('qever', '%s (now on these pages): <em>qevarim li</em>, &lsquo;graves for me&rsquo;, in the plural.' % _JOB17(False, 1), '%s (ya en estas p&aacute;ginas): <em>qevarim li</em>, &laquo;para m&iacute; hay sepulcros&raquo;, en plural.' % _JOB17(True, 1))
+
+# art for this chapter: the Blake plate again (Job between his wife and friends)
+CHAPTER_ART["job17"] = [dict(CHAPTER_ART["job8"][0],
+    note="Blake&rsquo;s engraving of Job between his wife and three friends who point at him, the mockers of verse 2. The lines in its margins come from Job 13:15, 14:1&ndash;3, 19:21 and 23:10, so it is not a picture of a line of this chapter.",
+    note_es="El grabado de Blake de Job entre su esposa y tres amigos que lo se&ntilde;alan, los burladores del vers&iacute;culo 2. Las l&iacute;neas de sus m&aacute;rgenes vienen de Job 13:15, 14:1&ndash;3, 19:21 y 23:10, as&iacute; que no es una imagen de una l&iacute;nea de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["job17"] = dict(era='patriarchs',
+    when='Job goes on answering Eliphaz: my spirit is broken, my days are snuffed out; graves are for me. Surely mockers are with me. Be my surety with yourself; who is there that will strike hands with me? He has set me up as a byword of the peoples. If I hope, Sheol is my house; to the pit I have called, You are my father; to the maggot, My mother and my sister. Where then is my hope?',
+    clock='Undated. The book gives no date and names no king; this is the end of Job&rsquo;s answer to the speech of Eliphaz in the second round.')
