@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 01:11 UTC",
+ "generated": "2026-12-18 07:59 UTC",
  "fx": {
   "base": "USD",
   "date": "2026-12-17",
@@ -127,28 +127,6 @@
     "turnover_usd": 614400000000.0
    },
    {
-    "area": "Brazil",
-    "flag": "🇧🇷",
-    "currency": "BRL",
-    "source": "Banco Central do Brasil SGS API — série 1788 \"Base monetária restrita\" for M0 (the Bank's own definition: moeda em circulação e as reservas bancárias, currency in circulation + bank reserves — a single ready-made series, unlike Canada/Switzerland's two-series constructions) + Meios de pagamento M1/M2/M3 (thousands of reais)",
-    "m0": 438.019276,
-    "m0_date": "2026-10-01",
-    "usd_m0": 76.56742636390652,
-    "m1": 650.72489,
-    "m1_date": "2026-09-01",
-    "usd_m1": 113.74917230408866,
-    "m2": 7779.15191,
-    "m2_date": "2026-09-01",
-    "usd_m2": 1359.8251804849056,
-    "m3": 14266.116876,
-    "m3_date": "2026-10-01",
-    "usd_m3": 2493.7711951334627,
-    "broad_usd": 2493.7711951334627,
-    "broad_yoy_pct": 8.686939895841505,
-    "volatility_pct": 16.316442561325946,
-    "turnover_usd": 86400000000.00002
-   },
-   {
     "area": "United Kingdom",
     "flag": "🇬🇧",
     "currency": "GBP",
@@ -215,28 +193,6 @@
     "turnover_usd": 816000000000.0
    },
    {
-    "area": "India",
-    "flag": "🇮🇳",
-    "currency": "INR",
-    "source": "Reserve Bank of India — Weekly Statistical Supplement: \"Reserve Money: Components and Sources\" for M0, \"Money Stock: Components and Sources\" for M3 (M1 has no row of its own there — derived by summing that same table's own component rows: Currency with the Public + Demand Deposits with Banks + 'Other' Deposits with the RBI, the RBI's own textbook M1 definition). Not RBI's DBIE portal (a JS app with no confirmed keyless API) — these are separate, permanent, server-rendered WSS release pages, crawled for the latest release each time. No M2 published (needs post office savings-bank data RBI doesn't report on this cadence). ₹ Crore.",
-    "m0": 54916.49,
-    "m0_date": "Nov 30, 2026",
-    "usd_m0": 594.9782231852654,
-    "m1": 81150.89,
-    "m1_date": "Nov 30, 2026",
-    "usd_m1": 879.207908992416,
-    "m2": null,
-    "m2_date": null,
-    "usd_m2": null,
-    "m3": 339240.24,
-    "m3_date": "Nov 30, 2026",
-    "usd_m3": 3675.4088840736727,
-    "broad_usd": 3675.4088840736727,
-    "broad_yoy_pct": null,
-    "volatility_pct": 5.389896018589124,
-    "turnover_usd": 182400000000.0
-   },
-   {
     "area": "Japan",
     "flag": "🇯🇵",
     "currency": "JPY",
@@ -279,28 +235,6 @@
     "broad_yoy_pct": 5.681886542741976,
     "volatility_pct": 8.197615739751384,
     "turnover_usd": 585600000000.0
-   },
-   {
-    "area": "Denmark",
-    "flag": "🇩🇰",
-    "currency": "DKK",
-    "source": "Danmarks Nationalbank — table DNMNOGL \"Key figures for the MFI sector\" on the api.statbank.dk PxWebAPI instance it shares with Statistics Denmark (a different dialect from Norway's SSB PxWebAPI: metadata lives at a \"tableinfo\" endpoint and the data query is a plain GET with variable-name params, not a POST json-stat2 body — the earlier note's blocker was the wrong request shape, not a missing endpoint). SEKTORNAT pinned to \"all sectors domestic and foreign\" (the headline total, not a sector breakdown). No M0 published in this table. DKK million.",
-    "m0": null,
-    "m0_date": null,
-    "usd_m0": null,
-    "m1": 1715.1253000000002,
-    "m1_date": "2026M10",
-    "usd_m1": 245.7340391999542,
-    "m2": 1967.8491999999999,
-    "m2_date": "2026M10",
-    "usd_m2": 281.9429766748811,
-    "m3": 2172.1839,
-    "m3_date": "2026M10",
-    "usd_m3": 311.2189667029629,
-    "broad_usd": 311.2189667029629,
-    "broad_yoy_pct": 6.858894396291215,
-    "volatility_pct": 5.543275526166366,
-    "turnover_usd": 67199999999.99999
    },
    {
     "area": "Sweden",
@@ -464,9 +398,9 @@
     "broad_usd": null
    }
   ],
-  "total_broad_usd_b": 124770.16593784727,
-  "n_resolved": 15,
-  "n_total": 20
+  "total_broad_usd_b": 118289.76689193716,
+  "n_resolved": 12,
+  "n_total": 17
  },
  "reserves_fx": {
   "rows": [
@@ -533,99 +467,99 @@
     "country": "United States",
     "flag": "🇺🇸",
     "tonnes": 8133,
-    "usd": 972294725433.1057
+    "usd": 964031931837.8458
    },
    {
     "country": "Germany",
     "flag": "🇩🇪",
     "tonnes": 3355,
-    "usd": 401088012274.44604
+    "usd": 397679470222.05493
    },
    {
     "country": "Italy",
     "flag": "🇮🇹",
     "tonnes": 2452,
-    "usd": 293134964559.4461
+    "usd": 290643833378.3841
    },
    {
     "country": "France",
     "flag": "🇫🇷",
     "tonnes": 2437,
-    "usd": 291341724564.1803
+    "usd": 288865832766.363
    },
    {
     "country": "China",
     "flag": "🇨🇳",
     "tonnes": 2313,
-    "usd": 276517607269.9833
+    "usd": 274167694373.65518
    },
    {
     "country": "Russia",
     "flag": "🇷🇺",
     "tonnes": 2299,
-    "usd": 274843916607.73514
+    "usd": 272508227135.76877
    },
    {
     "country": "Switzerland",
     "flag": "🇨🇭",
     "tonnes": 1040,
-    "usd": 124331306338.42738
+    "usd": 123274709100.1303
    },
    {
     "country": "India",
     "flag": "🇮🇳",
     "tonnes": 880,
-    "usd": 105203413055.5924
+    "usd": 104309369238.57178
    },
    {
     "country": "Japan",
     "flag": "🇯🇵",
     "tonnes": 846,
-    "usd": 101138735732.98997
+    "usd": 100279234517.9906
    },
    {
     "country": "Turkey",
     "flag": "🇹🇷",
     "tonnes": 635,
-    "usd": 75913826466.25134
+    "usd": 75268692575.56032
    },
    {
     "country": "Netherlands",
     "flag": "🇳🇱",
     "tonnes": 612,
-    "usd": 73164191806.84381
+    "usd": 72542424970.46129
    },
    {
     "country": "Poland",
     "flag": "🇵🇱",
     "tonnes": 582,
-    "usd": 69577711816.31224
+    "usd": 68986423746.41907
    },
    {
     "country": "Taiwan",
     "flag": "🇹🇼",
     "tonnes": 424,
-    "usd": 50688917199.51271
+    "usd": 50258150633.13004
    },
    {
     "country": "Uzbekistan",
     "flag": "🇺🇿",
     "tonnes": 416,
-    "usd": 49732522535.37096
+    "usd": 49309883640.05212
    },
    {
     "country": "Portugal",
     "flag": "🇵🇹",
     "tonnes": 383,
-    "usd": 45787394545.78624
+    "usd": 45398282293.605675
    }
   ],
   "total_tonnes": 26807,
-  "total_usd": 3204758970205.9834,
+  "total_usd": 3177524160429.993,
   "world_official_tonnes_estimate": 36600,
-  "price_usd_oz": 3718.39990234375,
-  "price_as_of": "2026-12-18 01:08 UTC",
-  "world_market_value_usd": 25854336505076.92,
+  "price_usd_oz": 3686.800048828125,
+  "price_as_of": "2026-12-18 07:56 UTC",
+  "world_market_value_usd": 25634620157249.69,
   "source_note": "World Gold Council, compiled from IMF International Financial Statistics reporting; most recent WGC compilation as of early 2026 (Q4 2025 / Q1 2026 reporting round, per-country update cadence varies — several countries report only quarterly or annually). Tonnages are official-sector holdings only — they exclude private and unofficial holdings entirely."
  },
  "debt_gdp": {
@@ -2003,26 +1937,26 @@
   "world_debt_usd_b": 120669.37616820235
  },
  "bitcoin": {
-  "price_usd": 45166.2890625,
-  "market_cap_usd": 909055265936.4,
+  "price_usd": 44745.1484375,
+  "market_cap_usd": 900583785053.6329,
   "btc_rank": 16,
-  "volatility_pct": 40.86302739966128,
-  "turnover_usd": 30026545947.34743,
-  "broad_yoy_pct": 0.8166328785729222,
+  "volatility_pct": 40.851240589758774,
+  "turnover_usd": 29601071517.592564,
+  "broad_yoy_pct": 0.8166285671710836,
   "lineup": [
    {
-    "label": "Broad money — 15 economies with live data",
-    "usd": 124770165937847.27,
-    "note": "The 15 economies on the Money Supply page with a real, current figure today — a genuine floor under the true global figure, not the whole world's money supply."
+    "label": "Broad money — 12 economies with live data",
+    "usd": 118289766891937.17,
+    "note": "The 12 economies on the Money Supply page with a real, current figure today — a genuine floor under the true global figure, not the whole world's money supply."
    },
    {
     "label": "Gold — all above-ground supply",
-    "usd": 25854336505076.92,
+    "usd": 25634620157249.69,
     "note": "Every ounce ever mined, at today's price — not just central-bank reserves, and deliberately NOT added into the money-supply bar above it."
    },
    {
     "label": "Bitcoin — total market cap",
-    "usd": 909055265936.4,
+    "usd": 900583785053.6329,
     "note": "21 million coins, fixed by consensus rule — the fixed point this whole lineup is measured against."
    }
   ]
