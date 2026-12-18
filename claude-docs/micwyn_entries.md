@@ -831,6 +831,11 @@ Ids: `queue/done/published_2026-12-17b.txt`. Helpers: `queue/mac/` (`qbuild.py` 
 What the checks caught: five files had a "How the versions read it" section quoting other Bibles as `«mt:»` (removed); "Psalm" instead of "Psalms" in cites; verses quoted from chapters not yet translated (Jeremiah 16:5); BDB said to offer "totter" for uq, which the source does not show; "preserver of men" credited to Blueletter; quotes of lexicon glosses that were really our own wording.
 `-hebrew` addresses: amir (the English name), rir (initialism), uq (University of Queensland). The advisor read caught marzeach's second Strong's number (4798) and the mevin list being the whole verb.
 
+## The word queue, third publish (2026-12-18): 5 words (threads 6958-6962)
+
+anakh chozeh kelub meshomem qayits (Amos 7-8 and Ezra 9). Ids: `queue/done/published_2026-12-18.txt`.
+Q's quotes were again not the chapter wording: "How the versions read it" sections, "prophet" cited to the wrong verse, a Jeremiah verse MT has not translated, and Klein/BDB glosses that did not match the gathered text (Klein's "summer fruit" is a separate line from "summer"). Fixes as before. `meshomem` needed `VERB` in `qbuild.py` because its Strong's list is the whole verb *shamem* (80 verses).
+
 ## Dictionary batch 5a (2026-12-17): 10 Hebrew words (threads 6912-6921)
 
 amal batach shochad shofar gillulim mizbeach qadash qahal baar chelek. 154 of 3,138 done.
