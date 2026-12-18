@@ -80003,3 +80003,71 @@ CHAPTER_ART["job16"] = [dict(CHAPTER_ART["job8"][0],
 CHRON_CHAPTERS["job16"] = dict(era='patriarchs',
     when='Job answers Eliphaz: I have heard many things like these; troublesome comforters, all of you. God has made me weary; he has torn me, shaken me apart, set me up as a target, and his archers surround me. I have sewn sackcloth over my skin, although there is no violence in my hands and my prayer is pure. O earth, do not cover my blood. Even now my witness is in the heavens. Let him argue for a man with God. The years of number are coming, and I go the path by which I shall not return.',
     clock='Undated. The book gives no date and names no king; this is Job&rsquo;s answer to the speech of Eliphaz in the second round.')
+# --- Amos 9 ------------------------------------------------------------------------------------------------
+def _A9(es, v=1, t=None):
+    return '<a href="amos-9.%shtml#v9-%d">%s</a>' % ('es.' if es else '', v, t or '%s 9:%d' % ('Am&oacute;s' if es else 'Amos', v))
+
+_dict155_en('mug', old='Amos 9:5, not yet on these pages', new=_A9(False, 5) + ', now on these pages')
+_dict155_es('mug', old='Amós 9:5, todavía no en estas páginas', new=_A9(True, 5) + ', ya en estas p&aacute;ginas')
+_dict155_en('asis', old='Amos 9:13 and Song', new=_A9(False, 13) + ' (now on these pages) and Song')
+_dict155_es('asis', old='Amós 9:13 y Cantares', new=_A9(True, 13) + ' (ya en estas p&aacute;ginas) y Cantares')
+for _e in ENCYCLOPEDIA:
+    if _e['slug'] == 'kir':
+        assert 'Amos 9:7 says' in _e['desc']
+        _e['desc'] = _e['desc'].replace('Amos 9:7 says', _A9(False, 7) + ' (now on these pages) says')
+if 'kir' in ENCYCLOPEDIA_ES:
+    _n, _s = ENCYCLOPEDIA_ES['kir']
+    assert 'Am&oacute;s 9:7 dice' in _s
+    ENCYCLOPEDIA_ES['kir'] = (_n, _s.replace('Am&oacute;s 9:7 dice', _A9(True, 7) + ' (ya en estas p&aacute;ginas) dice'))
+
+DICTIONARY.append(('kaftor', 'kaftor', 'כַּפְתֹּר', 'kaftor',
+    'A KNOB, OR A CAPITAL &mdash; the rounded top of a column, and the bulb-shaped ornament of a lampstand. BDB gives &lsquo;bulb, knob, capital, capital of a pillar&rsquo; and Klein &lsquo;capital (of a pillar); knob&rsquo;. In ' + _A9(False, 1) + ' (now on these pages) the Lord says <em>ha-kaftor</em>, &lsquo;Strike the capital&rsquo;, so that the thresholds shake; <span data-heb="הכפתור">the form with the article stands in one verse</span>. The plural is the &lsquo;capitals&rsquo; on which the birds of a ruined city lodge (<a href="zephaniah-2.html#v2-14">Zephaniah 2:14</a>, now on these pages), and the knobs of the lampstand in <a href="exodus-25.html#v25-31">Exodus 25:31</a> (now on these pages). The same consonants spell the place Caphtor (<a href="encyclopedia.html#caphtorim">Caphtor</a>, ' + _A9(False, 7) + '); whether the place is named for the knob is not known. The KJV has &lsquo;lintel of the door&rsquo;, the ASV &lsquo;capitals&rsquo;, the NIV &lsquo;tops of the pillars&rsquo;, the NWT &lsquo;pillar head&rsquo; and the Douay &lsquo;hinges&rsquo;. &#9888; Whether the verse pictures a temple or a house, and whether the one who is told to strike is Amos, an angel or no one in particular, the Hebrew does not say.',
+    ('Amos', 9, 1)))
+DICTIONARY_ES['kaftor'] = ('kaftor',
+    'UNA PERILLA, O UN CAPITEL &mdash; la parte redondeada de lo alto de una columna, y el adorno en forma de bulbo de un candelabro. BDB da &laquo;bulbo, perilla, capitel, capitel de columna&raquo; y Klein &laquo;capitel (de una columna); perilla&raquo;. En ' + _A9(True, 1) + ' (ya en estas p&aacute;ginas) el Se&ntilde;or dice <em>ha-kaftor</em>, &laquo;Golpea el capitel&raquo;, para que los umbrales se sacudan; <span data-heb="הכפתור">la forma con art&iacute;culo est&aacute; en un solo vers&iacute;culo</span>. El plural son los &laquo;capiteles&raquo; en que se posan las aves de una ciudad en ruinas (<a href="zephaniah-2.es.html#v2-14">Sofon&iacute;as 2:14</a>, ya en estas p&aacute;ginas) y las perillas del candelabro de <a href="exodus-25.es.html#v25-31">&Eacute;xodo 25:31</a> (ya en estas p&aacute;ginas). Las mismas consonantes escriben el lugar Caftor (' + _A9(True, 7) + '); no se sabe si el lugar se llama as&iacute; por la perilla. La RV 1909 tiene &laquo;umbral&raquo;, la RV60 &laquo;capitel&raquo;, la NVI &laquo;capiteles de las columnas&raquo; y la TNM &laquo;cabeza de la columna&raquo;. &#9888; Si el versículo imagina un templo o una casa, y si a quien se manda golpear es Am&oacute;s, un &aacute;ngel o nadie en particular, el hebreo no lo dice.')
+
+DICTIONARY.append(('kevarah', 'kevarah', 'כְּבָרָה', 'kevarah',
+    'A SIEVE &mdash; a screen of woven mesh through which the fine passes and the coarse stays behind. Klein calls it &lsquo;sieve (a hapax legomenon in the Bible, occurring Amos 9:9)&rsquo;: <span data-heb="כברה">the word stands in one verse</span>, ' + _A9(False, 9) + ' (now on these pages), where Jehovah shakes the house of Israel among all the nations &lsquo;as one shakes in a sieve, and not a pebble will fall to the earth&rsquo;. What stays or falls is <em>tseror</em> (<a href="dictionary.html#tseror">tseror</a>), a bundle or pouch and a small stone. The KJV and ASV read it as grain (&lsquo;the least grain&rsquo;, &lsquo;the least kernel&rsquo;), the Geneva and the Douay as a stone, and the NIV and NWT as a pebble. &#9888; Because the word occurs once, there is no other verse to test the sense against; &lsquo;sieve&rsquo; rests on the Hebrew of the later language and on the verb of shaking beside it.',
+    ('Amos', 9, 9)))
+DICTIONARY_ES['kevarah'] = ('kevarah',
+    'UNA CRIBA &mdash; una malla tejida por la que pasa lo fino y se queda lo grueso. Klein la llama &laquo;criba (un hapax legomenon en la Biblia, que aparece en Am&oacute;s 9:9)&raquo;: <span data-heb="כברה">la palabra est&aacute; en un solo vers&iacute;culo</span>, ' + _A9(True, 9) + ' (ya en estas p&aacute;ginas), donde Jehov&aacute; sacude a la casa de Israel entre todas las naciones &laquo;como se sacude en una criba, y no caer&aacute; ni una piedrecita a la tierra&raquo;. Lo que se queda o cae es <em>tseror</em> (<a href="diccionario.html#tseror">tseror</a>), un haz o bolsa y una piedrecita. La RV 1909 y la RV60 tienen &laquo;harnero&raquo; y &laquo;criba&raquo; con &laquo;un granito&raquo;, la NVI &laquo;zaranda&raquo; con &laquo;ni un solo grano&raquo; y la TNM &laquo;harnero&raquo; con &laquo;ni una piedrecita&raquo;. &#9888; Como la palabra aparece una sola vez, no hay otro versículo con que probar el sentido; &laquo;criba&raquo; se apoya en el hebreo de la lengua posterior y en el verbo de sacudir que la acompa&ntilde;a.')
+
+for _slug, _v, _en, _es in (
+    ('sheol', 2, '&lsquo;if they dig into Sheol, from there my hand will take them&rsquo;', '&laquo;si cavan hasta el Seol, de all&iacute; los tomar&aacute; mi mano&raquo;'),
+    ('nachash', 3, '&lsquo;from there I will command the serpent, and it will bite them&rsquo;, at the floor of the sea', '&laquo;de all&iacute; ordenar&eacute; a la serpiente, y los morder&aacute;&raquo;, en el fondo del mar'),
+    ('nachash-serpent', 3, '&lsquo;from there I will command the serpent, and it will bite them&rsquo;, at the floor of the sea', '&laquo;de all&iacute; ordenar&eacute; a la serpiente, y los morder&aacute;&raquo;, en el fondo del mar'),
+    ('mug', 5, '&lsquo;touches the land, and it melts&rsquo;, and the hills &lsquo;melt&rsquo; again at 9:13 in blessing', '&laquo;toca la tierra, y ella se derrite&raquo;, y las colinas se derriten otra vez en 9:13 en bendici&oacute;n'),
+    ('maalot', 6, '&lsquo;he who builds his stairs in the heavens&rsquo;', '&laquo;el que edifica en los cielos sus escalones&raquo;'),
+    ('amot-hasippim', 1, '&lsquo;Strike the capital, that the thresholds may shake&rsquo;', '&laquo;Golpea el capitel, para que los umbrales se sacudan&raquo;'),
+    ('mizbeach', 1, '&lsquo;I saw the Lord standing beside the altar&rsquo;', '&laquo;vi al Se&ntilde;or de pie junto al altar&raquo;'),
+    ('natash', 15, '&lsquo;they will never again be uprooted from their ground&rsquo;', '&laquo;nunca m&aacute;s ser&aacute;n arrancados de su suelo&raquo;'),
+    ('nata', 14, '&lsquo;they will plant vineyards and drink their wine&rsquo;, and 9:15, &lsquo;I will plant them on their ground&rsquo;', '&laquo;plantar&aacute;n vi&ntilde;as y beber&aacute;n su vino&raquo;, y 9:15, &laquo;los plantar&eacute; sobre su suelo&raquo;'),
+    ('tseror', 9, '&lsquo;not a pebble will fall to the earth&rsquo;', '&laquo;no caer&aacute; ni una piedrecita a la tierra&raquo;'),
+    ('shevut', 14, '&lsquo;I will turn the captivity of my people Israel&rsquo;', '&laquo;har&eacute; volver la cautividad de mi pueblo Israel&raquo;'),
+    ('asis', 13, '&lsquo;the mountains will drip sweet wine&rsquo;', '&laquo;los montes gotear&aacute;n mosto&raquo;'),
+    ('sukkah', 11, '&lsquo;I will raise up the fallen booth of David&rsquo;', '&laquo;levantar&eacute; la caba&ntilde;a ca&iacute;da de David&raquo;'),
+    ('yeor', 5, '&lsquo;rises like the Nile, and sinks like the Nile of Egypt&rsquo;, with the Nile written out', '&laquo;sube como el Nilo, y se hunde como el Nilo de Egipto&raquo;, con el Nilo escrito'),
+):
+    if _slug in [_d[0] for _d in DICTIONARY]:
+        _dict155_en(_slug, add=' &#11088; ' + _A9(False, _v) + ' (now on these pages): ' + _en + '.')
+    if _slug in DICTIONARY_ES:
+        _dict155_es(_slug, add=' &#11088; ' + _A9(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _v, _en, _es in (
+    ('carmel', 3, '&lsquo;if they hide on the top of Carmel, from there I will search and take them&rsquo;', '&laquo;si se esconden en la cumbre del Carmelo, de all&iacute; los buscar&eacute;&raquo;'),
+    ('cush', 7, '&lsquo;Are you not like the sons of the Cushites to me, sons of Israel?&rsquo;', '&laquo;&iquest;No son ustedes para m&iacute; como los hijos de los cusitas?&raquo;'),
+    ('caphtorim', 7, '&lsquo;the Philistines from Caphtor&rsquo;, brought up as Israel was from Egypt', '&laquo;a los filisteos de Caftor&raquo;, hechos subir como Israel de Egipto'),
+    ('kir', 7, '&lsquo;and Aram from Kir&rsquo;', '&laquo;y a Aram de Quir&raquo;'),
+    ('edom', 12, '&lsquo;that they may possess the remnant of Edom&rsquo;, where Acts 15:17 quotes the Greek &lsquo;the rest of humanity&rsquo;', '&laquo;para que posean el resto de Edom&raquo;, donde Hechos 15:17 cita el griego &laquo;el resto de la humanidad&raquo;'),
+    ('david', 11, '&lsquo;I will raise up the fallen booth of David&rsquo;', '&laquo;levantar&eacute; la caba&ntilde;a ca&iacute;da de David&raquo;'),
+):
+    if _slug in [_e["slug"] for _e in ENCYCLOPEDIA]:
+        _ency155_en(_slug, add=' &#11088; ' + _A9(False, _v) + ' (now on these pages): ' + _en + '.')
+    if _slug in ENCYCLOPEDIA_ES:
+        _ency155_es(_slug, add=' &#11088; ' + _A9(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHRON_CHAPTERS["amos9"] = dict(era='monarchy',
+    when='The fifth vision and the end of the book: the Lord standing beside the altar, the capital struck and the thresholds shaken, and no hiding place, in Sheol, on Carmel, at the floor of the sea or in captivity, from which he does not take them. A hymn names him who touches the land and calls the waters of the sea; Israel is set beside the Cushites, with the Philistines brought from Caphtor and Aram from Kir; the sinful kingdom is destroyed but not the house of Jacob, shaken in a sieve with no pebble lost. Then the fallen booth of David is raised, the plowman overtakes the reaper, the captivity is turned and Israel is planted on its ground, never again to be uprooted.',
+    clock='&asymp;760 BC, the same reign-dates as Amos 1 to 8: Uzziah in Judah and Jeroboam II in Israel, two years before the earthquake. The date comes from the book&rsquo;s opening verse and not from this chapter.')
+
+ART_SKIPPED['amos9'] = ("No Commons search was run for this chapter, and none of the images already on the site was checked against it. Nothing recorded on the site shows a column capital, a sieve or the Nile in flood at this period, and no image is recorded here.")
