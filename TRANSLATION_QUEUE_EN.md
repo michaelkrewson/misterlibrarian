@@ -169,5 +169,5 @@ the library stays connected whichever order we take.
 | 141 | 2 Chronicles 34 |  |
 | 142 | 2 Chronicles 35 |  |
 | 143 | 2 Chronicles 36 |  |
-| 144 | Ezra 9 | **IN PROGRESS (PR #1536)**  |
+| 144 | Ezra 9 |  |
 | 145 | Ezra 10 |  |
