@@ -27,89 +27,89 @@ the library stays connected whichever order we take.
 |--:|---------|------------------------|
 | | **Everything else: ordered by how heavily the book is read, then chapter number** | |
 | 1 | Job 15 | **IN PROGRESS (PR #1535)**  |
-| 2 | Job 17 |  |
-| 3 | Job 18 |  |
-| 4 | Job 20 |  |
-| 5 | Job 21 |  |
-| 6 | Job 22 |  |
-| 7 | Job 23 |  |
-| 8 | Job 24 |  |
-| 9 | Job 25 |  |
-| 10 | Job 26 |  |
-| 11 | Job 27 |  |
-| 12 | Job 29 |  |
-| 13 | Job 30 |  |
-| 14 | Job 31 |  |
-| 15 | Job 32 |  |
-| 16 | Job 33 |  |
-| 17 | Job 34 |  |
-| 18 | Job 35 |  |
-| 19 | Job 36 |  |
-| 20 | Job 37 |  |
-| 21 | Job 39 |  |
-| 22 | Jeremiah 3 |  |
-| 23 | Jeremiah 4 |  |
-| 24 | Jeremiah 5 |  |
-| 25 | Jeremiah 6 |  |
-| 26 | Jeremiah 8 |  |
-| 27 | Jeremiah 11 |  |
-| 28 | Jeremiah 12 |  |
-| 29 | Jeremiah 13 |  |
-| 30 | Jeremiah 14 |  |
-| 31 | Jeremiah 15 |  |
-| 32 | Jeremiah 16 |  |
-| 33 | Jeremiah 34 |  |
-| 34 | Jeremiah 35 |  |
-| 35 | Jeremiah 36 |  |
-| 36 | Jeremiah 37 |  |
-| 37 | Jeremiah 38 |  |
-| 38 | Jeremiah 39 |  |
-| 39 | Jeremiah 40 |  |
-| 40 | Jeremiah 41 |  |
-| 41 | Jeremiah 42 |  |
-| 42 | Jeremiah 43 |  |
-| 43 | Jeremiah 44 |  |
-| 44 | Jeremiah 45 |  |
-| 45 | Jeremiah 46 |  |
-| 46 | Jeremiah 47 |  |
-| 47 | Jeremiah 48 |  |
-| 48 | Jeremiah 49 |  |
-| 49 | Jeremiah 50 |  |
-| 50 | Jeremiah 51 |  |
-| 51 | Jeremiah 52 |  |
-| 52 | Nehemiah 5 |  |
-| 53 | Nehemiah 6 |  |
-| 54 | Nehemiah 7 |  |
-| 55 | Nehemiah 9 |  |
-| 56 | Nehemiah 10 |  |
-| 57 | Nehemiah 11 |  |
-| 58 | Nehemiah 12 |  |
-| 59 | Nehemiah 13 |  |
-| 60 | Esther 8 |  |
-| 61 | Esther 9 |  |
-| 62 | Esther 10 |  |
-| 63 | 2 Kings 13 |  |
-| 64 | 2 Kings 14 |  |
-| 65 | 2 Kings 15 |  |
-| 66 | 2 Kings 16 |  |
-| 67 | 2 Kings 17 |  |
-| 68 | 2 Kings 20 |  |
-| 69 | 2 Kings 21 |  |
-| 70 | 2 Kings 23 |  |
-| 71 | 2 Kings 24 |  |
-| 72 | 2 Kings 25 |  |
-| 73 | Hosea 2 |  |
-| 74 | Hosea 3 |  |
-| 75 | Hosea 4 |  |
-| 76 | Hosea 5 |  |
-| 77 | Hosea 7 |  |
-| 78 | Hosea 8 |  |
-| 79 | Hosea 9 |  |
-| 80 | Hosea 10 |  |
-| 81 | Hosea 12 |  |
-| 82 | Hosea 13 |  |
-| 83 | Hosea 14 |  |
-| 84 | Amos 8 | **IN PROGRESS (PR #1532)**  |
+| 2 | Job 16 | **IN PROGRESS (PR #1537)**  |
+| 3 | Job 17 |  |
+| 4 | Job 18 |  |
+| 5 | Job 20 |  |
+| 6 | Job 21 |  |
+| 7 | Job 22 |  |
+| 8 | Job 23 |  |
+| 9 | Job 24 |  |
+| 10 | Job 25 |  |
+| 11 | Job 26 |  |
+| 12 | Job 27 |  |
+| 13 | Job 29 |  |
+| 14 | Job 30 |  |
+| 15 | Job 31 |  |
+| 16 | Job 32 |  |
+| 17 | Job 33 |  |
+| 18 | Job 34 |  |
+| 19 | Job 35 |  |
+| 20 | Job 36 |  |
+| 21 | Job 37 |  |
+| 22 | Job 39 |  |
+| 23 | Jeremiah 3 |  |
+| 24 | Jeremiah 4 |  |
+| 25 | Jeremiah 5 |  |
+| 26 | Jeremiah 6 |  |
+| 27 | Jeremiah 8 |  |
+| 28 | Jeremiah 11 |  |
+| 29 | Jeremiah 12 |  |
+| 30 | Jeremiah 13 |  |
+| 31 | Jeremiah 14 |  |
+| 32 | Jeremiah 15 |  |
+| 33 | Jeremiah 16 |  |
+| 34 | Jeremiah 34 |  |
+| 35 | Jeremiah 35 |  |
+| 36 | Jeremiah 36 |  |
+| 37 | Jeremiah 37 |  |
+| 38 | Jeremiah 38 |  |
+| 39 | Jeremiah 39 |  |
+| 40 | Jeremiah 40 |  |
+| 41 | Jeremiah 41 |  |
+| 42 | Jeremiah 42 |  |
+| 43 | Jeremiah 43 |  |
+| 44 | Jeremiah 44 |  |
+| 45 | Jeremiah 45 |  |
+| 46 | Jeremiah 46 |  |
+| 47 | Jeremiah 47 |  |
+| 48 | Jeremiah 48 |  |
+| 49 | Jeremiah 49 |  |
+| 50 | Jeremiah 50 |  |
+| 51 | Jeremiah 51 |  |
+| 52 | Jeremiah 52 |  |
+| 53 | Nehemiah 5 |  |
+| 54 | Nehemiah 6 |  |
+| 55 | Nehemiah 7 |  |
+| 56 | Nehemiah 9 |  |
+| 57 | Nehemiah 10 |  |
+| 58 | Nehemiah 11 |  |
+| 59 | Nehemiah 12 |  |
+| 60 | Nehemiah 13 |  |
+| 61 | Esther 8 |  |
+| 62 | Esther 9 |  |
+| 63 | Esther 10 |  |
+| 64 | 2 Kings 13 |  |
+| 65 | 2 Kings 14 |  |
+| 66 | 2 Kings 15 |  |
+| 67 | 2 Kings 16 |  |
+| 68 | 2 Kings 17 |  |
+| 69 | 2 Kings 20 |  |
+| 70 | 2 Kings 21 |  |
+| 71 | 2 Kings 23 |  |
+| 72 | 2 Kings 24 |  |
+| 73 | 2 Kings 25 |  |
+| 74 | Hosea 2 |  |
+| 75 | Hosea 3 |  |
+| 76 | Hosea 4 |  |
+| 77 | Hosea 5 |  |
+| 78 | Hosea 7 |  |
+| 79 | Hosea 8 |  |
+| 80 | Hosea 9 |  |
+| 81 | Hosea 10 |  |
+| 82 | Hosea 12 |  |
+| 83 | Hosea 13 |  |
+| 84 | Hosea 14 |  |
 | 85 | Amos 9 |  |
 | 86 | 1 Chronicles 2 |  |
 | 87 | 1 Chronicles 3 |  |
