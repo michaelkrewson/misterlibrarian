@@ -8,7 +8,7 @@ strongs: 4700
 title: Metsiltayim (Hebrew word)
 subtitle: The cymbals of the Levites
 ---
-**Metsiltayim** (מְצִלְתַּיִם) is the Hebrew word for cymbals. It is a dual form, "a pair", and the Levite singers of the books of Chronicles and Ezra play it.«bdb»«klein»
+**Metsiltayim** (מְצִלְתַּיִם) is the Hebrew word for cymbals. It is a dual form, a pair, and the Levite singers of the books of Chronicles and Ezra play it.«bdb»«klein»
 
 ## At a glance
 

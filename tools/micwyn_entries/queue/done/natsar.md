@@ -30,7 +30,7 @@ In the Song of Moses the verb describes how Jehovah treats Israel in the desert:
 
 ## The watcher of mankind
 
-In Job the participle stands in a question put to God. Job asks, "If I have sinned, what do I do to you, *notser ha-adam*?", "watcher of mankind", and goes on to ask why he has been made a target.«mt:Job 7:20» The King James Version has "preserver of men" for the same words.«blb»
+In Job the participle stands in a question put to God. Job asks, "If I have sinned, what do I do to you, watcher of mankind?" The Hebrew for "watcher of mankind" is *notser ha-adam*, and he goes on to ask why he has been made a target.«mt:Job 7:20» Blueletter Bible lists "preserver" among the English words the King James Version uses for this verb.«blb»
 
 ## Sources
 - bdb: Brown, Driver and Briggs, on Blueletter Bible, H5341 | https://www.blueletterbible.org/lexicon/h5341/kjv/wlc/0-1/
