@@ -64087,8 +64087,8 @@ CHAPTER_ART["ezek17"] = [dict(
 )]
 
 # ======================================================================== Ezekiel 18 (both languages)
-DICTIONARY.append(('boser', 'boser', 'בֹּסֶר', 'boser', 'UNRIPE GRAPES, sour fruit. The vine in <a href=\"isaiah-18.html#v18-5\">Isaiah 18:5</a> has it ripening after the blossom, Job 15:33 speaks of it shaken off a vine, and it is the fruit of the proverb about fathers and children: <a href="jeremiah-31.html#v31-29">Jeremiah 31:29</a> and <a href="ezekiel-18.html#v18-2">Ezekiel 18:2</a>.', ('Ezekiel', 18, 2)))
-DICTIONARY_ES['boser'] = ('boser', 'UVAS SIN MADURAR, fruta agria. En <a href=\"isaiah-18.es.html#v18-5\">Isaías 18:5</a> va madurando tras la flor, Job 15:33 habla de ella sacudida de una vid, y es la fruta del proverbio sobre padres e hijos: <a href="jeremiah-31.es.html#v31-29">Jeremías 31:29</a> y <a href="ezekiel-18.es.html#v18-2">Ezequiel 18:2</a>.')
+DICTIONARY.append(('boser', 'boser', 'בֹּסֶר', 'boser', 'UNRIPE GRAPES, sour fruit. The vine in <a href=\"isaiah-18.html#v18-5\">Isaiah 18:5</a> has it ripening after the blossom, <a href="job-15.html#v15-33">Job 15:33</a> speaks of it stripped off a vine, and it is the fruit of the proverb about fathers and children: <a href="jeremiah-31.html#v31-29">Jeremiah 31:29</a> and <a href="ezekiel-18.html#v18-2">Ezekiel 18:2</a>.', ('Ezekiel', 18, 2)))
+DICTIONARY_ES['boser'] = ('boser', 'UVAS SIN MADURAR, fruta agria. En <a href=\"isaiah-18.es.html#v18-5\">Isaías 18:5</a> va madurando tras la flor, <a href="job-15.es.html#v15-33">Job 15:33</a> habla de ella despojada de una vid, y es la fruta del proverbio sobre padres e hijos: <a href="jeremiah-31.es.html#v31-29">Jeremías 31:29</a> y <a href="ezekiel-18.es.html#v18-2">Ezequiel 18:2</a>.')
 _dict155_en('mashal', add=' &#11088; <a href="ezekiel-18.html#v18-2">Ezekiel 18:2</a> (now on these pages): the proverb of the sour grapes, which is to be used no more.')
 _dict155_es('mashal', add=' &#11088; <a href="ezekiel-18.es.html#v18-2">Ezequiel 18:2</a> (ya en estas páginas): el proverbio de las uvas agrias, que ya no se ha de usar.')
 _dict155_en('nefesh', add=' &#11088; <a href="ezekiel-18.html#v18-4">Ezekiel 18:4</a> (now on these pages): &lsquo;all the souls are mine &hellip; the soul that sins, it shall die&rsquo;, said again at verse 20.')
@@ -71785,8 +71785,8 @@ _dict155_en('tsaraf', add=' &#11088; ' + _J9(False, 7) + ' (now on these pages):
 _dict155_es('tsaraf', add=' &#11088; ' + _J9(True, 7) + ' (ya en estas páginas): <span data-heb="הנני צורפם">&laquo;miren, yo los estoy fundiendo&raquo; está en un solo versículo de la Biblia hebrea</span>, Jehová como el fundidor de su pueblo.')
 _dict155_en('tannim', add=' &#11088; ' + _J9(False, 11) + ' (now on these pages): <span data-heb="מעון תנים">&lsquo;a lair of jackals&rsquo; stands in four verses of the Hebrew Bible</span>, here, <a href="jeremiah-10.html#v10-22">Jeremiah 10:22</a>, and Jeremiah 49:33 and 51:37 (not yet on these pages).')
 _dict155_es('tannim', add=' &#11088; ' + _J9(True, 11) + ' (ya en estas páginas): <span data-heb="מעון תנים">&laquo;una guarida de chacales&raquo; está en cuatro versículos de la Biblia hebrea</span>, aquí, <a href="jeremiah-10.es.html#v10-22">Jeremías 10:22</a>, y Jeremías 49:33 y 51:37 (todavía no en estas páginas).')
-_dict155_en('gal', add=' &#11088; ' + _J9(False, 11) + ' (now on these pages): <span data-heb="לגלים">&lsquo;to heaps&rsquo; stands in three verses of the Hebrew Bible</span>, Jerusalem made heaps; the others are Jeremiah 51:37 and Job 15:28 (not yet on these pages).')
-_dict155_es('gal', add=' &#11088; ' + _J9(True, 11) + ' (ya en estas páginas): <span data-heb="לגלים">&laquo;en montones&raquo; está en tres versículos de la Biblia hebrea</span>, Jerusalén hecha montones; los otros son Jeremías 51:37 y Job 15:28 (todavía no en estas páginas).')
+_dict155_en('gal', add=' &#11088; ' + _J9(False, 11) + ' (now on these pages): <span data-heb="לגלים">&lsquo;to heaps&rsquo; stands in three verses of the Hebrew Bible</span>, Jerusalem made heaps; the others are Jeremiah 51:37 and <a href="job-15.html#v15-28">Job 15:28</a> (now on these pages).')
+_dict155_es('gal', add=' &#11088; ' + _J9(True, 11) + ' (ya en estas páginas): <span data-heb="לגלים">&laquo;en montones&raquo; está en tres versículos de la Biblia hebrea</span>, Jerusalén hecha montones; los otros son Jeremías 51:37 y <a href="job-15.es.html#v15-28">Job 15:28</a> (ya en estas páginas).')
 _dict155_en('torah', add=' &#11088; ' + _J9(False, 13) + ' (now on these pages): &lsquo;they have forsaken my instruction, which I set before them&rsquo;, the reason given for the land&rsquo;s ruin.')
 _dict155_es('torah', add=' &#11088; ' + _J9(True, 13) + ' (ya en estas páginas): &laquo;han abandonado mi instrucción, que puse delante de ellos&raquo;, la razón que se da de la ruina de la tierra.')
 _dict155_en('chesed', add=' &#11088; ' + _J9(False, 24) + ' (now on these pages): <span data-heb="עשה חסד משפט וצדקה">&lsquo;who does steadfast love, justice and righteousness&rsquo; stands in one verse of the Hebrew Bible</span>, the three things in which Jehovah says he delights.')
@@ -71975,8 +71975,8 @@ _dict155_en("yashar", add=' &#11088; ' + _P7(False, 10) + ': <em>yishrei lev</em
 _dict155_es("yashar", add=' &#11088; ' + _P7(True, 10) + ': <em>yishrei lev</em>, &laquo;rectos de corazón&raquo;, que son salvados; <span data-heb="ישרי לב">la frase está en ocho versículos de la Biblia hebrea</span>.')
 _dict155_en("aven", add=' &#11088; ' + _P7(False, 14) + ': <em>yechabbel-aven</em>, &lsquo;he is in labor with iniquity&rsquo;.')
 _dict155_es("aven", add=' &#11088; ' + _P7(True, 14) + ': <em>yechabbel-aven</em>, &laquo;está de parto con la iniquidad&raquo;.')
-_dict155_en("amal", add=' &#11088; ' + _P7(False, 14) + ' and ' + _P7(False, 16) + ': trouble conceived (<em>harah amal</em>, <span data-heb="הרה עמל">in only two verses of the Hebrew Bible</span>, with Job 15:35) and returning on his own head.')
-_dict155_es("amal", add=' &#11088; ' + _P7(True, 14) + ' y ' + _P7(True, 16) + ': el tormento concebido (<em>harah amal</em>, <span data-heb="הרה עמל">en solo dos versículos de la Biblia hebrea</span>, con Job 15:35) y que vuelve sobre su propia cabeza.')
+_dict155_en("amal", add=' &#11088; ' + _P7(False, 14) + ' and ' + _P7(False, 16) + ': trouble conceived (<em>harah amal</em>, <span data-heb="הרה עמל">in only two verses of the Hebrew Bible</span>, with <a href="job-15.html#v15-35">Job 15:35</a>) and returning on his own head.')
+_dict155_es("amal", add=' &#11088; ' + _P7(True, 14) + ' y ' + _P7(True, 16) + ': el tormento concebido (<em>harah amal</em>, <span data-heb="הרה עמל">en solo dos versículos de la Biblia hebrea</span>, con <a href="job-15.es.html#v15-35">Job 15:35</a>) y que vuelve sobre su propia cabeza.')
 _dict155_en("tsedeq", add=' &#11088; ' + _P7(False, 8) + ' and ' + _P7(False, 17) + ': &lsquo;according to my righteousness&rsquo; at the start of the judgment and &lsquo;according to his righteousness&rsquo; in the thanks.')
 _dict155_es("tsedeq", add=' &#11088; ' + _P7(True, 8) + ' y ' + _P7(True, 17) + ': &laquo;conforme a mi justicia&raquo; al comienzo del juicio y &laquo;conforme a su justicia&raquo; en la acción de gracias.')
 _dict155_en("gamal", add=' &#11088; ' + _P7(False, 4) + ': <em>im gamalti sholmi ra</em>, &lsquo;if I have repaid with evil the one at peace with me&rsquo;.')
@@ -72256,10 +72256,10 @@ def _P14(es, v=1, txt=None):
 assert not any(_d[0] in ("nealach", "hishqif") for _d in DICTIONARY) and not any(k in DICTIONARY_ES for k in ("nealach", "hishqif"))
 
 DICTIONARY.append(("nealach", "ne'elachu", "נֶאֱלָחוּ", "ne'elachu",
-    'TO BECOME TAINTED, to turn sour &mdash; a rare verb of moral decay: ' + _P14(False, 3) + ' (now on these pages), &lsquo;together they have become tainted&rsquo;. <span data-heb="נאלחו">The verb stands in two verses of the Hebrew Bible</span>, this one and Psalm 53:4 (not yet on these pages); the singular form is in Job 15:16 (not yet on these pages). Rashi: &lsquo;have turned to rot&rsquo;. &#9888; Paul&rsquo;s Greek in <a href="romans-3.html#v3-12">Romans 3:12</a> (now on these pages) has &lsquo;became useless&rsquo;, as does Brenton&rsquo;s Greek of the psalm. The shelf: <span class="tag t-kjv">KJV</span> &lsquo;become filthy&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;become corrupt&rsquo;, <span class="tag t-nwt">NWT 1984</span> &lsquo;alike corrupt&rsquo;.',
+    'TO BECOME TAINTED, to turn sour &mdash; a rare verb of moral decay: ' + _P14(False, 3) + ' (now on these pages), &lsquo;together they have become tainted&rsquo;. <span data-heb="נאלחו">The verb stands in two verses of the Hebrew Bible</span>, this one and Psalm 53:4 (not yet on these pages); the singular form is in <a href="job-15.html#v15-16">Job 15:16</a> (now on these pages). Rashi: &lsquo;have turned to rot&rsquo;. &#9888; Paul&rsquo;s Greek in <a href="romans-3.html#v3-12">Romans 3:12</a> (now on these pages) has &lsquo;became useless&rsquo;, as does Brenton&rsquo;s Greek of the psalm. The shelf: <span class="tag t-kjv">KJV</span> &lsquo;become filthy&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;become corrupt&rsquo;, <span class="tag t-nwt">NWT 1984</span> &lsquo;alike corrupt&rsquo;.',
     ("Psalms", 14, 3)))
 DICTIONARY_ES["nealach"] = ("ne'elajú",
-    'VOLVERSE CORRUPTO, agriarse &mdash;un verbo raro de decadencia moral: ' + _P14(True, 3) + ' (ya en estas páginas), &laquo;juntamente se han vuelto corruptos&raquo;. <span data-heb="נאלחו">El verbo está en dos versículos de la Biblia hebrea</span>, este y el Salmo 53:4 (todavía no en estas páginas); la forma singular está en Job 15:16 (todavía no en estas páginas). Rashi: &laquo;se han vuelto podredumbre&raquo;. &#9888; El griego de Pablo en <a href="romans-3.es.html#v3-12">Romanos 3:12</a> (ya en estas páginas) tiene &laquo;se hicieron inútiles&raquo;, y también el griego de Brenton del salmo. El estante: <span class="tag t-rv60">RV60</span> &laquo;a una se han corrompido&raquo;, <span class="tag t-nvi">NVI</span> &laquo;a una se han corrompido&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;igualmente corruptos&raquo;.')
+    'VOLVERSE CORRUPTO, agriarse &mdash;un verbo raro de decadencia moral: ' + _P14(True, 3) + ' (ya en estas páginas), &laquo;juntamente se han vuelto corruptos&raquo;. <span data-heb="נאלחו">El verbo está en dos versículos de la Biblia hebrea</span>, este y el Salmo 53:4 (todavía no en estas páginas); la forma singular está en <a href="job-15.es.html#v15-16">Job 15:16</a> (ya en estas páginas). Rashi: &laquo;se han vuelto podredumbre&raquo;. &#9888; El griego de Pablo en <a href="romans-3.es.html#v3-12">Romanos 3:12</a> (ya en estas páginas) tiene &laquo;se hicieron inútiles&raquo;, y también el griego de Brenton del salmo. El estante: <span class="tag t-rv60">RV60</span> &laquo;a una se han corrompido&raquo;, <span class="tag t-nvi">NVI</span> &laquo;a una se han corrompido&raquo;, <span class="tag t-tnm">TNM&nbsp;1987</span> &laquo;igualmente corruptos&raquo;.')
 
 DICTIONARY.append(("hishqif", "hishqif", "הִשְׁקִיף", "hishqif",
     'TO LOOK DOWN, to look out from a height &mdash; the look from a window or from heaven: ' + _P14(False, 2) + ' (now on these pages), &lsquo;Jehovah looked down from heaven on the sons of men&rsquo;. <span data-heb="השקיף">The verb stands in three verses of the Hebrew Bible</span>: this one, <a href="psalms-53.html#v53-2">Psalm 53:2</a> and <a href="psalms-102.html#v102-19">Psalm 102:19</a> (53:3 and 102:20 in the Hebrew; both now on these pages). &#9888; The shelf: <span class="tag t-kjv">KJV</span> &lsquo;looked down&rsquo;, <span class="tag t-nwt">NWT 1984</span> &lsquo;looked down&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;looks down&rsquo;.',
@@ -79338,8 +79338,8 @@ _dict155_en('biet', old='(Job 7:14), and Daniel of himself before the angel, &ld
 _dict155_es('biet', old='(Job 7:14), y Daniel de sí mismo ante el ángel, «me aterré, y caí sobre mi rostro» (Daniel 8:17, los dos todavía no en estas páginas).', new='(' + _JOB7(True, 14) + ', ya en estas p&aacute;ginas), y Daniel de s&iacute; mismo ante el &aacute;ngel, &laquo;me aterr&eacute;, y ca&iacute; sobre mi rostro&raquo; (Daniel 8:17, todav&iacute;a no en estas p&aacute;ginas).')
 _dict155_en('chanaq', old='in Job 7:15 (not yet on these pages).', new='in ' + _JOB7(False, 15) + ' (now on these pages).')
 _dict155_es('chanaq', old='en Job 7:15 (todavía no en estas páginas).', new='en ' + _JOB7(True, 15) + ' (ya en estas p&aacute;ginas).')
-_dict155_en('enosh', old='and Job 7:17 and 15:14, which do not (not yet on these pages).', new='and ' + _JOB7(False, 17) + ' (now on these pages) and Job 15:14 (not yet on these pages), which do not.')
-_dict155_es('enosh', old='y Job 7:17 y 15:14, que no (todavía no en estas páginas).', new='y ' + _JOB7(True, 17) + ' (ya en estas p&aacute;ginas) y Job 15:14 (todav&iacute;a no en estas p&aacute;ginas), que no.')
+_dict155_en('enosh', old='and Job 7:17 and 15:14, which do not (not yet on these pages).', new='and ' + _JOB7(False, 17) + ' (now on these pages) and <a href="job-15.html#v15-14">Job 15:14</a> (now on these pages), which do not.')
+_dict155_es('enosh', old='y Job 7:17 y 15:14, que no (todavía no en estas páginas).', new='y ' + _JOB7(True, 17) + ' (ya en estas p&aacute;ginas) y <a href="job-15.es.html#v15-14">Job 15:14</a> (ya en estas p&aacute;ginas), que no.')
 # new star lines
 _star('tsava', '%s (now on these pages): <em>tsava</em> as a term of service, &lsquo;is there not a term of service for a mortal on earth?&rsquo;, the noun of &lsquo;all the days of my service&rsquo; at Job 14:14.' % _JOB7(False, 1), '%s (ya en estas p&aacute;ginas): <em>tsava</em> como tiempo de servicio, &laquo;&iquest;no tiene el mortal un tiempo de servicio sobre la tierra?&raquo;, el sustantivo de &laquo;todos los d&iacute;as de mi servicio&raquo; en Job 14:14.' % _JOB7(True, 1))
 _star('shav', '%s (now on these pages): <em>yarchei-shav</em>, &lsquo;months of emptiness&rsquo;, in the one verse of the Hebrew Bible with that phrase.' % _JOB7(False, 3), '%s (ya en estas p&aacute;ginas): <em>yarchei-shav</em>, &laquo;meses vac&iacute;os&raquo;, en el &uacute;nico vers&iacute;culo de la Biblia hebrea con esa frase.' % _JOB7(True, 3))
@@ -79824,3 +79824,152 @@ CHAPTER_ART["job13"] = [dict(CHAPTER_ART["job8"][0],
 CHRON_CHAPTERS["job13"] = dict(era='patriarchs',
     when='Job answers Zophar again: what you know, I know also. You are plasterers of lies, physicians of nothing. I would speak to Shaddai and argue my case with God. Look, he will kill me; I will wait for him; only my ways I will argue to his face. I have set my case in order; I know that I shall be in the right. Do not terrify me; call, and I will answer. Why do you hide your face? You put my feet in the stocks; he wears away like rot, like a garment that a moth has eaten.',
     clock='Undated. The book gives no date and names no king; this continues Job&rsquo;s answer to the first speech of Zophar.')
+
+# --- Amos 8 ------------------------------------------------------------------------------------------------
+def _A8(es, v=1, t=None):
+    return '<a href="amos-8.%shtml#v8-%d">%s</a>' % ('es.' if es else '', v, t or '%s 8:%d' % ('Am&oacute;s' if es else 'Amos', v))
+
+_dict155_en('eiphah', old="'making the eiphah small,' Amos 8:5, not yet on these pages", new="'making the eiphah small,' " + _A8(False, 5) + ", now on these pages")
+_dict155_es('eiphah', old='Am&oacute;s 8:5, a&uacute;n no traducido a estas p&aacute;ginas', new=_A8(True, 5) + ', ya en estas p&aacute;ginas')
+_dict155_en('qorchah', old='Amos 8:10;', new=_A8(False, 10) + ' (now on these pages);')
+_dict155_es('qorchah', old='Amós 8:10;', new=_A8(True, 10) + ' (ya en estas p&aacute;ginas);')
+_dict155_en('yam', old='with Amos 8:12 and Zechariah 9:10', new='with ' + _A8(False, 12) + ' (now on these pages) and Zechariah 9:10')
+_dict155_es('yam', old='con Amós 8:12 y Zacarías 9:10', new='con ' + _A8(True, 12) + ' (ya en estas p&aacute;ginas) y Zacar&iacute;as 9:10')
+_dict155_en('has', old='and Amos 8:3 (not yet on these pages)', new='and ' + _A8(False, 3) + ' (now on these pages)')
+_dict155_es('has', old='y Am&oacute;s 8:3 (todav&iacute;a no en estas p&aacute;ginas)', new='y ' + _A8(True, 3) + ' (ya en estas p&aacute;ginas)')
+
+DICTIONARY.append(('qayits', 'qayits', 'קַיִץ', 'qayits',
+    'SUMMER, AND SUMMER FRUIT &mdash; the last fruit of the year, picked ripe. BDB gives &lsquo;summer, summer-fruit&rsquo;; Klein gives &lsquo;summer; summer fruit, ripe fruit&rsquo; for the first word of the spelling, and lists a second word of the same letters, &lsquo;awakening&rsquo;. In Amos 8:1&ndash;2 the word is the whole point of the vision: Amos is shown <em>kelub qayits</em>, a basket of summer fruit, and Jehovah answers with <em>qets</em>, &lsquo;end&rsquo;, a word one letter shorter (' + _A8(False, 2) + ', now on these pages). The same noun is the fruit that Ziba brings to David (<a href="2-samuel-16.html#v16-1">2 Samuel 16:1</a>, now on these pages) and the gatherings Micah compares himself to (<a href="micah-7.html#v7-1">Micah 7:1</a>, now on these pages). The KJV, ASV and NWT have &lsquo;summer fruit&rsquo;, the NIV &lsquo;ripe fruit&rsquo; and the Douay &lsquo;a hook to draw down the fruit&rsquo;. &#9888; The pun is in the Hebrew sound and cannot be kept in a translation that prints both words.',
+    ('Amos', 8, 1)))
+DICTIONARY_ES['qayits'] = ('qayits',
+    'VERANO, Y FRUTA DE VERANO &mdash; la &uacute;ltima fruta del a&ntilde;o, recogida madura. BDB da &laquo;verano, fruta de verano&raquo;; Klein da &laquo;verano; fruta de verano, fruta madura&raquo; para la primera palabra de esa grafía, y registra una segunda palabra con las mismas letras, &laquo;despertar&raquo;. En Am&oacute;s 8:1&ndash;2 la palabra es todo el sentido de la visi&oacute;n: a Am&oacute;s se le muestra <em>kelub qayits</em>, una canasta de fruta de verano, y Jehov&aacute; responde con <em>qets</em>, &laquo;fin&raquo;, una palabra con una letra menos (' + _A8(True, 2) + ', ya en estas p&aacute;ginas). El mismo sustantivo es la fruta que Siba lleva a David (<a href="2-samuel-16.es.html#v16-1">2 Samuel 16:1</a>, ya en estas p&aacute;ginas) y la recogida a la que Miqueas se compara (<a href="micah-7.es.html#v7-1">Miqueas 7:1</a>, ya en estas p&aacute;ginas). La RV 1909 y la RV60 tienen &laquo;fruta de verano&raquo;, la NVI &laquo;fruta madura&raquo; y la TNM &laquo;fruto del verano&raquo;. &#9888; El juego de palabras est&aacute; en el sonido hebreo y no se puede conservar en una traducci&oacute;n que imprime las dos palabras.')
+
+DICTIONARY.append(('kelub', 'kelub', 'כְּלוּב', 'kelub',
+    'A CAGE, OR A BASKET &mdash; a container with an open weave. BDB glosses it &lsquo;cage, basket, dog cage&rsquo; and Klein &lsquo;bird cage; basket&rsquo;. As a common noun it is found at Jeremiah 5:27, where houses full of deceit are &lsquo;like a cage full of birds&rsquo; (not yet on these pages), and twice in the fourth vision of Amos: <span data-heb="כלוב קיץ">the words <em>kelub qayits</em>, &lsquo;a basket of summer fruit&rsquo;, stand in two verses</span> (' + _A8(False, 1) + ', now on these pages). The other three verses that contain the same letters (1 Chronicles 2:9, 4:11 and 27:26) are forms of the name Chelub. The KJV, ASV and NWT have &lsquo;basket&rsquo; at Amos 8:1, the NIV &lsquo;basket of ripe fruit&rsquo;, and the Douay renders the word with &lsquo;a hook&rsquo;. &#9888; Which sense Amos&rsquo;s word carries, the open basket or a cage, is not settled; every English version on the shelf says basket.',
+    ('Amos', 8, 1)))
+DICTIONARY_ES['kelub'] = ('kelub',
+    'UNA JAULA, O UNA CANASTA &mdash; un recipiente de tejido abierto. BDB lo glosa &laquo;jaula, canasta, jaula de perros&raquo; y Klein &laquo;jaula de aves; canasta&raquo;. Como sustantivo com&uacute;n se halla en Jerem&iacute;as 5:27, donde las casas llenas de enga&ntilde;o son &laquo;como jaula llena de p&aacute;jaros&raquo; (todav&iacute;a no en estas p&aacute;ginas), y dos veces en la cuarta visi&oacute;n de Am&oacute;s: <span data-heb="כלוב קיץ">las palabras <em>kelub qayits</em>, &laquo;una canasta de fruta de verano&raquo;, est&aacute;n en dos vers&iacute;culos</span> (' + _A8(True, 1) + ', ya en estas p&aacute;ginas). Los otros tres vers&iacute;culos que contienen las mismas letras (1 Cr&oacute;nicas 2:9, 4:11 y 27:26) son formas del nombre Quelub. La RV 1909 y la RV60 tienen &laquo;canastillo&raquo; en Am&oacute;s 8:1, la NVI &laquo;canasta de fruta madura&raquo; y la TNM &laquo;cesta&raquo;. &#9888; No est&aacute; resuelto qu&eacute; sentido lleva la palabra de Am&oacute;s, la canasta abierta o la jaula; todas las versiones del estante dicen canasta.')
+
+for _slug, _v, _en, _es in (
+    ('qets', 2, '&lsquo;the end has come to my people Israel&rsquo;, the pun on <em>qayits</em>, summer fruit', '&laquo;ha llegado el fin a mi pueblo Israel&raquo;, el juego con <em>qayits</em>, fruta de verano'),
+    ('peger', 3, '&lsquo;many the corpses&rsquo;', '&laquo;muchos los cad&aacute;veres&raquo;'),
+    ('has', 3, '&lsquo;Hush!&rsquo;, ending a verse about the songs of the temple', '&laquo;&iexcl;Calla!&raquo;, al final de un vers&iacute;culo sobre los cantos del templo'),
+    ('shaaf', 4, '&lsquo;hear this, you who pant after the needy&rsquo;, the verb of Amos 2:7', '&laquo;oigan esto, los que jadean tras el necesitado&raquo;, el verbo de Am&oacute;s 2:7'),
+    ('shabbat-noun', 5, '&lsquo;and the sabbath, and we open the wheat&rsquo;', '&laquo;y el s&aacute;bado, y abriremos el trigo&raquo;'),
+    ('shever', 5, '&lsquo;we sell grain&rsquo;, the word spelled as the &lsquo;breaking&rsquo; of Joseph at 6:6', '&laquo;venderemos grano&raquo;, la palabra escrita como el &laquo;quebrantamiento&raquo; de Jos&eacute; en 6:6'),
+    ('mirmah', 5, '&lsquo;falsifying balances of deceit&rsquo;', '&laquo;falseando balanzas de enga&ntilde;o&raquo;'),
+    ('naal', 6, '&lsquo;the needy for a pair of sandals&rsquo;, as at 2:6', '&laquo;al necesitado por un par de sandalias&raquo;, como en 2:6'),
+    ('netsach', 7, '&lsquo;never will I forget any of their deeds&rsquo;', '&laquo;nunca olvidar&eacute; ninguna de sus obras&raquo;'),
+    ('yeor', 8, '&lsquo;like the Nile, and be tossed about, and sink like the Nile of Egypt&rsquo;', '&laquo;como el Nilo, y ser&aacute; agitada, y se hundir&aacute; como el Nilo de Egipto&raquo;'),
+    ('qinah', 10, '&lsquo;all your songs into a dirge&rsquo;', '&laquo;todos sus cantos en endecha&raquo;'),
+    ('yachid', 10, '&lsquo;like the mourning for an only one&rsquo;', '&laquo;como luto por un &uacute;nico&raquo;'),
+    ('shut', 12, '&lsquo;they will go to and fro to seek the word of Jehovah&rsquo;', '&laquo;ir&aacute;n de un lado a otro buscando la palabra de Jehov&aacute;&raquo;'),
+    ('asham', 14, '&lsquo;those who swear by the guilt of Samaria&rsquo;', '&laquo;los que juran por la culpa de Samaria&raquo;'),
+):
+    if _slug in [_d[0] for _d in DICTIONARY]:
+        _dict155_en(_slug, add=' &#11088; ' + _A8(False, _v) + ' (now on these pages): ' + _en + '.')
+    if _slug in DICTIONARY_ES:
+        _dict155_es(_slug, add=' &#11088; ' + _A8(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _slug, _v, _en, _es in (
+    ('dan-city', 14, '&lsquo;as your God lives, Dan!&rsquo;, sworn by the people of Samaria', '&laquo;&iexcl;Vive tu Dios, Dan!&raquo;, jurado por los de Samaria'),
+    ('beersheba', 14, '&lsquo;as the way of Beersheba lives!&rsquo;', '&laquo;&iexcl;Vive el camino de Beerseba!&raquo;'),
+    ('samaria', 14, '&lsquo;those who swear by the guilt of Samaria&rsquo;', '&laquo;los que juran por la culpa de Samaria&raquo;'),
+    ('river-of-egypt', 8, 'the land &lsquo;sinks like the Nile of Egypt&rsquo;, a different name from the border stream', 'la tierra &laquo;se hundir&aacute; como el Nilo de Egipto&raquo;, un nombre distinto del arroyo de la frontera'),
+):
+    if _slug in [_e["slug"] for _e in ENCYCLOPEDIA]:
+        _ency155_en(_slug, add=' &#11088; ' + _A8(False, _v) + ' (now on these pages): ' + _en + '.')
+    if _slug in ENCYCLOPEDIA_ES:
+        _ency155_es(_slug, add=' &#11088; ' + _A8(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHRON_CHAPTERS["amos8"] = dict(era='monarchy',
+    when='The fourth vision: a basket of summer fruit, and the end come to Israel. Songs of the temple turned to wailing and corpses thrown out in silence; the traders who wait for the new moon and sabbath to pass, shrink the ephah and falsify the balances, and buy the poor for a pair of sandals. Jehovah swears never to forget; the land rises and sinks like the Nile. The sun goes down at noon, festivals become mourning, and a famine comes of hearing the words of Jehovah, while those who swear by the guilt of Samaria, by Dan and by the way of Beersheba fall and do not rise again.',
+    clock='&asymp;760 BC, the same reign-dates as Amos 1 to 7: Uzziah in Judah and Jeroboam II in Israel, two years before the earthquake. The date comes from the book&rsquo;s opening verse and not from this chapter.')
+
+ART_SKIPPED['amos8'] = ("No Commons search was run for this chapter, and none of the images already on the site was checked against it. Nothing recorded on the site shows a basket of summer fruit, a balance or the Nile in flood at this period, and no image is recorded here.")
+# --- Ezra 9 ---------------------------------------------------------------------------------------------------
+def _E9(es, v=1, t=None):
+    return '<a href="ezra-9.%shtml#v9-%d">%s</a>' % ('es.' if es else '', v, t or '%s 9:%d' % ('Esdras' if es else 'Ezra', v))
+
+_flip6('dict_en', 'yated', r'and Ezra 9:8 calls the returned remnant', 'and ' + _E9(False, 8) + ' calls the returned remnant')
+_flip6('dict_en', 'yated', r'The Judges and Isaiah passages are now on these pages; Ezra 9 is not yet\.', 'The Judges, Isaiah and Ezra passages are now on these pages.')
+_flip6('dict_es', 'yated', r'y Esdras 9:8 llama al resto que volvi&oacute;', 'y ' + _E9(True, 8) + ' llama al resto que volvi&oacute;')
+_flip6('dict_es', 'yated', r'Los pasajes de Jueces e Isa&iacute;as ya est&aacute;n en estas p&aacute;ginas; Esdras 9, todav&iacute;a no\.', 'Los pasajes de Jueces, Isa&iacute;as y Esdras ya est&aacute;n en estas p&aacute;ginas.')
+_flip6('ency_en', 'ezra-the-scribe', r'&lsquo;I&rsquo; returns at Ezra 9:1 \(not yet on these pages\)', '&lsquo;I&rsquo; returns at ' + _E9(False, 1) + ' (now on these pages)')
+_flip6('ency_es', 'ezra-the-scribe', r'el &laquo;yo&raquo; vuelve en Esdras 9:1 \(todav&iacute;a no en estas p&aacute;ginas\)', 'el &laquo;yo&raquo; vuelve en ' + _E9(True, 1) + ' (ya en estas p&aacute;ginas)')
+
+DICTIONARY.append(('meshomem', 'meshomem', 'מְשׁוֹמֵם', 'meshomem',
+    'APPALLED, STUNNED &mdash; the participle of <em>shamem</em>, &lsquo;to be laid waste, to be struck dumb&rsquo;, in a form that says a person is held in the state. <span data-heb="משומם">The form <em>meshomem</em> stands in two verses of the Hebrew Bible</span>, ' + _E9(False, 3) + ' and ' + _E9(False, 4, '9:4') + ' (now on these pages): Ezra tears his clothes and pulls out hair, &lsquo;and I sat down <em>meshomem</em>&rsquo;, and he sits so &lsquo;until the evening offering&rsquo;. The same root says of a land that it is desolate and of a person that he is appalled, and the shelf varies from &lsquo;confounded&rsquo; and &lsquo;astonied&rsquo; to &lsquo;appalled&rsquo; and &lsquo;stunned&rsquo;. This translation keeps &lsquo;appalled&rsquo; in both verses, so the whole stretch from the report to the evening reads as one posture.',
+    ('Ezra', 9, 3)))
+DICTIONARY_ES['meshomem'] = ('meshomem',
+    'AT&Oacute;NITO, ATURDIDO &mdash; el participio de <em>shamem</em>, &laquo;quedar asolado, quedar mudo&raquo;, en una forma que dice que la persona se mantiene en ese estado. <span data-heb="משומם">La forma <em>meshomem</em> est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, ' + _E9(True, 3) + ' y ' + _E9(True, 4, '9:4') + ' (ya en estas p&aacute;ginas): Esdras rasga su ropa y se arranca pelo, &laquo;y me sent&eacute; <em>meshomem</em>&raquo;, y as&iacute; est&aacute; sentado &laquo;hasta la ofrenda de la tarde&raquo;. La misma ra&iacute;z dice de una tierra que est&aacute; desolada y de una persona que est&aacute; at&oacute;nita, y la estanter&iacute;a var&iacute;a desde &laquo;confuso&raquo; y &laquo;at&oacute;nito&raquo; hasta &laquo;aturdido&raquo; y &laquo;angustiado&raquo;. Esta traducci&oacute;n mantiene &laquo;at&oacute;nito&raquo; en los dos vers&iacute;culos, de modo que todo el tramo desde el informe hasta la tarde se lee como una sola postura.')
+
+for _slug, _v, _en, _es in (
+    ('maal', 2, '<em>ma&rsquo;al</em>, &lsquo;unfaithfulness&rsquo;, is the fault the princes report: &lsquo;the hand of the princes and the rulers has been first in this unfaithfulness&rsquo; (verse 2), and it stands again in &lsquo;the unfaithfulness of the exile&rsquo; (verse 4)', '<em>ma&rsquo;al</em>, &laquo;infidelidad&raquo;, es la falta que informan los pr&iacute;ncipes: &laquo;la mano de los pr&iacute;ncipes y de los gobernantes ha sido la primera en esta infidelidad&raquo; (vers&iacute;culo 2), y est&aacute; otra vez en &laquo;la infidelidad del destierro&raquo; (vers&iacute;culo 4)'),
+    ('charad', 4, '&lsquo;everyone who trembled at the words of the God of Israel&rsquo; gathers to Ezra while he sits appalled (verse 4)', '&laquo;todos los que temblaban ante las palabras del Dios de Israel&raquo; se re&uacute;nen con Esdras mientras &eacute;l est&aacute; sentado at&oacute;nito (vers&iacute;culo 4)'),
+    ('kalam', 6, '<em>boshti venichlamti</em>, &lsquo;I am ashamed and humiliated&rsquo;, opens the prayer (verse 6)', '<em>boshti venichlamti</em>, &laquo;tengo verg&uuml;enza y me siento humillado&raquo;, abre la oraci&oacute;n (vers&iacute;culo 6)'),
+    ('bosh', 6, 'Ezra is &lsquo;ashamed and humiliated to lift my face&rsquo; to God (verse 6)', 'a Esdras le da &laquo;verg&uuml;enza y se siente humillado para levantar mi rostro&raquo; hacia Dios (vers&iacute;culo 6)'),
+    ('michyah', 8, '<em>michyah</em>, &lsquo;reviving&rsquo;, is what God gives in bondage: &lsquo;a little reviving&rsquo; (verse 8), then &lsquo;a reviving&rsquo; to raise up the house of God (verse 9)', '<em>michyah</em>, &laquo;vida nueva&raquo;, es lo que Dios da en la servidumbre: &laquo;un poco de vida nueva&raquo; (vers&iacute;culo 8), y luego &laquo;vida nueva&raquo; para levantar la casa de Dios (vers&iacute;culo 9)'),
+    ('peletah', 8, '<em>peleitah</em> stands four times in the prayer: the remnant that escaped (verses 8 and 15), a remnant such as this (verse 13), and &lsquo;no remnant and no one who escapes&rsquo; (verse 14)', '<em>peleitah</em> est&aacute; cuatro veces en la oraci&oacute;n: el remanente que escap&oacute; (vers&iacute;culos 8 y 15), un remanente como este (vers&iacute;culo 13), y &laquo;sin remanente ni quien escape&raquo; (vers&iacute;culo 14)'),
+    ('chesed', 9, '<em>vayyat aleinu chesed</em>, &lsquo;he extended steadfast love to us before the kings of Persia&rsquo; (verse 9), said in the same breath as &lsquo;we are slaves&rsquo;', '<em>vayyat aleinu chesed</em>, &laquo;extendi&oacute; amor leal hacia nosotros delante de los reyes de Persia&raquo; (vers&iacute;culo 9), dicho en el mismo aliento que &laquo;esclavos somos&raquo;'),
+    ('niddah', 11, '<em>eretz niddah</em>, &lsquo;an unclean land&rsquo;, is the phrase of the commandment the prayer quotes &lsquo;by the hand of your servants the prophets&rsquo; (verse 11); it stands in one verse of the Hebrew Bible', '<em>eretz niddah</em>, &laquo;una tierra inmunda&raquo;, es la frase del mandamiento que la oraci&oacute;n cita &laquo;por mano de tus siervos los profetas&raquo; (vers&iacute;culo 11); est&aacute; en un vers&iacute;culo de la Biblia hebrea'),
+    ('minchah', 4, '<em>minchat ha&rsquo;erev</em>, &lsquo;the evening offering&rsquo;, names the hour at which Ezra rises from his fast and kneels (verses 4 and 5)', '<em>minchat ha&rsquo;erev</em>, &laquo;la ofrenda de la tarde&raquo;, nombra la hora en que Esdras se levanta de su ayuno y se arrodilla (vers&iacute;culos 4 y 5)'),
+    ('zera', 2, '<em>zera haqodesh</em>, &lsquo;the holy seed&rsquo;, with the article, stands in one verse, where it has mingled with the peoples of the lands (verse 2)', '<em>zera haqodesh</em>, &laquo;la simiente santa&raquo;, con art&iacute;culo, est&aacute; en un vers&iacute;culo, donde se ha mezclado con los pueblos de las tierras (vers&iacute;culo 2)'),
+    ('toevah', 1, 'the princes report that the people have not separated &lsquo;in keeping with their abominations&rsquo; (verse 1); the prayer speaks of &lsquo;their abominations&rsquo; again (verse 11) and of &lsquo;the peoples of these abominations&rsquo; (verse 14)', 'los pr&iacute;ncipes informan que el pueblo no se ha separado &laquo;conforme a sus abominaciones&raquo; (vers&iacute;culo 1); la oraci&oacute;n habla otra vez de &laquo;sus abominaciones&raquo; (vers&iacute;culo 11) y de &laquo;los pueblos de estas abominaciones&raquo; (vers&iacute;culo 14)'),
+    ('asham', 6, '<em>ashmatenu</em>, &lsquo;our guilt&rsquo;, has &lsquo;grown great up to the heavens&rsquo; (verse 6), and Ezra says &lsquo;great guilt&rsquo; of the fathers and of themselves (verses 7 and 13) and &lsquo;our guilt&rsquo; before God (verse 15)', '<em>ashmatenu</em>, &laquo;nuestra culpa&raquo;, ha &laquo;crecido hasta los cielos&raquo; (vers&iacute;culo 6), y Esdras dice &laquo;gran culpa&raquo; de los padres y de ellos mismos (vers&iacute;culos 7 y 13) y &laquo;nuestra culpa&raquo; delante de Dios (vers&iacute;culo 15)'),
+    ('avon', 6, '&lsquo;our iniquities have multiplied above our head&rsquo; (verse 6); God &lsquo;held back short of our iniquity&rsquo; (verse 13)', '&laquo;nuestras iniquidades se han multiplicado por encima de nuestra cabeza&raquo; (vers&iacute;culo 6); Dios &laquo;se qued&oacute; corto en cuanto a nuestra iniquidad&raquo; (vers&iacute;culo 13)'),
+):
+    try:
+        _dict155_en(_slug, add=' ⭐ ' + _E9(False, _v) + ' (now on these pages): ' + _en + '.')
+    except KeyError:
+        pass
+    try:
+        _dict155_es(_slug, add=' ⭐ ' + _E9(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+    except KeyError:
+        pass
+
+for _slug, _v, _en, _es in (
+    ('ezra-the-scribe', 3, 'the princes come to him with the report of the peoples of the lands (verses 1 and 2); he tears his garment and his robe, sits appalled until the evening offering, and then kneels and prays for the rest of the chapter (verses 3 to 15)', 'los pr&iacute;ncipes vienen a &eacute;l con el informe sobre los pueblos de las tierras (vers&iacute;culos 1 y 2); rasga su vestido y su manto, se sienta at&oacute;nito hasta la ofrenda de la tarde, y luego se arrodilla y ora el resto del cap&iacute;tulo (vers&iacute;culos 3 a 15)'),
+    ('canaanite', 1, 'the first of the eight names in the princes&rsquo; report of the peoples whose abominations the people have not separated from (verse 1)', 'el primero de los ocho nombres en el informe de los pr&iacute;ncipes sobre los pueblos de cuyas abominaciones el pueblo no se ha separado (vers&iacute;culo 1)'),
+    ('hittites', 1, 'named in the princes&rsquo; list of eight (verse 1)', 'nombrados en la lista de ocho de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('perizzites', 1, 'named in the princes&rsquo; list of eight (verse 1)', 'nombrados en la lista de ocho de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('jebusites', 1, 'named in the princes&rsquo; list of eight (verse 1)', 'nombrados en la lista de ocho de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('amorites', 1, 'named last in the princes&rsquo; list of eight (verse 1)', 'nombrados al final de la lista de ocho de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('ammon', 1, 'the Ammonite is one of the eight names in the princes&rsquo; report (verse 1)', 'el amonita es uno de los ocho nombres en el informe de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('moab', 1, 'the Moabite is one of the eight names in the princes&rsquo; report (verse 1)', 'el moabita es uno de los ocho nombres en el informe de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('egypt', 1, 'the Egyptian is one of the eight names in the princes&rsquo; report (verse 1)', 'el egipcio es uno de los ocho nombres en el informe de los pr&iacute;ncipes (vers&iacute;culo 1)'),
+    ('jerusalem', 9, 'the prayer thanks God for &lsquo;a fence in Judah and in Jerusalem&rsquo; (verse 9)', 'la oraci&oacute;n da gracias a Dios por &laquo;un vallado en Jud&aacute; y en Jerusal&eacute;n&raquo; (vers&iacute;culo 9)'),
+    ('persia', 9, '&lsquo;before the kings of Persia&rsquo;, God has extended steadfast love to the slaves who are Israel (verse 9)', '&laquo;delante de los reyes de Persia&raquo;, Dios ha extendido amor leal a los esclavos que son Israel (vers&iacute;culo 9)'),
+):
+    try:
+        _ency155_en(_slug, add=' ⭐ ' + _E9(False, _v) + ' (now on these pages): ' + _en + '.')
+    except KeyError:
+        pass
+    try:
+        _ency155_es(_slug, add=' ⭐ ' + _E9(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+    except KeyError:
+        pass
+
+CHRON_CHAPTERS["ezra9"] = dict(era='return',
+    when='The princes report that the people, the priests and the Levites have not separated from the peoples of the lands; Ezra tears his clothes and sits appalled until the evening offering, then kneels and confesses the guilt of the whole people, quoting the commandment about the land and about daughters and sons, and ends with no request.',
+    clock='⚠ The chapter gives no month or year: it begins &lsquo;when these things were finished&rsquo;, after the arrival and the weighing of Ezra 8:32 to 36, and names only one hour, the evening offering. Ezra 7:9 puts the arrival on the first day of the fifth month; Ezra 10:9 (not yet on these pages) dates the assembly that follows to the twentieth day of the ninth month.')
+
+CHAPTER_ART["ezra9"] = [dict(
+    file='ezra9-kneeling-prayer.jpg',
+    title='Ezra kneels in prayer', title_es='Esdras de rodillas en oraci&oacute;n',
+    artist='Jim Padgett, for Sweet Publishing (Sweet Media)', artist_es='Jim Padgett, para Sweet Publishing (Sweet Media)',
+    year='1984', location='Illustration on Wikimedia Commons, &ldquo;Book of Ezra Chapter 9-3&rdquo;', location_es='Ilustraci&oacute;n en Wikimedia Commons, &laquo;Book of Ezra Chapter 9-3&raquo;',
+    alt='A bearded man in a torn blue robe kneels with both arms spread wide and his face lifted, against a green and yellow background.',
+    alt_es='Un hombre barbado, con una t&uacute;nica azul rasgada, est&aacute; de rodillas con ambos brazos extendidos y el rostro alzado, sobre un fondo verde y amarillo.',
+    note='⚠ A modern illustration, not an ancient image: it shows the posture of ' + _E9(False, 5, 'Ezra 9:5') + ', knees on the ground, palms spread, the garment and the robe torn.',
+    note_es='⚠ Una ilustraci&oacute;n moderna, no una imagen antigua: muestra la postura de ' + _E9(True, 5, 'Esdras 9:5') + ', rodillas en el suelo, palmas extendidas, el vestido y el manto rasgados.',
+    license='CC BY-SA 3.0',
+    source_url='https://commons.wikimedia.org/wiki/File:Book_of_Ezra_Chapter_9-3_(Bible_Illustrations_by_Sweet_Media).jpg')]
+
+# --- Job 15 ----------------------------------------------------------------------------------------------------
+CHAPTER_ART["job15"] = [dict(CHAPTER_ART["job4"][0],
+    note="The plate that carries Eliphaz&rsquo;s vision of Job 4:12&ndash;21 is the picture for his second speech, because this speech is that vision spoken again: its border prints the question of Job 4:17&ndash;18, and verses 14 and 15 of this chapter repeat it, &lsquo;What is a mortal, that he should be pure?&rsquo; and &lsquo;he puts no trust in his holy ones&rsquo;. Verse 17, &lsquo;what I have seen I will recount&rsquo;, uses the verb of the vision. The bed, the clouds and the kneeling group are Blake&rsquo;s own staging, and nothing in this chapter describes them.",
+    note_es="La l&aacute;mina que lleva la visi&oacute;n de Elifaz de Job 4:12&ndash;21 es la imagen de su segundo discurso, porque este discurso es esa visi&oacute;n dicha otra vez: su borde imprime la pregunta de Job 4:17&ndash;18, y los vers&iacute;culos 14 y 15 de este cap&iacute;tulo la repiten, &laquo;&iquest;Qu&eacute; es un mortal, para que sea puro?&raquo; y &laquo;no conf&iacute;a en sus santos&raquo;. El vers&iacute;culo 17, &laquo;lo que he visto lo contar&eacute;&raquo;, usa el verbo de la visi&oacute;n. La cama, las nubes y el grupo arrodillado son puesta en escena de Blake, y nada en este cap&iacute;tulo los describe.")]
+CHRON_CHAPTERS["job15"] = dict(era='patriarchs',
+    when='Eliphaz the Temanite speaks for the second time and opens the second round. He asks whether a wise man should answer with knowledge that is wind, says Job&rsquo;s iniquity teaches his mouth and his mouth condemns him, and asks whether Job was born the first man or listens in the council of God. What is a mortal, that he should be pure, and one born of woman, that he should be righteous? God puts no trust in his holy ones. What the wise have told from their fathers is that the wicked man writhes all his days, hears a sound of dread and does not trust that he will return from darkness, because he stretched out his hand against God; his wealth will not stand and his branch will not be green. They conceive trouble and give birth to iniquity.',
+    clock='Undated. The book gives no date and names no king; this is the second speech of Eliphaz the Temanite, the opening of the second round of the friends&rsquo; speeches.')
