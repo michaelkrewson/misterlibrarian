@@ -1,6 +1,6 @@
 import json,urllib.parse,sys,re
 from head import *
-sys.path.insert(0,"/Users/michaelkrewson/projects/misterlibrarian/.claude/worktrees/mt-entries-b6/tools/micwyn_entries")
+sys.path.insert(0,"/Users/michaelkrewson/projects/misterlibrarian/.claude/worktrees/dict-queue-1217b/tools/micwyn_entries")
 from mk import build, MAMRE
 def isbd(w,t,who=None): return cite('International Standard Bible Encyclopedia (ed. J. Orr, 1939), "'+t+'"'+(' ('+who+')' if who else ''),'https://www.internationalstandardbible.com/'+w+'.html')
 def lex(word):
@@ -23,7 +23,7 @@ def every(word_md,name,extra,drop=()):
     return intro,md,len(keep)
 def nolink(body):
     import os
-    R="/Users/michaelkrewson/projects/misterlibrarian/.claude/worktrees/mt-entries-b6/"
+    R="/Users/michaelkrewson/projects/misterlibrarian/.claude/worktrees/dict-queue-1217b/"
     def book(m):
         sl=re.sub(r"[^a-z0-9]+","-",m.group(1).lower()).strip("-")
         u=f"https://mistertranslation.com/{sl}-1.html" if os.path.exists(R+sl+"-1.html") else "https://mechon-mamre.org/"
@@ -45,7 +45,8 @@ def nolink(body):
                     ("one nation in the earth","earth","2-samuel-7.html#v7-23"),("redeem my soul","soul","psalms-49.html#v49-15"),
                     ("the heavens and the earth were finished","earth","genesis-2.html#v2-1"),("the sun of righteousness","sun","malachi-4.html#v4-2"),
                     ("with silver","silver","genesis-13.html#v13-2"),("with gold","gold","genesis-13.html#v13-2"),
-                    ("keeps his soul","soul","proverbs-19.html#v19-16")]:
+                    ("keeps his soul","soul","proverbs-19.html#v19-16"),
+                    ("let his soul see","soul","ecclesiastes-2.html#v2-24"),("of silver and gold","silver","1-kings-15.html#v15-19"),("and gold. Go","gold","1-kings-15.html#v15-19"),("no profit under the sun","sun","ecclesiastes-2.html#v2-11"),("toils under the sun","sun","ecclesiastes-5.html#v5-18"),("done under the sun","sun","ecclesiastes-9.html#v9-6"),("toiling under the sun","sun","ecclesiastes-9.html#v9-9"),("pen of iron","iron","jeremiah-17.html#v17-1")]:
         body=body.replace(q,q.replace(w,f"[{w}](https://mistertranslation.com/{url})"))
     def anchor(m):
         t=open(R+m.group(1)+".html",encoding="utf-8").read()
