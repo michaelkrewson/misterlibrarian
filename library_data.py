@@ -80266,3 +80266,26 @@ CHAPTER_ART["job23"] = [dict(
     note_es='⚠ Esta l&aacute;mina ilustra <a href="job-3.es.html#v3-3">Job 3:3</a> y 3:7, no este cap&iacute;tulo; est&aacute; aqu&iacute; por la oscuridad de la que Job no puede salir en ' + _J23(True, 17, 'Job 23:17') + ', el mismo <em>ofel</em> de <a href="job-3.es.html#v3-6">Job 3:6</a>.',
     license='CC0',
     source_url='https://commons.wikimedia.org/wiki/File:William_Blake_-_Book_of_Job,_Plate_8,_Job%27s_Despair_-_B1978.43.1510_-_Yale_Center_for_British_Art.jpg')]
+# --- Job 20 -------------------------------------------------------------------------------------------------------
+def _JOB20(es, v=1, txt=None):
+    return '<a href="job-20.%shtml#v20-%d">%s</a>' % ('es.' if es else '', v, txt or ('Job 20:%d' % v))
+
+def _star(slug, en, es):
+    _dict155_en(slug, add=' &#11088; ' + en); _dict155_es(slug, add=' &#11088; ' + es)
+
+_star('chanaph', '%s (now on these pages): <em>chanef</em>, &lsquo;the godless&rsquo;, whose joy lasts only a moment.' % _JOB20(False, 5), '%s (ya en estas p&aacute;ginas): <em>chanef</em>, &laquo;el imp&iacute;o&raquo;, cuya alegr&iacute;a dura solo un momento.' % _JOB20(True, 5))
+_star('kachad', '%s (now on these pages): <em>yakhchidennah</em>, evil hidden under the tongue like a sweet.' % _JOB20(False, 12), '%s (ya en estas p&aacute;ginas): <em>yakhchidennah</em>, el mal escondido bajo la lengua como un dulce.' % _JOB20(True, 12))
+_star('peten', '%s (now on these pages): <em>merorat petanim</em>, &lsquo;the gall of cobras&rsquo;, and <em>rosh petanim</em>, &lsquo;the venom of cobras&rsquo;, at verse 16.' % _JOB20(False, 14), '%s (ya en estas p&aacute;ginas): <em>merorat petanim</em>, &laquo;la hiel de las cobras&raquo;, y <em>rosh petanim</em>, &laquo;el veneno de las cobras&raquo;, en el vers&iacute;culo 16.' % _JOB20(True, 14))
+_star('devash', '%s (now on these pages): <em>nahare nachale devash vechem&rsquo;ah</em>, the rivers of honey and curds he will not see.' % _JOB20(False, 17), '%s (ya en estas p&aacute;ginas): <em>nahare nachale devash vechem&rsquo;ah</em>, los r&iacute;os de miel y cuajada que no ver&aacute;.' % _JOB20(True, 17))
+_star('chemah', '%s (now on these pages): <em>chem&rsquo;ah</em>, curds, paired with honey in the rivers he will not see.' % _JOB20(False, 17), '%s (ya en estas p&aacute;ginas): <em>chem&rsquo;ah</em>, cuajada, junto a la miel en los r&iacute;os que no ver&aacute;.' % _JOB20(True, 17))
+_star('sarid', '%s (now on these pages): <em>ein sarid le&rsquo;ochlo</em>, &lsquo;nothing is left for his eating&rsquo;.' % _JOB20(False, 21), '%s (ya en estas p&aacute;ginas): <em>ein sarid le&rsquo;ochlo</em>, &laquo;nada queda para su comer&raquo;.' % _JOB20(True, 21))
+_star('chelek', '%s (now on these pages): <em>zeh chelek adam rasha</em>, &lsquo;this is the portion of a wicked man from God&rsquo;.' % _JOB20(False, 29), '%s (ya en estas p&aacute;ginas): <em>zeh chelek adam rasha</em>, &laquo;esta es la porci&oacute;n del hombre malvado de parte de Dios&raquo;.' % _JOB20(True, 29))
+_star('nachalah', '%s (now on these pages): <em>nachalat imro me&rsquo;el</em>, &lsquo;the inheritance of his word from God&rsquo;.' % _JOB20(False, 29), '%s (ya en estas p&aacute;ginas): <em>nachalat imro me&rsquo;el</em>, &laquo;la herencia de su palabra de parte de Dios&raquo;.' % _JOB20(True, 29))
+
+# art for this chapter: the Blake plate again (Job between his wife and friends)
+CHAPTER_ART["job20"] = [dict(CHAPTER_ART["job8"][0],
+    note="Blake&rsquo;s engraving of Job between his wife and three friends who point at him, the speakers of these chapters. The lines in its margins come from Job 13:15, 14:1&ndash;3, 19:21 and 23:10, so it is not a picture of a line of this chapter.",
+    note_es="El grabado de Blake de Job entre su esposa y tres amigos que lo se&ntilde;alan, los que hablan en estos cap&iacute;tulos. Las l&iacute;neas de sus m&aacute;rgenes vienen de Job 13:15, 14:1&ndash;3, 19:21 y 23:10, as&iacute; que no es una imagen de una l&iacute;nea de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["job20"] = dict(era='patriarchs',
+    when='Zophar the Naamathite speaks the second time: my thoughts make me answer, I hear a rebuke that shames me. The joy of the godless is for a moment; he perishes like his own dung, and those who saw him say, Where is he? Evil is sweet in his mouth, but it turns to the gall of cobras. A bow of bronze pierces him, a fire not fanned eats him. This is the portion of a wicked man from God.',
+    clock='Undated. The book gives no date and names no king; this is the second speech of Zophar, in the second round of the friends&rsquo; speeches.')
