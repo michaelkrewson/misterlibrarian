@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 17:07 UTC",
+ "generated": "2026-12-19 18:07 UTC",
  "assets": [
   {
    "chg_1y": -15.8,
@@ -787,7 +787,7 @@
    "country": "🌐",
    "emoji": "₿",
    "domain": null,
-   "market_cap": 949213400769.8763,
+   "market_cap": 949214137880.4932,
    "price": 47159.98828125,
    "change_pct": 3.2,
    "spark": [
@@ -934,7 +934,7 @@
  "constants": {
   "gold_tonnes": 216265,
   "silver_tonnes": 1750000,
-  "btc_circulating": 20127515.62,
-  "btc_block_height": 980820
+  "btc_circulating": 20127531.25,
+  "btc_block_height": 980825
  }
 }
