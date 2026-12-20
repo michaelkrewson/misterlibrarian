@@ -80297,3 +80297,55 @@ CHAPTER_ART["job22"] = [dict(CHAPTER_ART["job8"][0],
 CHRON_CHAPTERS["job22"] = dict(era='patriarchs',
     when='Eliphaz the Temanite speaks the third time. Can a man profit God? Is Shaddai delighted that you are righteous? Is not your evil great? You take pledges from your brother for nothing, and strip the clothes from the naked. Traps are all around you, and sudden dread dismays you. Will you keep the old way that men of iniquity have trodden? Make yourself known to him, please, and be at peace; if you return to Shaddai, you will be built up, and light will shine on your ways.',
     clock='Undated. The book gives no date and names no king; this is the third speech of Eliphaz the Temanite, the opening of the third round of the friends&rsquo; speeches.')
+# --- Job 24 ---------------------------------------------------------------------------------------------------
+def _J24(es, v=1, t=None):
+    return '<a href="job-24.%shtml#v24-%d">%s</a>' % ('es.' if es else '', v, t or 'Job 24:%d' % v)
+
+DICTIONARY.append(('laqash', 'laqash', 'לָקַשׁ', 'laqash',
+    'TO GLEAN LATE &mdash; to gather what is left late in the season, from the family of <em>leqesh</em>, the late growth of <a href="amos-7.html#v7-1">Amos 7:1</a>. ' + _J24(False, 6) + ': in the vineyard of the wicked they &lsquo;glean late&rsquo;, <em>yelaqqeshu</em>.',
+    ('Job', 24, 6)))
+DICTIONARY_ES['laqash'] = ('laqash',
+    'REBUSCAR TARDE &mdash; recoger lo que queda al final de la temporada, de la familia de <em>leqesh</em>, el reto&ntilde;o tard&iacute;o de <a href="amos-7.es.html#v7-1">Am&oacute;s 7:1</a>. ' + _J24(True, 6) + ': en la vi&ntilde;a del malvado &laquo;rebuscan tarde&raquo;, <em>yelaqqeshu</em>.')
+DICTIONARY.append(('naaf', 'na&rsquo;af', 'נָאַף', 'na&rsquo;af',
+    'TO COMMIT ADULTERY &mdash; the verb of the commandment at <a href="exodus-20.html#v20-14">Exodus 20:14</a>, &lsquo;You shall not commit adultery&rsquo;. Its participle, <em>no&rsquo;ef</em>, is the adulterer who waits for the twilight at ' + _J24(False, 15) + '.',
+    ('Exodus', 20, 14)))
+DICTIONARY_ES['naaf'] = ('na&rsquo;af',
+    'COMETER ADULTERIO &mdash; el verbo del mandamiento de <a href="exodus-20.es.html#v20-14">&Eacute;xodo 20:14</a>, &laquo;no cometer&aacute;s adulterio&raquo;. Su participio, <em>no&rsquo;ef</em>, es el ad&uacute;ltero que aguarda el crep&uacute;sculo en ' + _J24(True, 15) + '.')
+if 'tiflah' not in DICTIONARY_ES:
+    DICTIONARY_ES['tiflah'] = ('tiflah',
+        'ALGO DESABRIDO &mdash; de una ra&iacute;z que significa sin sabor, sin sazonar (<a href="job-6.es.html#v6-6">Job 6:6</a>). En <a href="job-1.es.html#v1-22">Job 1:22</a> Job no imput&oacute; a Dios cosa desabrida; en ' + _J24(True, 12) + ', Dios no se la imputa a nadie.')
+if 'chatar' not in DICTIONARY_ES:
+    DICTIONARY_ES['chatar'] = ('chatar',
+        'CAVAR, HORADAR &mdash; y, de los remeros, remar con fuerza. Es el verbo del ladr&oacute;n que fuerza una casa en <a href="exodus-22.es.html#v22-2">&Eacute;xodo 22:2</a> y en ' + _J24(True, 16) + '.')
+
+for _slug, _v, _en, _es in (
+    ('gevul', 2, 'moving <em>gevulot</em>, &lsquo;boundary marks&rsquo;, heads Job&rsquo;s list of what the strong do', 'mover los <em>gevulot</em>, &laquo;linderos&raquo;, encabeza la lista de Job de lo que hacen los fuertes'),
+    ('chaval', 3, 'the widow&rsquo;s ox is taken in pledge, <em>yachbelu</em>', 'al buey de la viuda lo toman en prenda, <em>yachbelu</em>'),
+    ('pere', 5, 'the poor go out like <em>peraim</em>, wild donkeys, to find food', 'los pobres salen como <em>peraim</em>, asnos salvajes, a buscar comida'),
+    ('omer', 10, 'the hungry carry the <em>omer</em>, the sheaf, that is not theirs', 'los hambrientos cargan la <em>omer</em>, la gavilla, que no es suya'),
+    ('yitzhar', 11, '<em>yatshiru</em>, &lsquo;they press out oil&rsquo;, is read as a verb from this word', '<em>yatshiru</em>, &laquo;exprimen el aceite&raquo;, se lee como verbo de esta palabra'),
+    ('tiflah', 12, '&lsquo;God lays nothing unsavory to their charge&rsquo;, Job says of the groaning city', '&laquo;Dios no imputa a nadie cosa desabrida&raquo;, dice Job de la ciudad que gime'),
+    ('nesheph', 15, 'the adulterer watches for the <em>neshef</em>', 'el ad&uacute;ltero aguarda el <em>neshef</em>'),
+    ('chatar', 16, 'in the dark the thief digs into houses', 'en la oscuridad el ladr&oacute;n horada las casas'),
+    ('tsalmavet', 17, 'morning is to them <em>tsalmavet</em>, deep shadow', 'la ma&ntilde;ana es para ellos <em>tsalmavet</em>, sombra profunda'),
+    ('ballahot', 17, 'they know the terrors, spelled <em>balhot</em> here', 'conocen los terrores, escritos aqu&iacute; <em>balhot</em>'),
+    ('shibbolet', 24, 'the wicked are cut off like the head of an ear of grain', 'a los malvados los cortan como la cabeza de una espiga'),
+    ('kazav', 25, '<em>yakhziveni</em>, &lsquo;who will prove me a liar?&rsquo;, ends the speech', '<em>yakhziveni</em>, &laquo;&iquest;qui&eacute;n me probar&aacute; mentiroso?&raquo;, cierra el discurso'),
+):
+    if _slug in [_d[0] for _d in DICTIONARY]:
+        _dict155_en(_slug, add=' &#11088; ' + _J24(False, _v) + ' (now on these pages): ' + _en + '.')
+    if _slug in DICTIONARY_ES:
+        _dict155_es(_slug, add=' &#11088; ' + _J24(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+try:
+    _ency155_en('job-person', add=' &#11088; ' + _J24(False, 1) + ' (now on these pages): Job asks why God sets no time to judge, while the strong move boundaries and the poor go without.')
+    _ency155_es('job-person', add=' &#11088; ' + _J24(True, 1) + ' (ya en estas p&aacute;ginas): Job pregunta por qu&eacute; Dios no fija un tiempo para juzgar, mientras los fuertes mueven linderos y los pobres carecen de todo.')
+except KeyError:
+    pass
+
+CHRON_CHAPTERS["job24"] = dict(era='patriarchs',
+    when='Job continues his answer in the third round of speeches: he asks why times of judgment are not seen, and describes those who rob the poor, those who go without, and those who work by night.',
+    clock='Undated. The book gives no date and names no king; this continues Job&rsquo;s answer to the third speech of Eliphaz.')
+
+ART_SKIPPED['job24'] = "No art was searched for this chapter on 2026-12-20. It describes the poor, thieves and the end of the wicked, with no single scene from the narrative."
+
