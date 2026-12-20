@@ -26,7 +26,7 @@ The commandment reads "You shall not commit adultery."«mt:Exodus 20:14» The la
 
 ## In the wisdom books
 
-Proverbs says that "He who commits adultery with a woman lacks heart"«mt:Proverbs 6:32». In Job the participle, *no'ef*, names the man who waits for the dusk so that no eye will see him.«bdb»
+Proverbs says that "He who commits adultery with a woman lacks heart"«mt:Proverbs 6:32». Job uses the participle, *no'ef*: "And the eye of the adulterer watches for the twilight, saying, ‘No eye will see me,’ and he puts a covering on his face."«mt:Job 24:15»
 
 ## A figure for idolatry
 
