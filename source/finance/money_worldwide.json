@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 17:12 UTC",
+ "generated": "2026-12-20 00:12 UTC",
  "fx": {
   "base": "USD",
   "date": "2026-12-18",
@@ -44,19 +44,19 @@
     "m0": 3967.8,
     "m0_label": "Base money (ECB weekly statement, hand-curated)",
     "m0_date": "2026-09-04",
-    "m1": null,
-    "m1_date": null,
+    "m1": 11338.170301124439,
+    "m1_date": "2026-10",
     "m2": 16500.843889782842,
     "m2_date": "2026-10",
     "m3": 17732.466623364173,
     "m3_date": "2026-10",
     "usd_m0": 4247.134003403873,
-    "usd_m1": null,
+    "usd_m1": 12136.380014690643,
     "usd_m2": 17662.506973425003,
     "usd_m3": 18980.836221662943,
     "broad_usd": 18980.836221662943,
     "broad_yoy_pct": 4.033554045253807,
-    "volatility_pct": 5.532460833050845,
+    "volatility_pct": 5.53883351161537,
     "turnover_usd": 2774400000000.0,
     "source": "European Central Bank BSI dataset (billions of euro → USD at today's rate)"
    },
@@ -79,7 +79,7 @@
     "usd_m3": 2868.095172127173,
     "broad_usd": 2868.095172127173,
     "broad_yoy_pct": 4.421037288174912,
-    "volatility_pct": 4.221431012657115,
+    "volatility_pct": 4.229558070103058,
     "turnover_usd": 556800000000.0
    },
    {
@@ -101,7 +101,7 @@
     "usd_m3": 1438.5645833813264,
     "broad_usd": 1438.5645833813264,
     "broad_yoy_pct": 3.878994856507889,
-    "volatility_pct": 6.895034404761022,
+    "volatility_pct": 6.908419186033587,
     "turnover_usd": 614400000000.0
    },
    {
@@ -118,12 +118,12 @@
     "m2": 7779.15191,
     "m2_date": "2026-09-01",
     "usd_m2": 1370.6307544576784,
-    "m3": 14266.116876,
-    "m3_date": "2026-10-01",
-    "usd_m3": 2513.587440270632,
-    "broad_usd": 2513.587440270632,
-    "broad_yoy_pct": 8.686939895841505,
-    "volatility_pct": 16.30456051485808,
+    "m3": null,
+    "m3_date": null,
+    "usd_m3": null,
+    "broad_usd": 1370.6307544576784,
+    "broad_yoy_pct": 9.593723047430135,
+    "volatility_pct": 16.333973361728685,
     "turnover_usd": 86400000000.00002
    },
    {
@@ -145,7 +145,7 @@
     "usd_m3": 4241.956082205103,
     "broad_usd": 4241.956082205103,
     "broad_yoy_pct": 3.9626252286292685,
-    "volatility_pct": 6.018746295077445,
+    "volatility_pct": 6.030066075319449,
     "turnover_usd": 979199999999.9999
    },
    {
@@ -167,7 +167,7 @@
     "usd_m3": 365.29936076348247,
     "broad_usd": 365.29936076348247,
     "broad_yoy_pct": 7.158175338761019,
-    "volatility_pct": 8.493106639301748,
+    "volatility_pct": 8.505989650535048,
     "turnover_usd": 124800000000.00002
    },
    {
@@ -189,7 +189,7 @@
     "usd_m3": null,
     "broad_usd": 53031.11668009189,
     "broad_yoy_pct": null,
-    "volatility_pct": 2.120460330855769,
+    "volatility_pct": 2.1227833968269554,
     "turnover_usd": 816000000000.0
    },
    {
@@ -211,7 +211,7 @@
     "usd_m3": 3675.0107247318815,
     "broad_usd": 3675.0107247318815,
     "broad_yoy_pct": null,
-    "volatility_pct": 5.379441344379152,
+    "volatility_pct": 5.385305898740895,
     "turnover_usd": 182400000000.0
    },
    {
@@ -233,7 +233,7 @@
     "usd_m3": 10128.31826625387,
     "broad_usd": 10128.31826625387,
     "broad_yoy_pct": 0.6978010923988309,
-    "volatility_pct": 7.45597111486184,
+    "volatility_pct": 7.4493086946156835,
     "turnover_usd": 1612800000000.0
    },
    {
@@ -255,7 +255,7 @@
     "usd_m3": 2272.6390685640363,
     "broad_usd": 2272.6390685640363,
     "broad_yoy_pct": 5.681886542741976,
-    "volatility_pct": 8.193525927390988,
+    "volatility_pct": 8.206333196703824,
     "turnover_usd": 585600000000.0
    },
    {
@@ -277,7 +277,7 @@
     "usd_m3": 311.02734861610276,
     "broad_usd": 311.02734861610276,
     "broad_yoy_pct": 6.858894396291215,
-    "volatility_pct": 5.532581846497807,
+    "volatility_pct": 5.539234788209104,
     "turnover_usd": 67199999999.99999
    },
    {
@@ -299,7 +299,7 @@
     "usd_m3": 491.1938259541405,
     "broad_usd": 491.1938259541405,
     "broad_yoy_pct": null,
-    "volatility_pct": 9.310199266393946,
+    "volatility_pct": 9.32824915977274,
     "turnover_usd": null
    },
    {
@@ -321,7 +321,7 @@
     "usd_m3": 705.1691634017054,
     "broad_usd": 705.1691634017054,
     "broad_yoy_pct": null,
-    "volatility_pct": 3.4011172913685916,
+    "volatility_pct": 3.4012139086988067,
     "turnover_usd": null
    },
    {
@@ -343,7 +343,7 @@
     "usd_m3": 245.52318731926744,
     "broad_usd": 245.52318731926744,
     "broad_yoy_pct": null,
-    "volatility_pct": 8.344174426783594,
+    "volatility_pct": 8.355717650013075,
     "turnover_usd": null
    },
    {
@@ -442,7 +442,7 @@
     "broad_usd": null
    }
   ],
-  "total_broad_usd_b": 101268.33712534355,
+  "total_broad_usd_b": 100125.38043953059,
   "n_resolved": 14,
   "n_total": 19
  },
@@ -602,7 +602,7 @@
   "total_usd": 3169853435109.6826,
   "world_official_tonnes_estimate": 36600,
   "price_usd_oz": 3677.89990234375,
-  "price_as_of": "2026-12-19 17:07 UTC",
+  "price_as_of": "2026-12-20 00:08 UTC",
   "world_market_value_usd": 25572736715932.24,
   "source_note": "World Gold Council, compiled from IMF International Financial Statistics reporting; most recent WGC compilation as of early 2026 (Q4 2025 / Q1 2026 reporting round, per-country update cadence varies — several countries report only quarterly or annually). Tonnages are official-sector holdings only — they exclude private and unofficial holdings entirely."
  },
@@ -1981,16 +1981,16 @@
   "world_debt_usd_b": 120669.37616820235
  },
  "bitcoin": {
-  "price_usd": 47159.98828125,
-  "market_cap_usd": 949213400769.8763,
+  "price_usd": 46912.16015625,
+  "market_cap_usd": 944230807601.0037,
   "btc_rank": 16,
-  "volatility_pct": 40.87981725650868,
-  "turnover_usd": 22781346647.913666,
-  "broad_yoy_pct": 0.8166059989871716,
+  "volatility_pct": 40.86963611062463,
+  "turnover_usd": 19460551139.34344,
+  "broad_yoy_pct": 0.816601180729516,
   "lineup": [
    {
     "label": "Broad money — 14 economies with live data",
-    "usd": 101268337125343.55,
+    "usd": 100125380439530.6,
     "note": "The 14 economies on the Money Supply page with a real, current figure today — a genuine floor under the true global figure, not the whole world's money supply."
    },
    {
@@ -2000,7 +2000,7 @@
    },
    {
     "label": "Bitcoin — total market cap",
-    "usd": 949213400769.8763,
+    "usd": 944230807601.0037,
     "note": "21 million coins, fixed by consensus rule — the fixed point this whole lineup is measured against."
    }
   ]
