@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 08:08 UTC",
+ "generated": "2026-12-20 09:08 UTC",
  "assets": [
   {
    "chg_1y": -15.73,
@@ -519,7 +519,7 @@
    "chg_1y": 10.34,
    "ath": 10.3017,
    "ath_date": "2022-05-16",
-   "ath_off": -32.29,
+   "ath_off": -32.14,
    "employees": null,
    "revenue": 515175851614,
    "margin": 23.2,
@@ -530,9 +530,9 @@
    "country": "🇸🇦",
    "emoji": null,
    "domain": "aramco.com",
-   "market_cap": 1687321103198.495,
-   "price": 6.975070226038952,
-   "change_pct": 0.46,
+   "market_cap": 1691191071304.601,
+   "price": 6.991067951226796,
+   "change_pct": 0.69,
    "spark": [
     6.8655,
     6.8708,
@@ -563,7 +563,7 @@
     6.9591,
     6.9111,
     6.9431,
-    6.9751
+    6.9911
    ],
    "rank": 11
   },
@@ -779,7 +779,7 @@
    "chg_1y": -46.9,
    "ath": 124752.5312,
    "ath_date": "2025-10-06",
-   "ath_off": -62.71,
+   "ath_off": -62.75,
    "daily_at": "2026-12-20",
    "name": "Bitcoin",
    "symbol": "BTC",
@@ -787,9 +787,9 @@
    "country": "🌐",
    "emoji": "₿",
    "domain": null,
-   "market_cap": 936405600789.9902,
-   "price": 46523.0703125,
-   "change_pct": -1.11,
+   "market_cap": 935279801013.561,
+   "price": 46467.1015625,
+   "change_pct": -1.23,
    "spark": [
     60094.0898,
     61161.9102,
@@ -820,7 +820,7 @@
     44772.5352,
     45702.8281,
     47046.8398,
-    46523.0703
+    46467.1016
    ],
    "rank": 16
   },
@@ -934,7 +934,7 @@
  "constants": {
   "gold_tonnes": 216265,
   "silver_tonnes": 1750000,
-  "btc_circulating": 20127768.75,
-  "btc_block_height": 980901
+  "btc_circulating": 20127784.38,
+  "btc_block_height": 980906
  }
 }
