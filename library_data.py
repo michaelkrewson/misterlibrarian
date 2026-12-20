@@ -80313,7 +80313,7 @@ DICTIONARY_ES['naaf'] = ('na&rsquo;af',
     'COMETER ADULTERIO &mdash; el verbo del mandamiento de <a href="exodus-20.es.html#v20-14">&Eacute;xodo 20:14</a>, &laquo;no cometer&aacute;s adulterio&raquo;. Su participio, <em>no&rsquo;ef</em>, es el ad&uacute;ltero que aguarda el crep&uacute;sculo en ' + _J24(True, 15) + '.')
 if 'tiflah' not in DICTIONARY_ES:
     DICTIONARY_ES['tiflah'] = ('tiflah',
-        'ALGO DESABRIDO &mdash; de una ra&iacute;z que significa sin sabor, sin sazonar (<a href="job-6.es.html#v6-6">Job 6:6</a>). En <a href="job-1.es.html#v1-22">Job 1:22</a> Job no imput&oacute; a Dios cosa desabrida; en ' + _J24(True, 12) + ', Dios no se la imputa a nadie.')
+        'ALGO DESABRIDO &mdash; de una ra&iacute;z que significa sin sabor, sin sazonar (<a href="job-6.es.html#v6-6">Job 6:6</a>). En <a href="job-1.es.html#v22">Job 1:22</a> Job no imput&oacute; a Dios cosa desabrida; en ' + _J24(True, 12) + ', Dios no se la imputa a nadie.')
 if 'chatar' not in DICTIONARY_ES:
     DICTIONARY_ES['chatar'] = ('chatar',
         'CAVAR, HORADAR &mdash; y, de los remeros, remar con fuerza. Es el verbo del ladr&oacute;n que fuerza una casa en <a href="exodus-22.es.html#v22-2">&Eacute;xodo 22:2</a> y en ' + _J24(True, 16) + '.')
