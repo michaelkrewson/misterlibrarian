@@ -80348,4 +80348,36 @@ CHRON_CHAPTERS["job24"] = dict(era='patriarchs',
     clock='Undated. The book gives no date and names no king; this continues Job&rsquo;s answer to the third speech of Eliphaz.')
 
 ART_SKIPPED['job24'] = "No art was searched for this chapter on 2026-12-20. It describes the poor, thieves and the end of the wicked, with no single scene from the narrative."
+# --- Job 25 ---------------------------------------------------------------------------------------------------
+def _J25(es, v=1):
+    return '<a href="job-25.%shtml#v25-%d">Job 25:%d</a>' % ('es.' if es else '', v, v)
+
+DICTIONARY.append(('marom', 'marom', 'מָרוֹם', 'marom',
+    'A HEIGHT, a high place &mdash; a noun from <em>rum</em>, to be high. ' + _J25(False, 2) + ': God &lsquo;makes peace in his heights&rsquo;, <em>bimromav</em>.',
+    ('Job', 25, 2)))
+DICTIONARY_ES['marom'] = ('marom',
+    'ALTURA, lugar alto &mdash; sustantivo de <em>rum</em>, estar alto. ' + _J25(True, 2) + ': Dios &laquo;hace paz en sus alturas&raquo;, <em>bimromav</em>.')
+
+for _slug, _v, _en, _es in (
+    ('pachad', 2, '&lsquo;dominion and dread are with him&rsquo;', '&laquo;el dominio y el pavor est&aacute;n con &eacute;l&raquo;'),
+    ('gedud', 3, 'Bildad asks whether God&rsquo;s troops can be numbered', 'Bildad pregunta si las tropas de Dios se pueden contar'),
+    ('tsadaq', 4, 'how can a mortal be righteous with God?', '&iquest;c&oacute;mo puede un mortal ser justo con Dios?'),
+    ('tolaat', 6, 'a son of man is a worm, <em>tole&rsquo;ah</em>', 'el hijo del hombre es una lombriz, <em>tole&rsquo;ah</em>'),
+):
+    if _slug in [_d[0] for _d in DICTIONARY]:
+        _dict155_en(_slug, add=' &#11088; ' + _J25(False, _v) + ' (now on these pages): ' + _en + '.')
+    if _slug in DICTIONARY_ES:
+        _dict155_es(_slug, add=' &#11088; ' + _J25(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHRON_CHAPTERS["job25"] = dict(era='patriarchs',
+    when='Bildad speaks the third time, the last speech of the three friends: dominion and dread are with God, and a mortal born of woman cannot be pure before him.',
+    clock='Undated. The book gives no date and names no king; this is the last speech of the friends, in the third round.')
+
+ART_SKIPPED['job25'] = "No art was searched for this chapter on 2026-12-20. It is a six-verse speech with no scene to illustrate."
+
+try:
+    _ency155_en('bildad', add=' &#11088; ' + _J25(False, 2) + ' (now on these pages): his third and last speech, six verses on God&rsquo;s dominion and how little a mortal is before him.')
+    _ency155_es('bildad', add=' &#11088; ' + _J25(True, 2) + ' (ya en estas p&aacute;ginas): su tercer y &uacute;ltimo discurso, seis vers&iacute;culos sobre el dominio de Dios y lo poco que es un mortal ante &eacute;l.')
+except KeyError:
+    pass
 
