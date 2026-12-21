@@ -80546,3 +80546,26 @@ CHAPTER_ART["job32"] = [dict(
 CHRON_CHAPTERS["job32"] = dict(era='patriarchs',
     when='The three friends stop answering Job, and a younger man, Elihu son of Barachel the Buzite, who has waited because they were older, speaks: age does not give wisdom, a spirit in a mortal does, and he is so full of words that he will speak, without partiality and without flattery. His speech runs to the end of chapter 37.',
     clock='Undated. The book gives no date and names no king; Elihu appears only here, after the three friends have fallen silent.')
+
+
+# --- Job 33 ---
+
+def _J33(es, v, t=None):
+    return '<a href="job-33.%shtml#v33-%d">%s</a>' % ('es.' if es else '', v, t or 'Job 33:%d' % v)
+
+for _slug, _v, _en, _es in (
+    ('melits', 23, '<em>melits</em>, &lsquo;interpreter&rsquo;, is the one out of a thousand who speaks for the sufferer', '<em>melits</em>, &laquo;int&eacute;rprete&raquo;, es el uno entre mil que habla por el que sufre'),
+    ('kopher', 24, '<em>matsati kofer</em>, &lsquo;I have found a ransom&rsquo;, said of a man who is spared from the pit', '<em>matsati kofer</em>, &laquo;he hallado un rescate&raquo;, dicho de un hombre librado del foso'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _J33(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J33(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_dict155_en('tenuah', old='Job 33:10 (not yet on these pages)', new=_J33(False, 10, 'Job 33:10') + ' (now on these pages)')
+_dict155_es('tenuah', old='Job 33:10 (todavía no en estas páginas)', new=_J33(True, 10, 'Job 33:10') + ' (ya en estas páginas)')
+
+CHAPTER_ART["job33"] = [dict(CHAPTER_ART["job4"][0],
+    note="Blake&rsquo;s ninth plate, the vision of Eliphaz, a sleeper in bed, a figure of light before him. It illustrates Job 4:12&ndash;21, not this chapter; it stands here for the dream and the vision of the night of verses 14&ndash;16, the other night vision of the book.",
+    note_es="La l&aacute;mina novena de Blake, la visi&oacute;n de Elifaz, un durmiente en la cama y una figura de luz ante &eacute;l. Ilustra Job 4:12&ndash;21, no este cap&iacute;tulo; est&aacute; aqu&iacute; por el sue&ntilde;o y la visi&oacute;n de la noche de los vers&iacute;culos 14&ndash;16, la otra visi&oacute;n nocturna del libro.")]
+CHRON_CHAPTERS["job33"] = dict(era='patriarchs',
+    when='Elihu calls Job by name, quotes Job’s own words back to him, says God speaks in a dream and on a bed of pain, and describes a messenger, an interpreter, one out of a thousand, who finds a ransom.',
+    clock='Undated. The book gives no date and names no king; this chapter stands after the debate with the three friends.')
