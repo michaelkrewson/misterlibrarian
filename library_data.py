@@ -80502,3 +80502,47 @@ CHAPTER_ART["job30"] = [dict(CHAPTER_ART["job2"][0],
 CHRON_CHAPTERS["job30"] = dict(era='patriarchs',
     when='Job turns from the months of old to the present: men younger than he laugh at him and make a song of him, terrors are turned upon him, God does not answer, and his lyre has become mourning. It is the second part of his closing speech.',
     clock='Undated. The book gives no date and names no king; this is the middle of Job&rsquo;s closing speech, chapters 29 to 31.')
+
+
+# --- Job 32 ---
+
+def _J32(es, v, t=None):
+    return '<a href="job-32.%shtml#v32-%d">%s</a>' % ('es.' if es else '', v, t or 'Job 32:%d' % v)
+
+for _slug, _v, _en, _es in (
+    ('achavah', 6, '<em>chavvot de&rsquo;i</em>, &lsquo;to declare my knowledge&rsquo;, said by the young man to the aged', '<em>chavvot de&rsquo;i</em>, &laquo;declararles mi conocimiento&raquo;, dicho por el joven a los ancianos'),
+    ('kanah', 21, '<em>lo akhanneh</em>, &lsquo;nor will I give flattering titles&rsquo;, and again in verse 22', '<em>lo akhanneh</em>, &laquo;ni dar&eacute; t&iacute;tulos lisonjeros&raquo;, y otra vez en el vers&iacute;culo 22'),
+    ('ruach', 8, '<em>ruach hi be&rsquo;enosh</em>, &lsquo;it is a spirit in a mortal&rsquo;, beside the breath of Shaddai', '<em>ruach hi be&rsquo;enosh</em>, &laquo;es un esp&iacute;ritu en el mortal&raquo;, junto al aliento de Shaddai'),
+    ('shaddai', 8, '<em>nishmat Shaddai</em>, &lsquo;the breath of Shaddai&rsquo;, that gives understanding', '<em>nishmat Shaddai</em>, &laquo;el aliento de Shaddai&raquo;, que da entendimiento'),
+    ('yachal', 11, '<em>hochalti</em>, &lsquo;I waited&rsquo;, for the friends&rsquo; words', '<em>hochalti</em>, &laquo;esper&eacute;&raquo;, las palabras de los amigos'),
+    ('ov', 19, '<em>ovot chadashim</em>, &lsquo;new wineskins&rsquo;, spelled like <em>ov</em> and read as skins', '<em>ovot chadashim</em>, &laquo;odres nuevos&raquo;, escrito como <em>ov</em> y le&iacute;do como odres'),
+    ('tsadaq', 2, '<em>al-tsiddeqo nafsho</em>, &lsquo;because he declared himself righteous&rsquo;', '<em>al-tsiddeqo nafsho</em>, &laquo;porque se declaraba justo a s&iacute; mismo&raquo;'),
+    ('af', 2, '<em>vayyichar af</em>, the anger that burns four times in verses 2 to 5', '<em>vayyichar af</em>, la ira que se enciende cuatro veces en los vers&iacute;culos 2 a 5'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _J32(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J32(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_dict155_en('achavah', old='Job 32:10 and 32:17 (not yet on these pages)', new=_J32(False, 10) + ' and ' + _J32(False, 17, '32:17') + ' (now on these pages)')
+_dict155_es('achavah', old='Job 32:10 y 32:17 (todavía no en estas páginas)', new=_J32(True, 10) + ' y ' + _J32(True, 17, '32:17') + ' (ya en estas páginas)')
+_dict155_en('kanah', old='Job 32:21 and 32:22 (not yet on these pages)', new=_J32(False, 21) + ' and ' + _J32(False, 22, '32:22') + ' (now on these pages)')
+_dict155_es('kanah', old='Job 32:21 y 32:22 (todav&iacute;a no en estas p&aacute;ginas)', new=_J32(True, 21) + ' y ' + _J32(True, 22, '32:22') + ' (ya en estas p&aacute;ginas)')
+
+ENCYCLOPEDIA.append(dict(slug="elihu", name="Elihu son of Barachel", kind="person", aliases=["Elihu"], refs=[("Job", 32, 2)],
+    desc='The fourth speaker in the book, younger than Job and his three friends (<a href="job-32.html#v32-4">Job 32:4</a>, <a href="job-32.html#v32-6">6</a>, now on these pages). He is introduced as the son of Barachel the Buzite, of the family of Ram (<a href="job-32.html#v32-2">Job 32:2</a>), and the Hebrew text names him nowhere before this chapter. His anger burns at Job for declaring himself righteous rather than God, and at the three friends for condemning Job without an answer. The name is also borne by other men in the Hebrew Bible, among them an ancestor of Samuel (<a href="1-samuel-1.html#v1">1 Samuel 1:1</a>, now on these pages). Elihu is not named in the last chapter of the book.',
+    videos=[]))
+ENCYCLOPEDIA_ES["elihu"] = ('Eli&uacute; hijo de Baraquel', 'El cuarto orador del libro, m&aacute;s joven que Job y sus tres amigos (<a href="job-32.es.html#v32-4">Job 32:4</a>, <a href="job-32.es.html#v32-6">6</a>, ya en estas p&aacute;ginas). Se le presenta como hijo de Baraquel el buzita, de la familia de Ram (<a href="job-32.es.html#v32-2">Job 32:2</a>), y el texto hebreo no lo nombra en ning&uacute;n lugar antes de este cap&iacute;tulo. Su ira se enciende contra Job por declararse justo a s&iacute; mismo m&aacute;s que a Dios, y contra los tres amigos por condenar a Job sin tener respuesta. El nombre lo llevan tambi&eacute;n otros hombres en la Biblia hebrea, entre ellos un antepasado de Samuel (<a href="1-samuel-1.es.html#v1">1 Samuel 1:1</a>, ya en estas p&aacute;ginas). Eli&uacute; no se nombra en el &uacute;ltimo cap&iacute;tulo del libro.')
+
+CHAPTER_ART["job32"] = [dict(
+    file='blake-job-12-wrath-of-elihu.jpg',
+    title='The Wrath of Elihu', title_es='La ira de Eliú',
+    artist='William Blake', artist_es='William Blake',
+    year='1825', location='Illustrations of the Book of Job, plate 12 (Yale Center for British Art)', location_es='Ilustraciones del libro de Job, lámina 12 (Yale Center for British Art)',
+    alt='A framed black-and-white engraving. In the centre panel, under a night sky of stars, a young man with long hair stands at the left, one arm raised with a finger pointing up and the other stretched out toward an old bearded man who sits with his arms crossed. Beside the old man a figure kneels with its head bowed into its hands, and on the right three bearded men sit together. A walled town and a mountain are in the distance, and a large standing stone is on the right. The border carries lettering and small floating figures, and the line under the picture reads, “I am Young & ye are very Old wherefore I was afraid”.',
+    alt_es='Un grabado enmarcado en blanco y negro. En el panel central, bajo un cielo nocturno de estrellas, un joven de pelo largo está de pie a la izquierda, con un brazo levantado y un dedo apuntando hacia arriba y el otro extendido hacia un anciano barbado que está sentado con los brazos cruzados. Junto al anciano hay una figura arrodillada con la cabeza inclinada entre las manos, y a la derecha tres hombres barbados están sentados juntos. A lo lejos hay una ciudad amurallada y un monte, y a la derecha una gran piedra erguida. El borde lleva letras y pequeñas figuras flotantes, y la línea bajo el cuadro dice: «I am Young & ye are very Old wherefore I was afraid».',
+    note='Job 32:6. Blake draws the young speaker standing over the seated men and prints his words from this verse under the picture: &ldquo;I am Young &amp; ye are very Old wherefore I was afraid.&rdquo; The night sky, the town, the kneeling figure and the standing stone are Blake&rsquo;s; the Hebrew says only that Elihu answered and said it. The lines in the border are from Elihu&rsquo;s later speech, in chapters 33 to 35.',
+    note_es='Job 32:6. Blake dibuja al joven que habla de pie ante los hombres sentados e imprime bajo el cuadro sus palabras de este vers&iacute;culo: &laquo;I am Young &amp; ye are very Old wherefore I was afraid&raquo;. El cielo nocturno, la ciudad, la figura arrodillada y la piedra erguida son de Blake; el hebreo dice solo que Eli&uacute; respondi&oacute; y lo dijo. Las l&iacute;neas del borde son de un discurso posterior de Eli&uacute;, en los cap&iacute;tulos 33 a 35.',
+    license='CC0',
+    source_url='https://commons.wikimedia.org/wiki/File:William_Blake_-_Book_of_Job,_Plate_12,_The_Wrath_of_Elihu_-_B1978.43.1514_-_Yale_Center_for_British_Art.jpg')]
+CHRON_CHAPTERS["job32"] = dict(era='patriarchs',
+    when='The three friends stop answering Job, and a younger man, Elihu son of Barachel the Buzite, who has waited because they were older, speaks: age does not give wisdom, a spirit in a mortal does, and he is so full of words that he will speak, without partiality and without flattery. His speech runs to the end of chapter 37.',
+    clock='Undated. The book gives no date and names no king; Elihu appears only here, after the three friends have fallen silent.')
