@@ -80421,3 +80421,29 @@ for _slug, _v in (('rahab', 12), ('abaddon-apollyon', 6)):
             _e["desc"] = _e["desc"].replace('Job 26:%d' % _v, _J26(False, _v), 1)
     _n, _s = ENCYCLOPEDIA_ES[_slug]
     ENCYCLOPEDIA_ES[_slug] = (_n, _s.replace('Job 26:%d' % _v, _J26(True, _v), 1))
+
+
+# --- Job 27 ---
+
+def _J27(es, v, t=None):
+    return '<a href="job-27.%shtml#v27-%d">%s</a>' % ('es.' if es else '', v, t or 'Job 27:%d' % v)
+
+for _slug, _v, _en, _es in (
+    ('mashal', 1, 'Job &lsquo;again took up his <em>mashal</em>&rsquo;, said again at Job 29:1', 'Job &laquo;volvi&oacute; a tomar su <em>mashal</em>&raquo;, dicho otra vez en Job 29:1'),
+    ('tummah', 5, '&lsquo;until I die I will not put my integrity away from me&rsquo;, Job&rsquo;s answer to his wife&rsquo;s question', '&laquo;hasta que muera no apartar&eacute; de m&iacute; mi integridad&raquo;, la respuesta de Job a la pregunta de su esposa'),
+    ('chalilah', 5, '<em>chalilah li</em>, &lsquo;far be it from me&rsquo; to declare the friends right', '<em>chalilah li</em>, &laquo;lejos est&eacute; de m&iacute;&raquo; declarar justos a los amigos'),
+    ('chanaph', 8, '<em>tiqvat chanef</em>, &lsquo;the hope of the godless&rsquo;, said by Bildad at Job 8:13 and again here', '<em>tiqvat chanef</em>, &laquo;la esperanza del imp&iacute;o&raquo;, dicha por Bildad en Job 8:13 y otra vez aqu&iacute;'),
+    ('hevel', 12, '<em>hevel tehbalu</em>, &lsquo;you have become altogether vapor&rsquo;', '<em>hevel tehbalu</em>, &laquo;se han vuelto puro vapor&raquo;'),
+    ('arits', 13, '<em>nachalat aritsim</em>, &lsquo;the inheritance of the ruthless&rsquo;', '<em>nachalat aritsim</em>, &laquo;la herencia de los despiadados&raquo;'),
+    ('sukkah', 18, 'the watchman&rsquo;s booth, to which the wicked man&rsquo;s house is compared', 'la caba&ntilde;a del guarda, con la que se compara la casa del malvado'),
+    ('ballahot', 20, '<em>tasigehu khammayim ballahot</em>, &lsquo;terrors overtake him like waters&rsquo;', '<em>tasigehu khammayim ballahot</em>, &laquo;terrores lo alcanzan como aguas&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _J27(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J27(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHAPTER_ART["job27"] = [dict(CHAPTER_ART["job20"][0],
+    note="Blake&rsquo;s engraving of Job between his wife and three friends who point at him. The lines in its margins come from Job 13:15, 14:1&ndash;3, 19:21 and 23:10, so it is not a picture of a line of this chapter; the people it shows are the ones Job refuses to call right in verse 5.",
+    note_es="El grabado de Blake de Job entre su esposa y tres amigos que lo se&ntilde;alan. Las l&iacute;neas de sus m&aacute;rgenes vienen de Job 13:15, 14:1&ndash;3, 19:21 y 23:10, as&iacute; que no es una imagen de una l&iacute;nea de este cap&iacute;tulo; las personas que muestra son aquellas a quienes Job se niega a declarar justas en el vers&iacute;culo 5.")]
+CHRON_CHAPTERS["job27"] = dict(era='patriarchs',
+    when='Job takes up his speech again: as God lives, who has taken away my justice, I will not call you right, and I will not let go of my integrity until I die. He asks what hope the godless has, and describes the portion of a wicked man: the sword, no tears for his widows, a house like a moth&rsquo;s, and an east wind that carries him from his place.',
+    clock='Undated. The book gives no date and names no king; this is Job&rsquo;s last speech to the three friends, in the third round.')
