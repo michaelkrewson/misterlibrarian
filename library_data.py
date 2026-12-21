@@ -80447,3 +80447,31 @@ CHAPTER_ART["job27"] = [dict(CHAPTER_ART["job20"][0],
 CHRON_CHAPTERS["job27"] = dict(era='patriarchs',
     when='Job takes up his speech again: as God lives, who has taken away my justice, I will not call you right, and I will not let go of my integrity until I die. He asks what hope the godless has, and describes the portion of a wicked man: the sword, no tears for his widows, a house like a moth&rsquo;s, and an east wind that carries him from his place.',
     clock='Undated. The book gives no date and names no king; this is Job&rsquo;s last speech to the three friends, in the third round.')
+
+
+# --- Job 29 ---
+
+def _J29(es, v, t=None):
+    return '<a href="job-29.%shtml#v29-%d">%s</a>' % ('es.' if es else '', v, t or 'Job 29:%d' % v)
+
+for _slug, _v, _en, _es in (
+    ('sod', 4, '<em>sod Eloah</em>, &lsquo;the council of God&rsquo;, said by Eliphaz at Job 15:8 and remembered here as sitting over Job&rsquo;s tent', '<em>sod Eloah</em>, &laquo;el consejo de Dios&raquo;, dicho por Elifaz en Job 15:8 y recordado aqu&iacute; como sentado sobre la tienda de Job'),
+    ('naar', 5, 'the same word for &lsquo;my young men&rsquo; (verse 5) and &lsquo;the young men&rsquo; who hid when he came to the gate (verse 8)', 'la misma palabra para &laquo;mis j&oacute;venes&raquo; (vers&iacute;culo 5) y &laquo;los j&oacute;venes&raquo; que se escond&iacute;an cuando &eacute;l llegaba a la puerta (vers&iacute;culo 8)'),
+    ('tsedeq', 14, '<em>tsedeq lavashti</em>, &lsquo;I put on righteousness, and it clothed me&rsquo;', '<em>tsedeq lavashti</em>, &laquo;me vest&iacute; de justicia, y ella me visti&oacute;&raquo;'),
+    ('qen', 18, '<em>im qinni</em>, &lsquo;with my nest&rsquo;, the home Job thought would last to his death', '<em>im qinni</em>, &laquo;con mi nido&raquo;, el hogar que Job cre&iacute;a que durar&iacute;a hasta su muerte'),
+    ('malqosh', 23, '<em>malqosh</em>, the late rain, for which they opened their mouths wide', '<em>malqosh</em>, la lluvia tard&iacute;a, para la cual abr&iacute;an bien la boca'),
+    ('gedud', 25, '&lsquo;a king among the troops&rsquo;, the same <em>gedud</em> as the troops that surround him at Job 19:12', '&laquo;rey entre las tropas&raquo;, el mismo <em>gedud</em> que las tropas que lo rodean en Job 19:12'),
+    ('nacham', 25, '<em>ka&rsquo;asher avelim yenachem</em>, &lsquo;as one who comforts mourners&rsquo;', '<em>ka&rsquo;asher avelim yenachem</em>, &laquo;como el que consuela a los que lloran&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _J29(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J29(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_dict155_en('malqosh', old='Jeremiah 3:3 and 5:24 and Job 29:23 \u2014 none yet on these pages \u2014', new='Jeremiah 3:3 and 5:24 \u2014 not yet on these pages \u2014 and ' + _J29(False, 23, 'Job 29:23') + ' (now on these pages) \u2014')
+_dict155_es('malqosh', old='Jeremías 3:3 y 5:24 y Job 29:23 \u2014ninguno todavía en estas páginas\u2014', new='Jeremías 3:3 y 5:24 \u2014todavía no en estas páginas\u2014 y ' + _J29(True, 23, 'Job 29:23') + ' (ya en estas páginas) \u2014')
+
+CHAPTER_ART["job29"] = [dict(CHAPTER_ART["ezek14"][0],
+    note="Blake&rsquo;s plate for the opening of the book of Job: Job with his family, in the days before the losses. It is a picture of the life this chapter remembers, with his children around him and the flocks beside him, and was made for Job&rsquo;s book, not for a line of this chapter.",
+    note_es="La l&aacute;mina de Blake para el comienzo del libro de Job: Job con su familia, en los d&iacute;as anteriores a las p&eacute;rdidas. Es una imagen de la vida que este cap&iacute;tulo recuerda, con sus hijos a su alrededor y los reba&ntilde;os a su lado, y fue hecha para el libro de Job, no para una l&iacute;nea de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["job29"] = dict(era='patriarchs',
+    when='Job looks back: the months when God watched over him, the gate where young and old gave way to him, the poor and the widow he served, and the confidence that he would die in his nest. It opens his closing speech, which runs to the end of chapter 31.',
+    clock='Undated. The book gives no date and names no king; this is the opening of Job&rsquo;s closing speech, after the three friends have stopped.')
