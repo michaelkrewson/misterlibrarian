@@ -80502,3 +80502,38 @@ CHAPTER_ART["job30"] = [dict(CHAPTER_ART["job2"][0],
 CHRON_CHAPTERS["job30"] = dict(era='patriarchs',
     when='Job turns from the months of old to the present: men younger than he laugh at him and make a song of him, terrors are turned upon him, God does not answer, and his lyre has become mourning. It is the second part of his closing speech.',
     clock='Undated. The book gives no date and names no king; this is the middle of Job&rsquo;s closing speech, chapters 29 to 31.')
+
+
+# --- Job 31 ---
+
+def _J31(es, v, t=None):
+    return '<a href="job-31.%shtml#v31-%d">%s</a>' % ('es.' if es else '', v, t or 'Job 31:%d' % v)
+
+for _slug, _v, _en, _es in (
+    ('zimmah', 11, '<em>zimmah hi</em>, &lsquo;it is depravity&rsquo;, said of adultery, with the verdict that it is a crime for the judges', '<em>zimmah hi</em>, &laquo;es depravaci&oacute;n&raquo;, dicho del adulterio, con el veredicto de que es un crimen para los jueces'),
+    ('tummah', 6, '<em>tummati</em>, &lsquo;my integrity&rsquo;, which Job asks God to weigh on honest scales', '<em>tummati</em>, &laquo;mi integridad&raquo;, que Job pide que Dios pese en balanzas justas'),
+    ('kesel', 24, '<em>kisli</em>, &lsquo;my confidence&rsquo;, which Job says he never put in gold', '<em>kisli</em>, &laquo;mi confianza&raquo;, que Job dice que nunca puso en el oro'),
+    ('kachash', 28, '<em>kichashti la-El mimma&rsquo;al</em>, &lsquo;I would have denied God above&rsquo;, if he had kissed his hand to the moon', '<em>kichashti la-El mimma&rsquo;al</em>, &laquo;habr&iacute;a negado al Dios de arriba&raquo;, si hubiera besado su mano a la luna'),
+    ('patah', 9, '<em>niftah libbi</em>, &lsquo;my heart has been enticed&rsquo;, toward a woman', '<em>niftah libbi</em>, &laquo;mi coraz&oacute;n ha sido seducido&raquo;, hacia una mujer'),
+    ('ger', 32, '<em>ger</em>, the stranger who did not lodge in the street because Job opened his door to the traveler', '<em>ger</em>, el forastero que no pasaba la noche en la calle porque Job abr&iacute;a su puerta al viajero'),
+    ('almanah', 16, '<em>einei almanah</em>, &lsquo;the eyes of the widow&rsquo;, which he says he did not let fail', '<em>einei almanah</em>, &laquo;los ojos de la viuda&raquo;, que dice que no dej&oacute; desfallecer'),
+    ('yatom', 17, '<em>yatom</em>, the orphan who ate his bread with him', '<em>yatom</em>, el hu&eacute;rfano que com&iacute;a su pan con &eacute;l'),
+    ('atarah', 36, '<em>ka&rsquo;atarot</em>, &lsquo;like crowns&rsquo;, said of the written charge Job would bind on himself', '<em>ka&rsquo;atarot</em>, &laquo;como coronas&raquo;, dicho de la acusaci&oacute;n escrita que Job se atar&iacute;a'),
+    ('sefer', 35, '<em>sefer</em>, the document his adversary would write, the reverse of the &lsquo;book&rsquo; Job wished for at Job 19:23', '<em>sefer</em>, el documento que escribir&iacute;a su adversario, lo contrario del &laquo;libro&raquo; que Job deseaba en Job 19:23'),
+    ('nagid', 37, '<em>kemo nagid</em>, &lsquo;like a prince&rsquo;, the way Job says he would approach God', '<em>kemo nagid</em>, &laquo;como pr&iacute;ncipe&raquo;, la manera en que Job dice que se acercar&iacute;a a Dios'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _J31(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J31(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+for _e in ENCYCLOPEDIA:
+    if _e["slug"] == "abaddon-apollyon":
+        assert "Job 31:12, not yet on these pages," in _e["desc"]
+        _e["desc"] = _e["desc"].replace("Job 31:12, not yet on these pages,", _J31(False, 12, "Job 31:12") + " (now on these pages),")
+_n, _s = ENCYCLOPEDIA_ES["abaddon-apollyon"]
+assert "Job 31:12, todavía no en estas páginas," in _s
+ENCYCLOPEDIA_ES["abaddon-apollyon"] = (_n, _s.replace("Job 31:12, todavía no en estas páginas,", _J31(True, 12, "Job 31:12") + " (ya en estas páginas),"))
+
+ART_SKIPPED["job31"] = "No picture found that illustrates Job's oath of clearing in particular, so the page carries none."
+CHRON_CHAPTERS["job31"] = dict(era='patriarchs',
+    when='Job closes his case: an oath, clause by clause, that he has not done what his friends say, ending with a wish that someone would hear him and a signature at the foot of his defense.',
+    clock='Undated. The book gives no date and names no king; this is the end of Job&rsquo;s speeches, before Elihu and then God answer.')
