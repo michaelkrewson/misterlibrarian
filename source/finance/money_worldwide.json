@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 21:44 UTC",
+ "generated": "2026-12-21 04:11 UTC",
  "fx": {
   "base": "USD",
   "date": "2026-12-18",
@@ -38,6 +38,28 @@
  "money_supply": {
   "rows": [
    {
+    "area": "United States",
+    "flag": "🇺🇸",
+    "currency": "USD",
+    "m0": null,
+    "m0_label": "Monetary base",
+    "m0_date": null,
+    "m1": null,
+    "m1_date": null,
+    "m2": 23532.8,
+    "m2_date": "2026-10-01",
+    "m3": null,
+    "usd_m0": null,
+    "usd_m1": null,
+    "usd_m2": 23532.8,
+    "usd_m3": null,
+    "broad_usd": 23532.8,
+    "broad_yoy_pct": 5.893417210020213,
+    "volatility_pct": null,
+    "turnover_usd": 8563200000000.0,
+    "source": "Federal Reserve H.6 (via FRED, billions of dollars)"
+   },
+   {
     "area": "Euro area",
     "flag": "🇪🇺",
     "currency": "EUR",
@@ -46,17 +68,17 @@
     "m0_date": "2026-09-04",
     "m1": 11338.170301124439,
     "m1_date": "2026-10",
-    "m2": 16500.843889782842,
-    "m2_date": "2026-10",
+    "m2": null,
+    "m2_date": null,
     "m3": 17732.466623364173,
     "m3_date": "2026-10",
     "usd_m0": 4247.134003403873,
     "usd_m1": 12136.380014690643,
-    "usd_m2": 17662.506973425003,
+    "usd_m2": null,
     "usd_m3": 18980.836221662943,
     "broad_usd": 18980.836221662943,
     "broad_yoy_pct": 4.033554045253807,
-    "volatility_pct": 5.53883351161537,
+    "volatility_pct": 5.544817719424593,
     "turnover_usd": 2774400000000.0,
     "source": "European Central Bank BSI dataset (billions of euro → USD at today's rate)"
    },
@@ -79,7 +101,7 @@
     "usd_m3": 2868.095172127173,
     "broad_usd": 2868.095172127173,
     "broad_yoy_pct": 4.421037288174912,
-    "volatility_pct": 4.229558070103058,
+    "volatility_pct": 4.237774600527184,
     "turnover_usd": 556800000000.0
    },
    {
@@ -101,7 +123,7 @@
     "usd_m3": 1438.5645833813264,
     "broad_usd": 1438.5645833813264,
     "broad_yoy_pct": 3.878994856507889,
-    "volatility_pct": 6.908419186033587,
+    "volatility_pct": 6.916590734105117,
     "turnover_usd": 614400000000.0
    },
    {
@@ -123,7 +145,7 @@
     "usd_m3": null,
     "broad_usd": 1370.6307544576784,
     "broad_yoy_pct": 9.593723047430135,
-    "volatility_pct": 16.333973361728685,
+    "volatility_pct": 16.346750848983262,
     "turnover_usd": 86400000000.00002
    },
    {
@@ -145,7 +167,7 @@
     "usd_m3": 4241.956082205103,
     "broad_usd": 4241.956082205103,
     "broad_yoy_pct": 3.9626252286292685,
-    "volatility_pct": 6.030066075319449,
+    "volatility_pct": 6.029782920959638,
     "turnover_usd": 979199999999.9999
    },
    {
@@ -167,7 +189,7 @@
     "usd_m3": 365.29936076348247,
     "broad_usd": 365.29936076348247,
     "broad_yoy_pct": 7.158175338761019,
-    "volatility_pct": 8.505989650535048,
+    "volatility_pct": 8.510405704289807,
     "turnover_usd": 124800000000.00002
    },
    {
@@ -189,7 +211,7 @@
     "usd_m3": null,
     "broad_usd": 53031.11668009189,
     "broad_yoy_pct": null,
-    "volatility_pct": 2.1227833968269554,
+    "volatility_pct": 2.126372590540922,
     "turnover_usd": 816000000000.0
    },
    {
@@ -211,7 +233,7 @@
     "usd_m3": 3675.0107247318815,
     "broad_usd": 3675.0107247318815,
     "broad_yoy_pct": null,
-    "volatility_pct": 5.385305898740895,
+    "volatility_pct": 5.39245381824095,
     "turnover_usd": 182400000000.0
    },
    {
@@ -233,7 +255,7 @@
     "usd_m3": 10128.31826625387,
     "broad_usd": 10128.31826625387,
     "broad_yoy_pct": 0.6978010923988309,
-    "volatility_pct": 7.4493086946156835,
+    "volatility_pct": 7.455666728786873,
     "turnover_usd": 1612800000000.0
    },
    {
@@ -241,21 +263,21 @@
     "flag": "🇦🇺",
     "currency": "AUD",
     "source": "Reserve Bank of Australia — \"D3 Monetary Aggregates\" CSV (rba.gov.au/statistics/tables/csv/d3-data.csv), already in A$ billion. Supersedes an earlier finding that this table was xlsx-only (a spreadsheet-parsing dependency this stdlib-only fetcher deliberately avoids) — the RBA has since added a genuine CSV export for it. M0 = \"Money base\" (DMAMMB, not seasonally adjusted — no SA variant is published); M1/M3 use the seasonally-adjusted series (DMAM1S/DMAM3S). No M2 — Australia's own convention skips straight from M1 to M3 (it separately publishes an even-broader \"Broad money\" aggregate, but M3 is this economy's own real M3, not a substitution the way the UK's M4 is).",
-    "m0": 302.7,
-    "m0_date": "31/10/2026",
-    "usd_m0": 195.79560155239326,
-    "m1": 2024.6,
-    "m1_date": "31/10/2026",
-    "usd_m1": 1309.5730918499353,
+    "m0": 296.2,
+    "m0_date": "30/11/2026",
+    "usd_m0": 191.59120310478653,
+    "m1": 2041.3,
+    "m1_date": "30/11/2026",
+    "usd_m1": 1320.3751617076325,
     "m2": null,
     "m2_date": null,
     "usd_m2": null,
-    "m3": 3513.5,
-    "m3_date": "31/10/2026",
-    "usd_m3": 2272.6390685640363,
-    "broad_usd": 2272.6390685640363,
-    "broad_yoy_pct": 5.681886542741976,
-    "volatility_pct": 8.206333196703824,
+    "m3": 3525.3,
+    "m3_date": "30/11/2026",
+    "usd_m3": 2280.2716688227683,
+    "broad_usd": 2280.2716688227683,
+    "broad_yoy_pct": 5.696638983000035,
+    "volatility_pct": 8.22049994881476,
     "turnover_usd": 585600000000.0
    },
    {
@@ -277,7 +299,7 @@
     "usd_m3": 311.02734861610276,
     "broad_usd": 311.02734861610276,
     "broad_yoy_pct": 6.858894396291215,
-    "volatility_pct": 5.539234788209104,
+    "volatility_pct": 5.545578368312736,
     "turnover_usd": 67199999999.99999
    },
    {
@@ -299,7 +321,7 @@
     "usd_m3": 491.1938259541405,
     "broad_usd": 491.1938259541405,
     "broad_yoy_pct": null,
-    "volatility_pct": 9.32824915977274,
+    "volatility_pct": 9.346450484880355,
     "turnover_usd": null
    },
    {
@@ -321,7 +343,7 @@
     "usd_m3": 705.1691634017054,
     "broad_usd": 705.1691634017054,
     "broad_yoy_pct": null,
-    "volatility_pct": 3.4012139086988067,
+    "volatility_pct": 3.407796150432267,
     "turnover_usd": null
    },
    {
@@ -343,7 +365,7 @@
     "usd_m3": 245.52318731926744,
     "broad_usd": 245.52318731926744,
     "broad_yoy_pct": null,
-    "volatility_pct": 8.355717650013075,
+    "volatility_pct": 8.371870210207128,
     "turnover_usd": null
    },
    {
@@ -442,9 +464,9 @@
     "broad_usd": null
    }
   ],
-  "total_broad_usd_b": 100125.38043953059,
-  "n_resolved": 14,
-  "n_total": 19
+  "total_broad_usd_b": 123665.81303978933,
+  "n_resolved": 15,
+  "n_total": 20
  },
  "reserves_fx": {
   "rows": [
@@ -511,99 +533,99 @@
     "country": "United States",
     "flag": "🇺🇸",
     "tonnes": 8133,
-    "usd": 961704703538.1449
+    "usd": 960423467165.2194
    },
    {
     "country": "Germany",
     "flag": "🇩🇪",
     "tonnes": 3355,
-    "usd": 396719449203.30457
+    "usd": 396190917538.339
    },
    {
     "country": "Italy",
     "flag": "🇮🇹",
     "tonnes": 2452,
-    "usd": 289942202517.5865
+    "usd": 289555925425.9336
    },
    {
     "country": "France",
     "flag": "🇫🇷",
     "tonnes": 2437,
-    "usd": 288168494100.88025
+    "usd": 287784580042.0066
    },
    {
     "country": "China",
     "flag": "🇨🇳",
     "tonnes": 2313,
-    "usd": 273505837856.10837
+    "usd": 273141458201.54343
    },
    {
     "country": "Russia",
     "flag": "🇷🇺",
     "tonnes": 2299,
-    "usd": 271850376667.18243
+    "usd": 271488202509.87817
    },
    {
     "country": "Switzerland",
     "flag": "🇨🇭",
     "tonnes": 1040,
-    "usd": 122977116891.63539
+    "usd": 122813279952.27199
    },
    {
     "country": "India",
     "flag": "🇮🇳",
     "tonnes": 880,
-    "usd": 104057560446.7684
+    "usd": 103918929190.38399
    },
    {
     "country": "Japan",
     "flag": "🇯🇵",
     "tonnes": 846,
-    "usd": 100037154702.23418
+    "usd": 99903879653.48279
    },
    {
     "country": "Turkey",
     "flag": "🇹🇷",
     "tonnes": 635,
-    "usd": 75086989640.56584
+    "usd": 74986954586.243
    },
    {
     "country": "Netherlands",
     "flag": "🇳🇱",
     "tonnes": 612,
-    "usd": 72367303401.61621
+    "usd": 72270891664.2216
    },
    {
     "country": "Poland",
     "flag": "🇵🇱",
     "tonnes": 582,
-    "usd": 68819886568.20364
+    "usd": 68728200896.36758
    },
    {
     "country": "Taiwan",
     "flag": "🇹🇼",
     "tonnes": 424,
-    "usd": 50136824578.89751
+    "usd": 50070029519.0032
    },
    {
     "country": "Uzbekistan",
     "flag": "🇺🇿",
     "tonnes": 416,
-    "usd": 49190846756.65416
+    "usd": 49125311980.9088
    },
    {
     "country": "Portugal",
     "flag": "🇵🇹",
     "tonnes": 383,
-    "usd": 45288688239.900345
+    "usd": 45228352136.269394
    }
   ],
   "total_tonnes": 26807,
-  "total_usd": 3169853435109.6826,
+  "total_usd": 3165630380462.0723,
   "world_official_tonnes_estimate": 36600,
-  "price_usd_oz": 3677.89990234375,
-  "price_as_of": "2026-12-20 21:41 UTC",
-  "world_market_value_usd": 25572736715932.24,
+  "price_usd_oz": 3673.0,
+  "price_as_of": "2026-12-21 04:07 UTC",
+  "world_market_value_usd": 25538667296998.176,
   "source_note": "World Gold Council, compiled from IMF International Financial Statistics reporting; most recent WGC compilation as of early 2026 (Q4 2025 / Q1 2026 reporting round, per-country update cadence varies — several countries report only quarterly or annually). Tonnages are official-sector holdings only — they exclude private and unofficial holdings entirely."
  },
  "debt_gdp": {
@@ -1981,26 +2003,26 @@
   "world_debt_usd_b": 120669.37616820235
  },
  "bitcoin": {
-  "price_usd": 46345.83984375,
-  "market_cap_usd": 932850223020.9961,
+  "price_usd": 45554.28125,
+  "market_cap_usd": 916922267285.1562,
   "btc_rank": 16,
-  "volatility_pct": 40.89905970683426,
-  "turnover_usd": 14633610840.408085,
-  "broad_yoy_pct": 0.8165853331362615,
+  "volatility_pct": 40.913728843371985,
+  "turnover_usd": 18272332533.773865,
+  "broad_yoy_pct": 0.8165812761993478,
   "lineup": [
    {
-    "label": "Broad money — 14 economies with live data",
-    "usd": 100125380439530.6,
-    "note": "The 14 economies on the Money Supply page with a real, current figure today — a genuine floor under the true global figure, not the whole world's money supply."
+    "label": "Broad money — 15 economies with live data",
+    "usd": 123665813039789.33,
+    "note": "The 15 economies on the Money Supply page with a real, current figure today — a genuine floor under the true global figure, not the whole world's money supply."
    },
    {
     "label": "Gold — all above-ground supply",
-    "usd": 25572736715932.24,
+    "usd": 25538667296998.176,
     "note": "Every ounce ever mined, at today's price — not just central-bank reserves, and deliberately NOT added into the money-supply bar above it."
    },
    {
     "label": "Bitcoin — total market cap",
-    "usd": 932850223020.9961,
+    "usd": 916922267285.1562,
     "note": "21 million coins, fixed by consensus rule — the fixed point this whole lineup is measured against."
    }
   ]
