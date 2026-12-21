@@ -80381,3 +80381,31 @@ try:
 except KeyError:
     pass
 
+
+
+# --- Job 26 ---
+
+def _J26(es, v, t=None):
+    return '<a href="job-26.%shtml#v26-%d">%s</a>' % ('es.' if es else '', v, t or 'Job 26:%d' % v)
+
+_dict155_en('tala', old='(Job 26:7, not yet on these pages)', new='(' + _J26(False, 7) + ', now on these pages)')
+_dict155_es('tala', old='(Job 26:7, todavía no en estas páginas)', new='(' + _J26(True, 7) + ', ya en estas páginas)')
+_dict155_en('shemets', old='something wholly inadequate (not yet on these pages)', new='something wholly inadequate (' + _J26(False, 14, 'now on these pages') + ')')
+_dict155_es('shemets', old='algo del todo insuficiente (todav&iacute;a no en estas p&aacute;ginas)', new='algo del todo insuficiente (' + _J26(True, 14, 'ya en estas p&aacute;ginas') + ')')
+for _slug, _v, _en, _es in (
+    ('tushiyyah', 3, 'Job says, with sarcasm, that Bildad has made &lsquo;practical wisdom&rsquo; known in abundance', 'Job dice con sarcasmo que Bildad ha dado a conocer &laquo;la sabidur&iacute;a pr&aacute;ctica&raquo; en abundancia'),
+    ('rephaim-shades', 5, 'the shades tremble beneath the waters', 'las sombras se estremecen debajo de las aguas'),
+    ('sheol', 6, '&lsquo;Sheol is naked before him&rsquo;', '&laquo;el Seol est&aacute; desnudo delante de &eacute;l&raquo;'),
+    ('tohu', 7, 'God &lsquo;stretches out the north over emptiness&rsquo;', 'Dios &laquo;extiende el norte sobre el vac&iacute;o&raquo;'),
+    ('tachlit', 10, 'the farthest edge of light with darkness', 'el &uacute;ltimo conf&iacute;n de la luz con la oscuridad'),
+    ('nachash', 13, 'his hand pierced &lsquo;the fleeing serpent&rsquo;', 'su mano traspas&oacute; &laquo;la serpiente huidiza&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _J26(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J26(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHAPTER_ART["job26"] = [dict(CHAPTER_ART["isa27"][0],
+    note="Dor&eacute; made this for Isaiah 27:1, the other verse with the &lsquo;fleeing serpent&rsquo; of verse 13. The human figure with the sword is the artist&rsquo;s choice.",
+    note_es="Dor&eacute; lo hizo para Isa&iacute;as 27:1, el otro vers&iacute;culo con la &laquo;serpiente huidiza&raquo; del vers&iacute;culo 13. La figura humana con la espada es elecci&oacute;n del artista.")]
+CHRON_CHAPTERS["job26"] = dict(era='patriarchs',
+    when='Job answers Bildad&rsquo;s last speech: how you have helped the powerless. The shades tremble, Sheol lies open, God hangs the earth on nothing and shatters Rahab, and these are only the edges of his ways.',
+    clock='Undated. The book gives no date and names no king; this is Job&rsquo;s reply in the third round of speeches.')
