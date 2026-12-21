@@ -80475,3 +80475,30 @@ CHAPTER_ART["job29"] = [dict(CHAPTER_ART["ezek14"][0],
 CHRON_CHAPTERS["job29"] = dict(era='patriarchs',
     when='Job looks back: the months when God watched over him, the gate where young and old gave way to him, the poor and the widow he served, and the confidence that he would die in his nest. It opens his closing speech, which runs to the end of chapter 31.',
     clock='Undated. The book gives no date and names no king; this is the opening of Job&rsquo;s closing speech, after the three friends have stopped.')
+
+
+# --- Job 30 ---
+
+def _J30(es, v, t=None):
+    return '<a href="job-30.%shtml#v30-%d">%s</a>' % ('es.' if es else '', v, t or 'Job 30:%d' % v)
+
+for _slug, _v, _en, _es in (
+    ('shoah', 3, 'the outcasts gnaw the dry ground in &lsquo;the ruin and the waste&rsquo;', 'los desechados roen la tierra seca en &laquo;la ruina y la desolaci&oacute;n&raquo;'),
+    ('ugav', 31, '<em>ve&rsquo;ugavi</em>, &lsquo;and my pipe&rsquo;, turned to the sound of weeping', '<em>ve&rsquo;ugavi</em>, &laquo;y mi flauta&raquo;, vuelta voz de llanto'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _J30(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J30(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_dict155_en('rotem', old='Job 30:4 (not yet on these pages)', new=_J30(False, 4, 'Job 30:4') + ' (now on these pages)')
+_dict155_es('rotem', old='Job 30:4 (todavía no en estas páginas)', new=_J30(True, 4, 'Job 30:4') + ' (ya en estas páginas)')
+_dict155_en('yaanah', old='Job 30:29 (not yet on these pages)', new=_J30(False, 29, 'Job 30:29') + ' (now on these pages)')
+_dict155_es('yaanah', old='Job 30:29 (todavía no en estas páginas)', new=_J30(True, 29, 'Job 30:29') + ' (ya en estas páginas)')
+_dict155_en('kelach', old='Job 30:2, where Job says vigor has perished in the men who mock him (not yet on these pages)', new=_J30(False, 2, 'Job 30:2') + ', where Job says vigor has perished in the men who mock him (now on these pages)')
+_dict155_es('kelach', old='Job 30:2, donde Job dice que el vigor se ha perdido en los hombres que se burlan de &eacute;l (todav&iacute;a no en estas p&aacute;ginas)', new=_J30(True, 2, 'Job 30:2') + ', donde Job dice que el vigor se ha perdido en los hombres que se burlan de él (ya en estas páginas)')
+
+CHAPTER_ART["job30"] = [dict(CHAPTER_ART["job2"][0],
+    note="Georges de La Tour&rsquo;s Job mocked by his wife, a woman holding a candle bends over the seated man. It is a picture of the first mockery in the book, from Job 2:9, not of a line of this chapter; the mockers of this chapter are the young men of verses 1&ndash;15.",
+    note_es="El Job burlado por su esposa de Georges de La Tour, una mujer con una vela se inclina sobre el hombre sentado. Es una imagen de la primera burla del libro, de Job 2:9, no de una l&iacute;nea de este cap&iacute;tulo; los que se burlan en este cap&iacute;tulo son los jóvenes de los vers&iacute;culos 1&ndash;15.")]
+CHRON_CHAPTERS["job30"] = dict(era='patriarchs',
+    when='Job turns from the months of old to the present: men younger than he laugh at him and make a song of him, terrors are turned upon him, God does not answer, and his lyre has become mourning. It is the second part of his closing speech.',
+    clock='Undated. The book gives no date and names no king; this is the middle of Job&rsquo;s closing speech, chapters 29 to 31.')
