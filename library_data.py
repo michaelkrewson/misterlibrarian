@@ -81340,3 +81340,41 @@ CHRON_CHAPTERS["neh6"] = dict(era="return",
     when="Jerusalem, as the wall is finished: Sanballat and Geshem ask Nehemiah to meet them at Ono, an open letter accuses him of planning to be king, a hired prophet tries to frighten him into the temple, and the wall is completed on the twenty-fifth of Elul.",
     clock="Dated by the chapter itself only at its end: the wall is finished on the twenty-fifth of Elul, in fifty-two days (verse 15). The book dates Nehemiah&rsquo;s arrival to the twentieth year of Artaxerxes (2:1), so the finishing falls within the same year. Dates in years BC come from sources outside the Bible that are not checked here.")
 ART_SKIPPED['neh6'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of Nehemiah refusing to come down to Ono, of Nehemiah and the false prophet Shemaiah in the temple, and of the finishing of the wall of Jerusalem, in English and Dutch; the hits were scanned books and sermons and no painting or print of these verses turned up. No image is recorded.")
+
+
+# --- Nehemiah 7 ---
+
+CHRON_CHAPTERS["neh7"] = dict(era="return",
+    when="Jerusalem, after the wall and the doors: Nehemiah puts Hanani and Hananiah in charge, sets the hours of the gates and the watches, and finds the register of those who came up first, with the gifts for the work and the settling of Israel in its cities.",
+    clock="Dated by the chapter itself only at its end: the seventh month is coming and the sons of Israel are in their cities (verse 73). The register belongs to the first return with Zerubbabel (verse 7), and the book does not date its writing. Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['neh7'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of the register of those who returned from Babylon, of Nehemiah appointing Hanani and Hananiah over Jerusalem, and of the gates of Jerusalem and their watchmen, in English; the hits were scanned books and periodicals and no painting or print of these verses turned up. No image is recorded.")
+def _N7(es, v, t=None):
+    return '<a href="nehemiah-7.%shtml#v7-%d">%s</a>' % ('es.' if es else '', v, t or '%s 7:%d' % ('Nehem&iacute;as' if es else 'Nehemiah', v))
+
+def _N3(es, v):
+    return '<a href="nehemiah-3.%shtml#v3-%d">%s 3:%d</a>' % ('es.' if es else '', v, 'Nehem&iacute;as' if es else 'Nehemiah', v)
+
+def _sub7(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub7('and Nehemiah 7:65 defer', _N7(False, 65) + ' (now on these pages) defer')
+_sub7('y Nehem&iacute;as 7:65 aplazan', _N7(True, 65) + ' (ya en estas p&aacute;ginas) aplazan')
+_sub7('Nehemiah 7:65 and 7:69 in the Hebrew numbering (not yet on these pages)', _N7(False, 65) + ' and ' + _N7(False, 70, '7:70') + ' (now on these pages; the second is 7:69 in the Hebrew numbering)')
+_sub7('Nehem&iacute;as 7:65 y 7:69 en la numeraci&oacute;n hebrea (todav&iacute;a no en estas p&aacute;ginas)', _N7(True, 65) + ' y ' + _N7(True, 70, '7:70') + ' (ya en estas p&aacute;ginas; el segundo es 7:69 en la numeraci&oacute;n hebrea)')
+_sub7('Nehemiah 7:69&#8211;71 in the Hebrew numbering (not yet on these pages)', _N7(False, 70, 'Nehemiah 7:70&#8211;72') + ' (now on these pages; 7:69&#8211;71 in the Hebrew numbering)')
+_sub7('Nehem&#237;as 7:69&#8211;71 en la numeraci&#243;n hebrea (todav&#237;a no en estas p&#225;ginas)', _N7(True, 70, 'Nehem&iacute;as 7:70&#8211;72') + ' (ya en estas p&aacute;ginas; 7:69&#8211;71 en la numeraci&oacute;n hebrea)')
+_sub7('Nehemiah 7:29, not yet on these pages;', _N7(False, 29) + ', now on these pages;')
+_sub7('Nehem&iacute;as 7:29, todav&iacute;a no en estas p&aacute;ginas;', _N7(True, 29) + ', ya en estas p&aacute;ginas;')
+_sub7('and Nehemiah 7:43, 9:4, 9:5,', _N7(False, 43) + ' (now on these pages), and Nehemiah 9:4, 9:5,')
+_sub7('y Nehem&iacute;as 7:43, 9:4, 9:5,', _N7(True, 43) + ' (ya en estas p&aacute;ginas), y Nehem&iacute;as 9:4, 9:5,')
+_sub7('Nehemiah 3:4, 3:21 and 7:63 (none of these yet on these pages), and ', 'not yet on these pages; ' + _N3(False, 4) + ', ' + _N3(False, 21) + ' and ' + _N7(False, 63) + ' (now on these pages); and ')
+_sub7('Nehem&iacute;as 3:4, 3:21 y 7:63 (ninguno de estos todav&iacute;a en estas p&aacute;ginas), y ', 'todav&iacute;a no en estas p&aacute;ginas; ' + _N3(True, 4) + ', ' + _N3(True, 21) + ' y ' + _N7(True, 63) + ' (ya en estas p&aacute;ginas); y ')
+
