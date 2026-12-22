@@ -81616,3 +81616,24 @@ CHAPTER_ART["2kgs13"] = [dict(
 CHRON_CHAPTERS["2kgs13"] = dict(era='monarchy',
     when='Jehoahaz son of Jehu reigns seventeen years in Samaria under Hazael and Ben-hadad of Aram, his son Jehoash reigns sixteen years, Elisha dies after the arrows, a man thrown into his grave comes to life, and Jehoash strikes Ben-hadad three times and takes back the cities.',
     clock='Jehoahaz begins in the twenty-third year of Joash of Judah and Jehoash in his thirty-seventh, so Jehoahaz&rsquo;s seventeen years run to the thirty-ninth year or so of Joash of Judah by the book&rsquo;s own figures; no year is given for Elisha&rsquo;s death except that it falls in the reign of Jehoash.')
+
+
+# --- 2 Kings 14 ---
+
+def _sub14(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+_sub14('(2 Kings 14:11&ndash;13), and the Philistines take it in the days of Ahaz (2 Chronicles 28:18; both not yet on these pages)', '(<a href="2-kings-14.html#v14-11">2 Kings 14:11&ndash;13</a>, now on these pages), and the Philistines take it in the days of Ahaz (2 Chronicles 28:18, not yet on these pages)')
+_sub14('(2 Reyes 14:11&ndash;13), y los filisteos la toman en los d\u00edas de Acaz (2 Cr\u00f3nicas 28:18; los dos todav\u00eda no en estas p\u00e1ginas)', '(<a href="2-kings-14.es.html#v14-11">2 Reyes 14:11&ndash;13</a>, ya en estas p\u00e1ginas), y los filisteos la toman en los d\u00edas de Acaz (2 Cr\u00f3nicas 28:18, todav\u00eda no en estas p\u00e1ginas)')
+_sub14('2 Reyes 14:25 (todav\u00eda no en estas p\u00e1ginas) nombra a Jon\u00e1s hijo de Amitay', '<a href="2-kings-14.es.html#v14-25">2 Reyes 14:25</a> (ya en estas p\u00e1ginas) nombra a Jon\u00e1s hijo de Amitay')
+CHRON_CHAPTERS["2kgs14"] = dict(era='monarchy',
+    when='Amaziah of Judah reigns twenty-nine years, strikes Edom, is beaten by Jehoash of Israel at Beth-shemesh and killed at Lachish; Jeroboam son of Joash reigns forty-one years in Samaria and brings back Israel&rsquo;s border by the word of Jonah son of Amittai.',
+    clock='Amaziah begins in the second year of Joash of Israel and Jeroboam in the fifteenth year of Amaziah; Amaziah lives fifteen years after Jehoash of Israel dies. These are the chapter&rsquo;s own figures and are not reconciled here with dates in years BC.')
+ART_SKIPPED['2kgs14'] = ("A Wikimedia Commons search on 2026-12-22 for Amaziah, Jehoash and the thistle and cedar found only Rijksmuseum portrait prints of the kings of Judah and no picture of a scene from this chapter; no image is recorded.")
