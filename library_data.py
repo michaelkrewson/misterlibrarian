@@ -81589,3 +81589,11 @@ _sub9('there and Esther 9:24 (not yet on these pages)', 'there and ' + _E9(False
 _sub9('and Esther 9:10 (not yet on these pages)', 'and ' + _E9(False, 10) + ' (now on these pages)')
 _sub9('ese y Ester 9:24 (todav\u00eda no en estas p\u00e1ginas)', 'ese y ' + _E9(True, 24) + ' (ya en estas p\u00e1ginas)')
 _sub9('y Ester 9:10 (todav\u00eda no en estas p\u00e1ginas)', 'y ' + _E9(True, 10) + ' (ya en estas p\u00e1ginas)')
+
+
+# --- Esther 10 ---
+
+CHRON_CHAPTERS["est10"] = dict(era='return',
+    when="The king&rsquo;s empire, from the land to the isles of the sea: Ahasuerus lays a tribute, and the book closes on Mordecai the Jew, second to the king, great among the Jews and seeking the good of his people.",
+    clock="The chapter has no date of its own; it follows the second letter of Purim and looks back over the reign. The king is named Ahasuerus; dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['est10'] = ("A Wikimedia Commons search was not repeated for this three-verse chapter after the 2026-12-22 searches for Esther 8 and 9 returned only scanned books and an error; no image is recorded.")
