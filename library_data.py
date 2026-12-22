@@ -82165,3 +82165,56 @@ _sub5(['Oseas 5:14 (todavía no en estas páginas)', 'Oseas 5:14 (todav&iacute;a
 _sub5(['Hosea 5:13 (not yet on these pages)'], _a(0, 13, 'Hosea 5:13') + ' (now on these pages)')
 _sub5(['Oseas 5:13 (todavía no en estas páginas)', 'Oseas 5:13 (todav&iacute;a no en estas p&aacute;ginas)'], _a(1, 13, 'Oseas 5:13') + ' (ya en estas páginas)')
 ART_SKIPPED['hos5'] = ("No art was searched for on 2026-12-22 for this chapter; no image of the alarm in Gibeah or of the lion was looked for, and none is recorded.")
+
+
+# --- Hosea 8 ---
+
+import re as _re
+def _H8(es, v, t=None):
+    return '<a href="hosea-8.%shtml#v8-%d">%s</a>' % ('es.' if es else '', v, t or ('Oseas 8:%d' % v if es else 'Hosea 8:%d' % v))
+
+_RX = [
+ (_re.compile(r'(Hosea 8(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(Hosea 8(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(Hosea 8(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(Oseas 8(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(Oseas 8(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(Oseas 8(?::(\d+))?(?:(?:–|&ndash;)\d+)?), todav(?:í|&iacute;|&#237;)a no en estas p(?:á|&aacute;|&#225;)ginas;'), True, '%s, ya en estas p&aacute;ginas;'),
+]
+def _fix8(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _H8(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if 'Hosea 8' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fix8(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if 'Oseas 8' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fix8(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if 'Hosea 8' in _e.get('desc', ''):
+        _e['desc'] = _fix8(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if 'Oseas 8' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fix8(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['hos8'] = ("No art was searched for on 2026-12-22 for this chapter; no image of the calf of Samaria, the horn or the wild donkey was looked for, and none is recorded.")
+CHRON_CHAPTERS["hos8"] = dict(era='monarchy',
+    when='A horn is put to the prophet’s mouth: Israel has crossed the covenant, made kings Jehovah did not know and a calf that a craftsman made; they sow the wind and reap the whirlwind, hire lovers in Assyria, multiply altars for sinning, and fire is sent into the citadels.',
+    clock='Undated by the chapter itself; the book opens with the kings of Judah and Jeroboam of Israel (Hosea 1:1), and nothing inside this chapter fixes the year.')
+for _slug, _v, _en, _es in (
+    ('nesher', 1, '<em>kannesher al-beit Yehovah</em>, &lsquo;like an eagle against the house of Jehovah&rsquo;', '<em>kannesher al-beit Yehovah</em>, &laquo;como &aacute;guila contra la casa de Jehov&aacute;&raquo;'),
+    ('shofar', 1, '<em>el-chikkekha shofar</em>, &lsquo;to your palate a horn&rsquo;, the alarm put to the prophet&rsquo;s mouth', '<em>el-chikkekha shofar</em>, &laquo;a tu paladar un cuerno&raquo;, la alarma puesta en la boca del profeta'),
+    ('torah', 12, '<em>ribbei torati</em>, &lsquo;the multitude of my law&rsquo;, counted as strange', '<em>ribbei torati</em>, &laquo;la multitud de mi ley&raquo;, contada como extra&ntilde;a'),
+    ('zanach', 3, '<em>zanach Yisra&rsquo;el tov</em>, &lsquo;Israel has cast off what is good&rsquo;, and again of the calf in verse 5', '<em>zanach Yisra&rsquo;el tov</em>, &laquo;Israel ha desechado lo bueno&raquo;, y otra vez del becerro en el vers&iacute;culo 5'),
+    ('egel', 5, '<em>zanach eglekh Shomron</em>, &lsquo;your calf, Samaria, has been cast off&rsquo;', '<em>zanach eglekh Shomron</em>, &laquo;tu becerro, Samaria, ha sido desechado&raquo;'),
+    ('charash', 6, '<em>charash asahu</em>, &lsquo;a craftsman made it&rsquo;, said of the calf of Samaria', '<em>charash asahu</em>, &laquo;un artesano lo hizo&raquo;, dicho del becerro de Samaria'),
+    ('ruach', 7, '<em>ki ruach yizra&rsquo;u</em>, &lsquo;for they sow the wind&rsquo;', '<em>ki ruach yizra&rsquo;u</em>, &laquo;porque siembran viento&raquo;'),
+    ('pere', 9, '<em>pere boded lo</em>, &lsquo;a wild donkey alone by itself&rsquo;, said of Ephraim', '<em>pere boded lo</em>, &laquo;un asno salvaje solo por s&iacute; mismo&raquo;, dicho de Efra&iacute;n'),
+    ('mizbeach', 11, '<em>hirbah Efrayim mizbechot lachato</em>, &lsquo;Ephraim has multiplied altars for sinning&rsquo;', '<em>hirbah Efrayim mizbechot lachato</em>, &laquo;Efra&iacute;n ha multiplicado altares para pecar&raquo;'),
+    ('zar', 12, '<em>kemo-zar nechshavu</em>, &lsquo;like something strange they are counted&rsquo;, said of the law', '<em>kemo-zar nechshavu</em>, &laquo;como algo extra&ntilde;o son contadas&raquo;, dicho de la ley'),
+    ('avon', 13, '<em>attah yizkor avonam</em>, &lsquo;now he will remember their iniquity&rsquo;', '<em>attah yizkor avonam</em>, &laquo;ahora recordar&aacute; su iniquidad&raquo;'),
+    ('hekhal', 14, '<em>vayyiven heikhalot</em>, &lsquo;and built palaces&rsquo;, or temples', '<em>vayyiven heikhalot</em>, &laquo;y edific&oacute; palacios&raquo;, o templos'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _H8(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _H8(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
