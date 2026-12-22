@@ -81442,3 +81442,36 @@ _sub10('y Nehem&iacute;as 3:18, 3:24 y 10:9 (10:10 en la numeraci&oacute;n hebre
 _sub10('and then Nehemiah 10:38 and', 'and then ' + _N10(False, 37) + ' (10:38 in the Hebrew numbering) and')
 _sub10('y luego Nehem\u00edas 10:38 y', 'y luego ' + _N10(True, 37) + ' (10:38 en la numeraci\u00f3n hebrea) y')
 
+
+
+# --- Nehemiah 11 ---
+
+CHRON_CHAPTERS["neh11"] = dict(era="return",
+    when="Jerusalem and the towns of Judah and Benjamin: the princes already live in Jerusalem, the rest of the people cast lots to bring one in ten, and the heads, priests, Levites, gatekeepers and Nethinim are listed with the towns where the rest of Israel lives.",
+    clock="The chapter gives no date of its own; it follows the covenant sealed in chapter 10. The book dates Nehemiah&rsquo;s arrival to the twentieth year of Artaxerxes (2:1). Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['neh11'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of the casting of lots for Jerusalem in Nehemiah 11 and of the resettlement of Jerusalem, in English; the hits were scanned books and periodicals and no painting or print of these verses turned up. No image is recorded.")
+def _N11(es, v, t=None):
+    return '<a href="nehemiah-11.%shtml#v11-%d">%s</a>' % ('es.' if es else '', v, t or '%s 11:%d' % ('Nehem&iacute;as' if es else 'Nehemiah', v))
+
+def _sub11(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub11('lowland towns (Joshua 15:35) and among the villages resettled after the exile (Nehemiah 11:29), neither yet on these pages.', 'lowland towns (<a href="joshua-15.html#v15-35">Joshua 15:35</a>) and among the villages resettled after the exile (' + _N11(False, 29) + '), both now on these pages.')
+_sub11('ciudades de la Sefel\u00e1 de Jud\u00e1 (Josu\u00e9 15:35) y entre las aldeas repobladas despu\u00e9s del exilio (Nehem\u00edas 11:29), ninguno todav\u00eda en estas p\u00e1ginas.', 'ciudades de la Sefel\u00e1 de Jud\u00e1 (<a href="joshua-15.es.html#v15-35">Josu\u00e9 15:35</a>) y entre las aldeas repobladas despu\u00e9s del exilio (' + _N11(True, 29) + '), ambos ya en estas p\u00e1ginas.')
+_sub11('Nehemiah 11:29; both not yet on these pages)', _N11(False, 29) + ', now on these pages; 2 Chronicles 11:10 is not yet)')
+_sub11('Nehem\u00edas 11:29; los dos todav\u00eda no en estas p\u00e1ginas)', _N11(True, 29) + ', ya en estas p\u00e1ginas; 2 Cr\u00f3nicas 11:10 todav\u00eda no)')
+_sub11('resettled after the exile (Nehemiah 11:31, not yet on these pages)', 'resettled after the exile (' + _N11(False, 31) + ', now on these pages)')
+_sub11('se repuebla despu\u00e9s del exilio (Nehem\u00edas 11:31, todav\u00eda no en estas p\u00e1ginas)', 'se repuebla despu\u00e9s del exilio (' + _N11(True, 31) + ', ya en estas p\u00e1ginas)')
+_sub11('as Jekabzeel, Nehemiah 11:25 (the last two not yet on these pages)', 'as Jekabzeel, ' + _N11(False, 25) + ' (now on these pages; 1 Chronicles 11:22 is not yet)')
+_sub11('como Jecabseel, Nehem\u00edas 11:25 (los dos \u00faltimos todav\u00eda no en estas p\u00e1ginas)', 'como Jecabseel, ' + _N11(True, 25) + ' (ya en estas p\u00e1ginas; 1 Cr\u00f3nicas 11:22 todav\u00eda no)')
+_sub11('and 11:21 and 2 Chronicles 27:3 and 33:14 (those three not yet on these pages)', 'and ' + _N11(False, 21, '11:21') + ' (now on these pages) and 2 Chronicles 27:3 and 33:14 (those two not yet on these pages)')
+_sub11('y 11:21 y 2 Cr&oacute;nicas 27:3 y 33:14 (esos tres todav&iacute;a no en estas p&aacute;ginas)', 'y ' + _N11(True, 21, '11:21') + ' (ya en estas p&aacute;ginas) y 2 Cr&oacute;nicas 27:3 y 33:14 (esos dos todav&iacute;a no en estas p&aacute;ginas)')
+
