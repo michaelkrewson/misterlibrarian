@@ -80631,3 +80631,30 @@ CHRON_CHAPTERS["job34"] = dict(era='patriarchs',
     clock='Undated. The book gives no date and names no king; the speech follows the three friends and the first speech of Elihu.')
 
 ART_SKIPPED["job34"] = "Searched Wikimedia Commons for Blake's Job plates and for paintings of Elihu; the plate of Elihu is already on Job 32, and nothing fits a speech of argument with no scene to draw."
+
+
+# --- Job 35 ---
+
+def _J35(es, v, t=None):
+    return '<a href="job-35.%shtml#v35-%d">%s</a>' % ('es.' if es else '', v, t or 'Job 35:%d' % v)
+
+for _slug, _v, _en, _es in (
+    ('tsedeq', 2, '<em>tsidqi me&rsquo;El</em>, &lsquo;my righteousness is more than God&rsquo;s&rsquo;, the sentence Elihu puts in Job&rsquo;s mouth', '<em>tsidqi me&rsquo;El</em>, &laquo;mi justicia es m&aacute;s que la de Dios&raquo;, la frase que Eli&uacute; pone en boca de Job'),
+    ('pesha', 6, '<em>pesha&rsquo;ekha</em>, &lsquo;your transgressions&rsquo;, which Elihu says cannot touch God', '<em>pesha&rsquo;ekha</em>, &laquo;tus transgresiones&raquo;, que Eli&uacute; dice que no pueden tocar a Dios'),
+    ('ben-adam', 8, '<em>uleven-adam tsidqatekha</em>, &lsquo;and your righteousness for a son of man&rsquo;', '<em>uleven-adam tsidqatekha</em>, &laquo;y tu justicia para un hijo de hombre&raquo;'),
+    ('ashaq', 9, '<em>ashuqim</em>, &lsquo;oppressions&rsquo;, from which the wronged cry out', '<em>ashuqim</em>, &laquo;opresiones&raquo;, de las que claman los agraviados'),
+    ('zeroa', 9, '<em>mizro&rsquo;a rabbim</em>, &lsquo;from the arm of the many&rsquo;', '<em>mizro&rsquo;a rabbim</em>, &laquo;del brazo de los muchos&raquo;'),
+    ('behemah', 11, '<em>behemot arets</em>, &lsquo;beasts of the earth&rsquo;, from which God teaches us more', '<em>behemot arets</em>, &laquo;bestias de la tierra&raquo;, de las que Dios nos ense&ntilde;a m&aacute;s'),
+    ('gaon', 12, '<em>ge&rsquo;on ra&rsquo;im</em>, &lsquo;the pride of the wicked&rsquo;, the reason Elihu gives for God&rsquo;s not answering', '<em>ge&rsquo;on ra&rsquo;im</em>, &laquo;el orgullo de los malvados&raquo;, la raz&oacute;n que Eli&uacute; da de que Dios no responda'),
+    ('shav', 13, '<em>akh-shav lo-yishma El</em>, &lsquo;surely God does not hear emptiness&rsquo;', '<em>akh-shav lo-yishma El</em>, &laquo;ciertamente Dios no oye la vacuidad&raquo;'),
+    ('chul', 14, '<em>techolel lo</em>, &lsquo;you must wait for him&rsquo;, said of Job&rsquo;s case', '<em>techolel lo</em>, &laquo;debes esperarlo&raquo;, dicho del caso de Job'),
+    ('hevel', 16, '<em>hevel yiftseh fihu</em>, &lsquo;he opens his mouth wide for vapor&rsquo;', '<em>hevel yiftseh fihu</em>, &laquo;abre ancha su boca por vapor&raquo;'),
+    ('daat', 16, '<em>bivli-da&rsquo;at</em>, &lsquo;without knowledge&rsquo;, the charge that closes the chapter', '<em>bivli-da&rsquo;at</em>, &laquo;sin conocimiento&raquo;, el cargo con que se cierra el cap&iacute;tulo'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _J35(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J35(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+ART_SKIPPED["job35"] = "No picture found that illustrates Elihu's second speech in particular, so the page carries none."
+CHRON_CHAPTERS["job35"] = dict(era='patriarchs',
+    when='Elihu argues that a person&rsquo;s sin or righteousness cannot reach God, that God does not hear an empty cry, and that Job speaks without knowledge.',
+    clock='Undated. The book gives no date and names no king; this is the second of Elihu&rsquo;s speeches, before God answers Job from the storm.')
