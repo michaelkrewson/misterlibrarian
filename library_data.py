@@ -82165,3 +82165,14 @@ _sub5(['Oseas 5:14 (todavía no en estas páginas)', 'Oseas 5:14 (todav&iacute;a
 _sub5(['Hosea 5:13 (not yet on these pages)'], _a(0, 13, 'Hosea 5:13') + ' (now on these pages)')
 _sub5(['Oseas 5:13 (todavía no en estas páginas)', 'Oseas 5:13 (todav&iacute;a no en estas p&aacute;ginas)'], _a(1, 13, 'Oseas 5:13') + ' (ya en estas páginas)')
 ART_SKIPPED['hos5'] = ("No art was searched for on 2026-12-22 for this chapter; no image of the alarm in Gibeah or of the lion was looked for, and none is recorded.")
+
+
+# --- Hosea 7 ---
+
+CHRON_CHAPTERS["hos7"] = dict(era='monarchy',
+    when='Jehovah would heal Israel and the guilt of Ephraim and Samaria is uncovered; the court, the oven, the cake not turned and the dove calling to Egypt and Assyria; a net is spread over them, and they wail on their beds and are like a deceitful bow.',
+    clock='Undated in the chapter. The book&rsquo;s heading (Hosea 1:1) dates Hosea by four kings of Judah and by Jeroboam II of Israel, and this chapter names no king, so it cannot be placed more narrowly than the book&rsquo;s span; verse 11 names Egypt and Assyria, which the chapter&rsquo;s Hebrew gives no year for. Dates in years BC come from sources outside the Bible that are not checked here.')
+ART_SKIPPED['hos7'] = ("No art was searched for on 2026-12-22 for this chapter; no image of the oven, the cake or the net was looked for, and none is recorded.")
+
+_dict155_en('rapha', old='Hosea 7:1 (not yet on these pages)', new='<a href="hosea-7.html#v7-1">Hosea 7:1</a> (now on these pages)')
+_dict155_es('rapha', old='Oseas 7:1 (todav&iacute;a no en estas p&aacute;ginas)', new='<a href="hosea-7.es.html#v7-1">Oseas 7:1</a> (ya en estas páginas)')
