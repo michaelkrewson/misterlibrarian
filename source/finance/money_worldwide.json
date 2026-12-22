@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 01:19 UTC",
+ "generated": "2026-12-22 08:09 UTC",
  "fx": {
   "base": "USD",
   "date": "2026-12-21",
@@ -60,6 +60,29 @@
     "source": "Federal Reserve H.6 (via FRED, billions of dollars)"
    },
    {
+    "area": "Euro area",
+    "flag": "🇪🇺",
+    "currency": "EUR",
+    "m0": 3967.8,
+    "m0_label": "Base money (ECB weekly statement, hand-curated)",
+    "m0_date": "2026-09-04",
+    "m1": 11338.170301124439,
+    "m1_date": "2026-10",
+    "m2": 16500.843889782842,
+    "m2_date": "2026-10",
+    "m3": 17732.466623364173,
+    "m3_date": "2026-10",
+    "usd_m0": 4248.316327076887,
+    "usd_m1": 12139.758558759317,
+    "usd_m2": 17667.42388918578,
+    "usd_m3": 18986.120135940313,
+    "broad_usd": 18986.120135940313,
+    "broad_yoy_pct": 4.033554045253807,
+    "volatility_pct": 5.529173844453715,
+    "turnover_usd": 2774400000000.0,
+    "source": "European Central Bank BSI dataset (billions of euro → USD at today's rate)"
+   },
+   {
     "area": "Canada",
     "flag": "🇨🇦",
     "currency": "CAD",
@@ -117,11 +140,11 @@
     "m2": 7779.15191,
     "m2_date": "2026-09-01",
     "usd_m2": 1370.6549044137078,
-    "m3": null,
-    "m3_date": null,
-    "usd_m3": null,
-    "broad_usd": 1370.6549044137078,
-    "broad_yoy_pct": 9.593723047430135,
+    "m3": 14266.116876,
+    "m3_date": "2026-10-01",
+    "usd_m3": 2513.631728658268,
+    "broad_usd": 2513.631728658268,
+    "broad_yoy_pct": 8.686939895841505,
     "volatility_pct": 16.297739920966915,
     "turnover_usd": 86400000000.00002
    },
@@ -441,9 +464,9 @@
     "broad_usd": null
    }
   ],
-  "total_broad_usd_b": 104688.496275271,
-  "n_resolved": 14,
-  "n_total": 19
+  "total_broad_usd_b": 124817.59323545586,
+  "n_resolved": 15,
+  "n_total": 20
  },
  "reserves_fx": {
   "rows": [
@@ -510,99 +533,99 @@
     "country": "United States",
     "flag": "🇺🇸",
     "tonnes": 8133,
-    "usd": 949650420622.4668
+    "usd": 944446890079.6901
    },
    {
     "country": "Germany",
     "flag": "🇩🇪",
     "tonnes": 3355,
-    "usd": 391746853705.68994
+    "usd": 389600309383.66656
    },
    {
     "country": "Italy",
     "flag": "🇮🇹",
     "tonnes": 2452,
-    "usd": 286307983691.9081
+    "usd": 284739182893.8153
    },
    {
     "country": "France",
     "flag": "🇫🇷",
     "tonnes": 2437,
-    "usd": 284556507445.832
+    "usd": 282997303716.24304
    },
    {
     "country": "China",
     "flag": "🇨🇳",
     "tonnes": 2313,
-    "usd": 270077637144.9362
+    "usd": 268597769181.64557
    },
    {
     "country": "Russia",
     "flag": "🇷🇺",
     "tonnes": 2299,
-    "usd": 268442925981.93176
+    "usd": 266972015282.57803
    },
    {
     "country": "Switzerland",
     "flag": "🇨🇭",
     "tonnes": 1040,
-    "usd": 121435686394.61029
+    "usd": 120770289645.01138
    },
    {
     "country": "India",
     "flag": "🇮🇳",
     "tonnes": 880,
-    "usd": 102753273103.13179
+    "usd": 102190245084.2404
    },
    {
     "country": "Japan",
     "flag": "🇯🇵",
     "tonnes": 846,
-    "usd": 98783260278.69261
+    "usd": 98241985615.07657
    },
    {
     "country": "Turkey",
     "flag": "🇹🇷",
     "tonnes": 635,
-    "usd": 74145827750.55533
+    "usd": 73739551850.55984
    },
    {
     "country": "Netherlands",
     "flag": "🇳🇱",
     "tonnes": 612,
-    "usd": 71460230839.90529
+    "usd": 71068670444.94902
    },
    {
     "country": "Poland",
     "flag": "🇵🇱",
     "tonnes": 582,
-    "usd": 67957278347.75306
+    "usd": 67584912089.80444
    },
    {
     "country": "Taiwan",
     "flag": "🇹🇼",
     "tonnes": 424,
-    "usd": 49508395222.418045
+    "usd": 49237118086.043106
    },
    {
     "country": "Uzbekistan",
     "flag": "🇺🇿",
     "tonnes": 416,
-    "usd": 48574274557.84412
+    "usd": 48308115858.00456
    },
    {
     "country": "Portugal",
     "flag": "🇵🇹",
     "tonnes": 383,
-    "usd": 44721026816.47668
+    "usd": 44475981667.34554
    }
   ],
   "total_tonnes": 26807,
-  "total_usd": 3130121581904.152,
+  "total_usd": 3112970340878.6733,
   "world_official_tonnes_estimate": 36600,
-  "price_usd_oz": 3631.800048828125,
-  "price_as_of": "2026-12-22 01:09 UTC",
-  "world_market_value_usd": 25252200690509.996,
+  "price_usd_oz": 3611.89990234375,
+  "price_as_of": "2026-12-22 08:07 UTC",
+  "world_market_value_usd": 25113833355844.605,
   "source_note": "World Gold Council, compiled from IMF International Financial Statistics reporting; most recent WGC compilation as of early 2026 (Q4 2025 / Q1 2026 reporting round, per-country update cadence varies — several countries report only quarterly or annually). Tonnages are official-sector holdings only — they exclude private and unofficial holdings entirely."
  },
  "debt_gdp": {
@@ -1980,26 +2003,26 @@
   "world_debt_usd_b": 120669.37616820235
  },
  "bitcoin": {
-  "price_usd": 44785.03125,
-  "market_cap_usd": 901453542170.5078,
+  "price_usd": 44796.5390625,
+  "market_cap_usd": 901688396198.2097,
   "btc_rank": 16,
-  "volatility_pct": 40.96430459281413,
-  "turnover_usd": 22307493031.977127,
-  "broad_yoy_pct": 0.8165678378837424,
+  "volatility_pct": 40.964646889159525,
+  "turnover_usd": 23793133508.11524,
+  "broad_yoy_pct": 0.8165649222840443,
   "lineup": [
    {
-    "label": "Broad money — 14 economies with live data",
-    "usd": 104688496275271.0,
-    "note": "The 14 economies on the Money Supply page with a real, current figure today — a genuine floor under the true global figure, not the whole world's money supply."
+    "label": "Broad money — 15 economies with live data",
+    "usd": 124817593235455.86,
+    "note": "The 15 economies on the Money Supply page with a real, current figure today — a genuine floor under the true global figure, not the whole world's money supply."
    },
    {
     "label": "Gold — all above-ground supply",
-    "usd": 25252200690509.996,
+    "usd": 25113833355844.605,
     "note": "Every ounce ever mined, at today's price — not just central-bank reserves, and deliberately NOT added into the money-supply bar above it."
    },
    {
     "label": "Bitcoin — total market cap",
-    "usd": 901453542170.5078,
+    "usd": 901688396198.2097,
     "note": "21 million coins, fixed by consensus rule — the fixed point this whole lineup is measured against."
    }
   ]
