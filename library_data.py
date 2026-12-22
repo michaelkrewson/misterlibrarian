@@ -81048,3 +81048,36 @@ for _slug, _v, _en, _es in (
         _slug = 'shiqquts'
     _dict155_en(_slug, add=' &#11088; ' + _J13(False, _v) + ' (now on these pages): ' + _en + '.')
     _dict155_es(_slug, add=' &#11088; ' + _J13(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- Jeremiah 14 ---
+
+def _J14(es, v, t=None):
+    return '<a href="jeremiah-14.%shtml#v14-%d">%s</a>' % ('es.' if es else '', v, t or 'Jeremiah 14:%d' % v)
+
+for _slug, _v, _en, _es in (
+    ('miqveh', 8, '<em>miqveh yisrael</em>, &lsquo;hope of Israel&rsquo;, the title the prayer gives Jehovah before it asks why he is like a stranger', '<em>miqveh yisrael</em>, &laquo;esperanza de Israel&raquo;, el t&iacute;tulo que la oraci&oacute;n da a Jehov&aacute; antes de preguntar por qu&eacute; es como un forastero'),
+    ('qavah', 22, '<em>neqavveh lakh</em>, &lsquo;we wait for you&rsquo;, the root heard again from verses 8 and 19', '<em>neqavveh lakh</em>, &laquo;esperamos en ti&raquo;, la ra&iacute;z que se oye de nuevo desde los vers&iacute;culos 8 y 19'),
+    ('hevel', 22, '<em>havlei haggoyim</em>, &lsquo;the vapors of the nations&rsquo;, asked whether any of them can bring rain', '<em>havlei haggoyim</em>, &laquo;los vapores de las naciones&raquo;, de los que se pregunta si alguno puede hacer llover'),
+    ('sheqer', 14, '<em>chazon sheqer</em>, &lsquo;a false vision&rsquo;, first in the list of what the prophets prophesy in his name', '<em>chazon sheqer</em>, &laquo;una visi&oacute;n falsa&raquo;, la primera de la lista de lo que los profetas profetizan en su nombre'),
+    ('shalom', 13, '<em>shalom emet</em>, &lsquo;true peace&rsquo;, the promise the prophets quote and Jehovah says he did not send', '<em>shalom emet</em>, &laquo;paz verdadera&raquo;, la promesa que citan los profetas y que Jehov&aacute; dice que no envi&oacute;'),
+    ('qesem', 14, '<em>qesem</em>, &lsquo;divination&rsquo;, the second item in the list of verse 14', '<em>qesem</em>, &laquo;adivinaci&oacute;n&raquo;, el segundo elemento de la lista del vers&iacute;culo 14'),
+    ('elil', 14, '<em>elil</em>, &lsquo;a worthless thing&rsquo;, which the NIV prints as &lsquo;idolatries&rsquo;', '<em>elil</em>, &laquo;una cosa vana&raquo;, que la NVI imprime como &laquo;vanas&raquo; en una l&iacute;nea de adivinaciones'),
+    ('shem', 9, '<em>veshimkha aleinu nikra</em>, &lsquo;and your name is called over us&rsquo;', '<em>veshimkha aleinu nikra</em>, &laquo;y tu nombre es invocado sobre nosotros&raquo;'),
+    ('sakhar', 18, '<em>sakharu el-eretz</em>, &lsquo;have gone about to a land&rsquo;, said of the prophet and the priest', '<em>sakharu el-eretz</em>, &laquo;han andado por una tierra&raquo;, dicho del profeta y del sacerdote'),
+    ('paqad', 10, '<em>yifqod chatotam</em>, &lsquo;and visit their sins&rsquo;, the verb of the visitation in Jeremiah 11:23', '<em>yifqod chatotam</em>, &laquo;y visitar&aacute; sus pecados&raquo;, el verbo de la visita de Jerem&iacute;as 11:23'),
+    ('dimah', 17, '<em>terednah einai dim&rsquo;ah</em>, &lsquo;let my eyes run down with tears&rsquo;, night and day', '<em>terednah einai dim&rsquo;ah</em>, &laquo;que mis ojos derramen l&aacute;grimas&raquo;, noche y d&iacute;a'),
+    ('kisse', 21, '<em>kisse kevodekha</em>, &lsquo;the throne of your glory&rsquo;, which the prayer asks Jehovah not to dishonor', '<em>kisse kevodekha</em>, &laquo;el trono de tu gloria&raquo;, que la oraci&oacute;n pide a Jehov&aacute; que no deshonre'),
+    ('revivim', 22, '<em>magshimim</em>, &lsquo;cause rain&rsquo;, and <em>revivim</em>, &lsquo;showers&rsquo;, in the closing question', '<em>magshimim</em>, &laquo;hacen llover&raquo;, y <em>revivim</em>, &laquo;aguaceros&raquo;, en la pregunta final'),
+    ('rinnah', 12, '<em>rinnatam</em>, &lsquo;their ringing cry&rsquo;, the cry Jehovah says he is not hearing', '<em>rinnatam</em>, &laquo;su clamor&raquo;, el clamor que Jehov&aacute; dice que no est&aacute; oyendo'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _J14(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J14(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+CHAPTER_ART["jer14"] = [dict(CHAPTER_ART["jer9"][0],
+    note="Jeremiah 14:17. Chosen for the eyes that run down with tears night and day. Rembrandt paints the prophet after the fall of Jerusalem, with the city burning behind him, and this chapter is spoken in a drought, before it; the same painting stands at Jeremiah 9:1, where the weeping is also a wish. Nothing in it is a scene from this chapter.",
+    note_es="Jerem&iacute;as 14:17. Elegido por los ojos que derraman l&aacute;grimas noche y d&iacute;a. Rembrandt pinta al profeta despu&eacute;s de la ca&iacute;da de Jerusal&eacute;n, con la ciudad ardiendo tras &eacute;l, y este cap&iacute;tulo se dice en una sequ&iacute;a, antes de ella; el mismo cuadro est&aacute; en Jerem&iacute;as 9:1, donde el llanto es tambi&eacute;n un deseo. Nada en &eacute;l es una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer14"] = dict(era='exile',
+    when='A drought empties the cisterns of Judah. The people pray to the hope of Israel, Jehovah answers that he does not accept them and bars the prophet from praying, the prophets who promise true peace are denounced, and Jeremiah weeps. A second prayer confesses, asks Jehovah not to break the covenant, and ends with a question about rain.',
+    clock='The chapter gives no date and no king; the drought is named only as the matter of this word. The fall of the city lies ahead.')
