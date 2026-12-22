@@ -81537,3 +81537,29 @@ _sub13('(13:28, not yet on these pages)', '(' + _N13(False, 28, '13:28') + ', no
 _sub13('(13:28, todav&iacute;a no en estas p&aacute;ginas)', '(' + _N13(True, 28, '13:28') + ', ya en estas p&aacute;ginas)')
 _sub13('(Nehemiah 13:4&ndash;7), and as the grandfather of a man who became son-in-law to Sanballat (13:28); none of that is yet on these pages', '(' + _N13(False, 4, 'Nehemiah 13:4&ndash;7') + '), and as the grandfather of a man who became son-in-law to Sanballat (' + _N13(False, 28, '13:28') + '); all of that is now on these pages')
 _sub13('(Nehem&iacute;as 13:4&ndash;7), y como el abuelo de un hombre que lleg&oacute; a ser yerno de Sanbalat (13:28); nada de eso est&aacute; todav&iacute;a en estas p&aacute;ginas', '(' + _N13(True, 4, 'Nehem&iacute;as 13:4&ndash;7') + '), y como el abuelo de un hombre que lleg&oacute; a ser yerno de Sanbalat (' + _N13(True, 28, '13:28') + '); todo eso est&aacute; ya en estas p&aacute;ginas')
+
+
+# --- Esther 8 ---
+
+CHRON_CHAPTERS["est8"] = dict(era='return',
+    when="Shushan the citadel: Haman&rsquo;s house is given to Esther and the ring to Mordecai, a second decree is written in the king&rsquo;s name and sent by runners to a hundred and twenty-seven provinces, and Mordecai goes out in royal apparel.",
+    clock="The second decree is written on the twenty-third of Sivan, the third month, ten days over two months after the first was written on the thirteenth of the first month (Esther 3:12); the day set for the Jews is the thirteenth of Adar, the twelfth month. The king is named Ahasuerus; dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['est8'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of Esther before Ahasuerus with the golden scepter, Mordecai receiving the ring, and Mordecai in royal apparel, in English; the hits were scanned books and periodicals and no painting or print of these verses turned up. No image is recorded.")
+def _E8(es, v, t=None):
+    return '<a href="esther-8.%shtml#v8-%d">%s</a>' % ('es.' if es else '', v, t or '%s 8:%d' % ('Ester' if es else 'Esther', v))
+
+def _sub8(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub8('(Esther 8:10, 14, not yet on these pages;', '(' + _E8(False, 10, 'Esther 8:10') + ', ' + _E8(False, 14, '14') + ', now on these pages;')
+_sub8('(Ester 8:10, 14, todav\u00eda no en estas p\u00e1ginas;', '(' + _E8(True, 10, 'Ester 8:10') + ', ' + _E8(True, 14, '14') + ', ya en estas p\u00e1ginas;')
+_sub8('and Esther 8:13 (not yet on these pages)', 'and ' + _E8(False, 13) + ' (now on these pages)')
+_sub8('y Ester 8:13 (todav\u00eda no en estas p\u00e1ginas)', 'y ' + _E8(True, 13) + ' (ya en estas p\u00e1ginas)')
