@@ -81217,3 +81217,15 @@ _dict155_es('marbeq', old='Jeremías 46:21 todavía no está en estas páginas, 
 _dict155_es('marbeq', old='(Jeremías 46:21)', new='(<a href="jeremiah-46.es.html#v46-21">Jeremías 46:21</a>)')
 _dict155_en('shaanan', old='Isaiah 37:29, Jeremiah 46:27 and 48:11 (none of these three yet on these pages)', new='Isaiah 37:29 and Jeremiah 48:11 (neither yet on these pages), <a href="jeremiah-46.html#v46-27">Jeremiah 46:27</a> (now on these pages)')
 _dict155_es('shaanan', old='Isaías 37:29, Jeremías 46:27 y 48:11 (ninguno de estos tres todavía en estas páginas)', new='Isaías 37:29 y Jeremías 48:11 (ninguno de los dos todavía en estas páginas), <a href="jeremiah-46.es.html#v46-27">Jeremías 46:27</a> (ya en estas páginas)')
+
+
+# --- Jeremiah 47 ---
+
+CHAPTER_ART["jer47"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is a short word of Jeremiah against the Philistines. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es una breve palabra de Jerem&iacute;as contra los filisteos. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer47"] = dict(era='monarchy',
+    when='Waters rise out of the north against the Philistines; baldness comes upon Gaza and Ashkelon is silenced; and the sword of Jehovah is given its charge against Ashkelon and the shore of the sea.',
+    clock='Dated only by verse 1: before Pharaoh struck Gaza.')
+_dict155_en('helel', old='Jeremiah 47:2, not yet on these pages, and', new='<a href="jeremiah-47.html#v47-2">Jeremiah 47:2</a>, now on these pages, and')
+_dict155_es('helel', old='Jeremías 47:2, todavía no en estas páginas, y', new='<a href="jeremiah-47.es.html#v47-2">Jeremías 47:2</a>, ya en estas páginas, y')
