@@ -80658,3 +80658,41 @@ ART_SKIPPED["job35"] = "No picture found that illustrates Elihu's second speech 
 CHRON_CHAPTERS["job35"] = dict(era='patriarchs',
     when='Elihu argues that a person&rsquo;s sin or righteousness cannot reach God, that God does not hear an empty cry, and that Job speaks without knowledge.',
     clock='Undated. The book gives no date and names no king; this is the second of Elihu&rsquo;s speeches, before God answers Job from the storm.')
+
+
+# --- Job 37 ---
+
+def _J37(es, v, t=None):
+    return '<a href="job-37.%shtml#v37-%d">%s</a>' % ('es.' if es else '', v, t or 'Job 37:%d' % v)
+
+for _slug, _v, _en, _es in (
+    ('raam', 4, '<em>yar&rsquo;em</em>, &lsquo;he thunders&rsquo;, said of God&rsquo;s voice in verses 4 and 5', '<em>yar&rsquo;em</em>, &laquo;truena&raquo;, dicho de la voz de Dios en los vers&iacute;culos 4 y 5'),
+    ('niflaot', 14, '<em>niflaot El</em>, &lsquo;the wonders of God&rsquo;, which Job is told to consider, and again in verse 5 as &lsquo;marvelously&rsquo;', '<em>niflaot El</em>, &laquo;las maravillas de Dios&raquo;, que se le dice a Job que considere, y otra vez en el vers&iacute;culo 5 como &laquo;maravillosamente&raquo;'),
+    ('raqia', 18, '<em>tarqia</em>, &lsquo;can you beat out&rsquo;, the verb from which the noun is made, said of the skies', '<em>tarqia</em>, &laquo;&iquest;puedes batir&raquo;, el verbo del que se forma el sustantivo, dicho de los cielos'),
+    ('neshama', 10, '<em>nishmat El</em>, &lsquo;the breath of God&rsquo;, by which ice is given', '<em>nishmat El</em>, &laquo;el aliento de Dios&raquo;, por el cual se da el hielo'),
+    ('shevet', 13, '<em>leshevet</em>, &lsquo;for a rod&rsquo;, the first of three purposes of the storm', '<em>leshevet</em>, &laquo;para vara&raquo;, el primero de tres fines de la tormenta'),
+    ('chesed', 13, '<em>lechesed</em>, &lsquo;for kindness&rsquo;, the last of three purposes of the storm', '<em>lechesed</em>, &laquo;para bondad&raquo;, el &uacute;ltimo de tres fines de la tormenta'),
+    ('tamim', 16, '<em>tamim deim</em>, &lsquo;perfect in knowledge&rsquo;, said of God', '<em>tamim deim</em>, &laquo;perfecto en conocimiento&raquo;, dicho de Dios'),
+    ('cheder', 9, '<em>hacheder</em>, &lsquo;the chamber&rsquo;, from which the storm comes', '<em>hacheder</em>, &laquo;la c&aacute;mara&raquo;, de donde viene la tempestad'),
+    ('hod', 22, '<em>nora hod</em>, &lsquo;awesome majesty&rsquo;, said to be upon God', '<em>nora hod</em>, &laquo;majestad terrible&raquo;, que se dice que est&aacute; sobre Dios'),
+    ('binah', 14, '<em>hitbonen</em>, &lsquo;consider&rsquo;, from the same root, said to Job', '<em>hitbonen</em>, &laquo;considera&raquo;, de la misma ra&iacute;z, dicho a Job'),
+    ('eloah', 22, '<em>Eloah</em>, the name of God in verses 15 and 22', '<em>Eloah</em>, el nombre de Dios en los vers&iacute;culos 15 y 22'),
+    ('shaddai', 23, '<em>shaddai lo-metsanuhu</em>, &lsquo;Shaddai, we have not found him&rsquo;', '<em>shaddai lo-metsanuhu</em>, &laquo;a Shaddai no lo hemos hallado&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _J37(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J37(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHAPTER_ART["job37"] = [dict(
+    file='blake-job-13-lord-answering-whirlwind.jpg',
+    title='The Lord Answering Job out of the Whirlwind', title_es='El Se&ntilde;or responde a Job desde el torbellino',
+    artist='William Blake', artist_es='William Blake',
+    year='1825', location='Illustrations of the Book of Job, plate 13 (Yale Center for British Art)', location_es='Ilustraciones del libro de Job, l&aacute;mina 13 (Yale Center for British Art)',
+    alt='A framed black-and-white engraving. At the centre a long-bearded figure of God flies in a whirl of curved lines of wind, one arm stretched out toward the earth below. At the lower left Job, old and bearded, kneels with his hands pressed together in prayer, and his wife kneels beside him. On the right a draped figure bows with raised hands. The border carries lettering, and the line at the top reads, &ldquo;Who is this that darkeneth counsel by words without knowledge&rdquo;.',
+    alt_es='Un grabado enmarcado en blanco y negro. En el centro una figura de Dios con larga barba vuela en un torbellino de l&iacute;neas curvas de viento, con un brazo extendido hacia la tierra. Abajo a la izquierda Job, anciano y barbado, est&aacute; de rodillas con las manos juntas en oraci&oacute;n, y su esposa de rodillas junto a &eacute;l. A la derecha una figura envuelta en un manto se inclina con las manos alzadas. El borde lleva letras, y la l&iacute;nea de arriba dice: &laquo;Who is this that darkeneth counsel by words without knowledge&raquo;.',
+    note='Job 38:1. Blake draws the verse that comes right after this chapter, where Jehovah answers Job out of the storm, and prints beside it the question of Job 38:2. The wind lines, the kneeling figures and the flying figure of God are Blake&rsquo;s; the Hebrew says only that Jehovah answered Job out of the storm and said it. Elihu&rsquo;s storm in this chapter, the thunder and the clouds that turn round and round, is the weather the picture puts God inside.',
+    note_es='Job 38:1. Blake dibuja el vers&iacute;culo que viene justo despu&eacute;s de este cap&iacute;tulo, donde Jehov&aacute; responde a Job desde la tempestad, e imprime a su lado la pregunta de Job 38:2. Las l&iacute;neas de viento, las figuras arrodilladas y la figura voladora de Dios son de Blake; el hebreo dice solo que Jehov&aacute; respondi&oacute; a Job desde la tempestad y dijo esto. La tormenta de Eli&uacute; en este cap&iacute;tulo, el trueno y las nubes que giran y giran, es el clima dentro del cual el cuadro pone a Dios.',
+    license='CC0',
+    source_url='https://commons.wikimedia.org/wiki/File:William_Blake_-_Book_of_Job,_Plate_13,_The_Lord_Answering_Job_out_of_the_Whirlwind_-_B1978.43.1515_-_Yale_Center_for_British_Art.jpg')]
+CHRON_CHAPTERS["job37"] = dict(era='patriarchs',
+    when='Elihu ends his speech. He trembles at the thunder, names snow, ice, storm and cloud as the work of God, tells Job to stand still and consider, asks what can be said to God in the dark, and closes on Shaddai, whom he has not found and whose justice does not afflict.',
+    clock='Undated. The book gives no date and names no king; the speech ends just before Jehovah answers Job out of the storm.')
