@@ -81872,6 +81872,28 @@ CHRON_CHAPTERS["2kgs24"] = dict(era='monarchy',
 ART_SKIPPED['2kgs24'] = ("No art was searched for on 2026-12-22 for this chapter beyond the prints noted for 2 Kings 14; no image of the exile of Jehoiachin was looked for, and none is recorded.")
 
 
+# --- 2 Kings 25 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+def _sub25(olds, new):
+    if not sum(_hits(o, new) for o in olds): raise SystemExit('LIB MISS ' + olds[0][:70])
+def _a(es, v, t):
+    return '<a href="2-kings-25.%shtml#v25-%d">%s</a>' % ('es.' if es else '', v, t)
+CHRON_CHAPTERS["2kgs25"] = dict(era='monarchy',
+    when='Nebuchadnezzar besieges Jerusalem from the tenth day of the tenth month of Zedekiah&rsquo;s ninth year; the city is breached, Zedekiah is taken and blinded, the house of Jehovah is burned, Gedaliah is appointed and killed, and Jehoiachin is lifted out of prison in Babylon.',
+    clock='The chapter dates the siege to the ninth year of Zedekiah, the burning to the nineteenth year of Nebuchadnezzar and the release of Jehoiachin to the thirty-seventh year of his exile. These are the chapter&rsquo;s own figures and are not reconciled here with dates in years BC.')
+_sub25(['(2 Kings 25:5, not yet on these pages)'], '(' + _a(0, 5, '2 Kings 25:5') + ', now on these pages)')
+_sub25(['(2 Reyes 25:5, todavía no en estas páginas)', '(2 Reyes 25:5, todav&iacute;a no en estas p&aacute;ginas)'], '(' + _a(1, 5, '2 Reyes 25:5') + ', ya en estas páginas)')
+ART_SKIPPED['2kgs25'] = ("No art was searched for on 2026-12-22 for this chapter beyond the prints noted for 2 Kings 14; no image of the fall of Jerusalem was looked for, and none is recorded.")
 # --- 2 Kings 20 ---
 
 import html.entities as _he
