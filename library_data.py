@@ -81777,6 +81777,32 @@ for _slug, _v, _en, _es in (
     _dict155_es(_slug, add=' &#11088; ' + _J16(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
 
 
+# --- 2 Kings 21 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+def _sub21(olds, new):
+    if not sum(_hits(o, new) for o in olds): raise SystemExit('LIB MISS ' + olds[0][:70])
+def _a(es, v, t):
+    return '<a href="2-kings-21.%shtml#v21-%d">%s</a>' % ('es.' if es else '', v, t)
+_sub21(['2 Kings 21, not yet on these pages'], _a(False, 1, '2 Kings 21') + ', now on these pages')
+_sub21(['2 Reyes 21, todav\u00eda no en estas p\u00e1ginas', '2 Reyes 21, todav&iacute;a no en estas p&aacute;ginas'], _a(True, 1, '2 Reyes 21') + ', ya en estas p\u00e1ginas')
+_sub21(['2 Kings 21:1, not yet on these pages'], _a(False, 1, '2 Kings 21:1') + ', now on these pages')
+_sub21(['2 Reyes 21:1, todav\u00eda no en estas p\u00e1ginas', '2 Reyes 21:1, todav&iacute;a no en estas p&aacute;ginas'], _a(True, 1, '2 Reyes 21:1') + ', ya en estas p\u00e1ginas')
+_sub21(['2 Kings 21:12 (not yet on these pages)'], _a(False, 12, '2 Kings 21:12') + ' (now on these pages)')
+_sub21(['2 Reyes 21:12 (todav\u00eda no en estas p\u00e1ginas)', '2 Reyes 21:12 (todav&iacute;a no en estas p&aacute;ginas)'], _a(True, 12, '2 Reyes 21:12') + ' (ya en estas p\u00e1ginas)')
+CHRON_CHAPTERS["2kgs21"] = dict(era='monarchy',
+    when='Manasseh of Judah reigns fifty-five years, rebuilds the high places, serves the host of heaven and puts an Asherah image in the house of Jehovah; the prophets announce that Jerusalem will be wiped like a dish; Amon reigns two years and is killed by his servants; Josiah is made king.',
+    clock='Manasseh begins at twelve and reigns fifty-five years; Amon begins at twenty-two and reigns two; Josiah follows. These are the chapter&rsquo;s own figures and are not reconciled here with dates in years BC.')
+ART_SKIPPED['2kgs21'] = ("No art was searched for on 2026-12-22 for this chapter beyond the prints noted for 2 Kings 14; no image of Manasseh or of the altars in the house was looked for, and none is recorded.")
 # --- Jeremiah 34 ---
 
 def _J34(es, v, t=None):
@@ -81822,3 +81848,25 @@ CHAPTER_ART["jer34"] = [dict(
 CHRON_CHAPTERS["jer34"] = dict(era='exile',
     when='Jeremiah brings Zedekiah the word that Jerusalem will burn and that he will see the king of Babylon and die in peace, while Babylon fights against the last fortified cities of Judah. The king and the people cut a covenant to free their Hebrew slaves and then take them back; Jehovah answers with the Exodus law, the charge of profaning his name, and a liberty for the sword, and names the men who passed between the pieces of the calf.',
     clock='The siege of Jerusalem under Zedekiah, with Lachish and Azekah the cities of Judah still standing (verse 7); the chapter gives no year, and the BC date comes from outside sources not checked here.')
+
+
+# --- 2 Kings 24 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+def _sub24(olds, new):
+    if not sum(_hits(o, new) for o in olds): raise SystemExit('LIB MISS ' + olds[0][:70])
+def _a(es, v, t):
+    return '<a href="2-kings-24.%shtml#v24-%d">%s</a>' % ('es.' if es else '', v, t)
+CHRON_CHAPTERS["2kgs24"] = dict(era='monarchy',
+    when='Nebuchadnezzar comes up against Judah in the days of Jehoiakim; Jehoiachin reigns three months and is taken to Babylon with the treasures of the house of Jehovah and ten thousand exiles; Babylon makes Mattaniah king as Zedekiah, who rebels.',
+    clock='Jehoiachin is taken in the eighth year of the king of Babylon, according to this chapter; Jeremiah 52:28 gives the seventh year for the first deportation. These are the chapters&rsquo; own figures and are not reconciled here with dates in years BC.')
+ART_SKIPPED['2kgs24'] = ("No art was searched for on 2026-12-22 for this chapter beyond the prints noted for 2 Kings 14; no image of the exile of Jehoiachin was looked for, and none is recorded.")
