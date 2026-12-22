@@ -81511,3 +81511,29 @@ _sub12('and Nehemiah 12:8 and 12:24 (neither yet on these pages)', 'and ' + _N12
 _sub12('y Nehem&iacute;as 12:8 y 12:24 (ninguno de los dos todav&iacute;a en estas p&aacute;ginas)', 'y ' + _N12(True, 8) + ' y ' + _N12(True, 24, '12:24') + ' (ya en estas p&aacute;ginas)')
 _sub12('a priestly family that returned from exile (Nehemiah 12:4, 16)', 'a priestly family that returned from exile (' + _N12(False, 4) + ' and ' + _N12(False, 16, '12:16') + ')')
 _sub12('que volvi\u00f3 del exilio (Nehem\u00edas 12:4, 16, todav\u00eda no en estas p\u00e1ginas)', 'que volvi\u00f3 del exilio (' + _N12(True, 4) + ' y ' + _N12(True, 16, '12:16') + ', ya en estas p\u00e1ginas)')
+
+
+# --- Nehemiah 13 ---
+
+CHRON_CHAPTERS["neh13"] = dict(era="return",
+    when="Jerusalem: Nehemiah, back from the king, finds Tobiah in a chamber of the house of God, the Levites&rsquo; portions unpaid, trading on the sabbath, and marriages to women of Ashdod, Ammon and Moab.",
+    clock="The chapter dates itself to the thirty-second year of Artaxerxes (verse 6), twelve years after the twentieth year in which Nehemiah first came (5:14); the chapter says that he returned to Jerusalem after some time away. Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['neh13'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of Nehemiah driving Tobiah out of the chamber and of the sabbath trading of Nehemiah 13, in English; the hits were scanned books and periodicals and no painting or print of these verses turned up. No image is recorded.")
+def _N13(es, v, t=None):
+    return '<a href="nehemiah-13.%shtml#v13-%d">%s</a>' % ('es.' if es else '', v, t or '%s 13:%d' % ('Nehem&iacute;as' if es else 'Nehemiah', v))
+
+def _sub13(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub13('(13:28, not yet on these pages)', '(' + _N13(False, 28, '13:28') + ', now on these pages)')
+_sub13('(13:28, todav&iacute;a no en estas p&aacute;ginas)', '(' + _N13(True, 28, '13:28') + ', ya en estas p&aacute;ginas)')
+_sub13('(Nehemiah 13:4&ndash;7), and as the grandfather of a man who became son-in-law to Sanballat (13:28); none of that is yet on these pages', '(' + _N13(False, 4, 'Nehemiah 13:4&ndash;7') + '), and as the grandfather of a man who became son-in-law to Sanballat (' + _N13(False, 28, '13:28') + '); all of that is now on these pages')
+_sub13('(Nehem&iacute;as 13:4&ndash;7), y como el abuelo de un hombre que lleg&oacute; a ser yerno de Sanbalat (13:28); nada de eso est&aacute; todav&iacute;a en estas p&aacute;ginas', '(' + _N13(True, 4, 'Nehem&iacute;as 13:4&ndash;7') + '), y como el abuelo de un hombre que lleg&oacute; a ser yerno de Sanbalat (' + _N13(True, 28, '13:28') + '); todo eso est&aacute; ya en estas p&aacute;ginas')
