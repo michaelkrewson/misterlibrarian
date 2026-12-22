@@ -2,7 +2,7 @@ import re,glob
 t=bad=0
 for f in sorted(glob.glob('b*_g*_build.py')):
     txt=open(f).read()
-    for blk in re.split(r'\n(?=# [a-z]+\n)',txt)[1:]:
+    for blk in re.split(r'\n(?=# [a-z-]+\n)',txt)[1:]:
         s=blk.split('\n')[0][2:].strip()
         body=blk.split("body=f",1)[1][3:].split('## Every')[0]
         raw=re.sub(r'== MT ENTRY.*?(?=\n== |\Z)','',open('w_'+s+'.txt').read(),flags=re.S); src=re.sub(r'\s+',' ',raw.lower().replace('’',"'"))

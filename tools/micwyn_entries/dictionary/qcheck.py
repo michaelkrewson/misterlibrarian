@@ -6,8 +6,8 @@ def norm(t):
 @functools.lru_cache(None)
 def verse(book,cv):
     sl=book.lower().replace(' ','-')
-    r=subprocess.run(['python3',W+'/tools/micwyn_entries/verses.py',sl,cv],capture_output=True,text=True,cwd=W)
-    return norm(r.stdout)
+    import vv
+    return norm(vv.verse(book,cv) or 'MISSING')
 bad=0;n=0
 for f in sorted(glob.glob('b*_g*_build.py')):
     s=open(f).read()

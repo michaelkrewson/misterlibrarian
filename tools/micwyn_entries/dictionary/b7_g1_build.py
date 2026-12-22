@@ -585,3 +585,343 @@ The most famous use is of Scripture. Joshua is told, "This book of the instructi
 The same verb can be a mutter of the heart, for good or for ill. "The heart of the righteous ponders how to answer, but the mouth of the wicked pours out evil things."«mt:Proverbs 15:28» "their heart studies violence, and their lips talk of trouble."«mt:Proverbs 24:2» Isaiah sees "conceiving and muttering from the heart words of falsehood."«mt:Isaiah 59:13» The second psalm asks, "Why have the nations been in tumult, and the peoples mutter an empty thing?"«mt:Psalms 2:1» And Isaiah says, "Your heart will murmur over the terror".«mt:Isaiah 33:18» Brown–Driver–Briggs gives "imagine, devise" for these.«bdb»
 '''
 pub('hagah','Hagah (Hebrew word)','The Hebrew verb to murmur, moan and meditate: what it means and every verse',body,'הגה',intro,md)
+
+# yatsar
+intro,md,N=every('*Yatsar*',['3335'],'stands in','')
+body=f'''**Yatsar** (יָצַר) is the Hebrew verb for shaping something with the hands, as a potter shapes clay. Brown–Driver–Briggs glosses it "form, fashion", and the participle *yotser* is the ordinary word for a potter.«bdb» Klein gives "to form, fashion, create; to provide" and, as a second sense, "he framed, devised".«klein»
+
+## At a glance
+
+| | |
+|---|---|
+| Hebrew | יָצַר (*yatsar*) |
+| Written in English | yatsar |
+| Part of speech | verb; the participle *yotser* is a potter |
+| By people | a potter with clay, a carver of an image, an ironsmith |
+| By God | the human from the dust, a people, the eye, the mountains, the earth |
+| In the mind | to plan and to devise |
+| A related noun | *yetser*, what is formed, and the inclination of the heart |
+| Verses in the tagged Hebrew Bible | {N} (listed at the end of this entry) |
+
+## A potter and his clay
+
+The first sense is the craft. Brown–Driver–Briggs puts it "of a potter who forms out of clay a vessel".«bdb» Isaiah says, "Is the potter to be reckoned as the clay? Shall the thing made say of its maker, “He did not make me,” or the thing formed say of the one who formed it, “He has no understanding”?"«mt:Isaiah 29:16» And, "Does the clay say to the one who forms it, “What are you making?”"«mt:Isaiah 45:9» A conqueror comes "as a potter treads clay."«mt:Isaiah 41:25»
+
+It is also what a carver does. "Those who form carved images are all of them emptiness".«mt:Isaiah 44:9» "Who forms a god, or casts an image, to no profit?"«mt:Isaiah 44:10» Habakkuk asks, "What use is a carved image, that its maker has carved it".«mt:Habakkuk 2:18» Brown–Driver–Briggs lists this under "of a carver of wood, graven images".«bdb»
+
+## God as the one who forms
+
+Brown–Driver–Briggs gives a long list under "of divine activity".«bdb» The verb is first used in Genesis: "Jehovah God formed the human from the dust of the ground, and breathed into his nostrils the breath of life, and the human became a living creature."«mt:Genesis 2:7» "there he put the human he had formed."«mt:Genesis 2:8» "out of the ground Jehovah God formed every animal of the field and every flying creature of the sky".«mt:Genesis 2:19» The psalmist says, "whose hands formed the dry land".«mt:Psalms 95:5» "He who planted the ear, does he not hear? He who formed the eye, does he not see?"«mt:Psalms 94:9» "he who forms their hearts all together".«mt:Psalms 33:15» And Zechariah: "forms the spirit of man within him".«mt:Zechariah 12:1» Even Leviathan: "whom you formed to play with."«mt:Psalms 104:26» And the locust: "he was forming locusts at the beginning of the coming up of the late growth".«mt:Amos 7:1»
+
+Isaiah says it most often, and mostly of Israel: "he who created you, Jacob, and he who formed you, Israel: Do not be afraid".«mt:Isaiah 43:1» "the people I formed for myself, that they may recount my praise."«mt:Isaiah 43:21» "Jehovah, who made you, and formed you from the womb, who helps you".«mt:Isaiah 44:2» "I formed you, you are my servant; Israel, you will not be forgotten by me."«mt:Isaiah 44:21» "your redeemer, who formed you from the womb".«mt:Isaiah 44:24» And the servant says, "Jehovah says, who formed me from the womb to be his servant".«mt:Isaiah 49:5» "whom I created for my glory; I formed him, yes, I made him."«mt:Isaiah 43:7» Of other gods: "Before me no god was formed, and after me there shall be none."«mt:Isaiah 43:10»
+
+Isaiah turns it on the cosmos too. "who forms light and creates darkness, who makes peace and creates calamity".«mt:Isaiah 45:7» "who formed the earth and made it; he established it; he did not create it empty chaos; he formed it to be lived in".«mt:Isaiah 45:18» "You set all the boundaries of the earth; summer and winter — you formed them."«mt:Psalms 74:17»
+
+## A plan in the mind
+
+The verb also means to plan, as if a design were shaped before it is built. Brown–Driver–Briggs gives "frame, devise in the mind" as a use and "plan (in divine purpose)" for another.«bdb» "Have you not heard? From afar I did it; from days of old I formed it".«mt:Isaiah 37:26» "I have formed it, yes, I will do it."«mt:Isaiah 46:11» "you did not look to the one who made it, nor regard the one who formed it long ago."«mt:Isaiah 22:11» And a psalm asks about a throne of destruction "which frames trouble by statute".«mt:Psalms 94:20»
+
+## The one who forms
+
+Isaiah also warns: "its maker will have no compassion on it, and the one who formed it will show it no favor."«mt:Isaiah 27:11»
+'''
+pub('yatsar','Yatsar (Hebrew word)','The Hebrew verb to form, shape and plan, as a potter shapes clay: what it means and every verse',body,'יצר',intro,md)
+
+# nes
+intro,md,N=every('*Nes*',['5251','3071'],'stands in','The name *Jehovah-nissi* in Exodus 17:15 is tagged separately and is included. ')
+body=f'''**Nes** (נֵס) is the Hebrew word for a banner on a pole: a signal raised so that people far off can see where to gather, where to flee, or what to look at. Brown–Driver–Briggs glosses it "standard, ensign, signal, sign".«bdb» Klein gives "standard, ensign, flag" and "signal, sign", and lists a second noun of the same spelling, "miracle, providential event, wonder", which he thinks grew from the first.«klein»
+
+## At a glance
+
+| | |
+|---|---|
+| Hebrew | נֵס (*nes*) |
+| Written in English | nes |
+| Part of speech | masculine noun |
+| In Moses' life | an altar named Jehovah is my banner, a pole for a bronze serpent |
+| In the prophets | a banner raised on a bare mountain for a nation to come |
+| In a ship | a sail, or a mast on a hill |
+| Not to be confused with | the verb *nus*, to flee, which shares the same letters |
+| Verses in the tagged Hebrew Bible | {N} (listed at the end of this entry) |
+
+## A banner to rally to
+
+The first use is a rallying point. After the battle with Amalek, "Moses built an altar, and called its name 'Jehovah is my banner'".«mt:Exodus 17:15» Brown–Driver–Briggs puts this under "rallying-point".«bdb» Isaiah's picture of the hope of the nations is a man as a banner: "the root of Jesse, who stands as a banner for the peoples, to him the nations will turn".«mt:Isaiah 11:10» "he will raise a banner for the nations and gather the outcasts of Israel".«mt:Isaiah 11:12» And of the highway home: "lift up a banner over the peoples."«mt:Isaiah 62:10» Jehovah says, "I will lift up my hand to the nations, and to the peoples I will raise my signal".«mt:Isaiah 49:22»
+
+## A banner to warn
+
+It can also summon an enemy. "he will raise a signal to a nation far away, and whistle for it from the end of the earth".«mt:Isaiah 5:26» "On a bare mountain raise a banner, lift up your voice to them; wave your hand".«mt:Isaiah 13:2» "when a banner is raised on the mountains, you will see it, and when the ram's horn is blown, you will hear it."«mt:Isaiah 18:3» Brown–Driver–Briggs names this "signal of war".«bdb» And the picture of a survivor: "until you are left like a mast on the top of a mountain, like a signal on a hill."«mt:Isaiah 30:17»
+
+## The bronze serpent
+
+In the wilderness the word names the pole: "Make yourself a burning one and set it on a banner pole; and it shall be that everyone who is bitten shall see it and live."«mt:Numbers 21:8» "Moses made a serpent of bronze and set it on the banner pole".«mt:Numbers 21:9» Brown–Driver–Briggs gives the sense "as pole, supporting serpent of bronze".«bdb»
+
+## A sign
+
+The sense widens to a warning. After the earth swallows Korah's company, "they became a sign."«mt:Numbers 26:10» Brown–Driver–Briggs glosses this "warning".«bdb»
+
+## A sail, a banner at sea
+
+Ezekiel's ship of Tyre has a banner of fine linen: "Fine linen with embroidered work from Egypt was your sail, to be your banner".«mt:Ezekiel 27:7» And of a ship wrecked: "they cannot spread a sail."«mt:Isaiah 33:23» Brown–Driver–Briggs notes that the word may mean "sail", since a sail was the only ensign a ship had.«bdb»
+
+## Later usage
+
+Klein gives "miracle, providential event, wonder" for the second noun *nes*, the ordinary word for a miracle in later Hebrew.«klein»
+'''
+pub('nes','Nes (Hebrew word)','The Hebrew word for a banner or signal raised on a pole: what it means and every verse',body,'נס',intro,md)
+
+# nachash-serpent
+intro,md,N=every('*Nachash*',['5175'],'stands in','')
+body=f'''**Nachash** (נָחָשׁ) is the Hebrew word for a snake: the one that talks in Eden, the one a staff turns into before Pharaoh, the burning ones in the wilderness, the bronze one on a pole. Brown–Driver–Briggs defines it as "serpent".«bdb» Klein gives "snake" and Jastrow's later word reads "serpent", the "hissing" one.«klein»«jastrow» It is spelled with the same three letters as a verb meaning to practise divination, but the two are separate words.
+
+## At a glance
+
+| | |
+|---|---|
+| Hebrew | נָחָשׁ (*nachash*) |
+| Written in English | nachash |
+| Part of speech | masculine noun |
+| In Eden | the serpent that was more crafty than any wild animal |
+| In Moses' life | a staff that becomes a serpent, the burning serpents, the bronze serpent |
+| In poetry | the fleeing serpent, the serpent that bites |
+| Verses in the tagged Hebrew Bible | {N} (listed at the end of this entry) |
+
+## The serpent in Eden
+
+The word first appears at the start of Genesis 3: "Now the serpent was more crafty than any wild animal Jehovah God had made."«mt:Genesis 3:1» Brown–Driver–Briggs names this sense "as crafty tempter".«bdb» The Hebrew text itself calls the creature only a *nachash*, a serpent; later readers have said more, and this entry doesn't settle that. The serpent speaks: "You will not surely die."«mt:Genesis 3:4» The woman answers Jehovah, "The serpent deceived me, and I ate."«mt:Genesis 3:13» And Jehovah says to the serpent, "You will crawl on your belly and eat dust all the days of your life."«mt:Genesis 3:14»
+
+## A snake that bites
+
+Elsewhere it is simply the animal, and a danger. Jacob's blessing on Dan reads, "Let Dan be a serpent on the way, a viper on the path, biting the horse's heels so that its rider falls backward."«mt:Genesis 49:17» Solomon's preacher says, "One who digs a pit will fall into it; and one who breaks a wall, a serpent will bite him."«mt:Ecclesiastes 10:8» "If the serpent bites without a whisper, there is no profit to the owner of the tongue."«mt:Ecclesiastes 10:11» Amos gives a man who "flees from the lion, and the bear meets him; and he comes into the house, and leans his hand on the wall, and the serpent bites him."«mt:Amos 5:19» Proverbs says of wine, "In the end it bites like a snake and stings like a viper."«mt:Proverbs 23:32» The psalmist says of the wicked, "Their venom is like the venom of a serpent".«mt:Psalms 58:4» And the wise man lists a thing he cannot understand: "the way of a snake on a rock".«mt:Proverbs 30:19» Brown–Driver–Briggs puts these under "as biting".«bdb»
+
+## Moses and the serpents
+
+The word is in Moses' life from the start. At the bush, Jehovah says "Throw it on the ground." And "it became a serpent; and Moses fled from it."«mt:Exodus 4:3» Before Pharaoh he is told to "take in your hand the staff that was turned into a serpent."«mt:Exodus 7:15» In the wilderness, "Jehovah sent the burning serpents among the people, and they bit the people; and many people of Israel died."«mt:Numbers 21:6» The people ask, "Pray to Jehovah, that he take the serpent away from us."«mt:Numbers 21:7» And "Moses made a serpent of bronze and set it on the banner pole; and it came about that if a serpent had bitten a man, he would gaze at the bronze serpent and live."«mt:Numbers 21:9» Moses' last speech remembers "fiery serpent and scorpion, and thirsty ground where there is no water".«mt:Deuteronomy 8:15» Brown–Driver–Briggs names the bronze one "bronze image of serpent".«bdb»
+
+Centuries later, Hezekiah "crushed the bronze serpent that Moses had made, for until those days the children of Israel had been making smoke to it, and he called it Nehushtan."«mt:2 Kings 18:4»
+
+## The great serpent of poetry
+
+The poets use it for a sea power. "By his wind the heavens are made fair; his hand pierced the fleeing serpent."«mt:Job 26:13» "On that day Jehovah, with his hard and great and strong sword, will call to account Leviathan the fleeing serpent, Leviathan the twisting serpent, and he will kill the great sea-beast that is in the sea."«mt:Isaiah 27:1» Amos has Jehovah say of those who hide, "from there I will command the serpent, and it will bite them."«mt:Amos 9:3» Brown–Driver–Briggs gives "fleeing serpent" for the first two and "sea-monster" for this one.«bdb» Isaiah uses a serpent for an oppressor: "for from the serpent's root a viper will come out, and its fruit will be a flying serpent."«mt:Isaiah 14:29» And Micah's picture of the nations: "They will lick dust like the snake, like the crawling things of the earth".«mt:Micah 7:17»
+'''
+pub('nachash-serpent','Nachash (Hebrew word: the serpent)','The Hebrew word for a snake, from Eden to the bronze serpent: what it means and every verse',body,'נחש',intro,md)
+
+# nachash
+intro,md,N=every('*Nachash*',['5172'],'is tagged in','')
+body=f'''**Nachash** (נָחַשׁ) is the Hebrew verb for reading signs: to look for an omen and decide what it means. Brown–Driver–Briggs glosses it "practise divination, divine, observe signs".«bdb» Klein gives "to practice divination, divine", and Jastrow's later word reads "to divine, to make action dependent on an omen, to augur".«klein»«jastrow» It has the same three letters as the noun for a serpent, which is a separate word with its own entry.
+
+## At a glance
+
+| | |
+|---|---|
+| Hebrew | נָחַשׁ (*nachash*) |
+| Written in English | nachash, the verb |
+| Part of speech | verb |
+| In Genesis | Laban says he has divined, Joseph's cup is said to be used for divination |
+| In the law | forbidden: you shall not read omens |
+| Not to be confused with | *nachash*, the serpent |
+| Verses in the tagged Hebrew Bible | {N} (listed at the end of this entry) |
+
+## Laban and the omens
+
+The verb first appears in Laban's mouth. He asks Jacob to stay: "If I have found favor in your eyes — I have divined that Jehovah has blessed me for your sake."«mt:Genesis 30:27» Brown–Driver–Briggs gives the sense "observe the signs or omens" for it.«bdb» Ben-hadad's men do the same, hoping for a sign from the king of Israel: "the men were reading the omens, and they hurried and seized on it — was it from him? — and they said: “Your brother Ben-hadad!”"«mt:1 Kings 20:33»
+
+## Joseph's cup
+
+Joseph's steward says of the silver cup, "Is this not the one my lord drinks from — and by which he indeed practises divination?"«mt:Genesis 44:5» Joseph repeats it to his brothers: "Did you not know that a man like me indeed practises divination?"«mt:Genesis 44:15» Brown–Driver–Briggs glosses this "by means of cup, i.e. by hydromancy", reading the claim as a power to learn secrets.«bdb» The same man had told Pharaoh, "Not I — God will answer for Pharaoh's peace."«mt:Genesis 41:16» Whether Joseph is describing his own practice or keeping up an Egyptian role is a question the text does not answer.
+
+## Forbidden
+
+The law forbids the practice. "You shall not eat anything with the blood. You shall not read omens or practise soothsaying."«mt:Leviticus 19:26» "There shall not be found in you one who makes his son or his daughter pass through the fire, one who divines divinations, a soothsayer, one who reads omens, a sorcerer".«mt:Deuteronomy 18:10» Brown–Driver–Briggs says it is "forbidden in D and H", meaning the laws of Deuteronomy and Leviticus.«bdb» The historians count it among the sins that ended Israel, and the sins of Manasseh, in 2 Kings 17:17, 2 Kings 21:6 and 2 Chronicles 33:6.
+'''
+pub('nachash','Nachash (Hebrew word: to divine)','The Hebrew verb to read omens and practise divination: what it means and every verse',body,'נחש',intro,md)
+
+# mas
+intro,md,N=every('*Mas*',['4522'],'stands in','')
+body=f'''**Mas** (מַס) is the Hebrew word for forced labour: unpaid work that a ruler can demand of the people under him, and the gang of workers who do it. Brown–Driver–Briggs defines it as a "body of forced labourers" and a "labour-band, labour-gang", and adds "forced service" for the work itself.«bdb» Klein gives "body of forced laborers, forced service" and, as a second sense, "tax".«klein»
+
+## At a glance
+
+| | |
+|---|---|
+| Hebrew | מַס (*mas*) |
+| Written in English | mas |
+| Part of speech | masculine noun |
+| In Egypt | the chiefs of forced labor over Israel |
+| In Canaan | the conquered peoples put to forced labour |
+| Under Solomon | the levy of workers for the temple and the wall |
+| How this translation renders it | forced labour (also spelled forced labor) |
+| Verses in the tagged Hebrew Bible | {N} (listed at the end of this entry) |
+
+## Israel in Egypt
+
+The word is first used of what Egypt did to Israel. "So they set over them chiefs of forced labor, to afflict them with their burdens; and they built store-cities for Pharaoh — Pithom and Raamses."«mt:Exodus 1:11» Brown–Driver–Briggs glosses the chiefs "gang-overseers" and notes that this is the only use of the word for Israel's own slave gangs in Egypt.«bdb» The word that names the oppression is the same one Israel later uses of others.
+
+## Putting the conquered to work
+
+The law lets Israel offer a city peace, and sets the price of it: "if it answers you with peace and opens to you, then all the people found in it shall become forced labour for you, and shall serve you."«mt:Deuteronomy 20:11» Brown–Driver–Briggs puts this under conquered peoples "subject to forced labour".«bdb» In the land, it is what Israel did with the Canaanites instead of driving them out: "when the sons of Israel grew strong, they put the Canaanites to forced labour, but did not drive them out completely."«mt:Joshua 17:13» The book of Judges repeats it tribe by tribe. "when Israel grew strong, that they put the Canaanite to forced labour; but they did not utterly drive him out."«mt:Judges 1:28» "Zebulun did not drive out the inhabitants of Kitron or the inhabitants of Nahalol; and the Canaanite dwelt in his midst and became forced labour."«mt:Judges 1:30» "the inhabitants of Beth-shemesh and Beth-anath became forced labour for them."«mt:Judges 1:33» And "the hand of the house of Joseph grew heavy, and they became forced labour."«mt:Judges 1:35» A people freed from forced labour imposes it on others.
+
+## A tribe, and a city
+
+The word also names a state of being. Jacob's blessing on Issachar says, "he bent his shoulder to bear, and became a slave at forced labour."«mt:Genesis 49:15» Proverbs says, "the slack hand will be put to forced labor."«mt:Proverbs 12:24» Isaiah says of Assyria's young men that "his young men will become forced labor."«mt:Isaiah 31:8» And Lamentations says of Jerusalem that she, "a princess among the provinces", has "become a forced labourer."«mt:Lamentations 1:1»
+
+## Under David and Solomon
+
+The kings kept a service of their own. "Adoram was over the forced labour; and Jehoshaphat son of Ahilud was the recorder".«mt:2 Samuel 20:24» "Adoniram son of Abda was over the forced labor."«mt:1 Kings 4:6» Brown–Driver–Briggs gives the figure of 30,000 men for the levy that Solomon raised from all Israel.«bdb» "this is the account of the forced labor that King Solomon raised to build the house of Jehovah and his own house, and the Millo and the wall of Jerusalem, and Hazor and Megiddo and Gezer."«mt:1 Kings 9:15» Solomon used the peoples that were left: "Solomon raised them as servants of forced labor, to this day."«mt:1 Kings 9:21»
+
+It ends in stones. When the northern tribes ask Rehoboam to lighten the load, he sends the man in charge: "King Rehoboam sent Adoram, who was over the forced labor; and all Israel stoned him with stones, and he died."«mt:1 Kings 12:18»
+'''
+pub('mas','Mas (Hebrew word)','The Hebrew word for forced labour and the gang that does it: what it means and every verse',body,'מס',intro,md)
+
+# nedavah
+intro,md,N=every('*Nedavah*',['5071'],'stands in','')
+body=f'''**Nedavah** (נְדָבָה) is the Hebrew word for a freewill offering: a gift given because the giver wanted to, not because the law or a vow required it. Brown–Driver–Briggs defines it as "voluntariness, freewill-offering".«bdb» Klein gives "willingness, voluntariness, free-will offering" and derives it from the verb *nadav*, to be willing.«klein»
+
+## At a glance
+
+| | |
+|---|---|
+| Hebrew | נְדָבָה (*nedavah*) |
+| Written in English | nedavah |
+| Part of speech | feminine noun, from the verb *nadav*, to incite or to volunteer |
+| For the tabernacle | gifts brought by everyone whose heart was willing |
+| In the law | listed beside vows, never the same as a vow |
+| After the exile | gifts for the second temple |
+| Verses in the tagged Hebrew Bible | {N} (listed at the end of this entry) |
+
+## Building the tabernacle
+
+The first occurrence is the gift for the tent. "The children of Israel brought a freewill offering to Jehovah, every man and woman whose heart made them willing to bring for all the work that Jehovah had commanded to be made by the hand of Moses."«mt:Exodus 35:29» Brown–Driver–Briggs puts these under gifts "used in erection and furnishing of tabernacle".«bdb» So much came that they stopped: "they still brought him freewill offerings every morning."«mt:Exodus 36:3»
+
+## Freewill offering and vow
+
+The law lists the two beside each other and does not blend them. Brown–Driver–Briggs sets the freewill offering apart from "votive offering", the vow.«bdb» "if the sacrifice of his offering is a vow or a freewill-offering, it shall be eaten on the day that he offers his sacrifice".«mt:Leviticus 7:16» "to fulfill a vow clearly spoken, or as a freewill offering, from the herd or the flock, it must be unblemished to be accepted".«mt:Leviticus 22:21» One rule differs: "an ox or a lamb with a limb too long or too short, you may present as a freewill offering; but for a vow it will not be accepted."«mt:Leviticus 22:23» The yearly lists add: "besides the sabbaths of Jehovah, and besides your gifts, and besides all your vows, and besides all your freewill-offerings".«mt:Leviticus 23:38» "These you shall offer to Jehovah at your appointed times, besides your vows and your freewill-offerings".«mt:Numbers 29:39» And the book of Numbers lists the occasions: "to fulfil a special vow, or as a freewill-offering, or at your appointed times".«mt:Numbers 15:3»
+
+## At the place Jehovah chooses
+
+Deuteronomy says where to bring them. "you shall bring there your burnt-offerings and your sacrifices, and your tithes and the contribution of your hand, and your vows and your freewill-offerings".«mt:Deuteronomy 12:6» "You are not permitted to eat within your gates the tithe of your grain, your new wine and your fresh oil".«mt:Deuteronomy 12:17» The Feast of Weeks is kept "in the measure of the freewill offering of your hand that you give, according as Jehovah your God blesses you."«mt:Deuteronomy 16:10» Brown–Driver–Briggs notes that it is "usually a" sacrifice for a festival meal.«bdb»
+
+## After the exile
+
+Cyrus's edict asks neighbours to help the returners "along with the freewill offering for the house of God that is in Jerusalem."«mt:Ezra 1:4» The returning people sacrifice "for everyone who made a freewill offering to Jehovah".«mt:Ezra 3:5» And Ezra tells the priests, "the silver and the gold are a freewill offering to Jehovah, the God of your fathers."«mt:Ezra 8:28» Ezekiel gives the prince a part: "when the prince prepares a freewill offering, a burnt-offering or peace-offerings as a freewill offering to Jehovah".«mt:Ezekiel 46:12»
+
+## In the prophets and the psalms
+
+The word can be mocked. Amos says to Israel, "call out freewill offerings, make them heard; for so you love to do".«mt:Amos 4:5» It can describe a people. "Your people are freewill offerings on the day of your strength".«mt:Psalms 110:3» And it can be words instead of animals: "Accept, I pray, the freewill offerings of my mouth, Jehovah".«mt:Psalms 119:108» "With a freewill offering I will sacrifice to you; I will give thanks to your name, Jehovah, for it is good."«mt:Psalms 54:6» And of rain: Brown–Driver–Briggs gives the sense "generous (copious) rain" for Psalm 68, "A rain of abundance you poured down, God".«bdb»«mt:Psalms 68:9»
+'''
+pub('nedavah','Nedavah (Hebrew word)','The Hebrew word for a freewill offering, given by choice: what it means and every verse',body,'נדבה',intro,md)
+
+# kapporet
+intro,md,N=every('*Kapporet*',['3727'],'stands in','')
+body=f'''**Kapporet** (כַּפֹּרֶת) is the Hebrew name of the gold slab that lay on top of the ark of the testimony. It sits in a verse set apart from anything else in the tent: Jehovah says, "I will meet with you, and I will speak with you from above the cover".«mt:Exodus 25:22» Brown–Driver–Briggs glosses it "propitiatory", and says it is a "late techn. word" built on the verb *kaphar*, to cover over sin.«bdb» This translation says "cover".
+
+## At a glance
+
+| | |
+|---|---|
+| Hebrew | כַּפֹּרֶת (*kapporet*) |
+| Written in English | kapporet |
+| Part of speech | feminine noun, from the verb *kaphar* |
+| What it is | a gold slab on top of the ark, with a cherub at each end |
+| Where it stood | the most holy place, behind the veil |
+| What was done to it | on the Day of Atonement the high priest sprinkled blood on it |
+| The English mercy seat | William Tyndale's coinage in the sixteenth century, following Luther's German |
+| Verses in the tagged Hebrew Bible | {N} (listed at the end of this entry) |
+
+## What it was
+
+The first instruction gives the size. "And you shall make a cover of pure gold: two and a half cubits its length, and a cubit and a half its width."«mt:Exodus 25:17» Brown–Driver–Briggs calls it "a slab of gold" of those measures, set on top of the ark.«bdb» Two cherubim stand at its ends, made of the same gold: "you shall make two cherubim of gold; of hammered work you shall make them, from the two ends of the cover."«mt:Exodus 25:18» They "spread their wings upward, screening the cover with their wings".«mt:Exodus 25:20» The cover goes on the ark: "you shall put the cover on top of the ark, and into the ark you shall put the testimony that I will give you."«mt:Exodus 25:21» And the work is carried out: "And he made a cover of pure gold".«mt:Exodus 37:6»
+
+## Where Jehovah meets Moses
+
+The point of the cover is a meeting. "And there I will meet with you, and I will speak with you from above the cover, from between the two cherubim that are on the ark of the testimony".«mt:Exodus 25:22» Brown–Driver–Briggs says the cherubim and their wings made up "the throne of Yahweh".«bdb» The tent's furniture is set around it: "you shall put the cover on the ark of the testimony, in the most holy place."«mt:Exodus 26:34» "in front of the cover that is over the testimony, where I will meet with you."«mt:Exodus 30:6» It is on the list of what Bezalel will make: "the ark of the testimony, and the cover that is upon it".«mt:Exodus 31:7» And when the tent is raised, "put the cover on the ark, above."«mt:Exodus 40:20»
+
+## The Day of Atonement
+
+Leviticus 16 says what may happen there. Aaron may not come "at just any time into the holy place inside the veil, in front of the cover that is on the ark, or he will die — for I appear in the cloud over the cover."«mt:Leviticus 16:2» He puts incense on the fire "so that the cloud of incense covers the cover that is on the testimony, or he will die."«mt:Leviticus 16:13» "He shall take some of the bull's blood and sprinkle it with his finger on the front of the cover, eastward, and in front of the cover he shall sprinkle some of the blood with his finger seven times."«mt:Leviticus 16:14» And the goat's blood: "sprinkling it on the cover and in front of the cover."«mt:Leviticus 16:15» Brown–Driver–Briggs calls it the "highest place of atonement".«bdb»
+
+## Cover, or propitiatory?
+
+The word has been read two ways. Brown–Driver–Briggs says that "the older explan. cover, lid has no justification in usage", and prefers "propitiatory", the sense in the Greek and Latin versions.«bdb» Klein gives both: "the cover of the Holy Ark" and "propitiatory", and notes that the Greek and Latin versions took the second.«klein» Jastrow reads it as "cover" and also "place of atonement".«jastrow» This translation keeps the plain "cover" and puts the debate here, because the noun comes from a verb that means both to cover and to atone.
+'''
+pub('kapporet','Kapporet (Hebrew word)','The Hebrew name of the gold cover of the ark, the so-called mercy seat: what it means and every verse',body,'כפרת',intro,md)
+
+# mirmah
+intro,md,N=every('*Mirmah*',['4820'],'stands in','')
+body=f'''**Mirmah** (מִרְמָה) is the Hebrew word for deceit: saying or doing one thing while meaning another, to someone's cost. Brown–Driver–Briggs defines it as "deceit, treachery".«bdb» Klein gives "deceit, fraud",«klein» and Jastrow "fraud, guile".«jastrow» It comes from the verb *ramah*, to deceive, and it is one of the commonest words for lying in the Bible, used of crooked scales, of a smiling tongue and of kings.
+
+## At a glance
+
+| | |
+|---|---|
+| Hebrew | מִרְמָה (*mirmah*) |
+| Written in English | mirmah |
+| Part of speech | feminine noun, from the verb *ramah*, to deceive |
+| This translation | deceit; once treachery |
+| Where it starts | Jacob taking Esau's blessing |
+| Where it shows up most | Psalms and Proverbs |
+| A same-spelled name | a Benjamite man, in a list of families |
+| Verses in the tagged Hebrew Bible | {N} (listed at the end of this entry) |
+
+## The blessing and the city
+
+The word first appears with Jacob. Isaac, when Esau comes in too late, says: "Your brother came with deceit, and took your blessing."«mt:Genesis 27:35» Brown–Driver–Briggs puts this verse under "treacherously", a way of acting rather than a thing owned.«bdb» The next time it comes up it belongs to Jacob's sons, who answer Shechem and Hamor "with deceit" after Shechem "had defiled their sister Dinah".«mt:Genesis 34:13» Brown–Driver–Briggs describes this one as "of crafty speech".«bdb»
+
+## Scales and stones
+
+The most concrete use is the marketplace. Amos pictures traders "making the ephah small, and the shekel great, and falsifying balances of deceit".«mt:Amos 8:5» Micah asks, "Shall I be pure with scales of wickedness, with a bag of deceitful stones?"«mt:Micah 6:11» Proverbs says "A false balance is an abomination to Jehovah, but a whole stone is his delight."«mt:Proverbs 11:1» and again "A stone and a stone is an abomination to Jehovah, and a false balance is not good."«mt:Proverbs 20:23» Brown–Driver–Briggs glosses the scales verse as "deceptive balances".«bdb»
+
+## The mouth, the lips and the tongue
+
+The Psalms use it for speech more than for anything else. Lips can be clean of it: "give ear to my prayer, from lips without deceit."«mt:Psalms 17:1» A mouth can be full of it: "His mouth is full of cursing and deceit and oppression".«mt:Psalms 10:7» Brown–Driver–Briggs lists "treacherous lips" among the phrases.«bdb» Others are "The words of his mouth are iniquity and deceit".«mt:Psalms 36:3» "You have loved all devouring words, deceitful tongue."«mt:Psalms 52:4» "Your mouth you send out for evil, and your tongue you couple to deceit."«mt:Psalms 50:19» And "they do not speak peace, and against the quiet ones of the land they plan words of deceit."«mt:Psalms 35:20» A psalmist under attack says "those who seek my harm speak ruin; they mutter deceits all the day."«mt:Psalms 38:12» "For a wicked mouth and a deceitful mouth have opened against me".«mt:Psalms 109:2»
+
+Two verses turn it into an instruction. "Keep your tongue from evil, and your lips from speaking deceit."«mt:Psalms 34:13» And the man who may climb Jehovah's hill is "One of clean hands and a pure heart", who "has not sworn to deceive."«mt:Psalms 24:4» The same words are used of a whole city: "Ruin is in its midst; oppression and deceit do not leave its square."«mt:Psalms 55:11» "the man of blood and deceit Jehovah abhors."«mt:Psalms 5:6» And the plea of Psalm 43: "from the man of deceit and injustice, rescue me."«mt:Psalms 43:1»
+
+## In Proverbs and Job
+
+Proverbs sets it against plain dealing. "the guidance of the wicked is deceit."«mt:Proverbs 12:5» "He who breathes out faithfulness declares righteousness, but a false witness, deceit."«mt:Proverbs 12:17» "Deceit is in the heart of those who devise evil, but for counselors of peace there is joy."«mt:Proverbs 12:20» "the foolishness of fools is deceit."«mt:Proverbs 14:8» "A true witness saves souls, but one who breathes out lies is deceit."«mt:Proverbs 14:25» And the hater "disguises himself" with his lips "but within him he lays up deceit."«mt:Proverbs 26:24» Job says, "If I have walked with falsehood, and my foot has hurried to deceit—"«mt:Job 31:5»
+
+## Prophets, kings and the servant
+
+The prophets use it for a society. "Your dwelling is in the midst of deceit; through deceit they refuse to know me, declares Jehovah."«mt:Jeremiah 9:6» "Their tongue is a drawn arrow; it speaks deceit; with his mouth he speaks peace to his neighbor, and in his inward part he lays his ambush."«mt:Jeremiah 9:8» Zephaniah says Jehovah will call to account those "who fill their master's house with violence and deceit."«mt:Zephaniah 1:9» Isaiah's servant is the opposite: "though he had done no violence, and no deceit was in his mouth."«mt:Isaiah 53:9»
+
+For rulers the word is political. As Joram flees, he cries to Ahaziah, "Treachery, Ahaziah!"«mt:2 Kings 9:23» Brown–Driver–Briggs lists this verse under "craftiness".«bdb» In Daniel's vision of a future king, "through his cunning he will make deceit prosper in his hand".«mt:Daniel 8:25» Of another king: "from the time an alliance is made with him, he shall work deceit".«mt:Daniel 11:23»
+'''
+pub('mirmah','Mirmah (Hebrew word)','The Hebrew word for deceit, from Jacob and Esau to the scales in the market: what it means and every verse',body,'מרמה',intro,md)
+
+# yakach
+intro,md,N=every('*Yakach*',['3198'],'stands in','')
+body=f'''**Yakach** (יָכַח) is the Hebrew verb for putting a case, and for what follows from putting it: to argue, to decide between two sides, to reprove. It is a courtroom word before it is a church word. Klein gives "to decide, prove, to reprove, rebuke" and, for the simple form, "he reasoned, argued, disputed".«klein» Jastrow, from the rabbinic side, has "to admonish, reprove" and "to prove, to serve as an analogy".«jastrow» This translation chooses among *argue*, *decide* and *reprove* by who is speaking.
+
+## At a glance
+
+| | |
+|---|---|
+| Hebrew | יָכַח (*yakach*) |
+| Written in English | yakach |
+| Part of speech | verb; its noun is the reproof of Proverbs |
+| Core idea | to settle a matter by arguing it out in front of a judge |
+| Three uses | to argue a case, to rule between two parties, to reprove |
+| Most famous verse | Isaiah 1:18, "let us settle it in court" |
+| Heaviest user | the book of Job, with fifteen verses |
+| Verses in the tagged Hebrew Bible | {N} (listed at the end of this entry) |
+
+## The court and the arbiter
+
+The best-known verse is not a quiet invitation. "Come now, and let us settle it in court, says Jehovah."«mt:Isaiah 1:18» The scene has been a trial since the start of the chapter. The same verb is what a judge does: "he will judge between the nations and decide for many peoples".«mt:Isaiah 2:4» Micah says it nearly word for word: "And he will judge between many peoples and decide for mighty nations far off."«mt:Micah 4:3» Of the coming ruler: "He will not judge by the sight of his eyes, nor decide by the hearing of his ears".«mt:Isaiah 11:3» "but with righteousness he will judge the poor, and decide with uprightness for the meek of the earth".«mt:Isaiah 11:4» Jehovah himself goes to court in Micah, "for Jehovah has a dispute with his people, and with Israel he will argue it out."«mt:Micah 6:2» Habakkuk uses it of what Jehovah has set up to do: "you established him to rebuke."«mt:Habakkuk 1:12»
+
+The same sense appears in Genesis. Jacob, accused of theft, tells Laban to bring the matter before the family: "Set it here before my kinsmen and yours, and let them decide between the two of us."«mt:Genesis 31:37» Jacob says of the night before, "God has seen my affliction and the toil of my hands, and rendered judgment last night."«mt:Genesis 31:42» When Abimelech took Sarah, he gave silver and told her, "in everything, you are cleared."«mt:Genesis 20:16» And in the story of Rebekah, the servant asks God to mark the right girl: "let her be the one you have appointed for your servant, for Isaac".«mt:Genesis 24:14» "let her be the woman Jehovah has appointed for my master's son."«mt:Genesis 24:44»
+
+## Reproof between people and from God
+
+The ordinary use is reproof. "And Abraham reproved Abimelech on account of the well of water that Abimelech's servants had seized."«mt:Genesis 21:25» The law makes it a duty: "You shall not hate your brother in your heart; you shall surely rebuke your fellow, and not bear sin because of him."«mt:Leviticus 19:17» God says of David's son, "when he does wrong, I will reprove him with the rod of men".«mt:2 Samuel 7:14» A parent's kind of reproof: "for whom Jehovah loves he reproves, and as a father the son in whom he delights."«mt:Proverbs 3:12» The Psalms ask for it gently, or ask not to receive it in anger. "Jehovah, do not rebuke me in your anger, and do not discipline me in your wrath."«mt:Psalms 6:1» "Jehovah, do not rebuke me in your indignation".«mt:Psalms 38:1» And a righteous reprover is welcome: "Let him reprove me: that is oil for the head".«mt:Psalms 141:5» God says "Not for your sacrifices do I reprove you"«mt:Psalms 50:8» and later "I will reprove you and set it out before your eyes."«mt:Psalms 50:21» Of the one who teaches, "He who disciplines nations, does he not rebuke, he who teaches mankind knowledge?"«mt:Psalms 94:10»
+
+## Who can be reproved
+
+Proverbs sorts people by how they take it. "Whoever disciplines a scoffer takes disgrace to himself, and whoever reproves a wicked man, it is his blemish."«mt:Proverbs 9:7» "Do not reprove a scoffer, lest he hate you; reprove a wise man, and he will love you."«mt:Proverbs 9:8» "A scoffer does not love one who reproves him; he will not go to the wise."«mt:Proverbs 15:12» "reprove one who understands, and he will understand knowledge."«mt:Proverbs 19:25» "but for those who reprove, it will be pleasant, and a blessing of good will come upon them."«mt:Proverbs 24:25» "A ring of gold and an ornament of fine gold — a wise reprover to a hearing ear."«mt:Proverbs 25:12» "One who reproves a man will afterward find favor more than one who smooths with the tongue."«mt:Proverbs 28:23» And "Do not add to his words, lest he reprove you and you be found a liar."«mt:Proverbs 30:6» In the gate, the place of courts, the cost is plain: "In the gate they hate the one who reproves".«mt:Amos 5:10» "and lay a snare for the one who reproves in the gate".«mt:Isaiah 29:21»
+
+## Job and the missing arbiter
+
+Job turns the verb on God. "Look, happy is the mortal whom God reproves", says Eliphaz.«mt:Job 5:17» Job's own wish is a hearing: "I would speak to Shaddai, and I want to argue my case with God."«mt:Job 13:3» "Only my ways I will argue to his face."«mt:Job 13:15» He knows what is missing: "There is no arbiter between us, who could lay his hand on both of us."«mt:Job 9:33» So he asks, "Let him argue for a man with God, as a son of man for his neighbor."«mt:Job 16:21» And he pictures the court: "There an upright man could argue with him, and I would escape for ever from my judge."«mt:Job 23:7» His friends use the verb against him. "Is it for your fear that he reproves you, that he enters with you into judgment?"«mt:Job 22:4» Elihu says "there is no one who reproves Job, none of you who answers his sayings."«mt:Job 32:12» And "He is reproved also with pain upon his bed, and the strife of his bones is constant."«mt:Job 33:19»
+'''
+pub('yakach','Yakach (Hebrew word)','The Hebrew verb for arguing a case, deciding between two sides and reproving: what it means and every verse',body,'יכח',intro,md)
