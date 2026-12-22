@@ -1,0 +1,54 @@
+to check 0
+order notes EN [6, 6]
+order notes ES [6, 6]
+### validate_chapter en_check.html rc=0
+source/shelf/j34/en_check.html: 151 hrefs checked, 6 shelf-tag classes
+clean.
+
+### validate_chapter es_check.html rc=0
+source/shelf/j34/es_check.html: 151 hrefs checked, 3 shelf-tag classes
+clean.
+
+### shelf_check en_check.html rc=0
+source/shelf/j34/en_check.html  [Jeremiah 34]
+  checked quotes : 106 OK
+  PARAPHRASES    : 0 tags with no quoted phrase -- NOT CHECKED, read these yourself
+clean.
+
+### shelf_check es_check.html rc=0
+source/shelf/j34/es_check.html  [Jeremiah 34]
+  checked quotes : 80 OK
+  PARAPHRASES    : 0 tags with no quoted phrase -- NOT CHECKED, read these yourself
+clean.
+
+### count_check en_check.html rc=0
+27 -- is the sentence about the phrase or the word? :: And of the fathers: “and did not incline their ear” stands in six verses of the Hebrew Bible, Jeremiah 7:24 , 
+  ? NARROWER    'נקרא שמי עליו' gives 6, head word 'נקרא' gives 38 -- is the sentence about the phrase or the word? :: These words stand in six verses of the Hebrew Bible: Jeremiah 7:10 , Jeremiah 7:11 , Jeremiah 7:14 , Jeremiah 
+  ? NARROWER    'הנני קרא' gives 2, head word 'הנני' gives 180 -- is the sentence about the phrase or the word? :: The words hineni qore , “Look — I am calling”, stand in two verses of the Hebrew Bible, Jeremiah 1:15 , where 
+  ? NARROWER    'אל החרב אל הדבר ואל הרעב' gives 1, head word 'אל' gives 9623 -- is the sentence about the phrase or the word? :: The three in this order and with these prepositions stand in one verse of the Hebrew Bible, this one;
+  ? NARROWER    'כרתו לשנים' gives 1, head word 'כרתו' gives 44 -- is the sentence about the phrase or the word? :: The words “they cut in two” stand in one verse of the Hebrew Bible, this one.
+  ? NARROWER    'נבלתם למאכל לעוף השמים ולבהמת הארץ' gives 3, head word 'נבלתם' gives 15 -- is the sentence about the phrase or the word? :: Verse 20 gives what is left of the men of verses 18–19: “their corpses for food to the birds of the heavens an
+  ? NARROWER    'מבקשי נפשם' gives 7, head word 'מבקשי' gives 39 -- is the sentence about the phrase or the word? :: These words stand in seven verses of the Hebrew Bible: Jeremiah 19:7 , Jeremiah 19:9 , Jeremiah 21:7 , Jeremia
+  ? NARROWER    'ערי יהודה אתן שממה' gives 2, head word 'ערי' gives 682 -- is the sentence about the phrase or the word? :: The words “the cities of Judah I will make a desolation” stand in two verses of the Hebrew Bible: Jeremiah 9:1
+no mismatches; read the flags above.
+
+### count_check es_check.html rc=0
+1527 -- is the sentence about the phrase or the word? :: Y de los padres: «ni inclinaron su oído» está en seis versículos de la Biblia hebrea, Jeremías 7:24 , Jeremías
+  ? NARROWER    'נקרא שמי עליו' gives 6, head word 'נקרא' gives 38 -- is the sentence about the phrase or the word? :: Estas palabras están en seis versículos de la Biblia hebrea: Jeremías 7:10 , Jeremías 7:11 , Jeremías 7:14 , J
+  ? NARROWER    'הנני קרא' gives 2, head word 'הנני' gives 180 -- is the sentence about the phrase or the word? :: Las palabras hineni qore , «Miren, yo llamo», están en dos versículos de la Biblia hebrea, Jeremías 1:15 , don
+  ? NARROWER    'אל החרב אל הדבר ואל הרעב' gives 1, head word 'אל' gives 9623 -- is the sentence about the phrase or the word? :: Los tres en este orden y con estas preposiciones están en un versículo de la Biblia hebrea, este;
+  ? NARROWER    'כרתו לשנים' gives 1, head word 'כרתו' gives 44 -- is the sentence about the phrase or the word? :: Las palabras «cortaron en dos» están en un versículo de la Biblia hebrea, este.
+  ? NARROWER    'נבלתם למאכל לעוף השמים ולבהמת הארץ' gives 3, head word 'נבלתם' gives 15 -- is the sentence about the phrase or the word? :: El versículo 20 da lo que queda de los hombres de los versículos 18–19: «sus cadáveres como alimento para las 
+  ? NARROWER    'מבקשי נפשם' gives 7, head word 'מבקשי' gives 39 -- is the sentence about the phrase or the word? :: Estas palabras están en siete versículos de la Biblia hebrea: Jeremías 19:7 , Jeremías 19:9 , Jeremías 21:7 , 
+  ? NARROWER    'ערי יהודה אתן שממה' gives 2, head word 'ערי' gives 682 -- is the sentence about the phrase or the word? :: Las palabras «a las ciudades de Judá las pondré en desolación» están en dos versículos de la Biblia hebrea: Je
+no mismatches; read the flags above.
+
+### twin_diff es_check.html rc=0
+source/shelf/j34/en_check.html  vs  source/shelf/j34/es_check.html
+
+6 note(s) compared
+0 problem(s), 0 warning(s)
+clean.
+
+MISSED FLIPS 0
+EXIT 0
