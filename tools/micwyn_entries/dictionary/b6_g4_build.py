@@ -1,4 +1,15 @@
 from ld import *
+import lemma
+
+# tannin: the spelling is shared with tan, the jackal (BDB lists those verses under תַּן). Drop the twelve jackal verses.
+_TAN = {('Isaiah',13,22),('Isaiah',34,13),('Isaiah',35,7),('Isaiah',43,20),('Jeremiah',9,10),('Jeremiah',10,22),('Jeremiah',14,6),('Jeremiah',49,33),('Jeremiah',51,37),('Micah',1,8),('Psalms',44,20),('Job',30,29)}
+_orig_hits = lemma.hits
+def _hits_no_tan(keys):
+    H, forms, weak = _orig_hits(keys)
+    if list(keys) == ['8577']:
+        H = [x for x in H if (x[0], x[1], x[2]) not in _TAN]
+    return H, forms, weak
+lemma.hits = _hits_no_tan
 
 # kisse
 intro,md,N=every('*Kisse*',['3678'],'is tagged in','')
@@ -27,7 +38,7 @@ For Israel the throne means the succession. "And Solomon sat on the throne of Da
 
 ## A chair of honour
 
-The word is not only for kings. Solomon honours his mother: the king "sat on his throne, and had a throne set for the king’s mother".«mt:1 Kings 2:19» Brown–Driver–Briggs counts this as the seat of the queen-mother.«bdb» The woman of Shunem says of the prophet, "let us set for him there a bed and a table and a chair and a lampstand", and the lexicon groups that chair with the seat of an honoured guest.«mt:2 Kings 4:10»«bdb» And Eli "was sitting on the seat beside the road, watching, for his heart trembled for the ark of God".«mt:1 Samuel 4:13»
+The word is not only for kings. Solomon honours his mother: the king "sat on his throne, and had a throne set for the king’s mother".«mt:1 Kings 2:19» Brown–Driver–Briggs counts this as the seat of the queen-mother.«bdb» The woman of Shunem says of the prophet, "let us set for him there a bed and a table and a chair and a lampstand", and the lexicon groups that chair with the seat of an honoured guest.«mt:2 Kings 4:10»«bdb» Eli the priest sat on the seat at the temple of Jehovah in Shiloh,«mt:1 Samuel 1:9» and later "was sitting on the seat beside the road, watching, for his heart trembled for the ark of God".«mt:1 Samuel 4:13»
 
 ## Jehovah's throne
 
@@ -37,7 +48,7 @@ Brown–Driver–Briggs gives a separate group for the throne of Jehovah as "hea
 
 The lexicon calls the throne, in a figure, "royal dignity, authority, power".«bdb» A proverb says, "for by righteousness a throne is established".«mt:Proverbs 16:12» "Kindness and faithfulness guard the king, and he upholds his throne by kindness".«mt:Proverbs 20:28» And the other side: "I will overthrow the throne of kingdoms".«mt:Haggai 2:22» A throne can also be the thing that is wrong. "Can a throne of destruction be allied with you, which frames trouble by statute?"«mt:Psalms 94:20» And a proud king's boast is, "above the stars of God I will raise my throne".«mt:Isaiah 14:13»
 
-## Later usage
+## Related words
 
 Klein gives the Aramaic and Syriac forms as of the same origin, with the Akkadian *kussu* the probable source.«klein»
 '''
@@ -70,7 +81,7 @@ In the noun use the word is a warrior. "These were the mighty men of old, the me
 
 ## A mighty man of valour
 
-Brown–Driver–Briggs lists a fixed phrase, *gibbor chayil*, "mighty man of valour".«bdb» The young man who recommends David says that he is "a mighty man of valour, and a man of war".«mt:1 Samuel 16:18» Boaz is described the same way: "a mighty man of valour, of the clan of Elimelech".«mt:Ruth 2:1» And Naaman, "the man was a mighty man of valor".«mt:2 Kings 5:1»
+Brown–Driver–Briggs lists a fixed phrase, *gibbor chayil*, "mighty man of valour".«bdb» The angel greets Gideon, "Jehovah is with you, mighty man of valour".«mt:Judges 6:12» The young man who recommends David says that he is "a mighty man of valour, and a man of war".«mt:1 Samuel 16:18» Boaz is described the same way: "a mighty man of valour, of the clan of Elimelech".«mt:Ruth 2:1» And Naaman, "the man was a mighty man of valor".«mt:2 Kings 5:1»
 
 ## The strength that fails
 
@@ -80,14 +91,14 @@ The word is also used to say that strength is not enough. "The bows of the might
 
 Brown–Driver–Briggs gives a group for the attribute of God, "especially as fighting for his people".«bdb» "Who is this King of glory? Jehovah, strong and mighty; Jehovah, mighty in battle".«mt:Psalms 24:8» "Jehovah goes out like a warrior; like a man of war he rouses zeal".«mt:Isaiah 42:13» "Jehovah your God is in the midst of you, a mighty one who saves".«mt:Zephaniah 3:17» Moses calls him "the great God, the mighty and the fearsome".«mt:Deuteronomy 10:17» Jeremiah's prayer has "the great, the mighty God, Jehovah of armies is his name".«mt:Jeremiah 32:18» The name in Isaiah, "Mighty God", is *el gibbor*, and Brown–Driver–Briggs lists it as a name of the Messiah.«mt:Isaiah 9:6»«bdb» "A remnant will return, the remnant of Jacob, to the Mighty God".«mt:Isaiah 10:21»
 
-## Later usage
+## Related words
 
 Klein gives the Aramaic and Syriac forms, which mean "hero", and the Arabic *jabbar*, "omnipotent, giant".«klein» He adds the modern sense, the central character in a novel or a drama.«klein»
 '''
 pub('gibbor','Gibbor (Hebrew word)','The Hebrew word for mighty, valiant or a warrior: what it means and every verse',body,'גבור',intro,md)
 
 # tannin
-intro,md,N=every('*Tannin*',['8577'],'is tagged in','The verses are those for the noun only; the plural forms are included. ')
+intro,md,N=every('*Tannin*',['8577'],'is tagged in','The plural forms are included. Twelve verses that carry the same spelling for the jackal, *tan*, are left out. ')
 body=f'''**Tannin** (תַּנִּין) is the Hebrew noun for a large creature of the water or of the dust: a serpent, a dragon, a sea-monster. Klein gives "sea monster", "serpent", "dragon" and "crocodile".«klein» Brown–Driver–Briggs gives "serpent, dragon, sea-monster", and arranges the entry under serpent, dragon and sea- or river-monster.«bdb» A separate, similar Hebrew word, *tan*, is the jackal; this entry is about *tannin*.«bdb»
 
 ## At a glance
@@ -108,7 +119,7 @@ The word is the serpent in Exodus. "and Aaron threw down his staff before Pharao
 
 ## A sea-beast
 
-In Hebrew the *tannin* is also the great creature of the sea and the river. Brown–Driver–Briggs gives it under "sea- (or river-) monster", and names Genesis 1:21 first in that group.«bdb» Job protests, "Am I the sea, or a sea-beast, that you set a guard over me?"«mt:Job 7:12» And a psalm calls on creation to praise: "Praise Jehovah from the earth, great sea-beasts and all deeps".«mt:Psalms 148:7»
+In Hebrew the *tannin* is also the great creature of the sea and the river. Brown–Driver–Briggs gives it under "sea- (or river-) monster", and names Genesis 1:21 first in that group.«bdb» "So God created the great sea-beasts, and every living, moving creature with which the waters swarm".«mt:Genesis 1:21» Job protests, "Am I the sea, or a sea-beast, that you set a guard over me?"«mt:Job 7:12» And a psalm calls on creation to praise: "Praise Jehovah from the earth, great sea-beasts and all deeps".«mt:Psalms 148:7»
 
 ## The sea-beast as a power to be struck
 
@@ -142,7 +153,7 @@ body=f'''**Naqam** (נָקָם) is the Hebrew noun for vengeance: the paying bac
 
 ## Vengeance belongs to God
 
-The best-known use is in the song of Moses: "Vengeance is mine, and recompense, for the time when their foot will slip".«mt:Deuteronomy 32:35» Brown–Driver–Briggs lists the verse among the uses of vengeance "taken by God".«bdb» The same song ends with it twice: "I will render vengeance to my adversaries, and repay those who hate me".«mt:Deuteronomy 32:41» "for he will avenge the blood of his servants; he will render vengeance to his adversaries".«mt:Deuteronomy 32:43» And the law of the covenant says what comes of breaking it: "I will bring on you a sword that avenges the vengeance of the covenant".«mt:Leviticus 26:25»
+The use most often quoted is in the song of Moses: "Vengeance is mine, and recompense, for the time when their foot will slip".«mt:Deuteronomy 32:35» Brown–Driver–Briggs lists the verse among the uses of vengeance "taken by God".«bdb» The same song ends with it twice: "I will render vengeance to my adversaries, and repay those who hate me".«mt:Deuteronomy 32:41» "for he will avenge the blood of his servants; he will render vengeance to his adversaries".«mt:Deuteronomy 32:43» And the law of the covenant says what comes of breaking it: "I will bring on you a sword that avenges the vengeance of the covenant".«mt:Leviticus 26:25»
 
 ## The day of vengeance
 
@@ -150,11 +161,15 @@ In Isaiah the noun sits in a set phrase. "For Jehovah has a day of vengeance, a 
 
 The same prophet pictures it as a coming, "Vengeance comes, the recompense of God; he himself comes and will save you",«mt:Isaiah 35:4» and as a garment: "he put on garments of vengeance for clothing".«mt:Isaiah 59:17» Of Babylon he says, "I will take vengeance, and I will meet no man with kindness".«mt:Isaiah 47:3» In Ezekiel the word is God's own: "To bring up fury, to take vengeance, I have put her blood on the bare rock".«mt:Ezekiel 24:8» And the psalmist says, "The righteous will rejoice when he sees vengeance".«mt:Psalms 58:10»
 
+## Vengeance carried out by an army
+
+A related noun, *neqamah*, is the word of Moses' order at Midian, and has its own entry in the lexicons. "Avenge the children of Israel on the Midianites".«mt:Numbers 31:2» And he tells the people to arm men "to execute Jehovah’s vengeance on Midian".«mt:Numbers 31:3»
+
 ## Vengeance taken by people
 
 Brown–Driver–Briggs gives a separate group for individuals and enemies. Samson prays, "that I may be avenged on the Philistines with one vengeance for my two eyes".«mt:Judges 16:28» The wise man says of a jealous husband, "he will not spare on the day of vengeance".«mt:Proverbs 6:34» Ezekiel charges Edom and Philistia with it against Judah: "Edom has acted by taking vengeance on the house of Judah".«mt:Ezekiel 25:12» "the Philistines have acted in vengeance, and have taken vengeance with scorn of soul".«mt:Ezekiel 25:15»
 
-## Later usage
+## Related words
 
 Klein gives the Aramaic, Syriac and Arabic forms of the verb, and lists the noun among the words derived from it.«klein»
 '''
@@ -173,7 +188,7 @@ body=f'''**Qesem** (קֶסֶם) is the Hebrew noun for divination: the reading o
 | Part of speech | masculine noun |
 | Divination by the nations | Balaam; the elders of Moab; Babylon's king at the fork |
 | Forbidden | the one who divines divinations |
-| False prophets | an empty vision and a lying divination |
+| False prophets | emptiness and a lying divination |
 | Divination in a good sense | a king's lips as oracle |
 | Verses in the tagged Hebrew Bible | {N} (listed at the end of this entry) |
 
@@ -193,7 +208,7 @@ In Ezekiel the word is used of false prophets of Israel. "They have seen emptine
 
 Once the word is used well. "Divination is on the lips of a king; in judgment his mouth does not act faithlessly".«mt:Proverbs 16:10» Brown–Driver–Briggs calls this a use "in good sense", the king's lips as oracle.«bdb»
 
-## Later usage
+## Related words
 
 Klein gives the related noun *qassam*, "diviner, charmer, magician, sorcerer", and for the verb, "he practiced divination" and "he bewitched, charmed, enchanted, fascinated".«klein»
 '''
@@ -211,7 +226,7 @@ body=f'''**Tohu** (תֹּהוּ) is the Hebrew noun for emptiness: a waste, a fo
 | Written in English | tohu |
 | Part of speech | masculine noun |
 | Waste, wilderness | an empty, trackless waste |
-| Formlessness, chaos | the earth before form; a ruined city |
+| Formlessness, chaos | the world before form; a ruined city |
 | Nothing, unreal | idols; a thing of nought; an empty word |
 | Verses in the tagged Hebrew Bible | {N} (listed at the end of this entry) |
 
@@ -221,7 +236,7 @@ The first sense is a place with nothing in it. "He found him in a desert land, i
 
 ## Formlessness and chaos
 
-In Brown–Driver–Briggs the first group is formlessness, "of primaeval earth" in Genesis 1:2 and of a land reduced to chaos.«bdb» Isaiah uses the word of a ruined place: "The city of chaos is broken down; every house is shut up, so that no one can go in".«mt:Isaiah 24:10» And "he will stretch over it the line of formlessness, and the stones of emptiness".«mt:Isaiah 34:11» The word is used of the earth's creation too: God "did not create it empty chaos; he formed it to be lived in".«mt:Isaiah 45:18» Job says "he stretches out the north over emptiness; he hangs the earth on nothing".«mt:Job 26:7»
+In Brown–Driver–Briggs the first group is formlessness, as of the primaeval world in Genesis 1:2 and of a land reduced to chaos.«bdb» The verse reads, "The earth was formless and empty, darkness lay over the face of the deep".«mt:Genesis 1:2» Isaiah uses the word of a ruined place: "The city of chaos is broken down; every house is shut up, so that no one can go in".«mt:Isaiah 24:10» And "he will stretch over it the line of formlessness, and the stones of emptiness".«mt:Isaiah 34:11» The word is used of the earth's creation too: God "did not create it empty chaos; he formed it to be lived in".«mt:Isaiah 45:18» Job says "he stretches out the north over emptiness; he hangs the earth on nothing".«mt:Job 26:7»
 
 ## Nothing, unreal
 
@@ -231,7 +246,7 @@ The same word is used for what has no substance. "All the nations are as nothing
 
 The servant of Jehovah says, "For nothing I have toiled; for emptiness and vapor I have spent my strength".«mt:Isaiah 49:4» The prophet charges the people: "they trust in emptiness and speak what is worthless".«mt:Isaiah 59:4» And of the courts: "turn aside the righteous with emptiness".«mt:Isaiah 29:21» And God denies that he told Jacob's seed, "Seek me in vain".«mt:Isaiah 45:19»
 
-## Later usage
+## Related words
 
 Klein gives the Arabic words for a waterless desert and for going astray as related, and the Aramaic and Syriac for being astonished.«klein»
 '''

@@ -34,15 +34,15 @@ To lift a person's head is, of another, to restore to honour. The butler is told
 
 To lift the voice is to cry out aloud: "They lift up the voice, together they cry out for joy".«mt:Isaiah 52:8»
 
-To lift the face is the richest of these. In the priestly blessing it is a sign of favour: "Jehovah lift up his face to you, and give you peace".«mt:Numbers 6:26» Said of a judge, it becomes partiality; Moses says of Jehovah that he is the God "who does not lift the face and does not take a bribe".«mt:Deuteronomy 10:17» Jastrow records the same phrase in later Hebrew as "to lift up the face, to respect, favor, spare, be partial".«jastrow»
+To lift the face has the widest set of uses. In the priestly blessing it is a sign of favour: "Jehovah lift up his face to you, and give you peace".«mt:Numbers 6:26» Said of a judge, it becomes partiality; Moses says of Jehovah that he is the God "who does not lift the face and does not take a bribe".«mt:Deuteronomy 10:17» Jastrow records the same phrase in later Hebrew as "to lift up the face, to respect, favor, spare, be partial".«jastrow»
 
 ## To take up a saying
 
 Brown–Driver–Briggs gives "lift up" with a verb of saying as a formal and solemn utterance.«bdb» Balaam "took up his oracle and said" what he had been given.«mt:Numbers 23:7» The third commandment uses the same verb: "You shall not lift up the name of Jehovah your God for emptiness".«mt:Exodus 20:7»
 
-## Longing: the soul lifted
+## Longing and desire
 
-To lift the soul is to direct one's desire toward something. David writes, "To you, Jehovah, I lift up my soul".«mt:Psalms 25:1» The psalm for those who may go up to Jehovah's hill speaks of one "who has not lifted up my soul to what is false".«mt:Psalms 24:4»
+To lift up one's *nefesh*, one's inner self, is to direct one's desire toward something. David writes, "To you, Jehovah, I lift up my soul".«mt:Psalms 25:1» The psalm for those who may go up to Jehovah's hill speaks of one "who has not lifted up my soul to what is false".«mt:Psalms 24:4»
 
 ## To carry and to bear
 
@@ -60,7 +60,7 @@ The same carrying can lift a sin off the sinner. Brown–Driver–Briggs explain
 
 ## To take as a wife
 
-Brown–Driver–Briggs gives "take as wife" as a late sense, and Klein lists "he married".«bdb»«klein» Ezra is told that "they have taken of their daughters for themselves and for their sons".«mt:Ezra 9:2»
+Brown–Driver–Briggs gives "take as wife" as a late sense, and Klein lists "he married".«bdb»«klein» Ruth's story has it: "And they took for themselves Moabite wives".«mt:Ruth 1:4» And Ezra is told that "they have taken of their daughters for themselves and for their sons".«mt:Ezra 9:2»
 
 ## Later usage
 
@@ -103,9 +103,9 @@ A participle of the verb names the one who destroys. On the night of the Passove
 
 ## To corrupt
 
-The same verb carries the moral sense. Before the flood "the earth was filled with violence" and "the earth had gone to ruin before God".«mt:Genesis 6:11» Jehovah tells Moses at the mountain that "your people, whom you brought out of Egypt, have acted corruptly".«mt:Deuteronomy 9:12» A father's warning in the same book is that his sons will "act corruptly, and make a carved image".«mt:Deuteronomy 4:25» The psalmist says, "They have ruined, they have made abominable their deeds".«mt:Psalms 14:1» Ezekiel's word to Jerusalem is that she "became more corrupt than they in all your ways".«mt:Ezekiel 16:47» Brown–Driver–Briggs calls this sense "pervert, corrupt", and Jastrow gives "to pervert, ruin, do harm".«bdb»«jastrow»
+The same verb carries the moral sense. Before the flood, "Now the earth had gone to ruin before God; the earth was filled with violence".«mt:Genesis 6:11» Jehovah tells Moses at the mountain that "your people, whom you brought out of Egypt, have acted corruptly".«mt:Deuteronomy 9:12» Moses warns that when Israel has grown old in the land they will "act corruptly, and make a carved image".«mt:Deuteronomy 4:25» The psalmist says, "They have ruined, they have made abominable their deeds".«mt:Psalms 14:1» Isaiah opens with "sons who ruin!"«mt:Isaiah 1:4» Ezekiel's word to Jerusalem is that she "became more corrupt than they in all your ways".«mt:Ezekiel 16:47» Brown–Driver–Briggs calls this sense "pervert, corrupt", and Jastrow gives "to pervert, ruin, do harm".«bdb»«jastrow»
 
-## Later usage
+## The noun
 
 Klein gives the noun *shachat*, "destruction, ruin, corruption", as coming from the intensive stem of this verb.«klein»
 '''
@@ -142,7 +142,7 @@ Cain turns the verb into a question: "Am I my brother's keeper?"«mt:Genesis 4:9
 
 The participle is the ordinary word for a watchman. "Unless Jehovah guards the city, the guard keeps awake in vain".«mt:Psalms 127:1» A call from Seir comes in the night: "Watchman, what of the night?"«mt:Isaiah 21:11» The psalmist waits for God "more than watchmen for the morning".«mt:Psalms 130:6»
 
-The guarded thing can be oneself. "He who keeps his mouth guards his soul".«mt:Proverbs 13:3» Brown–Driver–Briggs gives "keep one’s mouth" for this use.«bdb» Wisdom herself guards her follower: "Do not forsake her, and she will keep you".«mt:Proverbs 4:6»
+The guarded thing can be oneself. "One who guards his mouth and his tongue guards his soul from distresses".«mt:Proverbs 21:23» Brown–Driver–Briggs gives "keep one’s mouth" for this use.«bdb» Wisdom herself guards her follower: "Do not forsake her, and she will keep you".«mt:Proverbs 4:6»
 
 ## To store up
 
@@ -150,7 +150,7 @@ The verb can mean to keep a thing in reserve. Joseph advises Pharaoh to "pile up
 
 ## To observe: a day, a commandment, a covenant
 
-Brown–Driver–Briggs counts about 120 places where the verb is used of keeping the commands of Jehovah, besides its use for feasts.«bdb» "And you shall keep the unleavened bread, for on this very day I brought your armies out of the land of Egypt".«mt:Exodus 12:17» The fourth commandment opens with it: "Keep the day of the sabbath, to hallow it".«mt:Deuteronomy 5:12» Brown–Driver–Briggs lists "keep sabbath" and "keep covenant" as separate senses.«bdb» A vow is kept as well: "What goes out of your lips you shall keep and do".«mt:Deuteronomy 23:23» The first commandment's promise reaches "those loving me and keeping my commandments".«mt:Exodus 20:6» The prayer of the long psalm is "I will guard your law and keep it with the whole heart".«mt:Psalms 119:34» And the way of Jehovah is something to keep, as Jehovah says of Abraham: "they will keep the way of Jehovah, to do righteousness and justice".«mt:Genesis 18:19»
+Brown–Driver–Briggs counts about 120 places where the verb is used of keeping the commands of Jehovah, besides its use for feasts.«bdb» "And you shall keep the unleavened bread, for on this very day I brought your armies out of the land of Egypt".«mt:Exodus 12:17» The fourth commandment opens with it: "Keep the day of the sabbath, to hallow it".«mt:Deuteronomy 5:12» Brown–Driver–Briggs lists "keep sabbath" and "keep covenant" as separate senses.«bdb» A vow is kept as well: "What goes out of your lips you shall keep and do".«mt:Deuteronomy 23:23» The promise in the Ten Commandments reaches "those loving me and keeping my commandments".«mt:Exodus 20:6» The prayer of the long psalm is "I will guard your law and keep it with the whole heart".«mt:Psalms 119:34» And the way of Jehovah is something to keep, as Jehovah says of Abraham: "they will keep the way of Jehovah, to do righteousness and justice".«mt:Genesis 18:19»
 
 ## To take care
 
@@ -162,7 +162,7 @@ When Jehovah is the subject, the verb means to preserve and protect. He says to 
 
 ## Later usage
 
-Klein lists a related noun *shemer*, "watching, guarding", from this verb.«klein» Jastrow gives "to watch, guard, wait; to observe; to keep" for the verb in the later literature.«jastrow» A separate, later verb of the same spelling means to strain wine from the dregs.«klein»
+Klein lists a related noun, שֶׁמֶר, "watching, guarding", from this verb.«klein» Jastrow gives "to watch, guard, wait; to observe; to keep" for the verb in the later literature.«jastrow» A separate, later verb of the same spelling means to strain wine from the dregs.«klein»
 '''
 pub('shamar','Shamar (Hebrew word)','The Hebrew verb to keep, guard or watch over: what it means and every verse',body,'שמר',intro,md)
 
@@ -177,7 +177,7 @@ body=f'''**Qalal** (קָלַל) is the Hebrew verb to be light, and from lightne
 | Hebrew | קָלַל (*qalal*); קְלָלָה (*qelalah*, a curse) |
 | Written in English | qalal; qelalah |
 | Part of speech | verb; feminine noun for the curse |
-| Be light, abate | the flood waters ease from the earth |
+| Be light, abate | the flood waters ease and fall |
 | Be swift | days swifter than a runner; swift steeds |
 | Be slight, trifling | a mistress slight in her eyes; those who despise me lightly esteemed |
 | Lighten | to make a burden easier; to lift a hand of judgment |
@@ -188,7 +188,7 @@ Klein numbers the senses of the basic stem: slight, abated; swift; of little acc
 
 ## Light, and swift
 
-The first sense is of weight and speed. After the flood Noah knew "that the waters had eased from the earth".«mt:Genesis 8:11» Brown–Driver–Briggs gives "be abated" for the flood waters and "be swift" for the rest.«bdb» Job says, "My days are swifter than a runner".«mt:Job 9:25» And Isaiah reports what Jerusalem said: "And on swift steeds we will ride!"«mt:Isaiah 30:16»
+The first sense is of weight and speed. After the flood Noah knew "that the waters had eased from the earth".«mt:Genesis 8:11» Brown–Driver–Briggs gives "be abated" for the flood waters and "be swift" for the rest.«bdb» David sings of Saul and Jonathan, "they were swifter than eagles".«mt:2 Samuel 1:23» Job says, "My days are swifter than a runner".«mt:Job 9:25» And Isaiah says to those who trusted in horses, "your pursuers will be swift".«mt:Isaiah 30:16»
 
 ## Slight, lightly esteemed
 
@@ -208,7 +208,7 @@ In Jehovah's promise to Abram the verb stands next to a different Hebrew verb. "
 
 The noun *qelalah* is the curse itself. Jacob's worry in Rebekah's plan is that he might "bring on myself a curse and not a blessing".«mt:Genesis 27:12» Moses sets the pair before the people: "Look — I am setting before you today a blessing and a curse".«mt:Deuteronomy 11:26» The wisdom saying is that "a curse for nothing does not come".«mt:Proverbs 26:2» And a place can become a curse: Josiah is told that Jerusalem's inhabitants "should become a desolation and a curse".«mt:2 Kings 22:19»
 
-## Later usage
+## Klein's other senses
 
 Klein lists a Hebrew noun *qelalah* for the curse, and gives, among the verb's senses, "he made light, lightened (weight)", "he alleviated, relieved" and "he was esteemed lightly, despised, treated with contempt".«klein»
 '''
@@ -247,7 +247,7 @@ The same lexicon lists people who care for the needy. A proverb sets the two sid
 
 ## The needy and God
 
-Brown–Driver–Briggs gives a separate group for the needy cared for by God.«bdb» Jehovah says through a psalmist, "Because of the plundering of the poor, because of the groaning of the needy, now I will arise".«mt:Psalms 12:5» "He raises the poor from the dust; from the ash heap he lifts up the needy".«mt:Psalms 113:7» "For he delivers the needy when he cries out".«mt:Psalms 72:12» Job says that God "saves from the sword, from their mouth, and from the hand of the strong, the needy".«mt:Job 5:15» And Isaiah says "you have been a stronghold to the poor, a stronghold to the needy in his distress".«mt:Isaiah 25:4»
+Brown–Driver–Briggs gives a separate group for the needy cared for by God.«bdb» Jehovah says through a psalmist, "Because of the plundering of the poor, because of the groaning of the needy, now I will arise".«mt:Psalms 12:5» "He raises the poor from the dust; from the ash heap he lifts up the needy".«mt:Psalms 113:7» Brown–Driver–Briggs lists the Davidic king too as one who rescues them: "For he delivers the needy when he cries out".«mt:Psalms 72:12»«bdb» Job says that God "saves from the sword, from their mouth, and from the hand of the strong, the needy".«mt:Job 5:15» And Isaiah says "you have been a stronghold to the poor, a stronghold to the needy in his distress".«mt:Isaiah 25:4»
 
 ## Later usage
 

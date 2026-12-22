@@ -26,7 +26,7 @@ In Solomon's temple the cherubim carved in the inner sanctuary have wings, and t
 
 ## Wings as cover and protection
 
-The word is used of a bird's care for its young, and of God's care for his people. Deuteronomy 32 uses the picture of an eagle: "it spreads its wings, takes them up".«mt:Deuteronomy 32:11» The psalmist says that "under his wings you will take refuge".«mt:Psalms 91:4» Ruth asks Boaz to "Spread your wing over your handmaid, for you are a redeemer";«mt:Ruth 3:9» earlier Boaz has blessed her, "under whose wings you have come to take refuge".«mt:Ruth 2:12» In Ezekiel, Jehovah says, "I spread my wing over you and covered your nakedness".«mt:Ezekiel 16:8» Isaiah uses the wings of an invading flood, its "outspread wings will fill the breadth of your land".«mt:Isaiah 8:8»
+The word is used of a bird's care for its young, and of God's care for his people. Deuteronomy 32 uses the picture of an eagle: "it spreads its wings, takes them up".«mt:Deuteronomy 32:11» The psalmist says that "under his wings you will take refuge".«mt:Psalms 91:4» Ruth asks Boaz to "Spread your wing over your handmaid, for you are a redeemer";«mt:Ruth 3:9» earlier Boaz has blessed her, "under whose wings you have come to take refuge".«mt:Ruth 2:12» In Ezekiel, Jehovah says, "I spread my wing over you and covered your nakedness".«mt:Ezekiel 16:8» Brown–Driver–Briggs files both of these verses, Ruth 3:9 and Ezekiel 16:8, under the corner of a garment, since the picture is of a cloak spread over a person.«bdb» Isaiah uses the wings of an invading flood, its "outspread wings will fill the breadth of your land".«mt:Isaiah 8:8»
 
 ## The corner of a garment
 
@@ -94,7 +94,7 @@ Leviticus 15 is the law on bodily discharges. Of a woman with a flow of blood, t
 
 ## The same word in the prophets
 
-Ezekiel uses it of the literal period. Ezekiel 18 lists the righteous man's conduct: "a woman in her impurity he does not approach".«mt:Ezekiel 18:6» Ezekiel 22 accuses Jerusalem of the same: "a woman unclean in her impurity they have humbled in you".«mt:Ezekiel 22:10» Brown–Driver–Briggs files both verses under menstruation.«bdb»
+Ezekiel uses it of the literal period. Ezekiel 18 lists the righteous man's conduct: "a woman in her impurity he does not approach".«mt:Ezekiel 18:6» Ezekiel 22 charges Jerusalem with the opposite: "a woman unclean in her impurity they have humbled in you".«mt:Ezekiel 22:10» Brown–Driver–Briggs files both verses under menstruation.«bdb»
 
 ## Impurity as a figure
 

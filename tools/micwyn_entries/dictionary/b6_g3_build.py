@@ -97,7 +97,7 @@ Klein lists a second verb of the same spelling that means to distinguish, to mak
 
 Brown–Driver–Briggs gives the noun *pele* two groups of uses: wonder as something extraordinary and hard to understand, and wonder as God's acts of judgment and redemption.«bdb» The noun has its own number in the tagged text and is not in the verse list below.
 
-## Later usage
+## The noun and its relatives
 
 Klein gives the noun *pele* as "wonder, marvel", and relates it to the Aramaic and Syriac words for a riddle.«klein»
 '''
@@ -132,7 +132,7 @@ Brown–Driver–Briggs gives a second group in which the word names the pious p
 
 ## Jehovah's loyal ones
 
-In the plural the word is most at home in the Psalms. "Sing to Jehovah, you his loyal ones, and give thanks at the memorial of his holiness".«mt:Psalms 30:4» "Love Jehovah, all you his faithful ones".«mt:Psalms 31:23» "For Jehovah loves justice and will not forsake his loyal ones; they are kept forever".«mt:Psalms 37:28» "You who love Jehovah, hate evil; he keeps the lives of his loyal ones".«mt:Psalms 97:10» "Costly in the eyes of Jehovah is the death of his loyal ones".«mt:Psalms 116:15» The hymn that ends the Psalter's songs gathers them: "his praise in the assembly of the loyal ones".«mt:Psalms 149:1» "Let the loyal ones exult in glory".«mt:Psalms 149:5» And Hannah's song says, "The feet of his faithful ones he guards".«mt:1 Samuel 2:9» Brown–Driver–Briggs notes that this plural sense is found "only in Psalter and chiefly, if not entirely, in late Psalms".«bdb»
+In the plural the word is most at home in the Psalms. "Sing to Jehovah, you his loyal ones, and give thanks at the memorial of his holiness".«mt:Psalms 30:4» "Love Jehovah, all you his faithful ones".«mt:Psalms 31:23» "For Jehovah loves justice and will not forsake his loyal ones; they are kept forever".«mt:Psalms 37:28» "You who love Jehovah, hate evil; he keeps the lives of his loyal ones".«mt:Psalms 97:10» "Costly in the eyes of Jehovah is the death of his loyal ones".«mt:Psalms 116:15» The hymn that ends the Psalter's songs gathers them: "his praise in the assembly of the loyal ones".«mt:Psalms 149:1» "Let the loyal ones exult in glory".«mt:Psalms 149:5» Brown–Driver–Briggs notes that this plural sense is found "only in Psalter and chiefly, if not entirely, in late Psalms".«bdb» Outside the Psalms, Hannah's song has the word too, which the reading tradition takes as a plural: "The feet of his faithful ones he guards".«mt:1 Samuel 2:9»
 
 ## A nation that is not loyal
 
@@ -164,7 +164,7 @@ Klein lists the senses of the basic stem: showed favor, was gracious, had pity; 
 
 ## Jehovah's favour
 
-Jehovah sets the terms of his favour at Sinai: "And I will show favor to whom I will show favor, and I will show mercy on whom I will show mercy".«mt:Exodus 33:19» The priestly blessing asks it: "Jehovah make his face shine on you, and be gracious to you".«mt:Numbers 6:25» The psalmist asks it of God: "Be gracious to me, God, in keeping with your loyal-love".«mt:Psalms 51:1» "Be gracious to me and hear my prayer".«mt:Psalms 4:1» And the servants of a household look to their master "until he shows us favor".«mt:Psalms 123:2» Brown–Driver–Briggs puts these under favour shown "in the bestowal of redemption from enemies, evils, and sins".«bdb»
+Jehovah sets the terms of his favour at Sinai: "And I will show favor to whom I will show favor, and I will show mercy on whom I will show mercy".«mt:Exodus 33:19» The priestly blessing asks it: "Jehovah make his face shine on you, and be gracious to you".«mt:Numbers 6:25» The psalmist asks it of God: "Be gracious to me, God, in keeping with your loyal-love".«mt:Psalms 51:1» "Be gracious to me and hear my prayer".«mt:Psalms 4:1» A song of ascents says, "so our eyes are toward Jehovah our God, until he shows us favor".«mt:Psalms 123:2» Brown–Driver–Briggs puts these under favour shown "in the bestowal of redemption from enemies, evils, and sins".«bdb»
 
 Isaiah says, "Jehovah waits to be gracious to you".«mt:Isaiah 30:18» And in the psalm that asks for the law: "graciously give me your law".«mt:Psalms 119:29» Brown–Driver–Briggs counts that verse among the bestowal of favours.«bdb»
 
@@ -188,7 +188,7 @@ The reflexive stem turns the verb round, so that it means to ask for grace. Brow
 
 David's servants find him calm after the child dies, and he gives the reason in words he had said while the child was still alive: "I fasted and wept; for I said: Who knows whether Jehovah will be gracious to me, so that the child lives?"«mt:2 Samuel 12:22»
 
-## Later usage
+## Klein's other senses
 
 Klein also lists the stem "he made gracious, made favorable" and the stem "he sought or implored favor", and "was graceful".«klein»
 '''
@@ -205,7 +205,7 @@ body=f'''**Bor** (בּוֹר) is the Hebrew noun for a pit or cistern: a hole du
 | Hebrew | בּוֹר (*bor*) |
 | Written in English | bor |
 | Part of speech | masculine noun |
-| Cistern | a hewn tank for water; a well |
+| Cistern | a hewn tank for water |
 | Pit | a pit dug in the ground; Joseph's pit |
 | Dungeon | a pit used as a prison |
 | The pit of the grave | those who go down to the pit |
@@ -221,7 +221,7 @@ A bor can be a pit dug for a purpose, and an open one is a hazard. "If a man ope
 
 ## Joseph in the pit
 
-The best-known bor is the one into which Joseph's brothers threw him. "come, let us kill him and throw him into one of the pits".«mt:Genesis 37:20» "And they took him and threw him into the pit; and the pit was empty — there was no water in it".«mt:Genesis 37:24» Brown–Driver–Briggs cites this pit under "pit", and notes that a pit with no water is the sort that serves as a prison.«bdb»
+Joseph's pit is the bor most readers know: his brothers threw him into it. "come, let us kill him and throw him into one of the pits".«mt:Genesis 37:20» "And they took him and threw him into the pit; and the pit was empty — there was no water in it".«mt:Genesis 37:24» Brown–Driver–Briggs cites this pit under "pit", and notes that a pit with no water is the sort that serves as a prison.«bdb»
 
 ## A dungeon
 
@@ -235,7 +235,7 @@ The same word is used for the grave in poetry and in late writing. Brown–Drive
 
 The psalmist is brought "up out of the pit of tumult, out of the miry clay".«mt:Psalms 40:2» Brown–Driver–Briggs gives this phrase as a figure of calamity.«bdb»
 
-## Later usage
+## Related words
 
 Klein says the word is a form of *be'er*, a well or pit.«klein» A different, rare Hebrew verb of the same spelling means to choose or examine, and occurs once, in Ecclesiastes 9:1.«klein»
 '''
