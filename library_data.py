@@ -82289,3 +82289,31 @@ CHRON_CHAPTERS["hos12"] = dict(era='monarchy',
     when='Ephraim feeds on wind and makes a covenant with Assyria while oil goes to Egypt; Jehovah has a lawsuit with Judah and Jacob; the story of Jacob; a call to return; the merchant, the rich man, tents again and the prophets; Gilead, Gilgal and the bitter provocation.',
     clock='Undated in the chapter. The book&rsquo;s heading (Hosea 1:1) dates Hosea by four kings of Judah and by Jeroboam II of Israel, and this chapter names no king, so it cannot be placed more narrowly than the book&rsquo;s span; verse 1 names Assyria and Egypt, which the chapter&rsquo;s Hebrew gives no year for. Dates in years BC come from sources outside the Bible that are not checked here.')
 ART_SKIPPED['hos12'] = ("No art was searched for on 2026-12-22 for this chapter; no image of Jacob, the angel or the scales was looked for, and none is recorded.")
+
+
+# --- Hosea 9 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+def _sub9(olds, new):
+    if not sum(_hits(o, new) for o in olds): raise SystemExit('LIB MISS ' + olds[0][:70])
+def _a(es, v, t):
+    return '<a href="hosea-9.%shtml#v9-%d">%s</a>' % ('es.' if es else '', v, t)
+CHRON_CHAPTERS["hos9"] = dict(era='monarchy',
+    when='Israel is forbidden to rejoice; exile to Egypt and Assyria is announced; the days of visitation come; Jehovah recalls grapes in the wilderness before Baal-peor and rejects them as wanderers among the nations.',
+    clock='Undated in the chapter. The book&rsquo;s heading (Hosea 1:1) dates Hosea by four kings of Judah and by Jeroboam II of Israel, and this chapter names no king; Egypt and Assyria are named as places of exile, which the chapter&rsquo;s Hebrew gives no year for. Dates in years BC come from sources outside the Bible that are not checked here.')
+_sub9(['Hosea 9:9 and 10:9, not yet on these pages'], _a(0, 9, 'Hosea 9:9') + ' and <a href="hosea-10.html#v10-9">10:9</a>, now on these pages')
+_sub9(['Oseas 9:9 y 10:9, todavía no en estas páginas', 'Oseas 9:9 y 10:9, todav&iacute;a no en estas p&aacute;ginas'], _a(1, 9, 'Oseas 9:9') + ' y <a href="hosea-10.es.html#v10-9">10:9</a>, ya en estas páginas')
+_sub9(['Hosea 9:6 (not yet on these pages)'], _a(0, 6, 'Hosea 9:6') + ' (now on these pages)')
+_sub9(['Oseas 9:6 (todavía no en estas páginas)', 'Oseas 9:6 (todav&iacute;a no en estas p&aacute;ginas)'], _a(1, 6, 'Oseas 9:6') + ' (ya en estas páginas)')
+_sub9(['Hosea 9:4 (not yet on these pages)'], _a(0, 4, 'Hosea 9:4') + ' (now on these pages)')
+_sub9(['Oseas 9:4 (todavía no en estas páginas)', 'Oseas 9:4 (todav&iacute;a no en estas p&aacute;ginas)'], _a(1, 4, 'Oseas 9:4') + ' (ya en estas páginas)')
+ART_SKIPPED['hos9'] = ("No art was searched for on 2026-12-22 for this chapter; no image of the threshing floor or of Baal-peor was looked for, and none is recorded.")
