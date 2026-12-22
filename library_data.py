@@ -81697,6 +81697,38 @@ CHRON_CHAPTERS["2kgs16"] = dict(era='monarchy',
 ART_SKIPPED['2kgs16'] = ("No art was searched for on 2026-12-22 for this chapter beyond the prints noted for 2 Kings 14; no image of the altar of Damascus or of Ahaz was looked for, and none is recorded.")
 
 
+# --- 2 Kings 17 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+def _sub17(olds, new):
+    if not sum(_hits(o, new) for o in olds): raise SystemExit('LIB MISS ' + olds[0][:70])
+def _a(es, v, t):
+    return '<a href="2-kings-17.%shtml#v17-%d">%s</a>' % ('es.' if es else '', v, t)
+def _s2(olds, new):
+    _sub17(olds, new)
+_sub17(['2 Kings 17:24, not yet on these pages'], _a(False, 24, '2 Kings 17:24') + ', now on these pages')
+_sub17(['2 Reyes 17:24, todav\u00eda no en estas p\u00e1ginas', '2 Reyes 17:24, todav&iacute;a no en estas p&aacute;ginas'], _a(True, 24, '2 Reyes 17:24') + ', ya en estas p\u00e1ginas')
+_sub17(['2 Kings 17:31 (not yet on these pages)'], _a(False, 31, '2 Kings 17:31') + ' (now on these pages)')
+_sub17(['2 Reyes 17:31 (todav\u00eda no en estas p\u00e1ginas)', '2 Reyes 17:31 (todav&iacute;a no en estas p&aacute;ginas)'], _a(True, 31, '2 Reyes 17:31') + ' (ya en estas p\u00e1ginas)')
+_sub17(['2 Kings 17:17 (not yet on these pages)'], _a(False, 17, '2 Kings 17:17') + ' (now on these pages)')
+_sub17(['2 Reyes 17:17 (todav\u00eda no en estas p\u00e1ginas)', '2 Reyes 17:17 (todav&iacute;a no en estas p&aacute;ginas)'], _a(True, 17, '2 Reyes 17:17') + ' (ya en estas p\u00e1ginas)')
+_sub17(['(2 Kings 17:17), with the Greek'], '(' + _a(False, 17, '2 Kings 17:17') + '), with the Greek')
+_sub17(['(these chapters not yet on these pages)'], '(these chapters now on these pages)')
+_sub17(['(2 Reyes 17:17), con el griego'], '(' + _a(True, 17, '2 Reyes 17:17') + '), con el griego')
+_sub17(['(estos cap\u00edtulos todav\u00eda no en estas p\u00e1ginas)', '(estos cap&iacute;tulos todav&iacute;a no en estas p&aacute;ginas)'], '(estos cap\u00edtulos ya en estas p\u00e1ginas)')
+CHRON_CHAPTERS["2kgs17"] = dict(era='monarchy',
+    when='Hoshea of Israel reigns nine years; Assyria shuts him up, takes Samaria and settles Israel in Halah, Habor and the cities of Media; the chapter gives the reason, and tells of the peoples brought into Samaria.',
+    clock='Hoshea begins in the twelfth year of Ahaz of Judah and reigns nine years; Samaria falls in his ninth. These are the chapter&rsquo;s own figures and are not reconciled here with dates in years BC.')
+ART_SKIPPED['2kgs17'] = ("No art was searched for on 2026-12-22 for this chapter beyond the prints noted for 2 Kings 14; no image of the fall of Samaria or of Hoshea was looked for, and none is recorded.")
 # --- Jeremiah 16 ---
 
 CHAPTER_ART["jer16"] = [dict(CHAPTER_ART["jer23"][0],
