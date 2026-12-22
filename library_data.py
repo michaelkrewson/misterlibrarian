@@ -80859,6 +80859,39 @@ CHRON_CHAPTERS["jer8"] = dict(era='exile',
     clock='The chapter gives no date; the army from Dan and the fortified cities place it before the fall of Jerusalem. English Bibles end it at verse 22; the Hebrew verse 23 is English Jeremiah 9:1.')
 
 
+# --- Jeremiah 5 ---
+
+CHAPTER_ART["jer5"] = [dict(CHAPTER_ART["jer23"][0],
+    note="Chosen because the whole chapter is Jeremiah&rsquo;s word to Jerusalem. It shows the prophet preaching, not a scene from this chapter.",
+    note_es="Elegido porque todo el cap&iacute;tulo es la palabra de Jerem&iacute;as a Jerusal&eacute;n. Muestra al profeta predicando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer5"] = dict(era='monarchy',
+    when='Jeremiah is sent to search Jerusalem&rsquo;s streets for one man who does justice; the sons swear by a no-god, the prophets become wind, a nation from afar is brought to eat the harvest and the sons, and a people with eyes that do not see is shown the sand that holds the sea.',
+    clock='Undated by the chapter itself; Jeremiah 1:2&ndash;3 spans the reigns from Josiah to the fall of Jerusalem, and no date inside this chapter places it within them.')
+import html.entities as _he
+def _ent(x):
+    return ''.join('&%s;' % _he.codepoint2name[ord(c)] if ord(c) > 127 and ord(c) in _he.codepoint2name else c for c in x)
+
+def _dflip(slug, es, old, new):
+    _d = DICTIONARY_ES[slug][1] if es else [x for x in DICTIONARY if x[0] == slug][0][4]
+    for _o, _n in ((old, new), (_ent(old), _ent(new))):
+        if _o in _d:
+            (_dict155_es if es else _dict155_en)(slug, old=_o, new=_n)
+            return
+    raise SystemExit('dict flip missed: %s %s' % (slug, old))
+
+def _J5(es, v, t=None):
+    return '<a href="jeremiah-5.%shtml#v5-%d">%s</a>' % ('es.' if es else '', v, t or ('Jerem&iacute;as 5:%d' % v if es else 'Jeremiah 5:%d' % v))
+
+_dflip('malqosh', False, 'Jeremiah 5:24 (not yet)', _J5(False, 24) + ' (now on these pages)')
+_dflip('malqosh', True, 'Jeremías 5:24 (todavía no)', _J5(True, 24) + ' (ya en estas páginas)')
+_dflip('sorer', False, 'Jeremiah 5:23 (not yet on these pages)', _J5(False, 23) + ' (now on these pages)')
+_dflip('sorer', True, 'Jeremías 5:23 (todavía no en estas páginas)', _J5(True, 23) + ' (ya en estas páginas)')
+_dflip('nataq', False, 'the bonds burst at Jeremiah 5:5;', 'the bonds burst at ' + _J5(False, 5) + ';')
+_dflip('nataq', True, 'las ataduras rotas de Jeremías 5:5;', 'las ataduras rotas de ' + _J5(True, 5) + ';')
+_dflip('shaarurah', False, 'Jeremiah 5:30 (not yet on these pages)', _J5(False, 30) + ' (now on these pages)')
+_dflip('shaarurah', True, 'Jeremías 5:30 (todavía no en estas páginas)', _J5(True, 30) + ' (ya en estas páginas)')
+_dflip('kelub', False, 'Jeremiah 5:27, where houses full of deceit are &lsquo;like a cage full of birds&rsquo; (not yet on these pages)', _J5(False, 27) + ', where houses full of deceit are &lsquo;like a cage full of birds&rsquo; (now on these pages)')
+_dflip('kelub', True, 'Jeremías 5:27, donde las casas llenas de engaño son «como jaula llena de pájaros» (todavía no en estas páginas)', _J5(True, 27) + ', donde las casas llenas de engaño son «como jaula llena de pájaros» (ya en estas páginas)')
 # --- Job 39 ---
 
 def _J39(es, v, t=None):
