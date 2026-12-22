@@ -81191,3 +81191,13 @@ CHAPTER_ART["jer44"] = [dict(CHAPTER_ART["jer1"][0],
 CHRON_CHAPTERS["jer44"] = dict(era='monarchy',
     when='Jehovah reminds the Judeans in Egypt of Jerusalem&rsquo;s ruin; the men and women say they will keep burning incense to the queen of the heavens; Jeremiah gives the sign of Pharaoh Hophra.',
     clock='Dated only by the events: after the arrival at Tahpanhes, among the Judeans in Egypt.')
+
+
+# --- Jeremiah 45 ---
+
+CHAPTER_ART["jer45"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is a word to Jeremiah's scribe. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es una palabra al escriba de Jerem&iacute;as. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer45"] = dict(era='monarchy',
+    when='In the fourth year of Jehoiakim, when Baruch wrote the words from the mouth of Jeremiah, Jehovah answers Baruch&rsquo;s sigh and tells him not to seek great things for himself.',
+    clock='Dated by its own verse to the fourth year of Jehoiakim, though it stands after the events of the previous chapter.')
