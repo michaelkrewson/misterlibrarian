@@ -66567,7 +66567,7 @@ _jon('olel', True, 'sin racimo que comer</em> (ninguno todavía en estas página
 _jon('chasam', False, 'Micah 4:13\'s <em>arise', _mil(4, 13, 'Micah 4:13') + '\'s <em>arise')
 _jon('chasam', False, '(neither yet on these pages)', '(Micah’s now on these pages, Hosea’s not yet)')
 _jon('chasam', True, 'de Miqueas 4:13, la', 'de ' + _mil(4, 13, 'Miqueas 4:13', True) + ', la')
-_jon('chasam', True, '(ninguno todavía en estas páginas)—', '(el de Miqueas ya está en estas páginas; el de Oseas todavía no)—')
+_jon('chasam', True, '(ninguno todavía en estas páginas)—', '(ambos ya están en estas páginas)—')
 _jon('adon', False, 'Micah 4:13 and Psalm 97:5 (none yet on these pages)', _mil(4, 13, 'Micah 4:13') + ' (now on these pages) and Psalm 97:5')
 _jon('adon', True, 'Miqueas 4:13 y el Salmo 97:5 (ninguno todavía en estas páginas)', _mil(4, 13, 'Miqueas 4:13', True) + ' (ya en estas páginas) y el Salmo 97:5')
 _jon('qatsin', False, '(Micah 3:1, 9)', '(' + _mil(3, 1, 'Micah 3:1') + ', ' + _mil(3, 9, '9') + ')')
@@ -82218,3 +82218,56 @@ for _slug, _v, _en, _es in (
 ):
     _dict155_en(_slug, add=' &#11088; ' + _H8(False, _v) + ' (now on these pages): ' + _en + '.')
     _dict155_es(_slug, add=' &#11088; ' + _H8(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- Hosea 10 ---
+
+import re as _re
+def _H10(es, v, t=None):
+    return '<a href="hosea-10.%shtml#v10-%d">%s</a>' % ('es.' if es else '', v, t or ('Oseas 10:%d' % v if es else 'Hosea 10:%d' % v))
+
+_RX = [
+ (_re.compile(r'(Hosea 10(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(Hosea 10(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(Hosea 10(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(Oseas 10(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(Oseas 10(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(Oseas 10(?::(\d+))?(?:(?:–|&ndash;)\d+)?), todav(?:í|&iacute;|&#237;)a no en estas p(?:á|&aacute;|&#225;)ginas;'), True, '%s, ya en estas p&aacute;ginas;'),
+]
+def _fix10(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _H10(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if 'Hosea 10' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fix10(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if 'Oseas 10' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fix10(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if 'Hosea 10' in _e.get('desc', ''):
+        _e['desc'] = _fix10(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if 'Oseas 10' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fix10(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['hos10'] = ("No art was searched for on 2026-12-22 for this chapter; no image of the vine, the heifer or the thorns was looked for, and none is recorded.")
+CHRON_CHAPTERS["hos10"] = dict(era='monarchy',
+    when='A luxuriant vine multiplies altars; the people say they have no king; the calf of Beth-aven is carried to Assyria; thorn and thistle come up on the altars; Ephraim the trained heifer is told to sow righteousness and reap loyal love; the king of Israel is cut off at dawn.',
+    clock='Undated by the chapter itself; the book opens with the kings of Judah and Jeroboam of Israel (Hosea 1:1), and nothing inside this chapter fixes the year.')
+for _slug, _v, _en, _es in (
+    ('gefen', 1, '<em>gefen boqeq Yisra&rsquo;el</em>, &lsquo;Israel is a luxuriant vine&rsquo;', '<em>gefen boqeq Yisra&rsquo;el</em>, &laquo;Israel es una vid frondosa&raquo;'),
+    ('matzevah', 1, '<em>heitivu matstsevot</em>, &lsquo;they have made good pillars&rsquo;, as the land prospers', '<em>heitivu matstsevot</em>, &laquo;han hecho buenas columnas&raquo;, a medida que la tierra prospera'),
+    ('mizbeach', 2, '<em>ya&rsquo;araf mizbechotam</em>, &lsquo;he will break the neck of their altars&rsquo;', '<em>ya&rsquo;araf mizbechotam</em>, &laquo;quebrar&aacute; el cuello de sus altares&raquo;'),
+    ('mishpat', 4, '<em>uferach kero&rsquo;sh mishpat</em>, &lsquo;and judgment sprouts like a poison plant&rsquo;', '<em>uferach kero&rsquo;sh mishpat</em>, &laquo;y el juicio brota como planta venenosa&raquo;'),
+    ('egel', 5, '<em>le&rsquo;eglot Beit-aven</em>, &lsquo;for the heifers of Beth-aven&rsquo;', '<em>le&rsquo;eglot Beit-aven</em>, &laquo;por las novillas de Bet-aven&raquo;'),
+    ('kemarim', 5, '<em>ukhemarav</em>, &lsquo;and its idol-priests&rsquo;, who rejoiced over the calf', '<em>ukhemarav</em>, &laquo;y sus sacerdotes idólatras&raquo;, que se alegraban por el becerro'),
+    ('aven', 8, '<em>bamot aven</em>, &lsquo;the high places of Aven&rsquo;, short for Beth-aven', '<em>bamot aven</em>, &laquo;los lugares altos de Aven&raquo;, abreviatura de Bet-aven'),
+    ('parah', 11, '<em>eglah melummadah</em>, &lsquo;a trained heifer&rsquo;, said of Ephraim', '<em>eglah melummadah</em>, &laquo;una ternera adiestrada&raquo;, dicho de Efra&iacute;n'),
+    ('nir', 12, '<em>niru lakhem nir</em>, &lsquo;break up fallow ground for yourselves&rsquo;', '<em>niru lakhem nir</em>, &laquo;rompan para ustedes tierra en barbecho&raquo;'),
+    ('chesed', 12, '<em>qitsru lefi-chesed</em>, &lsquo;reap according to loyal love&rsquo;', '<em>qitsru lefi-chesed</em>, &laquo;sieguen seg&uacute;n el amor leal&raquo;'),
+    ('tsedeq', 12, '<em>zir&rsquo;u lakhem litsdaqah</em>, &lsquo;sow for yourselves in righteousness&rsquo;', '<em>zir&rsquo;u lakhem litsdaqah</em>, &laquo;siembren para ustedes en justicia&raquo;'),
+    ('batach', 13, '<em>ki vatachta vedarkekha</em>, &lsquo;because you trusted in your way&rsquo;', '<em>ki vatachta vedarkekha</em>, &laquo;porque confiaste en tu camino&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _H10(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _H10(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
