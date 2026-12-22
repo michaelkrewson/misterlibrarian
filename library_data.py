@@ -56554,9 +56554,9 @@ ENCYCLOPEDIA_ES["ben-hadad-king-of-aram"] = ("Ben-adad rey de Aram",
 ENCYCLOPEDIA.append(dict(slug="aphek-of-aram", name="Aphek (Golan)", kind="place", aliases=["Aphek"], coords=(32.78, 35.70, 3.0), approx=True,
     modern="usually placed east of the Sea of Galilee; the site is not certain",
     refs=[("1 Kings", 20, 26), ("1 Kings", 20, 30), ("2 Kings", 13, 17)], videos=[],
-    desc='Where Ben-hadad goes up a second time to fight Israel, on the plain his advisers wanted, and where the wall falls on twenty-seven thousand of his men (<a href="1-kings-20.html#v20-26">1 Kings 20:26</a>, <a href="1-kings-20.html#v20-30">30</a>, now on these pages). Elisha promises King Joash a victory over Aram &lsquo;at Aphek&rsquo; (2 Kings 13:17, not yet on these pages). ⚠ It is usually placed east of the Sea of Galilee, and the site is not certain. It is not the <a href="encyclopedia.html#aphek">Aphek of the Sharon</a>: the name means &lsquo;stronghold&rsquo; and it recurs.'))
+    desc='Where Ben-hadad goes up a second time to fight Israel, on the plain his advisers wanted, and where the wall falls on twenty-seven thousand of his men (<a href="1-kings-20.html#v20-26">1 Kings 20:26</a>, <a href="1-kings-20.html#v20-30">30</a>, now on these pages). Elisha promises King Joash a victory over Aram &lsquo;at Aphek&rsquo; (2 Kings 13:17, now on these pages). ⚠ It is usually placed east of the Sea of Galilee, and the site is not certain. It is not the <a href="encyclopedia.html#aphek">Aphek of the Sharon</a>: the name means &lsquo;stronghold&rsquo; and it recurs.'))
 ENCYCLOPEDIA_ES["aphek-of-aram"] = ("Afec (Golán)",
-    'Donde Ben-adad sube por segunda vez a pelear contra Israel, en la llanura que querían sus consejeros, y donde el muro cae sobre veintisiete mil de sus hombres (<a href="1-kings-20.es.html#v20-26">1 Reyes 20:26</a>, <a href="1-kings-20.es.html#v20-30">30</a>, ya en estas páginas). Eliseo promete al rey Joás una victoria sobre Aram «en Afec» (2 Reyes 13:17, todavía no en estas páginas). ⚠ Se suele situar al este del mar de Galilea, y el sitio no es seguro. No es el <a href="enciclopedia.html#aphek">Afec del Sarón</a>: el nombre significa «fortaleza» y se repite.')
+    'Donde Ben-adad sube por segunda vez a pelear contra Israel, en la llanura que querían sus consejeros, y donde el muro cae sobre veintisiete mil de sus hombres (<a href="1-kings-20.es.html#v20-26">1 Reyes 20:26</a>, <a href="1-kings-20.es.html#v20-30">30</a>, ya en estas páginas). Eliseo promete al rey Joás una victoria sobre Aram «en Afec» (2 Reyes 13:17, ya en estas páginas). ⚠ Se suele situar al este del mar de Galilea, y el sitio no es seguro. No es el <a href="enciclopedia.html#aphek">Afec del Sarón</a>: el nombre significa «fortaleza» y se repite.')
 
 for _s, _r in (("aram", ("1 Kings", 20, 1)), ("samaria", ("1 Kings", 20, 1)), ("ahab", ("1 Kings", 20, 2)), ("damascus", ("1 Kings", 20, 34))):
     for _e in ENCYCLOPEDIA:
@@ -81597,3 +81597,22 @@ CHRON_CHAPTERS["est10"] = dict(era='return',
     when="The king&rsquo;s empire, from the land to the isles of the sea: Ahasuerus lays a tribute, and the book closes on Mordecai the Jew, second to the king, great among the Jews and seeking the good of his people.",
     clock="The chapter has no date of its own; it follows the second letter of Purim and looks back over the reign. The king is named Ahasuerus; dates in years BC come from sources outside the Bible that are not checked here.")
 ART_SKIPPED['est10'] = ("A Wikimedia Commons search was not repeated for this three-verse chapter after the 2026-12-22 searches for Esther 8 and 9 returned only scanned books and an error; no image is recorded.")
+
+
+# --- 2 Kings 13 ---
+
+CHAPTER_ART["2kgs13"] = [dict(
+    file="allston-elisha-bones-revive.jpg",
+    title="The Dead Man Restored to Life by Touching the Bones of the Prophet Elisha", title_es="El hombre muerto devuelto a la vida al tocar los huesos del profeta Eliseo",
+    artist="Washington Allston", artist_es="Washington Allston", year="1811&ndash;1813", year_es="1811&ndash;1813",
+    location="Pennsylvania Academy of the Fine Arts, Philadelphia (oil on canvas, about 396 by 310 cm)", location_es="Academia de Bellas Artes de Pensilvania, Filadelfia (óleo sobre lienzo, unos 396 por 310 cm)",
+    alt="A dark oil painting. At the bottom, a man in a white shroud, his head still bound in cloth, rises on one arm in the mouth of a grave while two bare-chested men work with ropes at its edge. Above them an armored soldier and a bare-chested man recoil to the left, and a woman clutches a child to the right, with a crowd of onlookers in the shadows behind.",
+    alt_es="Una pintura al óleo oscura. Abajo, un hombre con una mortaja blanca, la cabeza todavía envuelta en tela, se incorpora apoyado en un brazo en la boca de una tumba mientras dos hombres con el torso desnudo trabajan con cuerdas en el borde. Arriba, un soldado con armadura y un hombre con el torso desnudo retroceden a la izquierda, y una mujer abraza a un niño a la derecha, con una multitud de espectadores en la sombra detrás.",
+    note="Verse 21. The painting is the American Washington Allston’s, begun in 1811 and finished in 1813, and it stages the scene with a crowd of women, a child and soldiers that the Hebrew does not have: the verse has only the burial party, the band of raiders, the grave, the touching of the bones and the man on his feet. It shows the painter’s idea of the moment of revival and not anything the verse describes.",
+    note_es="Versículo 21. La pintura es del estadounidense Washington Allston, comenzada en 1811 y terminada en 1813, y pone en escena un grupo de mujeres, un niño y soldados que el hebreo no tiene: el versículo solo tiene al grupo del entierro, la banda de merodeadores, el sepulcro, el tocar de los huesos y al hombre de pie. Muestra la idea que el pintor tenía del momento de la vuelta a la vida y no algo que describa el versículo.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:%27The_Dead_Man_Restored_to_Life_by_Touching_the_Bones_of_the_Prophet_Elisha%27_by_Washington_Allston.JPG",
+)]
+CHRON_CHAPTERS["2kgs13"] = dict(era='monarchy',
+    when='Jehoahaz son of Jehu reigns seventeen years in Samaria under Hazael and Ben-hadad of Aram, his son Jehoash reigns sixteen years, Elisha dies after the arrows, a man thrown into his grave comes to life, and Jehoash strikes Ben-hadad three times and takes back the cities.',
+    clock='Jehoahaz begins in the twenty-third year of Joash of Judah and Jehoash in his thirty-seventh, so Jehoahaz&rsquo;s seventeen years run to the thirty-ninth year or so of Joash of Judah by the book&rsquo;s own figures; no year is given for Elisha&rsquo;s death except that it falls in the reign of Jehoash.')
