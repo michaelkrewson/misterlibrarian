@@ -82027,3 +82027,55 @@ _sub3(['and Hosea 3:1 has the &lsquo;raisin cakes of the grapes&rsquo; that the 
 _sub3(['Oseas 3:1 (todavía no en estas páginas)', 'Oseas 3:1 (todav&iacute;a no en estas p&aacute;ginas)'], _a(1, 1, 'Oseas 3:1') + ' (ya en estas páginas)')
 _sub3(['Oseas 3:1 tiene las «tortas de pasas de las uvas» que el pueblo ama mientras ama a otros dioses (todavía no en estas páginas)', 'Oseas 3:1 tiene las &laquo;tortas de pasas de las uvas&raquo; que el pueblo ama mientras ama a otros dioses (todav&iacute;a no en estas p&aacute;ginas)'], _a(1, 1, 'Oseas 3:1') + ' tiene las «tortas de pasas de las uvas» que el pueblo ama mientras ama a otros dioses (ya en estas páginas)')
 ART_SKIPPED['hos3'] = ("No art was searched for on 2026-12-22 for this chapter; no image of the purchase of the woman or of the return was looked for, and none is recorded.")
+
+
+# --- Hosea 4 ---
+
+import re as _re
+def _H4(es, v, t=None):
+    return '<a href="hosea-4.%shtml#v4-%d">%s</a>' % ('es.' if es else '', v, t or ('Oseas 4:%d' % v if es else 'Hosea 4:%d' % v))
+
+_RX = [
+ (_re.compile(r'(Hosea 4(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(Hosea 4(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(Hosea 4:15), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(Oseas 4:15), todav(?:í|&iacute;|&#237;)a no en estas p(?:á|&aacute;|&#225;)ginas;'), True, '%s, ya en estas p&aacute;ginas;'),
+ (_re.compile(r'(Oseas 4(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(Oseas 4(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fix4(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _H4(es, (int(m.group(2) or 1) if m.re.groups>1 else 15), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if 'Hosea 4' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fix4(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if 'Oseas 4' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fix4(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if 'Hosea 4' in _e.get('desc', ''):
+        _e['desc'] = _fix4(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if 'Oseas 4' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fix4(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['hos4'] = ("No art was searched for on 2026-12-22 for this chapter beyond the prints noted for Hosea 11; no image of the lawsuit, the high places or the idols was looked for, and none is recorded.")
+CHRON_CHAPTERS["hos4"] = dict(era='monarchy',
+    when='Jehovah brings a lawsuit against the land: no truth, no loyal love, no knowledge of God; the priest and prophet stumble, the people are cut off for lack of knowledge, wine takes the heart, the people ask counsel of wood and sacrifice on the hills, Judah is warned away from Gilgal and Beth-aven, and Ephraim is joined to idols.',
+    clock='Undated by the chapter itself; the book opens with the kings of Judah and Jeroboam of Israel (Hosea 1:1), and nothing inside this chapter fixes the year.')
+for _slug, _v, _en, _es in (
+    ('emet', 1, '<em>ein emet ve&rsquo;ein chesed</em>, &lsquo;no truth and no loyal love&rsquo;', '<em>ein emet ve&rsquo;ein chesed</em>, &laquo;ni verdad ni amor leal&raquo;'),
+    ('chesed', 1, '<em>ein chesed</em>, &lsquo;no loyal love&rsquo;, the second charge of the lawsuit', '<em>ein chesed</em>, &laquo;ni amor leal&raquo;, el segundo cargo del pleito'),
+    ('daat', 6, '<em>nidmu ammi mibbeli hadda&rsquo;at</em>, &lsquo;my people are cut off for lack of the knowledge&rsquo;', '<em>nidmu ammi mibbeli hadda&rsquo;at</em>, &laquo;mi pueblo es cortado por falta del conocimiento&raquo;'),
+    ('torah', 6, '<em>torat Elohekha</em>, &lsquo;the law of your God&rsquo;, forgotten by the priest', '<em>torat Elohekha</em>, &laquo;la ley de tu Dios&raquo;, olvidada por el sacerdote'),
+    ('zenut', 11, '<em>zenut veyayin vetirosh</em>, &lsquo;harlotry and wine and new wine&rsquo;', '<em>zenut veyayin vetirosh</em>, &laquo;prostituci&oacute;n y vino y vino nuevo&raquo;'),
+    ('tirosh', 11, '<em>tirosh</em>, &lsquo;new wine&rsquo;, third of the three that take the heart', '<em>tirosh</em>, &laquo;vino nuevo&raquo;, el tercero de los tres que quitan el coraz&oacute;n'),
+    ('qedeshah', 14, '<em>qedeshot</em>, &lsquo;consecrated women&rsquo;, with whom the men sacrifice', '<em>qedeshot</em>, &laquo;mujeres consagradas&raquo;, con las que los hombres sacrifican'),
+    ('parah', 16, '<em>kefarah sorerah</em>, &lsquo;like a stubborn heifer&rsquo;, said of Israel', '<em>kefarah sorerah</em>, &laquo;como una novilla terca&raquo;, dicho de Israel'),
+    ('sorer', 16, '<em>sorerah</em>, &lsquo;stubborn&rsquo;, said of the heifer and of Israel', '<em>sorerah</em>, &laquo;terca&raquo;, dicho de la novilla y de Israel'),
+    ('riv', 1, '<em>riv ladonai im</em>, &lsquo;a lawsuit for Jehovah with&rsquo; the inhabitants of the land', '<em>riv ladonai im</em>, &laquo;un pleito para Jehov&aacute; con&raquo; los habitantes de la tierra'),
+    ('shaal', 12, '<em>be&rsquo;etso yish&rsquo;al</em>, &lsquo;they ask of their wood&rsquo;', '<em>be&rsquo;etso yish&rsquo;al</em>, &laquo;preguntan a su madera&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _H4(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _H4(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
