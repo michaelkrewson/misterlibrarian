@@ -81091,3 +81091,13 @@ CHAPTER_ART["jer15"] = [dict(CHAPTER_ART["jer1"][0],
 CHRON_CHAPTERS["jer15"] = dict(era='monarchy',
     when='Jehovah says that even Moses and Samuel would not turn him toward this people; Jeremiah cries out, prays, and accuses Jehovah of being a deceitful stream, and is told that if he returns he will stand before Jehovah as his mouth and as a wall of bronze.',
     clock='Undated by the chapter itself; Jeremiah 1:2&ndash;3 spans the reigns from Josiah to the fall of Jerusalem, and no date inside this chapter places it within them.')
+
+
+# --- Jeremiah 35 ---
+
+CHAPTER_ART["jer35"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is Jeremiah&rsquo;s own testimony to a test he carried out. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es el testimonio de Jerem&iacute;as sobre una prueba que &eacute;l mismo llev&oacute; a cabo. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer35"] = dict(era='monarchy',
+    when='In the days of Jehoiakim Jeremiah sets wine before the Rechabites in a chamber of the house of Jehovah; they refuse because of their father Jehonadab&rsquo;s command, and Jehovah sets their listening against Judah&rsquo;s not listening and promises the house of the Rechabites a man standing before him always.',
+    clock='In the days of Jehoiakim, son of Josiah, king of Judah (verse 1); Nebuchadrezzar is already in the land (verse 11).')
