@@ -76251,8 +76251,8 @@ for _slug, _en, _es in (
 if not any(_e['slug'] == 'memphis' for _e in ENCYCLOPEDIA):
     ENCYCLOPEDIA.append(dict(slug='memphis', name='Noph (Memphis)', kind='place', aliases=['Noph', 'Memphis'], coords=(29.85, 31.25, 0.08), approx=True,
         refs=[('Jeremiah', 2, 16), ('Isaiah', 19, 13), ('Ezekiel', 30, 13), ('Ezekiel', 30, 16)], videos=[],
-        desc='A great city of Egypt, the MEMPHIS of the Greeks. UNESCO describes the site as the capital of the Old Kingdom of Egypt, with tombs, temples and pyramids. The Hebrew calls it <em>Noph</em>, and in Hosea 9:6 (not yet on these pages) <em>Moph</em>. The prophets name it when they speak of Egypt: <a href="jeremiah-2.html#v2-16">Jeremiah 2:16</a>, ' + _I19(False, 13) + ', <a href="ezekiel-30.html#v30-13">Ezekiel 30:13</a> and <a href="ezekiel-30.html#v30-16">30:16</a>. <a href="jeremiah-44.html#v44-1">Jeremiah 44:1</a> (now on these pages) and Jeremiah 46:14, 19 (not yet on these pages) name it too.'))
-    ENCYCLOPEDIA_ES['memphis'] = ('Nof (Menfis)', 'Una gran ciudad de Egipto, la MENFIS de los griegos. La UNESCO describe el sitio como la capital del Imperio Antiguo de Egipto, con tumbas, templos y pir&aacute;mides. El hebreo la llama <em>Nof</em>, y en Oseas 9:6 (todav&iacute;a no en estas p&aacute;ginas) <em>Mof</em>. Los profetas la nombran cuando hablan de Egipto: <a href="jeremiah-2.es.html#v2-16">Jerem&iacute;as 2:16</a>, ' + _I19(True, 13) + ', <a href="ezekiel-30.es.html#v30-13">Ezequiel 30:13</a> y <a href="ezekiel-30.es.html#v30-16">30:16</a>. <a href="jeremiah-44.es.html#v44-1">Jeremías 44:1</a> (ya en estas páginas) y Jeremías 46:14, 19 (todavía no en estas páginas) también la nombran.')
+        desc='A great city of Egypt, the MEMPHIS of the Greeks. UNESCO describes the site as the capital of the Old Kingdom of Egypt, with tombs, temples and pyramids. The Hebrew calls it <em>Noph</em>, and in Hosea 9:6 (not yet on these pages) <em>Moph</em>. The prophets name it when they speak of Egypt: <a href="jeremiah-2.html#v2-16">Jeremiah 2:16</a>, ' + _I19(False, 13) + ', <a href="ezekiel-30.html#v30-13">Ezekiel 30:13</a> and <a href="ezekiel-30.html#v30-16">30:16</a>. <a href="jeremiah-44.html#v44-1">Jeremiah 44:1</a> (now on these pages) and <a href="jeremiah-46.html#v46-14">Jeremiah 46:14</a>, <a href="jeremiah-46.html#v46-19">19</a> (now on these pages) name it too.'))
+    ENCYCLOPEDIA_ES['memphis'] = ('Nof (Menfis)', 'Una gran ciudad de Egipto, la MENFIS de los griegos. La UNESCO describe el sitio como la capital del Imperio Antiguo de Egipto, con tumbas, templos y pir&aacute;mides. El hebreo la llama <em>Nof</em>, y en Oseas 9:6 (todav&iacute;a no en estas p&aacute;ginas) <em>Mof</em>. Los profetas la nombran cuando hablan de Egipto: <a href="jeremiah-2.es.html#v2-16">Jerem&iacute;as 2:16</a>, ' + _I19(True, 13) + ', <a href="ezekiel-30.es.html#v30-13">Ezequiel 30:13</a> y <a href="ezekiel-30.es.html#v30-16">30:16</a>. <a href="jeremiah-44.es.html#v44-1">Jeremías 44:1</a> (ya en estas páginas) y <a href="jeremiah-46.es.html#v46-14">Jeremías 46:14</a>, <a href="jeremiah-46.es.html#v46-19">19</a> (ya en estas páginas) también la nombran.')
 
 CHAPTER_ART["isa19"] = [dict(
     file="roberts-obelisk-heliopolis.jpg",
@@ -81201,3 +81201,19 @@ CHAPTER_ART["jer45"] = [dict(CHAPTER_ART["jer1"][0],
 CHRON_CHAPTERS["jer45"] = dict(era='monarchy',
     when='In the fourth year of Jehoiakim, when Baruch wrote the words from the mouth of Jeremiah, Jehovah answers Baruch&rsquo;s sigh and tells him not to seek great things for himself.',
     clock='Dated by its own verse to the fourth year of Jehoiakim, though it stands after the events of the previous chapter.')
+
+
+# --- Jeremiah 46 ---
+
+CHAPTER_ART["jer46"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter opens the words to the nations and is spoken by the prophet. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo abre las palabras a las naciones y lo dice el profeta. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer46"] = dict(era='monarchy',
+    when='Jehovah&rsquo;s word concerning Egypt: Pharaoh Necho&rsquo;s army struck at Carchemish, Egypt rising like the Nile, and Nebuchadrezzar coming against the land; and the word to Jacob, do not fear.',
+    clock='Dated by verse 2 to the fourth year of Jehoiakim, with a second word on Nebuchadrezzar&rsquo;s coming against Egypt.')
+_dict155_en('marbeq', old='Jeremiah 46:21 is not yet on these pages, and Amos 6:4 is (now on these pages).', new='<a href="jeremiah-46.html#v46-21">Jeremiah 46:21</a> and Amos 6:4 are (now on these pages).')
+_dict155_en('marbeq', old='(Jeremiah 46:21)', new='(<a href="jeremiah-46.html#v46-21">Jeremiah 46:21</a>)')
+_dict155_es('marbeq', old='Jeremías 46:21 todavía no está en estas páginas, y Amós 6:4 sí (ya en estas páginas).', new='<a href="jeremiah-46.es.html#v46-21">Jeremías 46:21</a> y Amós 6:4 ya están en estas páginas.')
+_dict155_es('marbeq', old='(Jeremías 46:21)', new='(<a href="jeremiah-46.es.html#v46-21">Jeremías 46:21</a>)')
+_dict155_en('shaanan', old='Isaiah 37:29, Jeremiah 46:27 and 48:11 (none of these three yet on these pages)', new='Isaiah 37:29 and Jeremiah 48:11 (neither yet on these pages), <a href="jeremiah-46.html#v46-27">Jeremiah 46:27</a> (now on these pages)')
+_dict155_es('shaanan', old='Isaías 37:29, Jeremías 46:27 y 48:11 (ninguno de estos tres todavía en estas páginas)', new='Isaías 37:29 y Jeremías 48:11 (ninguno de los dos todavía en estas páginas), <a href="jeremiah-46.es.html#v46-27">Jeremías 46:27</a> (ya en estas páginas)')
