@@ -81695,3 +81695,51 @@ CHRON_CHAPTERS["2kgs16"] = dict(era='monarchy',
     when='Ahaz of Judah reigns sixteen years; Rezin of Aram and Pekah of Israel besiege Jerusalem; Ahaz sends the silver and gold of the house of Jehovah to Tiglath-pileser, who takes Damascus and kills Rezin; and Ahaz copies a Damascus altar in Jerusalem.',
     clock='Ahaz begins in the seventeenth year of Pekah of Israel and reigns sixteen years; Hezekiah his son follows. These are the chapter&rsquo;s own figures and are not reconciled here with dates in years BC.')
 ART_SKIPPED['2kgs16'] = ("No art was searched for on 2026-12-22 for this chapter beyond the prints noted for 2 Kings 14; no image of the altar of Damascus or of Ahaz was looked for, and none is recorded.")
+
+
+# --- Jeremiah 16 ---
+
+CHAPTER_ART["jer16"] = [dict(CHAPTER_ART["jer23"][0],
+    note="Chosen because the chapter is Jeremiah&rsquo;s word to Jerusalem. It shows the prophet, not the fishers and hunters.",
+    note_es="Elegido porque el cap&iacute;tulo es la palabra de Jerem&iacute;as a Jerusal&eacute;n. Muestra al profeta, no a los pescadores y cazadores.")]
+CHRON_CHAPTERS["jer16"] = dict(era='monarchy',
+    when='Jeremiah is told to take no wife and have no children, to enter no house of the funeral feast and no house of feasting, and to tell the people why; Jehovah says an oath by the exodus will be replaced by an oath by the return from the north; fishers and hunters are sent after the people; and the nations come from the ends of the earth to say their fathers inherited a lie.',
+    clock='Undated by the chapter itself; nothing inside it fixes the year, and it comes among the sayings of Jehoiakim&rsquo;s reign only by its place in the book.')
+import html.entities as _he
+def _ent(x):
+    return ''.join('&%s;' % _he.codepoint2name[ord(c)] if ord(c) > 127 and ord(c) in _he.codepoint2name else c for c in x)
+
+def _dflip(slug, es, old, new):
+    _d = DICTIONARY_ES[slug][1] if es else [x for x in DICTIONARY if x[0] == slug][0][4]
+    for _o, _n in ((old, new), (_ent(old), _ent(new))):
+        if _o in _d:
+            (_dict155_es if es else _dict155_en)(slug, old=_o, new=_n)
+            return
+    raise SystemExit('dict flip missed: %s %s' % (slug, old))
+
+def _J16(es, v, t=None):
+    return '<a href="jeremiah-16.%shtml#v16-%d">%s</a>' % ('es.' if es else '', v, t or ('Jerem&iacute;as 16:%d' % v if es else 'Jeremiah 16:%d' % v))
+
+_dflip('domen', False, 'and at Jeremiah 16:4, not yet on these pages)', 'and at ' + _J16(False, 4) + ', now on these pages)')
+_dflip('domen', True, 'y en Jeremías 16:4, todavía no en estas páginas)', 'y en ' + _J16(True, 4) + ', ya en estas páginas)')
+_dflip('marzeach', False, '(Jeremiah 16:5, not yet on these pages)', '(' + _J16(False, 5) + ', now on these pages)')
+_dflip('marzeach', True, '(Jeremías 16:5, todavía no en estas páginas)', '(' + _J16(True, 5) + ', ya en estas páginas)')
+
+for _slug, _v, _en, _es in (
+    ('marzeach', 5, '<em>bet marzeach</em>, &lsquo;the house of the funeral feast&rsquo;, the house the prophet is told not to enter', '<em>bet marzeach</em>, &laquo;la casa del banquete fúnebre&raquo;, la casa en la que se manda al profeta no entrar'),
+    ('domen', 4, '<em>domen al-pene ha&rsquo;adamah</em>, &lsquo;dung on the face of the ground&rsquo;, said of the unburied', '<em>domen al-pene ha&rsquo;adamah</em>, &laquo;estiércol sobre la faz del suelo&raquo;, dicho de los no enterrados'),
+    ('sapad', 4, '<em>lo yissafedu</em>, &lsquo;they will not be lamented&rsquo;', '<em>lo yissafedu</em>, &laquo;no serán lamentados&raquo;'),
+    ('mishteh', 8, '<em>bet mishteh</em>, &lsquo;a house of feasting&rsquo;, the second house the prophet may not enter', '<em>bet mishteh</em>, &laquo;casa de banquete&raquo;, la segunda casa en la que el profeta no puede entrar'),
+    ('chatan', 9, '<em>qol chatan veqol kallah</em>, &lsquo;the voice of the bridegroom and the voice of the bride&rsquo;, made to cease', '<em>qol chatan veqol kallah</em>, &laquo;la voz del novio y la voz de la novia&raquo;, hecha cesar'),
+    ('kallah', 9, '<em>qol kallah</em>, &lsquo;the voice of the bride&rsquo;, one of the voices Jehovah makes cease', '<em>qol kallah</em>, &laquo;la voz de la novia&raquo;, una de las voces que Jehová hace cesar'),
+    ('shalom', 5, '<em>asafti et shelomi</em>, &lsquo;I have withdrawn my peace&rsquo; from this people', '<em>asafti et shelomi</em>, &laquo;he retirado mi paz&raquo; de este pueblo'),
+    ('sherirut', 12, '<em>sherirut libbo hara</em>, &lsquo;the stubbornness of his evil heart&rsquo;', '<em>sherirut libbo hara</em>, &laquo;la terquedad de su corazón malo&raquo;'),
+    ('chen', 13, '<em>chaninah</em>, &lsquo;favor&rsquo;, which Jehovah will not give the exiles', '<em>chaninah</em>, &laquo;favor&raquo;, que Jehová no dará a los desterrados'),
+    ('maoz', 19, '<em>uma&rsquo;uzzi umenusi</em>, &lsquo;my stronghold and my refuge&rsquo;, the prayer of verse 19', '<em>uma&rsquo;uzzi umenusi</em>, &laquo;mi fortaleza y mi refugio&raquo;, la oración del versículo 19'),
+    ('hevel', 19, '<em>hevel ve&rsquo;en bam moil</em>, &lsquo;a vapor, and there is no profit in them&rsquo;', '<em>hevel ve&rsquo;en bam moil</em>, &laquo;un vapor, y no hay provecho en ellos&raquo;'),
+    ('shiqquts', 18, '<em>nevelat shiqqutseihem</em>, &lsquo;the corpse of their detestable things&rsquo;', '<em>nevelat shiqqutseihem</em>, &laquo;el cadáver de sus cosas detestables&raquo;'),
+    ('yad', 21, '<em>odi&rsquo;em et-yadi ve&rsquo;et-gevurati</em>, &lsquo;I will make them know my hand and my might&rsquo;', '<em>odi&rsquo;em et-yadi ve&rsquo;et-gevurati</em>, &laquo;les haré saber mi mano y mi poder&raquo;'),
+    ('nachalah', 18, '<em>male&rsquo;u et-nachalati</em>, &lsquo;they have filled my inheritance&rsquo; with the corpses of their idols', '<em>male&rsquo;u et-nachalati</em>, &laquo;han llenado mi heredad&raquo; con los cadáveres de sus ídolos'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _J16(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J16(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
