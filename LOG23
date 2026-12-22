@@ -1,0 +1,60 @@
+to check 0
+order notes EN [3, 0]
+order notes ES [3, 0]
+### validate_chapter en_check.html rc=0
+source/shelf/j23/en_check.html: 190 hrefs checked, 9 shelf-tag classes
+clean.
+
+### validate_chapter es_check.html rc=0
+source/shelf/j23/es_check.html: 190 hrefs checked, 3 shelf-tag classes
+clean.
+
+### shelf_check en_check.html rc=0
+source/shelf/j23/en_check.html  [2 Kings 23]
+  checked quotes : 108 OK
+  too short      : 8 (under --min-words, not failed)
+  PARAPHRASES    : 0 tags with no quoted phrase -- NOT CHECKED, read these yourself
+clean.
+
+### shelf_check es_check.html rc=0
+source/shelf/j23/es_check.html  [2 Kings 23]
+  checked quotes : 83 OK
+  too short      : 5 (under --min-words, not failed)
+  PARAPHRASES    : 0 tags with no quoted phrase -- NOT CHECKED, read these yourself
+clean.
+
+### count_check en_check.html rc=0
+source/shelf/j23/en_check.html  [count_check]
+  counts verified : 8
+  NARROWER QUERY  : 5 -- claim rests on a phrase, prose may mean the word
+  BY HAND         : 1 claim(s) declared as counted by reading the hits -- the tool reports the gap, it cannot close it
+  ? NARROWER    'ספר הברית' gives 4, head word 'ספר' gives 458 -- is the sentence about the phrase or the word? :: The words “the book of the covenant” stand in four verses of the Hebrew Bible: 2 Chronicles 34:30 (not yet on 
+  ? NARROWER    'דברי הברית הזאת' gives 6, head word 'דברי' gives 537 -- is the sentence about the phrase or the word? :: The words “the words of this covenant” stand in six verses of the Hebrew Bible: Deuteronomy 29:9 (verse 8 in t
+  ~ BY HAND     claims 3; the bare string 'כמרים|כמריו' matches 4 verse(s) -- counted by reading, not by matching :: The word kemarim , and its form “its kemarim”, stand in three verses of the Hebrew Bible: Hosea 10:5 (not yet 
+  ? NARROWER    'מגבע עד באר שבע' gives 1, head word 'מגבע' gives 18 -- is the sentence about the phrase or the word? :: The words “from Geba to Beer-sheba” stand in one verse of the Hebrew Bible, this one, and Geba is the Benjamit
+  ? NARROWER    'הר המשחית' gives 2, head word 'הר' gives 2556 -- is the sentence about the phrase or the word? :: The words stand in two verses of the Hebrew Bible, this one and Jeremiah 51:25 , where Jehovah says to Babylon
+  ? NARROWER    'בכל לבבו ובכל נפשו ובכל מאדו' gives 1, head word 'בכל' gives 537 -- is the sentence about the phrase or the word? :: The three together in the form “his heart, his soul, his utmost” stand in one verse of the Hebrew Bible, this 
+no mismatches; read the flags above.
+
+### count_check es_check.html rc=0
+source/shelf/j23/es_check.html  [count_check]
+  counts verified : 8
+  NARROWER QUERY  : 5 -- claim rests on a phrase, prose may mean the word
+  BY HAND         : 1 claim(s) declared as counted by reading the hits -- the tool reports the gap, it cannot close it
+  ? NARROWER    'ספר הברית' gives 4, head word 'ספר' gives 458 -- is the sentence about the phrase or the word? :: Las palabras «el libro del pacto» están en cuatro versículos de la Biblia hebrea: 2 Crónicas 34:30 (todavía no
+  ? NARROWER    'דברי הברית הזאת' gives 6, head word 'דברי' gives 537 -- is the sentence about the phrase or the word? :: Las palabras «las palabras de este pacto» están en seis versículos de la Biblia hebrea: Deuteronomio 29:9 (ver
+  ~ BY HAND     claims 3; the bare string 'כמרים|כמריו' matches 4 verse(s) -- counted by reading, not by matching :: La palabra kemarim , y su forma «sus kemarim», están en tres versículos de la Biblia hebrea: Oseas 10:5 (todav
+  ? NARROWER    'מגבע עד באר שבע' gives 1, head word 'מגבע' gives 18 -- is the sentence about the phrase or the word? :: Las palabras «desde Gueba hasta Beer-seba» están en un versículo de la Biblia hebrea, este, y Gueba es la ciud
+  ? NARROWER    'הר המשחית' gives 2, head word 'הר' gives 2556 -- is the sentence about the phrase or the word? :: Las palabras están en dos versículos de la Biblia hebrea, este y Jeremías 51:25 , donde Jehová dice a Babiloni
+  ? NARROWER    'בכל לבבו ובכל נפשו ובכל מאדו' gives 1, head word 'בכל' gives 537 -- is the sentence about the phrase or the word? :: Los tres juntos en la forma «su corazón, su alma, su máximo» están en un versículo de la Biblia hebrea, este (
+no mismatches; read the flags above.
+
+### twin_diff es_check.html rc=0
+source/shelf/j23/en_check.html  vs  source/shelf/j23/es_check.html
+
+10 note(s) compared
+0 problem(s), 0 warning(s)
+clean.
+
+MISSED FLIPS 0
+EXIT 0
