@@ -82317,3 +82317,11 @@ _sub9(['Oseas 9:6 (todavía no en estas páginas)', 'Oseas 9:6 (todav&iacute;a n
 _sub9(['Hosea 9:4 (not yet on these pages)'], _a(0, 4, 'Hosea 9:4') + ' (now on these pages)')
 _sub9(['Oseas 9:4 (todavía no en estas páginas)', 'Oseas 9:4 (todav&iacute;a no en estas p&aacute;ginas)'], _a(1, 4, 'Oseas 9:4') + ' (ya en estas páginas)')
 ART_SKIPPED['hos9'] = ("No art was searched for on 2026-12-22 for this chapter; no image of the threshing floor or of Baal-peor was looked for, and none is recorded.")
+
+
+# --- Hosea 14 ---
+
+CHRON_CHAPTERS["hos14"] = dict(era='monarchy',
+    when='Israel is called to return with words, gives up Assyria, horses and idols, and is promised healing, dew and growth like a lily, an olive and a vine; Jehovah is a luxuriant cypress, and the book ends on the question who is wise.',
+    clock='Undated in the chapter. The book&rsquo;s heading (Hosea 1:1) dates Hosea by four kings of Judah and by Jeroboam II of Israel, and this chapter names no king, so it cannot be placed more narrowly than the book&rsquo;s span; verse 3 names Assyria, which the chapter&rsquo;s Hebrew gives no year for. Dates in years BC come from sources outside the Bible that are not checked here.')
+ART_SKIPPED['hos14'] = ("No art was searched for on 2026-12-22 for this chapter; no image of the dew, the lily or the cypress was looked for, and none is recorded.")
