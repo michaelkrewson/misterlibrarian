@@ -80968,3 +80968,32 @@ ART_SKIPPED["job39"] = "Blake's Job plates do not draw the animals of this chapt
 CHRON_CHAPTERS["job39"] = dict(era='patriarchs',
     when='Jehovah goes on answering Job out of the storm with questions about the animals: do you know when the wild goats and hinds give birth, who set the wild donkey free, will the wild ox serve you or bring home your seed, why does the ostrich leave her eggs and yet outrun the horse, who gave the horse its strength, and does the hawk or the eagle fly by your understanding.',
     clock='Undated. The book gives no date and names no king; this is the second half of the first speech from the storm, and Job answers in the next chapter.')
+
+
+# --- Jeremiah 12 ---
+
+CHAPTER_ART["jer12"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is Jeremiah&rsquo;s complaint over a land that mourns. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es la queja de Jerem&iacute;as por una tierra que hace duelo. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer12"] = dict(era='monarchy',
+    when='Jeremiah brings his case to Jehovah and asks why the way of the wicked prospers; Jehovah answers with footmen and horses, laments the house he has forsaken, sees shepherds ruin his vineyard, and promises to uproot the evil neighbors and bring his people back.',
+    clock='Undated by the chapter itself; Jeremiah 1:2&ndash;3 spans the reigns from Josiah to the fall of Jerusalem, and no date inside this chapter places it within them.')
+import html.entities as _he
+def _ent(x):
+    return ''.join('&%s;' % _he.codepoint2name[ord(c)] if ord(c) > 127 and ord(c) in _he.codepoint2name else c for c in x)
+
+def _dflip(slug, es, old, new):
+    _d = DICTIONARY_ES[slug][1] if es else [x for x in DICTIONARY if x[0] == slug][0][4]
+    for _o, _n in ((old, new), (_ent(old), _ent(new))):
+        if _o in _d:
+            (_dict155_es if es else _dict155_en)(slug, old=_o, new=_n)
+            return
+    raise SystemExit('dict flip missed: %s %s' % (slug, old))
+
+def _J12(es, v, t=None):
+    return '<a href="jeremiah-12.%shtml#v12-%d">%s</a>' % ('es.' if es else '', v, t or ('Jerem&iacute;as 12:%d' % v if es else 'Jeremiah 12:%d' % v))
+
+_dflip('sphage', False, 'Jeremiah 12:3 (not yet on these pages)', _J12(False, 3) + ' (now on these pages)')
+_dflip('sphage', True, 'Jeremías 12:3 (todavía no en estas páginas)', _J12(True, 3) + ' (ya en estas páginas)')
+_dflip('ayit', False, 'Jeremiah 12:9 (not yet on these pages)', _J12(False, 9) + ' (now on these pages)')
+_dflip('ayit', True, 'Jeremías 12:9 (todavía no en estas páginas)', _J12(True, 9) + ' (ya en estas páginas)')
