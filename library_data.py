@@ -81332,3 +81332,11 @@ CHRON_CHAPTERS["neh5"] = dict(era="return",
     when="Jerusalem, while the wall is going up: the poor cry out against the nobles and rulers who have taken their fields, vineyards and children for debt, and Nehemiah makes them return what they took.",
     clock="Undated in the chapter, except that verse 14 counts Nehemiah&rsquo;s twelve years as governor from the twentieth to the thirty-second year of Artaxerxes. It stands between the work of chapter 4 and the finishing of the wall in 6:15. Dates in years BC come from sources outside the Bible that are not checked here.")
 ART_SKIPPED['neh5'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of Nehemiah rebuking the nobles over debt and usury, of the creditors returning fields and vineyards, and of Nehemiah shaking out his lap, in English and Dutch; the hits were scanned books and sermons about usury and no painting or print of these verses turned up. No image is recorded.")
+
+
+# --- Nehemiah 6 ---
+
+CHRON_CHAPTERS["neh6"] = dict(era="return",
+    when="Jerusalem, as the wall is finished: Sanballat and Geshem ask Nehemiah to meet them at Ono, an open letter accuses him of planning to be king, a hired prophet tries to frighten him into the temple, and the wall is completed on the twenty-fifth of Elul.",
+    clock="Dated by the chapter itself only at its end: the wall is finished on the twenty-fifth of Elul, in fifty-two days (verse 15). The book dates Nehemiah&rsquo;s arrival to the twentieth year of Artaxerxes (2:1), so the finishing falls within the same year. Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['neh6'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of Nehemiah refusing to come down to Ono, of Nehemiah and the false prophet Shemaiah in the temple, and of the finishing of the wall of Jerusalem, in English and Dutch; the hits were scanned books and sermons and no painting or print of these verses turned up. No image is recorded.")
