@@ -81409,3 +81409,36 @@ _sub9('est\u00e1 en Nehem\u00edas 9:17 (todav\u00eda no en estas p\u00e1ginas)',
 _sub9('and Nehemiah 9:4, 9:5, 10:9', _N9(False, 4) + ' and ' + _N9(False, 5, '9:5') + ' (now on these pages), and Nehemiah 10:9')
 _sub9('y Nehem&iacute;as 9:4, 9:5, 10:9', _N9(True, 4) + ' y ' + _N9(True, 5, '9:5') + ' (ya en estas p&aacute;ginas), y Nehem&iacute;as 10:9')
 
+
+
+# --- Nehemiah 10 ---
+
+CHRON_CHAPTERS["neh10"] = dict(era="return",
+    when="Jerusalem: the people put their seal to the covenant of the last verse of the prayer, with the names of the priests, Levites and heads, and swear to the Law, to the sabbath and seventh year, to a yearly third of a shekel, the wood offering, the firstfruits and the tithes.",
+    clock="The chapter gives no date of its own; it follows the gathering of the twenty-fourth day of the month that the book has been calling the seventh (9:1). The book dates Nehemiah&rsquo;s arrival to the twentieth year of Artaxerxes (2:1). Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['neh10'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of the people sealing the covenant in Nehemiah 10 and of the signatories, in English; the hits were scanned books and periodicals and no painting or print of these verses turned up. No image is recorded.")
+def _N10(es, v, t=None):
+    return '<a href="nehemiah-10.%shtml#v10-%d">%s</a>' % ('es.' if es else '', v, t or '%s 10:%d' % ('Nehem&iacute;as' if es else 'Nehemiah', v))
+def _N3(es, v):
+    return '<a href="nehemiah-3.%shtml#v3-%d">%s 3:%d</a>' % ('es.' if es else '', v, 'Nehem&iacute;as' if es else 'Nehemiah', v)
+
+def _sub10(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub10('and Nehemiah 10:2 in the Hebrew (not yet on these pages)', 'and ' + _N10(False, 1) + ' (10:2 in the Hebrew numbering; now on these pages)')
+_sub10('y Nehem&iacute;as 10:2 en el hebreo (todav&iacute;a no en estas p&aacute;ginas)', 'y ' + _N10(True, 1) + ' (10:2 en la numeraci&oacute;n hebrea; ya en estas p&aacute;ginas)')
+_sub10('and Nehemiah 10:9 (10:10 in the Hebrew numbering), 12:8 and 12:24 (none of these yet on these pages)', 'and ' + _N10(False, 9) + ' (10:10 in the Hebrew numbering; now on these pages), and Nehemiah 12:8 and 12:24 (neither yet on these pages)')
+_sub10('y Nehem&iacute;as 10:9 (10:10 en la numeraci&oacute;n hebrea), 12:8 y 12:24 (ninguno de estos todav&iacute;a en estas p&aacute;ginas)', 'y ' + _N10(True, 9) + ' (10:10 en la numeraci&oacute;n hebrea; ya en estas p&aacute;ginas), y Nehem&iacute;as 12:8 y 12:24 (ninguno de los dos todav&iacute;a en estas p&aacute;ginas)')
+_sub10('and Nehemiah 3:18, 3:24 and 10:9 (10:10 in the Hebrew numbering), none of these yet on these pages.', 'and ' + _N3(False, 18) + ', ' + _N3(False, 24) + ' and ' + _N10(False, 9) + ' (10:10 in the Hebrew numbering), all now on these pages.')
+_sub10('y Nehem&iacute;as 3:18, 3:24 y 10:9 (10:10 en la numeraci&oacute;n hebrea), ninguno de estos todav&iacute;a en estas p&aacute;ginas.', 'y ' + _N3(True, 18) + ', ' + _N3(True, 24) + ' y ' + _N10(True, 9) + ' (10:10 en la numeraci&oacute;n hebrea), todos ya en estas p&aacute;ginas.')
+_sub10('and then Nehemiah 10:38 and', 'and then ' + _N10(False, 37) + ' (10:38 in the Hebrew numbering) and')
+_sub10('y luego Nehem\u00edas 10:38 y', 'y luego ' + _N10(True, 37) + ' (10:38 en la numeraci\u00f3n hebrea) y')
+
