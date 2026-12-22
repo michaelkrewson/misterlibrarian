@@ -82059,3 +82059,27 @@ CHAPTER_ART["2kgs23"] = [dict(
 CHRON_CHAPTERS["2kgs23"] = dict(era='monarchy',
     when='Josiah reads the book of the covenant to Judah and Jerusalem, cuts the covenant by the pillar, clears the house of Jehovah, Jerusalem, Judah, Bethel and the cities of Samaria, and keeps a Passover in his eighteenth year; Pharaoh Necho kills him at Megiddo, and Jehoahaz and then Jehoiakim reign.',
     clock='The chapter dates the Passover only by the eighteenth year of Josiah, and gives Jehoahaz three months and Jehoiakim eleven years. Dates in years BC come from sources outside the Bible that are not checked here.')
+# --- Hosea 3 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+def _sub3(olds, new):
+    if not sum(_hits(o, new) for o in olds): raise SystemExit('LIB MISS ' + olds[0][:70])
+def _a(es, v, t):
+    return '<a href="hosea-3.%shtml#v3-%d">%s</a>' % ('es.' if es else '', v, t)
+CHRON_CHAPTERS["hos3"] = dict(era='monarchy',
+    when='Jehovah tells the prophet to go again and love a woman loved by a companion; he buys her, sets a condition, and explains the picture: Israel will sit many days without king and sacrifice, and afterward return.',
+    clock='Undated in the chapter. The book&rsquo;s heading (Hosea 1:1) dates Hosea by four kings of Judah and by Jeroboam II of Israel, and this chapter names no king, enemy or battle, so it cannot be placed more narrowly than the book&rsquo;s span, from the mid-eighth century BC to the years before Samaria fell in 722. Dates in years BC come from sources outside the Bible that are not checked here.')
+_sub3(['Hosea 3:1 (not yet on these pages)'], _a(0, 1, 'Hosea 3:1') + ' (now on these pages)')
+_sub3(['and Hosea 3:1 has the &lsquo;raisin cakes of the grapes&rsquo; that the people love while they love other gods (not yet on these pages)', 'and Hosea 3:1 has the ‘raisin cakes of the grapes’ that the people love while they love other gods (not yet on these pages)'], 'and ' + _a(0, 1, 'Hosea 3:1') + ' has the &lsquo;raisin cakes of the grapes&rsquo; that the people love while they love other gods (now on these pages)')
+_sub3(['Oseas 3:1 (todavía no en estas páginas)', 'Oseas 3:1 (todav&iacute;a no en estas p&aacute;ginas)'], _a(1, 1, 'Oseas 3:1') + ' (ya en estas páginas)')
+_sub3(['Oseas 3:1 tiene las «tortas de pasas de las uvas» que el pueblo ama mientras ama a otros dioses (todavía no en estas páginas)', 'Oseas 3:1 tiene las &laquo;tortas de pasas de las uvas&raquo; que el pueblo ama mientras ama a otros dioses (todav&iacute;a no en estas p&aacute;ginas)'], _a(1, 1, 'Oseas 3:1') + ' tiene las «tortas de pasas de las uvas» que el pueblo ama mientras ama a otros dioses (ya en estas páginas)')
+ART_SKIPPED['hos3'] = ("No art was searched for on 2026-12-22 for this chapter; no image of the purchase of the woman or of the return was looked for, and none is recorded.")
