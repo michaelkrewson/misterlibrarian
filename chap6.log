@@ -1,0 +1,55 @@
+CHECK es/isaiah-26.html | a (2 Reyes 4:38–39); y el otro cántico de Yah, Jehová (Isaías 12:2, ya en estas páginas). Jeremías 6:14 ya está en estas páginas; 8:11 todavía no. ⚠ Nota sobre el orden: Isaías está en estas páginas en los capítulos 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11,
+to check 1
+order notes EN [6, 6]
+order notes ES [6, 6]
+### validate_chapter en_check.html rc=0
+source/shelf/j6/en_check.html: 131 hrefs checked, 4 shelf-tag classes
+clean.
+
+### validate_chapter es_check.html rc=0
+source/shelf/j6/es_check.html: 131 hrefs checked, 3 shelf-tag classes
+clean.
+
+### shelf_check en_check.html rc=0
+source/shelf/j6/en_check.html  [Jeremiah 6]
+  checked quotes : 73 OK
+  PARAPHRASES    : 0 tags with no quoted phrase -- NOT CHECKED, read these yourself
+clean.
+
+### shelf_check es_check.html rc=0
+source/shelf/j6/es_check.html  [Jeremiah 6]
+  checked quotes : 64 OK
+  PARAPHRASES    : 0 tags with no quoted phrase -- NOT CHECKED, read these yourself
+clean.
+
+### count_check en_check.html rc=0
+d 'שבר' gives 218 -- is the sentence about the phrase or the word? :: “A great crash” ( sheber gadol ) stands in seven verses of the Hebrew Bible: four more in Jeremiah that are no
+  ? NARROWER    'ערלה אזנם' gives 1, head word 'ערלה' gives 3 -- is the sentence about the phrase or the word? :: “Their ear is uncircumcised” ( arelah oznam ) stands in one verse of the Hebrew Bible, this one.
+  ? NARROWER    'שלום שלום ואין שלום' gives 2, head word 'שלום' gives 283 -- is the sentence about the phrase or the word? :: The line “peace, peace, and there is no peace” ( shalom shalom ve’en shalom ) stands in two verses of the Hebr
+  ? NARROWER    'לבונה משבא' gives 1, head word 'לבונה' gives 12 -- is the sentence about the phrase or the word? :: Then verse 20 turns to what they bring: “frankincense from Sheba” ( levonah mishshava ) stands in one verse of
+  ? NARROWER    'קולם כים יהמה' gives 2, head word 'קולם' gives 24 -- is the sentence about the phrase or the word? :: The words “their voice roars like the sea” ( qolam kayyam yehemeh ) stand in two verses of the Hebrew Bible, t
+  ? NARROWER    'מגור מסביב' gives 6, head word 'מגור' gives 21 -- is the sentence about the phrase or the word? :: The phrase “terror all around” ( magor missaviv ) stands in six verses of the Hebrew Bible: this one, Jeremiah
+  ? NARROWER    'אבל יחיד' gives 2, head word 'אבל' gives 96 -- is the sentence about the phrase or the word? :: The phrase “mourning for an only son” ( evel yachid ) stands in two verses of the Hebrew Bible, this one and t
+  ? NARROWER    'כסף נמאס' gives 1, head word 'כסף' gives 322 -- is the sentence about the phrase or the word? :: “Rejected silver” ( kesef nim’as ) stands in one verse of the Hebrew Bible, this one, and the reason is the sa
+no mismatches; read the flags above.
+
+### count_check es_check.html rc=0
+ad word 'שבר' gives 218 -- is the sentence about the phrase or the word? :: «Un gran estruendo» ( sheber gadol ) está en siete versículos de la Biblia hebrea: cuatro más en Jeremías que 
+  ? NARROWER    'ערלה אזנם' gives 1, head word 'ערלה' gives 3 -- is the sentence about the phrase or the word? :: «Su oído es incircunciso» ( arelah oznam ) está en un versículo de la Biblia hebrea, este.
+  ? NARROWER    'שלום שלום ואין שלום' gives 2, head word 'שלום' gives 283 -- is the sentence about the phrase or the word? :: La línea «paz, paz, y no hay paz» ( shalom shalom ve’en shalom ) está en dos versículos de la Biblia hebrea, e
+  ? NARROWER    'לבונה משבא' gives 1, head word 'לבונה' gives 12 -- is the sentence about the phrase or the word? :: Luego el versículo 20 pasa a lo que traen: «incienso de Sabá» ( levonah mishshava ) está en un versículo de la
+  ? NARROWER    'קולם כים יהמה' gives 2, head word 'קולם' gives 24 -- is the sentence about the phrase or the word? :: Las palabras «su voz ruge como el mar» ( qolam kayyam yehemeh ) están en dos versículos de la Biblia hebrea, e
+  ? NARROWER    'מגור מסביב' gives 6, head word 'מגור' gives 21 -- is the sentence about the phrase or the word? :: La frase «terror alrededor» ( magor missaviv ) está en seis versículos de la Biblia hebrea: este, Jeremías 20:
+  ? NARROWER    'אבל יחיד' gives 2, head word 'אבל' gives 96 -- is the sentence about the phrase or the word? :: La frase «duelo por un hijo único» ( evel yachid ) está en dos versículos de la Biblia hebrea, este y el de Am
+  ? NARROWER    'כסף נמאס' gives 1, head word 'כסף' gives 322 -- is the sentence about the phrase or the word? :: «Plata desechada» ( kesef nim’as ) está en un versículo de la Biblia hebrea, este, y la razón es el mismo verb
+no mismatches; read the flags above.
+
+### twin_diff es_check.html rc=0
+source/shelf/j6/en_check.html  vs  source/shelf/j6/es_check.html
+
+9 note(s) compared
+0 problem(s), 0 warning(s)
+clean.
+
+MISSED FLIPS 0
+EXIT 0
