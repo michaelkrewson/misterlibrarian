@@ -80822,3 +80822,38 @@ ART_SKIPPED["jer6"] = "Searched Wikimedia Commons for paintings of Jeremiah and 
 CHRON_CHAPTERS["jer6"] = dict(era='exile',
     when='The alarm is sounded in Tekoa and the invaders plan to attack the city by noon and by night. Jehovah makes his case: the city keeps its evil fresh as a well keeps its water, and the prophets heal the crash of the people lightly with &lsquo;Peace, peace&rsquo;. The ancient paths are offered and refused, the watchmen are not heard, and the army from the north comes with terror all around. Jeremiah is made a tester, and finds bronze, iron and rejected silver.',
     clock='The chapter gives no date; the enemy from the north places it before the fall of Jerusalem. The verse numbers are the same in the Hebrew and in English Bibles.')
+
+
+# --- Jeremiah 8 ---
+
+def _J8(es, v, t=None):
+    return '<a href="jeremiah-8.%shtml#v8-%d">%s</a>' % ('es.' if es else '', v, t or 'Jeremiah 8:%d' % v)
+
+for _slug, _v, _en, _es in (
+    ('shuv', 5, '<em>shovevah meshuvah</em>, &lsquo;turned away in a perpetual turning away&rsquo;, between the <em>yashuv</em> of verse 4 and the <em>shav</em> of verse 6', '<em>shovevah meshuvah</em>, &laquo;se ha desviado con un des&iacute;o perpetuo&raquo;, entre el <em>yashuv</em> del vers&iacute;culo 4 y el <em>shav</em> del vers&iacute;culo 6'),
+    ('shever', 21, '<em>sheber bat-ammi</em>, &lsquo;the crash of the daughter of my people&rsquo;, healed lightly in verse 11 and mourned in verse 21 with the verb <em>hushbarti</em>, &lsquo;I am crushed&rsquo;', '<em>sheber bat-ammi</em>, &laquo;el estruendo de la hija de mi pueblo&raquo;, curado con ligereza en el vers&iacute;culo 11 y llorado en el vers&iacute;culo 21 con el verbo <em>hushbarti</em>, &laquo;estoy quebrantado&raquo;'),
+    ('shalom', 11, '<em>shalom shalom ve&rsquo;en shalom</em>, &lsquo;peace, peace, and there is no peace&rsquo;, the second of the two verses that carry the line', '<em>shalom shalom ve&rsquo;en shalom</em>, &laquo;paz, paz, y no hay paz&raquo;, el segundo de los dos vers&iacute;culos que llevan la l&iacute;nea'),
+    ('moed', 7, '<em>mo&rsquo;adeha</em>, &lsquo;her appointed times&rsquo;, which the stork knows', '<em>mo&rsquo;adeha</em>, &laquo;sus tiempos se&ntilde;alados&raquo;, que la ci&uuml;e&ntilde;a conoce'),
+    ('paqad', 12, '<em>be&rsquo;et pequddatam</em>, &lsquo;at the time of their visitation&rsquo;', '<em>be&rsquo;et pequddatam</em>, &laquo;al tiempo de su visita&raquo;'),
+    ('sheqer', 8, '<em>et sheqer soferim</em>, &lsquo;the lying pen of the scribes&rsquo;', '<em>et sheqer soferim</em>, &laquo;la pluma mentirosa de los escribas&raquo;'),
+    ('bosh', 12, '<em>gam-bosh lo yevoshu</em>, &lsquo;they are not ashamed at all&rsquo;', '<em>gam-bosh lo yevoshu</em>, &laquo;no se avergüenzan en absoluto&raquo;'),
+    ('asaf', 13, '<em>asof asifem</em>, &lsquo;gathering I will gather them&rsquo;, with the <em>lo ye&rsquo;asefu</em> of verse 2', '<em>asof asifem</em>, &laquo;recogiendo los recoger&eacute;&raquo;, con el <em>lo ye&rsquo;asefu</em> del vers&iacute;culo 2'),
+    ('arukhah', 22, '<em>lo alta arukhat bat-ammi</em>, &lsquo;the healing of the daughter of my people has not come up&rsquo;', '<em>lo alta arukhat bat-ammi</em>, &laquo;la sanidad de la hija de mi pueblo no ha subido&raquo;'),
+    ('tsifoni', 17, '<em>tsif&rsquo;onim</em>, &lsquo;vipers&rsquo;, sent among the people with no charm to answer them', '<em>tsif&rsquo;onim</em>, &laquo;v&iacute;boras&raquo;, enviadas entre el pueblo sin encantamiento que las responda'),
+    ('chokhmah', 9, '<em>vechokhmat meh lahem</em>, &lsquo;and what wisdom do they have?&rsquo;', '<em>vechokhmat meh lahem</em>, &laquo;&iquest;y qu&eacute; sabidur&iacute;a tienen?&raquo;'),
+    ('mishpat', 7, '<em>mishpat Yehovah</em>, &lsquo;the justice of Jehovah&rsquo;, which the stork&rsquo;s people do not know', '<em>mishpat Yehovah</em>, &laquo;la justicia de Jehov&aacute;&raquo;, que el pueblo no conoce'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _J8(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J8(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_dict155_en('domen', old='the word is also at Jeremiah 8:2 and 16:4 and Psalm 83:11, not yet on these pages)', new='the word is also at <a href="jeremiah-8.html#v8-2">Jeremiah 8:2</a> and Psalm 83:11 (83:10 in English), now on these pages, and at Jeremiah 16:4, not yet on these pages)')
+_dict155_en('tsifoni', old='Jeremiah 8:17 (not yet on these pages)', new='<a href="jeremiah-8.html#v8-17">Jeremiah 8:17</a> (now on these pages)')
+_dict155_en('agur', old='Jeremiah 8:7 (not yet on these pages)', new='<a href="jeremiah-8.html#v8-7">Jeremiah 8:7</a> (now on these pages)')
+_dict155_es('domen', old='la palabra está también en Jeremías 8:2 y 16:4 y el Salmo 83:11, todavía no en estas páginas)', new='la palabra está también en <a href="jeremiah-8.es.html#v8-2">Jeremías 8:2</a> y el Salmo 83:11 (83:10 en español), ya en estas páginas, y en Jeremías 16:4, todavía no en estas páginas)')
+_dict155_es('tsifoni', old='Jeremías 8:17 (todavía no en estas páginas)', new='<a href="jeremiah-8.es.html#v8-17">Jeremías 8:17</a> (ya en estas páginas)')
+_dict155_es('agur', old='Jerem&iacute;as 8:7 (todav&iacute;a no en estas p&aacute;ginas)', new='<a href="jeremiah-8.es.html#v8-7">Jeremías 8:7</a> (ya en estas páginas)')
+
+ART_SKIPPED["jer8"] = "Searched Wikimedia Commons for the balm of Gilead, the weeping prophet and migrating storks; the finds were photographs of the plants and birds and scans of commentaries, and nothing draws the chapter's own scenes, the bones laid out before the sun, the lying pen or the question about the balm."
+CHRON_CHAPTERS["jer8"] = dict(era='exile',
+    when='Bones are brought out of their graves and laid before the host of heaven, and the survivors choose death over life. A people turns away and will not turn back, though the stork knows her appointed times; the scribes&rsquo; pen lies and the healers cry &lsquo;Peace, peace&rsquo;. An army is heard from Dan, serpents are sent that no charm answers, and the prophet, grieving, asks whether there is no balm in Gilead.',
+    clock='The chapter gives no date; the army from Dan and the fortified cities place it before the fall of Jerusalem. English Bibles end it at verse 22; the Hebrew verse 23 is English Jeremiah 9:1.')
