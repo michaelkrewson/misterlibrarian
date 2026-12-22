@@ -80604,3 +80604,30 @@ CHAPTER_ART["job33"] = [dict(CHAPTER_ART["job4"][0],
 CHRON_CHAPTERS["job33"] = dict(era='patriarchs',
     when='Elihu calls Job by name, quotes Job’s own words back to him, says God speaks in a dream and on a bed of pain, and describes a messenger, an interpreter, one out of a thousand, who finds a ransom.',
     clock='Undated. The book gives no date and names no king; this chapter stands after the debate with the three friends.')
+
+
+# --- Job 34 ---
+
+def _J34(es, v, t=None):
+    return '<a href="job-34.%shtml#v34-%d">%s</a>' % ('es.' if es else '', v, t or 'Job 34:%d' % v)
+
+for _slug, _v, _en, _es in (
+    ('mishpat', 4, '<em>mishpat nivchara-lanu</em>, &lsquo;let us choose justice for ourselves&rsquo;, and again in verses 5, 12, 17 and 23', '<em>mishpat nivchara-lanu</em>, &laquo;escojamos para nosotros la justicia&raquo;, y otra vez en los vers&iacute;culos 5, 12, 17 y 23'),
+    ('chalilah', 10, '<em>chalilah la&rsquo;el</em>, &lsquo;far be it from God&rsquo;, said by Elihu', '<em>chalilah la&rsquo;el</em>, &laquo;lejos est&eacute; de Dios&raquo;, dicho por Eli&uacute;'),
+    ('chets', 6, '<em>anush chitsi</em>, &lsquo;my arrow is incurable&rsquo;, in the words Elihu quotes from Job', '<em>anush chitsi</em>, &laquo;mi flecha es incurable&raquo;, en las palabras que Eli&uacute; cita de Job'),
+    ('beliyaal', 18, '<em>beliyya&rsquo;al</em>, &lsquo;Worthless!&rsquo;, as the word for what is said to a king', '<em>beliyya&rsquo;al</em>, &laquo;&iexcl;Sin valor!&raquo;, como lo que se dice a un rey'),
+    ('chavash', 17, '<em>yachavosh</em>, said of one who &lsquo;governs&rsquo;', '<em>yachavosh</em>, dicho de quien &laquo;gobierna&raquo;'),
+    ('tsalmavet', 22, '<em>tsalmavet</em>, &lsquo;deep shadow&rsquo;, where no one can hide from God', '<em>tsalmavet</em>, &laquo;sombra profunda&raquo;, donde nadie puede esconderse de Dios'),
+    ('neshama', 14, '<em>nishmato</em>, &lsquo;his breath&rsquo;, gathered back by God', '<em>nishmato</em>, &laquo;su aliento&raquo;, recogido por Dios'),
+    ('nasa', 19, '<em>lo nasa penei sarim</em>, &lsquo;does not show partiality to princes&rsquo;', '<em>lo nasa penei sarim</em>, &laquo;no muestra parcialidad a los pr&iacute;ncipes&raquo;'),
+    ('dal', 19, '<em>dal</em>, the poor, set beside the rich, and again in verse 28', '<em>dal</em>, el pobre, junto al rico, y otra vez en el vers&iacute;culo 28'),
+    ('aven', 8, '<em>poalei aven</em>, &lsquo;those who work iniquity&rsquo;, in verses 8 and 22', '<em>poalei aven</em>, &laquo;los que hacen iniquidad&raquo;, en los vers&iacute;culos 8 y 22'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _J34(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J34(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+CHRON_CHAPTERS["job34"] = dict(era='patriarchs',
+    when='Elihu speaks again. He quotes Job back to himself, says God cannot do wickedness or pervert justice, asks whether Job will condemn the Mighty One, describes a God whose eyes are on every way, and ends with a verdict on Job: he speaks without knowledge.',
+    clock='Undated. The book gives no date and names no king; the speech follows the three friends and the first speech of Elihu.')
+
+ART_SKIPPED["job34"] = "Searched Wikimedia Commons for Blake's Job plates and for paintings of Elihu; the plate of Elihu is already on Job 32, and nothing fits a speech of argument with no scene to draw."
