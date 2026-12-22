@@ -81314,3 +81314,13 @@ CHRON_CHAPTERS["jer51"] = dict(era='monarchy',
     clock='Verse 59 dates the commission to Seraiah to the fourth year of the reign of Zedekiah king of Judah.')
 def _j51(v, es=False, t=None):
     return '<a href="jeremiah-51%s.html#v51-%d">%s</a>' % ('.es' if es else '', v, t or ('Jeremías 51:%d' % v if es else 'Jeremiah 51:%d' % v))
+
+
+# --- Jeremiah 52 ---
+
+CHAPTER_ART["jer52"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter closes the book of Jeremiah with the fall of the city he foretold, and the picture shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo cierra el libro de Jerem&iacute;as con la ca&iacute;da de la ciudad que &eacute;l anunci&oacute;, y la imagen muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer52"] = dict(era='monarchy',
+    when='The fall of Jerusalem retold at the end of the book: the siege, the breach, the burning of the house, the exiles, and Jehoiachin released in the thirty-seventh year of his exile.',
+    clock='Dated by the chapter itself: the siege from the tenth day of the tenth month of the ninth year of Zedekiah (verse 4), the burning in the fifth month of the nineteenth year of Nebuchadrezzar (verse 12), and the release of Jehoiachin in the thirty-seventh year of his exile (verse 31).')
