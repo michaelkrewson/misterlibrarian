@@ -82281,3 +82281,11 @@ for _slug, _v, _en, _es in (
 ):
     _dict155_en(_slug, add=' &#11088; ' + _H10(False, _v) + ' (now on these pages): ' + _en + '.')
     _dict155_es(_slug, add=' &#11088; ' + _H10(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- Hosea 12 ---
+
+CHRON_CHAPTERS["hos12"] = dict(era='monarchy',
+    when='Ephraim feeds on wind and makes a covenant with Assyria while oil goes to Egypt; Jehovah has a lawsuit with Judah and Jacob; the story of Jacob; a call to return; the merchant, the rich man, tents again and the prophets; Gilead, Gilgal and the bitter provocation.',
+    clock='Undated in the chapter. The book&rsquo;s heading (Hosea 1:1) dates Hosea by four kings of Judah and by Jeroboam II of Israel, and this chapter names no king, so it cannot be placed more narrowly than the book&rsquo;s span; verse 1 names Assyria and Egypt, which the chapter&rsquo;s Hebrew gives no year for. Dates in years BC come from sources outside the Bible that are not checked here.')
+ART_SKIPPED['hos12'] = ("No art was searched for on 2026-12-22 for this chapter; no image of Jacob, the angel or the scales was looked for, and none is recorded.")
