@@ -81229,3 +81229,45 @@ CHRON_CHAPTERS["jer47"] = dict(era='monarchy',
     clock='Dated only by verse 1: before Pharaoh struck Gaza.')
 _dict155_en('helel', old='Jeremiah 47:2, not yet on these pages, and', new='<a href="jeremiah-47.html#v47-2">Jeremiah 47:2</a>, now on these pages, and')
 _dict155_es('helel', old='Jeremías 47:2, todavía no en estas páginas, y', new='<a href="jeremiah-47.es.html#v47-2">Jeremías 47:2</a>, ya en estas páginas, y')
+
+
+# --- Jeremiah 48 ---
+
+CHAPTER_ART["jer48"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is the longest word of Jeremiah against a nation, and the picture shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es la palabra m&aacute;s larga de Jerem&iacute;as contra una naci&oacute;n, y la imagen muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer48"] = dict(era='monarchy',
+    when='The word against Moab: the cities of the plateau fall, Moab is tilted out of his vessel, Chemosh goes into exile, and the fortunes of Moab are to be restored in the latter days.',
+    clock='Undated in the chapter.')
+
+def _ency48(slug, old_en, new_en, old_es, new_es):
+    for _e in ENCYCLOPEDIA:
+        if _e['slug'] == slug: _e['desc'] = _one15(_e['desc'], old_en, new_en)
+    _n, _s = ENCYCLOPEDIA_ES[slug]
+    ENCYCLOPEDIA_ES[slug] = (_n, _one15(_s, old_es, new_es))
+def _j48(v, es=False, t=None):
+    return '<a href="jeremiah-48%s.html#v48-%d">%s</a>' % ('.es' if es else '', v, t or ('Jeremías 48:%d' % v if es else 'Jeremiah 48:%d' % v))
+_ency48('jahaz', 'Jeremiah 48:34, not yet). &#9888; The ninth', _j48(34) + ', now on these pages). &#9888; The ninth',
+        'Jeremías 48:34, todavía no). &#9888; La estela', _j48(34, True) + ', ya en estas páginas). &#9888; La estela')
+_ency48('beth-nimrah', 'Jeremiah 48:34, not yet) &mdash; a stretch', _j48(34) + ', now on these pages) &mdash; a stretch',
+        'Jeremías 48:34, todavía no) &mdash;un tramo', _j48(34, True) + ', ya en estas páginas) &mdash;un tramo')
+_ency48('kir-hareseth', 'Jeremiah 48:31, 36, not yet). It is usually', _j48(31, False, 'Jeremiah 48:31, 36') + ', now on these pages). It is usually',
+        'Jeremías 48:31, 36, todavía no). Suele', _j48(31, True, 'Jeremías 48:31, 36') + ', ya en estas páginas). Suele')
+_ency48('sibmah', 'Jeremiah 48:32, not yet) &mdash; a vineyard', _j48(32) + ', now on these pages) &mdash; a vineyard',
+        'Jeremías 48:32, todavía no) &mdash;un viñedo', _j48(32, True) + ', ya en estas páginas) &mdash;un viñedo')
+_ency48('luhith', 'Jeremiah 48:5, not yet on these pages). Its site', _j48(5) + ', now on these pages). Its site',
+        'Jerem&iacute;as 48:5, todav&iacute;a no en estas p&aacute;ginas). No se sabe', _j48(5, True, 'Jerem&iacute;as 48:5') + ', ya en estas p&aacute;ginas). No se sabe')
+_ency48('nimrim', 'Jeremiah 48:34, not yet on these pages). Some place', _j48(34) + ', now on these pages). Some place',
+        'Jerem&iacute;as 48:34, todav&iacute;a no en estas p&aacute;ginas). Unos las', _j48(34, True, 'Jerem&iacute;as 48:34') + ', ya en estas p&aacute;ginas). Unos las')
+_ency48('mephaath', 'Moab (Jeremiah 48:21, not yet on these pages).', 'Moab (' + _j48(21) + ', now on these pages).',
+        'Moab (Jeremías 48:21, todavía no en estas páginas).', 'Moab (' + _j48(21, True) + ', ya en estas páginas).')
+_ency48('kiriathaim', 'Jeremiah 48:1, not yet on these pages), Ezekiel groups', _j48(1) + ', now on these pages), Ezekiel groups',
+        'Jeremías 48:1, todavía no en estas páginas), Ezequiel la agrupa', _j48(1, True) + ', ya en estas páginas), Ezequiel la agrupa')
+_ency48('beth-baal-meon', '(Jeremiah 48:23, not yet on these pages); the ninth', '(' + _j48(23) + ', now on these pages); the ninth',
+        '(Jeremías 48:23, todavía no en estas páginas); se informa', '(' + _j48(23, True) + ', ya en estas páginas); se informa')
+_dict155_en('shemarim', old='Jeremiah 48:11 (not yet on these pages)', new=_j48(11) + ' (now on these pages)')
+_dict155_es('shemarim', old='Jerem&iacute;as 48:11 (todav&iacute;a no en estas p&aacute;ginas)', new=_j48(11, True, 'Jerem&iacute;as 48:11') + ' (ya en estas p&aacute;ginas)')
+_dict155_en('madmenah', old='Jeremiah 48:2 names a Moabite town <em>Madmen</em> (not yet on these pages)', new=_j48(2) + ' names a Moabite town <em>Madmen</em> (now on these pages)')
+_dict155_es('madmenah', old='Jerem&iacute;as 48:2 nombra una poblaci&oacute;n moabita, <em>Madmen</em> (todav&iacute;a no en estas p&aacute;ginas)', new=_j48(2, True, 'Jerem&iacute;as 48:2') + ' nombra una poblaci&oacute;n moabita, <em>Madmen</em> (ya en estas p&aacute;ginas)')
+_dict155_en('shaanan', old='Isaiah 37:29 and Jeremiah 48:11 (neither yet on these pages),', new=_j48(11) + ' (now on these pages) and Isaiah 37:29 (not yet on these pages),')
+_dict155_es('shaanan', old='Isaías 37:29 y Jeremías 48:11 (ninguno de los dos todavía en estas páginas),', new=_j48(11, True) + ' (ya en estas páginas) e Isaías 37:29 (todavía no en estas páginas),')
