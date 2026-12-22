@@ -81848,3 +81848,25 @@ CHAPTER_ART["jer34"] = [dict(
 CHRON_CHAPTERS["jer34"] = dict(era='exile',
     when='Jeremiah brings Zedekiah the word that Jerusalem will burn and that he will see the king of Babylon and die in peace, while Babylon fights against the last fortified cities of Judah. The king and the people cut a covenant to free their Hebrew slaves and then take them back; Jehovah answers with the Exodus law, the charge of profaning his name, and a liberty for the sword, and names the men who passed between the pieces of the calf.',
     clock='The siege of Jerusalem under Zedekiah, with Lachish and Azekah the cities of Judah still standing (verse 7); the chapter gives no year, and the BC date comes from outside sources not checked here.')
+
+
+# --- 2 Kings 24 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+def _sub24(olds, new):
+    if not sum(_hits(o, new) for o in olds): raise SystemExit('LIB MISS ' + olds[0][:70])
+def _a(es, v, t):
+    return '<a href="2-kings-24.%shtml#v24-%d">%s</a>' % ('es.' if es else '', v, t)
+CHRON_CHAPTERS["2kgs24"] = dict(era='monarchy',
+    when='Nebuchadnezzar comes up against Judah in the days of Jehoiakim; Jehoiachin reigns three months and is taken to Babylon with the treasures of the house of Jehovah and ten thousand exiles; Babylon makes Mattaniah king as Zedekiah, who rebels.',
+    clock='Jehoiachin is taken in the eighth year of the king of Babylon, according to this chapter; Jeremiah 52:28 gives the seventh year for the first deportation. These are the chapters&rsquo; own figures and are not reconciled here with dates in years BC.')
+ART_SKIPPED['2kgs24'] = ("No art was searched for on 2026-12-22 for this chapter beyond the prints noted for 2 Kings 14; no image of the exile of Jehoiachin was looked for, and none is recorded.")
