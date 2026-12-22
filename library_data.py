@@ -81665,3 +81665,33 @@ CHRON_CHAPTERS["2kgs15"] = dict(era='monarchy',
     when='Azariah (Uzziah) reigns fifty-two years in Judah and is struck with leprosy; six kings of Israel follow one another, four by conspiracy; Menahem pays Pul a thousand talents; Tiglath-pileser takes the north of Israel into exile; and Jotham begins and reigns sixteen years in Judah.',
     clock='Azariah begins in the twenty-seventh year of Jeroboam of Israel; Zechariah reigns in his thirty-eighth year, Menahem in his thirty-ninth, Pekahiah in his fiftieth and Pekah in his fifty-second; Jotham begins in the second year of Pekah. These are the chapter&rsquo;s own figures and are not reconciled here with dates in years BC.')
 ART_SKIPPED['2kgs15'] = ("No art was searched for on 2026-12-22 beyond the Rijksmuseum portrait prints of the kings of Judah found for 2 Kings 14, which show no scene from this chapter; no image is recorded.")
+
+
+# --- 2 Kings 16 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+def _sub16(olds, new):
+    if not sum(_hits(o, new) for o in olds): raise SystemExit('LIB MISS ' + olds[0][:70])
+def _a(es, v, t):
+    return '<a href="2-kings-16.%shtml#v16-%d">%s</a>' % ('es.' if es else '', v, t)
+_sub16(['2 Kings 16 (not yet on these pages)'], _a(False, 1, '2 Kings 16') + ' (now on these pages)')
+_sub16(['2 Reyes 16 (todav\u00eda no en estas p\u00e1ginas)'], _a(True, 1, '2 Reyes 16') + ' (ya en estas p\u00e1ginas)')
+_sub16(['2 Kings 16:7\u20138, not yet on these pages', '2 Kings 16:7&ndash;8, not yet on these pages'], _a(False, 7, '2 Kings 16:7\u20138') + ', now on these pages')
+_sub16(['2 Reyes 16:7\u20138, todav\u00eda no en estas p\u00e1ginas', '2 Reyes 16:7&ndash;8, todav\u00eda no en estas p\u00e1ginas', '2 Reyes 16:7&ndash;8, todav&iacute;a no en estas p&aacute;ginas'], _a(True, 7, '2 Reyes 16:7\u20138') + ', ya en estas p\u00e1ginas')
+_sub16(['2 Kings 16:10\u201316, not yet on these pages', '2 Kings 16:10&ndash;16, not yet on these pages'], _a(False, 10, '2 Kings 16:10\u201316') + ', now on these pages')
+_sub16(['2 Reyes 16:10\u201316, todav\u00eda no en estas p\u00e1ginas', '2 Reyes 16:10&ndash;16, todav\u00eda no en estas p\u00e1ginas', '2 Reyes 16:10&ndash;16, todav&iacute;a no en estas p&aacute;ginas'], _a(True, 10, '2 Reyes 16:10\u201316') + ', ya en estas p\u00e1ginas')
+_sub16(['2 Kings 16:6, not yet on these pages'], _a(False, 6, '2 Kings 16:6') + ', now on these pages')
+_sub16(['2 Reyes 16:6, todav\u00eda no en estas p\u00e1ginas'], _a(True, 6, '2 Reyes 16:6') + ', ya en estas p\u00e1ginas')
+CHRON_CHAPTERS["2kgs16"] = dict(era='monarchy',
+    when='Ahaz of Judah reigns sixteen years; Rezin of Aram and Pekah of Israel besiege Jerusalem; Ahaz sends the silver and gold of the house of Jehovah to Tiglath-pileser, who takes Damascus and kills Rezin; and Ahaz copies a Damascus altar in Jerusalem.',
+    clock='Ahaz begins in the seventeenth year of Pekah of Israel and reigns sixteen years; Hezekiah his son follows. These are the chapter&rsquo;s own figures and are not reconciled here with dates in years BC.')
+ART_SKIPPED['2kgs16'] = ("No art was searched for on 2026-12-22 for this chapter beyond the prints noted for 2 Kings 14; no image of the altar of Damascus or of Ahaz was looked for, and none is recorded.")
