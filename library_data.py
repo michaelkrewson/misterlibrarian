@@ -35643,7 +35643,7 @@ ENCYCLOPEDIA.extend([
               "these pages). &#9888; The name is not unique. The same two words name a town in Issachar&rsquo;s lot and one in "
               "Naphtali&rsquo;s (<a href=\"joshua-19.html#v19-22\">Joshua 19:22</a>, <a href=\"joshua-19.html#v19-38\">19:38</a>), "
               "the second of which Naphtali never cleared (<a href=\"judges-1.html#v33\">Judges 1:33</a>), and Jeremiah names a "
-              "Beth-shemesh &lsquo;in the land of Egypt&rsquo; (Jeremiah 43:13, not yet on these pages), an Egyptian city commonly "
+              "Beth-shemesh &lsquo;in the land of Egypt&rsquo; (<a href=\"jeremiah-43.html#v43-13\">Jeremiah 43:13</a>, now on these pages), an Egyptian city commonly "
               "taken to be Heliopolis. Dan&rsquo;s lot has an Ir-shemesh, &lsquo;city of the sun,&rsquo; beside Zorah and Eshtaol "
               "(<a href=\"joshua-19.html#v19-41\">Joshua 19:41</a>), which many identify with this town; the text does not say so."),
 ])
@@ -35688,7 +35688,7 @@ ENCYCLOPEDIA_ES["beth-shemesh"] = ("Bet-semes",
     "nombran una ciudad en la suerte de Isacar y otra en la de Neftalí (<a href=\"joshua-19.es.html#v19-22\">Josué 19:22</a>, "
     "<a href=\"joshua-19.es.html#v19-38\">19:38</a>), y Neftalí nunca expulsó a los habitantes de la segunda "
     "(<a href=\"judges-1.es.html#v33\">Jueces 1:33</a>); Jeremías nombra una Bet-semes «que está en la tierra de Egipto» "
-    "(Jeremías 43:13, todavía no en estas páginas), una ciudad egipcia que se suele identificar con Heliópolis. La suerte de Dan "
+    "(<a href=\"jeremiah-43.es.html#v43-13\">Jeremías 43:13</a>, ya en estas páginas), una ciudad egipcia que se suele identificar con Heliópolis. La suerte de Dan "
     "tiene un Ir-semes, «ciudad del sol», junto a Zora y Estaol (<a href=\"joshua-19.es.html#v19-41\">Josué 19:41</a>), que "
     "muchos identifican con esta ciudad; el texto no lo dice.")
 
@@ -81171,3 +81171,13 @@ CHAPTER_ART["jer42"] = [dict(CHAPTER_ART["jer1"][0],
 CHRON_CHAPTERS["jer42"] = dict(era='monarchy',
     when='The commanders, Johanan and the people ask Jeremiah for a word from Jehovah and swear to listen; after ten days he tells them to stay in the land and not to go to Egypt, and says that they have led their souls astray.',
     clock='Dated only by the events: after the killing of Gedaliah, with the remnant near Bethlehem; the ten days are the only measure given.')
+
+
+# --- Jeremiah 43 ---
+
+CHAPTER_ART["jer43"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is Jeremiah carried to Egypt against his word. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es Jerem&iacute;as llevado a Egipto contra su palabra. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer43"] = dict(era='monarchy',
+    when='Johanan and the proud men call Jeremiah&rsquo;s word a lie and take the remnant, the king&rsquo;s daughters, Jeremiah and Baruch into Egypt as far as Tahpanhes, where Jeremiah hides great stones at Pharaoh&rsquo;s door and says that Nebuchadrezzar will set his throne over them.',
+    clock='Dated only by the events: after the ten days of the previous chapter, at Tahpanhes in Egypt.')
