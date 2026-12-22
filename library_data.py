@@ -81081,3 +81081,13 @@ CHAPTER_ART["jer14"] = [dict(CHAPTER_ART["jer9"][0],
 CHRON_CHAPTERS["jer14"] = dict(era='exile',
     when='A drought empties the cisterns of Judah. The people pray to the hope of Israel, Jehovah answers that he does not accept them and bars the prophet from praying, the prophets who promise true peace are denounced, and Jeremiah weeps. A second prayer confesses, asks Jehovah not to break the covenant, and ends with a question about rain.',
     clock='The chapter gives no date and no king; the drought is named only as the matter of this word. The fall of the city lies ahead.')
+
+
+# --- Jeremiah 15 ---
+
+CHAPTER_ART["jer15"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is Jeremiah&rsquo;s cry and prayer. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es el grito y la oraci&oacute;n de Jerem&iacute;as. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer15"] = dict(era='monarchy',
+    when='Jehovah says that even Moses and Samuel would not turn him toward this people; Jeremiah cries out, prays, and accuses Jehovah of being a deceitful stream, and is told that if he returns he will stand before Jehovah as his mouth and as a wall of bronze.',
+    clock='Undated by the chapter itself; Jeremiah 1:2&ndash;3 spans the reigns from Josiah to the fall of Jerusalem, and no date inside this chapter places it within them.')
