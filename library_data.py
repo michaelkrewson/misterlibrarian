@@ -82135,3 +82135,33 @@ for _slug, _v, _en, _es in (
 ):
     _dict155_en(_slug, add=' &#11088; ' + _H4(False, _v) + ' (now on these pages): ' + _en + '.')
     _dict155_es(_slug, add=' &#11088; ' + _H4(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- Hosea 5 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+def _sub5(olds, new):
+    if not sum(_hits(o, new) for o in olds): raise SystemExit('LIB MISS ' + olds[0][:70])
+def _a(es, v, t):
+    return '<a href="hosea-5.%shtml#v5-%d">%s</a>' % ('es.' if es else '', v, t)
+CHRON_CHAPTERS["hos5"] = dict(era='monarchy',
+    when='A summons to the priests, Israel and the house of the king; Ephraim goes to Assyria for healing; Jehovah is a moth and a lion and withdraws to his place until they seek his face.',
+    clock='Undated in the chapter. The book&rsquo;s heading (Hosea 1:1) dates Hosea by four kings of Judah and by Jeroboam II of Israel, and this chapter names no king, so it cannot be placed more narrowly than the book&rsquo;s span; verse 13 names Assyria, which the chapter&rsquo;s Hebrew gives no year for. Dates in years BC come from sources outside the Bible that are not checked here.')
+_sub5(['Hosea 5:14 and 13:7 (not yet on these pages)'], _a(0, 14, 'Hosea 5:14') + ' (now on these pages) and 13:7 (not yet on these pages)')
+_sub5(['Oseas 5:14 y 13:7 (todavía no en estas páginas)', 'Oseas 5:14 y 13:7 (todav&iacute;a no en estas p&aacute;ginas)'], _a(1, 14, 'Oseas 5:14') + ' (ya en estas páginas) y 13:7 (todavía no en estas páginas)')
+_sub5(['Hosea 5:15 (not yet on these pages)'], _a(0, 15, 'Hosea 5:15') + ' (now on these pages)')
+_sub5(['Oseas 5:15 (todavía no en estas páginas)', 'Oseas 5:15 (todav&iacute;a no en estas p&aacute;ginas)'], _a(1, 15, 'Oseas 5:15') + ' (ya en estas páginas)')
+_sub5(['Hosea 5:14 (not yet on these pages)'], _a(0, 14, 'Hosea 5:14') + ' (now on these pages)')
+_sub5(['Oseas 5:14 (todavía no en estas páginas)', 'Oseas 5:14 (todav&iacute;a no en estas p&aacute;ginas)'], _a(1, 14, 'Oseas 5:14') + ' (ya en estas páginas)')
+_sub5(['Hosea 5:13 (not yet on these pages)'], _a(0, 13, 'Hosea 5:13') + ' (now on these pages)')
+_sub5(['Oseas 5:13 (todavía no en estas páginas)', 'Oseas 5:13 (todav&iacute;a no en estas p&aacute;ginas)'], _a(1, 13, 'Oseas 5:13') + ' (ya en estas páginas)')
+ART_SKIPPED['hos5'] = ("No art was searched for on 2026-12-22 for this chapter; no image of the alarm in Gibeah or of the lion was looked for, and none is recorded.")
