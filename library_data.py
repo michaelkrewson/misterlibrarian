@@ -80892,3 +80892,46 @@ _dflip('shaarurah', False, 'Jeremiah 5:30 (not yet on these pages)', _J5(False, 
 _dflip('shaarurah', True, 'Jeremías 5:30 (todavía no en estas páginas)', _J5(True, 30) + ' (ya en estas páginas)')
 _dflip('kelub', False, 'Jeremiah 5:27, where houses full of deceit are &lsquo;like a cage full of birds&rsquo; (not yet on these pages)', _J5(False, 27) + ', where houses full of deceit are &lsquo;like a cage full of birds&rsquo; (now on these pages)')
 _dflip('kelub', True, 'Jeremías 5:27, donde las casas llenas de engaño son «como jaula llena de pájaros» (todavía no en estas páginas)', _J5(True, 27) + ', donde las casas llenas de engaño son «como jaula llena de pájaros» (ya en estas páginas)')
+
+
+# --- Jeremiah 11 ---
+
+def _J11(es, v, t=None):
+    return '<a href="jeremiah-11.%shtml#v11-%d">%s</a>' % ('es.' if es else '', v, t or 'Jeremiah 11:%d' % v)
+
+for _slug, _v, _en, _es in (
+    ('qesher', 9, '<em>nimtsa qesher</em>, &lsquo;a conspiracy has been found&rsquo;, among the men of Judah and the inhabitants of Jerusalem', '<em>nimtsa qesher</em>, &laquo;se ha hallado una conspiraci&oacute;n&raquo;, entre los hombres de Jud&aacute; y los habitantes de Jerusal&eacute;n'),
+    ('amen', 5, '<em>amen Yehovah</em>, &lsquo;Amen, Jehovah&rsquo;, the prophet&rsquo;s answer to a curse in the shape of Deuteronomy 27', '<em>amen Yehovah</em>, &laquo;Am&eacute;n, Jehov&aacute;&raquo;, la respuesta del profeta a una maldici&oacute;n con la forma de Deuteronomio 27'),
+    ('alluf', 19, '<em>keves alluf</em>, &lsquo;a gentle lamb&rsquo; (KJV &lsquo;a lamb or an ox&rsquo;), the same letters as the clan-chief', '<em>keves alluf</em>, &laquo;un cordero manso&raquo; (KJV &laquo;un cordero o un buey&raquo;), las mismas letras que el jefe de clan'),
+    ('mezimmah', 15, '<em>hamezimmatah</em>, &lsquo;the scheme&rsquo;, in a verse whose clauses the shelf reads in several ways', '<em>hamezimmatah</em>, &laquo;el plan&raquo;, en un vers&iacute;culo cuyas cl&aacute;usulas las versiones leen de varios modos'),
+    ('zayit', 16, '<em>zayit ra&rsquo;anan</em>, &lsquo;a luxuriant olive tree&rsquo;, the name Jehovah gave his people', '<em>zayit ra&rsquo;anan</em>, &laquo;un olivo frondoso&raquo;, el nombre que Jehov&aacute; dio a su pueblo'),
+    ('yadid', 15, '<em>lididi</em>, &lsquo;my beloved&rsquo;, the people in whose house Jehovah asks what they are doing', '<em>lididi</em>, &laquo;mi amada&raquo;, el pueblo en cuya casa Jehov&aacute; pregunta qu&eacute; hace'),
+    ('riv', 20, '<em>elekha gillitti et-rivi</em>, &lsquo;to you I have laid bare my case&rsquo;', '<em>elekha gillitti et-rivi</em>, &laquo;a ti he expuesto mi causa&raquo;'),
+    ('paqad', 22, '<em>hineni poqed alehem</em>, &lsquo;Look &mdash; I am visiting them&rsquo;, and <em>shenat pequddatam</em>, &lsquo;the year of their visitation&rsquo;, in verse 23', '<em>hineni poqed alehem</em>, &laquo;Miren: yo los visito&raquo;, y <em>shenat pequddatam</em>, &laquo;el a&ntilde;o de su visita&raquo;, en el vers&iacute;culo 23'),
+    ('shama', 3, '<em>lo yishma</em>, &lsquo;does not hear&rsquo;, the verb that runs through nine of the chapter&rsquo;s verses', '<em>lo yishma</em>, &laquo;no oiga&raquo;, el verbo que recorre nueve de los vers&iacute;culos del cap&iacute;tulo'),
+    ('kelayot', 20, '<em>bochen kelayot valev</em>, &lsquo;tester of kidneys and heart&rsquo;', '<em>bochen kelayot valev</em>, &laquo;el que prueba riñones y coraz&oacute;n&raquo;'),
+    ('arar', 3, '<em>arur ha&rsquo;ish asher lo yishma</em>, &lsquo;cursed is the man who does not hear&rsquo;, after the shape of Deuteronomy 27', '<em>arur ha&rsquo;ish asher lo yishma</em>, &laquo;maldito el hombre que no oiga&raquo;, con la forma de Deuteronomio 27'),
+    ('chashav', 19, '<em>chashvu alai machashavot</em>, &lsquo;they devised devices against me&rsquo;', '<em>chashvu alai machashavot</em>, &laquo;pensaron designios contra m&iacute;&raquo;'),
+    ('qodesh', 15, '<em>besar-qodesh</em>, &lsquo;holy flesh&rsquo;, asked about in a verse that the shelf reads in several ways', '<em>besar-qodesh</em>, &laquo;carne santa&raquo;, de la que se pregunta en un vers&iacute;culo que las versiones leen de varios modos'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _J11(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J11(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_dict155_en('raanan', old='Jeremiah 11:16 (not yet on these pages)', new='<a href="jeremiah-11.html#v11-16">Jeremiah 11:16</a> (now on these pages)')
+_dict155_es('arar', old='Jeremías 11:3 (todavía no en estas páginas)', new='<a href="jeremiah-11.es.html#v11-3">Jeremías 11:3</a> (ya en estas páginas)')
+_dict155_es('raanan', old='Jerem&iacute;as 11:16 (todav&iacute;a no en estas p&aacute;ginas)', new='<a href="jeremiah-11.es.html#v11-16">Jeremías 11:16</a> (ya en estas páginas)')
+
+CHAPTER_ART["jer11"] = [dict(
+    file='anathoth-home-of-jeremiah.jpg',
+    title='Anathoth, home of Jeremiah', title_es='Anatot, hogar de Jerem&iacute;as',
+    artist='Matson Collection (Library of Congress)', artist_es='Colecci&oacute;n Matson (Biblioteca del Congreso)',
+    year='between 1900 and 1934', location='Library of Congress, Prints and Photographs Division', location_es='Biblioteca del Congreso, Divisi&oacute;n de Grabados y Fotograf&iacute;as',
+    alt='A black-and-white photograph of a village on a rise. Flat-roofed stone houses stand along the skyline, and below them long terrace walls of rough fieldstone run across the slope. A dirt path winds through the foreground, where a person in a headscarf and a long dark coat is seen from behind, walking toward the houses. Another person sits against the wall at the right, and the edge of a third is at the right margin.',
+    alt_es='Una fotograf&iacute;a en blanco y negro de un pueblo sobre una loma. Casas de piedra de techo plano se alinean en el horizonte, y debajo de ellas largos muros de bancal de piedra tosca cruzan la ladera. Un sendero de tierra serpentea en primer plano, donde una persona con pa&ntilde;uelo en la cabeza y un abrigo largo y oscuro se ve de espaldas, caminando hacia las casas. Otra persona est&aacute; sentada contra el muro a la derecha, y el borde de una tercera aparece en el margen derecho.',
+    note='Verses 21 to 23. The Library of Congress catalogues this photograph as Anathoth, the home of Jeremiah, and the village shown is the modern one, Anata, photographed in the early twentieth century. It shows what the catalogue says it shows and no more: the buildings are not those of Jeremiah&rsquo;s day, and nothing in the picture is from the chapter. It stands here for the town whose men the chapter names.',
+    note_es='Vers&iacute;culos 21 a 23. La Biblioteca del Congreso cataloga esta fotograf&iacute;a como Anatot, el hogar de Jerem&iacute;as, y el pueblo que se ve es el moderno, Anata, fotografiado a comienzos del siglo XX. Muestra lo que dice el cat&aacute;logo y nada m&aacute;s: los edificios no son de los d&iacute;as de Jerem&iacute;as, y nada en la imagen es del cap&iacute;tulo. Est&aacute; aqu&iacute; por el pueblo cuyos hombres nombra el cap&iacute;tulo.',
+    license='Public domain',
+    source_url='https://commons.wikimedia.org/wiki/File:Anathoth,_home_of_Jeremiah_LCCN90710887.jpg')]
+CHRON_CHAPTERS["jer11"] = dict(era='exile',
+    when='A covenant is read aloud in the cities of Judah, and Jeremiah answers its curse with Amen. Jehovah finds a conspiracy among the people, brings the words of the covenant on those who did not hear, and bars the prophet from praying for them. The olive tree he named is set on fire, and the men of Anathoth plot to kill the prophet.',
+    clock='The chapter gives no date and does not say which covenant it means; the same phrase, the words of this covenant, stands at 2 Kings 23:3 (not yet on these pages). The destruction of the city lies ahead.')
