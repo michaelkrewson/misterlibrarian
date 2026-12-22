@@ -71783,8 +71783,8 @@ _dict155_en('aqov', add=' &#11088; ' + _J9(False, 4) + ' (now on these pages): <
 _dict155_es('aqov', add=' &#11088; ' + _J9(True, 4) + ' (ya en estas páginas): <span data-heb="כי כל אח עקוב יעקב">&laquo;porque todo hermano suplanta sin remedio&raquo; está en un solo versículo de la Biblia hebrea</span>, el verbo y el nombre de Jacob con las mismas letras, con <a href="genesis-27.es.html#v27-36">Génesis 27:36</a>.')
 _dict155_en('tsaraf', add=' &#11088; ' + _J9(False, 7) + ' (now on these pages): <span data-heb="הנני צורפם">&lsquo;look &mdash; I am smelting them&rsquo; stands in one verse of the Hebrew Bible</span>, Jehovah as the refiner of his people.')
 _dict155_es('tsaraf', add=' &#11088; ' + _J9(True, 7) + ' (ya en estas páginas): <span data-heb="הנני צורפם">&laquo;miren, yo los estoy fundiendo&raquo; está en un solo versículo de la Biblia hebrea</span>, Jehová como el fundidor de su pueblo.')
-_dict155_en('tannim', add=' &#11088; ' + _J9(False, 11) + ' (now on these pages): <span data-heb="מעון תנים">&lsquo;a lair of jackals&rsquo; stands in four verses of the Hebrew Bible</span>, here, <a href="jeremiah-10.html#v10-22">Jeremiah 10:22</a>, and Jeremiah 49:33 and 51:37 (not yet on these pages).')
-_dict155_es('tannim', add=' &#11088; ' + _J9(True, 11) + ' (ya en estas páginas): <span data-heb="מעון תנים">&laquo;una guarida de chacales&raquo; está en cuatro versículos de la Biblia hebrea</span>, aquí, <a href="jeremiah-10.es.html#v10-22">Jeremías 10:22</a>, y Jeremías 49:33 y 51:37 (todavía no en estas páginas).')
+_dict155_en('tannim', add=' &#11088; ' + _J9(False, 11) + ' (now on these pages): <span data-heb="מעון תנים">&lsquo;a lair of jackals&rsquo; stands in four verses of the Hebrew Bible</span>, here, <a href="jeremiah-10.html#v10-22">Jeremiah 10:22</a>, and <a href="jeremiah-49.html#v49-33">Jeremiah 49:33</a> (now on these pages) and Jeremiah 51:37 (not yet on these pages).')
+_dict155_es('tannim', add=' &#11088; ' + _J9(True, 11) + ' (ya en estas páginas): <span data-heb="מעון תנים">&laquo;una guarida de chacales&raquo; está en cuatro versículos de la Biblia hebrea</span>, aquí, <a href="jeremiah-10.es.html#v10-22">Jeremías 10:22</a>, y <a href="jeremiah-49.es.html#v49-33">Jeremías 49:33</a> (ya en estas páginas) y Jeremías 51:37 (todavía no en estas páginas).')
 _dict155_en('gal', add=' &#11088; ' + _J9(False, 11) + ' (now on these pages): <span data-heb="לגלים">&lsquo;to heaps&rsquo; stands in three verses of the Hebrew Bible</span>, Jerusalem made heaps; the others are Jeremiah 51:37 and <a href="job-15.html#v15-28">Job 15:28</a> (now on these pages).')
 _dict155_es('gal', add=' &#11088; ' + _J9(True, 11) + ' (ya en estas páginas): <span data-heb="לגלים">&laquo;en montones&raquo; está en tres versículos de la Biblia hebrea</span>, Jerusalén hecha montones; los otros son Jeremías 51:37 y <a href="job-15.es.html#v15-28">Job 15:28</a> (ya en estas páginas).')
 _dict155_en('torah', add=' &#11088; ' + _J9(False, 13) + ' (now on these pages): &lsquo;they have forsaken my instruction, which I set before them&rsquo;, the reason given for the land&rsquo;s ruin.')
@@ -81271,3 +81271,20 @@ _dict155_en('madmenah', old='Jeremiah 48:2 names a Moabite town <em>Madmen</em> 
 _dict155_es('madmenah', old='Jerem&iacute;as 48:2 nombra una poblaci&oacute;n moabita, <em>Madmen</em> (todav&iacute;a no en estas p&aacute;ginas)', new=_j48(2, True, 'Jerem&iacute;as 48:2') + ' nombra una poblaci&oacute;n moabita, <em>Madmen</em> (ya en estas p&aacute;ginas)')
 _dict155_en('shaanan', old='Isaiah 37:29 and Jeremiah 48:11 (neither yet on these pages),', new=_j48(11) + ' (now on these pages) and Isaiah 37:29 (not yet on these pages),')
 _dict155_es('shaanan', old='Isaías 37:29 y Jeremías 48:11 (ninguno de los dos todavía en estas páginas),', new=_j48(11, True) + ' (ya en estas páginas) e Isaías 37:29 (todavía no en estas páginas),')
+
+
+# --- Jeremiah 49 ---
+
+CHAPTER_ART["jer49"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is a series of short words of Jeremiah against five nations, and the picture shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es una serie de breves palabras de Jerem&iacute;as contra cinco naciones, y la imagen muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer49"] = dict(era='monarchy',
+    when='Words against Ammon, Edom, Damascus, Kedar and Hazor, and Elam; the last is dated to the beginning of the reign of Zedekiah.',
+    clock='Verse 34 dates the word on Elam to the beginning of the reign of Zedekiah king of Judah.')
+
+def _j49(v, es=False, t=None):
+    return '<a href="jeremiah-49%s.html#v49-%d">%s</a>' % ('.es' if es else '', v, t or ('Jeremías 49:%d' % v if es else 'Jeremiah 49:%d' % v))
+_dict155_en('mug', old='Jeremiah 49:23 (not yet on these pages)', new=_j49(23) + ' (now on these pages)')
+_dict155_es('mug', old='Jeremías 49:23 (todavía no en estas páginas)', new=_j49(23, True) + ' (ya en estas páginas)')
+_ency48('elam', 'Jeremiah 49:34-39 later devotes a whole oracle to Elam by itself, not yet on these pages.', _j49(34, False, 'Jeremiah 49:34-39') + ' later devotes a whole oracle to Elam by itself, now on these pages.',
+        'Jeremías 49:34-39 dedica más tarde un oráculo entero a Elam por sí sola, todavía no en estas páginas.', _j49(34, True, 'Jeremías 49:34-39') + ' dedica más tarde un oráculo entero a Elam por sí sola, ya en estas páginas.')
