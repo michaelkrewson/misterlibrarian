@@ -56831,10 +56831,10 @@ DICTIONARY_ES["cheder"] = ("jéder",
     'UNA CÁMARA interior, la parte de la casa más lejana de la puerta. ⭐ «Cámara dentro de cámara» es adonde huye Ben-adad en Afec (<a href="1-kings-20.es.html#v20-30">1 Reyes 20:30</a>, ya en estas páginas), adonde Micaías le dice a Sedequías que huirá (<a href="1-kings-22.es.html#v22-25">1 Reyes 22:25</a>, ya en estas páginas), y donde ungen a Jehú (2 Reyes 9:2, todavía no en estas páginas).')
 
 DICTIONARY.append(("kele", "kele", "כֶּלֶא", "kele",
-    'CONFINEMENT. <span data-heb="בית הכלא"><em>Beit ha-kele</em>, &lsquo;the house of confinement&rsquo;, stands in four verses of the Hebrew Bible</span>: Micaiah&rsquo;s prison (<a href="1-kings-22.html#v22-27">1 Kings 22:27</a>, now on these pages), its copy in 2 Chronicles 18:26, and Jeremiah&rsquo;s (Jeremiah 37:15, 18, not yet on these pages). A king who does not like a prophet&rsquo;s word has somewhere to put him.',
+    'CONFINEMENT. <span data-heb="בית הכלא"><em>Beit ha-kele</em>, &lsquo;the house of confinement&rsquo;, stands in four verses of the Hebrew Bible</span>: Micaiah&rsquo;s prison (<a href="1-kings-22.html#v22-27">1 Kings 22:27</a>, now on these pages), its copy in 2 Chronicles 18:26, and Jeremiah&rsquo;s (<a href="jeremiah-37.html#v37-15">Jeremiah 37:15</a>, <a href="jeremiah-37.html#v37-18">18</a>, now on these pages). A king who does not like a prophet&rsquo;s word has somewhere to put him.',
     ("1 Kings", 22, 27)))
 DICTIONARY_ES["kele"] = ("kéle",
-    'RECLUSIÓN. <span data-heb="בית הכלא"><em>Beit ha-kele</em>, «la casa de reclusión», está en cuatro versículos de la Biblia hebrea</span>: la cárcel de Micaías (<a href="1-kings-22.es.html#v22-27">1 Reyes 22:27</a>, ya en estas páginas), su copia en 2 Crónicas 18:26, y la de Jeremías (Jeremías 37:15, 18, todavía no en estas páginas). Un rey a quien no le gusta la palabra de un profeta tiene dónde ponerlo.')
+    'RECLUSIÓN. <span data-heb="בית הכלא"><em>Beit ha-kele</em>, «la casa de reclusión», está en cuatro versículos de la Biblia hebrea</span>: la cárcel de Micaías (<a href="1-kings-22.es.html#v22-27">1 Reyes 22:27</a>, ya en estas páginas), su copia en 2 Crónicas 18:26, y la de Jeremías (<a href="jeremiah-37.es.html#v37-15">Jeremías 37:15</a>, <a href="jeremiah-37.es.html#v37-18">18</a>, ya en estas páginas). Un rey a quien no le gusta la palabra de un profeta tiene dónde ponerlo.')
 
 DICTIONARY.append(("shiryon", "shiryon / shiryan", "שִׁרְיוֹן", "shiryon / shiryan",
     'A COAT OF MAIL, armour of overlapping scales. Goliath wears one (<a href="1-samuel-17.html#v17-5">1 Samuel 17:5</a>, now on these pages), and Saul puts one on David (<a href="1-samuel-17.html#v17-38">17:38</a>). ⭐ At <a href="1-kings-22.html#v22-34">1 Kings 22:34</a> (now on these pages) it is spelled <em>shiryan</em>, and the arrow finds the gap.',
@@ -81111,3 +81111,13 @@ CHAPTER_ART["jer36"] = [dict(CHAPTER_ART["jer1"][0],
 CHRON_CHAPTERS["jer36"] = dict(era='monarchy',
     when='Jeremiah dictates to Baruch a scroll of all the words spoken since the days of Josiah; Baruch reads it on a day of fasting, the princes are afraid, Jehoiakim burns it in the winter house, Jehovah hides the two men, and a second scroll is written with many words added.',
     clock='Dated by the chapter itself: the fourth year of Jehoiakim for the command (verse 1), the ninth month of the fifth year for the fast and the burning (verses 9, 22).')
+
+
+# --- Jeremiah 37 ---
+
+CHAPTER_ART["jer37"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter ends with the prophet confined and unheard. It shows Jeremiah lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo termina con el profeta encerrado y no escuchado. Muestra a Jerem&iacute;as lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer37"] = dict(era='monarchy',
+    when='Zedekiah sends to ask for a prayer while the Chaldean army withdraws from Jerusalem before Pharaoh&rsquo;s army; Jeremiah is seized at the Benjamin Gate, beaten and confined, questioned in secret by the king, and held in the courtyard of the guard.',
+    clock='Dated only by the events: the reign of Zedekiah and the lifting of the siege when Pharaoh&rsquo;s army came out of Egypt (verses 1, 5, 11).')
