@@ -53953,9 +53953,9 @@ _dict19_es("shalom", None, None, add=' ⭐ Mefiboset baja al encuentro del rey y
 # ---------- new encyclopedia entry ----------
 ENCYCLOPEDIA.append(dict(slug="chimham", name="Chimham", kind="person", aliases=["Chimham", "Kimham"],
     refs=[("2 Samuel", 19, 37)], videos=[],
-    desc='The man whom Barzillai asks the king to take over the Jordan in his own place (<a href="2-samuel-19.html#v19-37">2 Samuel 19:37</a>, now on these pages); the king says &lsquo;Chimham shall cross over with me, and I will do for him what is good in your eyes&rsquo; (19:38), and he crosses to Gilgal with the king (19:40). The name is written <em>Kimham</em> in verses 37 and 38 and <em>Kimhan</em> in 40. The page does not say whether he is Barzillai&rsquo;s son. Jeremiah 41:17 names a lodging &lsquo;of Chimham&rsquo; by Bethlehem (not yet on these pages).'))
+    desc='The man whom Barzillai asks the king to take over the Jordan in his own place (<a href="2-samuel-19.html#v19-37">2 Samuel 19:37</a>, now on these pages); the king says &lsquo;Chimham shall cross over with me, and I will do for him what is good in your eyes&rsquo; (19:38), and he crosses to Gilgal with the king (19:40). The name is written <em>Kimham</em> in verses 37 and 38 and <em>Kimhan</em> in 40. The page does not say whether he is Barzillai&rsquo;s son. <a href="jeremiah-41.html#v41-17">Jeremiah 41:17</a> names a lodging &lsquo;of Chimham&rsquo; by Bethlehem (now on these pages).'))
 ENCYCLOPEDIA_ES["chimham"] = ("Quimam",
-    'El hombre a quien Barzilai pide al rey que lleve al otro lado del Jordán en su lugar (<a href="2-samuel-19.es.html#v19-37">2 Samuel 19:37</a>, ya en estas páginas); el rey dice «Quimam pasará conmigo, y yo haré por él lo que es bueno a tus ojos» (19:38), y pasa a Gilgal con el rey (19:40). El nombre está escrito <em>Kimham</em> en los versículos 37 y 38 y <em>Kimhan</em> en el 40. La página no dice si es hijo de Barzilai. Jeremías 41:17 nombra una posada «de Quimam» junto a Belén (todavía no en estas páginas).')
+    'El hombre a quien Barzilai pide al rey que lleve al otro lado del Jordán en su lugar (<a href="2-samuel-19.es.html#v19-37">2 Samuel 19:37</a>, ya en estas páginas); el rey dice «Quimam pasará conmigo, y yo haré por él lo que es bueno a tus ojos» (19:38), y pasa a Gilgal con el rey (19:40). El nombre está escrito <em>Kimham</em> en los versículos 37 y 38 y <em>Kimhan</em> en el 40. La página no dice si es hijo de Barzilai. <a href="jeremiah-41.es.html#v41-17">Jeremías 41:17</a> nombra una posada «de Quimam» junto a Belén (ya en estas páginas).')
 
 # ---------- extended encyclopedia entries (flip the stale 'not yet' claims) ----------
 _ency19_en("absalom", "2 Samuel 19 is not yet on these pages.",
@@ -81151,3 +81151,13 @@ CHAPTER_ART["jer40"] = [dict(CHAPTER_ART["jer1"][0],
 CHRON_CHAPTERS["jer40"] = dict(era='monarchy',
     when='After the fall of Jerusalem Nebuzaradan releases Jeremiah at Ramah, Gedaliah is appointed over the land and the scattered Judeans gather to him at Mizpah, and Johanan warns him that Ishmael has been sent to kill him.',
     clock='Dated only by the events: after the fall of Jerusalem, in the months of Gedaliah&rsquo;s governorship.')
+
+
+# --- Jeremiah 41 ---
+
+CHAPTER_ART["jer41"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is the aftermath of Jerusalem’s fall, a bereaved remnant at Mizpah. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es la secuela de la ca&iacute;da de Jerusal&eacute;n, un resto en duelo en Mizpa. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer41"] = dict(era='monarchy',
+    when='In the seventh month Ishmael son of Nethaniah kills Gedaliah and the men with him at Mizpah, slaughters eighty pilgrims into a cistern, takes the remnant captive toward Ammon, and is caught by Johanan at Gibeon; Johanan&rsquo;s people stop near Bethlehem on the way to Egypt.',
+    clock='Dated only by the events: the seventh month, after Gedaliah&rsquo;s appointment, the year not stated.')
