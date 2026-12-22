@@ -81894,3 +81894,58 @@ CHRON_CHAPTERS["2kgs25"] = dict(era='monarchy',
 _sub25(['(2 Kings 25:5, not yet on these pages)'], '(' + _a(0, 5, '2 Kings 25:5') + ', now on these pages)')
 _sub25(['(2 Reyes 25:5, todavía no en estas páginas)', '(2 Reyes 25:5, todav&iacute;a no en estas p&aacute;ginas)'], '(' + _a(1, 5, '2 Reyes 25:5') + ', ya en estas páginas)')
 ART_SKIPPED['2kgs25'] = ("No art was searched for on 2026-12-22 for this chapter beyond the prints noted for 2 Kings 14; no image of the fall of Jerusalem was looked for, and none is recorded.")
+# --- 2 Kings 20 ---
+
+import html.entities as _he
+def _ent(x):
+    return ''.join('&%s;' % _he.codepoint2name[ord(c)] if ord(c) > 127 and ord(c) in _he.codepoint2name else c for c in x)
+
+def _K20(es, v, t=None):
+    return '<a href="2-kings-20.%shtml#v20-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Reyes 20:%d' % v if es else '2 Kings 20:%d' % v))
+
+import re as _re
+_RX = [
+ (_re.compile(r'(2 Kings 20(?::(\d+))?), not yet on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(2 Kings 20(?::(\d+))?) \(not yet on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(2 Reyes 20(?::(\d+))?), todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(2 Reyes 20(?::(\d+))?) \(todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fix20(s):
+    s = s.replace('sana con una masa de higos (2 Reyes 20:7)', 'sana con una masa de higos (' + _K20(True, 7) + ')')
+    s = s.replace('(Job 2:7; ninguno todavía en estas páginas)', '(<a href="job-2.es.html#v2-7">Job 2:7</a>)')
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _K20(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '20' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fix20(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '20' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fix20(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '20' in _e.get('desc', ''):
+        _e['desc'] = _fix20(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '20' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fix20(_t[1])) + tuple(_t[2:])
+
+CHAPTER_ART["2kgs20"] = [dict(CHAPTER_ART["2kgs19"][0],
+    note="Chosen because the chapter is the story of Hezekiah, the king of the previous chapter. It does not show the sundial or the sickbed.",
+    note_es="Elegido porque el cap&iacute;tulo es la historia de Ezequ&iacute;as, el rey del cap&iacute;tulo anterior. No muestra el reloj ni el lecho.")] 
+CHRON_CHAPTERS["2kgs20"] = dict(era='monarchy',
+    when='Hezekiah is sick to death and told to put his house in order, prays with his face to the wall and is given fifteen years; the shadow goes back ten steps on the steps of Ahaz; envoys from Babylon are shown every treasure; Isaiah says it will all be carried to Babylon; and the reign ends with the pool and the conduit and the formula of burial.',
+    clock='Undated by the chapter itself. The promise of fifteen years and the defense of the city from the king of Assyria place the illness before or during the Assyrian campaign told in chapters 18 and 19; the chapter does not fix the year.')
+for _slug, _v, _en, _es in (
+    ('develet', 7, '<em>develet te&rsquo;enim</em>, &lsquo;a cake of figs&rsquo;, laid on the king&rsquo;s boil', '<em>develet te&rsquo;enim</em>, &laquo;una torta de higos&raquo;, puesta sobre la llaga del rey'),
+    ('shechin', 7, '<em>shechin</em>, &lsquo;the boil&rsquo;, on which the figs were laid', '<em>shechin</em>, &laquo;la llaga&raquo;, sobre la que se pusieron los higos'),
+    ('nagid', 5, '<em>nagid ammi</em>, &lsquo;the leader of my people&rsquo;, said of Hezekiah', '<em>nagid ammi</em>, &laquo;el l&iacute;der de mi pueblo&raquo;, dicho de Ezequ&iacute;as'),
+    ('saris', 18, '<em>sarisim beheikhal melekh Bavel</em>, &lsquo;eunuchs in the palace of the king of Babylon&rsquo;', '<em>sarisim beheikhal melekh Bavel</em>, &laquo;eunucos en el palacio del rey de Babilonia&raquo;'),
+    ('maalot', 11, '<em>ma&rsquo;alot Achaz</em>, &lsquo;the steps of Ahaz&rsquo;, on which the shadow went back', '<em>ma&rsquo;alot Achaz</em>, &laquo;los escalones de Acaz&raquo;, por los que retrocedi&oacute; la sombra'),
+    ('shalom', 19, '<em>shalom ve&rsquo;emet</em>, &lsquo;peace and truth&rsquo;, asked as a question in the king&rsquo;s mouth', '<em>shalom ve&rsquo;emet</em>, &laquo;paz y verdad&raquo;, dicho como pregunta en boca del rey'),
+    ('emet', 19, '<em>shalom ve&rsquo;emet yihyeh veyamai</em>, &lsquo;peace and truth in my days&rsquo;', '<em>shalom ve&rsquo;emet yihyeh veyamai</em>, &laquo;paz y verdad en mis d&iacute;as&raquo;'),
+    ('dimah', 5, '<em>ra&rsquo;iti et-dim&rsquo;atekha</em>, &lsquo;I have seen your tears&rsquo;', '<em>ra&rsquo;iti et-dim&rsquo;atekha</em>, &laquo;he visto tus l&aacute;grimas&raquo;'),
+    ('bakah', 3, '<em>bekhi gadol</em>, &lsquo;great weeping&rsquo;, the king&rsquo;s answer to the verdict', '<em>bekhi gadol</em>, &laquo;gran llanto&raquo;, la respuesta del rey al veredicto'),
+    ('tefillah', 5, '<em>shamati et-tefillatekha</em>, &lsquo;I have heard your prayer&rsquo;', '<em>shamati et-tefillatekha</em>, &laquo;he o&iacute;do tu oraci&oacute;n&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _K20(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _K20(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
