@@ -82434,3 +82434,91 @@ CHRON_CHAPTERS["hos14"] = dict(era='monarchy',
     when='Israel is called to return with words, gives up Assyria, horses and idols, and is promised healing, dew and growth like a lily, an olive and a vine; Jehovah is a luxuriant cypress, and the book ends on the question who is wise.',
     clock='Undated in the chapter. The book&rsquo;s heading (Hosea 1:1) dates Hosea by four kings of Judah and by Jeroboam II of Israel, and this chapter names no king, so it cannot be placed more narrowly than the book&rsquo;s span; verse 3 names Assyria, which the chapter&rsquo;s Hebrew gives no year for. Dates in years BC come from sources outside the Bible that are not checked here.')
 ART_SKIPPED['hos14'] = ("No art was searched for on 2026-12-22 for this chapter; no image of the dew, the lily or the cypress was looked for, and none is recorded.")
+
+
+# --- 1 Chronicles 3 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-3.%shtml#v3-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 3:%d' % v if es else '1 Chronicles 3:%d' % v))
+
+_RX = [
+ (_re.compile(r'(1 Chronicles 3(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(1 Chronicles 3(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(1 Chronicles 3(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 3(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 3(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc3(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 3' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc3(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 3' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 3' in _e.get('desc', ''):
+        _e['desc'] = _fixc3(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 3' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['1chr3'] = ("No art was searched for on 2026-12-22 for this chapter; a genealogy has no scene to illustrate, and none is recorded.")
+CHRON_CHAPTERS["1chr3"] = dict(era='monarchy',
+    when='The sons of David by mother, Rehoboam to Josiah in one chain, Josiah\'s four sons, Jeconiah the prisoner, Shealtiel, Zerubbabel, and Elioenai\'s seven sons.',
+    clock='A list: its early part is David\'s reign (seven years and six months in Hebron, thirty-three in Jerusalem), and its end runs past the exile; nothing in the chapter dates the writing.')
+for _slug, _v, _en, _es in (
+    ('bekhor', 1, '<em>habbekhor</em>, &lsquo;the firstborn&rsquo;, said of Amnon, and again of Johanan in verse 15', '<em>habbekhor</em>, &laquo;el primog&eacute;nito&raquo;, dicho de Amn&oacute;n, y otra vez de Johan&aacute;n en el vers&iacute;culo 15'),
+    ('pilegesh', 9, '<em>benei pilagshim</em>, &lsquo;the sons of the concubines&rsquo;, left unnamed', '<em>benei pilagshim</em>, &laquo;los hijos de las concubinas&raquo;, sin nombrar'),
+    ('toledot', 1, 'a list of sons by mother, then of kings by father, in the chapter&rsquo;s own form', 'una lista de hijos seg&uacute;n la madre, luego de reyes seg&uacute;n el padre, en la forma propia del cap&iacute;tulo'),
+    ('golah', 17, '<em>assir</em>, &lsquo;the prisoner&rsquo;, said of Jeconiah', '<em>assir</em>, &laquo;el prisionero&raquo;, dicho de Jecon&iacute;as'),
+    ('melekh', 2, '<em>melekh Geshur</em>, &lsquo;king of Geshur&rsquo;, Talmai, the father of Maacah', '<em>melekh Geshur</em>, &laquo;rey de Gesur&raquo;, Talmai, el padre de Maaca'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 1 Chronicles 5 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+import re as _re
+def _lk(es, v, t):
+    return '<a href="1-chronicles-5.%shtml#v5-%d">%s</a>' % ('es.' if es else '', v, t)
+def _c5sub(t, es):
+    bk = r'1 Cr(?:ó|&oacute;)nicas' if es else r'1 Chronicles'
+    ny = r'\(todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas\)' if es else r'\(not yet on these pages\)'
+    pa = _re.compile('(' + bk + r' 5:(\d+)(?:[–-]\d+|&ndash;\d+)?)([^()<]{0,260}?)' + ny)
+    pb = _re.compile('(' + bk + r' 5:(\d+)(?:[–-]\d+|&ndash;\d+)?), (?:not yet on these pages|todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas)\)')
+    yes = '(ya en estas páginas)' if es else '(now on these pages)'
+    t = pa.sub(lambda m: _lk(es, int(m[2]), m[1]) + m[3] + yes, t)
+    return pb.sub(lambda m: _lk(es, int(m[2]), m[1]) + (', ya en estas páginas)' if es else ', now on these pages)'), t)
+def _c5all():
+    n = 0
+    for _i, _e in enumerate(DICTIONARY):
+        _n = _c5sub(_e[4], False)
+        if _n != _e[4]: DICTIONARY[_i] = _e[:4] + (_n,) + _e[5:]; n += 1
+    for _e in ENCYCLOPEDIA:
+        _n = _c5sub(_e["desc"], False)
+        if _n != _e["desc"]: _e["desc"] = _n; n += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_nm, _s) in list(_d.items()):
+            _n = _c5sub(_s, True)
+            if _n != _s: _d[_k] = (_nm, _n); n += 1
+    return n
+_c5all()
+CHRON_CHAPTERS["1chr5"] = dict(era='monarchy',
+    when='The tribes east of the Jordan, Reuben, Gad and half of Manasseh: their genealogies, a war with the Hagrites won by prayer, and their exile by Pul and Tilgath-pilneser of Assyria for breaking faith.',
+    clock='The chapter dates its enrollment to the days of Jotham king of Judah and Jeroboam king of Israel (verse 17), and its exile to Pul and Tilgath-pilneser of Assyria (verse 26); the Hebrew gives no years, and dates in years BC come from sources outside the Bible that are not checked here.')
+ART_SKIPPED['1chr5'] = ("No art was searched for on 2026-12-22 for this chapter; no image of the Hagrite war or of the exile to Halah and Habor was looked for, and none is recorded.")
