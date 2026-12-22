@@ -80786,3 +80786,39 @@ ART_SKIPPED["jer4"] = "Searched Wikimedia Commons for paintings of Jeremiah and 
 CHRON_CHAPTERS["jer4"] = dict(era='exile',
     when='Jehovah calls Israel to return and to break up its fallow ground, the shofar is blown and a lion goes up from the north, the prophet protests that the promise of peace was a deception, and he cries out in his body at the sound of war. He then looks at the earth, formless and empty, the mountains quaking, the birds fled, and hears the daughter of Zion gasping before the killers.',
     clock='The chapter gives no date; its warnings of an enemy from the north place it before the fall of Jerusalem. The first verse of the chapter is numbered the same in the Hebrew and in English Bibles.')
+
+
+# --- Jeremiah 6 ---
+
+def _J6(es, v, t=None):
+    return '<a href="jeremiah-6.%shtml#v6-%d">%s</a>' % ('es.' if es else '', v, t or 'Jeremiah 6:%d' % v)
+
+for _slug, _v, _en, _es in (
+    ('shever', 14, '<em>sheber ammi</em>, &lsquo;the crash of my people&rsquo;, healed lightly with &lsquo;Peace, peace&rsquo;, and <em>sheber gadol</em> in verse 1', '<em>sheber ammi</em>, &laquo;el estruendo de mi pueblo&raquo;, curado con ligereza con &laquo;Paz, paz&raquo;, y <em>sheber gadol</em> en el vers&iacute;culo 1'),
+    ('shalom', 14, '<em>shalom shalom ve&rsquo;en shalom</em>, &lsquo;peace, peace, and there is no peace&rsquo;', '<em>shalom shalom ve&rsquo;en shalom</em>, &laquo;paz, paz, y no hay paz&raquo;'),
+    ('orlah', 10, '<em>arelah oznam</em>, &lsquo;their ear is uncircumcised&rsquo;', '<em>arelah oznam</em>, &laquo;su o&iacute;do es incircunciso&raquo;'),
+    ('tsofeh', 17, '<em>tsofim</em>, &lsquo;watchmen&rsquo;, raised up with the order to listen to the shofar', '<em>tsofim</em>, &laquo;centinelas&raquo;, levantados con la orden de escuchar el shofar'),
+    ('chemah', 11, '<em>chamat Yehovah</em>, &lsquo;the fury of Jehovah&rsquo;, with which the prophet is full', '<em>chamat Yehovah</em>, &laquo;el furor de Jehov&aacute;&raquo;, del que el profeta est&aacute; lleno'),
+    ('menuchah', 16, '<em>marge&rsquo;a</em>, &lsquo;rest&rsquo;, promised to those who walk the good way', '<em>marge&rsquo;a</em>, &laquo;descanso&raquo;, prometido a los que andan por el buen camino'),
+    ('bachan', 27, '<em>bachon</em>, &lsquo;a tester&rsquo;, the office given to Jeremiah', '<em>bachon</em>, &laquo;un examinador&raquo;, el oficio dado a Jerem&iacute;as'),
+    ('tsaraf', 29, '<em>tsaraf tsaruf</em>, &lsquo;the refiner refines&rsquo;, in vain', '<em>tsaraf tsaruf</em>, &laquo;el refinador refina&raquo;, en vano'),
+    ('olah', 20, '<em>olotekhem lo leratson</em>, &lsquo;your burnt offerings are not for acceptance&rsquo;', '<em>olotekhem lo leratson</em>, &laquo;sus holocaustos no son para aceptaci&oacute;n&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _J6(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J6(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_dict155_en('raga', old='Jeremiah 6:16&rsquo;s <em>rest for your souls</em> (not yet on these pages)', new='<a href="jeremiah-6.html#v6-16">Jeremiah 6:16</a>&rsquo;s <em>rest for your souls</em> (now on these pages)')
+_dict155_en('aperitmetos', old='Jeremiah 6:10 (not yet on these pages)', new='<a href="jeremiah-6.html#v6-10">Jeremiah 6:10</a> (now on these pages)')
+_dict155_en('qaneh', old='Jeremiah 6:20, not yet on these pages)', new='<a href="jeremiah-6.html#v6-20">Jeremiah 6:20</a>, now on these pages)')
+_dict155_en('rakhil', old='the others are Jeremiah 6:28, ', new='the others are <a href="jeremiah-6.html#v6-28">Jeremiah 6:28</a> (now on these pages), ')
+_dict155_es('qalah', old='(Jeremías 6:14 y 8:11, ninguno todavía en estas páginas)', new='(<a href="jeremiah-6.es.html#v6-14">Jeremías 6:14</a>, ya en estas páginas, y 8:11, todavía no en estas páginas)')
+_dict155_es('raga', old='Jeremías 6:16 (todavía no en estas páginas)', new='<a href="jeremiah-6.es.html#v6-16">Jeremías 6:16</a> (ya en estas páginas)')
+_dict155_es('aral', old='(Jeremías 6:10, todavía no en estas páginas)', new='(<a href="jeremiah-6.es.html#v6-10">Jeremías 6:10</a>, ya en estas páginas)')
+_dict155_es('aperitmetos', old='Jeremías 6:10 (todavía no en estas páginas)', new='<a href="jeremiah-6.es.html#v6-10">Jeremías 6:10</a> (ya en estas páginas)')
+_dict155_es('qaneh', old='(Jeremías 6:20, todavía no en estas páginas)', new='(<a href="jeremiah-6.es.html#v6-20">Jeremías 6:20</a>, ya en estas páginas)')
+_dict155_es('rakhil', old='los otros son Jeremías 6:28, ', new='los otros son <a href="jeremiah-6.es.html#v6-28">Jeremías 6:28</a> (ya en estas páginas), ')
+
+ART_SKIPPED["jer6"] = "Searched Wikimedia Commons for paintings of Jeremiah and of a city under siege; the Doré plates of the prophet show him in other scenes, and nothing found draws a siege mound, a refiner's furnace or a tester of metals."
+CHRON_CHAPTERS["jer6"] = dict(era='exile',
+    when='The alarm is sounded in Tekoa and the invaders plan to attack the city by noon and by night. Jehovah makes his case: the city keeps its evil fresh as a well keeps its water, and the prophets heal the crash of the people lightly with &lsquo;Peace, peace&rsquo;. The ancient paths are offered and refused, the watchmen are not heard, and the army from the north comes with terror all around. Jeremiah is made a tester, and finds bronze, iron and rejected silver.',
+    clock='The chapter gives no date; the enemy from the north places it before the fall of Jerusalem. The verse numbers are the same in the Hebrew and in English Bibles.')
