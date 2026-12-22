@@ -77572,9 +77572,9 @@ ENCYCLOPEDIA_ES['nebo-god'] = ('Nebo',
     'Un dios de Babilonia, nombrado junto a <a href="enciclopedia.html#bel">Bel</a> en ' + _I46(True, 1) + ': &laquo;Nebo se encorva&raquo;. Rashi lee el vers&iacute;culo como sobre &laquo;las deidades de Babilonia&raquo;. No es el lugar del mismo nombre, la ciudad que reedific&oacute; Rub&eacute;n o el monte al este del Jord&aacute;n, para lo cual v&eacute;ase <a href="enciclopedia.html#nebo">Nebo</a>.')
 
 ENCYCLOPEDIA.append(dict(slug='bel', name='Bel', kind='people', aliases=['Bel'], refs=[('Isaiah', 46, 1)], videos=[],
-    desc='A god of Babylon, named beside Nebo at ' + _I46(False, 1) + ': &lsquo;Bel crouches, Nebo stoops.&rsquo; Rashi reads the verse as being about &lsquo;the deities of Babylon&rsquo;, whom he says squatted and soiled themselves, &lsquo;an expression of ridicule of the idols&rsquo;. Jeremiah 50:2, where Bel is put to shame and Merodach is dismayed, and Jeremiah 51:44, where Bel is punished in Babylon, name him as well (neither yet on these pages). The Hebrew of Isaiah 46 says that the gods stoop and are carried off on animals; the shelf&rsquo;s &lsquo;broken&rsquo; and &lsquo;destroyed&rsquo; (Douay) go beyond it. See also <a href="encyclopedia.html#babylon">Babylon</a>, <a href="encyclopedia.html#nebo">Nebo</a> and <a href="dictionary.html#karaa"><em>kara&rsquo;</em></a>.'))
+    desc='A god of Babylon, named beside Nebo at ' + _I46(False, 1) + ': &lsquo;Bel crouches, Nebo stoops.&rsquo; Rashi reads the verse as being about &lsquo;the deities of Babylon&rsquo;, whom he says squatted and soiled themselves, &lsquo;an expression of ridicule of the idols&rsquo;. <a href="jeremiah-50.html#v50-2">Jeremiah 50:2</a>, where Bel is put to shame and Merodach is dismayed (now on these pages), and Jeremiah 51:44, where Bel is punished in Babylon (not yet on these pages), name him as well. The Hebrew of Isaiah 46 says that the gods stoop and are carried off on animals; the shelf&rsquo;s &lsquo;broken&rsquo; and &lsquo;destroyed&rsquo; (Douay) go beyond it. See also <a href="encyclopedia.html#babylon">Babylon</a>, <a href="encyclopedia.html#nebo">Nebo</a> and <a href="dictionary.html#karaa"><em>kara&rsquo;</em></a>.'))
 ENCYCLOPEDIA_ES['bel'] = ('Bel',
-    'Un dios de Babilonia, nombrado junto a Nebo en ' + _I46(True, 1) + ': &laquo;Bel se agacha, Nebo se encorva&raquo;. Rashi lee el vers&iacute;culo como sobre &laquo;las deidades de Babilonia&raquo;, que seg&uacute;n &eacute;l se agacharon y se ensuciaron, &laquo;una expresi&oacute;n de burla contra los &iacute;dolos&raquo;. Jerem&iacute;as 50:2, donde Bel es avergonzado y Merodac es abatido, y Jerem&iacute;as 51:44, donde Bel es castigado en Babilonia, lo nombran tambi&eacute;n (ninguno todav&iacute;a en estas p&aacute;ginas). El hebreo de Isa&iacute;as 46 dice que los dioses se encorvan y son llevados en animales; el &laquo;roto&raquo; y &laquo;destruido&raquo; (Douay) de la estanter&iacute;a van m&aacute;s all&aacute;. V&eacute;anse tambi&eacute;n <a href="enciclopedia.html#babylon">Babilonia</a>, <a href="enciclopedia.html#nebo">Nebo</a> y <a href="diccionario.html#karaa"><em>kara&rsquo;</em></a>.')
+    'Un dios de Babilonia, nombrado junto a Nebo en ' + _I46(True, 1) + ': &laquo;Bel se agacha, Nebo se encorva&raquo;. Rashi lee el vers&iacute;culo como sobre &laquo;las deidades de Babilonia&raquo;, que seg&uacute;n &eacute;l se agacharon y se ensuciaron, &laquo;una expresi&oacute;n de burla contra los &iacute;dolos&raquo;. <a href="jeremiah-50.es.html#v50-2">Jeremías 50:2</a>, donde Bel es avergonzado y Merodac es abatido (ya en estas páginas), y Jeremías 51:44, donde Bel es castigado en Babilonia (todavía no en estas páginas), lo nombran también. El hebreo de Isa&iacute;as 46 dice que los dioses se encorvan y son llevados en animales; el &laquo;roto&raquo; y &laquo;destruido&raquo; (Douay) de la estanter&iacute;a van m&aacute;s all&aacute;. V&eacute;anse tambi&eacute;n <a href="enciclopedia.html#babylon">Babilonia</a>, <a href="enciclopedia.html#nebo">Nebo</a> y <a href="diccionario.html#karaa"><em>kara&rsquo;</em></a>.')
 
 CHAPTER_ART["isa46"] = [dict(
     file="nimrud-removal-of-enemy-gods.jpg",
@@ -81288,3 +81288,17 @@ _dict155_en('mug', old='Jeremiah 49:23 (not yet on these pages)', new=_j49(23) +
 _dict155_es('mug', old='Jeremías 49:23 (todavía no en estas páginas)', new=_j49(23, True) + ' (ya en estas páginas)')
 _ency48('elam', 'Jeremiah 49:34-39 later devotes a whole oracle to Elam by itself, not yet on these pages.', _j49(34, False, 'Jeremiah 49:34-39') + ' later devotes a whole oracle to Elam by itself, now on these pages.',
         'Jeremías 49:34-39 dedica más tarde un oráculo entero a Elam por sí sola, todavía no en estas páginas.', _j49(34, True, 'Jeremías 49:34-39') + ' dedica más tarde un oráculo entero a Elam por sí sola, ya en estas páginas.')
+
+
+# --- Jeremiah 50 ---
+
+CHAPTER_ART["jer50"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is a long word of Jeremiah against a city, and the picture shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es una larga palabra de Jerem&iacute;as contra una ciudad, y la imagen muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer50"] = dict(era='monarchy',
+    when='The word against Babylon: the city is taken, its gods put to shame, and Israel and Judah come weeping to seek Jehovah.',
+    clock='Undated in the chapter.')
+def _j50(v, es=False, t=None):
+    return '<a href="jeremiah-50%s.html#v50-%d">%s</a>' % ('.es' if es else '', v, t or ('Jeremías 50:%d' % v if es else 'Jeremiah 50:%d' % v))
+_dict155_en('avad', old="Jeremiah 50:6's <em>lost sheep</em> (not yet on these pages)", new=_j50(6) + "'s <em>lost sheep</em> (now on these pages)")
+_dict155_es('avad', old='Jeremías 50:6 (todavía no en estas páginas)', new=_j50(6, True) + ' (ya en estas páginas)')
