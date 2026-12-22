@@ -45,7 +45,7 @@ pub('kisse','Kisse (Hebrew word)','The Hebrew word for a throne or seat of honou
 
 # gibbor
 intro,md,N=every('*Gibbor*',['1368'],'is tagged in','')
-body=f'''**Gibbor** (גִּבּוֹר) is the Hebrew word for a strong, mighty man: a warrior, a hero, one who is strong in battle. Klein gives "mighty, courageous, valiant, heroic" and "warrior, hero".«klein» Brown–Driver–Briggs gives "strong, mighty", as an adjective, and then "strong, valiant man" as a noun.«bdb» It comes from the verb *gavar*, to prevail.«klein»
+body=f'''**Gibbor** (גִּבּוֹר) is the Hebrew word for a strong, mighty man: a warrior, a hero, one who is strong in battle. Klein gives "mighty, courageous, valiant, heroic" and "warrior, hero".«klein» Brown–Driver–Briggs gives "strong, mighty", as an adjective, and then "strong, valiant man" as a noun.«bdb» Klein derives it from the verb *gavar*.«klein»
 
 ## At a glance
 
