@@ -81563,3 +81563,29 @@ _sub8('(Esther 8:10, 14, not yet on these pages;', '(' + _E8(False, 10, 'Esther 
 _sub8('(Ester 8:10, 14, todav\u00eda no en estas p\u00e1ginas;', '(' + _E8(True, 10, 'Ester 8:10') + ', ' + _E8(True, 14, '14') + ', ya en estas p\u00e1ginas;')
 _sub8('and Esther 8:13 (not yet on these pages)', 'and ' + _E8(False, 13) + ' (now on these pages)')
 _sub8('y Ester 8:13 (todav\u00eda no en estas p\u00e1ginas)', 'y ' + _E8(True, 13) + ' (ya en estas p\u00e1ginas)')
+
+
+# --- Esther 9 ---
+
+CHRON_CHAPTERS["est9"] = dict(era='return',
+    when="Shushan the citadel and the king&rsquo;s provinces: on the thirteenth of Adar the Jews gather and strike those who hated them, a second day is granted in Shushan, the days of rest are fixed, and Mordecai and Esther write to establish the days of Purim.",
+    clock="The day is the thirteenth of Adar, the twelfth month, with rest on the fourteenth in the provinces and on the fifteenth in Shushan; the second letter of Purim is written afterward. The king is named Ahasuerus; dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['est9'] = ("A Wikimedia Commons search on 2026-12-22 for paintings and prints of the Jews of Shushan, of Esther and Mordecai writing the Purim letter, and of the ten sons of Haman returned an error and could not be completed; no image is recorded.")
+def _E9(es, v, t=None):
+    return '<a href="esther-9.%shtml#v9-%d">%s</a>' % ('es.' if es else '', v, t or '%s 9:%d' % ('Ester' if es else 'Esther', v))
+
+def _sub9(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub9('there and Esther 9:24 (not yet on these pages)', 'there and ' + _E9(False, 24) + ' (now on these pages)')
+_sub9('and Esther 9:10 (not yet on these pages)', 'and ' + _E9(False, 10) + ' (now on these pages)')
+_sub9('ese y Ester 9:24 (todav\u00eda no en estas p\u00e1ginas)', 'ese y ' + _E9(True, 24) + ' (ya en estas p\u00e1ginas)')
+_sub9('y Ester 9:10 (todav\u00eda no en estas p\u00e1ginas)', 'y ' + _E9(True, 10) + ' (ya en estas p\u00e1ginas)')
