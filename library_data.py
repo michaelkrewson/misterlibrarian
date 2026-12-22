@@ -35643,7 +35643,7 @@ ENCYCLOPEDIA.extend([
               "these pages). &#9888; The name is not unique. The same two words name a town in Issachar&rsquo;s lot and one in "
               "Naphtali&rsquo;s (<a href=\"joshua-19.html#v19-22\">Joshua 19:22</a>, <a href=\"joshua-19.html#v19-38\">19:38</a>), "
               "the second of which Naphtali never cleared (<a href=\"judges-1.html#v33\">Judges 1:33</a>), and Jeremiah names a "
-              "Beth-shemesh &lsquo;in the land of Egypt&rsquo; (Jeremiah 43:13, not yet on these pages), an Egyptian city commonly "
+              "Beth-shemesh &lsquo;in the land of Egypt&rsquo; (<a href=\"jeremiah-43.html#v43-13\">Jeremiah 43:13</a>, now on these pages), an Egyptian city commonly "
               "taken to be Heliopolis. Dan&rsquo;s lot has an Ir-shemesh, &lsquo;city of the sun,&rsquo; beside Zorah and Eshtaol "
               "(<a href=\"joshua-19.html#v19-41\">Joshua 19:41</a>), which many identify with this town; the text does not say so."),
 ])
@@ -35688,7 +35688,7 @@ ENCYCLOPEDIA_ES["beth-shemesh"] = ("Bet-semes",
     "nombran una ciudad en la suerte de Isacar y otra en la de Neftalí (<a href=\"joshua-19.es.html#v19-22\">Josué 19:22</a>, "
     "<a href=\"joshua-19.es.html#v19-38\">19:38</a>), y Neftalí nunca expulsó a los habitantes de la segunda "
     "(<a href=\"judges-1.es.html#v33\">Jueces 1:33</a>); Jeremías nombra una Bet-semes «que está en la tierra de Egipto» "
-    "(Jeremías 43:13, todavía no en estas páginas), una ciudad egipcia que se suele identificar con Heliópolis. La suerte de Dan "
+    "(<a href=\"jeremiah-43.es.html#v43-13\">Jeremías 43:13</a>, ya en estas páginas), una ciudad egipcia que se suele identificar con Heliópolis. La suerte de Dan "
     "tiene un Ir-semes, «ciudad del sol», junto a Zora y Estaol (<a href=\"joshua-19.es.html#v19-41\">Josué 19:41</a>), que "
     "muchos identifican con esta ciudad; el texto no lo dice.")
 
@@ -53953,9 +53953,9 @@ _dict19_es("shalom", None, None, add=' ⭐ Mefiboset baja al encuentro del rey y
 # ---------- new encyclopedia entry ----------
 ENCYCLOPEDIA.append(dict(slug="chimham", name="Chimham", kind="person", aliases=["Chimham", "Kimham"],
     refs=[("2 Samuel", 19, 37)], videos=[],
-    desc='The man whom Barzillai asks the king to take over the Jordan in his own place (<a href="2-samuel-19.html#v19-37">2 Samuel 19:37</a>, now on these pages); the king says &lsquo;Chimham shall cross over with me, and I will do for him what is good in your eyes&rsquo; (19:38), and he crosses to Gilgal with the king (19:40). The name is written <em>Kimham</em> in verses 37 and 38 and <em>Kimhan</em> in 40. The page does not say whether he is Barzillai&rsquo;s son. Jeremiah 41:17 names a lodging &lsquo;of Chimham&rsquo; by Bethlehem (not yet on these pages).'))
+    desc='The man whom Barzillai asks the king to take over the Jordan in his own place (<a href="2-samuel-19.html#v19-37">2 Samuel 19:37</a>, now on these pages); the king says &lsquo;Chimham shall cross over with me, and I will do for him what is good in your eyes&rsquo; (19:38), and he crosses to Gilgal with the king (19:40). The name is written <em>Kimham</em> in verses 37 and 38 and <em>Kimhan</em> in 40. The page does not say whether he is Barzillai&rsquo;s son. <a href="jeremiah-41.html#v41-17">Jeremiah 41:17</a> names a lodging &lsquo;of Chimham&rsquo; by Bethlehem (now on these pages).'))
 ENCYCLOPEDIA_ES["chimham"] = ("Quimam",
-    'El hombre a quien Barzilai pide al rey que lleve al otro lado del Jordán en su lugar (<a href="2-samuel-19.es.html#v19-37">2 Samuel 19:37</a>, ya en estas páginas); el rey dice «Quimam pasará conmigo, y yo haré por él lo que es bueno a tus ojos» (19:38), y pasa a Gilgal con el rey (19:40). El nombre está escrito <em>Kimham</em> en los versículos 37 y 38 y <em>Kimhan</em> en el 40. La página no dice si es hijo de Barzilai. Jeremías 41:17 nombra una posada «de Quimam» junto a Belén (todavía no en estas páginas).')
+    'El hombre a quien Barzilai pide al rey que lleve al otro lado del Jordán en su lugar (<a href="2-samuel-19.es.html#v19-37">2 Samuel 19:37</a>, ya en estas páginas); el rey dice «Quimam pasará conmigo, y yo haré por él lo que es bueno a tus ojos» (19:38), y pasa a Gilgal con el rey (19:40). El nombre está escrito <em>Kimham</em> en los versículos 37 y 38 y <em>Kimhan</em> en el 40. La página no dice si es hijo de Barzilai. <a href="jeremiah-41.es.html#v41-17">Jeremías 41:17</a> nombra una posada «de Quimam» junto a Belén (ya en estas páginas).')
 
 # ---------- extended encyclopedia entries (flip the stale 'not yet' claims) ----------
 _ency19_en("absalom", "2 Samuel 19 is not yet on these pages.",
@@ -56554,9 +56554,9 @@ ENCYCLOPEDIA_ES["ben-hadad-king-of-aram"] = ("Ben-adad rey de Aram",
 ENCYCLOPEDIA.append(dict(slug="aphek-of-aram", name="Aphek (Golan)", kind="place", aliases=["Aphek"], coords=(32.78, 35.70, 3.0), approx=True,
     modern="usually placed east of the Sea of Galilee; the site is not certain",
     refs=[("1 Kings", 20, 26), ("1 Kings", 20, 30), ("2 Kings", 13, 17)], videos=[],
-    desc='Where Ben-hadad goes up a second time to fight Israel, on the plain his advisers wanted, and where the wall falls on twenty-seven thousand of his men (<a href="1-kings-20.html#v20-26">1 Kings 20:26</a>, <a href="1-kings-20.html#v20-30">30</a>, now on these pages). Elisha promises King Joash a victory over Aram &lsquo;at Aphek&rsquo; (2 Kings 13:17, not yet on these pages). ⚠ It is usually placed east of the Sea of Galilee, and the site is not certain. It is not the <a href="encyclopedia.html#aphek">Aphek of the Sharon</a>: the name means &lsquo;stronghold&rsquo; and it recurs.'))
+    desc='Where Ben-hadad goes up a second time to fight Israel, on the plain his advisers wanted, and where the wall falls on twenty-seven thousand of his men (<a href="1-kings-20.html#v20-26">1 Kings 20:26</a>, <a href="1-kings-20.html#v20-30">30</a>, now on these pages). Elisha promises King Joash a victory over Aram &lsquo;at Aphek&rsquo; (2 Kings 13:17, now on these pages). ⚠ It is usually placed east of the Sea of Galilee, and the site is not certain. It is not the <a href="encyclopedia.html#aphek">Aphek of the Sharon</a>: the name means &lsquo;stronghold&rsquo; and it recurs.'))
 ENCYCLOPEDIA_ES["aphek-of-aram"] = ("Afec (Golán)",
-    'Donde Ben-adad sube por segunda vez a pelear contra Israel, en la llanura que querían sus consejeros, y donde el muro cae sobre veintisiete mil de sus hombres (<a href="1-kings-20.es.html#v20-26">1 Reyes 20:26</a>, <a href="1-kings-20.es.html#v20-30">30</a>, ya en estas páginas). Eliseo promete al rey Joás una victoria sobre Aram «en Afec» (2 Reyes 13:17, todavía no en estas páginas). ⚠ Se suele situar al este del mar de Galilea, y el sitio no es seguro. No es el <a href="enciclopedia.html#aphek">Afec del Sarón</a>: el nombre significa «fortaleza» y se repite.')
+    'Donde Ben-adad sube por segunda vez a pelear contra Israel, en la llanura que querían sus consejeros, y donde el muro cae sobre veintisiete mil de sus hombres (<a href="1-kings-20.es.html#v20-26">1 Reyes 20:26</a>, <a href="1-kings-20.es.html#v20-30">30</a>, ya en estas páginas). Eliseo promete al rey Joás una victoria sobre Aram «en Afec» (2 Reyes 13:17, ya en estas páginas). ⚠ Se suele situar al este del mar de Galilea, y el sitio no es seguro. No es el <a href="enciclopedia.html#aphek">Afec del Sarón</a>: el nombre significa «fortaleza» y se repite.')
 
 for _s, _r in (("aram", ("1 Kings", 20, 1)), ("samaria", ("1 Kings", 20, 1)), ("ahab", ("1 Kings", 20, 2)), ("damascus", ("1 Kings", 20, 34))):
     for _e in ENCYCLOPEDIA:
@@ -56831,10 +56831,10 @@ DICTIONARY_ES["cheder"] = ("jéder",
     'UNA CÁMARA interior, la parte de la casa más lejana de la puerta. ⭐ «Cámara dentro de cámara» es adonde huye Ben-adad en Afec (<a href="1-kings-20.es.html#v20-30">1 Reyes 20:30</a>, ya en estas páginas), adonde Micaías le dice a Sedequías que huirá (<a href="1-kings-22.es.html#v22-25">1 Reyes 22:25</a>, ya en estas páginas), y donde ungen a Jehú (2 Reyes 9:2, todavía no en estas páginas).')
 
 DICTIONARY.append(("kele", "kele", "כֶּלֶא", "kele",
-    'CONFINEMENT. <span data-heb="בית הכלא"><em>Beit ha-kele</em>, &lsquo;the house of confinement&rsquo;, stands in four verses of the Hebrew Bible</span>: Micaiah&rsquo;s prison (<a href="1-kings-22.html#v22-27">1 Kings 22:27</a>, now on these pages), its copy in 2 Chronicles 18:26, and Jeremiah&rsquo;s (Jeremiah 37:15, 18, not yet on these pages). A king who does not like a prophet&rsquo;s word has somewhere to put him.',
+    'CONFINEMENT. <span data-heb="בית הכלא"><em>Beit ha-kele</em>, &lsquo;the house of confinement&rsquo;, stands in four verses of the Hebrew Bible</span>: Micaiah&rsquo;s prison (<a href="1-kings-22.html#v22-27">1 Kings 22:27</a>, now on these pages), its copy in 2 Chronicles 18:26, and Jeremiah&rsquo;s (<a href="jeremiah-37.html#v37-15">Jeremiah 37:15</a>, <a href="jeremiah-37.html#v37-18">18</a>, now on these pages). A king who does not like a prophet&rsquo;s word has somewhere to put him.',
     ("1 Kings", 22, 27)))
 DICTIONARY_ES["kele"] = ("kéle",
-    'RECLUSIÓN. <span data-heb="בית הכלא"><em>Beit ha-kele</em>, «la casa de reclusión», está en cuatro versículos de la Biblia hebrea</span>: la cárcel de Micaías (<a href="1-kings-22.es.html#v22-27">1 Reyes 22:27</a>, ya en estas páginas), su copia en 2 Crónicas 18:26, y la de Jeremías (Jeremías 37:15, 18, todavía no en estas páginas). Un rey a quien no le gusta la palabra de un profeta tiene dónde ponerlo.')
+    'RECLUSIÓN. <span data-heb="בית הכלא"><em>Beit ha-kele</em>, «la casa de reclusión», está en cuatro versículos de la Biblia hebrea</span>: la cárcel de Micaías (<a href="1-kings-22.es.html#v22-27">1 Reyes 22:27</a>, ya en estas páginas), su copia en 2 Crónicas 18:26, y la de Jeremías (<a href="jeremiah-37.es.html#v37-15">Jeremías 37:15</a>, <a href="jeremiah-37.es.html#v37-18">18</a>, ya en estas páginas). Un rey a quien no le gusta la palabra de un profeta tiene dónde ponerlo.')
 
 DICTIONARY.append(("shiryon", "shiryon / shiryan", "שִׁרְיוֹן", "shiryon / shiryan",
     'A COAT OF MAIL, armour of overlapping scales. Goliath wears one (<a href="1-samuel-17.html#v17-5">1 Samuel 17:5</a>, now on these pages), and Saul puts one on David (<a href="1-samuel-17.html#v17-38">17:38</a>). ⭐ At <a href="1-kings-22.html#v22-34">1 Kings 22:34</a> (now on these pages) it is spelled <em>shiryan</em>, and the arrow finds the gap.',
@@ -58843,8 +58843,8 @@ DICTIONARY.append(('adir', 'adir', 'אַדִּיר', 'adir', 'MIGHTY &mdash; wha
 DICTIONARY.append(('hadar', 'hadar', 'הָדָר', 'hadar', 'SPLENDOR &mdash; the dress of a king or of God, the visible beauty of a presence. &#11088; <span data-heb="הוד והדר">With <em>hod</em>, majesty (<a href="dictionary.html#hod">hod</a>), it stands in six verses of the Hebrew Bible</span>: before Jehovah (1 Chronicles 16:27, Psalm 96:6), put on by him (Psalm 104:1), his work (Psalm 111:3), set on a king (Psalm 21:6), and the dress he tells Job to put on (Job 40:10), none of them yet on these pages. &#11088; <a href="psalms-8.html#v8-5">Psalm 8:5</a> (now on these pages) gives it to the human being, with <a href="dictionary.html#kavod">kavod</a>, as a crown, and <span data-heb="כבוד והדר">that pair stands in no other verse</span>. The shelf prints it &lsquo;honour&rsquo; (<span class="tag t-kjv">KJV</span>, <span class="tag t-drb">Douay</span>), &lsquo;honor&rsquo; (<span class="tag t-asv">ASV</span>, <span class="tag t-niv">NIV</span>) and &lsquo;splendor&rsquo; (<span class="tag t-nwt">NWT&nbsp;1984</span>).', ('Psalms', 8, 5)))
 DICTIONARY.append(('enosh', 'enosh', 'אֱנוֹשׁ', 'enosh', 'A MORTAL &mdash; the poetic word for a human being, set beside <a href="dictionary.html#adam">adam</a> and <em>ben-adam</em>, &lsquo;son of man&rsquo;; and the name of Seth&rsquo;s son, Enosh (<a href="genesis-4.html#v4-26">Genesis 4:26</a>, now on these pages). &#11088; <span data-heb="מה אנוש">&lsquo;What is a mortal&rsquo; stands in three verses of the Hebrew Bible</span>: <a href="psalms-8.html#v8-4">Psalm 8:4</a> (now on these pages), which wonders at the answer, and Job 7:17 and 15:14, which do not (not yet on these pages). <a href=\"psalms-144.html#v144-3\">Psalm 144:3</a> (now on these pages) turns the pair round, <em>what is a human, that you should know him, a son of a mortal</em> (not yet on these pages). &#9888; The shelf prints &lsquo;man&rsquo; (<span class="tag t-kjv">KJV</span>, <span class="tag t-asv">ASV</span>, <span class="tag t-gnv">Geneva</span>, <span class="tag t-drb">Douay</span>), &lsquo;mankind&rsquo; (<span class="tag t-niv">NIV</span>) and &lsquo;mortal man&rsquo; (<span class="tag t-nwt">NWT&nbsp;1984</span>); this library prints &lsquo;a mortal&rsquo; and keeps &lsquo;human&rsquo; for <em>adam</em>.', ('Psalms', 8, 4)))
 DICTIONARY.append(('yareach', 'yareach', 'יָרֵחַ', 'yareach', 'THE MOON &mdash; the ordinary word for it, where <a href="genesis-1.html#v16">Genesis 1:16</a> (now on these pages) says only &lsquo;the lesser light&rsquo;. <span data-heb="ירח וכוכבים">&lsquo;The moon and the stars&rsquo; stands in three verses of the Hebrew Bible</span>: Jeremiah 31:35, where they are set for light by night after the sun for light by day (not yet on these pages); Psalm 136:9, where they are to govern the night as the sun governs the day in 136:8 (not yet on these pages); and <a href="psalms-8.html#v8-3">Psalm 8:3</a> (now on these pages), the one of the three with no sun beside it.', ('Psalms', 8, 3)))
-DICTIONARY.append(('yoneq', 'yoneq', 'יוֹנֵק', 'yoneq', 'A SUCKLING &mdash; a child at the breast, from <em>yanaq</em>, to suck. It goes with <a href="dictionary.html#olal">olal</a>, a small child: <span data-heb="עולל ויונק">&lsquo;child and suckling&rsquo; stands in two verses of the Hebrew Bible</span>, Jeremiah 44:7 (not yet on these pages) and <a href="lamentations-2.html#v11">Lamentations 2:11</a> (now on these pages), and &lsquo;from child to suckling&rsquo; is the strike on Nob (<a href="1-samuel-22.html#v22-19">1 Samuel 22:19</a>, now on these pages). &#11088; <a href="psalms-8.html#v8-2">Psalm 8:2</a> (now on these pages) makes their mouths the place where God founds his strength.', ('Psalms', 8, 2)))
-DICTIONARY.append(('olal', 'olal / olelim', 'עוֹלָל', 'olelim', 'A SMALL CHILD &mdash; the plural, <em>olelim</em>, stands at <a href="psalms-8.html#v8-2">Psalm 8:2</a> (now on these pages), &lsquo;out of the mouth of children and sucklings&rsquo;; the singular is spelled like the verb to glean, <em>olel</em>, and is read from the verse: &lsquo;child and suckling&rsquo; (Jeremiah 44:7, not yet on these pages; <a href="lamentations-2.html#v11">Lamentations 2:11</a>, now on these pages) and &lsquo;from child to suckling&rsquo; (<a href="1-samuel-22.html#v22-19">1 Samuel 22:19</a>, now on these pages), always beside <a href="dictionary.html#yoneq">yoneq</a>. &#9888; The same consonants spell <a href="dictionary.html#olel">olel</a>, to glean, an unrelated word &mdash; read the hits. The shelf prints &lsquo;babes&rsquo; (<span class="tag t-kjv">KJV</span>, <span class="tag t-asv">ASV</span>, <span class="tag t-gnv">Geneva</span>), &lsquo;children&rsquo; (<span class="tag t-nwt">NWT&nbsp;1984</span>) and &lsquo;infants&rsquo; (<span class="tag t-drb">Douay</span>).', ('Psalms', 8, 2)))
+DICTIONARY.append(('yoneq', 'yoneq', 'יוֹנֵק', 'yoneq', 'A SUCKLING &mdash; a child at the breast, from <em>yanaq</em>, to suck. It goes with <a href="dictionary.html#olal">olal</a>, a small child: <span data-heb="עולל ויונק">&lsquo;child and suckling&rsquo; stands in two verses of the Hebrew Bible</span>, <a href="jeremiah-44.html#v44-7">Jeremiah 44:7</a> (now on these pages) and <a href="lamentations-2.html#v11">Lamentations 2:11</a> (now on these pages), and &lsquo;from child to suckling&rsquo; is the strike on Nob (<a href="1-samuel-22.html#v22-19">1 Samuel 22:19</a>, now on these pages). &#11088; <a href="psalms-8.html#v8-2">Psalm 8:2</a> (now on these pages) makes their mouths the place where God founds his strength.', ('Psalms', 8, 2)))
+DICTIONARY.append(('olal', 'olal / olelim', 'עוֹלָל', 'olelim', 'A SMALL CHILD &mdash; the plural, <em>olelim</em>, stands at <a href="psalms-8.html#v8-2">Psalm 8:2</a> (now on these pages), &lsquo;out of the mouth of children and sucklings&rsquo;; the singular is spelled like the verb to glean, <em>olel</em>, and is read from the verse: &lsquo;child and suckling&rsquo; (<a href="jeremiah-44.html#v44-7">Jeremiah 44:7</a>, now on these pages; <a href="lamentations-2.html#v11">Lamentations 2:11</a>, now on these pages) and &lsquo;from child to suckling&rsquo; (<a href="1-samuel-22.html#v22-19">1 Samuel 22:19</a>, now on these pages), always beside <a href="dictionary.html#yoneq">yoneq</a>. &#9888; The same consonants spell <a href="dictionary.html#olel">olel</a>, to glean, an unrelated word &mdash; read the hits. The shelf prints &lsquo;babes&rsquo; (<span class="tag t-kjv">KJV</span>, <span class="tag t-asv">ASV</span>, <span class="tag t-gnv">Geneva</span>), &lsquo;children&rsquo; (<span class="tag t-nwt">NWT&nbsp;1984</span>) and &lsquo;infants&rsquo; (<span class="tag t-drb">Douay</span>).', ('Psalms', 8, 2)))
 DICTIONARY.append(('gittit', 'gittit', 'גִּתִּית', 'al-hagittit', 'GITTITH &mdash; a word in three psalm headings, <em>al-hagittit</em>, &lsquo;upon the Gittith&rsquo;: <span data-heb="על הגתית">Psalm 8:1, Psalm 81:1 and Psalm 84:1 are the only verses that have it</span> (the last two not yet on these pages). Nothing in the text says what it is. &#9888; Its letters are those of <em>gat</em>, Gath, the Philistine city where David stayed with Achish (<a href="1-samuel-27.html#v27-3">1 Samuel 27:3</a>, now on these pages), and of <em>gat</em>, a winepress (<a href="judges-6.html#v11">Judges 6:11</a>, now on these pages). The <span class="tag t-nwt">NWT&nbsp;1984</span> transliterates it, &lsquo;the Gitʹtith&rsquo;; the <span class="tag t-rv">RV&nbsp;1909</span> does too, &lsquo;sobre Gittith&rsquo;; the <span class="tag t-drb">Douay</span>, which translates the Latin, has &lsquo;for the presses&rsquo;. This library prints it as the name it is and does not vote.', ('Psalms', 8, 1)))
 DICTIONARY.append(('chasar', 'chasar', 'חָסַר', 'chasar', 'TO LACK &mdash; to be short of, and in the intensive to MAKE lack: <em>vatechasserehu</em>, &lsquo;you have made him lack&rsquo; a little of God (<a href="psalms-8.html#v8-5">Psalm 8:5</a>, now on these pages). It is the verb of the wilderness years, &lsquo;you have lacked nothing&rsquo; (<a href="deuteronomy-2.html#v2-7">Deuteronomy 2:7</a>, now on these pages), and of the shepherd psalm, &lsquo;I lack nothing&rsquo; (<a href="psalms-23.html#v23-1">Psalm 23:1</a>, now on these pages). &#9888; With <em>min</em>, &lsquo;from&rsquo;, as in <em>me-elohim</em>, it is how Hebrew says less than: the shelf prints &lsquo;lower than&rsquo; (<span class="tag t-kjv">KJV</span>, <span class="tag t-asv">ASV</span>, <span class="tag t-niv">NIV</span>, <span class="tag t-tlb">TLB</span>) and &lsquo;less than&rsquo; (<span class="tag t-drb">Douay</span>, <span class="tag t-nwt">NWT&nbsp;1984</span>).', ('Psalms', 8, 5)))
 
@@ -58853,8 +58853,8 @@ DICTIONARY_ES['adir'] = ('adir', 'PODEROSO &mdash; lo que es lo bastante fuerte 
 DICTIONARY_ES['hadar'] = ('hadar', 'ESPLENDOR &mdash; el vestido de un rey o de Dios, la belleza visible de una presencia. &#11088; <span data-heb="הוד והדר">Con <em>hod</em>, majestad (<a href="diccionario.html#hod">hod</a>), está en seis versículos de la Biblia hebrea</span>: delante de Jehová (1 Crónicas 16:27, Salmo 96:6), puesto por él (Salmo 104:1), su obra (Salmo 111:3), puesto sobre un rey (Salmo 21:6) y el vestido que dice a Job que se ponga (Job 40:10), ninguno todavía en estas páginas. &#11088; El <a href="psalms-8.es.html#v8-5">Salmo 8:5</a> (ya en estas páginas) se lo da al ser humano, con <a href="diccionario.html#kavod">kavod</a>, como corona, y <span data-heb="כבוד והדר">ese par no está en ningún otro versículo</span>. El estante la imprime &laquo;lustre&raquo; (<span class="tag t-rv">RV&nbsp;1909</span>), &laquo;honra&raquo; (<span class="tag t-rv60">RV60</span>, <span class="tag t-nvi">NVI</span>) y &laquo;esplendor&raquo; (<span class="tag t-tnm">TNM&nbsp;1987</span>).')
 DICTIONARY_ES['enosh'] = ('enosh', 'UN MORTAL &mdash; la palabra poética para un ser humano, puesta junto a <a href="diccionario.html#adam">adam</a> y <em>ben-adam</em>, &laquo;hijo de hombre&raquo;; y el nombre del hijo de Set, Enós (<a href="genesis-4.es.html#v4-26">Génesis 4:26</a>, ya en estas páginas). &#11088; <span data-heb="מה אנוש">&laquo;¿Qué es un mortal?&raquo; está en tres versículos de la Biblia hebrea</span>: el <a href="psalms-8.es.html#v8-4">Salmo 8:4</a> (ya en estas páginas), que se asombra de la respuesta, y Job 7:17 y 15:14, que no (todavía no en estas páginas). El <a href=\"psalms-144.es.html#v144-3\">Salmo 144:3</a> (ya en estas páginas) da la vuelta al par, <em>qué es un ser humano, para que lo conozcas, un hijo de mortal</em> (todavía no en estas páginas). &#9888; El estante imprime &laquo;hombre&raquo; (<span class="tag t-rv">RV&nbsp;1909</span>, <span class="tag t-rv60">RV60</span>, <span class="tag t-nvi">NVI</span>), &laquo;hombre mortal&raquo; (<span class="tag t-tnm">TNM&nbsp;1987</span>); esta biblioteca imprime &laquo;un mortal&raquo; y guarda &laquo;ser humano&raquo; para <em>adam</em>.')
 DICTIONARY_ES['yareach'] = ('yareaj', 'LA LUNA &mdash; la palabra corriente para ella, donde <a href="genesis-1.es.html#v16">Génesis 1:16</a> (ya en estas páginas) dice solo &laquo;la lumbrera menor&raquo;. <span data-heb="ירח וכוכבים">&laquo;La luna y las estrellas&raquo; está en tres versículos de la Biblia hebrea</span>: Jeremías 31:35, donde se ponen para luz de noche después del sol para luz de día (todavía no en estas páginas); el Salmo 136:9, donde han de gobernar la noche como el sol gobierna el día en 136:8 (todavía no en estas páginas); y el <a href="psalms-8.es.html#v8-3">Salmo 8:3</a> (ya en estas páginas), el único de los tres sin sol a su lado.')
-DICTIONARY_ES['yoneq'] = ('yoneq', 'UNO QUE MAMA &mdash; un niño de pecho, de <em>yanaq</em>, mamar. Va con <a href="diccionario.html#olal">olal</a>, un niño pequeño: <span data-heb="עולל ויונק">&laquo;niño y el que mama&raquo; está en dos versículos de la Biblia hebrea</span>, Jeremías 44:7 (todavía no en estas páginas) y <a href="lamentations-2.es.html#v11">Lamentaciones 2:11</a> (ya en estas páginas), y &laquo;desde el niño hasta el de pecho&raquo; es el golpe contra Nob (<a href="1-samuel-22.es.html#v22-19">1 Samuel 22:19</a>, ya en estas páginas). &#11088; El <a href="psalms-8.es.html#v8-2">Salmo 8:2</a> (ya en estas páginas) hace de sus bocas el lugar donde Dios funda su fuerza.')
-DICTIONARY_ES['olal'] = ('olelim', 'UN NIÑO PEQUEÑO &mdash; el plural, <em>olelim</em>, está en el <a href="psalms-8.es.html#v8-2">Salmo 8:2</a> (ya en estas páginas), &laquo;de la boca de los niños y de los que maman&raquo;; el singular se escribe como el verbo rebuscar, <em>olel</em>, y se lee por el versículo: &laquo;niño y el que mama&raquo; (Jeremías 44:7, todavía no en estas páginas; <a href="lamentations-2.es.html#v11">Lamentaciones 2:11</a>, ya en estas páginas) y &laquo;desde el niño hasta el de pecho&raquo; (<a href="1-samuel-22.es.html#v22-19">1 Samuel 22:19</a>, ya en estas páginas), siempre junto a <a href="diccionario.html#yoneq">yoneq</a>. &#9888; Las mismas consonantes escriben <a href="diccionario.html#olel">olel</a>, rebuscar, una palabra sin relación &mdash;hay que leer los resultados. El estante imprime &laquo;chiquitos&raquo; (<span class="tag t-rv">RV&nbsp;1909</span>), &laquo;niños&raquo; (<span class="tag t-rv60">RV60</span>, <span class="tag t-tnm">TNM&nbsp;1987</span>) y &laquo;pequeñitos&raquo; (<span class="tag t-nvi">NVI</span>).')
+DICTIONARY_ES['yoneq'] = ('yoneq', 'UNO QUE MAMA &mdash; un niño de pecho, de <em>yanaq</em>, mamar. Va con <a href="diccionario.html#olal">olal</a>, un niño pequeño: <span data-heb="עולל ויונק">&laquo;niño y el que mama&raquo; está en dos versículos de la Biblia hebrea</span>, <a href="jeremiah-44.es.html#v44-7">Jeremías 44:7</a> (ya en estas páginas) y <a href="lamentations-2.es.html#v11">Lamentaciones 2:11</a> (ya en estas páginas), y &laquo;desde el niño hasta el de pecho&raquo; es el golpe contra Nob (<a href="1-samuel-22.es.html#v22-19">1 Samuel 22:19</a>, ya en estas páginas). &#11088; El <a href="psalms-8.es.html#v8-2">Salmo 8:2</a> (ya en estas páginas) hace de sus bocas el lugar donde Dios funda su fuerza.')
+DICTIONARY_ES['olal'] = ('olelim', 'UN NIÑO PEQUEÑO &mdash; el plural, <em>olelim</em>, está en el <a href="psalms-8.es.html#v8-2">Salmo 8:2</a> (ya en estas páginas), &laquo;de la boca de los niños y de los que maman&raquo;; el singular se escribe como el verbo rebuscar, <em>olel</em>, y se lee por el versículo: &laquo;niño y el que mama&raquo; (<a href="jeremiah-44.es.html#v44-7">Jeremías 44:7</a>, ya en estas páginas; <a href="lamentations-2.es.html#v11">Lamentaciones 2:11</a>, ya en estas páginas) y &laquo;desde el niño hasta el de pecho&raquo; (<a href="1-samuel-22.es.html#v22-19">1 Samuel 22:19</a>, ya en estas páginas), siempre junto a <a href="diccionario.html#yoneq">yoneq</a>. &#9888; Las mismas consonantes escriben <a href="diccionario.html#olel">olel</a>, rebuscar, una palabra sin relación &mdash;hay que leer los resultados. El estante imprime &laquo;chiquitos&raquo; (<span class="tag t-rv">RV&nbsp;1909</span>), &laquo;niños&raquo; (<span class="tag t-rv60">RV60</span>, <span class="tag t-tnm">TNM&nbsp;1987</span>) y &laquo;pequeñitos&raquo; (<span class="tag t-nvi">NVI</span>).')
 DICTIONARY_ES['gittit'] = ('al-hagitit', 'GITIT &mdash; una palabra en tres encabezados de salmo, <em>al-hagittit</em>, &laquo;sobre la Gitit&raquo;: <span data-heb="על הגתית">el Salmo 8:1, el Salmo 81:1 y el Salmo 84:1 son los únicos versículos que la tienen</span> (los dos últimos todavía no en estas páginas). Nada en el texto dice qué es. &#9888; Sus letras son las de <em>gat</em>, Gat, la ciudad filistea donde David se quedó con Aquis (<a href="1-samuel-27.es.html#v27-3">1 Samuel 27:3</a>, ya en estas páginas), y las de <em>gat</em>, un lagar (<a href="judges-6.es.html#v11">Jueces 6:11</a>, ya en estas páginas). La <span class="tag t-rv">RV&nbsp;1909</span> la transcribe, &laquo;sobre Gittith&raquo;; la <span class="tag t-drb">Douay</span>, que traduce del latín, tiene &laquo;for the presses&raquo;, es decir, los lagares. Esta biblioteca la imprime como el nombre que es y no vota.')
 DICTIONARY_ES['chasar'] = ('jasar', 'CARECER &mdash; quedarse corto, y en el intensivo HACER carecer: <em>vatechasserehu</em>, &laquo;lo has hecho carecer&raquo; de un poco de Dios (<a href="psalms-8.es.html#v8-5">Salmo 8:5</a>, ya en estas páginas). Es el verbo de los años del desierto, &laquo;nada te ha faltado&raquo; (<a href="deuteronomy-2.es.html#v2-7">Deuteronomio 2:7</a>, ya en estas páginas), y del salmo del pastor, &laquo;nada me falta&raquo; (<a href="psalms-23.es.html#v23-1">Salmo 23:1</a>, ya en estas páginas). &#9888; Con <em>min</em>, &laquo;de&raquo;, como en <em>me-elohim</em>, es como el hebreo dice menos que: el estante imprime &laquo;menor que&raquo; (<span class="tag t-rv">RV&nbsp;1909</span>, <span class="tag t-rv60">RV60</span>, <span class="tag t-nvi">NVI</span>, <span class="tag t-tnm">TNM&nbsp;1987</span>).')
 
@@ -63472,8 +63472,8 @@ CHAPTER_ART["lam4"] = [dict(
 
 
 # ======================================================================== Lamentations 5 (both languages)
-_dict155_en('zakhar', add=' &#11088; <a href="lamentations-5.html#v1">Lamentations 5:1</a> (now on these pages) opens on the imperative, <em>zekhor Yhvh</em>, &lsquo;Remember, Jehovah&rsquo;, asking him to do what the verb does in Genesis, which is to act. <span data-heb="זכר יהוה">The letters stand in three verses of the Hebrew Bible</span>; the others are <a href="psalms-137.html#v137-7">Psalm 137:7</a> (now on these pages) and Jeremiah 44:21 (not yet).')
-_dict155_es('zakhar', add=' &#11088; <a href="lamentations-5.es.html#v1">Lamentaciones 5:1</a> (ya en estas páginas) se abre con el imperativo, <em>zekhor Yhvh</em>, «Acuérdate, Jehová», pidiéndole que haga lo que el verbo hace en Génesis, que es actuar. <span data-heb="זכר יהוה">Las letras están en tres versículos de la Biblia hebrea</span>; los otros son el <a href="psalms-137.es.html#v137-7">Salmo 137:7</a> (ya en estas páginas) y Jeremías 44:21 (todavía no).')
+_dict155_en('zakhar', add=' &#11088; <a href="lamentations-5.html#v1">Lamentations 5:1</a> (now on these pages) opens on the imperative, <em>zekhor Yhvh</em>, &lsquo;Remember, Jehovah&rsquo;, asking him to do what the verb does in Genesis, which is to act. <span data-heb="זכר יהוה">The letters stand in three verses of the Hebrew Bible</span>; the others are <a href="psalms-137.html#v137-7">Psalm 137:7</a> (now on these pages) and <a href="jeremiah-44.html#v44-21">Jeremiah 44:21</a> (now on these pages).')
+_dict155_es('zakhar', add=' &#11088; <a href="lamentations-5.es.html#v1">Lamentaciones 5:1</a> (ya en estas páginas) se abre con el imperativo, <em>zekhor Yhvh</em>, «Acuérdate, Jehová», pidiéndole que haga lo que el verbo hace en Génesis, que es actuar. <span data-heb="זכר יהוה">Las letras están en tres versículos de la Biblia hebrea</span>; los otros son el <a href="psalms-137.es.html#v137-7">Salmo 137:7</a> (ya en estas páginas) y <a href="jeremiah-44.es.html#v44-21">Jeremías 44:21</a> (ya en estas páginas).')
 _dict155_en('avon', add=' &#11088; <a href="lamentations-5.html#v7">Lamentations 5:7</a> (now on these pages): &lsquo;our fathers sinned and are no more; and we have borne their iniquities&rsquo;. The shelf splits again between the guilt and its price (<span class="tag t-asv">ASV</span> &lsquo;iniquities&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;punishment&rsquo;).')
 _dict155_es('avon', add=' &#11088; <a href="lamentations-5.es.html#v7">Lamentaciones 5:7</a> (ya en estas páginas): «nuestros padres pecaron y ya no existen; y nosotros hemos llevado sus iniquidades». El estante se divide otra vez entre la culpa y su precio (<span class="tag t-rv60">RV60</span> «castigo», <span class="tag t-tnm">TNM&nbsp;1987</span> «errores»).')
 _dict155_en('shuv', add=' &#11088; <a href="lamentations-5.html#v21">Lamentations 5:21</a> (now on these pages): <em>hashivenu Yhvh elekha ve-nashuvah</em>, &lsquo;bring us back to you, Jehovah, and we shall come back&rsquo;, the request that Jehovah turn the people first, where <a href="lamentations-3.html#v40">Lamentations 3:40</a> had the people resolve it of themselves.')
@@ -65943,10 +65943,10 @@ _dict155_es('teenah', add=' &#11088; <a href="nahum-3.es.html#v3-12">Nahúm 3:12
 _dict155_en('arbeh', add=' &#11088; <a href="nahum-3.html#v3-15">Nahum 3:15</a> (now on these pages): the &lsquo;swarmer&rsquo;, as a number to be matched and a thing that vanishes (verses 15&ndash;17).')
 _dict155_es('arbeh', add=' &#11088; <a href="nahum-3.es.html#v3-15">Nahúm 3:15</a> (ya en estas páginas): el «enjambre», como número que igualar y cosa que desaparece (versículos 15&ndash;17).')
 DICTIONARY.append(('tifsar', 'tifsar (an official, marshal)', 'טִפְסָר', 'tifsar',
-    'AN OFFICIAL, a rare title reported to be a loanword. <a href="nahum-3.html#v3-17">Nahum 3:17</a> (now on these pages) compares Nineveh&rsquo;s marshals to swarms of locusts; it also stands in Jeremiah 51:27 (not yet on these pages).',
+    'AN OFFICIAL, a rare title reported to be a loanword. <a href="nahum-3.html#v3-17">Nahum 3:17</a> (now on these pages) compares Nineveh&rsquo;s marshals to swarms of locusts; it also stands in <a href="jeremiah-51.html#v51-27">Jeremiah 51:27</a> (now on these pages).',
     ('Nahum', 3, 17)))
 DICTIONARY_ES['tifsar'] = ('tifsar (funcionario, mariscal)',
-    'UN FUNCIONARIO, título raro del que se dice que es un préstamo. <a href="nahum-3.es.html#v3-17">Nahúm 3:17</a> (ya en estas páginas) compara a los mariscales de Nínive con nubes de langostas; está también en Jeremías 51:27 (todavía no en estas páginas).')
+    'UN FUNCIONARIO, título raro del que se dice que es un préstamo. <a href="nahum-3.es.html#v3-17">Nahúm 3:17</a> (ya en estas páginas) compara a los mariscales de Nínive con nubes de langostas; está también en <a href="jeremiah-51.es.html#v51-27">Jeremías 51:27</a> (ya en estas páginas).')
 ENCYCLOPEDIA.append(dict(slug='no-amon', name='No-amon (Thebes)', kind='place', coords=(25.72, 32.65, 0.2),
     aliases=['No-amon', 'No of Amon', 'Thebes'], refs=[('Ezekiel', 30, 14), ('Nahum', 3, 8)],
     desc='The great city of southern Egypt, called No after its god Amon; Greek writers called it Thebes. Its temples stand at Karnak and Luxor. <a href="ezekiel-30.html#v30-14">Ezekiel 30:14</a> pronounces judgment on No, and <a href="nahum-3.html#v3-8">Nahum 3:8&ndash;10</a> holds up its capture as a mirror to Nineveh. Assyrian records report that Assyria took it in 663 BC.'))
@@ -66430,8 +66430,8 @@ _jon('yabbashah', False, 'Jonah 2:10, English 2:10, not yet on these pages)', _j
 _jon('yabbashah', True, 'Jonás 2:10, 2:10 en la numeración española, todavía no en estas páginas)', _jl(2, 10, 'Jonás 2:10', True) + ', ya en estas páginas)')
 _jon('gal', False, 'Jonah 2:3, not yet on these pages;', _jl(2, 3, 'Jonah 2:3') + ', now on these pages;')
 _jon('gal', True, 'Jonás 2:3, todavía no en estas páginas;', _jl(2, 3, 'Jonás 2:3', True) + ', ya en estas páginas;')
-_jon('tsom', False, 'Jonah 3:5 (neither yet on these pages)', _jl(3, 5, 'Jonah 3:5') + ' (Jeremiah 36:9 not yet on these pages)')
-_jon('tsom', True, 'Jonás 3:5 (ninguno de los dos todavía en estas páginas)', _jl(3, 5, 'Jonás 3:5', True) + ' (Jeremías 36:9 todavía no en estas páginas)')
+_jon('tsom', False, 'Jonah 3:5 (neither yet on these pages)', _jl(3, 5, 'Jonah 3:5') + ' (Jeremiah 36:9, now on these pages)')
+_jon('tsom', True, 'Jonás 3:5 (ninguno de los dos todavía en estas páginas)', _jl(3, 5, 'Jonás 3:5', True) + ' (Jeremías 36:9, ya en estas páginas)')
 
 assert not any(_d[0] in ("qiqayon", "manah") for _d in DICTIONARY)
 DICTIONARY.append(("qiqayon", "qiqayon", "קִיקָיוֹן", "qiqayon", 'THE PLANT that came up over Jonah and withered. <span data-heb="קיקיון">The word stands in four verses of the Hebrew Bible, all in Jonah 4</span> (' + _jl(4, 6, "4:6") + ', 7, 9 and 10). What plant it was is not known; &lsquo;gourd&rsquo; (<span class="tag t-kjv">KJV</span>) and the castor-oil plant are both proposals.', ("Jonah", 4, 6)))
@@ -67582,7 +67582,7 @@ _ENC22 = [
  dict(slug="hilkiah", name="Hilkiah", kind="person", aliases=["Hilkiah", "Hilkiah the high priest", "Hilkiah the priest"], refs=[("2 Kings", 22, 4), ("2 Kings", 22, 8)], videos=[],
   desc="&lsquo;The high priest&rsquo; in Josiah&rsquo;s eighteenth year. Josiah sends <a href=\"encyclopedia.html#shaphan\">Shaphan</a> to him to add up the money brought into the house (" + _K22(False, 4) + "); it is Hilkiah who says &lsquo;The book of the law I have found in the house of Jehovah&rsquo; and gives the book to Shaphan (" + _K22(False, 8) + "), and he is the first of the five sent to <a href=\"encyclopedia.html#huldah\">Huldah</a> (" + _K22(False, 14) + "). <a href=\"jeremiah-1.html#v1\">Jeremiah 1:1</a> calls the prophet &lsquo;the son of Hilkiah, of the priests that were in Anathoth&rsquo;; the text does not say that he is the same man."),
  dict(slug="shaphan", name="Shaphan", kind="person", aliases=["Shaphan", "Shaphan the scribe", "Shaphan the secretary"], refs=[("2 Kings", 22, 3), ("2 Kings", 22, 8)], videos=[],
-  desc="The scribe, son of Azaliah son of Meshullam (" + _K22(False, 3) + "), whom Josiah sends to the house of Jehovah. He carries the money report, reads the book twice (" + _K22(False, 8) + " and 10) and goes with the five to <a href=\"encyclopedia.html#huldah\">Huldah</a>. His family comes round again: his son <a href=\"encyclopedia.html#ahikam\">Ahikam</a> is with him in " + _K22(False, 12) + "; Elasah son of Shaphan carries Jeremiah&rsquo;s letter to Babylon (<a href=\"jeremiah-29.html#v29-3\">Jeremiah 29:3</a>); Gemariah son of Shaphan the scribe has the chamber from which Baruch reads (Jeremiah 36:10, not yet on these pages); Gedaliah is &lsquo;the son of Ahikam, the son of Shaphan&rsquo; (Jeremiah 39:14, not yet on these pages); and a Jaazaniah son of Shaphan stands among the elders of <a href=\"ezekiel-8.html#v8-11\">Ezekiel 8:11</a>, where the text does not say whether it is the same Shaphan."),
+  desc="The scribe, son of Azaliah son of Meshullam (" + _K22(False, 3) + "), whom Josiah sends to the house of Jehovah. He carries the money report, reads the book twice (" + _K22(False, 8) + " and 10) and goes with the five to <a href=\"encyclopedia.html#huldah\">Huldah</a>. His family comes round again: his son <a href=\"encyclopedia.html#ahikam\">Ahikam</a> is with him in " + _K22(False, 12) + "; Elasah son of Shaphan carries Jeremiah&rsquo;s letter to Babylon (<a href=\"jeremiah-29.html#v29-3\">Jeremiah 29:3</a>); Gemariah son of Shaphan the scribe has the chamber from which Baruch reads (<a href=\"jeremiah-36.html#v36-10\">Jeremiah 36:10</a>, now on these pages); Gedaliah is &lsquo;the son of Ahikam, the son of Shaphan&rsquo; (<a href=\"jeremiah-39.html#v39-14\">Jeremiah 39:14</a>, now on these pages); and a Jaazaniah son of Shaphan stands among the elders of <a href=\"ezekiel-8.html#v8-11\">Ezekiel 8:11</a>, where the text does not say whether it is the same Shaphan."),
  dict(slug="huldah", name="Huldah", kind="person", aliases=["Huldah", "Huldah the prophetess"], refs=[("2 Kings", 22, 14)], videos=[],
   desc="The prophetess to whom Josiah&rsquo;s five officers go about the book: wife of Shallum son of Tikvah son of Harhas, &lsquo;keeper of the garments&rsquo;, dwelling in Jerusalem in <a href=\"dictionary.html#mishneh\">the Second Quarter</a> (" + _K22(False, 14) + "). Her answer has two parts: the evil that Jehovah is bringing on the place, all the words of the book (" + _K22(False, 16) + "&ndash;17), and, for the king whose heart was tender, that he will be gathered to his graves in peace and not see that evil (" + _K22(False, 19) + "&ndash;20). Chronicles gives the same answer with her husband&rsquo;s father and grandfather as Tokhath and Hasrah (2 Chronicles 34:22&ndash;28, not yet on these pages). The title &lsquo;the prophetess&rsquo;, with the article, is given in the Hebrew Bible to Miriam (<a href=\"exodus-15.html#v15-20\">Exodus 15:20</a>), to her, to the woman Isaiah goes to in Isaiah 8:3 and to Noadiah. The text does not say why the officers went to her rather than to Jeremiah or Zephaniah."),
  dict(slug="achbor", name="Achbor", kind="person", aliases=["Achbor", "Achbor son of Micaiah"], refs=[("2 Kings", 22, 12), ("2 Kings", 22, 14)], videos=[],
@@ -67592,7 +67592,7 @@ _ENC22 = [
 ]
 _ENC22_ES = {
  "hilkiah": ("Hilc&iacute;as", "&laquo;El sumo sacerdote&raquo; en el a&ntilde;o dieciocho de Jos&iacute;as. Jos&iacute;as env&iacute;a a <a href=\"enciclopedia.html#shaphan\">Saf&aacute;n</a> a &eacute;l para sumar el dinero tra&iacute;do a la casa (" + _K22(True, 4) + "); es Hilc&iacute;as quien dice &laquo;El libro de la ley he hallado en la casa de Jehov&aacute;&raquo; y da el libro a Saf&aacute;n (" + _K22(True, 8) + "), y es el primero de los cinco enviados a <a href=\"enciclopedia.html#huldah\">Hulda</a> (" + _K22(True, 14) + "). <a href=\"jeremiah-1.es.html#v1\">Jerem&iacute;as 1:1</a> llama al profeta &laquo;hijo de Hilc&iacute;as, de los sacerdotes que estaban en Anatot&raquo;; el texto no dice que sea el mismo hombre."),
- "shaphan": ("Saf&aacute;n", "El escriba, hijo de Azal&iacute;a hijo de Mesulam (" + _K22(True, 3) + "), a quien Jos&iacute;as env&iacute;a a la casa de Jehov&aacute;. Lleva el informe del dinero, lee el libro dos veces (" + _K22(True, 8) + " y 10) y va con los cinco a <a href=\"enciclopedia.html#huldah\">Hulda</a>. Su familia vuelve a aparecer: su hijo <a href=\"enciclopedia.html#ahikam\">Ahicam</a> est&aacute; con &eacute;l en " + _K22(True, 12) + "; Elasa hijo de Saf&aacute;n lleva la carta de Jerem&iacute;as a Babilonia (<a href=\"jeremiah-29.es.html#v29-3\">Jerem&iacute;as 29:3</a>); Gemar&iacute;as hijo de Saf&aacute;n el escriba tiene la c&aacute;mara desde la cual Baruc lee (Jerem&iacute;as 36:10, todav&iacute;a no en estas p&aacute;ginas); Gedal&iacute;as es &laquo;hijo de Ahicam, hijo de Saf&aacute;n&raquo; (Jerem&iacute;as 39:14, todav&iacute;a no en estas p&aacute;ginas); y un Jaazan&iacute;as hijo de Saf&aacute;n est&aacute; entre los ancianos de <a href=\"ezekiel-8.es.html#v8-11\">Ezequiel 8:11</a>, donde el texto no dice si es el mismo Saf&aacute;n."),
+ "shaphan": ("Saf&aacute;n", "El escriba, hijo de Azal&iacute;a hijo de Mesulam (" + _K22(True, 3) + "), a quien Jos&iacute;as env&iacute;a a la casa de Jehov&aacute;. Lleva el informe del dinero, lee el libro dos veces (" + _K22(True, 8) + " y 10) y va con los cinco a <a href=\"enciclopedia.html#huldah\">Hulda</a>. Su familia vuelve a aparecer: su hijo <a href=\"enciclopedia.html#ahikam\">Ahicam</a> est&aacute; con &eacute;l en " + _K22(True, 12) + "; Elasa hijo de Saf&aacute;n lleva la carta de Jerem&iacute;as a Babilonia (<a href=\"jeremiah-29.es.html#v29-3\">Jerem&iacute;as 29:3</a>); Gemar&iacute;as hijo de Saf&aacute;n el escriba tiene la c&aacute;mara desde la cual Baruc lee (<a href=\"jeremiah-36.es.html#v36-10\">Jeremías 36:10</a>, ya en estas páginas); Gedalías es &laquo;hijo de Ahicam, hijo de Saf&aacute;n&raquo; (<a href=\"jeremiah-39.es.html#v39-14\">Jeremías 39:14</a>, ya en estas páginas); y un Jaazan&iacute;as hijo de Saf&aacute;n est&aacute; entre los ancianos de <a href=\"ezekiel-8.es.html#v8-11\">Ezequiel 8:11</a>, donde el texto no dice si es el mismo Saf&aacute;n."),
  "huldah": ("Hulda", "La profetisa a quien los cinco oficiales de Jos&iacute;as van por el libro: esposa de Salum hijo de Ticva hijo de Harhas, &laquo;guarda de las vestiduras&raquo;, que vive en Jerusal&eacute;n en <a href=\"diccionario.html#mishneh\">el Segundo Barrio</a> (" + _K22(True, 14) + "). Su respuesta tiene dos partes: el mal que Jehov&aacute; trae sobre el lugar, todas las palabras del libro (" + _K22(True, 16) + "&ndash;17), y, para el rey de coraz&oacute;n tierno, que ser&aacute; reunido en sus sepulcros en paz y no ver&aacute; ese mal (" + _K22(True, 19) + "&ndash;20). Cr&oacute;nicas da la misma respuesta con el padre y el abuelo de su esposo como Tokhat y Hasra (2 Cr&oacute;nicas 34:22&ndash;28, todav&iacute;a no en estas p&aacute;ginas). El t&iacute;tulo &laquo;la profetisa&raquo;, con el art&iacute;culo, se da en la Biblia hebrea a Miriam (<a href=\"exodus-15.es.html#v15-20\">&Eacute;xodo 15:20</a>), a ella, a la mujer a quien va Isa&iacute;as en Isa&iacute;as 8:3 y a Noad&iacute;as. El texto no dice por qu&eacute; los oficiales fueron a ella y no a Jerem&iacute;as o a Sofon&iacute;as."),
  "achbor": ("Acbor", "Hijo de Micaía, uno de los cinco a quienes el rey manda consultar a Jehov&aacute; sobre el libro (" + _K22(True, 12) + ") y enviados a <a href=\"enciclopedia.html#huldah\">Hulda</a>. Cr&oacute;nicas lo llama &laquo;Abd&oacute;n hijo de Mica&raquo; (2 Cr&oacute;nicas 34:20, todav&iacute;a no en estas p&aacute;ginas). Su hijo Elnat&aacute;n es el hombre a quien Joacim env&iacute;a a Egipto a traer al profeta Ur&iacute;as (<a href=\"jeremiah-26.es.html#v26-22\">Jerem&iacute;as 26:22</a>). No es el Mica&iacute;as hijo de Imla de <a href=\"1-kings-22.es.html#v22-8\">1 Reyes 22:8</a>."),
  "asaiah": ("Asa&iacute;as", "&laquo;El siervo del rey&raquo;, el &uacute;ltimo de los cinco a quienes Jos&iacute;as manda consultar a Jehov&aacute; (" + _K22(True, 12) + ") y enviados con ellos a <a href=\"enciclopedia.html#huldah\">Hulda</a> (" + _K22(True, 14) + "). Cr&oacute;nicas lo nombra con el mismo t&iacute;tulo (2 Cr&oacute;nicas 34:20, todav&iacute;a no en estas p&aacute;ginas). El nombre se escribe <em>Asahiah</em> en la KJV."),
@@ -71598,10 +71598,10 @@ DICTIONARY_ES["maatzad"] = ("ma&rsquo;atzad",
     "UNA HERRAMIENTA DE CORTE, una azuela o cuchilla de labrar &mdash;el hierro con que el artesano corta el &aacute;rbol. <span data-heb=\"במעצד\"><em>Bamma&rsquo;atzad</em>, &laquo;con la azuela&raquo;, est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _J10(True, 3) + ", donde el &aacute;rbol del bosque se vuelve obra de las manos de un artesano. &#9888; El estante no se pone de acuerdo sobre la herramienta: &laquo;buril&raquo; (RV60), &laquo;azuela&raquo; (RV 1909), &laquo;pod&oacute;n&raquo; (TNM 1987) y &laquo;cincel&raquo; (NVI).")
 
 DICTIONARY.append(("tatuim", "ta&rsquo;tu&rsquo;im", "תַּעְתֻּעִים", "ta&rsquo;tu&rsquo;im",
-    "A WORD OF UNCERTAIN SENSE &mdash; the thing the idols are a &lsquo;work&rsquo; of. <span data-heb=\"הבל המה מעשה תעתעים\">&lsquo;Vapor are they, a work of <em>ta&rsquo;tu&rsquo;im</em>&rsquo; stands in two verses of the Hebrew Bible</span>, " + _J10(False, 15) + " and Jeremiah 51:18 (not yet on these pages). Its root is debated. &#9888; The shelf prints &lsquo;errors&rsquo; (KJV, Geneva), &lsquo;delusion&rsquo; (ASV), &lsquo;mockery&rsquo; (NWT 1984) and &lsquo;objects of mockery&rsquo; (NIV). This translation leaves the word as the Hebrew has it.",
+    "A WORD OF UNCERTAIN SENSE &mdash; the thing the idols are a &lsquo;work&rsquo; of. <span data-heb=\"הבל המה מעשה תעתעים\">&lsquo;Vapor are they, a work of <em>ta&rsquo;tu&rsquo;im</em>&rsquo; stands in two verses of the Hebrew Bible</span>, " + _J10(False, 15) + " and <a href=\"jeremiah-51.html#v51-18\">Jeremiah 51:18</a> (now on these pages). Its root is debated. &#9888; The shelf prints &lsquo;errors&rsquo; (KJV, Geneva), &lsquo;delusion&rsquo; (ASV), &lsquo;mockery&rsquo; (NWT 1984) and &lsquo;objects of mockery&rsquo; (NIV). This translation leaves the word as the Hebrew has it.",
     ("Jeremiah", 10, 15)))
 DICTIONARY_ES["tatuim"] = ("ta&rsquo;tu&rsquo;im",
-    "UNA PALABRA DE SENTIDO INCIERTO &mdash;aquello de lo que los &iacute;dolos son &laquo;obra&raquo;. <span data-heb=\"הבל המה מעשה תעתעים\">&laquo;Vapor son, obra de <em>ta&rsquo;tu&rsquo;im</em>&raquo; est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, " + _J10(True, 15) + " y Jerem&iacute;as 51:18 (todav&iacute;a no en estas p&aacute;ginas). Su ra&iacute;z es discutida. &#9888; El estante imprime &laquo;obra vana&raquo; (RV60), &laquo;obra de escarnios&raquo; (RV 1909), &laquo;obra de mofa&raquo; (TNM 1987) y &laquo;objetos de burla&raquo; (NVI). Esta traducci&oacute;n deja la palabra como la tiene el hebreo.")
+    "UNA PALABRA DE SENTIDO INCIERTO &mdash;aquello de lo que los &iacute;dolos son &laquo;obra&raquo;. <span data-heb=\"הבל המה מעשה תעתעים\">&laquo;Vapor son, obra de <em>ta&rsquo;tu&rsquo;im</em>&raquo; est&aacute; en dos vers&iacute;culos de la Biblia hebrea</span>, " + _J10(True, 15) + " y <a href=\"jeremiah-51.es.html#v51-18\">Jeremías 51:18</a> (ya en estas páginas). Su raíz es discutida. &#9888; El estante imprime &laquo;obra vana&raquo; (RV60), &laquo;obra de escarnios&raquo; (RV 1909), &laquo;obra de mofa&raquo; (TNM 1987) y &laquo;objetos de burla&raquo; (NVI). Esta traducci&oacute;n deja la palabra como la tiene el hebreo.")
 
 DICTIONARY.append(("kinah", "kin&rsquo;ah", "כִּנְעָה", "kin&rsquo;atekh",
     "A WORD FOUND ONLY ONCE &mdash; what the woman in the siege is told to gather up from the land. <span data-heb=\"אספי מארץ כנעתך\">&lsquo;Gather up your <em>kin&rsquo;ah</em> from the land&rsquo; stands in one verse of the Hebrew Bible</span>, " + _J10(False, 17) + ". The sense is guessed from the sentence: what a person carries out of a besieged place. &#9888; The shelf prints &lsquo;wares&rsquo; (KJV, ASV), &lsquo;pack load&rsquo; (NWT 1984), &lsquo;belongings&rsquo; (NIV) and &lsquo;shame&rsquo; (Douay). This translation leaves the word as the Hebrew has it.",
@@ -71734,10 +71734,10 @@ DICTIONARY_ES["paritz"] = ("paritz",
     "UN VIOLENTO, un bandido &mdash;el que irrumpe, de <em>paratz</em>, abrir brecha. <span data-heb=\"המערת פרצים היה הבית הזה\">&laquo;&iquest;Se ha vuelto esta casa una cueva de bandidos?&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _J7(True, 11) + ", el vers&iacute;culo que Jes&uacute;s dice en <a href=\"mark-11.es.html#v11-17\">Marcos 11:17</a>. &#9888; El estante imprime &laquo;ladrones&raquo; (RV60, NVI) y &laquo;salteadores&raquo; (TNM 1987).")
 
 DICTIONARY.append(("kavvanim", "kavvanim", "כַּוָּנִים", "kavvanim",
-    "A WORD OF UNCERTAIN SENSE &mdash; what the women make of the dough for the queen of the heavens. <span data-heb=\"לעשות כונים למלכת השמים\">&lsquo;To make <em>kavvanim</em> for the queen of the heavens&rsquo; stands in one verse of the Hebrew Bible</span>, " + _J7(False, 18) + "; the word is found again in Jeremiah 44:19 (not yet on these pages). It is taken to be a kind of cake or loaf. &#9888; The shelf prints &lsquo;cakes&rsquo; (KJV, ASV, NIV) and &lsquo;sacrificial cakes&rsquo; (NWT 1984). This translation leaves the word as the Hebrew has it.",
+    "A WORD OF UNCERTAIN SENSE &mdash; what the women make of the dough for the queen of the heavens. <span data-heb=\"לעשות כונים למלכת השמים\">&lsquo;To make <em>kavvanim</em> for the queen of the heavens&rsquo; stands in one verse of the Hebrew Bible</span>, " + _J7(False, 18) + "; the word is found again in <a href=\"jeremiah-44.html#v44-19\">Jeremiah 44:19</a> (now on these pages). It is taken to be a kind of cake or loaf. &#9888; The shelf prints &lsquo;cakes&rsquo; (KJV, ASV, NIV) and &lsquo;sacrificial cakes&rsquo; (NWT 1984). This translation leaves the word as the Hebrew has it.",
     ("Jeremiah", 7, 18)))
 DICTIONARY_ES["kavvanim"] = ("kavvanim",
-    "UNA PALABRA DE SENTIDO INCIERTO &mdash;lo que las mujeres hacen de la masa para la reina de los cielos. <span data-heb=\"לעשות כונים למלכת השמים\">&laquo;Para hacer <em>kavvanim</em> a la reina de los cielos&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _J7(True, 18) + "; la palabra se halla otra vez en Jerem&iacute;as 44:19 (todav&iacute;a no en estas p&aacute;ginas). Se la toma por una clase de torta o pan. &#9888; El estante imprime &laquo;tortas&raquo; (RV60, NVI) y &laquo;tortas de sacrificio&raquo; (TNM 1987). Esta traducci&oacute;n deja la palabra como la tiene el hebreo.")
+    "UNA PALABRA DE SENTIDO INCIERTO &mdash;lo que las mujeres hacen de la masa para la reina de los cielos. <span data-heb=\"לעשות כונים למלכת השמים\">&laquo;Para hacer <em>kavvanim</em> a la reina de los cielos&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, " + _J7(True, 18) + "; la palabra se halla otra vez en <a href=\"jeremiah-44.es.html#v44-19\">Jeremías 44:19</a> (ya en estas páginas). Se la toma por una clase de torta o pan. &#9888; El estante imprime &laquo;tortas&raquo; (RV60, NVI) y &laquo;tortas de sacrificio&raquo; (TNM 1987). Esta traducci&oacute;n deja la palabra como la tiene el hebreo.")
 
 DICTIONARY.append(("nezer", "nezer", "נֵזֶר", "nizrekh",
     "CONSECRATION, the sign of being set apart &mdash; the uncut hair of the nazirite (<a href=\"numbers-6.html#v6-7\">Numbers 6:7</a>), and elsewhere a crown. <span data-heb=\"גזי נזרך והשליכי\">&lsquo;Cut off your hair of consecration, and throw it away&rsquo; stands in one verse of the Hebrew Bible</span>, " + _J7(False, 29) + ", said to Jerusalem. &#9888; The shelf prints &lsquo;hair&rsquo; (KJV, ASV, NIV) and &lsquo;uncut hair&rsquo; (NWT 1984).",
@@ -71783,10 +71783,10 @@ _dict155_en('aqov', add=' &#11088; ' + _J9(False, 4) + ' (now on these pages): <
 _dict155_es('aqov', add=' &#11088; ' + _J9(True, 4) + ' (ya en estas páginas): <span data-heb="כי כל אח עקוב יעקב">&laquo;porque todo hermano suplanta sin remedio&raquo; está en un solo versículo de la Biblia hebrea</span>, el verbo y el nombre de Jacob con las mismas letras, con <a href="genesis-27.es.html#v27-36">Génesis 27:36</a>.')
 _dict155_en('tsaraf', add=' &#11088; ' + _J9(False, 7) + ' (now on these pages): <span data-heb="הנני צורפם">&lsquo;look &mdash; I am smelting them&rsquo; stands in one verse of the Hebrew Bible</span>, Jehovah as the refiner of his people.')
 _dict155_es('tsaraf', add=' &#11088; ' + _J9(True, 7) + ' (ya en estas páginas): <span data-heb="הנני צורפם">&laquo;miren, yo los estoy fundiendo&raquo; está en un solo versículo de la Biblia hebrea</span>, Jehová como el fundidor de su pueblo.')
-_dict155_en('tannim', add=' &#11088; ' + _J9(False, 11) + ' (now on these pages): <span data-heb="מעון תנים">&lsquo;a lair of jackals&rsquo; stands in four verses of the Hebrew Bible</span>, here, <a href="jeremiah-10.html#v10-22">Jeremiah 10:22</a>, and Jeremiah 49:33 and 51:37 (not yet on these pages).')
-_dict155_es('tannim', add=' &#11088; ' + _J9(True, 11) + ' (ya en estas páginas): <span data-heb="מעון תנים">&laquo;una guarida de chacales&raquo; está en cuatro versículos de la Biblia hebrea</span>, aquí, <a href="jeremiah-10.es.html#v10-22">Jeremías 10:22</a>, y Jeremías 49:33 y 51:37 (todavía no en estas páginas).')
-_dict155_en('gal', add=' &#11088; ' + _J9(False, 11) + ' (now on these pages): <span data-heb="לגלים">&lsquo;to heaps&rsquo; stands in three verses of the Hebrew Bible</span>, Jerusalem made heaps; the others are Jeremiah 51:37 and <a href="job-15.html#v15-28">Job 15:28</a> (now on these pages).')
-_dict155_es('gal', add=' &#11088; ' + _J9(True, 11) + ' (ya en estas páginas): <span data-heb="לגלים">&laquo;en montones&raquo; está en tres versículos de la Biblia hebrea</span>, Jerusalén hecha montones; los otros son Jeremías 51:37 y <a href="job-15.es.html#v15-28">Job 15:28</a> (ya en estas páginas).')
+_dict155_en('tannim', add=' &#11088; ' + _J9(False, 11) + ' (now on these pages): <span data-heb="מעון תנים">&lsquo;a lair of jackals&rsquo; stands in four verses of the Hebrew Bible</span>, here, <a href="jeremiah-10.html#v10-22">Jeremiah 10:22</a>, and <a href="jeremiah-49.html#v49-33">Jeremiah 49:33</a> (now on these pages) and <a href="jeremiah-51.html#v51-37">Jeremiah 51:37</a> (now on these pages).')
+_dict155_es('tannim', add=' &#11088; ' + _J9(True, 11) + ' (ya en estas páginas): <span data-heb="מעון תנים">&laquo;una guarida de chacales&raquo; está en cuatro versículos de la Biblia hebrea</span>, aquí, <a href="jeremiah-10.es.html#v10-22">Jeremías 10:22</a>, y <a href="jeremiah-49.es.html#v49-33">Jeremías 49:33</a> (ya en estas páginas) y <a href="jeremiah-51.es.html#v51-37">Jeremías 51:37</a> (ya en estas páginas).')
+_dict155_en('gal', add=' &#11088; ' + _J9(False, 11) + ' (now on these pages): <span data-heb="לגלים">&lsquo;to heaps&rsquo; stands in three verses of the Hebrew Bible</span>, Jerusalem made heaps; the others are <a href="jeremiah-51.html#v51-37">Jeremiah 51:37</a> and <a href="job-15.html#v15-28">Job 15:28</a> (now on these pages).')
+_dict155_es('gal', add=' &#11088; ' + _J9(True, 11) + ' (ya en estas páginas): <span data-heb="לגלים">&laquo;en montones&raquo; está en tres versículos de la Biblia hebrea</span>, Jerusalén hecha montones; los otros son <a href="jeremiah-51.es.html#v51-37">Jeremías 51:37</a> y <a href="job-15.es.html#v15-28">Job 15:28</a> (ya en estas páginas).')
 _dict155_en('torah', add=' &#11088; ' + _J9(False, 13) + ' (now on these pages): &lsquo;they have forsaken my instruction, which I set before them&rsquo;, the reason given for the land&rsquo;s ruin.')
 _dict155_es('torah', add=' &#11088; ' + _J9(True, 13) + ' (ya en estas páginas): &laquo;han abandonado mi instrucción, que puse delante de ellos&raquo;, la razón que se da de la ruina de la tierra.')
 _dict155_en('chesed', add=' &#11088; ' + _J9(False, 24) + ' (now on these pages): <span data-heb="עשה חסד משפט וצדקה">&lsquo;who does steadfast love, justice and righteousness&rsquo; stands in one verse of the Hebrew Bible</span>, the three things in which Jehovah says he delights.')
@@ -76251,8 +76251,8 @@ for _slug, _en, _es in (
 if not any(_e['slug'] == 'memphis' for _e in ENCYCLOPEDIA):
     ENCYCLOPEDIA.append(dict(slug='memphis', name='Noph (Memphis)', kind='place', aliases=['Noph', 'Memphis'], coords=(29.85, 31.25, 0.08), approx=True,
         refs=[('Jeremiah', 2, 16), ('Isaiah', 19, 13), ('Ezekiel', 30, 13), ('Ezekiel', 30, 16)], videos=[],
-        desc='A great city of Egypt, the MEMPHIS of the Greeks. UNESCO describes the site as the capital of the Old Kingdom of Egypt, with tombs, temples and pyramids. The Hebrew calls it <em>Noph</em>, and in Hosea 9:6 (not yet on these pages) <em>Moph</em>. The prophets name it when they speak of Egypt: <a href="jeremiah-2.html#v2-16">Jeremiah 2:16</a>, ' + _I19(False, 13) + ', <a href="ezekiel-30.html#v30-13">Ezekiel 30:13</a> and <a href="ezekiel-30.html#v30-16">30:16</a>. Jeremiah 44:1 and 46:14, 19 (not yet on these pages) name it too.'))
-    ENCYCLOPEDIA_ES['memphis'] = ('Nof (Menfis)', 'Una gran ciudad de Egipto, la MENFIS de los griegos. La UNESCO describe el sitio como la capital del Imperio Antiguo de Egipto, con tumbas, templos y pir&aacute;mides. El hebreo la llama <em>Nof</em>, y en Oseas 9:6 (todav&iacute;a no en estas p&aacute;ginas) <em>Mof</em>. Los profetas la nombran cuando hablan de Egipto: <a href="jeremiah-2.es.html#v2-16">Jerem&iacute;as 2:16</a>, ' + _I19(True, 13) + ', <a href="ezekiel-30.es.html#v30-13">Ezequiel 30:13</a> y <a href="ezekiel-30.es.html#v30-16">30:16</a>. Jerem&iacute;as 44:1 y 46:14, 19 (todav&iacute;a no en estas p&aacute;ginas) tambi&eacute;n la nombran.')
+        desc='A great city of Egypt, the MEMPHIS of the Greeks. UNESCO describes the site as the capital of the Old Kingdom of Egypt, with tombs, temples and pyramids. The Hebrew calls it <em>Noph</em>, and in Hosea 9:6 (not yet on these pages) <em>Moph</em>. The prophets name it when they speak of Egypt: <a href="jeremiah-2.html#v2-16">Jeremiah 2:16</a>, ' + _I19(False, 13) + ', <a href="ezekiel-30.html#v30-13">Ezekiel 30:13</a> and <a href="ezekiel-30.html#v30-16">30:16</a>. <a href="jeremiah-44.html#v44-1">Jeremiah 44:1</a> (now on these pages) and <a href="jeremiah-46.html#v46-14">Jeremiah 46:14</a>, <a href="jeremiah-46.html#v46-19">19</a> (now on these pages) name it too.'))
+    ENCYCLOPEDIA_ES['memphis'] = ('Nof (Menfis)', 'Una gran ciudad de Egipto, la MENFIS de los griegos. La UNESCO describe el sitio como la capital del Imperio Antiguo de Egipto, con tumbas, templos y pir&aacute;mides. El hebreo la llama <em>Nof</em>, y en Oseas 9:6 (todav&iacute;a no en estas p&aacute;ginas) <em>Mof</em>. Los profetas la nombran cuando hablan de Egipto: <a href="jeremiah-2.es.html#v2-16">Jerem&iacute;as 2:16</a>, ' + _I19(True, 13) + ', <a href="ezekiel-30.es.html#v30-13">Ezequiel 30:13</a> y <a href="ezekiel-30.es.html#v30-16">30:16</a>. <a href="jeremiah-44.es.html#v44-1">Jeremías 44:1</a> (ya en estas páginas) y <a href="jeremiah-46.es.html#v46-14">Jeremías 46:14</a>, <a href="jeremiah-46.es.html#v46-19">19</a> (ya en estas páginas) también la nombran.')
 
 CHAPTER_ART["isa19"] = [dict(
     file="roberts-obelisk-heliopolis.jpg",
@@ -77572,9 +77572,9 @@ ENCYCLOPEDIA_ES['nebo-god'] = ('Nebo',
     'Un dios de Babilonia, nombrado junto a <a href="enciclopedia.html#bel">Bel</a> en ' + _I46(True, 1) + ': &laquo;Nebo se encorva&raquo;. Rashi lee el vers&iacute;culo como sobre &laquo;las deidades de Babilonia&raquo;. No es el lugar del mismo nombre, la ciudad que reedific&oacute; Rub&eacute;n o el monte al este del Jord&aacute;n, para lo cual v&eacute;ase <a href="enciclopedia.html#nebo">Nebo</a>.')
 
 ENCYCLOPEDIA.append(dict(slug='bel', name='Bel', kind='people', aliases=['Bel'], refs=[('Isaiah', 46, 1)], videos=[],
-    desc='A god of Babylon, named beside Nebo at ' + _I46(False, 1) + ': &lsquo;Bel crouches, Nebo stoops.&rsquo; Rashi reads the verse as being about &lsquo;the deities of Babylon&rsquo;, whom he says squatted and soiled themselves, &lsquo;an expression of ridicule of the idols&rsquo;. Jeremiah 50:2, where Bel is put to shame and Merodach is dismayed, and Jeremiah 51:44, where Bel is punished in Babylon, name him as well (neither yet on these pages). The Hebrew of Isaiah 46 says that the gods stoop and are carried off on animals; the shelf&rsquo;s &lsquo;broken&rsquo; and &lsquo;destroyed&rsquo; (Douay) go beyond it. See also <a href="encyclopedia.html#babylon">Babylon</a>, <a href="encyclopedia.html#nebo">Nebo</a> and <a href="dictionary.html#karaa"><em>kara&rsquo;</em></a>.'))
+    desc='A god of Babylon, named beside Nebo at ' + _I46(False, 1) + ': &lsquo;Bel crouches, Nebo stoops.&rsquo; Rashi reads the verse as being about &lsquo;the deities of Babylon&rsquo;, whom he says squatted and soiled themselves, &lsquo;an expression of ridicule of the idols&rsquo;. <a href="jeremiah-50.html#v50-2">Jeremiah 50:2</a>, where Bel is put to shame and Merodach is dismayed (now on these pages), and <a href="jeremiah-51.html#v51-44">Jeremiah 51:44</a>, where Bel is punished in Babylon (now on these pages), name him as well. The Hebrew of Isaiah 46 says that the gods stoop and are carried off on animals; the shelf&rsquo;s &lsquo;broken&rsquo; and &lsquo;destroyed&rsquo; (Douay) go beyond it. See also <a href="encyclopedia.html#babylon">Babylon</a>, <a href="encyclopedia.html#nebo">Nebo</a> and <a href="dictionary.html#karaa"><em>kara&rsquo;</em></a>.'))
 ENCYCLOPEDIA_ES['bel'] = ('Bel',
-    'Un dios de Babilonia, nombrado junto a Nebo en ' + _I46(True, 1) + ': &laquo;Bel se agacha, Nebo se encorva&raquo;. Rashi lee el vers&iacute;culo como sobre &laquo;las deidades de Babilonia&raquo;, que seg&uacute;n &eacute;l se agacharon y se ensuciaron, &laquo;una expresi&oacute;n de burla contra los &iacute;dolos&raquo;. Jerem&iacute;as 50:2, donde Bel es avergonzado y Merodac es abatido, y Jerem&iacute;as 51:44, donde Bel es castigado en Babilonia, lo nombran tambi&eacute;n (ninguno todav&iacute;a en estas p&aacute;ginas). El hebreo de Isa&iacute;as 46 dice que los dioses se encorvan y son llevados en animales; el &laquo;roto&raquo; y &laquo;destruido&raquo; (Douay) de la estanter&iacute;a van m&aacute;s all&aacute;. V&eacute;anse tambi&eacute;n <a href="enciclopedia.html#babylon">Babilonia</a>, <a href="enciclopedia.html#nebo">Nebo</a> y <a href="diccionario.html#karaa"><em>kara&rsquo;</em></a>.')
+    'Un dios de Babilonia, nombrado junto a Nebo en ' + _I46(True, 1) + ': &laquo;Bel se agacha, Nebo se encorva&raquo;. Rashi lee el vers&iacute;culo como sobre &laquo;las deidades de Babilonia&raquo;, que seg&uacute;n &eacute;l se agacharon y se ensuciaron, &laquo;una expresi&oacute;n de burla contra los &iacute;dolos&raquo;. <a href="jeremiah-50.es.html#v50-2">Jeremías 50:2</a>, donde Bel es avergonzado y Merodac es abatido (ya en estas páginas), y <a href="jeremiah-51.es.html#v51-44">Jeremías 51:44</a>, donde Bel es castigado en Babilonia (ya en estas páginas), lo nombran también. El hebreo de Isa&iacute;as 46 dice que los dioses se encorvan y son llevados en animales; el &laquo;roto&raquo; y &laquo;destruido&raquo; (Douay) de la estanter&iacute;a van m&aacute;s all&aacute;. V&eacute;anse tambi&eacute;n <a href="enciclopedia.html#babylon">Babilonia</a>, <a href="enciclopedia.html#nebo">Nebo</a> y <a href="diccionario.html#karaa"><em>kara&rsquo;</em></a>.')
 
 CHAPTER_ART["isa46"] = [dict(
     file="nimrud-removal-of-enemy-gods.jpg",
@@ -81081,3 +81081,665 @@ CHAPTER_ART["jer14"] = [dict(CHAPTER_ART["jer9"][0],
 CHRON_CHAPTERS["jer14"] = dict(era='exile',
     when='A drought empties the cisterns of Judah. The people pray to the hope of Israel, Jehovah answers that he does not accept them and bars the prophet from praying, the prophets who promise true peace are denounced, and Jeremiah weeps. A second prayer confesses, asks Jehovah not to break the covenant, and ends with a question about rain.',
     clock='The chapter gives no date and no king; the drought is named only as the matter of this word. The fall of the city lies ahead.')
+
+
+# --- Jeremiah 15 ---
+
+CHAPTER_ART["jer15"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is Jeremiah&rsquo;s cry and prayer. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es el grito y la oraci&oacute;n de Jerem&iacute;as. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer15"] = dict(era='monarchy',
+    when='Jehovah says that even Moses and Samuel would not turn him toward this people; Jeremiah cries out, prays, and accuses Jehovah of being a deceitful stream, and is told that if he returns he will stand before Jehovah as his mouth and as a wall of bronze.',
+    clock='Undated by the chapter itself; Jeremiah 1:2&ndash;3 spans the reigns from Josiah to the fall of Jerusalem, and no date inside this chapter places it within them.')
+
+
+# --- Jeremiah 35 ---
+
+CHAPTER_ART["jer35"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is Jeremiah&rsquo;s own testimony to a test he carried out. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es el testimonio de Jerem&iacute;as sobre una prueba que &eacute;l mismo llev&oacute; a cabo. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer35"] = dict(era='monarchy',
+    when='In the days of Jehoiakim Jeremiah sets wine before the Rechabites in a chamber of the house of Jehovah; they refuse because of their father Jehonadab&rsquo;s command, and Jehovah sets their listening against Judah&rsquo;s not listening and promises the house of the Rechabites a man standing before him always.',
+    clock='In the days of Jehoiakim, son of Josiah, king of Judah (verse 1); Nebuchadrezzar is already in the land (verse 11).')
+
+
+# --- Jeremiah 36 ---
+
+CHAPTER_ART["jer36"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is the story of Jeremiah&rsquo;s dictated scroll. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es la historia del rollo dictado por Jerem&iacute;as. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer36"] = dict(era='monarchy',
+    when='Jeremiah dictates to Baruch a scroll of all the words spoken since the days of Josiah; Baruch reads it on a day of fasting, the princes are afraid, Jehoiakim burns it in the winter house, Jehovah hides the two men, and a second scroll is written with many words added.',
+    clock='Dated by the chapter itself: the fourth year of Jehoiakim for the command (verse 1), the ninth month of the fifth year for the fast and the burning (verses 9, 22).')
+
+
+# --- Jeremiah 37 ---
+
+CHAPTER_ART["jer37"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter ends with the prophet confined and unheard. It shows Jeremiah lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo termina con el profeta encerrado y no escuchado. Muestra a Jerem&iacute;as lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer37"] = dict(era='monarchy',
+    when='Zedekiah sends to ask for a prayer while the Chaldean army withdraws from Jerusalem before Pharaoh&rsquo;s army; Jeremiah is seized at the Benjamin Gate, beaten and confined, questioned in secret by the king, and held in the courtyard of the guard.',
+    clock='Dated only by the events: the reign of Zedekiah and the lifting of the siege when Pharaoh&rsquo;s army came out of Egypt (verses 1, 5, 11).')
+
+
+# --- Jeremiah 38 ---
+
+CHAPTER_ART["jer38"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is Jeremiah in the cistern and in the courtyard of the guard. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es Jerem&iacute;as en la cisterna y en el patio de la guardia. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer38"] = dict(era='monarchy',
+    when='The princes have Jeremiah thrown into a cistern, Ebed-melech the Cushite has him lifted out with ropes, Zedekiah questions him in secret at the third entrance of the house of Jehovah, and Jeremiah stays in the courtyard of the guard until Jerusalem is taken.',
+    clock='Dated only by the events: the siege of Jerusalem in the reign of Zedekiah, with the bread in the city nearly gone (verse 9).')
+
+
+# --- Jeremiah 39 ---
+
+CHAPTER_ART["jer39"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is the fall of Jerusalem and Jeremiah&rsquo;s release. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es la ca&iacute;da de Jerusal&eacute;n y la liberaci&oacute;n de Jerem&iacute;as. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer39"] = dict(era='monarchy',
+    when='Jerusalem is breached in the eleventh year of Zedekiah; the king flees, is captured at Riblah, his sons are slaughtered and he is blinded; the city is burned, the people exiled, the poor left in Judah, and Jeremiah given to Gedaliah.',
+    clock='Dated by the chapter itself: the siege from the tenth month of the ninth year of Zedekiah (verse 1) and the breach on the ninth day of the fourth month of his eleventh year (verse 2).')
+
+
+# --- Jeremiah 40 ---
+
+CHAPTER_ART["jer40"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is Jeremiah freed at Ramah and settling at Mizpah. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es Jerem&iacute;as liberado en Ram&aacute; y asentado en Mizpa. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer40"] = dict(era='monarchy',
+    when='After the fall of Jerusalem Nebuzaradan releases Jeremiah at Ramah, Gedaliah is appointed over the land and the scattered Judeans gather to him at Mizpah, and Johanan warns him that Ishmael has been sent to kill him.',
+    clock='Dated only by the events: after the fall of Jerusalem, in the months of Gedaliah&rsquo;s governorship.')
+
+
+# --- Jeremiah 41 ---
+
+CHAPTER_ART["jer41"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is the aftermath of Jerusalem’s fall, a bereaved remnant at Mizpah. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es la secuela de la ca&iacute;da de Jerusal&eacute;n, un resto en duelo en Mizpa. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer41"] = dict(era='monarchy',
+    when='In the seventh month Ishmael son of Nethaniah kills Gedaliah and the men with him at Mizpah, slaughters eighty pilgrims into a cistern, takes the remnant captive toward Ammon, and is caught by Johanan at Gibeon; Johanan&rsquo;s people stop near Bethlehem on the way to Egypt.',
+    clock='Dated only by the events: the seventh month, after Gedaliah&rsquo;s appointment, the year not stated.')
+
+
+# --- Jeremiah 42 ---
+
+CHAPTER_ART["jer42"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is Jeremiah asked for a word and giving it. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es Jerem&iacute;as al que se pide una palabra y que la da. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer42"] = dict(era='monarchy',
+    when='The commanders, Johanan and the people ask Jeremiah for a word from Jehovah and swear to listen; after ten days he tells them to stay in the land and not to go to Egypt, and says that they have led their souls astray.',
+    clock='Dated only by the events: after the killing of Gedaliah, with the remnant near Bethlehem; the ten days are the only measure given.')
+
+
+# --- Jeremiah 43 ---
+
+CHAPTER_ART["jer43"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is Jeremiah carried to Egypt against his word. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es Jerem&iacute;as llevado a Egipto contra su palabra. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer43"] = dict(era='monarchy',
+    when='Johanan and the proud men call Jeremiah&rsquo;s word a lie and take the remnant, the king&rsquo;s daughters, Jeremiah and Baruch into Egypt as far as Tahpanhes, where Jeremiah hides great stones at Pharaoh&rsquo;s door and says that Nebuchadrezzar will set his throne over them.',
+    clock='Dated only by the events: after the ten days of the previous chapter, at Tahpanhes in Egypt.')
+
+
+# --- Jeremiah 44 ---
+
+CHAPTER_ART["jer44"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is Jeremiah's last word to the people carried to Egypt. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es la &uacute;ltima palabra de Jerem&iacute;as al pueblo llevado a Egipto. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer44"] = dict(era='monarchy',
+    when='Jehovah reminds the Judeans in Egypt of Jerusalem&rsquo;s ruin; the men and women say they will keep burning incense to the queen of the heavens; Jeremiah gives the sign of Pharaoh Hophra.',
+    clock='Dated only by the events: after the arrival at Tahpanhes, among the Judeans in Egypt.')
+
+
+# --- Jeremiah 45 ---
+
+CHAPTER_ART["jer45"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is a word to Jeremiah's scribe. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es una palabra al escriba de Jerem&iacute;as. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer45"] = dict(era='monarchy',
+    when='In the fourth year of Jehoiakim, when Baruch wrote the words from the mouth of Jeremiah, Jehovah answers Baruch&rsquo;s sigh and tells him not to seek great things for himself.',
+    clock='Dated by its own verse to the fourth year of Jehoiakim, though it stands after the events of the previous chapter.')
+
+
+# --- Jeremiah 46 ---
+
+CHAPTER_ART["jer46"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter opens the words to the nations and is spoken by the prophet. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo abre las palabras a las naciones y lo dice el profeta. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer46"] = dict(era='monarchy',
+    when='Jehovah&rsquo;s word concerning Egypt: Pharaoh Necho&rsquo;s army struck at Carchemish, Egypt rising like the Nile, and Nebuchadrezzar coming against the land; and the word to Jacob, do not fear.',
+    clock='Dated by verse 2 to the fourth year of Jehoiakim, with a second word on Nebuchadrezzar&rsquo;s coming against Egypt.')
+_dict155_en('marbeq', old='Jeremiah 46:21 is not yet on these pages, and Amos 6:4 is (now on these pages).', new='<a href="jeremiah-46.html#v46-21">Jeremiah 46:21</a> and Amos 6:4 are (now on these pages).')
+_dict155_en('marbeq', old='(Jeremiah 46:21)', new='(<a href="jeremiah-46.html#v46-21">Jeremiah 46:21</a>)')
+_dict155_es('marbeq', old='Jeremías 46:21 todavía no está en estas páginas, y Amós 6:4 sí (ya en estas páginas).', new='<a href="jeremiah-46.es.html#v46-21">Jeremías 46:21</a> y Amós 6:4 ya están en estas páginas.')
+_dict155_es('marbeq', old='(Jeremías 46:21)', new='(<a href="jeremiah-46.es.html#v46-21">Jeremías 46:21</a>)')
+_dict155_en('shaanan', old='Isaiah 37:29, Jeremiah 46:27 and 48:11 (none of these three yet on these pages)', new='Isaiah 37:29 and Jeremiah 48:11 (neither yet on these pages), <a href="jeremiah-46.html#v46-27">Jeremiah 46:27</a> (now on these pages)')
+_dict155_es('shaanan', old='Isaías 37:29, Jeremías 46:27 y 48:11 (ninguno de estos tres todavía en estas páginas)', new='Isaías 37:29 y Jeremías 48:11 (ninguno de los dos todavía en estas páginas), <a href="jeremiah-46.es.html#v46-27">Jeremías 46:27</a> (ya en estas páginas)')
+
+
+# --- Jeremiah 47 ---
+
+CHAPTER_ART["jer47"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is a short word of Jeremiah against the Philistines. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es una breve palabra de Jerem&iacute;as contra los filisteos. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer47"] = dict(era='monarchy',
+    when='Waters rise out of the north against the Philistines; baldness comes upon Gaza and Ashkelon is silenced; and the sword of Jehovah is given its charge against Ashkelon and the shore of the sea.',
+    clock='Dated only by verse 1: before Pharaoh struck Gaza.')
+_dict155_en('helel', old='Jeremiah 47:2, not yet on these pages, and', new='<a href="jeremiah-47.html#v47-2">Jeremiah 47:2</a>, now on these pages, and')
+_dict155_es('helel', old='Jeremías 47:2, todavía no en estas páginas, y', new='<a href="jeremiah-47.es.html#v47-2">Jeremías 47:2</a>, ya en estas páginas, y')
+
+
+# --- Jeremiah 48 ---
+
+CHAPTER_ART["jer48"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is the longest word of Jeremiah against a nation, and the picture shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es la palabra m&aacute;s larga de Jerem&iacute;as contra una naci&oacute;n, y la imagen muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer48"] = dict(era='monarchy',
+    when='The word against Moab: the cities of the plateau fall, Moab is tilted out of his vessel, Chemosh goes into exile, and the fortunes of Moab are to be restored in the latter days.',
+    clock='Undated in the chapter.')
+
+def _ency48(slug, old_en, new_en, old_es, new_es):
+    for _e in ENCYCLOPEDIA:
+        if _e['slug'] == slug: _e['desc'] = _one15(_e['desc'], old_en, new_en)
+    _n, _s = ENCYCLOPEDIA_ES[slug]
+    ENCYCLOPEDIA_ES[slug] = (_n, _one15(_s, old_es, new_es))
+def _j48(v, es=False, t=None):
+    return '<a href="jeremiah-48%s.html#v48-%d">%s</a>' % ('.es' if es else '', v, t or ('Jeremías 48:%d' % v if es else 'Jeremiah 48:%d' % v))
+_ency48('jahaz', 'Jeremiah 48:34, not yet). &#9888; The ninth', _j48(34) + ', now on these pages). &#9888; The ninth',
+        'Jeremías 48:34, todavía no). &#9888; La estela', _j48(34, True) + ', ya en estas páginas). &#9888; La estela')
+_ency48('beth-nimrah', 'Jeremiah 48:34, not yet) &mdash; a stretch', _j48(34) + ', now on these pages) &mdash; a stretch',
+        'Jeremías 48:34, todavía no) &mdash;un tramo', _j48(34, True) + ', ya en estas páginas) &mdash;un tramo')
+_ency48('kir-hareseth', 'Jeremiah 48:31, 36, not yet). It is usually', _j48(31, False, 'Jeremiah 48:31, 36') + ', now on these pages). It is usually',
+        'Jeremías 48:31, 36, todavía no). Suele', _j48(31, True, 'Jeremías 48:31, 36') + ', ya en estas páginas). Suele')
+_ency48('sibmah', 'Jeremiah 48:32, not yet) &mdash; a vineyard', _j48(32) + ', now on these pages) &mdash; a vineyard',
+        'Jeremías 48:32, todavía no) &mdash;un viñedo', _j48(32, True) + ', ya en estas páginas) &mdash;un viñedo')
+_ency48('luhith', 'Jeremiah 48:5, not yet on these pages). Its site', _j48(5) + ', now on these pages). Its site',
+        'Jerem&iacute;as 48:5, todav&iacute;a no en estas p&aacute;ginas). No se sabe', _j48(5, True, 'Jerem&iacute;as 48:5') + ', ya en estas p&aacute;ginas). No se sabe')
+_ency48('nimrim', 'Jeremiah 48:34, not yet on these pages). Some place', _j48(34) + ', now on these pages). Some place',
+        'Jerem&iacute;as 48:34, todav&iacute;a no en estas p&aacute;ginas). Unos las', _j48(34, True, 'Jerem&iacute;as 48:34') + ', ya en estas p&aacute;ginas). Unos las')
+_ency48('mephaath', 'Moab (Jeremiah 48:21, not yet on these pages).', 'Moab (' + _j48(21) + ', now on these pages).',
+        'Moab (Jeremías 48:21, todavía no en estas páginas).', 'Moab (' + _j48(21, True) + ', ya en estas páginas).')
+_ency48('kiriathaim', 'Jeremiah 48:1, not yet on these pages), Ezekiel groups', _j48(1) + ', now on these pages), Ezekiel groups',
+        'Jeremías 48:1, todavía no en estas páginas), Ezequiel la agrupa', _j48(1, True) + ', ya en estas páginas), Ezequiel la agrupa')
+_ency48('beth-baal-meon', '(Jeremiah 48:23, not yet on these pages); the ninth', '(' + _j48(23) + ', now on these pages); the ninth',
+        '(Jeremías 48:23, todavía no en estas páginas); se informa', '(' + _j48(23, True) + ', ya en estas páginas); se informa')
+_dict155_en('shemarim', old='Jeremiah 48:11 (not yet on these pages)', new=_j48(11) + ' (now on these pages)')
+_dict155_es('shemarim', old='Jerem&iacute;as 48:11 (todav&iacute;a no en estas p&aacute;ginas)', new=_j48(11, True, 'Jerem&iacute;as 48:11') + ' (ya en estas p&aacute;ginas)')
+_dict155_en('madmenah', old='Jeremiah 48:2 names a Moabite town <em>Madmen</em> (not yet on these pages)', new=_j48(2) + ' names a Moabite town <em>Madmen</em> (now on these pages)')
+_dict155_es('madmenah', old='Jerem&iacute;as 48:2 nombra una poblaci&oacute;n moabita, <em>Madmen</em> (todav&iacute;a no en estas p&aacute;ginas)', new=_j48(2, True, 'Jerem&iacute;as 48:2') + ' nombra una poblaci&oacute;n moabita, <em>Madmen</em> (ya en estas p&aacute;ginas)')
+_dict155_en('shaanan', old='Isaiah 37:29 and Jeremiah 48:11 (neither yet on these pages),', new=_j48(11) + ' (now on these pages) and Isaiah 37:29 (not yet on these pages),')
+_dict155_es('shaanan', old='Isaías 37:29 y Jeremías 48:11 (ninguno de los dos todavía en estas páginas),', new=_j48(11, True) + ' (ya en estas páginas) e Isaías 37:29 (todavía no en estas páginas),')
+
+
+# --- Jeremiah 49 ---
+
+CHAPTER_ART["jer49"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is a series of short words of Jeremiah against five nations, and the picture shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es una serie de breves palabras de Jerem&iacute;as contra cinco naciones, y la imagen muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer49"] = dict(era='monarchy',
+    when='Words against Ammon, Edom, Damascus, Kedar and Hazor, and Elam; the last is dated to the beginning of the reign of Zedekiah.',
+    clock='Verse 34 dates the word on Elam to the beginning of the reign of Zedekiah king of Judah.')
+
+def _j49(v, es=False, t=None):
+    return '<a href="jeremiah-49%s.html#v49-%d">%s</a>' % ('.es' if es else '', v, t or ('Jeremías 49:%d' % v if es else 'Jeremiah 49:%d' % v))
+_dict155_en('mug', old='Jeremiah 49:23 (not yet on these pages)', new=_j49(23) + ' (now on these pages)')
+_dict155_es('mug', old='Jeremías 49:23 (todavía no en estas páginas)', new=_j49(23, True) + ' (ya en estas páginas)')
+_ency48('elam', 'Jeremiah 49:34-39 later devotes a whole oracle to Elam by itself, not yet on these pages.', _j49(34, False, 'Jeremiah 49:34-39') + ' later devotes a whole oracle to Elam by itself, now on these pages.',
+        'Jeremías 49:34-39 dedica más tarde un oráculo entero a Elam por sí sola, todavía no en estas páginas.', _j49(34, True, 'Jeremías 49:34-39') + ' dedica más tarde un oráculo entero a Elam por sí sola, ya en estas páginas.')
+
+
+# --- Jeremiah 50 ---
+
+CHAPTER_ART["jer50"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is a long word of Jeremiah against a city, and the picture shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es una larga palabra de Jerem&iacute;as contra una ciudad, y la imagen muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer50"] = dict(era='monarchy',
+    when='The word against Babylon: the city is taken, its gods put to shame, and Israel and Judah come weeping to seek Jehovah.',
+    clock='Undated in the chapter.')
+def _j50(v, es=False, t=None):
+    return '<a href="jeremiah-50%s.html#v50-%d">%s</a>' % ('.es' if es else '', v, t or ('Jeremías 50:%d' % v if es else 'Jeremiah 50:%d' % v))
+_dict155_en('avad', old="Jeremiah 50:6's <em>lost sheep</em> (not yet on these pages)", new=_j50(6) + "'s <em>lost sheep</em> (now on these pages)")
+_dict155_es('avad', old='Jeremías 50:6 (todavía no en estas páginas)', new=_j50(6, True) + ' (ya en estas páginas)')
+
+
+# --- Jeremiah 51 ---
+
+CHAPTER_ART["jer51"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is a long word of Jeremiah against a city and ends with his book, and the picture shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es una larga palabra de Jerem&iacute;as contra una ciudad y termina con su libro, y la imagen muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer51"] = dict(era='monarchy',
+    when='The second half of the word against Babylon; its last verses date the book Seraiah carried to Babylon to the fourth year of Zedekiah.',
+    clock='Verse 59 dates the commission to Seraiah to the fourth year of the reign of Zedekiah king of Judah.')
+def _j51(v, es=False, t=None):
+    return '<a href="jeremiah-51%s.html#v51-%d">%s</a>' % ('.es' if es else '', v, t or ('Jeremías 51:%d' % v if es else 'Jeremiah 51:%d' % v))
+
+
+# --- Jeremiah 52 ---
+
+CHAPTER_ART["jer52"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter closes the book of Jeremiah with the fall of the city he foretold, and the picture shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo cierra el libro de Jerem&iacute;as con la ca&iacute;da de la ciudad que &eacute;l anunci&oacute;, y la imagen muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer52"] = dict(era='monarchy',
+    when='The fall of Jerusalem retold at the end of the book: the siege, the breach, the burning of the house, the exiles, and Jehoiachin released in the thirty-seventh year of his exile.',
+    clock='Dated by the chapter itself: the siege from the tenth day of the tenth month of the ninth year of Zedekiah (verse 4), the burning in the fifth month of the nineteenth year of Nebuchadrezzar (verse 12), and the release of Jehoiachin in the thirty-seventh year of his exile (verse 31).')
+
+
+# --- Nehemiah 5 ---
+
+CHRON_CHAPTERS["neh5"] = dict(era="return",
+    when="Jerusalem, while the wall is going up: the poor cry out against the nobles and rulers who have taken their fields, vineyards and children for debt, and Nehemiah makes them return what they took.",
+    clock="Undated in the chapter, except that verse 14 counts Nehemiah&rsquo;s twelve years as governor from the twentieth to the thirty-second year of Artaxerxes. It stands between the work of chapter 4 and the finishing of the wall in 6:15. Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['neh5'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of Nehemiah rebuking the nobles over debt and usury, of the creditors returning fields and vineyards, and of Nehemiah shaking out his lap, in English and Dutch; the hits were scanned books and sermons about usury and no painting or print of these verses turned up. No image is recorded.")
+
+
+# --- Nehemiah 6 ---
+
+CHRON_CHAPTERS["neh6"] = dict(era="return",
+    when="Jerusalem, as the wall is finished: Sanballat and Geshem ask Nehemiah to meet them at Ono, an open letter accuses him of planning to be king, a hired prophet tries to frighten him into the temple, and the wall is completed on the twenty-fifth of Elul.",
+    clock="Dated by the chapter itself only at its end: the wall is finished on the twenty-fifth of Elul, in fifty-two days (verse 15). The book dates Nehemiah&rsquo;s arrival to the twentieth year of Artaxerxes (2:1), so the finishing falls within the same year. Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['neh6'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of Nehemiah refusing to come down to Ono, of Nehemiah and the false prophet Shemaiah in the temple, and of the finishing of the wall of Jerusalem, in English and Dutch; the hits were scanned books and sermons and no painting or print of these verses turned up. No image is recorded.")
+
+
+# --- Nehemiah 7 ---
+
+CHRON_CHAPTERS["neh7"] = dict(era="return",
+    when="Jerusalem, after the wall and the doors: Nehemiah puts Hanani and Hananiah in charge, sets the hours of the gates and the watches, and finds the register of those who came up first, with the gifts for the work and the settling of Israel in its cities.",
+    clock="Dated by the chapter itself only at its end: the seventh month is coming and the sons of Israel are in their cities (verse 73). The register belongs to the first return with Zerubbabel (verse 7), and the book does not date its writing. Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['neh7'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of the register of those who returned from Babylon, of Nehemiah appointing Hanani and Hananiah over Jerusalem, and of the gates of Jerusalem and their watchmen, in English; the hits were scanned books and periodicals and no painting or print of these verses turned up. No image is recorded.")
+def _N7(es, v, t=None):
+    return '<a href="nehemiah-7.%shtml#v7-%d">%s</a>' % ('es.' if es else '', v, t or '%s 7:%d' % ('Nehem&iacute;as' if es else 'Nehemiah', v))
+
+def _N3(es, v):
+    return '<a href="nehemiah-3.%shtml#v3-%d">%s 3:%d</a>' % ('es.' if es else '', v, 'Nehem&iacute;as' if es else 'Nehemiah', v)
+
+def _sub7(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub7('and Nehemiah 7:65 defer', _N7(False, 65) + ' (now on these pages) defer')
+_sub7('y Nehem&iacute;as 7:65 aplazan', _N7(True, 65) + ' (ya en estas p&aacute;ginas) aplazan')
+_sub7('Nehemiah 7:65 and 7:69 in the Hebrew numbering (not yet on these pages)', _N7(False, 65) + ' and ' + _N7(False, 70, '7:70') + ' (now on these pages; the second is 7:69 in the Hebrew numbering)')
+_sub7('Nehem&iacute;as 7:65 y 7:69 en la numeraci&oacute;n hebrea (todav&iacute;a no en estas p&aacute;ginas)', _N7(True, 65) + ' y ' + _N7(True, 70, '7:70') + ' (ya en estas p&aacute;ginas; el segundo es 7:69 en la numeraci&oacute;n hebrea)')
+_sub7('Nehemiah 7:69&#8211;71 in the Hebrew numbering (not yet on these pages)', _N7(False, 70, 'Nehemiah 7:70&#8211;72') + ' (now on these pages; 7:69&#8211;71 in the Hebrew numbering)')
+_sub7('Nehem&#237;as 7:69&#8211;71 en la numeraci&#243;n hebrea (todav&#237;a no en estas p&#225;ginas)', _N7(True, 70, 'Nehem&iacute;as 7:70&#8211;72') + ' (ya en estas p&aacute;ginas; 7:69&#8211;71 en la numeraci&oacute;n hebrea)')
+_sub7('Nehemiah 7:29, not yet on these pages;', _N7(False, 29) + ', now on these pages;')
+_sub7('Nehem&iacute;as 7:29, todav&iacute;a no en estas p&aacute;ginas;', _N7(True, 29) + ', ya en estas p&aacute;ginas;')
+_sub7('and Nehemiah 7:43, 9:4, 9:5,', _N7(False, 43) + ' (now on these pages), and Nehemiah 9:4, 9:5,')
+_sub7('y Nehem&iacute;as 7:43, 9:4, 9:5,', _N7(True, 43) + ' (ya en estas p&aacute;ginas), y Nehem&iacute;as 9:4, 9:5,')
+_sub7('Nehemiah 3:4, 3:21 and 7:63 (none of these yet on these pages), and ', 'not yet on these pages; ' + _N3(False, 4) + ', ' + _N3(False, 21) + ' and ' + _N7(False, 63) + ' (now on these pages); and ')
+_sub7('Nehem&iacute;as 3:4, 3:21 y 7:63 (ninguno de estos todav&iacute;a en estas p&aacute;ginas), y ', 'todav&iacute;a no en estas p&aacute;ginas; ' + _N3(True, 4) + ', ' + _N3(True, 21) + ' y ' + _N7(True, 63) + ' (ya en estas p&aacute;ginas); y ')
+
+
+
+# --- Nehemiah 9 ---
+
+CHRON_CHAPTERS["neh9"] = dict(era="return",
+    when="Jerusalem, in the seventh month: the sons of Israel gather in fasting and sackcloth, separate themselves from the foreigners, read the Law and confess, and the Levites lead a long prayer that ends in a written covenant.",
+    clock="Dated by the chapter itself to the twenty-fourth day of the month, which the book has been calling the seventh (8:2, 8:14). The book dates Nehemiah&rsquo;s arrival to the twentieth year of Artaxerxes (2:1). Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['neh9'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of the Levites on the stairs, of the great confession of Israel in Nehemiah 9, and of the people with sackcloth and earth, in English; the hits were scanned books and periodicals and no painting or print of these verses turned up. No image is recorded.")
+def _N9(es, v, t=None):
+    return '<a href="nehemiah-9.%shtml#v9-%d">%s</a>' % ('es.' if es else '', v, t or '%s 9:%d' % ('Nehem&iacute;as' if es else 'Nehemiah', v))
+
+def _sub9(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub9('Nehemiah 9:17 (not yet on these pages) calls God', _N9(False, 17) + ' (now on these pages) calls God')
+_sub9('Nehem\u00edas 9:17 (todav\u00eda no en estas p\u00e1ginas) llama a Dios', _N9(True, 17) + ' (ya en estas p&aacute;ginas) llama a Dios')
+_sub9('Nehemiah 9:11 retelling it (not yet on these pages)', _N9(False, 11) + ' retelling it (now on these pages)')
+_sub9('Nehem\u00edas 9:11 volvi\u00e9ndolo a contar (todav\u00eda no en estas p\u00e1ginas)', _N9(True, 11) + ' volvi\u00e9ndolo a contar (ya en estas p&aacute;ginas)')
+_sub9('is in Nehemiah 9:17 (not yet on these pages)', 'is in ' + _N9(False, 17) + ' (now on these pages)')
+_sub9('est\u00e1 en Nehem\u00edas 9:17 (todav\u00eda no en estas p\u00e1ginas)', 'est&aacute; en ' + _N9(True, 17) + ' (ya en estas p&aacute;ginas)')
+_sub9('and Nehemiah 9:4, 9:5, 10:9', _N9(False, 4) + ' and ' + _N9(False, 5, '9:5') + ' (now on these pages), and Nehemiah 10:9')
+_sub9('y Nehem&iacute;as 9:4, 9:5, 10:9', _N9(True, 4) + ' y ' + _N9(True, 5, '9:5') + ' (ya en estas p&aacute;ginas), y Nehem&iacute;as 10:9')
+
+
+
+# --- Nehemiah 10 ---
+
+CHRON_CHAPTERS["neh10"] = dict(era="return",
+    when="Jerusalem: the people put their seal to the covenant of the last verse of the prayer, with the names of the priests, Levites and heads, and swear to the Law, to the sabbath and seventh year, to a yearly third of a shekel, the wood offering, the firstfruits and the tithes.",
+    clock="The chapter gives no date of its own; it follows the gathering of the twenty-fourth day of the month that the book has been calling the seventh (9:1). The book dates Nehemiah&rsquo;s arrival to the twentieth year of Artaxerxes (2:1). Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['neh10'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of the people sealing the covenant in Nehemiah 10 and of the signatories, in English; the hits were scanned books and periodicals and no painting or print of these verses turned up. No image is recorded.")
+def _N10(es, v, t=None):
+    return '<a href="nehemiah-10.%shtml#v10-%d">%s</a>' % ('es.' if es else '', v, t or '%s 10:%d' % ('Nehem&iacute;as' if es else 'Nehemiah', v))
+def _N3(es, v):
+    return '<a href="nehemiah-3.%shtml#v3-%d">%s 3:%d</a>' % ('es.' if es else '', v, 'Nehem&iacute;as' if es else 'Nehemiah', v)
+
+def _sub10(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub10('and Nehemiah 10:2 in the Hebrew (not yet on these pages)', 'and ' + _N10(False, 1) + ' (10:2 in the Hebrew numbering; now on these pages)')
+_sub10('y Nehem&iacute;as 10:2 en el hebreo (todav&iacute;a no en estas p&aacute;ginas)', 'y ' + _N10(True, 1) + ' (10:2 en la numeraci&oacute;n hebrea; ya en estas p&aacute;ginas)')
+_sub10('and Nehemiah 10:9 (10:10 in the Hebrew numbering), 12:8 and 12:24 (none of these yet on these pages)', 'and ' + _N10(False, 9) + ' (10:10 in the Hebrew numbering; now on these pages), and Nehemiah 12:8 and 12:24 (neither yet on these pages)')
+_sub10('y Nehem&iacute;as 10:9 (10:10 en la numeraci&oacute;n hebrea), 12:8 y 12:24 (ninguno de estos todav&iacute;a en estas p&aacute;ginas)', 'y ' + _N10(True, 9) + ' (10:10 en la numeraci&oacute;n hebrea; ya en estas p&aacute;ginas), y Nehem&iacute;as 12:8 y 12:24 (ninguno de los dos todav&iacute;a en estas p&aacute;ginas)')
+_sub10('and Nehemiah 3:18, 3:24 and 10:9 (10:10 in the Hebrew numbering), none of these yet on these pages.', 'and ' + _N3(False, 18) + ', ' + _N3(False, 24) + ' and ' + _N10(False, 9) + ' (10:10 in the Hebrew numbering), all now on these pages.')
+_sub10('y Nehem&iacute;as 3:18, 3:24 y 10:9 (10:10 en la numeraci&oacute;n hebrea), ninguno de estos todav&iacute;a en estas p&aacute;ginas.', 'y ' + _N3(True, 18) + ', ' + _N3(True, 24) + ' y ' + _N10(True, 9) + ' (10:10 en la numeraci&oacute;n hebrea), todos ya en estas p&aacute;ginas.')
+_sub10('and then Nehemiah 10:38 and', 'and then ' + _N10(False, 37) + ' (10:38 in the Hebrew numbering) and')
+_sub10('y luego Nehem\u00edas 10:38 y', 'y luego ' + _N10(True, 37) + ' (10:38 en la numeraci\u00f3n hebrea) y')
+
+
+
+# --- Nehemiah 11 ---
+
+CHRON_CHAPTERS["neh11"] = dict(era="return",
+    when="Jerusalem and the towns of Judah and Benjamin: the princes already live in Jerusalem, the rest of the people cast lots to bring one in ten, and the heads, priests, Levites, gatekeepers and Nethinim are listed with the towns where the rest of Israel lives.",
+    clock="The chapter gives no date of its own; it follows the covenant sealed in chapter 10. The book dates Nehemiah&rsquo;s arrival to the twentieth year of Artaxerxes (2:1). Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['neh11'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of the casting of lots for Jerusalem in Nehemiah 11 and of the resettlement of Jerusalem, in English; the hits were scanned books and periodicals and no painting or print of these verses turned up. No image is recorded.")
+def _N11(es, v, t=None):
+    return '<a href="nehemiah-11.%shtml#v11-%d">%s</a>' % ('es.' if es else '', v, t or '%s 11:%d' % ('Nehem&iacute;as' if es else 'Nehemiah', v))
+
+def _sub11(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub11('lowland towns (Joshua 15:35) and among the villages resettled after the exile (Nehemiah 11:29), neither yet on these pages.', 'lowland towns (<a href="joshua-15.html#v15-35">Joshua 15:35</a>) and among the villages resettled after the exile (' + _N11(False, 29) + '), both now on these pages.')
+_sub11('ciudades de la Sefel\u00e1 de Jud\u00e1 (Josu\u00e9 15:35) y entre las aldeas repobladas despu\u00e9s del exilio (Nehem\u00edas 11:29), ninguno todav\u00eda en estas p\u00e1ginas.', 'ciudades de la Sefel\u00e1 de Jud\u00e1 (<a href="joshua-15.es.html#v15-35">Josu\u00e9 15:35</a>) y entre las aldeas repobladas despu\u00e9s del exilio (' + _N11(True, 29) + '), ambos ya en estas p\u00e1ginas.')
+_sub11('Nehemiah 11:29; both not yet on these pages)', _N11(False, 29) + ', now on these pages; 2 Chronicles 11:10 is not yet)')
+_sub11('Nehem\u00edas 11:29; los dos todav\u00eda no en estas p\u00e1ginas)', _N11(True, 29) + ', ya en estas p\u00e1ginas; 2 Cr\u00f3nicas 11:10 todav\u00eda no)')
+_sub11('resettled after the exile (Nehemiah 11:31, not yet on these pages)', 'resettled after the exile (' + _N11(False, 31) + ', now on these pages)')
+_sub11('se repuebla despu\u00e9s del exilio (Nehem\u00edas 11:31, todav\u00eda no en estas p\u00e1ginas)', 'se repuebla despu\u00e9s del exilio (' + _N11(True, 31) + ', ya en estas p\u00e1ginas)')
+_sub11('as Jekabzeel, Nehemiah 11:25 (the last two not yet on these pages)', 'as Jekabzeel, ' + _N11(False, 25) + ' (now on these pages; 1 Chronicles 11:22 is not yet)')
+_sub11('como Jecabseel, Nehem\u00edas 11:25 (los dos \u00faltimos todav\u00eda no en estas p\u00e1ginas)', 'como Jecabseel, ' + _N11(True, 25) + ' (ya en estas p\u00e1ginas; 1 Cr\u00f3nicas 11:22 todav\u00eda no)')
+_sub11('and 11:21 and 2 Chronicles 27:3 and 33:14 (those three not yet on these pages)', 'and ' + _N11(False, 21, '11:21') + ' (now on these pages) and 2 Chronicles 27:3 and 33:14 (those two not yet on these pages)')
+_sub11('y 11:21 y 2 Cr&oacute;nicas 27:3 y 33:14 (esos tres todav&iacute;a no en estas p&aacute;ginas)', 'y ' + _N11(True, 21, '11:21') + ' (ya en estas p&aacute;ginas) y 2 Cr&oacute;nicas 27:3 y 33:14 (esos dos todav&iacute;a no en estas p&aacute;ginas)')
+
+
+
+# --- Nehemiah 12 ---
+
+CHRON_CHAPTERS["neh12"] = dict(era="return",
+    when="Jerusalem: the priests and Levites who went up with Zerubbabel and Jeshua are listed, and the wall is dedicated with two companies of thanksgiving that go in opposite directions on top of it and meet in the house of God.",
+    clock="The chapter gives no date of its own; its lists run from the days of Jeshua to Jaddua. The book dates Nehemiah&rsquo;s arrival to the twentieth year of Artaxerxes (2:1). Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['neh12'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of the dedication of the wall of Jerusalem and the processions of Nehemiah 12, in English; the hits were scanned books and periodicals and no painting or print of these verses turned up. No image is recorded.")
+def _N12(es, v, t=None):
+    return '<a href="nehemiah-12.%shtml#v12-%d">%s</a>' % ('es.' if es else '', v, t or '%s 12:%d' % ('Nehem&iacute;as' if es else 'Nehemiah', v))
+
+def _sub12(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub12('it is named again at Nehemiah 12:39 (not yet on these pages)', 'it is named again at ' + _N12(False, 39) + ' (now on these pages)')
+_sub12('se nombra otra vez en Nehem&iacute;as 12:39 (todav&iacute;a no en estas p&aacute;ginas)', 'se nombra otra vez en ' + _N12(True, 39) + ' (ya en estas p&aacute;ginas)')
+_sub12('a procession passes it at Nehemiah 12:39 (not yet on these pages)', 'a procession passes it at ' + _N12(False, 39) + ' (now on these pages)')
+_sub12('una procesi&oacute;n pasa junto a ella en Nehem&iacute;as 12:39 (todav&iacute;a no en estas p&aacute;ginas)', 'una procesi&oacute;n pasa junto a ella en ' + _N12(True, 39) + ' (ya en estas p&aacute;ginas)')
+_sub12('a procession goes toward it at Nehemiah 12:31 (not yet on these pages)', 'a procession goes toward it at ' + _N12(False, 31) + ' (now on these pages)')
+_sub12('una procesi&oacute;n va hacia ella en Nehem&iacute;as 12:31 (todav&iacute;a no en estas p&aacute;ginas)', 'una procesi&oacute;n va hacia ella en ' + _N12(True, 31) + ' (ya en estas p&aacute;ginas)')
+_sub12('a procession passes it at Nehemiah 12:37 (not yet on these pages)', 'a procession passes it at ' + _N12(False, 37) + ' (now on these pages)')
+_sub12('una procesi&oacute;n pasa junto a ella en Nehem&iacute;as 12:37 (todav&iacute;a no en estas p&aacute;ginas)', 'una procesi&oacute;n pasa junto a ella en ' + _N12(True, 37) + ' (ya en estas p&aacute;ginas)')
+_sub12('a procession ends at it in Nehemiah 12:37 (not yet on these pages)', 'a procession ends at it in ' + _N12(False, 37) + ' (now on these pages)')
+_sub12('una procesi&oacute;n termina en ella en Nehem&iacute;as 12:37 (todav&iacute;a no en estas p&aacute;ginas)', 'una procesi&oacute;n termina en ella en ' + _N12(True, 37) + ' (ya en estas p&aacute;ginas)')
+_sub12('and Nehemiah 12:8 and 12:24 (neither yet on these pages)', 'and ' + _N12(False, 8) + ' and ' + _N12(False, 24, '12:24') + ' (now on these pages)')
+_sub12('y Nehem&iacute;as 12:8 y 12:24 (ninguno de los dos todav&iacute;a en estas p&aacute;ginas)', 'y ' + _N12(True, 8) + ' y ' + _N12(True, 24, '12:24') + ' (ya en estas p&aacute;ginas)')
+_sub12('a priestly family that returned from exile (Nehemiah 12:4, 16)', 'a priestly family that returned from exile (' + _N12(False, 4) + ' and ' + _N12(False, 16, '12:16') + ')')
+_sub12('que volvi\u00f3 del exilio (Nehem\u00edas 12:4, 16, todav\u00eda no en estas p\u00e1ginas)', 'que volvi\u00f3 del exilio (' + _N12(True, 4) + ' y ' + _N12(True, 16, '12:16') + ', ya en estas p\u00e1ginas)')
+
+
+# --- Nehemiah 13 ---
+
+CHRON_CHAPTERS["neh13"] = dict(era="return",
+    when="Jerusalem: Nehemiah, back from the king, finds Tobiah in a chamber of the house of God, the Levites&rsquo; portions unpaid, trading on the sabbath, and marriages to women of Ashdod, Ammon and Moab.",
+    clock="The chapter dates itself to the thirty-second year of Artaxerxes (verse 6), twelve years after the twentieth year in which Nehemiah first came (5:14); the chapter says that he returned to Jerusalem after some time away. Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['neh13'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of Nehemiah driving Tobiah out of the chamber and of the sabbath trading of Nehemiah 13, in English; the hits were scanned books and periodicals and no painting or print of these verses turned up. No image is recorded.")
+def _N13(es, v, t=None):
+    return '<a href="nehemiah-13.%shtml#v13-%d">%s</a>' % ('es.' if es else '', v, t or '%s 13:%d' % ('Nehem&iacute;as' if es else 'Nehemiah', v))
+
+def _sub13(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub13('(13:28, not yet on these pages)', '(' + _N13(False, 28, '13:28') + ', now on these pages)')
+_sub13('(13:28, todav&iacute;a no en estas p&aacute;ginas)', '(' + _N13(True, 28, '13:28') + ', ya en estas p&aacute;ginas)')
+_sub13('(Nehemiah 13:4&ndash;7), and as the grandfather of a man who became son-in-law to Sanballat (13:28); none of that is yet on these pages', '(' + _N13(False, 4, 'Nehemiah 13:4&ndash;7') + '), and as the grandfather of a man who became son-in-law to Sanballat (' + _N13(False, 28, '13:28') + '); all of that is now on these pages')
+_sub13('(Nehem&iacute;as 13:4&ndash;7), y como el abuelo de un hombre que lleg&oacute; a ser yerno de Sanbalat (13:28); nada de eso est&aacute; todav&iacute;a en estas p&aacute;ginas', '(' + _N13(True, 4, 'Nehem&iacute;as 13:4&ndash;7') + '), y como el abuelo de un hombre que lleg&oacute; a ser yerno de Sanbalat (' + _N13(True, 28, '13:28') + '); todo eso est&aacute; ya en estas p&aacute;ginas')
+
+
+# --- Esther 8 ---
+
+CHRON_CHAPTERS["est8"] = dict(era='return',
+    when="Shushan the citadel: Haman&rsquo;s house is given to Esther and the ring to Mordecai, a second decree is written in the king&rsquo;s name and sent by runners to a hundred and twenty-seven provinces, and Mordecai goes out in royal apparel.",
+    clock="The second decree is written on the twenty-third of Sivan, the third month, ten days over two months after the first was written on the thirteenth of the first month (Esther 3:12); the day set for the Jews is the thirteenth of Adar, the twelfth month. The king is named Ahasuerus; dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['est8'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of Esther before Ahasuerus with the golden scepter, Mordecai receiving the ring, and Mordecai in royal apparel, in English; the hits were scanned books and periodicals and no painting or print of these verses turned up. No image is recorded.")
+def _E8(es, v, t=None):
+    return '<a href="esther-8.%shtml#v8-%d">%s</a>' % ('es.' if es else '', v, t or '%s 8:%d' % ('Ester' if es else 'Esther', v))
+
+def _sub8(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub8('(Esther 8:10, 14, not yet on these pages;', '(' + _E8(False, 10, 'Esther 8:10') + ', ' + _E8(False, 14, '14') + ', now on these pages;')
+_sub8('(Ester 8:10, 14, todav\u00eda no en estas p\u00e1ginas;', '(' + _E8(True, 10, 'Ester 8:10') + ', ' + _E8(True, 14, '14') + ', ya en estas p\u00e1ginas;')
+_sub8('and Esther 8:13 (not yet on these pages)', 'and ' + _E8(False, 13) + ' (now on these pages)')
+_sub8('y Ester 8:13 (todav\u00eda no en estas p\u00e1ginas)', 'y ' + _E8(True, 13) + ' (ya en estas p\u00e1ginas)')
+
+
+# --- Esther 9 ---
+
+CHRON_CHAPTERS["est9"] = dict(era='return',
+    when="Shushan the citadel and the king&rsquo;s provinces: on the thirteenth of Adar the Jews gather and strike those who hated them, a second day is granted in Shushan, the days of rest are fixed, and Mordecai and Esther write to establish the days of Purim.",
+    clock="The day is the thirteenth of Adar, the twelfth month, with rest on the fourteenth in the provinces and on the fifteenth in Shushan; the second letter of Purim is written afterward. The king is named Ahasuerus; dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['est9'] = ("A Wikimedia Commons search on 2026-12-22 for paintings and prints of the Jews of Shushan, of Esther and Mordecai writing the Purim letter, and of the ten sons of Haman returned an error and could not be completed; no image is recorded.")
+def _E9(es, v, t=None):
+    return '<a href="esther-9.%shtml#v9-%d">%s</a>' % ('es.' if es else '', v, t or '%s 9:%d' % ('Ester' if es else 'Esther', v))
+
+def _sub9(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub9('there and Esther 9:24 (not yet on these pages)', 'there and ' + _E9(False, 24) + ' (now on these pages)')
+_sub9('and Esther 9:10 (not yet on these pages)', 'and ' + _E9(False, 10) + ' (now on these pages)')
+_sub9('ese y Ester 9:24 (todav\u00eda no en estas p\u00e1ginas)', 'ese y ' + _E9(True, 24) + ' (ya en estas p\u00e1ginas)')
+_sub9('y Ester 9:10 (todav\u00eda no en estas p\u00e1ginas)', 'y ' + _E9(True, 10) + ' (ya en estas p\u00e1ginas)')
+
+
+# --- Esther 10 ---
+
+CHRON_CHAPTERS["est10"] = dict(era='return',
+    when="The king&rsquo;s empire, from the land to the isles of the sea: Ahasuerus lays a tribute, and the book closes on Mordecai the Jew, second to the king, great among the Jews and seeking the good of his people.",
+    clock="The chapter has no date of its own; it follows the second letter of Purim and looks back over the reign. The king is named Ahasuerus; dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['est10'] = ("A Wikimedia Commons search was not repeated for this three-verse chapter after the 2026-12-22 searches for Esther 8 and 9 returned only scanned books and an error; no image is recorded.")
+
+
+# --- 2 Kings 13 ---
+
+CHAPTER_ART["2kgs13"] = [dict(
+    file="allston-elisha-bones-revive.jpg",
+    title="The Dead Man Restored to Life by Touching the Bones of the Prophet Elisha", title_es="El hombre muerto devuelto a la vida al tocar los huesos del profeta Eliseo",
+    artist="Washington Allston", artist_es="Washington Allston", year="1811&ndash;1813", year_es="1811&ndash;1813",
+    location="Pennsylvania Academy of the Fine Arts, Philadelphia (oil on canvas, about 396 by 310 cm)", location_es="Academia de Bellas Artes de Pensilvania, Filadelfia (óleo sobre lienzo, unos 396 por 310 cm)",
+    alt="A dark oil painting. At the bottom, a man in a white shroud, his head still bound in cloth, rises on one arm in the mouth of a grave while two bare-chested men work with ropes at its edge. Above them an armored soldier and a bare-chested man recoil to the left, and a woman clutches a child to the right, with a crowd of onlookers in the shadows behind.",
+    alt_es="Una pintura al óleo oscura. Abajo, un hombre con una mortaja blanca, la cabeza todavía envuelta en tela, se incorpora apoyado en un brazo en la boca de una tumba mientras dos hombres con el torso desnudo trabajan con cuerdas en el borde. Arriba, un soldado con armadura y un hombre con el torso desnudo retroceden a la izquierda, y una mujer abraza a un niño a la derecha, con una multitud de espectadores en la sombra detrás.",
+    note="Verse 21. The painting is the American Washington Allston’s, begun in 1811 and finished in 1813, and it stages the scene with a crowd of women, a child and soldiers that the Hebrew does not have: the verse has only the burial party, the band of raiders, the grave, the touching of the bones and the man on his feet. It shows the painter’s idea of the moment of revival and not anything the verse describes.",
+    note_es="Versículo 21. La pintura es del estadounidense Washington Allston, comenzada en 1811 y terminada en 1813, y pone en escena un grupo de mujeres, un niño y soldados que el hebreo no tiene: el versículo solo tiene al grupo del entierro, la banda de merodeadores, el sepulcro, el tocar de los huesos y al hombre de pie. Muestra la idea que el pintor tenía del momento de la vuelta a la vida y no algo que describa el versículo.",
+    license="Public domain",
+    source_url="https://commons.wikimedia.org/wiki/File:%27The_Dead_Man_Restored_to_Life_by_Touching_the_Bones_of_the_Prophet_Elisha%27_by_Washington_Allston.JPG",
+)]
+CHRON_CHAPTERS["2kgs13"] = dict(era='monarchy',
+    when='Jehoahaz son of Jehu reigns seventeen years in Samaria under Hazael and Ben-hadad of Aram, his son Jehoash reigns sixteen years, Elisha dies after the arrows, a man thrown into his grave comes to life, and Jehoash strikes Ben-hadad three times and takes back the cities.',
+    clock='Jehoahaz begins in the twenty-third year of Joash of Judah and Jehoash in his thirty-seventh, so Jehoahaz&rsquo;s seventeen years run to the thirty-ninth year or so of Joash of Judah by the book&rsquo;s own figures; no year is given for Elisha&rsquo;s death except that it falls in the reign of Jehoash.')
+
+
+# --- 2 Kings 14 ---
+
+def _sub14(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+_sub14('(2 Kings 14:11&ndash;13), and the Philistines take it in the days of Ahaz (2 Chronicles 28:18; both not yet on these pages)', '(<a href="2-kings-14.html#v14-11">2 Kings 14:11&ndash;13</a>, now on these pages), and the Philistines take it in the days of Ahaz (2 Chronicles 28:18, not yet on these pages)')
+_sub14('(2 Reyes 14:11&ndash;13), y los filisteos la toman en los d\u00edas de Acaz (2 Cr\u00f3nicas 28:18; los dos todav\u00eda no en estas p\u00e1ginas)', '(<a href="2-kings-14.es.html#v14-11">2 Reyes 14:11&ndash;13</a>, ya en estas p\u00e1ginas), y los filisteos la toman en los d\u00edas de Acaz (2 Cr\u00f3nicas 28:18, todav\u00eda no en estas p\u00e1ginas)')
+_sub14('2 Reyes 14:25 (todav\u00eda no en estas p\u00e1ginas) nombra a Jon\u00e1s hijo de Amitay', '<a href="2-kings-14.es.html#v14-25">2 Reyes 14:25</a> (ya en estas p\u00e1ginas) nombra a Jon\u00e1s hijo de Amitay')
+CHRON_CHAPTERS["2kgs14"] = dict(era='monarchy',
+    when='Amaziah of Judah reigns twenty-nine years, strikes Edom, is beaten by Jehoash of Israel at Beth-shemesh and killed at Lachish; Jeroboam son of Joash reigns forty-one years in Samaria and brings back Israel&rsquo;s border by the word of Jonah son of Amittai.',
+    clock='Amaziah begins in the second year of Joash of Israel and Jeroboam in the fifteenth year of Amaziah; Amaziah lives fifteen years after Jehoash of Israel dies. These are the chapter&rsquo;s own figures and are not reconciled here with dates in years BC.')
+ART_SKIPPED['2kgs14'] = ("A Wikimedia Commons search on 2026-12-22 for Amaziah, Jehoash and the thistle and cedar found only Rijksmuseum portrait prints of the kings of Judah and no picture of a scene from this chapter; no image is recorded.")
+
+
+# --- 2 Kings 15 ---
+
+def _sub15(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+def _a(es, v, t):
+    return '<a href="2-kings-15.%shtml#v15-%d">%s</a>' % ('es.' if es else '', v, t)
+_sub15('2 Kings 15 (not yet on these pages)', _a(False, 1, '2 Kings 15') + ' (now on these pages)')
+_sub15('2 Reyes 15 (todav\u00eda no en estas p\u00e1ginas)', _a(True, 1, '2 Reyes 15') + ' (ya en estas p\u00e1ginas)')
+_sub15('2 Kings 15:29 (not yet on these pages)', _a(False, 29, '2 Kings 15:29') + ' (now on these pages)')
+_sub15('2 Kings 15:29, not yet on these pages', _a(False, 29, '2 Kings 15:29') + ', now on these pages')
+_sub15('2 Reyes 15:29, todav\u00eda no en estas p\u00e1ginas', _a(True, 29, '2 Reyes 15:29') + ', ya en estas p\u00e1ginas')
+_sub15('2 Reyes 15:29 (todav\u00eda no en estas p\u00e1ginas)', _a(True, 29, '2 Reyes 15:29') + ' (ya en estas p\u00e1ginas)')
+_sub15('2 Kings 15:15, not yet on these pages', _a(False, 15, '2 Kings 15:15') + ', now on these pages')
+_sub15('2 Reyes 15:15, todav\u00eda no en estas p\u00e1ginas', _a(True, 15, '2 Reyes 15:15') + ', ya en estas p\u00e1ginas')
+CHRON_CHAPTERS["2kgs15"] = dict(era='monarchy',
+    when='Azariah (Uzziah) reigns fifty-two years in Judah and is struck with leprosy; six kings of Israel follow one another, four by conspiracy; Menahem pays Pul a thousand talents; Tiglath-pileser takes the north of Israel into exile; and Jotham begins and reigns sixteen years in Judah.',
+    clock='Azariah begins in the twenty-seventh year of Jeroboam of Israel; Zechariah reigns in his thirty-eighth year, Menahem in his thirty-ninth, Pekahiah in his fiftieth and Pekah in his fifty-second; Jotham begins in the second year of Pekah. These are the chapter&rsquo;s own figures and are not reconciled here with dates in years BC.')
+ART_SKIPPED['2kgs15'] = ("No art was searched for on 2026-12-22 beyond the Rijksmuseum portrait prints of the kings of Judah found for 2 Kings 14, which show no scene from this chapter; no image is recorded.")
+
+
+# --- 2 Kings 16 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+def _sub16(olds, new):
+    if not sum(_hits(o, new) for o in olds): raise SystemExit('LIB MISS ' + olds[0][:70])
+def _a(es, v, t):
+    return '<a href="2-kings-16.%shtml#v16-%d">%s</a>' % ('es.' if es else '', v, t)
+_sub16(['2 Kings 16 (not yet on these pages)'], _a(False, 1, '2 Kings 16') + ' (now on these pages)')
+_sub16(['2 Reyes 16 (todav\u00eda no en estas p\u00e1ginas)'], _a(True, 1, '2 Reyes 16') + ' (ya en estas p\u00e1ginas)')
+_sub16(['2 Kings 16:7\u20138, not yet on these pages', '2 Kings 16:7&ndash;8, not yet on these pages'], _a(False, 7, '2 Kings 16:7\u20138') + ', now on these pages')
+_sub16(['2 Reyes 16:7\u20138, todav\u00eda no en estas p\u00e1ginas', '2 Reyes 16:7&ndash;8, todav\u00eda no en estas p\u00e1ginas', '2 Reyes 16:7&ndash;8, todav&iacute;a no en estas p&aacute;ginas'], _a(True, 7, '2 Reyes 16:7\u20138') + ', ya en estas p\u00e1ginas')
+_sub16(['2 Kings 16:10\u201316, not yet on these pages', '2 Kings 16:10&ndash;16, not yet on these pages'], _a(False, 10, '2 Kings 16:10\u201316') + ', now on these pages')
+_sub16(['2 Reyes 16:10\u201316, todav\u00eda no en estas p\u00e1ginas', '2 Reyes 16:10&ndash;16, todav\u00eda no en estas p\u00e1ginas', '2 Reyes 16:10&ndash;16, todav&iacute;a no en estas p&aacute;ginas'], _a(True, 10, '2 Reyes 16:10\u201316') + ', ya en estas p\u00e1ginas')
+_sub16(['2 Kings 16:6, not yet on these pages'], _a(False, 6, '2 Kings 16:6') + ', now on these pages')
+_sub16(['2 Reyes 16:6, todav\u00eda no en estas p\u00e1ginas'], _a(True, 6, '2 Reyes 16:6') + ', ya en estas p\u00e1ginas')
+CHRON_CHAPTERS["2kgs16"] = dict(era='monarchy',
+    when='Ahaz of Judah reigns sixteen years; Rezin of Aram and Pekah of Israel besiege Jerusalem; Ahaz sends the silver and gold of the house of Jehovah to Tiglath-pileser, who takes Damascus and kills Rezin; and Ahaz copies a Damascus altar in Jerusalem.',
+    clock='Ahaz begins in the seventeenth year of Pekah of Israel and reigns sixteen years; Hezekiah his son follows. These are the chapter&rsquo;s own figures and are not reconciled here with dates in years BC.')
+ART_SKIPPED['2kgs16'] = ("No art was searched for on 2026-12-22 for this chapter beyond the prints noted for 2 Kings 14; no image of the altar of Damascus or of Ahaz was looked for, and none is recorded.")
+
+
+# --- Jeremiah 16 ---
+
+CHAPTER_ART["jer16"] = [dict(CHAPTER_ART["jer23"][0],
+    note="Chosen because the chapter is Jeremiah&rsquo;s word to Jerusalem. It shows the prophet, not the fishers and hunters.",
+    note_es="Elegido porque el cap&iacute;tulo es la palabra de Jerem&iacute;as a Jerusal&eacute;n. Muestra al profeta, no a los pescadores y cazadores.")]
+CHRON_CHAPTERS["jer16"] = dict(era='monarchy',
+    when='Jeremiah is told to take no wife and have no children, to enter no house of the funeral feast and no house of feasting, and to tell the people why; Jehovah says an oath by the exodus will be replaced by an oath by the return from the north; fishers and hunters are sent after the people; and the nations come from the ends of the earth to say their fathers inherited a lie.',
+    clock='Undated by the chapter itself; nothing inside it fixes the year, and it comes among the sayings of Jehoiakim&rsquo;s reign only by its place in the book.')
+import html.entities as _he
+def _ent(x):
+    return ''.join('&%s;' % _he.codepoint2name[ord(c)] if ord(c) > 127 and ord(c) in _he.codepoint2name else c for c in x)
+
+def _dflip(slug, es, old, new):
+    _d = DICTIONARY_ES[slug][1] if es else [x for x in DICTIONARY if x[0] == slug][0][4]
+    for _o, _n in ((old, new), (_ent(old), _ent(new))):
+        if _o in _d:
+            (_dict155_es if es else _dict155_en)(slug, old=_o, new=_n)
+            return
+    raise SystemExit('dict flip missed: %s %s' % (slug, old))
+
+def _J16(es, v, t=None):
+    return '<a href="jeremiah-16.%shtml#v16-%d">%s</a>' % ('es.' if es else '', v, t or ('Jerem&iacute;as 16:%d' % v if es else 'Jeremiah 16:%d' % v))
+
+_dflip('domen', False, 'and at Jeremiah 16:4, not yet on these pages)', 'and at ' + _J16(False, 4) + ', now on these pages)')
+_dflip('domen', True, 'y en Jeremías 16:4, todavía no en estas páginas)', 'y en ' + _J16(True, 4) + ', ya en estas páginas)')
+_dflip('marzeach', False, '(Jeremiah 16:5, not yet on these pages)', '(' + _J16(False, 5) + ', now on these pages)')
+_dflip('marzeach', True, '(Jeremías 16:5, todavía no en estas páginas)', '(' + _J16(True, 5) + ', ya en estas páginas)')
+
+for _slug, _v, _en, _es in (
+    ('marzeach', 5, '<em>bet marzeach</em>, &lsquo;the house of the funeral feast&rsquo;, the house the prophet is told not to enter', '<em>bet marzeach</em>, &laquo;la casa del banquete fúnebre&raquo;, la casa en la que se manda al profeta no entrar'),
+    ('domen', 4, '<em>domen al-pene ha&rsquo;adamah</em>, &lsquo;dung on the face of the ground&rsquo;, said of the unburied', '<em>domen al-pene ha&rsquo;adamah</em>, &laquo;estiércol sobre la faz del suelo&raquo;, dicho de los no enterrados'),
+    ('sapad', 4, '<em>lo yissafedu</em>, &lsquo;they will not be lamented&rsquo;', '<em>lo yissafedu</em>, &laquo;no serán lamentados&raquo;'),
+    ('mishteh', 8, '<em>bet mishteh</em>, &lsquo;a house of feasting&rsquo;, the second house the prophet may not enter', '<em>bet mishteh</em>, &laquo;casa de banquete&raquo;, la segunda casa en la que el profeta no puede entrar'),
+    ('chatan', 9, '<em>qol chatan veqol kallah</em>, &lsquo;the voice of the bridegroom and the voice of the bride&rsquo;, made to cease', '<em>qol chatan veqol kallah</em>, &laquo;la voz del novio y la voz de la novia&raquo;, hecha cesar'),
+    ('kallah', 9, '<em>qol kallah</em>, &lsquo;the voice of the bride&rsquo;, one of the voices Jehovah makes cease', '<em>qol kallah</em>, &laquo;la voz de la novia&raquo;, una de las voces que Jehová hace cesar'),
+    ('shalom', 5, '<em>asafti et shelomi</em>, &lsquo;I have withdrawn my peace&rsquo; from this people', '<em>asafti et shelomi</em>, &laquo;he retirado mi paz&raquo; de este pueblo'),
+    ('sherirut', 12, '<em>sherirut libbo hara</em>, &lsquo;the stubbornness of his evil heart&rsquo;', '<em>sherirut libbo hara</em>, &laquo;la terquedad de su corazón malo&raquo;'),
+    ('chen', 13, '<em>chaninah</em>, &lsquo;favor&rsquo;, which Jehovah will not give the exiles', '<em>chaninah</em>, &laquo;favor&raquo;, que Jehová no dará a los desterrados'),
+    ('maoz', 19, '<em>uma&rsquo;uzzi umenusi</em>, &lsquo;my stronghold and my refuge&rsquo;, the prayer of verse 19', '<em>uma&rsquo;uzzi umenusi</em>, &laquo;mi fortaleza y mi refugio&raquo;, la oración del versículo 19'),
+    ('hevel', 19, '<em>hevel ve&rsquo;en bam moil</em>, &lsquo;a vapor, and there is no profit in them&rsquo;', '<em>hevel ve&rsquo;en bam moil</em>, &laquo;un vapor, y no hay provecho en ellos&raquo;'),
+    ('shiqquts', 18, '<em>nevelat shiqqutseihem</em>, &lsquo;the corpse of their detestable things&rsquo;', '<em>nevelat shiqqutseihem</em>, &laquo;el cadáver de sus cosas detestables&raquo;'),
+    ('yad', 21, '<em>odi&rsquo;em et-yadi ve&rsquo;et-gevurati</em>, &lsquo;I will make them know my hand and my might&rsquo;', '<em>odi&rsquo;em et-yadi ve&rsquo;et-gevurati</em>, &laquo;les haré saber mi mano y mi poder&raquo;'),
+    ('nachalah', 18, '<em>male&rsquo;u et-nachalati</em>, &lsquo;they have filled my inheritance&rsquo; with the corpses of their idols', '<em>male&rsquo;u et-nachalati</em>, &laquo;han llenado mi heredad&raquo; con los cadáveres de sus ídolos'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _J16(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J16(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
