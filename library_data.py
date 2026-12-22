@@ -80658,3 +80658,27 @@ ART_SKIPPED["job35"] = "No picture found that illustrates Elihu's second speech 
 CHRON_CHAPTERS["job35"] = dict(era='patriarchs',
     when='Elihu argues that a person&rsquo;s sin or righteousness cannot reach God, that God does not hear an empty cry, and that Job speaks without knowledge.',
     clock='Undated. The book gives no date and names no king; this is the second of Elihu&rsquo;s speeches, before God answers Job from the storm.')
+
+
+# --- Job 36 ---
+
+def _J36(es, v, t=None):
+    return '<a href="job-36.%shtml#v36-%d">%s</a>' % ('es.' if es else '', v, t or 'Job 36:%d' % v)
+
+for _slug, _v, _en, _es in (
+    ('kopher', 18, 'a great <em>kofer</em>, &lsquo;ransom&rsquo;, cannot turn Job aside', 'un gran <em>kofer</em>, &laquo;rescate&raquo;, no puede desviar a Job'),
+    ('qadesh', 14, '<em>baqqedeshim</em>, &lsquo;among the consecrated men&rsquo;, where the godless of heart end their lives', '<em>baqqedeshim</em>, &laquo;entre los hombres consagrados&raquo;, donde terminan su vida los impíos de coraz&oacute;n'),
+    ('sukkah', 29, '<em>sukkato</em>, &lsquo;his booth&rsquo;, the place of the crashings of the cloud', '<em>sukkato</em>, &laquo;su caba&ntilde;a&raquo;, el lugar de los estruendos de la nube'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _J36(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J36(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_dict155_en('qedeshah', old='Job 36:14 is the sixth', new=_J36(False, 14, 'Job 36:14') + ' (now on these pages) is the sixth')
+_dict155_es('qedeshah', old='Job 36:14 es el sexto', new=_J36(True, 14, 'Job 36:14') + ' (ya en estas p&aacute;ginas) es el sexto')
+
+CHAPTER_ART["job36"] = [dict(CHAPTER_ART["job32"][0],
+    note="Blake&rsquo;s plate of the wrath of Elihu: the young speaker stands over the seated men. It illustrates Job 32:6, the start of his speeches, not a line of this chapter; it stands here for the speaker of these verses.",
+    note_es="La l&aacute;mina de Blake de la ira de Eli&uacute;: el joven que habla est&aacute; de pie sobre los hombres sentados. Ilustra Job 32:6, el comienzo de sus discursos, no una l&iacute;nea de este cap&iacute;tulo; est&aacute; aqu&iacute; por el que habla en estos vers&iacute;culos.")]
+CHRON_CHAPTERS["job36"] = dict(era='patriarchs',
+    when='Elihu asks for a little patience, says God is mighty and does not reject, that he opens the ear of the afflicted through their affliction, and that none is a teacher like him, whose rain is drawn from the mist.',
+    clock='Undated. The book gives no date and names no king; this chapter stands near the end of Elihu’s speeches.')
