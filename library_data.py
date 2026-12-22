@@ -81475,3 +81475,39 @@ _sub11('como Jecabseel, Nehem\u00edas 11:25 (los dos \u00faltimos todav\u00eda n
 _sub11('and 11:21 and 2 Chronicles 27:3 and 33:14 (those three not yet on these pages)', 'and ' + _N11(False, 21, '11:21') + ' (now on these pages) and 2 Chronicles 27:3 and 33:14 (those two not yet on these pages)')
 _sub11('y 11:21 y 2 Cr&oacute;nicas 27:3 y 33:14 (esos tres todav&iacute;a no en estas p&aacute;ginas)', 'y ' + _N11(True, 21, '11:21') + ' (ya en estas p&aacute;ginas) y 2 Cr&oacute;nicas 27:3 y 33:14 (esos dos todav&iacute;a no en estas p&aacute;ginas)')
 
+
+
+# --- Nehemiah 12 ---
+
+CHRON_CHAPTERS["neh12"] = dict(era="return",
+    when="Jerusalem: the priests and Levites who went up with Zerubbabel and Jeshua are listed, and the wall is dedicated with two companies of thanksgiving that go in opposite directions on top of it and meet in the house of God.",
+    clock="The chapter gives no date of its own; its lists run from the days of Jeshua to Jaddua. The book dates Nehemiah&rsquo;s arrival to the twentieth year of Artaxerxes (2:1). Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['neh12'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of the dedication of the wall of Jerusalem and the processions of Nehemiah 12, in English; the hits were scanned books and periodicals and no painting or print of these verses turned up. No image is recorded.")
+def _N12(es, v, t=None):
+    return '<a href="nehemiah-12.%shtml#v12-%d">%s</a>' % ('es.' if es else '', v, t or '%s 12:%d' % ('Nehem&iacute;as' if es else 'Nehemiah', v))
+
+def _sub12(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub12('it is named again at Nehemiah 12:39 (not yet on these pages)', 'it is named again at ' + _N12(False, 39) + ' (now on these pages)')
+_sub12('se nombra otra vez en Nehem&iacute;as 12:39 (todav&iacute;a no en estas p&aacute;ginas)', 'se nombra otra vez en ' + _N12(True, 39) + ' (ya en estas p&aacute;ginas)')
+_sub12('a procession passes it at Nehemiah 12:39 (not yet on these pages)', 'a procession passes it at ' + _N12(False, 39) + ' (now on these pages)')
+_sub12('una procesi&oacute;n pasa junto a ella en Nehem&iacute;as 12:39 (todav&iacute;a no en estas p&aacute;ginas)', 'una procesi&oacute;n pasa junto a ella en ' + _N12(True, 39) + ' (ya en estas p&aacute;ginas)')
+_sub12('a procession goes toward it at Nehemiah 12:31 (not yet on these pages)', 'a procession goes toward it at ' + _N12(False, 31) + ' (now on these pages)')
+_sub12('una procesi&oacute;n va hacia ella en Nehem&iacute;as 12:31 (todav&iacute;a no en estas p&aacute;ginas)', 'una procesi&oacute;n va hacia ella en ' + _N12(True, 31) + ' (ya en estas p&aacute;ginas)')
+_sub12('a procession passes it at Nehemiah 12:37 (not yet on these pages)', 'a procession passes it at ' + _N12(False, 37) + ' (now on these pages)')
+_sub12('una procesi&oacute;n pasa junto a ella en Nehem&iacute;as 12:37 (todav&iacute;a no en estas p&aacute;ginas)', 'una procesi&oacute;n pasa junto a ella en ' + _N12(True, 37) + ' (ya en estas p&aacute;ginas)')
+_sub12('a procession ends at it in Nehemiah 12:37 (not yet on these pages)', 'a procession ends at it in ' + _N12(False, 37) + ' (now on these pages)')
+_sub12('una procesi&oacute;n termina en ella en Nehem&iacute;as 12:37 (todav&iacute;a no en estas p&aacute;ginas)', 'una procesi&oacute;n termina en ella en ' + _N12(True, 37) + ' (ya en estas p&aacute;ginas)')
+_sub12('and Nehemiah 12:8 and 12:24 (neither yet on these pages)', 'and ' + _N12(False, 8) + ' and ' + _N12(False, 24, '12:24') + ' (now on these pages)')
+_sub12('y Nehem&iacute;as 12:8 y 12:24 (ninguno de los dos todav&iacute;a en estas p&aacute;ginas)', 'y ' + _N12(True, 8) + ' y ' + _N12(True, 24, '12:24') + ' (ya en estas p&aacute;ginas)')
+_sub12('a priestly family that returned from exile (Nehemiah 12:4, 16)', 'a priestly family that returned from exile (' + _N12(False, 4) + ' and ' + _N12(False, 16, '12:16') + ')')
+_sub12('que volvi\u00f3 del exilio (Nehem\u00edas 12:4, 16, todav\u00eda no en estas p\u00e1ginas)', 'que volvi\u00f3 del exilio (' + _N12(True, 4) + ' y ' + _N12(True, 16, '12:16') + ', ya en estas p\u00e1ginas)')
