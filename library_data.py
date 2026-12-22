@@ -80720,3 +80720,36 @@ CHAPTER_ART["job37"] = [dict(
 CHRON_CHAPTERS["job37"] = dict(era='patriarchs',
     when='Elihu ends his speech. He trembles at the thunder, names snow, ice, storm and cloud as the work of God, tells Job to stand still and consider, asks what can be said to God in the dark, and closes on Shaddai, whom he has not found and whose justice does not afflict.',
     clock='Undated. The book gives no date and names no king; the speech ends just before Jehovah answers Job out of the storm.')
+
+
+# --- Jeremiah 3 ---
+
+CHAPTER_ART["jer3"] = [dict(CHAPTER_ART["2kgs22"][0],
+    note="Chosen for verse 6, &lsquo;in the days of Josiah the king&rsquo;. It shows Josiah&rsquo;s officers before the prophetess Huldah, the same reign; it does not show a scene from this chapter.",
+    note_es="Elegido para el vers&iacute;culo 6, &laquo;en los d&iacute;as del rey Jos&iacute;as&raquo;. Muestra a los oficiales de Jos&iacute;as ante la profetisa Hulda, el mismo reinado; no muestra una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer3"] = dict(era='monarchy',
+    when='In the days of Josiah the king, Jehovah asks Jeremiah whether he has seen what faithless Israel did, and sends him toward the north with a call to return; a word on the law of the divorced wife, the certificate of severance, shepherds after his heart, the ark no longer remembered, and the sons who say Here we are.',
+    clock='Verse 6 dates the word to the reign of Josiah; Jeremiah 1:2 puts the call in his thirteenth year. Dates in years BC come from sources outside the Bible that are not checked here.')
+import html.entities as _he
+def _ent(x):
+    return ''.join('&%s;' % _he.codepoint2name[ord(c)] if ord(c) > 127 and ord(c) in _he.codepoint2name else c for c in x)
+
+def _dflip(slug, es, old, new):
+    _d = DICTIONARY_ES[slug][1] if es else [x for x in DICTIONARY if x[0] == slug][0][4]
+    for _o, _n in ((old, new), (_ent(old), _ent(new))):
+        if _o in _d:
+            (_dict155_es if es else _dict155_en)(slug, old=_o, new=_n)
+            return
+    raise SystemExit('dict flip missed: %s %s' % (slug, old))
+
+def _JR(es, v, t=None):
+    return '<a href="jeremiah-3.%shtml#v3-%d">%s</a>' % ('es.' if es else '', v, t or ('Jerem&iacute;as 3:%d' % v if es else 'Jeremiah 3:%d' % v))
+
+_dflip('alluf', False, 'Jeremiah 3:4, not yet on these pages', _JR(False, 4) + ', now on these pages')
+_dflip('alluf', True, 'Jeremías 3:4, todavía no en estas páginas', _JR(True, 4) + ', ya en estas páginas')
+_dflip('malqosh', False, 'Jeremiah 3:3 and 5:24 — not yet on these pages —', _JR(False, 3) + ' (now on these pages) and Jeremiah 5:24 (not yet) —')
+_dflip('malqosh', True, 'Jeremías 3:3 y 5:24 —todavía no en estas páginas—', _JR(True, 3) + ' (ya en estas páginas) y Jeremías 5:24 (todavía no) —')
+_dflip('zenut', False, 'Jeremiah 3:2, 9 and Hosea 4:11, 6:10, none yet on these pages;', _JR(False, 2) + ' and ' + _JR(False, 9, '9') + ', now on these pages, and Hosea 4:11 (not yet on these pages) and <a href="hosea-6.html#v6-10">6:10</a> (now on these pages);')
+_dflip('zenut', True, 'Jeremías 3:2, 9 y Oseas 4:11, 6:10, ninguno todavía en estas páginas;', _JR(True, 2) + ' y ' + _JR(True, 9, '9') + ', ya en estas páginas, y Oseas 4:11 (todavía no en estas páginas) y <a href="hosea-6.es.html#v6-10">6:10</a> (ya en estas páginas);')
+_dflip('shagal', False, 'Jeremiah 3:2 (not yet)', _JR(False, 2) + ' (now on these pages)')
+_dflip('shagal', True, 'Jeremías 3:2 (todavía no)', _JR(True, 2) + ' (ya en estas páginas)')
