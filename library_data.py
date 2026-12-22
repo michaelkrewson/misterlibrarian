@@ -80935,3 +80935,36 @@ CHAPTER_ART["jer11"] = [dict(
 CHRON_CHAPTERS["jer11"] = dict(era='exile',
     when='A covenant is read aloud in the cities of Judah, and Jeremiah answers its curse with Amen. Jehovah finds a conspiracy among the people, brings the words of the covenant on those who did not hear, and bars the prophet from praying for them. The olive tree he named is set on fire, and the men of Anathoth plot to kill the prophet.',
     clock='The chapter gives no date and does not say which covenant it means; the same phrase, the words of this covenant, stands at 2 Kings 23:3 (not yet on these pages). The destruction of the city lies ahead.')
+
+# --- Job 39 ---
+
+def _J39(es, v, t=None):
+    return '<a href="job-39.%shtml#v39-%d">%s</a>' % ('es.' if es else '', v, t or 'Job 39:%d' % v)
+
+for _slug, _v, _en, _es in (
+    ('yael', 1, '<em>ya&rsquo;alei-sela</em>, &lsquo;wild goats of the rock&rsquo;, the first of the animals God asks about', '<em>ya&rsquo;alei-sela</em>, &laquo;cabras monteses de la pe&ntilde;a&raquo;, la primera de los animales por los que Dios pregunta'),
+    ('ayyalah', 1, '<em>chollel ayyalot</em>, &lsquo;the calving of the hinds&rsquo;', '<em>chollel ayyalot</em>, &laquo;el parto de las ciervas&raquo;'),
+    ('chul', 1, '<em>chollel ayyalot</em>, the hinds&rsquo; labor, in the same root as the writhing of Psalm 29:9', '<em>chollel ayyalot</em>, el parto de las ciervas, en la misma ra&iacute;z que el retorcerse del Salmo 29:9'),
+    ('pere', 5, '<em>pere chofshi</em>, &lsquo;the wild donkey free&rsquo;, set loose and given the desert plain for a house', '<em>pere chofshi</em>, &laquo;el asno salvaje libre&raquo;, puesto en libertad y con la llanura des&eacute;rtica por casa'),
+    ('aravah', 6, '<em>aravah beito</em>, &lsquo;the desert plain his house&rsquo;, the wild donkey&rsquo;s home', '<em>aravah beito</em>, &laquo;la llanura des&eacute;rtica su casa&raquo;, el hogar del asno salvaje'),
+    ('reem', 9, '<em>hayoveh re&rsquo;em avdekha</em>, &lsquo;is the wild ox willing to serve you?&rsquo;, where the KJV prints &lsquo;unicorn&rsquo;', '<em>hayoveh re&rsquo;em avdekha</em>, &laquo;&iquest;querr&aacute; el toro salvaje servirte?&raquo;, donde la KJV imprime &laquo;unicornio&raquo;'),
+    ('yaanah', 13, '<em>kenaf-renanim ne&rsquo;elasah</em>, the ostrich&rsquo;s wing, and verses 14&ndash;17 on her eggs and her young', '<em>kenaf-renanim ne&rsquo;elasah</em>, el ala de la avestruz, y los vers&iacute;culos 14&ndash;17 sobre sus huevos y sus crías'),
+    ('chasidah', 13, '<em>chasidah</em>, &lsquo;the stork&rsquo;, against which the ostrich&rsquo;s feathers are weighed', '<em>chasidah</em>, &laquo;la cig&uuml;e&ntilde;a&raquo;, con la que se comparan las plumas de la avestruz'),
+    ('binah', 17, '<em>lo-chalaq lah babinah</em>, &lsquo;has not given her a share in understanding&rsquo;, said of the ostrich', '<em>lo-chalaq lah babinah</em>, &laquo;no le dio parte en la inteligencia&raquo;, dicho de la avestruz'),
+    ('sus', 19, '<em>hatitten lassus gevurah</em>, &lsquo;do you give the horse its might?&rsquo;, the war horse of verses 19&ndash;25', '<em>hatitten lassus gevurah</em>, &laquo;&iquest;das t&uacute; al caballo su poder&iacute;o?&raquo;, el caballo de guerra de los vers&iacute;culos 19&ndash;25'),
+    ('arbeh', 20, '<em>ka&rsquo;arbeh</em>, &lsquo;like a locust&rsquo;, the leap of the war horse', '<em>ka&rsquo;arbeh</em>, &laquo;como la langosta&raquo;, el salto del caballo de guerra'),
+    ('shofar', 25, '<em>bedei shofar</em>, &lsquo;at each blast of the horn&rsquo;, to which the war horse says Aha', '<em>bedei shofar</em>, &laquo;cada vez que suena el cuerno&raquo;, al que el caballo de guerra dice &iexcl;Aj&aacute;!'),
+    ('nesher', 27, '<em>yarim qinno</em>, &lsquo;raises its nest&rsquo;, the eagle that lives on the tooth of the rock', '<em>yarim qinno</em>, &laquo;levanta su nido&raquo;, el &aacute;guila que vive en el diente de la pe&ntilde;a'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _J39(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J39(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_dict155_en('yael', old='(Job 39:1, not yet on these pages)', new='(<a href="job-39.html#v39-1">Job 39:1</a>, now on these pages)')
+_dict155_es('yael', old='(Job 39:1, todav\u00eda no en estas p\u00e1ginas)', new='(<a href="job-39.es.html#v39-1">Job 39:1</a>, ya en estas p\u00e1ginas)')
+_dict155_en('yaanah', old='Job 39:13&ndash;17 (not yet on these pages)', new='<a href="job-39.html#v39-13">Job 39:13&ndash;17</a> (now on these pages)')
+_dict155_es('yaanah', old='Job 39:13&ndash;17 (todav\u00eda no en estas p\u00e1ginas)', new='<a href="job-39.es.html#v39-13">Job 39:13&ndash;17</a> (ya en estas p\u00e1ginas)')
+
+ART_SKIPPED["job39"] = "Blake's Job plates do not draw the animals of this chapter, and no other picture was chosen for it."
+CHRON_CHAPTERS["job39"] = dict(era='patriarchs',
+    when='Jehovah goes on answering Job out of the storm with questions about the animals: do you know when the wild goats and hinds give birth, who set the wild donkey free, will the wild ox serve you or bring home your seed, why does the ostrich leave her eggs and yet outrun the horse, who gave the horse its strength, and does the hawk or the eagle fly by your understanding.',
+    clock='Undated. The book gives no date and names no king; this is the second half of the first speech from the storm, and Job answers in the next chapter.')
