@@ -8,7 +8,7 @@ import functools
 @functools.lru_cache(None)
 def verse(b,cv): return norm(vv.verse(b,cv) or 'MISSING')
 n=0
-for f in sorted(glob.glob('b5_g*_build.py')):
+for f in sorted(glob.glob('b*_g*_build.py')):
     s=open(f).read(); pos=0
     for m in re.finditer(r'«mt:([^»]+)»',s):
         seg=s[pos:m.start()]; pos=m.end(); n+=1

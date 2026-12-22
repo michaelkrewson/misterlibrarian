@@ -1,10 +1,10 @@
 import re,glob
 out=0
-for f in sorted(glob.glob('b5_g*_build.py')):
+for f in sorted(glob.glob('b*_g*_build.py')):
     txt=open(f).read()
     for blk in re.split(r'\n(?=# [a-z]+\n)',txt)[1:]:
         s=blk.split('\n')[0][2:].strip()
-        body=blk.split('body=f"""',1)[1].split('## Every')[0]
+        body=blk.split("body=f",1)[1][3:].split('## Every')[0]
         md=open(s+'.md').read().split('## Every verse')[1]
         have=set()
         for m in re.finditer(r'^- \*\*\[?([^\]*]+?)\]?(?:\([^)]*\))?\*\* \((\d+)\): (.*)$',md,re.M):
