@@ -81949,3 +81949,55 @@ for _slug, _v, _en, _es in (
 ):
     _dict155_en(_slug, add=' &#11088; ' + _K20(False, _v) + ' (now on these pages): ' + _en + '.')
     _dict155_es(_slug, add=' &#11088; ' + _K20(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- Hosea 2 ---
+
+import re as _re
+def _H2(es, v, t=None):
+    return '<a href="hosea-2.%shtml#v2-%d">%s</a>' % ('es.' if es else '', v, t or ('Oseas 2:%d' % v if es else 'Hosea 2:%d' % v))
+
+_RX = [
+ (_re.compile(r'(Hosea 2(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(Hosea 2(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(Oseas 2(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(Oseas 2(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fix2(s):
+    s = s.replace('(Hosea is not yet on these pages)', '(Hosea 2 is now on these pages)')
+    s = _re.sub(r'\(Oseas todav(?:í|&iacute;|&#237;)a no est(?:á|&aacute;|&#225;) en estas p(?:á|&aacute;|&#225;)ginas\)', '(Oseas 2 ya est&aacute; en estas p&aacute;ginas)', s)
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _H2(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if 'Hosea 2' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fix2(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if 'Oseas 2' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fix2(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if 'Hosea 2' in _e.get('desc', ''):
+        _e['desc'] = _fix2(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if 'Oseas 2' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fix2(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['hos2'] = ("No art was searched for on 2026-12-22 for this chapter beyond the prints noted for Hosea 11; no image of the valley of Achor or of the wilderness courtship was looked for, and none is recorded.")
+CHRON_CHAPTERS["hos2"] = dict(era='monarchy',
+    when='The children of the prophet are told to plead with their mother: she is disowned, her road is hedged, her grain and wine are taken back, and she is allured into the wilderness, where the Valley of Achor becomes a door of hope, she calls God &lsquo;my husband&rsquo;, and she is betrothed for ever.',
+    clock='Undated by the chapter itself; the book opens with the kings of Judah and Jeroboam of Israel (Hosea 1:1), and nothing inside this chapter fixes the year.')
+for _slug, _v, _en, _es in (
+    ('aras', 19, '<em>ve&rsquo;erastikh li le&rsquo;olam</em>, &lsquo;and I will betroth you to me for ever&rsquo;, said three times', '<em>ve&rsquo;erastikh li le&rsquo;olam</em>, &laquo;y te desposar&eacute; conmigo para siempre&raquo;, dicho tres veces'),
+    ('akhar', 15, '<em>emeq akhor lefetach tiqvah</em>, &lsquo;the Valley of Achor for a door of hope&rsquo;', '<em>emeq akhor lefetach tiqvah</em>, &laquo;el valle de Acor por puerta de esperanza&raquo;'),
+    ('tiqvah', 15, '<em>petach tiqvah</em>, &lsquo;a door of hope&rsquo;, the name of the valley turned', '<em>petach tiqvah</em>, &laquo;puerta de esperanza&raquo;, el nombre del valle vuelto'),
+    ('zenunim', 4, '<em>benei zenunim</em>, &lsquo;children of harlotries&rsquo;, said of the mother&rsquo;s sons', '<em>benei zenunim</em>, &laquo;hijos de prostituciones&raquo;, dicho de los hijos de la madre'),
+    ('ahav', 5, '<em>acharei me&rsquo;ahavai</em>, &lsquo;after my lovers&rsquo;, the cry of the woman', '<em>acharei me&rsquo;ahavai</em>, &laquo;tras mis amantes&raquo;, el grito de la mujer'),
+    ('baal', 16, '<em>ba&rsquo;li</em>, &lsquo;my Baal&rsquo;, the word of ownership she is no longer to say', '<em>ba&rsquo;li</em>, &laquo;mi Baal&raquo;, la palabra de propiedad que ya no ha de decir'),
+    ('anah', 21, '<em>e&rsquo;eneh et-hashshamayim</em>, &lsquo;I will answer the heavens&rsquo;, the chain of answers', '<em>e&rsquo;eneh et-hashshamayim</em>, &laquo;responder&eacute; a los cielos&raquo;, la cadena de respuestas'),
+    ('dagan', 8, '<em>haddagan vehattirosh vehayyitshar</em>, &lsquo;the grain and the new wine and the oil&rsquo;', '<em>haddagan vehattirosh vehayyitshar</em>, &laquo;el grano y el vino nuevo y el aceite&raquo;'),
+    ('tirosh', 8, '<em>hattirosh</em>, &lsquo;the new wine&rsquo;, in the triad that Jehovah says he gave', '<em>hattirosh</em>, &laquo;el vino nuevo&raquo;, en la tr&iacute;ada que Jehov&aacute; dice haber dado'),
+    ('rachamim', 23, '<em>ve&rsquo;richamti et-lo ruchamah</em>, &lsquo;and I will have compassion on Lo-ruhamah&rsquo;', '<em>ve&rsquo;richamti et-lo ruchamah</em>, &laquo;y tendr&eacute; compasi&oacute;n de Lo-ruham&aacute;&raquo;'),
+    ('ammi', 23, '<em>ammi attah</em>, &lsquo;you are my people&rsquo;, said to Lo-ammi', '<em>ammi attah</em>, &laquo;pueblo m&iacute;o eres t&uacute;&raquo;, dicho a Lo-ammi'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _H2(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _H2(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
