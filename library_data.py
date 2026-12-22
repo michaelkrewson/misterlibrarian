@@ -56989,10 +56989,10 @@ DICTIONARY_ES["qereach"] = ("qereaj",
     'CALVO. La ley lo resuelve: «está calvo &mdash;está puro» (<a href="leviticus-13.es.html#v13-40">Levítico 13:40</a>, ya en estas páginas). ⭐ Es la burla de Betel, «¡Sube, calvo!» (<a href="2-kings-2.es.html#v2-23">2 Reyes 2:23</a>, ya en estas páginas), lanzada al heredero de «un hombre poseedor de pelo» (<a href="2-kings-1.es.html#v8">2 Reyes 1:8</a>, ya en estas páginas).')
 
 DICTIONARY.append(("dov", "dov", "דֹּב", "dov",
-    'A BEAR. David fought one for his sheep (<a href="1-samuel-17.html#v17-34">1 Samuel 17:34</a>, now on these pages). ⭐ The bear of the proverbs is &lsquo;bereaved&rsquo; (<a href="2-samuel-17.html#v17-8">2 Samuel 17:8</a>, now on these pages; <a href="proverbs-17.html#v17-12">Proverbs 17:12</a>, now on these pages; Hosea 13:8, not yet). At <a href="2-kings-2.html#v2-24">2 Kings 2:24</a> (now on these pages) there are two, and the feminine numeral makes them she-bears.',
+    'A BEAR. David fought one for his sheep (<a href="1-samuel-17.html#v17-34">1 Samuel 17:34</a>, now on these pages). ⭐ The bear of the proverbs is &lsquo;bereaved&rsquo; (<a href="2-samuel-17.html#v17-8">2 Samuel 17:8</a>, now on these pages; <a href="proverbs-17.html#v17-12">Proverbs 17:12</a>, now on these pages; <a href="hosea-13.html#v13-8">Hosea 13:8</a>, now on these pages). At <a href="2-kings-2.html#v2-24">2 Kings 2:24</a> (now on these pages) there are two, and the feminine numeral makes them she-bears.',
     ("2 Kings", 2, 24)))
 DICTIONARY_ES["dov"] = ("dov",
-    'UN OSO. David peleó con uno por sus ovejas (<a href="1-samuel-17.es.html#v17-34">1 Samuel 17:34</a>, ya en estas páginas). ⭐ La osa de los proverbios es la «privada de sus crías» (<a href="2-samuel-17.es.html#v17-8">2 Samuel 17:8</a>, ya en estas páginas; <a href="proverbs-17.es.html#v17-12">Proverbios 17:12</a>, ya en estas páginas; Oseas 13:8, todavía no). En <a href="2-kings-2.es.html#v2-24">2 Reyes 2:24</a> (ya en estas páginas) son dos, y el numeral femenino las hace osas.')
+    'UN OSO. David peleó con uno por sus ovejas (<a href="1-samuel-17.es.html#v17-34">1 Samuel 17:34</a>, ya en estas páginas). ⭐ La osa de los proverbios es la «privada de sus crías» (<a href="2-samuel-17.es.html#v17-8">2 Samuel 17:8</a>, ya en estas páginas; <a href="proverbs-17.es.html#v17-12">Proverbios 17:12</a>, ya en estas páginas; <a href="hosea-13.es.html#v13-8">Oseas 13:8</a>, ya en estas p&aacute;ginas). En <a href="2-kings-2.es.html#v2-24">2 Reyes 2:24</a> (ya en estas páginas) son dos, y el numeral femenino las hace osas.')
 
 DICTIONARY.append(("shakal", "shakal", "שָׁכַל", "shakal",
     'TO LOSE CHILDREN, to be bereaved; in the intensive, to bereave, to miscarry. Rebekah fears it, &lsquo;Why should I be bereaved of you both in one day?&rsquo; (<a href="genesis-27.html#v27-45">Genesis 27:45</a>, now on these pages), and the law promises against it (<a href="exodus-23.html#v23-26">Exodus 23:26</a>, now on these pages). ⭐ The land at Jericho &lsquo;bereaves&rsquo; until Elisha&rsquo;s salt (<a href="2-kings-2.html#v2-19">2 Kings 2:19</a>, <a href="2-kings-2.html#v2-21">21</a>, now on these pages). The shelf divides between miscarriage and barren ground.',
@@ -82289,3 +82289,61 @@ CHRON_CHAPTERS["hos12"] = dict(era='monarchy',
     when='Ephraim feeds on wind and makes a covenant with Assyria while oil goes to Egypt; Jehovah has a lawsuit with Judah and Jacob; the story of Jacob; a call to return; the merchant, the rich man, tents again and the prophets; Gilead, Gilgal and the bitter provocation.',
     clock='Undated in the chapter. The book&rsquo;s heading (Hosea 1:1) dates Hosea by four kings of Judah and by Jeroboam II of Israel, and this chapter names no king, so it cannot be placed more narrowly than the book&rsquo;s span; verse 1 names Assyria and Egypt, which the chapter&rsquo;s Hebrew gives no year for. Dates in years BC come from sources outside the Bible that are not checked here.')
 ART_SKIPPED['hos12'] = ("No art was searched for on 2026-12-22 for this chapter; no image of Jacob, the angel or the scales was looked for, and none is recorded.")
+
+
+# --- Hosea 13 ---
+
+import re as _re
+def _H13(es, v, t=None):
+    return '<a href="hosea-13.%shtml#v13-%d">%s</a>' % ('es.' if es else '', v, t or ('Oseas 13:%d' % v if es else 'Hosea 13:%d' % v))
+
+_RX = [
+ (_re.compile(r'(Hosea 13(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(Hosea 13(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(Hosea 13(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(Oseas 13(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(Oseas 13(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(Oseas 13(?::(\d+))?(?:(?:–|&ndash;)\d+)?), todav(?:í|&iacute;|&#237;)a no en estas p(?:á|&aacute;|&#225;)ginas;'), True, '%s, ya en estas p&aacute;ginas;'),
+]
+def _fix13(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _H13(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if 'Hosea 13' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fix13(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if 'Oseas 13' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fix13(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if 'Hosea 13' in _e.get('desc', ''):
+        _e['desc'] = _fix13(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if 'Oseas 13' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fix13(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['hos13'] = ("No art was searched for on 2026-12-22 for this chapter; no image of the lion, the bear or the east wind was looked for, and none is recorded.")
+CHRON_CHAPTERS["hos13"] = dict(era='monarchy',
+    when='Ephraim exalted and dead through Baal; the molten image and the kissed calves; Jehovah as lion, leopard, bear and lioness; the king given in anger; the child who will not come out; Death and Sheol addressed; the east wind; Samaria bears her guilt.',
+    clock='Undated by the chapter itself; the book opens with the kings of Judah and Jeroboam of Israel (Hosea 1:1), and nothing inside this chapter fixes the year.')
+for _slug, _v, _en, _es in (
+    ('ashem', 1, '<em>vaye&rsquo;sham baBa&rsquo;al</em>, &lsquo;but he became guilty through Baal&rsquo;, and again at the chapter&rsquo;s end', '<em>vaye&rsquo;sham baBa&rsquo;al</em>, &laquo;pero se hizo culpable por Baal&raquo;, y otra vez al final del cap&iacute;tulo'),
+    ('egel', 2, '<em>&rsquo;agalim yishaqun</em>, &lsquo;let them kiss calves&rsquo;', '<em>&rsquo;agalim yishaqun</em>, &laquo;besan becerros&raquo;'),
+    ('goren', 3, '<em>kemots yese&rsquo;ar miggoren</em>, &lsquo;like chaff whirled from a threshing floor&rsquo;', '<em>kemots yese&rsquo;ar miggoren</em>, &laquo;como paja que la tormenta arrebata de la era&raquo;'),
+    ('ashan', 3, '<em>ukh&rsquo;ashan me&rsquo;arubbah</em>, &lsquo;and like smoke from a window&rsquo;', '<em>ukh&rsquo;ashan me&rsquo;arubbah</em>, &laquo;y como humo de una ventana&raquo;'),
+    ('yada', 5, '<em>ani yeda&rsquo;tikha bammidbar</em>, &lsquo;I knew you in the wilderness&rsquo;', '<em>ani yeda&rsquo;tikha bammidbar</em>, &laquo;yo te conoc&iacute; en el desierto&raquo;'),
+    ('shakach', 6, '<em>al ken shekhechuni</em>, &lsquo;therefore they forgot me&rsquo;', '<em>al ken shekhechuni</em>, &laquo;por eso se olvidaron de m&iacute;&raquo;'),
+    ('shachal', 7, '<em>kemo shachal</em>, &lsquo;like a lion&rsquo;, said of Jehovah', '<em>kemo shachal</em>, &laquo;como un le&oacute;n&raquo;, dicho de Jehov&aacute;'),
+    ('dov', 8, '<em>kedov shakkul</em>, &lsquo;like a bereaved bear&rsquo;', '<em>kedov shakkul</em>, &laquo;como una osa privada de sus cachorros&raquo;'),
+    ('lavi', 8, '<em>kelavi</em>, &lsquo;like a lioness&rsquo;', '<em>kelavi</em>, &laquo;como una leona&raquo;'),
+    ('melekh', 10, '<em>ehi malkekha efo</em>, &lsquo;where now is your king&rsquo;', '<em>ehi malkekha efo</em>, &laquo;&iquest;d&oacute;nde est&aacute; ahora tu rey?&raquo;'),
+    ('avon', 12, '<em>tsarur avon Efrayim</em>, &lsquo;the iniquity of Ephraim is bound up&rsquo;', '<em>tsarur avon Efrayim</em>, &laquo;atada est&aacute; la iniquidad de Efra&iacute;n&raquo;'),
+    ('padah', 14, '<em>miyyad she&rsquo;ol efdem</em>, &lsquo;from the hand of Sheol I will ransom them&rsquo;', '<em>miyyad she&rsquo;ol efdem</em>, &laquo;de la mano del Seol los rescatar&eacute;&raquo;'),
+    ('sheol', 14, '<em>ehi qotevkha she&rsquo;ol</em>, &lsquo;where is your destruction, O Sheol&rsquo;', '<em>ehi qotevkha she&rsquo;ol</em>, &laquo;&iquest;d&oacute;nde est&aacute; tu destrucci&oacute;n, oh Seol?&raquo;'),
+    ('qetev', 14, '<em>qotevkha</em>, &lsquo;your destruction&rsquo;, said to Sheol', '<em>qotevkha</em>, &laquo;tu destrucci&oacute;n&raquo;, dicho al Seol'),
+    ('dever', 14, '<em>devareikha</em>, &lsquo;your plagues&rsquo;, said to Death', '<em>devareikha</em>, &laquo;tus plagas&raquo;, dicho a la Muerte'),
+    ('nicham', 14, '<em>nocham yissater me&rsquo;einai</em>, &lsquo;compassion is hidden from my eyes&rsquo;', '<em>nocham yissater me&rsquo;einai</em>, &laquo;la compasi&oacute;n est&aacute; oculta de mis ojos&raquo;'),
+    ('pere', 15, '<em>yafri</em>, &lsquo;he is fruitful&rsquo;, the name-pun on Ephraim', '<em>yafri</em>, &laquo;es fruct&iacute;fero&raquo;, el juego con el nombre de Efra&iacute;n'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _H13(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _H13(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
