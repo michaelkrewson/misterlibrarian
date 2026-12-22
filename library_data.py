@@ -81121,3 +81121,13 @@ CHAPTER_ART["jer37"] = [dict(CHAPTER_ART["jer1"][0],
 CHRON_CHAPTERS["jer37"] = dict(era='monarchy',
     when='Zedekiah sends to ask for a prayer while the Chaldean army withdraws from Jerusalem before Pharaoh&rsquo;s army; Jeremiah is seized at the Benjamin Gate, beaten and confined, questioned in secret by the king, and held in the courtyard of the guard.',
     clock='Dated only by the events: the reign of Zedekiah and the lifting of the siege when Pharaoh&rsquo;s army came out of Egypt (verses 1, 5, 11).')
+
+
+# --- Jeremiah 38 ---
+
+CHAPTER_ART["jer38"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is Jeremiah in the cistern and in the courtyard of the guard. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es Jerem&iacute;as en la cisterna y en el patio de la guardia. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer38"] = dict(era='monarchy',
+    when='The princes have Jeremiah thrown into a cistern, Ebed-melech the Cushite has him lifted out with ropes, Zedekiah questions him in secret at the third entrance of the house of Jehovah, and Jeremiah stays in the courtyard of the guard until Jerusalem is taken.',
+    clock='Dated only by the events: the siege of Jerusalem in the reign of Zedekiah, with the bread in the city nearly gone (verse 9).')
