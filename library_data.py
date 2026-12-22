@@ -81161,3 +81161,13 @@ CHAPTER_ART["jer41"] = [dict(CHAPTER_ART["jer1"][0],
 CHRON_CHAPTERS["jer41"] = dict(era='monarchy',
     when='In the seventh month Ishmael son of Nethaniah kills Gedaliah and the men with him at Mizpah, slaughters eighty pilgrims into a cistern, takes the remnant captive toward Ammon, and is caught by Johanan at Gibeon; Johanan&rsquo;s people stop near Bethlehem on the way to Egypt.',
     clock='Dated only by the events: the seventh month, after Gedaliah&rsquo;s appointment, the year not stated.')
+
+
+# --- Jeremiah 42 ---
+
+CHAPTER_ART["jer42"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is Jeremiah asked for a word and giving it. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es Jerem&iacute;as al que se pide una palabra y que la da. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer42"] = dict(era='monarchy',
+    when='The commanders, Johanan and the people ask Jeremiah for a word from Jehovah and swear to listen; after ten days he tells them to stay in the land and not to go to Egypt, and says that they have led their souls astray.',
+    clock='Dated only by the events: after the killing of Gedaliah, with the remnant near Bethlehem; the ten days are the only measure given.')
