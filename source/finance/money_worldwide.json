@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 08:09 UTC",
+ "generated": "2026-12-22 15:10 UTC",
  "fx": {
   "base": "USD",
   "date": "2026-12-21",
@@ -66,18 +66,18 @@
     "m0": 3967.8,
     "m0_label": "Base money (ECB weekly statement, hand-curated)",
     "m0_date": "2026-09-04",
-    "m1": 11338.170301124439,
-    "m1_date": "2026-10",
+    "m1": null,
+    "m1_date": null,
     "m2": 16500.843889782842,
     "m2_date": "2026-10",
     "m3": 17732.466623364173,
     "m3_date": "2026-10",
     "usd_m0": 4248.316327076887,
-    "usd_m1": 12139.758558759317,
+    "usd_m1": null,
     "usd_m2": 17667.42388918578,
     "usd_m3": 18986.120135940313,
     "broad_usd": 18986.120135940313,
-    "broad_yoy_pct": 4.033554045253807,
+    "broad_yoy_pct": null,
     "volatility_pct": 5.529173844453715,
     "turnover_usd": 2774400000000.0,
     "source": "European Central Bank BSI dataset (billions of euro → USD at today's rate)"
@@ -125,28 +125,6 @@
     "broad_yoy_pct": 3.3904575664283954,
     "volatility_pct": 6.916971511796138,
     "turnover_usd": 614400000000.0
-   },
-   {
-    "area": "Brazil",
-    "flag": "🇧🇷",
-    "currency": "BRL",
-    "source": "Banco Central do Brasil SGS API — série 1788 \"Base monetária restrita\" for M0 (the Bank's own definition: moeda em circulação e as reservas bancárias, currency in circulation + bank reserves — a single ready-made series, unlike Canada/Switzerland's two-series constructions) + Meios de pagamento M1/M2/M3 (thousands of reais)",
-    "m0": 438.019276,
-    "m0_date": "2026-10-01",
-    "usd_m0": 77.17721363756496,
-    "m1": 650.72489,
-    "m1_date": "2026-09-01",
-    "usd_m1": 114.6550770857193,
-    "m2": 7779.15191,
-    "m2_date": "2026-09-01",
-    "usd_m2": 1370.6549044137078,
-    "m3": 14266.116876,
-    "m3_date": "2026-10-01",
-    "usd_m3": 2513.631728658268,
-    "broad_usd": 2513.631728658268,
-    "broad_yoy_pct": 8.686939895841505,
-    "volatility_pct": 16.297739920966915,
-    "turnover_usd": 86400000000.00002
    },
    {
     "area": "United Kingdom",
@@ -464,9 +442,9 @@
     "broad_usd": null
    }
   ],
-  "total_broad_usd_b": 124817.59323545586,
-  "n_resolved": 15,
-  "n_total": 20
+  "total_broad_usd_b": 122303.9615067976,
+  "n_resolved": 14,
+  "n_total": 19
  },
  "reserves_fx": {
   "rows": [
@@ -533,99 +511,99 @@
     "country": "United States",
     "flag": "🇺🇸",
     "tonnes": 8133,
-    "usd": 944446890079.6901
+    "usd": 948630602433.2549
    },
    {
     "country": "Germany",
     "flag": "🇩🇪",
     "tonnes": 3355,
-    "usd": 389600309383.66656
+    "usd": 391326161461.15454
    },
    {
     "country": "Italy",
     "flag": "🇮🇹",
     "tonnes": 2452,
-    "usd": 284739182893.8153
+    "usd": 286000520984.4265
    },
    {
     "country": "France",
     "flag": "🇫🇷",
     "tonnes": 2437,
-    "usd": 282997303716.24304
+    "usd": 284250925627.6702
    },
    {
     "country": "China",
     "flag": "🇨🇳",
     "tonnes": 2313,
-    "usd": 268597769181.64557
+    "usd": 269787604011.81836
    },
    {
     "country": "Russia",
     "flag": "🇷🇺",
     "tonnes": 2299,
-    "usd": 266972015282.57803
+    "usd": 268154648345.51245
    },
    {
     "country": "Switzerland",
     "flag": "🇨🇭",
     "tonnes": 1040,
-    "usd": 120770289645.01138
+    "usd": 121305278068.4354
    },
    {
     "country": "India",
     "flag": "🇮🇳",
     "tonnes": 880,
-    "usd": 102190245084.2404
+    "usd": 102642927596.36841
    },
    {
     "country": "Japan",
     "flag": "🇯🇵",
     "tonnes": 846,
-    "usd": 98241985615.07657
+    "usd": 98677178121.05417
    },
    {
     "country": "Turkey",
     "flag": "🇹🇷",
     "tonnes": 635,
-    "usd": 73739551850.55984
+    "usd": 74066203436.01584
    },
    {
     "country": "Netherlands",
     "flag": "🇳🇱",
     "tonnes": 612,
-    "usd": 71068670444.94902
+    "usd": 71383490555.65622
    },
    {
     "country": "Poland",
     "flag": "🇵🇱",
     "tonnes": 582,
-    "usd": 67584912089.80444
+    "usd": 67884299842.14365
    },
    {
     "country": "Taiwan",
     "flag": "🇹🇼",
     "tonnes": 424,
-    "usd": 49237118086.043106
+    "usd": 49455228750.97751
    },
    {
     "country": "Uzbekistan",
     "flag": "🇺🇿",
     "tonnes": 416,
-    "usd": 48308115858.00456
+    "usd": 48522111227.37416
    },
    {
     "country": "Portugal",
     "flag": "🇵🇹",
     "tonnes": 383,
-    "usd": 44475981667.34554
+    "usd": 44673001442.51034
    }
   ],
   "total_tonnes": 26807,
-  "total_usd": 3112970340878.6733,
+  "total_usd": 3126760181904.3726,
   "world_official_tonnes_estimate": 36600,
-  "price_usd_oz": 3611.89990234375,
-  "price_as_of": "2026-12-22 08:07 UTC",
-  "world_market_value_usd": 25113833355844.605,
+  "price_usd_oz": 3627.89990234375,
+  "price_as_of": "2026-12-22 15:08 UTC",
+  "world_market_value_usd": 25225082655259.79,
   "source_note": "World Gold Council, compiled from IMF International Financial Statistics reporting; most recent WGC compilation as of early 2026 (Q4 2025 / Q1 2026 reporting round, per-country update cadence varies — several countries report only quarterly or annually). Tonnages are official-sector holdings only — they exclude private and unofficial holdings entirely."
  },
  "debt_gdp": {
@@ -2003,26 +1981,26 @@
   "world_debt_usd_b": 120669.37616820235
  },
  "bitcoin": {
-  "price_usd": 44796.5390625,
-  "market_cap_usd": 901688396198.2097,
+  "price_usd": 45467.0,
+  "market_cap_usd": 915189613718.75,
   "btc_rank": 16,
-  "volatility_pct": 40.964646889159525,
-  "turnover_usd": 23793133508.11524,
-  "broad_yoy_pct": 0.8165649222840443,
+  "volatility_pct": 40.97805105115738,
+  "turnover_usd": 23284498590.841602,
+  "broad_yoy_pct": 0.8165597243978967,
   "lineup": [
    {
-    "label": "Broad money — 15 economies with live data",
-    "usd": 124817593235455.86,
-    "note": "The 15 economies on the Money Supply page with a real, current figure today — a genuine floor under the true global figure, not the whole world's money supply."
+    "label": "Broad money — 14 economies with live data",
+    "usd": 122303961506797.6,
+    "note": "The 14 economies on the Money Supply page with a real, current figure today — a genuine floor under the true global figure, not the whole world's money supply."
    },
    {
     "label": "Gold — all above-ground supply",
-    "usd": 25113833355844.605,
+    "usd": 25225082655259.79,
     "note": "Every ounce ever mined, at today's price — not just central-bank reserves, and deliberately NOT added into the money-supply bar above it."
    },
    {
     "label": "Bitcoin — total market cap",
-    "usd": 901688396198.2097,
+    "usd": 915189613718.75,
     "note": "21 million coins, fixed by consensus rule — the fixed point this whole lineup is measured against."
    }
   ]
