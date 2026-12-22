@@ -81378,3 +81378,34 @@ _sub7('y Nehem&iacute;as 7:43, 9:4, 9:5,', _N7(True, 43) + ' (ya en estas p&aacu
 _sub7('Nehemiah 3:4, 3:21 and 7:63 (none of these yet on these pages), and ', 'not yet on these pages; ' + _N3(False, 4) + ', ' + _N3(False, 21) + ' and ' + _N7(False, 63) + ' (now on these pages); and ')
 _sub7('Nehem&iacute;as 3:4, 3:21 y 7:63 (ninguno de estos todav&iacute;a en estas p&aacute;ginas), y ', 'todav&iacute;a no en estas p&aacute;ginas; ' + _N3(True, 4) + ', ' + _N3(True, 21) + ' y ' + _N7(True, 63) + ' (ya en estas p&aacute;ginas); y ')
 
+
+
+# --- Nehemiah 9 ---
+
+CHRON_CHAPTERS["neh9"] = dict(era="return",
+    when="Jerusalem, in the seventh month: the sons of Israel gather in fasting and sackcloth, separate themselves from the foreigners, read the Law and confess, and the Levites lead a long prayer that ends in a written covenant.",
+    clock="Dated by the chapter itself to the twenty-fourth day of the month, which the book has been calling the seventh (8:2, 8:14). The book dates Nehemiah&rsquo;s arrival to the twentieth year of Artaxerxes (2:1). Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['neh9'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of the Levites on the stairs, of the great confession of Israel in Nehemiah 9, and of the people with sackcloth and earth, in English; the hits were scanned books and periodicals and no painting or print of these verses turned up. No image is recorded.")
+def _N9(es, v, t=None):
+    return '<a href="nehemiah-9.%shtml#v9-%d">%s</a>' % ('es.' if es else '', v, t or '%s 9:%d' % ('Nehem&iacute;as' if es else 'Nehemiah', v))
+
+def _sub9(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+
+_sub9('Nehemiah 9:17 (not yet on these pages) calls God', _N9(False, 17) + ' (now on these pages) calls God')
+_sub9('Nehem\u00edas 9:17 (todav\u00eda no en estas p\u00e1ginas) llama a Dios', _N9(True, 17) + ' (ya en estas p&aacute;ginas) llama a Dios')
+_sub9('Nehemiah 9:11 retelling it (not yet on these pages)', _N9(False, 11) + ' retelling it (now on these pages)')
+_sub9('Nehem\u00edas 9:11 volvi\u00e9ndolo a contar (todav\u00eda no en estas p\u00e1ginas)', _N9(True, 11) + ' volvi\u00e9ndolo a contar (ya en estas p&aacute;ginas)')
+_sub9('is in Nehemiah 9:17 (not yet on these pages)', 'is in ' + _N9(False, 17) + ' (now on these pages)')
+_sub9('est\u00e1 en Nehem\u00edas 9:17 (todav\u00eda no en estas p\u00e1ginas)', 'est&aacute; en ' + _N9(True, 17) + ' (ya en estas p&aacute;ginas)')
+_sub9('and Nehemiah 9:4, 9:5, 10:9', _N9(False, 4) + ' and ' + _N9(False, 5, '9:5') + ' (now on these pages), and Nehemiah 10:9')
+_sub9('y Nehem&iacute;as 9:4, 9:5, 10:9', _N9(True, 4) + ' y ' + _N9(True, 5, '9:5') + ' (ya en estas p&aacute;ginas), y Nehem&iacute;as 10:9')
+
