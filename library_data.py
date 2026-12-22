@@ -81637,3 +81637,31 @@ CHRON_CHAPTERS["2kgs14"] = dict(era='monarchy',
     when='Amaziah of Judah reigns twenty-nine years, strikes Edom, is beaten by Jehoash of Israel at Beth-shemesh and killed at Lachish; Jeroboam son of Joash reigns forty-one years in Samaria and brings back Israel&rsquo;s border by the word of Jonah son of Amittai.',
     clock='Amaziah begins in the second year of Joash of Israel and Jeroboam in the fifteenth year of Amaziah; Amaziah lives fifteen years after Jehoash of Israel dies. These are the chapter&rsquo;s own figures and are not reconciled here with dates in years BC.')
 ART_SKIPPED['2kgs14'] = ("A Wikimedia Commons search on 2026-12-22 for Amaziah, Jehoash and the thistle and cedar found only Rijksmuseum portrait prints of the kings of Judah and no picture of a scene from this chapter; no image is recorded.")
+
+
+# --- 2 Kings 15 ---
+
+def _sub15(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    if not hit: raise SystemExit('LIB MISS ' + old[:70])
+def _a(es, v, t):
+    return '<a href="2-kings-15.%shtml#v15-%d">%s</a>' % ('es.' if es else '', v, t)
+_sub15('2 Kings 15 (not yet on these pages)', _a(False, 1, '2 Kings 15') + ' (now on these pages)')
+_sub15('2 Reyes 15 (todav\u00eda no en estas p\u00e1ginas)', _a(True, 1, '2 Reyes 15') + ' (ya en estas p\u00e1ginas)')
+_sub15('2 Kings 15:29 (not yet on these pages)', _a(False, 29, '2 Kings 15:29') + ' (now on these pages)')
+_sub15('2 Kings 15:29, not yet on these pages', _a(False, 29, '2 Kings 15:29') + ', now on these pages')
+_sub15('2 Reyes 15:29, todav\u00eda no en estas p\u00e1ginas', _a(True, 29, '2 Reyes 15:29') + ', ya en estas p\u00e1ginas')
+_sub15('2 Reyes 15:29 (todav\u00eda no en estas p\u00e1ginas)', _a(True, 29, '2 Reyes 15:29') + ' (ya en estas p\u00e1ginas)')
+_sub15('2 Kings 15:15, not yet on these pages', _a(False, 15, '2 Kings 15:15') + ', now on these pages')
+_sub15('2 Reyes 15:15, todav\u00eda no en estas p\u00e1ginas', _a(True, 15, '2 Reyes 15:15') + ', ya en estas p\u00e1ginas')
+CHRON_CHAPTERS["2kgs15"] = dict(era='monarchy',
+    when='Azariah (Uzziah) reigns fifty-two years in Judah and is struck with leprosy; six kings of Israel follow one another, four by conspiracy; Menahem pays Pul a thousand talents; Tiglath-pileser takes the north of Israel into exile; and Jotham begins and reigns sixteen years in Judah.',
+    clock='Azariah begins in the twenty-seventh year of Jeroboam of Israel; Zechariah reigns in his thirty-eighth year, Menahem in his thirty-ninth, Pekahiah in his fiftieth and Pekah in his fifty-second; Jotham begins in the second year of Pekah. These are the chapter&rsquo;s own figures and are not reconciled here with dates in years BC.')
+ART_SKIPPED['2kgs15'] = ("No art was searched for on 2026-12-22 beyond the Rijksmuseum portrait prints of the kings of Judah found for 2 Kings 14, which show no scene from this chapter; no image is recorded.")
