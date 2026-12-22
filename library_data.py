@@ -81324,3 +81324,11 @@ CHAPTER_ART["jer52"] = [dict(CHAPTER_ART["jer1"][0],
 CHRON_CHAPTERS["jer52"] = dict(era='monarchy',
     when='The fall of Jerusalem retold at the end of the book: the siege, the breach, the burning of the house, the exiles, and Jehoiachin released in the thirty-seventh year of his exile.',
     clock='Dated by the chapter itself: the siege from the tenth day of the tenth month of the ninth year of Zedekiah (verse 4), the burning in the fifth month of the nineteenth year of Nebuchadrezzar (verse 12), and the release of Jehoiachin in the thirty-seventh year of his exile (verse 31).')
+
+
+# --- Nehemiah 5 ---
+
+CHRON_CHAPTERS["neh5"] = dict(era="return",
+    when="Jerusalem, while the wall is going up: the poor cry out against the nobles and rulers who have taken their fields, vineyards and children for debt, and Nehemiah makes them return what they took.",
+    clock="Undated in the chapter, except that verse 14 counts Nehemiah&rsquo;s twelve years as governor from the twentieth to the thirty-second year of Artaxerxes. It stands between the work of chapter 4 and the finishing of the wall in 6:15. Dates in years BC come from sources outside the Bible that are not checked here.")
+ART_SKIPPED['neh5'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of Nehemiah rebuking the nobles over debt and usury, of the creditors returning fields and vineyards, and of Nehemiah shaking out his lap, in English and Dutch; the hits were scanned books and sermons about usury and no painting or print of these verses turned up. No image is recorded.")
