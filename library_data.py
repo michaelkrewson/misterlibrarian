@@ -80997,3 +80997,54 @@ _dflip('sphage', False, 'Jeremiah 12:3 (not yet on these pages)', _J12(False, 3)
 _dflip('sphage', True, 'Jeremías 12:3 (todavía no en estas páginas)', _J12(True, 3) + ' (ya en estas páginas)')
 _dflip('ayit', False, 'Jeremiah 12:9 (not yet on these pages)', _J12(False, 9) + ' (now on these pages)')
 _dflip('ayit', True, 'Jeremías 12:9 (todavía no en estas páginas)', _J12(True, 9) + ' (ya en estas páginas)')
+
+
+# --- Jeremiah 13 ---
+
+CHAPTER_ART["jer13"] = [dict(CHAPTER_ART["jer23"][0],
+    note="Chosen because the chapter is Jeremiah&rsquo;s word to Jerusalem. It shows the prophet, not the buried linen belt.",
+    note_es="Elegido porque el cap&iacute;tulo es la palabra de Jerem&iacute;as a Jerusal&eacute;n. Muestra al profeta, no el cinto de lino enterrado.")]
+CHRON_CHAPTERS["jer13"] = dict(era='monarchy',
+    when='Jeremiah buys a linen belt, wears it, hides it at Perath and finds it ruined, and Jehovah says it is the pride of Judah; every jar is filled with wine, which is drunkenness for the kings, priests and prophets; the people are told to give glory before the dark; the king and queen mother are told to sit down; the cities of the Negev are shut; and a Cushite cannot change his skin nor a leopard his spots, nor can Jerusalem be clean.',
+    clock='Undated by the chapter itself; the king and queen mother of verse 18 are not named, and the exile of verse 19 is the one that Jeremiah 29:2 describes. Nothing inside the chapter fixes the year.')
+import html.entities as _he
+def _ent(x):
+    return ''.join('&%s;' % _he.codepoint2name[ord(c)] if ord(c) > 127 and ord(c) in _he.codepoint2name else c for c in x)
+
+def _dflip(slug, es, old, new):
+    _d = DICTIONARY_ES[slug][1] if es else [x for x in DICTIONARY if x[0] == slug][0][4]
+    for _o, _n in ((old, new), (_ent(old), _ent(new))):
+        if _o in _d:
+            (_dict155_es if es else _dict155_en)(slug, old=_o, new=_n)
+            return
+    raise SystemExit('dict flip missed: %s %s' % (slug, old))
+
+def _J13(es, v, t=None):
+    return '<a href="jeremiah-13.%shtml#v13-%d">%s</a>' % ('es.' if es else '', v, t or ('Jerem&iacute;as 13:%d' % v if es else 'Jeremiah 13:%d' % v))
+
+_dflip('tiferet', False, 'Jeremiah 13:11 (not yet on these pages)', _J13(False, 11) + ' (now on these pages)')
+_dflip('tiferet', True, 'Jeremías 13:11 (todavía no en estas páginas)', _J13(True, 11) + ' (ya en estas páginas)')
+_dflip('gevirah', False, '(Jeremiah 13:18; 29:2, not yet on these pages)', '(' + _J13(False, 18) + '; 29:2, not yet on these pages)')
+_dflip('gevirah', True, '(Jeremías 13:18; 29:2, todavía no en estas páginas)', '(' + _J13(True, 18) + '; 29:2, todavía no en estas páginas)')
+
+for _slug, _v, _en, _es in (
+    ('shachat', 7, '<em>nishchat ha&rsquo;ezor</em>, &lsquo;the belt was ruined&rsquo;, and <em>ashchit</em>, &lsquo;I will ruin&rsquo; the pride of Judah (verse 9)', '<em>nishchat ha&rsquo;ezor</em>, &laquo;el cinto estaba arruinado&raquo;, y <em>ashchit</em>, &laquo;arruinar&eacute;&raquo; el orgullo de Jud&aacute; (vers&iacute;culo 9)'),
+    ('tsalach', 7, '<em>lo yitslach lakol</em>, &lsquo;fit for nothing&rsquo;, said of the belt and of the people', '<em>lo yitslach lakol</em>, &laquo;no serv&iacute;a para nada&raquo;, dicho del cinto y del pueblo'),
+    ('gaon', 9, '<em>ge&rsquo;on Yehudah</em>, &lsquo;the pride of Judah&rsquo;, which God says he will ruin', '<em>ge&rsquo;on Yehudah</em>, &laquo;el orgullo de Jud&aacute;&raquo;, que Dios dice que arruinar&aacute;'),
+    ('sherirut', 10, '<em>bishrirut libbam</em>, &lsquo;in the stubbornness of their heart&rsquo;, as in Jeremiah 7:24', '<em>bishrirut libbam</em>, &laquo;en la terquedad de su coraz&oacute;n&raquo;, como en Jerem&iacute;as 7:24'),
+    ('dabaq', 11, '<em>yidbaq ha&rsquo;ezor</em>, &lsquo;the belt clings&rsquo;, the picture of Israel and Judah clinging to Jehovah', '<em>yidbaq ha&rsquo;ezor</em>, &laquo;el cinto se pega&raquo;, la imagen de Israel y Jud&aacute; pegados a Jehov&aacute;'),
+    ('davaq', 11, '<em>hidbaqti</em>, &lsquo;I made cling&rsquo;, said of the belt and the people', '<em>hidbaqti</em>, &laquo;hice pegar&raquo;, dicho del cinto y del pueblo'),
+    ('shem', 11, '<em>lishem ultehillah ultifaret</em>, &lsquo;for a name and a praise and a splendor&rsquo;', '<em>lishem ultehillah ultifaret</em>, &laquo;para nombre y alabanza y esplendor&raquo;'),
+    ('tehillah', 11, '<em>lishem ultehillah ultifaret</em>, the praise given to a people', '<em>lishem ultehillah ultifaret</em>, la alabanza dada a un pueblo'),
+    ('nevel', 12, '<em>kol-nevel yimmale yayin</em>, &lsquo;every jar is filled with wine&rsquo;', '<em>kol-nevel yimmale yayin</em>, &laquo;toda tinaja se llena de vino&raquo;'),
+    ('tsalmavet', 16, '<em>veshamah letsalmavet</em>, &lsquo;and he turns it into deep darkness&rsquo;', '<em>veshamah letsalmavet</em>, &laquo;y la vuelve densa oscuridad&raquo;'),
+    ('tson', 20, '<em>ha&rsquo;eder nittan-lakh</em>, &lsquo;the flock that was given to you&rsquo;, the flock asked for again from the people who lost it', '<em>ha&rsquo;eder nittan-lakh</em>, &laquo;el reba&ntilde;o que se te dio&raquo;, el reba&ntilde;o que se pide otra vez al pueblo que lo perdi&oacute;'),
+    ('limmud', 21, '<em>limmadt</em> and <em>limmudei hara</em>, &lsquo;you taught&rsquo; and &lsquo;taught to do evil&rsquo;', '<em>limmadt</em> y <em>limmudei hara</em>, &laquo;ense&ntilde;aste&raquo; y &laquo;ense&ntilde;ados a hacer el mal&raquo;'),
+    ('chasaf', 26, '<em>chasafti shulayikh</em>, &lsquo;I have stripped your skirts&rsquo;', '<em>chasafti shulayikh</em>, &laquo;he despojado tus faldas&raquo;'),
+    ('shiquts', 27, '<em>shiqqutsayikh</em>, &lsquo;your detestable things&rsquo;, seen on the hills in the field', '<em>shiqqutsayikh</em>, &laquo;tus cosas detestables&raquo;, vistas en las colinas del campo'),
+    ('tahor', 27, '<em>lo tithari</em>, &lsquo;you will not be clean&rsquo;', '<em>lo tithari</em>, &laquo;no ser&aacute;s limpia&raquo;'),
+):
+    if _slug == 'shiquts':
+        _slug = 'shiqquts'
+    _dict155_en(_slug, add=' &#11088; ' + _J13(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J13(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
