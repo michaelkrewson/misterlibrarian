@@ -81141,3 +81141,13 @@ CHAPTER_ART["jer39"] = [dict(CHAPTER_ART["jer1"][0],
 CHRON_CHAPTERS["jer39"] = dict(era='monarchy',
     when='Jerusalem is breached in the eleventh year of Zedekiah; the king flees, is captured at Riblah, his sons are slaughtered and he is blinded; the city is burned, the people exiled, the poor left in Judah, and Jeremiah given to Gedaliah.',
     clock='Dated by the chapter itself: the siege from the tenth month of the ninth year of Zedekiah (verse 1) and the breach on the ninth day of the fourth month of his eleventh year (verse 2).')
+
+
+# --- Jeremiah 40 ---
+
+CHAPTER_ART["jer40"] = [dict(CHAPTER_ART["jer1"][0],
+    note="Chosen because the chapter is Jeremiah freed at Ramah and settling at Mizpah. It shows the prophet lamenting, not a scene from this chapter.",
+    note_es="Elegido porque el cap&iacute;tulo es Jerem&iacute;as liberado en Ram&aacute; y asentado en Mizpa. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
+CHRON_CHAPTERS["jer40"] = dict(era='monarchy',
+    when='After the fall of Jerusalem Nebuzaradan releases Jeremiah at Ramah, Gedaliah is appointed over the land and the scattered Judeans gather to him at Mizpah, and Johanan warns him that Ishmael has been sent to kill him.',
+    clock='Dated only by the events: after the fall of Jerusalem, in the months of Gedaliah&rsquo;s governorship.')
