@@ -1,0 +1,54 @@
+to check 0
+order notes EN [6, 6]
+order notes ES [6, 6]
+### validate_chapter en_check.html rc=0
+source/shelf/j8/en_check.html: 131 hrefs checked, 4 shelf-tag classes
+clean.
+
+### validate_chapter es_check.html rc=0
+source/shelf/j8/es_check.html: 131 hrefs checked, 3 shelf-tag classes
+clean.
+
+### shelf_check en_check.html rc=0
+source/shelf/j8/en_check.html  [Jeremiah 8]
+  checked quotes : 79 OK
+  PARAPHRASES    : 0 tags with no quoted phrase -- NOT CHECKED, read these yourself
+clean.
+
+### shelf_check es_check.html rc=0
+source/shelf/j8/es_check.html  [Jeremiah 8]
+  checked quotes : 78 OK
+  PARAPHRASES    : 0 tags with no quoted phrase -- NOT CHECKED, read these yourself
+clean.
+
+### count_check en_check.html rc=0
+ves 1, head word 'כסוס' gives 8 -- is the sentence about the phrase or the word? :: The phrase kesus shotef , “like a horse rushing,” stands in one verse of the Hebrew Bible, this one.
+  ? NARROWER    'שלום שלום ואין שלום' gives 2, head word 'שלום' gives 283 -- is the sentence about the phrase or the word? :: The wound of verse 11 is sheber bat-ammi , “the crash of the daughter of my people”, and it is treated al-neqa
+  ? NARROWER    'בעת פקדתם' gives 3, head word 'בעת' gives 442 -- is the sentence about the phrase or the word? :: The phrase be’et pequddatam , “at the time of their visitation,” stands in three verses of the Hebrew Bible: J
+  ? NARROWER    'מי ראש' gives 3, head word 'מי' gives 4917 -- is the sentence about the phrase or the word? :: The words mei-rosh , “poisoned water,” stand in three verses of the Hebrew Bible, this one, Jeremiah 9:15 and 
+  ? NARROWER    'נחרת סוסיו' gives 1, head word 'נחרת' gives 2 -- is the sentence about the phrase or the word? :: The phrase “the snorting of his horses” ( nachrat susav ) stands in one verse of the Hebrew Bible, this one.
+  ? NARROWER    'הבלי נכר' gives 1, head word 'הבלי' gives 16 -- is the sentence about the phrase or the word? :: Then the people ask “Is Jehovah not in Zion? Is her king not in her?”, and then Jehovah breaks in: “Why have t
+  ? NARROWER    'עבר קציר' gives 1, head word 'עבר' gives 609 -- is the sentence about the phrase or the word? :: The words avar qatsir , “the harvest has passed,” stand in one verse of the Hebrew Bible, this one.
+  ? NARROWER    'לא עלתה ארכת' gives 1, head word 'לא' gives 6500 -- is the sentence about the phrase or the word? :: The line “has not come up, the healing of” ( lo alta arukhat ) stands in one verse of the Hebrew Bible, this o
+no mismatches; read the flags above.
+
+### count_check es_check.html rc=0
+WER    'כסוס שוטף' gives 1, head word 'כסוס' gives 8 -- is the sentence about the phrase or the word? :: La frase kesus shotef , «como caballo que se lanza», está en un versículo de la Biblia hebrea, este.
+  ? NARROWER    'שלום שלום ואין שלום' gives 2, head word 'שלום' gives 283 -- is the sentence about the phrase or the word? :: La línea «paz, paz, y no hay paz» ( shalom shalom ve’en shalom ) está en dos versículos de la Biblia hebrea, e
+  ? NARROWER    'בעת פקדתם' gives 3, head word 'בעת' gives 442 -- is the sentence about the phrase or the word? :: La frase be’et pequddatam , «al tiempo de su visita», está en tres versículos de la Biblia hebrea: Jeremías 51
+  ? NARROWER    'מי ראש' gives 3, head word 'מי' gives 4917 -- is the sentence about the phrase or the word? :: Las palabras mei-rosh , «agua envenenada», están en tres versículos de la Biblia hebrea, este, Jeremías 9:15 y
+  ? NARROWER    'נחרת סוסיו' gives 1, head word 'נחרת' gives 2 -- is the sentence about the phrase or the word? :: La frase «el resoplido de sus caballos» ( nachrat susav ) está en un versículo de la Biblia hebrea, este.
+  ? NARROWER    'הבלי נכר' gives 1, head word 'הבלי' gives 16 -- is the sentence about the phrase or the word? :: Las palabras havlei nekhar , «vanidades extranjeras», están en un versículo de la Biblia hebrea, este;
+  ? NARROWER    'עבר קציר' gives 1, head word 'עבר' gives 609 -- is the sentence about the phrase or the word? :: Las palabras avar qatsir , «pasó la cosecha», están en un versículo de la Biblia hebrea, este.
+  ? NARROWER    'לא עלתה ארכת' gives 1, head word 'לא' gives 6500 -- is the sentence about the phrase or the word? :: La línea «no ha subido la sanidad de» ( lo alta arukhat ) está en un versículo de la Biblia hebrea, este.
+no mismatches; read the flags above.
+
+### twin_diff es_check.html rc=0
+source/shelf/j8/en_check.html  vs  source/shelf/j8/es_check.html
+
+9 note(s) compared
+0 problem(s), 0 warning(s)
+clean.
+
+MISSED FLIPS 0
+EXIT 0
