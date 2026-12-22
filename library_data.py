@@ -80753,3 +80753,36 @@ _dflip('zenut', False, 'Jeremiah 3:2, 9 and Hosea 4:11, 6:10, none yet on these 
 _dflip('zenut', True, 'Jeremías 3:2, 9 y Oseas 4:11, 6:10, ninguno todavía en estas páginas;', _JR(True, 2) + ' y ' + _JR(True, 9, '9') + ', ya en estas páginas, y Oseas 4:11 (todavía no en estas páginas) y <a href="hosea-6.es.html#v6-10">6:10</a> (ya en estas páginas);')
 _dflip('shagal', False, 'Jeremiah 3:2 (not yet)', _JR(False, 2) + ' (now on these pages)')
 _dflip('shagal', True, 'Jeremías 3:2 (todavía no)', _JR(True, 2) + ' (ya en estas páginas)')
+
+
+# --- Jeremiah 4 ---
+
+def _J4(es, v, t=None):
+    return '<a href="jeremiah-4.%shtml#v4-%d">%s</a>' % ('es.' if es else '', v, t or 'Jeremiah 4:%d' % v)
+
+for _slug, _v, _en, _es in (
+    ('shuv', 1, '<em>tashuv</em> twice, &lsquo;return&rsquo; said to Israel and the verb behind &lsquo;has not turned back&rsquo; in verse 8', '<em>tashuv</em> dos veces, &laquo;vuélvete&raquo; dicho a Israel y el verbo detr&aacute;s de &laquo;no se ha apartado&raquo; en el vers&iacute;culo 8'),
+    ('shiqquts', 1, '<em>shiqqutsekha</em>, &lsquo;your detestable things&rsquo;, to be removed from before Jehovah', '<em>shiqqutsekha</em>, &laquo;tus cosas detestables&raquo;, que se han de quitar de delante de Jehov&aacute;'),
+    ('orlah', 4, '<em>orlot levavkhem</em>, &lsquo;the foreskins of your heart&rsquo;, in the plural', '<em>orlot levavkhem</em>, &laquo;los prepucios de su coraz&oacute;n&raquo;, en plural'),
+    ('nes', 6, '<em>se&rsquo;u nes</em>, &lsquo;raise a signal&rsquo; toward Zion, and again in verse 21', '<em>se&rsquo;u nes</em>, &laquo;levanten una se&ntilde;al&raquo; hacia Sión, y otra vez en el vers&iacute;culo 21'),
+    ('shever', 6, '<em>sheber gadol</em>, &lsquo;a great crash&rsquo;, and <em>sheber al-sheber</em> in verse 20', '<em>sheber gadol</em>, &laquo;un gran estruendo&raquo;, y <em>sheber al-sheber</em> en el vers&iacute;culo 20'),
+    ('shadad', 13, '<em>shuddadnu</em>, &lsquo;we are plundered&rsquo;, and again in verses 20 and 30', '<em>shuddadnu</em>, &laquo;estamos saqueados&raquo;, y otra vez en los vers&iacute;culos 20 y 30'),
+    ('tohu', 23, '<em>tohu vavohu</em>, &lsquo;formless and empty&rsquo;, the pair of Genesis 1:2 said of the earth', '<em>tohu vavohu</em>, &laquo;sin forma y vac&iacute;a&raquo;, el par de G&eacute;nesis 1:2 dicho de la tierra'),
+    ('kalah', 27, '<em>vekhalah lo e&rsquo;eseh</em>, &lsquo;yet I will not make a full end&rsquo;', '<em>vekhalah lo e&rsquo;eseh</em>, &laquo;pero no har&eacute; consumaci&oacute;n&raquo;'),
+    ('nicham', 28, '<em>velo nichamti</em>, &lsquo;and I have not relented&rsquo;, said by Jehovah', '<em>velo nichamti</em>, &laquo;y no me he arrepentido&raquo;, dicho por Jehov&aacute;'),
+    ('puk', 30, '<em>bappukh</em>, &lsquo;with kohl&rsquo;, enlarging the eyes of the plundered city', '<em>bappukh</em>, &laquo;con antimonio&raquo;, que agranda los ojos de la ciudad saqueada'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _J4(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _J4(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+_dict155_en('pukh', old='and Jeremiah 4:30, where one who dresses up for her lovers &lsquo;enlarges her eyes&rsquo; with it, in vain (not yet on these pages).', new='and <a href="jeremiah-4.html#v4-30">Jeremiah 4:30</a>, where one who dresses up for her lovers &lsquo;enlarges her eyes&rsquo; with it, in vain (now on these pages).')
+_dict155_es('pukh', old='y Jeremías 4:30, donde la que se adorna para sus amantes «agranda sus ojos» con él, en vano (todavía no en estas páginas).', new='y <a href="jeremiah-4.es.html#v4-30">Jeremías 4:30</a>, donde la que se adorna para sus amantes «agranda sus ojos» con él, en vano (ya en estas páginas).')
+_dict155_en('puk', old='Jeremiah 4:30 (not yet on these pages) and <a href="isaiah-54.html#v54-11">', new='<a href="jeremiah-4.html#v4-30">Jeremiah 4:30</a> (now on these pages) and <a href="isaiah-54.html#v54-11">')
+_dict155_es('puk', old='Jeremías 4:30 (todavía no en estas páginas) e <a href="isaiah-54.es.html#v54-11">', new='<a href="jeremiah-4.es.html#v4-30">Jeremías 4:30</a> (ya en estas páginas) e <a href="isaiah-54.es.html#v54-11">')
+_dict155_es('mul', old='Jeremías 4:4 (todavía no en estas páginas) los hace', new='<a href="jeremiah-4.es.html#v4-4">Jeremías 4:4</a> (ya en estas páginas) los hace')
+_dict155_es('aral', old='Jeremías 4:4, todavía no)', new='<a href="jeremiah-4.es.html#v4-4">Jeremías 4:4</a>, ya en estas páginas)')
+
+ART_SKIPPED["jer4"] = "Searched Wikimedia Commons for paintings of Jeremiah and of the desolation of the earth; the Doré plates of the prophet show him in other scenes, and nothing found draws an earth gone formless and empty."
+CHRON_CHAPTERS["jer4"] = dict(era='exile',
+    when='Jehovah calls Israel to return and to break up its fallow ground, the shofar is blown and a lion goes up from the north, the prophet protests that the promise of peace was a deception, and he cries out in his body at the sound of war. He then looks at the earth, formless and empty, the mountains quaking, the birds fled, and hears the daughter of Zion gasping before the killers.',
+    clock='The chapter gives no date; its warnings of an enemy from the north place it before the fall of Jerusalem. The first verse of the chapter is numbered the same in the Hebrew and in English Bibles.')
