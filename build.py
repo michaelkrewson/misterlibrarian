@@ -7285,10 +7285,39 @@ function toggleHeb(){{
     # Spanish home / índice
     _book_pos = {b: i for i, (b, _n) in enumerate(BOOKS_OT + BOOKS_NT)}   # Bible order, not A-Z
     built.sort(key=lambda x: (_book_pos.get(x[1], 999), x[2]))
-    cards = "\n".join(
-        f'  <a class="card" href="{chapter_filename(b, n)[:-5]}.es.html"><div class="card-t">{t}</div>'
-        f'<div class="card-d">{es_teaser(s)}</div></a>'
-        for (s, b, n, t) in built)
+    # Book picker above the 1,100+ chapter cards (2026-12-22, Michael: "do the same
+    # for the Spanish home page" as the English grid). There are no Spanish book
+    # pages, so each chip jumps to its book's first card (id="libro-<slug>").
+    # Finished books show only the name; a book still being translated keeps its
+    # "12/29" count; a book with no Spanish chapter yet is a dim, unlinked chip.
+    _es_done = defaultdict(int)
+    _first = set()
+    for (_s, b, _n2, _t) in built:
+        _es_done[b] += 1
+
+    def _card(s, b, n, t):
+        anchor = ""
+        if b not in _first:
+            _first.add(b)
+            anchor = f' id="libro-{book_slug(b)}"'
+        return (f'  <a class="card"{anchor} href="{chapter_filename(b, n)[:-5]}.es.html"><div class="card-t">{t}</div>'
+                f'<div class="card-d">{es_teaser(s)}</div></a>')
+    cards = "\n".join(_card(*row) for row in built)
+
+    def _es_chip(name, total):
+        es_name = ES_BOOK.get(name, name)
+        done = _es_done.get(name, 0)
+        if not done:
+            return f'<span class="book">{es_name}</span>'
+        count = f' <b>{done}/{total}</b>' if done < total else ''
+        return (f'<a class="book book-active" href="#libro-{book_slug(name)}"'
+                f' title="{total} capítulos">{es_name}{count}</a>')
+    es_books = f"""<div class="panel" style="margin-bottom:18px">
+  <div class="testament">Antiguo Testamento · 39 libros</div>
+  <div class="bookgrid">{"".join(_es_chip(n, c) for n, c in BOOKS_OT)}</div>
+  <div class="testament">Nuevo Testamento · 27 libros</div>
+  <div class="bookgrid">{"".join(_es_chip(n, c) for n, c in BOOKS_NT)}</div>
+</div>"""
     # Reworked 2026-10-10 to mirror the English home (now the site's front page):
     # the same Isaiah-scroll hero, a short welcome above the buttons, the rest below
     # them, and a reference-room row -- the Spanish biblioteca is real now, so the
@@ -7343,6 +7372,7 @@ exactamente la profundidad de la traducción.</p>
 <p class="muted" style="margin:10px 0 0"><a href="biblioteca.html">\U0001F4DA Entrar en la biblioteca →</a></p>
 
 <h2 id="capitulos">Capítulos en español</h2>
+{es_books}
 <div class="cardgrid">
 {cards}
 </div>"""
