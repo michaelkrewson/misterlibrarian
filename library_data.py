@@ -84424,3 +84424,51 @@ ART_SKIPPED['2chr21'] = ("No art was searched for on 2026-12-23 for this chapter
 CHRON_CHAPTERS["2chr21"] = dict(era='monarchy',
     when='Jehoram kills his brothers, marries into the house of Ahab, loses Edom and Libnah, receives a letter from Elijah, is stripped of his sons and wives by the Philistines and Arabs, and dies of an incurable disease of the bowels.',
     clock='It gives his age at accession, thirty-two, and eight years of reign; the parallels are 1 Kings 22:50 and 2 Kings 8:17&ndash;24.')
+# --- 2 Chronicles 25 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-25.%shtml#v25-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 25:%d' % v if es else '2 Chronicles 25:%d' % v))
+
+_RX = [
+ (_re.compile(r'(2 Chronicles 25(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(2 Chronicles 25(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(2 Chronicles 25(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 25(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 25(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc3(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 25' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc3(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 25' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 25' in _e.get('desc', ''):
+        _e['desc'] = _fixc3(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 25' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['2chr25'] = ("No art was searched for on 2026-12-23 for this chapter; a chapter of a hired army, a parable of a thistle and a defeat at Beth-shemesh leaves no image from its own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr25"] = dict(era='monarchy',
+    when='Amaziah of Judah: an army hired from Israel and sent home, the gods of Seir, the challenge to Joash that ends at Beth-shemesh, and the conspiracy at Lachish.',
+    clock='It follows Jehoiada and Joash in chapters 22 to 24 and runs beside 2 Kings 14:1\u201320; the verse numbers are those of the Hebrew.')
+for _slug, _v, _en, _es in (
+    ('shalem', 2, '<em>levav shalem</em>, &ldquo;a whole heart&rdquo;, which Amaziah does not have', '<em>levav shalem</em>, &laquo;coraz&oacute;n &iacute;ntegro&raquo;, que Amas&iacute;as no tiene'),
+    ('yashar', 2, '<em>hayyashar</em>, what was right in the eyes of Jehovah', '<em>hayyashar</em>, lo recto ante los ojos de Jehov&aacute;'),
+    ('torah', 4, '<em>battorah besefer Mosheh</em>, &ldquo;in the law, in the book of Moses&rdquo;', '<em>battorah besefer Mosheh</em>, &laquo;en la ley, en el libro de Mois&eacute;s&raquo;'),
+    ('kikkar', 6, '<em>me&rsquo;ah kikkar kesef</em>, a hundred talents of silver for the hired army', '<em>me&rsquo;ah kikkar kesef</em>, cien talentos de plata por el ej&eacute;rcito contratado'),
+    ('ish-haelohim', 7, '<em>ish ha&rsquo;elohim</em>, the man of God who says the army of Israel must not go', '<em>ish ha&rsquo;elohim</em>, el hombre de Dios que dice que el ej&eacute;rcito de Israel no debe ir'),
+    ('chayil', 6, '<em>gibbor chayil</em>, the mighty men of valor hired from Israel', '<em>gibbor chayil</em>, los hombres valientes y esforzados contratados de Israel'),
+    ('darash', 15, '<em>darashta</em>, the prophet asks why Amaziah has sought the gods of the people', '<em>darashta</em>, el profeta pregunta por qu&eacute; Amas&iacute;as ha buscado a los dioses del pueblo'),
+    ('etsah', 16, '<em>ya&lsquo;ats</em>, &ldquo;God has counseled to destroy you&rdquo;', '<em>ya&lsquo;ats</em>, &laquo;Dios ha aconsejado destruirte&raquo;'),
+    ('lev', 19, '<em>libbekha</em>, the heart that lifts Amaziah up', '<em>libbekha</em>, el coraz&oacute;n que levanta a Amas&iacute;as'),
+    ('otsar', 24, '<em>otserot</em>, the treasuries of the king&rsquo;s house taken to Samaria', '<em>otserot</em>, los tesoros de la casa del rey llevados a Samaria'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
