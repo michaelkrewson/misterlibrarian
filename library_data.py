@@ -82608,3 +82608,28 @@ for _slug, _v, _en, _es in (
 ):
     _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 1 Chronicles 10 ---
+
+def _fix10(s):
+    s = s.replace('1 Chronicles 10:10, not yet on these pages', '<a href="1-chronicles-10.html#v10-10">1 Chronicles 10:10</a>, now on these pages')
+    s = s.replace('1 Crónicas 10:10, todavía no en estas páginas', '<a href="1-chronicles-10.es.html#v10-10">1 Crónicas 10:10</a>, ya en estas páginas')
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 10' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fix10(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 10' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fix10(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 10' in _e.get('desc', ''):
+        _e['desc'] = _fix10(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 10' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fix10(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['1chr10'] = ("No art was searched for on 2026-12-23 for this chapter; the death of Saul at Gilboa has no image recorded here, and none was looked for.")
+CHRON_CHAPTERS["1chr10"] = dict(era='monarchy',
+    when='The death of Saul and his sons on Mount Gilboa, the Philistines&rsquo; stripping of the bodies, the burial of the bones by the men of Jabesh-gilead, and the verdict on Saul.',
+    clock='The chapter tells the end of Saul&rsquo;s reign as 1 Samuel 31 does, and nothing in it dates the telling; the verdict in verses 13&ndash;14 is the writer&rsquo;s own.')
