@@ -82864,3 +82864,11 @@ _dict155_en('bekhaim', add=' &#11088; ' + _HC(False, 14, '1 Chronicles 14:14&nda
 _dict155_es('bekhaim', add=' &#11088; ' + _HC(True, 14, '1 Cr&oacute;nicas 14:14&ndash;15') + ' (ya en estas p&aacute;ginas): <em>habbekha&rsquo;im</em>, &laquo;los &aacute;rboles bekaím&raquo;, con el art&iacute;culo en los dos vers&iacute;culos.')
 _dict155_en('tsaad', add=' &#11088; ' + _HC(False, 15) + ' (now on these pages): <em>qol hatse&rsquo;adah</em>, &lsquo;the sound of the marching&rsquo;, with the article.')
 _dict155_es('tsaad', add=' &#11088; ' + _HC(True, 15) + ' (ya en estas p&aacute;ginas): <em>qol hatse&rsquo;adah</em>, &laquo;el sonido de la marcha&raquo;, con el art&iacute;culo.')
+
+
+# --- 1 Chronicles 12 ---
+
+ART_SKIPPED['1chr12'] = ("No art was searched for on 2026-12-23 for this chapter; a muster roll of tribes and names has no single scene to illustrate, and none is recorded.")
+CHRON_CHAPTERS["1chr12"] = dict(era='monarchy',
+    when='The men from Benjamin, Gad and Manasseh who came over to David at Ziklag and the stronghold before he was king, and the tribal numbers of those who came to Hebron to make him king.',
+    clock='The first half looks back to David&rsquo;s time at Ziklag under Saul, and the second half stands at Hebron when the tribes make him king; nothing in the chapter dates the writing.')
