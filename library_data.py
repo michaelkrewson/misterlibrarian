@@ -84918,3 +84918,49 @@ CHAPTER_ART["2chr32"] = [dict(
 CHRON_CHAPTERS["2chr32"] = dict(era='monarchy',
     when='Sennacherib invades Judah; Hezekiah stops the springs, builds the wall, and speaks to the people; an angel cuts off the Assyrian camp; Hezekiah is sick, is given a portent, and his heart is lifted up and then humbled.',
     clock='It gives no year of Hezekiah\u2019s reign; the parallels are 2 Kings 18:13&ndash;20:21 and Isaiah 36&ndash;39.')
+# --- 2 Chronicles 36 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-36.%shtml#v36-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 36:%d' % v if es else '2 Chronicles 36:%d' % v))
+
+_RX = [
+ (_re.compile(r'(2 Chronicles 36(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(2 Chronicles 36(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(2 Chronicles 36(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 36(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 36(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc3(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 36' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc3(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 36' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 36' in _e.get('desc', ''):
+        _e['desc'] = _fixc3(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 36' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['2chr36'] = ("No art was searched for on 2026-12-23 for this chapter; a chapter of the last kings, the burning of the house and the decree of Cyrus leaves no image from its own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr36"] = dict(era='exile',
+    when='The last four kings of Judah, the bronze fetters of Babylon, the messengers rising early, the burning of the house of God, the land keeping its sabbaths, and the decree of Cyrus.',
+    clock='It parallels 2 Kings 23:30 to 25:30 in outline and ends where Ezra 1:1-3 begins; the verse numbers are those of the Hebrew.')
+for _slug, _v, _en, _es in (
+    ('kana', 12, '<em>nikhna&lsquo; millifnei Yirmeyahu</em>, &ldquo;humbled himself before Jeremiah&rdquo;, said of Zedekiah in the negative', '<em>nikhna&lsquo; millifnei Yirmeyahu</em>, &laquo;se humill&oacute; delante de Jerem&iacute;as&raquo;, dicho de Sedequ&iacute;as en negativo'),
+    ('chamal', 15, '<em>ki chamal &lsquo;al &lsquo;ammo</em>, &ldquo;because he had compassion on his people&rdquo;', '<em>ki chamal &lsquo;al &lsquo;ammo</em>, &laquo;porque tuvo compasi&oacute;n de su pueblo&raquo;'),
+    ('tame', 14, '<em>vayetamme&rsquo;u &rsquo;et beit Yehovah</em>, &ldquo;and they defiled the house of Jehovah&rdquo;', '<em>vayetamme&rsquo;u &rsquo;et beit Yehovah</em>, &laquo;y contaminaron la casa de Jehov&aacute;&raquo;'),
+    ('oref', 13, '<em>vayyaqesh &rsquo;et &lsquo;orpo</em>, &ldquo;and he stiffened his neck&rdquo;, said of Zedekiah', '<em>vayyaqesh &rsquo;et &lsquo;orpo</em>, &laquo;y endureci&oacute; su cerviz&raquo;, dicho de Sedequ&iacute;as'),
+    ('nechoshet', 6, '<em>venechushtayim</em>, the &ldquo;bronze fetters&rdquo; put on Jehoiakim', '<em>venechushtayim</em>, los &laquo;grilletes de bronce&raquo; puestos a Joacim'),
+    ('shalach', 15, '<em>hashkem veshaloach</em>, &ldquo;rising early and sending&rdquo;', '<em>hashkem veshaloach</em>, &laquo;levant&aacute;ndose temprano y enviando&raquo;'),
+    ('ruach', 22, '<em>he&lsquo;ir Yehovah &rsquo;et ruach Koresh</em>, &ldquo;Jehovah stirred up the spirit of Cyrus&rdquo;', '<em>he&lsquo;ir Yehovah &rsquo;et ruach Koresh</em>, &laquo;Jehov&aacute; despert&oacute; el esp&iacute;ritu de Ciro&raquo;'),
+    ('alah', 23, '<em>veya&lsquo;al</em>, &ldquo;and let him go up&rdquo;, the last word of the book', '<em>veya&lsquo;al</em>, &laquo;y suba&raquo;, la &uacute;ltima palabra del libro'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
