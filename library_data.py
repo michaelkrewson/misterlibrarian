@@ -79695,10 +79695,10 @@ _flip6('ency_en', 'nethinim', r'in Ezra 8:20 \(not yet on these pages\)', 'in ' 
 _flip6('ency_es', 'nethinim', r'seg&uacute;n Esdras 8:20 \(todav&iacute;a no en estas p&aacute;ginas\)', 'seg&uacute;n ' + _E8(True, 20) + ' (ya en estas p&aacute;ginas)')
 
 DICTIONARY.append(('mevin', 'mevin', 'מֵבִין', 'mevin',
-    'ONE WHO UNDERSTANDS, A TEACHER &mdash; the participle of <em>bin</em>, &lsquo;to discern&rsquo;. <span data-heb="מבינים">The plural <em>mevinim</em> stands in five verses of the Hebrew Bible</span>: 2 Chronicles 35:3 (not yet on these pages), ' + _E8(False, 16) + ' (now on these pages), and <a href="nehemiah-8.html#v8-3">Nehemiah 8:3</a>, <a href="nehemiah-8.html#v8-7">8:7</a> and <a href="nehemiah-8.html#v8-9">8:9</a> (now on these pages). ⚠ In Nehemiah 8:3 they are the hearers &lsquo;who could understand&rsquo;, and in 8:7 and 8:9 the Levites who &lsquo;caused the people to understand the law&rsquo;; in Ezra 8:16 they are two men, Joiarib and Elnathan, sent for after nine &lsquo;heads&rsquo;. The shelf prints <span class="tag t-asv">ASV</span> &lsquo;teachers&rsquo;, <span class="tag t-kjv">KJV</span> &lsquo;men of understanding&rsquo;, <span class="tag t-nwt">NWT</span> &lsquo;instructors&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;men of learning&rsquo; and <span class="tag t-douay">Douay</span> &lsquo;wise men&rsquo;.',
+    'ONE WHO UNDERSTANDS, A TEACHER &mdash; the participle of <em>bin</em>, &lsquo;to discern&rsquo;. <span data-heb="מבינים">The plural <em>mevinim</em> stands in five verses of the Hebrew Bible</span>: <a href=\"2-chronicles-35.html#v35-3\">2 Chronicles 35:3</a> (now on these pages), ' + _E8(False, 16) + ' (now on these pages), and <a href="nehemiah-8.html#v8-3">Nehemiah 8:3</a>, <a href="nehemiah-8.html#v8-7">8:7</a> and <a href="nehemiah-8.html#v8-9">8:9</a> (now on these pages). ⚠ In Nehemiah 8:3 they are the hearers &lsquo;who could understand&rsquo;, and in 8:7 and 8:9 the Levites who &lsquo;caused the people to understand the law&rsquo;; in Ezra 8:16 they are two men, Joiarib and Elnathan, sent for after nine &lsquo;heads&rsquo;. The shelf prints <span class="tag t-asv">ASV</span> &lsquo;teachers&rsquo;, <span class="tag t-kjv">KJV</span> &lsquo;men of understanding&rsquo;, <span class="tag t-nwt">NWT</span> &lsquo;instructors&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;men of learning&rsquo; and <span class="tag t-douay">Douay</span> &lsquo;wise men&rsquo;.',
     ('Ezra', 8, 16)))
 DICTIONARY_ES['mevin'] = ('mevin',
-    'UNO QUE ENTIENDE, UN MAESTRO &mdash; el participio de <em>bin</em>, &laquo;discernir&raquo;. <span data-heb="מבינים">El plural <em>mevinim</em> est&aacute; en cinco vers&iacute;culos de la Biblia hebrea</span>: 2 Cr&oacute;nicas 35:3 (todav&iacute;a no en estas p&aacute;ginas), ' + _E8(True, 16) + ' (ya en estas p&aacute;ginas), y <a href="nehemiah-8.es.html#v8-3">Nehem&iacute;as 8:3</a>, <a href="nehemiah-8.es.html#v8-7">8:7</a> y <a href="nehemiah-8.es.html#v8-9">8:9</a> (ya en estas p&aacute;ginas). ⚠ En Nehem&iacute;as 8:3 son los oyentes &laquo;que pod&iacute;an entender&raquo;, y en 8:7 y 8:9 los levitas que &laquo;hac&iacute;an entender al pueblo la ley&raquo;; en Esdras 8:16 son dos hombres, Joiarib y Elnat&aacute;n, a quienes se manda llamar despu&eacute;s de nueve &laquo;jefes&raquo;. El estante da <span class="tag t-rv">RV 1909</span> &laquo;hombres doctos&raquo;, <span class="tag t-rv60">RV60</span> &laquo;hombres doctos&raquo;, <span class="tag t-nvi">NVI</span> &laquo;maestros&raquo; y <span class="tag t-tnm">TNM 1987</span> &laquo;instructores&raquo;.')
+    'UNO QUE ENTIENDE, UN MAESTRO &mdash; el participio de <em>bin</em>, &laquo;discernir&raquo;. <span data-heb="מבינים">El plural <em>mevinim</em> est&aacute; en cinco vers&iacute;culos de la Biblia hebrea</span>: <a href=\"2-chronicles-35.es.html#v35-3\">2 Cr&oacute;nicas 35:3</a> (ya en estas páginas), ' + _E8(True, 16) + ' (ya en estas p&aacute;ginas), y <a href="nehemiah-8.es.html#v8-3">Nehem&iacute;as 8:3</a>, <a href="nehemiah-8.es.html#v8-7">8:7</a> y <a href="nehemiah-8.es.html#v8-9">8:9</a> (ya en estas p&aacute;ginas). ⚠ En Nehem&iacute;as 8:3 son los oyentes &laquo;que pod&iacute;an entender&raquo;, y en 8:7 y 8:9 los levitas que &laquo;hac&iacute;an entender al pueblo la ley&raquo;; en Esdras 8:16 son dos hombres, Joiarib y Elnat&aacute;n, a quienes se manda llamar despu&eacute;s de nueve &laquo;jefes&raquo;. El estante da <span class="tag t-rv">RV 1909</span> &laquo;hombres doctos&raquo;, <span class="tag t-rv60">RV60</span> &laquo;hombres doctos&raquo;, <span class="tag t-nvi">NVI</span> &laquo;maestros&raquo; y <span class="tag t-tnm">TNM 1987</span> &laquo;instructores&raquo;.')
 
 DICTIONARY.append(('mutshav', 'mutshav', 'מֻצְהָב', 'mutshav',
     'GLEAMING &mdash; the Hophal participle of <em>tsahav</em>, &lsquo;to gleam&rsquo;, said of bronze. <span data-heb="מצהב"><em>Mutshav</em> stands in one verse of the Hebrew Bible</span>, ' + _E8(False, 27) + ' (now on these pages): &lsquo;two vessels of fine, gleaming bronze, as precious as gold&rsquo;. ⚠ Brown, Driver and Briggs gloss the phrase &lsquo;bronze of gleaming ware&rsquo; (reported, not checked here). The shelf prints <span class="tag t-asv">ASV</span> &lsquo;bright brass&rsquo;, <span class="tag t-kjv">KJV</span> &lsquo;fine copper&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;polished bronze&rsquo;, <span class="tag t-nwt">NWT</span> &lsquo;gleaming red&rsquo; and <span class="tag t-douay">Douay</span> &lsquo;shining brass&rsquo;.',
@@ -84811,3 +84811,50 @@ ART_SKIPPED['2chr34'] = ("No art was searched for on 2026-12-23 for this chapter
 CHRON_CHAPTERS["2chr34"] = dict(era='monarchy',
     when='Josiah of Judah from his accession to the covenant: the purge of Judah and the northern cities, the repair of the house of Jehovah in his eighteenth year, the book of the law found, Huldah\u2019s answer, and the covenant cut before Jehovah.',
     clock='It follows Amon and runs beside 2 Kings 22:1\u201323:3; the verse numbers are those of the Hebrew.')
+# --- 2 Chronicles 35 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-35.%shtml#v35-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 35:%d' % v if es else '2 Chronicles 35:%d' % v))
+
+_RX = [
+ (_re.compile(r'(2 Chronicles 35(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(2 Chronicles 35(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(2 Chronicles 35(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 35(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 35(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc3(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 35' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc3(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 35' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 35' in _e.get('desc', ''):
+        _e['desc'] = _fixc3(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 35' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['2chr35'] = ("No art was searched for on 2026-12-23 for this chapter; a chapter of a passover kept in order and a king shot in the valley of Megiddo leaves no image from its own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr35"] = dict(era='monarchy',
+    when='The passover of Josiah: the Levites who prepared for their brothers, the king\'s own flocks, the posts that were not left, and Necho at Carchemish, the disguise and the archers at Megiddo.',
+    clock='It parallels 2 Kings 23:21-30, where the passover is a few verses and the death is one; the verse numbers are those of the Hebrew.')
+for _slug, _v, _en, _es in (
+    ('pesach', 1, '<em>pesach laYehovah</em>, &ldquo;a passover to Jehovah in Jerusalem&rdquo;, slaughtered on the fourteenth of the first month', '<em>pesach laYehovah</em>, &laquo;una pascua para Jehov&aacute; en Jerusal&eacute;n&raquo;, degollada el catorce del primer mes'),
+    ('qadash', 6, '<em>vehitqaddeshu vehakhinu</em>, &ldquo;and sanctify yourselves, and prepare&rdquo;', '<em>vehitqaddeshu vehakhinu</em>, &laquo;y sant&iacute;fiquense, y prep&aacute;renla&raquo;'),
+    ('nedavah', 8, '<em>lenedavah</em>, the freewill offering of the princes of Josiah', '<em>lenedavah</em>, la ofrenda voluntaria de los pr&iacute;ncipes de Jos&iacute;as'),
+    ('avodah', 10, '<em>vattikhon ha&lsquo;avodah</em>, &ldquo;so the service was set up&rdquo;', '<em>vattikhon ha&lsquo;avodah</em>, &laquo;as&iacute; qued&oacute; dispuesto el servicio&raquo;'),
+    ('pashat', 11, '<em>mafshitim</em>, the Levites &ldquo;skinning&rdquo; the passover', '<em>mafshitim</em>, los levitas que &laquo;desollaban&raquo; la pascua'),
+    ('bashal', 13, '<em>vayevashshelu happesach ba&rsquo;esh</em>, &ldquo;and they cooked the passover in fire&rdquo;', '<em>vayevashshelu happesach ba&rsquo;esh</em>, &laquo;y cocieron la pascua al fuego&raquo;'),
+    ('chozeh', 15, '<em>chozeh hammelekh</em>, &ldquo;the king&rsquo;s seer&rdquo;, said of Jeduthun', '<em>chozeh hammelekh</em>, &laquo;el vidente del rey&raquo;, dicho de Jedut&uacute;n'),
+    ('qinah', 25, '<em>beqinotehem</em>, &ldquo;in their laments&rdquo; for Josiah', '<em>beqinotehem</em>, &laquo;en sus endechas&raquo; por Jos&iacute;as'),
+    ('aron', 3, '<em>tenu &rsquo;et &rsquo;aron haqqodesh</em>, &ldquo;put the holy ark&rdquo; in the house', '<em>tenu &rsquo;et &rsquo;aron haqqodesh</em>, &laquo;pongan el arca santa&raquo; en la casa'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
