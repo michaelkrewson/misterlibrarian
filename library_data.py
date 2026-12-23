@@ -76698,7 +76698,7 @@ ENCYCLOPEDIA.append(
     {'slug': 'ophel', 'name': 'Ophel', 'kind': 'place', 'aliases': ['Ophel'], 'coords': (31.7745, 35.2365, 0.05), 'approx': True,
      'modern': 'The southern end of the eastern hill of ancient Jerusalem, south of the Temple Mount', 'refs': [('Isaiah', 32, 14), ('Micah', 4, 8)], 'videos': [],
      'desc': 'A mound or hill. In Jerusalem it was a fortified rise at the southern end of the eastern hill, with a wall of its own; Brown, Driver and Briggs list Nehemiah 3:26&ndash;27 and 11:21 and 2 Chronicles 27:3 and 33:14 (none of them yet on these pages) beside ' + _I32(False, 14) + ' (now on these pages) and <a href="micah-4.html#v4-8">Micah 4:8</a>, &ldquo;Ophel of Daughter Zion&rdquo;. In <a href="2-kings-5.html#v5-24">2 Kings 5:24</a> the same word is a hill at Samaria, where Gehazi takes what Naaman&rsquo;s servants carry.'})
-ENCYCLOPEDIA_ES['ophel'] = ('Ofel', 'Un montículo o colina. En Jerusalén era una elevación fortificada en el extremo sur de la colina oriental, con una muralla propia; Brown, Driver y Briggs enumeran Nehemías 3:26–27 y 11:21 y 2 Crónicas 27:3 y 33:14 (ninguno todavía en estas páginas) junto a ' + _I32(True, 14) + ' (ya en estas páginas) y <a href="micah-4.es.html#v4-8">Miqueas 4:8</a>, «Ofel de la hija de Sion». En <a href="2-kings-5.es.html#v5-24">2 Reyes 5:24</a> la misma palabra es una colina de Samaria, donde Giezi toma lo que llevan los siervos de Naamán.')
+ENCYCLOPEDIA_ES['ophel'] = ('Ofel', 'Un montículo o colina. En Jerusalén era una elevación fortificada en el extremo sur de la colina oriental, con una muralla propia; Brown, Driver y Briggs enumeran Nehemías 3:26–27 y 11:21 y <a href=\"2-chronicles-27.es.html#v27-3\">2 Crónicas 27:3</a> y 33:14 (ya en estas páginas) junto a ' + _I32(True, 14) + ' (ya en estas páginas) y <a href="micah-4.es.html#v4-8">Miqueas 4:8</a>, «Ofel de la hija de Sion». En <a href="2-kings-5.es.html#v5-24">2 Reyes 5:24</a> la misma palabra es una colina de Samaria, donde Giezi toma lo que llevan los siervos de Naamán.')
 
 CHAPTER_ART["isa32"] = [dict(
     file="ashurbanipal-hunts-wild-asses.jpg",
@@ -78491,7 +78491,7 @@ _n3_ency_sub('horse-gate', ("(Nehemiah 3:28, forthcoming on this shelf)", "(Nehe
 _n3_ency_sub('keilah', ('(Nehemiah 3:17&ndash;18, not yet on these pages)', '(Nehemías 3:17&ndash;18, todavía no en estas páginas)'),
     '(' + _N3(False, 17, 'Nehemiah 3:17&ndash;18') + ', now on these pages)', '(' + _N3(True, 17, 'Nehem&iacute;as 3:17&ndash;18') + ', ya en estas p&aacute;ginas)')
 _n3_ency_sub('ophel', ('Brown, Driver and Briggs list Nehemiah 3:26&ndash;27 and 11:21 and 2 Chronicles 27:3 and 33:14 (none of them yet on these pages) beside',
-                        'Brown, Driver y Briggs enumeran Nehemías 3:26–27 y 11:21 y 2 Crónicas 27:3 y 33:14 (ninguno todavía en estas páginas) junto a'),
+                        'Brown, Driver y Briggs enumeran Nehemías 3:26–27 y 11:21 y <a href=\"2-chronicles-27.es.html#v27-3\">2 Crónicas 27:3</a> y 33:14 (ya en estas páginas) junto a'),
     'Brown, Driver and Briggs list ' + _N3(False, 26, 'Nehemiah 3:26&ndash;27') + ' (now on these pages) and 11:21 and 2 Chronicles 27:3 and 33:14 (those three not yet on these pages) beside',
     'Brown, Driver y Briggs enumeran ' + _N3(True, 26, 'Nehem&iacute;as 3:26&ndash;27') + ' (ya en estas p&aacute;ginas) y 11:21 y 2 Cr&oacute;nicas 27:3 y 33:14 (esos tres todav&iacute;a no en estas p&aacute;ginas) junto a')
 
@@ -84487,3 +84487,50 @@ ART_SKIPPED['2chr19'] = ("No art was searched for on 2026-12-23 for this chapter
 CHRON_CHAPTERS["2chr19"] = dict(era='monarchy',
     when='Jehoshaphat of Judah back in Jerusalem after the war with Ahab: Jehu&rsquo;s rebuke and credit, the king&rsquo;s journey from Beer-sheba to the hill country of Ephraim, the judges in the fortified cities and the court in Jerusalem.',
     clock='The chapter follows the war at Ramoth-gilead told at 1 Kings 22; its own date is not given, and Jehoshaphat&rsquo;s acts are said to be written in the words of Jehu son of Hanani (20:34).')
+# --- 2 Chronicles 27 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-27.%shtml#v27-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 27:%d' % v if es else '2 Chronicles 27:%d' % v))
+
+_RX = [
+ (_re.compile(r'(2 Chronicles 27(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(2 Chronicles 27(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(2 Chronicles 27(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 27(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 27(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc3(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 27' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc3(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 27' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 27' in _e.get('desc', ''):
+        _e['desc'] = _fixc3(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 27' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['2chr27'] = ("No art was searched for on 2026-12-23 for this chapter; a nine-verse chapter of gates, forests and tribute from Ammon leaves no image from its own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr27"] = dict(era='monarchy',
+    when='Jotham of Judah: the upper gate, Ophel, the forests, three years of tribute from Ammon, and strength because he established his ways before Jehovah.',
+    clock='It follows Uzziah in chapter 26 and runs beside 2 Kings 15:32\u201338; the verse numbers are those of the Hebrew.')
+for _slug, _v, _en, _es in (
+    ('yashar', 2, '<em>hayyashar</em>, what was right in the eyes of Jehovah, as Uzziah had done', '<em>hayyashar</em>, lo recto ante los ojos de Jehov&aacute;, como lo hizo Uz&iacute;as'),
+    ('kun', 6, '<em>hekhin derakhav</em>, &ldquo;he established his ways&rdquo;', '<em>hekhin derakhav</em>, &laquo;afirm&oacute; sus caminos&raquo;'),
+    ('kikkar', 5, '<em>me&rsquo;ah kikkar kesef</em>, a hundred talents of silver from Ammon', '<em>me&rsquo;ah kikkar kesef</em>, cien talentos de plata de Am&oacute;n'),
+    ('chomah', 3, '<em>chomat ha&lsquo;ofel</em>, the wall of Ophel', '<em>chomat ha&lsquo;ofel</em>, el muro de Ofel'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+for _e in ENCYCLOPEDIA:
+    if _e.get('slug') == 'ophel':
+        _e['desc'] = _e['desc'].replace('2 Chronicles 27:3 and 33:14 (those two not yet on these pages)', _HC(False, 3) + ' (now on these pages) and 2 Chronicles 33:14 (not yet on these pages)')
+_t = ENCYCLOPEDIA_ES['ophel']
+ENCYCLOPEDIA_ES['ophel'] = (_t[0], _t[1].replace('2 Cr&oacute;nicas 27:3 y 33:14 (esos dos todav&iacute;a no en estas p&aacute;ginas)', _HC(True, 3) + ' (ya en estas p&aacute;ginas) y 2 Cr&oacute;nicas 33:14 (todav&iacute;a no en estas p&aacute;ginas)')) + tuple(_t[2:])
