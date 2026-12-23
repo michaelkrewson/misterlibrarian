@@ -84008,3 +84008,40 @@ CHRON_CHAPTERS["2chr12"] = dict(era='monarchy',
     when='Rehoboam\'s fifth year and the rest of his seventeen-year reign: Shishak of Egypt comes up against Jerusalem, and the prophet Shemaiah answers the princes.',
     clock='The chapter dates the invasion to Rehoboam\'s fifth year and gives his age at accession (forty-one) and the length of his reign (seventeen years); years BC come from sources outside the Bible that are not checked here.')
 ART_SKIPPED['2chr12'] = ("No art was searched for on 2026-12-23 for this chapter; no image of Shishak\'s campaign or of the shields was looked for, and none is recorded.")
+
+
+# --- 2 Chronicles 11 ---
+
+def _fix11(s, es):
+    if es:
+        s = s.replace('(2 Crónicas 11:6, todavía no en estas páginas)', '(<a href="2-chronicles-11.es.html#v11-6">2 Crónicas 11:6</a>, ya en estas páginas)')
+        s = s.replace('; 2 Crónicas 11:10 todavía no)', '; también <a href="2-chronicles-11.es.html#v11-10">2 Crónicas 11:10</a>)')
+        s = s.replace('(2 Crónicas 11:10)', '(<a href="2-chronicles-11.es.html#v11-10">2 Crónicas 11:10</a>)')
+        s = s.replace('(2 Crónicas 11:6)', '(<a href="2-chronicles-11.es.html#v11-6">2 Crónicas 11:6</a>)')
+        s = s.replace('2 Crónicas 11:8)', '<a href="2-chronicles-11.es.html#v11-8">2 Crónicas 11:8</a>)')
+        s = s.replace('en 2 Crónicas 11:20 y da', 'en <a href="2-chronicles-11.es.html#v11-20">2 Crónicas 11:20</a> y da')
+        s = s.replace('en 13:2 (todavía no en estas páginas)', 'en <a href="2-chronicles-13.es.html#v13-2">13:2</a> (ya en estas páginas)')
+    else:
+        s = s.replace('(2 Chronicles 11:6, not yet on these pages)', '(<a href="2-chronicles-11.html#v11-6">2 Chronicles 11:6</a>, now on these pages)')
+        s = s.replace('; 2 Chronicles 11:10 is not yet)', '; so is <a href="2-chronicles-11.html#v11-10">2 Chronicles 11:10</a>)')
+        s = s.replace('(2 Chronicles 11:10)', '(<a href="2-chronicles-11.html#v11-10">2 Chronicles 11:10</a>)')
+        s = s.replace('(2 Chronicles 11:6)', '(<a href="2-chronicles-11.html#v11-6">2 Chronicles 11:6</a>)')
+        s = s.replace('2 Chronicles 11:8)', '<a href="2-chronicles-11.html#v11-8">2 Chronicles 11:8</a>)')
+        s = s.replace('at 2 Chronicles 11:20 and gives', 'at <a href="2-chronicles-11.html#v11-20">2 Chronicles 11:20</a> and gives')
+        s = s.replace('at 13:2 (not yet on these pages)', 'at <a href="2-chronicles-13.html#v13-2">13:2</a> (now on these pages)')
+    return s
+for _i, _e in enumerate(DICTIONARY):
+    if '2 Chronicles 11' in _e[4]:
+        DICTIONARY[_i] = _e[:4] + (_fix11(_e[4], False),) + _e[5:]
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 11' in _e.get('desc', ''):
+        _e['desc'] = _fix11(_e['desc'], False)
+for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+    for _k, _t in list(_d.items()):
+        if 'nicas 11' in _t[1]:
+            _d[_k] = (_t[0], _fix11(_t[1], True)) + tuple(_t[2:])
+
+ART_SKIPPED['2chr11'] = ("No art was searched for on 2026-12-23 for this chapter; a list of fortified towns and of a king's household leaves no scene from its own time to illustrate, and none is recorded.")
+CHRON_CHAPTERS["2chr11"] = dict(era='monarchy',
+    when='The first years of Rehoboam in Judah after the kingdom divides: the war Shemaiah stops, the fifteen cities built up for defense, the priests and Levites who come south, and the household of his wives and sons.',
+    clock='The chapter follows the division of the kingdom (1 Kings 12) and says that the people walked in the way of David and Solomon for three years (verse 17); Rehoboam&rsquo;s reign of seventeen years is told at 1 Kings 14:21.')
