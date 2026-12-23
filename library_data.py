@@ -84654,3 +84654,55 @@ CHAPTER_ART["2chr26"] = [dict(
 CHRON_CHAPTERS["2chr26"] = dict(era='monarchy',
     when='Uzziah reigns fifty-two years, defeats the Philistines, builds towers and equips an army and contrivances, and when he is strong goes into the temple with a censer and is struck with the scaly disease on his forehead.',
     clock='It gives his age at accession, sixteen, and fifty-two years of reign; the parallels are 2 Kings 14:21&ndash;22 and 15:1&ndash;7.')
+
+
+# --- 2 Chronicles 30 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-30.%shtml#v30-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 30:%d' % v if es else '2 Chronicles 30:%d' % v))
+
+_RX = [
+ (_re.compile(r'(2 Chronicles 30(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(2 Chronicles 30(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(2 Chronicles 30(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 30(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 30(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc3(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 30' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc3(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 30' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 30' in _e.get('desc', ''):
+        _e['desc'] = _fixc3(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 30' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['2chr30'] = ("No art was searched for on 2026-12-23 for this chapter; a chapter of letters, runners and a passover kept in the second month leaves no image from its own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr30"] = dict(era='monarchy',
+    when='The Passover of Hezekiah: letters and runners through Israel, the second month, the altars thrown into the Kidron, the prayer for those who ate not as it is written, and fourteen days of joy.',
+    clock='It follows the cleansing of the house in chapter 29 and has no parallel in Kings; the verse numbers are those of the Hebrew.')
+for _slug, _v, _en, _es in (
+    ('moed', 13, '<em>chag hammatsot</em>, the feast of unleavened bread kept in the second month', '<em>chag hammatsot</em>, la fiesta de los panes sin levadura celebrada en el segundo mes'),
+    ('rapha', 20, '<em>vayyirpa&rsquo;</em>, &ldquo;and healed the people&rdquo;', '<em>vayyirpa&rsquo;</em>, &laquo;y san&oacute; al pueblo&raquo;'),
+    ('lev', 12, '<em>lev &rsquo;echad</em>, the one heart the hand of God gives in Judah', '<em>lev &rsquo;echad</em>, el coraz&oacute;n que da la mano de Dios en Jud&aacute;'),
+    ('darash', 19, '<em>lidrosh ha&rsquo;elohim</em>, the heart prepared to seek God', '<em>lidrosh ha&rsquo;elohim</em>, el coraz&oacute;n preparado para buscar a Dios'),
+    ('mizbeach', 14, '<em>hammizbechot</em>, the altars of Jerusalem removed and thrown into the Kidron', '<em>hammizbechot</em>, los altares de Jerusal&eacute;n quitados y arrojados al Cedr&oacute;n'),
+    ('kun', 19, '<em>heikhin</em>, &ldquo;has prepared his heart&rdquo;', '<em>heikhin</em>, &laquo;ha preparado su coraz&oacute;n&raquo;'),
+    ('torah', 16, '<em>kittorat Mosheh ish ha&rsquo;elohim</em>, &ldquo;according to the law of Moses the man of God&rdquo;', '<em>kittorat Mosheh ish ha&rsquo;elohim</em>, &laquo;conforme a la ley de Mois&eacute;s el hombre de Dios&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+for _e in ENCYCLOPEDIA:
+    if _e.get('slug') == 'kidron':
+        _e['desc'] = _e['desc'].replace('2 Chronicles 30:14, not yet on these pages', _HC(False, 14) + ', now on these pages')
+_t = ENCYCLOPEDIA_ES['kidron']
+ENCYCLOPEDIA_ES['kidron'] = (_t[0], _t[1].replace('2 Crónicas 30:14, todavía no en estas páginas', _HC(True, 14) + ', ya en estas páginas')) + tuple(_t[2:])
