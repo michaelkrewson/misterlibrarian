@@ -83015,3 +83015,120 @@ ART_SKIPPED['1chr12'] = ("No art was searched for on 2026-12-23 for this chapter
 CHRON_CHAPTERS["1chr12"] = dict(era='monarchy',
     when='The men from Benjamin, Gad and Manasseh who came over to David at Ziklag and the stronghold before he was king, and the tribal numbers of those who came to Hebron to make him king.',
     clock='The first half looks back to David&rsquo;s time at Ziklag under Saul, and the second half stands at Hebron when the tribes make him king; nothing in the chapter dates the writing.')
+
+
+# --- 1 Chronicles 20 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-20.%shtml#v20-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 20:%d' % v if es else '1 Chronicles 20:%d' % v))
+
+_W_EN = r'(?:not yet|none yet|neither yet)'
+_W_ES = r'(?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a|ninguna todav(?:í|&iacute;|&#237;)a)'
+_CH_EN = r'(1 Chronicles 20(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_CH_ES = r'(1 Cr(?:ó|&oacute;)nicas 20(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_RX = [
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_EN + r' \(' + _W_EN + r' on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages([;.])'), False, '%s, now on these pages\\3'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r'\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r' \(' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas([;.])'), True, '%s, ya en estas p&aacute;ginas\\3'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r'\)'), True, '%s, ya en estas p&aacute;ginas)'),
+]
+def _fixc20(s):
+    for rx, es, fmt in _RX:
+        def _sub(m, es=es, fmt=fmt):
+            out = fmt.replace('\\3', '') % _HC(es, int(m.group(2) or 1), m.group(1))
+            if '\\3' in fmt: out += m.group(3)
+            return out
+        s = rx.sub(_sub, s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 20' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc20(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 20' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc20(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 20' in _e.get('desc', ''):
+        _e['desc'] = _fixc20(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 20' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc20(_t[1])) + tuple(_t[2:])
+_FAR_EN = _re.compile(r'(?<![>\w])(1 Chronicles 20:(\d+)(?:–\d+)?)([^()<]{0,200}?)\((?:the latter )?(?:not yet|neither yet|none yet) on these pages\)')
+_FAR_ES = _re.compile(r'(?<![>\w])(1 Cr(?:ó|&oacute;)nicas 20:(\d+)(?:–\d+)?)([^()<]{0,200}?)\((?:este último |ninguno de los dos |ninguno )?(?:todavía no|todavía) en estas p(?:á|&aacute;)ginas\)')
+def _far20(s, es):
+    s = s.replace('the Chronicles read &lsquo;cut them with saws&rsquo;', 'the Chronicles read &lsquo;sawed with the saw&rsquo;').replace('Crónicas lee «los aserró con sierras»', 'Crónicas lee «aserró con la sierra»')
+    if es:
+        s = s.replace('1 Cr&oacute;nicas 20:6 y 20:8 la escriben con alef (todav&iacute;a no en estas p&aacute;ginas)', _HC(True, 6) + ' y ' + _HC(True, 8, '20:8') + ' la escriben con alef (ya en estas p&aacute;ginas)')
+        s = s.replace('1 Crónicas 20:6 y 20:8 la escriben con alef (todavía no en estas páginas)', _HC(True, 6, '1 Cr&oacute;nicas 20:6') + ' y ' + _HC(True, 8, '20:8') + ' la escriben con alef (ya en estas p&aacute;ginas)')
+        return _FAR_ES.sub(lambda m: _HC(True, int(m.group(2)), m.group(1)) + m.group(3) + '(ya en estas p&aacute;ginas)', s)
+    s = s.replace('1 Chronicles 20:6 and 20:8 spell it with an alef (not yet on these pages)', _HC(False, 6, '1 Chronicles 20:6') + ' and ' + _HC(False, 8, '20:8') + ' spell it with an alef (now on these pages)')
+    return _FAR_EN.sub(lambda m: _HC(False, int(m.group(2)), m.group(1)) + m.group(3) + '(now on these pages)', s)
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 20' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_far20(_t[4], False),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if 'nicas 20' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _far20(_t[1], True)) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 20' in _e.get('desc', ''):
+        _e['desc'] = _far20(_e['desc'], False)
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if 'nicas 20' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _far20(_t[1], True)) + tuple(_t[2:])
+ART_SKIPPED['1chr20'] = ("No art was searched for on 2026-12-23 for this chapter; no search was done, and none is recorded.")
+CHRON_CHAPTERS["1chr20"] = dict(era='monarchy',
+    when='The end of the war with Ammon at Rabbah, the crown of their king, and three giant-slayings: Sippai at Gezer, Lahmi the brother of Goliath, and the man of Gath with twenty-four digits.',
+    clock='No date is given; the chapter follows the war with Ammon begun in the chapter before it and precedes the census of Israel.')
+
+
+# --- 1 Chronicles 21 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-21.%shtml#v21-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 21:%d' % v if es else '1 Chronicles 21:%d' % v))
+
+_RX = [
+ (_re.compile(r'(1 Chronicles 21(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(1 Chronicles 21(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(1 Chronicles 21(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 21(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 21(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc21(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 21' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc21(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 21' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc21(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 21' in _e.get('desc', ''):
+        _e['desc'] = _fixc21(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 21' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc21(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['1chr21'] = ("No art was searched for on 2026-12-23 for this chapter; a census, a plague and a threshing floor leave no surviving image that this site can use, and none is recorded.")
+CHRON_CHAPTERS["1chr21"] = dict(era='monarchy',
+    when='David’s census of Israel and Judah, the plague that follows, the angel stopped over Jerusalem, and the purchase of the threshing floor of Ornan the Jebusite.',
+    clock='It follows David’s wars of chapters 18 to 20, and the chapter gives no year.')
+for _slug, _v, _en, _es in (
+    ('satan', 1, '<em>satan</em>, here without the article, &lsquo;Satan&rsquo; or &lsquo;an adversary&rsquo;, who stood up against Israel', '<em>satan</em>, aqu&iacute; sin art&iacute;culo, &laquo;Satan&aacute;s&raquo; o &laquo;un adversario&raquo;, que se levant&oacute; contra Israel'),
+    ('sakal', 8, '<em>niskalti me&rsquo;od</em>, &lsquo;I have acted very foolishly&rsquo;, in David&rsquo;s confession', '<em>niskalti me&rsquo;od</em>, &laquo;he obrado muy neciamente&raquo;, en la confesi&oacute;n de David'),
+    ('dever', 14, '<em>dever</em>, the pestilence that Jehovah gives in Israel', '<em>dever</em>, la peste que Jehov&aacute; da en Israel'),
+    ('nacham', 15, '<em>vayyinnacham</em>, &lsquo;and he relented concerning the evil&rsquo;, said of Jehovah', '<em>vayyinnacham</em>, &laquo;y se arrepinti&oacute; del mal&raquo;, dicho de Jehov&aacute;'),
+    ('goren', 15, '<em>goren Ornan</em>, &lsquo;the threshing floor of Ornan&rsquo;, where the angel stood', '<em>goren Ornan</em>, &laquo;la era de Orn&aacute;n&raquo;, donde estaba el &aacute;ngel'),
+    ('chinnam', 24, '<em>chinnam</em>, &lsquo;for nothing&rsquo;, the burnt offering that costs nothing', '<em>chinnam</em>, &laquo;de balde&raquo;, el holocausto que nada cuesta'),
+    ('sheqel', 25, '<em>shiqlei zahav</em>, &lsquo;shekels of gold&rsquo;, six hundred of them for the place', '<em>shiqlei zahav</em>, &laquo;siclos de oro&raquo;, seiscientos por el lugar'),
+    ('bamah', 29, '<em>bamah</em>, the high place at Gibeon where the tabernacle stood', '<em>bamah</em>, el lugar alto de Gaba&oacute;n donde estaba el tabern&aacute;culo'),
+    ('darash', 30, '<em>lidrosh Elohim</em>, &lsquo;to inquire of God&rsquo;, which David could not do at Gibeon', '<em>lidrosh Elohim</em>, &laquo;consultar a Dios&raquo;, lo que David no pudo hacer en Gaba&oacute;n'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
