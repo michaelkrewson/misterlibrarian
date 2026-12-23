@@ -25,11 +25,18 @@ import os
 import re
 from collections import defaultdict
 
+
 import blogkit
 from library_data import (DICTIONARY, ENCYCLOPEDIA, XREFS, VIDEO_CREDITS, VIDEO_QUEUE,
                            LINK_OVERRIDES, VERSE_OF_DAY, ROUTES, REGIONS,
                            CHRON_ERAS, CHRON_CHAPTERS, CHRON_EVENTS, BOOK_INTROS,
                            DICTIONARY_ES, ENCYCLOPEDIA_ES, CHAPTER_ART, ART_SKIPPED)
+
+def _hesc(s, quote=True):
+    """html.escape for TEXT that may already carry HTML entities (library strings are
+    written with &lsquo;, &aacute; etc.): decode first so they are not escaped twice
+    (readers were seeing '&lsquo;agalah' and 'Hem&aacute;n'). Not for URLs."""
+    return html.escape(html.unescape(s), quote=quote)
 
 OUT = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_SOURCE = os.path.join(OUT, "source", "mister_translation.html")
@@ -2864,8 +2871,8 @@ def _og_tags(title, desc, url="", image="", og_type=None):
     img = image or OG_IMAGE
     d = desc or ("A fresh translation of the Bible from the Hebrew and Greek, "
                  "verse by verse.")
-    t = html.escape(title, quote=True)
-    de = html.escape(d, quote=True)
+    t = _hesc(title, quote=True)
+    de = _hesc(d, quote=True)
     ogt = og_type or ("article" if url else "website")
     tags = [
         f'<meta property="og:site_name" content="Mister Translation"/>',
@@ -3077,7 +3084,7 @@ def page(title, body, active="", desc="", url="", image="", lang="en", base="", 
     # mid-sentence. Trimming in page() means no call site can reintroduce it.
     # 2026-08-01.
     desc = _trim_desc(desc)
-    d = f'\n<meta name="description" content="{html.escape(desc, quote=True)}"/>' if desc else ""
+    d = f'\n<meta name="description" content="{_hesc(desc, quote=True)}"/>' if desc else ""
     og = _og_tags(title, desc, url, image, og_type)
     # `base` is only passed by pages that live inside a subdirectory (ency/, dict/) --
     # it lets every existing root-relative href in header()/FOOTER/body (style.css,
@@ -3106,7 +3113,7 @@ def page(title, body, active="", desc="", url="", image="", lang="en", base="", 
 <head>
 <meta charset="utf-8"/>{base_tag}
 <meta name="viewport" content="width=device-width, initial-scale=1"/>{robots}
-<title>{html.escape(title)}</title>{d}{og}{rss_tag}
+<title>{_hesc(title)}</title>{d}{og}{rss_tag}
 <link rel="icon" href="{FAVICON}"/>{APP_TAGS}
 <link rel="stylesheet" href="style.css?v={CSS_VER}"/>{_goatcounter_script(ads=url not in NO_AD_PAGES)}
 </head>
@@ -3246,28 +3253,28 @@ def youtube_embed(url, title):
     embedding disabled — see NOEMBED_IDS)."""
     m = _YT_ID_RE.search(url)
     if not m:
-        return f'<p><a href="{html.escape(url, quote=True)}" rel="noopener">▶ {html.escape(title)}</a></p>'
+        return f'<p><a href="{html.escape(url, quote=True)}" rel="noopener">▶ {_hesc(title)}</a></p>'
     vid = m.group(1)
     if vid in NOEMBED_IDS:
         watch = f"https://www.youtube.com/watch?v={vid}"
         thumb = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
         return f"""<div class="vembed">
   <a class="vlink-frame" href="{watch}" target="_blank" rel="noopener"
-     title="{html.escape(title, quote=True)} — watch on YouTube"
+     title="{_hesc(title, quote=True)} — watch on YouTube"
      style="background-image:url('{thumb}')">
     <span class="vlink-play" aria-hidden="true">▶</span>
     <span class="vlink-badge">Watch on YouTube ↗</span>
   </a>
-  <div class="vembed-title">{html.escape(title)} <span class="vlink-note">(plays on YouTube — this film has embedding turned off)</span></div>
+  <div class="vembed-title">{_hesc(title)} <span class="vlink-note">(plays on YouTube — this film has embedding turned off)</span></div>
 </div>"""
     return f"""<div class="vembed">
   <div class="vembed-frame">
     <iframe src="https://www.youtube-nocookie.com/embed/{vid}"
-      title="{html.escape(title, quote=True)}" loading="lazy"
+      title="{_hesc(title, quote=True)}" loading="lazy"
       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
       referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
   </div>
-  <div class="vembed-title">{html.escape(title)}</div>
+  <div class="vembed-title">{_hesc(title)}</div>
 </div>"""
 
 
@@ -3301,7 +3308,7 @@ def osm_embed(lat, lon, span, label, caption=None, lang="en"):
     return f"""<div class="mapembed">
   <div class="mapembed-frame">
     <iframe src="https://www.openstreetmap.org/export/embed.html?bbox={bbox}&layer=mapnik&marker={marker}"
-      title="{html.escape(label, quote=True)}" loading="lazy"></iframe>
+      title="{_hesc(label, quote=True)}" loading="lazy"></iframe>
   </div>
   {cap_html}
   <div class="mapembed-link"><a href="{view_url}" rel="noopener">{link_text}</a></div>
@@ -3325,7 +3332,7 @@ def osm_bbox_embed(lat_min, lat_max, lon_min, lon_max, label, caption=None, pad_
     return f"""<div class="mapembed">
   <div class="mapembed-frame">
     <iframe src="https://www.openstreetmap.org/export/embed.html?bbox={bbox}&layer=mapnik"
-      title="{html.escape(label, quote=True)}" loading="lazy"></iframe>
+      title="{_hesc(label, quote=True)}" loading="lazy"></iframe>
   </div>
   {cap_html}
   <div class="mapembed-link"><a href="{view_url}" rel="noopener">View larger map on OpenStreetMap →</a></div>
@@ -3533,7 +3540,7 @@ def inject_encyclopedia_links(content, book, ch):
                 return word
             linked_slugs.add(slug)
             entry = _SLUG_TO_ENTRY[slug]
-            name = html.escape(entry["name"], quote=True)
+            name = _hesc(entry["name"], quote=True)
             # A PLACE goes straight to its atlas page (description + refs +
             # the actual live map, in one hop) rather than the Encyclopedia's
             # lean index -- a reader mid-chapter who clicks "Ur" wants to see
@@ -3633,7 +3640,7 @@ def _verse_link_chrome(content, cls, lang):
             name, label = names.get(ency_s), ency_lbl
         else:
             name, label = terms.get(dict_s), dict_lbl
-        title = (f' title="{html.escape(name, quote=True)} {label}"') if name else ""
+        title = (f' title="{_hesc(name, quote=True)} {label}"') if name else ""
         return f'<a class="eterm" {attrs}{title}>'
 
     def line(m):
@@ -3684,7 +3691,7 @@ def _link_paragraph_markers(text, lang):
 
     def one(m):
         name, gloss = _PARA_NAME[m.group(1)]
-        title = html.escape(f"{name} — {gloss}", quote=True)
+        title = _hesc(f"{name} — {gloss}", quote=True)
         return (f'<a class="eterm pmark" href="{href}" title="{title}">'
                 f'{{{m.group(1)}}}</a>')
     return _PARA_MARK.sub(one, text)
@@ -3722,7 +3729,7 @@ def inject_xrefs(content, book, ch):
                 continue
             lbl = f"{tc}:{tv}" if tb == book else f"{book_abbr(tb)} {tc}:{tv}"
             chips += (f'<a class="xref" href="{verse_url(tb, tc, tv)}" '
-                      f'title="{html.escape(why, quote=True)}">⤷ {lbl}</a>')
+                      f'title="{_hesc(why, quote=True)}">⤷ {lbl}</a>')
         if not chips:
             continue
         block = f'<div class="xrefs"><span class="xr-label">cross-refs</span>{chips}</div>'
@@ -3765,7 +3772,7 @@ def render_film_clips(content):
         title = _clip_attr(attrs, "data-title") or "Companion film"
         source = _clip_attr(attrs, "data-source")
         embed = youtube_embed(f"https://youtu.be/{vid}", title)
-        src_html = f" — <em>{html.escape(source)}</em>" if source else ""
+        src_html = f" — <em>{_hesc(source)}</em>" if source else ""
         return f"""<div class="filmshelf">
   <div class="filmshelf-head">\U0001F3AC Companion film · a dramatization</div>
   <p class="filmshelf-note">A dramatized retelling{src_html}, offered alongside the chapter as a companion.
@@ -3830,7 +3837,7 @@ def build_concordance(chapters):
         links = " ".join(
             ref_link(b, c, v) for b, c, v in refs)
         sections.append(
-            f'<div class="cw"><span class="cw-w">{html.escape(w)}</span>'
+            f'<div class="cw"><span class="cw-w">{_hesc(w)}</span>'
             f'<span class="cw-n">×{len(refs)}</span>'
             f'<span class="cw-refs">{links}</span></div>')
     if cur is not None:
@@ -3860,8 +3867,8 @@ def _dict_card(slug, term, orig, translit, gloss, ref, permalink=True):
     perma = (f'<a href="dict/{slug}.html" style="font-size:11px;font-weight:400;opacity:.55" '
              f'title="Permalink — link directly to this entry">🔗 permalink</a>' if permalink else "")
     return f"""<div class="dentry" id="{slug}">
-  <div class="dhead"><span class="dterm">{html.escape(term)}</span>
-    <span class="{script_cls}">{orig}</span> <span class="dtr">{html.escape(translit)}</span> {perma}</div>
+  <div class="dhead"><span class="dterm">{_hesc(term)}</span>
+    <span class="{script_cls}">{orig}</span> <span class="dtr">{_hesc(translit)}</span> {perma}</div>
   <p>{gloss} <a class="dref" href="{verse_url(book, ch, v)}">→ first discussed at {book_abbr(book)} {ch}:{v}</a></p>
 </div>"""
 
@@ -3875,8 +3882,8 @@ def _dict_index_row(slug, term, orig, translit, gloss, ref):
     if len(teaser) > 110:
         teaser = teaser[:107].rsplit(" ", 1)[0].rstrip(",;:—") + "…"
     return (f'<a class="eirow" id="{slug}" href="dict/{slug}.html">'
-            f'<span class="ei-name">{html.escape(term)}</span>'
-            f'<span class="ei-teaser">{html.escape(teaser)}</span></a>')
+            f'<span class="ei-name">{_hesc(term)}</span>'
+            f'<span class="ei-teaser">{_hesc(teaser)}</span></a>')
 
 
 def build_dictionary():
@@ -3939,17 +3946,17 @@ def _entry_image_html(img, lang="en"):
     # Spanish one was supplied, which is visible rather than silent.
     lic_txt = (img.get("license_es") or img["license"]) if es else img["license"]
     credit_txt = (img.get("credit_es") or img["credit"]) if es else img["credit"]
-    lic = html.escape(lic_txt)
+    lic = _hesc(lic_txt)
     if img.get("license_url"):
         lic = f'<a href="{html.escape(img["license_url"], quote=True)}" rel="noopener">{lic}</a>'
     word = "Foto" if es else "Photo"
     via = "vía" if es else "via"
-    credit = (f'{word}: {html.escape(credit_txt)} · {lic} · '
+    credit = (f'{word}: {_hesc(credit_txt)} · {lic} · '
               f'{via} <a href="{html.escape(img["source_url"], quote=True)}" rel="noopener">'
-              f'{html.escape(img.get("source_name", "Wikimedia Commons"))}</a>')
+              f'{_hesc(img.get("source_name", "Wikimedia Commons"))}</a>')
     capline = f'<div class="eimg-cap">{cap}</div>' if cap else ""
     return f"""<figure class="eimg" style="margin:10px 0;padding:0">
-  <img src="{path}" alt="{html.escape(img['alt'], quote=True)}" loading="lazy"
+  <img src="{path}" alt="{_hesc(img['alt'], quote=True)}" loading="lazy"
        style="max-width:100%;height:auto;border-radius:6px;display:block"/>
   {capline}
   <figcaption class="eimg-credit" style="font-size:11.5px;opacity:.72;margin-top:5px">{credit}</figcaption>
@@ -3986,7 +3993,7 @@ def _ency_card(e, permalink=True):
               f'margin-left:8px" title="Permalink — link directly to this entry">🔗 permalink</a>'
              if permalink else "")
     return f"""<div class="eentry" id="{e['slug']}">
-  <div class="ehead">{html.escape(e['name'])}{perma}</div>
+  <div class="ehead">{_hesc(e['name'])}{perma}</div>
   <p>{e['desc']}</p>
   {_entry_images_html(e)}
   <div class="erefs"><span class="xr-label">in the text</span> {refs}</div>
@@ -4013,8 +4020,8 @@ def _ency_stub_card(e, stub):
         label = "🗺️ See the territory boundary" if e["slug"] in _REGION_BY_SLUG else "🗺️ See it on the atlas"
         maplink = f'<div class="emap"><a href="atlas/{e["slug"]}.html">{label} →</a></div>'
     return f"""<div class="eentry" id="{e['slug']}">
-  <div class="ehead">{html.escape(e['name'])}</div>
-  <p>{html.escape(stub['summary'], quote=False)}</p>
+  <div class="ehead">{_hesc(e['name'])}</div>
+  <p>{_hesc(stub['summary'], quote=False)}</p>
   <div class="notebtns"><a class="respond-btn respond-btn-primary" href="{html.escape(stub['url'], quote=True)}"
      onclick="try{{goatcounter.count({{path:'ency-stub/to-micwyn/{e['slug']}',title:'Stub to Micwyn',event:true}})}}catch(x){{}}">Read the full entry on Micwyn →</a></div>
   <div class="erefs"><span class="xr-label">in the text</span> {refs}</div>
@@ -4033,8 +4040,8 @@ def _ency_index_row(e):
     if len(teaser) > 130:
         teaser = teaser[:127].rsplit(" ", 1)[0].rstrip(",;:—") + "…"
     return (f'<a class="eirow" id="{e["slug"]}" href="ency/{e["slug"]}.html">'
-            f'<span class="ei-name">{html.escape(e["name"])}</span>'
-            f'<span class="ei-teaser">{html.escape(teaser)}</span></a>')
+            f'<span class="ei-name">{_hesc(e["name"])}</span>'
+            f'<span class="ei-teaser">{_hesc(teaser)}</span></a>')
 
 
 def build_encyclopedia():
@@ -4058,9 +4065,9 @@ def build_encyclopedia():
         return "".join(_ency_index_row(e) for e in sorted(entries, key=lambda x: x["name"].lower()))
 
     queue_rows = "".join(
-        f"""<div class="qrow"><div class="qrow-t"><a href="{html.escape(u, quote=True)}" rel="noopener">▶ {html.escape(t)}</a></div>
+        f"""<div class="qrow"><div class="qrow-t"><a href="{html.escape(u, quote=True)}" rel="noopener">▶ {_hesc(t)}</a></div>
   <div class="qrow-target">→ {html.escape(target)}</div>
-  <div class="qrow-note">{html.escape(note)}</div></div>"""
+  <div class="qrow-note">{_hesc(note)}</div></div>"""
         for t, u, target, note in VIDEO_QUEUE)
     queue_section = ""
     if VIDEO_QUEUE:
@@ -4598,7 +4605,7 @@ def render_region_map(region, others=()):
         if lat_min <= olat <= lat_max and lon_min <= olon <= lon_max:
             ox, oy = proj(olat, olon)
             parts.append(f'<text x="{ox:.1f}" y="{oy:.1f}" class="reg-olab" text-anchor="middle">'
-                         f'{html.escape(o["name"].split(" (")[0])}</text>')
+                         f'{_hesc(o["name"].split(" (")[0])}</text>')
 
     # the territory itself
     parts.append(f'<path d="{_path(proj, bound, close=True)}" class="reg-fill"/>')
@@ -4607,7 +4614,7 @@ def render_region_map(region, others=()):
     # sites
     for (x, y), label in site_pts:
         parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.4" class="reg-dot"/>')
-        parts.append(f'<text x="{x+6:.1f}" y="{y+3.5:.1f}" class="reg-site">{html.escape(label)}</text>')
+        parts.append(f'<text x="{x+6:.1f}" y="{y+3.5:.1f}" class="reg-site">{_hesc(label)}</text>')
 
     # region name across the middle — nudged off the nearest city label
     clat = sum(p[0] for p in bound) / len(bound)
@@ -4618,7 +4625,7 @@ def render_region_map(region, others=()):
             ny += dy
             break
     parts.append(f'<text x="{nx:.1f}" y="{ny:.1f}" class="reg-name" text-anchor="middle">'
-                 f'{html.escape(region["name"].split(" (")[0].upper())}</text>')
+                 f'{_hesc(region["name"].split(" (")[0].upper())}</text>')
 
     # scale bar (50 km) + compass
     km_deg = 111.0
@@ -4633,7 +4640,7 @@ def render_region_map(region, others=()):
 
     return f"""<div class="region-map">
   <svg viewBox="0 0 {W:.0f} {H:.0f}" role="img"
-       aria-label="Approximate territory of {html.escape(region['name'], quote=True)}">{''.join(parts)}</svg>
+       aria-label="Approximate territory of {_hesc(region['name'], quote=True)}">{''.join(parts)}</svg>
   <div class="region-caveat"><strong>Approximate.</strong> {region['caveat']}</div>
 </div>"""
 
@@ -4720,15 +4727,15 @@ def render_route_panel(route):
         anchor_attr = ' text-anchor="end"' if label_left else ""
         lx = x - 16 if label_left else x + 16
         marks.append(f'<text x="{lx:.1f}" y="{y+3.6:.1f}" class="rg-ilbl"{anchor_attr}>'
-                     f'{html.escape(s["name"])}</text>')
-        name = html.escape(s["name"])
+                     f'{_hesc(s["name"])}</text>')
+        name = _hesc(s["name"])
         if s.get("slug"):
             name = f'<a href="atlas/{s["slug"]}.html">{name}</a>'
         ref = ""
         if s.get("ref"):
             c, v = s["ref"]
             ref = f' <a class="route-ref" href="{verse_url("Genesis", c, v)}">Gen {c}:{v}</a>'
-        note = f' — {html.escape(s["note"])}' if s.get("note") else ""
+        note = f' — {_hesc(s["note"])}' if s.get("note") else ""
         legend.append(f'<li><span class="route-num">{n}</span>'
                       f'<span><strong>{name}</strong>{note}{ref}</span></li>')
 
@@ -4738,8 +4745,8 @@ def render_route_panel(route):
                f'<text x="0" y="-13" class="rg-cn" text-anchor="middle">N</text></g>')
 
     svg = (f'<svg viewBox="0 0 {W:.0f} {H:.0f}" role="img" '
-           f'aria-label="Route map: {html.escape(route["title"])}" xmlns="http://www.w3.org/2000/svg">'
-           f'<title>{html.escape(route["title"])}</title>'
+           f'aria-label="Route map: {_hesc(route["title"])}" xmlns="http://www.w3.org/2000/svg">'
+           f'<title>{_hesc(route["title"])}</title>'
            f'{"".join(grid)}{basemap}'
            f'<path d="{d}" class="rg-under"/><path d="{d}" class="rg-line"/>'
            f'{"".join(via)}{"".join(marks)}{compass}</svg>')
@@ -4748,13 +4755,13 @@ def render_route_panel(route):
     # (notes, verse refs) a real map can't show; a real map carries actual
     # terrain/place-names/scale the schematic -- a hand-drawn illustration --
     # never will. Framed to the whole route's extent, not one point.
-    real_caption = (f'🌍 <strong>{html.escape(route["title"])}</strong> — the real ground this '
+    real_caption = (f'🌍 <strong>{_hesc(route["title"])}</strong> — the real ground this '
                     f'route crosses (not a pin on any one stop — the whole journey\'s extent)')
     real_map = osm_bbox_embed(lat_min, lat_max, lon_min, lon_max, route["title"], caption=real_caption)
 
     return (f'<section class="route-panel" id="route-{route["slug"]}">'
-            f'<h2>🧭 {html.escape(route["title"])}</h2>'
-            f'<div class="route-sub">{html.escape(route["chapters"])} · the journey at a glance</div>'
+            f'<h2>🧭 {_hesc(route["title"])}</h2>'
+            f'<div class="route-sub">{_hesc(route["chapters"])} · the journey at a glance</div>'
             f'<p class="route-blurb">{route["blurb"]}</p>'
             f'<div class="route-map">{svg}</div>'
             f'<div class="route-realmap-h">🌍 The real place <span>live map, OpenStreetMap</span></div>'
@@ -4799,7 +4806,7 @@ def render_route_inset(route):
     marks = []
     for s, (x, y) in zip(inside, pts):
         marks.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.6" class="rg-idot"/>')
-        nm = html.escape(s["name"])
+        nm = _hesc(s["name"])
         if s["coord"][1] < cfg["jordan_lon"]:   # west of the Jordan -> label to the left
             marks.append(f'<text x="{x-9:.1f}" y="{y+3.6:.1f}" class="rg-ilbl" text-anchor="end">{nm}</text>')
         else:
@@ -4807,10 +4814,10 @@ def render_route_inset(route):
 
     entry = f'<text x="{pad:.0f}" y="17" class="rg-from">↑ the route enters from Damascus</text>'
     svg = (f'<svg viewBox="0 0 {W:.0f} {H:.0f}" role="img" '
-           f'aria-label="Inset: {html.escape(cfg["title"])}" xmlns="http://www.w3.org/2000/svg">'
-           f'<title>{html.escape(cfg["title"])}</title>'
+           f'aria-label="Inset: {_hesc(cfg["title"])}" xmlns="http://www.w3.org/2000/svg">'
+           f'<title>{_hesc(cfg["title"])}</title>'
            f'{river}{line}{"".join(marks)}{entry}</svg>')
-    return (f'<div class="route-inset"><div class="route-inset-h">🔎 {html.escape(cfg["title"])} '
+    return (f'<div class="route-inset"><div class="route-inset-h">🔎 {_hesc(cfg["title"])} '
             f'<span>zoom</span></div>{svg}</div>')
 
 
@@ -4831,9 +4838,9 @@ def _atlas_card(e, permalink=True):
     if e.get("coords"):
         lat, lon, span = e["coords"]
         badge = ' <span class="atlas-approx">approximate</span>' if e.get("approx") else ""
-        caption = f'📍 <strong>{html.escape(e["name"])}</strong>'
+        caption = f'📍 <strong>{_hesc(e["name"])}</strong>'
         if e.get("modern"):
-            caption += f' — modern-day {html.escape(e["modern"])}'
+            caption += f' — modern-day {_hesc(e["modern"])}'
         map_html = osm_embed(lat, lon, span, e["name"], caption=caption)
         # A territory gets its BOUNDARY drawn above the pin map: a marker
         # dropped in the middle of a country says nothing about its extent.
@@ -4854,7 +4861,7 @@ def _atlas_card(e, permalink=True):
               f'margin-left:8px" title="Permalink — link directly to this place">🔗 permalink</a>'
              if permalink else "")
     return f"""<div class="atlas-place" id="atlas-{e['slug']}">
-  <div class="atlas-place-h"><a href="ency/{e['slug']}.html">{html.escape(e['name'])}</a>{badge}{perma}</div>
+  <div class="atlas-place-h"><a href="ency/{e['slug']}.html">{_hesc(e['name'])}</a>{badge}{perma}</div>
   <p>{e['desc']}</p>
   {_entry_images_html(e)}
   <div class="erefs"><span class="xr-label">in the text</span> {refs}</div>
@@ -4881,9 +4888,9 @@ def _route_index_row(route):
     # language) rather than inventing a parallel set of classes for one more
     # kind of teaser card.
     return (f'<a class="card" href="routes/{route["slug"]}.html">'
-            f'<div class="card-t">🧭 {html.escape(route["title"])}</div>'
-            f'<div class="card-d"><strong>{html.escape(route["chapters"])} · {n_stops} stops</strong><br>'
-            f'{html.escape(teaser)}</div></a>')
+            f'<div class="card-t">🧭 {_hesc(route["title"])}</div>'
+            f'<div class="card-d"><strong>{_hesc(route["chapters"])} · {n_stops} stops</strong><br>'
+            f'{_hesc(teaser)}</div></a>')
 
 
 def _atlas_index_row(e):
@@ -4897,8 +4904,8 @@ def _atlas_index_row(e):
         teaser = teaser[:127].rsplit(" ", 1)[0].rstrip(",;:—") + "…"
     pin = "📍" if e.get("coords") else "❓"
     return (f'<a class="eirow" id="atlas-{e["slug"]}" href="atlas/{e["slug"]}.html">'
-            f'<span class="ei-name">{pin} {html.escape(e["name"])}</span>'
-            f'<span class="ei-teaser">{html.escape(teaser)}</span></a>')
+            f'<span class="ei-name">{pin} {_hesc(e["name"])}</span>'
+            f'<span class="ei-teaser">{_hesc(teaser)}</span></a>')
 
 
 def build_atlas():
@@ -4946,13 +4953,13 @@ def build_atlas():
                 e = _SLUG_TO_ENTRY[pslug]
                 pin = "📍" if e.get("coords") else "❓"
                 rows.append(f'<a class="atlas-item" href="atlas/{pslug}.html">'
-                            f'{pin} {html.escape(e["name"])}</a>')
+                            f'{pin} {_hesc(e["name"])}</a>')
             body_html = f'<div class="atlas-items">{"".join(rows)}</div>'
         else:
             body_html = '<div class="atlas-empty">No places are named in this chapter yet — nothing to map.</div>'
         sections.append(f"""<div class="atlas-chapter" id="{book_slug(book)}-{num}">
   <div class="atlas-chhead"><a href="{chapter_filename(book, num)}">{book} {num}</a>
-    <span class="atlas-chteaser">{html.escape(teaser)}</span></div>
+    <span class="atlas-chteaser">{_hesc(teaser)}</span></div>
   {body_html}
 </div>""")
 
@@ -5316,8 +5323,8 @@ def _verse_stub_html(ref, desc, target, chfile, stub_url, og_image, lang="en"):
     brand = "La Traducción Mister" if es else "Mister Translation"
     opening = "Abriendo" if es else "Opening"
     tail = "en La Traducción Mister…" if es else "in the Mister Translation…"
-    title = html.escape(f"{ref} · {brand}", quote=True)
-    de = html.escape(desc, quote=True)
+    title = _hesc(f"{ref} · {brand}", quote=True)
+    de = _hesc(desc, quote=True)
     tgt = html.escape(target, quote=True)   # e.g. /genesis-1.html#v3 (root-relative)
     return f"""<!doctype html>
 <html lang="{lang}">
@@ -5343,7 +5350,7 @@ def _verse_stub_html(ref, desc, target, chfile, stub_url, og_image, lang="en"):
 <style>body{{background:#060b14;color:#94a3b8;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;text-align:center;padding:80px 20px}}a{{color:#e8c968}}</style>
 </head>
 <body>
-<p>{opening} <a href="{tgt}">{html.escape(ref)}</a> {tail}</p>
+<p>{opening} <a href="{tgt}">{_hesc(ref)}</a> {tail}</p>
 </body>
 </html>
 """
@@ -5838,13 +5845,13 @@ def _note_nudge(title, path, top=False, square="scripture", chapter=False):
     `top=True` (chapter pages) uses the tight-margin .notebtns-top variant, right above
     verse 1 (see _insert_before_first_verse)."""
     full_url = f"{SITE_URL}/{path}"
-    href = html.escape(blogkit.agorai_discuss_url(full_url, title, square), quote=True)
+    href = _hesc(blogkit.agorai_discuss_url(full_url, title, square), quote=True)
     cls = "notebtns notebtns-top" if top else "notebtns"
     data = ""
     if chapter:
         data = (f' data-agorai-page="{html.escape(full_url, quote=True)}"'
                 f' data-agorai-square="{html.escape(square, quote=True)}"'
-                f' data-agorai-ref="{html.escape(title, quote=True)}"')
+                f' data-agorai-ref="{_hesc(title, quote=True)}"')
     label = "💬 Discuss this chapter" if chapter else "💬 Discuss on Micwyn"
     return (f'<div class="{cls}"{data}>'
             f'<a class="respond-btn respond-btn-primary" href="{href}" target="_blank" '
@@ -5870,7 +5877,7 @@ def _micwyn_related(book, num):
         return ""
     links = "".join(
         f'<li><a href="https://micwyn.com{html.escape(p, quote=True)}" target="_blank" '
-        f'rel="noopener" style="text-decoration:underline">{html.escape(t)}</a></li>'
+        f'rel="noopener" style="text-decoration:underline">{_hesc(t)}</a></li>'
         for p, t in rows)
     return ('<div class="micwyn-related" style="max-width:760px;margin:-6px auto 16px;font-size:12.5px">'
             f'<b>Discussed on Micwyn</b><ul style="margin:4px 0 0;padding-left:18px">{links}</ul></div>')
@@ -6048,10 +6055,10 @@ def build_book_intros():
             for r, l in info.get("structure", []))
         themes = "".join(f"<li>{t}</li>" for t in info.get("themes", []))
         kw = "".join(
-            f'<a class="bi-chip" href="dictionary.html#{s}"><em>{html.escape(dict_term[s])}</em></a>'
+            f'<a class="bi-chip" href="dictionary.html#{s}"><em>{_hesc(dict_term[s])}</em></a>'
             for s in info.get("key_words", []) if s in dict_term)
         kp = "".join(
-            f'<a class="bi-chip" href="encyclopedia.html#{s}">{html.escape(ency_name[s])}</a>'
+            f'<a class="bi-chip" href="encyclopedia.html#{s}">{_hesc(ency_name[s])}</a>'
             for s in info.get("key_people", []) if s in ency_name)
 
         # The chapter buttons: published chapters are live, the rest are placeholders
@@ -6931,7 +6938,7 @@ def build_concordance_es(panels):
         refs = index[w]
         links = " ".join(es_ref_link(b, c, a, v) for b, c, a, v in refs)
         sections.append(
-            f'<div class="cw"><span class="cw-w">{html.escape(w)}</span>'
+            f'<div class="cw"><span class="cw-w">{_hesc(w)}</span>'
             f'<span class="cw-n">×{len(refs)}</span>'
             f'<span class="cw-refs">{links}</span></div>')
     if cur is not None:
@@ -6958,8 +6965,8 @@ def _dict_card_es(slug, term_es, orig, translit, desc_es, book, ch, v, es_slugs,
     perma = (f'<a href="dict/{slug}.es.html" style="font-size:11px;font-weight:400;opacity:.55" '
              f'title="Enlace permanente — comparte esta entrada">🔗 enlace</a>' if permalink else "")
     return f"""<div class="dentry" id="{slug}">
-  <div class="dhead"><span class="dterm">{html.escape(term_es)}</span>
-    <span class="{script_cls}">{orig}</span> <span class="dtr">{html.escape(translit)}</span> {perma}</div>
+  <div class="dhead"><span class="dterm">{_hesc(term_es)}</span>
+    <span class="{script_cls}">{orig}</span> <span class="dtr">{_hesc(translit)}</span> {perma}</div>
   <p>{desc_es} <span class="dref">→ primero comentado en {_es_dict_ref(book, ch, v, es_slugs)}</span></p>
 </div>"""
 
@@ -6971,8 +6978,8 @@ def _dict_index_row_es(slug, term_es, desc_es):
     if len(teaser) > 110:
         teaser = teaser[:107].rsplit(" ", 1)[0].rstrip(",;:—") + "…"
     return (f'<a class="eirow" id="{slug}" href="dict/{slug}.es.html">'
-            f'<span class="ei-name">{html.escape(term_es)}</span>'
-            f'<span class="ei-teaser">{html.escape(teaser)}</span></a>')
+            f'<span class="ei-name">{_hesc(term_es)}</span>'
+            f'<span class="ei-teaser">{_hesc(teaser)}</span></a>')
 
 
 def build_dictionary_es(panels):
@@ -7015,7 +7022,7 @@ def _ency_card_es(slug, name_es, desc_es, e, es_slugs, permalink=True):
               f'margin-left:8px" title="Enlace permanente — comparte esta entrada">🔗 enlace</a>'
              if permalink else "")
     return f"""<div class="eentry" id="{slug}">
-  <div class="ehead">{html.escape(name_es)}{perma}</div>
+  <div class="ehead">{_hesc(name_es)}{perma}</div>
   <p>{desc_es}</p>
   {_entry_images_html(e, "es")}
   <div class="erefs"><span class="xr-label">en el texto</span> {refs}</div>
@@ -7030,8 +7037,8 @@ def _ency_index_row_es(slug, name_es, desc_es):
     if len(teaser) > 130:
         teaser = teaser[:127].rsplit(" ", 1)[0].rstrip(",;:—") + "…"
     return (f'<a class="eirow" id="{slug}" href="ency/{slug}.es.html">'
-            f'<span class="ei-name">{html.escape(name_es)}</span>'
-            f'<span class="ei-teaser">{html.escape(teaser)}</span></a>')
+            f'<span class="ei-name">{_hesc(name_es)}</span>'
+            f'<span class="ei-teaser">{_hesc(teaser)}</span></a>')
 
 
 def build_encyclopedia_es(panels):
@@ -7132,9 +7139,9 @@ def _atlas_card_es(slug, name_es, desc_es, e, es_slugs, permalink=True):
     if e.get("coords"):
         lat, lon, span = e["coords"]
         badge = ' <span class="atlas-approx">aproximado</span>' if e.get("approx") else ""
-        caption = f'\U0001F4CD <strong>{html.escape(name_es)}</strong>'
+        caption = f'\U0001F4CD <strong>{_hesc(name_es)}</strong>'
         if e.get("modern"):
-            caption += f' — hoy {html.escape(e["modern"])}'
+            caption += f' — hoy {_hesc(e["modern"])}'
         map_html = osm_embed(lat, lon, span, name_es, caption=caption, lang="es")
     else:
         badge = ""
@@ -7145,7 +7152,7 @@ def _atlas_card_es(slug, name_es, desc_es, e, es_slugs, permalink=True):
               f'margin-left:8px" title="Enlace permanente — comparte este lugar">🔗 enlace</a>'
              if permalink else "")
     return f"""<div class="atlas-place" id="atlas-{slug}">
-  <div class="atlas-place-h"><a href="enciclopedia.html#{slug}">{html.escape(name_es)}</a>{badge}{perma}</div>
+  <div class="atlas-place-h"><a href="enciclopedia.html#{slug}">{_hesc(name_es)}</a>{badge}{perma}</div>
   <p>{desc_es}</p>
   <div class="erefs"><span class="xr-label">en el texto</span> {refs}</div>
   {map_html}
@@ -7171,7 +7178,7 @@ def build_atlas_es(panels):
     for slug, name_es, e in sorted(places, key=lambda x: x[1].lower()):
         pin = "📍" if e.get("coords") else "❓"
         rows.append(f'<a class="atlas-item" id="atlas-{slug}" href="atlas/{slug}.es.html">'
-                    f'{pin} {html.escape(name_es)}</a>')
+                    f'{pin} {_hesc(name_es)}</a>')
 
     body = f"""<h1 class="pagetitle">\U0001F5FA️ Atlas</h1>
 <p class="lede">Los lugares de la traducción, situados en un mapa vivo —
@@ -7287,6 +7294,8 @@ def build_es():
         """Spanish description for a Spanish card. Never falls back to English —
         a missing teaser prints a warning and an empty description instead."""
         t = TEASERS_ES.get(slug)
+        if t:
+            t = html.unescape(t)             # some teasers carry entities: decode, then escape once below
         if not t:
             print(f"   \u26a0 no Spanish teaser for {slug} — add one to TEASERS_ES")
             return ""
@@ -7578,7 +7587,7 @@ def build_chronology():
             am = ev.get("am") or "—"
             trad = ev.get("trad") or "—"
             if ev.get("coming"):
-                where = f'<span class="ch-coming">{html.escape(ev["coming"])}</span>'
+                where = f'<span class="ch-coming">{_hesc(ev["coming"])}</span>'
                 cls = ' class="ch-dim"'
             else:
                 book, ch, v = _ref(ev["ref"])
@@ -8460,7 +8469,7 @@ def _retrim_desc_meta(m):
     c = html.unescape(m.group(2))
     if len(c) <= 160:
         return m.group(0)
-    return m.group(1) + html.escape(_trim_desc(c), quote=True) + m.group(3)
+    return m.group(1) + _hesc(_trim_desc(c), quote=True) + m.group(3)
 
 
 def tidy_pending_text(text):
