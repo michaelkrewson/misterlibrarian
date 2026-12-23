@@ -84276,3 +84276,58 @@ for _slug, _v, _en, _es in (
 ):
     _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 2 Chronicles 24 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+import re as _re
+def _lk(es, v, t):
+    return '<a href="2-chronicles-24.%shtml#v24-%d">%s</a>' % ('es.' if es else '', v, t)
+def _c24sub(t, es):
+    bk = r'2 Cr(?:ó|&oacute;)nicas' if es else r'2 Chronicles'
+    ny = r'\(todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas\)' if es else r'\(not yet on these pages\)'
+    pa = _re.compile('(' + bk + r' 24:(\d+)(?:[–-]\d+|&ndash;\d+)?)([^()<]{0,260}?)' + ny)
+    pb = _re.compile('(' + bk + r' 24:(\d+)(?:[–-]\d+|&ndash;\d+)?), (?:not yet on these pages|todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas)\)')
+    yes = '(ya en estas páginas)' if es else '(now on these pages)'
+    t = pa.sub(lambda m: _lk(es, int(m[2]), m[1]) + m[3] + yes, t)
+    return pb.sub(lambda m: _lk(es, int(m[2]), m[1]) + (', ya en estas páginas)' if es else ', now on these pages)'), t)
+def _c24all():
+    n = 0
+    for _i, _e in enumerate(DICTIONARY):
+        _n = _c24sub(_e[4], False)
+        if _n != _e[4]: DICTIONARY[_i] = _e[:4] + (_n,) + _e[5:]; n += 1
+    for _e in ENCYCLOPEDIA:
+        _n = _c24sub(_e["desc"], False)
+        if _n != _e["desc"]: _e["desc"] = _n; n += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_nm, _s) in list(_d.items()):
+            _n = _c24sub(_s, True)
+            if _n != _s: _d[_k] = (_nm, _n); n += 1
+    return n
+_c24all()
+_hits('de 2 Crónicas 24 (todavía no en estas páginas)', 'de <a href="2-chronicles-24.es.html#v24-20">2 Crónicas 24</a> (ya en estas páginas)')
+CHRON_CHAPTERS["2chr24"] = dict(era='monarchy',
+    when='Joash of Judah reigns forty years: he repairs the house while Jehoiada lives, Jehoiada dies at a hundred and thirty, the princes turn the king, Zechariah son of Jehoiada is stoned in the court of the house, and a small Aramean force and then the king&rsquo;s servants end the reign.',
+    clock='The chapter gives the king&rsquo;s age at accession (seven) and the length of the reign (forty years) and dates nothing else inside it; the turn of the year in verse 23 is not tied to a regnal year; years BC come from sources outside the Bible that are not checked here.')
+CHAPTER_ART["2chr24"] = [dict(CHAPTER_ART["2kgs12"][0],
+    note="Verses 11&ndash;14. The lunette is titled Joash Repairs the Temple, and the label on its frame names this chapter, 2 Chronicles 24, and not Kings; it is a painter of 1602 imagining the work with the scaffolds and builders of his own day, so it shows the idea of the repair and not what the house looked like.",
+    note_es="Vers&iacute;culos 11&ndash;14. El luneto se titula Jo&aacute;s repara el templo, y la etiqueta de su marco nombra este cap&iacute;tulo, 2 Cr&oacute;nicas 24, y no Reyes; es un pintor de 1602 que imagina la obra con los andamios y los alba&ntilde;iles de su &eacute;poca, as&iacute; que muestra la idea de la reparaci&oacute;n y no c&oacute;mo era la casa.")]
+ENCYCLOPEDIA.append({'slug': 'joash-king-of-judah', 'name': 'Joash of Judah', 'kind': 'person', 'aliases': ['Joash', 'Jehoash'], 'refs': [('2 Kings', 11, 21), ('2 Kings', 12, 1), ('2 Chronicles', 24, 1)], 'videos': [],
+    'desc': 'The boy-king of Judah, seven years old at his accession, who reigned forty years (<a href="2-kings-11.html#v11-21">2 Kings 11:21</a>, <a href="2-chronicles-24.html#v24-1">2 Chronicles 24:1</a>, now on these pages). He does right &ldquo;all the days of Jehoiada the priest&rdquo; (<a href="2-chronicles-24.html#v24-2">verse 2</a>), has the house repaired from a chest at its gate, and after the priest&rsquo;s death turns with the princes of Judah to the Asherahs and the idols and has Jehoiada&rsquo;s son <a href="encyclopedia.html#zechariah-son-of-jehoiada">Zechariah</a> stoned (<a href="2-chronicles-24.html#v24-17">verses 17&ndash;22</a>). Kings calls him Jehoash for most of the reign and ends it with <a href="encyclopedia.html#hazael">Hazael</a> bought off with the temple&rsquo;s gold and the king killed by his servants at Beth-millo (<a href="2-kings-12.html#v12-17">2 Kings 12:17&ndash;21</a>); Chronicles has a small Aramean force defeat his army and his servants kill him on his bed for the blood of Jehoiada&rsquo;s sons, and he is buried in the city of David but not in the tombs of the kings (<a href="2-chronicles-24.html#v24-25">verse 25</a>).'})
+ENCYCLOPEDIA_ES['joash-king-of-judah'] = ('Joás de Judá', 'El rey niño de Judá, de siete años al subir al trono, que reinó cuarenta años (<a href="2-kings-11.es.html#v11-21">2 Reyes 11:21</a>, <a href="2-chronicles-24.es.html#v24-1">2 Crónicas 24:1</a>, ya en estas p&aacute;ginas). Hace lo recto &laquo;todos los días de Joiada el sacerdote&raquo; (<a href="2-chronicles-24.es.html#v24-2">versículo 2</a>), hace reparar la casa con un cofre a su puerta, y tras la muerte del sacerdote se vuelve con los príncipes de Judá a las Aseras y a los ídolos y hace apedrear a <a href="enciclopedia.html#zechariah-son-of-jehoiada">Zacarías</a>, hijo de Joiada (<a href="2-chronicles-24.es.html#v24-17">versículos 17&ndash;22</a>). Reyes lo llama Jehoás durante la mayor parte del reinado y lo termina con <a href="enciclopedia.html#hazael">Hazael</a> comprado con el oro del templo y el rey muerto por sus siervos en Bet-milo (<a href="2-kings-12.es.html#v12-17">2 Reyes 12:17&ndash;21</a>); Crónicas tiene a una pequeña fuerza de Aram venciendo a su ejército y a sus siervos matándolo en su cama por la sangre de los hijos de Joiada, y es sepultado en la ciudad de David pero no en los sepulcros de los reyes (<a href="2-chronicles-24.es.html#v24-25">versículo 25</a>).')
+ENCYCLOPEDIA.append({'slug': 'jehoiada', 'name': 'Jehoiada the priest', 'kind': 'person', 'aliases': ['Jehoiada'], 'refs': [('2 Kings', 12, 2), ('2 Chronicles', 24, 2)], 'videos': [],
+    'desc': 'The priest who instructed the boy-king Joash (<a href="2-kings-12.html#v12-2">2 Kings 12:2</a>, now on these pages) and for whose lifetime, in Chronicles, the king does right (<a href="2-chronicles-24.html#v24-2">2 Chronicles 24:2</a>). He takes two wives for the king (<a href="2-chronicles-24.html#v24-3">verse 3</a>), joins the king in the repair of the house (<a href="2-chronicles-24.html#v24-12">verse 12</a>), dies &ldquo;full of days&rdquo; at a hundred and thirty and is buried in the city of David with the kings (<a href="2-chronicles-24.html#v24-15">verses 15&ndash;16</a>). His son <a href="encyclopedia.html#zechariah-son-of-jehoiada">Zechariah</a> is killed by the king. Kings does not record his death.'})
+ENCYCLOPEDIA_ES['jehoiada'] = ('Joiada el sacerdote', 'El sacerdote que instruyó al rey niño Joás (<a href="2-kings-12.es.html#v12-2">2 Reyes 12:2</a>, ya en estas p&aacute;ginas) y por cuya vida, en Crónicas, el rey hace lo recto (<a href="2-chronicles-24.es.html#v24-2">2 Crónicas 24:2</a>). Toma dos mujeres para el rey (<a href="2-chronicles-24.es.html#v24-3">versículo 3</a>), se une al rey en la reparación de la casa (<a href="2-chronicles-24.es.html#v24-12">versículo 12</a>), muere «harto de días» a los ciento treinta años y es sepultado en la ciudad de David con los reyes (<a href="2-chronicles-24.es.html#v24-15">versículos 15&ndash;16</a>). Su hijo <a href="enciclopedia.html#zechariah-son-of-jehoiada">Zacarías</a> es muerto por el rey. Reyes no registra su muerte.')
+ENCYCLOPEDIA.append({'slug': 'zechariah-son-of-jehoiada', 'name': 'Zechariah son of Jehoiada', 'kind': 'person', 'aliases': ['Zechariah son of Jehoiada'], 'refs': [('2 Chronicles', 24, 20), ('2 Chronicles', 24, 21)], 'videos': [],
+    'desc': 'The priest on whom &ldquo;the spirit of God clothed&rdquo; and who speaks to the people from above them: whoever transgresses the commandments will not prosper, and whoever abandons Jehovah is abandoned by him (<a href="2-chronicles-24.html#v24-20">2 Chronicles 24:20</a>, now on these pages). The people stone him in the court of the house of Jehovah at the king&rsquo;s command, and as he dies he asks Jehovah to see and require it (<a href="2-chronicles-24.html#v24-21">verses 21&ndash;22</a>). He is not the prophet <a href="encyclopedia.html#zechariah">Zechariah son of Berechiah</a>; <a href="luke-11.html#v11-51">Luke 11:51</a> and <a href="matthew-23.html#v23-35">Matthew 23:35</a> name a Zechariah killed between the altar and the house, and readers differ on whether it is this one.'})
+ENCYCLOPEDIA_ES['zechariah-son-of-jehoiada'] = ('Zacarías hijo de Joiada', 'El sacerdote sobre quien «el espíritu de Dios revistió» y que habla al pueblo desde arriba de él: quien traspasa los mandamientos no prospera, y quien abandona a Jehová es abandonado por él (<a href="2-chronicles-24.es.html#v24-20">2 Crónicas 24:20</a>, ya en estas p&aacute;ginas). El pueblo lo apedrea en el atrio de la casa de Jehová por mandato del rey, y al morir pide a Jehová que lo vea y lo reclame (<a href="2-chronicles-24.es.html#v24-21">versículos 21&ndash;22</a>). No es el profeta <a href="enciclopedia.html#zechariah">Zacarías hijo de Berequías</a>; <a href="luke-11.es.html#v11-51">Lucas 11:51</a> y <a href="matthew-23.es.html#v23-35">Mateo 23:35</a> nombran a un Zacarías muerto entre el altar y la casa, y los lectores difieren en si es este.')
