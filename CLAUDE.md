@@ -419,19 +419,17 @@ Squares: OT chapters → `scripture/hebrew`, NT → `scripture/greek`, dictionar
 reader-notes.js stays the PRIVATE margin (browser-only); don't move public features into it.
 Not yet on the Spanish (`.es.html`) pages. History of the X version: `claude-docs/bible_public_notes.md`.
 
-**Encyclopedia/Dictionary side panel (2026-12-06; short card since 12-13, Michael's call):** one entry per subject, written once
-on Micwyn. `ref-panel.js` (every English chapter page, tagged by `build.py` `_refpanel_tag`) catches clicks on `encyclopedia.html#slug` /
-`dictionary.html#slug` and opens a right-hand panel using Micwyn's `/api/ref-entry` (map: agorai `functions/_lib/mt_entries.js`).
-**Dictionary words (2026-12-14): this site's own entry, whole, with a button to Micwyn's.** Encyclopedia: a SHORT CARD from Micwyn:
-opening paragraph, "At a glance" table, and a button to the full entry on Micwyn (Orb, highlight-and-ask, comments live there).
-Keep the card short. No Micwyn entry yet → this site's own short entry in the same panel. `library_data.py` stays the source for
-the short entries and for Spanish.
+**Encyclopedia/Dictionary links open in a NEW TAB (2026-12-23, Michael's call; replaced the 12-06 side panel, 12-13 short card and 12-14 dictionary panel):**
+`ref-panel.js` (every English chapter page, tagged by `build.py` `_refpanel_tag`) catches a click on `encyclopedia.html#slug` /
+`dictionary.html#slug` / `ency/<slug>.html` / `dict/<slug>.html`, asks Micwyn's `/api/ref-entry` (map: agorai `functions/_lib/mt_entries.js`)
+and opens the entry's `url` in a new tab. No Micwyn entry (404) or Micwyn down → this site's own `ency/` / `dict/` page in the new tab.
+No panel; do not bring it back. `library_data.py` stays the source for the short pages and for Spanish.
 
 ## Micwyn encyclopedia + dictionary entries (Michael's call, 2026-12-06)
 
-Full encyclopedia/dictionary entries are written ONCE on Micwyn (Scribe account) and shown as a short card in a side panel on every English chapter page
-(`ref-panel.js`, tagged by `build.py`; `tools/check_ref_panel.py` guards it). A subject with no Micwyn entry falls back to our short
-`ency/` / `dict/` entry in the same panel, so a new chapter needs nothing extra to work. **To give a subject a full entry** (or edit one),
+Full encyclopedia/dictionary entries are written ONCE on Micwyn (Scribe account) and opened in a new tab from every English chapter page
+(`ref-panel.js`, tagged by `build.py`; `tools/check_ref_panel.py` guards it). A subject with no Micwyn entry opens our own
+`ency/` / `dict/` page instead, so a new chapter needs nothing extra to work. **To give a subject a full entry** (or edit one),
 read `claude-docs/micwyn_entries.md` first: steps, sources, concordance tools (`tools/micwyn_entries/`), and the mapping in the agorai repo.
 **Subjects listed in `micwyn_stubs.json` REDIRECT to their Micwyn entry (2026-12-22, Michael; was a short page since 12-07):**
 the English `ency/<slug>.html` 301s at the edge (`cf/mt-redirects.js`, "ency" map in `cf/agorai-redirects.json`) and the built file

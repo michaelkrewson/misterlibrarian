@@ -1,8 +1,8 @@
 # Encyclopedia and dictionary entries live on Micwyn (decided 2026-12-06)
 
 **Michael's decision:** one encyclopedia entry and one dictionary entry per subject, written ONCE on Micwyn, "very exhaustive", and shown on
-mistertranslation.com in a panel that slides in from the right. Mister Translation's own short entries (`ency/<slug>.html`,
-`dict/<slug>.html`) stay as the fallback inside that panel. Pilot: 10 encyclopedia + 10 dictionary entries, then rolled out to every English
+mistertranslation.com (since 2026-12-23) in a new tab: one click on a link opens the full Micwyn entry; no side panel. Mister Translation's own short entries (`ency/<slug>.html`,
+`dict/<slug>.html`) stay as the fallback (opened in the new tab when Micwyn has no entry). Pilot: 10 encyclopedia + 10 dictionary entries, then rolled out to every English
 chapter page the same day. Read this whole file before writing or editing a Micwyn entry.
 
 ## Dictionary words: two rules for every word moved or created (Michael, 2026-12-14)
@@ -23,9 +23,9 @@ then `git mv` the file into `queue/done/`. **Publish the queue before starting o
 ## What a new chapter gets without any work, and what it does not
 
 - **Automatic:** `build.py` adds `ref-panel.js` to every English chapter page (`_refpanel_tag`). A click on an Encyclopedia or Dictionary
-  link opens the panel. If the subject has a Micwyn entry the panel shows it; if not (HTTP 404 from Micwyn, or Micwyn down) it shows the
-  site's own short entry. `tools/check_ref_panel.py` (run by `build.py` and by `.github/workflows/ref-panel-guard.yml`) fails if
-  `ref-panel.js` loses its tracking/Discuss code or a chapter page loses the tag. A stale-branch merge reverted `ref-panel.js` twice in one day; **after landing, check that
+  link opens a new tab. If the subject has a Micwyn entry that tab shows it; if not (HTTP 404 from Micwyn, or Micwyn down) it shows the
+  site's own `ency/` or `dict/` page. `tools/check_ref_panel.py` (run by `build.py` and by `.github/workflows/ref-panel-guard.yml`) fails if
+  `ref-panel.js` loses its tracking/new-tab code or a chapter page loses the tag. A stale-branch merge reverted `ref-panel.js` twice in one day; **after landing, check that
   `git show origin/main:ref-panel.js` is the copy you committed and that the guard passes.**
 - **NOT automatic:** writing the Micwyn entry for a subject the new chapter introduces. The chapter checklist still creates the short entry
   (that is the fallback and stays). To also give a subject a full Micwyn entry, follow the steps below. Only subjects with a Micwyn entry
