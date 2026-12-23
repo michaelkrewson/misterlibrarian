@@ -82728,6 +82728,47 @@ for _slug, _v, _en, _es in (
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
 
 
+# --- 1 Chronicles 9 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+import re as _re
+def _lk(es, v, t):
+    return '<a href="1-chronicles-9.%shtml#v9-%d">%s</a>' % ('es.' if es else '', v, t)
+def _c9sub(t, es):
+    bk = r'1 Cr(?:ó|&oacute;)nicas' if es else r'1 Chronicles'
+    ny = r'\(todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas\)' if es else r'\(not yet on these pages\)'
+    pa = _re.compile('(' + bk + r' 9:(\d+)(?:[–-]\d+|&ndash;\d+)?)([^()<]{0,260}?)' + ny)
+    pb = _re.compile('(' + bk + r' 9:(\d+)(?:[–-]\d+|&ndash;\d+)?), (?:not yet on these pages|todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas)\)')
+    yes = '(ya en estas páginas)' if es else '(now on these pages)'
+    t = pa.sub(lambda m: _lk(es, int(m[2]), m[1]) + m[3] + yes, t)
+    return pb.sub(lambda m: _lk(es, int(m[2]), m[1]) + (', ya en estas páginas)' if es else ', now on these pages)'), t)
+def _c9all():
+    n = 0
+    for _i, _e in enumerate(DICTIONARY):
+        _n = _c9sub(_e[4], False)
+        if _n != _e[4]: DICTIONARY[_i] = _e[:4] + (_n,) + _e[5:]; n += 1
+    for _e in ENCYCLOPEDIA:
+        _n = _c9sub(_e["desc"], False)
+        if _n != _e["desc"]: _e["desc"] = _n; n += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_nm, _s) in list(_d.items()):
+            _n = _c9sub(_s, True)
+            if _n != _s: _d[_k] = (_nm, _n); n += 1
+    return n
+_c9all()
+CHRON_CHAPTERS["1chr9"] = dict(era='return',
+    when='The roll of those who lived in Jerusalem after the exile: priests, Levites, gatekeepers and singers with their numbers and watches, and the house of Saul at Gibeon.',
+    clock='The chapter opens on the exile to Babylon (verse 1) and lists those who settled again in Jerusalem; the Hebrew gives no year, and dates in years BC come from sources outside the Bible that are not checked here.')
+ART_SKIPPED['1chr9'] = ("No art was searched for on 2026-12-22 for this chapter; no image of the gatekeepers or the roll of Jerusalem was looked for, and none is recorded.")
 # --- 1 Chronicles 13 ---
 
 import re as _re
@@ -82776,3 +82817,50 @@ for _slug, _v, _en, _es in (
 ):
     _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 1 Chronicles 14 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-14.%shtml#v14-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 14:%d' % v if es else '1 Chronicles 14:%d' % v))
+
+_W_EN = r'(?:not yet|none yet|neither yet)'
+_W_ES = r'(?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a)'
+_RX = [
+ (_re.compile(r'(1 Chronicles 14(?::(\d+))?(?:(?:–|&ndash;)\d+)?), ' + _W_EN + r' on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(1 Chronicles 14(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \(' + _W_EN + r' on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(1 Chronicles 14(?::(\d+))?(?:(?:–|&ndash;)\d+)?), ' + _W_EN + r' on these pages([;.])'), False, '%s, now on these pages\\3'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 14(?::(\d+))?(?:(?:–|&ndash;)\d+)?), ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 14(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \(' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 14(?::(\d+))?(?:(?:–|&ndash;)\d+)?), ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas([;.])'), True, '%s, ya en estas p&aacute;ginas\\3'),
+]
+def _fixc14(s):
+    for rx, es, fmt in _RX:
+        def _sub(m, es=es, fmt=fmt):
+            out = fmt.replace('\\3', '') % _HC(es, int(m.group(2) or 1), m.group(1))
+            if '\\3' in fmt: out += m.group(3)
+            return out
+        s = rx.sub(_sub, s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 14' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc14(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 14' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc14(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 14' in _e.get('desc', ''):
+        _e['desc'] = _fixc14(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 14' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc14(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['1chr14'] = ("No art was searched for on 2026-12-23 for this chapter; no search was done, and none is recorded.")
+CHRON_CHAPTERS["1chr14"] = dict(era='monarchy',
+    when='Hiram\'s timber and craftsmen, David\'s thirteen sons born in Jerusalem, the Philistine raids in the valley of Rephaim, Baal-perazim, the burned gods, the sound of marching in the bakha trees, and the blow from Gibeon to Gezer.',
+    clock='No date is given; the chapter follows the ark\'s three months at Obed-edom\'s house in Chronicles and precedes David\'s houses and the place prepared for the ark.')
+_dict155_en('bekhaim', add=' &#11088; ' + _HC(False, 14, '1 Chronicles 14:14&ndash;15') + ' (now on these pages): <em>habbekha&rsquo;im</em>, &lsquo;the bakha trees&rsquo;, with the article in both verses.')
+_dict155_es('bekhaim', add=' &#11088; ' + _HC(True, 14, '1 Cr&oacute;nicas 14:14&ndash;15') + ' (ya en estas p&aacute;ginas): <em>habbekha&rsquo;im</em>, &laquo;los &aacute;rboles bekaím&raquo;, con el art&iacute;culo en los dos vers&iacute;culos.')
+_dict155_en('tsaad', add=' &#11088; ' + _HC(False, 15) + ' (now on these pages): <em>qol hatse&rsquo;adah</em>, &lsquo;the sound of the marching&rsquo;, with the article.')
+_dict155_es('tsaad', add=' &#11088; ' + _HC(True, 15) + ' (ya en estas p&aacute;ginas): <em>qol hatse&rsquo;adah</em>, &laquo;el sonido de la marcha&raquo;, con el art&iacute;culo.')
