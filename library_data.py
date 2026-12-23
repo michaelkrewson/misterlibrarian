@@ -9963,7 +9963,7 @@ ENCYCLOPEDIA = [
          coords=(31.13, 33.80, 1.0), approx=True,
          modern="Disputed; either the Wadi el-Arish or a branch of the Nile, Egypt/Sinai",
          refs=[("Joshua", 13, 3)], videos=[],
-         desc="&lsquo;The Shihor, which is before Egypt&rsquo; opens this chapter's list of unconquered land at its southernmost point (<a href=\"joshua-13.html#v13-3\">Joshua 13:3</a>). &#9888; <strong>The rest of the Bible does not agree with itself on which water this is, and the two witnesses pull in opposite directions.</strong> 1 Chronicles 13:5 (not yet on these pages) appears to equate it outright with the <a href=\"encyclopedia.html#brook-of-egypt\">Brook of Egypt</a> &mdash; &lsquo;from Shihor the brook of Egypt&rsquo; &mdash; the same seasonal Wadi el-Arish that already marks Canaan's southern corner in <a href=\"numbers-34.html#n34-3\">Numbers 34:5</a> (already on these pages). <a href=\"isaiah-23.html#v23-3\">Isaiah 23:3</a> (now on these pages) pulls the other way, pairing &lsquo;the seed of Shihor&rsquo; with &lsquo;the harvest of the Nile&rsquo; in synonymous parallelism &mdash; which reads as though Shihor and the Nile name the same river. This translation does not decide between the two; the identifications place Israel's southern horizon at noticeably different distances from Egypt proper, and the Bible's own two mentions of the name outside this chapter do not settle which is meant."),
+         desc="&lsquo;The Shihor, which is before Egypt&rsquo; opens this chapter's list of unconquered land at its southernmost point (<a href=\"joshua-13.html#v13-3\">Joshua 13:3</a>). &#9888; <strong>The rest of the Bible does not agree with itself on which water this is, and the two witnesses pull in opposite directions.</strong> <a href=\"1-chronicles-13.html#v13-5\">1 Chronicles 13:5</a> (now on these pages) appears to equate it outright with the <a href=\"encyclopedia.html#brook-of-egypt\">Brook of Egypt</a> &mdash; &lsquo;from Shihor the brook of Egypt&rsquo; &mdash; the same seasonal Wadi el-Arish that already marks Canaan's southern corner in <a href=\"numbers-34.html#n34-3\">Numbers 34:5</a> (already on these pages). <a href=\"isaiah-23.html#v23-3\">Isaiah 23:3</a> (now on these pages) pulls the other way, pairing &lsquo;the seed of Shihor&rsquo; with &lsquo;the harvest of the Nile&rsquo; in synonymous parallelism &mdash; which reads as though Shihor and the Nile name the same river. This translation does not decide between the two; the identifications place Israel's southern horizon at noticeably different distances from Egypt proper, and the Bible's own two mentions of the name outside this chapter do not settle which is meant."),
     dict(slug="gebal", name="Gebal (Byblos)", kind="place", aliases=["Gebal", "Gebalites", "Byblos"],
          coords=(34.1230, 35.6481, 0.3),
          modern="Byblos (Jbeil), Lebanon",
@@ -32498,7 +32498,7 @@ ENCYCLOPEDIA_ES["zaphon"] = ("Zafón", "Un pueblo en el reparto de Gad en el val
 ENCYCLOPEDIA_ES["medeba"] = ("Medeba", "El límite norte del reino destrozado de Sejón en la balada burlesca de <a href=\"numbers-21.es.html#v21-27\">Números 21:30</a> (ya en estas páginas, sin enlazar allí), ahora el punto de partida de toda la frontera sur de Rubén en este capítulo (<a href=\"joshua-13.es.html#v13-9\">Josué 13:9</a>). &#9733; No se queda rubenita: la elegía de Isaías por Moab tiene a la nación aullando «sobre Nebo, y sobre Medeba» (Isaías 15:2, todavía no en estas páginas), y se informa que la estela de Mesa, del siglo IX, se abre con el propio rey de Moab atribuyendo a Quemós haberle devuelto exactamente esta meseta. El pueblo moderno conserva el nombre sin interrupción, y hoy es famoso por un mapa en mosaico de Tierra Santa del siglo sexto hallado dentro de una de sus iglesias.")
 ENCYCLOPEDIA_ES["beth-baal-meon"] = ("Bet-baal-meón", "Uno de los pueblos que Rubén reconstruye y renombra, allí simplemente Baal-meón &mdash;«cambiados sus nombres» (<a href=\"numbers-32.es.html#n32-39\">Números 32:38</a>, ya en estas páginas, sin enlazar)&mdash;, y Bet-baal-meón una vez que el reparto se formaliza aquí (<a href=\"joshua-13.es.html#v13-17\">Josué 13:17</a>). &#9733; Ezequiel vuelve a escribir Baal-meón en el mismo oráculo que lo agrupa con <a href=\"enciclopedia.html#kiriathaim\">Quiriataim</a> y <a href=\"enciclopedia.html#beth-jeshimoth\">Bet-jesimot</a> (<a href=\"ezekiel-25.es.html#v25-9\">Ezequiel 25:9</a>, ya en estas páginas), mientras que la elegía de Jeremías por Moab lo llama Bet-meón (Jeremías 48:23, todavía no en estas páginas); se informa que la estela de Mesa, del siglo IX, también lo nombra, entre los pueblos que su rey dice haber reconstruido. Varias formas del nombre para un pueblo pequeño de la meseta; el sitio moderno, Main, es hoy conocido sobre todo por sus aguas termales.")
 ENCYCLOPEDIA_ES["hamath"] = ("Hamat", "Una ciudad importante sobre el Orontes en Siria, muy al norte de cualquier lugar que Israel llegue a ocupar, cuyo nombre vuelve como la fórmula fija para el horizonte más septentrional del reino &mdash;«hasta Lebo-hamat» marca la frontera norte ideal en <a href=\"numbers-13.es.html#n13-21\">Números 13</a> y otra vez aquí (<a href=\"joshua-13.es.html#v13-5\">Josué 13:5</a>). &#9888; <strong>Las dos decisiones previas de esta traducción sobre la frase no concuerdan entre sí.</strong> En Números 13 este proyecto pesó la evidencia y adoptó explícitamente la lectura minoritaria, imprimiendo el nombre de lugar Lebo-hamat en vez del sustantivo común «la entrada de Hamat» &mdash;pero Números 34:8 (ya en estas páginas) todavía imprime «la entrada de Hamat» sin ninguna nota que revise la elección, una inconsistencia que este capítulo no hereda en silencio: sigue la decisión razonada tomada en Números 13 en vez del valor por defecto no examinado que quedó en Números 34. La ciudad misma sobrevive sin interrupción como la moderna Hama.")
-ENCYCLOPEDIA_ES["shihor"] = ("El Sihor", "«El Sihor, que está delante de Egipto» abre la lista de tierra sin conquistar de este capítulo en su punto más meridional (<a href=\"joshua-13.es.html#v13-3\">Josué 13:3</a>). &#9888; <strong>El resto de la Biblia no concuerda consigo misma sobre cuál agua es esta, y los dos testigos tiran en direcciones opuestas.</strong> 1 Crónicas 13:5 (todavía no en estas páginas) parece igualarlo sin más con el <a href=\"enciclopedia.html#brook-of-egypt\">Arroyo de Egipto</a> &mdash;«desde el Sihor, el arroyo de Egipto»&mdash;, el mismo Wadi el-Arish estacional que ya marca la esquina sur de Canaán en <a href=\"numbers-34.es.html#n34-3\">Números 34:5</a> (ya en estas páginas). <a href=\"isaiah-23.es.html#v23-3\">Isaías 23:3</a> (ya en estas páginas) tira en el otro sentido, emparejando «la semilla del Sihor» con «la cosecha del Nilo» en paralelismo sinónimo &mdash;lo que se lee como si el Sihor y el Nilo nombraran el mismo río. Esta traducción no decide entre los dos; las identificaciones colocan el horizonte sur de Israel a distancias notablemente distintas de Egipto propiamente dicho, y las dos únicas menciones bíblicas del nombre fuera de este capítulo no zanjan cuál se quiere decir.")
+ENCYCLOPEDIA_ES["shihor"] = ("El Sihor", "«El Sihor, que está delante de Egipto» abre la lista de tierra sin conquistar de este capítulo en su punto más meridional (<a href=\"joshua-13.es.html#v13-3\">Josué 13:3</a>). &#9888; <strong>El resto de la Biblia no concuerda consigo misma sobre cuál agua es esta, y los dos testigos tiran en direcciones opuestas.</strong> <a href=\"1-chronicles-13.es.html#v13-5\">1 Crónicas 13:5</a> (ya en estas páginas) parece igualarlo sin más con el <a href=\"enciclopedia.html#brook-of-egypt\">Arroyo de Egipto</a> &mdash;«desde el Sihor, el arroyo de Egipto»&mdash;, el mismo Wadi el-Arish estacional que ya marca la esquina sur de Canaán en <a href=\"numbers-34.es.html#n34-3\">Números 34:5</a> (ya en estas páginas). <a href=\"isaiah-23.es.html#v23-3\">Isaías 23:3</a> (ya en estas páginas) tira en el otro sentido, emparejando «la semilla del Sihor» con «la cosecha del Nilo» en paralelismo sinónimo &mdash;lo que se lee como si el Sihor y el Nilo nombraran el mismo río. Esta traducción no decide entre los dos; las identificaciones colocan el horizonte sur de Israel a distancias notablemente distintas de Egipto propiamente dicho, y las dos únicas menciones bíblicas del nombre fuera de este capítulo no zanjan cuál se quiere decir.")
 ENCYCLOPEDIA_ES["gebal"] = ("Gebal (Biblos)", "«La tierra de los guiblitas» nombra una de las ciudades portuarias habitadas sin interrupción más antiguas del mundo &mdash;Gebal, conocida por los griegos como Biblos, en la costa fenicia al norte de Sidón, nombrada aquí entre la tierra todavía sin conquistar en la vejez de Josué (<a href=\"joshua-13.es.html#v13-5\">Josué 13:5</a>). Sus artesanos ayudan después a cortar y labrar la madera para el templo de Salomón (1 Reyes 5:18, todavía no en estas páginas), y el lamento de Ezequiel por Tiro nombra a sus «ancianos y hombres hábiles» como los calafateadores de los propios barcos de Tiro (Ezequiel 27:9, todavía no en estas páginas).")
 ENCYCLOPEDIA_ES["misrephoth-maim"] = ("Misrefot-maim", "El límite norte de la persecución de Israel tras la batalla en las aguas de Merom (<a href=\"joshua-11.es.html#v11-8\">Josué 11:8</a>, ya en estas páginas, sin enlazar), ahora el borde norte de la tierra que este capítulo admite que sigue sin conquistar (<a href=\"joshua-13.es.html#v13-6\">Josué 13:6</a>). El nombre probablemente significa «quemas de agua» o «lugar de fundición junto al agua» &mdash;las lecturas difieren, y ningún sitio está identificado con seguridad.")
 
@@ -52184,10 +52184,10 @@ DICTIONARY_ES["tsinnor"] = ("tsinnor",
     'UN CANAL DE AGUA &mdash; un caño, un surtidor o un canal por donde el agua corre o cae. <span data-heb="צנור">Está en dos versículos de la Biblia hebrea</span>. En <a href="2-samuel-5.es.html#v5-8">2 Samuel 5:8</a> (ya en estas páginas) el desafío de David a quien quiera tomar la Jerusalén jebusea es «El que hiera a un jebuseo, que alcance el canal del agua» &mdash; y la oración se corta antes de decir qué ha de hacer allí. El otro versículo es «Un abismo llama a otro abismo al ruido de tus <em>tsinnorim</em>» (Salmo 42:7, todavía no en estas páginas). ⚠ Las versiones lo traducen canal, desagüe, pozo de agua o túnel del agua; algunos lectores lo relacionan con un pozo o un túnel por donde el agua llegaba a la ciudad, y el hebreo no describe ninguno. Véase también <a href="diccionario.html#metsudah">metsudá</a>, la fortaleza a la que pertenece.')
 
 DICTIONARY.append(("millo", "ha-Millo", "הַמִּלּוֹא", "ha-millo",
-    'THE MILLO &mdash; <em>ha-Millo</em>, &lsquo;the filling&rsquo;, from the root <em>male</em>, &lsquo;to be full&rsquo;: a structure of Jerusalem that the Hebrew calls only &lsquo;the Millo&rsquo;, of which <a href="2-samuel-5.html#v5-9">2 Samuel 5:9</a> (now on these pages) says that David &lsquo;built all around, from the Millo and inward&rsquo;. <span data-heb="המלוא">With the article it stands in six verses of the Hebrew Bible</span>, Besides this one they are <a href="1-kings-9.html#v9-15">1 Kings 9:15</a>, <a href="1-kings-9.html#v9-24">24</a> (now on these pages) and 11:27, 1 Chronicles 11:8 and 2 Chronicles 32:5 (none of the last three yet on these pages). &lsquo;Beth-millo&rsquo; at Shechem (<a href="judges-9.html#v9-6">Judges 9:6</a>, already on these pages) is another place from the same root. ⚠ What the Millo was &mdash; a terrace, a rampart, a fill of earth against the slope &mdash; is not said; the shelf has &lsquo;terraces&rsquo; (NIV), &lsquo;the Mound&rsquo; (NWT 1984), or the Hebrew name itself.',
+    'THE MILLO &mdash; <em>ha-Millo</em>, &lsquo;the filling&rsquo;, from the root <em>male</em>, &lsquo;to be full&rsquo;: a structure of Jerusalem that the Hebrew calls only &lsquo;the Millo&rsquo;, of which <a href="2-samuel-5.html#v5-9">2 Samuel 5:9</a> (now on these pages) says that David &lsquo;built all around, from the Millo and inward&rsquo;. <span data-heb="המלוא">With the article it stands in six verses of the Hebrew Bible</span>, Besides this one they are <a href="1-kings-9.html#v9-15">1 Kings 9:15</a>, <a href="1-kings-9.html#v9-24">24</a> (now on these pages) and 11:27 and 2 Chronicles 32:5 (neither yet on these pages), and <a href="1-chronicles-11.html#v11-8">1 Chronicles 11:8</a> (now on these pages). &lsquo;Beth-millo&rsquo; at Shechem (<a href="judges-9.html#v9-6">Judges 9:6</a>, already on these pages) is another place from the same root. ⚠ What the Millo was &mdash; a terrace, a rampart, a fill of earth against the slope &mdash; is not said; the shelf has &lsquo;terraces&rsquo; (NIV), &lsquo;the Mound&rsquo; (NWT 1984), or the Hebrew name itself.',
     ("2 Samuel", 5, 9)))
 DICTIONARY_ES["millo"] = ("ha-Milo",
-    'EL MILO &mdash; <em>ha-Millo</em>, «el relleno», de la raíz <em>male</em>, «estar lleno»: una construcción de Jerusalén que el hebreo llama solo «el Milo», de la cual <a href="2-samuel-5.es.html#v5-9">2 Samuel 5:9</a> (ya en estas páginas) dice que David «edificó todo alrededor, desde el Milo hacia adentro». <span data-heb="המלוא">Con artículo está en seis versículos de la Biblia hebrea</span>, Además de este son <a href="1-kings-9.es.html#v9-15">1 Reyes 9:15</a>, <a href="1-kings-9.es.html#v9-24">24</a> (ya en estas páginas) y 11:27, 1 Crónicas 11:8 y 2 Crónicas 32:5 (ninguno de los tres últimos todavía en estas páginas). «Bet-milo» en Siquem (<a href="judges-9.es.html#v9-6">Jueces 9:6</a>, ya en estas páginas) es otro lugar de la misma raíz. ⚠ Qué era el Milo — una terraza, una muralla, un relleno de tierra contra la ladera — no se dice; los estantes tienen «el terraplén» (NVI), «el Montículo» (TNM 1987), o el nombre hebreo mismo.')
+    'EL MILO &mdash; <em>ha-Millo</em>, «el relleno», de la raíz <em>male</em>, «estar lleno»: una construcción de Jerusalén que el hebreo llama solo «el Milo», de la cual <a href="2-samuel-5.es.html#v5-9">2 Samuel 5:9</a> (ya en estas páginas) dice que David «edificó todo alrededor, desde el Milo hacia adentro». <span data-heb="המלוא">Con artículo está en seis versículos de la Biblia hebrea</span>, Además de este son <a href="1-kings-9.es.html#v9-15">1 Reyes 9:15</a>, <a href="1-kings-9.es.html#v9-24">24</a> (ya en estas páginas) y 11:27 y 2 Crónicas 32:5 (ninguno de los dos todavía en estas páginas), y <a href="1-chronicles-11.es.html#v11-8">1 Crónicas 11:8</a> (ya en estas páginas). «Bet-milo» en Siquem (<a href="judges-9.es.html#v9-6">Jueces 9:6</a>, ya en estas páginas) es otro lugar de la misma raíz. ⚠ Qué era el Milo — una terraza, una muralla, un relleno de tierra contra la ladera — no se dice; los estantes tienen «el terraplén» (NVI), «el Montículo» (TNM 1987), o el nombre hebreo mismo.')
 
 DICTIONARY.append(("bekhaim", "bekha'im", "בְּכָאִים", "bekha'im",
     'THE BAKHA TREES &mdash; <em>bekha&rsquo;im</em>, the trees (or bushes) in whose tops David is told to listen for the sound of marching before he strikes the Philistines (<a href="2-samuel-5.html#v5-23">2 Samuel 5:23&ndash;24</a>, now on these pages). <span data-heb="בכאים">It stands in four verses of the Hebrew Bible</span>, these two and 1 Chronicles 14:14&ndash;15 (not yet on these pages). ⚠ The tree is not known; the shelf has mulberry, poplar, balsam, pear and &lsquo;baca bushes&rsquo;. The spelling is that of &lsquo;weepers&rsquo;, from <a href="dictionary.html#bakah">bakah</a>, &lsquo;to weep&rsquo;, and the Greek reads it so, &lsquo;the weeping valley&rsquo;.',
@@ -54564,24 +54564,24 @@ _dict23_es("mishmaat", "ninguno de los tres está todavía en estas páginas", '
 
 # ---------- encyclopedia: new entries ----------
 ENCYCLOPEDIA.append(dict(slug="davids-mighty-men", name="David’s mighty men", kind="people", aliases=["David’s mighty men", "the mighty men of David"], refs=[("2 Samuel", 23, 8)], videos=[],
-    desc='The <em>gibborim</em> of <a href="2-samuel-23.html#v23-8">2 Samuel 23:8&ndash;39</a> (now on these pages): the Three &mdash; <a href="encyclopedia.html#josheb-basshebeth">Josheb-basshebeth</a>, <a href="encyclopedia.html#eleazar-son-of-dodo">Eleazar son of Dodo</a> and <a href="encyclopedia.html#shammah-son-of-agee">Shammah son of Agee</a> &mdash; then <a href="encyclopedia.html#abishai">Abishai</a>, who is chief of the Three but &lsquo;did not come to the Three&rsquo;, and <a href="encyclopedia.html#benaiah">Benaiah</a>, who &lsquo;was more honored than the Thirty&rsquo; and &lsquo;did not come to the Three&rsquo;; then the Thirty, listed by name with their towns and clans, ending with <a href="encyclopedia.html#uriah">Uriah the Hittite</a> and the sum &lsquo;thirty-seven in all&rsquo;. The Thirty include <a href="encyclopedia.html#asahel">Asahel</a>, whom Abner killed in <a href="2-samuel-2.html#v2-18">2 Samuel 2:18&ndash;23</a>, so the list covers the whole reign and not a single day. 1 Chronicles 11:10&ndash;47 has a parallel list (not yet on these pages). &#9888; The count depends on whether &lsquo;Jashen&rsquo; in verse 32 is a man: after verse 23 the names are thirty-one without him and thirty-two with him, and with the five already named the total is thirty-six or thirty-seven.'))
+    desc='The <em>gibborim</em> of <a href="2-samuel-23.html#v23-8">2 Samuel 23:8&ndash;39</a> (now on these pages): the Three &mdash; <a href="encyclopedia.html#josheb-basshebeth">Josheb-basshebeth</a>, <a href="encyclopedia.html#eleazar-son-of-dodo">Eleazar son of Dodo</a> and <a href="encyclopedia.html#shammah-son-of-agee">Shammah son of Agee</a> &mdash; then <a href="encyclopedia.html#abishai">Abishai</a>, who is chief of the Three but &lsquo;did not come to the Three&rsquo;, and <a href="encyclopedia.html#benaiah">Benaiah</a>, who &lsquo;was more honored than the Thirty&rsquo; and &lsquo;did not come to the Three&rsquo;; then the Thirty, listed by name with their towns and clans, ending with <a href="encyclopedia.html#uriah">Uriah the Hittite</a> and the sum &lsquo;thirty-seven in all&rsquo;. The Thirty include <a href="encyclopedia.html#asahel">Asahel</a>, whom Abner killed in <a href="2-samuel-2.html#v2-18">2 Samuel 2:18&ndash;23</a>, so the list covers the whole reign and not a single day. <a href="1-chronicles-11.html#v11-10">1 Chronicles 11:10&ndash;47</a> has a parallel list (now on these pages). &#9888; The count depends on whether &lsquo;Jashen&rsquo; in verse 32 is a man: after verse 23 the names are thirty-one without him and thirty-two with him, and with the five already named the total is thirty-six or thirty-seven.'))
 ENCYCLOPEDIA_ES["davids-mighty-men"] = ("Los valientes de David",
-    'Los <em>gibborim</em> de <a href="2-samuel-23.es.html#v23-8">2 Samuel 23:8–39</a> (ya en estas páginas): los Tres — <a href="enciclopedia.html#josheb-basshebeth">Joseb-basébet</a>, <a href="enciclopedia.html#eleazar-son-of-dodo">Eleazar hijo de Dodó</a> y <a href="enciclopedia.html#shammah-son-of-agee">Sama hijo de Age</a> —, luego <a href="enciclopedia.html#abishai">Abisai</a>, que es jefe de los tres pero «no llegó a los tres», y <a href="enciclopedia.html#benaiah">Benaía</a>, que «fue más honrado que los treinta» y «no llegó a los tres»; luego los Treinta, listados por nombre con sus pueblos y sus clanes, que terminan con <a href="enciclopedia.html#uriah">Urías el heteo</a> y la suma «treinta y siete en total». Entre los Treinta está <a href="enciclopedia.html#asahel">Asael</a>, a quien Abner mató en <a href="2-samuel-2.es.html#v2-18">2 Samuel 2:18–23</a>, así que la lista cubre todo el reinado y no un solo día. 1 Crónicas 11:10–47 tiene una lista paralela (todavía no en estas páginas). &#9888; La cuenta depende de si «Jasén» del versículo 32 es un hombre: después del versículo 23 los nombres son treinta y uno sin él y treinta y dos con él, y con los cinco ya nombrados el total es treinta y seis o treinta y siete.')
+    'Los <em>gibborim</em> de <a href="2-samuel-23.es.html#v23-8">2 Samuel 23:8–39</a> (ya en estas páginas): los Tres — <a href="enciclopedia.html#josheb-basshebeth">Joseb-basébet</a>, <a href="enciclopedia.html#eleazar-son-of-dodo">Eleazar hijo de Dodó</a> y <a href="enciclopedia.html#shammah-son-of-agee">Sama hijo de Age</a> —, luego <a href="enciclopedia.html#abishai">Abisai</a>, que es jefe de los tres pero «no llegó a los tres», y <a href="enciclopedia.html#benaiah">Benaía</a>, que «fue más honrado que los treinta» y «no llegó a los tres»; luego los Treinta, listados por nombre con sus pueblos y sus clanes, que terminan con <a href="enciclopedia.html#uriah">Urías el heteo</a> y la suma «treinta y siete en total». Entre los Treinta está <a href="enciclopedia.html#asahel">Asael</a>, a quien Abner mató en <a href="2-samuel-2.es.html#v2-18">2 Samuel 2:18–23</a>, así que la lista cubre todo el reinado y no un solo día. <a href=\"1-chronicles-11.es.html#v11-10\">1 Crónicas 11:10–47</a> tiene una lista paralela (ya en estas páginas). &#9888; La cuenta depende de si «Jasén» del versículo 32 es un hombre: después del versículo 23 los nombres son treinta y uno sin él y treinta y dos con él, y con los cinco ya nombrados el total es treinta y seis o treinta y siete.')
 
 ENCYCLOPEDIA.append(dict(slug="josheb-basshebeth", name="Josheb-basshebeth", kind="person", aliases=["Josheb-basshebeth"], refs=[("2 Samuel", 23, 8)], videos=[],
-    desc='A Tahchemonite, &lsquo;chief of the Three&rsquo;, who stands first in the list of <a href="encyclopedia.html#davids-mighty-men">David&rsquo;s mighty men</a>; the verse adds &lsquo;he is Adino the Eznite&rsquo; (written <em>ha&rsquo;etsno</em>, read <em>ha&rsquo;etsni</em>) and &lsquo;over eight hundred slain at one time&rsquo; (<a href="2-samuel-23.html#v23-8">2 Samuel 23:8</a>, now on these pages). 1 Chronicles 11:11 has Jashobeam, son of a Hachmonite, who lifted his spear against three hundred (not yet on these pages), and the Greek of Rahlfs has <em>Iebosthe ho Chananaios</em>. &#9888; The page does not choose among the names or the numbers.'))
+    desc='A Tahchemonite, &lsquo;chief of the Three&rsquo;, who stands first in the list of <a href="encyclopedia.html#davids-mighty-men">David&rsquo;s mighty men</a>; the verse adds &lsquo;he is Adino the Eznite&rsquo; (written <em>ha&rsquo;etsno</em>, read <em>ha&rsquo;etsni</em>) and &lsquo;over eight hundred slain at one time&rsquo; (<a href="2-samuel-23.html#v23-8">2 Samuel 23:8</a>, now on these pages). <a href="1-chronicles-11.html#v11-11">1 Chronicles 11:11</a> has Jashobeam, son of a Hachmonite, who lifted his spear against three hundred (now on these pages), and the Greek of Rahlfs has <em>Iebosthe ho Chananaios</em>. &#9888; The page does not choose among the names or the numbers.'))
 ENCYCLOPEDIA_ES["josheb-basshebeth"] = ("Joseb-basébet",
-    'Un tacmonita, «jefe de los tres», que está primero en la lista de <a href="enciclopedia.html#davids-mighty-men">los valientes de David</a>; el versículo añade «él es Adino el eznita» (escrito <em>ha’etsno</em>, leído <em>ha’etsni</em>) y «sobre ochocientos muertos de una vez» (<a href="2-samuel-23.es.html#v23-8">2 Samuel 23:8</a>, ya en estas páginas). 1 Crónicas 11:11 tiene a Jasobam, hijo de un hacmonita, que alzó su lanza contra trescientos (todavía no en estas páginas), y el griego de Rahlfs tiene <em>Iebosthe ho Chananaios</em>. &#9888; La página no elige entre los nombres ni entre las cifras.')
+    'Un tacmonita, «jefe de los tres», que está primero en la lista de <a href="enciclopedia.html#davids-mighty-men">los valientes de David</a>; el versículo añade «él es Adino el eznita» (escrito <em>ha’etsno</em>, leído <em>ha’etsni</em>) y «sobre ochocientos muertos de una vez» (<a href="2-samuel-23.es.html#v23-8">2 Samuel 23:8</a>, ya en estas páginas). <a href=\"1-chronicles-11.es.html#v11-11\">1 Crónicas 11:11</a> tiene a Jasobam, hijo de un hacmonita, que alzó su lanza contra trescientos (ya en estas páginas), y el griego de Rahlfs tiene <em>Iebosthe ho Chananaios</em>. &#9888; La página no elige entre los nombres ni entre las cifras.')
 
 ENCYCLOPEDIA.append(dict(slug="eleazar-son-of-dodo", name="Eleazar son of Dodo", kind="person", aliases=["Eleazar son of Dodo"], refs=[("2 Samuel", 23, 9)], videos=[],
-    desc='The second of the Three (<a href="2-samuel-23.html#v23-9">2 Samuel 23:9&ndash;10</a>, now on these pages): when the Philistines were defied and the men of Israel went up, he rose and struck them &lsquo;until his hand was weary, and his hand clung to the sword&rsquo;, and &lsquo;Jehovah wrought a great salvation that day&rsquo;. His father&rsquo;s name is written <em>Dodai</em>. The NIV names the place Pas-dammim, which is the place of 1 Chronicles 11:13 (not yet on these pages). &#9888; Not to be confused with <a href="encyclopedia.html#eleazar">Eleazar</a> the son of Aaron.'))
+    desc='The second of the Three (<a href="2-samuel-23.html#v23-9">2 Samuel 23:9&ndash;10</a>, now on these pages): when the Philistines were defied and the men of Israel went up, he rose and struck them &lsquo;until his hand was weary, and his hand clung to the sword&rsquo;, and &lsquo;Jehovah wrought a great salvation that day&rsquo;. His father&rsquo;s name is written <em>Dodai</em>. The NIV names the place Pas-dammim, which is the place of <a href="1-chronicles-11.html#v11-13">1 Chronicles 11:13</a> (now on these pages). &#9888; Not to be confused with <a href="encyclopedia.html#eleazar">Eleazar</a> the son of Aaron.'))
 ENCYCLOPEDIA_ES["eleazar-son-of-dodo"] = ("Eleazar hijo de Dodó",
-    'El segundo de los Tres (<a href="2-samuel-23.es.html#v23-9">2 Samuel 23:9–10</a>, ya en estas páginas): cuando se injurió a los filisteos y los hombres de Israel subieron, él se levantó y los hirió «hasta que se cansó su mano, y su mano se pegó a la espada», y «Jehová hizo una gran salvación aquel día». El nombre de su padre está escrito <em>Dodai</em>. La NVI nombra el lugar Pasdamín, que es el lugar de 1 Crónicas 11:13 (todavía no en estas páginas). &#9888; No debe confundirse con <a href="enciclopedia.html#eleazar">Eleazar</a> hijo de Aarón.')
+    'El segundo de los Tres (<a href="2-samuel-23.es.html#v23-9">2 Samuel 23:9–10</a>, ya en estas páginas): cuando se injurió a los filisteos y los hombres de Israel subieron, él se levantó y los hirió «hasta que se cansó su mano, y su mano se pegó a la espada», y «Jehová hizo una gran salvación aquel día». El nombre de su padre está escrito <em>Dodai</em>. La NVI nombra el lugar Pasdamín, que es el lugar de <a href=\"1-chronicles-11.es.html#v11-13\">1 Crónicas 11:13</a> (ya en estas páginas). &#9888; No debe confundirse con <a href="enciclopedia.html#eleazar">Eleazar</a> hijo de Aarón.')
 
 ENCYCLOPEDIA.append(dict(slug="shammah-son-of-agee", name="Shammah son of Agee", kind="person", aliases=["Shammah son of Agee"], refs=[("2 Samuel", 23, 11)], videos=[],
-    desc='The third of the Three: &lsquo;Shammah son of Agee the Hararite&rsquo;, who stood in the midst of a plot of the field full of lentils when the Philistines gathered and the people fled, and &lsquo;delivered it&rsquo;, so that &lsquo;Jehovah wrought a great salvation&rsquo; (<a href="2-samuel-23.html#v23-11">2 Samuel 23:11&ndash;12</a>, now on these pages). 1 Chronicles 11:13 has barley where this verse has lentils (not yet on these pages).'))
+    desc='The third of the Three: &lsquo;Shammah son of Agee the Hararite&rsquo;, who stood in the midst of a plot of the field full of lentils when the Philistines gathered and the people fled, and &lsquo;delivered it&rsquo;, so that &lsquo;Jehovah wrought a great salvation&rsquo; (<a href="2-samuel-23.html#v23-11">2 Samuel 23:11&ndash;12</a>, now on these pages). <a href="1-chronicles-11.html#v11-13">1 Chronicles 11:13</a> has barley where this verse has lentils (now on these pages).'))
 ENCYCLOPEDIA_ES["shammah-son-of-agee"] = ("Sama hijo de Age",
-    'El tercero de los Tres: «Sama hijo de Age el hararita», que se plantó en medio de una porción del campo llena de lentejas cuando los filisteos se juntaron y el pueblo huyó, y «la libró», de modo que «Jehová hizo una gran salvación» (<a href="2-samuel-23.es.html#v23-11">2 Samuel 23:11–12</a>, ya en estas páginas). 1 Crónicas 11:13 tiene cebada donde este versículo tiene lentejas (todavía no en estas páginas).')
+    'El tercero de los Tres: «Sama hijo de Age el hararita», que se plantó en medio de una porción del campo llena de lentejas cuando los filisteos se juntaron y el pueblo huyó, y «la libró», de modo que «Jehová hizo una gran salvación» (<a href="2-samuel-23.es.html#v23-11">2 Samuel 23:11–12</a>, ya en estas páginas). <a href=\"1-chronicles-11.es.html#v11-13\">1 Crónicas 11:13</a> tiene cebada donde este versículo tiene lentejas (ya en estas páginas).')
 
 ENCYCLOPEDIA.append(dict(slug="kabzeel", name="Kabzeel", kind="place", aliases=["Kabzeel"], coords=(31.2, 35.05, 0.5), approx=True,
     modern="Uncertain; reference works place it in the Negev of Judah (reported)", refs=[("2 Samuel", 23, 20)], videos=[],
@@ -54600,16 +54600,16 @@ _ency23_en("asahel", None, None, add=' ⭐ He is the first of the Thirty named a
 _ency23_es("asahel", None, None, add=' ⭐ Es el primero de los Treinta nombrados después del versículo 23 (<a href="2-samuel-23.es.html#v23-24">2 Samuel 23:24</a>, ya en estas páginas), mucho después de que Abner lo matara.')
 _ency23_en("adullam", None, None, add=' ⭐ Three of the Thirty come down to David &lsquo;to the cave of Adullam&rsquo; while a Philistine garrison is in Bethlehem (<a href="2-samuel-23.html#v23-13">2 Samuel 23:13</a>, now on these pages).')
 _ency23_es("adullam", None, None, add=' ⭐ Tres de los Treinta descienden a David «a la cueva de Adulam» mientras una guarnición filistea está en Belén (<a href="2-samuel-23.es.html#v23-13">2 Samuel 23:13</a>, ya en estas páginas).')
-_ency23_en("ephes-dammim", None, None, add=' ⭐ The NIV prints Pas-dammim in <a href="2-samuel-23.html#v23-9">2 Samuel 23:9</a> (now on these pages), the name 1 Chronicles 11:13 has (not yet on these pages).')
-_ency23_es("ephes-dammim", None, None, add=' ⭐ La NVI imprime Pasdamín en <a href="2-samuel-23.es.html#v23-9">2 Samuel 23:9</a> (ya en estas páginas), el nombre que tiene 1 Crónicas 11:13 (todavía no en estas páginas).')
+_ency23_en("ephes-dammim", None, None, add=' ⭐ The NIV prints Pas-dammim in <a href="2-samuel-23.html#v23-9">2 Samuel 23:9</a> (now on these pages), the name <a href="1-chronicles-11.html#v11-13">1 Chronicles 11:13</a> has (now on these pages).')
+_ency23_es("ephes-dammim", None, None, add=' ⭐ La NVI imprime Pasdamín en <a href="2-samuel-23.es.html#v23-9">2 Samuel 23:9</a> (ya en estas páginas), el nombre que tiene <a href=\"1-chronicles-11.es.html#v11-13\">1 Crónicas 11:13</a> (ya en estas páginas).')
 _ency23_en("ira-the-jairite", None, None, add=' ⭐ Two more men are called Ira in <a href="2-samuel-23.html#v23-26">2 Samuel 23:26, 38</a> (now on these pages): Ira son of Ikkesh the Tekoite and Ira the Ithrite, both among the Thirty.')
 _ency23_es("ira-the-jairite", None, None, add=' ⭐ Dos hombres más se llaman Ira en <a href="2-samuel-23.es.html#v23-26">2 Samuel 23:26, 38</a> (ya en estas páginas): Ira hijo de Iqués el tecoíta e Ira el itrita, ambos entre los Treinta.')
 _ency23_en("ittai-the-gittite", None, None, add=' ⭐ <a href="2-samuel-23.html#v23-29">2 Samuel 23:29</a> (now on these pages) has an Ittai son of Ribai, of Gibeah of the sons of Benjamin, among the Thirty; he is not the Gittite.')
 _ency23_es("ittai-the-gittite", None, None, add=' ⭐ <a href="2-samuel-23.es.html#v23-29">2 Samuel 23:29</a> (ya en estas páginas) tiene a un Itai hijo de Ribai, de Guibeá de los hijos de Benjamín, entre los Treinta; no es el geteo.')
 _ency23_en("pirathon", None, None, add=' ⭐ <a href="2-samuel-23.html#v23-30">2 Samuel 23:30</a> (now on these pages) has a Benaiah the Pirathonite among the Thirty; he is not Benaiah son of Jehoiada.')
 _ency23_es("pirathon", None, None, add=' ⭐ <a href="2-samuel-23.es.html#v23-30">2 Samuel 23:30</a> (ya en estas páginas) tiene a un Benaía el piratonita entre los Treinta; no es Benaía hijo de Joiada.')
-_ency23_en("sibbecai", None, None, add=' ⭐ <a href="2-samuel-23.html#v23-27">2 Samuel 23:27</a> (now on these pages) has Mebunnai the Hushathite where 1 Chronicles 11:29 has Sibbecai the Hushathite (not yet on these pages); the text does not say they are the same man.')
-_ency23_es("sibbecai", None, None, add=' ⭐ <a href="2-samuel-23.es.html#v23-27">2 Samuel 23:27</a> (ya en estas páginas) tiene a Mebunai el husatita donde 1 Crónicas 11:29 tiene a Sibecai el husatita (todavía no en estas páginas); el texto no dice que sean el mismo hombre.')
+_ency23_en("sibbecai", None, None, add=' ⭐ <a href="2-samuel-23.html#v23-27">2 Samuel 23:27</a> (now on these pages) has Mebunnai the Hushathite where <a href="1-chronicles-11.html#v11-29">1 Chronicles 11:29</a> has Sibbecai the Hushathite (now on these pages); the text does not say they are the same man.')
+_ency23_es("sibbecai", None, None, add=' ⭐ <a href="2-samuel-23.es.html#v23-27">2 Samuel 23:27</a> (ya en estas páginas) tiene a Mebunai el husatita donde <a href=\"1-chronicles-11.es.html#v11-29\">1 Crónicas 11:29</a> tiene a Sibecai el husatita (ya en estas páginas); el texto no dice que sean el mismo hombre.')
 
 # flips of old 'not yet' claims
 _ency23_en("abiezer", "(2 Samuel 23:27; 1 Chronicles 7:18; 11:28; 27:12, none yet on these pages)", '(<a href="2-samuel-23.html#v23-27">2 Samuel 23:27</a>, now on these pages; <a href="1-chronicles-7.html#v7-18">1 Chronicles 7:18</a>, now on these pages; 11:28; 27:12, not yet on these pages)')
@@ -60040,7 +60040,7 @@ if 'ruach' in DICTIONARY_ES:
 for _i, _t in enumerate(DICTIONARY):
     if _t[0] == 'mishmaat':
         assert '(Isaiah 11:14); the other two are not yet on these pages' in _t[4], 'mishmaat'
-        DICTIONARY[_i] = _t[:4] + (_t[4].replace('(Isaiah 11:14); the other two are not yet on these pages', '(<a href="isaiah-11.html#v11-14">Isaiah 11:14</a>, now on these pages); the other two are not yet on these pages'),) + _t[5:]
+        DICTIONARY[_i] = _t[:4] + (_t[4].replace('(Isaiah 11:14); the other two are not yet on these pages', '(<a href="isaiah-11.html#v11-14">Isaiah 11:14</a>, now on these pages), so all three are now on these pages'),) + _t[5:]
 
 # ---- XREFS
 _have = {(tuple(a), tuple(b)) for a, b, _n in XREFS} | {(tuple(b), tuple(a)) for a, b, _n in XREFS}
@@ -81470,8 +81470,8 @@ _sub11('Nehemiah 11:29; both not yet on these pages)', _N11(False, 29) + ', now 
 _sub11('Nehem\u00edas 11:29; los dos todav\u00eda no en estas p\u00e1ginas)', _N11(True, 29) + ', ya en estas p\u00e1ginas; 2 Cr\u00f3nicas 11:10 todav\u00eda no)')
 _sub11('resettled after the exile (Nehemiah 11:31, not yet on these pages)', 'resettled after the exile (' + _N11(False, 31) + ', now on these pages)')
 _sub11('se repuebla despu\u00e9s del exilio (Nehem\u00edas 11:31, todav\u00eda no en estas p\u00e1ginas)', 'se repuebla despu\u00e9s del exilio (' + _N11(True, 31) + ', ya en estas p\u00e1ginas)')
-_sub11('as Jekabzeel, Nehemiah 11:25 (the last two not yet on these pages)', 'as Jekabzeel, ' + _N11(False, 25) + ' (now on these pages; 1 Chronicles 11:22 is not yet)')
-_sub11('como Jecabseel, Nehem\u00edas 11:25 (los dos \u00faltimos todav\u00eda no en estas p\u00e1ginas)', 'como Jecabseel, ' + _N11(True, 25) + ' (ya en estas p\u00e1ginas; 1 Cr\u00f3nicas 11:22 todav\u00eda no)')
+_sub11('as Jekabzeel, Nehemiah 11:25 (the last two not yet on these pages)', 'as Jekabzeel, ' + _N11(False, 25) + ' (now on these pages; so is <a href="1-chronicles-11.html#v11-22">1 Chronicles 11:22</a>)')
+_sub11('como Jecabseel, Nehem\u00edas 11:25 (los dos \u00faltimos todav\u00eda no en estas p\u00e1ginas)', 'como Jecabseel, ' + _N11(True, 25) + ' (ya en estas p\u00e1ginas; tambi\u00e9n <a href="1-chronicles-11.es.html#v11-22">1 Cr\u00f3nicas 11:22</a>)')
 _sub11('and 11:21 and 2 Chronicles 27:3 and 33:14 (those three not yet on these pages)', 'and ' + _N11(False, 21, '11:21') + ' (now on these pages) and 2 Chronicles 27:3 and 33:14 (those two not yet on these pages)')
 _sub11('y 11:21 y 2 Cr&oacute;nicas 27:3 y 33:14 (esos tres todav&iacute;a no en estas p&aacute;ginas)', 'y ' + _N11(True, 21, '11:21') + ' (ya en estas p&aacute;ginas) y 2 Cr&oacute;nicas 27:3 y 33:14 (esos dos todav&iacute;a no en estas p&aacute;ginas)')
 
@@ -82633,3 +82633,146 @@ ART_SKIPPED['1chr10'] = ("No art was searched for on 2026-12-23 for this chapter
 CHRON_CHAPTERS["1chr10"] = dict(era='monarchy',
     when='The death of Saul and his sons on Mount Gilboa, the Philistines&rsquo; stripping of the bodies, the burial of the bones by the men of Jabesh-gilead, and the verdict on Saul.',
     clock='The chapter tells the end of Saul&rsquo;s reign as 1 Samuel 31 does, and nothing in it dates the telling; the verdict in verses 13&ndash;14 is the writer&rsquo;s own.')
+
+
+# --- 1 Chronicles 11 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-11.%shtml#v11-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 11:%d' % v if es else '1 Chronicles 11:%d' % v))
+
+_RX = [
+ (_re.compile(r'(1 Chronicles 11(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(1 Chronicles 11(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(1 Chronicles 11(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 11(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 11(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc11(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 11' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc11(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 11' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc11(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 11' in _e.get('desc', ''):
+        _e['desc'] = _fixc11(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 11' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc11(_t[1])) + tuple(_t[2:])
+
+_dict155_es("mishmaat", "(Isaías 11:14); los otros dos no están todavía en estas páginas", "(<a href=\"isaiah-11.es.html#v11-14\">Isaías 11:14</a>, ya en estas páginas); así que los tres ya están en estas páginas")
+ART_SKIPPED['1chr11'] = ("No art was searched for on 2026-12-23 for this chapter; no scene here has a surviving image that this site can use, and none is recorded.")
+CHRON_CHAPTERS["1chr11"] = dict(era='monarchy',
+    when='David anointed at Hebron, Jebus taken and made the City of David, and the mighty men named, in the opening years of the united kingdom.',
+    clock='The anointing is at Hebron before the move to Jerusalem; the roll of the mighty men is undated, and the three tales in it belong to David’s years of flight and early war.')
+for _slug, _v, _en, _es in (
+    ('gibbor', 10, '<em>gibborim</em>, &lsquo;mighty men&rsquo;, said of the men who held strongly with David and made him king', '<em>gibborim</em>, &laquo;valientes&raquo;, dicho de los hombres que se mantuvieron firmes con David y lo hicieron rey'),
+    ('chayil', 22, '<em>ish chayil</em>, &lsquo;a man of valor&rsquo;, said of Benaiah&rsquo;s father of Kabzeel', '<em>ish chayil</em>, &laquo;un hombre de valor&raquo;, dicho del padre de Benaía, de Cabseel'),
+    ('nasi', 2, '<em>nagid</em>, &lsquo;prince&rsquo;, the title Jehovah gives David in the words of the elders', '<em>nagid</em>, &laquo;pr&iacute;ncipe&raquo;, el t&iacute;tulo que Jehov&aacute; da a David en las palabras de los ancianos'),
+    ('tsava', 15, '<em>machaneh</em>, the Philistine camp at the Valley of Rephaim', '<em>machaneh</em>, el campamento filisteo en el valle de Refaim'),
+    ('nagid', 2, '<em>nagid</em>, &lsquo;prince&rsquo;, the word of the promise quoted at Hebron', '<em>nagid</em>, &laquo;pr&iacute;ncipe&raquo;, la palabra de la promesa citada en Hebr&oacute;n'),
+    ('yeshuah', 14, '<em>teshu&rsquo;ah gedolah</em>, &lsquo;a great salvation&rsquo;, given at Pas-dammim', '<em>teshu&rsquo;ah gedolah</em>, &laquo;una gran salvaci&oacute;n&raquo;, dada en Pasdamim'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 1 Chronicles 8 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-8.%shtml#v8-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 8:%d' % v if es else '1 Chronicles 8:%d' % v))
+
+_RX = [
+ (_re.compile(r'(1 Chronicles 8:(33)); 9:39, not yet on these pages\)'), False, '%s, now on these pages; 1 Chronicles 9:39, not yet on these pages)'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 8:(33)); 9:39, todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas\)'), True, '%s, ya en estas p&aacute;ginas; 1 Cr&oacute;nicas 9:39, todav&iacute;a no en estas p&aacute;ginas)'),
+ (_re.compile(r'(1 Chronicles 8(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(1 Chronicles 8(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(1 Chronicles 8(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 8(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 8(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc8(s):
+    s = s.replace('Ner begot Kish', 'Ner fathered Kish').replace('Merib-baal begot Micah', 'Merib-baal fathered Micah')
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 8' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc8(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 8' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc8(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 8' in _e.get('desc', ''):
+        _e['desc'] = _fixc8(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 8' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc8(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['1chr8'] = ("No art was searched for on 2026-12-22 for this chapter; a genealogy has no scene to illustrate, and none is recorded.")
+CHRON_CHAPTERS["1chr8"] = dict(era='monarchy',
+    when='Benjamin\'s sons and Bela\'s line, the sons of Ehud carried from Geba to Manahath, Shaharaim in Moab, Elpaal\'s sons at Ono, Lod and Aijalon, the heads in Jerusalem, the father of Gibeon, Saul\'s line from Ner to Azel\'s six sons, and Ulam\'s bowmen.',
+    clock='A list: no date is given for the exile at Manahath or for the writing; Saul\'s line runs several generations past Saul, to Azel\'s sons.')
+for _slug, _v, _en, _es in (
+    ('bekhor', 1, '<em>bekhoro</em>, &lsquo;his firstborn&rsquo;, said of Bela, and again of Abdon in verse 30 and of Ulam in verse 39', '<em>bekhoro</em>, &laquo;su primog&eacute;nito&raquo;, dicho de Bela, y otra vez de Abd&oacute;n en el vers&iacute;culo 30 y de Ulam en el vers&iacute;culo 39'),
+    ('toledot', 28, '<em>letoldotam</em>, &lsquo;by their generations&rsquo;, closing the heads of fathers who dwelt in Jerusalem', '<em>letoldotam</em>, &laquo;por sus generaciones&raquo;, que cierra a los jefes de padres que habitaron en Jerusal&eacute;n'),
+    ('golah', 6, '<em>vayyaglum</em>, &lsquo;and they carried them into exile&rsquo;, said of the heads at Geba, and <em>hu heglam</em>, &lsquo;he carried them into exile&rsquo;, in verse 7', '<em>vayyaglum</em>, &laquo;y los llevaron al destierro&raquo;, dicho de los jefes de Gueba, y <em>hu heglam</em>, &laquo;&eacute;l los llev&oacute; al destierro&raquo;, en el vers&iacute;culo 7'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 1 Chronicles 13 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-13.%shtml#v13-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 13:%d' % v if es else '1 Chronicles 13:%d' % v))
+
+_RX = [
+ (_re.compile(r'(1 Chronicles 13(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(1 Chronicles 13(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(1 Chronicles 13(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 13(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 13(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc13(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 13' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc13(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 13' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc13(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 13' in _e.get('desc', ''):
+        _e['desc'] = _fixc13(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 13' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc13(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['1chr13'] = ("No art was searched for on 2026-12-23 for this chapter; no surviving image of the cart or the threshing floor at Chidon that this site can use is known, and none is recorded.")
+CHRON_CHAPTERS["1chr13"] = dict(era='monarchy',
+    when='David’s first attempt to bring the ark up from Kiriath-jearim, with all Israel gathered, ending at the threshing floor of Chidon and the house of Obed-edom.',
+    clock='The consultation comes after David is king over all Israel (chapter 11) and before the second, successful move of the ark; the chapter does not date itself.')
+for _slug, _v, _en, _es in (
+    ('aron', 3, '<em>aron elohenu</em>, &lsquo;the ark of our God&rsquo;, the chest David proposes to bring back', '<em>aron elohenu</em>, &laquo;el arca de nuestro Dios&raquo;, el cofre que David propone traer de vuelta'),
+    ('perets', 11, '<em>perets</em>, the &lsquo;breach&rsquo; of Jehovah against Uzza, which names Perez-uzza', '<em>perets</em>, la &laquo;brecha&raquo; de Jehov&aacute; contra Uza, que da nombre a P&eacute;rez-uza'),
+    ('qahal', 2, '<em>kol qehal Yisra&rsquo;el</em>, &lsquo;all the assembly of Israel&rsquo;, to whom David puts the plan', '<em>kol qehal Yisra&rsquo;el</em>, &laquo;toda la asamblea de Israel&raquo;, a quien David presenta el plan'),
+    ('nagid', 1, '<em>lekhol nagid</em>, &lsquo;with every leader&rsquo;, the last name in David&rsquo;s consultation', '<em>lekhol nagid</em>, &laquo;con todo caudillo&raquo;, el &uacute;ltimo nombre en la consulta de David'),
+    ('darash', 3, '<em>lo derashnuhu</em>, &lsquo;we did not seek it&rsquo;, said of the ark in the days of Saul', '<em>lo derashnuhu</em>, &laquo;no la buscamos&raquo;, dicho del arca en los d&iacute;as de Sa&uacute;l'),
+    ('yare', 12, '<em>vayyira David et ha&rsquo;elohim</em>, &lsquo;David feared God&rsquo; that day', '<em>vayyira David et ha&rsquo;elohim</em>, &laquo;David tuvo miedo de Dios&raquo; aquel d&iacute;a'),
+    ('keruv', 6, '<em>yoshev hakkeruvim</em>, the God who &lsquo;sits upon the cherubim&rsquo;', '<em>yoshev hakkeruvim</em>, el Dios que &laquo;se sienta sobre los querubines&raquo;'),
+    ('kinnor', 8, '<em>kinnorot</em>, the lyres among the instruments at the ark&rsquo;s procession', '<em>kinnorot</em>, las liras entre los instrumentos de la procesi&oacute;n del arca'),
+    ('nevel', 8, '<em>nevalim</em>, the harps of the same procession', '<em>nevalim</em>, las arpas de la misma procesi&oacute;n'),
+    ('migrash', 2, '<em>migrasheihem</em>, &lsquo;their open lands&rsquo;, the priests&rsquo; and Levites&rsquo; towns', '<em>migrasheihem</em>, &laquo;sus campos de pastoreo&raquo;, las ciudades de sacerdotes y levitas'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
