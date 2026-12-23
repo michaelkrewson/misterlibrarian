@@ -26,8 +26,8 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Everything else: ordered by how heavily the book is read, then chapter number** | |
-| 1 | 2 Chronicles 15 | **IN PROGRESS (PR #1685)**  |
-| 2 | 2 Chronicles 16 | **IN PROGRESS (PR #1686)**  |
+| 1 | 2 Chronicles 11 | **IN PROGRESS (PR #1680)**  |
+| 2 | 2 Chronicles 15 | **IN PROGRESS (PR #1685)**  |
 | 3 | 2 Chronicles 17 | **IN PROGRESS (PR #1688)**  |
 | 4 | 2 Chronicles 18 |  |
 | 5 | 2 Chronicles 19 |  |
