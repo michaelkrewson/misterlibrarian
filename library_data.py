@@ -84824,3 +84824,63 @@ for _slug, _v, _en, _es in (
 ):
     _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 2 Chronicles 32 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-32.%shtml#v32-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 32:%d' % v if es else '2 Chronicles 32:%d' % v))
+
+_W_EN = r'(?:not yet|none yet|neither yet)'
+_W_ES = r'(?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a|ninguna todav(?:í|&iacute;|&#237;)a)'
+_CH_EN = r'(2 Chronicles 32(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_CH_ES = r'(2 Cr(?:ó|&oacute;)nicas 32(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_RX = [
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_EN + r' \(' + _W_EN + r' on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages([;.])'), False, '%s, now on these pages\\3'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r'\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r' \(' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas([;.])'), True, '%s, ya en estas p&aacute;ginas\\3'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r'\)'), True, '%s, ya en estas p&aacute;ginas)'),
+]
+def _fixc32(s):
+    for rx, es, fmt in _RX:
+        def _sub(m, es=es, fmt=fmt):
+            out = fmt.replace('\\3', '') % _HC(es, int(m.group(2) or 1), m.group(1))
+            if '\\3' in fmt: out += m.group(3)
+            return out
+        s = rx.sub(_sub, s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 32' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc32(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 32' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc32(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 32' in _e.get('desc', ''):
+        _e['desc'] = _fixc32(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 32' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc32(_t[1])) + tuple(_t[2:])
+for _k, _t in list(DICTIONARY_ES.items()):
+    _o = ' y 2 Cr\u00f3nicas 32:5 (ninguno de los dos todav\u00eda en estas p\u00e1ginas)'
+    if _o in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _t[1].replace(_o, ' y ' + _HC(True, 5) + ' (ya en estas p\u00e1ginas)')) + tuple(_t[2:])
+CHAPTER_ART["2chr32"] = [dict(
+    file='michelangelo-ezekias-manasses-amon.jpg',
+    title='Ezechias Spandrel', title_es='Enjuta de Ezechias',
+    artist='Michelangelo', artist_es='Miguel \u00c1ngel',
+    year='1509', location='Sistine Chapel, Vatican', location_es='Capilla Sixtina, Vaticano',
+    alt='A fresco in a triangular space under a white stone moulding. A woman in a white blouse and a green wrap sits at the right, turned to the left, with her hair in a coil; a small bare child with a white band in his curls stands in her lap facing outward, and behind them an old man with a white beard bends toward her. Above the moulding, on a grey ground, two dark orange nude figures sit bent over, and a ram\u2019s skull hangs at the top.',
+    alt_es='Un fresco en un espacio triangular bajo una moldura de piedra blanca. Una mujer con blusa blanca y un manto verde est\u00e1 sentada a la derecha, vuelta hacia la izquierda, con el cabello en un rodete; un ni\u00f1o peque\u00f1o y desnudo, con una cinta blanca entre los rizos, est\u00e1 de pie en su regazo mirando hacia afuera, y detr\u00e1s de ellos un anciano de barba blanca se inclina hacia ella. Sobre la moldura, en un fondo gris, dos figuras desnudas de color naranja oscuro est\u00e1n sentadas encorvadas, y una calavera de carnero cuelga en lo alto.',
+    note='2 Chronicles 32:33. The title is the file\u2019s on Wikimedia Commons. The Commons description places the spandrel in the fourth bay of the Sistine ceiling, over the Hezekiah, Manasseh and Amon lunette, in the series of the Ancestors of Christ; the figures in the spandrel itself are a woman, a child and an old man, and they are not named. The chapter ends with the burial of Hezekiah and the reign of Manasseh his son.',
+    note_es='2 Cr\u00f3nicas 32:33. El t\u00edtulo es el del archivo en Wikimedia Commons. La descripci\u00f3n de Commons sit\u00faa la enjuta en el cuarto tramo del techo de la Sixtina, sobre la luneta de Ezequ\u00edas, Manas\u00e9s y Am\u00f3n, en la serie de los Antepasados de Cristo; las figuras de la enjuta misma son una mujer, un ni\u00f1o y un anciano, y no se nombran. El cap\u00edtulo termina con la sepultura de Ezequ\u00edas y el reinado de Manas\u00e9s su hijo.',
+    license='Public domain', max_width=360,
+    source_url='https://commons.wikimedia.org/wiki/File:Ezechias_Spandrel.jpg')]
+CHRON_CHAPTERS["2chr32"] = dict(era='monarchy',
+    when='Sennacherib invades Judah; Hezekiah stops the springs, builds the wall, and speaks to the people; an angel cuts off the Assyrian camp; Hezekiah is sick, is given a portent, and his heart is lifted up and then humbled.',
+    clock='It gives no year of Hezekiah\u2019s reign; the parallels are 2 Kings 18:13&ndash;20:21 and Isaiah 36&ndash;39.')
