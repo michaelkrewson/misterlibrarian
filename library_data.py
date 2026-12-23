@@ -84575,3 +84575,82 @@ CHRON_CHAPTERS["2chr28"] = dict(era='monarchy',
     when='Ahaz of Judah reigns sixteen years: he makes images for the Baals and burns his sons in the valley of the son of Hinnom, Aram and Israel defeat him, Oded and the men of Ephraim send the captives home from Samaria, Edom and the Philistines raid, Assyria distresses him, and he sacrifices to the gods of Damascus and shuts the doors of the house.',
     clock='The chapter gives the king&rsquo;s age at accession (twenty) and the length of the reign (sixteen years) and dates no event inside it; years BC come from sources outside the Bible that are not checked here.')
 ART_SKIPPED['2chr28'] = "No art was searched for on 2026-12-23 for this chapter; the shelf and notes were the work of the day."
+
+
+# --- 2 Chronicles 26 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-26.%shtml#v26-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 26:%d' % v if es else '2 Chronicles 26:%d' % v))
+
+_W_EN = r'(?:not yet|none yet|neither yet)'
+_W_ES = r'(?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a|ninguna todav(?:í|&iacute;|&#237;)a)'
+_CH_EN = r'(2 Chronicles 26(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_CH_ES = r'(2 Cr(?:ó|&oacute;)nicas 26(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_RX = [
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_EN + r' \(' + _W_EN + r' on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages([;.])'), False, '%s, now on these pages\\3'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r'\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r' \(' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas([;.])'), True, '%s, ya en estas p&aacute;ginas\\3'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r'\)'), True, '%s, ya en estas p&aacute;ginas)'),
+]
+def _fixc26(s):
+    for rx, es, fmt in _RX:
+        def _sub(m, es=es, fmt=fmt):
+            out = fmt.replace('\\3', '') % _HC(es, int(m.group(2) or 1), m.group(1))
+            if '\\3' in fmt: out += m.group(3)
+            return out
+        s = rx.sub(_sub, s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 26' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc26(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 26' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc26(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 26' in _e.get('desc', ''):
+        _e['desc'] = _fixc26(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 26' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc26(_t[1])) + tuple(_t[2:])
+for _i, _t in enumerate(DICTIONARY):
+    _x = _t[4]
+    if 'in the Greek of 2 Chronicles 26:19, where it is the censer in Uzziah&rsquo;s hand (checked, not yet on these pages)' in _x:
+        _x = _x.replace('in the Greek of 2 Chronicles 26:19, where it is the censer in Uzziah&rsquo;s hand (checked, not yet on these pages)', 'in the Greek of ' + _HC(False, 19) + ', where it is the censer in Uzziah&rsquo;s hand (checked, now on these pages)')
+    if ': 2 Chronicles 26:15, King Uzziah&rsquo;s engines of war, and' in _x:
+        _x = _x.replace(': 2 Chronicles 26:15, King Uzziah&rsquo;s engines of war, and', ': ' + _HC(False, 15) + ', King Uzziah&rsquo;s engines of war, and')
+    if ' and 2 Chronicles 26:20, said of Haman' in _x:
+        _x = _x.replace(' and 2 Chronicles 26:20, said of Haman', ' and ' + _HC(False, 20) + ', said of Haman')
+    if _x != _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_x,) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    _x = _t[1]
+    _o3 = ' y 2 Cr&oacute;nicas 26:20, dicho de Am&aacute;n'
+    if _o3 in _x:
+        _x = _x.replace(_o3, ' y ' + _HC(True, 20) + ', dicho de Am&aacute;n')
+        DICTIONARY_ES[_k] = (_t[0], _x) + tuple(_t[2:])
+    _o2 = ': 2 Cr\u00f3nicas 26:15, las m\u00e1quinas de guerra del rey Uz\u00edas, y'
+    if _o2 in _x:
+        _x = _x.replace(_o2, ': ' + _HC(True, 15) + ', las m\u00e1quinas de guerra del rey Uz\u00edas, y')
+        DICTIONARY_ES[_k] = (_t[0], _x) + tuple(_t[2:])
+    _o = 'en el griego de 2 Cr\u00f3nicas 26:19, donde es el incensario en la mano de Uz\u00edas (comprobado, todav\u00eda no en estas p\u00e1ginas)'
+    if _o in _x:
+        DICTIONARY_ES[_k] = (_t[0], _x.replace(_o, 'en el griego de ' + _HC(True, 19) + ', donde es el incensario en la mano de Uz\u00edas (comprobado, ya en estas p\u00e1ginas)')) + tuple(_t[2:])
+CHAPTER_ART["2chr26"] = [dict(
+    file='rembrandt-uzziah-stricken-leprosy.jpg',
+    title='King Uzziah Stricken with Leprosy', title_es='El rey Uzías herido de lepra',
+    artist='Rembrandt', artist_es='Rembrandt',
+    year='about 1639', location='Chatsworth', location_es='Chatsworth',
+    alt='An oil portrait in an arch-topped frame, dark all around, of an old man seen to the waist. He has a grey-brown beard, a large soft white turban with a small jewel at the front, a dark fur-edged robe, and a heavy gold chain with hanging pendants across his chest. His face is mottled with darker patches. His hands are held together low in front of him, and he looks out of the picture with a grave face. At the right edge a lit recess shows a tall ornate object on a draped table.',
+    alt_es='Un retrato al óleo en un marco con la parte superior en arco, oscuro por todos lados, de un anciano visto hasta la cintura. Tiene una barba gris parduzca, un gran turbante blanco y suave con una pequeña joya al frente, una túnica oscura con borde de piel, y una pesada cadena de oro con colgantes sobre el pecho. Su rostro está moteado de manchas más oscuras. Tiene las manos juntas, bajas, delante de él, y mira fuera del cuadro con rostro grave. En el borde derecho, un hueco iluminado muestra un objeto alto y ornamentado sobre una mesa con paño.',
+    note='2 Chronicles 26:19&ndash;21. The title, King Uzziah Stricken with Leprosy, is the owner&rsquo;s; the picture is an old man in a turban and a chain, his face mottled and his hands held together, and nothing in it but the title ties it to this chapter. The chapter says where the scaly disease broke out, on the forehead (verse 19), and how long it lasted, to the day of his death (verse 21); it does not describe his face or his hands. The painting has no censer in the hand and no priests, and the tall object in the lit recess is not named by the chapter.',
+    note_es='2 Crónicas 26:19&ndash;21. El título, King Uzziah Stricken with Leprosy, es el de su propietario; el cuadro es un anciano con turbante y cadena, con el rostro moteado y las manos juntas, y nada en él, salvo el título, lo une a este capítulo. El capítulo dice dónde brotó la enfermedad escamosa, en la frente (versículo 19), y cuánto duró, hasta el día de su muerte (versículo 21); no describe su rostro ni sus manos. El cuadro no tiene un incensario en la mano ni sacerdotes, y el objeto alto del hueco iluminado no lo nombra el capítulo.',
+    license='Public domain', max_width=360,
+    source_url='https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_032.jpg')]
+CHRON_CHAPTERS["2chr26"] = dict(era='monarchy',
+    when='Uzziah reigns fifty-two years, defeats the Philistines, builds towers and equips an army and contrivances, and when he is strong goes into the temple with a censer and is struck with the scaly disease on his forehead.',
+    clock='It gives his age at accession, sixteen, and fifty-two years of reign; the parallels are 2 Kings 14:21&ndash;22 and 15:1&ndash;7.')
