@@ -84186,3 +84186,51 @@ for _slug, _v, _en, _es in (
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
 _dict155_en('chapas', old='told again at 2 Chronicles 18:29)', new='told again at <a href="2-chronicles-18.html#v18-29">2 Chronicles 18:29</a>, now on these pages)')
 _dict155_es('chapas', old='contado otra vez en 2 Crónicas 18:29)', new='contado otra vez en <a href="2-chronicles-18.es.html#v18-29">2 Crónicas 18:29</a>, ya en estas páginas)')
+
+
+# --- 2 Chronicles 22 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-22.%shtml#v22-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 22:%d' % v if es else '2 Chronicles 22:%d' % v))
+
+_RX = [
+ (_re.compile(r'(2 Chronicles 22(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(2 Chronicles 22(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(2 Chronicles 22(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 22(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 22(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc3(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 22' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc3(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 22' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 22' in _e.get('desc', ''):
+        _e['desc'] = _fixc3(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 22' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['2chr22'] = ("No art was searched for on 2026-12-23 for this chapter; a chapter of a purge, a hidden child and a queen who destroys the royal seed leaves no image from its own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr22"] = dict(era='monarchy',
+    when='The end of Ahab\u2019s line in Judah: Ahaziah\u2019s one year under his mother\u2019s counsel, his end in Jehu\u2019s purge, Athaliah destroying the seed of the kingdom, and Jehoshabeath hiding Joash six years in the house of God.',
+    clock='It follows Jehoram\u2019s reign in chapter 21 and runs beside 2 Kings 8:24\u201329, 9:27\u201328 and 11:1\u20133; the verse numbers are those of the Hebrew.')
+for _slug, _v, _en, _es in (
+    ('etsah', 5, '<em>&rsquo;etsah</em>, Ahaziah walks by the counsel of Ahab&rsquo;s house', '<em>&rsquo;etsah</em>, Ocoz&iacute;as anda seg&uacute;n el consejo de la casa de Acab'),
+    ('rapha', 6, '<em>lehitrapte&rsquo;</em>, to be healed in Jezreel', '<em>lehitrapte&rsquo;</em>, para ser curado en Jezreel'),
+    ('karat', 7, '<em>lehakhrit</em>, to cut off the house of Ahab', '<em>lehakhrit</em>, para cortar la casa de Acab'),
+    ('darash', 9, '<em>darash</em>, Jehoshaphat who sought Jehovah with all his heart', '<em>darash</em>, Josafat que busc&oacute; a Jehov&aacute; con todo su coraz&oacute;n'),
+    ('atsar', 9, '<em>la&lsquo;tsor</em>, the house of Ahaziah has no strength to hold the kingdom', '<em>la&lsquo;tsor</em>, la casa de Ocoz&iacute;as no tiene fuerza para retener el reino'),
+    ('zera', 10, '<em>zera&lsquo; hammamlakhah</em>, the seed of the kingdom Athaliah destroys', '<em>zera&lsquo; hammamlakhah</em>, la descendencia del reino que Atal&iacute;a destruye'),
+    ('ganav', 11, '<em>vattignov</em>, Jehoshabeath steals Joash', '<em>vattignov</em>, Jehosabeat roba a Jo&aacute;s'),
+    ('lev', 9, '<em>bekhol levavo</em>, &ldquo;with all his heart&rdquo;', '<em>bekhol levavo</em>, &laquo;con todo su coraz&oacute;n&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
