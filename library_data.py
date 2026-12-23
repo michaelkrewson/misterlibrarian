@@ -83428,3 +83428,22 @@ for _slug, _v, _en, _es in (
 ):
     _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 1 Chronicles 23 ---
+
+def _fix23(s):
+    s = s.replace('a Levite Kish of the clan of Merari (1 Chronicles 23:21) and Mordecai&rsquo;s ancestor Kish, &ldquo;a Benjamite&rdquo; (Esther 2:5), are other men (none of these yet on these pages)', 'a Levite Kish of the clan of Merari (<a href="1-chronicles-23.html#v23-21">1 Chronicles 23:21</a>, now on these pages) and Mordecai&rsquo;s ancestor Kish, &ldquo;a Benjamite&rdquo; (<a href="esther-2.html#v2-5">Esther 2:5</a>, now on these pages), are other men')
+    s = s.replace('un levita Cis del clan de Merari (1 Crónicas 23:21) y Cis, el antepasado de Mardoqueo, «benjamita» (Ester 2:5), son otros hombres (ninguno todavía en estas páginas)', 'un levita Cis del clan de Merari (<a href="1-chronicles-23.es.html#v23-21">1 Crónicas 23:21</a>, ya en estas páginas) y Cis, el antepasado de Mardoqueo, «benjamita» (<a href="esther-2.es.html#v2-5">Ester 2:5</a>, ya en estas páginas), son otros hombres')
+    return s
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 23' in _e.get('desc', ''):
+        _e['desc'] = _fix23(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if 'nicas 23' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fix23(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['1chr23'] = ("No art was searched for on 2026-12-23 for this chapter; lists of Levite houses and duties have no scene to illustrate, and none is recorded.")
+CHRON_CHAPTERS["1chr23"] = dict(era='monarchy',
+    when='The last years of David: Solomon made king, the Levites counted and divided by task, by father&rsquo;s house and by duty in the house of Jehovah.',
+    clock='The chapter is set when David is old and Solomon has not yet built the house; the count of twenty years and upward is attributed to David&rsquo;s last words, and nothing in it dates the writing.')
