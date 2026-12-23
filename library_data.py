@@ -1691,7 +1691,7 @@ DICTIONARY = [
      "empires.", ("Obadiah", 1, 21)),
     ("gadol", "gadol / gedolah", "גָּדוֹל", "gadol",
      "GREAT, big — an ordinary adjective that becomes the structural drumbeat of Jonah. ⚠ It tolls through all four chapters attached to almost everything: the GREAT city Nineveh (1:2; 3:2-3; 4:11), the GREAT wind and GREAT storm God hurls (1:4), the sailors' GREAT fear (1:10, 1:16), the GREAT fish (1:17), Nineveh's repentance from GREAT to small (3:5), and Jonah's GREAT displeasure and GREAT joy over the plant (4:1, 4:6). This translation keeps 'great' on all of it rather than varying the English, because the repetition — everything in the book is oversized — is part of what marks Jonah as a pointed, almost comic tale rather than a plain chronicle."
-     " ⭐ Its causative is <a href=\"joshua-3.html#v3-7\">Joshua 3:7</a>&rsquo;s promise (already on these pages), <em>this day I will begin to make you great</em>, and <a href=\"joshua-4.html#v4-14\">Joshua 4:14</a> (now on these pages) pays it in the same verb: <em>on that day Jehovah made Joshua great in the eyes of all Israel</em>. <span data-heb-read=\"גדל יהוה\">Read with a human object, <em>giddal Yehovah</em>, Jehovah &lsquo;made great&rsquo; a man, stands in two verses of the Hebrew Bible</span> &mdash; that one, and Solomon at 1 Chronicles 29:25 (not yet on these pages), in the same phrase.", ("Jonah", 1, 2)),
+     " ⭐ Its causative is <a href=\"joshua-3.html#v3-7\">Joshua 3:7</a>&rsquo;s promise (already on these pages), <em>this day I will begin to make you great</em>, and <a href=\"joshua-4.html#v4-14\">Joshua 4:14</a> (now on these pages) pays it in the same verb: <em>on that day Jehovah made Joshua great in the eyes of all Israel</em>. <span data-heb-read=\"גדל יהוה\">Read with a human object, <em>giddal Yehovah</em>, Jehovah &lsquo;made great&rsquo; a man, stands in two verses of the Hebrew Bible</span> &mdash; that one, and Solomon at <a href=\"1-chronicles-29.html#v29-25\">1 Chronicles 29:25</a> (now on these pages), in the same phrase.", ("Jonah", 1, 2)),
     ("yarad", "yarad", "יָרַד", "yarad",
      "TO GO DOWN, descend — the verb that tracks Jonah's flight like a plumb line. ⚠ He goes DOWN to Joppa, DOWN into the ship (1:3), DOWN into the innermost hold (1:5), and — the same root in the noun — DOWN to 'the roots of the mountains' inside the fish (2:6); a related form has him fall into a dead sleep. The descent is geographic, moral and almost physical: to flee God is, in this book, to go steadily downward, until the fish vomits him back UP onto dry land and the direction of the story reverses. The opposite motion, 'arise' (qum), is what God (1:2) and the captain (1:6) both command and Jonah keeps resisting.", ("Jonah", 1, 3)),
     ("hetil", "hetil", "הֵטִיל", "hetil",
@@ -22221,7 +22221,7 @@ DICTIONARY_ES = {
 
     "gadol": ("gadol / grande",
      "GRANDE —un adjetivo corriente que se convierte en el redoble estructural de Jonás. ⚠ Suena por los cuatro capítulos pegado a casi todo: la GRAN ciudad de Nínive (1:2; 3:2-3; 4:11), el GRAN viento y la GRAN tempestad que Dios arroja (1:4), el GRAN temor de los marineros (1:10, 1:16), el GRAN pez (1:17), el arrepentimiento de Nínive de grande a pequeño (3:5), y el GRAN disgusto y la GRAN alegría de Jonás por la planta (4:1, 4:6). Esta traducción conserva «grande» en todos ellos en lugar de variar el español, porque la repetición —todo en el libro está sobredimensionado— es parte de lo que marca a Jonás como un relato agudo, casi cómico, y no como una crónica llana. ⭐ Su causativo, <em>gadeljá</em>, «hacerte grande», es la promesa de <a href=\"joshua-3.es.html#v3-7\">Josué 3:7</a> (ya en estas páginas): <em>este día comenzaré a hacerte grande a los ojos de todo Israel</em>, la frase de Deuteronomio 2:25 con Josué por objeto."
-     " ⭐ <a href=\"joshua-4.es.html#v4-14\">Josué 4:14</a> (ya en estas páginas) la paga con el mismo verbo: <em>aquel día Jehová hizo grande a Josué a los ojos de todo Israel</em>. <span data-heb-read=\"גדל יהוה\">Leído con objeto humano, <em>gidal Yehová</em>, Jehová «hizo grande» a un hombre, está en dos versículos de la Biblia hebrea</span>: ese, y Salomón en 1 Crónicas 29:25 (todavía no en estas páginas), con la misma frase."),
+     " ⭐ <a href=\"joshua-4.es.html#v4-14\">Josué 4:14</a> (ya en estas páginas) la paga con el mismo verbo: <em>aquel día Jehová hizo grande a Josué a los ojos de todo Israel</em>. <span data-heb-read=\"גדל יהוה\">Leído con objeto humano, <em>gidal Yehová</em>, Jehová «hizo grande» a un hombre, está en dos versículos de la Biblia hebrea</span>: ese, y Salomón en <a href=\"1-chronicles-29.es.html#v29-25\">1 Crónicas 29:25</a> (ya en estas páginas), con la misma frase."),
 
     "paradosis": ("paradosis / tradición",
         "TRADICIÓN &mdash; literalmente «lo que se entrega» (de paradidōmi, «entregar, transmitir»), una "
@@ -50484,7 +50484,7 @@ ENCYCLOPEDIA.extend([
          desc='The forest in Judah to which David goes when the prophet Gad tells him to leave the stronghold (<a href="1-samuel-22.html#v22-5">1 Samuel 22:5</a>, now on these pages). <span data-heb="יער חרת">The name stands in one verse of the Hebrew Bible, that one.</span> ⚠ The Greek has &ldquo;the city of Sarik&rdquo;, reading <em>ya&rsquo;ar</em>, forest, as <em>ir</em>, city, the same three letters with the first two swapped. The site is not known; a likeness of the name to the village of Kharas, north-west of Hebron, has been suggested, so there is no map point. The KJV spells it Hareth.'),
 ])
 ENCYCLOPEDIA_ES["gad-prophet"] = ("Gad el profeta",
-    'Un profeta que aparece en la vida de David sin nombre de padre ni de ciudad. Sus primeras palabras son una orden a un hombre perseguido: «No te quedes en la fortaleza. Ve, y entra en la tierra de Judá» (<a href="1-samuel-22.es.html#v22-5">1 Samuel 22:5</a>, ya en estas páginas). <span data-heb="גד הנביא">«Gad el profeta» está en dos versículos de la Biblia hebrea</span>; el otro está cerca del final de 2 Samuel, donde la palabra de Jehová viene «a Gad el profeta, vidente de David» después del censo, ofreciendo a David tres castigos para que escoja, y Gad le dice que edifique un altar en la era de Arauna (2 Samuel 24:11&ndash;19, todavía no en estas páginas). Crónicas nombra un registro del reinado de David, «las palabras de Gad el vidente», junto a las de Samuel y Natán (1 Crónicas 29:29), y le hace ordenar la música de los levitas con Natán (2 Crónicas 29:25; ninguno todavía en estas páginas). No es el hijo de Jacob, <a href="enciclopedia.html#gad">Gad</a>.')
+    'Un profeta que aparece en la vida de David sin nombre de padre ni de ciudad. Sus primeras palabras son una orden a un hombre perseguido: «No te quedes en la fortaleza. Ve, y entra en la tierra de Judá» (<a href="1-samuel-22.es.html#v22-5">1 Samuel 22:5</a>, ya en estas páginas). <span data-heb="גד הנביא">«Gad el profeta» está en dos versículos de la Biblia hebrea</span>; el otro está cerca del final de 2 Samuel, donde la palabra de Jehová viene «a Gad el profeta, vidente de David» después del censo, ofreciendo a David tres castigos para que escoja, y Gad le dice que edifique un altar en la era de Arauna (2 Samuel 24:11&ndash;19, todavía no en estas páginas). Crónicas nombra un registro del reinado de David, «las palabras de Gad el vidente», junto a las de Samuel y Natán (<a href=\"1-chronicles-29.es.html#v29-29\">1 Crónicas 29:29</a>, ya en estas páginas), y le hace ordenar la música de los levitas con Natán (2 Crónicas 29:25, todavía no en estas páginas). No es el hijo de Jacob, <a href="enciclopedia.html#gad">Gad</a>.')
 ENCYCLOPEDIA_ES["mizpeh-moab"] = ("Mizpa de Moab",
     '«La atalaya de Moab», adonde va David a pedir al rey de Moab que acoja a su padre y a su madre «hasta que yo sepa lo que Dios hará por mí» (<a href="1-samuel-22.es.html#v22-3">1 Samuel 22:3</a>, ya en estas páginas). <span data-heb="מצפה מואב">El nombre está en un solo versículo de la Biblia hebrea, ese.</span> ⚠ El lugar no se ha identificado, y no hay punto en el mapa; <em>mitspé</em>, atalaya, da nombre a varios lugares, entre ellos <a href="enciclopedia.html#mizpah-benjamin">Mizpa de Benjamín</a>, donde Saúl fue elegido rey. El griego lo escribe Masefat.')
 ENCYCLOPEDIA_ES["hereth"] = ("Héret (el bosque de)",
@@ -53391,9 +53391,9 @@ ENCYCLOPEDIA_ES["ahithophel"] = ("Ahitofel",
 
 ENCYCLOPEDIA.append(dict(slug="hushai-the-archite", name="Hushai the Archite", kind="person", aliases=["Hushai", "Hushai the Archite", "Chusai"],
     refs=[("2 Samuel", 15, 32), ("2 Samuel", 15, 37)], videos=[],
-    desc='David&rsquo;s friend, an Archite, from the clan on the border of Joseph&rsquo;s land (<a href="joshua-16.html#v16-2">Joshua 16:2</a>, already on these pages). He meets David at the summit beyond the Mount of Olives with his tunic torn and earth on his head, the signs of the messengers of 1 Samuel 4:12 and <a href="2-samuel-1.html#v2">2 Samuel 1:2</a> (both already on these pages). David will not take him as a burden; he sends him back to the city to say to Absalom &lsquo;Your servant I am, O king&rsquo;, to break the counsel of <a href="encyclopedia.html#ahithophel">Ahithophel</a>, and to pass what he hears to Zadok and Abiathar and by their two sons to David (<a href="2-samuel-15.html#v15-32">2 Samuel 15:32&ndash;37</a>, now on these pages). ⭐ He enters Jerusalem as Absalom does. What he says to Absalom is in 2 Samuel 16&ndash;17, and 1 Chronicles 27:33 calls him the king&rsquo;s friend (not yet on these pages).'))
+    desc='David&rsquo;s friend, an Archite, from the clan on the border of Joseph&rsquo;s land (<a href="joshua-16.html#v16-2">Joshua 16:2</a>, already on these pages). He meets David at the summit beyond the Mount of Olives with his tunic torn and earth on his head, the signs of the messengers of 1 Samuel 4:12 and <a href="2-samuel-1.html#v2">2 Samuel 1:2</a> (both already on these pages). David will not take him as a burden; he sends him back to the city to say to Absalom &lsquo;Your servant I am, O king&rsquo;, to break the counsel of <a href="encyclopedia.html#ahithophel">Ahithophel</a>, and to pass what he hears to Zadok and Abiathar and by their two sons to David (<a href="2-samuel-15.html#v15-32">2 Samuel 15:32&ndash;37</a>, now on these pages). ⭐ He enters Jerusalem as Absalom does. What he says to Absalom is in 2 Samuel 16&ndash;17, and <a href=\"1-chronicles-27.html#v27-33\">1 Chronicles 27:33</a> calls him the king&rsquo;s friend (now on these pages).'))
 ENCYCLOPEDIA_ES["hushai-the-archite"] = ("Husai el arquita",
-    'El amigo de David, un arquita, del clan de la frontera de la tierra de José (<a href="joshua-16.es.html#v16-2">Josué 16:2</a>, ya en estas páginas). Sale al encuentro de David en la cumbre más allá del monte de los Olivos con la túnica rasgada y tierra sobre la cabeza, las señales de los mensajeros de 1 Samuel 4:12 y <a href="2-samuel-1.es.html#v2">2 Samuel 1:2</a> (ambos ya en estas páginas). David no lo toma como una carga; lo envía de vuelta a la ciudad a decir a Absalón «Tu siervo soy, oh rey», a deshacer el consejo de <a href="enciclopedia.html#ahithophel">Ahitofel</a>, y a pasar lo que oiga a Sadoc y Abiatar y por sus dos hijos a David (<a href="2-samuel-15.es.html#v15-32">2 Samuel 15:32–37</a>, ya en estas páginas). ⭐ Entra en Jerusalén cuando entra Absalón. Lo que dice a Absalón está en 2 Samuel 16–17, y 1 Crónicas 27:33 lo llama el amigo del rey (todavía no en estas páginas).')
+    'El amigo de David, un arquita, del clan de la frontera de la tierra de José (<a href="joshua-16.es.html#v16-2">Josué 16:2</a>, ya en estas páginas). Sale al encuentro de David en la cumbre más allá del monte de los Olivos con la túnica rasgada y tierra sobre la cabeza, las señales de los mensajeros de 1 Samuel 4:12 y <a href="2-samuel-1.es.html#v2">2 Samuel 1:2</a> (ambos ya en estas páginas). David no lo toma como una carga; lo envía de vuelta a la ciudad a decir a Absalón «Tu siervo soy, oh rey», a deshacer el consejo de <a href="enciclopedia.html#ahithophel">Ahitofel</a>, y a pasar lo que oiga a Sadoc y Abiatar y por sus dos hijos a David (<a href="2-samuel-15.es.html#v15-32">2 Samuel 15:32–37</a>, ya en estas páginas). ⭐ Entra en Jerusalén cuando entra Absalón. Lo que dice a Absalón está en 2 Samuel 16–17, y <a href=\"1-chronicles-27.es.html#v27-33\">1 Crónicas 27:33</a> lo llama el amigo del rey (ya en estas páginas).')
 
 ENCYCLOPEDIA.append(dict(slug="ittai-the-gittite", name="Ittai the Gittite", kind="person", aliases=["Ittai", "Ittai the Gittite", "Ethai"],
     refs=[("2 Samuel", 15, 19), ("2 Samuel", 15, 21)], videos=[],
@@ -53523,8 +53523,8 @@ _ency16_en("absalom", "2 Samuel 16&ndash;18 is not yet on these pages.", 'in <a 
 _ency16_es("absalom", "2 Samuel 16&ndash;18 todav&iacute;a no est&aacute; en estas p&aacute;ginas.", 'en <a href="2-samuel-16.es.html#v16-15">2 Samuel 16</a> (ya en estas p&aacute;ginas) Husai lo saluda con «Viva el rey», toma el consejo de Ahitofel y entra a las diez concubinas de su padre en una tienda sobre el terrado (<a href="2-samuel-16.es.html#v16-22">16:22</a>); 2 Samuel 17&ndash;18 todav&iacute;a no est&aacute; en estas p&aacute;ginas.')
 _ency16_en("ahithophel", "His counsel in Jerusalem and what comes of it are in 2 Samuel 16&ndash;17 (not yet on these pages).", 'In <a href="2-samuel-16.html#v16-20">2 Samuel 16:20&ndash;23</a> (now on these pages) Absalom asks him for counsel and he says to go in to the king&rsquo;s ten concubines, so that Israel will hear and the hands of all with Absalom will be strong; the chapter adds that his counsel in those days was &lsquo;as when a man inquires of the word of God&rsquo;, to David and to Absalom alike. What comes of his next counsel is in 2 Samuel 17 (not yet on these pages).')
 _ency16_es("ahithophel", "Su consejo en Jerusalén y lo que resulta de él están en 2 Samuel 16–17 (todavía no en estas páginas).", 'En <a href="2-samuel-16.es.html#v16-20">2 Samuel 16:20–23</a> (ya en estas páginas) Absalón le pide consejo y él dice que entre a las diez concubinas del rey, para que Israel oiga y las manos de todos los que están con Absalón se fortalezcan; el capítulo añade que su consejo en aquellos días era «como cuando un hombre consulta la palabra de Dios», para David y para Absalón por igual. Lo que resulta de su siguiente consejo está en 2 Samuel 17 (todavía no en estas páginas).')
-_ency16_en("hushai-the-archite", "What he says to Absalom is in 2 Samuel 16&ndash;17, and 1 Chronicles 27:33 calls him the king&rsquo;s friend (not yet on these pages).", 'In <a href="2-samuel-16.html#v16-16">2 Samuel 16:16&ndash;19</a> (now on these pages) he tells Absalom &lsquo;Long live the king&rsquo; twice and answers &lsquo;Is this your kindness to your friend?&rsquo; with &lsquo;whom Jehovah chose, and this people, and every man of Israel &mdash; his I will be&rsquo;. What he advises next is in 2 Samuel 17, and 1 Chronicles 27:33 calls him the king&rsquo;s friend (not yet on these pages).')
-_ency16_es("hushai-the-archite", "Lo que dice a Absalón está en 2 Samuel 16–17, y 1 Crónicas 27:33 lo llama el amigo del rey (todavía no en estas páginas).", 'En <a href="2-samuel-16.es.html#v16-16">2 Samuel 16:16–19</a> (ya en estas páginas) dice a Absalón «Viva el rey» dos veces y responde a «¿Es esta tu bondad para con tu amigo?» con «al que Jehová escogió, y este pueblo, y todo hombre de Israel, de él seré yo». Lo que aconseja después está en 2 Samuel 17, y 1 Crónicas 27:33 lo llama el amigo del rey (todavía no en estas páginas).')
+_ency16_en("hushai-the-archite", "What he says to Absalom is in 2 Samuel 16&ndash;17, and <a href=\"1-chronicles-27.html#v27-33\">1 Chronicles 27:33</a> calls him the king&rsquo;s friend (now on these pages).", 'In <a href="2-samuel-16.html#v16-16">2 Samuel 16:16&ndash;19</a> (now on these pages) he tells Absalom &lsquo;Long live the king&rsquo; twice and answers &lsquo;Is this your kindness to your friend?&rsquo; with &lsquo;whom Jehovah chose, and this people, and every man of Israel &mdash; his I will be&rsquo;. What he advises next is in 2 Samuel 17, and <a href=\"1-chronicles-27.html#v27-33\">1 Chronicles 27:33</a> calls him the king&rsquo;s friend (now on these pages).')
+_ency16_es("hushai-the-archite", "Lo que dice a Absalón está en 2 Samuel 16–17, y <a href=\"1-chronicles-27.es.html#v27-33\">1 Crónicas 27:33</a> lo llama el amigo del rey (ya en estas páginas).", 'En <a href="2-samuel-16.es.html#v16-16">2 Samuel 16:16–19</a> (ya en estas páginas) dice a Absalón «Viva el rey» dos veces y responde a «¿Es esta tu bondad para con tu amigo?» con «al que Jehová escogió, y este pueblo, y todo hombre de Israel, de él seré yo». Lo que aconseja después está en 2 Samuel 17, y <a href=\"1-chronicles-27.es.html#v27-33\">1 Crónicas 27:33</a> lo llama el amigo del rey (ya en estas páginas).')
 
 _REFS16 = {
     "ziba": [("2 Samuel", 16, 1)],
@@ -53668,10 +53668,10 @@ _ency17_en("ahithophel", "What comes of his next counsel is in 2 Samuel 17 (not 
     'In <a href="2-samuel-17.html#v17-1">2 Samuel 17:1&ndash;4</a> (now on these pages) he asks Absalom for twelve thousand men to pursue David that night and strike the king alone, and the plan is right in the eyes of Absalom and the elders; Hushai&rsquo;s counsel is taken instead, because Jehovah had commanded to frustrate his good counsel (<a href="2-samuel-17.html#v17-14">17:14</a>), and he saddles his donkey, goes to his city, sets his house in order, strangles himself and is buried in the tomb of his father (<a href="2-samuel-17.html#v17-23">17:23</a>).')
 _ency17_es("ahithophel", "Lo que resulta de su siguiente consejo está en 2 Samuel 17 (todavía no en estas páginas).",
     'En <a href="2-samuel-17.es.html#v17-1">2 Samuel 17:1–4</a> (ya en estas páginas) pide a Absalón doce mil hombres para perseguir a David esa noche y herir al rey solo, y el plan es recto a los ojos de Absalón y de los ancianos; se toma en cambio el consejo de Husai, porque Jehová había ordenado frustrar su buen consejo (<a href="2-samuel-17.es.html#v17-14">17:14</a>), y él apareja su asno, se va a su ciudad, pone en orden su casa, se estrangula y es sepultado en el sepulcro de su padre (<a href="2-samuel-17.es.html#v17-23">17:23</a>).')
-_ency17_en("hushai-the-archite", "What he advises next is in 2 Samuel 17, and 1 Chronicles 27:33 calls him the king&rsquo;s friend (not yet on these pages).",
-    'In <a href="2-samuel-17.html#v17-5">2 Samuel 17:5&ndash;14</a> (now on these pages) Absalom calls him to answer Ahithophel&rsquo;s plan; he says it is &lsquo;not good this time&rsquo;, counsels gathering Israel from Dan to Beer-sheba with Absalom going into the battle himself, and Absalom and every man of Israel say his counsel is better; he then tells Zadok and Abiathar to send word to David to cross the Jordan (<a href="2-samuel-17.html#v17-15">17:15&ndash;16</a>). 1 Chronicles 27:33 calls him the king&rsquo;s friend (not yet on these pages).')
-_ency17_es("hushai-the-archite", "Lo que aconseja después está en 2 Samuel 17, y 1 Crónicas 27:33 lo llama el amigo del rey (todavía no en estas páginas).",
-    'En <a href="2-samuel-17.es.html#v17-5">2 Samuel 17:5–14</a> (ya en estas páginas) Absalón lo llama para responder al plan de Ahitofel; dice que «no es bueno esta vez», aconseja juntar a Israel de Dan a Beerseba con Absalón yendo él mismo a la batalla, y Absalón y todo hombre de Israel dicen que su consejo es mejor; luego dice a Sadoc y Abiatar que envíen palabra a David para que pase el Jordán (<a href="2-samuel-17.es.html#v17-15">17:15–16</a>). 1 Crónicas 27:33 lo llama el amigo del rey (todavía no en estas páginas).')
+_ency17_en("hushai-the-archite", "What he advises next is in 2 Samuel 17, and <a href=\"1-chronicles-27.html#v27-33\">1 Chronicles 27:33</a> calls him the king&rsquo;s friend (now on these pages).",
+    'In <a href="2-samuel-17.html#v17-5">2 Samuel 17:5&ndash;14</a> (now on these pages) Absalom calls him to answer Ahithophel&rsquo;s plan; he says it is &lsquo;not good this time&rsquo;, counsels gathering Israel from Dan to Beer-sheba with Absalom going into the battle himself, and Absalom and every man of Israel say his counsel is better; he then tells Zadok and Abiathar to send word to David to cross the Jordan (<a href="2-samuel-17.html#v17-15">17:15&ndash;16</a>). <a href=\"1-chronicles-27.html#v27-33\">1 Chronicles 27:33</a> calls him the king&rsquo;s friend (now on these pages).')
+_ency17_es("hushai-the-archite", "Lo que aconseja después está en 2 Samuel 17, y <a href=\"1-chronicles-27.es.html#v27-33\">1 Crónicas 27:33</a> lo llama el amigo del rey (ya en estas páginas).",
+    'En <a href="2-samuel-17.es.html#v17-5">2 Samuel 17:5–14</a> (ya en estas páginas) Absalón lo llama para responder al plan de Ahitofel; dice que «no es bueno esta vez», aconseja juntar a Israel de Dan a Beerseba con Absalón yendo él mismo a la batalla, y Absalón y todo hombre de Israel dicen que su consejo es mejor; luego dice a Sadoc y Abiatar que envíen palabra a David para que pase el Jordán (<a href="2-samuel-17.es.html#v17-15">17:15–16</a>). <a href=\"1-chronicles-27.es.html#v27-33\">1 Crónicas 27:33</a> lo llama el amigo del rey (ya en estas páginas).')
 _ency17_en("absalom", "2 Samuel 17&ndash;18 is not yet on these pages.",
     'in <a href="2-samuel-17.html#v17-14">2 Samuel 17</a> (now on these pages) he and every man of Israel take Hushai&rsquo;s counsel over Ahithophel&rsquo;s, and he crosses the Jordan with Amasa over the army in place of Joab (<a href="2-samuel-17.html#v17-24">17:24&ndash;25</a>); 2 Samuel 18 is not yet on these pages.')
 _ency17_es("absalom", "2 Samuel 17&ndash;18 todav&iacute;a no est&aacute; en estas p&aacute;ginas.",
@@ -54744,7 +54744,7 @@ ENCYCLOPEDIA.append(dict(slug="araunahs-threshing-floor", name="The threshing fl
     modern="Often placed on the Temple Mount, on the strength of 2 Chronicles 3:1 (reported)", refs=[("2 Samuel", 24, 16)], videos=[],
     desc='The place where &lsquo;the angel of Jehovah was by the threshing floor of Araunah the Jebusite&rsquo; (<a href="2-samuel-24.html#v24-16">2 Samuel 24:16</a>, now on these pages), where Gad tells David to &lsquo;raise an altar&rsquo; (24:18), and where David builds it and offers burnt offerings and peace offerings (24:25), after which &lsquo;the plague was checked from upon Israel&rsquo;. The chapter does not say what the place becomes. Chronicles says &lsquo;This is the house of Jehovah God&rsquo; (1 Chronicles 22:1) and that Solomon began to build &lsquo;in mount Moriah &hellip; in the threshing floor of Ornan the Jebusite&rsquo; (2 Chronicles 3:1; neither yet on these pages), and the reference works connect that mountain with <a href="encyclopedia.html#moriah">the land of Moriah</a> and with the <a href="encyclopedia.html#first-temple">first temple</a> (reported here, not decided). See <a href="encyclopedia.html#araunah">Araunah</a> and the word <em><a href="dictionary.html#goren">goren</a></em>. &#9888; The map point is approximate, and the placing on the Temple Mount is the reference works&rsquo;, reported here and not checked.'))
 ENCYCLOPEDIA_ES["araunahs-threshing-floor"] = ("La era de Arauna",
-    'El lugar donde «el ángel de Jehová estaba junto a la era de Arauna el jebuseo» (<a href="2-samuel-24.es.html#v24-16">2 Samuel 24:16</a>, ya en estas páginas), donde Gad dice a David que «levante un altar» (24:18), y donde David lo edifica y ofrece holocaustos y ofrendas de paz (24:25), tras lo cual «se detuvo la plaga de sobre Israel». El capítulo no dice en qué se convierte el lugar. Crónicas dice «Esta es la casa de Jehová Dios» (1 Crónicas 22:1) y que Salomón empezó a edificar «en el monte Moriah … en la era de Ornán el jebuseo» (2 Crónicas 3:1; ninguno todavía en estas páginas), y las obras de consulta relacionan ese monte con <a href="enciclopedia.html#moriah">la tierra de Moriah</a> y con el <a href="enciclopedia.html#first-temple">primer templo</a> (se informa aquí, no se decide). Véanse <a href="enciclopedia.html#araunah">Arauna</a> y la palabra <em><a href="diccionario.html#goren">goren</a></em>. &#9888; El punto del mapa es aproximado, y la ubicación en el monte del Templo es la de las obras de consulta, que se informa aquí y no se comprobó.')
+    'El lugar donde «el ángel de Jehová estaba junto a la era de Arauna el jebuseo» (<a href="2-samuel-24.es.html#v24-16">2 Samuel 24:16</a>, ya en estas páginas), donde Gad dice a David que «levante un altar» (24:18), y donde David lo edifica y ofrece holocaustos y ofrendas de paz (24:25), tras lo cual «se detuvo la plaga de sobre Israel». El capítulo no dice en qué se convierte el lugar. Crónicas dice «Esta es la casa de Jehová Dios» (1 Crónicas 22:1) y que Salomón empezó a edificar «en el monte Moriah … en la era de Ornán el jebuseo» (<a href=\"2-chronicles-3.es.html#v3-1\">2 Crónicas 3:1</a>, ya en estas páginas), y las obras de consulta relacionan ese monte con <a href="enciclopedia.html#moriah">la tierra de Moriah</a> y con el <a href="enciclopedia.html#first-temple">primer templo</a> (se informa aquí, no se decide). Véanse <a href="enciclopedia.html#araunah">Arauna</a> y la palabra <em><a href="diccionario.html#goren">goren</a></em>. &#9888; El punto del mapa es aproximado, y la ubicación en el monte del Templo es la de las obras de consulta, que se informa aquí y no se comprobó.')
 
 # ---------- encyclopedia: extended ----------
 _ency24_en("gad-prophet", None, None, add=' ⭐ In <a href="2-samuel-24.html#v24-11">2 Samuel 24:11&ndash;19</a> (now on these pages) the word of Jehovah &lsquo;had come&rsquo; to him before David rose, with &lsquo;three things&rsquo; for David to choose from, and at the end he tells David to raise the altar at <a href="encyclopedia.html#araunahs-threshing-floor">the threshing floor of Araunah</a>.')
@@ -72635,8 +72635,8 @@ _dict155_en('hagig', old='Psalm 39:4 (not yet on these pages)', new=_P39(False, 
 _dict155_es('hagig', old='Salmo 39:4 (todavía no en estas páginas)', new=_P39(True, 3) + ' (el 39:4 de la Biblia hebrea; ya en estas páginas)')
 _dict155_en('balag', old='Job 9:27 and Psalm 39 (neither yet on these pages), where', new='Job 9:27 (not yet on these pages) and ' + _P39(False, 13) + ' (now on these pages), where')
 _dict155_es('balag', old='Job 9:27 y el Salmo 39 (ninguno todav&iacute;a en estas p&aacute;ginas), donde', new='Job 9:27 (todav&iacute;a no en estas p&aacute;ginas) y ' + _P39(True, 13) + ' (ya en estas p&aacute;ginas), donde')
-_dict155_en('ger', add=' &#11088; ' + _P39(False, 12) + ' (now on these pages): <span data-heb="כי גר אנכי עמך">&lsquo;for I am a resident alien with you&rsquo; stands in one verse of the Hebrew Bible</span>, said to Jehovah himself, with the settler &lsquo;like all my fathers&rsquo;, as in 1 Chronicles 29:15 (not yet on these pages).')
-_dict155_es('ger', add=' &#11088; ' + _P39(True, 12) + ' (ya en estas p&aacute;ginas): <span data-heb="כי גר אנכי עמך">&laquo;porque soy un extranjero residente contigo&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, dicho al mismo Jehov&aacute;, con el poblador &laquo;como todos mis padres&raquo;, como en 1 Cr&oacute;nicas 29:15 (todav&iacute;a no en estas p&aacute;ginas).')
+_dict155_en('ger', add=' &#11088; ' + _P39(False, 12) + ' (now on these pages): <span data-heb="כי גר אנכי עמך">&lsquo;for I am a resident alien with you&rsquo; stands in one verse of the Hebrew Bible</span>, said to Jehovah himself, with the settler &lsquo;like all my fathers&rsquo;, as in <a href=\"1-chronicles-29.html#v29-15\">1 Chronicles 29:15</a> (now on these pages).')
+_dict155_es('ger', add=' &#11088; ' + _P39(True, 12) + ' (ya en estas p&aacute;ginas): <span data-heb="כי גר אנכי עמך">&laquo;porque soy un extranjero residente contigo&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, dicho al mismo Jehov&aacute;, con el poblador &laquo;como todos mis padres&raquo;, como en <a href=\"1-chronicles-29.es.html#v29-15\">1 Cr&oacute;nicas 29:15</a> (ya en estas páginas).')
 _dict155_en('hevel', add=' &#11088; ' + _P39(False, 5) + ' and ' + _P39(False, 11) + ' (now on these pages): <span data-heb="אך הבל כל אדם סלה">&lsquo;surely every man is a breath. Selah&rsquo; stands in one verse of the Hebrew Bible</span>, the refrain of the psalm; these pages print &lsquo;breath&rsquo; for the word in the Psalms.')
 _dict155_es('hevel', add=' &#11088; ' + _P39(True, 5) + ' y ' + _P39(True, 11) + ' (ya en estas p&aacute;ginas): <span data-heb="אך הבל כל אדם סלה">&laquo;de cierto todo hombre es un soplo. Selah&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, el estribillo del salmo; estas p&aacute;ginas ponen &laquo;soplo&raquo; para la palabra en los Salmos.')
 
@@ -79688,9 +79688,9 @@ def _E8(es, v=1, t=None):
     return '<a href="ezra-8.%shtml#v8-%d">%s</a>' % ('es.' if es else '', v, t or '%s 8:%d' % ('Esdras' if es else 'Ezra', v))
 
 _flip6('dict_en', 'darkemon', r'stands in 1 Chronicles 29:7 and Ezra 8:27 \(not yet on these pages\)',
-       'stands in 1 Chronicles 29:7 (not yet on these pages) and ' + _E8(False, 27) + ' (now on these pages)')
+       'stands in <a href=\"1-chronicles-29.html#v29-7\">1 Chronicles 29:7</a> (now on these pages) and ' + _E8(False, 27) + ' (now on these pages)')
 _flip6('dict_es', 'darkemon', r'est&aacute; en 1 Cr&oacute;nicas 29:7 y Esdras 8:27 \(todav&iacute;a no en estas p&aacute;ginas\)',
-       'est&aacute; en 1 Cr&oacute;nicas 29:7 (todav&iacute;a no en estas p&aacute;ginas) y ' + _E8(True, 27) + ' (ya en estas p&aacute;ginas)')
+       'est&aacute; en <a href=\"1-chronicles-29.es.html#v29-7\">1 Cr&oacute;nicas 29:7</a> (ya en estas p&aacute;ginas) y ' + _E8(True, 27) + ' (ya en estas p&aacute;ginas)')
 _flip6('ency_en', 'nethinim', r'in Ezra 8:20 \(not yet on these pages\)', 'in ' + _E8(False, 20) + ' (now on these pages)')
 _flip6('ency_es', 'nethinim', r'seg&uacute;n Esdras 8:20 \(todav&iacute;a no en estas p&aacute;ginas\)', 'seg&uacute;n ' + _E8(True, 20) + ' (ya en estas p&aacute;ginas)')
 
@@ -83015,3 +83015,556 @@ ART_SKIPPED['1chr12'] = ("No art was searched for on 2026-12-23 for this chapter
 CHRON_CHAPTERS["1chr12"] = dict(era='monarchy',
     when='The men from Benjamin, Gad and Manasseh who came over to David at Ziklag and the stronghold before he was king, and the tribal numbers of those who came to Hebron to make him king.',
     clock='The first half looks back to David&rsquo;s time at Ziklag under Saul, and the second half stands at Hebron when the tribes make him king; nothing in the chapter dates the writing.')
+
+
+# --- 1 Chronicles 20 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-20.%shtml#v20-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 20:%d' % v if es else '1 Chronicles 20:%d' % v))
+
+_W_EN = r'(?:not yet|none yet|neither yet)'
+_W_ES = r'(?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a|ninguna todav(?:í|&iacute;|&#237;)a)'
+_CH_EN = r'(1 Chronicles 20(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_CH_ES = r'(1 Cr(?:ó|&oacute;)nicas 20(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_RX = [
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_EN + r' \(' + _W_EN + r' on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages([;.])'), False, '%s, now on these pages\\3'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r'\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r' \(' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas([;.])'), True, '%s, ya en estas p&aacute;ginas\\3'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r'\)'), True, '%s, ya en estas p&aacute;ginas)'),
+]
+def _fixc20(s):
+    for rx, es, fmt in _RX:
+        def _sub(m, es=es, fmt=fmt):
+            out = fmt.replace('\\3', '') % _HC(es, int(m.group(2) or 1), m.group(1))
+            if '\\3' in fmt: out += m.group(3)
+            return out
+        s = rx.sub(_sub, s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 20' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc20(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 20' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc20(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 20' in _e.get('desc', ''):
+        _e['desc'] = _fixc20(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 20' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc20(_t[1])) + tuple(_t[2:])
+_FAR_EN = _re.compile(r'(?<![>\w])(1 Chronicles 20:(\d+)(?:–\d+)?)([^()<]{0,200}?)\((?:the latter )?(?:not yet|neither yet|none yet) on these pages\)')
+_FAR_ES = _re.compile(r'(?<![>\w])(1 Cr(?:ó|&oacute;)nicas 20:(\d+)(?:–\d+)?)([^()<]{0,200}?)\((?:este último |ninguno de los dos |ninguno )?(?:todavía no|todavía) en estas p(?:á|&aacute;)ginas\)')
+def _far20(s, es):
+    s = s.replace('the Chronicles read &lsquo;cut them with saws&rsquo;', 'the Chronicles read &lsquo;sawed with the saw&rsquo;').replace('Crónicas lee «los aserró con sierras»', 'Crónicas lee «aserró con la sierra»')
+    if es:
+        s = s.replace('1 Cr&oacute;nicas 20:6 y 20:8 la escriben con alef (todav&iacute;a no en estas p&aacute;ginas)', _HC(True, 6) + ' y ' + _HC(True, 8, '20:8') + ' la escriben con alef (ya en estas p&aacute;ginas)')
+        s = s.replace('1 Crónicas 20:6 y 20:8 la escriben con alef (todavía no en estas páginas)', _HC(True, 6, '1 Cr&oacute;nicas 20:6') + ' y ' + _HC(True, 8, '20:8') + ' la escriben con alef (ya en estas p&aacute;ginas)')
+        return _FAR_ES.sub(lambda m: _HC(True, int(m.group(2)), m.group(1)) + m.group(3) + '(ya en estas p&aacute;ginas)', s)
+    s = s.replace('1 Chronicles 20:6 and 20:8 spell it with an alef (not yet on these pages)', _HC(False, 6, '1 Chronicles 20:6') + ' and ' + _HC(False, 8, '20:8') + ' spell it with an alef (now on these pages)')
+    return _FAR_EN.sub(lambda m: _HC(False, int(m.group(2)), m.group(1)) + m.group(3) + '(now on these pages)', s)
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 20' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_far20(_t[4], False),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if 'nicas 20' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _far20(_t[1], True)) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 20' in _e.get('desc', ''):
+        _e['desc'] = _far20(_e['desc'], False)
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if 'nicas 20' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _far20(_t[1], True)) + tuple(_t[2:])
+ART_SKIPPED['1chr20'] = ("No art was searched for on 2026-12-23 for this chapter; no search was done, and none is recorded.")
+CHRON_CHAPTERS["1chr20"] = dict(era='monarchy',
+    when='The end of the war with Ammon at Rabbah, the crown of their king, and three giant-slayings: Sippai at Gezer, Lahmi the brother of Goliath, and the man of Gath with twenty-four digits.',
+    clock='No date is given; the chapter follows the war with Ammon begun in the chapter before it and precedes the census of Israel.')
+
+
+# --- 1 Chronicles 21 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-21.%shtml#v21-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 21:%d' % v if es else '1 Chronicles 21:%d' % v))
+
+_RX = [
+ (_re.compile(r'(1 Chronicles 21(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(1 Chronicles 21(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(1 Chronicles 21(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 21(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 21(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc21(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 21' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc21(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 21' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc21(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 21' in _e.get('desc', ''):
+        _e['desc'] = _fixc21(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 21' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc21(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['1chr21'] = ("No art was searched for on 2026-12-23 for this chapter; a census, a plague and a threshing floor leave no surviving image that this site can use, and none is recorded.")
+CHRON_CHAPTERS["1chr21"] = dict(era='monarchy',
+    when='David’s census of Israel and Judah, the plague that follows, the angel stopped over Jerusalem, and the purchase of the threshing floor of Ornan the Jebusite.',
+    clock='It follows David’s wars of chapters 18 to 20, and the chapter gives no year.')
+for _slug, _v, _en, _es in (
+    ('satan', 1, '<em>satan</em>, here without the article, &lsquo;Satan&rsquo; or &lsquo;an adversary&rsquo;, who stood up against Israel', '<em>satan</em>, aqu&iacute; sin art&iacute;culo, &laquo;Satan&aacute;s&raquo; o &laquo;un adversario&raquo;, que se levant&oacute; contra Israel'),
+    ('sakal', 8, '<em>niskalti me&rsquo;od</em>, &lsquo;I have acted very foolishly&rsquo;, in David&rsquo;s confession', '<em>niskalti me&rsquo;od</em>, &laquo;he obrado muy neciamente&raquo;, en la confesi&oacute;n de David'),
+    ('dever', 14, '<em>dever</em>, the pestilence that Jehovah gives in Israel', '<em>dever</em>, la peste que Jehov&aacute; da en Israel'),
+    ('nacham', 15, '<em>vayyinnacham</em>, &lsquo;and he relented concerning the evil&rsquo;, said of Jehovah', '<em>vayyinnacham</em>, &laquo;y se arrepinti&oacute; del mal&raquo;, dicho de Jehov&aacute;'),
+    ('goren', 15, '<em>goren Ornan</em>, &lsquo;the threshing floor of Ornan&rsquo;, where the angel stood', '<em>goren Ornan</em>, &laquo;la era de Orn&aacute;n&raquo;, donde estaba el &aacute;ngel'),
+    ('chinnam', 24, '<em>chinnam</em>, &lsquo;for nothing&rsquo;, the burnt offering that costs nothing', '<em>chinnam</em>, &laquo;de balde&raquo;, el holocausto que nada cuesta'),
+    ('sheqel', 25, '<em>shiqlei zahav</em>, &lsquo;shekels of gold&rsquo;, six hundred of them for the place', '<em>shiqlei zahav</em>, &laquo;siclos de oro&raquo;, seiscientos por el lugar'),
+    ('bamah', 29, '<em>bamah</em>, the high place at Gibeon where the tabernacle stood', '<em>bamah</em>, el lugar alto de Gaba&oacute;n donde estaba el tabern&aacute;culo'),
+    ('darash', 30, '<em>lidrosh Elohim</em>, &lsquo;to inquire of God&rsquo;, which David could not do at Gibeon', '<em>lidrosh Elohim</em>, &laquo;consultar a Dios&raquo;, lo que David no pudo hacer en Gaba&oacute;n'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 1 Chronicles 25 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-25.%shtml#v25-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 25:%d' % v if es else '1 Chronicles 25:%d' % v))
+
+_RX = [
+ (_re.compile(r'(1 Chronicles 25(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(1 Chronicles 25(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(1 Chronicles 25(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 25(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 25(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc25(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 25' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc25(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 25' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc25(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 25' in _e.get('desc', ''):
+        _e['desc'] = _fixc25(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 25' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc25(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['1chr25'] = ("No art was searched for on 2026-12-23 for this chapter; a roster of singers and a table of lots leave no surviving image that this site can use, and none is recorded.")
+CHRON_CHAPTERS["1chr25"] = dict(era='monarchy',
+    when='The roster of David\u2019s musicians: the sons of Asaph, Jeduthun and Heman set apart to prophesy with instruments, and twenty-four lots cast for their watches.',
+    clock='It sits among the arrangements David makes for the service before his death, and the chapter gives no year.')
+for _slug, _v, _en, _es in (
+    ('goral', 8, '<em>goralot</em>, the lots cast for the watches', '<em>goralot</em>, las suertes echadas para los turnos'),
+    ('mishmeret', 8, '<em>mishmeret</em>, the watch for which the lots were cast', '<em>mishmeret</em>, el turno para el que se echaron las suertes'),
+    ('qeren', 5, '<em>lehariam qaren</em>, &lsquo;to lift up the horn&rsquo;, said of Heman&rsquo;s sons', '<em>lehariam qaren</em>, &laquo;para alzar el cuerno&raquo;, dicho de los hijos de Hem&aacute;n'),
+    ('chozeh', 5, '<em>chozeh hammelekh</em>, &lsquo;the king&rsquo;s seer&rsquo;, said of Heman', '<em>chozeh hammelekh</em>, &laquo;el vidente del rey&raquo;, dicho de Hem&aacute;n'),
+    ('metsiltayim', 1, '<em>metsiltayim</em>, the cymbals of the prophesying singers', '<em>metsiltayim</em>, los c&iacute;mbalos de los cantores que profetizan'),
+    ('mevin', 8, '<em>mevin</em>, &lsquo;the skilled&rsquo;, set beside the learner', '<em>mevin</em>, &laquo;el h&aacute;bil&raquo;, puesto junto al aprendiz'),
+    ('yad', 2, '<em>&lsquo;al yad</em>, &lsquo;under the hand of&rsquo; Asaph, Jeduthun and the king', '<em>&lsquo;al yad</em>, &laquo;bajo la mano de&raquo; Asaf, Jedut&uacute;n y el rey'),
+    ('yadah', 3, '<em>hodot vehallel</em>, &lsquo;giving thanks and praise&rsquo;, with which Jeduthun prophesied', '<em>hodot vehallel</em>, &laquo;dar gracias y alabar&raquo;, con lo que profetizaba Jedut&uacute;n'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 1 Chronicles 26 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-26.%shtml#v26-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 26:%d' % v if es else '1 Chronicles 26:%d' % v))
+
+_RX = [
+ (_re.compile(r'(1 Chronicles 26(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(1 Chronicles 26(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(1 Chronicles 26(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 26(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 26(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc26(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 26' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc26(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 26' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc26(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 26' in _e.get('desc', ''):
+        _e['desc'] = _fixc26(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 26' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc26(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['1chr26'] = ("No art was searched for on 2026-12-23 for this chapter; lists of doorkeepers, treasurers and officers leave no surviving image that this site can use, and none is recorded.")
+CHRON_CHAPTERS["1chr26"] = dict(era='monarchy',
+    when='David\u2019s arrangements for the doorkeepers, the treasuries and the officers of the kingdom, with the fortieth year of his reign named.',
+    clock='It follows the singers of chapter 25 and is dated by its own verse 31 to the fortieth year of David.')
+for _slug, _v, _en, _es in (
+    ('goral', 13, '<em>goralot</em>, the lots cast for the gates', '<em>goralot</em>, las suertes echadas para las puertas'),
+    ('mishmeret', 12, '<em>mishmarot</em>, the watches of the doorkeepers', '<em>mishmarot</em>, los turnos de guardia de los porteros'),
+    ('gibbor', 6, '<em>gibborei chayil</em>, &lsquo;mighty men of valor&rsquo;, said of Shemaiah&rsquo;s sons', '<em>gibborei chayil</em>, &laquo;hombres fuertes y valientes&raquo;, dicho de los hijos de Semaías'),
+    ('chayil', 8, '<em>anshei chayil</em>, &lsquo;able men&rsquo;, said of Obed-edom&rsquo;s house', '<em>anshei chayil</em>, &laquo;hombres capaces&raquo;, dicho de la casa de Obed-edom'),
+    ('otsar', 20, '<em>otsrot</em>, the treasuries of the house of God and of the dedicated things', '<em>otsrot</em>, los tesoros de la casa de Dios y de las cosas dedicadas'),
+    ('qadash', 26, '<em>hiqdish</em>, &lsquo;he dedicated&rsquo;, said of David, Samuel, Saul, Abner and Joab', '<em>hiqdish</em>, &laquo;dedic&oacute;&raquo;, dicho de David, Samuel, Sa&uacute;l, Abner y Joab'),
+    ('shaar', 13, '<em>sha&lsquo;ar</em>, the gate for which each lot was cast', '<em>sha&lsquo;ar</em>, la puerta para la que se ech&oacute; cada suerte'),
+    ('shoter', 29, '<em>shoterim</em>, the officers, with the judges', '<em>shoterim</em>, los oficiales, con los jueces'),
+    ('shofet', 29, '<em>shofetim</em>, the judges, with the officers', '<em>shofetim</em>, los jueces, con los oficiales'),
+    ('roeh', 28, '<em>haro&rsquo;eh</em>, &lsquo;the seer&rsquo;, said of Samuel', '<em>haro&rsquo;eh</em>, &laquo;el vidente&raquo;, dicho de Samuel'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 1 Chronicles 24 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-24.%shtml#v24-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 24:%d' % v if es else '1 Chronicles 24:%d' % v))
+
+_W_EN = r'(?:not yet|none yet|neither yet)'
+_W_ES = r'(?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a|ninguna todav(?:í|&iacute;|&#237;)a)'
+_CH_EN = r'(1 Chronicles 24(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_CH_ES = r'(1 Cr(?:ó|&oacute;)nicas 24(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_RX = [
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_EN + r' \(' + _W_EN + r' on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages([;.])'), False, '%s, now on these pages\\3'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r'\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r' \(' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas([;.])'), True, '%s, ya en estas p&aacute;ginas\\3'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r'\)'), True, '%s, ya en estas p&aacute;ginas)'),
+]
+def _fixc24(s):
+    for rx, es, fmt in _RX:
+        def _sub(m, es=es, fmt=fmt):
+            out = fmt.replace('\\3', '') % _HC(es, int(m.group(2) or 1), m.group(1))
+            if '\\3' in fmt: out += m.group(3)
+            return out
+        s = rx.sub(_sub, s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 24' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc24(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 24' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc24(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 24' in _e.get('desc', ''):
+        _e['desc'] = _fixc24(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 24' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc24(_t[1])) + tuple(_t[2:])
+def _x24(s, es):
+    if es:
+        s = s.replace('1 Crónicas 24:10, donde se nombra en el séptimo lugar, todavía no en estas páginas;', _HC(True, 10, '1 Cr&oacute;nicas 24:10') + ', donde se nombra en el s&eacute;ptimo lugar, ya en estas p&aacute;ginas;')
+        s = _re.sub(r'1 Cr(?:ó|&oacute;)nicas 24:10, donde se nombra en el s(?:é|&eacute;)ptimo lugar, todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas;', lambda m: _HC(True, 10, '1 Cr&oacute;nicas 24:10') + ', donde se nombra en el s&eacute;ptimo lugar, ya en estas p&aacute;ginas;', s)
+        s = s.replace('1 Crónicas 24:7 y 25:9, todavía no en estas páginas', _HC(True, 7, '1 Cr&oacute;nicas 24:7') + ', ya en estas p&aacute;ginas, y 25:9, todav&iacute;a no en estas p&aacute;ginas')
+        return s
+    s = s.replace('1 Chronicles 24:10, where it is named in the seventh place, not yet on these pages;', _HC(False, 10, '1 Chronicles 24:10') + ', where it is named in the seventh place, now on these pages;')
+    s = s.replace('1 Chronicles 24:7 and 25:9, not yet on these pages', _HC(False, 7, '1 Chronicles 24:7') + ', now on these pages, and 25:9, not yet on these pages')
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    DICTIONARY[_i] = _t[:4] + (_x24(_t[4], False),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    DICTIONARY_ES[_k] = (_t[0], _x24(_t[1], True)) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    _e['desc'] = _x24(_e.get('desc', ''), False)
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    ENCYCLOPEDIA_ES[_k] = (_t[0], _x24(_t[1], True)) + tuple(_t[2:])
+ART_SKIPPED['1chr24'] = ("No art was searched for on 2026-12-23 for this chapter; no search was done, and none is recorded.")
+CHRON_CHAPTERS["1chr24"] = dict(era='monarchy',
+    when='The twenty-four divisions of the priests drawn by lot under David, with Zadok and Ahimelech, and the list of the rest of the Levites.',
+    clock='No date is given; the chapter follows the Levites of David\'s organization of the temple service and precedes the singers.')
+
+
+# --- 1 Chronicles 27 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-27.%shtml#v27-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 27:%d' % v if es else '1 Chronicles 27:%d' % v))
+
+_RX = [
+ (_re.compile(r'(1 Chronicles 27(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(1 Chronicles 27(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(1 Chronicles 27(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 27(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 27(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc27(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 27' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc27(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 27' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc27(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 27' in _e.get('desc', ''):
+        _e['desc'] = _fixc27(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 27' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc27(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['1chr27'] = ("No art was searched for on 2026-12-23 for this chapter; a roster of monthly divisions, tribal chiefs and royal officers leaves no surviving image that this site can use, and none is recorded.")
+CHRON_CHAPTERS["1chr27"] = dict(era='monarchy',
+    when='David\u2019s standing year: twelve monthly divisions, the tribal chiefs, the officers over the king\u2019s property, and his counselors.',
+    clock='It follows the doorkeepers and treasurers of chapter 26 and names Joab\u2019s unfinished count of chapter 21 in its verse 24.')
+for _slug, _v, _en, _es in (
+    ('nagid', 4, '<em>nagid</em>, the ruler, said of Mikloth and of Eliezer of Reuben', '<em>nagid</em>, el gobernante, dicho de Miclot y de Eliezer de Rub&eacute;n'),
+    ('gibbor', 6, '<em>gibbor</em>, the mighty man, said of Benaiah over the thirty', '<em>gibbor</em>, el valiente, dicho de Bena&iacute;a sobre los treinta'),
+    ('otsar', 25, '<em>otsrot</em>, the king&rsquo;s treasuries under Azmaveth', '<em>otsrot</em>, los tesoros del rey bajo Azm&aacute;vet'),
+    ('shoter', 1, '<em>shoterim</em>, the officers who served the king by the month', '<em>shoterim</em>, los oficiales que serv&iacute;an al rey por meses'),
+    ('tsava', 34, '<em>tsava</em>, the host, with Joab as chief of the king&rsquo;s host', '<em>tsava</em>, el ej&eacute;rcito, con Joab como jefe del ej&eacute;rcito del rey'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+# --- 1 Chronicles 22 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+import re as _re
+def _lk(es, v, t):
+    return '<a href="1-chronicles-22.%shtml#v22-%d">%s</a>' % ('es.' if es else '', v, t)
+def _c22sub(t, es):
+    bk = r'1 Cr(?:ó|&oacute;)nicas' if es else r'1 Chronicles'
+    ny = r'\(todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas\)' if es else r'\(not yet on these pages\)'
+    pa = _re.compile('(' + bk + r' 22:(\d+)(?:[–-]\d+|&ndash;\d+)?)([^()<]{0,260}?)' + ny)
+    pb = _re.compile('(' + bk + r' 22:(\d+)(?:[–-]\d+|&ndash;\d+)?), (?:not yet on these pages|todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas)\)')
+    yes = '(ya en estas páginas)' if es else '(now on these pages)'
+    t = pa.sub(lambda m: _lk(es, int(m[2]), m[1]) + m[3] + yes, t)
+    return pb.sub(lambda m: _lk(es, int(m[2]), m[1]) + (', ya en estas páginas)' if es else ', now on these pages)'), t)
+def _c22all():
+    n = 0
+    for _i, _e in enumerate(DICTIONARY):
+        _n = _c22sub(_e[4], False)
+        if _n != _e[4]: DICTIONARY[_i] = _e[:4] + (_n,) + _e[5:]; n += 1
+    for _e in ENCYCLOPEDIA:
+        _n = _c22sub(_e["desc"], False)
+        if _n != _e["desc"]: _e["desc"] = _n; n += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_nm, _s) in list(_d.items()):
+            _n = _c22sub(_s, True)
+            if _n != _s: _d[_k] = (_nm, _n); n += 1
+    return n
+_c22all()
+CHRON_CHAPTERS["1chr22"] = dict(era='monarchy',
+    when='David\'s preparation for the house of Jehovah: the place, the workmen and materials, the word that he may not build, and his charge to Solomon and the princes.',
+    clock='The chapter carries no year of its own; it falls in the last part of David\'s reign ("before his death", verse 5) and dates in years BC come from sources outside the Bible that are not checked here.')
+ART_SKIPPED['1chr22'] = ("No art was searched for on 2026-12-23 for this chapter; no image of the threshing floor or of David's stores for the house was looked for, and none is recorded.")
+
+
+# --- 1 Chronicles 29 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-29.%shtml#v29-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 29:%d' % v if es else '1 Chronicles 29:%d' % v))
+
+_RX = [
+ (_re.compile(r'(1 Chronicles 29(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(1 Chronicles 29(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(1 Chronicles 29(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 29(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 29(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc29(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 29' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc29(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 29' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc29(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 29' in _e.get('desc', ''):
+        _e['desc'] = _fixc29(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 29' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc29(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['1chr29'] = ("No art was searched for on 2026-12-23 for this chapter; no surviving image of David's last assembly or the gifts for the house is usable here, and none is recorded.")
+CHRON_CHAPTERS["1chr29"] = dict(era='monarchy',
+    when='David\u2019s last assembly, the gifts for the house, his prayer, the second crowning of Solomon, and the end of his reign.',
+    clock='It closes 1 Chronicles with the forty years of David (verses 26\u201328) and sets Solomon on the throne.')
+for _slug, _v, _en, _es in (
+    ('qahal', 1, '<em>qahal</em>, the assembly before which David speaks, prays and is answered', '<em>qahal</em>, la asamblea ante la cual David habla, ora y es respondido'),
+    ('yad', 5, '<em>lemallot yado</em>, &lsquo;to fill his hand&rsquo;, the call for a freewill gift', '<em>lemallot yado</em>, &laquo;llenar su mano&raquo;, el llamado a una ofrenda voluntaria'),
+    ('otsar', 8, '<em>otsar</em>, the treasure of the house into which the stones were given', '<em>otsar</em>, el tesoro de la casa al que se dieron las piedras'),
+    ('nagid', 22, '<em>nagid</em>, &lsquo;ruler&rsquo;, said of Solomon at his second anointing', '<em>nagid</em>, &laquo;gobernante&raquo;, dicho de Salom&oacute;n en su segunda unci&oacute;n'),
+    ('gibbor', 24, '<em>gibborim</em>, the mighty men who gave a hand under Solomon', '<em>gibborim</em>, los valientes que dieron la mano a Salom&oacute;n'),
+    ('olah', 21, '<em>olot</em>, the burnt offerings of a thousand bulls, rams and lambs', '<em>olot</em>, los holocaustos de mil toros, carneros y corderos'),
+    ('roeh', 29, '<em>haro&rsquo;eh</em>, &lsquo;the seer&rsquo;, said of Samuel', '<em>haro&rsquo;eh</em>, &laquo;el vidente&raquo;, dicho de Samuel'),
+    ('chozeh', 29, '<em>hachozeh</em>, &lsquo;the seer&rsquo;, said of Gad', '<em>hachozeh</em>, &laquo;el vidente&raquo;, dicho de Gad'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 2 Chronicles 3 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-3.%shtml#v3-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 3:%d' % v if es else '2 Chronicles 3:%d' % v))
+
+_RX = [
+ (_re.compile(r'(2 Chronicles 3(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(2 Chronicles 3(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(2 Chronicles 3(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 3(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 3(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc3(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 3' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc3(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 3' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 3' in _e.get('desc', ''):
+        _e['desc'] = _fixc3(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 3' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['2chr3'] = ("No art was searched for on 2026-12-23 for this chapter; the building of the house and its pillars leaves no image from its own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr3"] = dict(era='monarchy',
+    when='Solomon begins to build the house on Mount Moriah in the fourth year of his reign, and sets up the veil and the pillars Jachin and Boaz.',
+    clock='It dates its beginning to the second month of the fourth year of Solomon, as 1 Kings 6:1 does.')
+for _slug, _v, _en, _es in (
+    ('bayit', 1, '<em>bayit</em>, the house of Jehovah begun on Mount Moriah', '<em>bayit</em>, la casa de Jehov&aacute; comenzada en el monte Moria'),
+    ('amah', 3, '<em>ammot</em>, the cubits of the first measure, sixty by twenty', '<em>ammot</em>, los codos de la primera medida, sesenta por veinte'),
+    ('kikkar', 8, '<em>kikkarim</em>, the six hundred talents of gold on the Most Holy', '<em>kikkarim</em>, los seiscientos talentos de oro sobre el Sant&iacute;simo'),
+    ('sheqel', 9, '<em>shqalim</em>, the fifty shekels of gold for the nails', '<em>shqalim</em>, los cincuenta siclos de oro de los clavos'),
+    ('qodesh', 8, '<em>qodesh haqqodashim</em>, the Most Holy', '<em>qodesh haqqodashim</em>, el Sant&iacute;simo'),
+    ('keruv', 10, '<em>keruvim</em>, the two cherubim of image work', '<em>keruvim</em>, los dos querubines de obra de imagen'),
+    ('tekhelet', 14, '<em>tekhelet</em>, the blue of the veil', '<em>tekhelet</em>, el azul del velo'),
+    ('devir', 16, '<em>devir</em>, the inner sanctuary where the chains are put', '<em>devir</em>, el santuario interior donde se ponen las cadenas'),
+    ('rimmon', 16, '<em>rimmonim</em>, the hundred pomegranates on the chains', '<em>rimmonim</em>, las cien granadas sobre las cadenas'),
+    ('hekhal', 17, '<em>heikhal</em>, the temple before which the pillars stand', '<em>heikhal</em>, el templo delante del cual est&aacute;n las columnas'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 1 Chronicles 28 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-28.%shtml#v28-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 28:%d' % v if es else '1 Chronicles 28:%d' % v))
+
+_W_EN = r'(?:not yet|none yet|neither yet)'
+_W_ES = r'(?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a|ninguna todav(?:í|&iacute;|&#237;)a)'
+_CH_EN = r'(1 Chronicles 28(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_CH_ES = r'(1 Cr(?:ó|&oacute;)nicas 28(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_RX = [
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_EN + r' \(' + _W_EN + r' on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages([;.])'), False, '%s, now on these pages\\3'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r'\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r' \(' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas([;.])'), True, '%s, ya en estas p&aacute;ginas\\3'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r'\)'), True, '%s, ya en estas p&aacute;ginas)'),
+]
+def _fixc28(s):
+    for rx, es, fmt in _RX:
+        def _sub(m, es=es, fmt=fmt):
+            out = fmt.replace('\\3', '') % _HC(es, int(m.group(2) or 1), m.group(1))
+            if '\\3' in fmt: out += m.group(3)
+            return out
+        s = rx.sub(_sub, s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 28' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc28(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 28' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc28(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 28' in _e.get('desc', ''):
+        _e['desc'] = _fixc28(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 28' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc28(_t[1])) + tuple(_t[2:])
+ART_SKIPPED['1chr28'] = ("No art was searched for on 2026-12-23 for this chapter; no search was done, and none is recorded.")
+CHRON_CHAPTERS["1chr28"] = dict(era='monarchy',
+    when='David assembles the princes of Israel and charges Solomon to build the house, handing over the pattern of the house and its vessels.',
+    clock='No date is given; the chapter follows the organization of the temple service and precedes the gifts and Solomon made king a second time.')
+
+# --- 2 Chronicles 2 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+import re as _re
+def _lk(es, v, t):
+    return '<a href="2-chronicles-2.%shtml#v2-%d">%s</a>' % ('es.' if es else '', v, t)
+def _c2sub(t, es):
+    bk = r'2 Cr(?:ó|&oacute;)nicas' if es else r'2 Chronicles'
+    ny = r'\(todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas\)' if es else r'\(not yet on these pages\)'
+    pa = _re.compile('(' + bk + r' 2:(\d+)(?:[–-]\d+|&ndash;\d+)?)([^()<]{0,260}?)' + ny)
+    pb = _re.compile('(' + bk + r' 2:(\d+)(?:[–-]\d+|&ndash;\d+)?), (?:not yet on these pages|todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas)\)')
+    yes = '(ya en estas páginas)' if es else '(now on these pages)'
+    t = pa.sub(lambda m: _lk(es, int(m[2]), m[1]) + m[3] + yes, t)
+    return pb.sub(lambda m: _lk(es, int(m[2]), m[1]) + (', ya en estas páginas)' if es else ', now on these pages)'), t)
+def _c2all():
+    n = 0
+    for _i, _e in enumerate(DICTIONARY):
+        _n = _c2sub(_e[4], False)
+        if _n != _e[4]: DICTIONARY[_i] = _e[:4] + (_n,) + _e[5:]; n += 1
+    for _e in ENCYCLOPEDIA:
+        _n = _c2sub(_e["desc"], False)
+        if _n != _e["desc"]: _e["desc"] = _n; n += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_nm, _s) in list(_d.items()):
+            _n = _c2sub(_s, True)
+            if _n != _s: _d[_k] = (_nm, _n); n += 1
+    return n
+_hits("(2 Chronicles 2:7; 9:10&ndash;11, not yet on these pages)", '(<a href="2-chronicles-2.html#v2-8">2 Chronicles 2:8</a>, which the Hebrew numbers 2:7, now on these pages; 2 Chronicles 9:10&ndash;11, not yet on these pages)')
+_hits("(2 Crónicas 2:7; 9:10–11, todavía no en estas páginas)", '(<a href="2-chronicles-2.es.html#v2-8">2 Crónicas 2:8</a>, que el hebreo numera 2:7, ya en estas páginas; 2 Crónicas 9:10–11, todavía no en estas páginas)')
+_hits("; 2 Crónicas 2:5 y 6:18, todavía no en estas páginas)", '; <a href="2-chronicles-2.es.html#v2-6">2 Crónicas 2:6</a>, que el hebreo numera 2:5, ya en estas páginas; 2 Crónicas 6:18, todavía no en estas páginas)')
+CHRON_CHAPTERS["2chr2"] = dict(era='monarchy',
+    when='The first years of Solomon\'s reign, as he arranges the building of the house with Huram king of Tyre: workmen counted, a letter for cedar and a craftsman, and the resident aliens set to the work.',
+    clock='The chapter gives no date of its own; it stands before the foundation of the house, which the next chapter dates to the second month of the fourth year of Solomon, and years BC come from sources outside the Bible that are not checked here.')
+ART_SKIPPED['2chr2'] = ("No art was searched for on 2026-12-23 for this chapter; no image of the rafts of cedar or of the correspondence of the two kings was looked for, and none is recorded.")
