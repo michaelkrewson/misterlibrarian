@@ -27,7 +27,7 @@ the library stays connected whichever order we take.
 |--:|---------|------------------------|
 | | **Everything else: ordered by how heavily the book is read, then chapter number** | |
 | 1 | 1 Chronicles 12 | **IN PROGRESS (PR #1640)**  |
-| 2 | 1 Chronicles 18 | **IN PROGRESS (PR #1646)**  |
+| 2 | 1 Chronicles 15 | **IN PROGRESS (PR #1645)**  |
 | 3 | 1 Chronicles 19 | **IN PROGRESS (PR #1648)**  |
 | 4 | 1 Chronicles 20 |  |
 | 5 | 1 Chronicles 21 |  |
