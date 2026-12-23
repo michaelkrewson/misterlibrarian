@@ -53391,9 +53391,9 @@ ENCYCLOPEDIA_ES["ahithophel"] = ("Ahitofel",
 
 ENCYCLOPEDIA.append(dict(slug="hushai-the-archite", name="Hushai the Archite", kind="person", aliases=["Hushai", "Hushai the Archite", "Chusai"],
     refs=[("2 Samuel", 15, 32), ("2 Samuel", 15, 37)], videos=[],
-    desc='David&rsquo;s friend, an Archite, from the clan on the border of Joseph&rsquo;s land (<a href="joshua-16.html#v16-2">Joshua 16:2</a>, already on these pages). He meets David at the summit beyond the Mount of Olives with his tunic torn and earth on his head, the signs of the messengers of 1 Samuel 4:12 and <a href="2-samuel-1.html#v2">2 Samuel 1:2</a> (both already on these pages). David will not take him as a burden; he sends him back to the city to say to Absalom &lsquo;Your servant I am, O king&rsquo;, to break the counsel of <a href="encyclopedia.html#ahithophel">Ahithophel</a>, and to pass what he hears to Zadok and Abiathar and by their two sons to David (<a href="2-samuel-15.html#v15-32">2 Samuel 15:32&ndash;37</a>, now on these pages). ⭐ He enters Jerusalem as Absalom does. What he says to Absalom is in 2 Samuel 16&ndash;17, and 1 Chronicles 27:33 calls him the king&rsquo;s friend (not yet on these pages).'))
+    desc='David&rsquo;s friend, an Archite, from the clan on the border of Joseph&rsquo;s land (<a href="joshua-16.html#v16-2">Joshua 16:2</a>, already on these pages). He meets David at the summit beyond the Mount of Olives with his tunic torn and earth on his head, the signs of the messengers of 1 Samuel 4:12 and <a href="2-samuel-1.html#v2">2 Samuel 1:2</a> (both already on these pages). David will not take him as a burden; he sends him back to the city to say to Absalom &lsquo;Your servant I am, O king&rsquo;, to break the counsel of <a href="encyclopedia.html#ahithophel">Ahithophel</a>, and to pass what he hears to Zadok and Abiathar and by their two sons to David (<a href="2-samuel-15.html#v15-32">2 Samuel 15:32&ndash;37</a>, now on these pages). ⭐ He enters Jerusalem as Absalom does. What he says to Absalom is in 2 Samuel 16&ndash;17, and <a href=\"1-chronicles-27.html#v27-33\">1 Chronicles 27:33</a> calls him the king&rsquo;s friend (now on these pages).'))
 ENCYCLOPEDIA_ES["hushai-the-archite"] = ("Husai el arquita",
-    'El amigo de David, un arquita, del clan de la frontera de la tierra de José (<a href="joshua-16.es.html#v16-2">Josué 16:2</a>, ya en estas páginas). Sale al encuentro de David en la cumbre más allá del monte de los Olivos con la túnica rasgada y tierra sobre la cabeza, las señales de los mensajeros de 1 Samuel 4:12 y <a href="2-samuel-1.es.html#v2">2 Samuel 1:2</a> (ambos ya en estas páginas). David no lo toma como una carga; lo envía de vuelta a la ciudad a decir a Absalón «Tu siervo soy, oh rey», a deshacer el consejo de <a href="enciclopedia.html#ahithophel">Ahitofel</a>, y a pasar lo que oiga a Sadoc y Abiatar y por sus dos hijos a David (<a href="2-samuel-15.es.html#v15-32">2 Samuel 15:32–37</a>, ya en estas páginas). ⭐ Entra en Jerusalén cuando entra Absalón. Lo que dice a Absalón está en 2 Samuel 16–17, y 1 Crónicas 27:33 lo llama el amigo del rey (todavía no en estas páginas).')
+    'El amigo de David, un arquita, del clan de la frontera de la tierra de José (<a href="joshua-16.es.html#v16-2">Josué 16:2</a>, ya en estas páginas). Sale al encuentro de David en la cumbre más allá del monte de los Olivos con la túnica rasgada y tierra sobre la cabeza, las señales de los mensajeros de 1 Samuel 4:12 y <a href="2-samuel-1.es.html#v2">2 Samuel 1:2</a> (ambos ya en estas páginas). David no lo toma como una carga; lo envía de vuelta a la ciudad a decir a Absalón «Tu siervo soy, oh rey», a deshacer el consejo de <a href="enciclopedia.html#ahithophel">Ahitofel</a>, y a pasar lo que oiga a Sadoc y Abiatar y por sus dos hijos a David (<a href="2-samuel-15.es.html#v15-32">2 Samuel 15:32–37</a>, ya en estas páginas). ⭐ Entra en Jerusalén cuando entra Absalón. Lo que dice a Absalón está en 2 Samuel 16–17, y <a href=\"1-chronicles-27.es.html#v27-33\">1 Crónicas 27:33</a> lo llama el amigo del rey (ya en estas páginas).')
 
 ENCYCLOPEDIA.append(dict(slug="ittai-the-gittite", name="Ittai the Gittite", kind="person", aliases=["Ittai", "Ittai the Gittite", "Ethai"],
     refs=[("2 Samuel", 15, 19), ("2 Samuel", 15, 21)], videos=[],
@@ -53523,8 +53523,8 @@ _ency16_en("absalom", "2 Samuel 16&ndash;18 is not yet on these pages.", 'in <a 
 _ency16_es("absalom", "2 Samuel 16&ndash;18 todav&iacute;a no est&aacute; en estas p&aacute;ginas.", 'en <a href="2-samuel-16.es.html#v16-15">2 Samuel 16</a> (ya en estas p&aacute;ginas) Husai lo saluda con «Viva el rey», toma el consejo de Ahitofel y entra a las diez concubinas de su padre en una tienda sobre el terrado (<a href="2-samuel-16.es.html#v16-22">16:22</a>); 2 Samuel 17&ndash;18 todav&iacute;a no est&aacute; en estas p&aacute;ginas.')
 _ency16_en("ahithophel", "His counsel in Jerusalem and what comes of it are in 2 Samuel 16&ndash;17 (not yet on these pages).", 'In <a href="2-samuel-16.html#v16-20">2 Samuel 16:20&ndash;23</a> (now on these pages) Absalom asks him for counsel and he says to go in to the king&rsquo;s ten concubines, so that Israel will hear and the hands of all with Absalom will be strong; the chapter adds that his counsel in those days was &lsquo;as when a man inquires of the word of God&rsquo;, to David and to Absalom alike. What comes of his next counsel is in 2 Samuel 17 (not yet on these pages).')
 _ency16_es("ahithophel", "Su consejo en Jerusalén y lo que resulta de él están en 2 Samuel 16–17 (todavía no en estas páginas).", 'En <a href="2-samuel-16.es.html#v16-20">2 Samuel 16:20–23</a> (ya en estas páginas) Absalón le pide consejo y él dice que entre a las diez concubinas del rey, para que Israel oiga y las manos de todos los que están con Absalón se fortalezcan; el capítulo añade que su consejo en aquellos días era «como cuando un hombre consulta la palabra de Dios», para David y para Absalón por igual. Lo que resulta de su siguiente consejo está en 2 Samuel 17 (todavía no en estas páginas).')
-_ency16_en("hushai-the-archite", "What he says to Absalom is in 2 Samuel 16&ndash;17, and 1 Chronicles 27:33 calls him the king&rsquo;s friend (not yet on these pages).", 'In <a href="2-samuel-16.html#v16-16">2 Samuel 16:16&ndash;19</a> (now on these pages) he tells Absalom &lsquo;Long live the king&rsquo; twice and answers &lsquo;Is this your kindness to your friend?&rsquo; with &lsquo;whom Jehovah chose, and this people, and every man of Israel &mdash; his I will be&rsquo;. What he advises next is in 2 Samuel 17, and 1 Chronicles 27:33 calls him the king&rsquo;s friend (not yet on these pages).')
-_ency16_es("hushai-the-archite", "Lo que dice a Absalón está en 2 Samuel 16–17, y 1 Crónicas 27:33 lo llama el amigo del rey (todavía no en estas páginas).", 'En <a href="2-samuel-16.es.html#v16-16">2 Samuel 16:16–19</a> (ya en estas páginas) dice a Absalón «Viva el rey» dos veces y responde a «¿Es esta tu bondad para con tu amigo?» con «al que Jehová escogió, y este pueblo, y todo hombre de Israel, de él seré yo». Lo que aconseja después está en 2 Samuel 17, y 1 Crónicas 27:33 lo llama el amigo del rey (todavía no en estas páginas).')
+_ency16_en("hushai-the-archite", "What he says to Absalom is in 2 Samuel 16&ndash;17, and <a href=\"1-chronicles-27.html#v27-33\">1 Chronicles 27:33</a> calls him the king&rsquo;s friend (now on these pages).", 'In <a href="2-samuel-16.html#v16-16">2 Samuel 16:16&ndash;19</a> (now on these pages) he tells Absalom &lsquo;Long live the king&rsquo; twice and answers &lsquo;Is this your kindness to your friend?&rsquo; with &lsquo;whom Jehovah chose, and this people, and every man of Israel &mdash; his I will be&rsquo;. What he advises next is in 2 Samuel 17, and <a href=\"1-chronicles-27.html#v27-33\">1 Chronicles 27:33</a> calls him the king&rsquo;s friend (now on these pages).')
+_ency16_es("hushai-the-archite", "Lo que dice a Absalón está en 2 Samuel 16–17, y <a href=\"1-chronicles-27.es.html#v27-33\">1 Crónicas 27:33</a> lo llama el amigo del rey (ya en estas páginas).", 'En <a href="2-samuel-16.es.html#v16-16">2 Samuel 16:16–19</a> (ya en estas páginas) dice a Absalón «Viva el rey» dos veces y responde a «¿Es esta tu bondad para con tu amigo?» con «al que Jehová escogió, y este pueblo, y todo hombre de Israel, de él seré yo». Lo que aconseja después está en 2 Samuel 17, y <a href=\"1-chronicles-27.es.html#v27-33\">1 Crónicas 27:33</a> lo llama el amigo del rey (ya en estas páginas).')
 
 _REFS16 = {
     "ziba": [("2 Samuel", 16, 1)],
@@ -53668,10 +53668,10 @@ _ency17_en("ahithophel", "What comes of his next counsel is in 2 Samuel 17 (not 
     'In <a href="2-samuel-17.html#v17-1">2 Samuel 17:1&ndash;4</a> (now on these pages) he asks Absalom for twelve thousand men to pursue David that night and strike the king alone, and the plan is right in the eyes of Absalom and the elders; Hushai&rsquo;s counsel is taken instead, because Jehovah had commanded to frustrate his good counsel (<a href="2-samuel-17.html#v17-14">17:14</a>), and he saddles his donkey, goes to his city, sets his house in order, strangles himself and is buried in the tomb of his father (<a href="2-samuel-17.html#v17-23">17:23</a>).')
 _ency17_es("ahithophel", "Lo que resulta de su siguiente consejo está en 2 Samuel 17 (todavía no en estas páginas).",
     'En <a href="2-samuel-17.es.html#v17-1">2 Samuel 17:1–4</a> (ya en estas páginas) pide a Absalón doce mil hombres para perseguir a David esa noche y herir al rey solo, y el plan es recto a los ojos de Absalón y de los ancianos; se toma en cambio el consejo de Husai, porque Jehová había ordenado frustrar su buen consejo (<a href="2-samuel-17.es.html#v17-14">17:14</a>), y él apareja su asno, se va a su ciudad, pone en orden su casa, se estrangula y es sepultado en el sepulcro de su padre (<a href="2-samuel-17.es.html#v17-23">17:23</a>).')
-_ency17_en("hushai-the-archite", "What he advises next is in 2 Samuel 17, and 1 Chronicles 27:33 calls him the king&rsquo;s friend (not yet on these pages).",
-    'In <a href="2-samuel-17.html#v17-5">2 Samuel 17:5&ndash;14</a> (now on these pages) Absalom calls him to answer Ahithophel&rsquo;s plan; he says it is &lsquo;not good this time&rsquo;, counsels gathering Israel from Dan to Beer-sheba with Absalom going into the battle himself, and Absalom and every man of Israel say his counsel is better; he then tells Zadok and Abiathar to send word to David to cross the Jordan (<a href="2-samuel-17.html#v17-15">17:15&ndash;16</a>). 1 Chronicles 27:33 calls him the king&rsquo;s friend (not yet on these pages).')
-_ency17_es("hushai-the-archite", "Lo que aconseja después está en 2 Samuel 17, y 1 Crónicas 27:33 lo llama el amigo del rey (todavía no en estas páginas).",
-    'En <a href="2-samuel-17.es.html#v17-5">2 Samuel 17:5–14</a> (ya en estas páginas) Absalón lo llama para responder al plan de Ahitofel; dice que «no es bueno esta vez», aconseja juntar a Israel de Dan a Beerseba con Absalón yendo él mismo a la batalla, y Absalón y todo hombre de Israel dicen que su consejo es mejor; luego dice a Sadoc y Abiatar que envíen palabra a David para que pase el Jordán (<a href="2-samuel-17.es.html#v17-15">17:15–16</a>). 1 Crónicas 27:33 lo llama el amigo del rey (todavía no en estas páginas).')
+_ency17_en("hushai-the-archite", "What he advises next is in 2 Samuel 17, and <a href=\"1-chronicles-27.html#v27-33\">1 Chronicles 27:33</a> calls him the king&rsquo;s friend (now on these pages).",
+    'In <a href="2-samuel-17.html#v17-5">2 Samuel 17:5&ndash;14</a> (now on these pages) Absalom calls him to answer Ahithophel&rsquo;s plan; he says it is &lsquo;not good this time&rsquo;, counsels gathering Israel from Dan to Beer-sheba with Absalom going into the battle himself, and Absalom and every man of Israel say his counsel is better; he then tells Zadok and Abiathar to send word to David to cross the Jordan (<a href="2-samuel-17.html#v17-15">17:15&ndash;16</a>). <a href=\"1-chronicles-27.html#v27-33\">1 Chronicles 27:33</a> calls him the king&rsquo;s friend (now on these pages).')
+_ency17_es("hushai-the-archite", "Lo que aconseja después está en 2 Samuel 17, y <a href=\"1-chronicles-27.es.html#v27-33\">1 Crónicas 27:33</a> lo llama el amigo del rey (ya en estas páginas).",
+    'En <a href="2-samuel-17.es.html#v17-5">2 Samuel 17:5–14</a> (ya en estas páginas) Absalón lo llama para responder al plan de Ahitofel; dice que «no es bueno esta vez», aconseja juntar a Israel de Dan a Beerseba con Absalón yendo él mismo a la batalla, y Absalón y todo hombre de Israel dicen que su consejo es mejor; luego dice a Sadoc y Abiatar que envíen palabra a David para que pase el Jordán (<a href="2-samuel-17.es.html#v17-15">17:15–16</a>). <a href=\"1-chronicles-27.es.html#v27-33\">1 Crónicas 27:33</a> lo llama el amigo del rey (ya en estas páginas).')
 _ency17_en("absalom", "2 Samuel 17&ndash;18 is not yet on these pages.",
     'in <a href="2-samuel-17.html#v17-14">2 Samuel 17</a> (now on these pages) he and every man of Israel take Hushai&rsquo;s counsel over Ahithophel&rsquo;s, and he crosses the Jordan with Amasa over the army in place of Joab (<a href="2-samuel-17.html#v17-24">17:24&ndash;25</a>); 2 Samuel 18 is not yet on these pages.')
 _ency17_es("absalom", "2 Samuel 17&ndash;18 todav&iacute;a no est&aacute; en estas p&aacute;ginas.",
@@ -83294,6 +83294,50 @@ CHRON_CHAPTERS["1chr24"] = dict(era='monarchy',
     when='The twenty-four divisions of the priests drawn by lot under David, with Zadok and Ahimelech, and the list of the rest of the Levites.',
     clock='No date is given; the chapter follows the Levites of David\'s organization of the temple service and precedes the singers.')
 
+
+# --- 1 Chronicles 27 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-27.%shtml#v27-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 27:%d' % v if es else '1 Chronicles 27:%d' % v))
+
+_RX = [
+ (_re.compile(r'(1 Chronicles 27(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(1 Chronicles 27(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(1 Chronicles 27(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 27(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 27(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc27(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 27' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc27(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 27' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc27(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 27' in _e.get('desc', ''):
+        _e['desc'] = _fixc27(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 27' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc27(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['1chr27'] = ("No art was searched for on 2026-12-23 for this chapter; a roster of monthly divisions, tribal chiefs and royal officers leaves no surviving image that this site can use, and none is recorded.")
+CHRON_CHAPTERS["1chr27"] = dict(era='monarchy',
+    when='David\u2019s standing year: twelve monthly divisions, the tribal chiefs, the officers over the king\u2019s property, and his counselors.',
+    clock='It follows the doorkeepers and treasurers of chapter 26 and names Joab\u2019s unfinished count of chapter 21 in its verse 24.')
+for _slug, _v, _en, _es in (
+    ('nagid', 4, '<em>nagid</em>, the ruler, said of Mikloth and of Eliezer of Reuben', '<em>nagid</em>, el gobernante, dicho de Miclot y de Eliezer de Rub&eacute;n'),
+    ('gibbor', 6, '<em>gibbor</em>, the mighty man, said of Benaiah over the thirty', '<em>gibbor</em>, el valiente, dicho de Bena&iacute;a sobre los treinta'),
+    ('otsar', 25, '<em>otsrot</em>, the king&rsquo;s treasuries under Azmaveth', '<em>otsrot</em>, los tesoros del rey bajo Azm&aacute;vet'),
+    ('shoter', 1, '<em>shoterim</em>, the officers who served the king by the month', '<em>shoterim</em>, los oficiales que serv&iacute;an al rey por meses'),
+    ('tsava', 34, '<em>tsava</em>, the host, with Joab as chief of the king&rsquo;s host', '<em>tsava</em>, el ej&eacute;rcito, con Joab como jefe del ej&eacute;rcito del rey'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
 
 # --- 1 Chronicles 22 ---
 
