@@ -392,6 +392,7 @@ body.show-esp .esp{display:block;margin-top:3px;padding-left:10px;border-left:2p
 .book{display:inline-flex;align-items:center;padding:10px 16px;border-radius:20px;
   font-size:14px;font-weight:600;border:1px solid var(--border);color:var(--muted);background:var(--bg2)}
 .book-active{color:#fff;border-color:var(--gold);background:rgba(232,201,104,0.12)}
+.book-active b{color:var(--gold);margin-left:6px}
 
 /* ── ask ── */
 .qbox{background:var(--bg1);border:1px solid var(--border);border-left:3px solid var(--purple);

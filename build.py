@@ -6074,11 +6074,14 @@ def _all_books_panel():
         # Any book the translation has started is a live link to its own page —
         # build_book_intros() now generates one for every started book, so a
         # started book is never a dead chip here.
-        # No "28/28" count on the chip (2026-12-22, Michael): every book is done, so
-        # the count was noise; the chapter total stays as a hover title.
+        # A finished book shows just its name (2026-12-22, Michael): "28/28" on
+        # nearly every chip was noise. A book still in progress keeps its "13/29"
+        # count so it can't pass for finished. Chapter total stays as a hover title.
         if name in pub:
+            done = len(pub[name])
+            count = f' <b>{done}/{n}</b>' if done < n else ''
             return (f'<a class="book book-active" href="book-{book_slug(name)}.html"'
-                    f' title="{n} chapters">{name}</a>')
+                    f' title="{n} chapters">{name}{count}</a>')
         return f'<span class="book">{name}</span>'
     ot = "".join(book_chip(n, c) for n, c in BOOKS_OT)
     nt = "".join(book_chip(n, c) for n, c in BOOKS_NT)
