@@ -83963,3 +83963,48 @@ for _slug, _v, _en, _es in (
 ):
     _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+# --- 2 Chronicles 12 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+import re as _re
+def _lk(es, v, t):
+    return '<a href="2-chronicles-12.%shtml#v12-%d">%s</a>' % ('es.' if es else '', v, t)
+def _c12sub(t, es):
+    bk = r'2 Cr(?:ó|&oacute;)nicas' if es else r'2 Chronicles'
+    ny = r'\(todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas\)' if es else r'\(not yet on these pages\)'
+    pa = _re.compile('(' + bk + r' 12:(\d+)(?:[–-]\d+|&ndash;\d+)?)([^()<]{0,260}?)' + ny)
+    pb = _re.compile('(' + bk + r' 12:(\d+)(?:[–-]\d+|&ndash;\d+)?), (?:not yet on these pages|todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas)\)')
+    yes = '(ya en estas páginas)' if es else '(now on these pages)'
+    t = pa.sub(lambda m: _lk(es, int(m[2]), m[1]) + m[3] + yes, t)
+    return pb.sub(lambda m: _lk(es, int(m[2]), m[1]) + (', ya en estas páginas)' if es else ', now on these pages)'), t)
+def _c12all():
+    n = 0
+    for _i, _e in enumerate(DICTIONARY):
+        _n = _c12sub(_e[4], False)
+        if _n != _e[4]: DICTIONARY[_i] = _e[:4] + (_n,) + _e[5:]; n += 1
+    for _e in ENCYCLOPEDIA:
+        _n = _c12sub(_e["desc"], False)
+        if _n != _e["desc"]: _e["desc"] = _n; n += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_nm, _s) in list(_d.items()):
+            _n = _c12sub(_s, True)
+            if _n != _s: _d[_k] = (_nm, _n); n += 1
+    return n
+_c12all()
+def _a12(es, v, t):
+    return '<a href="2-chronicles-12.%shtml#v12-%d">%s</a>' % ('es.' if es else '', v, t)
+_hits('(2 Chronicles 12:16; 13:1, not yet on these pages)', '(' + _a12(0, 16, '2 Chronicles 12:16') + ', now on these pages; 2 Chronicles 13:1, not yet)')
+_hits('(2 Crónicas 12:16; 13:1, todavía no en estas páginas)', '(' + _a12(1, 16, '2 Crónicas 12:16') + ', ya en estas páginas; 2 Crónicas 13:1, todavía no)')
+CHRON_CHAPTERS["2chr12"] = dict(era='monarchy',
+    when='Rehoboam\'s fifth year and the rest of his seventeen-year reign: Shishak of Egypt comes up against Jerusalem, and the prophet Shemaiah answers the princes.',
+    clock='The chapter dates the invasion to Rehoboam\'s fifth year and gives his age at accession (forty-one) and the length of his reign (seventeen years); years BC come from sources outside the Bible that are not checked here.')
+ART_SKIPPED['2chr12'] = ("No art was searched for on 2026-12-23 for this chapter; no image of Shishak\'s campaign or of the shields was looked for, and none is recorded.")
