@@ -83007,3 +83007,11 @@ CHRON_CHAPTERS["1chr19"] = dict(era='monarchy',
 _hits("(1 Chronicles 19:16, 18, not yet on these pages)", '(<a href="1-chronicles-19.html#v19-16">1 Chronicles 19:16</a>, <a href="1-chronicles-19.html#v19-18">18</a>, now on these pages)')
 _hits("(1 Crónicas 19:16, 18, todavía no en estas páginas)", '(<a href="1-chronicles-19.es.html#v19-16">1 Crónicas 19:16</a>, <a href="1-chronicles-19.es.html#v19-18">18</a>, ya en estas páginas)')
 ART_SKIPPED['1chr19'] = ("No art was searched for on 2026-12-23 for this chapter; no image of the Ammonite war or the envoys at Jericho was looked for, and none is recorded.")
+
+
+# --- 1 Chronicles 12 ---
+
+ART_SKIPPED['1chr12'] = ("No art was searched for on 2026-12-23 for this chapter; a muster roll of tribes and names has no single scene to illustrate, and none is recorded.")
+CHRON_CHAPTERS["1chr12"] = dict(era='monarchy',
+    when='The men from Benjamin, Gad and Manasseh who came over to David at Ziklag and the stronghold before he was king, and the tribal numbers of those who came to Hebron to make him king.',
+    clock='The first half looks back to David&rsquo;s time at Ziklag under Saul, and the second half stands at Hebron when the tribes make him king; nothing in the chapter dates the writing.')
