@@ -4310,7 +4310,10 @@ def _git_added_dates(paths):
             log = subprocess.run(
                 ["git", "-C", OUT, "log", "--diff-filter=A", "--follow",
                  "--format=%cI", "--", rel],
-                capture_output=True, text=True, timeout=10).stdout.strip()
+                # 60, not 10: --follow over this history takes ~7s per page on an idle
+                # box, so under build load a 10s timeout silently dropped chapters
+                # (Isaiah 44) from the feed and made feed.xml change build to build.
+                capture_output=True, text=True, timeout=60).stdout.strip()
         except Exception:
             continue
         if not log:
