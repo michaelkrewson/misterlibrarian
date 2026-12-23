@@ -82522,3 +82522,40 @@ CHRON_CHAPTERS["1chr5"] = dict(era='monarchy',
     when='The tribes east of the Jordan, Reuben, Gad and half of Manasseh: their genealogies, a war with the Hagrites won by prayer, and their exile by Pul and Tilgath-pilneser of Assyria for breaking faith.',
     clock='The chapter dates its enrollment to the days of Jotham king of Judah and Jeroboam king of Israel (verse 17), and its exile to Pul and Tilgath-pilneser of Assyria (verse 26); the Hebrew gives no years, and dates in years BC come from sources outside the Bible that are not checked here.')
 ART_SKIPPED['1chr5'] = ("No art was searched for on 2026-12-22 for this chapter; no image of the Hagrite war or of the exile to Halah and Habor was looked for, and none is recorded.")
+
+
+# --- 1 Chronicles 6 ---
+
+_LREP = [
+ ('Joshua 21 and 1 Chronicles 6 (not yet on these pages) give it', 'Joshua 21 and <a href="1-chronicles-6.html#v6-67">1 Chronicles 6</a> (both now on these pages) give it'),
+ ('though 1 Chronicles 6:63-64 (not yet on these pages) is where', 'though <a href="1-chronicles-6.html#v6-78">1 Chronicles 6:78&ndash;79</a> (6:63&ndash;64 in the Hebrew; now on these pages) is where'),
+ ('(1 Chronicles 6:63-64, not yet on these pages)', '(<a href="1-chronicles-6.html#v6-78">1 Chronicles 6:78&ndash;79</a>, 6:63&ndash;64 in the Hebrew; now on these pages)'),
+ ('Joshua 21 five times and 1 Chronicles 6 twice (neither yet on these pages)', 'Joshua 21 five times and <a href="1-chronicles-6.html#v6-57">1 Chronicles 6</a> twice (both now on these pages)'),
+ ('and 1 Chronicles 6 twice (not yet on these pages).', 'and <a href="1-chronicles-6.html#v6-57">1 Chronicles 6</a> twice (now on these pages).'),
+ ('Josué 21 y 1 Crónicas 6 (todavía no en estas páginas) le dan', 'Josué 21 y <a href="1-chronicles-6.es.html#v6-67">1 Crónicas 6</a> (ambos ya en estas páginas) le dan'),
+ ('aunque es 1 Crónicas 6:63-64 (todavía no en estas páginas) donde', 'aunque es <a href="1-chronicles-6.es.html#v6-78">1 Crónicas 6:78&ndash;79</a> (6:63&ndash;64 en el hebreo; ya en estas páginas) donde'),
+ ('(1 Crónicas 6:63-64, todavía no en estas páginas)', '(<a href="1-chronicles-6.es.html#v6-78">1 Crónicas 6:78&ndash;79</a>, 6:63&ndash;64 en el hebreo; ya en estas páginas)'),
+ ('Josué 21 cinco y 1 Crónicas 6 dos (ninguno todavía en estas páginas)', 'Josué 21 cinco y <a href="1-chronicles-6.es.html#v6-57">1 Crónicas 6</a> dos (ambos ya en estas páginas)'),
+ ('y 1 Cr&oacute;nicas 6 dos veces (todav&iacute;a no en estas p&aacute;ginas).', 'y <a href="1-chronicles-6.es.html#v6-57">1 Cr&oacute;nicas 6</a> dos veces (ya en estas p&aacute;ginas).'),
+]
+def _fix6(s):
+    for a, b in _LREP:
+        s = s.replace(a, b)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 6' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fix6(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 6' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fix6(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 6' in _e.get('desc', ''):
+        _e['desc'] = _fix6(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 6' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fix6(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['1chr6'] = ("No art was searched for on 2026-12-22 for this chapter; four lists of names and cities have no scene to illustrate, and none is recorded.")
+CHRON_CHAPTERS["1chr6"] = dict(era='monarchy',
+    when='The priestly line from Aaron to the exile, the three houses of Levi, David&rsquo;s singers Heman, Asaph and Ethan, and the forty-eight Levitical cities.',
+    clock='A set of lists: the singers are set after David brings the ark to Jerusalem and serve until Solomon builds the house, the priestly list runs to the exile, and the city list echoes the Joshua allotment; nothing in the chapter dates the writing.')
