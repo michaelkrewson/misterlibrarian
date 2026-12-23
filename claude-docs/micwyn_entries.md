@@ -12,8 +12,10 @@ chapter page the same day. Read this whole file before writing or editing a Micw
    them), `at: "<en>-hebrew"` when the spelling is also an ordinary English word (River Avon, "ed", a Brit), and `WORD_POINTERS`
    for other spellings.
 2. **The two entries do different jobs, so keep both.** This site's `dict/<slug>.html` says **why the chapters translate the word as
-   they do**; Micwyn's says **what the word means**. Never shorten, stub or replace this site's dictionary pages. The side panel does
-   this by itself: for any dictionary word that has a Micwyn entry it shows ours whole, with a button to Micwyn. Nothing to add here.
+   they do**; Micwyn's says **what the word means**. Never shorten, stub or replace this site's dictionary pages. There is no side panel any more (new tab since 12-23), so the
+   Micwyn word entry points to ours: **every Micwyn word entry ends with ONE link line, after its Sources list** (Michael 12-23: not a section):
+   `[Translator's note on Mister Translation](https://mistertranslation.com/dict/<slug>.html)`. Add it to every NEW word entry; the 383 existing ones were backfilled 12-23
+   (`dict/yesha.html` does not exist, so Yesha has none).
 
 **Publishing the queue (Mac sessions only: the Scribe key and the agorai deploy are there).** `tools/micwyn_entries/queue/` holds
 entries written by chapter sessions (see its README). For each: check the sources, add "Every verse" from the Strong's number
