@@ -78536,8 +78536,8 @@ ENCYCLOPEDIA.append(dict(slug='sheep-gate', name='The Sheep Gate', kind='place',
     desc='A gate of Jerusalem&rsquo;s wall, named in the Hebrew Bible only in Nehemiah. It is the first gate of the wall list, which Eliashib the high priest and the priests build and consecrate (' + _N3(False, 1) + ', now on these pages), and the circuit ends at it (' + _N3(False, 32) + '); it is named again at Nehemiah 12:39 (not yet on these pages). &#9888; Where it stood is argued over; the list gives only its order.'))
 ENCYCLOPEDIA_ES['sheep-gate'] = ('La Puerta de las Ovejas', 'Una puerta del muro de Jerusal&eacute;n, nombrada en la Biblia hebrea solo en Nehem&iacute;as. Es la primera puerta de la lista del muro, que el sumo sacerdote Eliasib y los sacerdotes edifican y consagran (' + _N3(True, 1) + ', ya en estas p&aacute;ginas), y el circuito termina en ella (' + _N3(True, 32) + '); se nombra otra vez en Nehem&iacute;as 12:39 (todav&iacute;a no en estas p&aacute;ginas). &#9888; D&oacute;nde estaba se discute; la lista solo da su orden.')
 ENCYCLOPEDIA.append(dict(slug='fish-gate', name='The Fish Gate', kind='place', aliases=['Fish Gate'], refs=[('Zephaniah', 1, 10), ('Nehemiah', 3, 3)], videos=[],
-    desc='A gate of Jerusalem, named in four verses: a cry goes up from it on the day of Jehovah (<a href="zephaniah-1.html#v10">Zephaniah 1:10</a>, now on these pages); Manasseh&rsquo;s outer wall runs as far as the entrance at the Fish Gate (2 Chronicles 33:14, not yet on these pages); the sons of Hassenaah build it (' + _N3(False, 3) + ', now on these pages); and a procession passes it at Nehemiah 12:39 (not yet on these pages).'))
-ENCYCLOPEDIA_ES['fish-gate'] = ('La Puerta del Pescado', 'Una puerta de Jerusal&eacute;n, nombrada en cuatro vers&iacute;culos: de ella sube un clamor en el d&iacute;a de Jehov&aacute; (<a href="zephaniah-1.es.html#v10">Sofon&iacute;as 1:10</a>, ya en estas p&aacute;ginas); el muro exterior de Manas&eacute;s llega hasta la entrada de la Puerta del Pescado (2 Cr&oacute;nicas 33:14, todav&iacute;a no en estas p&aacute;ginas); los hijos de Senaá la edifican (' + _N3(True, 3) + ', ya en estas p&aacute;ginas); y una procesi&oacute;n pasa junto a ella en Nehem&iacute;as 12:39 (todav&iacute;a no en estas p&aacute;ginas).')
+    desc='A gate of Jerusalem, named in four verses: a cry goes up from it on the day of Jehovah (<a href="zephaniah-1.html#v10">Zephaniah 1:10</a>, now on these pages); Manasseh&rsquo;s outer wall runs as far as the entrance at the Fish Gate (<a href="2-chronicles-33.html#v33-14">2 Chronicles 33:14</a>, now on these pages); the sons of Hassenaah build it (' + _N3(False, 3) + ', now on these pages); and a procession passes it at Nehemiah 12:39 (not yet on these pages).'))
+ENCYCLOPEDIA_ES['fish-gate'] = ('La Puerta del Pescado', 'Una puerta de Jerusal&eacute;n, nombrada en cuatro vers&iacute;culos: de ella sube un clamor en el d&iacute;a de Jehov&aacute; (<a href="zephaniah-1.es.html#v10">Sofon&iacute;as 1:10</a>, ya en estas p&aacute;ginas); el muro exterior de Manas&eacute;s llega hasta la entrada de la Puerta del Pescado (<a href="2-chronicles-33.es.html#v33-14">2 Cr&oacute;nicas 33:14</a>, ya en estas p&aacute;ginas); los hijos de Senaá la edifican (' + _N3(True, 3) + ', ya en estas p&aacute;ginas); y una procesi&oacute;n pasa junto a ella en Nehem&iacute;as 12:39 (todav&iacute;a no en estas p&aacute;ginas).')
 ENCYCLOPEDIA.append(dict(slug='old-gate', name='The Old Gate', kind='place', aliases=['Old Gate'], refs=[('Nehemiah', 3, 6)], videos=[],
     desc='A gate of Jerusalem&rsquo;s wall, Hebrew <em>sha&rsquo;ar ha-yeshanah</em>, &lsquo;the gate of the old (one)&rsquo;, with a feminine adjective and no noun. Joiada son of Paseah and Meshullam son of Besodeiah repair it (' + _N3(False, 6) + ', now on these pages); it is named again at Nehemiah 12:39 (not yet on these pages).'))
 ENCYCLOPEDIA_ES['old-gate'] = ('La Puerta Vieja', 'Una puerta del muro de Jerusal&eacute;n, en hebreo <em>sha&rsquo;ar ha-yeshanah</em>, &laquo;la puerta de la vieja&raquo;, con un adjetivo femenino y sin sustantivo. La reparan Joiada hijo de Paseaj y Mesulam hijo de Besod&iacute;as (' + _N3(True, 6) + ', ya en estas p&aacute;ginas); se nombra otra vez en Nehem&iacute;as 12:39 (todav&iacute;a no en estas p&aacute;ginas).')
@@ -79695,10 +79695,10 @@ _flip6('ency_en', 'nethinim', r'in Ezra 8:20 \(not yet on these pages\)', 'in ' 
 _flip6('ency_es', 'nethinim', r'seg&uacute;n Esdras 8:20 \(todav&iacute;a no en estas p&aacute;ginas\)', 'seg&uacute;n ' + _E8(True, 20) + ' (ya en estas p&aacute;ginas)')
 
 DICTIONARY.append(('mevin', 'mevin', 'מֵבִין', 'mevin',
-    'ONE WHO UNDERSTANDS, A TEACHER &mdash; the participle of <em>bin</em>, &lsquo;to discern&rsquo;. <span data-heb="מבינים">The plural <em>mevinim</em> stands in five verses of the Hebrew Bible</span>: 2 Chronicles 35:3 (not yet on these pages), ' + _E8(False, 16) + ' (now on these pages), and <a href="nehemiah-8.html#v8-3">Nehemiah 8:3</a>, <a href="nehemiah-8.html#v8-7">8:7</a> and <a href="nehemiah-8.html#v8-9">8:9</a> (now on these pages). ⚠ In Nehemiah 8:3 they are the hearers &lsquo;who could understand&rsquo;, and in 8:7 and 8:9 the Levites who &lsquo;caused the people to understand the law&rsquo;; in Ezra 8:16 they are two men, Joiarib and Elnathan, sent for after nine &lsquo;heads&rsquo;. The shelf prints <span class="tag t-asv">ASV</span> &lsquo;teachers&rsquo;, <span class="tag t-kjv">KJV</span> &lsquo;men of understanding&rsquo;, <span class="tag t-nwt">NWT</span> &lsquo;instructors&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;men of learning&rsquo; and <span class="tag t-douay">Douay</span> &lsquo;wise men&rsquo;.',
+    'ONE WHO UNDERSTANDS, A TEACHER &mdash; the participle of <em>bin</em>, &lsquo;to discern&rsquo;. <span data-heb="מבינים">The plural <em>mevinim</em> stands in five verses of the Hebrew Bible</span>: <a href=\"2-chronicles-35.html#v35-3\">2 Chronicles 35:3</a> (now on these pages), ' + _E8(False, 16) + ' (now on these pages), and <a href="nehemiah-8.html#v8-3">Nehemiah 8:3</a>, <a href="nehemiah-8.html#v8-7">8:7</a> and <a href="nehemiah-8.html#v8-9">8:9</a> (now on these pages). ⚠ In Nehemiah 8:3 they are the hearers &lsquo;who could understand&rsquo;, and in 8:7 and 8:9 the Levites who &lsquo;caused the people to understand the law&rsquo;; in Ezra 8:16 they are two men, Joiarib and Elnathan, sent for after nine &lsquo;heads&rsquo;. The shelf prints <span class="tag t-asv">ASV</span> &lsquo;teachers&rsquo;, <span class="tag t-kjv">KJV</span> &lsquo;men of understanding&rsquo;, <span class="tag t-nwt">NWT</span> &lsquo;instructors&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;men of learning&rsquo; and <span class="tag t-douay">Douay</span> &lsquo;wise men&rsquo;.',
     ('Ezra', 8, 16)))
 DICTIONARY_ES['mevin'] = ('mevin',
-    'UNO QUE ENTIENDE, UN MAESTRO &mdash; el participio de <em>bin</em>, &laquo;discernir&raquo;. <span data-heb="מבינים">El plural <em>mevinim</em> est&aacute; en cinco vers&iacute;culos de la Biblia hebrea</span>: 2 Cr&oacute;nicas 35:3 (todav&iacute;a no en estas p&aacute;ginas), ' + _E8(True, 16) + ' (ya en estas p&aacute;ginas), y <a href="nehemiah-8.es.html#v8-3">Nehem&iacute;as 8:3</a>, <a href="nehemiah-8.es.html#v8-7">8:7</a> y <a href="nehemiah-8.es.html#v8-9">8:9</a> (ya en estas p&aacute;ginas). ⚠ En Nehem&iacute;as 8:3 son los oyentes &laquo;que pod&iacute;an entender&raquo;, y en 8:7 y 8:9 los levitas que &laquo;hac&iacute;an entender al pueblo la ley&raquo;; en Esdras 8:16 son dos hombres, Joiarib y Elnat&aacute;n, a quienes se manda llamar despu&eacute;s de nueve &laquo;jefes&raquo;. El estante da <span class="tag t-rv">RV 1909</span> &laquo;hombres doctos&raquo;, <span class="tag t-rv60">RV60</span> &laquo;hombres doctos&raquo;, <span class="tag t-nvi">NVI</span> &laquo;maestros&raquo; y <span class="tag t-tnm">TNM 1987</span> &laquo;instructores&raquo;.')
+    'UNO QUE ENTIENDE, UN MAESTRO &mdash; el participio de <em>bin</em>, &laquo;discernir&raquo;. <span data-heb="מבינים">El plural <em>mevinim</em> est&aacute; en cinco vers&iacute;culos de la Biblia hebrea</span>: <a href=\"2-chronicles-35.es.html#v35-3\">2 Cr&oacute;nicas 35:3</a> (ya en estas páginas), ' + _E8(True, 16) + ' (ya en estas p&aacute;ginas), y <a href="nehemiah-8.es.html#v8-3">Nehem&iacute;as 8:3</a>, <a href="nehemiah-8.es.html#v8-7">8:7</a> y <a href="nehemiah-8.es.html#v8-9">8:9</a> (ya en estas p&aacute;ginas). ⚠ En Nehem&iacute;as 8:3 son los oyentes &laquo;que pod&iacute;an entender&raquo;, y en 8:7 y 8:9 los levitas que &laquo;hac&iacute;an entender al pueblo la ley&raquo;; en Esdras 8:16 son dos hombres, Joiarib y Elnat&aacute;n, a quienes se manda llamar despu&eacute;s de nueve &laquo;jefes&raquo;. El estante da <span class="tag t-rv">RV 1909</span> &laquo;hombres doctos&raquo;, <span class="tag t-rv60">RV60</span> &laquo;hombres doctos&raquo;, <span class="tag t-nvi">NVI</span> &laquo;maestros&raquo; y <span class="tag t-tnm">TNM 1987</span> &laquo;instructores&raquo;.')
 
 DICTIONARY.append(('mutshav', 'mutshav', 'מֻצְהָב', 'mutshav',
     'GLEAMING &mdash; the Hophal participle of <em>tsahav</em>, &lsquo;to gleam&rsquo;, said of bronze. <span data-heb="מצהב"><em>Mutshav</em> stands in one verse of the Hebrew Bible</span>, ' + _E8(False, 27) + ' (now on these pages): &lsquo;two vessels of fine, gleaming bronze, as precious as gold&rsquo;. ⚠ Brown, Driver and Briggs gloss the phrase &lsquo;bronze of gleaming ware&rsquo; (reported, not checked here). The shelf prints <span class="tag t-asv">ASV</span> &lsquo;bright brass&rsquo;, <span class="tag t-kjv">KJV</span> &lsquo;fine copper&rsquo;, <span class="tag t-niv">NIV</span> &lsquo;polished bronze&rsquo;, <span class="tag t-nwt">NWT</span> &lsquo;gleaming red&rsquo; and <span class="tag t-douay">Douay</span> &lsquo;shining brass&rsquo;.',
@@ -84531,9 +84531,9 @@ for _slug, _v, _en, _es in (
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
 for _e in ENCYCLOPEDIA:
     if _e.get('slug') == 'ophel':
-        _e['desc'] = _e['desc'].replace('2 Chronicles 27:3 and 33:14 (those two not yet on these pages)', _HC(False, 3) + ' (now on these pages) and 2 Chronicles 33:14 (not yet on these pages)')
+        _e['desc'] = _e['desc'].replace('2 Chronicles 27:3 and 33:14 (those two not yet on these pages)', _HC(False, 3) + ' (now on these pages) and <a href=\"2-chronicles-33.html#v33-14\">2 Chronicles 33:14</a> (now on these pages)')
 _t = ENCYCLOPEDIA_ES['ophel']
-ENCYCLOPEDIA_ES['ophel'] = (_t[0], _t[1].replace('2 Cr&oacute;nicas 27:3 y 33:14 (esos dos todav&iacute;a no en estas p&aacute;ginas)', _HC(True, 3) + ' (ya en estas p&aacute;ginas) y 2 Cr&oacute;nicas 33:14 (todav&iacute;a no en estas p&aacute;ginas)')) + tuple(_t[2:])
+ENCYCLOPEDIA_ES['ophel'] = (_t[0], _t[1].replace('2 Cr&oacute;nicas 27:3 y 33:14 (esos dos todav&iacute;a no en estas p&aacute;ginas)', _HC(True, 3) + ' (ya en estas p&aacute;ginas) y <a href=\"2-chronicles-33.es.html#v33-14\">2 Cr&oacute;nicas 33:14</a> (ya en estas páginas)')) + tuple(_t[2:])
 # --- 2 Chronicles 28 ---
 
 def _hits(old, new):
@@ -84575,3 +84575,392 @@ CHRON_CHAPTERS["2chr28"] = dict(era='monarchy',
     when='Ahaz of Judah reigns sixteen years: he makes images for the Baals and burns his sons in the valley of the son of Hinnom, Aram and Israel defeat him, Oded and the men of Ephraim send the captives home from Samaria, Edom and the Philistines raid, Assyria distresses him, and he sacrifices to the gods of Damascus and shuts the doors of the house.',
     clock='The chapter gives the king&rsquo;s age at accession (twenty) and the length of the reign (sixteen years) and dates no event inside it; years BC come from sources outside the Bible that are not checked here.')
 ART_SKIPPED['2chr28'] = "No art was searched for on 2026-12-23 for this chapter; the shelf and notes were the work of the day."
+
+
+# --- 2 Chronicles 26 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-26.%shtml#v26-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 26:%d' % v if es else '2 Chronicles 26:%d' % v))
+
+_W_EN = r'(?:not yet|none yet|neither yet)'
+_W_ES = r'(?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a|ninguna todav(?:í|&iacute;|&#237;)a)'
+_CH_EN = r'(2 Chronicles 26(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_CH_ES = r'(2 Cr(?:ó|&oacute;)nicas 26(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_RX = [
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_EN + r' \(' + _W_EN + r' on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages([;.])'), False, '%s, now on these pages\\3'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r'\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r' \(' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas([;.])'), True, '%s, ya en estas p&aacute;ginas\\3'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r'\)'), True, '%s, ya en estas p&aacute;ginas)'),
+]
+def _fixc26(s):
+    for rx, es, fmt in _RX:
+        def _sub(m, es=es, fmt=fmt):
+            out = fmt.replace('\\3', '') % _HC(es, int(m.group(2) or 1), m.group(1))
+            if '\\3' in fmt: out += m.group(3)
+            return out
+        s = rx.sub(_sub, s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 26' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc26(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 26' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc26(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 26' in _e.get('desc', ''):
+        _e['desc'] = _fixc26(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 26' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc26(_t[1])) + tuple(_t[2:])
+for _i, _t in enumerate(DICTIONARY):
+    _x = _t[4]
+    if 'in the Greek of 2 Chronicles 26:19, where it is the censer in Uzziah&rsquo;s hand (checked, not yet on these pages)' in _x:
+        _x = _x.replace('in the Greek of 2 Chronicles 26:19, where it is the censer in Uzziah&rsquo;s hand (checked, not yet on these pages)', 'in the Greek of ' + _HC(False, 19) + ', where it is the censer in Uzziah&rsquo;s hand (checked, now on these pages)')
+    if ': 2 Chronicles 26:15, King Uzziah&rsquo;s engines of war, and' in _x:
+        _x = _x.replace(': 2 Chronicles 26:15, King Uzziah&rsquo;s engines of war, and', ': ' + _HC(False, 15) + ', King Uzziah&rsquo;s engines of war, and')
+    if ' and 2 Chronicles 26:20, said of Haman' in _x:
+        _x = _x.replace(' and 2 Chronicles 26:20, said of Haman', ' and ' + _HC(False, 20) + ', said of Haman')
+    if _x != _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_x,) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    _x = _t[1]
+    _o3 = ' y 2 Cr&oacute;nicas 26:20, dicho de Am&aacute;n'
+    if _o3 in _x:
+        _x = _x.replace(_o3, ' y ' + _HC(True, 20) + ', dicho de Am&aacute;n')
+        DICTIONARY_ES[_k] = (_t[0], _x) + tuple(_t[2:])
+    _o2 = ': 2 Cr\u00f3nicas 26:15, las m\u00e1quinas de guerra del rey Uz\u00edas, y'
+    if _o2 in _x:
+        _x = _x.replace(_o2, ': ' + _HC(True, 15) + ', las m\u00e1quinas de guerra del rey Uz\u00edas, y')
+        DICTIONARY_ES[_k] = (_t[0], _x) + tuple(_t[2:])
+    _o = 'en el griego de 2 Cr\u00f3nicas 26:19, donde es el incensario en la mano de Uz\u00edas (comprobado, todav\u00eda no en estas p\u00e1ginas)'
+    if _o in _x:
+        DICTIONARY_ES[_k] = (_t[0], _x.replace(_o, 'en el griego de ' + _HC(True, 19) + ', donde es el incensario en la mano de Uz\u00edas (comprobado, ya en estas p\u00e1ginas)')) + tuple(_t[2:])
+CHAPTER_ART["2chr26"] = [dict(
+    file='rembrandt-uzziah-stricken-leprosy.jpg',
+    title='King Uzziah Stricken with Leprosy', title_es='El rey Uzías herido de lepra',
+    artist='Rembrandt', artist_es='Rembrandt',
+    year='about 1639', location='Chatsworth', location_es='Chatsworth',
+    alt='An oil portrait in an arch-topped frame, dark all around, of an old man seen to the waist. He has a grey-brown beard, a large soft white turban with a small jewel at the front, a dark fur-edged robe, and a heavy gold chain with hanging pendants across his chest. His face is mottled with darker patches. His hands are held together low in front of him, and he looks out of the picture with a grave face. At the right edge a lit recess shows a tall ornate object on a draped table.',
+    alt_es='Un retrato al óleo en un marco con la parte superior en arco, oscuro por todos lados, de un anciano visto hasta la cintura. Tiene una barba gris parduzca, un gran turbante blanco y suave con una pequeña joya al frente, una túnica oscura con borde de piel, y una pesada cadena de oro con colgantes sobre el pecho. Su rostro está moteado de manchas más oscuras. Tiene las manos juntas, bajas, delante de él, y mira fuera del cuadro con rostro grave. En el borde derecho, un hueco iluminado muestra un objeto alto y ornamentado sobre una mesa con paño.',
+    note='2 Chronicles 26:19&ndash;21. The title, King Uzziah Stricken with Leprosy, is the owner&rsquo;s; the picture is an old man in a turban and a chain, his face mottled and his hands held together, and nothing in it but the title ties it to this chapter. The chapter says where the scaly disease broke out, on the forehead (verse 19), and how long it lasted, to the day of his death (verse 21); it does not describe his face or his hands. The painting has no censer in the hand and no priests, and the tall object in the lit recess is not named by the chapter.',
+    note_es='2 Crónicas 26:19&ndash;21. El título, King Uzziah Stricken with Leprosy, es el de su propietario; el cuadro es un anciano con turbante y cadena, con el rostro moteado y las manos juntas, y nada en él, salvo el título, lo une a este capítulo. El capítulo dice dónde brotó la enfermedad escamosa, en la frente (versículo 19), y cuánto duró, hasta el día de su muerte (versículo 21); no describe su rostro ni sus manos. El cuadro no tiene un incensario en la mano ni sacerdotes, y el objeto alto del hueco iluminado no lo nombra el capítulo.',
+    license='Public domain', max_width=360,
+    source_url='https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_032.jpg')]
+CHRON_CHAPTERS["2chr26"] = dict(era='monarchy',
+    when='Uzziah reigns fifty-two years, defeats the Philistines, builds towers and equips an army and contrivances, and when he is strong goes into the temple with a censer and is struck with the scaly disease on his forehead.',
+    clock='It gives his age at accession, sixteen, and fifty-two years of reign; the parallels are 2 Kings 14:21&ndash;22 and 15:1&ndash;7.')
+
+
+# --- 2 Chronicles 30 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-30.%shtml#v30-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 30:%d' % v if es else '2 Chronicles 30:%d' % v))
+
+_RX = [
+ (_re.compile(r'(2 Chronicles 30(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(2 Chronicles 30(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(2 Chronicles 30(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 30(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 30(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc3(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 30' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc3(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 30' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 30' in _e.get('desc', ''):
+        _e['desc'] = _fixc3(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 30' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['2chr30'] = ("No art was searched for on 2026-12-23 for this chapter; a chapter of letters, runners and a passover kept in the second month leaves no image from its own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr30"] = dict(era='monarchy',
+    when='The Passover of Hezekiah: letters and runners through Israel, the second month, the altars thrown into the Kidron, the prayer for those who ate not as it is written, and fourteen days of joy.',
+    clock='It follows the cleansing of the house in chapter 29 and has no parallel in Kings; the verse numbers are those of the Hebrew.')
+for _slug, _v, _en, _es in (
+    ('moed', 13, '<em>chag hammatsot</em>, the feast of unleavened bread kept in the second month', '<em>chag hammatsot</em>, la fiesta de los panes sin levadura celebrada en el segundo mes'),
+    ('rapha', 20, '<em>vayyirpa&rsquo;</em>, &ldquo;and healed the people&rdquo;', '<em>vayyirpa&rsquo;</em>, &laquo;y san&oacute; al pueblo&raquo;'),
+    ('lev', 12, '<em>lev &rsquo;echad</em>, the one heart the hand of God gives in Judah', '<em>lev &rsquo;echad</em>, el coraz&oacute;n que da la mano de Dios en Jud&aacute;'),
+    ('darash', 19, '<em>lidrosh ha&rsquo;elohim</em>, the heart prepared to seek God', '<em>lidrosh ha&rsquo;elohim</em>, el coraz&oacute;n preparado para buscar a Dios'),
+    ('mizbeach', 14, '<em>hammizbechot</em>, the altars of Jerusalem removed and thrown into the Kidron', '<em>hammizbechot</em>, los altares de Jerusal&eacute;n quitados y arrojados al Cedr&oacute;n'),
+    ('kun', 19, '<em>heikhin</em>, &ldquo;has prepared his heart&rdquo;', '<em>heikhin</em>, &laquo;ha preparado su coraz&oacute;n&raquo;'),
+    ('torah', 16, '<em>kittorat Mosheh ish ha&rsquo;elohim</em>, &ldquo;according to the law of Moses the man of God&rdquo;', '<em>kittorat Mosheh ish ha&rsquo;elohim</em>, &laquo;conforme a la ley de Mois&eacute;s el hombre de Dios&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+for _e in ENCYCLOPEDIA:
+    if _e.get('slug') == 'kidron':
+        _e['desc'] = _e['desc'].replace('2 Chronicles 30:14, not yet on these pages', _HC(False, 14) + ', now on these pages')
+_t = ENCYCLOPEDIA_ES['kidron']
+ENCYCLOPEDIA_ES['kidron'] = (_t[0], _t[1].replace('2 Crónicas 30:14, todavía no en estas páginas', _HC(True, 14) + ', ya en estas páginas')) + tuple(_t[2:])
+
+# --- 2 Chronicles 29 ---
+
+for _e in ENCYCLOPEDIA:
+    if _e.get('slug') == 'gad-prophet':
+        _e['desc'] = _e['desc'].replace('(2 Chronicles 29:25; neither yet on these pages)', '(<a href="2-chronicles-29.html#v29-25">2 Chronicles 29:25</a>; now on these pages)')
+if 'gad-prophet' in ENCYCLOPEDIA_ES:
+    _t = ENCYCLOPEDIA_ES['gad-prophet']
+    ENCYCLOPEDIA_ES['gad-prophet'] = (_t[0], _t[1].replace('(2 Cr\u00f3nicas 29:25, todav\u00eda no en estas p\u00e1ginas)', '(<a href="2-chronicles-29.es.html#v29-25">2 Cr\u00f3nicas 29:25</a>, ya en estas p\u00e1ginas)')) + tuple(_t[2:])
+ART_SKIPPED['2chr29'] = ("No art was searched for on 2026-12-23 for this chapter; a cleansing of a shut temple and a day of offerings leave no image from their own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr29"] = dict(era='monarchy',
+    when='Hezekiah of Judah in his first year: the house of Jehovah opened, cleansed in sixteen days, the sin offering for the kingdom, the sanctuary and Judah, and the burnt offerings of the assembly.',
+    clock='It follows Ahaz in 2 Kings 16 and runs beside 2 Kings 18:1&ndash;3; the verse numbers are those of the Hebrew.')
+
+# --- 2 Chronicles 33 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-33.%shtml#v33-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 33:%d' % v if es else '2 Chronicles 33:%d' % v))
+
+_RX = [
+ (_re.compile(r'(2 Chronicles 33(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(2 Chronicles 33(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(2 Chronicles 33(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 33(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 33(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc3(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 33' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc3(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 33' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 33' in _e.get('desc', ''):
+        _e['desc'] = _fixc3(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 33' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['2chr33'] = ("No art was searched for on 2026-12-23 for this chapter; a chapter of rebuilt high places, hooks and bronze fetters, and a prayer heard in Babylon leaves no image from its own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr33"] = dict(era='monarchy',
+    when='Manasseh and Amon: the rebuilt high places, the fire in the valley of Hinnom, the hooks and bronze fetters of Babylon, the prayer that was heard, the foreign gods thrown out, and Amon killed by his servants.',
+    clock='It sits beside 2 Kings 21, which has the blood and not the captivity or the prayer; the verse numbers are those of the Hebrew.')
+for _slug, _v, _en, _es in (
+    ('kana', 12, '<em>vayyikkana&lsquo; me&rsquo;od</em>, &ldquo;and humbled himself greatly&rdquo;', '<em>vayyikkana&lsquo; me&rsquo;od</em>, &laquo;y se humill&oacute; mucho&raquo;'),
+    ('atar', 13, '<em>vaye&lsquo;ater lo</em>, &ldquo;and he was moved by him&rdquo;', '<em>vaye&lsquo;ater lo</em>, &laquo;y se dej&oacute; conmover por &eacute;l&raquo;'),
+    ('tefillah', 19, '<em>utefillato vehe&lsquo;ater lo</em>, &ldquo;and his prayer, and how he was moved by him&rdquo;', '<em>utefillato vehe&lsquo;ater lo</em>, &laquo;y su oraci&oacute;n, y c&oacute;mo &eacute;l se dej&oacute; conmover por &eacute;l&raquo;'),
+    ('tachanun', 13, '<em>techinnato</em>, &ldquo;his plea for favor&rdquo; heard in Jerusalem', '<em>techinnato</em>, &laquo;su ruego&raquo; o&iacute;do en Jerusal&eacute;n'),
+    ('yidoni', 6, '<em>&rsquo;ov veyid&lsquo;oni</em>, &ldquo;a medium and a familiar spirit&rdquo;', '<em>&rsquo;ov veyid&lsquo;oni</em>, &laquo;un m&eacute;dium y un esp&iacute;ritu adivino&raquo;'),
+    ('asham', 23, '<em>hirbah &rsquo;ashmah</em>, &ldquo;multiplied guilt&rdquo;', '<em>hirbah &rsquo;ashmah</em>, &laquo;multiplic&oacute; la culpa&raquo;'),
+    ('shelamim', 16, '<em>zivchei shelamim vetodah</em>, &ldquo;peace offerings and thanksgiving offerings&rdquo;', '<em>zivchei shelamim vetodah</em>, &laquo;sacrificios de paz y de acci&oacute;n de gracias&raquo;'),
+    ('bamah', 17, '<em>zovechim babbamot</em>, &ldquo;sacrificing at the high places&rdquo;, but to Jehovah', '<em>zovechim babbamot</em>, &laquo;sacrificaba en los lugares altos&raquo;, pero para Jehov&aacute;'),
+    ('pesel', 7, '<em>pesel hassemel</em>, &ldquo;the carved image of the idol&rdquo; set in the house of God', '<em>pesel hassemel</em>, &laquo;la imagen tallada del &iacute;dolo&raquo; puesta en la casa de Dios'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+# 2 Chronicles 33: the pesilim entries (a chain of substitutions above) now point to the chapter
+for _i, _t in enumerate(DICTIONARY):
+    if _t[0] == 'pesilim':
+        DICTIONARY[_i] = _t[:4] + (_t[4].replace('<em>2 Chronicles 33:22</em> (not yet)', '<em>' + _HC(False, 22) + '</em> (now on these pages)'),) + _t[5:]
+if 'pesilim' in DICTIONARY_ES:
+    _h, _s = DICTIONARY_ES['pesilim']
+    DICTIONARY_ES['pesilim'] = (_h, _s.replace('<em>2 Cr\u00f3nicas 33:22</em> (todav\u00eda no)', '<em>' + _HC(True, 22) + '</em> (ya en estas p&aacute;ginas)'))
+
+
+# --- 2 Chronicles 34 ---
+
+import re as _r
+def _l(es, v, t):
+    return '<a href="2-chronicles-34.%shtml#v34-%s">%s</a>' % ('es.' if es else '', v, t)
+_RX_EN = [
+ (_r.compile(r'2 Chronicles 34:(\d+)(\u2013\d+)?, not yet on these pages'), lambda m: _l(False, m[1], m[0][:-len(', not yet on these pages')]) + ', now on these pages'),
+ (_r.compile(r'2 Chronicles 34:15, not yet\)'), lambda m: _l(False, 15, '2 Chronicles 34:15') + ', now on these pages)'),
+ (_r.compile(r'2 Chronicles 34:4, 7 \(not yet\)'), lambda m: _l(False, 4, '2 Chronicles 34:4') + ', ' + _l(False, 7, '7') + ' (now on these pages)'),
+]
+_RX_ES = [
+ (_r.compile(r'2 Cr\u00f3nicas 34:(\d+)(\u2013\d+)?, todav\u00eda no en estas p\u00e1ginas'), lambda m: _l(True, m[1], m[0][:-len(', todav\u00eda no en estas p\u00e1ginas')]) + ', ya en estas p\u00e1ginas'),
+ (_r.compile(r'2 Cr\u00f3nicas 34:15, todav\u00eda no\)'), lambda m: _l(True, 15, '2 Cr\u00f3nicas 34:15') + ', ya en estas p\u00e1ginas)'),
+ (_r.compile(r'2 Cr\u00f3nicas 34:4, 7 \(todav\u00eda no\)'), lambda m: _l(True, 4, '2 Cr\u00f3nicas 34:4') + ', ' + _l(True, 7, '7') + ' (ya en estas p\u00e1ginas)'),
+]
+def _fx(s, rx):
+    if not isinstance(s, str) or 'nicas 34' not in s and 'Chronicles 34' not in s:
+        return s
+    s = s.replace('Cr&oacute;nicas 34', 'Cr\u00f3nicas 34').replace('todav&iacute;a no en estas p&aacute;ginas', 'todav\u00eda no en estas p\u00e1ginas').replace('&ndash;', '\u2013')
+    for r, f in rx:
+        s = r.sub(f, s)
+    return s
+DICTIONARY[:] = [tuple(_fx(x, _RX_EN) for x in e) for e in DICTIONARY]
+for _e in ENCYCLOPEDIA:
+    for _k, _v in list(_e.items()):
+        _e[_k] = _fx(_v, _RX_EN)
+for _k in list(DICTIONARY_ES):
+    DICTIONARY_ES[_k] = tuple(_fx(x, _RX_ES) for x in DICTIONARY_ES[_k])
+for _k in list(ENCYCLOPEDIA_ES):
+    ENCYCLOPEDIA_ES[_k] = tuple(_fx(x, _RX_ES) for x in ENCYCLOPEDIA_ES[_k])
+ART_SKIPPED['2chr34'] = ("No art was searched for on 2026-12-23 for this chapter; a repair, a found scroll and a covenant read aloud leave no image from their own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr34"] = dict(era='monarchy',
+    when='Josiah of Judah from his accession to the covenant: the purge of Judah and the northern cities, the repair of the house of Jehovah in his eighteenth year, the book of the law found, Huldah\u2019s answer, and the covenant cut before Jehovah.',
+    clock='It follows Amon and runs beside 2 Kings 22:1\u201323:3; the verse numbers are those of the Hebrew.')
+# --- 2 Chronicles 35 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-35.%shtml#v35-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 35:%d' % v if es else '2 Chronicles 35:%d' % v))
+
+_RX = [
+ (_re.compile(r'(2 Chronicles 35(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(2 Chronicles 35(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(2 Chronicles 35(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 35(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 35(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc3(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 35' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc3(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 35' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 35' in _e.get('desc', ''):
+        _e['desc'] = _fixc3(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 35' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['2chr35'] = ("No art was searched for on 2026-12-23 for this chapter; a chapter of a passover kept in order and a king shot in the valley of Megiddo leaves no image from its own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr35"] = dict(era='monarchy',
+    when='The passover of Josiah: the Levites who prepared for their brothers, the king\'s own flocks, the posts that were not left, and Necho at Carchemish, the disguise and the archers at Megiddo.',
+    clock='It parallels 2 Kings 23:21-30, where the passover is a few verses and the death is one; the verse numbers are those of the Hebrew.')
+for _slug, _v, _en, _es in (
+    ('pesach', 1, '<em>pesach laYehovah</em>, &ldquo;a passover to Jehovah in Jerusalem&rdquo;, slaughtered on the fourteenth of the first month', '<em>pesach laYehovah</em>, &laquo;una pascua para Jehov&aacute; en Jerusal&eacute;n&raquo;, degollada el catorce del primer mes'),
+    ('qadash', 6, '<em>vehitqaddeshu vehakhinu</em>, &ldquo;and sanctify yourselves, and prepare&rdquo;', '<em>vehitqaddeshu vehakhinu</em>, &laquo;y sant&iacute;fiquense, y prep&aacute;renla&raquo;'),
+    ('nedavah', 8, '<em>lenedavah</em>, the freewill offering of the princes of Josiah', '<em>lenedavah</em>, la ofrenda voluntaria de los pr&iacute;ncipes de Jos&iacute;as'),
+    ('avodah', 10, '<em>vattikhon ha&lsquo;avodah</em>, &ldquo;so the service was set up&rdquo;', '<em>vattikhon ha&lsquo;avodah</em>, &laquo;as&iacute; qued&oacute; dispuesto el servicio&raquo;'),
+    ('pashat', 11, '<em>mafshitim</em>, the Levites &ldquo;skinning&rdquo; the passover', '<em>mafshitim</em>, los levitas que &laquo;desollaban&raquo; la pascua'),
+    ('bashal', 13, '<em>vayevashshelu happesach ba&rsquo;esh</em>, &ldquo;and they cooked the passover in fire&rdquo;', '<em>vayevashshelu happesach ba&rsquo;esh</em>, &laquo;y cocieron la pascua al fuego&raquo;'),
+    ('chozeh', 15, '<em>chozeh hammelekh</em>, &ldquo;the king&rsquo;s seer&rdquo;, said of Jeduthun', '<em>chozeh hammelekh</em>, &laquo;el vidente del rey&raquo;, dicho de Jedut&uacute;n'),
+    ('qinah', 25, '<em>beqinotehem</em>, &ldquo;in their laments&rdquo; for Josiah', '<em>beqinotehem</em>, &laquo;en sus endechas&raquo; por Jos&iacute;as'),
+    ('aron', 3, '<em>tenu &rsquo;et &rsquo;aron haqqodesh</em>, &ldquo;put the holy ark&rdquo; in the house', '<em>tenu &rsquo;et &rsquo;aron haqqodesh</em>, &laquo;pongan el arca santa&raquo; en la casa'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 2 Chronicles 32 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-32.%shtml#v32-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 32:%d' % v if es else '2 Chronicles 32:%d' % v))
+
+_W_EN = r'(?:not yet|none yet|neither yet)'
+_W_ES = r'(?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a|ninguna todav(?:í|&iacute;|&#237;)a)'
+_CH_EN = r'(2 Chronicles 32(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_CH_ES = r'(2 Cr(?:ó|&oacute;)nicas 32(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_RX = [
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_EN + r' \(' + _W_EN + r' on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages([;.])'), False, '%s, now on these pages\\3'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r'\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r' \(' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas([;.])'), True, '%s, ya en estas p&aacute;ginas\\3'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r'\)'), True, '%s, ya en estas p&aacute;ginas)'),
+]
+def _fixc32(s):
+    for rx, es, fmt in _RX:
+        def _sub(m, es=es, fmt=fmt):
+            out = fmt.replace('\\3', '') % _HC(es, int(m.group(2) or 1), m.group(1))
+            if '\\3' in fmt: out += m.group(3)
+            return out
+        s = rx.sub(_sub, s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 32' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc32(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 32' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc32(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 32' in _e.get('desc', ''):
+        _e['desc'] = _fixc32(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 32' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc32(_t[1])) + tuple(_t[2:])
+for _k, _t in list(DICTIONARY_ES.items()):
+    _o = ' y 2 Cr\u00f3nicas 32:5 (ninguno de los dos todav\u00eda en estas p\u00e1ginas)'
+    if _o in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _t[1].replace(_o, ' y ' + _HC(True, 5) + ' (ya en estas p\u00e1ginas)')) + tuple(_t[2:])
+CHAPTER_ART["2chr32"] = [dict(
+    file='michelangelo-ezekias-manasses-amon.jpg',
+    title='Ezechias Spandrel', title_es='Enjuta de Ezechias',
+    artist='Michelangelo', artist_es='Miguel \u00c1ngel',
+    year='1509', location='Sistine Chapel, Vatican', location_es='Capilla Sixtina, Vaticano',
+    alt='A fresco in a triangular space under a white stone moulding. A woman in a white blouse and a green wrap sits at the right, turned to the left, with her hair in a coil; a small bare child with a white band in his curls stands in her lap facing outward, and behind them an old man with a white beard bends toward her. Above the moulding, on a grey ground, two dark orange nude figures sit bent over, and a ram\u2019s skull hangs at the top.',
+    alt_es='Un fresco en un espacio triangular bajo una moldura de piedra blanca. Una mujer con blusa blanca y un manto verde est\u00e1 sentada a la derecha, vuelta hacia la izquierda, con el cabello en un rodete; un ni\u00f1o peque\u00f1o y desnudo, con una cinta blanca entre los rizos, est\u00e1 de pie en su regazo mirando hacia afuera, y detr\u00e1s de ellos un anciano de barba blanca se inclina hacia ella. Sobre la moldura, en un fondo gris, dos figuras desnudas de color naranja oscuro est\u00e1n sentadas encorvadas, y una calavera de carnero cuelga en lo alto.',
+    note='2 Chronicles 32:33. The title is the file\u2019s on Wikimedia Commons. The Commons description places the spandrel in the fourth bay of the Sistine ceiling, over the Hezekiah, Manasseh and Amon lunette, in the series of the Ancestors of Christ; the figures in the spandrel itself are a woman, a child and an old man, and they are not named. The chapter ends with the burial of Hezekiah and the reign of Manasseh his son.',
+    note_es='2 Cr\u00f3nicas 32:33. El t\u00edtulo es el del archivo en Wikimedia Commons. La descripci\u00f3n de Commons sit\u00faa la enjuta en el cuarto tramo del techo de la Sixtina, sobre la luneta de Ezequ\u00edas, Manas\u00e9s y Am\u00f3n, en la serie de los Antepasados de Cristo; las figuras de la enjuta misma son una mujer, un ni\u00f1o y un anciano, y no se nombran. El cap\u00edtulo termina con la sepultura de Ezequ\u00edas y el reinado de Manas\u00e9s su hijo.',
+    license='Public domain', max_width=360,
+    source_url='https://commons.wikimedia.org/wiki/File:Ezechias_Spandrel.jpg')]
+CHRON_CHAPTERS["2chr32"] = dict(era='monarchy',
+    when='Sennacherib invades Judah; Hezekiah stops the springs, builds the wall, and speaks to the people; an angel cuts off the Assyrian camp; Hezekiah is sick, is given a portent, and his heart is lifted up and then humbled.',
+    clock='It gives no year of Hezekiah\u2019s reign; the parallels are 2 Kings 18:13&ndash;20:21 and Isaiah 36&ndash;39.')
+# --- 2 Chronicles 36 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-36.%shtml#v36-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 36:%d' % v if es else '2 Chronicles 36:%d' % v))
+
+_RX = [
+ (_re.compile(r'(2 Chronicles 36(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(2 Chronicles 36(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(2 Chronicles 36(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 36(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 36(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc3(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 36' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc3(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 36' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 36' in _e.get('desc', ''):
+        _e['desc'] = _fixc3(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 36' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['2chr36'] = ("No art was searched for on 2026-12-23 for this chapter; a chapter of the last kings, the burning of the house and the decree of Cyrus leaves no image from its own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr36"] = dict(era='exile',
+    when='The last four kings of Judah, the bronze fetters of Babylon, the messengers rising early, the burning of the house of God, the land keeping its sabbaths, and the decree of Cyrus.',
+    clock='It parallels 2 Kings 23:30 to 25:30 in outline and ends where Ezra 1:1-3 begins; the verse numbers are those of the Hebrew.')
+for _slug, _v, _en, _es in (
+    ('kana', 12, '<em>nikhna&lsquo; millifnei Yirmeyahu</em>, &ldquo;humbled himself before Jeremiah&rdquo;, said of Zedekiah in the negative', '<em>nikhna&lsquo; millifnei Yirmeyahu</em>, &laquo;se humill&oacute; delante de Jerem&iacute;as&raquo;, dicho de Sedequ&iacute;as en negativo'),
+    ('chamal', 15, '<em>ki chamal &lsquo;al &lsquo;ammo</em>, &ldquo;because he had compassion on his people&rdquo;', '<em>ki chamal &lsquo;al &lsquo;ammo</em>, &laquo;porque tuvo compasi&oacute;n de su pueblo&raquo;'),
+    ('tame', 14, '<em>vayetamme&rsquo;u &rsquo;et beit Yehovah</em>, &ldquo;and they defiled the house of Jehovah&rdquo;', '<em>vayetamme&rsquo;u &rsquo;et beit Yehovah</em>, &laquo;y contaminaron la casa de Jehov&aacute;&raquo;'),
+    ('oref', 13, '<em>vayyaqesh &rsquo;et &lsquo;orpo</em>, &ldquo;and he stiffened his neck&rdquo;, said of Zedekiah', '<em>vayyaqesh &rsquo;et &lsquo;orpo</em>, &laquo;y endureci&oacute; su cerviz&raquo;, dicho de Sedequ&iacute;as'),
+    ('nechoshet', 6, '<em>venechushtayim</em>, the &ldquo;bronze fetters&rdquo; put on Jehoiakim', '<em>venechushtayim</em>, los &laquo;grilletes de bronce&raquo; puestos a Joacim'),
+    ('shalach', 15, '<em>hashkem veshaloach</em>, &ldquo;rising early and sending&rdquo;', '<em>hashkem veshaloach</em>, &laquo;levant&aacute;ndose temprano y enviando&raquo;'),
+    ('ruach', 22, '<em>he&lsquo;ir Yehovah &rsquo;et ruach Koresh</em>, &ldquo;Jehovah stirred up the spirit of Cyrus&rdquo;', '<em>he&lsquo;ir Yehovah &rsquo;et ruach Koresh</em>, &laquo;Jehov&aacute; despert&oacute; el esp&iacute;ritu de Ciro&raquo;'),
+    ('alah', 23, '<em>veya&lsquo;al</em>, &ldquo;and let him go up&rdquo;, the last word of the book', '<em>veya&lsquo;al</em>, &laquo;y suba&raquo;, la &uacute;ltima palabra del libro'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
