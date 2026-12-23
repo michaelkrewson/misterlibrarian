@@ -26,8 +26,8 @@ the library stays connected whichever order we take.
 | # | Chapter | Why people look for it |
 |--:|---------|------------------------|
 | | **Everything else: ordered by how heavily the book is read, then chapter number** | |
-| 1 | 2 Chronicles 24 | **IN PROGRESS (PR #1696)**  |
-| 2 | 2 Chronicles 25 | **IN PROGRESS (PR #1697)**  |
+| 1 | 2 Chronicles 19 | **IN PROGRESS (PR #1690)**  |
+| 2 | 2 Chronicles 24 | **IN PROGRESS (PR #1696)**  |
 | 3 | 2 Chronicles 26 | **IN PROGRESS (PR #1698)**  |
 | 4 | 2 Chronicles 27 |  |
 | 5 | 2 Chronicles 28 |  |
