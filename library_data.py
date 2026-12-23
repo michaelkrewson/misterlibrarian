@@ -84010,6 +84010,42 @@ CHRON_CHAPTERS["2chr12"] = dict(era='monarchy',
 ART_SKIPPED['2chr12'] = ("No art was searched for on 2026-12-23 for this chapter; no image of Shishak\'s campaign or of the shields was looked for, and none is recorded.")
 
 
+# --- 2 Chronicles 11 ---
+
+def _fix11(s, es):
+    if es:
+        s = s.replace('(2 Crónicas 11:6, todavía no en estas páginas)', '(<a href="2-chronicles-11.es.html#v11-6">2 Crónicas 11:6</a>, ya en estas páginas)')
+        s = s.replace('; 2 Crónicas 11:10 todavía no)', '; también <a href="2-chronicles-11.es.html#v11-10">2 Crónicas 11:10</a>)')
+        s = s.replace('(2 Crónicas 11:10)', '(<a href="2-chronicles-11.es.html#v11-10">2 Crónicas 11:10</a>)')
+        s = s.replace('(2 Crónicas 11:6)', '(<a href="2-chronicles-11.es.html#v11-6">2 Crónicas 11:6</a>)')
+        s = s.replace('2 Crónicas 11:8)', '<a href="2-chronicles-11.es.html#v11-8">2 Crónicas 11:8</a>)')
+        s = s.replace('en 2 Crónicas 11:20 y da', 'en <a href="2-chronicles-11.es.html#v11-20">2 Crónicas 11:20</a> y da')
+        s = s.replace('en 13:2 (todavía no en estas páginas)', 'en <a href="2-chronicles-13.es.html#v13-2">13:2</a> (ya en estas páginas)')
+    else:
+        s = s.replace('(2 Chronicles 11:6, not yet on these pages)', '(<a href="2-chronicles-11.html#v11-6">2 Chronicles 11:6</a>, now on these pages)')
+        s = s.replace('; 2 Chronicles 11:10 is not yet)', '; so is <a href="2-chronicles-11.html#v11-10">2 Chronicles 11:10</a>)')
+        s = s.replace('(2 Chronicles 11:10)', '(<a href="2-chronicles-11.html#v11-10">2 Chronicles 11:10</a>)')
+        s = s.replace('(2 Chronicles 11:6)', '(<a href="2-chronicles-11.html#v11-6">2 Chronicles 11:6</a>)')
+        s = s.replace('2 Chronicles 11:8)', '<a href="2-chronicles-11.html#v11-8">2 Chronicles 11:8</a>)')
+        s = s.replace('at 2 Chronicles 11:20 and gives', 'at <a href="2-chronicles-11.html#v11-20">2 Chronicles 11:20</a> and gives')
+        s = s.replace('at 13:2 (not yet on these pages)', 'at <a href="2-chronicles-13.html#v13-2">13:2</a> (now on these pages)')
+    return s
+for _i, _e in enumerate(DICTIONARY):
+    if '2 Chronicles 11' in _e[4]:
+        DICTIONARY[_i] = _e[:4] + (_fix11(_e[4], False),) + _e[5:]
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 11' in _e.get('desc', ''):
+        _e['desc'] = _fix11(_e['desc'], False)
+for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+    for _k, _t in list(_d.items()):
+        if 'nicas 11' in _t[1]:
+            _d[_k] = (_t[0], _fix11(_t[1], True)) + tuple(_t[2:])
+
+ART_SKIPPED['2chr11'] = ("No art was searched for on 2026-12-23 for this chapter; a list of fortified towns and of a king's household leaves no scene from its own time to illustrate, and none is recorded.")
+CHRON_CHAPTERS["2chr11"] = dict(era='monarchy',
+    when='The first years of Rehoboam in Judah after the kingdom divides: the war Shemaiah stops, the fifteen cities built up for defense, the priests and Levites who come south, and the household of his wives and sons.',
+    clock='The chapter follows the division of the kingdom (1 Kings 12) and says that the people walked in the way of David and Solomon for three years (verse 17); Rehoboam&rsquo;s reign of seventeen years is told at 1 Kings 14:21.')
+
 # --- 2 Chronicles 16 ---
 
 import re as _re
@@ -84056,6 +84092,53 @@ _dict155_en('sakhal', old='and the seer Hanani to King Asa (2 Chronicles 16:9), 
 _dict155_es('sakhal', old='y el vidente Hananí al rey Asa (2 Crónicas 16:9), ninguno de los dos últimos todavía en estas páginas', new='y el vidente Hananí al rey Asa (<a href="2-chronicles-16.es.html#v16-9">2 Crónicas 16:9</a>, ya en estas páginas)')
 
 
+# --- 2 Chronicles 15 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-15.%shtml#v15-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 15:%d' % v if es else '2 Chronicles 15:%d' % v))
+
+_W_EN = r'(?:not yet|none yet|neither yet)'
+_W_ES = r'(?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a|ninguna todav(?:í|&iacute;|&#237;)a)'
+_CH_EN = r'(2 Chronicles 15(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_CH_ES = r'(2 Cr(?:ó|&oacute;)nicas 15(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_RX = [
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_EN + r' \(' + _W_EN + r' on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages([;.])'), False, '%s, now on these pages\\3'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r'\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r' \(' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas([;.])'), True, '%s, ya en estas p&aacute;ginas\\3'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r'\)'), True, '%s, ya en estas p&aacute;ginas)'),
+]
+def _fixc15(s):
+    for rx, es, fmt in _RX:
+        def _sub(m, es=es, fmt=fmt):
+            out = fmt.replace('\\3', '') % _HC(es, int(m.group(2) or 1), m.group(1))
+            if '\\3' in fmt: out += m.group(3)
+            return out
+        s = rx.sub(_sub, s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 15' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc15(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 15' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc15(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 15' in _e.get('desc', ''):
+        _e['desc'] = _fixc15(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 15' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc15(_t[1])) + tuple(_t[2:])
+ART_SKIPPED['2chr15'] = ("No art was searched for on 2026-12-23 for this chapter; no search was done, and none is recorded.")
+CHRON_CHAPTERS["2chr15"] = dict(era='monarchy',
+    when='Azariah son of Oded meets Asa; Asa removes the detestable things, renews the altar and gathers Judah at Jerusalem in the third month of his fifteenth year to enter a covenant, and removes Maacah as queen mother.',
+    clock='It names Asa&rsquo;s fifteenth year and, for the last war, his thirty-fifth; the parallel is 1 Kings 15:9&ndash;15.')
+ENCYCLOPEDIA.append({'slug': 'azariah-son-of-oded', 'name': 'Azariah son of Oded', 'kind': 'person', 'aliases': ['Azariah son of Oded'], 'refs': [('2 Chronicles', 15, 1), ('2 Chronicles', 15, 8)], 'videos': [],
+    'desc': 'The prophet on whom &ldquo;the spirit of God was upon him&rdquo; (<a href="2-chronicles-15.html#v15-1">2 Chronicles 15:1</a>, now on these pages), and who goes out to meet <a href="encyclopedia.html#asa">Asa</a> with the sentence that Jehovah is with Judah while Judah is with him (<a href="2-chronicles-15.html#v15-2">verse 2</a>). He is named as Azariah son of Oded in verse 1 alone; in <a href="2-chronicles-15.html#v15-8">verse 8</a> the Hebrew gives his prophecy to &ldquo;Oded the prophet&rdquo; and leaves his own name out.'})
+ENCYCLOPEDIA_ES['azariah-son-of-oded'] = ('Azarías hijo de Oded', 'El profeta sobre quien &laquo;el espíritu de Dios estuvo sobre él&raquo; (<a href="2-chronicles-15.es.html#v15-1">2 Crónicas 15:1</a>, ya en estas p&aacute;ginas), y que sale al encuentro de <a href="enciclopedia.html#asa">Asa</a> con la frase de que Jehová está con Judá mientras Judá esté con él (<a href="2-chronicles-15.es.html#v15-2">versículo 2</a>). Se le nombra como Azarías hijo de Oded solo en el versículo 1; en el <a href="2-chronicles-15.es.html#v15-8">versículo 8</a> el hebreo da su profecía a &laquo;Oded el profeta&raquo; y deja fuera su propio nombre.')
 # --- 2 Chronicles 18 ---
 
 import re as _re
