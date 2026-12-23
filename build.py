@@ -72,8 +72,8 @@ AGORAI_JS_VER = _asset_ver("agorai-verses.js")
 SHARE_JS_VER = _asset_ver("share.js")
 APP_JS_VER = _asset_ver("app-install.js")   # offline reading + the get-the-app bar (2026-10-22)
 READBAR_JS_VER = _asset_ver("reading-bar.js")   # the reading-progress line (2026-11-24)
-REFPANEL_JS_VER = _asset_ver("ref-panel.js") + "2"   # encyclopedia/dictionary side panel from Micwyn (pilot 2026-12-06); "2" = fresh cache key, the edge held the old script under the bare hash
-# English chapter pages open Encyclopedia and Dictionary links in the side panel (ref-panel.js) instead of going to the entry page.
+REFPANEL_JS_VER = _asset_ver("ref-panel.js") + "3"   # Encyclopedia/Dictionary links open the Micwyn entry in a new tab (2026-12-23); "3" = fresh cache key (the edge once held an old script under the bare hash)
+# English chapter pages open Encyclopedia and Dictionary links in a new tab on Micwyn (ref-panel.js; was a side panel until 2026-12-23).
 # Michael's call 2026-12-06: the full entry is written once on Micwyn; the page shows it beside the verses. Pilot on Joshua 24, rolled out to all chapters the same day.
 
 

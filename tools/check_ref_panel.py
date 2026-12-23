@@ -4,7 +4,7 @@
 Twice in one day a stale-branch merge silently put the OLD ref-panel.js back on main
 (Nahum 9f68f7beda, Proverbs 14 12dff013f0); the site then served a panel with no tracking and
 no Discuss button, and nothing complained. This check pins what must survive:
-  1. ref-panel.js still carries the GoatCounter events, the short card and its button to Micwyn;
+  1. ref-panel.js still carries the GoatCounter events and the open-in-new-tab code (the side panel is gone since 12-23);
   2. build.py still tags English chapter pages with the script;
   3. every built English chapter page references ref-panel.js (the page is the thing visitors get).
 Run by build.py and by .github/workflows/ref-panel-guard.yml on every push and pull request.
@@ -13,7 +13,7 @@ Exit 1 on any failure; prints what is missing.
 import glob, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MARKERS = ["refpanel/", "function shortCard", "Read the full entry, ask or comment", "shown-micwyn", "to-micwyn", "short-entry", "shown-own-first"]
+MARKERS = ["refpanel/", "window.open", "to-micwyn", "to-own", "/api/ref-entry"]
 
 
 def problems():
