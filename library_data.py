@@ -82633,3 +82633,11 @@ ART_SKIPPED['1chr10'] = ("No art was searched for on 2026-12-23 for this chapter
 CHRON_CHAPTERS["1chr10"] = dict(era='monarchy',
     when='The death of Saul and his sons on Mount Gilboa, the Philistines&rsquo; stripping of the bodies, the burial of the bones by the men of Jabesh-gilead, and the verdict on Saul.',
     clock='The chapter tells the end of Saul&rsquo;s reign as 1 Samuel 31 does, and nothing in it dates the telling; the verdict in verses 13&ndash;14 is the writer&rsquo;s own.')
+
+
+# --- 1 Chronicles 12 ---
+
+ART_SKIPPED['1chr12'] = ("No art was searched for on 2026-12-23 for this chapter; a muster roll of tribes and names has no single scene to illustrate, and none is recorded.")
+CHRON_CHAPTERS["1chr12"] = dict(era='monarchy',
+    when='The men from Benjamin, Gad and Manasseh who came over to David at Ziklag and the stronghold before he was king, and the tribal numbers of those who came to Hebron to make him king.',
+    clock='The first half looks back to David&rsquo;s time at Ziklag under Saul, and the second half stands at Hebron when the tribes make him king; nothing in the chapter dates the writing.')
