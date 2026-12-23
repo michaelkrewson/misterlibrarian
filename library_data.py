@@ -53483,10 +53483,10 @@ def _ency16_es(slug, old=None, new=None, add=None):
 
 
 DICTIONARY.append(("yehi-hamelekh", "yehi hamelekh", "יְחִי הַמֶּלֶךְ", "yehi hamelekh",
-    'LONG LIVE THE KING &mdash; literally &lsquo;let the king live&rsquo;, the shout that greets a king. <span data-heb="יחי המלך">&lsquo;Long live the king&rsquo; stands in seven verses</span>: <a href="1-samuel-10.html#v10-24">1 Samuel 10:24</a>, where the people shout it when Samuel presents Saul as the one &lsquo;whom Jehovah has chosen&rsquo;; <a href="2-samuel-16.html#v16-16">2 Samuel 16:16</a> (now on these pages), where Hushai says it twice to Absalom; <a href="1-kings-1.html#v25">1 Kings 1:25</a>, <a href="1-kings-1.html#v34">34</a> and <a href="1-kings-1.html#v39">39</a>, said for Adonijah and for Solomon (already on these pages); and 2 Kings 11:12 and 2 Chronicles 23:11, for Joash (not yet on these pages). The Hebrew has &lsquo;the king&rsquo; and does not name him, which leaves open whose king Hushai means. The shelf has &lsquo;God save the king&rsquo; in Geneva and &lsquo;God save thee, O king&rsquo; in Douay, both of which add words the Hebrew does not have.',
+    'LONG LIVE THE KING &mdash; literally &lsquo;let the king live&rsquo;, the shout that greets a king. <span data-heb="יחי המלך">&lsquo;Long live the king&rsquo; stands in seven verses</span>: <a href="1-samuel-10.html#v10-24">1 Samuel 10:24</a>, where the people shout it when Samuel presents Saul as the one &lsquo;whom Jehovah has chosen&rsquo;; <a href="2-samuel-16.html#v16-16">2 Samuel 16:16</a> (now on these pages), where Hushai says it twice to Absalom; <a href="1-kings-1.html#v25">1 Kings 1:25</a>, <a href="1-kings-1.html#v34">34</a> and <a href="1-kings-1.html#v39">39</a>, said for Adonijah and for Solomon (already on these pages); and 2 Kings 11:12 and <a href=\"2-chronicles-23.html#v23-11\">2 Chronicles 23:11</a>, for Joash (now on these pages). The Hebrew has &lsquo;the king&rsquo; and does not name him, which leaves open whose king Hushai means. The shelf has &lsquo;God save the king&rsquo; in Geneva and &lsquo;God save thee, O king&rsquo; in Douay, both of which add words the Hebrew does not have.',
     ("2 Samuel", 16, 16)))
 DICTIONARY_ES["yehi-hamelekh"] = ("yehí hamélekh",
-    'VIVA EL REY &mdash; literalmente «que viva el rey», el grito que saluda a un rey. <span data-heb="יחי המלך">«Viva el rey» está en siete versículos</span>: <a href="1-samuel-10.es.html#v10-24">1 Samuel 10:24</a>, donde el pueblo lo grita cuando Samuel presenta a Saúl como aquel «a quien Jehová ha escogido»; <a href="2-samuel-16.es.html#v16-16">2 Samuel 16:16</a> (ya en estas páginas), donde Husai lo dice dos veces a Absalón; <a href="1-kings-1.es.html#v25">1 Reyes 1:25</a>, <a href="1-kings-1.es.html#v34">34</a> y <a href="1-kings-1.es.html#v39">39</a>, dicho por Adonías y por Salomón (ya en estas páginas); y 2 Reyes 11:12 y 2 Crónicas 23:11, por Joás (todavía no en estas páginas). El hebreo tiene «el rey» y no lo nombra, lo que deja abierto de qué rey habla Husai. El estante tiene «Viva el rey» en la RV 1909, la NVI y la TNM 1987.')
+    'VIVA EL REY &mdash; literalmente «que viva el rey», el grito que saluda a un rey. <span data-heb="יחי המלך">«Viva el rey» está en siete versículos</span>: <a href="1-samuel-10.es.html#v10-24">1 Samuel 10:24</a>, donde el pueblo lo grita cuando Samuel presenta a Saúl como aquel «a quien Jehová ha escogido»; <a href="2-samuel-16.es.html#v16-16">2 Samuel 16:16</a> (ya en estas páginas), donde Husai lo dice dos veces a Absalón; <a href="1-kings-1.es.html#v25">1 Reyes 1:25</a>, <a href="1-kings-1.es.html#v34">34</a> y <a href="1-kings-1.es.html#v39">39</a>, dicho por Adonías y por Salomón (ya en estas páginas); y 2 Reyes 11:12 y <a href=\"2-chronicles-23.es.html#v23-11\">2 Crónicas 23:11</a>, por Joás (ya en estas páginas). El hebreo tiene «el rey» y no lo nombra, lo que deja abierto de qué rey habla Husai. El estante tiene «Viva el rey» en la RV 1909, la NVI y la TNM 1987.')
 
 _dict16_en("naar", None, None, add=' ⭐ <a href="2-samuel-16.html#v16-1">2 Samuel 16:1</a> (now on these pages) calls Ziba &lsquo;the young man of Mephibosheth&rsquo;, the same rank as in 9:9; the NIV has &lsquo;steward&rsquo;, the TLB &lsquo;manager of Mephibosheth&rsquo;s household&rsquo;.')
 _dict16_es("naar", None, None, add=' ⭐ <a href="2-samuel-16.es.html#v16-1">2 Samuel 16:1</a> (ya en estas páginas) llama a Siba «el joven de Mefiboset», el mismo rango que en 9:9; la RV 1909 tiene «criado» y la TNM 1987 «servidor».')
@@ -78010,8 +78010,8 @@ def _encold4(_slug, _oen, _nen, _oes, _nes):
     _n, _d = ENCYCLOPEDIA_ES[_slug]
     ENCYCLOPEDIA_ES[_slug] = (_n, _one155(_d, _oes, _nes))
 _encold4('athaliah', '2 Kings 11:1 (not yet on these pages) has her', _K11(False, 1, '2 Kings 11:1') + ' (now on these pages) has her', '2 Reyes 11:1 (todavía no en estas páginas) la hace', _K11(True, 1, '2 Reyes 11:1') + ' (ya en estas páginas) la hace')
-_dict155_en('yehi-hamelekh', 'and 2 Kings 11:12 and 2 Chronicles 23:11, for Joash (not yet on these pages).', 'and ' + _K11(False, 12, '2 Kings 11:12') + ' (now on these pages) and 2 Chronicles 23:11 (not yet on these pages), for Joash.')
-_dict155_es('yehi-hamelekh', 'y 2 Reyes 11:12 y 2 Crónicas 23:11, por Joás (todavía no en estas páginas).', 'y ' + _K11(True, 12, '2 Reyes 11:12') + ' (ya en estas páginas) y 2 Crónicas 23:11 (todavía no en estas páginas), por Joás.')
+_dict155_en('yehi-hamelekh', 'and 2 Kings 11:12 and <a href=\"2-chronicles-23.html#v23-11\">2 Chronicles 23:11</a>, for Joash (now on these pages).', 'and ' + _K11(False, 12, '2 Kings 11:12') + ' (now on these pages) and <a href=\"2-chronicles-23.html#v23-11\">2 Chronicles 23:11</a> (now on these pages), for Joash.')
+_dict155_es('yehi-hamelekh', 'y 2 Reyes 11:12 y <a href=\"2-chronicles-23.es.html#v23-11\">2 Crónicas 23:11</a>, por Joás (ya en estas páginas).', 'y ' + _K11(True, 12, '2 Reyes 11:12') + ' (ya en estas páginas) y <a href=\"2-chronicles-23.es.html#v23-11\">2 Crónicas 23:11</a> (ya en estas páginas), por Joás.')
 
 for _slug, _v, _en, _es in (
     ('ratsim', 4, 'Jehoiada sends for the captains &lsquo;with the Carites and the runners&rsquo;, and the runners stand around the king with their weapons in their hands (verse 11)', 'Joiada manda llamar a los capitanes &laquo;junto con los carios y los corredores&raquo;, y los corredores se detienen alrededor del rey con las armas en la mano (vers&iacute;culo 11)'),
@@ -84331,3 +84331,96 @@ ENCYCLOPEDIA_ES['jehoiada'] = ('Joiada el sacerdote', 'El sacerdote que instruy�
 ENCYCLOPEDIA.append({'slug': 'zechariah-son-of-jehoiada', 'name': 'Zechariah son of Jehoiada', 'kind': 'person', 'aliases': ['Zechariah son of Jehoiada'], 'refs': [('2 Chronicles', 24, 20), ('2 Chronicles', 24, 21)], 'videos': [],
     'desc': 'The priest on whom &ldquo;the spirit of God clothed&rdquo; and who speaks to the people from above them: whoever transgresses the commandments will not prosper, and whoever abandons Jehovah is abandoned by him (<a href="2-chronicles-24.html#v24-20">2 Chronicles 24:20</a>, now on these pages). The people stone him in the court of the house of Jehovah at the king&rsquo;s command, and as he dies he asks Jehovah to see and require it (<a href="2-chronicles-24.html#v24-21">verses 21&ndash;22</a>). He is not the prophet <a href="encyclopedia.html#zechariah">Zechariah son of Berechiah</a>; <a href="luke-11.html#v11-51">Luke 11:51</a> and <a href="matthew-23.html#v23-35">Matthew 23:35</a> name a Zechariah killed between the altar and the house, and readers differ on whether it is this one.'})
 ENCYCLOPEDIA_ES['zechariah-son-of-jehoiada'] = ('Zacarías hijo de Joiada', 'El sacerdote sobre quien «el espíritu de Dios revistió» y que habla al pueblo desde arriba de él: quien traspasa los mandamientos no prospera, y quien abandona a Jehová es abandonado por él (<a href="2-chronicles-24.es.html#v24-20">2 Crónicas 24:20</a>, ya en estas p&aacute;ginas). El pueblo lo apedrea en el atrio de la casa de Jehová por mandato del rey, y al morir pide a Jehová que lo vea y lo reclame (<a href="2-chronicles-24.es.html#v24-21">versículos 21&ndash;22</a>). No es el profeta <a href="enciclopedia.html#zechariah">Zacarías hijo de Berequías</a>; <a href="luke-11.es.html#v11-51">Lucas 11:51</a> y <a href="matthew-23.es.html#v23-35">Mateo 23:35</a> nombran a un Zacarías muerto entre el altar y la casa, y los lectores difieren en si es este.')
+# --- 2 Chronicles 23 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-23.%shtml#v23-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 23:%d' % v if es else '2 Chronicles 23:%d' % v))
+
+_RX = [
+ (_re.compile(r'(2 Chronicles 23(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(2 Chronicles 23(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(2 Chronicles 23(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 23(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 23(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc3(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 23' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc3(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 23' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 23' in _e.get('desc', ''):
+        _e['desc'] = _fixc3(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 23' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['2chr23'] = ("No art was searched for on 2026-12-23 for this chapter; a chapter of a covenant, a coronation and a queen led out at the Horse Gate leaves no image from its own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr23"] = dict(era='monarchy',
+    when='The day of Jehoiada: five named captains, the divisions posted in thirds, Joash crowned in the house of God, Athaliah put to death at the Horse Gate, and the house of Baal torn down.',
+    clock='It follows Athaliah\u2019s destruction of the seed in chapter 22 and runs beside 2 Kings 11:4\u201320; the verse numbers are those of the Hebrew.')
+for _slug, _v, _en, _es in (
+    ('karat', 3, '<em>vayyikhrot</em>, the assembly cuts a covenant with the king', '<em>vayyikhrot</em>, la asamblea corta un pacto con el rey'),
+    ('machloqet', 8, '<em>hammachloqot</em>, the divisions Jehoiada did not dismiss', '<em>hammachloqot</em>, las divisiones que Joiada no despidi&oacute;'),
+    ('magen', 9, '<em>hammaginnot</em>, the bucklers of King David', '<em>hammaginnot</em>, los escudos del rey David'),
+    ('chayil', 14, '<em>pequde hachayil</em>, the officers over the force', '<em>pequde hachayil</em>, los oficiales al frente de la tropa'),
+    ('mizbeach', 17, '<em>mizbechotav</em>, the altars of Baal broken in pieces', '<em>mizbechotav</em>, los altares de Baal hechos pedazos'),
+    ('torah', 18, '<em>betorat Mosheh</em>, &ldquo;in the law of Moses&rdquo;', '<em>betorat Mosheh</em>, &laquo;en la ley de Mois&eacute;s&raquo;'),
+    ('shaqat', 21, '<em>shaqetah</em>, the city was quiet', '<em>shaqetah</em>, la ciudad qued&oacute; en paz'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 2 Chronicles 21 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-21.%shtml#v21-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 21:%d' % v if es else '2 Chronicles 21:%d' % v))
+
+_W_EN = r'(?:not yet|none yet|neither yet)'
+_W_ES = r'(?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a|ninguna todav(?:í|&iacute;|&#237;)a)'
+_CH_EN = r'(2 Chronicles 21(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_CH_ES = r'(2 Cr(?:ó|&oacute;)nicas 21(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_RX = [
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_EN + r' \(' + _W_EN + r' on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages([;.])'), False, '%s, now on these pages\\3'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r'\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r' \(' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas([;.])'), True, '%s, ya en estas p&aacute;ginas\\3'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r'\)'), True, '%s, ya en estas p&aacute;ginas)'),
+]
+def _fixc21(s):
+    for rx, es, fmt in _RX:
+        def _sub(m, es=es, fmt=fmt):
+            out = fmt.replace('\\3', '') % _HC(es, int(m.group(2) or 1), m.group(1))
+            if '\\3' in fmt: out += m.group(3)
+            return out
+        s = rx.sub(_sub, s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 21' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc21(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 21' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc21(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 21' in _e.get('desc', ''):
+        _e['desc'] = _fixc21(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 21' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc21(_t[1])) + tuple(_t[2:])
+_cl = CHRON_CHAPTERS["2kgs2"]['clock']
+CHRON_CHAPTERS["2kgs2"]['clock'] = _cl.replace("2 Chronicles 21:12 (not yet on these pages)", '<a href="2-chronicles-21.html#v21-12">2 Chronicles 21:12</a> (now on these pages)')
+ART_SKIPPED['2chr21'] = ("No art was searched for on 2026-12-23 for this chapter; no search was done, and none is recorded.")
+CHRON_CHAPTERS["2chr21"] = dict(era='monarchy',
+    when='Jehoram kills his brothers, marries into the house of Ahab, loses Edom and Libnah, receives a letter from Elijah, is stripped of his sons and wives by the Philistines and Arabs, and dies of an incurable disease of the bowels.',
+    clock='It gives his age at accession, thirty-two, and eight years of reign; the parallels are 1 Kings 22:50 and 2 Kings 8:17&ndash;24.')
