@@ -1691,7 +1691,7 @@ DICTIONARY = [
      "empires.", ("Obadiah", 1, 21)),
     ("gadol", "gadol / gedolah", "גָּדוֹל", "gadol",
      "GREAT, big — an ordinary adjective that becomes the structural drumbeat of Jonah. ⚠ It tolls through all four chapters attached to almost everything: the GREAT city Nineveh (1:2; 3:2-3; 4:11), the GREAT wind and GREAT storm God hurls (1:4), the sailors' GREAT fear (1:10, 1:16), the GREAT fish (1:17), Nineveh's repentance from GREAT to small (3:5), and Jonah's GREAT displeasure and GREAT joy over the plant (4:1, 4:6). This translation keeps 'great' on all of it rather than varying the English, because the repetition — everything in the book is oversized — is part of what marks Jonah as a pointed, almost comic tale rather than a plain chronicle."
-     " ⭐ Its causative is <a href=\"joshua-3.html#v3-7\">Joshua 3:7</a>&rsquo;s promise (already on these pages), <em>this day I will begin to make you great</em>, and <a href=\"joshua-4.html#v4-14\">Joshua 4:14</a> (now on these pages) pays it in the same verb: <em>on that day Jehovah made Joshua great in the eyes of all Israel</em>. <span data-heb-read=\"גדל יהוה\">Read with a human object, <em>giddal Yehovah</em>, Jehovah &lsquo;made great&rsquo; a man, stands in two verses of the Hebrew Bible</span> &mdash; that one, and Solomon at 1 Chronicles 29:25 (not yet on these pages), in the same phrase.", ("Jonah", 1, 2)),
+     " ⭐ Its causative is <a href=\"joshua-3.html#v3-7\">Joshua 3:7</a>&rsquo;s promise (already on these pages), <em>this day I will begin to make you great</em>, and <a href=\"joshua-4.html#v4-14\">Joshua 4:14</a> (now on these pages) pays it in the same verb: <em>on that day Jehovah made Joshua great in the eyes of all Israel</em>. <span data-heb-read=\"גדל יהוה\">Read with a human object, <em>giddal Yehovah</em>, Jehovah &lsquo;made great&rsquo; a man, stands in two verses of the Hebrew Bible</span> &mdash; that one, and Solomon at <a href=\"1-chronicles-29.html#v29-25\">1 Chronicles 29:25</a> (now on these pages), in the same phrase.", ("Jonah", 1, 2)),
     ("yarad", "yarad", "יָרַד", "yarad",
      "TO GO DOWN, descend — the verb that tracks Jonah's flight like a plumb line. ⚠ He goes DOWN to Joppa, DOWN into the ship (1:3), DOWN into the innermost hold (1:5), and — the same root in the noun — DOWN to 'the roots of the mountains' inside the fish (2:6); a related form has him fall into a dead sleep. The descent is geographic, moral and almost physical: to flee God is, in this book, to go steadily downward, until the fish vomits him back UP onto dry land and the direction of the story reverses. The opposite motion, 'arise' (qum), is what God (1:2) and the captain (1:6) both command and Jonah keeps resisting.", ("Jonah", 1, 3)),
     ("hetil", "hetil", "הֵטִיל", "hetil",
@@ -22221,7 +22221,7 @@ DICTIONARY_ES = {
 
     "gadol": ("gadol / grande",
      "GRANDE —un adjetivo corriente que se convierte en el redoble estructural de Jonás. ⚠ Suena por los cuatro capítulos pegado a casi todo: la GRAN ciudad de Nínive (1:2; 3:2-3; 4:11), el GRAN viento y la GRAN tempestad que Dios arroja (1:4), el GRAN temor de los marineros (1:10, 1:16), el GRAN pez (1:17), el arrepentimiento de Nínive de grande a pequeño (3:5), y el GRAN disgusto y la GRAN alegría de Jonás por la planta (4:1, 4:6). Esta traducción conserva «grande» en todos ellos en lugar de variar el español, porque la repetición —todo en el libro está sobredimensionado— es parte de lo que marca a Jonás como un relato agudo, casi cómico, y no como una crónica llana. ⭐ Su causativo, <em>gadeljá</em>, «hacerte grande», es la promesa de <a href=\"joshua-3.es.html#v3-7\">Josué 3:7</a> (ya en estas páginas): <em>este día comenzaré a hacerte grande a los ojos de todo Israel</em>, la frase de Deuteronomio 2:25 con Josué por objeto."
-     " ⭐ <a href=\"joshua-4.es.html#v4-14\">Josué 4:14</a> (ya en estas páginas) la paga con el mismo verbo: <em>aquel día Jehová hizo grande a Josué a los ojos de todo Israel</em>. <span data-heb-read=\"גדל יהוה\">Leído con objeto humano, <em>gidal Yehová</em>, Jehová «hizo grande» a un hombre, está en dos versículos de la Biblia hebrea</span>: ese, y Salomón en 1 Crónicas 29:25 (todavía no en estas páginas), con la misma frase."),
+     " ⭐ <a href=\"joshua-4.es.html#v4-14\">Josué 4:14</a> (ya en estas páginas) la paga con el mismo verbo: <em>aquel día Jehová hizo grande a Josué a los ojos de todo Israel</em>. <span data-heb-read=\"גדל יהוה\">Leído con objeto humano, <em>gidal Yehová</em>, Jehová «hizo grande» a un hombre, está en dos versículos de la Biblia hebrea</span>: ese, y Salomón en <a href=\"1-chronicles-29.es.html#v29-25\">1 Crónicas 29:25</a> (ya en estas páginas), con la misma frase."),
 
     "paradosis": ("paradosis / tradición",
         "TRADICIÓN &mdash; literalmente «lo que se entrega» (de paradidōmi, «entregar, transmitir»), una "
@@ -50484,7 +50484,7 @@ ENCYCLOPEDIA.extend([
          desc='The forest in Judah to which David goes when the prophet Gad tells him to leave the stronghold (<a href="1-samuel-22.html#v22-5">1 Samuel 22:5</a>, now on these pages). <span data-heb="יער חרת">The name stands in one verse of the Hebrew Bible, that one.</span> ⚠ The Greek has &ldquo;the city of Sarik&rdquo;, reading <em>ya&rsquo;ar</em>, forest, as <em>ir</em>, city, the same three letters with the first two swapped. The site is not known; a likeness of the name to the village of Kharas, north-west of Hebron, has been suggested, so there is no map point. The KJV spells it Hareth.'),
 ])
 ENCYCLOPEDIA_ES["gad-prophet"] = ("Gad el profeta",
-    'Un profeta que aparece en la vida de David sin nombre de padre ni de ciudad. Sus primeras palabras son una orden a un hombre perseguido: «No te quedes en la fortaleza. Ve, y entra en la tierra de Judá» (<a href="1-samuel-22.es.html#v22-5">1 Samuel 22:5</a>, ya en estas páginas). <span data-heb="גד הנביא">«Gad el profeta» está en dos versículos de la Biblia hebrea</span>; el otro está cerca del final de 2 Samuel, donde la palabra de Jehová viene «a Gad el profeta, vidente de David» después del censo, ofreciendo a David tres castigos para que escoja, y Gad le dice que edifique un altar en la era de Arauna (2 Samuel 24:11&ndash;19, todavía no en estas páginas). Crónicas nombra un registro del reinado de David, «las palabras de Gad el vidente», junto a las de Samuel y Natán (1 Crónicas 29:29), y le hace ordenar la música de los levitas con Natán (2 Crónicas 29:25; ninguno todavía en estas páginas). No es el hijo de Jacob, <a href="enciclopedia.html#gad">Gad</a>.')
+    'Un profeta que aparece en la vida de David sin nombre de padre ni de ciudad. Sus primeras palabras son una orden a un hombre perseguido: «No te quedes en la fortaleza. Ve, y entra en la tierra de Judá» (<a href="1-samuel-22.es.html#v22-5">1 Samuel 22:5</a>, ya en estas páginas). <span data-heb="גד הנביא">«Gad el profeta» está en dos versículos de la Biblia hebrea</span>; el otro está cerca del final de 2 Samuel, donde la palabra de Jehová viene «a Gad el profeta, vidente de David» después del censo, ofreciendo a David tres castigos para que escoja, y Gad le dice que edifique un altar en la era de Arauna (2 Samuel 24:11&ndash;19, todavía no en estas páginas). Crónicas nombra un registro del reinado de David, «las palabras de Gad el vidente», junto a las de Samuel y Natán (<a href=\"1-chronicles-29.es.html#v29-29\">1 Crónicas 29:29</a>, ya en estas páginas), y le hace ordenar la música de los levitas con Natán (2 Crónicas 29:25, todavía no en estas páginas). No es el hijo de Jacob, <a href="enciclopedia.html#gad">Gad</a>.')
 ENCYCLOPEDIA_ES["mizpeh-moab"] = ("Mizpa de Moab",
     '«La atalaya de Moab», adonde va David a pedir al rey de Moab que acoja a su padre y a su madre «hasta que yo sepa lo que Dios hará por mí» (<a href="1-samuel-22.es.html#v22-3">1 Samuel 22:3</a>, ya en estas páginas). <span data-heb="מצפה מואב">El nombre está en un solo versículo de la Biblia hebrea, ese.</span> ⚠ El lugar no se ha identificado, y no hay punto en el mapa; <em>mitspé</em>, atalaya, da nombre a varios lugares, entre ellos <a href="enciclopedia.html#mizpah-benjamin">Mizpa de Benjamín</a>, donde Saúl fue elegido rey. El griego lo escribe Masefat.')
 ENCYCLOPEDIA_ES["hereth"] = ("Héret (el bosque de)",
@@ -72635,8 +72635,8 @@ _dict155_en('hagig', old='Psalm 39:4 (not yet on these pages)', new=_P39(False, 
 _dict155_es('hagig', old='Salmo 39:4 (todavía no en estas páginas)', new=_P39(True, 3) + ' (el 39:4 de la Biblia hebrea; ya en estas páginas)')
 _dict155_en('balag', old='Job 9:27 and Psalm 39 (neither yet on these pages), where', new='Job 9:27 (not yet on these pages) and ' + _P39(False, 13) + ' (now on these pages), where')
 _dict155_es('balag', old='Job 9:27 y el Salmo 39 (ninguno todav&iacute;a en estas p&aacute;ginas), donde', new='Job 9:27 (todav&iacute;a no en estas p&aacute;ginas) y ' + _P39(True, 13) + ' (ya en estas p&aacute;ginas), donde')
-_dict155_en('ger', add=' &#11088; ' + _P39(False, 12) + ' (now on these pages): <span data-heb="כי גר אנכי עמך">&lsquo;for I am a resident alien with you&rsquo; stands in one verse of the Hebrew Bible</span>, said to Jehovah himself, with the settler &lsquo;like all my fathers&rsquo;, as in 1 Chronicles 29:15 (not yet on these pages).')
-_dict155_es('ger', add=' &#11088; ' + _P39(True, 12) + ' (ya en estas p&aacute;ginas): <span data-heb="כי גר אנכי עמך">&laquo;porque soy un extranjero residente contigo&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, dicho al mismo Jehov&aacute;, con el poblador &laquo;como todos mis padres&raquo;, como en 1 Cr&oacute;nicas 29:15 (todav&iacute;a no en estas p&aacute;ginas).')
+_dict155_en('ger', add=' &#11088; ' + _P39(False, 12) + ' (now on these pages): <span data-heb="כי גר אנכי עמך">&lsquo;for I am a resident alien with you&rsquo; stands in one verse of the Hebrew Bible</span>, said to Jehovah himself, with the settler &lsquo;like all my fathers&rsquo;, as in <a href=\"1-chronicles-29.html#v29-15\">1 Chronicles 29:15</a> (now on these pages).')
+_dict155_es('ger', add=' &#11088; ' + _P39(True, 12) + ' (ya en estas p&aacute;ginas): <span data-heb="כי גר אנכי עמך">&laquo;porque soy un extranjero residente contigo&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, dicho al mismo Jehov&aacute;, con el poblador &laquo;como todos mis padres&raquo;, como en <a href=\"1-chronicles-29.es.html#v29-15\">1 Cr&oacute;nicas 29:15</a> (ya en estas páginas).')
 _dict155_en('hevel', add=' &#11088; ' + _P39(False, 5) + ' and ' + _P39(False, 11) + ' (now on these pages): <span data-heb="אך הבל כל אדם סלה">&lsquo;surely every man is a breath. Selah&rsquo; stands in one verse of the Hebrew Bible</span>, the refrain of the psalm; these pages print &lsquo;breath&rsquo; for the word in the Psalms.')
 _dict155_es('hevel', add=' &#11088; ' + _P39(True, 5) + ' y ' + _P39(True, 11) + ' (ya en estas p&aacute;ginas): <span data-heb="אך הבל כל אדם סלה">&laquo;de cierto todo hombre es un soplo. Selah&raquo; est&aacute; en un solo vers&iacute;culo de la Biblia hebrea</span>, el estribillo del salmo; estas p&aacute;ginas ponen &laquo;soplo&raquo; para la palabra en los Salmos.')
 
@@ -79688,9 +79688,9 @@ def _E8(es, v=1, t=None):
     return '<a href="ezra-8.%shtml#v8-%d">%s</a>' % ('es.' if es else '', v, t or '%s 8:%d' % ('Esdras' if es else 'Ezra', v))
 
 _flip6('dict_en', 'darkemon', r'stands in 1 Chronicles 29:7 and Ezra 8:27 \(not yet on these pages\)',
-       'stands in 1 Chronicles 29:7 (not yet on these pages) and ' + _E8(False, 27) + ' (now on these pages)')
+       'stands in <a href=\"1-chronicles-29.html#v29-7\">1 Chronicles 29:7</a> (now on these pages) and ' + _E8(False, 27) + ' (now on these pages)')
 _flip6('dict_es', 'darkemon', r'est&aacute; en 1 Cr&oacute;nicas 29:7 y Esdras 8:27 \(todav&iacute;a no en estas p&aacute;ginas\)',
-       'est&aacute; en 1 Cr&oacute;nicas 29:7 (todav&iacute;a no en estas p&aacute;ginas) y ' + _E8(True, 27) + ' (ya en estas p&aacute;ginas)')
+       'est&aacute; en <a href=\"1-chronicles-29.es.html#v29-7\">1 Cr&oacute;nicas 29:7</a> (ya en estas p&aacute;ginas) y ' + _E8(True, 27) + ' (ya en estas p&aacute;ginas)')
 _flip6('ency_en', 'nethinim', r'in Ezra 8:20 \(not yet on these pages\)', 'in ' + _E8(False, 20) + ' (now on these pages)')
 _flip6('ency_es', 'nethinim', r'seg&uacute;n Esdras 8:20 \(todav&iacute;a no en estas p&aacute;ginas\)', 'seg&uacute;n ' + _E8(True, 20) + ' (ya en estas p&aacute;ginas)')
 
@@ -83380,3 +83380,51 @@ CHRON_CHAPTERS["1chr22"] = dict(era='monarchy',
     when='David\'s preparation for the house of Jehovah: the place, the workmen and materials, the word that he may not build, and his charge to Solomon and the princes.',
     clock='The chapter carries no year of its own; it falls in the last part of David\'s reign ("before his death", verse 5) and dates in years BC come from sources outside the Bible that are not checked here.')
 ART_SKIPPED['1chr22'] = ("No art was searched for on 2026-12-23 for this chapter; no image of the threshing floor or of David's stores for the house was looked for, and none is recorded.")
+
+
+# --- 1 Chronicles 29 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-29.%shtml#v29-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 29:%d' % v if es else '1 Chronicles 29:%d' % v))
+
+_RX = [
+ (_re.compile(r'(1 Chronicles 29(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(1 Chronicles 29(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(1 Chronicles 29(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 29(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 29(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc29(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 29' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc29(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 29' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc29(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 29' in _e.get('desc', ''):
+        _e['desc'] = _fixc29(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 29' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc29(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['1chr29'] = ("No art was searched for on 2026-12-23 for this chapter; no surviving image of David's last assembly or the gifts for the house is usable here, and none is recorded.")
+CHRON_CHAPTERS["1chr29"] = dict(era='monarchy',
+    when='David\u2019s last assembly, the gifts for the house, his prayer, the second crowning of Solomon, and the end of his reign.',
+    clock='It closes 1 Chronicles with the forty years of David (verses 26\u201328) and sets Solomon on the throne.')
+for _slug, _v, _en, _es in (
+    ('qahal', 1, '<em>qahal</em>, the assembly before which David speaks, prays and is answered', '<em>qahal</em>, la asamblea ante la cual David habla, ora y es respondido'),
+    ('yad', 5, '<em>lemallot yado</em>, &lsquo;to fill his hand&rsquo;, the call for a freewill gift', '<em>lemallot yado</em>, &laquo;llenar su mano&raquo;, el llamado a una ofrenda voluntaria'),
+    ('otsar', 8, '<em>otsar</em>, the treasure of the house into which the stones were given', '<em>otsar</em>, el tesoro de la casa al que se dieron las piedras'),
+    ('nagid', 22, '<em>nagid</em>, &lsquo;ruler&rsquo;, said of Solomon at his second anointing', '<em>nagid</em>, &laquo;gobernante&raquo;, dicho de Salom&oacute;n en su segunda unci&oacute;n'),
+    ('gibbor', 24, '<em>gibborim</em>, the mighty men who gave a hand under Solomon', '<em>gibborim</em>, los valientes que dieron la mano a Salom&oacute;n'),
+    ('olah', 21, '<em>olot</em>, the burnt offerings of a thousand bulls, rams and lambs', '<em>olot</em>, los holocaustos de mil toros, carneros y corderos'),
+    ('roeh', 29, '<em>haro&rsquo;eh</em>, &lsquo;the seer&rsquo;, said of Samuel', '<em>haro&rsquo;eh</em>, &laquo;el vidente&raquo;, dicho de Samuel'),
+    ('chozeh', 29, '<em>hachozeh</em>, &lsquo;the seer&rsquo;, said of Gad', '<em>hachozeh</em>, &laquo;el vidente&raquo;, dicho de Gad'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
