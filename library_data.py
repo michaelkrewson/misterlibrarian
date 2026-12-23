@@ -55533,9 +55533,9 @@ DICTIONARY_ES["shilluchim"] = ("shilluchím",
 
 # ---------- new encyclopedia entries ----------
 ENCYCLOPEDIA.append(dict(slug="ophir", name="Ophir", kind="place", aliases=["Ophir"], refs=[("1 Kings", 9, 28)], videos=[],
-    desc='The land from which Solomon&rsquo;s fleet, with Hiram&rsquo;s seamen, fetches gold: &lsquo;And they came to Ophir and took from there gold, four hundred and twenty talents, and brought it to King Solomon&rsquo; (<a href="1-kings-9.html#v9-28">1 Kings 9:28</a>, now on these pages). The verse does not say where Ophir was. <span data-heb="אופירה">&lsquo;To Ophir&rsquo; in this form stands in <strong>two verses</strong> of the Hebrew Bible</span>: this one and 2 Chronicles 8:18, where the amount is four hundred and fifty talents (not yet on these pages). The fleet and its cargo come back in the next chapter (<a href="1-kings-10.html#v10-11">1 Kings 10:11</a>, <a href="1-kings-10.html#v10-22">22</a>, now on these pages). The ships sail from <a href="encyclopedia.html#ezion-geber">Ezion-geber</a>.'))
+    desc='The land from which Solomon&rsquo;s fleet, with Hiram&rsquo;s seamen, fetches gold: &lsquo;And they came to Ophir and took from there gold, four hundred and twenty talents, and brought it to King Solomon&rsquo; (<a href="1-kings-9.html#v9-28">1 Kings 9:28</a>, now on these pages). The verse does not say where Ophir was. <span data-heb="אופירה">&lsquo;To Ophir&rsquo; in this form stands in <strong>two verses</strong> of the Hebrew Bible</span>: this one and <a href=\"2-chronicles-8.html#v8-18\">2 Chronicles 8:18</a>, where the amount is four hundred and fifty talents (now on these pages). The fleet and its cargo come back in the next chapter (<a href="1-kings-10.html#v10-11">1 Kings 10:11</a>, <a href="1-kings-10.html#v10-22">22</a>, now on these pages). The ships sail from <a href="encyclopedia.html#ezion-geber">Ezion-geber</a>.'))
 ENCYCLOPEDIA_ES["ophir"] = ("Ofir",
-    'La tierra de donde la flota de Salomón, con los marineros de Hiram, trae oro: «Y llegaron a Ofir y tomaron de allí oro, cuatrocientos veinte talentos, y lo trajeron al rey Salomón» (<a href="1-kings-9.es.html#v9-28">1 Reyes 9:28</a>, ya en estas páginas). El versículo no dice dónde estaba Ofir. <span data-heb="אופירה">«A Ofir», en esta forma, está en <strong>dos versículos</strong> de la Biblia hebrea</span>: este y 2 Crónicas 8:18, donde la cantidad es cuatrocientos cincuenta talentos (todavía no en estas páginas). La flota y su cargamento vuelven en el capítulo siguiente (<a href="1-kings-10.es.html#v10-11">1 Reyes 10:11</a>, <a href="1-kings-10.es.html#v10-22">22</a>, ya en estas páginas). Las naves zarpan de <a href="enciclopedia.html#ezion-geber">Ezión-guéber</a>.')
+    'La tierra de donde la flota de Salomón, con los marineros de Hiram, trae oro: «Y llegaron a Ofir y tomaron de allí oro, cuatrocientos veinte talentos, y lo trajeron al rey Salomón» (<a href="1-kings-9.es.html#v9-28">1 Reyes 9:28</a>, ya en estas páginas). El versículo no dice dónde estaba Ofir. <span data-heb="אופירה">«A Ofir», en esta forma, está en <strong>dos versículos</strong> de la Biblia hebrea</span>: este y <a href=\"2-chronicles-8.es.html#v8-18\">2 Crónicas 8:18</a>, donde la cantidad es cuatrocientos cincuenta talentos (ya en estas páginas). La flota y su cargamento vuelven en el capítulo siguiente (<a href="1-kings-10.es.html#v10-11">1 Reyes 10:11</a>, <a href="1-kings-10.es.html#v10-22">22</a>, ya en estas páginas). Las naves zarpan de <a href="enciclopedia.html#ezion-geber">Ezión-guéber</a>.')
 
 ENCYCLOPEDIA.append(dict(slug="tadmor", name="Tadmor", kind="place", aliases=["Tadmor", "Tamar in the wilderness"], coords=(34.55, 38.27, 0.5), approx=True,
     modern="Usually identified with the oasis the Greeks called Palmyra, in the Syrian desert", refs=[("1 Kings", 9, 18)], videos=[],
@@ -83611,6 +83611,58 @@ for _slug, _v, _en, _es in (
     ('menorah', 7, '<em>menorot</em>, the ten gold lampstands', '<em>menorot</em>, los diez candeleros de oro'),
     ('shulchan', 8, '<em>shulchanot</em>, the ten tables placed in the temple', '<em>shulchanot</em>, las diez mesas puestas en el templo'),
     ('tahor', 22, '<em>zahav tahor</em>, the pure gold of the vessels', '<em>zahav tahor</em>, el oro puro de los utensilios'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 2 Chronicles 8 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-8.%shtml#v8-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 8:%d' % v if es else '2 Chronicles 8:%d' % v))
+
+_RX = [
+ (_re.compile(r'(2 Chronicles 8(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(2 Chronicles 8(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(2 Chronicles 8(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 8(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 8(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc3(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 8' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc3(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 8' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 8' in _e.get('desc', ''):
+        _e['desc'] = _fixc3(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 8' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['2chr8'] = ("No art was searched for on 2026-12-23 for this chapter; a chapter of building lists, levies, offerings and a voyage leaves no image from its own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr8"] = dict(era='monarchy',
+    when='What Solomon did once the house was finished: the cities he built, the forced labor, Pharaoh\u2019s daughter, the offerings and the divisions of David, and the ships from Ezion-geber to Ophir.',
+    clock='It follows the furnishing of the house in chapter 4 and the dedication of chapter 7, and runs beside 1 Kings 9.')
+for _slug, _v, _en, _es in (
+    ('mas', 8, '<em>mas</em>, the levy of forced labor on the peoples left in the land', '<em>mas</em>, la leva de trabajo forzado sobre los pueblos que quedaron en la tierra'),
+    ('chashaq', 6, '<em>chashaq</em>, all that Solomon desired to build', '<em>chashaq</em>, todo lo que Salom&oacute;n dese&oacute; edificar'),
+    ('moed', 13, '<em>mo&lsquo;adim</em>, the appointed times of the three feasts', '<em>mo&lsquo;adim</em>, los tiempos se&ntilde;alados de las tres fiestas'),
+    ('shabbat-noun', 13, '<em>shabbatot</em>, the sabbaths of the daily offerings', '<em>shabbatot</em>, los s&aacute;bados de las ofrendas diarias'),
+    ('chodesh', 13, '<em>chodashim</em>, the new moons of the daily offerings', '<em>chodashim</em>, las lunas nuevas de las ofrendas diarias'),
+    ('mitzvah', 13, '<em>mitsvat Mosheh</em>, the commandment of Moses and of David', '<em>mitsvat Mosheh</em>, el mandamiento de Mois&eacute;s y de David'),
+    ('machloqet', 14, '<em>machloqot</em>, the divisions of the priests', '<em>machloqot</em>, las divisiones de los sacerdotes'),
+    ('ish-haelohim', 14, '<em>ish ha&rsquo;elohim</em>, David the man of God', '<em>ish ha&rsquo;elohim</em>, David hombre de Dios'),
+    ('otsar', 15, '<em>otsarot</em>, the treasuries kept by the priests and Levites', '<em>otsarot</em>, los tesoros guardados por los sacerdotes y levitas'),
+    ('shalem', 16, '<em>shalem</em>, the house of Jehovah complete', '<em>shalem</em>, la casa de Jehov&aacute; completa'),
+    ('kun', 16, '<em>vattikon</em>, all the work of Solomon made ready', '<em>vattikon</em>, toda la obra de Salom&oacute;n preparada'),
+    ('kikkar', 18, '<em>kikkar</em>, the four hundred and fifty talents of gold from Ophir', '<em>kikkar</em>, los cuatrocientos cincuenta talentos de oro de Ofir'),
 ):
     _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
