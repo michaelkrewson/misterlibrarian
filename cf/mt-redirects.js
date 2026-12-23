@@ -8,10 +8,14 @@
 // its article (agorai-redirects.json, "ask"); the question form goes to Micwyn's front
 // page (its ask box); every other /ask page goes to the Scripture square. Images, the
 // stylesheet and the feed under /ask/ still pass through to GitHub Pages.
+// Encyclopedia (2026-12-22, Michael): every English /ency/<slug>.html with a Micwyn entry 301s to that
+// entry ("ency" map, written by tools/micwyn_entries/stubs.py). Spanish pages (.es.html), pictures and
+// any slug not in the map pass through to GitHub Pages.
 import MOVED_TO_AGORAI from "./agorai-redirects.json";
 
 const AGORAI = "https://micwyn.com";
 const ASK = MOVED_TO_AGORAI.ask || {};
+const ENCY = MOVED_TO_AGORAI.ency || {};
 const MOVED = {
   "/finance": "https://ledger.m8k.io",
   "/notebook": "https://notebook.m8k.io",
@@ -31,6 +35,11 @@ export default {
         return Response.redirect(AGORAI + "/s/scripture", 301);
       }
       return fetch(request);                                    // images, style.css, feed.xml
+    }
+    if (url.pathname.startsWith("/ency/")) {
+      const to = ENCY[url.pathname.slice(5)];                   // "/noah.html"
+      if (to) return Response.redirect(AGORAI + to, 301);
+      return fetch(request);
     }
     if (url.pathname === "/bible.html") {
       return Response.redirect(url.origin + "/" + url.search, 301);
