@@ -82918,3 +82918,48 @@ ART_SKIPPED['1chr18'] = ("No art was searched for on 2026-12-23 for this chapter
 CHRON_CHAPTERS["1chr18"] = dict(era='monarchy',
     when='David\'s wars: Gath and its daughters, Moab, Hadadezer of Zobah, Aram of Damascus, Tou of Hamath and his son Hadoram, Abishai in the Valley of Salt, and the list of the king\'s officers.',
     clock='No date is given; the chapter follows the promise to David of a house in Chronicles and precedes the war with Ammon.')
+
+
+# --- 1 Chronicles 19 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+import re as _re
+def _lk(es, v, t):
+    return '<a href="1-chronicles-19.%shtml#v19-%d">%s</a>' % ('es.' if es else '', v, t)
+def _c19sub(t, es):
+    bk = r'1 Cr(?:ó|&oacute;)nicas' if es else r'1 Chronicles'
+    ny = r'\(todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas\)' if es else r'\(not yet on these pages\)'
+    pa = _re.compile('(' + bk + r' 19:(\d+)(?:[–-]\d+|&ndash;\d+)?)([^()<]{0,260}?)' + ny)
+    pb = _re.compile('(' + bk + r' 19:(\d+)(?:[–-]\d+|&ndash;\d+)?), (?:not yet on these pages|todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas)\)')
+    yes = '(ya en estas páginas)' if es else '(now on these pages)'
+    t = pa.sub(lambda m: _lk(es, int(m[2]), m[1]) + m[3] + yes, t)
+    return pb.sub(lambda m: _lk(es, int(m[2]), m[1]) + (', ya en estas páginas)' if es else ', now on these pages)'), t)
+def _c19all():
+    n = 0
+    for _i, _e in enumerate(DICTIONARY):
+        _n = _c19sub(_e[4], False)
+        if _n != _e[4]: DICTIONARY[_i] = _e[:4] + (_n,) + _e[5:]; n += 1
+    for _e in ENCYCLOPEDIA:
+        _n = _c19sub(_e["desc"], False)
+        if _n != _e["desc"]: _e["desc"] = _n; n += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_nm, _s) in list(_d.items()):
+            _n = _c19sub(_s, True)
+            if _n != _s: _d[_k] = (_nm, _n); n += 1
+    return n
+_c19all()
+CHRON_CHAPTERS["1chr19"] = dict(era='monarchy',
+    when='David\'s war with Ammon and the Aramean kings it hired: the insult to his envoys, Joab and Abishai in the field, and the victory beyond the River.',
+    clock='The chapter opens "after this" (verse 1) and carries no year of its own; dates in years BC come from sources outside the Bible that are not checked here.')
+_hits("(1 Chronicles 19:16, 18, not yet on these pages)", '(<a href="1-chronicles-19.html#v19-16">1 Chronicles 19:16</a>, <a href="1-chronicles-19.html#v19-18">18</a>, now on these pages)')
+_hits("(1 Crónicas 19:16, 18, todavía no en estas páginas)", '(<a href="1-chronicles-19.es.html#v19-16">1 Crónicas 19:16</a>, <a href="1-chronicles-19.es.html#v19-18">18</a>, ya en estas páginas)')
+ART_SKIPPED['1chr19'] = ("No art was searched for on 2026-12-23 for this chapter; no image of the Ammonite war or the envoys at Jericho was looked for, and none is recorded.")
