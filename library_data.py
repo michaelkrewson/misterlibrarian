@@ -84139,3 +84139,50 @@ CHRON_CHAPTERS["2chr15"] = dict(era='monarchy',
 ENCYCLOPEDIA.append({'slug': 'azariah-son-of-oded', 'name': 'Azariah son of Oded', 'kind': 'person', 'aliases': ['Azariah son of Oded'], 'refs': [('2 Chronicles', 15, 1), ('2 Chronicles', 15, 8)], 'videos': [],
     'desc': 'The prophet on whom &ldquo;the spirit of God was upon him&rdquo; (<a href="2-chronicles-15.html#v15-1">2 Chronicles 15:1</a>, now on these pages), and who goes out to meet <a href="encyclopedia.html#asa">Asa</a> with the sentence that Jehovah is with Judah while Judah is with him (<a href="2-chronicles-15.html#v15-2">verse 2</a>). He is named as Azariah son of Oded in verse 1 alone; in <a href="2-chronicles-15.html#v15-8">verse 8</a> the Hebrew gives his prophecy to &ldquo;Oded the prophet&rdquo; and leaves his own name out.'})
 ENCYCLOPEDIA_ES['azariah-son-of-oded'] = ('Azarías hijo de Oded', 'El profeta sobre quien &laquo;el espíritu de Dios estuvo sobre él&raquo; (<a href="2-chronicles-15.es.html#v15-1">2 Crónicas 15:1</a>, ya en estas p&aacute;ginas), y que sale al encuentro de <a href="enciclopedia.html#asa">Asa</a> con la frase de que Jehová está con Judá mientras Judá esté con él (<a href="2-chronicles-15.es.html#v15-2">versículo 2</a>). Se le nombra como Azarías hijo de Oded solo en el versículo 1; en el <a href="2-chronicles-15.es.html#v15-8">versículo 8</a> el hebreo da su profecía a &laquo;Oded el profeta&raquo; y deja fuera su propio nombre.')
+# --- 2 Chronicles 18 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-18.%shtml#v18-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 18:%d' % v if es else '2 Chronicles 18:%d' % v))
+
+_RX = [
+ (_re.compile(r'(2 Chronicles 18(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(2 Chronicles 18(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(2 Chronicles 18(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 18(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 18(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc3(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 18' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc3(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 18' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 18' in _e.get('desc', ''):
+        _e['desc'] = _fixc3(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 18' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['2chr18'] = ("No art was searched for on 2026-12-23 for this chapter; a chapter of a council in heaven, a disguise and an arrow at random leaves no image from its own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr18"] = dict(era='monarchy',
+    when='The day of Ramoth-gilead through Jehoshaphat\u2019s eyes: the marriage into Ahab\u2019s house, four hundred prophets, Micaiah son of Imla and the spirit of falsehood, and the arrow at random.',
+    clock='It follows Jehoshaphat\u2019s reforms in chapter 17 and runs beside 1 Kings 22; the days of the two kings are the same day, and the verse numbers are those of the Hebrew.')
+for _slug, _v, _en, _es in (
+    ('darash', 4, '<em>darash</em>, Jehoshaphat asks first for the word of Jehovah', '<em>darash</em>, Josafat pide primero la palabra de Jehov&aacute;'),
+    ('navi', 5, '<em>nevi&rsquo;im</em>, the four hundred prophets who say yes', '<em>nevi&rsquo;im</em>, los cuatrocientos profetas que dicen que s&iacute;'),
+    ('tsava', 18, '<em>tseva hashshamayim</em>, the host of heaven standing on his right and on his left', '<em>tseva hashshamayim</em>, el ej&eacute;rcito de los cielos de pie a su derecha y a su izquierda'),
+    ('patah', 19, '<em>patah</em>, who will entice Ahab', '<em>patah</em>, qui&eacute;n seducir&aacute; a Acab'),
+    ('ruach', 20, '<em>haruach</em>, the spirit that came out and stood before Jehovah', '<em>haruach</em>, el esp&iacute;ritu que sali&oacute; y se puso delante de Jehov&aacute;'),
+    ('shalom', 26, '<em>beshalom</em>, &ldquo;until I return in peace&rdquo;', '<em>beshalom</em>, &laquo;hasta que yo vuelva en paz&raquo;'),
+    ('chalah', 33, '<em>hochleti</em>, &ldquo;I am wounded&rdquo;', '<em>hochleti</em>, &laquo;estoy herido&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+_dict155_en('chapas', old='told again at 2 Chronicles 18:29)', new='told again at <a href="2-chronicles-18.html#v18-29">2 Chronicles 18:29</a>, now on these pages)')
+_dict155_es('chapas', old='contado otra vez en 2 Crónicas 18:29)', new='contado otra vez en <a href="2-chronicles-18.es.html#v18-29">2 Crónicas 18:29</a>, ya en estas páginas)')
