@@ -84090,6 +84090,48 @@ for _slug, _v, _en, _es in (
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
 _dict155_en('sakhal', old='and the seer Hanani to King Asa (2 Chronicles 16:9), neither of the last two yet on these pages', new='and the seer Hanani to King Asa (<a href="2-chronicles-16.html#v16-9">2 Chronicles 16:9</a>, now on these pages)')
 _dict155_es('sakhal', old='y el vidente Hananí al rey Asa (2 Crónicas 16:9), ninguno de los dos últimos todavía en estas páginas', new='y el vidente Hananí al rey Asa (<a href="2-chronicles-16.es.html#v16-9">2 Crónicas 16:9</a>, ya en estas páginas)')
+# --- 2 Chronicles 17 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+import re as _re
+def _lk(es, v, t):
+    return '<a href="2-chronicles-17.%shtml#v17-%d">%s</a>' % ('es.' if es else '', v, t)
+def _c17sub(t, es):
+    bk = r'2 Cr(?:ó|&oacute;)nicas' if es else r'2 Chronicles'
+    ny = r'\(todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas\)' if es else r'\(not yet on these pages\)'
+    pa = _re.compile('(' + bk + r' 17:(\d+)(?:[–-]\d+|&ndash;\d+)?)([^()<]{0,260}?)' + ny)
+    pb = _re.compile('(' + bk + r' 17:(\d+)(?:[–-]\d+|&ndash;\d+)?), (?:not yet on these pages|todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas)\)')
+    yes = '(ya en estas páginas)' if es else '(now on these pages)'
+    t = pa.sub(lambda m: _lk(es, int(m[2]), m[1]) + m[3] + yes, t)
+    return pb.sub(lambda m: _lk(es, int(m[2]), m[1]) + (', ya en estas páginas)' if es else ', now on these pages)'), t)
+def _c17all():
+    n = 0
+    for _i, _e in enumerate(DICTIONARY):
+        _n = _c17sub(_e[4], False)
+        if _n != _e[4]: DICTIONARY[_i] = _e[:4] + (_n,) + _e[5:]; n += 1
+    for _e in ENCYCLOPEDIA:
+        _n = _c17sub(_e["desc"], False)
+        if _n != _e["desc"]: _e["desc"] = _n; n += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_nm, _s) in list(_d.items()):
+            _n = _c17sub(_s, True)
+            if _n != _s: _d[_k] = (_nm, _n); n += 1
+    return n
+_c17all()
+CHRON_CHAPTERS["2chr17"] = dict(era='monarchy',
+    when='The early years of Jehoshaphat, son of Asa, king of Judah: his garrisons, the teachers he sends in his third year, and the roll of his commanders.',
+    clock='The chapter dates the teaching mission to Jehoshaphat\'s third year; years BC come from sources outside the Bible that are not checked here.')
+ART_SKIPPED['2chr17'] = ("No art was searched for on 2026-12-23 for this chapter; no image of the teaching mission or the commanders was looked for, and none is recorded.")
+
 
 
 # --- 2 Chronicles 15 ---
