@@ -1,16 +1,21 @@
 #!/usr/bin/env python3
-"""Cut the English ency/<slug>.html page of every subject that has a Micwyn entry to a short
-summary and a button to the full entry. Run from the repo root after mapping new entries:
+"""Send the English ency/<slug>.html page of every subject that has a Micwyn entry to that entry.
+Step 1 (2026-12-07) cut these pages to a summary + button; step 2 (Michael, 2026-12-22) redirects them:
+a 301 at the edge (cf/mt-redirects.js reads the "ency" map this script writes into
+cf/agorai-redirects.json) and a meta-refresh page from build.py as the fallback.
+Run from the repo root after mapping new entries, then deploy the Worker:
 
-    python3 tools/micwyn_entries/stubs.py            # refresh micwyn_stubs.json and those pages
-    python3 tools/micwyn_entries/stubs.py --offline  # re-render the pages from the file as it is
+    python3 tools/micwyn_entries/stubs.py            # refresh micwyn_stubs.json, the map and those pages
+    python3 tools/micwyn_entries/stubs.py --offline  # re-render the map and pages from the file as it is
+    npx wrangler deploy -c cf/mt-redirects.wrangler.jsonc
 
 To restore a page, delete its slug from micwyn_stubs.json, add it to KEEP_FULL, and run
 --offline (or the full build). Spanish pages are not touched."""
-import html, json, os, re, subprocess, sys, urllib.request
+import html, json, os, re, subprocess, sys, urllib.parse, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, ROOT)
 OUT = os.path.join(ROOT, "micwyn_stubs.json")
+REDIRECTS = os.path.join(ROOT, "cf", "agorai-redirects.json")
 AGORAI = os.path.expanduser("~/projects/agorai")
 KEEP_FULL = set()
 # Openings that run long or talk about the Micwyn article's own sources.
@@ -61,9 +66,24 @@ def refresh():
         fh.write("\n")
 
 
+def write_redirects():
+    """The Worker's map: "/<slug>.html" -> the Micwyn entry's path."""
+    with open(OUT, encoding="utf-8") as fh:
+        stubs = json.load(fh)
+    with open(REDIRECTS, encoding="utf-8") as fh:
+        moved = json.load(fh)
+    moved["ency"] = {f"/{slug}.html": urllib.parse.urlsplit(v["url"]).path for slug, v in sorted(stubs.items())
+                     if v["url"].startswith("https://micwyn.com/t/")}
+    with open(REDIRECTS, "w", encoding="utf-8") as fh:
+        json.dump(moved, fh, ensure_ascii=False, indent=1)
+        fh.write("\n")
+    return len(moved["ency"])
+
+
 if __name__ == "__main__":
     if "--offline" not in sys.argv:
         refresh()
+    print("redirects:", write_redirects())
     import build
     # Without this, verse links into bare-id chapters (e.g. Galatians 3) point at anchors that do not exist.
     build.detect_bare_verse_ids(build.extract_source(build.DEFAULT_SOURCE))

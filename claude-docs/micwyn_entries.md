@@ -163,14 +163,18 @@ of reading and checking, so do a few at a time. Worked examples with the build s
 - Pictures: long queries often place nothing, so use short ones. Before wording a caption, look up the file the
   search picked (the edit response's `picture_report` names it): "Golan dolmen" gave a drawing, not a photo.
 
-## Short pages for subjects that have a Micwyn entry (2026-12-07)
+## Subjects with a Micwyn entry redirect there (step 1 2026-12-07, step 2 2026-12-22)
 
-Michael's step 1 of retiring the short encyclopedia: the English `ency/<slug>.html` of a mapped subject is a short
-summary plus "Read the full entry on Micwyn". **After mapping a new batch, run `python3 tools/micwyn_entries/stubs.py`**
-(after the agorai mapping is on origin/main), commit `micwyn_stubs.json` and the changed pages. No full build needed.
-Text added to such a subject's `library_data.py` entry no longer shows on its page: a new fact belongs in the Micwyn
-entry. The long text is kept in `library_data.py`, so removing a slug restores it. Spanish pages are untouched.
-Step 2 (redirect) waits for the ~12-27 numbers: GoatCounter `ency-stub/to-micwyn/<slug>` (sent by the button's onclick; `data-goatcounter-click` can miss it) and `refpanel/`.
+Step 1 cut the English `ency/<slug>.html` of a mapped subject to a summary plus "Read the full entry on Micwyn". Step 2
+(Michael, 2026-12-22, after a Micwyn house-AI answer sent a reader to the Noah stub): those pages now go straight to the entry.
+A 301 at the edge (`cf/mt-redirects.js`, route `mistertranslation.com/ency/*`, map `"ency"` in `cf/agorai-redirects.json`)
+and, as the fallback, a `blogkit.redirect_stub` meta-refresh page whose canonical names the Micwyn URL (so the sitemap skips
+it). **After mapping a new batch, run `python3 tools/micwyn_entries/stubs.py`** (after the agorai mapping is on origin/main),
+commit `micwyn_stubs.json`, `cf/agorai-redirects.json` and the changed pages, then deploy the Worker:
+`npx wrangler deploy -c cf/mt-redirects.wrangler.jsonc` (CI does not deploy it). No full build needed for the pages; run
+`build.build_sitemap()` to drop them from the sitemap. Text added to such a subject's `library_data.py` entry shows nowhere in
+English: a new fact belongs in the Micwyn entry. The long text is kept in `library_data.py`, so removing a slug restores the
+page. Spanish pages are untouched (they keep their own entry; their sitemap hreflang no longer names the English page).
 
 ## Source notes from the sixty-third batch (12-13): 20 entries, Shobach to Tacitus
 
