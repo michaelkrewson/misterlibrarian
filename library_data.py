@@ -82918,3 +82918,11 @@ ART_SKIPPED['1chr18'] = ("No art was searched for on 2026-12-23 for this chapter
 CHRON_CHAPTERS["1chr18"] = dict(era='monarchy',
     when='David\'s wars: Gath and its daughters, Moab, Hadadezer of Zobah, Aram of Damascus, Tou of Hamath and his son Hadoram, Abishai in the Valley of Salt, and the list of the king\'s officers.',
     clock='No date is given; the chapter follows the promise to David of a house in Chronicles and precedes the war with Ammon.')
+
+
+# --- 1 Chronicles 12 ---
+
+ART_SKIPPED['1chr12'] = ("No art was searched for on 2026-12-23 for this chapter; a muster roll of tribes and names has no single scene to illustrate, and none is recorded.")
+CHRON_CHAPTERS["1chr12"] = dict(era='monarchy',
+    when='The men from Benjamin, Gad and Manasseh who came over to David at Ziklag and the stronghold before he was king, and the tribal numbers of those who came to Hebron to make him king.',
+    clock='The first half looks back to David&rsquo;s time at Ziklag under Saul, and the second half stands at Hebron when the tribes make him king; nothing in the chapter dates the writing.')
