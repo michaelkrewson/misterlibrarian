@@ -4016,6 +4016,17 @@ def build_encyclopedia_entry_pages():
     os.makedirs(outdir, exist_ok=True)
     n = 0
     for e in ENCYCLOPEDIA:
+        stub = MICWYN_STUBS.get(e['slug'])
+        if stub:
+            # Step 2 (Michael, 2026-12-22): a subject with a Micwyn entry no longer gets a short page here,
+            # only a pointer to the entry. The real 301 is cf/mt-redirects.js (its "ency" map, written by
+            # tools/micwyn_entries/stubs.py); this file is the fallback if a request ever reaches Pages.
+            # Its canonical names the Micwyn URL, so build_sitemap() leaves it out.
+            out = blogkit.redirect_stub(stub["url"], title=stub["title"],
+                                        note="The encyclopedia entry is on Micwyn.")
+            open(os.path.join(outdir, f"{e['slug']}.html"), "w", encoding="utf-8").write(out)
+            n += 1
+            continue
         img = (e.get("images") or [None])[0]
         og_image = f"{SITE_URL}/img/ency/{img['file']}" if img else ""
         body = f"""<p style="font-size:12px;opacity:.6;margin:0 0 12px">
@@ -7986,7 +7997,8 @@ def build_sitemap():
         alts = []
         if f.endswith(".es.html"):
             en = f[:-8] + ".html"
-            if en in pages:
+            # An English ency page that now redirects to Micwyn is no twin to point at.
+            if en in pages and not (en.startswith("ency/") and en[5:-5] in MICWYN_STUBS):
                 alts = [("es", loc), ("en", f"{SITE_URL}/{en}")]
         else:
             es = f[:-5] + ".es.html"
