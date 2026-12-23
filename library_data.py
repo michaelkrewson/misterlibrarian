@@ -78536,8 +78536,8 @@ ENCYCLOPEDIA.append(dict(slug='sheep-gate', name='The Sheep Gate', kind='place',
     desc='A gate of Jerusalem&rsquo;s wall, named in the Hebrew Bible only in Nehemiah. It is the first gate of the wall list, which Eliashib the high priest and the priests build and consecrate (' + _N3(False, 1) + ', now on these pages), and the circuit ends at it (' + _N3(False, 32) + '); it is named again at Nehemiah 12:39 (not yet on these pages). &#9888; Where it stood is argued over; the list gives only its order.'))
 ENCYCLOPEDIA_ES['sheep-gate'] = ('La Puerta de las Ovejas', 'Una puerta del muro de Jerusal&eacute;n, nombrada en la Biblia hebrea solo en Nehem&iacute;as. Es la primera puerta de la lista del muro, que el sumo sacerdote Eliasib y los sacerdotes edifican y consagran (' + _N3(True, 1) + ', ya en estas p&aacute;ginas), y el circuito termina en ella (' + _N3(True, 32) + '); se nombra otra vez en Nehem&iacute;as 12:39 (todav&iacute;a no en estas p&aacute;ginas). &#9888; D&oacute;nde estaba se discute; la lista solo da su orden.')
 ENCYCLOPEDIA.append(dict(slug='fish-gate', name='The Fish Gate', kind='place', aliases=['Fish Gate'], refs=[('Zephaniah', 1, 10), ('Nehemiah', 3, 3)], videos=[],
-    desc='A gate of Jerusalem, named in four verses: a cry goes up from it on the day of Jehovah (<a href="zephaniah-1.html#v10">Zephaniah 1:10</a>, now on these pages); Manasseh&rsquo;s outer wall runs as far as the entrance at the Fish Gate (2 Chronicles 33:14, not yet on these pages); the sons of Hassenaah build it (' + _N3(False, 3) + ', now on these pages); and a procession passes it at Nehemiah 12:39 (not yet on these pages).'))
-ENCYCLOPEDIA_ES['fish-gate'] = ('La Puerta del Pescado', 'Una puerta de Jerusal&eacute;n, nombrada en cuatro vers&iacute;culos: de ella sube un clamor en el d&iacute;a de Jehov&aacute; (<a href="zephaniah-1.es.html#v10">Sofon&iacute;as 1:10</a>, ya en estas p&aacute;ginas); el muro exterior de Manas&eacute;s llega hasta la entrada de la Puerta del Pescado (2 Cr&oacute;nicas 33:14, todav&iacute;a no en estas p&aacute;ginas); los hijos de Senaá la edifican (' + _N3(True, 3) + ', ya en estas p&aacute;ginas); y una procesi&oacute;n pasa junto a ella en Nehem&iacute;as 12:39 (todav&iacute;a no en estas p&aacute;ginas).')
+    desc='A gate of Jerusalem, named in four verses: a cry goes up from it on the day of Jehovah (<a href="zephaniah-1.html#v10">Zephaniah 1:10</a>, now on these pages); Manasseh&rsquo;s outer wall runs as far as the entrance at the Fish Gate (<a href="2-chronicles-33.html#v33-14">2 Chronicles 33:14</a>, now on these pages); the sons of Hassenaah build it (' + _N3(False, 3) + ', now on these pages); and a procession passes it at Nehemiah 12:39 (not yet on these pages).'))
+ENCYCLOPEDIA_ES['fish-gate'] = ('La Puerta del Pescado', 'Una puerta de Jerusal&eacute;n, nombrada en cuatro vers&iacute;culos: de ella sube un clamor en el d&iacute;a de Jehov&aacute; (<a href="zephaniah-1.es.html#v10">Sofon&iacute;as 1:10</a>, ya en estas p&aacute;ginas); el muro exterior de Manas&eacute;s llega hasta la entrada de la Puerta del Pescado (<a href="2-chronicles-33.es.html#v33-14">2 Cr&oacute;nicas 33:14</a>, ya en estas p&aacute;ginas); los hijos de Senaá la edifican (' + _N3(True, 3) + ', ya en estas p&aacute;ginas); y una procesi&oacute;n pasa junto a ella en Nehem&iacute;as 12:39 (todav&iacute;a no en estas p&aacute;ginas).')
 ENCYCLOPEDIA.append(dict(slug='old-gate', name='The Old Gate', kind='place', aliases=['Old Gate'], refs=[('Nehemiah', 3, 6)], videos=[],
     desc='A gate of Jerusalem&rsquo;s wall, Hebrew <em>sha&rsquo;ar ha-yeshanah</em>, &lsquo;the gate of the old (one)&rsquo;, with a feminine adjective and no noun. Joiada son of Paseah and Meshullam son of Besodeiah repair it (' + _N3(False, 6) + ', now on these pages); it is named again at Nehemiah 12:39 (not yet on these pages).'))
 ENCYCLOPEDIA_ES['old-gate'] = ('La Puerta Vieja', 'Una puerta del muro de Jerusal&eacute;n, en hebreo <em>sha&rsquo;ar ha-yeshanah</em>, &laquo;la puerta de la vieja&raquo;, con un adjetivo femenino y sin sustantivo. La reparan Joiada hijo de Paseaj y Mesulam hijo de Besod&iacute;as (' + _N3(True, 6) + ', ya en estas p&aacute;ginas); se nombra otra vez en Nehem&iacute;as 12:39 (todav&iacute;a no en estas p&aacute;ginas).')
@@ -84531,9 +84531,9 @@ for _slug, _v, _en, _es in (
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
 for _e in ENCYCLOPEDIA:
     if _e.get('slug') == 'ophel':
-        _e['desc'] = _e['desc'].replace('2 Chronicles 27:3 and 33:14 (those two not yet on these pages)', _HC(False, 3) + ' (now on these pages) and 2 Chronicles 33:14 (not yet on these pages)')
+        _e['desc'] = _e['desc'].replace('2 Chronicles 27:3 and 33:14 (those two not yet on these pages)', _HC(False, 3) + ' (now on these pages) and <a href=\"2-chronicles-33.html#v33-14\">2 Chronicles 33:14</a> (now on these pages)')
 _t = ENCYCLOPEDIA_ES['ophel']
-ENCYCLOPEDIA_ES['ophel'] = (_t[0], _t[1].replace('2 Cr&oacute;nicas 27:3 y 33:14 (esos dos todav&iacute;a no en estas p&aacute;ginas)', _HC(True, 3) + ' (ya en estas p&aacute;ginas) y 2 Cr&oacute;nicas 33:14 (todav&iacute;a no en estas p&aacute;ginas)')) + tuple(_t[2:])
+ENCYCLOPEDIA_ES['ophel'] = (_t[0], _t[1].replace('2 Cr&oacute;nicas 27:3 y 33:14 (esos dos todav&iacute;a no en estas p&aacute;ginas)', _HC(True, 3) + ' (ya en estas p&aacute;ginas) y <a href=\"2-chronicles-33.es.html#v33-14\">2 Cr&oacute;nicas 33:14</a> (ya en estas páginas)')) + tuple(_t[2:])
 # --- 2 Chronicles 28 ---
 
 def _hits(old, new):
@@ -84719,3 +84719,59 @@ ART_SKIPPED['2chr29'] = ("No art was searched for on 2026-12-23 for this chapter
 CHRON_CHAPTERS["2chr29"] = dict(era='monarchy',
     when='Hezekiah of Judah in his first year: the house of Jehovah opened, cleansed in sixteen days, the sin offering for the kingdom, the sanctuary and Judah, and the burnt offerings of the assembly.',
     clock='It follows Ahaz in 2 Kings 16 and runs beside 2 Kings 18:1&ndash;3; the verse numbers are those of the Hebrew.')
+
+# --- 2 Chronicles 33 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-33.%shtml#v33-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 33:%d' % v if es else '2 Chronicles 33:%d' % v))
+
+_RX = [
+ (_re.compile(r'(2 Chronicles 33(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(2 Chronicles 33(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(2 Chronicles 33(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 33(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 33(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc3(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 33' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc3(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 33' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 33' in _e.get('desc', ''):
+        _e['desc'] = _fixc3(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 33' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['2chr33'] = ("No art was searched for on 2026-12-23 for this chapter; a chapter of rebuilt high places, hooks and bronze fetters, and a prayer heard in Babylon leaves no image from its own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr33"] = dict(era='monarchy',
+    when='Manasseh and Amon: the rebuilt high places, the fire in the valley of Hinnom, the hooks and bronze fetters of Babylon, the prayer that was heard, the foreign gods thrown out, and Amon killed by his servants.',
+    clock='It sits beside 2 Kings 21, which has the blood and not the captivity or the prayer; the verse numbers are those of the Hebrew.')
+for _slug, _v, _en, _es in (
+    ('kana', 12, '<em>vayyikkana&lsquo; me&rsquo;od</em>, &ldquo;and humbled himself greatly&rdquo;', '<em>vayyikkana&lsquo; me&rsquo;od</em>, &laquo;y se humill&oacute; mucho&raquo;'),
+    ('atar', 13, '<em>vaye&lsquo;ater lo</em>, &ldquo;and he was moved by him&rdquo;', '<em>vaye&lsquo;ater lo</em>, &laquo;y se dej&oacute; conmover por &eacute;l&raquo;'),
+    ('tefillah', 19, '<em>utefillato vehe&lsquo;ater lo</em>, &ldquo;and his prayer, and how he was moved by him&rdquo;', '<em>utefillato vehe&lsquo;ater lo</em>, &laquo;y su oraci&oacute;n, y c&oacute;mo &eacute;l se dej&oacute; conmover por &eacute;l&raquo;'),
+    ('tachanun', 13, '<em>techinnato</em>, &ldquo;his plea for favor&rdquo; heard in Jerusalem', '<em>techinnato</em>, &laquo;su ruego&raquo; o&iacute;do en Jerusal&eacute;n'),
+    ('yidoni', 6, '<em>&rsquo;ov veyid&lsquo;oni</em>, &ldquo;a medium and a familiar spirit&rdquo;', '<em>&rsquo;ov veyid&lsquo;oni</em>, &laquo;un m&eacute;dium y un esp&iacute;ritu adivino&raquo;'),
+    ('asham', 23, '<em>hirbah &rsquo;ashmah</em>, &ldquo;multiplied guilt&rdquo;', '<em>hirbah &rsquo;ashmah</em>, &laquo;multiplic&oacute; la culpa&raquo;'),
+    ('shelamim', 16, '<em>zivchei shelamim vetodah</em>, &ldquo;peace offerings and thanksgiving offerings&rdquo;', '<em>zivchei shelamim vetodah</em>, &laquo;sacrificios de paz y de acci&oacute;n de gracias&raquo;'),
+    ('bamah', 17, '<em>zovechim babbamot</em>, &ldquo;sacrificing at the high places&rdquo;, but to Jehovah', '<em>zovechim babbamot</em>, &laquo;sacrificaba en los lugares altos&raquo;, pero para Jehov&aacute;'),
+    ('pesel', 7, '<em>pesel hassemel</em>, &ldquo;the carved image of the idol&rdquo; set in the house of God', '<em>pesel hassemel</em>, &laquo;la imagen tallada del &iacute;dolo&raquo; puesta en la casa de Dios'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+# 2 Chronicles 33: the pesilim entries (a chain of substitutions above) now point to the chapter
+for _i, _t in enumerate(DICTIONARY):
+    if _t[0] == 'pesilim':
+        DICTIONARY[_i] = _t[:4] + (_t[4].replace('<em>2 Chronicles 33:22</em> (not yet)', '<em>' + _HC(False, 22) + '</em> (now on these pages)'),) + _t[5:]
+if 'pesilim' in DICTIONARY_ES:
+    _h, _s = DICTIONARY_ES['pesilim']
+    DICTIONARY_ES['pesilim'] = (_h, _s.replace('<em>2 Cr\u00f3nicas 33:22</em> (todav\u00eda no)', '<em>' + _HC(True, 22) + '</em> (ya en estas p&aacute;ginas)'))
