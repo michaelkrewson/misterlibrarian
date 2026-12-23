@@ -83132,3 +83132,51 @@ for _slug, _v, _en, _es in (
 ):
     _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 1 Chronicles 25 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-25.%shtml#v25-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 25:%d' % v if es else '1 Chronicles 25:%d' % v))
+
+_RX = [
+ (_re.compile(r'(1 Chronicles 25(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(1 Chronicles 25(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(1 Chronicles 25(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 25(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 25(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc25(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 25' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc25(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 25' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc25(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 25' in _e.get('desc', ''):
+        _e['desc'] = _fixc25(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 25' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc25(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['1chr25'] = ("No art was searched for on 2026-12-23 for this chapter; a roster of singers and a table of lots leave no surviving image that this site can use, and none is recorded.")
+CHRON_CHAPTERS["1chr25"] = dict(era='monarchy',
+    when='The roster of David\u2019s musicians: the sons of Asaph, Jeduthun and Heman set apart to prophesy with instruments, and twenty-four lots cast for their watches.',
+    clock='It sits among the arrangements David makes for the service before his death, and the chapter gives no year.')
+for _slug, _v, _en, _es in (
+    ('goral', 8, '<em>goralot</em>, the lots cast for the watches', '<em>goralot</em>, las suertes echadas para los turnos'),
+    ('mishmeret', 8, '<em>mishmeret</em>, the watch for which the lots were cast', '<em>mishmeret</em>, el turno para el que se echaron las suertes'),
+    ('qeren', 5, '<em>lehariam qaren</em>, &lsquo;to lift up the horn&rsquo;, said of Heman&rsquo;s sons', '<em>lehariam qaren</em>, &laquo;para alzar el cuerno&raquo;, dicho de los hijos de Hem&aacute;n'),
+    ('chozeh', 5, '<em>chozeh hammelekh</em>, &lsquo;the king&rsquo;s seer&rsquo;, said of Heman', '<em>chozeh hammelekh</em>, &laquo;el vidente del rey&raquo;, dicho de Hem&aacute;n'),
+    ('metsiltayim', 1, '<em>metsiltayim</em>, the cymbals of the prophesying singers', '<em>metsiltayim</em>, los c&iacute;mbalos de los cantores que profetizan'),
+    ('mevin', 8, '<em>mevin</em>, &lsquo;the skilled&rsquo;, set beside the learner', '<em>mevin</em>, &laquo;el h&aacute;bil&raquo;, puesto junto al aprendiz'),
+    ('yad', 2, '<em>&lsquo;al yad</em>, &lsquo;under the hand of&rsquo; Asaph, Jeduthun and the king', '<em>&lsquo;al yad</em>, &laquo;bajo la mano de&raquo; Asaf, Jedut&uacute;n y el rey'),
+    ('yadah', 3, '<em>hodot vehallel</em>, &lsquo;giving thanks and praise&rsquo;, with which Jeduthun prophesied', '<em>hodot vehallel</em>, &laquo;dar gracias y alabar&raquo;, con lo que profetizaba Jedut&uacute;n'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
