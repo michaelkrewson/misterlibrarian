@@ -84472,3 +84472,18 @@ for _slug, _v, _en, _es in (
 ):
     _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 2 Chronicles 19 ---
+
+for _e in ENCYCLOPEDIA:
+    if _e.get('slug') == 'jehu-son-of-hanani':
+        _e['desc'] = _e['desc'].replace('(2 Chronicles 19:2; 20:34, not yet on these pages)', '(<a href="2-chronicles-19.html#v19-2">2 Chronicles 19:2</a>; <a href="2-chronicles-20.html#v20-34">20:34</a>, now on these pages)')
+if 'jehu-son-of-hanani' in ENCYCLOPEDIA_ES:
+    _t = ENCYCLOPEDIA_ES['jehu-son-of-hanani']
+    ENCYCLOPEDIA_ES['jehu-son-of-hanani'] = (_t[0], _t[1].replace('(2 Crónicas 19:2; 20:34, todavía no en estas páginas)', '(<a href="2-chronicles-19.es.html#v19-2">2 Crónicas 19:2</a>; <a href="2-chronicles-20.es.html#v20-34">20:34</a>, ya en estas páginas)')) + tuple(_t[2:])
+
+ART_SKIPPED['2chr19'] = ("No art was searched for on 2026-12-23 for this chapter; a seer's rebuke, a journey among the people and the setting of judges leave no scene from their own time to illustrate, and none is recorded.")
+CHRON_CHAPTERS["2chr19"] = dict(era='monarchy',
+    when='Jehoshaphat of Judah back in Jerusalem after the war with Ahab: Jehu&rsquo;s rebuke and credit, the king&rsquo;s journey from Beer-sheba to the hill country of Ephraim, the judges in the fortified cities and the court in Jerusalem.',
+    clock='The chapter follows the war at Ramoth-gilead told at 1 Kings 22; its own date is not given, and Jehoshaphat&rsquo;s acts are said to be written in the words of Jehu son of Hanani (20:34).')
