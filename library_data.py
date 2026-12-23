@@ -84575,3 +84575,17 @@ CHRON_CHAPTERS["2chr28"] = dict(era='monarchy',
     when='Ahaz of Judah reigns sixteen years: he makes images for the Baals and burns his sons in the valley of the son of Hinnom, Aram and Israel defeat him, Oded and the men of Ephraim send the captives home from Samaria, Edom and the Philistines raid, Assyria distresses him, and he sacrifices to the gods of Damascus and shuts the doors of the house.',
     clock='The chapter gives the king&rsquo;s age at accession (twenty) and the length of the reign (sixteen years) and dates no event inside it; years BC come from sources outside the Bible that are not checked here.')
 ART_SKIPPED['2chr28'] = "No art was searched for on 2026-12-23 for this chapter; the shelf and notes were the work of the day."
+
+
+# --- 2 Chronicles 29 ---
+
+for _e in ENCYCLOPEDIA:
+    if _e.get('slug') == 'gad-prophet':
+        _e['desc'] = _e['desc'].replace('(2 Chronicles 29:25; neither yet on these pages)', '(<a href="2-chronicles-29.html#v29-25">2 Chronicles 29:25</a>; now on these pages)')
+if 'gad-prophet' in ENCYCLOPEDIA_ES:
+    _t = ENCYCLOPEDIA_ES['gad-prophet']
+    ENCYCLOPEDIA_ES['gad-prophet'] = (_t[0], _t[1].replace('(2 Cr\u00f3nicas 29:25, todav\u00eda no en estas p\u00e1ginas)', '(<a href="2-chronicles-29.es.html#v29-25">2 Cr\u00f3nicas 29:25</a>, ya en estas p\u00e1ginas)')) + tuple(_t[2:])
+ART_SKIPPED['2chr29'] = ("No art was searched for on 2026-12-23 for this chapter; a cleansing of a shut temple and a day of offerings leave no image from their own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr29"] = dict(era='monarchy',
+    when='Hezekiah of Judah in his first year: the house of Jehovah opened, cleansed in sixteen days, the sin offering for the kingdom, the sanctuary and Judah, and the burnt offerings of the assembly.',
+    clock='It follows Ahaz in 2 Kings 16 and runs beside 2 Kings 18:1&ndash;3; the verse numbers are those of the Hebrew.')
