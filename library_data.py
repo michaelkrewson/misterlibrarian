@@ -54744,7 +54744,7 @@ ENCYCLOPEDIA.append(dict(slug="araunahs-threshing-floor", name="The threshing fl
     modern="Often placed on the Temple Mount, on the strength of 2 Chronicles 3:1 (reported)", refs=[("2 Samuel", 24, 16)], videos=[],
     desc='The place where &lsquo;the angel of Jehovah was by the threshing floor of Araunah the Jebusite&rsquo; (<a href="2-samuel-24.html#v24-16">2 Samuel 24:16</a>, now on these pages), where Gad tells David to &lsquo;raise an altar&rsquo; (24:18), and where David builds it and offers burnt offerings and peace offerings (24:25), after which &lsquo;the plague was checked from upon Israel&rsquo;. The chapter does not say what the place becomes. Chronicles says &lsquo;This is the house of Jehovah God&rsquo; (1 Chronicles 22:1) and that Solomon began to build &lsquo;in mount Moriah &hellip; in the threshing floor of Ornan the Jebusite&rsquo; (2 Chronicles 3:1; neither yet on these pages), and the reference works connect that mountain with <a href="encyclopedia.html#moriah">the land of Moriah</a> and with the <a href="encyclopedia.html#first-temple">first temple</a> (reported here, not decided). See <a href="encyclopedia.html#araunah">Araunah</a> and the word <em><a href="dictionary.html#goren">goren</a></em>. &#9888; The map point is approximate, and the placing on the Temple Mount is the reference works&rsquo;, reported here and not checked.'))
 ENCYCLOPEDIA_ES["araunahs-threshing-floor"] = ("La era de Arauna",
-    'El lugar donde «el ángel de Jehová estaba junto a la era de Arauna el jebuseo» (<a href="2-samuel-24.es.html#v24-16">2 Samuel 24:16</a>, ya en estas páginas), donde Gad dice a David que «levante un altar» (24:18), y donde David lo edifica y ofrece holocaustos y ofrendas de paz (24:25), tras lo cual «se detuvo la plaga de sobre Israel». El capítulo no dice en qué se convierte el lugar. Crónicas dice «Esta es la casa de Jehová Dios» (1 Crónicas 22:1) y que Salomón empezó a edificar «en el monte Moriah … en la era de Ornán el jebuseo» (2 Crónicas 3:1; ninguno todavía en estas páginas), y las obras de consulta relacionan ese monte con <a href="enciclopedia.html#moriah">la tierra de Moriah</a> y con el <a href="enciclopedia.html#first-temple">primer templo</a> (se informa aquí, no se decide). Véanse <a href="enciclopedia.html#araunah">Arauna</a> y la palabra <em><a href="diccionario.html#goren">goren</a></em>. &#9888; El punto del mapa es aproximado, y la ubicación en el monte del Templo es la de las obras de consulta, que se informa aquí y no se comprobó.')
+    'El lugar donde «el ángel de Jehová estaba junto a la era de Arauna el jebuseo» (<a href="2-samuel-24.es.html#v24-16">2 Samuel 24:16</a>, ya en estas páginas), donde Gad dice a David que «levante un altar» (24:18), y donde David lo edifica y ofrece holocaustos y ofrendas de paz (24:25), tras lo cual «se detuvo la plaga de sobre Israel». El capítulo no dice en qué se convierte el lugar. Crónicas dice «Esta es la casa de Jehová Dios» (1 Crónicas 22:1) y que Salomón empezó a edificar «en el monte Moriah … en la era de Ornán el jebuseo» (<a href=\"2-chronicles-3.es.html#v3-1\">2 Crónicas 3:1</a>, ya en estas páginas), y las obras de consulta relacionan ese monte con <a href="enciclopedia.html#moriah">la tierra de Moriah</a> y con el <a href="enciclopedia.html#first-temple">primer templo</a> (se informa aquí, no se decide). Véanse <a href="enciclopedia.html#araunah">Arauna</a> y la palabra <em><a href="diccionario.html#goren">goren</a></em>. &#9888; El punto del mapa es aproximado, y la ubicación en el monte del Templo es la de las obras de consulta, que se informa aquí y no se comprobó.')
 
 # ---------- encyclopedia: extended ----------
 _ency24_en("gad-prophet", None, None, add=' ⭐ In <a href="2-samuel-24.html#v24-11">2 Samuel 24:11&ndash;19</a> (now on these pages) the word of Jehovah &lsquo;had come&rsquo; to him before David rose, with &lsquo;three things&rsquo; for David to choose from, and at the end he tells David to raise the altar at <a href="encyclopedia.html#araunahs-threshing-floor">the threshing floor of Araunah</a>.')
@@ -83425,6 +83425,56 @@ for _slug, _v, _en, _es in (
     ('olah', 21, '<em>olot</em>, the burnt offerings of a thousand bulls, rams and lambs', '<em>olot</em>, los holocaustos de mil toros, carneros y corderos'),
     ('roeh', 29, '<em>haro&rsquo;eh</em>, &lsquo;the seer&rsquo;, said of Samuel', '<em>haro&rsquo;eh</em>, &laquo;el vidente&raquo;, dicho de Samuel'),
     ('chozeh', 29, '<em>hachozeh</em>, &lsquo;the seer&rsquo;, said of Gad', '<em>hachozeh</em>, &laquo;el vidente&raquo;, dicho de Gad'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 2 Chronicles 3 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-3.%shtml#v3-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 3:%d' % v if es else '2 Chronicles 3:%d' % v))
+
+_RX = [
+ (_re.compile(r'(2 Chronicles 3(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(2 Chronicles 3(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(2 Chronicles 3(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 3(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 3(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc3(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 3' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc3(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 3' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 3' in _e.get('desc', ''):
+        _e['desc'] = _fixc3(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 3' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['2chr3'] = ("No art was searched for on 2026-12-23 for this chapter; the building of the house and its pillars leaves no image from its own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr3"] = dict(era='monarchy',
+    when='Solomon begins to build the house on Mount Moriah in the fourth year of his reign, and sets up the veil and the pillars Jachin and Boaz.',
+    clock='It dates its beginning to the second month of the fourth year of Solomon, as 1 Kings 6:1 does.')
+for _slug, _v, _en, _es in (
+    ('bayit', 1, '<em>bayit</em>, the house of Jehovah begun on Mount Moriah', '<em>bayit</em>, la casa de Jehov&aacute; comenzada en el monte Moria'),
+    ('amah', 3, '<em>ammot</em>, the cubits of the first measure, sixty by twenty', '<em>ammot</em>, los codos de la primera medida, sesenta por veinte'),
+    ('kikkar', 8, '<em>kikkarim</em>, the six hundred talents of gold on the Most Holy', '<em>kikkarim</em>, los seiscientos talentos de oro sobre el Sant&iacute;simo'),
+    ('sheqel', 9, '<em>shqalim</em>, the fifty shekels of gold for the nails', '<em>shqalim</em>, los cincuenta siclos de oro de los clavos'),
+    ('qodesh', 8, '<em>qodesh haqqodashim</em>, the Most Holy', '<em>qodesh haqqodashim</em>, el Sant&iacute;simo'),
+    ('keruv', 10, '<em>keruvim</em>, the two cherubim of image work', '<em>keruvim</em>, los dos querubines de obra de imagen'),
+    ('tekhelet', 14, '<em>tekhelet</em>, the blue of the veil', '<em>tekhelet</em>, el azul del velo'),
+    ('devir', 16, '<em>devir</em>, the inner sanctuary where the chains are put', '<em>devir</em>, el santuario interior donde se ponen las cadenas'),
+    ('rimmon', 16, '<em>rimmonim</em>, the hundred pomegranates on the chains', '<em>rimmonim</em>, las cien granadas sobre las cadenas'),
+    ('hekhal', 17, '<em>heikhal</em>, the temple before which the pillars stand', '<em>heikhal</em>, el templo delante del cual est&aacute;n las columnas'),
 ):
     _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
