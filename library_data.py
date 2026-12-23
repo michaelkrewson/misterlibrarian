@@ -84990,3 +84990,67 @@ for _slug, _v, _en, _es in (
 ):
     _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- Stale "not yet on these pages" tags (swept 2026-12-23) -------------------------------
+# Every chapter of both editions is now on the site, so a tag saying a chapter is "not yet on
+# these pages" (or not yet in Spanish) is false. Earlier blocks above patch entries with exact
+# old-text replacements, so the tags are dropped here, once, after all of them have run.
+# The rules live in tools/pending_sweep.py; _PENDING_FIXES are the few one-off wordings.
+def _sweep_pending_tags():
+    import importlib.util, os
+    spec = importlib.util.spec_from_file_location(
+        "pending_sweep", os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools", "pending_sweep.py"))
+    ps = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(ps)
+    fixes = [
+        (", not yet on these pages in Greek dress)", ")"),
+        ("(Sirach not yet on these pages;", "(Sirach is not on these pages;"),
+        ("(Sirácida todavía no en estas páginas;", "(Sirácida no está en estas páginas;"),
+        ("; the first is not yet on these pages.", "."),
+        ("; el primero todavía no en estas páginas.", "."),
+        ("; Proverbs 26 not yet on these pages)", ")"),
+        ("; Proverbios 26 todavía no en estas páginas)", ")"),
+        ("Isaiah 38:12</a> not yet on these pages)", "Isaiah 38:12</a>)"),
+        ("Isaías 38:12</a> todavía no en estas páginas)", "Isaías 38:12</a>)"),
+        (", todavía no en estas páginas en español, aunque ya existe en la edición en inglés de este proyecto)", ")"),
+        (", todav&iacute;a no en estas p&aacute;ginas en espa&ntilde;ol)", ")"),
+        (", todavía no en estas páginas en español)", ")"),
+        (" The rest of the Elisha chapters are not yet on these pages.", ""),
+        (", dozens of times, none yet on these pages &mdash; use", ", dozens of times &mdash; use"),
+        ("; Genesis 35 is not yet on these pages in Spanish, where Genesis 28 has also not shipped)", ")"),
+        ("; 12:9&ndash;11, the latter not yet on these pages)", "; 12:9&ndash;11)"),
+        ("; 12:9&ndash;11, esta última todavía no en estas páginas)", "; 12:9&ndash;11)"),
+        (", and their chapters are not yet on these pages.", "."),
+        ("; not yet on these pages; Greek checked)", "; Greek checked)"),
+        (", y sus capítulos todavía no están en estas páginas.", "."),
+        (" El resto de los capítulos de Eliseo todavía no está en estas páginas.", ""),
+        ("1 Reyes 2:8–9, 36–46 todavía no está en estas páginas.", "1 Reyes 2:8–9, 36–46 está ya en estas páginas."),
+        ("; todav&iacute;a no en estas p&aacute;ginas; griego comprobado)", "; griego comprobado)"),
+    ]
+
+    def norm(o):
+        if isinstance(o, str):
+            o = ps.normalize(o)
+            for old, new in fixes:
+                if old in o:
+                    o = o.replace(old, new)
+            return o
+        if isinstance(o, dict):
+            for k in list(o):
+                o[k] = norm(o[k])
+            return o
+        if isinstance(o, list):
+            for i, v in enumerate(o):
+                o[i] = norm(v)
+            return o
+        if isinstance(o, tuple):
+            return tuple(norm(v) for v in o)
+        return o
+
+    g = globals()
+    for name in ("DICTIONARY", "DICTIONARY_ES", "ENCYCLOPEDIA", "ENCYCLOPEDIA_ES", "XREFS", "CHRON_CHAPTERS", "CHAPTER_ART"):
+        g[name] = norm(g[name])
+
+
+_sweep_pending_tags()
