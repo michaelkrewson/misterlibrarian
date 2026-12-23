@@ -84964,3 +84964,29 @@ for _slug, _v, _en, _es in (
 ):
     _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 2 Chronicles 31 ---
+
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-31.%shtml#v31-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 31:%d' % v if es else '2 Chronicles 31:%d' % v))
+
+ART_SKIPPED['2chr31'] = ("Art was searched for on 2026-12-23 with three queries (Hezekiah tithes Levites storehouse; Hezekiah destroys idols pillars; tithe offering heaps harvest Bible illustration). The first and third returned only scanned books and periodicals, not single images, and the second returned nothing, so no image is recorded for this chapter.")
+CHRON_CHAPTERS["2chr31"] = dict(era='monarchy',
+    when='After the Passover, the people break the pillars and cut down the Asherahs; Hezekiah establishes the divisions of the priests and the Levites, the tithes and firstfruits are laid in heaps from the third month to the seventh, chambers are prepared, and the portions are given out by name.',
+    clock='It follows the Passover of chapter 30 and has no parallel in Kings beyond the removal of the high places in 2 Kings 18:4; the verse numbers are those of the Hebrew.')
+for _slug, _v, _en, _es in (
+    ('maaser', 5, '<em>ma&lsquo;asar hakkol</em>, &ldquo;the tithe of everything&rdquo;, brought in abundance', '<em>ma&lsquo;asar hakkol</em>, &laquo;el diezmo de todo&raquo;, traído en abundancia'),
+    ('terumah', 10, '<em>hatterumah</em>, the contribution brought into the house, of which Azariah says &ldquo;we have eaten and been satisfied&rdquo;', '<em>hatterumah</em>, la contribuci&oacute;n traída a la casa, de la cual Azar&iacute;as dice &laquo;hemos comido y nos hemos saciado&raquo;'),
+    ('nagid', 13, '<em>nagid beit ha&rsquo;elohim</em>, &ldquo;ruler of the house of God&rdquo;, said of Azariah', '<em>nagid beit ha&rsquo;elohim</em>, &laquo;pr&iacute;ncipe de la casa de Dios&raquo;, dicho de Azar&iacute;as'),
+    ('emunah', 18, '<em>be&rsquo;emunatam</em>, &ldquo;in their trust&rdquo;, the post of those who give out the portions', '<em>be&rsquo;emunatam</em>, &laquo;en su confianza&raquo;, el puesto de los que reparten las porciones'),
+    ('machloqet', 2, '<em>machlekot hakkohanim</em>, the divisions of the priests set up again by Hezekiah', '<em>machlekot hakkohanim</em>, las divisiones de los sacerdotes establecidas de nuevo por Ezequ&iacute;as'),
+    ('migrash', 19, '<em>migrash &lsquo;areihem</em>, the pasture-land of the priests&rsquo; cities, where men are named to give portions', '<em>migrash &lsquo;areihem</em>, el pastizal de las ciudades de los sacerdotes, donde hay hombres nombrados para dar porciones'),
+    ('nedavah', 14, '<em>nidvot ha&rsquo;elohim</em>, the freewill offerings of God, over which Kore is set', '<em>nidvot ha&rsquo;elohim</em>, las ofrendas voluntarias de Dios, sobre las cuales est&aacute; Cor&eacute;'),
+    ('hamon', 10, '<em>hehamon hazzeh</em>, &ldquo;this abundance&rdquo;, what is left of the gifts', '<em>hehamon hazzeh</em>, &laquo;esta abundancia&raquo;, lo que sobra de los dones'),
+    ('asherah', 1, '<em>ha&rsquo;asherim</em>, the Asherahs cut down through Judah, Benjamin, Ephraim and Manasseh', '<em>ha&rsquo;asherim</em>, las Aseras cortadas por Jud&aacute;, Benjam&iacute;n, Efra&iacute;n y Manas&eacute;s'),
+    ('moed', 3, '<em>lamo&lsquo;adim</em>, &ldquo;for the appointed times&rdquo;, the festivals the king&rsquo;s portion provides for', '<em>lamo&lsquo;adim</em>, &laquo;para los tiempos se&ntilde;alados&raquo;, las fiestas para las que provee la porci&oacute;n del rey'),
+    ('reshit', 5, '<em>reshit dagan tirosh</em>, &ldquo;the first of the grain, new wine&rdquo;', '<em>reshit dagan tirosh</em>, &laquo;lo primero del grano, del vino nuevo&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
