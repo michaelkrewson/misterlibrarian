@@ -29,7 +29,7 @@ the library stays connected whichever order we take.
 | 1 | 1 Chronicles 21 | **IN PROGRESS (PR #1653)**  |
 | 2 | 1 Chronicles 22 | **IN PROGRESS (PR #1656)**  |
 | 3 | 1 Chronicles 23 | **IN PROGRESS (PR #1657)**  |
-| 4 | 1 Chronicles 24 |  |
+| 4 | 1 Chronicles 24 | **IN PROGRESS (PR #1658)**  |
 | 5 | 1 Chronicles 25 |  |
 | 6 | 1 Chronicles 26 |  |
 | 7 | 1 Chronicles 27 |  |
