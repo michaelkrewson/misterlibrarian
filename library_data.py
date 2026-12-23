@@ -84777,6 +84777,40 @@ if 'pesilim' in DICTIONARY_ES:
     DICTIONARY_ES['pesilim'] = (_h, _s.replace('<em>2 Cr\u00f3nicas 33:22</em> (todav\u00eda no)', '<em>' + _HC(True, 22) + '</em> (ya en estas p&aacute;ginas)'))
 
 
+# --- 2 Chronicles 34 ---
+
+import re as _r
+def _l(es, v, t):
+    return '<a href="2-chronicles-34.%shtml#v34-%s">%s</a>' % ('es.' if es else '', v, t)
+_RX_EN = [
+ (_r.compile(r'2 Chronicles 34:(\d+)(\u2013\d+)?, not yet on these pages'), lambda m: _l(False, m[1], m[0][:-len(', not yet on these pages')]) + ', now on these pages'),
+ (_r.compile(r'2 Chronicles 34:15, not yet\)'), lambda m: _l(False, 15, '2 Chronicles 34:15') + ', now on these pages)'),
+ (_r.compile(r'2 Chronicles 34:4, 7 \(not yet\)'), lambda m: _l(False, 4, '2 Chronicles 34:4') + ', ' + _l(False, 7, '7') + ' (now on these pages)'),
+]
+_RX_ES = [
+ (_r.compile(r'2 Cr\u00f3nicas 34:(\d+)(\u2013\d+)?, todav\u00eda no en estas p\u00e1ginas'), lambda m: _l(True, m[1], m[0][:-len(', todav\u00eda no en estas p\u00e1ginas')]) + ', ya en estas p\u00e1ginas'),
+ (_r.compile(r'2 Cr\u00f3nicas 34:15, todav\u00eda no\)'), lambda m: _l(True, 15, '2 Cr\u00f3nicas 34:15') + ', ya en estas p\u00e1ginas)'),
+ (_r.compile(r'2 Cr\u00f3nicas 34:4, 7 \(todav\u00eda no\)'), lambda m: _l(True, 4, '2 Cr\u00f3nicas 34:4') + ', ' + _l(True, 7, '7') + ' (ya en estas p\u00e1ginas)'),
+]
+def _fx(s, rx):
+    if not isinstance(s, str) or 'nicas 34' not in s and 'Chronicles 34' not in s:
+        return s
+    s = s.replace('Cr&oacute;nicas 34', 'Cr\u00f3nicas 34').replace('todav&iacute;a no en estas p&aacute;ginas', 'todav\u00eda no en estas p\u00e1ginas').replace('&ndash;', '\u2013')
+    for r, f in rx:
+        s = r.sub(f, s)
+    return s
+DICTIONARY[:] = [tuple(_fx(x, _RX_EN) for x in e) for e in DICTIONARY]
+for _e in ENCYCLOPEDIA:
+    for _k, _v in list(_e.items()):
+        _e[_k] = _fx(_v, _RX_EN)
+for _k in list(DICTIONARY_ES):
+    DICTIONARY_ES[_k] = tuple(_fx(x, _RX_ES) for x in DICTIONARY_ES[_k])
+for _k in list(ENCYCLOPEDIA_ES):
+    ENCYCLOPEDIA_ES[_k] = tuple(_fx(x, _RX_ES) for x in ENCYCLOPEDIA_ES[_k])
+ART_SKIPPED['2chr34'] = ("No art was searched for on 2026-12-23 for this chapter; a repair, a found scroll and a covenant read aloud leave no image from their own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr34"] = dict(era='monarchy',
+    when='Josiah of Judah from his accession to the covenant: the purge of Judah and the northern cities, the repair of the house of Jehovah in his eighteenth year, the book of the law found, Huldah\u2019s answer, and the covenant cut before Jehovah.',
+    clock='It follows Amon and runs beside 2 Kings 22:1\u201323:3; the verse numbers are those of the Hebrew.')
 # --- 2 Chronicles 35 ---
 
 import re as _re
