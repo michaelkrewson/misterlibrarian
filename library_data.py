@@ -84706,3 +84706,16 @@ for _e in ENCYCLOPEDIA:
         _e['desc'] = _e['desc'].replace('2 Chronicles 30:14, not yet on these pages', _HC(False, 14) + ', now on these pages')
 _t = ENCYCLOPEDIA_ES['kidron']
 ENCYCLOPEDIA_ES['kidron'] = (_t[0], _t[1].replace('2 Crónicas 30:14, todavía no en estas páginas', _HC(True, 14) + ', ya en estas páginas')) + tuple(_t[2:])
+
+# --- 2 Chronicles 29 ---
+
+for _e in ENCYCLOPEDIA:
+    if _e.get('slug') == 'gad-prophet':
+        _e['desc'] = _e['desc'].replace('(2 Chronicles 29:25; neither yet on these pages)', '(<a href="2-chronicles-29.html#v29-25">2 Chronicles 29:25</a>; now on these pages)')
+if 'gad-prophet' in ENCYCLOPEDIA_ES:
+    _t = ENCYCLOPEDIA_ES['gad-prophet']
+    ENCYCLOPEDIA_ES['gad-prophet'] = (_t[0], _t[1].replace('(2 Cr\u00f3nicas 29:25, todav\u00eda no en estas p\u00e1ginas)', '(<a href="2-chronicles-29.es.html#v29-25">2 Cr\u00f3nicas 29:25</a>, ya en estas p\u00e1ginas)')) + tuple(_t[2:])
+ART_SKIPPED['2chr29'] = ("No art was searched for on 2026-12-23 for this chapter; a cleansing of a shut temple and a day of offerings leave no image from their own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr29"] = dict(era='monarchy',
+    when='Hezekiah of Judah in his first year: the house of Jehovah opened, cleansed in sixteen days, the sin offering for the kingdom, the sanctuary and Judah, and the burnt offerings of the assembly.',
+    clock='It follows Ahaz in 2 Kings 16 and runs beside 2 Kings 18:1&ndash;3; the verse numbers are those of the Hebrew.')
