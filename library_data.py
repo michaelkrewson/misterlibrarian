@@ -84131,3 +84131,53 @@ CHRON_CHAPTERS["2chr17"] = dict(era='monarchy',
     when='The early years of Jehoshaphat, son of Asa, king of Judah: his garrisons, the teachers he sends in his third year, and the roll of his commanders.',
     clock='The chapter dates the teaching mission to Jehoshaphat\'s third year; years BC come from sources outside the Bible that are not checked here.')
 ART_SKIPPED['2chr17'] = ("No art was searched for on 2026-12-23 for this chapter; no image of the teaching mission or the commanders was looked for, and none is recorded.")
+
+
+
+# --- 2 Chronicles 15 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-15.%shtml#v15-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 15:%d' % v if es else '2 Chronicles 15:%d' % v))
+
+_W_EN = r'(?:not yet|none yet|neither yet)'
+_W_ES = r'(?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a|ninguna todav(?:í|&iacute;|&#237;)a)'
+_CH_EN = r'(2 Chronicles 15(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_CH_ES = r'(2 Cr(?:ó|&oacute;)nicas 15(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_RX = [
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_EN + r' \(' + _W_EN + r' on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages([;.])'), False, '%s, now on these pages\\3'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r'\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r' \(' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas([;.])'), True, '%s, ya en estas p&aacute;ginas\\3'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r'\)'), True, '%s, ya en estas p&aacute;ginas)'),
+]
+def _fixc15(s):
+    for rx, es, fmt in _RX:
+        def _sub(m, es=es, fmt=fmt):
+            out = fmt.replace('\\3', '') % _HC(es, int(m.group(2) or 1), m.group(1))
+            if '\\3' in fmt: out += m.group(3)
+            return out
+        s = rx.sub(_sub, s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 15' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc15(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 15' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc15(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 15' in _e.get('desc', ''):
+        _e['desc'] = _fixc15(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 15' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc15(_t[1])) + tuple(_t[2:])
+ART_SKIPPED['2chr15'] = ("No art was searched for on 2026-12-23 for this chapter; no search was done, and none is recorded.")
+CHRON_CHAPTERS["2chr15"] = dict(era='monarchy',
+    when='Azariah son of Oded meets Asa; Asa removes the detestable things, renews the altar and gathers Judah at Jerusalem in the third month of his fifteenth year to enter a covenant, and removes Maacah as queen mother.',
+    clock='It names Asa&rsquo;s fifteenth year and, for the last war, his thirty-fifth; the parallel is 1 Kings 15:9&ndash;15.')
+ENCYCLOPEDIA.append({'slug': 'azariah-son-of-oded', 'name': 'Azariah son of Oded', 'kind': 'person', 'aliases': ['Azariah son of Oded'], 'refs': [('2 Chronicles', 15, 1), ('2 Chronicles', 15, 8)], 'videos': [],
+    'desc': 'The prophet on whom &ldquo;the spirit of God was upon him&rdquo; (<a href="2-chronicles-15.html#v15-1">2 Chronicles 15:1</a>, now on these pages), and who goes out to meet <a href="encyclopedia.html#asa">Asa</a> with the sentence that Jehovah is with Judah while Judah is with him (<a href="2-chronicles-15.html#v15-2">verse 2</a>). He is named as Azariah son of Oded in verse 1 alone; in <a href="2-chronicles-15.html#v15-8">verse 8</a> the Hebrew gives his prophecy to &ldquo;Oded the prophet&rdquo; and leaves his own name out.'})
+ENCYCLOPEDIA_ES['azariah-son-of-oded'] = ('Azarías hijo de Oded', 'El profeta sobre quien &laquo;el espíritu de Dios estuvo sobre él&raquo; (<a href="2-chronicles-15.es.html#v15-1">2 Crónicas 15:1</a>, ya en estas p&aacute;ginas), y que sale al encuentro de <a href="enciclopedia.html#asa">Asa</a> con la frase de que Jehová está con Judá mientras Judá esté con él (<a href="2-chronicles-15.es.html#v15-2">versículo 2</a>). Se le nombra como Azarías hijo de Oded solo en el versículo 1; en el <a href="2-chronicles-15.es.html#v15-8">versículo 8</a> el hebreo da su profecía a &laquo;Oded el profeta&raquo; y deja fuera su propio nombre.')
