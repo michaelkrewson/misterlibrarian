@@ -736,9 +736,23 @@ CHAPTERS = [
     ("1chr17", "1 Chronicles", 17, "David, living in his house, tells Nathan it is wrong that he dwells in a house of cedars while the ark is under curtains; Nathan says to do all that is in his heart, but that night the word of God comes to Nathan: not David will build the house. Jehovah took him from the pasture to be leader, has been with him, will make him a name and give his people a place, and will build David a house: a son will build Jehovah's house, and Jehovah will make him stand in his own house and kingdom forever. David sits before Jehovah and prays: who am I, there is none like you, one nation in the earth; let the word be made sure forever, for you have blessed, and it is blessed forever."),
     ("1chr18", "1 Chronicles", 18, 'David’s wars as Chronicles copies them from Samuel: Gath and its daughters, Hadadezer by Hamath and a thousand chariots, Damascus written Darmesek, Solomon’s bronze sea from Tibhath and Cun, Tou’s son Hadoram, the Valley of Salt told three ways, and the king’s officers with Abimelech where Samuel has Ahimelech.'),
     ("1chr19", "1 Chronicles", 19, 'Nahash of Ammon dies and David sends comfort to his son Hanun, who shaves and shames the envoys; Ammon hires chariots with a thousand talents of silver; Joab and Abishai divide the field and promise each other help; Aram flees, and David crosses the Jordan and routs the Arameans from beyond the River.'),
+    ("1chr20", "1 Chronicles", 20, 'The end of the war with Ammon as Chronicles copies it from Samuel, with the story between left out: kings who go out where Samuel has messengers, the crown of their king or of Malcam, the saws, and three giant-slayings, Sippai at Gezer, Lahmi the brother of Goliath, and a man of measure with twenty-four digits.'),
+    ("1chr21", "1 Chronicles", 21, 'David’s census: Satan stands up, Joab protests, the plague falls and stops over Jerusalem, and David buys Ornan’s threshing floor at the full price and sacrifices there.'),
+    ("1chr22", "1 Chronicles", 22, 'David marks the place of the house, gathers workmen and materials, tells Solomon he may not build because of the blood he has shed, promises him a throne and a name of peace, charges him to be strong, and commands the princes of Israel to help.'),
+    ("1chr24", "1 Chronicles", 24, 'The priests’ twenty-four divisions drawn by lot under David, Jehoiarib first and Abijah eighth, and Zadok and Ahimelech named, sixteen heads for Eleazar and eight for Ithamar, “taken, taken” for Ithamar, and the rest of the Levites casting lots opposite their brothers.'),
+    ("1chr25", "1 Chronicles", 25, 'David’s musicians: Asaph, Jeduthun and Heman prophesy with lyres, harps and cymbals, Jeduthun’s six sons have five names, and twenty-four lots of twelve make 288 singers.'),
+    ("1chr26", "1 Chronicles", 26, 'David’s doorkeepers, treasurers and officers: three families at the gates by lot, twenty-four on duty each day, the dedicated spoil, and Levite officers on both sides of the Jordan.'),
+    ("1chr27", "1 Chronicles", 27, 'David’s year in order: twelve monthly divisions of 24,000, the tribal chiefs, Joab’s unfinished count, the officers over the king’s property, and the counselors.'),
+    ("1chr28", "1 Chronicles", 28, 'David assembles Israel’s princes and tells why he did not build the house, who was chosen, and the “if he stays strong” of the promise to Solomon; he hands over the pattern of the house and its vessels by weight, “all of it in writing”, and charges Solomon: be strong and take courage.'),
+    ("1chr29", "1 Chronicles", 29, 'David’s last appeal and prayer: the gifts of the chiefs and the people, “everything is from you,” Solomon crowned a second time, and the end of David’s forty years.'),
     ("2chr20", "2 Chronicles", 20, 'Moab and Ammon, with some of the Ammonites, come against Jehoshaphat from beyond the sea; he is afraid, sets his face to seek Jehovah, proclaims a fast, and prays in the house of Jehovah: none can stand against you, we do not know what to do, but our eyes are on you. Jahaziel, a Levite of the sons of Asaph, answers that the battle is not theirs but God\'s: take your positions, stand still and see the salvation of Jehovah. Jehoshaphat says to have faith and stand firm; singers go before the army with "Give thanks to Jehovah, for his steadfast love is forever"; Jehovah sets ambushers, Ammon and Moab destroy Seir and then each other, Judah gathers the spoil and blesses Jehovah in the valley of Beracah. The chapter closes with Jehoshaphat\'s reign and the ships at Ezion-geber that Eliezer says Jehovah has broken.'),
     ("2chr1", "2 Chronicles", 1, "Solomon\u2019s reign begins on the sentence 1 Kings 2 ended with — and the two chapters of coup, deathbed list and executions that got him there are simply not told. Then Gibeon, where Chronicles supplies the explanation Kings never gives for a king sacrificing at a high place: the tent of meeting Moses made was standing there, with Bezalel\u2019s bronze altar in front of it. God appears that night and Solomon asks for \u201cwisdom and KNOWLEDGE\u201d — where 1 Kings has him ask for a listening heart to discern good and evil, the same night rendered twice. And four verses after the gift, the chapter records that he collected chariots and imported horses from Egypt: the two things Deuteronomy forbids a king by name, set down without a word of comment. \u26a0 Eighteen verses in Hebrew; English Bibles print the last as 2:1."),
+    ("2chr2", "2 Chronicles", 2, 'Solomon counts his workmen and writes to Huram king of Tyre for cedar and a craftsman, Huram answers with a blessing and both, and the resident aliens of Israel are counted and set to quarry, carry and oversee.'),
+    ("2chr3", "2 Chronicles", 3, 'The house goes up on Mount Moriah: the threshing floor of Ornan, the Most Holy with its two cherubim and veil, and the pillars Jachin and Boaz.'),
+    ("2chr4", "2 Chronicles", 4, 'The furnishing of the house: the bronze altar, the Sea on twelve oxen, Huram’s cast bronze, and the lampstands, tables and doors of gold.'),
+    ("2chr5", "2 Chronicles", 5, 'The ark is brought into the house: the Levites take it up, the priests set it under the wings of the cherubim, the singers and a hundred and twenty trumpeters sound as one voice, “for he is good, for his steadfast love is forever”, and the house is full of a cloud so that the priests cannot stand to minister.'),
     ("2chr7", "2 Chronicles", 7, 'Fire comes down from the heavens and the glory of Jehovah fills the house so that the priests cannot enter; the people bow with their faces to the ground and say the refrain, “for he is good, for his steadfast love is forever”. A fourteen-day festival ends on the twenty-third day. Then by night Jehovah answers Solomon with the verse that begins “if my people, on whom my name is called, humble themselves”, ending with a healed land, and with a conditional promise of the throne and a warning that this house will become a proverb and a byword. ⚠ The fire, the night and the healing verse are in Chronicles, not in the Kings account.'),
+    ("2chr8", "2 Chronicles", 8, 'What Solomon did once the house was done: cities rebuilt, forced labor and officers, the divisions of David kept, and Huram’s ships to Ophir.'),
     ("ezra1", "Ezra", 1, "The book opens on the sentence the Hebrew Bible ENDS on. Chronicles closes the Jewish canon mid-decree \u2014 \u201clet him go up\u201d \u2014 and Ezra quotes the same words and finishes them. A Persian emperor\u2019s rescript is introduced with the prophets\u2019 own formula, \u201cthus says Cyrus\u201d; the same verb that stirs an emperor stirs a few dozen householders; and those who stay hand silver and gold to those who go, which is what happened the last time Israel walked out of a foreign country. Then the temple vessels Nebuchadnezzar shelved in his god\u2019s treasury are counted back out by a Persian treasurer \u2014 and the inventory does not add up."),
     ("ezra2", "Ezra", 2, "The register of those who came up with Zerubbabel: thirty-three rows of families and towns, four priestly houses against seventy-four Levites, the given ones and Solomon's servants, priests put out of the priesthood for a lost register until a priest should stand up with Urim and Thummim, and a total of 42,360 that the rows do not reach."),
     ("ezra3", "Ezra", 3, "The people gather as one man in the seventh month: an altar set on its bases before the temple has a foundation, the feast of booths and the offerings by number, the Levites set to oversee the work, and a foundation laid with trumpets, cymbals and a great shout, where the weeping of the old men and the joy of the rest cannot be told apart."),
@@ -2229,9 +2243,23 @@ TEASERS_ES = {
     "1chr17": 'David, viviendo en su casa, dice a Natán que no está bien que él habite en una casa de cedros mientras el arca está bajo cortinas; Natán le dice que haga todo lo que está en su corazón, pero esa noche la palabra de Dios viene a Natán: no será David quien edifique la casa. Jehová lo tomó del pastizal para ser caudillo, ha estado con él, le hará un nombre y dará un lugar a su pueblo, y le edificará a David una casa: un hijo edificará la casa de Jehová, y Jehová lo hará estar en su propia casa y reino para siempre. David se sienta delante de Jehová y ora: quién soy yo, no hay como tú, una sola nación en la tierra; que la palabra sea afirmada para siempre, porque has bendecido, y es bendita para siempre.',
     "1chr18": 'Las guerras de David como Crónicas las copia de Samuel: Gat y sus hijas, Hadad-ezer junto a Hamat y mil carros, Damasco escrito Darmésec, el mar de bronce de Salomón de Tibhat y Cun, Hadoram hijo de Tou, el valle de la Sal contado de tres maneras, y los oficiales del rey con Abimelec donde Samuel tiene Ahimelec.',
     "1chr19": 'Muere Nahás de Amón y David envía consuelo a su hijo Hanún, que rapa y humilla a los enviados; Amón contrata carros con mil talentos de plata; Joab y Abisai se reparten el campo y se prometen ayuda; Aram huye, y David cruza el Jordán y derrota a los arameos de más allá del Río.',
+    "1chr20": 'El final de la guerra con Amón como Crónicas lo copia de Samuel, sin el relato de en medio: reyes que salen donde Samuel tiene mensajeros, la corona de su rey o de Malcam, las sierras, y tres muertes de gigantes, Sipai en Guézer, Lajmí hermano de Goliat, y un hombre de medida con veinticuatro dedos.',
+    "1chr21": 'El censo de David: Satanás se levanta, Joab protesta, cae la plaga y se detiene sobre Jerusalén, y David compra la era de Ornán por su precio completo y sacrifica allí.',
+    "1chr22": 'David señala el lugar de la casa, reúne obreros y materiales, dice a Salomón que no puede edificar por la sangre que ha derramado, le promete un trono y un nombre de paz, le encarga ser fuerte, y manda a los príncipes de Israel que ayuden.',
+    "1chr24": 'Las veinticuatro divisiones de los sacerdotes sorteadas bajo David, Joiarib primero y Abías octavo, y Sadoc y Ahimelec nombrados, dieciséis jefes para Eleazar y ocho para Itamar, «tomada, tomada» para Itamar, y los demás levitas echando suertes frente a sus hermanos.',
+    "1chr25": 'Los músicos de David: Asaf, Jedutún y Hemán profetizan con liras, arpas y címbalos, los seis hijos de Jedutún tienen cinco nombres, y veinticuatro suertes de doce hacen 288 cantores.',
+    "1chr26": 'Los porteros, tesoreros y oficiales de David: tres familias en las puertas por suerte, veinticuatro de servicio cada día, el botín dedicado, y oficiales levitas a ambos lados del Jordán.',
+    "1chr27": 'El año de David en orden: doce divisiones mensuales de 24.000, los jefes de las tribus, el censo sin terminar de Joab, los oficiales sobre los bienes del rey, y los consejeros.',
+    "1chr28": 'David reúne a los príncipes de Israel y cuenta por qué no edificó la casa, quién fue escogido, y el «si se mantiene fuerte» de la promesa a Salomón; entrega el patrón de la casa y de sus utensilios por peso, «todo por escrito», y encarga a Salomón: sé fuerte y ten ánimo.',
+    "1chr29": 'El último llamado y la oración de David: las ofrendas de los jefes y del pueblo, «todo proviene de ti», Salomón coronado por segunda vez, y el fin de los cuarenta años de David.',
     "2chr20": 'Moab y Amón, con algunos de los amonitas, vienen contra Josafat desde el otro lado del mar; él tiene miedo, pone su rostro en buscar a Jehová, proclama ayuno y ora en la casa de Jehová: nadie puede hacerte frente, no sabemos qué hacer, pero nuestros ojos están en ti. Jahaziel, levita de los hijos de Asaf, responde que la batalla no es de ellos sino de Dios: tomen sus posiciones, estén quietos y vean la salvación de Jehová. Josafat dice que tengan fe y se mantengan firmes; cantores van delante del ejército con «Den gracias a Jehová, porque para siempre es su amor leal»; Jehová pone emboscadores, Amón y Moab destruyen a Seir y luego se destruyen entre sí, Judá recoge el botín y bendice a Jehová en el valle de Beraca. El capítulo cierra con el reinado de Josafat y las naves de Ezión-guéber que, dice Eliezer, Jehová ha quebrado.',
     "2chr1": "El reinado de Salomón empieza en la frase con que terminó 1 Reyes 2 — y los dos capítulos de golpe de Estado, lista en el lecho de muerte y ejecuciones que lo llevaron allí sencillamente no se cuentan. Luego Gabaón, donde Crónicas aporta la explicación que Reyes nunca da para un rey que sacrifica en un lugar alto: allí estaba la tienda de reunión que hizo Moisés, con el altar de bronce de Bezaleel delante. Dios se aparece esa noche y Salomón pide «sabiduría y CONOCIMIENTO» — donde 1 Reyes le hace pedir un corazón que oiga para discernir entre lo bueno y lo malo: la misma noche contada dos veces. Y cuatro versículos después del don, el capítulo registra que juntó carros e importó caballos de Egipto: las dos cosas que el Deuteronomio prohíbe a un rey por su nombre, anotadas sin una palabra de comentario. ⚠ Dieciocho versículos en hebreo; las Biblias castellanas imprimen el último como 2:1.",
+    "2chr2": 'Salomón cuenta a sus obreros y escribe a Hiram rey de Tiro pidiendo cedro y un artesano, Hiram responde con una bendición y ambas cosas, y los residentes extranjeros de Israel son contados y puestos a cortar, cargar y vigilar.',
+    "2chr3": 'La casa se levanta en el monte Moria: la era de Ornán, el Santísimo con sus dos querubines y su velo, y las columnas Jaquín y Boaz.',
+    "2chr4": 'El mobiliario de la casa: el altar de bronce, el Mar sobre doce bueyes, el bronce fundido de Huram, y los candeleros, mesas y puertas de oro.',
+    "2chr5": 'El arca es introducida en la casa: los levitas la toman, los sacerdotes la ponen bajo las alas de los querubines, los cantores y ciento veinte trompetistas suenan como una sola voz, «porque él es bueno, porque para siempre es su amor leal», y la casa está llena de una nube, de modo que los sacerdotes no pueden permanecer en pie para ministrar.',
     "2chr7": 'Cae fuego de los cielos y la gloria de Jehová llena la casa, de modo que los sacerdotes no pueden entrar; el pueblo se inclina rostro en tierra y dice el estribillo, «porque él es bueno, porque su amor leal es para siempre». Una fiesta de catorce días termina el día veintitrés. Luego, de noche, Jehová responde a Salomón con el versículo que empieza «si se humillare mi pueblo, sobre el cual es invocado mi nombre», y que termina con una tierra sanada, con una promesa condicional del trono y con la advertencia de que esta casa será proverbio y refrán. ⚠ El fuego, la noche y el versículo de la sanidad están en Crónicas, no en el relato de Reyes.',
+    "2chr8": 'Lo que hizo Salomón al terminar la casa: ciudades reedificadas, trabajo forzado y oficiales, las divisiones de David guardadas, y las naves de Huram a Ofir.',
     "ezra1": "El libro abre con la frase en que TERMINA la Biblia hebrea. Crónicas cierra el canon judío a mitad del decreto —«que suba»— y Esdras cita las mismas palabras y las termina. El rescripto de un emperador persa se introduce con la fórmula propia de los profetas, «así dice Ciro»; el mismo verbo que despierta a un emperador despierta a unas docenas de cabezas de familia; y los que se quedan entregan plata y oro a los que se van, que es lo que ocurrió la última vez que Israel salió de un país extranjero. Luego los utensilios del templo que Nabucodonosor guardó en el tesoro de su dios son contados de vuelta por un tesorero persa — y el inventario no cuadra.",
     "ezra2": 'El registro de los que subieron con Zorobabel: treinta y tres filas de familias y pueblos, cuatro casas sacerdotales frente a setenta y cuatro levitas, los dados y los siervos de Salomón, sacerdotes excluidos del sacerdocio por un registro perdido hasta que se levantara un sacerdote con Urim y Tumim, y un total de 42.360 que las filas no alcanzan.',
     "ezra3": 'El pueblo se reúne como un solo hombre en el mes séptimo: un altar asentado sobre sus bases antes de que el templo tenga cimiento, la fiesta de las cabañas y las ofrendas por número, los levitas puestos a supervisar la obra, y un fundamento puesto con trompetas, címbalos y un gran grito, donde el llanto de los ancianos y la alegría de los demás no se pueden distinguir.',
@@ -7279,10 +7307,39 @@ function toggleHeb(){{
     # Spanish home / índice
     _book_pos = {b: i for i, (b, _n) in enumerate(BOOKS_OT + BOOKS_NT)}   # Bible order, not A-Z
     built.sort(key=lambda x: (_book_pos.get(x[1], 999), x[2]))
-    cards = "\n".join(
-        f'  <a class="card" href="{chapter_filename(b, n)[:-5]}.es.html"><div class="card-t">{t}</div>'
-        f'<div class="card-d">{es_teaser(s)}</div></a>'
-        for (s, b, n, t) in built)
+    # Book picker above the 1,100+ chapter cards (2026-12-22, Michael: "do the same
+    # for the Spanish home page" as the English grid). There are no Spanish book
+    # pages, so each chip jumps to its book's first card (id="libro-<slug>").
+    # Finished books show only the name; a book still being translated keeps its
+    # "12/29" count; a book with no Spanish chapter yet is a dim, unlinked chip.
+    _es_done = defaultdict(int)
+    _first = set()
+    for (_s, b, _n2, _t) in built:
+        _es_done[b] += 1
+
+    def _card(s, b, n, t):
+        anchor = ""
+        if b not in _first:
+            _first.add(b)
+            anchor = f' id="libro-{book_slug(b)}"'
+        return (f'  <a class="card"{anchor} href="{chapter_filename(b, n)[:-5]}.es.html"><div class="card-t">{t}</div>'
+                f'<div class="card-d">{es_teaser(s)}</div></a>')
+    cards = "\n".join(_card(*row) for row in built)
+
+    def _es_chip(name, total):
+        es_name = ES_BOOK.get(name, name)
+        done = _es_done.get(name, 0)
+        if not done:
+            return f'<span class="book">{es_name}</span>'
+        count = f' <b>{done}/{total}</b>' if done < total else ''
+        return (f'<a class="book book-active" href="#libro-{book_slug(name)}"'
+                f' title="{total} capítulos">{es_name}{count}</a>')
+    es_books = f"""<div class="panel" style="margin-bottom:18px">
+  <div class="testament">Antiguo Testamento · 39 libros</div>
+  <div class="bookgrid">{"".join(_es_chip(n, c) for n, c in BOOKS_OT)}</div>
+  <div class="testament">Nuevo Testamento · 27 libros</div>
+  <div class="bookgrid">{"".join(_es_chip(n, c) for n, c in BOOKS_NT)}</div>
+</div>"""
     # Reworked 2026-10-10 to mirror the English home (now the site's front page):
     # the same Isaiah-scroll hero, a short welcome above the buttons, the rest below
     # them, and a reference-room row -- the Spanish biblioteca is real now, so the
@@ -7337,6 +7394,7 @@ exactamente la profundidad de la traducción.</p>
 <p class="muted" style="margin:10px 0 0"><a href="biblioteca.html">\U0001F4DA Entrar en la biblioteca →</a></p>
 
 <h2 id="capitulos">Capítulos en español</h2>
+{es_books}
 <div class="cardgrid">
 {cards}
 </div>"""
