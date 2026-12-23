@@ -83180,3 +83180,53 @@ for _slug, _v, _en, _es in (
 ):
     _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 1 Chronicles 26 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-26.%shtml#v26-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 26:%d' % v if es else '1 Chronicles 26:%d' % v))
+
+_RX = [
+ (_re.compile(r'(1 Chronicles 26(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(1 Chronicles 26(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(1 Chronicles 26(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 26(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 26(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc26(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 26' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc26(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 26' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc26(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 26' in _e.get('desc', ''):
+        _e['desc'] = _fixc26(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 26' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc26(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['1chr26'] = ("No art was searched for on 2026-12-23 for this chapter; lists of doorkeepers, treasurers and officers leave no surviving image that this site can use, and none is recorded.")
+CHRON_CHAPTERS["1chr26"] = dict(era='monarchy',
+    when='David\u2019s arrangements for the doorkeepers, the treasuries and the officers of the kingdom, with the fortieth year of his reign named.',
+    clock='It follows the singers of chapter 25 and is dated by its own verse 31 to the fortieth year of David.')
+for _slug, _v, _en, _es in (
+    ('goral', 13, '<em>goralot</em>, the lots cast for the gates', '<em>goralot</em>, las suertes echadas para las puertas'),
+    ('mishmeret', 12, '<em>mishmarot</em>, the watches of the doorkeepers', '<em>mishmarot</em>, los turnos de guardia de los porteros'),
+    ('gibbor', 6, '<em>gibborei chayil</em>, &lsquo;mighty men of valor&rsquo;, said of Shemaiah&rsquo;s sons', '<em>gibborei chayil</em>, &laquo;hombres fuertes y valientes&raquo;, dicho de los hijos de Semaías'),
+    ('chayil', 8, '<em>anshei chayil</em>, &lsquo;able men&rsquo;, said of Obed-edom&rsquo;s house', '<em>anshei chayil</em>, &laquo;hombres capaces&raquo;, dicho de la casa de Obed-edom'),
+    ('otsar', 20, '<em>otsrot</em>, the treasuries of the house of God and of the dedicated things', '<em>otsrot</em>, los tesoros de la casa de Dios y de las cosas dedicadas'),
+    ('qadash', 26, '<em>hiqdish</em>, &lsquo;he dedicated&rsquo;, said of David, Samuel, Saul, Abner and Joab', '<em>hiqdish</em>, &laquo;dedic&oacute;&raquo;, dicho de David, Samuel, Sa&uacute;l, Abner y Joab'),
+    ('shaar', 13, '<em>sha&lsquo;ar</em>, the gate for which each lot was cast', '<em>sha&lsquo;ar</em>, la puerta para la que se ech&oacute; cada suerte'),
+    ('shoter', 29, '<em>shoterim</em>, the officers, with the judges', '<em>shoterim</em>, los oficiales, con los jueces'),
+    ('shofet', 29, '<em>shofetim</em>, the judges, with the officers', '<em>shofetim</em>, los jueces, con los oficiales'),
+    ('roeh', 28, '<em>haro&rsquo;eh</em>, &lsquo;the seer&rsquo;, said of Samuel', '<em>haro&rsquo;eh</em>, &laquo;el vidente&raquo;, dicho de Samuel'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
