@@ -83712,6 +83712,50 @@ for _slug, _v, _en, _es in (
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
 
 
+# --- 2 Chronicles 9 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-9.%shtml#v9-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 9:%d' % v if es else '2 Chronicles 9:%d' % v))
+
+_W_EN = r'(?:not yet|none yet|neither yet)'
+_W_ES = r'(?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a|ninguna todav(?:í|&iacute;|&#237;)a)'
+_CH_EN = r'(2 Chronicles 9(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_CH_ES = r'(2 Cr(?:ó|&oacute;)nicas 9(?::(\d+))?(?:(?:–|&ndash;)\d+)?)'
+_RX = [
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_EN + r' \(' + _W_EN + r' on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r' on these pages([;.])'), False, '%s, now on these pages\\3'),
+ (_re.compile(_CH_EN + r', ' + _W_EN + r'\)'), False, '%s, now on these pages)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r' \(' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r' en estas p(?:á|&aacute;|&#225;)ginas([;.])'), True, '%s, ya en estas p&aacute;ginas\\3'),
+ (_re.compile(_CH_ES + r', ' + _W_ES + r'\)'), True, '%s, ya en estas p&aacute;ginas)'),
+]
+def _fixc9(s):
+    for rx, es, fmt in _RX:
+        def _sub(m, es=es, fmt=fmt):
+            out = fmt.replace('\\3', '') % _HC(es, int(m.group(2) or 1), m.group(1))
+            if '\\3' in fmt: out += m.group(3)
+            return out
+        s = rx.sub(_sub, s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 9' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc9(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 9' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc9(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 9' in _e.get('desc', ''):
+        _e['desc'] = _fixc9(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 9' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc9(_t[1])) + tuple(_t[2:])
+ART_SKIPPED['2chr9'] = ("No art was searched for on 2026-12-23 for this chapter; no search was done, and none is recorded. The art for the same visit is on 1 Kings 10.")
+CHRON_CHAPTERS["2chr9"] = dict(era='monarchy',
+    when='The queen of Sheba visits Solomon and the gold, the shields, the ivory throne and the ships of Tarshish are counted; all the kings of the earth seek his face, and after forty years he lies down with his fathers and Rehoboam reigns in his place.',
+    clock='It names no year but the forty of Solomon&rsquo;s reign; the parallel accounts are 1 Kings 10 and 11:41&ndash;43, with 1 Kings 4:21 and 4:26.')
 # --- 1 Chronicles 23 ---
 
 def _fix23(s):
@@ -83776,3 +83820,50 @@ CHRON_CHAPTERS["2chr6"] = dict(era='monarchy',
     when='The dedication of the house in Solomon\'s reign: his speech on the promise to David and his prayer that the house be a place toward which every prayer is heard.',
     clock='The chapter gives no date of its own; it follows the bringing of the ark into the house, and years BC come from sources outside the Bible that are not checked here.')
 ART_SKIPPED['2chr6'] = ("No art was searched for on 2026-12-23 for this chapter; no image of Solomon on the bronze platform or of the dedication was looked for, and none is recorded.")
+
+
+# --- 2 Chronicles 10 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-10.%shtml#v10-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 10:%d' % v if es else '2 Chronicles 10:%d' % v))
+
+_RX = [
+ (_re.compile(r'(2 Chronicles 10(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(2 Chronicles 10(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(2 Chronicles 10(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 10(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 10(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc3(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 10' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc3(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 10' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 10' in _e.get('desc', ''):
+        _e['desc'] = _fixc3(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 10' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['2chr10'] = ("No art was searched for on 2026-12-23 for this chapter; a council scene and a stoning leave no image from their own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr10"] = dict(era='monarchy',
+    when='The kingdom divides at Shechem: Rehoboam, the old men and the young, the answer with scorpions, and Israel to its tents.',
+    clock='It follows Solomon\u2019s reign in chapters 8 and 9 and runs beside 1 Kings 12.')
+for _slug, _v, _en, _es in (
+    ('ol', 4, '<em>ol</em>, the yoke that Solomon made hard and Rehoboam threatens to make heavier', '<em>ol</em>, el yugo que Salom&oacute;n hizo duro y que Roboam amenaza con hacer m&aacute;s pesado'),
+    ('avodah', 4, '<em>avodah</em>, the hard service of the father', '<em>avodah</em>, la dura servidumbre del padre'),
+    ('etsah', 8, '<em>atsat hazzeqenim</em>, the counsel of the old men forsaken', '<em>atsat hazzeqenim</em>, el consejo de los ancianos abandonado'),
+    ('sibbah', 15, '<em>nesibbah</em>, the turning from God by which the king does not listen', '<em>nesibbah</em>, el giro de parte de Dios por el cual el rey no escucha'),
+    ('chelek', 16, '<em>chelek</em>, the portion in David that Israel disowns', '<em>chelek</em>, la parte en David que Israel rechaza'),
+    ('nachalah', 16, '<em>nachalah</em>, no inheritance in the son of Jesse', '<em>nachalah</em>, ni herencia en el hijo de Is&aacute;&iacute;'),
+    ('mas', 18, '<em>mas</em>, Hadoram over the forced labor', '<em>mas</em>, Hadoram sobre los trabajos forzados'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
