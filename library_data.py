@@ -83614,3 +83614,52 @@ for _slug, _v, _en, _es in (
 ):
     _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+
+
+# --- 2 Chronicles 6 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+import re as _re
+def _lk(es, v, t):
+    return '<a href="2-chronicles-6.%shtml#v6-%d">%s</a>' % ('es.' if es else '', v, t)
+def _c6sub(t, es):
+    bk = r'2 Cr(?:ó|&oacute;)nicas' if es else r'2 Chronicles'
+    ny = r'\(todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas\)' if es else r'\(not yet on these pages\)'
+    pa = _re.compile('(' + bk + r' 6:(\d+)(?:[–-]\d+|&ndash;\d+)?)([^()<]{0,260}?)' + ny)
+    pb = _re.compile('(' + bk + r' 6:(\d+)(?:[–-]\d+|&ndash;\d+)?), (?:not yet on these pages|todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas)\)')
+    yes = '(ya en estas páginas)' if es else '(now on these pages)'
+    t = pa.sub(lambda m: _lk(es, int(m[2]), m[1]) + m[3] + yes, t)
+    return pb.sub(lambda m: _lk(es, int(m[2]), m[1]) + (', ya en estas páginas)' if es else ', now on these pages)'), t)
+def _c6all():
+    n = 0
+    for _i, _e in enumerate(DICTIONARY):
+        _n = _c6sub(_e[4], False)
+        if _n != _e[4]: DICTIONARY[_i] = _e[:4] + (_n,) + _e[5:]; n += 1
+    for _e in ENCYCLOPEDIA:
+        _n = _c6sub(_e["desc"], False)
+        if _n != _e["desc"]: _e["desc"] = _n; n += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_nm, _s) in list(_d.items()):
+            _n = _c6sub(_s, True)
+            if _n != _s: _d[_k] = (_nm, _n); n += 1
+    return n
+_c6all()
+def _a6(es, v, t):
+    return '<a href="2-chronicles-6.%shtml#v6-%d">%s</a>' % ('es.' if es else '', v, t)
+_hits('with its parallel at 2 Chronicles 6:28, <a href="amos-4.html#v4-9">Amos 4:9</a> (now on these pages; 2 Chronicles 6:28 not yet)', 'with its parallel at ' + _a6(0, 28, '2 Chronicles 6:28') + ', <a href="amos-4.html#v4-9">Amos 4:9</a> (now on these pages)')
+_hits('con su paralelo en 2 Crónicas 6:28, <a href="amos-4.es.html#v4-9">Am&oacute;s 4:9</a> (ya en estas páginas; 2 Crónicas 6:28 todavía no)', 'con su paralelo en ' + _a6(1, 28, '2 Crónicas 6:28') + ', <a href="amos-4.es.html#v4-9">Am&oacute;s 4:9</a> (ya en estas páginas)')
+_hits('(2 Chronicles 6:30, 33, 39, not yet on these pages)', '(' + _a6(0, 30, '2 Chronicles 6:30') + ', ' + _a6(0, 33, '33') + ', ' + _a6(0, 39, '39') + ', now on these pages)')
+_hits('(2 Crónicas 6:30, 33, 39, todavía no en estas páginas)', '(' + _a6(1, 30, '2 Crónicas 6:30') + ', ' + _a6(1, 33, '33') + ', ' + _a6(1, 39, '39') + ', ya en estas páginas)')
+CHRON_CHAPTERS["2chr6"] = dict(era='monarchy',
+    when='The dedication of the house in Solomon\'s reign: his speech on the promise to David and his prayer that the house be a place toward which every prayer is heard.',
+    clock='The chapter gives no date of its own; it follows the bringing of the ark into the house, and years BC come from sources outside the Bible that are not checked here.')
+ART_SKIPPED['2chr6'] = ("No art was searched for on 2026-12-23 for this chapter; no image of Solomon on the bronze platform or of the dedication was looked for, and none is recorded.")
