@@ -52356,7 +52356,7 @@ _dict6_en("challah", add=' ⭐ David gives each man and woman of Israel &lsquo;a
 _dict6_es("challah", add=' ⭐ David da a cada hombre y mujer de Israel «una hogaza de pan» (<em>challat lechem</em>), con un <a href="diccionario.html#eshpar">eshpar</a> y una torta de pasas (<a href="2-samuel-6.es.html#v6-19">2 Samuel 6:19</a>, ya en estas páginas).')
 _dict6_en("qalal", add=' ⭐ David tells Michal &lsquo;I will be held more lightly than this yet&rsquo; (<em>unqallothi</em>, <a href="2-samuel-6.html#v6-22">2 Samuel 6:22</a>, now on these pages).')
 _dict6_es("qalal", add=' ⭐ David dice a Mical «seré tenido en menos que esto todavía» (<em>unqallothi</em>, <a href="2-samuel-6.es.html#v6-22">2 Samuel 6:22</a>, ya en estas páginas).')
-_dict6_en("ephod", "David dancing before the ark (2 Samuel 6:14; 1 Chronicles 15:27).", 'David dancing before the ark (<a href="2-samuel-6.html#v6-14">2 Samuel 6:14</a>, now on these pages; 1 Chronicles 15:27, not yet on these pages).')
+_dict6_en("ephod", "David dancing before the ark (2 Samuel 6:14; 1 Chronicles 15:27).", 'David dancing before the ark (<a href="2-samuel-6.html#v6-14">2 Samuel 6:14</a>, now on these pages; <a href=\"1-chronicles-15.html#v15-27\">1 Chronicles 15:27</a>, now on these pages).')
 _dict6_es("ephod", "David danzando delante del arca (2 Samuel 6:14; 1 Crónicas 15:27).", 'David danzando delante del arca (<a href="2-samuel-6.es.html#v6-14">2 Samuel 6:14</a>, ya en estas páginas; 1 Crónicas 15:27, todavía no en estas páginas).')
 _dict6_en("shemittah", "(2 Samuel 6:6, and word for word at 1 Chronicles 13:9)", '(<a href="2-samuel-6.html#v6-6">2 Samuel 6:6</a>, now on these pages, and word for word at 1 Chronicles 13:9)')
 _dict6_es("shemittah", "(2 Samuel 6:6, y palabra por palabra en 1 Crónicas 13:9)", '(<a href="2-samuel-6.es.html#v6-6">2 Samuel 6:6</a>, ya en estas páginas, y palabra por palabra en 1 Crónicas 13:9)')
@@ -67663,17 +67663,17 @@ _dict155_es('elil', add=' &#11088; ' + _C16(True, 26) + ': &laquo;todos los dios
 
 _ENC16 = [
  dict(slug="asaph", name="Asaph", kind="person", aliases=["Asaph"], refs=[("1 Chronicles", 16, 5), ("1 Chronicles", 16, 7), ("1 Chronicles", 16, 37)], videos=[],
-  desc="The chief of the Levites whom David puts before the ark (" + _C16(False, 5) + "): second to him are Zechariah and the rest, and Asaph himself sounds the cymbals. David first appoints the giving of thanks &lsquo;by the hand of Asaph and his brothers&rsquo; (" + _C16(False, 7) + "), and the psalm of verses 8&ndash;36 is put in their hands. At the end of the chapter David leaves &lsquo;Asaph and his brothers&rsquo; before the ark in Jerusalem (" + _C16(False, 37) + "). 1 Chronicles 15:17 gives him as &lsquo;the son of Berechiah&rsquo; (not yet on these pages)."),
+  desc="The chief of the Levites whom David puts before the ark (" + _C16(False, 5) + "): second to him are Zechariah and the rest, and Asaph himself sounds the cymbals. David first appoints the giving of thanks &lsquo;by the hand of Asaph and his brothers&rsquo; (" + _C16(False, 7) + "), and the psalm of verses 8&ndash;36 is put in their hands. At the end of the chapter David leaves &lsquo;Asaph and his brothers&rsquo; before the ark in Jerusalem (" + _C16(False, 37) + "). <a href=\"1-chronicles-15.html#v15-17\">1 Chronicles 15:17</a> gives him as &lsquo;the son of Berechiah&rsquo; (now on these pages)."),
  dict(slug="heman", name="Heman", kind="person", aliases=["Heman"], refs=[("1 Chronicles", 16, 41), ("1 Chronicles", 16, 42)], videos=[],
-  desc="A Levite singer, named with <a href=\"encyclopedia.html#jeduthun\">Jeduthun</a> among those chosen &lsquo;designated by name, to give thanks to Jehovah&rsquo; (" + _C16(False, 41) + "), who sound trumpets and cymbals and the instruments of the song of God (" + _C16(False, 42) + "). 1 Chronicles 15:17 names him first of the three, &lsquo;Heman the son of Joel&rsquo;, with Asaph and Ethan (not yet on these pages). The plate of the Charles the Bald Psalter on the page of 1 Chronicles 16 letters him &lsquo;Eman&rsquo;."),
+  desc="A Levite singer, named with <a href=\"encyclopedia.html#jeduthun\">Jeduthun</a> among those chosen &lsquo;designated by name, to give thanks to Jehovah&rsquo; (" + _C16(False, 41) + "), who sound trumpets and cymbals and the instruments of the song of God (" + _C16(False, 42) + "). <a href=\"1-chronicles-15.html#v15-17\">1 Chronicles 15:17</a> names him first of the three, &lsquo;Heman the son of Joel&rsquo;, with Asaph and Ethan (now on these pages). The plate of the Charles the Bald Psalter on the page of 1 Chronicles 16 letters him &lsquo;Eman&rsquo;."),
  dict(slug="jeduthun", name="Jeduthun", kind="person", aliases=["Jeduthun"], refs=[("1 Chronicles", 16, 38), ("1 Chronicles", 16, 41), ("1 Chronicles", 16, 42)], videos=[],
   desc="A Levite named with <a href=\"encyclopedia.html#heman\">Heman</a> for the trumpets, cymbals and instruments of the song of God (" + _C16(False, 41) + "&ndash;42). His sons are &lsquo;at the gate&rsquo; (" + _C16(False, 42) + "), and a doorkeeper is &lsquo;Obed-edom son of Jeduthun&rsquo; (" + _C16(False, 38) + "), with <a href=\"encyclopedia.html#hosah\">Hosah</a>. The shelf spells the name &lsquo;Idithun&rsquo; (Douay)."),
  dict(slug="hosah", name="Hosah", kind="person", aliases=["Hosah"], refs=[("1 Chronicles", 16, 38)], videos=[],
   desc="A doorkeeper named with Obed-edom son of <a href=\"encyclopedia.html#jeduthun\">Jeduthun</a> (" + _C16(False, 38) + "). The 1909 Reina-Valera reads &lsquo;Asa&rsquo; here; the RV60 and the TNM 1987 read Hosa and Hos&aacute;."),
 ]
 _ENC16_ES = {
- "asaph": ("Asaf", "El jefe de los levitas a quienes David pone delante del arca (" + _C16(True, 5) + "): segundo despu&eacute;s de &eacute;l est&aacute; Zacar&iacute;as y los dem&aacute;s, y el propio Asaf hace sonar los c&iacute;mbalos. David establece por primera vez el dar gracias &laquo;por mano de Asaf y de sus hermanos&raquo; (" + _C16(True, 7) + "), y el salmo de los vers&iacute;culos 8&ndash;36 se pone en sus manos. Al final del cap&iacute;tulo David deja a &laquo;Asaf y a sus hermanos&raquo; delante del arca en Jerusal&eacute;n (" + _C16(True, 37) + "). 1 Cr&oacute;nicas 15:17 lo da como &laquo;hijo de Berequ&iacute;as&raquo; (todav&iacute;a no en estas p&aacute;ginas)."),
- "heman": ("Hem&aacute;n", "Un cantor levita, nombrado con <a href=\"enciclopedia.html#jeduthun\">Jedut&uacute;n</a> entre los escogidos &laquo;designados por nombre, para dar gracias a Jehov&aacute;&raquo; (" + _C16(True, 41) + "), que hacen sonar trompetas y c&iacute;mbalos y los instrumentos del canto de Dios (" + _C16(True, 42) + "). 1 Cr&oacute;nicas 15:17 lo nombra el primero de los tres, &laquo;Hem&aacute;n hijo de Joel&raquo;, con Asaf y Et&aacute;n (todav&iacute;a no en estas p&aacute;ginas). La l&aacute;mina del Salterio de Carlos el Calvo en la p&aacute;gina de 1 Cr&oacute;nicas 16 lo rotula &laquo;Eman&raquo;."),
+ "asaph": ("Asaf", "El jefe de los levitas a quienes David pone delante del arca (" + _C16(True, 5) + "): segundo despu&eacute;s de &eacute;l est&aacute; Zacar&iacute;as y los dem&aacute;s, y el propio Asaf hace sonar los c&iacute;mbalos. David establece por primera vez el dar gracias &laquo;por mano de Asaf y de sus hermanos&raquo; (" + _C16(True, 7) + "), y el salmo de los vers&iacute;culos 8&ndash;36 se pone en sus manos. Al final del cap&iacute;tulo David deja a &laquo;Asaf y a sus hermanos&raquo; delante del arca en Jerusal&eacute;n (" + _C16(True, 37) + "). <a href=\"1-chronicles-15.es.html#v15-17\">1 Cr&oacute;nicas 15:17</a> lo da como &laquo;hijo de Berequ&iacute;as&raquo; (ya en estas páginas)."),
+ "heman": ("Hem&aacute;n", "Un cantor levita, nombrado con <a href=\"enciclopedia.html#jeduthun\">Jedut&uacute;n</a> entre los escogidos &laquo;designados por nombre, para dar gracias a Jehov&aacute;&raquo; (" + _C16(True, 41) + "), que hacen sonar trompetas y c&iacute;mbalos y los instrumentos del canto de Dios (" + _C16(True, 42) + "). <a href=\"1-chronicles-15.es.html#v15-17\">1 Cr&oacute;nicas 15:17</a> lo nombra el primero de los tres, &laquo;Hem&aacute;n hijo de Joel&raquo;, con Asaf y Et&aacute;n (ya en estas páginas). La l&aacute;mina del Salterio de Carlos el Calvo en la p&aacute;gina de 1 Cr&oacute;nicas 16 lo rotula &laquo;Eman&raquo;."),
  "jeduthun": ("Jedut&uacute;n", "Un levita nombrado con <a href=\"enciclopedia.html#heman\">Hem&aacute;n</a> para las trompetas, los c&iacute;mbalos y los instrumentos del canto de Dios (" + _C16(True, 41) + "&ndash;42). Sus hijos est&aacute;n &laquo;a la puerta&raquo; (" + _C16(True, 42) + "), y un portero es &laquo;Obed-edom hijo de Jedut&uacute;n&raquo; (" + _C16(True, 38) + "), con <a href=\"enciclopedia.html#hosah\">Hosa</a>. La estanter&iacute;a escribe el nombre &laquo;Idithun&raquo; (Douay)."),
  "hosah": ("Hosa", "Un portero nombrado con Obed-edom hijo de <a href=\"enciclopedia.html#jeduthun\">Jedut&uacute;n</a> (" + _C16(True, 38) + "). La Reina-Valera de 1909 lee &laquo;Asa&raquo; aqu&iacute;; la RV60 y la TNM 1987 leen Hosa y Hos&aacute;."),
 }
@@ -67701,8 +67701,8 @@ CHAPTER_ART["1chr16"] = [dict(
     location="Charles the Bald Psalter, Bibliothèque nationale de France, Latin 1152", location_es="Salterio de Carlos el Calvo, Biblioth&egrave;que nationale de France, Latin 1152",
     alt="A framed manuscript page painted in red, green and white bands. Across the top in gold capitals runs a Latin line. In the upper row a central figure in a red-lined cloak holds a gold frame-shaped lyre, between a dancing man at the left, labelled ASAPH, who swings a long red scarf, and a dancing man at the right, labelled EMAN, who raises a pair of clappers. In the lower row two more dancers move barefoot across a pale ground: at the left a man labelled ETHAN holds a long gold paddle-shaped instrument, and at the right a man labelled IDITHUN lifts a curved horn.",
     alt_es="Una p&aacute;gina de manuscrito enmarcada, pintada en franjas rojas, verdes y blancas. Arriba, en capitales de oro, corre una l&iacute;nea en lat&iacute;n. En la fila superior una figura central con una capa forrada de rojo sostiene una lira dorada en forma de marco, entre un hombre que baila a la izquierda, rotulado ASAPH, que agita una larga bufanda roja, y otro que baila a la derecha, rotulado EMAN, que alza un par de castañuelas. En la fila inferior otros dos bailarines se mueven descalzos sobre un fondo p&aacute;lido: a la izquierda un hombre rotulado ETHAN sostiene un largo instrumento dorado en forma de paleta, y a la derecha otro rotulado IDITHUN levanta un cuerno curvo.",
-    note="Chosen for verses 5&ndash;7 and 41&ndash;42, the singers and players. The plate letters four names, Asaph, Eman (Heman), Ethan and Idithun (Jeduthun), all named in 1 Chronicles; this chapter names Asaph, Heman and Jeduthun, and Ethan is named in 1 Chronicles 15:17 (not yet on these pages). The Latin line at the top reads &lsquo;four companions here accompany David in order&rsquo;.",
-    note_es="Elegido para los vers&iacute;culos 5&ndash;7 y 41&ndash;42, los cantores y m&uacute;sicos. La l&aacute;mina rotula cuatro nombres, Asaph, Eman (Hem&aacute;n), Ethan e Idithun (Jedut&uacute;n), todos nombrados en 1 Cr&oacute;nicas; este cap&iacute;tulo nombra a Asaf, Hem&aacute;n y Jedut&uacute;n, y Et&aacute;n se nombra en 1 Cr&oacute;nicas 15:17 (todav&iacute;a no en estas p&aacute;ginas). La l&iacute;nea latina de arriba dice &laquo;cuatro compa&ntilde;eros acompa&ntilde;an aqu&iacute; a David en orden&raquo;.",
+    note="Chosen for verses 5&ndash;7 and 41&ndash;42, the singers and players. The plate letters four names, Asaph, Eman (Heman), Ethan and Idithun (Jeduthun), all named in 1 Chronicles; this chapter names Asaph, Heman and Jeduthun, and Ethan is named in <a href=\"1-chronicles-15.html#v15-17\">1 Chronicles 15:17</a> (now on these pages). The Latin line at the top reads &lsquo;four companions here accompany David in order&rsquo;.",
+    note_es="Elegido para los vers&iacute;culos 5&ndash;7 y 41&ndash;42, los cantores y m&uacute;sicos. La l&aacute;mina rotula cuatro nombres, Asaph, Eman (Hem&aacute;n), Ethan e Idithun (Jedut&uacute;n), todos nombrados en 1 Cr&oacute;nicas; este cap&iacute;tulo nombra a Asaf, Hem&aacute;n y Jedut&uacute;n, y Et&aacute;n se nombra en <a href=\"1-chronicles-15.es.html#v15-17\">1 Cr&oacute;nicas 15:17</a> (ya en estas páginas). La l&iacute;nea latina de arriba dice &laquo;cuatro compa&ntilde;eros acompa&ntilde;an aqu&iacute; a David en orden&raquo;.",
     license="Public domain",
     source_url="https://commons.wikimedia.org/wiki/File:King_David_and_musicians_in_the_Charles_the_Bald_Psalter.jpg",
 )]
@@ -82864,3 +82864,49 @@ _dict155_en('bekhaim', add=' &#11088; ' + _HC(False, 14, '1 Chronicles 14:14&nda
 _dict155_es('bekhaim', add=' &#11088; ' + _HC(True, 14, '1 Cr&oacute;nicas 14:14&ndash;15') + ' (ya en estas p&aacute;ginas): <em>habbekha&rsquo;im</em>, &laquo;los &aacute;rboles bekaím&raquo;, con el art&iacute;culo en los dos vers&iacute;culos.')
 _dict155_en('tsaad', add=' &#11088; ' + _HC(False, 15) + ' (now on these pages): <em>qol hatse&rsquo;adah</em>, &lsquo;the sound of the marching&rsquo;, with the article.')
 _dict155_es('tsaad', add=' &#11088; ' + _HC(True, 15) + ' (ya en estas p&aacute;ginas): <em>qol hatse&rsquo;adah</em>, &laquo;el sonido de la marcha&raquo;, con el art&iacute;culo.')
+
+
+# --- 1 Chronicles 15 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="1-chronicles-15.%shtml#v15-%d">%s</a>' % ('es.' if es else '', v, t or ('1 Cr&oacute;nicas 15:%d' % v if es else '1 Chronicles 15:%d' % v))
+
+_RX = [
+ (_re.compile(r'(1 Chronicles 15(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(1 Chronicles 15(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(1 Chronicles 15(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 15(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(1 Cr(?:ó|&oacute;)nicas 15(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc15(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '1 Chronicles 15' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc15(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 15' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc15(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '1 Chronicles 15' in _e.get('desc', ''):
+        _e['desc'] = _fixc15(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '1 Cr' in _t[1] and 'nicas 15' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc15(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['1chr15'] = ("No art was searched for on 2026-12-23 for this chapter; a procession with music and a list of Levite houses leaves no surviving image that this site can use, and none is recorded.")
+CHRON_CHAPTERS["1chr15"] = dict(era='monarchy',
+    when='The second, successful move of the ark from the house of Obed-edom to the City of David, with the Levites carrying it and the singers set in order.',
+    clock='It follows the three months at Obed-edom’s house of chapter 13 and the building of David’s houses in the City of David; the chapter does not give a year.')
+for _slug, _v, _en, _es in (
+    ('aron', 2, '<em>aron</em>, the ark, which only the Levites may carry', '<em>aron</em>, el arca, que solo los levitas pueden llevar'),
+    ('perets', 13, '<em>parats</em>, the verb of the breach, now used by David to read what happened at Chidon', '<em>parats</em>, el verbo de la brecha, usado ahora por David para leer lo ocurrido en Quid&oacute;n'),
+    ('darash', 13, '<em>lo derashnuhu kammishpat</em>, &lsquo;we did not seek him according to the ordinance&rsquo;', '<em>lo derashnuhu kammishpat</em>, &laquo;no lo buscamos conforme a la ordenanza&raquo;'),
+    ('kinnor', 21, '<em>kinnorot</em>, the lyres played on the Sheminith', '<em>kinnorot</em>, las liras tocadas sobre la Seminit'),
+    ('nevel', 20, '<em>nevalim</em>, the harps played on Alamoth', '<em>nevalim</em>, las arpas tocadas sobre Alamot'),
+    ('qahal', 3, '<em>kol Yisra&rsquo;el</em>, &lsquo;all Israel&rsquo;, assembled at Jerusalem for the ark', '<em>kol Yisra&rsquo;el</em>, &laquo;todo Israel&raquo;, reunido en Jerusal&eacute;n para el arca'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
