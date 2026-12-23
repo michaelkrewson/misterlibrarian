@@ -84054,3 +84054,52 @@ for _slug, _v, _en, _es in (
     _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
 _dict155_en('sakhal', old='and the seer Hanani to King Asa (2 Chronicles 16:9), neither of the last two yet on these pages', new='and the seer Hanani to King Asa (<a href="2-chronicles-16.html#v16-9">2 Chronicles 16:9</a>, now on these pages)')
 _dict155_es('sakhal', old='y el vidente Hananí al rey Asa (2 Crónicas 16:9), ninguno de los dos últimos todavía en estas páginas', new='y el vidente Hananí al rey Asa (<a href="2-chronicles-16.es.html#v16-9">2 Crónicas 16:9</a>, ya en estas páginas)')
+
+
+# --- 2 Chronicles 18 ---
+
+import re as _re
+def _HC(es, v, t=None):
+    return '<a href="2-chronicles-18.%shtml#v18-%d">%s</a>' % ('es.' if es else '', v, t or ('2 Cr&oacute;nicas 18:%d' % v if es else '2 Chronicles 18:%d' % v))
+
+_RX = [
+ (_re.compile(r'(2 Chronicles 18(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:not yet|none yet) on these pages\)'), False, '%s, now on these pages)'),
+ (_re.compile(r'(2 Chronicles 18(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:not yet|none yet) on these pages\)'), False, '%s (now on these pages)'),
+ (_re.compile(r'(2 Chronicles 18(?::(\d+))?(?:(?:–|&ndash;)\d+)?), not yet on these pages;'), False, '%s, now on these pages;'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 18(?::(\d+))?(?:(?:–|&ndash;)\d+)?), (?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s, ya en estas p&aacute;ginas)'),
+ (_re.compile(r'(2 Cr(?:ó|&oacute;)nicas 18(?::(\d+))?(?:(?:–|&ndash;)\d+)?) \((?:todav(?:í|&iacute;|&#237;)a no|ninguno todav(?:í|&iacute;|&#237;)a) en estas p(?:á|&aacute;|&#225;)ginas\)'), True, '%s (ya en estas p&aacute;ginas)'),
+]
+def _fixc3(s):
+    for rx, es, fmt in _RX:
+        s = rx.sub(lambda m: fmt % _HC(es, int(m.group(2) or 1), m.group(1)), s)
+    return s
+for _i, _t in enumerate(DICTIONARY):
+    if '2 Chronicles 18' in _t[4]:
+        DICTIONARY[_i] = _t[:4] + (_fixc3(_t[4]),) + _t[5:]
+for _k, _t in list(DICTIONARY_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 18' in _t[1]:
+        DICTIONARY_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+for _e in ENCYCLOPEDIA:
+    if '2 Chronicles 18' in _e.get('desc', ''):
+        _e['desc'] = _fixc3(_e['desc'])
+for _k, _t in list(ENCYCLOPEDIA_ES.items()):
+    if '2 Cr' in _t[1] and 'nicas 18' in _t[1]:
+        ENCYCLOPEDIA_ES[_k] = (_t[0], _fixc3(_t[1])) + tuple(_t[2:])
+
+ART_SKIPPED['2chr18'] = ("No art was searched for on 2026-12-23 for this chapter; a chapter of a council in heaven, a disguise and an arrow at random leaves no image from its own time that this site can use, and none is recorded.")
+CHRON_CHAPTERS["2chr18"] = dict(era='monarchy',
+    when='The day of Ramoth-gilead through Jehoshaphat\u2019s eyes: the marriage into Ahab\u2019s house, four hundred prophets, Micaiah son of Imla and the spirit of falsehood, and the arrow at random.',
+    clock='It follows Jehoshaphat\u2019s reforms in chapter 17 and runs beside 1 Kings 22; the days of the two kings are the same day, and the verse numbers are those of the Hebrew.')
+for _slug, _v, _en, _es in (
+    ('darash', 4, '<em>darash</em>, Jehoshaphat asks first for the word of Jehovah', '<em>darash</em>, Josafat pide primero la palabra de Jehov&aacute;'),
+    ('navi', 5, '<em>nevi&rsquo;im</em>, the four hundred prophets who say yes', '<em>nevi&rsquo;im</em>, los cuatrocientos profetas que dicen que s&iacute;'),
+    ('tsava', 18, '<em>tseva hashshamayim</em>, the host of heaven standing on his right and on his left', '<em>tseva hashshamayim</em>, el ej&eacute;rcito de los cielos de pie a su derecha y a su izquierda'),
+    ('patah', 19, '<em>patah</em>, who will entice Ahab', '<em>patah</em>, qui&eacute;n seducir&aacute; a Acab'),
+    ('ruach', 20, '<em>haruach</em>, the spirit that came out and stood before Jehovah', '<em>haruach</em>, el esp&iacute;ritu que sali&oacute; y se puso delante de Jehov&aacute;'),
+    ('shalom', 26, '<em>beshalom</em>, &ldquo;until I return in peace&rdquo;', '<em>beshalom</em>, &laquo;hasta que yo vuelva en paz&raquo;'),
+    ('chalah', 33, '<em>hochleti</em>, &ldquo;I am wounded&rdquo;', '<em>hochleti</em>, &laquo;estoy herido&raquo;'),
+):
+    _dict155_en(_slug, add=' &#11088; ' + _HC(False, _v) + ' (now on these pages): ' + _en + '.')
+    _dict155_es(_slug, add=' &#11088; ' + _HC(True, _v) + ' (ya en estas p&aacute;ginas): ' + _es + '.')
+_dict155_en('chapas', old='told again at 2 Chronicles 18:29)', new='told again at <a href="2-chronicles-18.html#v18-29">2 Chronicles 18:29</a>, now on these pages)')
+_dict155_es('chapas', old='contado otra vez en 2 Crónicas 18:29)', new='contado otra vez en <a href="2-chronicles-18.es.html#v18-29">2 Crónicas 18:29</a>, ya en estas páginas)')
