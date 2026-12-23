@@ -83293,3 +83293,46 @@ ART_SKIPPED['1chr24'] = ("No art was searched for on 2026-12-23 for this chapter
 CHRON_CHAPTERS["1chr24"] = dict(era='monarchy',
     when='The twenty-four divisions of the priests drawn by lot under David, with Zadok and Ahimelech, and the list of the rest of the Levites.',
     clock='No date is given; the chapter follows the Levites of David\'s organization of the temple service and precedes the singers.')
+
+
+# --- 1 Chronicles 22 ---
+
+def _hits(old, new):
+    hit = 0
+    for _i, _e in enumerate(DICTIONARY):
+        if old in _e[4]: DICTIONARY[_i] = _e[:4] + (_e[4].replace(old, new),) + _e[5:]; hit += 1
+    for _e in ENCYCLOPEDIA:
+        if old in _e["desc"]: _e["desc"] = _e["desc"].replace(old, new); hit += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_n, _s) in list(_d.items()):
+            if old in _s: _d[_k] = (_n, _s.replace(old, new)); hit += 1
+    return hit
+import re as _re
+def _lk(es, v, t):
+    return '<a href="1-chronicles-22.%shtml#v22-%d">%s</a>' % ('es.' if es else '', v, t)
+def _c22sub(t, es):
+    bk = r'1 Cr(?:ó|&oacute;)nicas' if es else r'1 Chronicles'
+    ny = r'\(todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas\)' if es else r'\(not yet on these pages\)'
+    pa = _re.compile('(' + bk + r' 22:(\d+)(?:[–-]\d+|&ndash;\d+)?)([^()<]{0,260}?)' + ny)
+    pb = _re.compile('(' + bk + r' 22:(\d+)(?:[–-]\d+|&ndash;\d+)?), (?:not yet on these pages|todav(?:í|&iacute;)a no en estas p(?:á|&aacute;)ginas)\)')
+    yes = '(ya en estas páginas)' if es else '(now on these pages)'
+    t = pa.sub(lambda m: _lk(es, int(m[2]), m[1]) + m[3] + yes, t)
+    return pb.sub(lambda m: _lk(es, int(m[2]), m[1]) + (', ya en estas páginas)' if es else ', now on these pages)'), t)
+def _c22all():
+    n = 0
+    for _i, _e in enumerate(DICTIONARY):
+        _n = _c22sub(_e[4], False)
+        if _n != _e[4]: DICTIONARY[_i] = _e[:4] + (_n,) + _e[5:]; n += 1
+    for _e in ENCYCLOPEDIA:
+        _n = _c22sub(_e["desc"], False)
+        if _n != _e["desc"]: _e["desc"] = _n; n += 1
+    for _d in (DICTIONARY_ES, ENCYCLOPEDIA_ES):
+        for _k, (_nm, _s) in list(_d.items()):
+            _n = _c22sub(_s, True)
+            if _n != _s: _d[_k] = (_nm, _n); n += 1
+    return n
+_c22all()
+CHRON_CHAPTERS["1chr22"] = dict(era='monarchy',
+    when='David\'s preparation for the house of Jehovah: the place, the workmen and materials, the word that he may not build, and his charge to Solomon and the princes.',
+    clock='The chapter carries no year of its own; it falls in the last part of David\'s reign ("before his death", verse 5) and dates in years BC come from sources outside the Bible that are not checked here.')
+ART_SKIPPED['1chr22'] = ("No art was searched for on 2026-12-23 for this chapter; no image of the threshing floor or of David's stores for the house was looked for, and none is recorded.")
