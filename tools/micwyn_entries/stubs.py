@@ -11,7 +11,7 @@ Run from the repo root after mapping new entries, then deploy the Worker:
 
 To restore a page, delete its slug from micwyn_stubs.json, add it to KEEP_FULL, and run
 --offline (or the full build). Spanish pages are not touched."""
-import html, json, os, re, subprocess, sys, urllib.parse, urllib.request
+import html, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, ROOT)
 OUT = os.path.join(ROOT, "micwyn_stubs.json")
@@ -58,7 +58,14 @@ def refresh():
             continue
         req = urllib.request.Request(f"https://micwyn.com/api/ref-entry?kind=ency&slug={slug}&lang=en",
                                      headers={"User-Agent": "stub-builder"})
-        d = json.loads(urllib.request.urlopen(req, timeout=30).read(), strict=False)  # any failure stops the run
+        for attempt in range(6):  # Micwyn answers 503/429 under a burst of ~1,100 requests: back off and retry
+            try:
+                d = json.loads(urllib.request.urlopen(req, timeout=30).read(), strict=False)
+                break
+            except urllib.error.HTTPError as e:
+                if e.code not in (429, 502, 503, 504) or attempt == 5:
+                    raise  # any other failure stops the run
+                time.sleep(3 * (attempt + 1))
         url = d["url"] if d["url"].startswith("http") else "https://micwyn.com" + d["url"]
         out[slug] = {"url": url, "title": d["title"], "summary": OVERRIDE.get(slug) or summary(d["html"])}
     with open(OUT, "w", encoding="utf-8") as fh:
