@@ -433,8 +433,11 @@ Full encyclopedia/dictionary entries are written ONCE on Micwyn (Scribe account)
 (`ref-panel.js`, tagged by `build.py`; `tools/check_ref_panel.py` guards it). A subject with no Micwyn entry falls back to our short
 `ency/` / `dict/` entry in the same panel, so a new chapter needs nothing extra to work. **To give a subject a full entry** (or edit one),
 read `claude-docs/micwyn_entries.md` first: steps, sources, concordance tools (`tools/micwyn_entries/`), and the mapping in the agorai repo.
-**Subjects listed in `micwyn_stubs.json` have a short English `ency/` page (2026-12-07):** text added to their `library_data.py`
-entry no longer shows there; new facts go in the Micwyn entry. After mapping new entries run `tools/micwyn_entries/stubs.py`.
+**Subjects listed in `micwyn_stubs.json` REDIRECT to their Micwyn entry (2026-12-22, Michael; was a short page since 12-07):**
+the English `ency/<slug>.html` 301s at the edge (`cf/mt-redirects.js`, "ency" map in `cf/agorai-redirects.json`) and the built file
+is a meta-refresh fallback, out of the sitemap. Text added to their `library_data.py` entry shows nowhere in English; new facts go in
+the Micwyn entry. After mapping new entries run `tools/micwyn_entries/stubs.py`, commit, then
+`npx wrangler deploy -c cf/mt-redirects.wrangler.jsonc`. Spanish pages are untouched.
 
 ## Per-chapter checklist
 
