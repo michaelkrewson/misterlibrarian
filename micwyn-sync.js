@@ -15,7 +15,7 @@
   var N = window.mlNotes;
   if (!N || window.mlSync) return;
   var HOME = "https://micwyn.com", ME = "ml-micwyn-v1", BASE = "ml-micwyn-base-v1", ASKED = "ml-micwyn-ask", COPY = "ml-annotations-before-micwyn";
-  var KEY_OK = /^\/(?:[1-3]-)?[a-z]+(?:-[a-z]+)*-\d{1,3}\.html#(?:chapter|v(?:\d{1,3}-)?\d{1,3})$/;   // the rows Micwyn knows how to file
+  var KEY_OK = /^\/(?:[1-3]-)?[a-z]+(?:-[a-z]+)*-\d{1,3}\.html#(?:chapter|v(?:\d{1,3}-)?\d{1,3}(?:~[eso][a-z0-9]{6,12})?)$/;   // the rows Micwyn knows how to file; "~…": words selected in a verse (reader-notes.js)
   var T = N.es ? {
     moved: function (n, h) { return n + (n === 1 ? " nota y " : " notas y ") + h + (h === 1 ? " resaltado" : " resaltados") + " ahora también en tu cuenta de Micwyn"; },
     connected: "Conectado a Micwyn", off: "Desconectado. Tus notas siguen en este navegador.", ended: "Micwyn se desconectó. Tus notas siguen en este navegador.",
@@ -34,7 +34,9 @@
   async function sha(s) { return Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)))).map(function (x) { return x.toString(16).padStart(2, "0"); }).join(""); }
 
   // ------------------------------------------------------------------ rows ---
-  function row(r) { return r && (r.note || r.color) ? { note: r.note || "", color: r.color || "", updated: r.updated || 0 } : null; }
+  // which: for selected words, what says which words they are. It never changes, so only the note and the colour are compared.
+  function which(r, o) { ["quote", "before", "after", "to"].forEach(function (k) { if (r[k]) o[k] = r[k]; }); return o; }
+  function row(r) { return r && (r.note || r.color) ? which(r, { note: r.note || "", color: r.color || "", updated: r.updated || 0 }) : null; }
   function eq(a, b) { return a && b ? a.note === b.note && a.color === b.color : !a && !b; }
   function mark(r) {   // stands for a row's words and colour in "base", without keeping a second copy of the notes
     if (!r) return "";
@@ -42,13 +44,13 @@
     for (var i = 0; i < s.length; i++) { a = Math.imul(a ^ s.charCodeAt(i), 2654435761); b = Math.imul(b ^ s.charCodeAt(i), 1597334677); }
     return s.length + "." + (a >>> 0).toString(36) + "." + (b >>> 0).toString(36);
   }
-  function local(r) { var o = { updated: r.updated || Date.now() }; if (r.note) o.note = r.note; if (r.color) o.color = r.color; return o; }   // as reader-notes.js writes it
+  function local(r) { var o = { updated: r.updated || Date.now() }; if (r.note) o.note = r.note; if (r.color) o.color = r.color; return which(r, o); }   // as reader-notes.js writes it
   // Both sides changed: the newer first, the older under it, unless one already holds the other (a merge whose answer got lost).
   function merge(a, b) {
     if (!a || !b) return a || b;
     var hi = a.updated >= b.updated ? a : b, lo = hi === a ? b : a, note = hi.note;
     if (lo.note && lo.note !== hi.note) note = !hi.note || lo.note.indexOf(hi.note) >= 0 ? lo.note : hi.note.indexOf(lo.note) >= 0 ? hi.note : hi.note + "\n\n" + lo.note;
-    return { note: note, color: hi.color || lo.color, updated: hi.updated };
+    return which(hi, { note: note, color: hi.color || lo.color, updated: hi.updated });
   }
 
   // ------------------------------------------------------------------ sync ---
@@ -77,7 +79,7 @@
       if (put && put !== L && eq(put, S)) { if (N.apply(k, L, local(S))) base[k] = { r: rev, m: mark(S) }; return; }
       put = put || { note: "", color: "", updated: Date.now() };
       sent[k] = { L: L, put: put };
-      ops.push({ key: k, note: put.note, color: put.color, updated: put.updated, was: rev, quote: N.text(k) });
+      ops.push({ key: k, note: put.note, color: put.color, updated: put.updated, was: rev, quote: put.quote || N.text(k), before: put.before, after: put.after, to: put.to });
     });
     write(BASE, base);
     while (ops.length) {
@@ -123,7 +125,7 @@
     var ask = { state: random(), verifier: random(), at: Date.now() };
     win = w;
     if (!write(ASKED, ask)) { if (w) w.close(); N.toast(T.expired); return; }
-    var url = HOME + "/connect/mister-translation?state=" + ask.state + "&challenge=" + await sha(ask.verifier) + "&back=" + encodeURIComponent(N.back);
+    var url = HOME + "/connect/mister-translation?state=" + ask.state + "&challenge=" + await sha(ask.verifier) + "&back=" + encodeURIComponent(N.back) + "&in=" + (N.es ? "es" : "en");   // in: that box speaks this page's language
     if (w && !w.closed) w.location.href = url; else location.href = url;
   }
   async function finish(state, code) {

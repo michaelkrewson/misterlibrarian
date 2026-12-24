@@ -5843,7 +5843,7 @@ def _note_nudge(title, path, top=False, square="scripture", chapter=False):
     in each verse's ⋯ menu, a bar to stretch the selection over a few verses, and a 💬 count
     on verses that already have a conversation. Still separate from reader-notes.js's
     private highlights and notes, which leave the reader's browser only for their own
-    Micwyn account, if they connect it. reader-notes.js puts its "Note on this chapter"
+    Micwyn account, if they connect it. reader-notes.js puts its "Private note on this chapter"
     button first in this row.
 
     `path` is root-relative to SITE_URL (e.g. "genesis-1.html" or "ency/pharaoh.html").
@@ -5857,7 +5857,7 @@ def _note_nudge(title, path, top=False, square="scripture", chapter=False):
         data = (f' data-agorai-page="{html.escape(full_url, quote=True)}"'
                 f' data-agorai-square="{html.escape(square, quote=True)}"'
                 f' data-agorai-ref="{_hesc(title, quote=True)}"')
-    label = "💬 Discuss this chapter" if chapter else "💬 Discuss on Micwyn"
+    label = "💬 Discuss this chapter publicly" if chapter else "💬 Discuss on Micwyn"
     return (f'<div class="{cls}"{data}>'
             f'<a class="respond-btn respond-btn-primary" href="{href}" target="_blank" '
             f'rel="noopener" data-agorai-chapter>{label}</a>'

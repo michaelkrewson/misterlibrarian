@@ -26,8 +26,9 @@
 //    in the box under the chapter. Micwyn decides what is public; this only shows its answer.
 //
 // (Book pages: a "Mentioned in conversations" list, added 2026-11-15.)
-// No-ops unless the page has both verses and an Micwyn target (so Spanish pages, which have
-// no target yet, and every non-chapter page are untouched).
+// No-ops unless the page has verses and a Micwyn target. A Spanish chapter carries no target in its HTML; since
+// 2026-12-24 (AR-1630) it gets the same conversations as its English twin (a verse is one verse in both), worked out
+// here: Discuss on a verse, on selected words and on the chapter, and the 💬 counts; not the box under the chapter.
 (function () {
   "use strict";
   var host = document.querySelector("[data-agorai-page]");
@@ -71,15 +72,21 @@
       .catch(function () { /* Micwyn unreachable: the page is as it was */ });
     return;
   }
-  if (!host || !verses.length) return;
+  var twin = !host && verses.length ? /^\/([a-z0-9]+(?:-[a-z0-9]+)*-\d{1,3})\.es\.html$/.exec(location.pathname) : null, ES = !!twin;
+  if ((!host && !ES) || !verses.length) return;
 
   var AGORAI = "https://micwyn.com";
-  var PAGE = host.getAttribute("data-agorai-page");          // https://mistertranslation.com/genesis-6.html
-  var SQUARE = host.getAttribute("data-agorai-square") || "scripture";
-  var REF = host.getAttribute("data-agorai-ref") || "";       // "Genesis 6"
+  var PAGE = ES ? "https://mistertranslation.com/" + twin[1] + ".html" : host.getAttribute("data-agorai-page");          // https://mistertranslation.com/genesis-6.html
+  var SQUARE = ES ? (document.querySelector(".vrs .grk") ? "scripture/greek" : "scripture/hebrew") : host.getAttribute("data-agorai-square") || "scripture";
+  var REF = ES ? (document.title || "").split("—")[0].trim() : host.getAttribute("data-agorai-ref") || "";       // "Genesis 6"
+  // The chapter's name in English, for the title of a conversation both editions share.
+  var NAME = ES ? twin[1].replace(/-/g, " ").replace(/(^| )(?!of )([a-z])/g, function (m, s, c) { return s + c.toUpperCase(); }) : REF;
+  var W = ES ? { most: "Es lo máximo que cabe en una conversación.", tap: "Toca otros versículos para añadirlos.", dialog: "Comentar versículos en Micwyn", go: "Comentar →", cancel: "Cancelar", on: " en Micwyn",
+      chapter: "💬 Comentar este capítulo en público" }
+    : { most: "That's the most one conversation can hold.", tap: "Tap other verses to add them.", dialog: "Discuss verses on Micwyn", go: "Discuss →", cancel: "Cancel", on: " on Micwyn" };
   var MAX = 40;                                               // Micwyn's limit for one passage
 
-  window.mlAgorai = true;                                     // reader-notes.js shows "💬 Discuss" when set
+  window.mlAgorai = true;                                     // reader-notes.js shows Discuss when set
 
   function numOf(vrs) {
     var n = vrs.querySelector(".vnum");
@@ -93,11 +100,11 @@
 
   function discussUrl(a, b) {
     var frag = a === b ? "#verse-" + a : "#verses-" + a + "-" + b;
-    return AGORAI + "/discuss?url=" + encodeURIComponent(PAGE + frag) + "&s=" + encodeURIComponent(SQUARE);
+    return AGORAI + "/discuss?url=" + encodeURIComponent(PAGE + frag) + "&s=" + encodeURIComponent(SQUARE) + (ES ? "&ed=es" : "");   // ed: which edition it was read in
   }
   // Micwyn sends the chapter's conversation (or its start page) and fills the reply box from #draft=.
   function chapterUrl(text) {
-    return AGORAI + "/discuss?url=" + encodeURIComponent(PAGE) + "&title=" + encodeURIComponent(REF) + "&s=" + encodeURIComponent(SQUARE) + "#draft=" + encodeURIComponent(text);
+    return AGORAI + "/discuss?url=" + encodeURIComponent(PAGE) + "&title=" + encodeURIComponent(NAME) + "&s=" + encodeURIComponent(SQUARE) + (ES ? "&ed=es" : "") + (text ? "#draft=" + encodeURIComponent(text) : "");
   }
   function label(a, b) { return REF + ":" + a + (b > a ? "–" + b : ""); }
 
@@ -152,8 +159,7 @@
     for (var n = sel.a; n <= sel.b; n++) if (byNum[n]) byNum[n].classList.add("agv-sel");
     bar.querySelector(".agv-ref").textContent = label(sel.a, sel.b);
     bar.querySelector(".agv-tip").textContent = sel.b - sel.a + 1 >= MAX
-      ? "That's the most one conversation can hold."
-      : "Tap other verses to add them.";
+      ? W.most : W.tap;
   }
 
   function stop() {
@@ -187,9 +193,9 @@
     bar = document.createElement("div");
     bar.className = "agv-bar";
     bar.setAttribute("role", "dialog");
-    bar.setAttribute("aria-label", "Discuss verses on Micwyn");
+    bar.setAttribute("aria-label", W.dialog);
     bar.innerHTML = '<span aria-hidden="true">💬</span><span><b class="agv-ref"></b><small class="agv-tip"></small></span>' +
-      '<button type="button" class="agv-go">Discuss →</button><button type="button" class="agv-x" aria-label="Cancel">×</button>';
+      '<button type="button" class="agv-go">' + W.go + '</button><button type="button" class="agv-x" aria-label="' + W.cancel + '">×</button>';
     document.body.appendChild(bar);
     bar.querySelector(".agv-go").addEventListener("click", function () {
       var url = discussUrl(sel.a, sel.b);
@@ -208,8 +214,9 @@
   document.addEventListener("ml:discuss", function (e) {
     var d = e.detail || {}, v = document.getElementById(d.verseId);
     var n = v ? numOf(v) : 0;
-    if (d.draft) {   // "Share in the discussion" under a private note: its verse's conversation, or the chapter's
-      window.open(n ? discussUrl(n, n) + "#draft=" + encodeURIComponent(d.draft) : chapterUrl(d.draft), "_blank", "noopener");
+    if (d.draft || d.go) {   // "Post this note publicly" under a private note, or Discuss on selected words: that passage's conversation, or the chapter's
+      var to = Math.min(Math.max(d.to || n, n), n + MAX - 1);
+      window.open(n ? discussUrl(n, to) + (d.draft ? "#draft=" + encodeURIComponent(d.draft) : "") : chapterUrl(d.draft), "_blank", "noopener");
       return;
     }
     if (n) start(n);
@@ -337,20 +344,32 @@
     }
   }
 
-  var placed = false;
+  if (ES) {   // beside "Nota privada sobre este capítulo", which reader-notes.js put there
+    var row = document.querySelector(".notebtns-top");
+    if (row) {
+      var all = el("a", "respond-btn respond-btn-primary", W.chapter);
+      all.href = chapterUrl(""); all.target = "_blank"; all.rel = "noopener"; all.setAttribute("data-agorai-chapter", "");
+      row.appendChild(all);
+      host = row;
+    }
+  }
+
+  var placed = ES;
   fetch(AGORAI + "/api/discussed?url=" + encodeURIComponent(PAGE))
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) {
       if (!d) return;
-      var cbox = convoBox(d.chapter, (d.verses || []).length);
-      placeBox(cbox);
-      placed = true;
-      try { showMentions(d.mentions, cbox); } catch (e) { /* the marks are a bonus; never break the page */ }
-      if (d.chapter) {
+      if (!ES) {
+        var cbox = convoBox(d.chapter, (d.verses || []).length);
+        placeBox(cbox);
+        placed = true;
+        try { showMentions(d.mentions, cbox); } catch (e) { /* the marks are a bonus; never break the page */ }
+      }
+      if (d.chapter && host) {
         var btn = host.querySelector("[data-agorai-chapter]");
         if (btn) btn.textContent += " · " + d.chapter.posts;
         // Near the top: a way down to the comments, for readers who'd rather read them first.
-        if (d.chapter.latest && d.chapter.latest.length && btn) {
+        if (!ES && d.chapter.latest && d.chapter.latest.length && btn) {
           var jump = el("a", "agv-jump", "Read the comments ↓");
           jump.href = "#conversation";
           btn.insertAdjacentElement("afterend", jump);
@@ -359,8 +378,8 @@
       (d.verses || []).forEach(function (t) {
         var v = byNum[t.from];
         if (!v) return;
-        var anchor = v.querySelector(".v-tools") || v.querySelector(".eng") || v;
-        var b = bubble(t.url, t.posts, label(t.from, t.to) + " on Micwyn");
+        var anchor = v.querySelector(".v-tools") || v.querySelector(".eng, .esp") || v;
+        var b = bubble(t.url, t.posts, label(t.from, t.to) + W.on);
         if (anchor.classList && anchor.classList.contains("v-tools")) anchor.insertAdjacentElement("afterend", b);
         else anchor.appendChild(b);
       });
