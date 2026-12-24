@@ -97,7 +97,19 @@ Editing any of these `.js` files does **nothing** for a real reader until you re
   other takes it. Both changed: both notes are kept, newer first. A row is removed here only if it is exactly what the account
   held. `ml-annotations-before-micwyn` is the notebook as it was at the first connect.
 - `micwyn-sync.js` is loaded by date (`?d=`), not by hash, so a fix to it needs no rebuild. `reader-notes.js` does: its hash is in every page.
-- **Share in the discussion** (under the note box, English pages): saves the note, then opens Micwyn's `/discuss` for that verse (or the chapter) with
+- **Post this note publicly…** (under the note box, both editions; "Share in the discussion" until AR-1630): saves the note, then opens Micwyn's `/discuss` for that verse (or the chapter) with
   the words in `#draft=`, which no server sees. Nothing is posted until the reader presses the button there, by name or anonymously. There is no
   "Share on X", by decision (2026-12-24); the verse's own Share button opens the device's share sheet.
+- **Words selected in a verse** (AR-1630, 2026-12-24): selecting text in a verse opens a card (`openCard`): colours, private note, Ask Micwyn,
+  Discuss. Exact words are a row of their own beside the verse's, `"/john-3.html#v3-16~e1a2b3c4d": {quote, before, after, note?, color?, updated}`:
+  after `~` the language of the words (`e` English, `s` Spanish, `o` Hebrew or Greek) and a random name. The words are found again by `quote`, and
+  `before`/`after` choose between repeats (`findWords`). Not on this page (the other edition, a revised verse): nothing is marked by guesswork, and
+  the row shows under its verse with its words quoted. A selection over several verses belongs to the verses: a colour is set on each verse's own
+  row, a note is one row under the first verse with `to` (last verse number), shown under the last. ⚠ A script that deletes keys it doesn't know
+  would lose these rows. Marks are `<mark class="v-w">` in the verse line, so the verse's text is unchanged.
+- **The card's place:** beside the words with a mouse; on touch screens docked at the bottom above the tab bar (or the top when the words are low),
+  because the system's Copy menu sits by the words. Nothing is looked up or sent when words are selected.
+- **Spanish pages** (AR-1630): `agorai-verses.js` works out the English twin's address, so both editions share one conversation; `&ed=es` tells
+  Micwyn which edition was being read. The box under the chapter is still English pages only.
+- **The connect box** speaks the page's language (`&in=en|es`), whatever the member's Micwyn language is, and doesn't change that setting.
 - **Checks:** `MICWYN_REPO=<agorai folder> node tools/check_reader_notes.mjs` drives real Chrome over both editions and runs Micwyn's own code.

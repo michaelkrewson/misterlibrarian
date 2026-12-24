@@ -421,7 +421,8 @@ press "Sign in with Micwyn" in a verse's ⋯ menu and have those notes and highl
 (`micwyn-sync.js`, fetched only for readers who connect; Micwyn side: `functions/_lib/mt_sync.js`). Never let a change
 send anything for a reader who hasn't connected, or remove a row of `ml-annotations-v1` that the account doesn't hold.
 After touching either file: `node tools/check_reader_notes.mjs`. Detail: `claude-docs/frontend_js.md`.
-Not yet on the Spanish (`.es.html`) pages. History of the X version: `claude-docs/bible_public_notes.md`.
+Since AR-1630 (2026-12-24) selecting words in a verse opens a card (highlight, private note, Ask Micwyn, Discuss) that keeps rows of its own beside the
+verse's (`#v3-16~e1a2b3c4d`), and Spanish pages have Discuss too, on the English page's conversations. History of the X version: `claude-docs/bible_public_notes.md`.
 
 **Encyclopedia/Dictionary links open in a NEW TAB (2026-12-23, Michael's call; replaced the 12-06 side panel, 12-13 short card and 12-14 dictionary panel):**
 `ref-panel.js` (every English chapter page, tagged by `build.py` `_refpanel_tag`) catches a click on `encyclopedia.html#slug` /
