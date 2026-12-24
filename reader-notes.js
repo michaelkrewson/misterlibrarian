@@ -343,6 +343,9 @@
         '<button class="v-btn v-save">' + T.save + "</button>" +
         '<button class="v-btn v-del">' + T.del + "</button>" +
         '<button class="v-btn v-cancel">' + T.cancel + "</button>" +
+        // Only where the page has a public conversation (agorai-verses.js), and never automatic: Micwyn opens with the note in the box, and the
+        // reader posts it there, by name or anonymously, or not at all.
+        (window.mlAgorai ? '<button class="v-btn v-cancel v-pub">💬 Share in the discussion</button>' : "") +
       "</div>";
     body.appendChild(wrap);
     var ta = wrap.querySelector(".v-ta");
@@ -358,6 +361,13 @@
       wrap.remove(); renderNote(vrs, verseId); toast(T.noteDeleted);
     });
     wrap.querySelector(".v-cancel").addEventListener("click", function () { wrap.remove(); });
+    var pub = wrap.querySelector(".v-pub");
+    if (pub) pub.addEventListener("click", function () {
+      var text = ta.value.trim();
+      if (!text) { ta.focus(); return; }
+      wrap.querySelector(".v-save").click();
+      document.dispatchEvent(new CustomEvent("ml:discuss", { detail: { verseId: verseId, draft: text } }));
+    });
     ta.addEventListener("keydown", function (e) {
       if (e.key === "Escape") wrap.remove();
       if ((e.metaKey || e.ctrlKey) && e.key === "Enter") wrap.querySelector(".v-save").click();

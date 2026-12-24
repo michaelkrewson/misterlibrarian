@@ -97,4 +97,7 @@ Editing any of these `.js` files does **nothing** for a real reader until you re
   other takes it. Both changed: both notes are kept, newer first. A row is removed here only if it is exactly what the account
   held. `ml-annotations-before-micwyn` is the notebook as it was at the first connect.
 - `micwyn-sync.js` is loaded by date (`?d=`), not by hash, so a fix to it needs no rebuild. `reader-notes.js` does: its hash is in every page.
+- **Share in the discussion** (under the note box, English pages): saves the note, then opens Micwyn's `/discuss` for that verse (or the chapter) with
+  the words in `#draft=`, which no server sees. Nothing is posted until the reader presses the button there, by name or anonymously. There is no
+  "Share on X", by decision (2026-12-24); the verse's own Share button opens the device's share sheet.
 - **Checks:** `MICWYN_REPO=<agorai folder> node tools/check_reader_notes.mjs` drives real Chrome over both editions and runs Micwyn's own code.

@@ -61,7 +61,7 @@ function micwyn({ noOpener = false } = {}) {
 }
 const connect = async (p, id = "v3-16") => {
   await menu(p, id); const [win] = await Promise.all([p.waitForEvent("popup"), p.click('.v-mi[data-act="connect"]')]);
-  await win.waitForSelector(".mt-connect button"); await win.click(".mt-connect button");
+  await win.waitForSelector(".mt-connect button"); await win.click(".mt-connect button", { noWaitAfter: true });
 };
 const said = async (p, re) => { await p.waitForFunction((x) => new RegExp(x).test((document.querySelector(".ml-toast") || {}).textContent || ""), re.source); };
 const synced = async (p) => { await p.waitForFunction(() => window.mlSync); await p.evaluate(() => window.mlSync.sync()); };
@@ -115,6 +115,15 @@ check("Discuss is offered on the English page and starts the public bar", async 
   await menu(p, "v3-16"); await p.click('.v-mi[data-act="discuss"]'); assert.equal(await p.textContent(".agv-ref"), "John 3:16");
   await r.open("john-3.es.html", p); await menu(p, "v3-16"); assert.equal(await p.locator('.v-mi[data-act="discuss"]').count(), 0);
 });
+check("Share in the discussion: the note is kept, and Micwyn opens on that verse's or the chapter's conversation with the words in the part no server sees", async () => {
+  const r = await reader(), p = await r.open("john-3.html"), opened = []; await p.exposeFunction("opened", (u) => { opened.push(u); }); await p.evaluate(() => { window.open = (u) => { window.opened(u); return null; }; });
+  const share = async (id, text) => { if (id === "chapter") await p.click(".notebtns-top button"); else { await menu(p, id); await p.click('.v-mi[data-act="note"]'); } const at = id === "chapter" ? ".ml-chap" : `#${id}`; await p.fill(`${at} .v-ta`, text); await p.click(`${at} .v-pub`); };
+  await share("v3-16", "mine & yours"); await share("chapter", "the whole of it");
+  assert.deepEqual(bare(await kept(p)), { [K16]: { note: "mine & yours" }, "/john-3.html#chapter": { note: "the whole of it" } });
+  const [a, b] = opened.map((u) => new URL(u));
+  assert.equal(a.searchParams.get("url"), `${SITE}/john-3.html#verse-16`); assert.equal(a.hash, "#draft=mine%20%26%20yours"); assert.equal(b.searchParams.get("url"), `${SITE}/john-3.html`); assert.equal(b.hash, "#draft=the%20whole%20of%20it");
+  await r.open("john-3.es.html", p); await menu(p, "v3-17"); await p.click('.v-mi[data-act="note"]'); assert.equal(await p.locator(".v-pub").count(), 0);
+});
 check("a reader who hasn't connected: nothing about their notes is sent anywhere", async () => {
   const r = await reader(), p = await r.open("john-3.html"); await write(p, "v3-16", "mine"); await p.waitForTimeout(300);
   assert.deepEqual([...new Set(r.asked)], ["GET /api/discussed"]);
@@ -155,7 +164,7 @@ check("connecting carries everything over exactly, says how much, and changes no
 check("when a sign-in page cuts the windows apart, the code comes back in the address, and is wiped from it", async () => {
   const m = micwyn({ noOpener: true }), r = await reader({ store: { [K16]: { note: "mine", updated: 1 } }, micwyn: m }), p = await r.open("john-3.html");
   await menu(p, "v3-16"); const [win] = await Promise.all([p.waitForEvent("popup"), p.click('.v-mi[data-act="connect"]')]);
-  await win.click(".mt-connect button"); await said(win, /1 note and 0 highlights moved/);
+  await win.click(".mt-connect button", { noWaitAfter: true }); await said(win, /1 note and 0 highlights moved/);
   assert.equal(win.url(), `${SITE}/john-3.html`); assert.deepEqual(m.rows(), { [K16]: { note: "mine" } });
   await p.goto(`${SITE}/john-3.html#micwyn=forged.code`); await p.waitForTimeout(300); assert.deepEqual(m.rows(), { [K16]: { note: "mine" } });
 });
