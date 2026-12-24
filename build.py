@@ -5842,7 +5842,9 @@ def _note_nudge(title, path, top=False, square="scripture", chapter=False):
     and reference, which agorai-verses.js uses for verse-by-verse discussion: "💬 Discuss"
     in each verse's ⋯ menu, a bar to stretch the selection over a few verses, and a 💬 count
     on verses that already have a conversation. Still separate from reader-notes.js's
-    private highlights and notes, which never leave the reader's browser.
+    private highlights and notes, which leave the reader's browser only for their own
+    Micwyn account, if they connect it. reader-notes.js puts its "Note on this chapter"
+    button first in this row.
 
     `path` is root-relative to SITE_URL (e.g. "genesis-1.html" or "ency/pharaoh.html").
     `top=True` (chapter pages) uses the tight-margin .notebtns-top variant, right above

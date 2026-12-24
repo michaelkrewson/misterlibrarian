@@ -95,6 +95,10 @@
     var frag = a === b ? "#verse-" + a : "#verses-" + a + "-" + b;
     return AGORAI + "/discuss?url=" + encodeURIComponent(PAGE + frag) + "&s=" + encodeURIComponent(SQUARE);
   }
+  // Micwyn sends the chapter's conversation (or its start page) and fills the reply box from #draft=.
+  function chapterUrl(text) {
+    return AGORAI + "/discuss?url=" + encodeURIComponent(PAGE) + "&title=" + encodeURIComponent(REF) + "&s=" + encodeURIComponent(SQUARE) + "#draft=" + encodeURIComponent(text);
+  }
   function label(a, b) { return REF + ":" + a + (b > a ? "–" + b : ""); }
 
   // ------------------------------------------------------------------ styles ---
@@ -202,8 +206,12 @@
   }
 
   document.addEventListener("ml:discuss", function (e) {
-    var v = document.getElementById(e.detail && e.detail.verseId);
+    var d = e.detail || {}, v = document.getElementById(d.verseId);
     var n = v ? numOf(v) : 0;
+    if (d.draft) {   // "Share in the discussion" under a private note: its verse's conversation, or the chapter's
+      window.open(n ? discussUrl(n, n) + "#draft=" + encodeURIComponent(d.draft) : chapterUrl(d.draft), "_blank", "noopener");
+      return;
+    }
     if (n) start(n);
   });
 
@@ -276,10 +284,7 @@
     post.addEventListener("click", function () {
       var text = ta.value.trim();
       if (!text) return;
-      // Micwyn sends the chapter's conversation (or its start page) and fills the reply box from #draft=.
-      var url = AGORAI + "/discuss?url=" + encodeURIComponent(PAGE) + "&title=" + encodeURIComponent(REF) +
-        "&s=" + encodeURIComponent(SQUARE) + "#draft=" + encodeURIComponent(text);
-      window.open(url, "_blank", "noopener");
+      window.open(chapterUrl(text), "_blank", "noopener");
       ta.value = ""; post.disabled = true;
     });
     return box;
