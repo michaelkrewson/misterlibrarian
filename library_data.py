@@ -1678,7 +1678,7 @@ DICTIONARY = [
     ("gemul", "gemul", "גְּמוּל", "gemul",
      "A DEALING that comes back — a recompense, what one has done returning onto one's own head. From gamal, 'to deal out, requite' (also 'to wean, ripen' — to bring a thing to its completion). ⚠ It is the hinge of Obadiah: 'as you have done, it will be done to you; your GEMUL will return upon your own head' (1:15) — the boomerang of exact, measure-for-measure justice, the deed circling back to its doer. The same principle the Sermon on the Mount restates ('the measure you give will be the measure you get,' Matthew 7:2). KJV 'thy reward shall return'; NIV 'your deeds will return.'", ("Obadiah", 1, 15)),
     ("moshia", "moshia (pl. moshi'im)", "מוֹשִׁיעַ", "moshia",
-     "A DELIVERER, rescuer, saviour — the active participle of yasha, 'to save,' the same root behind the names Joshua (Yehoshua) and Jesus (Yeshua) and the word Hosanna ('save now'). ⚠ It is the RESCUER-word of the book of Judges, where God raises up a moshia to deliver Israel from an oppressor (Judges 3:9, 15) — a temporary, Spirit-seized champion, not a king. Obadiah gives the shortest book in the Bible its last hope with it: 'and DELIVERERS will go up on Mount Zion to judge the mountain of Esau' (1:21) — plural, human, and answerable to the kingdom that 'belongs to Jehovah.' "
+     "A DELIVERER, rescuer, saviour — the active participle of yasha, 'to save,' the same root behind the names Joshua (Yehoshua) and Jesus (Yeshua) and the word Hosanna ('save now'). ⚠ It is the RESCUER-word of the book of Judges, where God raises up a moshia to deliver Israel from an oppressor (Judges 3:9, 15) — a temporary, Spirit-seized champion, not a king. Obadiah gives the shortest book in the Old Testament its last hope with it: 'and DELIVERERS will go up on Mount Zion to judge the mountain of Esau' (1:21) — plural, human, and answerable to the kingdom that 'belongs to Jehovah.' "
      "⭐ <span data-heb=\"אין מושיע\">The phrase <em>ve-ein moshia</em>, <em>and there is no one to "
      "save</em>, stands in <strong>five verses</strong></span>, and the first of them in the order of the "
      "books is <a href=\"deuteronomy-22.html#v22-27\">Deuteronomy 22:27</a> — a betrothed girl who cried out "
@@ -15096,13 +15096,13 @@ CHRON_EVENTS = [
          note="The one chapter given wholly to Isaac (Genesis 26). A famine sends him to Gerar, but unlike his father he is told not to go down to Egypt; God re-grants him the whole Abrahamic oath — 'because Abraham obeyed my voice.' He replays the sister-ruse, grows rich enough that the Philistines envy him, and patiently re-digs his father's stopped wells, yielding the contested ones (Esek, Sitnah) until God gives him room (Rehoboth). At Beersheba he hears 'do not fear, for I am with you,' builds an altar, and cuts a treaty with Abimelech. The quiet middle patriarch inherits and preserves rather than breaking new ground; the chapter ends with Esau's Hittite wives — 'a bitterness of spirit' that will set the next chapter in motion.",
          ref=("Genesis", 26, 24)),
     dict(era="patriarchs", am="≈2185", trad="c. 1760 BC", event="The stolen blessing — Jacob deceives the blind Isaac and takes Esau's blessing; Esau's grief drives him to flee toward Haran",
-         note="Isaac, old and blind and thinking himself near death, sends Esau to hunt game for the blessing; Rebekah dresses Jacob in his brother's clothes and goatskins and cooks the savory food, and Jacob lies his way to the blessing his mother heard promised at his birth (Genesis 27). The blessing spoken cannot be recalled — 'yes, and he will be blessed' — and Esau's great and bitter cry, 'bless me too, my father!', is one of the Bible's most anguished moments (Hebrews 12:17). Esau plots murder; Rebekah sends Jacob east to her brother Laban 'for a few days' — she will never see him again. It is the hinge of the whole Jacob cycle, and the beginning of the deceiver's own long schooling in being deceived.",
+         note="Isaac, old and blind and thinking himself near death, sends Esau to hunt game for the blessing; Rebekah dresses Jacob in his brother's clothes and goatskins and cooks the savory food, and Jacob lies his way to the blessing his mother heard promised at his birth (Genesis 27). The blessing spoken cannot be recalled — 'and blessed he shall be!' — and Esau's great and bitter cry, 'bless me too, my father!', is one of the Bible's most anguished moments (Hebrews 12:17). Esau plots murder; Rebekah sends Jacob east to her brother Laban 'a while' — she will never see him again. It is the hinge of the whole Jacob cycle, and the beginning of the deceiver's own long schooling in being deceived.",
          ref=("Genesis", 27, 35)),
     dict(era="patriarchs", am="≈2185", trad="c. 1760 BC", event="Jacob's ladder at Bethel — the covenant confirmed to the fugitive on the road to Haran; his first vow",
          note="On the first night of his flight, alone with a stone for a pillow, Jacob dreams of a stairway between earth and heaven with angels ascending and descending, and hears the whole Abrahamic promise spoken over him — land, seed like the dust, all families of the earth blessed, 'and I am with you, and will keep you wherever you go' (Genesis 28). He wakes crying 'Surely Jehovah is in this place, and I did not know it,' sets his stone up as an anointed pillar, names the place Bethel ('house of God'), and vows his first vow — a tenth of all he is given. It is grace to a deceiver on the run, and the stairway Jesus will one day claim as himself (John 1:51).",
          ref=("Genesis", 28, 12)),
     dict(era="patriarchs", am="≈2185", trad="c. 1760 BC", event="Jacob serves Laban — deceived into marrying Leah, then Rachel; the tribes begin to be born",
-         note="Jacob reaches Haran, meets Rachel at the well, and serves Laban seven years for her — 'and they seemed to him but a few days, for the love he had for her.' But on the wedding night Laban substitutes his elder daughter Leah, and in the morning 'behold, it was Leah!' (Genesis 29). 'Why have you deceived me?', Jacob demands — and Laban answers with the very principle Jacob had trampled: 'we do not give the younger before the firstborn.' The deceiver is deceived; he serves seven more years for Rachel too. God, seeing Leah unloved, gives her the first four sons — Reuben, Simeon, Levi, and Judah — so that the priestly and the royal (and messianic) lines both spring from the wife nobody chose.",
+         note="Jacob reaches Haran, meets Rachel at the well, and serves Laban seven years for her — 'and they seemed to him but a few days, for the love he had for her.' But on the wedding night Laban substitutes his elder daughter Leah, and in the morning 'behold, it was Leah!' (Genesis 29). 'Why have you deceived me?', Jacob demands — and Laban answers with the very principle Jacob had trampled: 'it is not done so in our place, to give the younger before the firstborn.' The deceiver is deceived; he serves seven more years for Rachel too. God, seeing Leah unloved, gives her the first four sons — Reuben, Simeon, Levi, and Judah — so that the priestly and the royal (and messianic) lines both spring from the wife nobody chose.",
          ref=("Genesis", 29, 25)),
     dict(era="patriarchs", am="≈2192–2205", trad="c. 1753–1740 BC", event="The tribes born and Jacob grows rich — the war of the wives, and the speckled flocks that outwit Laban",
          note="Through the bitter fertility-contest of Rachel and Leah and their two maidservants, eight more of Jacob's children are born (Genesis 30): Dan and Naphtali to Bilhah, Gad and Asher to Zilpah, Issachar and Zebulun and the daughter Dinah to Leah, and at last — 'God remembered Rachel' — Joseph, to the wife who had waited longest. With Joseph born Jacob asks to go home, but Laban, who admits 'Jehovah has blessed me for your sake,' bargains him into staying for wages of the speckled and spotted flock. Jacob answers Laban's cheating with the peeled rods and shrewd selective breeding, and 'the man increased exceedingly' — so that within six years the near-empty-handed fugitive is rich in flocks, servants, and camels, and ready to return to Canaan.",
@@ -15114,7 +15114,7 @@ CHRON_EVENTS = [
          note="On the threshold of Canaan, and terrified that Esau is marching to meet him with four hundred men, Jacob meets the angels of God at Mahanaim ('two camps'), sends a lavish gift of livestock ahead in waves to appease his brother, and prays the first recorded prayer of his life — 'I am too small (qatonti) for all the kindness you have shown your servant.' Then, having sent everyone across the ford of the Jabbok, 'Jacob was left alone, and a man wrestled with him until dawn' (Genesis 32). Crippled at the hip but refusing to let go without a blessing, he is given a new name: 'no longer Jacob, but Israel — for you have striven with God and with men, and have prevailed.' He names the place Peniel, 'the Face of God,' and limps away at sunrise to meet Esau. It is the turning point of the Jacob story and the moment the nation of Israel receives its name; the sinew of the thigh is not eaten to this day in memory of it.",
          ref=("Genesis", 32, 28)),
     dict(era="patriarchs", am="≈2205", trad="c. 1739 BC", event="Jacob and Esau reconciled; Jacob settles at Shechem and builds an altar",
-         note="The reunion Jacob had dreaded turns out to be an embrace: Esau — who had once sworn to kill him — runs to meet him, falls on his neck, and weeps (Genesis 33). Jacob bows seven times, presses his lavish gift on his brother as a 'blessing' returned, and says, 'to see your face is like seeing the face of God.' They part in peace — Esau home to Seir, Jacob keeping a careful distance — and Jacob crosses into Canaan at last, camping at Succoth and then before the city of Shechem, where he buys a field for a hundred kesitah (the second parcel of the Promised Land any patriarch has owned, after Machpelah) and raises an altar, El-Elohe-Israel, 'El, the God of Israel' — claiming the God of his fathers under his own new name. The twenty-year exile is over.",
+         note="The reunion Jacob had dreaded turns out to be an embrace: Esau — who had once sworn to kill him — runs to meet him, falls on his neck, and weeps (Genesis 33). Jacob bows seven times, presses his lavish gift on his brother as a 'blessing' returned, and says, 'I have seen your face as one sees the face of God.' They part in peace — Esau home to Seir, Jacob keeping a careful distance — and Jacob crosses into Canaan at last, camping at Succoth and then before the city of Shechem, where he buys a field for a hundred kesitah (the second parcel of the Promised Land any patriarch has owned, after Machpelah) and raises an altar, El-Elohe-Israel, 'El, the God of Israel' — claiming the God of his fathers under his own new name. The twenty-year exile is over.",
          ref=("Genesis", 33, 4)),
     dict(era="patriarchs", am="≈2206", trad="c. 1739 BC", event="The massacre at Shechem — Dinah violated; Simeon and Levi deceive the town and destroy it; the family is driven toward Bethel",
          note="The homecoming turns dark. Dinah, Jacob's daughter by Leah, is seized and violated by Shechem, the Hivite prince of the town where the family has settled (Genesis 34). His father Hamor proposes a merger of the two peoples, and Shechem offers any bride-price; but the sons of Jacob answer 'with deceit' (b'mirmah — the family's own besetting word), demanding that every male of the town be circumcised. On the third day, while the men lie in pain, Simeon and Levi — Dinah's full brothers — take their swords, kill every male, and carry off the city's wealth, women, and children. Jacob rebukes the two only for the danger they have made ('you have made me a stench to the land'); they answer with a question the narrator leaves unanswered — 'Should he treat our sister like a prostitute?' The atrocity ends the family's peace at Shechem and sets up the flight to Bethel, and it is never forgiven: on his deathbed Jacob curses the brothers' anger and foretells that Simeon and Levi will be 'scattered in Israel' (49:5-7).",
@@ -15133,7 +15133,7 @@ CHRON_EVENTS = [
          ref=("Genesis", 37, 28)),
     # -- Egypt and the Exodus --
     dict(era="exodus", am="—", trad="c. 15th c. BC", event="Israel enslaved in Egypt — store-cities Pithom and Raamses built; Pharaoh's decree against the newborn sons",
-         note="A new king 'who did not know Joseph' turns Jacob's multiplying household into a slave force (Exodus 1). On the EARLY date this translation follows (Exodus 1446 BC, from 1 Kings 6:1; Joel Kramer / Expedition Bible — see research), the oppressor is Thutmose III, Egypt's great empire-builder, and the pharaoh of the Exodus a generation later is Amenhotep II, whose Canaan campaigns cease after 1446 and whose successor's Dream Stele hints his firstborn had died. The store-city name 'Raamses' — the pillar of the rival late date (Ramesses II, ~1250 BC) — is taken as an updated place-name, like 'Dan' in Genesis 14:14.",
+         note="A new king 'who did not know Joseph' turns Jacob's multiplying household into a slave force (Exodus 1). On the EARLY date this translation follows (Exodus 1446 BC, from 1 Kings 6:1; Joel Kramer / Expedition Bible), the oppressor is Thutmose III, Egypt's great empire-builder, and the pharaoh of the Exodus a generation later is Amenhotep II, whose Canaan campaigns cease after 1446 and whose successor's Dream Stele hints his firstborn had died. The store-city name 'Raamses' — the pillar of the rival late date (Ramesses II, ~1250 BC) — is taken as an updated place-name, like 'Dan' in Genesis 14:14.",
          ref=("Exodus", 1, 11)),
     dict(era="exodus", am="—", trad="c. 1526–1486 BC", event="Moses born and drawn from the Nile; grown, he flees to Midian — and God hears Israel's groaning and remembers his covenant",
          note="Born to a Levite couple under Pharaoh's death-decree, hidden three months, then floated on the Nile in an ark of papyrus (the word tevah, Noah's ark) and drawn out by Pharaoh's daughter to be raised in the Egyptian court (Exodus 2). His very name is Egyptian — mose, 'born of, son,' the element in Thut-mose and Ra-messes — under a Hebrew pun on mashah, 'to draw out.' At about forty he kills an Egyptian overseer and flees to Midian, marries Zipporah, and shepherds there until the oppressing pharaoh (Thutmose III on the early date) dies (2:23) — the forty silent years before the burning bush. The chapter ends on four verbs that turn the whole book: God heard, remembered his covenant, saw, and knew.",
@@ -15155,13 +15155,13 @@ CHRON_EVENTS = [
          note="2 Kings 14:25 has the historical Jonah, of Gath-hepher near Nazareth, foretell Jeroboam II's restoration of Israel's borders — a nationalist good-news prophet. ⚠ The BOOK of Jonah, which sends that same prophet to save Nineveh and has him flee to Tarshish and be swallowed by a great fish, is widely dated centuries later (post-exilic), a pointed tale built on his name. Filed here for the man; the book is a later telling.",
          ref=("Jonah", 1, 1)),
     dict(era="monarchy", am="—", trad="c. 730–700 BC", event="Micah of Moresheth prophesies in Judah — the country prophet who out-lasted his own words",
-         note="A Shephelah farmer's-prophet, contemporary of Isaiah under Jotham, Ahaz and Hezekiah. His horizon spans Samaria's fall (722) and Sennacherib's invasion of the Judean lowlands (701), which he mourns town by town in an untranslatable chain of place-name puns (Micah 1:10-16). ⚠ Jeremiah 26:18 quotes him BY NAME a century later — the only writing prophet so cited — and credits his 'Zion will be plowed as a field' with moving Hezekiah to repent. His book gives the NT Bethlehem (5:2) and 'do justice, love mercy, walk humbly' (6:8).",
+         note="A Shephelah farmer's-prophet, contemporary of Isaiah under Jotham, Ahaz and Hezekiah. His horizon spans Samaria's fall (722) and Sennacherib's invasion of the Judean lowlands (701), which he mourns town by town in an untranslatable chain of place-name puns (Micah 1:10-16). ⚠ Jeremiah 26:18 quotes him BY NAME a century later — the only writing prophet so cited — and credits his 'Zion will be plowed as a field' with moving Hezekiah to repent. His book gives the NT Bethlehem (5:2) and 'do justice, love kindness, walk modestly' (6:8).",
          ref=("Micah", 1, 1)),
     dict(era="monarchy", am="—", trad="c. 663–612 BC", event="Nahum foresees the fall of Nineveh — Jonah's city, a century and a half later, with no mercy this time",
          note="A single sustained oracle against Assyria's capital, dated by the two cities it names: Thebes (fallen 663, spoken of as past, 3:8) and Nineveh (which the Babylonians and Medes destroyed in 612). ⚠ The dark twin of Jonah — the same city, the opposite verdict — its name 'Comfort' meaning that Nineveh's fall is the good news for everyone Assyria had crushed. Opens with a wrath-hymn built as a half-finished alphabetic acrostic, and turns the Exodus-34 formula toward JUSTICE where Jonah had quoted its mercy.",
          ref=("Nahum", 1, 1)),
-    dict(era="monarchy", am="—", trad="c. 605 BC", event="Habakkuk argues with God as Babylon rises — 'the righteous will live by his faith'",
-         note="A contemporary of Jeremiah at the end of Judah's independence. His book is a dialogue, not a sermon: he complains of the violence rotting Judah, and God answers that he is raising up the Chaldeans (Babylon) — an answer that only deepens the prophet's protest, since Babylon is more wicked than Judah. ⚠ The reply, in 2:4, is the New Testament's most quoted verse ('the righteous will live by his faith,' Romans 1:17 etc.), and the book ends (ch 3) on the highest note of trust-in-the-dark in Scripture: 'though the fig tree does not blossom… yet I will exult in Jehovah.' A commentary on it (1QpHab) was among the first Dead Sea Scrolls found.",
+    dict(era="monarchy", am="—", trad="c. 605 BC", event="Habakkuk argues with God as Babylon rises — 'the righteous will live by his faithfulness'",
+         note="A contemporary of Jeremiah at the end of Judah's independence. His book is a dialogue, not a sermon: he complains of the violence rotting Judah, and God answers that he is raising up the Chaldeans (Babylon) — an answer that only deepens the prophet's protest, since Babylon is more wicked than Judah. ⚠ The reply, in 2:4 ('the righteous will live by his faithfulness'), is quoted three times in the New Testament, with 'by faith' (Romans 1:17, Galatians 3:11, Hebrews 10:38), and the book ends (ch 3) on the highest note of trust-in-the-dark in Scripture: 'though the fig tree does not blossom… yet I will exult in Jehovah.' A commentary on it (1QpHab) was among the first Dead Sea Scrolls found.",
          ref=("Habakkuk", 1, 1)),
     dict(era="monarchy", am="—", trad="c. 630 BC", event="Zephaniah, of royal blood, preaches the 'day of Jehovah' — a de-creation undoing Genesis 1",
          note="A great-great-grandson of King Hezekiah, prophesying under Josiah, probably just before the reform of 622. His book opens with the most total judgment in the Twelve — 'I will sweep away human and beast, the birds and the fish,' Genesis 1 in reverse — and the Day-of-Wrath poem of 1:15 gave the church, via the Vulgate, its funeral hymn the DIES IRAE. But his name means 'Jehovah has hidden,' and the book turns (2:3) to 'perhaps you will be hidden' and ends (3:17) with God 'exulting over you with singing.' An older contemporary of the young Jeremiah.",
@@ -15220,7 +15220,7 @@ CHRON_EVENTS = [
     dict(era="exile", am="—", trad="586 BC", event="Jerusalem burned — the First Temple destroyed, the walls broken down, the city emptied",
          note="Nebuzaradan, Nebuchadnezzar's officer, burns the house of Jehovah, the king's house and every large house, and the Babylonian army pulls down the walls (2 Kings 25:8-10). Lamentations is the poetry written over it — five poems, four of them alphabetical, read every year on the ninth of Av. Babylon is not mentioned once in them.",
          ref=("Lamentations", 1, 1)),
-    dict(era="exile", am="—", trad="c. 586 BC", event="Obadiah — the shortest book in the Bible — condemns EDOM for standing by, and looting, at Jerusalem's fall",
+    dict(era="exile", am="—", trad="c. 586 BC", event="Obadiah — the shortest book in the Old Testament — condemns EDOM for standing by, and looting, at Jerusalem's fall",
          note="⚠ Dated by the crime it describes: verses 11-14 have Edom watching foreigners enter Jerusalem's gates and cast lots over the city, then joining the plunder and cutting off the fugitives. The same bitter memory is in <a href='psalms-137.html#v137-7'>Psalm 137:7</a> ('remember, Jehovah, against the sons of Edom the day of Jerusalem') and Lamentations 4:21-22. Its first nine verses run almost word for word with Jeremiah 49:7-22. A minority dates it to a 9th-century raid instead; the internal evidence points hard at just after 586.",
          ref=("Obadiah", 1, 11)),
     dict(era="return", am="—", trad="538 BC", event="Cyrus of Persia allows the exiles to return; the first company goes home to a ruined Jerusalem",
@@ -15255,7 +15255,7 @@ CHRON_EVENTS = [
          note="Herod died in 4 BC on the usual reckoning — Josephus places his death after a lunar eclipse and before a Passover, though a minority argues for 1 BC — so the visit of the magi and the flight into Egypt fall in the last year or two of his reign, and the birth itself a little earlier, since his decree covers boys 'from two years old and under'. ⚠ Which means the era named after Jesus begins a few years after he was born: the Anno Domini count is the arithmetic of Dionysius Exiguus in the sixth century, and it is short. The stay in Egypt is given no length in the text. Josephus does not record the killing at Bethlehem; the reign he does record includes the execution of Herod's wife, her brother, her mother and three of his own sons.",
          ref=("Matthew", 2, 11)),
     dict(era="gospels", am="—", trad="c. AD 26–29", event="The Baptist at the Jordan; the Word made flesh; the first disciples",
-         note="Luke dates the Baptist's appearance precisely — 'the fifteenth year of the reign of Tiberius' (Luke 3:1), which is about AD 28–29 — and it is the firmest chronological peg in the Gospels. John preaches in the wilderness of Judea dressed in the clothes 2 Kings 1:8 puts on Elijah, and Malachi had promised Elijah before the day of the Lord. ⚠ The baptism of Jesus belongs here (Matthew 3:13-17): the heavens open, the spirit descends like a dove, and a voice speaks a sentence made of Psalm 2:7, Genesis 22:2 and Isaiah 42:1 at once. Matthew alone records John trying to stop him, and Jesus' first recorded words in that Gospel are the answer.",
+         note="Luke dates the Baptist's appearance precisely — 'the fifteenth year of the reign of Tiberius' (Luke 3:1), which is about AD 28–29 — and it is the firmest chronological peg in the Gospels. John preaches in the wilderness of Judea dressed in the clothes 2 Kings 1:8 puts on Elijah, and Malachi had promised Elijah before the day of Jehovah. ⚠ The baptism of Jesus belongs here (Matthew 3:13-17): the heavens open, the spirit descends like a dove, and a voice speaks a sentence made of Psalm 2:7, Genesis 22:2 and Isaiah 42:1 at once. Matthew alone records John trying to stop him, and Jesus' first recorded words in that Gospel are the answer.",
          ref=("John", 1, 29)),
     dict(era="gospels", am="—", trad="c. AD 27–28", event="The first sign at Cana; the temple cleared at the first Passover",
          note="'Forty-six years this temple has been under building' (John 2:20): Josephus dates Herod's rebuild from 20/19 BC — one of the Gospels' few countable dates, and a peg for the whole ministry.",
@@ -15269,8 +15269,8 @@ CHRON_EVENTS = [
     dict(era="gospels", am="—", trad="c. AD 28–30", event="The Sermon on the Mount — the Happy-sayings; 'you have heard… but I say'; 'love your enemies'",
          note="Matthew 5–7, the first of the Gospel's five great discourses, on a hillside above the Sea of Galilee's northwest shore (tradition: the Mount of Beatitudes, above Tabgha). Undatable to a year within the ministry — placed here mid-course, where Matthew places it: after the calling of the first disciples, before the sending of the Twelve.",
          ref=("Matthew", 5, 1)),
-    dict(era="gospels", am="—", trad="c. AD 28–30", event="John's question from prison; woes on Chorazin, Bethsaida and Capernaum; 'Come to me, all who are weary'",
-         note="Matthew 11. John, now imprisoned, sends to ask the one question his own ministry never quite let him ask aloud: 'Are you the one who is to come, or should we look for another?' Jesus answers with a list of deeds echoing Isaiah's own picture of restoration, then identifies John himself as the promised Elijah (Malachi 3:23-24, Hebrew numbering) — before turning to reproach the towns that saw the most and repented the least, and closing on the Gospel's gentlest invitation to rest.",
+    dict(era="gospels", am="—", trad="c. AD 28–30", event="John's question from prison; woes on Chorazin, Bethsaida and Capernaum; 'Come to me, all who labor and are heavy-laden'",
+         note="Matthew 11. John, now imprisoned, sends to ask the one question his own ministry never quite let him ask aloud: 'Are you the one who is to come, or should we look for another?' Jesus answers with a list of deeds echoing Isaiah's own picture of restoration, then identifies John himself as the promised Elijah (Malachi 4:5-6; 3:23-24 in the Hebrew) — before turning to reproach the towns that saw the most and repented the least, and closing on the Gospel's gentlest invitation to rest.",
          ref=("Matthew", 11, 28)),
     # -- The Apostolic Age --
     dict(era="apostolic", am="—", trad="c. AD 30–33", event="The ascension from the Mount of Olives — 'you will be my witnesses … to the end of the earth'",
@@ -15292,7 +15292,7 @@ CHRON_EVENTS = [
          note="A reply to a divided congregation, prompted by a report from Chloe's household and by a list of questions the Corinthians had sent. It is the New Testament's most practical letter — factions, lawsuits, sex, food, worship, resurrection — and the source of the love chapter and of the earliest written account of the Last Supper. Dated by the Gallio inscription at Delphi, which fixes Paul's eighteen months at Corinth to AD 50-52.",
          ref=("1 Corinthians", 1, 23)),
     dict(era="apostolic", am="—", trad="c. AD 55–56", event="Paul writes 2 Corinthians from Macedonia — 'the God of all comfort'",
-         note="The most personal and least orderly of Paul's letters — a defense of his own ministry against rivals who had turned the Corinthians against him, written in relief after a reconciliation that had nearly failed (the 'painful visit' and the 'letter of tears'). It refuses to name the near-fatal 'affliction in Asia' that stands behind it, and rises at 12:9 to 'my power is made perfect in weakness'.",
+         note="The most personal and least orderly of Paul's letters — a defense of his own ministry against rivals who had turned the Corinthians against him, written in relief after a reconciliation that had nearly failed (the 'painful visit' and the 'letter of tears'). It refuses to name the near-fatal 'affliction in Asia' that stands behind it, and rises at 12:9 to 'power is made perfect in weakness'.",
          ref=("2 Corinthians", 1, 3)),
     dict(era="apostolic", am="—", trad="c. AD 56–57", event="Paul dictates Romans from Corinth — 'the righteous will live by faith'",
          note="Written at the end of the third missionary journey, to congregations in the capital he had never visited, as a letter of introduction before a hoped-for journey to Spain. Tertius, the scribe, signs his own name at 16:22; Phoebe of Cenchreae carries it. Paul would reach Rome a few years later, under guard.",
@@ -15304,7 +15304,7 @@ CHRON_EVENTS = [
          note="A thank-you letter for money, written in chains to the congregation at Philippi — the first Paul founded in Europe and the only one that never gave him trouble. It sounds the word JOY some sixteen times from a prison cell, shrugs at rivals preaching Christ to spite him, admits he cannot decide between living and dying, and carries the hymn of chapter 2 ('he emptied himself'), which may be older than the letter.",
          ref=("Philippians", 1, 21)),
     dict(era="apostolic", am="—", trad="c. AD 60–62", event="The prison letters — Colossians: 'in him all things hold together'",
-         note="Written to a small town in the Lycus valley that Paul had never visited, whose congregation Epaphras had founded and which was being sold access to God through angel-ranks, food rules and special knowledge. Its answer is the hymn of 1:15-20 — probably older than the letter — and its centre is four words: 'Christ in you, the hope of glory'. Carried with Philemon and Ephesians by Tychicus and Onesimus, which is why Ephesians and Colossians run so closely parallel.",
+         note="Written to a small town in the Lycus valley that Paul had never visited, whose congregation Epaphras had founded and which was being sold access to God through angel-ranks, food rules and special knowledge. Its answer is the hymn of 1:15-20 — probably older than the letter — and its centre is a single phrase: 'Christ in you, the hope of glory'. Carried with Philemon and Ephesians by Tychicus and Onesimus, which is why Ephesians and Colossians run so closely parallel.",
          ref=("Colossians", 1, 17)),
     dict(era="apostolic", am="—", trad="c. AD 60–62", event="Philemon — 'no longer as a slave but a beloved brother'",
          note="Paul's shortest and only private letter, written with Colossians from the Roman imprisonment and carried home by the runaway slave Onesimus himself. A masterpiece of tact asking his master Philemon to receive him back as a brother; Paul offers to pay any debt in his own hand and hints he expects 'even more than I say'. ⚠ Its authorship is undisputed. What Philemon did the letter never says — but its survival is often read as the answer.",
@@ -15322,9 +15322,9 @@ CHRON_EVENTS = [
          note="A short commission to Paul's Gentile delegate Titus, left on CRETE to finish organising its congregations. ⚠ Like 1 Timothy it is a Pastoral, its date bound to the contested authorship: traditionally from a post-Acts mission after release from Rome (c. 63-66), on the majority-critical view pseudonymous, c. AD 90-110. Both reported. Its chapter 1 uses 'elder' and 'overseer' of one office — a clear window on the earliest church order — and quotes, and endorses, the Cretan poet Epimenides: 'Cretans are always liars'.",
          ref=("Titus", 1, 5)),
     dict(era="apostolic", am="—", trad="c. AD 66–67 / disputed", event="2 Timothy — Paul's last letter — 'I have fought the good fight'",
-         note="On the traditional reading the LAST thing Paul wrote, from a second Roman imprisonment with execution in view ('the time of my departure has come', 4:6) — a charge to Timothy to guard the deposit and hand it on, and the most personal of the three Pastorals. ⚠ Its authorship is disputed with its companions, though even many who reject the Pastorals allow that 2 Timothy keeps genuine Pauline notes; on the pseudonymous view it is later, c. AD 90-110. Both reported. Tradition, early and consistent, has Paul executed at Rome under Nero soon after — beheaded, the citizen's death.",
+         note="On the traditional reading the LAST thing Paul wrote, from a second Roman imprisonment with execution in view ('the time for me to cast off has come', 4:6) — a charge to Timothy to guard the deposit and hand it on, and the most personal of the three Pastorals. ⚠ Its authorship is disputed with its companions, though even many who reject the Pastorals allow that 2 Timothy keeps genuine Pauline notes; on the pseudonymous view it is later, c. AD 90-110. Both reported. Tradition, early and consistent, has Paul executed at Rome under Nero soon after — beheaded, the citizen's death.",
          ref=("2 Timothy", 1, 12)),
-    dict(era="apostolic", am="—", trad="c. AD 60–69", event="Hebrews — 'in these last days he has spoken to us by a Son'",
+    dict(era="apostolic", am="—", trad="c. AD 60–69", event="Hebrews — 'at the end of these days spoke to us by a Son'",
          note="An anonymous 'word of exhortation' in the most polished Greek in the New Testament, arguing that Christ is better than the prophets, the angels, Moses and Aaron, and that his once-for-all self-offering makes the temple system obsolete. ⚠ Its author is unknown — Paul by old tradition, but doubted since antiquity (Origen: 'who wrote it, God knows'); Barnabas, Apollos and Priscilla are among the guesses. Dated before AD 70 because it speaks of the temple sacrifices as still going on and never mentions their end.",
          ref=("Hebrews", 1, 3)),
     dict(era="apostolic", am="—", trad="c. AD 85–95", event="The letters of John — 'God is light… God is love'",
@@ -15334,6 +15334,746 @@ CHRON_EVENTS = [
          note="Irenaeus (c. AD 180) places the vision 'toward the end of Domitian's reign' (d. 96); a minority tradition dates it under Nero, before 70. Reported, not settled.",
          ref=("Revelation", 1, 9)),
 ]
+
+
+# CHRON_EVENTS_ES — the Spanish chronology (chronology.es.html). Keyed by the
+# chronology.json row id (book-ch-v, -2/-3 for a second row on one verse; build.py _chron_row_ids()), NEVER by
+# position, so a row added to CHRON_EVENTS cannot shift the Spanish onto the wrong event. The build FAILS when the
+# two id sets differ: a new English row needs its Spanish here in the same commit. "event" and "note" only; the two
+# clock columns are converted by build.py (_chron_es_clock). Quotes are the Spanish site's own verse text.
+CHRON_ERAS_ES = {
+    "creation": "La creación", "preflood": "Antes del diluvio", "flood": "El diluvio",
+    "postflood": "Después del diluvio", "patriarchs": "Los patriarcas", "exodus": "Egipto y el éxodo",
+    "monarchy": "El reino", "exile": "El exilio", "return": "El regreso",
+    "intertestament": "Entre los Testamentos", "gospels": "Los Evangelios", "apostolic": "La era apostólica",
+}
+
+CHRON_EVENTS_ES = {
+    "genesis-1-1": {"event": "La semana de la creación"},
+    "genesis-3-1": {"event": "El Edén y la caída — sin fecha, dentro de los primeros años de Adán"},
+    "genesis-4-1": {"event": "Nacen Caín y Abel; cada uno trae una ofrenda — la de Caín, rechazada; la de Abel, aceptada"},
+    "genesis-4-8": {"event": "Caín mata a Abel — la primera muerte, el primer asesinato — y es desterrado a Nod, al oriente del Edén"},
+    "genesis-4-25": {"event": "Nace Set, «en lugar de Abel»"},
+    "genesis-5-24": {"event": "Enoc es tomado — «y luego ya no estaba, porque Dios lo tomó»"},
+    "genesis-5-29": {"event": "Nace Noé"},
+    "genesis-6-3": {"event": "Se anuncia la cuenta atrás de 120 años"},
+    "genesis-7-11": {
+        "event": "El diluvio — el año 600 de Noé",
+        "note": "Los 969 años de Matusalén terminan en el año 1656 desde Adán — el mismo año del diluvio."},
+    "genesis-9-13": {"event": "Se vacía el arca; el pacto del arco"},
+    "genesis-11-10": {"event": "Nace Arfaxad, «dos años después del diluvio»"},
+    "genesis-10-25": {"event": "Nace Peleg — «en sus días fue dividida la tierra»: la ventana de Babel"},
+    "genesis-11-26": {
+        "event": "Nace Abram — la encrucijada de Taré en una sola fila",
+        "note": "Taré engendró a su primer hijo a los 70 (11:26); si Abram fue ese hijo decide la cifra — el orden de "
+                "Hechos 7:4 implica que no lo fue (Taré a los 130). Ussher se puso del lado de 130."},
+    "genesis-9-29": {"event": "Muere Noé — Abram ya vive, según la cuenta llana"},
+    "genesis-11-32": {
+        "event": "Muere Taré en Harán, a los 205",
+        "note": "Según la cuenta llana, Taré vive todavía sesenta años después de la partida de Abram; Hechos 7:4 y el "
+                "texto samaritano lo leen al revés."},
+    "genesis-12-4": {"event": "El llamado: Abram sale de Harán a los 75"},
+    "genesis-12-10": {"event": "Egipto; la separación de Lot; la guerra de los reyes; el pacto entre los pedazos — sin "
+                               "fecha, dentro de la década"},
+    "genesis-16-3": {"event": "Agar es tomada, «cuando Abram ya había vivido diez años en la tierra»"},
+    "genesis-16-16": {"event": "Nace Ismael; Abram tiene 86"},
+    "genesis-17-24": {"event": "El pacto de la circuncisión; Abraham y Sara reciben su nombre; Isaac prometido para el "
+                               "año siguiente"},
+    "genesis-18-1": {"event": "Tres visitantes en Mamre; Abraham regatea con el Juez de toda la tierra hasta llegar a diez"},
+    "genesis-19-24": {"event": "Sodoma y Gomorra destruidas; Lot escapa a Zoar; nacen Moab y Amón"},
+    "genesis-20-3": {"event": "Abraham en Gerar — se repite la treta de la hermana; el sueño de Abimelec; el primer «profeta»"},
+    "genesis-21-2": {
+        "event": "Nace Isaac, «en el tiempo señalado» — y la risa llega; Agar e Ismael, enviados al desierto de Beerseba",
+        "note": "El niño prometido durante tres capítulos nace de un Abraham de cien años y una Sara de noventa, y se "
+                "paga el nombre guardado desde 17:17: Yitsjak, «él ríe» (21:6). En el banquete del destete la casa se "
+                "divide: la segunda escena de Agar en el desierto se cierra con el mismo ver que le dio nombre en la "
+                "primera (21:19)."},
+    "genesis-22-2": {
+        "event": "La Aqedá — Abraham ata a Isaac en el monte Moria; el carnero en el matorral; la promesa sellada con el "
+                 "propio juramento de Dios",
+        "note": "El altar de Génesis 22 se alza en el monte que 2 Crónicas 3:1 llama MONTE MORIA — el futuro Monte del "
+                "Templo, donde David comprará la era de Arauna y Salomón construirá el primer Templo (c. 966 a. C.). "
+                "Moria, al norte de la ciudad jebusea de Salem/Jebús, solo queda dentro de Jerusalén cuando la ciudad "
+                "se extiende para construir allí; así, el monte de la atadura se convierte en el corazón de la ciudad "
+                "antes de llevar su nombre. El año es incierto: la edad de Isaac se discute (el midrash le da 37)."},
+    "genesis-23-19": {
+        "event": "Muere Sara en Hebrón; Abraham compra la cueva de Macpela — el primer punto de apoyo de los patriarcas "
+                 "en la tierra",
+        "note": "Sara muere a los 127 (la única mujer cuya edad registra la Torá), y Abraham —un «extranjero residente» "
+                "sin tierra en la tierra prometida a su descendencia— compra un campo y una cueva a Efrón el heteo por "
+                "400 siclos, ante testigos a la puerta de la ciudad (Génesis 23). Es la primera parcela de Canaán que "
+                "los patriarcas poseen sin discusión, y llega a ser su tumba (Abraham, Isaac, Rebeca, Jacob, Lea); el "
+                "recinto de Herodes sobre la cueva sigue en pie en Hebrón."},
+    "genesis-24-67": {
+        "event": "Isaac se casa con Rebeca — el viaje del siervo a la vieja tierra, la señal junto al pozo, «Iré»",
+        "note": "Abraham, ya anciano, envía a su siervo principal de vuelta a la familia, en Aram-naharaim, a buscar "
+                "esposa para Isaac: no entre los cananeos, y sin llevar a Isaac de vuelta al oriente (la promesa corre "
+                "hacia adelante, no hacia casa). Junto al pozo el siervo pide una señal de JÉSED — la muchacha que, sin "
+                "que se lo pidan, da de beber a diez camellos sedientos — y «antes de que acabara de hablar» aparece "
+                "Rebeca (Génesis 24, el capítulo más largo del libro). Cuando le preguntan «¿Irás?», responde con toda "
+                "la fe de Abraham en una sola palabra —«Iré» (elej)—, dejando su tierra y su parentela por una tierra "
+                "que nunca ha visto, y su familia la bendice con las mismas palabras del juramento de la Aqedá. Isaac "
+                "tiene 40 (25:20); la lleva a la tienda de su madre Sara, la ama y se consuela tras la muerte de Sara."},
+    "genesis-25-26": {
+        "event": "Nacen Esaú y Jacob, de Isaac y Rebeca; el mayor servirá al menor, y la primogenitura vendida por un "
+                 "guisado",
+        "note": "Tras veinte años de esterilidad Isaac ruega a Jehová y Rebeca concibe gemelos que luchan en el vientre; "
+                "ella consulta directamente a Jehová y oye el oráculo que gobierna el resto de Génesis: «Dos naciones "
+                "hay en tu vientre… y el mayor servirá al menor» (25:23). Esaú nace rojizo y velludo (Edom, Seír), y "
+                "Jacob agarrado a su talón (Ya'aqov, el que agarra el talón y suplantará). Isaac tiene 60. Ya crecidos, "
+                "Esaú cambia su primogenitura por un plato de guisado de lentejas rojas, y «despreció» la primogenitura "
+                "(25:34): el tipo neotestamentario del profano que vende lo eterno por una sola comida (Hebreos 12:16)."},
+    "genesis-25-8": {
+        "event": "Muere Abraham a los 175, «anciano y satisfecho», y es reunido a su pueblo — sepultado por Isaac e "
+                 "Ismael en Macpela",
+        "note": "Se cierra la primera generación de la promesa: Abraham muere a los 175, «reunido a su pueblo» (la "
+                "fórmula de muerte que llega más allá de la tumba, hasta los antepasados), y sus dos hijos mayores "
+                "—Isaac el heredero e Ismael el despedido— se juntan para sepultarlo en la cueva que había comprado "
+                "para Sara (Génesis 25:7-10). Vivió quince años después del nacimiento de los gemelos, lo bastante para "
+                "ver crecer a sus nietos. Los seis hijos de Cetura, mientras tanto, se dispersan hacia el oriente como "
+                "los pueblos de Arabia — Madián entre ellos, la línea con la que Moisés emparentará más tarde."},
+    "genesis-26-24": {
+        "event": "Los años de Isaac en Gerar — el pacto confirmado, los pozos reabiertos y un tratado con Abimelec en "
+                 "Beerseba",
+        "note": "El único capítulo dedicado por entero a Isaac (Génesis 26). Un hambre lo lleva a Gerar, pero, a "
+                "diferencia de su padre, se le dice que no baje a Egipto; Dios le vuelve a otorgar todo el juramento "
+                "abrahámico, «por cuanto Abraham escuchó mi voz». Repite la treta de la hermana, se enriquece tanto que "
+                "los filisteos lo envidian, y con paciencia vuelve a cavar los pozos que habían tapado a su padre, "
+                "cediendo los disputados (Esek, Sitná) hasta que Dios le da espacio (Rehobot). En Beerseba oye «No "
+                "tengas miedo, porque yo estoy contigo», construye un altar y hace un tratado con Abimelec. El "
+                "patriarca discreto del medio hereda y conserva en vez de abrir caminos nuevos; el capítulo termina "
+                "con las mujeres heteas de Esaú —«amargura de espíritu»—, que pondrán en marcha el capítulo siguiente."},
+    "genesis-27-35": {
+        "event": "La bendición robada — Jacob engaña al ciego Isaac y se lleva la bendición de Esaú; la ira de Esaú lo "
+                 "obliga a huir hacia Harán",
+        "note": "Isaac, viejo y ciego y creyéndose cerca de la muerte, envía a Esaú a cazar para la bendición; Rebeca "
+                "viste a Jacob con la ropa de su hermano y con pieles de cabrito y guisa la comida sabrosa, y Jacob "
+                "miente hasta obtener la bendición que su madre había oído prometer en su nacimiento (Génesis 27). La "
+                "bendición pronunciada no se puede retirar —«¡Y bendito será!»—, y el clamor grande y amargo de Esaú, "
+                "«Bendíceme también a mí, padre mío», es uno de los momentos más angustiosos de la Biblia (Hebreos "
+                "12:17). Esaú trama matarlo; Rebeca envía a Jacob al oriente, a su hermano Labán, por «unos días»: "
+                "nunca volverá a verlo. Es la bisagra de todo el ciclo de Jacob, y el comienzo de la larga escuela del "
+                "engañador en ser engañado."},
+    "genesis-28-12": {
+        "event": "La escalera de Jacob en Betel — el pacto confirmado al fugitivo en el camino a Harán; su primer voto",
+        "note": "La primera noche de su huida, solo y con una piedra por almohada, Jacob sueña con una escalinata entre "
+                "la tierra y el cielo por la que suben y bajan ángeles, y oye pronunciar sobre él toda la promesa "
+                "abrahámica —la tierra, una descendencia como el polvo, todas las familias de la tierra bendecidas, «y "
+                "mira: yo estoy contigo, y te guardaré dondequiera que vayas» (Génesis 28). Despierta exclamando "
+                "«Ciertamente Jehová está en este lugar, y yo no lo sabía», alza su piedra como columna ungida, llama "
+                "al lugar Betel («casa de Dios») y hace su primer voto: la décima parte de todo lo que reciba. Es "
+                "gracia para un engañador a la fuga, y la escalinata que Jesús un día reclamará como suya (Juan 1:51)."},
+    "genesis-29-25": {
+        "event": "Jacob sirve a Labán — engañado para casarse con Lea, y luego con Raquel; empiezan a nacer las tribus",
+        "note": "Jacob llega a Harán, conoce a Raquel junto al pozo y sirve siete años a Labán por ella, «y le "
+                "parecieron unos pocos días, por el amor que le tenía». Pero en la noche de bodas Labán pone en su "
+                "lugar a la hija mayor, Lea, y por la mañana «¡mira, era Lea!» (Génesis 29). «¿Por qué, entonces, me "
+                "has engañado?», reclama Jacob, y Labán responde con el mismo principio que Jacob había pisoteado: «No "
+                "se hace así en nuestro lugar, dar a la menor antes que a la primogénita». El engañador es engañado; "
+                "sirve otros siete años también por Raquel. Dios, viendo que Lea no es amada, le da los cuatro primeros "
+                "hijos —Rubén, Simeón, Leví y Judá—, de modo que la línea sacerdotal y la real (y mesiánica) brotan "
+                "ambas de la esposa a la que nadie eligió."},
+    "genesis-30-22": {
+        "event": "Nacen las tribus y Jacob se enriquece — la guerra de las esposas, y los rebaños manchados que burlan a "
+                 "Labán",
+        "note": "En la amarga competencia de fertilidad entre Raquel y Lea y sus dos siervas nacen ocho hijos más de "
+                "Jacob (Génesis 30): Dan y Neftalí de Bilhá, Gad y Aser de Zilpá, Isacar y Zabulón y la hija Dina de "
+                "Lea, y por fin —«se acordó Dios de Raquel»— José, de la esposa que más había esperado. Nacido José, "
+                "Jacob pide volver a casa, pero Labán, que admite que «Jehová me ha bendecido por causa tuya», lo "
+                "convence de quedarse a cambio del ganado moteado y manchado. Jacob responde a las trampas de Labán con "
+                "las varas descortezadas y una astuta cría selectiva, y «el hombre se acrecentó en gran manera»: en "
+                "seis años el fugitivo que llegó casi con las manos vacías es rico en rebaños, siervos y camellos, y "
+                "está listo para volver a Canaán."},
+    "genesis-31-49": {
+        "event": "Jacob huye de Harán — Raquel roba los dioses de la casa; el majano del tratado en Galeed y Mizpá",
+        "note": "Advertido por Dios que vuelva, y agriada la buena voluntad de Labán, Jacob reúne a sus esposas, a once "
+                "hijos y rebaños inmensos y se escabulle cruzando el Éufrates hacia Galaad, mientras Raquel, sin que él "
+                "lo sepa, roba los terafines (dioses domésticos) de su padre. Labán lo persigue siete días, es "
+                "advertido en sueños de no hablar a Jacob «ni bien ni mal», y lo alcanza en los montes de Galaad; "
+                "registra las tiendas buscando sus dioses (Raquel los esconde bajo la montura del camello y se sienta "
+                "encima) y no encuentra nada. Tras el largo y amargo recuento que hace Jacob de veinte años de servicio "
+                "fiel, los dos hacen un pacto de frontera y amontonan piedras —Labán lo llama en arameo "
+                "(Jegar-sahaduta), Jacob en hebreo (Galeed), el primer arameo de la Biblia— y fijan entre ellos el "
+                "puesto de vigía de Mizpá: «Vigile Jehová entre tú y yo». Por la mañana Labán besa a sus nietos y "
+                "vuelve a casa para siempre; Jacob se vuelve hacia Canaán y hacia el hermano al que agravió."},
+    "genesis-32-28": {
+        "event": "La lucha en el Jaboc — Jacob, lisiado, bendecido y renombrado Israel",
+        "note": "En el umbral de Canaán, y aterrado porque Esaú marcha a su encuentro con cuatrocientos hombres, Jacob "
+                "encuentra a los ángeles de Dios en Mahanaim («dos campamentos»), envía por delante, en oleadas, un "
+                "generoso regalo de ganado para aplacar a su hermano, y hace la primera oración registrada de su vida: "
+                "«soy demasiado pequeño (qatonti) para toda la bondad… que has mostrado a tu siervo». Luego, tras hacer "
+                "cruzar a todos el vado del Jaboc, «Jacob se quedó solo; y un hombre luchó con él hasta que subió el "
+                "alba» (Génesis 32). Lisiado en la cadera pero negándose a soltarlo sin una bendición, recibe un nombre "
+                "nuevo: «Ya no se dirá tu nombre Jacob, sino Israel; porque has contendido con Dios y con los hombres, "
+                "y has vencido». Llama al lugar Peniel, «el Rostro de Dios», y se aleja cojeando al salir el sol para "
+                "encontrarse con Esaú. Es el punto de inflexión de la historia de Jacob y el momento en que la nación "
+                "de Israel recibe su nombre; en su memoria no se come, hasta el día de hoy, el tendón del muslo."},
+    "genesis-33-4": {
+        "event": "Jacob y Esaú se reconcilian; Jacob se establece en Siquem y construye un altar",
+        "note": "El reencuentro que Jacob había temido resulta ser un abrazo: Esaú —que una vez juró matarlo— corre a "
+                "su encuentro, se echa sobre su cuello y llora (Génesis 33). Jacob se inclina siete veces, insiste en "
+                "que su hermano acepte su generoso regalo como una «bendición» devuelta, y le dice: «he visto tu rostro "
+                "como se ve el rostro de Dios». Se separan en paz —Esaú a casa, a Seír; Jacob, guardando una prudente "
+                "distancia— y Jacob entra por fin en Canaán: acampa en Sucot y luego ante la ciudad de Siquem, donde "
+                "compra un campo por cien kesitas (la segunda parcela de la Tierra Prometida que posee un patriarca, "
+                "después de Macpela) y levanta un altar, El-Elohe-Israel, «El, el Dios de Israel», reclamando al Dios "
+                "de sus padres bajo su propio nombre nuevo. El destierro de veinte años ha terminado."},
+    "genesis-34-25": {
+        "event": "La matanza de Siquem — Dina violada; Simeón y Leví engañan a la ciudad y la destruyen; la familia es "
+                 "empujada hacia Betel",
+        "note": "El regreso se oscurece. Dina, hija de Jacob y Lea, es tomada y violada por Siquem, el príncipe heveo "
+                "de la ciudad donde la familia se ha asentado (Génesis 34). Su padre Hamor propone una fusión de los "
+                "dos pueblos, y Siquem ofrece cualquier dote; pero los hijos de Jacob responden «con engaño» (b'mirmá, "
+                "la palabra que persigue a la familia), exigiendo que todo varón de la ciudad sea circuncidado. Al "
+                "tercer día, mientras los hombres yacen doloridos, Simeón y Leví —hermanos de padre y madre de Dina— "
+                "toman sus espadas, matan a todo varón y se llevan las riquezas, las mujeres y los niños de la ciudad. "
+                "Jacob reprende a los dos solo por el peligro que han provocado («haciéndome un hedor a los habitantes "
+                "de la tierra»); ellos responden con una pregunta que el narrador deja sin respuesta: «¿Había de tratar "
+                "a nuestra hermana como a una ramera?». La atrocidad acaba con la paz de la familia en Siquem y prepara "
+                "la huida a Betel, y nunca se perdona: en su lecho de muerte Jacob maldice la ira de los hermanos y "
+                "anuncia que Simeón y Leví serán dispersados en Israel (49:5-7)."},
+    "genesis-35-19": {
+        "event": "Jacob vuelve a Betel — los dioses extraños enterrados, su nombre Israel sellado por segunda vez; Raquel "
+                 "muere al dar a luz a Benjamín en el camino de Belén",
+        "note": "Llamado por Dios de vuelta al lugar del voto de su huida, Jacob purga su campamento de dioses extraños "
+                "y de pendientes, los entierra bajo la encina de Siquem y sube a Betel a construir el altar que había "
+                "prometido veinte años antes (Génesis 35). Allí Dios se le aparece de nuevo, lo bendice y confirma el "
+                "nombre Israel y el pacto de El Shaddai: una nación, una multitud de naciones, y reyes por venir. En el "
+                "camino hacia el sur Raquel muere en un parto difícil al dar a luz a su segundo hijo; con su último "
+                "aliento lo llama Benoni, «hijo de mi dolor», pero Jacob lo renombra Benjamín, y la sepulta junto al "
+                "camino de Efrata —es decir, Belén— bajo una columna que sigue en pie «hasta el día de hoy». Ya están "
+                "nombrados los doce hijos, justo antes de que la familia empiece a desgarrarse por José."},
+    "genesis-35-29": {
+        "event": "Muere Isaac en Hebrón, a los 180 años — sepultado juntos por Esaú y Jacob (registrado en Génesis 35, "
+                 "aunque sobrevive a la venta de José)",
+        "note": "Isaac, «anciano y lleno de días», muere a los 180 y es sepultado en la cueva de Macpela por sus dos "
+                "hijos: los gemelos que lucharon en el vientre y por la primogenitura, juntos ante la tumba, como Isaac "
+                "e Ismael habían sepultado una vez a Abraham (25:9). Génesis coloca su obituario en el cap. 35 para "
+                "cerrar su generación antes de volverse por entero a José, pero según la cronología muere en realidad "
+                "unos doce años DESPUÉS de que José sea vendido a Egipto (cap. 37): la misma misericordia fuera de "
+                "orden que el libro mostró con Abraham, retirando en paz al anciano de la escena antes de que empiecen "
+                "los años de dolor."},
+    "genesis-36-1": {
+        "event": "La línea de Esaú se convierte en Edom, en Seír — los clanes, jefes y reyes de la nación hermana (un "
+                 "interludio genealógico)",
+        "note": "Génesis se detiene a catalogar a Esaú (cap. 36): sus esposas cananeas y sus hijos, su traslado a las "
+                "tierras altas rojas de Seír, «lejos de la presencia de su hermano Jacob» (una separación pacífica, eco "
+                "de la de Abraham y Lot, 13:6), los jefes de clan de Edom, el pueblo horeo, más antiguo, al que "
+                "desplazaron (Deuteronomio 2:12), y ocho reyes que «reinaron en la tierra de Edom antes de que reinara "
+                "rey alguno sobre los hijos de Israel» — una línea notablemente no dinástica, cada rey de una ciudad "
+                "distinta. Amalec, el futuro gran enemigo de Israel, nace discretamente en la lista (36:12). Sin fecha "
+                "a propósito: un puente genealógico que salda con honor la cuenta de Esaú antes de que el libro se "
+                "vuelva por entero a José."},
+    "genesis-37-28": {
+        "event": "José vendido a Egipto a los diecisiete — la túnica arrancada, la cisterna de Dotán, veinte piezas de "
+                 "plata",
+        "note": "La edad de José se da con exactitud («de diecisiete años», 37:2), y Génesis lo fecha después con la "
+                "precisión suficiente para anclar el resto: comparece ante Faraón a los treinta (41:46), y Jacob baja a "
+                "Egipto en el segundo año del hambre, cuando José tiene treinta y nueve (45:6, 47:9); así que la venta "
+                "queda unos veintidós años antes del descenso de la familia. Los hermanos apacentaban el rebaño en "
+                "Siquem, la ciudad que Simeón y Leví habían destruido (cap. 34), y lo vendieron a una caravana de la "
+                "ruta de las especias de Galaad a Egipto; el precio, veinte siclos, es exactamente la valoración que "
+                "Levítico 27:5 fija después para un varón de su edad. Nótese que, según esta cronología, Isaac sigue "
+                "vivo: su obituario se colocó antes, en el cap. 35, para cerrar su generación antes de que la historia "
+                "se volviera a José."},
+    "exodus-1-11": {
+        "event": "Israel esclavizado en Egipto — se construyen las ciudades almacén de Pitón y Ramsés; el decreto de "
+                 "Faraón contra los hijos recién nacidos",
+        "note": "Un nuevo rey «que no conocía a José» convierte la casa multiplicada de Jacob en una fuerza de esclavos "
+                "(Éxodo 1). Según la fecha TEMPRANA que sigue esta traducción (el Éxodo en 1446 a. C., a partir de "
+                "1 Reyes 6:1; con Joel Kramer, de Expedition Bible), el opresor es Tutmosis III, el gran constructor "
+                "del imperio egipcio, y el faraón del Éxodo, una generación después, es Amenhotep II, cuyas campañas "
+                "en Canaán cesan después de 1446 y cuyo sucesor insinúa en la Estela del Sueño que el primogénito había "
+                "muerto. El nombre de la ciudad almacén «Ramsés» —el pilar de la fecha tardía rival (Ramsés II, "
+                "~1250 a. C.)— se toma como un topónimo actualizado, como «Dan» en Génesis 14:14."},
+    "exodus-2-10": {
+        "event": "Moisés nace y es sacado del Nilo; ya adulto, huye a Madián — y Dios oye el gemido de Israel y se "
+                 "acuerda de su pacto",
+        "note": "Nacido de una pareja levita bajo el decreto de muerte de Faraón y escondido tres meses, es puesto a "
+                "flote en el Nilo en un arca de papiro (la palabra tevá, la del arca de Noé) y sacado del agua por la "
+                "hija de Faraón, que lo cría en la corte egipcia (Éxodo 2). Su mismo nombre es egipcio —mose, «nacido "
+                "de, hijo», el elemento de Tut-mosis y Ra-msés— bajo un juego de palabras hebreo con mashá, «sacar». A "
+                "los cuarenta años, más o menos, mata a un capataz egipcio y huye a Madián, se casa con Séfora y "
+                "pastorea allí hasta que muere el faraón opresor (Tutmosis III, según la fecha temprana) (2:23): los "
+                "cuarenta años silenciosos antes de la zarza ardiente. El capítulo termina con cuatro verbos que dan la "
+                "vuelta a todo el libro: Dios oyó, se acordó de su pacto, vio y conoció."},
+    "exodus-3-14": {
+        "event": "La zarza ardiente en Horeb — Moisés llamado; el Nombre revelado: «YO SERÉ LO QUE SERÉ», Jehová",
+        "note": "En el monte de Dios, un ángel de Jehová en una zarza que arde sin consumirse; «quítate las sandalias "
+                "de los pies, porque el lugar en que estás es tierra santa»; y el Dios de Abraham, de Isaac y de Jacob "
+                "se da nombre a sí mismo: ehyeh asher ehyeh, «YO SERÉ LO QUE SERÉ», y YHWH, «Este es mi nombre para "
+                "siempre, y esta es mi memoria de generación en generación» (Éxodo 3:14-15). Los cuatro verbos que "
+                "cerraron el capítulo 2 (Dios oyó, se acordó, vio, conoció) vuelven en primera persona desde el fuego. "
+                "Según la fecha temprana Moisés tiene unos ochenta años (7:7); el llamado abre el año del Éxodo, "
+                "1446 a. C. Este capítulo es el fundamento de que toda esta traducción vierta el Nombre como Jehová."},
+    "leviticus-1-3": {
+        "event": "En el Sinaí, se da la ley de las ofrendas — Levítico se pronuncia desde la tienda de reunión",
+        "note": "En el segundo año después del Éxodo, con el tabernáculo terminado y lleno de la nube de gloria (Éxodo "
+                "40:17, 34), Jehová llama a Moisés desde dentro y le da la ley de los sacrificios, empezando por el "
+                "olá, el holocausto entero (Levítico 1). Israel sigue acampado en el monte Sinaí; todo el libro se "
+                "entrega aquí en cerca de un mes, antes de que se reanude la marcha hacia el norte (Números 10:11). El "
+                "estribillo de la ofrenda, «aroma apacible a Jehová», remonta al primer altar de Noé después del "
+                "diluvio (Génesis 8:21), y la exigencia de una víctima «sin defecto» (tamim) remonta al andar que Dios "
+                "pidió a Abraham (Génesis 17:1)."},
+    "numbers-1-46": {
+        "event": "El censo en el Sinaí — Israel alistado como ejército; 603.550 hombres de guerra, los levitas apartados",
+        "note": "El primer día del segundo mes del segundo año —un mes después de Levítico, trece meses después de salir "
+                "de Egipto— Moisés y Aarón hacen el censo de las doce tribus: todo varón de veinte años arriba, todos "
+                "los que podían salir a la guerra, tribu por tribu, hasta un total de 603.550 hombres de guerra "
+                "(Números 1). Israel queda formado como ejército para la marcha a Canaán, un jefe (nasí) por tribu, con "
+                "Naasón de Judá a la cabeza. Solo la tribu de Leví queda fuera de la lista de guerra, designada en "
+                "cambio para llevar, montar y guardar el tabernáculo y para acampar a su alrededor como barrera, «para "
+                "que no haya ira sobre la congregación». La promesa de las estrellas a Abram (Génesis 15:5) se ha "
+                "convertido en una hueste que se puede contar; pero esta misma generación, en Cades, rechazará la "
+                "tierra y será condenada a morir en el desierto: el alistamiento es el de un ejército que nunca pelea "
+                "la guerra para la que fue contado."},
+    "amos-1-1": {
+        "event": "Amós de Tecoa va al norte — y fecha su propio libro dos años antes de un terremoto",
+        "note": "Un criador de ovejas de Judá que predica en Betel en el reinado de Jeroboam II, cuando el reino del "
+                "norte era tan rico y tan extenso como nunca llegó a ser. Según la mayoría de los cálculos, el MÁS "
+                "ANTIGUO de los profetas escritores. ⚠ Caso único: fija su fecha por un desastre natural además de por "
+                "dos reyes —«dos años antes del terremoto»—, todavía un punto de referencia para Zacarías dos siglos y "
+                "medio después (14:5), y comúnmente identificado con los estratos de destrucción de mediados del siglo "
+                "VIII en Hazor, Laquis, Gezer, Deir Alla y en la Ciudad de David. Comienza sentenciando a cinco naciones "
+                "extranjeras, y su auditorio está de acuerdo con cada palabra hasta que el octavo oráculo se vuelve "
+                "contra ellos."},
+    "jonah-1-1": {
+        "event": "Jonás hijo de Amitai profetiza bajo Jeroboam II — después, el fugitivo de su propio libro",
+        "note": "2 Reyes 14:25 presenta al Jonás histórico, de Gat-hefer, cerca de Nazaret, anunciando que Jeroboam II "
+                "restauraría las fronteras de Israel: un profeta nacionalista de buenas noticias. ⚠ El LIBRO de Jonás, "
+                "que envía a ese mismo profeta a salvar a Nínive y le hace huir a Tarsis y ser tragado por un gran pez, "
+                "se fecha con frecuencia siglos después (posexílico), un relato intencionado construido sobre su "
+                "nombre. Se coloca aquí por el hombre; el libro es un relato posterior."},
+    "micah-1-1": {
+        "event": "Miqueas de Moreset profetiza en Judá — el profeta del campo cuyas palabras le sobrevivieron",
+        "note": "Un profeta campesino de la Sefelá, contemporáneo de Isaías bajo Jotam, Acaz y Ezequías. Su horizonte "
+                "abarca la caída de Samaria (722) y la invasión de las tierras bajas de Judá por Senaquerib (701), que "
+                "lamenta pueblo por pueblo en una cadena intraducible de juegos de palabras con los nombres de lugar "
+                "(Miqueas 1:10-16). ⚠ Jeremías 26:18 lo cita POR SU NOMBRE un siglo después —el único profeta escritor "
+                "citado así— y atribuye a su «Sion será arada como un campo» el haber movido a Ezequías al "
+                "arrepentimiento. Su libro da al Nuevo Testamento Belén (5:2) y «hacer justicia, y amar la bondad, y "
+                "andar con modestia con tu Dios» (6:8)."},
+    "nahum-1-1": {
+        "event": "Nahúm anuncia la caída de Nínive — la ciudad de Jonás, siglo y medio después, esta vez sin misericordia",
+        "note": "Un único oráculo sostenido contra la capital de Asiria, fechado por las dos ciudades que nombra: Tebas "
+                "(caída en 663, de la que se habla como pasado, 3:8) y Nínive (que babilonios y medos destruyeron en "
+                "612). ⚠ El gemelo oscuro de Jonás —la misma ciudad, el veredicto opuesto—; su nombre, «Consuelo», "
+                "significa que la caída de Nínive es la buena noticia para todos los que Asiria había aplastado. Se "
+                "abre con un himno de ira construido como un acróstico alfabético a medio terminar, y vuelve hacia la "
+                "JUSTICIA la fórmula de Éxodo 34 cuya misericordia había citado Jonás."},
+    "habakkuk-1-1": {
+        "event": "Habacuc discute con Dios mientras Babilonia se levanta — «el justo vivirá por su fidelidad»",
+        "note": "Contemporáneo de Jeremías, al final de la independencia de Judá. Su libro es un diálogo, no un sermón: "
+                "se queja de la violencia que pudre a Judá, y Dios responde que está levantando a los caldeos "
+                "(Babilonia), una respuesta que solo ahonda la protesta del profeta, porque Babilonia es más malvada "
+                "que Judá. ⚠ La réplica, en 2:4 («el justo vivirá por su fidelidad»), la cita tres veces el Nuevo "
+                "Testamento, con «por la fe» (Romanos 1:17, Gálatas 3:11, Hebreos 10:38), y el libro termina (cap. 3) "
+                "con la nota más alta de confianza en la oscuridad de toda la Escritura: «Aunque la higuera no "
+                "florezca… con todo, yo me regocijaré en Jehová». Un comentario sobre él (1QpHab) estuvo entre los "
+                "primeros Rollos del Mar Muerto que se hallaron."},
+    "zephaniah-1-1": {
+        "event": "Sofonías, de sangre real, predica el «día de Jehová» — una des-creación que deshace Génesis 1",
+        "note": "Tataranieto del rey Ezequías, profetiza bajo Josías, probablemente poco antes de la reforma de 622. Su "
+                "libro se abre con el juicio más total de los Doce —«Arrasaré al hombre y a la bestia; arrasaré las "
+                "aves del cielo y los peces del mar», Génesis 1 al revés—, y el poema del Día de la Ira de 1:15 dio a "
+                "la iglesia, a través de la Vulgata, su himno fúnebre, el DIES IRAE. Pero su nombre significa «Jehová "
+                "ha escondido», y el libro se vuelve (2:3) hacia «quizá sean escondidos» y termina (3:17) con Dios, que "
+                "«se regocijará sobre ti con cantos». Contemporáneo, de más edad, del joven Jeremías."},
+    "hosea-1-4": {
+        "event": "Oseas predica en el reino del norte — tres hijos nombrados como sentencias, y la fórmula del pacto "
+                 "dejada sin decir",
+        "note": "Comienza bajo Jeroboam II, en la cumbre de la prosperidad del norte, y llega hasta el borde de la caída "
+                "de Samaria. Jezreel, Lo-ruhamá (No compadecida) y Lo-ammí (No pueblo mío) son el mensaje; en tres "
+                "versículos del hebreo los tres nombres se invierten. Asiria tomó Samaria en 722 y el reino del norte "
+                "nunca volvió."},
+    "isaiah-1-1": {
+        "event": "Isaías profetiza en Jerusalén bajo cuatro reyes — Asiria destruye el norte (722) y sitia Jerusalén (701)",
+        "note": "«Visión de Isaías hijo de Amoz… en días de Uzías, Jotam, Acaz y Ezequías» (1:1). El prisma de "
+                "Senaquerib registra el asedio desde el otro lado: Ezequías encerrado en Jerusalén «como un pájaro en "
+                "una jaula». El Gran Rollo de Isaías de Qumrán (1QIsa-a, c. 125 a. C.) conserva el libro entero mil "
+                "años antes de los manuscritos masoréticos completos más antiguos."},
+    "song-of-solomon-1-1": {
+        "event": "El Cantar de los Cantares — poesía de amor atribuida a Salomón, y el único libro de la Biblia en que "
+                 "domina una voz de mujer",
+        "note": "«Cantar de los Cantares, el cual es de Salomón»: un superlativo hebreo (el mejor canto que hay) sobre "
+                "una preposición que puede significar por él, para él, acerca de él o a su manera. El libro no tiene "
+                "trama, ni narrador, ni mención de Dios; fue discutido en Jamnia y conservado, y el rabí Akiva lo llamó "
+                "el santo de los santos de las Escrituras."},
+    "ecclesiastes-1-12": {
+        "event": "La figura salomónica de Eclesiastés — el escenario que el libro reclama, aunque su hebreo es siglos "
+                 "posterior",
+        "note": "Qohélet se presenta como «hijo de David, rey en Jerusalén» y luego dice «FUI rey» (1:12): un pasado que "
+                "no encaja con Salomón, que nunca dejó de serlo. El libro se coloca aquí porque ahí es donde él mismo "
+                "se sitúa; su lengua (el arameo ra'yón, los persas pardés y pitgam) sitúa la escritura entre cuatro y "
+                "seis siglos después, en la época persa o helenística temprana."},
+    "proverbs-1-1": {
+        "event": "Salomón reina en Jerusalén — la sabiduría de la corte real; los proverbios reunidos bajo su nombre",
+        "note": "Al hijo de David, a petición suya, se le da «un corazón sabio y entendido» (1 Reyes 3); su corte se "
+                "convierte en el modelo bíblico de la sabiduría, y Proverbios se coloca bajo su nombre (Proverbios "
+                "1:1): la época natural de los libros sapienciales. Su reinado de cuarenta años es el punto culminante "
+                "del reino unido, antes de que se divida en dos a su muerte."},
+    "genesis-22-14": {
+        "event": "Salomón construye el Primer Templo en el monte Moria — el monte de la Aqedá se convierte en la casa de "
+                 "Jehová",
+        "note": "2 Crónicas 3:1: Salomón edificó «en el monte Moria… en la era de Ornán el jebuseo», el mismo monte "
+                "donde Abraham había atado a Isaac (Génesis 22) y donde David había levantado un altar. La altura "
+                "desnuda al norte de la vieja ciudad jebusea es ahora el corazón de la ciudad, y «En el monte de Jehová "
+                "se verá» (Génesis 22:14) tiene su edificio. Destruido por Nabucodonosor en 586 a. C."},
+    "1-kings-1-39": {
+        "event": "Muere David; Salomón, ungido en Gihón, y el reino afianzado en su mano",
+        "note": "1 Reyes 1-2. La sucesión se decide en una sola tarde: el banquete de Adonías en En-rogel frente a la "
+                "unción de Salomón en el manantial de la propia ciudad. El cuarto año de Salomón, cuando se comienza el "
+                "templo, se fecha en 1 Reyes 6:1 en el año 480 después del éxodo: el versículo del que cuelga toda la "
+                "cronología de la monarquía."},
+    "2-kings-1-1": {
+        "event": "Ocozías de Israel muere tras una caída; el último enfrentamiento de Elías con un rey, y la rebelión "
+                 "de Moab",
+        "note": "2 Reyes 1. El lado moabita de esa misma rebelión sobrevive de forma independiente en la ESTELA DE MESÁ "
+                "(la Piedra Moabita, hallada en Dhibán en 1868), donde el rey Mesá da su propia versión de cómo se "
+                "sacudió el yugo de Israel y se lo atribuye a su dios Quemos: uno de los pocos lugares donde la otra "
+                "parte de una guerra bíblica dejó una declaración propia."},
+    "daniel-1-1": {
+        "event": "La primera deportación de Nabucodonosor: Daniel llevado a Babilonia; los utensilios del templo, a Sinar",
+        "note": "El «año tercero» de Joacim de Daniel 1:1 frente al «año cuarto» de Jeremías 25:1: el cómputo babilónico "
+                "del año de accesión frente al cómputo inclusivo de Judá; ambos caen en 605, el año de Carquemis, "
+                "fijado por las tablillas de la Crónica Babilónica: la primera fecha de esta cronología documentada "
+                "desde fuera."},
+    "jeremiah-20-7": {
+        "event": "Jeremías en el cepo — Pasur renombrado Magor-Misabib, Terror por todas partes; Babilonia nombrada como "
+                 "destino del exilio",
+        "note": "La primera violencia registrada contra Jeremías: una noche en el «cepo» de la puerta superior de "
+                "Benjamín, por el sermón predicado sobre el valle de Ben-hinom. El oráculo que siguió es el primero del "
+                "libro que dice «Babilonia» en voz alta —cinco veces en tres versículos—, y la confesión que viene "
+                "después («Me sedujiste, Jehová… como un fuego ardiente, encerrado en mis huesos… Maldito el día en que "
+                "nací») es la oración más descarnada de los profetas."},
+    "jeremiah-22-24": {
+        "event": "La primera gran deportación — Joaquín (Conías), con dieciocho años y tres meses en el trono, llevado a "
+                 "Babilonia; el sello arrancado",
+        "note": "Nabucodonosor toma Jerusalén por primera vez (2 Reyes 24:10-16) y deporta al joven rey Joaquín con los "
+                "tesoros, los artesanos y diez mil cautivos, Ezequiel y la comunidad del exilio entre ellos; la serie de "
+                "oráculos de Jeremías sobre los reyes (cap. 22) termina con su sentencia: «aunque Conías… fuera un sello "
+                "en mi mano derecha, de allí te arrancaría… Anoten a este hombre como sin hijos». La Crónica Babilónica "
+                "fecha la caída de la ciudad el 2 de adar (16 de marzo de 597), y las TABLILLAS DE RACIONES excavadas "
+                "en el palacio enumeran grano y aceite para «Ya'u-kinu, rey de Judá»: el rey depuesto, vivo en "
+                "Babilonia, nombrado en el archivo de su captor."},
+    "jeremiah-21-5": {
+        "event": "El asedio final de Jerusalén — a la delegación de Sedequías se le dice: la ciudad irá al fuego; la vida "
+                 "está fuera de los muros",
+        "note": "Los ejércitos de Nabucodonosor se cierran sobre la ciudad; la embajada desesperada del rey pide un "
+                "prodigio como los del Éxodo y oye la fórmula del Éxodo vuelta contra ellos: «Y yo mismo pelearé contra "
+                "ustedes, con mano extendida y con brazo fuerte» (Jeremías 21:5). La ciudad y el templo ardieron en el "
+                "verano de 586 (2 Reyes 25:8-9); los óstraca de Laquis —cartas militares de Judá rayadas durante esta "
+                "misma campaña, sacadas de la ceniza de la sala de la puerta— transmiten el pánico en el momento mismo."},
+    "daniel-1-21": {
+        "event": "Babilonia cae ante Ciro — «Y Daniel continuó hasta el año primero del rey Ciro»",
+        "note": "El final del exilio, anunciado desde su comienzo (Daniel 1:21); fijado fuera de la Biblia por la "
+                "Crónica de Nabonido y el Cilindro de Ciro."},
+    "daniel-12-2": {
+        "event": "La última visión de Daniel, junto al gran río — el rollo de las guerras, los que duermen y despiertan, "
+                 "el libro sellado",
+        "note": "Una sola escena que abarca los capítulos 10–12, fechada por 10:1 en «el año tercero de Ciro»: un "
+                "anciano al que se le muestra el extremo lejano de la historia y al que se despide con una promesa "
+                "personal: «Y reposarás, y te levantarás para tu suerte al fin de los días» (12:13). El texto de "
+                "resurrección más claro de la Biblia hebrea (12:2) pertenece a esta visión."},
+    "ezekiel-1-2": {
+        "event": "Jerusalén se rinde; el rey Joaquín, la corte y los artesanos, deportados a Babilonia — el exilio desde "
+                 "el que Ezequiel lo fecha todo",
+        "note": "La Crónica Babilónica registra que Nabucodonosor tomó la ciudad y nombró un rey de su elección, y fecha "
+                "la captura el 2 de adar (16 de marzo) de 597 a. C.: una de las fechas más firmes de la historia del "
+                "Antiguo Testamento. Las tablillas de raciones excavadas en Babilonia nombran a «Ya'u-kinu, rey de la "
+                "tierra de Yahudu» entre los que comían a expensas del rey."},
+    "ezekiel-1-1": {
+        "event": "El llamado de Ezequiel junto al canal Quebar — la visión del carro, y el primer profeta comisionado "
+                 "fuera de la tierra",
+        "note": "El libro lo fecha al día (1:1-2). El sentido de un trono sobre ruedas, visto en Babilonia, es que va "
+                "adonde están los exiliados."},
+    "lamentations-1-1": {
+        "event": "Jerusalén incendiada — el Primer Templo destruido, los muros derribados, la ciudad vaciada",
+        "note": "Nabuzaradán, oficial de Nabucodonosor, quema la casa de Jehová, la casa del rey y toda casa grande, y el "
+                "ejército babilonio derriba los muros (2 Reyes 25:8-10). Lamentaciones es la poesía escrita sobre "
+                "aquello: cinco poemas, cuatro de ellos alfabéticos, que se leen cada año el nueve de av. Babilonia no "
+                "se menciona ni una vez en ellos."},
+    "obadiah-1-11": {
+        "event": "Abdías — el libro más breve del Antiguo Testamento — condena a EDOM por quedarse mirando, y saquear, en "
+                 "la caída de Jerusalén",
+        "note": "⚠ Fechado por el crimen que describe: los versículos 11-14 muestran a Edom mirando cómo extranjeros "
+                "entran por las puertas de Jerusalén y echan suertes sobre la ciudad, y luego uniéndose al saqueo y "
+                "cortando el paso a los fugitivos. El mismo recuerdo amargo está en <a href='psalms-137.es.html#v137-7'>"
+                "Salmo 137:7</a> («Acuérdate, Jehová, contra los hijos de Edom, del día de Jerusalén») y en "
+                "Lamentaciones 4:21-22. Sus nueve primeros versículos corren casi palabra por palabra con Jeremías "
+                "49:7-22. Una minoría lo fecha en una incursión del siglo IX; la evidencia interna apunta con fuerza a "
+                "poco después de 586."},
+    "daniel-1-21-2": {
+        "event": "Ciro de Persia permite volver a los exiliados; la primera compañía regresa a una Jerusalén en ruinas",
+        "note": "El Cilindro de Ciro registra la política persa de restaurar a los pueblos deportados y sus santuarios: "
+                "el trasfondo imperial de Esdras 1. Daniel 1:21 se cierra en el mismo año, «el año primero del rey Ciro»."},
+    "haggai-1-1": {
+        "event": "Hageo y Zacarías reaniman la reconstrucción estancada del templo; la obra empieza veintitrés días "
+                 "después de la primera palabra de Hageo",
+        "note": "Hageo 1. El primer día del mes sexto del año segundo de Darío I, fechado al día. Esdras 5:1-2 registra "
+                "el mismo momento desde fuera; la protesta de los enemigos lleva a Darío a los archivos, donde se "
+                "encuentra el decreto de Ciro (Esdras 6), y la casa se termina cuatro años después, en 516."},
+    "zechariah-1-1": {
+        "event": "Zacarías, contemporáneo de Hageo, comienza las ocho visiones nocturnas — el primer apocalipsis "
+                 "sostenido, y el semillero de Daniel y del Apocalipsis",
+        "note": "Zacarías 1. Su llamado inicial («Vuélvanse a mí… y yo me volveré a ustedes») está fechado en el octavo "
+                "mes del año segundo de Darío, entre el segundo y el tercer oráculo de Hageo; la visión de los mirtos "
+                "sigue en el mes undécimo. Esdras 5:1 nombra juntos a los dos profetas como la predicación que "
+                "reconstruyó el templo."},
+    "malachi-1-7": {
+        "event": "Se termina el segundo templo — más pequeño que el de Salomón, y llorado por quienes recordaban el primero",
+        "note": "Esdras 6:15. Es este templo, en funcionamiento y dado por sentado, cuyo altar Malaquías encuentra "
+                "tratado con desprecio."},
+    "malachi-1-1": {
+        "event": "Malaquías — el último de los profetas: una carga contra un sacerdocio aburrido, y «grande es mi nombre "
+                 "entre las naciones»",
+        "note": "El libro mismo no tiene fecha. Judá es una provincia persa bajo un gobernador (1:8), el templo funciona, "
+                "y los abusos que Malaquías denuncia —ofrendas defectuosas, diezmos descuidados, matrimonios con "
+                "extranjeras, divorcio a la ligera— son los mismos que enfrentan Esdras y Nehemías. En el orden "
+                "cristiano del Antiguo Testamento, la suya es la última voz profética antes de los Evangelios."},
+    "nehemiah-1-3": {
+        "event": "Nehemías oye en Susa del muro derribado de Jerusalén; al año siguiente lo reconstruye en cincuenta y "
+                 "dos días",
+        "note": "Nehemías 1-6. El año veinte de Artajerjes I. Un papiro arameo de la guarnición judía de Elefantina, en "
+                "Egipto, fechado en 407 a. C., nombra a los dos hijos de Sanbalat como autoridades en Samaria y a "
+                "Johanán como sumo sacerdote en Jerusalén: una confirmación independiente de los mismos funcionarios "
+                "que nombra este libro."},
+    "esther-1-3": {
+        "event": "La gran asamblea de Jerjes (Asuero) en Susa — y, cuatro años después, una reina judía de Persia",
+        "note": "Ester 1-2. Heródoto sitúa el consejo de guerra de Jerjes para la campaña griega en este mismo periodo; "
+                "la invasión zarpa en 480 y se quiebra en Salamina. Ester llega a ser reina en 479, el año después del "
+                "regreso del rey. El libro nunca menciona a Grecia."},
+    "daniel-11-31": {
+        "event": "La abominación que desola — Antíoco IV quita la ofrenda continua; un altar a Zeus sobre el altar "
+                 "del holocausto",
+        "note": "1 Macabeos 1:54 la fecha el 15 de quisleu de 167 a. C., citando la propia frase de Daniel 11:31. Si "
+                "Daniel prevé o registra ese día es la gran pregunta sobre la fecha del libro: las dos lecturas, con "
+                "toda su fuerza, en la página del capítulo. El templo fue rededicado tres años después (Janucá, "
+                "164 a. C.)."},
+    "matthew-1-23": {
+        "event": "La genealogía y el nacimiento de Jesús — «Dios con nosotros»",
+        "note": "Mateo abre el Nuevo Testamento con una genealogía desde Abraham, pasando por David, hasta el Cristo: "
+                "cuarenta y dos generaciones en tres paneles de catorce, con cuatro mujeres inesperadas escritas en la "
+                "línea; luego la concepción virginal, José detenido por un sueño, y el nombre de Jesús, «YHWH salva». "
+                "⚠ El nacimiento cae unos años «antes de Cristo» porque el monje del siglo VI Dionisio el Exiguo, que "
+                "fijó la cuenta de los años después de Cristo, se equivocó en el cálculo: Herodes el Grande, en cuyos "
+                "últimos años sitúan Mateo y Lucas el nacimiento, murió en 4 a. C. Mateo lo cuenta desde el lado de "
+                "José; Lucas, desde el de María."},
+    "matthew-2-11": {
+        "event": "Los magos y la estrella; la huida a Egipto; la matanza de Belén",
+        "note": "Herodes murió en 4 a. C. según el cálculo habitual —Josefo sitúa su muerte después de un eclipse de "
+                "luna y antes de una Pascua, aunque una minoría defiende el 1 a. C.—, así que la visita de los magos y "
+                "la huida a Egipto caen en el último año o dos de su reinado, y el nacimiento mismo un poco antes, ya "
+                "que su decreto abarca a los niños «de dos años y menores». ⚠ Lo cual significa que la era que lleva "
+                "el nombre de Jesús comienza unos años después de que él naciera: la cuenta anno Domini es la "
+                "aritmética de Dionisio el Exiguo en el siglo VI, y se queda corta. El texto no da la duración de la "
+                "estancia en Egipto. Josefo no registra la matanza de Belén; el reinado que sí registra incluye la "
+                "ejecución de la esposa de Herodes, del hermano de ella, de su madre y de tres de los propios hijos de "
+                "Herodes."},
+    "john-1-29": {
+        "event": "El Bautista en el Jordán; la Palabra hecha carne; los primeros discípulos",
+        "note": "Lucas fecha con precisión la aparición del Bautista —«En el año decimoquinto del gobierno de Tiberio "
+                "César» (Lucas 3:1), es decir, hacia el 28–29 d. C.—, y es la clavija cronológica más firme de los "
+                "Evangelios. Juan predica en el desierto de Judea vestido con la ropa que 2 Reyes 1:8 pone a Elías, y "
+                "Malaquías había prometido a Elías antes del día de Jehová. ⚠ El bautismo de Jesús pertenece aquí "
+                "(Mateo 3:13-17): los cielos se abren, el espíritu desciende como paloma, y una voz pronuncia una frase "
+                "hecha a la vez de Salmo 2:7, Génesis 22:2 e Isaías 42:1. Solo Mateo registra que Juan intentó "
+                "impedírselo, y las primeras palabras registradas de Jesús en ese Evangelio son la respuesta."},
+    "john-2-20": {
+        "event": "La primera señal, en Caná; el templo purificado en la primera Pascua",
+        "note": "«Cuarenta y seis años lleva edificándose este templo» (Juan 2:20): Josefo fecha la reconstrucción de "
+                "Herodes desde el 20/19 a. C., una de las pocas fechas contables de los Evangelios y una clavija para "
+                "todo el ministerio."},
+    "matthew-4-17": {
+        "event": "La prueba en el desierto; Capernaúm; los cuatro primeros discípulos",
+        "note": "Cuarenta días y cuarenta noches en el desierto de Judea, y tres tentaciones respondidas con "
+                "Deuteronomio, el libro de la generación del desierto. ⚠ Mateo y Lucas dan las tres en un ORDEN "
+                "distinto (Mateo: pan, templo, monte; Lucas: pan, monte, templo), y ninguno pretende establecer la "
+                "secuencia. Luego Juan el Bautista es arrestado y Jesús se retira al norte, dejando Nazaret por "
+                "CAPERNAÚM, junto al lago —la base de casi todo lo que sigue—, y empieza a predicar la misma frase "
+                "exacta que Juan había predicado. Cuatro pescadores son llamados de dos barcas: Simón Pedro y Andrés, "
+                "Jacobo y Juan."},
+    "matthew-8-17": {
+        "event": "Curaciones en torno a Capernaúm — un leproso, el muchacho de un centurión, una tormenta calmada",
+        "note": "Mateo reúne la mitad sanadora de su resumen de 4:23 en los capítulos 8-9, y cierra el marco repitiendo "
+                "ese resumen palabra por palabra en 9:35. ⚠ El orden es una disposición del propio Mateo más que un "
+                "diario: agrupa por temas, y por eso los mismos hechos aparecen en otra secuencia en Marcos. El "
+                "capítulo contiene el primer «Hijo del Hombre» del Evangelio (8:20), el primer «lloro y el crujir de "
+                "dientes» (8:12), y un oficial romano con una fe que, dice Jesús, no ha encontrado en Israel."},
+    "matthew-5-1": {
+        "event": "El Sermón del Monte — los «Felices»; «Ustedes han oído… pero yo les digo»; «amen a sus enemigos»",
+        "note": "Mateo 5–7, el primero de los cinco grandes discursos del Evangelio, en una ladera sobre la orilla "
+                "noroeste del mar de Galilea (según la tradición, el Monte de las Bienaventuranzas, sobre Tabgha). No "
+                "se puede fechar en un año concreto del ministerio: se coloca aquí, a mitad de camino, donde lo coloca "
+                "Mateo, después del llamado de los primeros discípulos y antes del envío de los Doce."},
+    "matthew-11-28": {
+        "event": "La pregunta de Juan desde la cárcel; ayes contra Corazín, Betsaida y Capernaúm; «Vengan a mí, todos "
+                 "los que están trabajados y cargados»",
+        "note": "Mateo 11. Juan, ya preso, manda preguntar lo único que su propio ministerio nunca le dejó del todo "
+                "preguntar en voz alta: «¿Eres tú el que ha de venir, o esperamos a otro?». Jesús responde con una "
+                "lista de obras que hace eco del propio cuadro de restauración de Isaías, y luego identifica a Juan "
+                "mismo como el Elías prometido (Malaquías 4:5-6; 3:23-24 en el hebreo), antes de volverse a reprochar "
+                "a las ciudades que más vieron y menos se arrepintieron, y de cerrar con la invitación más suave del "
+                "Evangelio al descanso."},
+    "acts-1-9": {
+        "event": "La ascensión desde el monte de los Olivos — «me serán testigos… hasta el extremo de la tierra»",
+        "note": "Diez días antes de Pentecostés, y la escena inicial de Hechos. Los once vuelven, el camino de un "
+                "sábado, a un aposento alto en Jerusalén y, entre unos ciento veinte, eligen a Matías por sorteo para "
+                "completar a los Doce: el último echar suertes que registra la Biblia. El año depende de la fecha de la "
+                "crucifixión, para la que el 30 d. C. y el 33 d. C. son los dos candidatos serios; se informan ambos, "
+                "sin elegir ninguno."},
+    "james-1-22": {
+        "event": "Santiago escribe a las doce tribus — «sean hacedores de la palabra, y no solamente oidores»",
+        "note": "Una carta de sabiduría práctica de Santiago el Justo, hermano de Jesús y cabeza de la congregación de "
+                "Jerusalén, a creyentes judíos dispersos: literatura sapiencial en clave cristiana, llena de ecos del "
+                "Sermón del Monte. ⚠ Su fecha es de las más discutidas del Nuevo Testamento: según la opinión temprana "
+                "(la que se sigue aquí) es anterior al concilio de Jerusalén y está entre los escritos cristianos más "
+                "antiguos, un tercer aspirante junto a Gálatas y 1 Tesalonicenses; según la tardía es seudónima, "
+                "posterior a la muerte de Santiago hacia el 62 d. C. Se informa el intervalo."},
+    "galatians-1-4": {
+        "event": "Pablo escribe Gálatas — «un evangelio diferente… que no es otro»",
+        "note": "La más acalorada de las cartas de Pablo, y su primera exposición sostenida de que una persona es "
+                "justificada por la fe y no por las obras de la ley, escrita a congregaciones presionadas para añadir "
+                "la circuncisión a Cristo. ⚠ Su fecha oscila siete años enteros según cuál «Galacia» se entienda: la "
+                "hipótesis de Galacia del Sur la hace la primera carta de Pablo (c. 48, antes del concilio de "
+                "Jerusalén); la de Galacia del Norte la sitúa a mediados de los años 50, junto a Romanos. Se coloca "
+                "aquí en el extremo temprano del intervalo; el orden es genuinamente incierto."},
+    "1-thessalonians-1-10": {
+        "event": "Pablo escribe 1 Tesalonicenses desde Corinto — «para esperar a su Hijo desde los cielos»",
+        "note": "Probablemente el escrito cristiano MÁS ANTIGUO que se conserva, de cualquier tipo: anterior a cualquier "
+                "Evangelio, y quizá veinte años posterior a la crucifixión. Escrita meses después de que sacaran a "
+                "Pablo de Tesalónica de noche (Hechos 17:1-9), y motivada por el informe de Timoteo de que la joven "
+                "congregación se mantenía firme. ⚠ El único rival como «el más antiguo» es Gálatas, según la datación "
+                "de Galacia del Sur de sus destinatarios; la cuestión no está resuelta y se informan ambas. Incrustado "
+                "en 1:9-10 hay un resumen de la predicación de conversión que muchos consideran más antiguo aún que la "
+                "carta que lo lleva: volverse, servir, esperar."},
+    "2-thessalonians-1-8": {
+        "event": "Pablo escribe 2 Tesalonicenses — «en llama de fuego, dando venganza»",
+        "note": "Una segunda carta a la misma congregación, muy poco después de la primera, para afirmarla bajo una "
+                "persecución creciente y para corregir el rumor de que el día del Señor ya había llegado (2:2). El "
+                "capítulo 1 contiene la afirmación más fuerte del juicio retributivo en Pablo, y la ofrece como "
+                "consuelo: la cuenta la saldará Dios, no los que sufren. ⚠ Es la más discutida de las cartas fuera de "
+                "las Pastorales: muchos la atribuyen a una mano posterior, sobre todo porque su «primero las señales, "
+                "luego el Fin» (cap. 2) encaja mal junto al «ladrón en la noche» de la primera carta, y porque se apoya "
+                "tanto en la redacción de esa carta. La mayoría la lee como de Pablo, escrita poco después; se informan "
+                "ambas posturas."},
+    "1-corinthians-1-23": {
+        "event": "Pablo escribe a Corinto desde Éfeso — «nosotros predicamos a Cristo crucificado»",
+        "note": "Una respuesta a una congregación dividida, motivada por un informe de los de Cloé y por una lista de "
+                "preguntas que los corintios le habían enviado. Es la carta más práctica del Nuevo Testamento "
+                "—facciones, pleitos, sexo, comida, culto, resurrección— y la fuente del capítulo del amor y del relato "
+                "escrito más antiguo de la Última Cena. Fechada gracias a la inscripción de Galión en Delfos, que sitúa "
+                "los dieciocho meses de Pablo en Corinto en el 50-52 d. C."},
+    "2-corinthians-1-3": {
+        "event": "Pablo escribe 2 Corintios desde Macedonia — «Dios de todo consuelo»",
+        "note": "La más personal y menos ordenada de las cartas de Pablo: una defensa de su propio ministerio frente a "
+                "rivales que habían puesto a los corintios contra él, escrita con alivio después de una reconciliación "
+                "que casi fracasó (la «visita dolorosa» y la «carta de lágrimas»). Se niega a detallar la casi mortal "
+                "«tribulación que nos sobrevino en Asia» que está detrás, y se eleva en 12:9 a «el poder se perfecciona "
+                "en la debilidad»."},
+    "romans-1-1": {
+        "event": "Pablo dicta Romanos desde Corinto — «el justo por la fe vivirá»",
+        "note": "Escrita al final del tercer viaje misionero, a congregaciones de la capital que nunca había visitado, "
+                "como carta de presentación antes de un viaje que esperaba hacer a España. Tercio, el escriba, firma "
+                "con su propio nombre en 16:22; Febe de Cencrea la lleva. Pablo llegaría a Roma pocos años después, "
+                "custodiado."},
+    "ephesians-1-10": {
+        "event": "Las cartas de la prisión — Efesios: «reunir bajo una sola cabeza todas las cosas en Cristo»",
+        "note": "Escrita, según la lectura tradicional, desde el encarcelamiento de Pablo en Roma y llevada por Tíquico "
+                "junto con Colosenses y Filemón. La más serena y cósmica de las cartas, sin una crisis detrás ni "
+                "saludos personales dentro. ⚠ Los manuscritos más antiguos no tienen «en Éfeso» en 1:1, y Marción "
+                "conocía la carta como dirigida a Laodicea; de modo que pudo ser una circular con la dirección en "
+                "blanco. Su autoría también se discute. Se informan ambas cuestiones, sin resolver ninguna."},
+    "philippians-1-21": {
+        "event": "Las cartas de la prisión — Filipenses: «para mí el vivir es Cristo, y el morir es ganancia»",
+        "note": "Una carta de agradecimiento por un donativo, escrita encadenado a la congregación de Filipos: la "
+                "primera que Pablo fundó en Europa y la única que nunca le dio problemas. Hace sonar la palabra GOZO "
+                "unas dieciséis veces desde una celda, se encoge de hombros ante los rivales que predican a Cristo para "
+                "fastidiarle, admite que no sabe decidir entre vivir y morir, y lleva el himno del capítulo 2 («se "
+                "vació a sí mismo»), que puede ser más antiguo que la carta."},
+    "colossians-1-17": {
+        "event": "Las cartas de la prisión — Colosenses: «en él todas las cosas subsisten unidas»",
+        "note": "Escrita a un pequeño pueblo del valle del Lico que Pablo nunca había visitado, cuya congregación había "
+                "fundado Epafras y a la que se le vendía acceso a Dios mediante rangos de ángeles, reglas de comida y "
+                "conocimiento especial. Su respuesta es el himno de 1:15-20 —probablemente más antiguo que la carta—, y "
+                "su centro es una sola frase: «Cristo en ustedes, la esperanza de la gloria». Llevada con Filemón y "
+                "Efesios por Tíquico y Onésimo, y por eso Efesios y Colosenses corren tan paralelas."},
+    "philemon-1-16": {
+        "event": "Filemón — «ya no como esclavo… como hermano amado»",
+        "note": "La carta más breve de Pablo y la única privada, escrita junto con Colosenses desde el encarcelamiento "
+                "romano y llevada a casa por el propio esclavo fugitivo, Onésimo. Una obra maestra de tacto que pide a "
+                "su amo, Filemón, que lo reciba de vuelta como hermano; Pablo se ofrece a pagar cualquier deuda de su "
+                "puño y letra e insinúa que espera que haga «aun más de lo que digo». ⚠ Su autoría no se discute. Lo que "
+                "hizo Filemón la carta nunca lo dice, pero su conservación se lee a menudo como la respuesta."},
+    "1-peter-1-3": {
+        "event": "Pedro escribe 1 Pedro desde «Babilonia» — «nos hizo nacer de nuevo a una esperanza viva»",
+        "note": "La gran carta de esperanza en el sufrimiento del Nuevo Testamento, enviada desde Roma («Babilonia», "
+                "5:13) a cristianos dispersos por Asia Menor que enfrentan hostilidad. Los llama exiliados, los afirma "
+                "con el nuevo nacimiento y una herencia incorruptible, y lee a Cristo como el verdadero cordero pascual "
+                "que los rescató con su sangre. ⚠ Según la lectura tradicional es del apóstol Pedro, poco antes de su "
+                "martirio bajo Nerón; una parte de la erudición la considera seudónima y posterior. Se informan ambas. "
+                "Silvano figura como su amanuense (5:12)."},
+    "2-peter-1-4": {
+        "event": "2 Pedro — el último testamento del apóstol — «partícipes de la naturaleza divina»",
+        "note": "Presentada como la despedida de Pedro, escrita sabiendo que su muerte está cerca («en breve he de "
+                "abandonar mi tienda»), arma a los lectores contra falsos maestros y burladores que niegan la venida de "
+                "Cristo, y apoya su autoridad en haber VISTO la Transfiguración. ⚠ Es el libro más discutido del canon "
+                "del Nuevo Testamento: la iglesia antigua misma dudó (Eusebio lo puso entre los libros «discutidos», y "
+                "fue el último en ser aceptado ampliamente), y su griego, su coincidencia con Judas, su trato de las "
+                "cartas de Pablo como «Escrituras» (3:16) y su observación de que «los padres se durmieron» (3:4) "
+                "llevan a la mayoría de los estudiosos modernos a considerarlo seudónimo y tardío, c. 100–130 d. C. Se "
+                "coloca aquí en la fecha tradicional, desde Roma justo antes del martirio de Pedro; se informan ambas "
+                "posturas. Contiene la palabra más clara del Nuevo Testamento sobre cómo se inspira la profecía: "
+                "hombres «llevados por el Espíritu Santo»."},
+    "1-timothy-1-15": {
+        "event": "1 Timoteo — «Cristo Jesús vino al mundo para salvar a los pecadores»",
+        "note": "La primera de las tres cartas PASTORALES, al lugarteniente de Pablo que quedó en Éfeso para frenar a "
+                "los maestros de «otra doctrina». ⚠ Su fecha va unida a su autoría, la más disputada de la colección "
+                "paulina: según la opinión tradicional, Pablo la escribió tras ser liberado del encarcelamiento romano "
+                "de Hechos 28, en un viaje que Hechos no registra (de ahí c. 62-66); según la opinión crítica "
+                "mayoritaria es seudónima, escrita en nombre de Pablo hacia el 90-110 d. C., cuando ya se había formado "
+                "el orden eclesial que presupone. Se coloca aquí en la fecha tradicional; se informan ambas posturas. "
+                "Contiene la primera de las «palabras fieles» de las Pastorales y la doxología «al Rey de los siglos, "
+                "inmortal, invisible, al único Dios»."},
+    "titus-1-5": {
+        "event": "Tito — «nombraras ancianos en cada ciudad»",
+        "note": "Un breve encargo a Tito, el delegado gentil de Pablo, dejado en CRETA para terminar de organizar sus "
+                "congregaciones. ⚠ Como 1 Timoteo, es una Pastoral, con la fecha unida a la autoría discutida: "
+                "tradicionalmente, de una misión posterior a Hechos tras la liberación de Roma (c. 63-66); según la "
+                "opinión crítica mayoritaria, seudónima, c. 90-110 d. C. Se informan ambas. Su capítulo 1 usa "
+                "«anciano» y «obispo» para un mismo cargo —una ventana clara al orden más antiguo de la congregación— y "
+                "cita, y suscribe, al poeta cretense Epiménides: «Los cretenses, siempre mentirosos»."},
+    "2-timothy-1-12": {
+        "event": "2 Timoteo — la última carta de Pablo — «He peleado la buena batalla»",
+        "note": "Según la lectura tradicional, lo ÚLTIMO que escribió Pablo, desde un segundo encarcelamiento romano y "
+                "con la ejecución a la vista («ha llegado el tiempo de que yo leve anclas», 4:6): un encargo a Timoteo "
+                "de guardar el depósito y transmitirlo, y la más personal de las tres Pastorales. ⚠ Su autoría se "
+                "discute junto con la de sus compañeras, aunque incluso muchos que rechazan las Pastorales admiten que "
+                "2 Timoteo conserva notas paulinas genuinas; según la opinión seudónima es posterior, c. 90-110 d. C. "
+                "Se informan ambas. La tradición, temprana y constante, dice que Pablo fue ejecutado en Roma bajo Nerón "
+                "poco después: decapitado, la muerte del ciudadano."},
+    "hebrews-1-3": {
+        "event": "Hebreos — «al fin de estos días nos ha hablado por un Hijo»",
+        "note": "Una «palabra de exhortación» anónima, en el griego más pulido del Nuevo Testamento, que argumenta que "
+                "Cristo es mejor que los profetas, los ángeles, Moisés y Aarón, y que su ofrenda de sí mismo, una vez "
+                "para siempre, deja obsoleto el sistema del templo. ⚠ Su autor es desconocido: Pablo, según la antigua "
+                "tradición, pero puesto en duda desde la antigüedad (Orígenes: «quién la escribió, Dios lo sabe»); "
+                "Bernabé, Apolos y Priscila están entre las conjeturas. Se fecha antes del 70 d. C. porque habla de los "
+                "sacrificios del templo como todavía en curso y nunca menciona su fin."},
+    "1-john-1-5": {
+        "event": "Las cartas de Juan — «Dios es luz… Dios es amor»",
+        "note": "Tres cartas del círculo joánico de Éfeso, a congregaciones desgarradas por secesionistas que negaban "
+                "que Cristo hubiera venido en la carne y que «salieron de nosotros» (1 Juan 2:19). 1 Juan, la más "
+                "larga, se abre como el prólogo del Evangelio y responde a la crisis con dos grandes declaraciones "
+                "—«Dios es luz» (1:5) y «Dios es amor» (4:8)— y con la prueba del amor en acción; 2 y 3 Juan son notas "
+                "de una sola hoja, de «el anciano», sobre a quién acoger y a quién rechazar. ⚠ La autoría se discute "
+                "junto con todo el corpus: el apóstol Juan según la tradición, una «escuela joánica» o un anciano según "
+                "muchas lecturas críticas. Se informa, sin resolver."},
+    "revelation-1-9": {
+        "event": "Juan, desterrado en Patmos, ve la visión — «Yo soy el Alfa y la Omega»",
+        "note": "Ireneo (c. 180 d. C.) sitúa la visión «hacia el final del reinado de Domiciano» (m. 96); una tradición "
+                "minoritaria la fecha bajo Nerón, antes del 70. Se informa, sin resolver."},
+}
 
 
 # ---------------------------------------------------------------------------
@@ -30954,7 +31694,7 @@ DICTIONARY_ES["moshia"] = ("moshía (pl. moshiim)",
     "detrás de los nombres Josué (<em>Yehoshúa</em>) y Jesús (<em>Yeshúa</em>) y de la palabra Hosanna "
     "(«salva ahora»). ⚠ Es la palabra del RESCATADOR en el libro de los Jueces, donde Dios levanta un "
     "<em>moshía</em> para librar a Israel de un opresor (Jueces 3:9, 15) — un campeón temporal tomado por "
-    "el espíritu, no un rey. Abdías le da con ella su última esperanza al libro más corto de la Biblia: "
+    "el espíritu, no un rey. Abdías le da con ella su última esperanza al libro más corto del Antiguo Testamento: "
     "<em>y subirán LIBERTADORES al monte de Sion para juzgar al monte de Esaú</em> (1:21) — en plural, "
     "humanos, y sujetos al reino que «es de Jehová». ⭐ <span data-heb=\"אין מושיע\">La expresión <em>ve-ein "
     "moshía</em>, <em>y no hay quien la salve</em>, está en <strong>cinco versículos</strong></span>, y "
