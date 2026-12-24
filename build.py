@@ -29,7 +29,7 @@ from collections import defaultdict
 import blogkit
 from library_data import (DICTIONARY, ENCYCLOPEDIA, XREFS, VIDEO_CREDITS, VIDEO_QUEUE,
                            LINK_OVERRIDES, VERSE_OF_DAY, ROUTES, REGIONS,
-                           CHRON_ERAS, CHRON_CHAPTERS, CHRON_EVENTS, BOOK_INTROS, BOOK_INTROS_ES,
+                           CHRON_ERAS, CHRON_CHAPTERS, CHRON_EVENTS, CHRON_ERAS_ES, CHRON_EVENTS_ES, BOOK_INTROS, BOOK_INTROS_ES,
                            DICTIONARY_ES, ENCYCLOPEDIA_ES, CHAPTER_ART, ART_SKIPPED)
 
 def _hesc(s, quote=True):
@@ -2684,6 +2684,7 @@ def header(active="", lang="en"):
     <div class="mobmenu-panel">
       <a href="es.html"{cls('home')}>Inicio</a>
       <a href="biblioteca.html"{cls('biblioteca')}>Biblioteca</a>
+      <a href="chronology.es.html"{cls('chronology')}>🕰 Cronología</a>
       <a href="about.es.html"{cls('about')}>Acerca de</a>
       <div class="mobmenu-sep"></div>
       <a href="contact.es.html">\U00002709\U0000FE0F Preguntar</a>
@@ -2697,6 +2698,7 @@ def header(active="", lang="en"):
   <nav class="topnav">
     <a href="es.html"{cls('home')}>Inicio</a>
     <a href="biblioteca.html"{cls('biblioteca')}>Biblioteca</a>
+    <a href="chronology.es.html"{cls('chronology')}>🕰 Cronología</a>
     <a href="about.es.html"{cls('about')}>Acerca de</a>
     {share_item}
   </nav>
@@ -2797,7 +2799,7 @@ ES_FOOTER = f"""<footer class="site-foot">
   <p>La Traducción Mister — una nueva traducción de la Biblia al español, hecha desde el hebreo y el griego
   originales (el Texto Masorético y el texto crítico griego), capítulo por capítulo, con notas del traductor
   que comparan cada decisión con la Reina-Valera y otras versiones. Cuidada por Mr. Librarian.</p>
-  <p><a href="es.html">Inicio</a> · <a href="biblioteca.html">Biblioteca</a> · <a href="old-testament.es.html">Antiguo Testamento</a> · <a href="new-testament.es.html">Nuevo Testamento</a> · <a href="contact.es.html">Preguntar a Mr. Librarian</a> · <a href="about.es.html">Acerca de</a> · <a href="librarian.es.html">Contacto</a> · <a href="{HOME_URL}">English edition</a> · {_FOOT_M8K} · <a href="privacy.es.html">Privacidad</a></p>{_FOOT_VIEWS_LINE}
+  <p><a href="es.html">Inicio</a> · <a href="biblioteca.html">Biblioteca</a> · <a href="old-testament.es.html">Antiguo Testamento</a> · <a href="new-testament.es.html">Nuevo Testamento</a> · <a href="chronology.es.html">Cronología</a> · <a href="contact.es.html">Preguntar a Mr. Librarian</a> · <a href="about.es.html">Acerca de</a> · <a href="librarian.es.html">Contacto</a> · <a href="{HOME_URL}">English edition</a> · {_FOOT_M8K} · <a href="privacy.es.html">Privacidad</a></p>{_FOOT_VIEWS_LINE}
 </footer>"""
 
 
@@ -4162,7 +4164,8 @@ STATIC_PAGES = [
     ("Library", "library.html",
      "The dictionary, encyclopedia, atlas, concordance, and cross-references built alongside the translation."),
     ("Chronology", "chronology.html",
-     "A timeline of the events the translation has reached so far."),
+     "The Bible's timeline, from the creation week to Revelation: the text's own year-count, Ussher's "
+     "dates, and the historians' dates fixed from outside records."),
     ("About the project", "about.html",
      "The method, the seven-version shelf, and what “essentially literal, modern register” means here."),
     ("Dear Mr. Librarian", "ask/",
@@ -7789,6 +7792,9 @@ siempre exactamente tan honda como la traducción misma.</p>
   <a class="card" href="atlas-es.html"><div class="card-t">\U0001F5FA️ Atlas</div>
   <div class="card-d">{n_mapped} de {n_places} lugares situados en el mapa, con el texto en
   español.</div></a>
+  <a class="card" href="chronology.es.html"><div class="card-t">\U0001F570 Cronología</div>
+  <div class="card-d">En qué punto del tiempo estás: la cuenta de años de la propia Biblia, las fechas de
+  Ussher y lo que la arqueología puede fechar.</div></a>
 </div>
 
 <div class="panel" style="padding:12px 16px">
@@ -8110,62 +8116,149 @@ def build_thanks_es():
     open(os.path.join(OUT, "thanks.es.html"), "w", encoding="utf-8").write(out)
 
 
-def _chron_video_credit():
+# Eras whose second column is a historians' date fixed from records outside the Bible (clock ③: the synchronisms
+# with Assyria, Babylon, Persia and Rome), approximate where marked "c."; before them it is the traditional
+# reckoning built on the text's own count (clock ②, Ussher). Read by both chronology pages and chronology.json.
+_CHRON_HIST_ERAS = {"monarchy", "exile", "return", "intertestament", "gospels", "apostolic"}
+
+
+def _chron_row_ids():
+    """[(event, id), ...] for every CHRON_EVENTS row that renders, in order. `id` is the verse (book-ch-v), -2/-3
+    for a second row on one verse: chronology.json publishes it, Micwyn keys discussion threads on it, and
+    CHRON_EVENTS_ES is keyed by it, so don't renumber rows that have shipped. "Coming" rows (no chapter yet)
+    are left out."""
+    seen, out = {}, []
+    for ev in CHRON_EVENTS:
+        if ev.get("coming") or not ev.get("ref"):
+            continue
+        book, ch, v = _ref(ev["ref"])
+        key = re.sub(r"[^a-z0-9]+", "-", f"{book} {ch} {v}".lower()).strip("-")
+        seen[key] = seen.get(key, 0) + 1
+        out.append((ev, key if seen[key] == 1 else f"{key}-{seen[key]}"))
+    return out
+
+
+# The clock columns in Spanish. A value this table and the rule below can't convert stops the build, so a new
+# English row can never put "BC" on the Spanish page.
+_CHRON_ES_CLOCK_SPECIAL = {
+    "c. 15th c. BC": "siglo XV a. C.",
+    "c. 1870s BC?": "¿década de 1870 a. C.?",
+}
+
+
+def _chron_es_clock(val):
+    """'c. 1446 BC' -> 'c. 1446 a. C.'; 'c. AD 26–29' -> 'c. 26–29 d. C.'; '(or 2008)' -> '(o 2008)'."""
+    if not val:
+        return val
+    if val in _CHRON_ES_CLOCK_SPECIAL:
+        return _CHRON_ES_CLOCK_SPECIAL[val]
+    out = val.replace("(or ", "(o ").replace(" / disputed", " / en disputa")
+    out = re.sub(r"\bAD ([0-9][0-9–\-]*)", r"\1 d. C.", out)
+    out = re.sub(r" BC\b", " a. C.", out)
+    if re.search(r"\b(BC|AD|or|disputed)\b|\d(st|nd|rd|th|s)\b", re.sub(r"<[^>]+>", "", out)):
+        raise SystemExit(f"CHRONOLOGY (ES): no Spanish for the clock value {val!r}; add it to _CHRON_ES_CLOCK_SPECIAL")
+    return out
+
+
+def _chron_spanish_rows():
+    """[(event, id, spanish), ...]; the build stops unless CHRON_EVENTS_ES has exactly the English rows."""
+    rows = _chron_row_ids()
+    ids = [i for _, i in rows]
+    missing = [i for i in ids if i not in CHRON_EVENTS_ES]
+    extra = sorted(set(CHRON_EVENTS_ES) - set(ids))
+    byid = {i: ev for ev, i in rows}
+    bad = [i for i in ids if i in CHRON_EVENTS_ES and
+           (not CHRON_EVENTS_ES[i].get("event")
+            or bool(CHRON_EVENTS_ES[i].get("note")) != bool(byid[i].get("note")))]
+    if missing or extra or bad or set(CHRON_ERAS_ES) != {k for k, _ in CHRON_ERAS}:
+        raise SystemExit("CHRONOLOGY (ES) OUT OF STEP with CHRON_EVENTS — every English row needs its Spanish in "
+                         "library_data.py CHRON_EVENTS_ES (same id, an event, and a note when the English has one).\n"
+                         f"  missing: {missing}\n  no such row: {extra}\n  event/note mismatch: {bad}")
+    return [(ev, i, CHRON_EVENTS_ES[i]) for ev, i in rows]
+
+
+def _chron_sections(lang="en"):
+    """The era-by-era tables, in either language."""
+    from collections import OrderedDict
+    es = lang == "es"
+    labels = CHRON_ERAS_ES if es else dict(CHRON_ERAS)
+    rows = _chron_spanish_rows() if es else [(ev, i, None) for ev, i in _chron_row_ids()]
+    by_era = OrderedDict((k, []) for k, _ in CHRON_ERAS)
+    for ev, rid, sp in rows:
+        by_era.setdefault(ev["era"], []).append((ev, sp))
+    if es:
+        h_am = 'Años desde Adán<span class="ch-sub">la cuenta del propio texto</span>'
+        h_trad = 'Fecha tradicional<span class="ch-sub">Ussher, 1650</span>'
+        h_hist = 'Fecha<span class="ch-sub">de los historiadores, por registros externos</span>'
+        h_ev, h_ch = "Acontecimiento", "Capítulo"
+    else:
+        h_am = 'Years from Adam<span class="ch-sub">the text\'s own count</span>'
+        h_trad = 'Traditional BC<span class="ch-sub">Ussher, 1650</span>'
+        h_hist = 'Date<span class="ch-sub">historians\', from outside records</span>'
+        h_ev, h_ch = "Event", "Chapter"
+    sections = []
+    for key, _label in CHRON_ERAS:
+        evs = by_era.get(key) or []
+        if not evs:
+            continue
+        out = []
+        for ev, sp in evs:
+            am = ev.get("am") or "—"
+            trad = ev.get("trad") or "—"
+            book, ch, v = _ref(ev["ref"])
+            if es:
+                am, trad = _chron_es_clock(am), _chron_es_clock(trad)
+                where = (f'<a href="{book_slug(book)}-{ch}.es.html#{verse_anchor(book, ch, v)}">'
+                         f'{book_es(book)} {ch}:{v}</a>')
+                event, note = sp["event"], sp.get("note")
+            else:
+                where = f'<a href="{verse_url(book, ch, v)}">{book_abbr(book)} {ch}:{v}</a>'
+                event, note = ev["event"], ev.get("note")
+            note = f'<div class="ch-note">{note}</div>' if note else ""
+            out.append(f'<tr><td class="ch-am">{am}</td><td class="ch-trad">{trad}</td>'
+                       f'<td class="ch-ev">{event}{note}</td><td class="ch-ref">{where}</td></tr>')
+        sections.append(f"""<section class="chron-era" id="era-{key}">
+<h2>{labels[key]}</h2>
+<div class="chron-scroll"><table class="chron-table">
+<thead><tr><th>{h_am}</th>
+<th>{h_hist if key in _CHRON_HIST_ERAS else h_trad}</th>
+<th>{h_ev}</th><th>{h_ch}</th></tr></thead>
+<tbody>{''.join(out)}</tbody></table></div>
+</section>""")
+    return "".join(sections)
+
+
+def _chron_video_credit(lang="en"):
     """The Expedition Bible credit line for the chronology page's field-guide film."""
     for c in VIDEO_CREDITS:
         if c.get("channel") == "Expedition Bible":
+            if lang == "es":
+                return (f'De <a href="{c["url"]}" rel="noopener"><strong>{c["channel"]}</strong></a> '
+                        f'({c["person"]}), el estante de arqueología de confianza de esta traducción: cómo se '
+                        f'establecen de verdad las fechas del Antiguo Testamento — los anclajes externos, y hasta '
+                        f'dónde llegan. (Video en inglés.)')
             return (f'From <a href="{c["url"]}" rel="noopener"><strong>{c["channel"]}</strong></a> '
                     f'({c["person"]}), the project\'s trusted archaeology shelf: how Old Testament dates '
                     f'are actually established — the outside anchors, and how far back they reach.')
+    if lang == "es":
+        return ("Cómo se establecen de verdad las fechas del Antiguo Testamento — los anclajes externos, y hasta "
+                "dónde llegan. (Video en inglés.)")
     return "How Old Testament dates are actually established — the outside anchors, and how far back they reach."
 
 
 def build_chronology():
-    """The Chronology — 'where you are in time.' A living page: the two clocks
-    (the text's own Anno Mundi count + the traditional Ussher BC dates), an
-    era-by-era timeline built from CHRON_EVENTS (grows one entry per chapter),
-    and the honest apparatus — the Terah crux, the MT/LXX/Samaritan divergence,
-    and what archaeology can and cannot date. Edit CHRON_* in library_data.py
-    to grow it; edit this function to reshape the prose."""
-    from collections import OrderedDict
-    by_era = OrderedDict((k, []) for k, _ in CHRON_ERAS)
-    for ev in CHRON_EVENTS:
-        by_era.setdefault(ev["era"], []).append(ev)
-
-    sections = []
-    for key, label in CHRON_ERAS:
-        evs = by_era.get(key) or []
-        if not evs:
-            continue
-        rows = []
-        for ev in evs:
-            am = ev.get("am") or "—"
-            trad = ev.get("trad") or "—"
-            if ev.get("coming"):
-                where = f'<span class="ch-coming">{_hesc(ev["coming"])}</span>'
-                cls = ' class="ch-dim"'
-            else:
-                book, ch, v = _ref(ev["ref"])
-                where = f'<a href="{verse_url(book, ch, v)}">{book_abbr(book)} {ch}:{v}</a>'
-                cls = ""
-            note = f'<div class="ch-note">{ev["note"]}</div>' if ev.get("note") else ""
-            rows.append(f'<tr{cls}><td class="ch-am">{am}</td><td class="ch-trad">{trad}</td>'
-                        f'<td class="ch-ev">{ev["event"]}{note}</td><td class="ch-ref">{where}</td></tr>')
-        sections.append(f"""<section class="chron-era" id="era-{key}">
-<h2>{label}</h2>
-<div class="chron-scroll"><table class="chron-table">
-<thead><tr><th>Years from Adam<span class="ch-sub">the text's own count</span></th>
-<th>Traditional BC<span class="ch-sub">Ussher, 1650</span></th>
-<th>Event</th><th>Chapter</th></tr></thead>
-<tbody>{''.join(rows)}</tbody></table></div>
-</section>""")
-
+    """The Chronology — 'where you are in time.' The two clocks (the text's own Anno Mundi count + the
+    traditional Ussher BC dates), an era-by-era timeline built from CHRON_EVENTS, the historians' clock from the
+    Kingdom on, and the honest apparatus — the Terah crux, the MT/LXX/Samaritan divergence, and what archaeology
+    can and cannot date. Edit CHRON_* in library_data.py to change the rows (CHRON_EVENTS_ES for the Spanish
+    page, build_chronology_es); edit this function to reshape the prose."""
     video = youtube_embed("https://www.youtube.com/watch?v=3DJtVlLRMGw",
                           "How we KNOW the dates for the Old Testament! — Expedition Bible (Joel Kramer)")
+    nrows = len(_chron_row_ids())
 
-    body = f"""<h1 class="pagetitle">The Chronology</h1>
+    body = f"""{_en_twin_link("chronology.es.html")}<h1 class="pagetitle">The Chronology</h1>
 <div class="prose chron-intro">
-<p class="lede">Where are you in time? Every chapter page now carries a small timeline strip that answers for
+<p class="lede">Where are you in time? Every chapter page carries a small timeline strip that answers for
 that chapter; this page is the whole ledger. It runs on <strong>two clocks, kept honestly apart</strong> —
 and a third voice, the archaeologists', explained below.</p>
 
@@ -8180,7 +8273,7 @@ and a third voice, the archaeologists', explained below.</p>
   </div>
   <div class="chron-clock">
     <h3>② The traditional BC dates</h3>
-    <p>The second column gives the dates <strong>Archbishop James Ussher</strong> published in his
+    <p>Up to the Exodus, the second column gives the dates <strong>Archbishop James Ussher</strong> published in his
     <em>Annals</em> (1650) — creation in 4004 BC, the flood in 2348, Abram's call in 1921 — the numbers the
     margins of old English Bibles carried for centuries. They are a <em>reconstruction built on clock ①</em>
     plus a chain of assumptions about the later periods, and they are offered here as the classic tradition,
@@ -8191,20 +8284,21 @@ and a third voice, the archaeologists', explained below.</p>
     <h3>③ What the archaeologists can date</h3>
     <p>Absolute, checkable dates enter the Bible's world from <strong>outside sources</strong> — Assyrian
     eponym lists pinned to a solar eclipse (763 BC), Babylonian chronicles, synchronisms with named kings.
-    Those anchors reach the era of Israel's monarchy (the battle of Qarqar, 853 BC; the fall of Jerusalem,
-    586 BC) and will enter this page when the story does. <strong>The patriarchal age has no such anchor</strong>:
+    Those anchors reach back to the era of Israel's monarchy (the battle of Qarqar, 853 BC; the fall of Jerusalem,
+    586 BC), so <strong>from the Kingdom on, the second column carries these historians' dates</strong> instead
+    of Ussher's. <strong>The patriarchal age has no such anchor</strong>:
     if Abraham's journeys are history, they sit in the Middle Bronze Age (roughly 2000–1550 BC) — broadly where
     both clocks above put them — but no inscription names him, and this page won't pretend one does.</p>
   </div>
 </div>
 </div>
 
-{''.join(sections)}
+{_chron_sections("en")}
 
 <div class="prose chron-honest">
 <h2>The honest apparatus</h2>
-<p><strong>The Terah crux (a sixty-year fork).</strong> "Terah lived 70 years, and fathered Abram, Nahor and
-Haran" (11:26) — but was Abram the <em>firstborn</em>, or just first-listed? On the plain reading Abram is born
+<p><strong>The Terah crux (a sixty-year fork).</strong> "When Terah had lived 70 years, he fathered Abram, Nahor,
+and Haran" (11:26) — but was Abram the <em>firstborn</em>, or just first-listed? On the plain reading Abram is born
 when Terah is 70 (AM 1948) — which has Terah living on in Haran sixty years <em>after</em> Abram's departure.
 Stephen's speech in Acts 7:4 says Abram left <em>after his father died</em>, which works only if Abram was born
 when Terah was 130 (AM 2008) — and the Samaritan Pentateuch shortens Terah's life to 145 so the plain reading
@@ -8228,50 +8322,132 @@ is offered in that spirit: the text's own arithmetic, not an affidavit.</p>
 </div>
 
 <div class="prose chron-roadmap">
-<h2>Where this page is going</h2>
-<p>The timeline grows one chapter at a time, like everything on this site. Ahead: Isaac, Jacob and Joseph
-complete the patriarchal ledger; the Exodus opens the era where the 400 years of Genesis 15:13 come due; and
-with the kings of Israel and Judah the <em>third</em> clock finally engages — synchronisms with Assyria and
-Babylon that let whole reigns be pinned to checkable dates. When the Gospels arrive in force, the same treatment
-applies to Herod, Pilate, and "the fifteenth year of Tiberius."</p>
+<h2>What the ledger covers</h2>
+<p>The ledger keeps the landmarks: {nrows} rows, from the creation week to John on Patmos, each linked to the verse
+it stands on. The patriarchal ledger runs on the text's own count; the Exodus opens the era where the 400 years
+of Genesis 15:13 come due; and with the kings of Israel and Judah the <em>third</em> clock engages —
+synchronisms with Assyria and Babylon that pin whole reigns to checkable dates. The Gospels get the same
+treatment: Herod, Pilate, and "the fifteenth year of Tiberius."</p>
 </div>"""
 
     out = page(f"The Chronology — {SITE_NAME}", body, active="chronology",
-               desc="Where you are in time: the Bible's own year-count from Adam, the traditional "
-                    "Ussher BC dates, and what archaeology can and cannot date — one honest timeline, "
-                    "growing chapter by chapter.", url="chronology.html")
+               desc="Where you are in time: the Bible's own year-count from Adam, the traditional Ussher BC dates, "
+                    "and what archaeology can and cannot date — one honest timeline.", url="chronology.html")
     open(os.path.join(OUT, "chronology.html"), "w", encoding="utf-8").write(out)
     write_chronology_json()
+
+
+def build_chronology_es():
+    """chronology.es.html — the same ledger in Spanish: CHRON_EVENTS_ES for the rows (keyed by the row id, see
+    _chron_spanish_rows), _chron_es_clock for the two clock columns, Spanish chapter links. Spanish chapter pages
+    carry no timeline strip, so the lede does not promise one."""
+    video = youtube_embed("https://www.youtube.com/watch?v=3DJtVlLRMGw",
+                          "How we KNOW the dates for the Old Testament! — Expedition Bible (Joel Kramer)")
+    nrows = len(_chron_spanish_rows())
+    body = f"""{_es_twin_link("chronology.html")}<h1 class="pagetitle">La Cronología</h1>
+<div class="prose chron-intro">
+<p class="lede">¿En qué punto del tiempo estás? Esta página es el registro completo, del Génesis al Apocalipsis.
+Funciona con <strong>dos relojes, mantenidos honestamente aparte</strong>, y una tercera voz, la de los
+arqueólogos, que se explica más abajo.</p>
+
+<div class="chron-clocks">
+  <div class="chron-clock">
+    <h3>① La cuenta del propio texto</h3>
+    <p>Génesis lleva su propio calendario: las edades de los padres al engendrar, en los capítulos 5 y 11, y las
+    edades que se dan de los patriarcas se suman, año tras año, desde Adán. La primera columna —<strong>«años desde
+    Adán»</strong> (el <em>Anno Mundi</em> tradicional)— no es más que esa aritmética, hecha con las cifras
+    masoréticas de las que se traduce esta edición. El diluvio cae en el año 1656; Abram sale de Harán en el 2023; el
+    pacto de la circuncisión, en el 2047. No se añade ninguna suposición externa: es la Biblia misma llevando la
+    cuenta del tiempo.</p>
+  </div>
+  <div class="chron-clock">
+    <h3>② Las fechas tradicionales a. C.</h3>
+    <p>Hasta el Éxodo, la segunda columna da las fechas que el <strong>arzobispo James Ussher</strong> publicó en
+    sus <em>Anales</em> (1650) —la creación en 4004 a. C., el diluvio en 2348, el llamado de Abram en 1921—, las
+    cifras que durante siglos llevaron los márgenes de las viejas Biblias inglesas. Son una <em>reconstrucción
+    construida sobre el reloj ①</em> más una cadena de suposiciones sobre los periodos posteriores, y se ofrecen
+    aquí como la tradición clásica, no como un hecho. (Para todo lo anterior a Taré, la fecha de Ussher es
+    simplemente 4004 menos la primera columna; desde Abram, las dos columnas van separadas por sesenta años: la
+    encrucijada de Taré, más abajo, explica por qué.)</p>
+  </div>
+  <div class="chron-clock">
+    <h3>③ Lo que pueden fechar los arqueólogos</h3>
+    <p>Las fechas absolutas y comprobables entran en el mundo de la Biblia desde <strong>fuentes externas</strong>:
+    las listas asirias de epónimos, fijadas por un eclipse de sol (763 a. C.), las crónicas babilónicas, los
+    sincronismos con reyes que tienen nombre. Esos anclajes llegan hasta la época de la monarquía de Israel (la
+    batalla de Qarqar, 853 a. C.; la caída de Jerusalén, 586 a. C.), así que <strong>desde el Reino en adelante, la
+    segunda columna da estas fechas de los historiadores</strong> en lugar de las de Ussher. <strong>La época
+    patriarcal no tiene tal anclaje</strong>: si los viajes de Abraham son historia, caen en el Bronce Medio (más o
+    menos 2000–1550 a. C.), en general donde los dos relojes de arriba los sitúan; pero ninguna inscripción lo
+    nombra, y esta página no fingirá que alguna lo hace.</p>
+  </div>
+</div>
+</div>
+
+{_chron_sections("es")}
+
+<div class="prose chron-honest">
+<h2>El aparato honesto</h2>
+<p><strong>La encrucijada de Taré (una bifurcación de sesenta años).</strong> «Cuando Taré había vivido 70 años,
+engendró a Abram, a Nacor y a Harán» (11:26); pero ¿era Abram el <em>primogénito</em>, o solo el primero de la
+lista? En la lectura llana Abram nace cuando Taré tiene 70 (año 1948 desde Adán), lo cual deja a Taré viviendo en
+Harán sesenta años <em>después</em> de la partida de Abram. El discurso de Esteban en Hechos 7:4 dice que Abram
+salió <em>después de la muerte de su padre</em>, lo que solo funciona si Abram nació cuando Taré tenía 130 (año
+2008 desde Adán); y el Pentateuco Samaritano acorta la vida de Taré a 145 años para que funcione, en cambio, la
+lectura llana. Ussher se puso del lado de Hechos; la primera columna de esta página conserva la aritmética llana y
+señala la bifurcación.</p>
+<p><strong>Tres Biblias, tres totales.</strong> Las propias edades de los padres al engendrar difieren entre los
+testigos antiguos: las cifras <strong>masoréticas</strong> (las que se usan aquí) ponen el diluvio en el año 1656
+desde Adán; la <strong>Septuaginta</strong>, cuyos padres antediluvianos engendran en su mayoría un siglo más
+tarde, en el 2242; el <strong>Pentateuco Samaritano</strong>, en el 1307. Alguien en la antigüedad ajustó la
+aritmética; en qué sentido, y por qué, se discute hasta hoy. Las diferencias se señalan, no se resuelven, igual que
+esta traducción trata toda variante.</p>
+<p><strong>Números redondos.</strong> Los propios intervalos aman los patrones: 400 años anunciados (15:13), 120
+años en cuenta atrás (6:3), Abram llamado a los 75, un pacto a los 99. La cronología antigua trabaja a menudo con
+cifras esquemáticas y simbólicas, y sumarlas como un contable puede ser más precisión de la que el texto quiso
+nunca. El registro de arriba se ofrece con ese espíritu: la aritmética del propio texto, no una declaración jurada.</p>
+</div>
+
+<div class="prose chron-video">
+<h2>Cómo funciona de verdad la datación — una guía de campo</h2>
+<p>{_chron_video_credit("es")}</p>
+{video}
+</div>
+
+<div class="prose chron-roadmap">
+<h2>Lo que abarca el registro</h2>
+<p>El registro guarda los hitos: {nrows} filas, de la semana de la creación a Juan en Patmos, cada una enlazada
+con el versículo en que se apoya. El registro patriarcal funciona con la cuenta del propio texto; el Éxodo abre la
+época en que vencen los 400 años de Génesis 15:13; y con los reyes de Israel y de Judá entra en juego el
+<em>tercer</em> reloj: los sincronismos con Asiria y Babilonia que fijan reinados enteros en fechas comprobables.
+Los Evangelios reciben el mismo trato: Herodes, Pilato y «el año decimoquinto del gobierno de Tiberio».</p>
+</div>"""
+
+    out = page(f"La Cronología — {SITE_NAME_ES}", body, active="chronology", lang="es",
+               desc="¿En qué punto del tiempo estás? La cuenta de años de la propia Biblia desde Adán, las fechas "
+                    "tradicionales de Ussher y lo que la arqueología puede fechar.", url="chronology.es.html")
+    open(os.path.join(OUT, "chronology.es.html"), "w", encoding="utf-8").write(out)
 
 
 def write_chronology_json():
     """chronology.json — the same ledger as data, for Micwyn's history timeline (its "Bible chronology" lane reads
     https://mistertranslation.com/chronology.json, so the two never drift; 2026-12-07). Plain text (tags stripped,
-    entities decoded); each row keeps both clocks as written (am, trad) and an absolute link to its verse. `id` is
-    the verse (book-ch-v), -2/-3 for a second row on one verse: Micwyn keys discussion threads on it, so don't
-    renumber rows that have shipped. "Coming" rows (no chapter yet) are left out."""
+    entities decoded); each row keeps both clocks as written (am, trad) and an absolute link to its verse. `id`
+    comes from _chron_row_ids(): Micwyn keys discussion threads on it, so don't renumber rows that have shipped.
+    English only."""
     import json as _json
-    import re as _re
 
     def plain(x):
-        return _re.sub(r"\s+", " ", html.unescape(_re.sub(r"<[^>]+>", "", str(x or "")))).strip()
+        return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", str(x or "")))).strip()
 
     eras = dict(CHRON_ERAS)
-    # Which clock the trad column is on, by era: up to the Exodus it is the traditional reckoning built on the text's
-    # own count (clock ②); from the Kingdom on, the dates are historians' dates fixed from outside records (clock ③,
-    # the synchronisms with Assyria, Babylon, Persia and Rome), still approximate where marked "c.".
-    hist = {"monarchy", "exile", "return", "intertestament", "gospels", "apostolic"}
-    seen, rows = {}, []
-    for ev in CHRON_EVENTS:
-        if ev.get("coming") or not ev.get("ref"):
-            continue
+    rows = []
+    for ev, rid in _chron_row_ids():
         book, ch, v = _ref(ev["ref"])
-        key = _re.sub(r"[^a-z0-9]+", "-", f"{book} {ch} {v}".lower()).strip("-")
-        seen[key] = seen.get(key, 0) + 1
         rows.append({
-            "id": key if seen[key] == 1 else f"{key}-{seen[key]}",
+            "id": rid,
             "era": ev["era"], "era_label": eras.get(ev["era"], ev["era"]),
-            "clock": "hist" if ev["era"] in hist else "trad",
+            "clock": "hist" if ev["era"] in _CHRON_HIST_ERAS else "trad",
             "am": plain(ev.get("am")) or "—", "trad": plain(ev.get("trad")) or "—",
             "event": plain(ev["event"]), "note": plain(ev.get("note")),
             "ref": f"{book_abbr(book)} {ch}:{v}", "book": book, "ch": ch, "v": v,
@@ -9087,6 +9263,7 @@ def main():
     build_new_testament()
     build_book_intros()
     build_chronology()
+    build_chronology_es()
     n_ask_redirects = build_ask_redirects()
     build_es()
     build_book_intros_es()
