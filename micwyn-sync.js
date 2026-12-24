@@ -10,6 +10,9 @@
 // Syncing compares three things for each verse: this browser's row, the account's, and what the two agreed on last time ("base").
 // Changed on one side only: the other side takes it. Changed on both: both notes are kept, one under the other. A row here is replaced or
 // removed only when it is exactly what the account already had, so words written here can't be lost by a sync, however often it is cut short.
+//
+// Notes and highlights made in the Bibles of Micwyn's Library (AR-1630) are shown on their verses too, with a link back. They are Micwyn's:
+// only drawn on the page, never put in the notebook or in storage, and gone when the account is disconnected.
 (function () {
   "use strict";
   var N = window.mlNotes;
@@ -20,12 +23,14 @@
     moved: function (n, h) { return n + (n === 1 ? " nota y " : " notas y ") + h + (h === 1 ? " resaltado" : " resaltados") + " ahora también en tu cuenta de Micwyn"; },
     connected: "Conectado a Micwyn", off: "Desconectado. Tus notas siguen en este navegador.", ended: "Micwyn se desconectó. Tus notas siguen en este navegador.",
     later: "Micwyn no terminó de guardar tus notas. Siguen a salvo en este navegador; se volverá a intentar.", expired: "Esa conexión caducó. Inténtalo de nuevo.",
-    part: function (n) { return n + (n === 1 ? " nota no cupo" : " notas no cupieron") + " en Micwyn; sigue a salvo en este navegador."; }
+    part: function (n) { return n + (n === 1 ? " nota no cupo" : " notas no cupieron") + " en Micwyn; sigue a salvo en este navegador."; },
+    lib: "De la Biblioteca de Micwyn", colored: "Resaltado en la Biblioteca de Micwyn", go: "Abrir"
   } : {
     moved: function (n, h) { return n + (n === 1 ? " note and " : " notes and ") + h + (h === 1 ? " highlight" : " highlights") + " moved to your account"; },
     connected: "Connected to Micwyn", off: "Disconnected. Your notes are still in this browser.", ended: "Micwyn was disconnected. Your notes are still in this browser.",
     later: "Micwyn hasn't saved all your notes yet. They're safe in this browser, and it will try again.", expired: "That took too long. Please connect again.",
-    part: function (n) { return n + (n === 1 ? " note didn't" : " notes didn't") + " fit in Micwyn; it's safe in this browser."; }
+    part: function (n) { return n + (n === 1 ? " note didn't" : " notes didn't") + " fit in Micwyn; it's safe in this browser."; },
+    lib: "From Micwyn's Library", colored: "Highlighted in Micwyn's Library", go: "Open"
   };
   function read(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
   function write(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
@@ -98,6 +103,48 @@
     }
     return again;
   }
+  // --------------------------------------- from Micwyn's Library, to read ---
+  var AT = /^\/((?:[1-3]-)?[a-z]+(?:-[a-z]+)*)-(\d{1,3})(?:\.es)?\.html$/.exec(N.back), libAt = 0;
+  function clearLibrary() {
+    libAt = 0;
+    document.querySelectorAll(".v-lib").forEach(function (n) { n.remove(); });
+    document.querySelectorAll(".vrs[data-lib]").forEach(function (v) { v.removeAttribute("data-lib"); });
+  }
+  function verseEl(n) { return document.getElementById("v" + AT[2] + "-" + n) || document.getElementById("v" + n); }
+  function drawLibrary(items) {
+    clearLibrary(); libAt = Date.now();
+    if (!document.getElementById("v-lib-css")) {
+      var css = document.createElement("style"); css.id = "v-lib-css";
+      css.textContent = ".v-lib{display:flex;flex-wrap:wrap;gap:2px 10px;margin:8px 0 2px;padding:7px 11px;border:1px dashed rgba(167,139,250,.35);border-radius:9px;font-size:14px;line-height:1.5;text-align:left}" +
+        ".v-lib-tx{flex:1 1 100%;white-space:pre-wrap;overflow-wrap:anywhere}.v-lib-from{flex:1 1 auto;font-size:12px;color:var(--muted)}.v-lib a{font-size:12px}" +
+        ".vrs[data-lib]:not([data-hl]){border-radius:10px}" +
+        [["amber", "232,201,104"], ["green", "52,211,153"], ["blue", "74,159,212"], ["rose", "244,114,114"]].map(function (c) { return ".vrs[data-lib=" + c[0] + "]:not([data-hl]){background:rgba(" + c[1] + ",.1);box-shadow:inset 3px 0 0 rgba(" + c[1] + ",.5)}"; }).join("");
+      document.head.appendChild(css);
+    }
+    items.forEach(function (i) {
+      var end = i.verse && verseEl(i.to), chap = document.querySelector(".ml-chap");
+      if (i.color && i.verse) for (var n = i.verse; n <= i.to; n++) { var v = verseEl(n); if (v) v.setAttribute("data-lib", i.color); }
+      var box = document.createElement("div"), from = document.createElement("span"), a = document.createElement("a");
+      box.className = "v-lib";
+      if (i.note) { var tx = document.createElement("span"); tx.className = "v-lib-tx"; tx.textContent = i.note; box.appendChild(tx); }
+      from.className = "v-lib-from"; from.textContent = (i.note ? T.lib : T.colored) + (end && i.verse === i.to ? "" : " · " + i.ref.replace(/^.*\s(?=\d+(:|$))/, "") + (end ? "" : " · " + i.title));   // which verses, when it isn't just this one
+      from.title = i.title + (i.quote ? ": “" + i.quote + "”" : "");
+      a.href = i.href; a.target = "_blank"; a.rel = "noopener"; a.textContent = T.go + " ↗";
+      box.appendChild(from); box.appendChild(a);
+      if (end) (end.querySelector(".vbody") || end).appendChild(box); else if (chap) chap.appendChild(box);   // a Bible that numbers this chapter differently: with the chapter
+    });
+  }
+  async function library() {
+    var me = read(ME);
+    if (!me || !me.token) return clearLibrary();
+    if (!AT || Date.now() - libAt < 30000) return;
+    try {
+      var got = (await call("library?book=" + AT[1] + "&chapter=" + AT[2], null, me.token)).items, now = read(ME);
+      if (Array.isArray(got) && now && now.token === me.token) drawLibrary(got);
+    } catch (e) {}   // only an extra: what is on the page stays
+  }
+  window.addEventListener("storage", function (e) { if (e.key === ME) library(); });   // disconnected in another tab
+
   var running = null, wanted = false;
   function sync() {
     if (running) { wanted = true; return running; }
@@ -106,13 +153,14 @@
       if (!me || !me.token) return;
       try {
         for (var i = 0; i < 4; i++) { wanted = false; count.left = 0; if (!(await pass(me, count)) && !wanted) break; }
+        library();
         if (me.first) {   // the notes that were in this browser when it was connected
           var f = me.first, now = read(ME);
           if (now && now.token === me.token) { delete now.first; write(ME, now); }
           N.toast(count.left ? T.part(count.left) : f.notes || f.colors ? T.moved(f.notes, f.colors) : T.connected);
         }
       } catch (e) {
-        if (e.message === "ended") { var still = read(ME); if (still && still.token === me.token) { drop(ME); drop(BASE); N.toast(T.ended); } }
+        if (e.message === "ended") { var still = read(ME); if (still && still.token === me.token) { drop(ME); drop(BASE); clearLibrary(); N.toast(T.ended); } }
         else if (me.first) N.toast(T.later);
       }
     })().finally(function () { running = null; });
@@ -150,7 +198,7 @@
   async function disconnect() {
     var me = read(ME);
     if (running) await running;
-    drop(ME); drop(BASE);
+    drop(ME); drop(BASE); clearLibrary();
     if (me && me.token) { try { await call("disconnect", {}, me.token); } catch (e) {} }
     N.toast(T.off);
   }
