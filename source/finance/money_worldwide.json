@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 18:11 UTC",
+ "generated": "2026-12-24 00:20 UTC",
  "fx": {
   "base": "USD",
   "date": "2026-12-23",
@@ -78,7 +78,7 @@
     "usd_m3": 18934.828215017802,
     "broad_usd": 18934.828215017802,
     "broad_yoy_pct": 4.033554045253807,
-    "volatility_pct": 5.520255048993465,
+    "volatility_pct": 5.530976126134184,
     "turnover_usd": 2774400000000.0,
     "source": "European Central Bank BSI dataset (billions of euro → USD at today's rate)"
    },
@@ -101,7 +101,7 @@
     "usd_m3": 2879.263611709895,
     "broad_usd": 2879.263611709895,
     "broad_yoy_pct": 4.421037288174912,
-    "volatility_pct": 4.252581536376166,
+    "volatility_pct": 4.260860451173104,
     "turnover_usd": 556800000000.0
    },
    {
@@ -123,7 +123,7 @@
     "usd_m3": 1445.4252629391458,
     "broad_usd": 1445.4252629391458,
     "broad_yoy_pct": 3.3904575664283954,
-    "volatility_pct": 6.904743095381928,
+    "volatility_pct": 6.918056532571598,
     "turnover_usd": 614400000000.0
    },
    {
@@ -145,7 +145,7 @@
     "usd_m3": 2524.082957537155,
     "broad_usd": 2524.082957537155,
     "broad_yoy_pct": 8.686939895841505,
-    "volatility_pct": 16.25229572552392,
+    "volatility_pct": 16.280621729723997,
     "turnover_usd": 86400000000.00002
    },
    {
@@ -167,7 +167,7 @@
     "usd_m3": 4230.533328228493,
     "broad_usd": 4230.533328228493,
     "broad_yoy_pct": 3.9626252286292685,
-    "volatility_pct": 5.967116921242208,
+    "volatility_pct": 5.975432806078043,
     "turnover_usd": 979199999999.9999
    },
    {
@@ -189,7 +189,7 @@
     "usd_m3": 370.89544138929085,
     "broad_usd": 370.89544138929085,
     "broad_yoy_pct": 7.078905511495748,
-    "volatility_pct": 8.497813711397372,
+    "volatility_pct": 8.51040214616889,
     "turnover_usd": 124800000000.00002
    },
    {
@@ -211,7 +211,7 @@
     "usd_m3": null,
     "broad_usd": 53037.44591973743,
     "broad_yoy_pct": null,
-    "volatility_pct": 2.1228115736205893,
+    "volatility_pct": 2.1268923507695043,
     "turnover_usd": 816000000000.0
    },
    {
@@ -233,7 +233,7 @@
     "usd_m3": 3653.6374798061393,
     "broad_usd": 3653.6374798061393,
     "broad_yoy_pct": null,
-    "volatility_pct": 5.364556971261843,
+    "volatility_pct": 5.336706465115229,
     "turnover_usd": 182400000000.0
    },
    {
@@ -255,7 +255,7 @@
     "usd_m3": 10112.038822947578,
     "broad_usd": 10112.038822947578,
     "broad_yoy_pct": 0.6978010923988309,
-    "volatility_pct": 7.415771694231295,
+    "volatility_pct": 7.3739528350290255,
     "turnover_usd": 1612800000000.0
    },
    {
@@ -277,7 +277,7 @@
     "usd_m3": 2290.1968427207175,
     "broad_usd": 2290.1968427207175,
     "broad_yoy_pct": 5.696638983000035,
-    "volatility_pct": 8.203815466843022,
+    "volatility_pct": 8.219445240319095,
     "turnover_usd": 585600000000.0
    },
    {
@@ -299,7 +299,7 @@
     "usd_m3": 492.59578152203903,
     "broad_usd": 492.59578152203903,
     "broad_yoy_pct": null,
-    "volatility_pct": 9.328376848740529,
+    "volatility_pct": 9.346512333251692,
     "turnover_usd": null
    },
    {
@@ -321,7 +321,7 @@
     "usd_m3": 705.4401321856748,
     "broad_usd": 705.4401321856748,
     "broad_yoy_pct": null,
-    "volatility_pct": 3.3926554556719015,
+    "volatility_pct": 3.396259256589275,
     "turnover_usd": null
    },
    {
@@ -343,7 +343,7 @@
     "usd_m3": 246.39402407566638,
     "broad_usd": 246.39402407566638,
     "broad_yoy_pct": null,
-    "volatility_pct": 8.361129708067446,
+    "volatility_pct": 8.3651770625619,
     "turnover_usd": null
    },
    {
@@ -511,99 +511,99 @@
     "country": "United States",
     "flag": "🇺🇸",
     "tonnes": 8133,
-    "usd": 947820046467.7822
+    "usd": 950774806085.1643
    },
    {
     "country": "Germany",
     "flag": "🇩🇪",
     "tonnes": 3355,
-    "usd": 390991793421.78894
+    "usd": 392210681718.3974
    },
    {
     "country": "Italy",
     "flag": "🇮🇹",
     "tonnes": 2452,
-    "usd": 285756148277.2657
+    "usd": 286646972153.0582
    },
    {
     "country": "France",
     "flag": "🇫🇷",
     "tonnes": 2437,
-    "usd": 284008047859.5826
+    "usd": 284893422160.2785
    },
    {
     "country": "China",
     "flag": "🇨🇳",
     "tonnes": 2313,
-    "usd": 269557084406.7356
+    "usd": 270397408886.63287
    },
    {
     "country": "Russia",
     "flag": "🇷🇺",
     "tonnes": 2299,
-    "usd": 267925524016.89798
+    "usd": 268760762226.70508
    },
    {
     "country": "Switzerland",
     "flag": "🇨🇭",
     "tonnes": 1040,
-    "usd": 121201628959.36229
+    "usd": 121579466166.0606
    },
    {
     "country": "India",
     "flag": "🇮🇳",
     "tonnes": 880,
-    "usd": 102555224504.07579
+    "usd": 102874932909.74358
    },
    {
     "country": "Japan",
     "flag": "🇯🇵",
     "tonnes": 846,
-    "usd": 98592863557.32741
+    "usd": 98900219592.77621
    },
    {
     "country": "Turkey",
     "flag": "🇹🇷",
     "tonnes": 635,
-    "usd": 74002917681.91832
+    "usd": 74233616361.00815
    },
    {
     "country": "Netherlands",
     "flag": "🇳🇱",
     "tonnes": 612,
-    "usd": 71322497041.47089
+    "usd": 71544839705.41258
    },
    {
     "country": "Poland",
     "flag": "🇵🇱",
     "tonnes": 582,
-    "usd": 67826296206.10466
+    "usd": 68037739719.853134
    },
    {
     "country": "Taiwan",
     "flag": "🇹🇼",
     "tonnes": 424,
-    "usd": 49412971806.50925
+    "usd": 49567013129.24009
    },
    {
     "country": "Uzbekistan",
     "flag": "🇺🇿",
     "tonnes": 416,
-    "usd": 48480651583.74492
+    "usd": 48631786466.42424
    },
    {
     "country": "Portugal",
     "flag": "🇵🇹",
     "tonnes": 383,
-    "usd": 44634830664.84208
+    "usd": 44773976482.30885
    }
   ],
   "total_tonnes": 26807,
-  "total_usd": 3124088526455.4087,
+  "total_usd": 3133827643763.064,
   "world_official_tonnes_estimate": 36600,
-  "price_usd_oz": 3624.800048828125,
-  "price_as_of": "2026-12-23 18:08 UTC",
-  "world_market_value_usd": 25203529122015.85,
+  "price_usd_oz": 3636.10009765625,
+  "price_as_of": "2026-12-24 00:17 UTC",
+  "world_market_value_usd": 25282099279233.746,
   "source_note": "World Gold Council, compiled from IMF International Financial Statistics reporting; most recent WGC compilation as of early 2026 (Q4 2025 / Q1 2026 reporting round, per-country update cadence varies — several countries report only quarterly or annually). Tonnages are official-sector holdings only — they exclude private and unofficial holdings entirely."
  },
  "debt_gdp": {
@@ -1981,12 +1981,12 @@
   "world_debt_usd_b": 120669.37616820235
  },
  "bitcoin": {
-  "price_usd": 46842.3515625,
-  "market_cap_usd": 942895110514.2502,
+  "price_usd": 46991.62109375,
+  "market_cap_usd": 945904326715.5762,
   "btc_rank": 16,
-  "volatility_pct": 41.37856860922105,
-  "turnover_usd": 34200606346.576015,
-  "broad_yoy_pct": 0.8165410895483742,
+  "volatility_pct": 41.364787501169964,
+  "turnover_usd": 24384617677.261547,
+  "broad_yoy_pct": 0.8165371596131741,
   "lineup": [
    {
     "label": "Broad money — 14 economies with live data",
@@ -1995,12 +1995,12 @@
    },
    {
     "label": "Gold — all above-ground supply",
-    "usd": 25203529122015.85,
+    "usd": 25282099279233.746,
     "note": "Every ounce ever mined, at today's price — not just central-bank reserves, and deliberately NOT added into the money-supply bar above it."
    },
    {
     "label": "Bitcoin — total market cap",
-    "usd": 942895110514.2502,
+    "usd": 945904326715.5762,
     "note": "21 million coins, fixed by consensus rule — the fixed point this whole lineup is measured against."
    }
   ]
