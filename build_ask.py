@@ -342,12 +342,10 @@ def _foot(hits_path=None):
     hits_bit = " · %s" % hitswidget if hitswidget else ""
     return ('<footer class="askfoot">'
             '<p><a href="tags.html">All tags</a> · <a href="ask.html">Ask a question</a> · '
-            '<a href="feed.xml">RSS</a> · <a href="%s">Mister Translation</a> · '
-            '<a class="hublink foot-m8k" href="%s/" aria-label="m8k — every publication">'
-            '<span class="hubwm m8kwm">m<span class="m8k8">8</span>k</span></a>%s</p>'
+            '<a href="feed.xml">RSS</a> · <a href="%s">Mister Translation</a>%s</p>'
             '<p class="legal">© %d mistertranslation.com. '
             '<a href="%s">Privacy policy</a>.</p>'
-            '</footer>' % (BIBLE_URL, HUB_URL, hits_bit, year,
+            '</footer>' % (BIBLE_URL, hits_bit, year,
                             "https://mistertranslation.com/privacy.html"))
 
 

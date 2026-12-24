@@ -2779,19 +2779,12 @@ def header(active="", lang="en"):
 _FOOT_VIEWS_LINE = ('\n  <p class="foot-views"><span class="pageviews" id="pgviews"></span></p>'
                     if GOATCOUNTER_CODE else "")
 
-# The m8k mark (the 8 that tips into ∞) links to m8k.io, the page listing every publication.
-# It sat above the brand at the top of every page until 2026-10-13, when Michael moved it
-# here, into the footer's link row, in place of a plain "m8k.io" link. The same day the line
-# of sibling blogs (Ledger, Abroad, Regimen, Notebook, Eight Miles West) left the footer: the
-# blogs are frozen and their posts now live on Micwyn.
-_FOOT_M8K = ('<a class="hublink foot-m8k" href="%s/" aria-label="m8k — every publication">'
-             '<span class="hubwm m8kwm">m<span class="m8k8">8</span>k</span></a>' % HUB_URL)
-
+# The m8k mark left the footer on 2026-12-24 (Michael's call); m8k.io still runs the header search.
 FOOTER = f"""<footer class="site-foot">
   <p>Mister Translation — a fresh translation of the Bible into modern English, made from
   the original Hebrew and Greek (the Masoretic Text and the critical Greek text) one chapter at a time,
   with translator's notes comparing every choice against seven landmark versions. Kept by Mr. Librarian.</p>
-  <p><a href="toc.html">Table of Contents</a> · <a href="library.html">Library</a> · <a href="chronology.html">Chronology</a> · <a href="ask/ask.html">Ask Mr. Librarian a question</a> · <a href="about.html">About the project</a> · <a href="feed.xml">RSS</a> · {_FOOT_M8K} · <a href="privacy.html">Privacy</a></p>{_FOOT_VIEWS_LINE}
+  <p><a href="toc.html">Table of Contents</a> · <a href="library.html">Library</a> · <a href="chronology.html">Chronology</a> · <a href="ask/ask.html">Ask Mr. Librarian a question</a> · <a href="about.html">About the project</a> · <a href="feed.xml">RSS</a> · <a href="privacy.html">Privacy</a></p>{_FOOT_VIEWS_LINE}
 </footer>"""
 
 # Spanish-locale footer — links only to what exists in Spanish, so a Spanish-only
@@ -2800,7 +2793,7 @@ ES_FOOTER = f"""<footer class="site-foot">
   <p>La Traducción Mister — una nueva traducción de la Biblia al español, hecha desde el hebreo y el griego
   originales (el Texto Masorético y el texto crítico griego), capítulo por capítulo, con notas del traductor
   que comparan cada decisión con la Reina-Valera y otras versiones. Cuidada por Mr. Librarian.</p>
-  <p><a href="es.html">Inicio</a> · <a href="biblioteca.html">Biblioteca</a> · <a href="old-testament.es.html">Antiguo Testamento</a> · <a href="new-testament.es.html">Nuevo Testamento</a> · <a href="chronology.es.html">Cronología</a> · <a href="contact.es.html">Preguntar a Mr. Librarian</a> · <a href="about.es.html">Acerca de</a> · <a href="librarian.es.html">Contacto</a> · <a href="{HOME_URL}">English edition</a> · {_FOOT_M8K} · <a href="privacy.es.html">Privacidad</a></p>{_FOOT_VIEWS_LINE}
+  <p><a href="es.html">Inicio</a> · <a href="biblioteca.html">Biblioteca</a> · <a href="old-testament.es.html">Antiguo Testamento</a> · <a href="new-testament.es.html">Nuevo Testamento</a> · <a href="chronology.es.html">Cronología</a> · <a href="contact.es.html">Preguntar a Mr. Librarian</a> · <a href="about.es.html">Acerca de</a> · <a href="librarian.es.html">Contacto</a> · <a href="{HOME_URL}">English edition</a> · <a href="privacy.es.html">Privacidad</a></p>{_FOOT_VIEWS_LINE}
 </footer>"""
 
 
