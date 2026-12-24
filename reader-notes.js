@@ -256,13 +256,13 @@
   }
 
   // Clean text of a verse, in whichever language this edition is — drops the
-  // "note" link and any cross-ref chips, keeps the words (including linked
+  // "note" link, any cross-ref chips and the 💬/🔗 counts of agorai-verses.js, keeps the words (including linked
   // entity words), collapses whitespace.
   function verseText(vrs) {
     var line = verseLine(vrs);
     if (!line) return "";
     var clone = line.cloneNode(true);
-    clone.querySelectorAll(".notelink, .xrefs, .vclip, .v-tools, .v-note, .v-editor")
+    clone.querySelectorAll(".notelink, .xrefs, .vclip, .v-tools, .v-note, .v-editor, .agv-bub")
       .forEach(function (n) { n.remove(); });
     return (clone.textContent || "").replace(/\s+/g, " ").trim();
   }
