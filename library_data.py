@@ -14494,16 +14494,16 @@ CHRON_CHAPTERS = {
                   clock="⚠ Two clocks. The CONTENT spans from creation to the Edomite kings, recycling Genesis; the COMPOSITION belongs to the post-exilic period (commonly 4th century BC), which is why the chapter is filed here rather than at creation. Chronicles is a book about the deep past written for a small community with a temple, a governor and no king."),
     "2chr1": dict(era="monarchy",
                   when="The opening of Solomon's reign — the assembly at Gibeon, the night God appeared, and the horses out of Egypt.",
-                  clock="c. 970 BC by the book's own reckoning, though Chronicles (written centuries later, in the Persian period) is telling it to readers with no king at all. ⚠ Note the two clocks this book always keeps: the events are tenth-century, the telling is post-exilic, and the second is why the first is told this way."),
+                  clock="c. 970 BC on the usual reckoning, though Chronicles (written centuries later, in the Persian period) is telling it to readers with no king at all. ⚠ Note the two clocks this book always keeps: the events are tenth-century, the telling is post-exilic, and the second is why the first is told this way."),
     "ezra1": dict(era="return",
                   when="Babylon has fallen and the first year of Persian rule has begun — the decree of Cyrus, the first party of returners, and the temple vessels counted out of a foreign treasury.",
                   clock="538 BC — 'the first year of Cyrus king of Persia,' counted from his capture of Babylon in 539. The chapter dates itself by Jeremiah's seventy years (Jer 25:11-12; 29:10) reaching their term, and the policy behind it is externally fixed by the Cyrus Cylinder."),
     "neh1": dict(era="return",
                  when="Susa, in the Persian winter palace — a Judean court official hears that Jerusalem still lies open and disgraced, and spends four months praying about it.",
-                 clock="445 BC — Kislev of the twentieth year of Artaxerxes I. ⚠ A wrinkle: this is Kislev (Nov/Dec) of the twentieth year and 2:1 is Nisan (Mar/Apr) of the SAME twentieth year, though Nisan begins the Babylonian year — so Nehemiah is counting regnal years from an autumn new year or from the king's accession. Roughly a century after Cyrus's decree, and some ninety years after the second temple was finished."),
+                 clock="445 BC — Kislev of the twentieth year of Artaxerxes I. ⚠ A wrinkle: this is Kislev (Nov/Dec) of the twentieth year and 2:1 is Nisan (Mar/Apr) of the SAME twentieth year, though Nisan begins the Babylonian year — so Nehemiah is counting regnal years from an autumn new year or from the king's accession. Roughly a century after Cyrus's decree, and some seventy years after the second temple was finished."),
     "qoh1": dict(era="monarchy",
                  when="A king in Jerusalem takes the whole world as his subject and reports back: the sun, the wind, the rivers, the generations — all of them in motion, none of them arriving anywhere.",
-                 clock="⚠ Filed under the monarchy because the speaker claims it — 'son of David, king in Jerusalem,' traditionally SOLOMON (reigned c. 970–931 BC) — but the book's own language argues otherwise. Its Hebrew is demonstrably late, carrying Aramaic (ra'yon, 1:17, the ordinary Aramaic word for 'thought,' found in Hebrew only here) and Persian loanwords (pardes, 2:5; pitgam, 8:11), which puts the WRITING in the Persian or early Hellenistic period, 4th–3rd century BC. The oldest surviving copy, 4QQoh-a from Qumran, is mid-2nd century, which fixes the latest possible date. Setting and composition are two different questions, and here they are centuries apart."),
+                 clock="⚠ Filed under the monarchy because the speaker claims it — 'son of David, king in Jerusalem,' traditionally SOLOMON (reigned c. 970–931 BC) — but the book's own language argues otherwise. Its Hebrew is demonstrably late, carrying Aramaic (ra'yon, 1:17, the ordinary Aramaic word for 'thought,' found in the Hebrew Bible only in this book) and Persian loanwords (pardes, 2:5; pitgam, 8:11), which puts the WRITING in the Persian or early Hellenistic period, 4th–3rd century BC. The oldest surviving copy, 4QQoh-a from Qumran, is mid-2nd century BC, which fixes the latest possible date. Setting and composition are two different questions, and here they are centuries apart."),
     "lam1": dict(era="exile",
                  when="Jerusalem after the fire — an alphabetical dirge over an emptied city: roads with no pilgrims, priests starving mid-errand, and a woman with no one to sit with her.",
                  clock="586 BC and the years just after. The city fell in Nebuchadnezzar's eighteenth/nineteenth year; Nebuzaradan burned the temple, the palace and every large house, and broke down the walls (2 Kings 25:8-10). ⚠ The poems read as eyewitness — the specific detail of who starved and where — and are usually dated within a generation of the fall, before the return under Cyrus in 538. Babylon is never named in the book."),
@@ -14554,7 +14554,7 @@ CHRON_CHAPTERS = {
                  clock="⚠ Filed under the monarchy because the title says 'which is Solomon's' (reigned c. 970–931 BC), but that one Hebrew letter can mean by, for, about, or in the manner of — the same ambiguity as 'of David' over the Psalms. The Song's own language is hard to date: it contains a PERSIAN loanword (pardes, 'park,' 4:13) and a Greek one is sometimes argued (appiryon, 3:9), which pull late, while its parallels with Egyptian love poetry of the New Kingdom pull early. Fragments were found at Qumran (4QCant-a, 4QCant-b, 6QCant), so it was being copied by the 1st century BC. Like Ecclesiastes, the century it CLAIMS and the century it was written are two separate questions."),
     "est1": dict(era="return",
                  when="Susa the citadel, in the third year of Xerxes — a hundred and eighty days of imperial display, and a queen who will not be exhibited.",
-                 clock="483 BC. ⚠ The same year Herodotus has Xerxes assembling his nobles and satraps to plan the invasion of GREECE; the campaign sails in 480 and is broken at Salamis, and Esther becomes queen in the seventh year (2:16), 479, just after the king comes home. The book never mentions the war — the gap between chapters 1 and 2 is exactly its length. Between the finishing of the second temple (516) and the missions of Ezra and Nehemiah under this king's son."),
+                 clock="483 BC. ⚠ The same year Herodotus has Xerxes assembling his nobles and satraps to plan the invasion of GREECE; the campaign sets out in 480 and is broken at Salamis, and Esther becomes queen in the seventh year (2:16), 479, just after the king comes home. The book never mentions the war — it falls in the gap between chapters 1 and 2. Between the finishing of the second temple (516) and the missions of Ezra and Nehemiah under this king's son."),
     "gen37": dict(era="patriarchs",
                   when="Joseph's dreams of ruling over his brothers and even his father provoke their hatred; sold to Ishmaelite traders passing toward Egypt after Reuben's plan to save him quietly fails and Judah proposes selling rather than killing, his coat is dipped in blood and brought to a grieving Jacob who refuses to be comforted.",
                   clock="AM 2216 · c. 1728 BC on the traditional (Ussher) reckoning — Joseph is seventeen (37:2), a figure the text's own age arithmetic fixes with unusual completeness: Joseph is 30 at his elevation in ch. 41, thirteen years later, and Jacob is 130 entering Egypt in ch. 46, twenty-two years after the sale."),
@@ -14700,10 +14700,10 @@ CHRON_CHAPTERS = {
                   when="'Jehovah, you have searched me, and you know' — a meditation on God's total knowledge and inescapable presence, 'If I climb to the heavens, there you are; and if I spread my bed in Sheol, there you are,' and on the thanks that 'awesomely I am set apart,' every day of a life written before any of them had come to be.",
                   clock="Superscribed 'of David,' with no occasion named. Its Hebrew carries a notable number of Aramaic-flavored forms for a psalm this personal, which has led some scholars to argue for a later, exilic-or-post-exilic date regardless of the superscription; the traditional reading keeps it within David's own reign, c. 1010-970 BC."),
     "prov31": dict(era="monarchy",
-                  when="The book's closing chapter — the sayings King Lemuel's mother taught him, on wine, justice, and speaking for those who cannot speak for themselves — followed by the famous acrostic poem in praise of 'a woman of noble character,' each of its twenty-two lines beginning with the next letter of the Hebrew alphabet.",
-                  clock="Attributed not to Solomon like most of the book, but to 'King Lemuel' (v1) — otherwise unknown to Scripture, and possibly not even an Israelite king; 'Massa' can be read as a place name (a tribe descended from Ishmael, Genesis 25:14) rather than the word 'oracle.' Filed under the monarchy alongside the rest of the book, though its own royal court, if it existed, is unidentified."),
+                  when="The book's closing chapter — the sayings King Lemuel's mother taught him, on wine, justice, and speaking for those who cannot speak for themselves — followed by the famous acrostic poem in praise of 'a woman of valour,' each of its twenty-two lines beginning with the next letter of the Hebrew alphabet.",
+                  clock="Attributed not to Solomon like most of the book, but to 'Lemuel the king' (v1) — otherwise unknown to Scripture, and possibly not even an Israelite king; 'Massa' can be read as a place name (a tribe descended from Ishmael, Genesis 25:14) rather than the word 'oracle.' Filed under the monarchy alongside the rest of the book, though its own royal court, if it existed, is unidentified."),
     "qoh3": dict(era="monarchy",
-                  when="'For everything there is a season, and a time for every matter under heaven' — the famous catalogue of opposites, a time to be born and a time to die, to plant and to uproot, to keep silence and to speak — followed by the same reflection on futility as chapter 1, and the observation that man and beast share the same breath and the same end.",
+                  when="'For everything a season, and a time for every purpose under the heavens' — the famous catalogue of opposites, a time to be born and a time to die, to plant and to uproot, to keep silence and to speak — followed by the same reflection on futility as chapter 1, and the observation that man and beast share the same breath and the same end.",
                   clock="Same voice, same setting as chapter 1 — filed under the monarchy because the speaker claims it (traditionally Solomon), with the same late-Hebrew composition evidence noted there. This chapter's famous catalogue of opposites (v1-8) is itself timeless in form, a poem about every season deliberately untethered to any one moment."),
     "isa53": dict(era="exile",
                   when="The fourth and most famous of the Servant Songs — 'he was despised and rejected by men... he was wounded for our transgressions... like a lamb that is led to the slaughter' — a suffering, silent figure who bears others' guilt and is vindicated after death.",
@@ -30278,6 +30278,261 @@ CHAPTER_ART = {
         license="CC BY-SA 3.0 (photograph by Philip De Vere, The Phillip Medhurst Collection)",
         source_url="https://commons.wikimedia.org/wiki/File:The_Phillip_Medhurst_Picture_Torah_590._The_allotment_to_the_Levites._Numbers_35_vv_4-5._Pinz.jpg",
     )],
+    "deut1": [dict(
+        file="medhurst-amorites-tyroff.jpg",
+        title="The Amorites Come Out of the Mountains",
+        title_es="Los amorreos salen de los montes",
+        artist="Tyroff (engraver)",
+        year="18th century",
+        location="The Phillip Medhurst Collection, St. George&rsquo;s Court, Kidderminster, England",
+        location_es="La Colección Phillip Medhurst, St. George&rsquo;s Court, Kidderminster, Inglaterra",
+        alt="A black-and-white engraving of steep wooded mountains under a heavy sky, with a walled town on one slope. A long column of armed men pours down a valley. In the foreground several men scramble away past two tall basket beehives that give off smoke, with a swarm of specks in the air.",
+        alt_es="Un grabado en blanco y negro de montañas escarpadas y arboladas bajo un cielo cargado, con una ciudad amurallada en una ladera. Una larga columna de hombres armados baja por un valle. En primer plano, varios hombres huyen junto a dos altas colmenas de cestería que echan humo, con un enjambre de puntos en el aire.",
+        note="Verse 44 says the Amorites came out and <em>chased you as bees do</em>. The engraver has taken the simile literally and put beehives in the foreground, so that the army on the right and the swarm on the left say the same thing twice. &#9888; The hives are the engraver&rsquo;s visual gloss; no bees take part in the story, and the rest of the chapter (the appointing of judges, v9&ndash;18, the spies, v22&ndash;33) is not drawn.",
+        note_es="El versículo 44 dice que los amorreos salieron y <em>los persiguieron como hacen las abejas</em>. El grabador ha tomado el símil al pie de la letra y ha puesto colmenas en primer plano, de modo que el ejército de la derecha y el enjambre de la izquierda dicen lo mismo dos veces. &#9888; Las colmenas son una glosa visual del grabador; en el relato no interviene ninguna abeja, y el resto del capítulo (el nombramiento de jueces, v9&ndash;18, los espías, v22&ndash;33) no se dibuja.",
+        license="CC BY-SA 3.0 (photograph by Philip De Vere, The Phillip Medhurst Collection)",
+        source_url="https://commons.wikimedia.org/wiki/File:The_Phillip_Medhurst_Picture_Torah_592._The_Amorites_come_out_of_the_mountains._Deuteronomy_cap_1_v_44._Tyroff.jpg",
+    )],
+    "deut3": [dict(
+        file="medhurst-conquest-og-perelle.jpg",
+        title="The Conquest of Og",
+        title_es="La conquista de Og",
+        artist="Perelle (engraver)",
+        year="18th century",
+        location="The Phillip Medhurst Collection, St. George&rsquo;s Court, Kidderminster, England",
+        location_es="La Colección Phillip Medhurst, St. George&rsquo;s Court, Kidderminster, Inglaterra",
+        alt="A crowded black-and-white engraving of mounted and foot soldiers in plumed helmets under large trees, with tents behind. At the left several men carry a heavy, bare-shouldered man on a litter. A rider in the middle points, and at the right a horse rears beside a large standard.",
+        alt_es="Un grabado en blanco y negro, muy poblado, de soldados a caballo y a pie con cascos de plumas bajo grandes árboles, con tiendas detrás. A la izquierda, varios hombres llevan en unas andas a un hombre corpulento de hombros desnudos. Un jinete en el centro señala, y a la derecha un caballo se encabrita junto a un gran estandarte.",
+        note="The plate is catalogued as <em>The conquest of Og</em>, Deuteronomy 3:1&ndash;3: Og comes out to battle at Edrei and Israel strikes him until no survivor is left to him. &#9888; The armour and plumes are European, not ancient Near Eastern, and the engraving does not show the chapter&rsquo;s best-known detail, the iron bed of nine cubits by four (v11), or anything after verse 11.",
+        note_es="La lámina está catalogada como <em>The conquest of Og</em>, Deuteronomio 3:1&ndash;3: Og sale a pelear en Edrei e Israel lo derrota hasta no dejarle superviviente. &#9888; La armadura y los penachos son europeos, no del antiguo Cercano Oriente, y el grabado no muestra el detalle más conocido del capítulo, la cama de hierro de nueve codos por cuatro (v11), ni nada posterior al versículo 11.",
+        license="CC BY-SA 3.0 (photograph by Philip De Vere, The Phillip Medhurst Collection)",
+        source_url="https://commons.wikimedia.org/wiki/File:The_Phillip_Medhurst_Picture_Torah_593._The_conquest_of_Og._Deuteronomy_cap_3_vv_1-3._Perelle.jpg",
+    )],
+    "deut4": [dict(
+        file="medhurst-worshipping-sun-pinz.jpg",
+        title="Worshipping the Sun",
+        title_es="La adoración del sol",
+        artist="Pinz (engraver)",
+        year="18th century",
+        location="The Phillip Medhurst Collection, St. George&rsquo;s Court, Kidderminster, England",
+        location_es="La Colección Phillip Medhurst, St. George&rsquo;s Court, Kidderminster, Inglaterra",
+        alt="A black-and-white engraving. At the right, a robed figure with a face set in a sunburst stands on a large ornamental flower above water. Men and women kneel with folded or raised hands on the ground to the left, and one kneels on a flower pad. Palms, huts and hills stand behind, under a cloudy sky.",
+        alt_es="Un grabado en blanco y negro. A la derecha, una figura con túnica y el rostro rodeado de rayos solares se alza sobre una gran flor ornamental encima del agua. Hombres y mujeres se arrodillan a la izquierda, con las manos juntas o alzadas, y uno se arrodilla sobre una flor. Detrás hay palmeras, chozas y colinas bajo un cielo nublado.",
+        note="Verse 19 warns against lifting the eyes to sun, moon and stars and being drawn to bow down to them. The engraver makes the sun into a figure to be knelt to. &#9888; The verse speaks of the heavenly bodies themselves, not of a statue of a sun-god; the flower throne and the robed figure are an eighteenth-century European idea of what foreign worship looked like, and they should not be read as evidence about any ancient cult.",
+        note_es="El versículo 19 advierte contra alzar los ojos al sol, la luna y las estrellas y dejarse arrastrar a postrarse ante ellos. El grabador convierte el sol en una figura ante la que arrodillarse. &#9888; El versículo habla de los astros mismos, no de una estatua de un dios solar; el trono de flores y la figura con túnica son una idea europea del siglo XVIII sobre cómo era el culto extranjero, y no deben leerse como testimonio de ningún culto antiguo.",
+        license="CC BY-SA 3.0 (photograph by Philip De Vere, The Phillip Medhurst Collection)",
+        source_url="https://commons.wikimedia.org/wiki/File:The_Phillip_Medhurst_Picture_Torah_596._Worshipping_the_sun._Deuteronomy_cap_4_v_19._Pinz.jpg",
+    )],
+    "deut8": [dict(
+        file="medhurst-land-of-plenty-sperlingen.jpg",
+        title="A Land of Plenty",
+        title_es="Una tierra de abundancia",
+        artist="Sperlingen (engraver)",
+        year="18th century",
+        location="The Phillip Medhurst Collection, St. George&rsquo;s Court, Kidderminster, England",
+        location_es="La Colección Phillip Medhurst, St. George&rsquo;s Court, Kidderminster, Inglaterra",
+        alt="A black-and-white engraving of a broad valley of terraced fields, vineyards and standing grain running back to rocky mountains. In the right foreground three robed men with a dog talk beside people kneeling over baskets heaped with fruit and vegetables.",
+        alt_es="Un grabado en blanco y negro de un ancho valle de campos en terrazas, viñedos y mieses en pie que se extienden hasta montañas rocosas. En primer plano a la derecha, tres hombres con túnicas y un perro conversan junto a personas arrodilladas sobre cestas repletas de frutas y verduras.",
+        note="Verses 7&ndash;9 describe the land: watercourses, wheat and barley, vine, fig and pomegranate, olive oil and honey, stones that are iron. The plate gives the abundance, with the grain, the vineyards and the baskets. &#9888; The chapter&rsquo;s point is the warning that follows, that a full stomach may forget Jehovah (v11&ndash;14) and say &ldquo;my power and the strength of my hand&rdquo; made this wealth (v17); nothing in the picture suggests the danger.",
+        note_es="Los versículos 7&ndash;9 describen la tierra: corrientes de agua, trigo y cebada, vid, higuera y granado, aceite y miel, piedras que son hierro. La lámina da la abundancia, con las mieses, los viñedos y las cestas. &#9888; Lo central del capítulo es la advertencia que sigue, que un estómago lleno puede olvidar a Jehová (v11&ndash;14) y decir que &ldquo;mi poder y la fuerza de mi mano&rdquo; consiguieron esta riqueza (v17); nada en la imagen sugiere el peligro.",
+        license="CC BY-SA 3.0 (photograph by Philip De Vere, The Phillip Medhurst Collection)",
+        source_url="https://commons.wikimedia.org/wiki/File:The_Phillip_Medhurst_Picture_Torah_597._A_land_of_plenty._Deuteronomy_cap_8_v_7._Sperlingen.jpg",
+    )],
+    "deut9": [dict(
+        file="medhurst-destroying-calf-borcht.jpg",
+        title="Destroying the Golden Calf",
+        title_es="La destrucción del becerro de oro",
+        artist="Borcht (engraver)",
+        year="18th century",
+        location="The Phillip Medhurst Collection, St. George&rsquo;s Court, Kidderminster, England",
+        location_es="La Colección Phillip Medhurst, St. George&rsquo;s Court, Kidderminster, Inglaterra",
+        alt="A black-and-white engraving of a busy outdoor scene. Flames and a tall column of smoke rise in the middle, fed by men carrying logs. At the left, men with hammers break up a small calf standing on a tall urn and pedestal. At the right, a man tips a shallow vessel so that its grains spill toward a rocky stream. Crowds and tents stand around.",
+        alt_es="Un grabado en blanco y negro de una escena al aire libre muy animada. En el centro suben llamas y una alta columna de humo, alimentadas por hombres que traen leños. A la izquierda, hombres con martillos destrozan un pequeño becerro sobre una urna alta con pedestal. A la derecha, un hombre vuelca un recipiente y su contenido cae hacia un arroyo rocoso. Alrededor hay multitudes y tiendas.",
+        note="The plate follows verse 21 step by step: Moses takes the calf, burns it with fire, beats it, grinds it until it is as fine as dust, and throws the dust into the brook that comes down from the mountain. All four actions are here at once, so read it left to right and back. &#9888; The calf on an urn is the engraver&rsquo;s design, and the chapter tells the story as Moses&rsquo; retelling, forty years on, not as a fresh event.",
+        note_es="La lámina sigue el versículo 21 paso a paso: Moisés toma el becerro, lo quema, lo golpea, lo muele hasta dejarlo fino como polvo y arroja el polvo al arroyo que baja del monte. Las cuatro acciones aparecen a la vez. &#9888; El becerro sobre una urna es diseño del grabador, y el capítulo cuenta la historia como relato de Moisés cuarenta años después, no como hecho presente.",
+        license="CC BY-SA 3.0 (photograph by Philip De Vere, The Phillip Medhurst Collection)",
+        source_url="https://commons.wikimedia.org/wiki/File:The_Phillip_Medhurst_Picture_Torah_598._Destroying_the_golden_calf._Deuteronomy_cap_9_v_41._Borcht.jpg",
+    )],
+    "deut18": [dict(
+        file="medhurst-priests-portion-pinz.jpg",
+        title="The Priests&rsquo; Portion",
+        title_es="La porción de los sacerdotes",
+        artist="Pinz (engraver)",
+        year="18th century",
+        location="The Phillip Medhurst Collection, St. George&rsquo;s Court, Kidderminster, England",
+        location_es="La Colección Phillip Medhurst, St. George&rsquo;s Court, Kidderminster, Inglaterra",
+        alt="A black-and-white engraving of a fenced courtyard with an altar at the left and tents and a mountain beyond. Priests in tall caps stand in groups. Men carry large cuts of meat labelled A, B and C: a shoulder over one man&rsquo;s back, a head-like piece in another&rsquo;s arms, and a rounded stomach held up at the right.",
+        alt_es="Un grabado en blanco y negro de un patio cercado con un altar a la izquierda y, más allá, tiendas y una montaña. Grupos de sacerdotes con gorros altos están de pie. Unos hombres cargan grandes piezas de carne marcadas A, B y C: un brazuelo sobre la espalda de uno, una pieza como una cabeza en los brazos de otro y un estómago redondeado en alto a la derecha.",
+        note="Verse 3 names the priests&rsquo; due from a sacrifice: <em>the shoulder, and the two cheeks, and the maw</em>. The engraver labels three of them for the reader, like a diagram. &#9888; The rest of the chapter, on divination (v9&ndash;14) and the promise of a prophet like Moses (v15&ndash;22), is not in the picture, and the courtyard and costumes are eighteenth-century inventions.",
+        note_es="El versículo 3 nombra la parte de los sacerdotes en un sacrificio: <em>la espaldilla, las dos quijadas y el cuajar</em>. El grabador marca tres de ellas para el lector, como en un diagrama. &#9888; El resto del capítulo, sobre la adivinación (v9&ndash;14) y la promesa de un profeta como Moisés (v15&ndash;22), no está en la imagen, y el patio y las ropas son invención del siglo XVIII.",
+        license="CC BY-SA 3.0 (photograph by Philip De Vere, The Phillip Medhurst Collection)",
+        source_url="https://commons.wikimedia.org/wiki/File:The_Phillip_Medhurst_Picture_Torah_600._The_priests’_portion._Deuteronomy_cap_18_v_3._Pinz.jpg",
+    )],
+    "deut22": [dict(
+        file="medhurst-yoking-beasts-pinz.jpg",
+        title="The Yoking of Beasts",
+        title_es="El uncido de las bestias",
+        artist="Pinz (engraver)",
+        year="18th century",
+        location="The Phillip Medhurst Collection, St. George&rsquo;s Court, Kidderminster, England",
+        location_es="La Colección Phillip Medhurst, St. George&rsquo;s Court, Kidderminster, Inglaterra",
+        alt="A black-and-white engraving of a hilly landscape with two teams of cattle pulling wooden rollers across a furrowed field, each guided by a man at the handles while another goads or drives. The near team fills the foreground.",
+        alt_es="Un grabado en blanco y negro de un paisaje de colinas con dos yuntas de ganado vacuno que arrastran rodillos de madera por un campo surcado, cada una guiada por un hombre en la mancera mientras otro aguija. La yunta más cercana llena el primer plano.",
+        note="Verse 10 reads: <em>you shall not plow with an ox and a donkey together</em>. The plate is catalogued under that verse, and what it shows is the permitted thing: cattle yoked with cattle. &#9888; No donkey appears, so the picture shows the law by its opposite. The tools are rollers rather than a plow, and are the engraver&rsquo;s. The chapter&rsquo;s other laws (lost property, parapets, mixed cloth, and the sexual cases from v13) are not drawn.",
+        note_es="El versículo 10 dice: <em>no ararás con buey y asno juntos</em>. La lámina está catalogada bajo ese versículo, y lo que muestra es lo permitido: vacunos uncidos con vacunos. &#9888; No aparece ningún asno, así que la imagen muestra la ley por su contrario. Los aperos son rodillos y no un arado, y son del grabador. Las demás leyes del capítulo (objetos perdidos, parapetos, telas mezcladas y los casos sexuales desde el v13) no se dibujan.",
+        license="CC BY-SA 3.0 (photograph by Philip De Vere, The Phillip Medhurst Collection)",
+        source_url="https://commons.wikimedia.org/wiki/File:The_Phillip_Medhurst_Picture_Torah_604._The_yoking_of_beasts._Deuteronomy_cap_22_v_10._Pinz.jpg",
+    )],
+    "deut24": [dict(
+        file="medhurst-divorcing-schenck.jpg",
+        title="The Certificate of Divorce",
+        title_es="La carta de ruptura",
+        artist="Schenck (engraver)",
+        year="18th century",
+        location="The Phillip Medhurst Collection, St. George&rsquo;s Court, Kidderminster, England",
+        location_es="La Colección Phillip Medhurst, St. George&rsquo;s Court, Kidderminster, Inglaterra",
+        alt="A black-and-white engraving of a paved terrace with a tall column and an archway. A bearded man hands a written sheet to a young woman. To the right, a group of robed elders sit and stand around a cloth-covered table where one writes.",
+        alt_es="Un grabado en blanco y negro de una terraza pavimentada con una alta columna y un arco. Un hombre barbudo entrega una hoja escrita a una joven. A la derecha, un grupo de ancianos con túnicas, sentados y de pie, rodea una mesa con mantel donde uno escribe.",
+        note="The chapter opens with the man who writes <em>a certificate of severance and puts it in her hand</em> (v1). &#9888; The sentence in Hebrew is one long condition: the law in v1&ndash;4 is not a permission to divorce but a ban on the first husband taking her back after she has married again. The engraving shows only the handing over, and puts it before a court the verse does not mention.",
+        note_es="El capítulo se abre con el hombre que escribe <em>una carta de ruptura y se la pone en la mano</em> (v1). &#9888; La frase en hebreo es una sola condición larga: la ley de los v1&ndash;4 no es un permiso para divorciarse, sino una prohibición de que el primer marido vuelva a tomarla después de que ella se haya casado otra vez. El grabado muestra solo la entrega, y la sitúa ante un tribunal que el versículo no menciona.",
+        license="CC BY-SA 3.0 (photograph by Philip De Vere, The Phillip Medhurst Collection)",
+        source_url="https://commons.wikimedia.org/wiki/File:The_Phillip_Medhurst_Picture_Torah_608._Divorcing_a_wife._Deuteronomy_cap_24_v_1._Schenck.jpg",
+    )],
+    "deut25": [dict(
+        file="medhurst-widow-schenck.jpg",
+        title="The Widow and the Sandal",
+        title_es="La viuda y la sandalia",
+        artist="Schenck (engraver)",
+        year="18th century",
+        location="The Phillip Medhurst Collection, St. George&rsquo;s Court, Kidderminster, England",
+        location_es="La Colección Phillip Medhurst, St. George&rsquo;s Court, Kidderminster, Inglaterra",
+        alt="A black-and-white engraving of a paved hall opening onto a town through a high arch. A man sits on a stool at the left with one bare foot raised. A veiled woman bends toward him holding a shoe in one hand. At the right, elders sit and stand around a small table where one writes.",
+        alt_es="Un grabado en blanco y negro de una sala pavimentada que se abre a una ciudad por un arco alto. Un hombre está sentado en un taburete a la izquierda con un pie descalzo en alto. Una mujer con velo se inclina hacia él con un zapato en la mano. A la derecha, ancianos sentados y de pie rodean una mesita donde uno escribe.",
+        note="Verses 5&ndash;10 give the case of a brother who refuses to raise up a name for his dead brother: the widow goes up to the gate to the elders, pulls his sandal off his foot, spits in his face, and declares what is done to the man who will not build up his brother&rsquo;s house. The engraving catches the instant after the sandal is off. &#9888; The spitting is left out, and the scene is in a hall with a clerk, where the text puts it at the town gate.",
+        note_es="Los versículos 5&ndash;10 dan el caso del hermano que se niega a perpetuar el nombre de su hermano muerto: la viuda sube a la puerta, ante los ancianos, le quita la sandalia del pie, le escupe en la cara y declara lo que se hace con el hombre que no edifica la casa de su hermano. El grabado capta el instante en que la sandalia ya está quitada. &#9888; Se omite el escupitajo, y la escena está en una sala con un escribano, mientras el texto la pone en la puerta de la ciudad.",
+        license="CC BY-SA 3.0 (photograph by Philip De Vere, The Phillip Medhurst Collection)",
+        source_url="https://commons.wikimedia.org/wiki/File:The_Phillip_Medhurst_Picture_Torah_609._Obligations_to_a_widow._Deuteronomy_cap_25_v_9._Schenck.jpg",
+    )],
+    "deut28": [dict(
+        file="medhurst-imprecations-pintz.jpg",
+        title="A Nation Like an Eagle",
+        title_es="Una nación como águila",
+        artist="Pintz (engraver)",
+        year="18th century",
+        location="The Phillip Medhurst Collection, St. George&rsquo;s Court, Kidderminster, England",
+        location_es="La Colección Phillip Medhurst, St. George&rsquo;s Court, Kidderminster, Inglaterra",
+        alt="A black-and-white engraving. A great bird with outspread wings swoops down from the clouds above a wide plain. Blocks of soldiers in square formations cover the middle distance, and in the foreground armed men with a drum, long trumpets, spears and shields gather.",
+        alt_es="Un grabado en blanco y negro. Un gran pájaro con las alas extendidas se lanza desde las nubes sobre una vasta llanura. Bloques de soldados en formación cubren la media distancia, y en primer plano se reúnen hombres armados con un tambor, largas trompetas, lanzas y escudos.",
+        note="Verse 49: Jehovah will raise up a nation from far away, from the end of the earth, <em>as the eagle swoops</em>, a nation whose tongue you will not understand. The engraver draws the simile itself over the army it stands for. &#9888; The chapter is mostly blessings (v1&ndash;14) and a long list of curses; this picture stands for one line of the second. The armies and instruments are European.",
+        note_es="Versículo 49: Jehová levantará contra ti una nación de lejos, del extremo de la tierra, <em>como se abalanza el águila</em>, una nación cuya lengua no entenderás. El grabador dibuja el propio símil sobre el ejército al que representa. &#9888; El capítulo es sobre todo bendiciones (v1&ndash;14) y una larga lista de maldiciones; esta imagen representa una sola línea de la segunda. Los ejércitos e instrumentos son europeos.",
+        license="CC BY-SA 3.0 (photograph by Philip De Vere, The Phillip Medhurst Collection)",
+        source_url="https://commons.wikimedia.org/wiki/File:The_Phillip_Medhurst_Picture_Torah_610._Imprecations._Deuteronomy_cap_28_v_49._Pintz.jpg",
+    )],
+    "deut5": [dict(
+        file="gerome-moses-on-mount-sinai.jpg",
+        title="Moses on Mount Sinai",
+        title_es="Moisés en el monte Sinaí",
+        artist="Jean-Léon Gérôme",
+        year="1895&ndash;1900",
+        location="Oil painting; the Wikimedia Commons record read here does not name where it hangs",
+        location_es="Óleo; el registro de Wikimedia Commons consultado aquí no indica dónde se encuentra",
+        alt="A dark mountain wrapped in smoke and cloud, with a small figure on its summit lit by a red-gold blaze and two shafts of light, above a plain crowded with people and flocks.",
+        alt_es="Un monte oscuro envuelto en humo y nubes, con una pequeña figura en la cima iluminada por un resplandor rojo dorado y dos haces de luz, sobre una llanura llena de gente y rebaños.",
+        note="Verses 22&ndash;24 recall the mountain as Israel heard it: fire, cloud, thick darkness and a great voice, with the mountain burning. Gérôme paints exactly that, the smoke, the red light at the summit and the crowd below. &#9888; The painting is used for Hebrews 12 on this site, which looks back to the same scene. It shows no tablets and no words, and the chapter is largely the words, the Ten Commandments (v6&ndash;21).",
+        note_es="Los versículos 22&ndash;24 recuerdan el monte tal como lo oyó Israel: fuego, nube, densa oscuridad y una gran voz, con el monte ardiendo. Gérôme pinta justamente eso, el humo, la luz roja en la cima y la multitud abajo. &#9888; El cuadro se usa para Hebreos 12 en este sitio, que mira a la misma escena. No muestra tablas ni palabras, y el capítulo es sobre todo las palabras, los Diez Mandamientos (v6&ndash;21).",
+        license="Public domain",
+        source_url="https://commons.wikimedia.org/wiki/File:G%C3%A9r%C3%B4me,_Jean-L%C3%A9on_-_Moses_on_Mount_Sinai_Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-1895-1900.jpg",
+    )],
+    "deut10": [dict(
+        file="rembrandt-moses-tablets.jpg",
+        title="Moses with the Tablets of the Law",
+        title_es="Moisés con las tablas de la Ley",
+        artist="Rembrandt van Rijn",
+        year="1659",
+        location="Gemäldegalerie, Berlin",
+        location_es="Gemäldegalerie, Berlín",
+        alt="An old man in a pale robe raises a dark stone tablet above his head with both hands, his face lowered and shadowed beneath it. The tablet facing the viewer carries four lines of gold Hebrew lettering; a second tablet stands edge-on behind it at the left, turned away, its writing reduced to a narrow strip",
+        alt_es="Un anciano con túnica clara alza sobre la cabeza una tabla de piedra oscura con ambas manos, con el rostro bajo y en sombra. La tabla que mira al espectador lleva cuatro líneas de letras hebreas doradas, y una segunda tabla asoma de canto detrás.",
+        note="The chapter returns to the tablets: cut two like the first ones, make an ark of wood, and put them in it (v1&ndash;5). Rembrandt paints Moses lifting a tablet in both hands. &#9888; The painting is the one used for Exodus 20, and it does not show the ark or say which pair of tablets it is; the first pair was broken (9:17) and this chapter is about the second.",
+        note_es="El capítulo vuelve a las tablas: labra dos como las primeras, haz un arca de madera y ponlas dentro (v1&ndash;5). Rembrandt pinta a Moisés alzando una tabla con ambas manos. &#9888; Es el cuadro usado para Éxodo 20, y no muestra el arca ni dice de qué par de tablas se trata; el primero se rompió (9:17) y este capítulo trata del segundo.",
+        license="Public domain (artist d. 1669) — faithful photographic reproduction of a two-dimensional work",
+        source_url="https://commons.wikimedia.org/wiki/File:Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+    )],
+    "deut16": [dict(
+        file="oppenheim-sukkot-1867.jpg",
+        title="Sukkot (Feast of Tabernacles)",
+        title_es="Sucot (la fiesta de los tabernáculos)",
+        artist="Moritz Daniel Oppenheim",
+        year="1867",
+        location="Painting, The Jewish Museum, New York",
+        location_es="Pintura, El Museo Judío, Nueva York",
+        alt="A dim painting of an open doorway into a booth roofed with leafy branches and hung with garlands and a small chandelier. Inside, a bearded man raises a cup at a table with a woman holding a baby and other family members. In the foreground at left, a young woman in an apron carries in a steaming tureen, and at right two schoolboys with satchels peer in from the doorstep with a cat at their feet.",
+        alt_es="Una pintura en penumbra de una puerta abierta a una cabaña techada con ramas frondosas y adornada con guirnaldas y una pequeña lámpara de araña. Dentro, un hombre barbudo alza una copa en una mesa con una mujer que sostiene a un bebé y otros miembros de la familia. En primer plano a la izquierda, una joven con delantal trae una sopera humeante, y a la derecha dos escolares con mochilas se asoman desde el umbral, con un gato a sus pies.",
+        note="Verses 13&ndash;15 command the Feast of Booths for seven days after the threshing and the winepress, with rejoicing shared by son, daughter, slaves, Levite, stranger, orphan and widow. Oppenheim&rsquo;s booth shows that household rejoicing. &#9888; It is the painting used for Leviticus 23, a nineteenth-century family, and it shows only the last of the three pilgrim feasts in the chapter.",
+        note_es="Los versículos 13&ndash;15 mandan la Fiesta de las Cabañas durante siete días tras la trilla y el lagar, con un regocijo compartido por hijo, hija, siervos, levita, extranjero, huérfano y viuda. La cabaña de Oppenheim muestra esa alegría de casa. &#9888; Es el cuadro usado para Levítico 23, una familia del siglo XIX, y muestra solo la última de las tres fiestas de peregrinación del capítulo.",
+        license="Public domain",
+        source_url="https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_Sukkot_(Feast_of_Tabernacles)_(Das_Laubhütten-Fest)_-_Google_Art_Project.jpg",
+    )],
+    "deut19": [dict(
+        file="joshua-21-city-of-refuge-foster-1897.jpg",
+        title="The City of Refuge",
+        title_es="La ciudad de refugio",
+        artist="Illustrators of Charles Foster’s Bible Pictures and What They Teach Us",
+        year="1897",
+        location="Wood engraving, <em>Bible Pictures and What They Teach Us</em> (Charles Foster, 1897)",
+        location_es="Grabado en madera, <em>Bible Pictures and What They Teach Us</em> (Charles Foster, 1897)",
+        alt="A black-and-white wood engraving. At the left a helmeted man in a short mail tunic runs toward the gate of a stone building with a sword in one hand and the other arm stretched out. A younger man with loose hair, bare to the waist, runs ahead of him toward bearded men standing in the shadow of the gateway, and one of them reaches out to take him in. A walled town rises on a hill in the distance.",
+        alt_es="Un grabado en madera en blanco y negro. A la izquierda, un hombre con casco y túnica corta de malla corre hacia la puerta de un edificio de piedra con una espada en una mano y el otro brazo extendido. Un hombre más joven, de pelo suelto y desnudo de cintura para arriba, corre delante hacia unos hombres barbudos de pie a la sombra de la entrada, y uno de ellos extiende la mano para acogerlo. A lo lejos, una ciudad amurallada se alza sobre una colina.",
+        note="Verses 1&ndash;13 set three cities aside for the manslayer, with the road prepared, so that the redeemer of blood cannot overtake him while his heart is hot. The engraving shows the chase reaching the gate. &#9888; It is the plate used for Joshua 21 and Numbers 35. It cannot show the chapter&rsquo;s test, whether the killer hated the victim before (v4, 11), and the second half, on boundary stones and witnesses, is not drawn.",
+        note_es="Los versículos 1&ndash;13 apartan tres ciudades para el homicida, con el camino preparado, para que el vengador de la sangre no lo alcance mientras su corazón está ardiendo. El grabado muestra la persecución llegando a la puerta. &#9888; Es la lámina usada para Josué 21 y Números 35. No puede mostrar la prueba del capítulo, si el homicida odiaba antes a la víctima (v4, 11), y la segunda mitad, sobre los linderos y los testigos, no se dibuja.",
+        license="Public domain",
+        source_url="https://commons.wikimedia.org/wiki/File:Foster_Bible_Pictures_0083-1_The_City_of_Refuge.jpg",
+    )],
+    "deut31": [dict(
+        file="medhurst-charge-joshua-hoet.jpg",
+        title="Moses Delivers a Charge to Joshua",
+        title_es="Moisés da el encargo a Josué",
+        artist="Hoet (engraver)",
+        year="18th century",
+        location="The Phillip Medhurst Collection, St. George&rsquo;s Court, Kidderminster, England",
+        location_es="La Colección Phillip Medhurst, St. George&rsquo;s Court, Kidderminster, Inglaterra",
+        alt="A black-and-white engraving. In front of a large curtained tent, a long-robed man lays his hand on the bowed head of a younger man in armour who holds a spear. A priest with a breastplate and a tall plume stands behind them. Crowds of robed men gather around, several talking in the foreground.",
+        alt_es="Un grabado en blanco y negro. Ante una gran tienda con cortinas, un hombre con larga túnica pone la mano sobre la cabeza inclinada de un hombre más joven con armadura que sostiene una lanza. Detrás hay un sacerdote con pectoral y un alto penacho. Alrededor se reúnen grupos de hombres con túnicas, varios conversando en primer plano.",
+        note="The plate is catalogued under Deuteronomy 31:14&ndash;23, where Jehovah tells Moses to call Joshua to the tent of meeting to be commissioned, and Joshua hears <em>be strong and resolute</em> (v23). &#9888; In verse 14 the tent is where Jehovah appears, in a pillar of cloud (v15), which the engraver leaves out. The chapter gives no laying on of hands here; that gesture comes from Numbers 27:23 (and Deuteronomy 34:9). The priest and crowd are the engraver&rsquo;s.",
+        note_es="La lámina está catalogada bajo Deuteronomio 31:14&ndash;23, donde Jehová manda a Moisés llamar a Josué a la tienda de reunión para darle el encargo, y Josué oye <em>sé fuerte y resuelto</em> (v23). &#9888; En el versículo 14 la tienda es donde Jehová aparece, en una columna de nube (v15), que el grabador omite. El capítulo no menciona aquí ninguna imposición de manos; ese gesto viene de Números 27:23 (y Deuteronomio 34:9). El sacerdote y la multitud son del grabador.",
+        license="CC BY-SA 3.0 (photograph by Philip De Vere, The Phillip Medhurst Collection)",
+        source_url="https://commons.wikimedia.org/wiki/File:The_Phillip_Medhurst_Picture_Torah_613._Moses_delivers_a_charge_to_Joshua._Deuteronomy_cap_31_vv_14-23._Hoet.jpg",
+    )],
+    "deut32": [dict(
+        file="medhurst-song-of-moses-pintz.jpg",
+        title="The Song of Moses: Like the Rain",
+        title_es="El cántico de Moisés: como la lluvia",
+        artist="Pintz (engraver)",
+        year="18th century",
+        location="The Phillip Medhurst Collection, St. George&rsquo;s Court, Kidderminster, England",
+        location_es="La Colección Phillip Medhurst, St. George&rsquo;s Court, Kidderminster, Inglaterra",
+        alt="A dark black-and-white engraving of heavy rain falling in slanting lines from massed clouds over hills, buildings and fields. A field of standing grain fills the middle, two small figures walk on a path, and twisted trees and large leaves stand at the lower left.",
+        alt_es="Un oscuro grabado en blanco y negro de una lluvia intensa que cae en líneas oblicuas desde nubes apretadas sobre colinas, edificios y campos. Un campo de mieses en pie ocupa el centro, dos pequeñas figuras caminan por un sendero y abajo a la izquierda hay árboles retorcidos y grandes hojas.",
+        note="The song opens with a wish: <em>may my teaching fall like the rain, my speech settle like the dew</em> (v2). The engraver gives the simile a whole landscape of rain. &#9888; The verse is about words, not weather, and the rest of the song, on Jehovah as the Rock and Israel&rsquo;s turning away, is not drawn.",
+        note_es="El cántico empieza con un deseo: <em>que caiga mi enseñanza como la lluvia, que se destile mi palabra como el rocío</em> (v2). El grabador da al símil todo un paisaje de lluvia. &#9888; El versículo trata de palabras, no de meteorología, y el resto del cántico, sobre Jehová como la Roca y el apartarse de Israel, no se dibuja.",
+        license="CC BY-SA 3.0 (photograph by Philip De Vere, The Phillip Medhurst Collection)",
+        source_url="https://commons.wikimedia.org/wiki/File:The_Phillip_Medhurst_Picture_Torah_615._The_song_of_Moses._His_doctrine_as_the_rain._Deuteronomy_cap_32_v_2._Pintz.jpg",
+    )],
+    "deut34": [dict(
+        file="medhurst-death-of-moses-marillier.jpg",
+        title="The Death of Moses",
+        title_es="La muerte de Moisés",
+        artist="Marillier (engraver)",
+        year="18th century",
+        location="The Phillip Medhurst Collection, St. George&rsquo;s Court, Kidderminster, England",
+        location_es="La Colección Phillip Medhurst, St. George&rsquo;s Court, Kidderminster, Inglaterra",
+        alt="A black-and-white engraving of a rocky height under heavy clouds. Three winged figures carry the body of a bearded man with rays on his head. A tall robed figure stands on the rock at the right, looking down and holding out one hand.",
+        alt_es="Un grabado en blanco y negro de una altura rocosa bajo nubes pesadas. Tres figuras aladas llevan el cuerpo de un hombre barbudo con rayos en la cabeza. Una figura alta con túnica está de pie en la roca, a la derecha, mirando hacia abajo y con una mano extendida.",
+        note="Verses 5&ndash;6 say Moses died <em>there in the land of Moab, by the mouth of Jehovah</em>, and that he was buried in a valley opposite Beth-peor, in a place no one knows to this day. The engraver fills that silence with angels and a standing figure. &#9888; Neither the angels nor any visible form of God is in the text; the chapter insists on the opposite, a grave that cannot be found. The rays on Moses&rsquo; head are the old artistic convention drawn from the shining face of Exodus 34.",
+        note_es="Los versículos 5&ndash;6 dicen que Moisés murió <em>allí, en la tierra de Moab, por boca de Jehová</em>, y que fue sepultado en un valle frente a Bet-peor, en un lugar que nadie conoce hasta hoy. El grabador llena ese silencio con ángeles y una figura de pie. &#9888; Ni los ángeles ni una forma visible de Dios están en el texto; el capítulo insiste en lo contrario, una tumba que no se puede hallar. Los rayos en la cabeza de Moisés son la antigua convención artística tomada del rostro resplandeciente de Éxodo 34.",
+        license="CC BY-SA 3.0 (photograph by Philip De Vere, The Phillip Medhurst Collection)",
+        source_url="https://commons.wikimedia.org/wiki/File:The_Phillip_Medhurst_Picture_Torah_618._The_death_of_Moses._Deuteronomy_cap_34_vv_5-6._Marillier.jpg",
+    )],
     "gen22": [dict(
         file="caravaggio-sacrifice-isaac.jpg",
         title="The Sacrifice of Isaac",
@@ -31354,10 +31609,10 @@ _PRE_ENFORCEMENT_BACKLOG = [
     '1chr1', '1cor1', '1john1', '1kgs1', '1pe1', '1sam1', '1th1', '1ti1',
     '2chr1', '2cor1', '2john1', '2kgs1', '2pe1', '2sam1', '2th1', '2ti1', '3john1',
     'acts1', 'acts15', 'amos1', 'col1', 'dan1', 'dan11', 'dan12', 'dan2',
-    'deut1', 'deut10', 'deut11', 'deut16', 'deut17', 'deut18', 'deut19', 'deut2',
-    'deut20', 'deut21', 'deut22', 'deut23', 'deut24', 'deut25', 'deut26', 'deut27',
-    'deut28', 'deut29', 'deut3', 'deut30', 'deut31', 'deut32', 'deut33', 'deut34',
-    'deut4', 'deut5', 'deut7', 'deut8', 'deut9', 'eph1', 'est1', 
+    
+    
+    
+    'eph1', 'est1', 
     'exod23', 
     
     'ezek1', 'ezra1', 'gal1', 
@@ -31385,6 +31640,18 @@ for _slug in _PRE_ENFORCEMENT_BACKLOG:
     ART_SKIPPED[_slug] = ("Shipped before the 2026-09-28 art-coverage check existed; "
                           "never reviewed for a candidate painting or artifact.")
 del _slug, _PRE_ENFORCEMENT_BACKLOG
+ART_SKIPPED['deut33'] = ('No picture was found for this chapter. The Phillip Medhurst Picture Torah list on Commons has no plate for it, and none turned up among the Tissot drawings or Foster plates.')
+ART_SKIPPED['deut30'] = ('No picture was found for this chapter. The Phillip Medhurst Picture Torah list on Commons has no plate for it, and none turned up among the Tissot drawings or Foster plates.')
+ART_SKIPPED['deut29'] = ('No picture was found for this chapter. The Phillip Medhurst Picture Torah list on Commons has no plate for it, and none turned up among the Tissot drawings or Foster plates.')
+ART_SKIPPED['deut27'] = ('No picture was found for this chapter. The Phillip Medhurst Picture Torah list on Commons has no plate for it, and none turned up among the Tissot drawings or Foster plates.')
+ART_SKIPPED['deut26'] = ('No picture was found for this chapter. The Phillip Medhurst Picture Torah list on Commons has no plate for it, and none turned up among the Tissot drawings or Foster plates.')
+ART_SKIPPED['deut23'] = ('No picture was found for this chapter. The Phillip Medhurst Picture Torah list on Commons has no plate for it, and none turned up among the Tissot drawings or Foster plates.')
+ART_SKIPPED['deut21'] = ('No picture was found for this chapter. The Phillip Medhurst Picture Torah list on Commons has no plate for it, and none turned up among the Tissot drawings or Foster plates.')
+ART_SKIPPED['deut20'] = ('No picture was found for this chapter. The Phillip Medhurst Picture Torah list on Commons has no plate for it, and none turned up among the Tissot drawings or Foster plates.')
+ART_SKIPPED['deut17'] = ('No picture was found for this chapter. The Phillip Medhurst Picture Torah list on Commons has no plate for it, and none turned up among the Tissot drawings or Foster plates.')
+ART_SKIPPED['deut11'] = ('No picture was found for this chapter. The Phillip Medhurst Picture Torah list on Commons has no plate for it, and none turned up among the Tissot drawings or Foster plates.')
+ART_SKIPPED['deut7'] = ('No picture was found for this chapter. The Phillip Medhurst Picture Torah list on Commons has no plate for it, and none turned up among the Tissot drawings or Foster plates.')
+ART_SKIPPED['deut2'] = ('No picture was found for this chapter. The Phillip Medhurst Picture Torah list on Commons has no plate for it, and none turned up among the Tissot drawings or Foster plates.')
 ART_SKIPPED['num34'] = ('No picture was found for this chapter of land boundaries and appointed leaders. The Tissot drawings, Foster plates and Phillip Medhurst Picture Torah lists on Commons carry no scene for it.')
 ART_SKIPPED['num32'] = ('No picture was found for the request of Reuben, Gad and half of Manasseh. The Tissot drawings, Foster plates and Phillip Medhurst Picture Torah lists on Commons carry no scene for it.')
 ART_SKIPPED['num30'] = ('No picture was found for the chapter on vows. The Tissot drawings, Foster plates and Phillip Medhurst Picture Torah lists on Commons carry no scene for it.')
@@ -61895,7 +62162,7 @@ for _a, _b, _n in [
 
 CHRON_CHAPTERS["est4"] = dict(era='return',
     when='Mordecai in sackcloth and ashes at the king&rsquo;s gate; fasting and mourning in every province; the queen shaken, sending clothes and then Hatach; the exact sum of the money and the copy of the written law; the one law of the inner court and thirty days uncalled; &ldquo;do not imagine&rdquo;, relief and deliverance from another place, and &ldquo;who knows whether for a time like this&rdquo;; and a three-day fast before she goes in against the law.',
-    clock='Undated in the chapter itself; the book&rsquo;s own sequence puts it after the decree of the thirteenth day of the first month (<a href="esther-3.html#v3-12">Esther 3:12</a>, now on these pages) and before Esther goes in, in the twelfth year of Xerxes by the book&rsquo;s reckoning (about 474 BC). &#9888; The date rests on the book&rsquo;s chronology as the site has it for Esther 1 (the third year, 483 BC, and the seventh year, 479); this chapter names no year of its own.')
+    clock='Undated in the chapter itself; the book&rsquo;s own sequence puts it after the decree of the thirteenth day of the first month (<a href="esther-3.html#v3-12">Esther 3:12</a>) and before Esther goes in, in the twelfth year of Xerxes by the book&rsquo;s reckoning (about 474 BC). &#9888; The date rests on the book&rsquo;s chronology as the site has it for Esther 1 (the third year, 483 BC, and the seventh year, 479); this chapter names no year of its own.')
 
 CHAPTER_ART["est4"] = [dict(
     file='de-gelder-esther-and-mordecai.jpg',
@@ -68551,7 +68818,7 @@ _ency155_en('lehi', add=' &#11088; The hollow God split open there is <em>ha-mak
 if 'lehi' in ENCYCLOPEDIA_ES: _ency155_es('lehi', add=' &#11088; La hondonada que Dios abri&oacute; all&iacute; es <em>ha-maktesh</em>, la palabra para un mortero (<a href="proverbs-27.es.html#v27-22">Proverbios 27:22</a>).')
 
 CHRON_CHAPTERS["prov27"] = dict(era="monarchy",
-    when="Short sayings in the collection headed 'These also are proverbs of Solomon, which the men of Hezekiah king of Judah copied'.",
+    when="Short sayings in the collection headed 'These also are proverbs of Solomon, which the men of Hezekiah king of Judah copied out'.",
     clock="Attributed to Solomon, son of David (reigned c. 970–931 BC) and copied in the days of Hezekiah (late 8th century BC); wisdom literature keeps no calendar of its own.")
 
 CHAPTER_ART["prov27"] = [dict(
@@ -68806,7 +69073,7 @@ for _slug, _v, _en, _es in _S23:
     _dict155_es(_slug, add=' &#11088; %s: %s' % (_P23(True, _v), _es))
 
 CHRON_CHAPTERS["prov23"] = dict(era="monarchy",
-    when="Sayings in the collection headed &lsquo;The proverbs of Solomon&rsquo; (10:1); 22:17&ndash;24:22 is set off as &lsquo;the words of the wise&rsquo;.",
+    when="Sayings in the collection set off as &lsquo;the words of the wise&rsquo; (22:17&ndash;24:22), after the one headed &lsquo;The proverbs of Solomon&rsquo; (10:1).",
     clock="Attributed to Solomon, son of David (reigned c. 970&ndash;931 BC); wisdom literature keeps no calendar of its own.")
 
 CHAPTER_ART["prov23"] = [dict(
@@ -70528,7 +70795,7 @@ for _slug, _v, _en, _es in _S24:
     _dict155_es(_slug, add=' &#11088; %s: %s' % (_P24(True, _v), _es))
 
 CHRON_CHAPTERS["prov24"] = dict(era="monarchy",
-    when="Short sayings; this chapter holds the last of the &lsquo;thirty sayings&rsquo; and the &lsquo;also sayings of the wise&rsquo; (verse 23), before the collection headed &lsquo;the proverbs of Solomon copied by the men of Hezekiah&rsquo; (25:1).",
+    when="Short sayings; this chapter holds the last of the thirty sayings and the further sayings &lsquo;for the wise&rsquo; (verse 23), before the proverbs of Solomon that the men of Hezekiah copied out (25:1).",
     clock="Attributed in part to Solomon, son of David (reigned c. 970&ndash;931 BC); the &lsquo;men of Hezekiah&rsquo; copy followed c. 700 BC; wisdom literature keeps no calendar of its own.")
 
 ART_SKIPPED['prov24'] = ("Searched Wikimedia Commons on 2026-12-09 for \"sluggard field overgrown thorns painting\" and \"idle apprentice Hogarth\"; the first returned only scanned books and the second Hogarth prints of an apprentice's career, not a neglected field or the sluggard&rsquo;s vineyard. No image is recorded.")
@@ -82106,7 +82373,7 @@ for _slug, _v, _en, _es in (
 ART_SKIPPED["job35"] = "No picture found that illustrates Elihu's second speech in particular, so the page carries none."
 CHRON_CHAPTERS["job35"] = dict(era='patriarchs',
     when='Elihu argues that a person&rsquo;s sin or righteousness cannot reach God, that God does not hear an empty cry, and that Job speaks without knowledge.',
-    clock='Undated. The book gives no date and names no king; this is the second of Elihu&rsquo;s speeches, before God answers Job from the storm.')
+    clock='Undated. The book gives no date and names no king; this is the third of Elihu&rsquo;s speeches, before God answers Job from the storm.')
 
 
 # --- Job 36 ---
