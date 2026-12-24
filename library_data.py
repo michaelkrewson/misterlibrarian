@@ -14494,16 +14494,16 @@ CHRON_CHAPTERS = {
                   clock="⚠ Two clocks. The CONTENT spans from creation to the Edomite kings, recycling Genesis; the COMPOSITION belongs to the post-exilic period (commonly 4th century BC), which is why the chapter is filed here rather than at creation. Chronicles is a book about the deep past written for a small community with a temple, a governor and no king."),
     "2chr1": dict(era="monarchy",
                   when="The opening of Solomon's reign — the assembly at Gibeon, the night God appeared, and the horses out of Egypt.",
-                  clock="c. 970 BC by the book's own reckoning, though Chronicles (written centuries later, in the Persian period) is telling it to readers with no king at all. ⚠ Note the two clocks this book always keeps: the events are tenth-century, the telling is post-exilic, and the second is why the first is told this way."),
+                  clock="c. 970 BC on the usual reckoning, though Chronicles (written centuries later, in the Persian period) is telling it to readers with no king at all. ⚠ Note the two clocks this book always keeps: the events are tenth-century, the telling is post-exilic, and the second is why the first is told this way."),
     "ezra1": dict(era="return",
                   when="Babylon has fallen and the first year of Persian rule has begun — the decree of Cyrus, the first party of returners, and the temple vessels counted out of a foreign treasury.",
                   clock="538 BC — 'the first year of Cyrus king of Persia,' counted from his capture of Babylon in 539. The chapter dates itself by Jeremiah's seventy years (Jer 25:11-12; 29:10) reaching their term, and the policy behind it is externally fixed by the Cyrus Cylinder."),
     "neh1": dict(era="return",
                  when="Susa, in the Persian winter palace — a Judean court official hears that Jerusalem still lies open and disgraced, and spends four months praying about it.",
-                 clock="445 BC — Kislev of the twentieth year of Artaxerxes I. ⚠ A wrinkle: this is Kislev (Nov/Dec) of the twentieth year and 2:1 is Nisan (Mar/Apr) of the SAME twentieth year, though Nisan begins the Babylonian year — so Nehemiah is counting regnal years from an autumn new year or from the king's accession. Roughly a century after Cyrus's decree, and some ninety years after the second temple was finished."),
+                 clock="445 BC — Kislev of the twentieth year of Artaxerxes I. ⚠ A wrinkle: this is Kislev (Nov/Dec) of the twentieth year and 2:1 is Nisan (Mar/Apr) of the SAME twentieth year, though Nisan begins the Babylonian year — so Nehemiah is counting regnal years from an autumn new year or from the king's accession. Roughly a century after Cyrus's decree, and some seventy years after the second temple was finished."),
     "qoh1": dict(era="monarchy",
                  when="A king in Jerusalem takes the whole world as his subject and reports back: the sun, the wind, the rivers, the generations — all of them in motion, none of them arriving anywhere.",
-                 clock="⚠ Filed under the monarchy because the speaker claims it — 'son of David, king in Jerusalem,' traditionally SOLOMON (reigned c. 970–931 BC) — but the book's own language argues otherwise. Its Hebrew is demonstrably late, carrying Aramaic (ra'yon, 1:17, the ordinary Aramaic word for 'thought,' found in Hebrew only here) and Persian loanwords (pardes, 2:5; pitgam, 8:11), which puts the WRITING in the Persian or early Hellenistic period, 4th–3rd century BC. The oldest surviving copy, 4QQoh-a from Qumran, is mid-2nd century, which fixes the latest possible date. Setting and composition are two different questions, and here they are centuries apart."),
+                 clock="⚠ Filed under the monarchy because the speaker claims it — 'son of David, king in Jerusalem,' traditionally SOLOMON (reigned c. 970–931 BC) — but the book's own language argues otherwise. Its Hebrew is demonstrably late, carrying Aramaic (ra'yon, 1:17, the ordinary Aramaic word for 'thought,' found in the Hebrew Bible only in this book) and Persian loanwords (pardes, 2:5; pitgam, 8:11), which puts the WRITING in the Persian or early Hellenistic period, 4th–3rd century BC. The oldest surviving copy, 4QQoh-a from Qumran, is mid-2nd century BC, which fixes the latest possible date. Setting and composition are two different questions, and here they are centuries apart."),
     "lam1": dict(era="exile",
                  when="Jerusalem after the fire — an alphabetical dirge over an emptied city: roads with no pilgrims, priests starving mid-errand, and a woman with no one to sit with her.",
                  clock="586 BC and the years just after. The city fell in Nebuchadnezzar's eighteenth/nineteenth year; Nebuzaradan burned the temple, the palace and every large house, and broke down the walls (2 Kings 25:8-10). ⚠ The poems read as eyewitness — the specific detail of who starved and where — and are usually dated within a generation of the fall, before the return under Cyrus in 538. Babylon is never named in the book."),
@@ -14554,7 +14554,7 @@ CHRON_CHAPTERS = {
                  clock="⚠ Filed under the monarchy because the title says 'which is Solomon's' (reigned c. 970–931 BC), but that one Hebrew letter can mean by, for, about, or in the manner of — the same ambiguity as 'of David' over the Psalms. The Song's own language is hard to date: it contains a PERSIAN loanword (pardes, 'park,' 4:13) and a Greek one is sometimes argued (appiryon, 3:9), which pull late, while its parallels with Egyptian love poetry of the New Kingdom pull early. Fragments were found at Qumran (4QCant-a, 4QCant-b, 6QCant), so it was being copied by the 1st century BC. Like Ecclesiastes, the century it CLAIMS and the century it was written are two separate questions."),
     "est1": dict(era="return",
                  when="Susa the citadel, in the third year of Xerxes — a hundred and eighty days of imperial display, and a queen who will not be exhibited.",
-                 clock="483 BC. ⚠ The same year Herodotus has Xerxes assembling his nobles and satraps to plan the invasion of GREECE; the campaign sails in 480 and is broken at Salamis, and Esther becomes queen in the seventh year (2:16), 479, just after the king comes home. The book never mentions the war — the gap between chapters 1 and 2 is exactly its length. Between the finishing of the second temple (516) and the missions of Ezra and Nehemiah under this king's son."),
+                 clock="483 BC. ⚠ The same year Herodotus has Xerxes assembling his nobles and satraps to plan the invasion of GREECE; the campaign sets out in 480 and is broken at Salamis, and Esther becomes queen in the seventh year (2:16), 479, just after the king comes home. The book never mentions the war — it falls in the gap between chapters 1 and 2. Between the finishing of the second temple (516) and the missions of Ezra and Nehemiah under this king's son."),
     "gen37": dict(era="patriarchs",
                   when="Joseph's dreams of ruling over his brothers and even his father provoke their hatred; sold to Ishmaelite traders passing toward Egypt after Reuben's plan to save him quietly fails and Judah proposes selling rather than killing, his coat is dipped in blood and brought to a grieving Jacob who refuses to be comforted.",
                   clock="AM 2216 · c. 1728 BC on the traditional (Ussher) reckoning — Joseph is seventeen (37:2), a figure the text's own age arithmetic fixes with unusual completeness: Joseph is 30 at his elevation in ch. 41, thirteen years later, and Jacob is 130 entering Egypt in ch. 46, twenty-two years after the sale."),
@@ -14700,10 +14700,10 @@ CHRON_CHAPTERS = {
                   when="'Jehovah, you have searched me, and you know' — a meditation on God's total knowledge and inescapable presence, 'If I climb to the heavens, there you are; and if I spread my bed in Sheol, there you are,' and on the thanks that 'awesomely I am set apart,' every day of a life written before any of them had come to be.",
                   clock="Superscribed 'of David,' with no occasion named. Its Hebrew carries a notable number of Aramaic-flavored forms for a psalm this personal, which has led some scholars to argue for a later, exilic-or-post-exilic date regardless of the superscription; the traditional reading keeps it within David's own reign, c. 1010-970 BC."),
     "prov31": dict(era="monarchy",
-                  when="The book's closing chapter — the sayings King Lemuel's mother taught him, on wine, justice, and speaking for those who cannot speak for themselves — followed by the famous acrostic poem in praise of 'a woman of noble character,' each of its twenty-two lines beginning with the next letter of the Hebrew alphabet.",
-                  clock="Attributed not to Solomon like most of the book, but to 'King Lemuel' (v1) — otherwise unknown to Scripture, and possibly not even an Israelite king; 'Massa' can be read as a place name (a tribe descended from Ishmael, Genesis 25:14) rather than the word 'oracle.' Filed under the monarchy alongside the rest of the book, though its own royal court, if it existed, is unidentified."),
+                  when="The book's closing chapter — the sayings King Lemuel's mother taught him, on wine, justice, and speaking for those who cannot speak for themselves — followed by the famous acrostic poem in praise of 'a woman of valour,' each of its twenty-two lines beginning with the next letter of the Hebrew alphabet.",
+                  clock="Attributed not to Solomon like most of the book, but to 'Lemuel the king' (v1) — otherwise unknown to Scripture, and possibly not even an Israelite king; 'Massa' can be read as a place name (a tribe descended from Ishmael, Genesis 25:14) rather than the word 'oracle.' Filed under the monarchy alongside the rest of the book, though its own royal court, if it existed, is unidentified."),
     "qoh3": dict(era="monarchy",
-                  when="'For everything there is a season, and a time for every matter under heaven' — the famous catalogue of opposites, a time to be born and a time to die, to plant and to uproot, to keep silence and to speak — followed by the same reflection on futility as chapter 1, and the observation that man and beast share the same breath and the same end.",
+                  when="'For everything a season, and a time for every purpose under the heavens' — the famous catalogue of opposites, a time to be born and a time to die, to plant and to uproot, to keep silence and to speak — followed by the same reflection on futility as chapter 1, and the observation that man and beast share the same breath and the same end.",
                   clock="Same voice, same setting as chapter 1 — filed under the monarchy because the speaker claims it (traditionally Solomon), with the same late-Hebrew composition evidence noted there. This chapter's famous catalogue of opposites (v1-8) is itself timeless in form, a poem about every season deliberately untethered to any one moment."),
     "isa53": dict(era="exile",
                   when="The fourth and most famous of the Servant Songs — 'he was despised and rejected by men... he was wounded for our transgressions... like a lamb that is led to the slaughter' — a suffering, silent figure who bears others' guilt and is vindicated after death.",
@@ -62329,7 +62329,7 @@ for _a, _b, _n in [
 
 CHRON_CHAPTERS["est4"] = dict(era='return',
     when='Mordecai in sackcloth and ashes at the king&rsquo;s gate; fasting and mourning in every province; the queen shaken, sending clothes and then Hatach; the exact sum of the money and the copy of the written law; the one law of the inner court and thirty days uncalled; &ldquo;do not imagine&rdquo;, relief and deliverance from another place, and &ldquo;who knows whether for a time like this&rdquo;; and a three-day fast before she goes in against the law.',
-    clock='Undated in the chapter itself; the book&rsquo;s own sequence puts it after the decree of the thirteenth day of the first month (<a href="esther-3.html#v3-12">Esther 3:12</a>, now on these pages) and before Esther goes in, in the twelfth year of Xerxes by the book&rsquo;s reckoning (about 474 BC). &#9888; The date rests on the book&rsquo;s chronology as the site has it for Esther 1 (the third year, 483 BC, and the seventh year, 479); this chapter names no year of its own.')
+    clock='Undated in the chapter itself; the book&rsquo;s own sequence puts it after the decree of the thirteenth day of the first month (<a href="esther-3.html#v3-12">Esther 3:12</a>) and before Esther goes in, in the twelfth year of Xerxes by the book&rsquo;s reckoning (about 474 BC). &#9888; The date rests on the book&rsquo;s chronology as the site has it for Esther 1 (the third year, 483 BC, and the seventh year, 479); this chapter names no year of its own.')
 
 CHAPTER_ART["est4"] = [dict(
     file='de-gelder-esther-and-mordecai.jpg',
@@ -68985,7 +68985,7 @@ _ency155_en('lehi', add=' &#11088; The hollow God split open there is <em>ha-mak
 if 'lehi' in ENCYCLOPEDIA_ES: _ency155_es('lehi', add=' &#11088; La hondonada que Dios abri&oacute; all&iacute; es <em>ha-maktesh</em>, la palabra para un mortero (<a href="proverbs-27.es.html#v27-22">Proverbios 27:22</a>).')
 
 CHRON_CHAPTERS["prov27"] = dict(era="monarchy",
-    when="Short sayings in the collection headed 'These also are proverbs of Solomon, which the men of Hezekiah king of Judah copied'.",
+    when="Short sayings in the collection headed 'These also are proverbs of Solomon, which the men of Hezekiah king of Judah copied out'.",
     clock="Attributed to Solomon, son of David (reigned c. 970–931 BC) and copied in the days of Hezekiah (late 8th century BC); wisdom literature keeps no calendar of its own.")
 
 CHAPTER_ART["prov27"] = [dict(
@@ -69240,7 +69240,7 @@ for _slug, _v, _en, _es in _S23:
     _dict155_es(_slug, add=' &#11088; %s: %s' % (_P23(True, _v), _es))
 
 CHRON_CHAPTERS["prov23"] = dict(era="monarchy",
-    when="Sayings in the collection headed &lsquo;The proverbs of Solomon&rsquo; (10:1); 22:17&ndash;24:22 is set off as &lsquo;the words of the wise&rsquo;.",
+    when="Sayings in the collection set off as &lsquo;the words of the wise&rsquo; (22:17&ndash;24:22), after the one headed &lsquo;The proverbs of Solomon&rsquo; (10:1).",
     clock="Attributed to Solomon, son of David (reigned c. 970&ndash;931 BC); wisdom literature keeps no calendar of its own.")
 
 CHAPTER_ART["prov23"] = [dict(
@@ -70962,7 +70962,7 @@ for _slug, _v, _en, _es in _S24:
     _dict155_es(_slug, add=' &#11088; %s: %s' % (_P24(True, _v), _es))
 
 CHRON_CHAPTERS["prov24"] = dict(era="monarchy",
-    when="Short sayings; this chapter holds the last of the &lsquo;thirty sayings&rsquo; and the &lsquo;also sayings of the wise&rsquo; (verse 23), before the collection headed &lsquo;the proverbs of Solomon copied by the men of Hezekiah&rsquo; (25:1).",
+    when="Short sayings; this chapter holds the last of the thirty sayings and the further sayings &lsquo;for the wise&rsquo; (verse 23), before the proverbs of Solomon that the men of Hezekiah copied out (25:1).",
     clock="Attributed in part to Solomon, son of David (reigned c. 970&ndash;931 BC); the &lsquo;men of Hezekiah&rsquo; copy followed c. 700 BC; wisdom literature keeps no calendar of its own.")
 
 ART_SKIPPED['prov24'] = ("Searched Wikimedia Commons on 2026-12-09 for \"sluggard field overgrown thorns painting\" and \"idle apprentice Hogarth\"; the first returned only scanned books and the second Hogarth prints of an apprentice's career, not a neglected field or the sluggard&rsquo;s vineyard. No image is recorded.")
@@ -82540,7 +82540,7 @@ for _slug, _v, _en, _es in (
 ART_SKIPPED["job35"] = "No picture found that illustrates Elihu's second speech in particular, so the page carries none."
 CHRON_CHAPTERS["job35"] = dict(era='patriarchs',
     when='Elihu argues that a person&rsquo;s sin or righteousness cannot reach God, that God does not hear an empty cry, and that Job speaks without knowledge.',
-    clock='Undated. The book gives no date and names no king; this is the second of Elihu&rsquo;s speeches, before God answers Job from the storm.')
+    clock='Undated. The book gives no date and names no king; this is the third of Elihu&rsquo;s speeches, before God answers Job from the storm.')
 
 
 # --- Job 36 ---
