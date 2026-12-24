@@ -6550,10 +6550,13 @@ def build_about():
   That's the ethos here: every claim sourced, every alternative shown, disagreements between traditions
   presented rather than settled.</p>
   <p><strong>Privacy.</strong> A chapter page's Hide&nbsp;Hebrew/Greek and Spanish-panel toggles are
-  remembered locally in your own browser (a bit of localStorage) — there's no login and no server-side
-  record of your preferences; clear your browser data and it's gone. The one thing that <em>is</em> measured
+  remembered locally in your own browser (a bit of localStorage) — there's no login on this site and no
+  server-side record of your preferences; clear your browser data and it's gone. The one thing that <em>is</em> measured
   is an anonymous, cookie-less visit count — no personal data, no cross-site tracking, nothing sold,
-  no consent banner needed because none of that happens.{" That's it, live, right below." if GOATCOUNTER_CODE else ""} The full <a href="privacy.html">privacy policy</a> for the whole site says the same at greater length.</p>
+  no consent banner needed because none of that happens.{" That's it, live, right below." if GOATCOUNTER_CODE else ""} Two
+  things work differently, and the full <a href="privacy.html">privacy policy</a> for the whole site describes them: Google's
+  ads, which use cookies, and the optional "Sign in with Micwyn", which keeps your notes and highlights in a Micwyn account
+  as well.</p>
   {_stats_box()}
 </div>"""
     out = page(f"About — {SITE_NAME}", body, active="about",
@@ -6933,11 +6936,13 @@ def build_about_es():
   predicar. Ese es el espíritu aquí: cada afirmación con su fuente, cada alternativa a la vista, y los desacuerdos
   entre tradiciones presentados, no zanjados.</p>
   <p><strong>Privacidad.</strong> Los botones de una página de capítulo (ocultar el hebreo o el griego, abrir el
-  panel de la otra lengua) se recuerdan en su propio navegador (un poco de <em>localStorage</em>): no hay inicio de
-  sesión ni registro de sus preferencias en un servidor; si borra los datos del navegador, desaparecen. Lo único que
+  panel de la otra lengua) se recuerdan en su propio navegador (un poco de <em>localStorage</em>): este sitio no
+  tiene inicio de sesión propio ni registro de sus preferencias en un servidor; si borra los datos del navegador, desaparecen. Lo único que
   <em>sí</em> se mide es un recuento anónimo de visitas, sin cookies: ningún dato personal, ningún seguimiento entre
-  sitios, nada vendido, y por eso no hace falta ningún aviso de consentimiento. La
-  <a href="privacy.es.html">política de privacidad</a> completa de todo el sitio dice lo mismo con más detalle.</p>
+  sitios, nada vendido, y por eso no hace falta ningún aviso de consentimiento. Dos cosas funcionan de otra manera, y
+  la <a href="privacy.es.html">política de privacidad</a> completa de todo el sitio las describe: los anuncios de
+  Google, que usan cookies, y la opción «Iniciar sesión con Micwyn», que guarda también sus notas y sus resaltados en
+  una cuenta de Micwyn.</p>
 </div>"""
     out = page(f"Acerca de — La Traducción Mister", body, active="about", lang="es",
                desc="Cómo se hace La Traducción Mister: desde el hebreo masorético y el griego crítico, "
