@@ -54,6 +54,14 @@ def _asset_ver(name):
 
 
 CSS_VER = _asset_ver("style.css")
+# The reader's theme (2026-12-24): Classic is style.css alone and the default; Light and Dark add themes.css
+# (written from style.css by tools/build_themes.py; run it after any style.css edit). This line puts the
+# choice on before anything is drawn, so a page never flashes. Neither file is stamped, on purpose: a color
+# fix must not mean rewriting ~10,000 pages.
+THEME_HEAD = ("""<script>try{var t=localStorage.getItem("mt-theme");if(t=="light"||t=="dark"){"""
+              """document.documentElement.setAttribute("data-mt",t);"""
+              """document.write('<link rel="stylesheet" href="/themes.css">')}}catch(e){}</script>"""
+              """<script src="/theme.js" defer></script>""")
 JS_VER = _asset_ver("player-clips.js")
 AUDIO_JS_VER = _asset_ver("audio-reader.js")
 # The Listen button falls back to the browser's own robotic SpeechSynthesis voice
@@ -3113,6 +3121,7 @@ def page(title, body, active="", desc="", url="", image="", lang="en", base="", 
 <meta name="viewport" content="width=device-width, initial-scale=1"/>{robots}
 <title>{_hesc(title)}</title>{d}{og}{rss_tag}
 <link rel="icon" href="{FAVICON}"/>{APP_TAGS}
+{THEME_HEAD}
 <link rel="stylesheet" href="style.css?v={CSS_VER}"/>{_goatcounter_script(ads=url not in NO_AD_PAGES)}
 </head>
 <body>
