@@ -441,6 +441,9 @@ the English `ency/<slug>.html` 301s at the edge (`cf/mt-redirects.js`, "ency" ma
 is a meta-refresh fallback, out of the sitemap. Text added to their `library_data.py` entry shows nowhere in English; new facts go in
 the Micwyn entry. After mapping new entries run `tools/micwyn_entries/stubs.py`, commit, then
 `npx wrangler deploy -c cf/mt-redirects.wrangler.jsonc`. Spanish pages are untouched.
+**Dictionary trial (2026-12-24, Michael):** ten words in `micwyn_dict_stubs.json` have their old `dict/<slug>.html` folded into
+the Micwyn entry and 301 there ("dict" map, same Worker). Full old text stays in `library_data.DICTIONARY`. Every other dict
+page stays whole; redirect no more until Michael says so.
 
 ## Per-chapter checklist
 

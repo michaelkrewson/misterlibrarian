@@ -16,6 +16,9 @@ import MOVED_TO_AGORAI from "./agorai-redirects.json";
 const AGORAI = "https://micwyn.com";
 const ASK = MOVED_TO_AGORAI.ask || {};
 const ENCY = MOVED_TO_AGORAI.ency || {};
+// Dictionary (2026-12-24, Michael: a ten-word trial): the English dict/<slug>.html pages listed in the "dict" map
+// 301 to their Micwyn entries. Every other dict page, and every .es.html, passes through.
+const DICT = MOVED_TO_AGORAI.dict || {};
 const MOVED = {
   "/finance": "https://ledger.m8k.io",
   "/notebook": "https://notebook.m8k.io",
@@ -38,6 +41,11 @@ export default {
     }
     if (url.pathname.startsWith("/ency/")) {
       const to = ENCY[url.pathname.slice(5)];                   // "/noah.html"
+      if (to) return Response.redirect(AGORAI + to, 301);
+      return fetch(request);
+    }
+    if (url.pathname.startsWith("/dict/")) {
+      const to = DICT[url.pathname.slice(5)];                   // "/chesed.html"
       if (to) return Response.redirect(AGORAI + to, 301);
       return fetch(request);
     }

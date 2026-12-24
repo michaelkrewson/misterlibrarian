@@ -1382,5 +1382,17 @@
   "/zophar.html": "/t/5333/zophar",
   "/zophim.html": "/t/5571/field-of-zophim",
   "/zorah.html": "/t/5415/zorah"
+ },
+ "dict": {
+  "/chesed.html": "/t/6065/chesed-hebrew-word",
+  "/nazir.html": "/t/7466/nazir-hebrew-word",
+  "/nefesh.html": "/t/6104/nefesh-hebrew-word",
+  "/olah.html": "/t/6100/olah-hebrew-word",
+  "/qadosh.html": "/t/4170/qadosh-hebrew-word",
+  "/qahal.html": "/t/6919/qahal-hebrew-word",
+  "/ruach.html": "/t/6105/ruach-hebrew-word",
+  "/shalom.html": "/t/6113/shalom-hebrew-word",
+  "/sheol.html": "/t/6106/sheol-hebrew-word",
+  "/torah.html": "/t/4167/torah-hebrew-word"
  }
 }

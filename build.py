@@ -4016,6 +4016,12 @@ with open(_STUBS_PATH, encoding="utf-8") as _fh:
 NO_AD_PAGES.update(f"ency/{_k}.html" for _k in MICWYN_STUBS)
 
 
+# Dictionary words folded into their Micwyn entries: the English dict/<slug>.html is only a pointer (2026-12-24).
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "micwyn_dict_stubs.json"), encoding="utf-8") as _fh:
+    MICWYN_DICT_STUBS = json.load(_fh)
+NO_AD_PAGES.update(f"dict/{_k}.html" for _k in MICWYN_DICT_STUBS)
+
+
 def _ency_stub_card(e, stub):
     """Same .eentry/.ehead shape as _ency_card, so ref-panel.js's fallback still reads it."""
     refs = " ".join(ref_link(b, c, v) for b, c, v in e["refs"])
@@ -4383,6 +4389,14 @@ def build_dictionary_entry_pages():
     os.makedirs(outdir, exist_ok=True)
     n = 0
     for slug, term, orig, translit, gloss, ref in DICTIONARY:
+        stub = MICWYN_DICT_STUBS.get(slug)
+        if stub:
+            # Folded into its Micwyn entry (2026-12-24). The real 301 is cf/mt-redirects.js ("dict" map); this is
+            # the fallback. The old text stays in library_data.DICTIONARY. Canonical names Micwyn, so no sitemap row.
+            out = blogkit.redirect_stub(stub["url"], title=stub["title"], note="This dictionary entry is on Micwyn.")
+            open(os.path.join(outdir, f"{slug}.html"), "w", encoding="utf-8").write(out)
+            n += 1
+            continue
         body = f"""<p style="font-size:12px;opacity:.6;margin:0 0 12px">
   <a href="dictionary.html">📖 Dictionary</a></p>
 {_dict_card(slug, term, orig, translit, gloss, ref, permalink=False)}
