@@ -14682,22 +14682,22 @@ CHRON_CHAPTERS = {
                   when="The wisdom psalm that opens the whole Psalter: the blessed man delights in Jehovah's instruction and is like a tree planted by streams of water, bearing fruit in season; the wicked, by contrast, are like chaff the wind drives away.",
                   clock="Untitled and undated in the Hebrew itself — unlike most of Book One (Psalms 1-41), it carries no 'of David' superscription. Traditionally read as a deliberately anonymous editorial preface placed at the head of the whole Psalter rather than tied to any one moment in a life; filed under the monarchy because the collection it introduces is overwhelmingly Davidic."),
     "psalms23": dict(era="monarchy",
-                  when="'Jehovah is my shepherd; I shall not want' — green pastures, still waters, the valley of the shadow of death walked through without fear, a table prepared in the presence of enemies, and the promise that goodness and mercy will follow all the days of life.",
-                  clock="Superscribed 'of David,' like seventy-two other psalms — though the Hebrew preposition can mean 'by,' 'for,' or 'concerning' David, and the psalm names no specific occasion. Traditionally read against his years as a literal shepherd before Samuel anointed him (1 Samuel 16), c. 1025 BC on the traditional reckoning, though nothing in the text requires that setting."),
+                  when="'Jehovah is my shepherd; I lack nothing' — green pastures, still waters, the ravine of the shadow of death walked through without fear, a table prepared in the presence of enemies, and the promise that goodness and steadfast love will pursue all the days of life.",
+                  clock="Superscribed 'of David,' like seventy-two other psalms — though the Hebrew preposition can mean 'by,' 'for,' or 'concerning' David, and the psalm names no specific occasion. Traditionally read against his years as a literal shepherd before Samuel anointed him (1 Samuel 16), c. 1025 BC if his reign is put at c. 1010-970 BC, though nothing in the text requires that setting."),
     "psalms27": dict(era="monarchy",
                   when="'Jehovah is my light and my salvation; whom shall I fear?' — confidence in the face of besieging enemies, a single overriding desire 'to dwell in the house of Jehovah all the days of my life,' and a closing plea not to be forsaken even by father and mother.",
                   clock="Superscribed 'of David,' with no occasion named. The longing 'to dwell in the house of Jehovah' (v4) is sometimes read as evidence of a date before Solomon's temple existed — David could speak of Jehovah's 'house' only as the tent housing the ark in his own day (2 Samuel 6) — which would place it within his reign, c. 1010-970 BC."),
     "psalms51": dict(era="monarchy",
-                  when="'Have mercy on me, O God, according to your steadfast love' — the great penitential psalm, its plea for cleansing, a right spirit renewed within, and its recognition that God desires 'a broken and contrite heart' more than any sacrifice.",
-                  clock="The superscription dates it precisely, to the one Biblical event most psalms leave unnamed: 'when Nathan the prophet came to him, after he had gone in to Bathsheba' (2 Samuel 11-12) — c. 995-990 BC on the traditional reckoning, within David's reign (c. 1010-970 BC), the year following Uriah's death."),
+                  when="'Be gracious to me, God, in keeping with your loyal-love' — the great penitential psalm, its plea for cleansing, a clean heart created and a steady spirit renewed within, and its line that God does not want sacrifice, but 'a heart broken and crushed, God, you will not despise.'",
+                  clock="The heading names the occasion, as few psalm headings do: 'When Nathan the prophet came to him — after he had gone in to Bathsheba' (2 Samuel 11-12), after Uriah's death and the birth of Bathsheba's son (2 Samuel 11:27); c. 995-990 BC if David's reign is put at c. 1010-970 BC."),
     "psalms91": dict(era="monarchy",
-                  when="'He who dwells in the shelter of the Most High will abide in the shadow of the Almighty' — refuge under God's wings from the terror of night, the arrow by day, and the pestilence that stalks in darkness, closing on God's own promise to answer, deliver, and satisfy with long life.",
-                  clock="Untitled in the Hebrew — one of the psalms with no superscription at all, and so no named author or occasion. The Septuagint and later Jewish tradition sometimes attribute it to Moses, grouping it with the neighboring, explicitly Mosaic Psalm 90; most modern scholarship leaves it undated. Filed under the monarchy with the bulk of the Psalter, without confidence."),
+                  when="'The one who sits in the hiding-place of the Most High will pass the night in the shadow of the Almighty' — refuge under God's wings from the terror of night, the arrow by day, and the pestilence that stalks in darkness, closing on God's own promise to answer, deliver, and satisfy with long life.",
+                  clock="Untitled in the Hebrew — one of the psalms with no superscription at all, and so no named author or occasion. The Greek Bible heads it 'of David'; later Jewish tradition attributes it to Moses, grouping it with the neighboring, explicitly Mosaic Psalm 90; most modern scholarship leaves it undated. Filed under the monarchy with the bulk of the Psalter, without confidence."),
     "psalms121": dict(era="monarchy",
-                  when="'I lift up my eyes to the hills — from where does my help come? My help comes from Jehovah, who made heaven and earth.' One of the fifteen Songs of Ascents, promising a keeper who neither slumbers nor sleeps, guarding both going out and coming in.",
-                  clock="One of the fifteen 'Songs of Ascents' (120-134), traditionally sung by pilgrims climbing to Jerusalem for the three annual feasts, or by the Levites on the temple's fifteen steps. Untitled and undated in itself; the collection as a whole is usually read as pre-exilic in origin but continuing in pilgrim use well into the second-temple period, so its era here is a placement of convenience rather than a fixed date."),
+                  when="'I will lift up my eyes to the mountains — from where will my help come? My help is from Jehovah, maker of heaven and earth.' One of the fifteen Songs of Ascents, promising a keeper who neither slumbers nor sleeps, guarding both going out and coming in.",
+                  clock="One of the fifteen 'Songs of Ascents' (120-134), traditionally sung by pilgrims climbing to Jerusalem for the three annual feasts, or by the Levites on the temple's fifteen steps. Its heading names no author, and it is undated in itself; the collection as a whole is usually read as pre-exilic in origin but continuing in pilgrim use well into the second-temple period, so its era here is a placement of convenience rather than a fixed date."),
     "psalms139": dict(era="monarchy",
-                  when="'O Jehovah, you have searched me and known me' — a meditation on God's total knowledge and inescapable presence, 'if I ascend to heaven, you are there; if I make my bed in Sheol, you are there,' and on being 'fearfully and wonderfully made,' every day of a life written before any of them had come to be.",
+                  when="'Jehovah, you have searched me, and you know' — a meditation on God's total knowledge and inescapable presence, 'If I climb to the heavens, there you are; and if I spread my bed in Sheol, there you are,' and on the thanks that 'awesomely I am set apart,' every day of a life written before any of them had come to be.",
                   clock="Superscribed 'of David,' with no occasion named. Its Hebrew carries a notable number of Aramaic-flavored forms for a psalm this personal, which has led some scholars to argue for a later, exilic-or-post-exilic date regardless of the superscription; the traditional reading keeps it within David's own reign, c. 1010-970 BC."),
     "prov31": dict(era="monarchy",
                   when="The book's closing chapter — the sayings King Lemuel's mother taught him, on wine, justice, and speaking for those who cannot speak for themselves — followed by the famous acrostic poem in praise of 'a woman of noble character,' each of its twenty-two lines beginning with the next letter of the Hebrew alphabet.",
@@ -63063,7 +63063,7 @@ for _a, _b, _n in [
 
 CHRON_CHAPTERS["psalms40"] = dict(era='monarchy',
     when='A psalm of David for the director: waiting, waiting for Jehovah, who brings the psalmist up out of the pit of tumult and the miry clay, sets his feet on a rock and puts a new song in his mouth; happy the strong man who trusts and does not turn to the proud; the wonders and thoughts too many to number; sacrifice and offering not delighted in, ears dug, here I have come, in the scroll it is written of me; the glad news of righteousness told in the great congregation, steadfast love and truth not hidden; evils without number and iniquities overtaken him; and a prayer to be delivered, the shamed and the glad, and I am poor and needy, the Lord thinks of me.',
-    clock='Undated. The heading names David and the director and gives no occasion; the psalm gives nothing to date it. &#9888; Its last verses (14&ndash;18) are repeated, with small changes, as Psalm 70.')
+    clock='Undated. The heading names David and the director and gives no occasion; the psalm gives nothing to date it. &#9888; Its last verses (13&ndash;17) are repeated, with small changes, as Psalm 70.')
 
 CHAPTER_ART["psalms40"] = [dict(
     file='tres-riches-heures-f96r-psalm-39.jpg',
@@ -69929,7 +69929,7 @@ CHAPTER_ART["psalms95"] = [dict(
 
 CHRON_CHAPTERS["psalms95"] = dict(era="monarchy",
     when="A call to worship that turns into a warning: come, sing, bow down, for he is our God and we are the flock of his hand; today, do not harden your heart as at Meribah and Massah, when a generation tested him for forty years.",
-    clock="Undated, and the Hebrew has no title (the Greek Psalter headings differ, reported). Its warning looks back to the forty years in the wilderness (Numbers 14:34), so it can be no earlier than that; the psalm gives no later date (reported, not checked).")
+    clock="Undated, and the Hebrew has no title (the Greek Psalter heads it &lsquo;of David&rsquo;, and Hebrews 4:7 speaks of it as said &lsquo;through David&rsquo;). Its warning looks back to the forty years in the wilderness (Numbers 14:34), so it can be no earlier than that; the psalm gives no later date.")
 
 
 # --- Psalm 16 -----------------------------------------------------------------------------------------------
@@ -69981,7 +69981,7 @@ _dict155_es('hades', add=' &#11088; ' + _P16(True, 10) + ': en la Biblia griega 
 
 CHRON_CHAPTERS["psalms16"] = dict(era="monarchy",
     when="A prayer of refuge and of portion: the poet takes Jehovah as his share and his cup, and ends on the path of life.",
-    clock="The heading ascribes the psalm to David, and the psalm gives no event or date. The Greek Bible has the same ascription, and Peter and Paul quote verse 10 as David&rsquo;s (Acts 2:25&ndash;31, 13:35&ndash;37). Dates in years BC come from sources outside the Bible that are not checked here.")
+    clock="The heading ascribes the psalm to David, and the psalm gives no event or date. The Greek Bible has the same ascription, and Peter and Paul quote verse 10 as David&rsquo;s (Acts 2:25&ndash;31, 13:35&ndash;37).")
 ART_SKIPPED['psalms16'] = ("Searched Wikimedia Commons on 2026-12-09 for \"Psalm 16 David praying path of life\" and \"King David psalm kneeling Jehovah portion\"; the hits were scanned books and a hymnal, with no painting or print of this psalm's scene. No image is recorded.")
 # --- Psalms 33 ---
 def _P33(es, v):
@@ -70013,7 +70013,7 @@ ART_SKIPPED['psalms33'] = ("Searched Wikimedia Commons on 2026-12-09 for paintin
 
 CHRON_CHAPTERS["psalms33"] = dict(era="monarchy",
     when="A hymn of praise for the righteous: the word that made the heavens, the counsel of the nations broken and the counsel of Jehovah standing, the horse that is a lie, and a people who wait.",
-    clock="Undated, and the Hebrew has no title; the Greek and Latin Psalters head it &lsquo;of David&rsquo; (reported). The psalm names no event or king (reported, not checked).")
+    clock="Undated, and the Hebrew has no title; the Greek and Latin Psalters head it &lsquo;of David&rsquo;. The psalm names no event or king.")
 
 # --- Psalm 84 ---------------------------------------------------------------------------------------------
 def _P84(es, v=1):
@@ -70071,7 +70071,7 @@ _ency155_es('melchizedek', add=' &#11088; ' + _P110(True, 4) + ' (ya en estas p&
 
 CHRON_CHAPTERS["psalms110"] = dict(era="monarchy",
     when="A royal oracle: Jehovah seats a king at his right hand, swears him a priest after the order of Melchizedek, and sends him out to judge the nations.",
-    clock="The heading ascribes the psalm to David (<em>le-David</em>, &lsquo;of&rsquo;, &lsquo;by&rsquo; or &lsquo;for&rsquo; David), and the psalm names no event or date. The Gospels and Acts quote it as David&rsquo;s own words (Mark 12:36, Acts 2:34). Dates in years BC come from sources outside the Bible that are not checked here.")
+    clock="The heading ascribes the psalm to David (<em>le-David</em>, &lsquo;of&rsquo;, &lsquo;by&rsquo; or &lsquo;for&rsquo; David), and the psalm names no event or date. The Gospels and Acts quote it as David&rsquo;s own words (Mark 12:36, Acts 2:34).")
 ART_SKIPPED['psalms110'] = ("Searched Wikimedia Commons on 2026-12-09 for \"Melchizedek blesses Abraham painting\" and \"Psalm 110 sit at my right hand enthroned\"; the first returned paintings and prints of Genesis 14's meeting of Melchizedek and Abram, which is the scene of that chapter and not of this psalm, and the second returned hymnals and sermons only. No image is recorded.")
 # --- Psalms 73 ---
 def _P73(es, v):
@@ -70118,7 +70118,7 @@ ART_SKIPPED['psalms73'] = ("Searched Wikimedia Commons on 2026-12-09 for paintin
 
 CHRON_CHAPTERS["psalms73"] = dict(era="monarchy",
     when="A poet nearly loses his footing at the sight of the wicked at ease, until he enters the sanctuaries of God and sees their end; the psalm that opens the third book of the Psalter.",
-    clock="Undated; the title names Asaph, the singer of David&rsquo;s time (1 Chronicles 16:5), and does not say whether the psalm is his own or by a later Asaphite (reported, not checked). It names no event or king.")
+    clock="Undated; the title names Asaph, the singer of David&rsquo;s time (1 Chronicles 16:5), and does not say whether the psalm is his own or by a later Asaphite. It names no event or king.")
 
 # --- Zechariah 6 -------------------------------------------------------------------------------------------
 def _Z6(es, v):
@@ -70241,7 +70241,7 @@ CHAPTER_ART["psalms136"] = [dict(
 
 CHRON_CHAPTERS["psalms136"] = dict(era="monarchy",
     when="A litany of thanks in which every one of twenty-six verses ends on the same refrain: the God of gods who made the heavens, struck Egypt, cut the sea into pieces, led his people, gave their kings&rsquo; land as an inheritance, remembered us in our low estate, and gives bread to all flesh.",
-    clock="Undated, and the Hebrew has no title (reported, not checked). The refrain is the one sung at the dedication of Solomon&rsquo;s temple (2 Chronicles 7:3, 6) and by Jehoshaphat&rsquo;s singers (2 Chronicles 20:21); the psalm names no king or event of its own.")
+    clock="Undated, and the Hebrew has no title. The refrain is the one sung at the dedication of Solomon&rsquo;s temple (2 Chronicles 7:3, 6) and by Jehoshaphat&rsquo;s singers (2 Chronicles 20:21); the psalm names no king or event of its own.")
 
 # --- Zechariah 7 ---------------------------------------------------------------------------------------------
 def _Z7(es, v=1):
@@ -71105,7 +71105,7 @@ _ency155_es("keilah", add=' &#9888; ' + _P31(True, 8) + ' y ' + _P31(True, 21) +
 
 CHRON_CHAPTERS["psalms31"] = dict(era="monarchy",
     when="A prayer of David, by its heading, that runs from taking refuge and the rock of a strong house, through the spirit committed into Jehovah&rsquo;s hand and a long complaint of reproach and whispering, to a confession made in haste, a blessing for a city under siege and a charge to the faithful to be strong.",
-    clock="The heading names David and gives no occasion, and the text names no city or enemy; the reading that places the psalm at Keilah (1 Samuel 23) is reported, not adopted. Dates in years BC for David come from sources outside the Bible that are not checked here.")
+    clock="The heading names David and gives no occasion, and the text names no city or enemy; the reading that places the psalm at Keilah (1 Samuel 23) is reported, not adopted.")
 ART_SKIPPED['psalms31'] = ("Searched Wikimedia Commons on 2026-12-09 for art of Psalm 31 (a rock of refuge, the spirit committed into God's hand, David in a besieged city); the results were scanned books, church windows of the Crucifixion and genre pictures of a rock fortress, and none illustrates this psalm's own scenes. No image is recorded here.")
 
 # --- Psalms 57 ---------------------------------------------------------------------------------------------
@@ -71294,7 +71294,7 @@ _dict155_es("gadol", add=' &#11088; ' + _P96(True, 4) + ': <span data-heb="גד�
 
 CHRON_CHAPTERS["psalms96"] = dict(era="monarchy",
     when="A psalm with no heading that calls the whole earth to sing Jehovah a new song, tells the nations his glory, sets him above the worthless gods, summons the families of the peoples to ascribe to him glory and strength, proclaims that he reigns, and has the sea, the field and the trees of the forest sing before him because he is coming to judge.",
-    clock="The psalm has no heading and gives no date. Its lines are also the song David hands to Asaph in 1 Chronicles 16:23&ndash;33, and the Douay (from the Latin) has a heading, &lsquo;when the house was built after the captivity&rsquo;, which is reported here and not checked.")
+    clock="The psalm has no heading and gives no date. Its lines are also the song David hands to Asaph in 1 Chronicles 16:23&ndash;33, and the Douay (from the Latin) has a heading, &lsquo;when the house was built after the captivity&rsquo;.")
 ART_SKIPPED['psalms96'] = ("Searched Wikimedia Commons on 2026-12-09 for art of Psalm 96 (a new song, the heavens and the earth rejoicing, trees of the forest singing); the results were scanned hymnals, song collections and Sunday-school books, and none illustrates this psalm's own scenes. No image is recorded here.")
 
 
@@ -71522,7 +71522,7 @@ for _slug, _v, _en, _es in _SS98:
 
 CHRON_CHAPTERS["psalms98"] = dict(era="monarchy",
     when="A psalm of the new song: Jehovah&rsquo;s right hand and holy arm have brought salvation, he has made it known before the nations, and the sea, the rivers and the mountains join the lyre, the trumpets and the horn before the King, because he is coming to judge the earth in righteousness.",
-    clock="The psalm carries no heading of author or occasion beyond &lsquo;a psalm&rsquo;, and the text names no king, battle or date; verses 1, 7 and 9 recur in Psalm 96 and in the song of 1 Chronicles 16, and no order between them is settled here. Dates in years BC come from sources outside the Bible that are not checked here.")
+    clock="The psalm carries no heading of author or occasion beyond &lsquo;a psalm&rsquo;, and the text names no king, battle or date; verses 1, 7 and 9 recur in Psalm 96 and in the song of 1 Chronicles 16, and no order between them is settled here.")
 
 ART_SKIPPED['psalms98'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm (the new song, rivers clapping their hands and mountains singing, trumpets before the King); the hits were scanned hymnals, sermons and books, with no painting or print of these scenes. No image is recorded.")
 
@@ -71596,7 +71596,7 @@ CHAPTER_ART["psalms126"] = [dict(
 )]
 CHRON_CHAPTERS["psalms126"] = dict(era='return',
     when='&ldquo;When Jehovah brought back the returning of Zion, we were like dreamers&rdquo;: one of the songs of ascents, in six verses. The speakers say their mouth was filled with laughter and the nations said Jehovah had done great things with them; they ask him to bring back their captivity like streambeds in the Negev, and the psalm ends on a sower who goes out weeping with his bag of seed and comes in with a ringing cry, carrying his sheaves.',
-    clock='The psalm names no author and no date, and the Hebrew verbs do not say whether the return is behind its speakers or ahead of them; Rashi and Radak read it as the return from Babylon, and the Reina-Valera puts verses 1 to 3 in the future. It is one of the fifteen songs of ascents, Psalms 120 to 134.')
+    clock='The psalm names no author and no date, and the Hebrew verbs do not say whether the return is behind its speakers or ahead of them; Rashi and Radak read it as the return from Babylon, and the Reina-Valera puts verses 1 and 2, and the end of verse 3, in the future. It is one of the fifteen songs of ascents, Psalms 120 to 134.')
 
 # --- Psalm 127 ------------------------------------------------------------------------------------------------
 def _P127(es, v=1):
@@ -71619,7 +71619,7 @@ _dict155_es("bosh", add=' &#11088; ' + _P127(True, 5) + ': &laquo;no serán aver
 
 CHRON_CHAPTERS["psalms127"] = dict(era="monarchy",
     when="A song of ascents, headed with Solomon&rsquo;s name, that says that a house is built and a city guarded only by Jehovah, that rising early and sitting up late is in vain, that sleep is given to his beloved, and that sons are an inheritance and a reward, arrows in the hand of a warrior, so that the man with a full quiver is not ashamed in the gate.",
-    clock="The heading names Solomon and gives no occasion; the text names no house or city. The reading that makes the house the temple is reported, not adopted. Dates in years BC for Solomon come from sources outside the Bible that are not checked here.")
+    clock="The heading names Solomon and gives no occasion; the text names no house or city. The reading that makes the house the temple is reported, not adopted.")
 ART_SKIPPED['psalms127'] = ("Searched Wikimedia Commons on 2026-12-09 for art of Psalm 127 (the house built by Jehovah, the watchman, sons as arrows in a quiver) and for a Doré plate of Solomon building; the results were scanned books and reports, a Doré family Bible scan too large to use, and none illustrates this psalm's own scenes. No image is recorded here.")
 
 # --- Psalms 128 ---
@@ -71654,7 +71654,7 @@ for _slug, _v, _en, _es in _SS128:
 
 CHRON_CHAPTERS["psalms128"] = dict(era="monarchy",
     when="A song of ascents on the blessing of the one who fears Jehovah: eating the toil of his hands, a wife like a fruitful vine within the house, sons like olive shoots around the table, the good of Jerusalem, his sons&rsquo; sons, and peace upon Israel.",
-    clock="The heading names no author and no occasion beyond &lsquo;a song of ascents&rsquo;, and the text names no king or event. Dates in years BC come from sources outside the Bible that are not checked here.")
+    clock="The heading names no author and no occasion beyond &lsquo;a song of ascents&rsquo;, and the text names no king or event.")
 
 ART_SKIPPED['psalms128'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm (a fruitful vine in the house, olive shoots around a table, a family at table); the hits were scanned hymnals, sermons and family-life books, with no painting or print of this psalm. No image is recorded.")
 
@@ -71827,7 +71827,7 @@ for _slug, _v, _en, _es in _SS149:
 
 CHRON_CHAPTERS["psalms149"] = dict(era="monarchy",
     when="A Hallelujah psalm of the loyal ones: a new song in their assembly, Israel rejoicing in its Maker, dancing with timbrel and lyre, the humble beautified with salvation, singing on their beds, and then the exaltations of God in the throat with a two-edged sword in the hand, to do vengeance among the nations and the judgment written.",
-    clock="The psalm carries no heading of author or occasion beyond its Hallelujah, and the text names no king, battle or date; it is the second of the closing Hallelujah psalms, 146&ndash;150. Dates in years BC come from sources outside the Bible that are not checked here.")
+    clock="The psalm carries no heading of author or occasion beyond its Hallelujah, and the text names no king, battle or date; it is the fourth of the closing Hallelujah psalms, 146&ndash;150.")
 
 ART_SKIPPED['psalms149'] = ("Searched Wikimedia Commons on 2026-12-09 for art of this psalm (the loyal ones singing on their beds, dancing with timbrel and lyre, a two-edged sword with praise in the throat); the hits were scanned hymnals, sermons and books, with no painting or print of these scenes. No image is recorded.")
 
@@ -74456,7 +74456,7 @@ _dict155_es('yeshuah', add=' &#11088; ' + _P53(True, 6) + ' (ya en estas página
 ART_SKIPPED["psalms53"] = "Searched Wikimedia Commons on 2026-12-11 for art of Psalm 53 (the fool says in his heart there is no God); the searches returned no picture that fit the psalm, so the page carries none."
 CHRON_CHAPTERS["psalms53"] = dict(era='monarchy',
     when='&ldquo;The fool says in his heart, There is no God&rdquo;: they have acted corruptly; God has looked down from heaven to see whether there is one who has insight, who seeks God, and finds that every one has fallen away, not even one who does good. Do they not know, those who eat my people as they eat bread? There they were in great dread where there was no dread, for God has scattered the bones of him who encamped against you. Oh that the salvations of Israel would come out of Zion; when God brings back the captivity of his people, let Jacob rejoice.',
-    clock='The heading says only &ldquo;of David&rdquo; and the psalm names no event. It is the twin of Psalm 14, with the divine name replaced by God in most places. It is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
+    clock='The heading names Mahalath and a maskil of David, and the psalm names no event. It is the twin of Psalm 14, and the name Jehovah, written four times there, does not stand in it. It is filed here under the monarchy as an undated psalm, as Psalm 4 is.')
 
 # --- Psalms 54 ------------------------------------------------------------------------------------------------
 def _P54(es, v=1, txt=None):
@@ -75905,7 +75905,7 @@ CHAPTER_ART["psalms89"] = [dict(
 )]
 CHRON_CHAPTERS["psalms89"] = dict(era='monarchy',
     when='A maskil of Ethan the Ezrahite in fifty-two verses: a hymn to Jehovah&rsquo;s steadfast love and faithfulness, his rule over the heavenly court and the raging sea; the recital of the covenant with David, his firstborn and highest of kings, whose line would stand like the sun and moon; then the turn, &lsquo;but you have rejected&rsquo;: walls broken, the crown in the dust, and the question how long, ending with the doxology that closes the third book.',
-    clock='Undated. The heading names Ethan, and the psalm names no enemy, king or year; the ruin it describes is often read as the fall of Jerusalem in 587 BCE, but the text does not say so. It is filed here with the psalms of the monarchy.')
+    clock='Undated. The heading names Ethan, and the psalm names no enemy, king or year; the ruin it describes is often read as the fall of Jerusalem in 586 BC, but the text does not say so. It is filed here with the psalms of the monarchy.')
 
 # --- Psalms 92 ------------------------------------------------------------------------------------------------
 def _P92(es, v=1, txt=None):
