@@ -83,3 +83,18 @@ back to the slug only if that head doesn't end in the chapter's number — so `b
 ⚠ **`?v=` is a content hash** (`_asset_ver`), baked into all 2,772 pages at build time.
 Editing any of these `.js` files does **nothing** for a real reader until you re-run
 `build.py`; the browser keeps serving the cached old file under the old stamp.
+
+## Reader's notes and the Micwyn account (AR-1627, 2026-12-24)
+
+- **Storage:** `ml-annotations-v1` in localStorage, `{"/john-3.html#v3-16": {note, color, updated}}`; older chapters use `#v1`, and a
+  note on the whole chapter is `#chapter` (the key of the panel removed 2026-09-09; the button above verse 1 opens it again).
+  `reader-notes.js` re-reads the store before every save, so two tabs can't wipe each other's notes.
+- **Not connected:** nothing is sent and `micwyn-sync.js` isn't even fetched. That is a promise to readers; the checks pin it.
+- **Connecting:** the ⋯ menu's button opens `https://micwyn.com/connect/mister-translation` in a small window. A one-time code comes back by
+  `postMessage`, or in `#micwyn=<state>.<code>` when a sign-in page cut the windows apart, and is traded (with a secret kept in this
+  browser) for a token in `ml-micwyn-v1`. It opens these notes on Micwyn and nothing else. No cookies are involved.
+- **Syncing** compares this browser, the account and what both held last time (`ml-micwyn-base-v1`: marks, not words). One side changed: the
+  other takes it. Both changed: both notes are kept, newer first. A row is removed here only if it is exactly what the account
+  held. `ml-annotations-before-micwyn` is the notebook as it was at the first connect.
+- `micwyn-sync.js` is loaded by date (`?d=`), not by hash, so a fix to it needs no rebuild. `reader-notes.js` does: its hash is in every page.
+- **Checks:** `MICWYN_REPO=<agorai folder> node tools/check_reader_notes.mjs` drives real Chrome over both editions and runs Micwyn's own code.
