@@ -31,6 +31,7 @@ from library_data import (DICTIONARY, ENCYCLOPEDIA, XREFS, VIDEO_CREDITS, VIDEO_
                            LINK_OVERRIDES, VERSE_OF_DAY, ROUTES, REGIONS,
                            CHRON_ERAS, CHRON_CHAPTERS, CHRON_EVENTS, CHRON_ERAS_ES, CHRON_EVENTS_ES, BOOK_INTROS, BOOK_INTROS_ES,
                            DICTIONARY_ES, ENCYCLOPEDIA_ES, CHAPTER_ART, ART_SKIPPED)
+from chron_chapters_es import CHRON_CHAPTERS_ES
 
 def _hesc(s, quote=True):
     """html.escape for TEXT that may already carry HTML entities (library strings are
@@ -5150,24 +5151,64 @@ def nav_strip(book, num, position):
             f'<div class="side right">{next_html}</div></div>')
 
 
-def chrono_strip(slug):
+def chrono_strip(slug, lang="en"):
     """The little where-you-are-in-time bar at the top of a chapter page: the six
     eras as chips (current one lit), the chapter's own when-line, and the honest
     clock note — linking to the full chronology page. Driven by CHRON_CHAPTERS;
-    a chapter with no entry simply gets no strip."""
+    a chapter with no entry simply gets no strip. lang="es": the text comes from
+    chron_chapters_es.py (the era, and so the lit chip, from the English entry);
+    no Spanish entry, no strip — never the English text on a Spanish page."""
     info = CHRON_CHAPTERS.get(slug)
     if not info:
         return ""
+    es = lang == "es"
+    text = CHRON_CHAPTERS_ES.get(slug) if es else info
+    if not text:
+        return ""
+    labels = CHRON_ERAS_ES if es else dict(CHRON_ERAS)
     chips = "".join(
-        f'<span class="cs-era{" cs-on" if key == info["era"] else ""}">{label}</span>'
-        for key, label in CHRON_ERAS)
-    clock = f'<div class="cs-clock">{info["clock"]}</div>' if info.get("clock") else ""
+        f'<span class="cs-era{" cs-on" if key == info["era"] else ""}">{labels[key]}</span>'
+        for key, _ in CHRON_ERAS)
+    clock = f'<div class="cs-clock">{text["clock"]}</div>' if text.get("clock") else ""
+    link = ("chronology.es.html", "Cronología completa →") if es else ("chronology.html", "Full chronology →")
     return (f'<div class="chrono-strip">'
             f'<div class="cs-eras">{chips}</div>'
             f'<div class="cs-body"><span class="cs-icon">🕰</span>'
-            f'<div class="cs-text"><div class="cs-when">{info["when"]}</div>{clock}</div>'
-            f'<a class="cs-link" href="chronology.html#era-{info["era"]}">Full chronology →</a></div>'
+            f'<div class="cs-text"><div class="cs-when">{text["when"]}</div>{clock}</div>'
+            f'<a class="cs-link" href="{link[0]}#era-{info["era"]}">{link[1]}</a></div>'
             f'</div>')
+
+
+def strip_src(slug):
+    """The fingerprint a Spanish strip entry records of the English text it was written from."""
+    c = CHRON_CHAPTERS[slug]
+    return hashlib.sha1((c["when"] + "\n" + c.get("clock", "")).encode("utf-8")).hexdigest()[:10]
+
+
+def check_chron_es():
+    """Spanish timeline strips (chron_chapters_es.py). Stops the build on an entry for a
+    chapter with no English strip, a clock present on one side only, a missing src, or a
+    link that is not an existing Spanish page; prints how many Spanish chapters have a
+    strip and which entries were written from English text that has since changed."""
+    bad, stale = [], []
+    for slug, e in CHRON_CHAPTERS_ES.items():
+        en = CHRON_CHAPTERS.get(slug)
+        if not en:
+            bad.append(f"{slug}: no English CHRON_CHAPTERS entry"); continue
+        if not e.get("when") or bool(e.get("clock")) != bool(en.get("clock")):
+            bad.append(f"{slug}: when/clock do not match the English entry's shape")
+        if not e.get("src"):
+            bad.append(f"{slug}: no src")
+        elif e["src"] != strip_src(slug):
+            stale.append(slug)
+        for h in re.findall(r'href="([^"]*)"', e["when"] + e.get("clock", "")):
+            f = h.split("#")[0]
+            if not f.endswith(".es.html") or not os.path.exists(os.path.join(OUT, f)):
+                bad.append(f"{slug}: link {h} is not an existing Spanish page")
+    if bad:
+        raise SystemExit("SPANISH TIMELINE-STRIP CHECK FAILED:\n" + "\n".join("  " + b for b in bad))
+    print(f"   timeline strips es: {len(CHRON_CHAPTERS_ES)}/{len(CHRON_CHAPTERS)}"
+          + (f"; written from older English (redo): {', '.join(sorted(stale))}" if stale else ""))
 
 
 VERSE_DIR = "v"   # per-verse share stubs live under /v/
@@ -7884,8 +7925,9 @@ def build_es():
                   f'<button class="tgl" id="hebtgl" onclick="toggleHeb()">Ocultar {_lbl}</button>'
                   f'<a class="tgl" href="{en_file}" title="Ver en inglés">\U0001F310 English</a>'
                   f'</div></div>')
+        _strip = chrono_strip(slug, "es")
         body = f"""{toggle}
-{nav_strip_es(book, num, "top", es_have)}
+{nav_strip_es(book, num, "top", es_have)}{chr(10) + _strip if _strip else ""}
 <article class="chapter esp-page">
 {content}
 </article>
@@ -9275,6 +9317,7 @@ def main():
     build_chronology_es()
     n_ask_redirects = build_ask_redirects()
     build_es()
+    check_chron_es()
     build_book_intros_es()
     build_about_es()
     build_old_testament_es()
