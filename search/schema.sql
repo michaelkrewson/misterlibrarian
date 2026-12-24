@@ -28,3 +28,13 @@ CREATE TRIGGER IF NOT EXISTS docs_au AFTER UPDATE ON docs BEGIN
   INSERT INTO docs_fts(docs_fts, rowid, title, descr, body) VALUES ('delete', old.rowid, old.title, old.descr, old.body);
   INSERT INTO docs_fts(rowid, title, descr, body) VALUES (new.rowid, new.title, new.descr, new.body);
 END;
+
+-- Links to Micwyn encyclopedia entries (2026-12-24, Micwyn AR-1615): one row per page and entry, with the sentence the link sits in.
+-- Micwyn's "What links here" (/encyclopedia/links/<id>) reads it through its SEARCH binding. Rebuilt with the page's row.
+CREATE TABLE IF NOT EXISTS micwyn_links (
+  url      TEXT NOT NULL,
+  entry_id INTEGER NOT NULL,
+  why      TEXT,
+  PRIMARY KEY (url, entry_id)
+);
+CREATE INDEX IF NOT EXISTS micwyn_links_entry ON micwyn_links (entry_id);

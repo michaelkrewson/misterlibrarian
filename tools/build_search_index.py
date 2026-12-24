@@ -137,6 +137,39 @@ def _classify(host, path):
     return pub, "post", lang
 
 
+# Links to Micwyn encyclopedia entries (Micwyn AR-1615, 2026-12-24): Micwyn's "What links here" lists the Mister Translation
+# pages that link to an entry, each with the sentence the link sits in. Read by Micwyn from table micwyn_links (schema.sql).
+MICWYN_A = re.compile(r'<a\b[^>]*href="https://(?:www\.)?micwyn\.com/t/(\d{1,9})[^"]*"[^>]*>(.*?)</a>', re.S | re.I)
+BLOCK_END = re.compile(r"</(?:p|li|h[1-6]|blockquote|td|th|figcaption|div|aside|section|b|strong|summary|dt)>|<(?:ul|ol|dl)\b[^>]*>|<br\s*/?>", re.I)
+WHY_MAX = 240
+
+
+def micwyn_links(raw):
+    """[(entry_id, sentence)] in page order, one per entry."""
+    if "micwyn.com/t/" not in raw or re.search(r'http-equiv="refresh"', raw, re.I):
+        return []  # no links, or a "moved to Micwyn" stub
+    marked = MICWYN_A.sub(lambda m: f"\u2063{m.group(1)}\u2064{m.group(2)}", raw)
+    text = re.sub(r"<(script|style)\b.*?</\1>", " ", marked, flags=re.S | re.I)
+    text = BLOCK_END.sub("\u2061", text)
+    text = html.unescape(re.sub(r"<[^>]*>", "", text))
+    out, seen = [], set()
+    for block in text.split("\u2061"):
+        if "\u2063" not in block:
+            continue
+        block = re.sub(r"\s+", " ", block).strip()
+        for sent in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"'“‘(\u2063¿¡ÁÉÍÓÚÑ])", block):
+            for m in re.finditer(r"\u2063(\d+)\u2064", sent):
+                eid = int(m.group(1))
+                if eid in seen:
+                    continue
+                seen.add(eid)
+                clean = re.sub(r" ([.,;:!?)])", r"\1", re.sub(r"\u2063\d+\u2064", "", sent)).strip()
+                if len(clean) > WHY_MAX:
+                    clean = clean[:WHY_MAX].rsplit(" ", 1)[0] + "…"
+                out.append((eid, clean))
+    return out
+
+
 def collect():
     docs, missing = {}, 0
     for sm in [os.path.join(ROOT, "sitemap.xml")] + sorted(glob.glob(os.path.join(ROOT, "*", "sitemap.xml"))):
@@ -174,9 +207,13 @@ def collect():
                     anchor = "cv"
                 elif 'id="v1"' in raw:
                     anchor = "v"
-            h = hashlib.sha1(f"{pub}|{kind}|{lang}|{anchor}|{title}|{descr}|{body}".encode()).hexdigest()
+            links = micwyn_links(open(f, encoding="utf-8", errors="replace").read())
+            # The links count in the hash (as "m:"), so a page whose Micwyn links change is uploaded again; a page with none
+            # keeps the hash it had before links were recorded, so adding this didn't re-upload every page.
+            extra = "|m:" + ";".join(f"{e}={w}" for e, w in links) if links else ""
+            h = hashlib.sha1(f"{pub}|{kind}|{lang}|{anchor}|{title}|{descr}|{body}{extra}".encode()).hexdigest()
             docs[url] = dict(url=url, pub=pub, kind=kind, lang=lang, title=title,
-                             descr=descr, body=body, date=(lastmod or "")[:10], anchor=anchor, hash=h)
+                             descr=descr, body=body, date=(lastmod or "")[:10], anchor=anchor, hash=h, links=links)
     return docs, missing
 
 
@@ -235,6 +272,7 @@ def main():
     for d in docs.values():
         kinds[(d["pub"], d["kind"])] = kinds.get((d["pub"], d["kind"]), 0) + 1
     print(f"extracted {len(docs)} pages ({missing} sitemap URLs had no local file)")
+    print(f"  links to Micwyn entries: {sum(len(d['links']) for d in docs.values())} on {sum(1 for d in docs.values() if d['links'])} pages")
     for k in sorted(kinds):
         print(f"  {k[0]:9s} {k[1]:10s} {kinds[k]}")
     if a.dry_run:
@@ -258,10 +296,14 @@ def main():
                        f"ON CONFLICT(url) DO UPDATE SET pub=excluded.pub, kind=excluded.kind, "
                        f"lang=excluded.lang, title=excluded.title, descr=excluded.descr, "
                        f"body=excluded.body, date=excluded.date, anchor=excluded.anchor, hash=excluded.hash;")
+            stm.append(f"DELETE FROM micwyn_links WHERE url = {_q(d['url'])};")
+            for eid, why in d["links"]:
+                stm.append(f"INSERT OR REPLACE INTO micwyn_links (url, entry_id, why) VALUES ({_q(d['url'])}, {int(eid)}, {_q(why)});")
         run_sql_file(stm)
         print(f"  uploaded {min(i + BATCH, len(changed))}/{len(changed)}")
     for i in range(0, len(gone), 200):
-        run_sql_file([f"DELETE FROM docs WHERE url IN ({', '.join(_q(u) for u in gone[i:i + 200])});"])
+        run_sql_file([f"DELETE FROM docs WHERE url IN ({', '.join(_q(u) for u in gone[i:i + 200])});",
+                      f"DELETE FROM micwyn_links WHERE url IN ({', '.join(_q(u) for u in gone[i:i + 200])});"])
     print("search index up to date")
 
 
