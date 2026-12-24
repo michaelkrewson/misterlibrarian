@@ -30336,7 +30336,7 @@ _PRE_ENFORCEMENT_BACKLOG = [
     'deut28', 'deut29', 'deut3', 'deut30', 'deut31', 'deut32', 'deut33', 'deut34',
     'deut4', 'deut5', 'deut7', 'deut8', 'deut9', 'eph1', 'est1', 
     'exod23', 
-    'exod26', 
+    
     'ezek1', 'ezra1', 'gal1', 
     'gen12', 'gen13', 'gen14', 'gen15', 'gen16', 'gen17', 'gen18',
     'gen19', 'gen20', 'gen21', 'gen23', 'gen24', 'gen25', 'gen26',
@@ -30362,6 +30362,7 @@ for _slug in _PRE_ENFORCEMENT_BACKLOG:
     ART_SKIPPED[_slug] = ("Shipped before the 2026-09-28 art-coverage check existed; "
                           "never reviewed for a candidate painting or artifact.")
 del _slug, _PRE_ENFORCEMENT_BACKLOG
+ART_SKIPPED['exod26'] = ("Reviewed 2026-12-24. The chapter is the specification of the tabernacle's curtains, frames and veil, which no picture shows as the text gives them. The one Tissot drawing of the tabernacle in the Rylands album is a faint pencil sketch that does not reproduce legibly, and the Medhurst Picture Torah has no plate for this chapter. No image is recorded.")
 ART_SKIPPED['exod23'] = ('Reviewed 2026-12-24. The chapter is a run of laws on justice, the sabbath year, the three pilgrimage feasts and the promise of an angel to bring Israel in, with no single scene to draw, and no picture was searched for beyond a look at the Tissot and Doré sets for Exodus, which have nothing from it. No image is recorded.')
 ART_SKIPPED['gen5'] = ("Reviewed 2026-12-24. The chapter is a genealogy, ten names with their ages and the one line about Enoch's walking with God, and it has no scene to paint, and no picture was searched for. No image is recorded.")
 ART_SKIPPED['gen10'] = ("Reviewed 2026-12-24. The chapter is the list of the nations descended from Noah's sons, with no scene to paint. No picture was searched for, and a map of the table of nations would be a later scholar's reconstruction rather than something the chapter shows. No image is recorded.")
