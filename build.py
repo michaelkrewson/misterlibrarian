@@ -29,7 +29,7 @@ from collections import defaultdict
 import blogkit
 from library_data import (DICTIONARY, ENCYCLOPEDIA, XREFS, VIDEO_CREDITS, VIDEO_QUEUE,
                            LINK_OVERRIDES, VERSE_OF_DAY, ROUTES, REGIONS,
-                           CHRON_ERAS, CHRON_CHAPTERS, CHRON_EVENTS, BOOK_INTROS,
+                           CHRON_ERAS, CHRON_CHAPTERS, CHRON_EVENTS, BOOK_INTROS, BOOK_INTROS_ES,
                            DICTIONARY_ES, ENCYCLOPEDIA_ES, CHAPTER_ART, ART_SKIPPED)
 
 def _hesc(s, quote=True):
@@ -1815,7 +1815,7 @@ TEASERS_ES = {
     "jer22": "El arancel de los reyes: «hagan derecho y justicia», «no lloren por el muerto» sino por el desterrado Salum, el ay contra el constructor de palacios Joacim y su entierro de asno, y Conías, el sello arrancado: «anoten a este hombre como sin hijos».",
     "gen30": "La guerra de las esposas y el nacimiento de las tribus: Raquel y Lea compiten con sus criadas, las mandrágoras compran una noche, Dios se acuerda de Raquel y nace José, y Jacob engaña al engañador con unas varas descortezadas.",
     "gen31": "La huida de Jacob de Harán: Raquel roba los dioses de su padre, Labán persigue y revuelve las tiendas, y el pleito de veinte años termina en un montón de piedras, el Temor de Isaac y el pacto de Mizpá.",
-    "gen32": "Jacob vuelve a casa y teme a Esaú: el regalo escalonado, la oración «soy demasiado pequeño» y la noche junto al Jaboc, donde un hombre lucha con él hasta el alba y lo renombra Israel.",
+    "gen32": "Jacob vuelve a casa a enfrentarse con el hermano al que engañó. Unos ángeles le salen al encuentro en Mahanaim, envía por delante a Esaú un regalo escalonado y generoso, y hace su primera oración: «soy demasiado pequeño para toda la bondad y toda la fidelidad». Luego, a solas junto al Jaboc, un hombre lucha con él hasta el alba, y Jacob sale cojo, bendecido y con un nombre nuevo, ISRAEL: «porque has contendido con Dios y con los hombres, y has vencido».",
     "gen33": "El reencuentro temido se vuelve un abrazo: Esaú corre a Jacob y llora, el regalo se vuelve «mi bendición» devuelta, y Jacob llega en paz a Siquem, compra tierra y levanta el altar El-Elohe-Israel.",
     "gen24": "El capítulo más largo de Génesis: un siervo, diez camellos, una oración junto a un pozo y el «iré» de Rebeca: cómo Isaac consigue esposa.",
     "gen25": "La muerte de Abraham y su sepultura junto a Sara, los doce príncipes de Ismael, y los mellizos que luchan en el vientre: Esaú vende la primogenitura por un plato de guisado rojo.",
@@ -1844,14 +1844,14 @@ TEASERS_ES = {
     "exod3": "La zarza que arde y no se consume, la tierra santa y el Nombre: «YO SERÉ LO QUE SERÉ».",
     "rev1":  "La revelación comienza: el Nombre que se niega a declinarse, Patmos, y uno semejante a un hijo de hombre entre siete candelabros.",
     "rev2":  "Las cartas comienzan: Éfeso, Esmirna, Pérgamo y Tiatira, y el primer amor dejado.",
-    "gen34": "El capítulo oscuro de Siquem: Dina es violada, y sus hermanos responden «con engaño».",
-    "gen35": "Jacob cumple su voto en Betel y entierra los dioses extranjeros — y el camino se cobra a Débora, a Raquel y a Isaac.",
-    "gen36": "El libro se detiene a catalogar a Esaú: sus mujeres, los jefes de Edom y, escondido en la lista, el nacimiento de Amalec.",
-    "gen37": "La túnica, los dos sueños, el pozo en Dotán y veinte piezas de plata — y dos palabras que volverán: «reconoce, por favor».",
-    "gen38": "Judá y Tamar: ella toma su sello, su cordón y su báculo, y se los devuelve con las dos palabras que él enseñó a su padre.",
-    "gen39": "Abajo en Egipto, en casa de Potifar — y el narrador, que no nombró a Dios ni una vez mientras vendían a José, ahora lo dice cuatro veces.",
-    "gen40": "El copero y el panadero sueñan la misma noche: «el faraón alzará tu cabeza» significa indulto para uno y horca para el otro.",
-    "gen41": "El faraón sueña con siete vacas gordas y nadie sabe leerlo. José sale del pozo, dice «no yo», y acaba gobernando Egipto.",
+    "gen34": "El capítulo oscuro de Siquem. Dina, la hija de Jacob, es violada por Siquem, el príncipe del lugar; sus hermanos responden «con engaño» y exigen que toda la ciudad se circuncide. Al tercer día, Simeón y Leví caen sobre la ciudad indefensa, matan a todos los varones y se llevan sus bienes, sus mujeres y sus niños. Jacob solo les reprocha el peligro en que lo han puesto, y ellos contestan con una pregunta que nadie responde: «¿Había de tratar a nuestra hermana como a una ramera?».",
+    "gen35": "Jacob cumple su voto: vuelve a Betel, entierra los dioses extranjeros bajo la encina, y su nombre, Israel, queda sellado por segunda vez bajo la promesa de El Shaddai. Luego el camino se cobra su precio: la encina del llanto por Débora, Raquel muerta de parto camino de Belén (Ben-oní, a quien su padre llama Benjamín), el pecado de Rubén contra el lecho de su padre, por fin los doce hijos nombrados, y el viejo Isaac sepultado en Hebrón por Esaú y Jacob juntos.",
+    "gen36": "El libro se detiene a catalogar a Esaú: sus mujeres cananeas y sus hijos, su mudanza en paz a la región montañosa de Seir, lejos de su hermano Jacob, los jefes de Edom, los horeos que vivían allí antes, y ocho reyes que reinaron en Edom «antes de que reinara rey alguno sobre los hijos de Israel». Y, escondido en la lista, el nacimiento de Amalec, el enemigo más antiguo de Israel. La línea del hermano se honra y se cierra antes de que la historia pase entera a José.",
+    "gen37": "La historia vuelve a la casa de Jacob, y a José: la túnica larga y ornamentada, los dos sueños que hacen que sus hermanos lo odien, el encargo hasta Siquem, la cisterna de Dotán y veinte piezas de plata. Los hermanos mojan la túnica en la sangre de un macho cabrío y se la mandan a su padre con dos palabras que el propio pasado de Jacob le había enseñado a temer, «reconoce, por favor»; y Jacob, que rehúsa todo consuelo, es el primero en la Biblia que nombra el Seol.",
+    "gen38": "La historia se detiene en seco y se vuelve hacia Judá, que se aparta de sus hermanos, se casa con una cananea, entierra a dos hijos y le niega el tercero a la viuda. Tamar toma su futuro con astucia: con un velo, a la entrada de Enaim, se queda con el sello, los cordones y el báculo de Judá, y cuando él la condena a la hoguera se los devuelve con las dos palabras que él le enseñó a temer a su propio padre, «reconoce, por favor». Su respuesta, «Ella es más justa que yo», es el gozne de su vida, y los gemelos que nacen al final llevan la línea hasta David.",
+    "gen39": "Abajo en Egipto, en casa del hombre que lo compró. El narrador, que no nombró a Dios ni una sola vez mientras vendían a José, dice ahora cuatro veces que Jehová estaba con él. José administra toda la hacienda de Potifar; la mujer de su amo lo desea día tras día; él se niega, y ella se queda con la prenda que él le deja en la mano: por segunda vez una prenda de José sirve para mentir sobre él (la primera fue la túnica). José va a la cárcel, donde enseguida queda a cargo también de ella.",
+    "gen40": "El copero y el panadero del faraón caen en la cárcel de José y sueñan la misma noche: tres sarmientos y tres canastillos. El soñador que no ha mencionado un sueño desde la cisterna interpreta los dos, y acierta, incluido el que nadie quería oír: la misma frase de la corte, «el faraón alzará tu cabeza», significa indulto para uno y la horca para el otro, y en el cumpleaños del rey se cumplen las dos a la vez. José pide un solo favor, «acuérdate de mí», y las últimas palabras del capítulo son «y lo olvidó».",
+    "gen41": "Dos años después de que el copero lo olvidara, el faraón sueña con siete vacas gordas devoradas por siete vacas flacas, y ninguno de los sacerdotes-lectores de Egipto sabe interpretarlo. Sacan a José a toda prisa del pozo, se afeita y lo ponen delante de un rey, y su primera palabra es «No yo». Interpreta el sueño, añade sin que nadie se lo pida un plan de grano para siete años, y sale de la sala gobernador de Egipto con el anillo del rey en la mano: a los treinta años, trece después de que sus hermanos lo vendieran.",
     "mark1": "El Evangelio m\u00e1s veloz empieza ya corriendo: los cielos RASGADOS, un demonio que lo reconoce primero, y un leproso tocado.",
     "mark2": "Cinco choques en un solo capítulo, y el primer indicio de que esto va a acabar mal. ⚠ Cuatro hombres desmontan un techo —Marcos usa dos verbos, destechar y EXCAVAR, que es exactamente como se abre un techo galileo de barro y ramaje, mientras que Lucas, al contarlo, los hace bajar por TEJAS—. Al hombre lo bajan en un <em>krabattos</em>, un jergón de paja, palabra baja que Mateo y Lucas sustituyen por una cama en regla; esta traducción conserva la estera. Luego una frase que se parte por la mitad y se deja partida. ⚠ Un recaudador es llamado desde su garita y Marcos lo llama LEVÍ hijo de Alfeo, donde el Evangelio de Mateo lo llama Mateo —con la segunda mitad del enigma dicha: la lista de los Doce de Marcos no tiene ningún Leví—. Un novio que será ARREBATADO, tres palabras, la primera sombra del libro. Y luego ⚠ «en tiempos de Abiatar el sumo sacerdote» —donde 1 Samuel dice que el sacerdote era AJIMÉLEC y Abiatar es su hijo—, expuesto en vez de remendado. El capítulo acaba en la frase que ningún otro Evangelio conservó: el sábado vino a ser por causa del ser humano, y no al revés.",
     "mark4": "La barca que quedó lista en 3:9 por fin se usa: Jesús enseña desde el agua a toda una multitud en la orilla, empezando por un sembrador cuya semilla cae en cuatro tipos de tierra indistinguibles entre sí hasta que llega la cosecha. Luego los discípulos preguntan por qué habla en parábolas, y reciben la frase más difícil del capítulo &mdash; las parábolas se dan PARA QUE los de afuera vean y no perciban, oigan y no entiendan, «no sea que se conviertan y les sea perdonado». &#9888; La versión de Mateo del mismo momento cita a Isaías como profecía cumplida, enmarcada con PORQUE; el Jesús de Marcos lo declara como su propio propósito, sin ninguna cita &mdash; una diferencia real entre los dos Evangelios, no una decisión de traductor. Siguen una lámpara y una medida, dos dichos que reaparecen en escenarios completamente distintos dentro del Sermón del Monte de Mateo. Luego una parábola que solo tiene Marcos: un agricultor esparce semilla y la tierra da fruto AUTOMÁTICAMENTE, sin que él sepa cómo &mdash; y un grano de mostaza, proverbialmente la semilla más pequeña que sembraría un agricultor galileo, se convierte en la mayor de las hortalizas. El capítulo termina en un lago: una tempestad llena la barca, Jesús duerme durante ella, y al despertar REPRENDE al viento y ordena al mar, «Enmudece» &mdash; la misma orden, el mismo verbo, que ya le dio a un espíritu inmundo en 1:25. El propio miedo e incredulidad de los discípulos cierran el capítulo, todavía preguntando lo que nunca se responde: ¿quién es este?",
@@ -1997,15 +1997,15 @@ TEASERS_ES = {
     "deut10": "El segundo par de tablas, labradas esta vez por Moisés mismo y subidas en su propia mano a un Dios que escribe otra vez las mismas palabras &mdash;y un arca de madera pelada, hecha antes de subir, que Éxodo construye cuatro capítulos después en oro y por manos de otro&mdash;. Luego Aarón muere en Moserá, donde Números lo entierra dos veces en un monte a cuatro paradas de allí, y la Biblia de Ginebra de 1599 responde a la contradicción en una línea al margen. La tribu de Leví queda apartada para tres verbos &mdash;llevar, estar de pie, bendecir&mdash; y pagada con una persona en lugar de tierra. Y entonces el sermón gira de la cerviz al corazón: circuncidad su prepucio, y no endurezcáis más la cerviz. La razón que da no es el poder sino la parcialidad invertida: el Dios de los dioses no levanta el rostro de nadie ni toma soborno, y ama al extranjero, dándole pan y un manto.",
     "deut9": "Mois\u00e9s deja de advertir y empieza a corregir: la tierra no se da por la justicia de Israel &mdash;dicho tres veces en tres vers\u00edculos&mdash; sino por la maldad de las naciones y un juramento hecho a tres muertos. El informe aterrador de los exploradores que quebr\u00f3 a la primera generaci\u00f3n se cita palabra por palabra y se CONCEDE en vez de refutarse; el &laquo;fuego devorador&raquo; que hace cuatro cap\u00edtulos era una advertencia a Israel sale ahora delante de \u00e9l. Luego el becerro de oro, contado por el hombre que estuvo all\u00ed &mdash;cuarenta d\u00edas en un monte sin pan ni agua, las tablas hechas pedazos ante sus ojos y no al pie de un monte, la ira del propio Mois\u00e9s desaparecida del relato, y dos cosas sobre Aar\u00f3n que \u00c9xodo nunca dice. El cap\u00edtulo se enmarca a s\u00ed mismo con tres palabras hebreas que no aparecen en ning\u00fan otro sitio de la Biblia, y cambia de n\u00famero gramatical en la misma juntura.",
     "deut8": "Man\u00e1, y la raz\u00f3n de \u00e9l: cuarenta a\u00f1os de hambre construidos para ense\u00f1ar una sola lecci\u00f3n, citada palabra por palabra por Jes\u00fas en el desierto. La ropa no envejeci\u00f3; la buena tierra que espera tiene trigo y cebada, vides e higueras y granados, hierro en sus montes y cobre para extraer. Luego la advertencia, construida como una trampa: come, sac\u00edate, edifica buenas casas, mira multiplicarse la plata &mdash;y solo entonces se eleva el coraz\u00f3n y se olvida al Dios que lo dio todo, casi con las mismas palabras que el propio cap\u00edtulo us\u00f3 catorce vers\u00edculos antes para el desierto que ense\u00f1\u00f3 la lecci\u00f3n.",
-    "gen50": "El \u00faltimo cap\u00edtulo: \u00abustedes pensaron mal contra m\u00ed; Dios lo pens\u00f3 para bien\u00bb. Y un ata\u00fad en Egipto.",
-    "gen49": "El poema del lecho de muerte: Rubén degradado, Simeón y Leví maldecidos, y a Judá el cetro. Y luego una escritura de propiedad.",
-    "gen48": "Jacob adopta a los dos hijos egipcios de José, y luego cruza las manos a propósito: \u00abLo sé, hijo mío, lo sé\u00bb.",
-    "gen47": "Jacob bendice al faraón y llama a sus a\u00f1os \u00abpocos y malos\u00bb. Y José compra Egipto entero para el faraón.",
-    "gen46": "Israel se detiene en Beerseba y Dios le habla de noche: \u00abNo temas bajar a Egipto\u00bb. Y luego los setenta nombres.",
-    "gen45": "José despide a todos y se quiebra: \u00abYo soy José. \u00bfVive a\u00fan mi padre?\u00bb Y luego: no fueron ustedes, sino Dios.",
-    "gen44": "La copa de plata aparece en el saco de Benjamín y los otros diez quedan libres de marcharse. Ninguno lo hace. Y Judá habla.",
-    "gen43": "Se acaba el grano y Jacob debe dejar ir a Benjamín. Judá se ofrece a sí mismo como fiador, y bajan con un regalo que ya hizo ese camino.",
-    "gen42": "Diez hermanos se inclinan ante un gobernador al que no reconocen — y confiesan, sin saber que él entiende cada palabra: «somos culpables».",
+    "gen50": "El último capítulo. Egipto le hace a un pastor extranjero un funeral de Estado, y luego, con el anciano ya muerto, diez hombres asustados le hacen llegar a José un mensaje que su padre casi con seguridad nunca envió, y suplican por su vida. Lo que reciben es la frase hacia la que ha caminado el libro entero: «ustedes pensaron mal contra mí; Dios lo pensó para bien». Termina con un juramento sobre un cuerpo, y un hombre embalsamado puesto en un ataúd en Egipto, en el país equivocado.",
+    "gen49": "Jacob llama a los doce a su lecho para decirles lo que les acontecerá «en los días venideros»: el poema más largo de Génesis, y nada suave. Rubén pierde su rango en dos líneas, la ira de Simeón y Leví queda maldita por lo de Siquem, y a Judá se le entrega el cetro con la frase más discutida del libro. Luego un moribundo se detiene en mitad de la profecía para orar, «Tu salvación he esperado, Jehová», termina con una escritura de propiedad y se acuesta.",
+    "gen48": "Jacob adopta como suyos a los dos hijos egipcios de José, un acto legal que los convierte en tribus y le da a José la doble porción que Rubén perdió. Luego un padre ciego bendice a dos hermanos de distinto orden de nacimiento y cruza las manos. José le sujeta la mano para corregirlo, y Jacob se niega: «Lo sé, hijo mío, lo sé». El verbo hebreo que describe el cruce de las manos pertenece a la familia de obrar con entendimiento: las cruzó a sabiendas.",
+    "gen47": "Cinco hermanos dicen la frase que José les enseñó, y da resultado. Luego un pastor sin tierra es presentado ante el rey de Egipto y, dos veces, lo bendice; y cuando le preguntan su edad responde que sus años han sido «pocos y malos». El hambre sigue apretando y José compra Egipto para el faraón: su plata, luego su ganado, luego su tierra y por fin a su gente, que se lo agradece. Génesis lo cuenta todo sin una palabra de elogio ni de reproche.",
+    "gen46": "Israel recoge todo lo que tiene y llega hasta Beerseba, la última ciudad de Canaán, y allí se detiene a ofrecer sacrificios, porque en este libro cada bajada anterior a Egipto salió mal o fue prohibida sin más. Dios le responde en visiones de la noche con el permiso que había venido a buscar, «no temas bajar a Egipto», y con una promesa en dos mitades: «Yo mismo bajaré contigo a Egipto, y yo mismo te haré subir de nuevo». Luego, los setenta nombres uno por uno, y un anciano que ha visto el rostro de su hijo.",
+    "gen45": "José hace salir a todos, y la contención que ha sostenido durante dos capítulos se rompe en una sola frase: lo oye llorar Egipto, lo oye la casa del faraón. «Yo soy José. ¿Vive aún mi padre?» Sus hermanos no pueden responder; están aterrados. Llega entonces la frase que ha tardado veintidós años: «no fueron ustedes quienes me enviaron acá, sino Dios». Y en Canaán el corazón de un anciano se queda entumecido, hasta que ve los carros.",
+    "gen44": "La copa de plata aparece en el saco de Benjamín y alcanzan a los hermanos en el camino: el capítulo 37 reconstruido a la medida, con el hijo preferido de Raquel condenado a solas y los otros diez libres de volver a casa sin daño. Ninguno se va. Entonces Judá da un paso al frente y habla durante diecisiete versículos, la intervención más larga del libro, casi toda en cita del dolor de un anciano, y se ofrece a quedarse como esclavo en lugar del muchacho.",
+    "gen43": "Se acaba el grano y Jacob tiene que dejar ir a Benjamín. Judá se ofrece a sí mismo, «yo mismo saldré por fiador de él», donde Rubén había ofrecido a sus hijos, y su padre acepta. Bajan con plata doble y un regalo de bálsamo, goma y ládano: la misma carga que llevaba la caravana el día en que le vendieron a José. Un mayordomo egipcio los recibe con la palabra que su familia no sabía decir, paz, y el gobernador los sienta en orden exacto de nacimiento, se queda mirando al otro hijo de su madre y tiene que salir de la sala.",
+    "gen42": "Diez hermanos bajan a Egipto por grano y se inclinan ante el gobernador, rostro a tierra: el sueño de las gavillas, cumplido a través de la misma cisterna que debía impedirlo. Él los reconoce al instante y se hace irreconocible, los acusa de espías y los encierra tres días; y en la celda, sin saber que él entiende cada palabra, se dicen unos a otros: «somos culpables respecto a nuestro hermano». José se aparta y llora, ata a Simeón y manda a los demás a casa con la plata escondida en los sacos.",
     "jer18": 'La casa del alfarero: enviado a un taller en el borde de la ciudad, Jeremías ve una vasija estropearse bajo la mano y ser rehecha, y oye la frase más CONDICIONAL de los profetas: «si esa nación se vuelve de su mal… me arrepiento del mal que pensaba hacerle». La respuesta del barro es una sola palabra llana —«Sin esperanza»—, rechazando una oferta que seguía abierta. Entonces el propio verbo del alfarero se vuelve contra ellos («estoy FORMANDO el mal contra vosotros»), el cuarto «designio» del capítulo apunta al profeta mismo, y todo termina en una oración imprecatoria que esta biblioteca no va a suavizar. ⚠ Dos pasajes genuinamente disputados quedan en pie con sus pedigríes y sin voto: la «roca del campo» del versículo 14 y «la espalda y no el rostro» del versículo 17.',
     "jer1": "El llamado de Jeremías: un muchacho que dice «solo soy un joven», conocido antes del vientre, hecho «profeta a las naciones» — con los seis verbos (arrancar, derribar… edificar y plantar), la rama de almendro y la olla hirviente del norte.",
     "jer2": "El verdadero argumento de apertura del libro, justo después del llamado: Jehová recuerda el amor leal de los años de desposorio y desierto de Israel antes de nombrar un solo cargo — y luego hace una pregunta que el capítulo nunca deja que nadie responda: «¿qué falta hallaron en mí vuestros padres?». La imagen central es un fallo de plomería jugado casi como comedia negra: abandonar una fuente de agua viva que se renueva sola para cavar a mano cisternas que resultan agrietadas. ⚠ Un ketiv/qere real cae en la línea más cargada del capítulo — el texto hebreo ESCRIBE «no serviré» justo después de «rompí tu yugo», pero la tradición LEE un verbo no emparentado, «no transgrediré»; esta traducción sigue el ketiv y la mayoría del estante. El mismo lenguaje de romper el yugo reaparece, casi literal, en el ya publicado Jeremías 30:8 — una liberación ya cumplida aquí, una segunda todavía prometida allí. Camella, asna montés, ladrón y un padre hecho de madera: cinco imágenes seguidas, cada una atrapando la misma infidelidad desde un ángulo distinto, cada vez más indigno.",
@@ -6134,9 +6134,11 @@ def build_book_intros():
                     f'{book} — author, date, structure, themes and the honest questions of authorship — '
                     'is still to be written for this book.</p></div>')
 
+        es_link = (f' · <a href="book-{book_slug(book)}.es.html" hreflang="es" title="Edición en español">'
+                   f'\U0001F310 Español</a>') if book in BOOK_INTROS_ES else ""
         body = f"""{_BOOK_INTRO_CSS}
 <p class="muted" style="margin:0 0 6px"><a href="toc.html">\U0001F4DC Table of Contents</a> ›
-{book}</p>
+{book}{es_link}</p>
 <h1 class="pagetitle bi-head">\U0001F4D6 {book}</h1>
 {names_block}
 {tagline_block}
@@ -6160,6 +6162,164 @@ def build_book_intros():
                         f"{book} in the MisterLibrarian translation.",
                    url=f"book-{book_slug(book)}.html")
         open(os.path.join(OUT, f"book-{book_slug(book)}.html"), "w", encoding="utf-8").write(out)
+
+
+def nav_strip_es(book, num, position, have):
+    """Spanish twin of nav_strip(): previous/next within the same book among the
+    Spanish chapter pages that exist (`have` = {(book, num)}), the book link, and
+    the Spanish index. Before 2026-12-24 Spanish chapter pages had no chapter
+    navigation at all: a reader could only leave through links inside the notes.
+    The book link goes to the Spanish book page once BOOK_INTROS_ES has an entry,
+    otherwise to that book's first card on es.html."""
+    es_name = ES_BOOK.get(book, book)
+    same = sorted(n for (b, n) in have if b == book)
+    i = same.index(num)
+    es_file = lambda n: chapter_filename(book, n)[:-5] + ".es.html"
+    prev_html = f'<a href="{es_file(same[i - 1])}">◄ {es_name} {same[i - 1]}</a>' if i > 0 else ""
+    next_html = f'<a href="{es_file(same[i + 1])}">{es_name} {same[i + 1]} ►</a>' if i < len(same) - 1 else ""
+    book_href = (f"book-{book_slug(book)}.es.html" if book in BOOK_INTROS_ES
+                 else f"es.html#libro-{book_slug(book)}")
+    mid = (f'<a href="{book_href}">\U0001F4D6 {es_name}</a> · '
+           f'<a href="es.html#capitulos">\U0001F4DC Índice</a>')
+    return (f'<div class="chnav {position}"><div class="side left">{prev_html}</div>'
+            f'<div class="mid">{mid}</div>'
+            f'<div class="side right">{next_html}</div></div>')
+
+
+def build_book_intros_es():
+    """The Spanish front page for each book that has a BOOK_INTROS_ES entry:
+    book-<slug>.es.html, the twin of build_book_intros()'s English page (the
+    sitemap pairs the two by file name). Books with no Spanish entry get no page;
+    es.html and the Spanish chapter strip keep pointing at the book's cards there.
+    Every link stays inside the Spanish edition: chapters go to .es.html, words to
+    diccionario.html, people to enciclopedia.html, and a slug with no Spanish
+    entry is dropped, exactly as the English page drops a missing English one.
+    Run after build_es(), which writes the Spanish chapter pages it links to."""
+    dict_term = {slug: v[0] for slug, v in DICTIONARY_ES.items()}
+    ency_name = {slug: v[0] for slug, v in ENCYCLOPEDIA_ES.items()}
+
+    def row(label, val):
+        return (f'<div class="bi-row"><div class="bi-k">{label}</div>'
+                f'<div class="bi-v">{val}</div></div>') if val else ""
+
+    _unlink = re.compile(r"</?a\b[^>]*>")
+
+    for book, info in BOOK_INTROS_ES.items():
+        es_name = ES_BOOK.get(book, book)
+        bslug = book_slug(book)
+        total = BOOK_TOTAL.get(book, 0)
+        chs = sorted((n, s) for (s, b, n, _t) in CHAPTERS if b == book
+                     and os.path.exists(os.path.join(OUT, chapter_filename(book, n)[:-5] + ".es.html")))
+        pub = [n for n, _s in chs]
+        es_file = lambda n: chapter_filename(book, n)[:-5] + ".es.html"
+
+        names = []
+        if info.get("hebrew_name"):
+            names.append(f'<span class="bi-heb">{info["hebrew_name"]}</span> '
+                         f'<span class="bi-tr">{info.get("hebrew_translit", "")}</span>'
+                         + (f' — {info["hebrew_meaning"]}' if info.get("hebrew_meaning") else ''))
+        if info.get("greek_name"):
+            names.append(info["greek_name"] + (f' — {info["greek_meaning"]}' if info.get("greek_meaning") else ''))
+        names_block = f'<p class="bi-names">{"<br>".join(names)}</p>' if names else ""
+        tagline_block = f'<p class="lede">{info["tagline"]}</p>' if info.get("tagline") else ""
+
+        facts = "".join([
+            row("Dónde se sitúa", info.get("canon", "")),
+            row("Género", info.get("genre", "")),
+            row("Autor", info.get("author", "")),
+            row("Fecha de composición", info.get("date", "")),
+            row("Lugar", info.get("place", "")),
+            row("Destinatarios", info.get("audience", "")),
+        ])
+        struct = "".join(
+            f'<div class="bi-struct"><span class="bi-struct-r">{r}</span><span>{l}</span></div>'
+            for r, l in info.get("structure", []))
+        themes = "".join(f"<li>{t}</li>" for t in info.get("themes", []))
+        kw = "".join(
+            f'<a class="bi-chip" href="diccionario.html#{s}"><em>{_hesc(dict_term[s])}</em></a>'
+            for s in info.get("key_words", []) if s in dict_term)
+        kp = "".join(
+            f'<a class="bi-chip" href="enciclopedia.html#{s}">{_hesc(ency_name[s])}</a>'
+            for s in info.get("key_people", []) if s in ency_name)
+
+        pubset = set(pub)
+        chips = "".join(
+            (f'<a class="chch chch-done" href="{es_file(i)}">{i}</a>'
+             if i in pubset else f'<span class="chch">{i}</span>')
+            for i in range(1, (total or (max(pub) if pub else 0)) + 1))
+        # The chapter rows are links, so any link inside a Spanish summary is
+        # unwrapped to its text (a link inside a link is invalid HTML).
+        commentary = "".join(
+            f'<a class="chrow" href="{es_file(n)}">'
+            f'<span class="chrow-n">{es_name} {n}</span>'
+            f'<span class="chrow-t">{_unlink.sub("", TEASERS_ES.get(s, ""))}</span></a>'
+            for n, s in chs)
+
+        complete = bool(total) and len(pub) >= total
+        if complete:
+            progress_block = grid_hint = ""
+        else:
+            pct = round(len(pub) / total * 1000) / 10 if total else 0
+            progress_block = (f'  <div class="bi-prog"><b>{len(pub)}</b> de {total} capítulos en español '
+                              f'<span class="progress-label">· {pct} %</span></div>\n'
+                              f'  <div class="bar"><div class="bar-fill" style="width:{pct}%"></div></div>')
+            grid_hint = ('  <p class="muted" style="margin:12px 0 8px">Los capítulos en dorado ya están en '
+                         'español: haz clic en uno para leerlo.</p>\n')
+
+        words_panel = ""
+        if kw or kp:
+            words_panel = '<div class="panel prose"><h2 style="margin-top:2px">Palabras y personas clave</h2>'
+            if kw:
+                words_panel += ('<p class="muted" style="margin:0 0 4px">Palabras sobre las que gira este libro; '
+                                'cada una enlaza a su entrada del diccionario:</p>'
+                                f'<div class="bi-chips">{kw}</div>')
+            if kp:
+                words_panel += ('<p class="muted" style="margin:14px 0 4px">Personas y lugares; '
+                                'cada uno enlaza a la enciclopedia:</p>'
+                                f'<div class="bi-chips">{kp}</div>')
+            words_panel += '</div>'
+        facts_block = f'<div class="panel">\n  <div class="bi-facts">{facts}</div>\n</div>' if facts else ""
+        struct_block = f'<h2>Cómo está organizado</h2>\n<div class="panel">{struct}</div>' if struct else ""
+        themes_block = (f'<h2>De qué trata</h2>\n<div class="panel prose">'
+                        f'<ul style="margin:2px 0 0;padding-left:20px;line-height:1.6">{themes}</ul></div>'
+                        ) if themes else ""
+        source_block = (f'<div class="panel prose">\n  <h2 style="margin-top:2px">El texto fuente</h2>'
+                        f'\n  <p>{info["source_text"]}</p>\n</div>') if info.get("source_text") else ""
+        christ_panel = (f'<div class="panel prose"><h2 style="margin-top:2px">Mirando hacia adelante</h2>'
+                        f'<p>{info["christ"]}</p></div>') if info.get("christ") else ""
+        debates_block = (f'<div class="panel prose bi-debates">\n'
+                         f'  <h2 style="margin-top:2px">Dónde están los debates</h2>\n'
+                         f'  <p>{info["debates"]}</p>\n</div>') if info.get("debates") else ""
+        ref_blocks = "\n\n".join(b for b in [facts_block, struct_block, themes_block, words_panel,
+                                              source_block, christ_panel, debates_block] if b)
+
+        body = f"""{_BOOK_INTRO_CSS}
+<p class="muted" style="margin:0 0 6px"><a href="es.html#capitulos">\U0001F4DC Índice</a> ›
+{es_name} · <a href="book-{bslug}.html" hreflang="en" title="Ver en inglés">\U0001F310 English</a></p>
+<h1 class="pagetitle bi-head">\U0001F4D6 {es_name}</h1>
+{names_block}
+{tagline_block}
+
+<h2>Capítulos</h2>
+<div class="panel">
+{progress_block}
+{grid_hint}  <div class="chgrid">{chips}</div>
+</div>
+
+<h2>Capítulo por capítulo</h2>
+<div class="panel chlist">
+{commentary}
+</div>
+
+<h2>Acerca del libro</h2>
+{ref_blocks}
+"""
+        out = page(f"{es_name} — Introducción — La Traducción Mister", body, lang="es", active="home",
+                   desc=f"Una introducción al libro de {es_name}: autor, fecha, lugar, estructura, temas y "
+                        f"las preguntas honestas sobre su autoría; la portada de consulta de {es_name} "
+                        f"en La Traducción Mister.",
+                   url=f"book-{bslug}.es.html")
+        open(os.path.join(OUT, f"book-{bslug}.es.html"), "w", encoding="utf-8").write(out)
 
 
 def _all_books_panel():
@@ -7293,6 +7453,7 @@ def build_es():
           f"diccionario {es_lib[2]}/{len(DICTIONARY)}, enciclopedia {es_lib[3]}/{len(ENCYCLOPEDIA)}, "
           f"atlas {es_lib[4]}/{es_lib[5]}")
     en_by_slug = {slug: (book, num) for slug, book, num, _ in CHAPTERS}
+    es_have = {en_by_slug[s] for s in panels if s in en_by_slug}
     def es_teaser(slug):
         """Spanish description for a Spanish card. Never falls back to English —
         a missing teaser prints a warning and an empty description instead."""
@@ -7330,9 +7491,11 @@ def build_es():
                   f'<a class="tgl" href="{en_file}" title="Ver en inglés">\U0001F310 English</a>'
                   f'</div></div>')
         body = f"""{toggle}
+{nav_strip_es(book, num, "top", es_have)}
 <article class="chapter esp-page">
 {content}
 </article>
+{nav_strip_es(book, num, "bottom", es_have)}
 <p class="muted" style="text-align:center;margin:26px 0 0"><a href="{en_file}">Ver este capítulo en inglés (con la biblioteca y más notas) →</a></p>
 <script>
 function toggleHeb(){{
@@ -7380,6 +7543,8 @@ function toggleHeb(){{
     # Book picker above the 1,100+ chapter cards (2026-12-22, Michael: "do the same
     # for the Spanish home page" as the English grid). There are no Spanish book
     # pages, so each chip jumps to its book's first card (id="libro-<slug>").
+    # Since 2026-12-24 a book with a BOOK_INTROS_ES entry has one, and its chip
+    # goes there instead (build_book_intros_es).
     # Finished books show only the name; a book still being translated keeps its
     # "12/29" count; a book with no Spanish chapter yet is a dim, unlinked chip.
     _es_done = defaultdict(int)
@@ -7402,7 +7567,9 @@ function toggleHeb(){{
         if not done:
             return f'<span class="book">{es_name}</span>'
         count = f' <b>{done}/{total}</b>' if done < total else ''
-        return (f'<a class="book book-active" href="#libro-{book_slug(name)}"'
+        href = (f"book-{book_slug(name)}.es.html" if name in BOOK_INTROS_ES
+                else f"#libro-{book_slug(name)}")
+        return (f'<a class="book book-active" href="{href}"'
                 f' title="{total} capítulos">{es_name}{count}</a>')
     es_books = f"""<div class="panel" style="margin-bottom:18px">
   <div class="testament">Antiguo Testamento · 39 libros</div>
@@ -7438,9 +7605,9 @@ function toggleHeb(){{
     <a class="btn btn-2" href="#capitulos">Capítulos en español: {_n(len(built))}</a>
   </div>
   <p class="hero-more">El Nombre de Dios se traduce «<strong>Jehová</strong>», como en la Reina-Valera. Nada se
-  traduce a la ligera: «bóveda», no «expansión»; «la humanidad», no «el hombre». Esta edición crece capítulo por
-  capítulo detrás de la <a href="{HOME_URL}">edición en inglés</a>, que va más adelantada; si además lees inglés,
-  allí puedes mostrar u ocultar el hebreo, el inglés y el español, versículo por versículo.</p>
+  traduce a la ligera: «bóveda», no «expansión»; «la humanidad», no «el hombre». Si además lees inglés, en la
+  <a href="{HOME_URL}">edición en inglés</a> puedes mostrar u ocultar el hebreo, el inglés y el español,
+  versículo por versículo.</p>
   </div>
 </section>
 
@@ -7459,7 +7626,7 @@ exactamente la profundidad de la traducción.</p>
   <a class="card" href="#capitulos"><div class="card-t">\U0001F4DC Progreso</div>
   <div class="card-d">{_n(len(built))} de {_n(TOTAL_BIBLE_CHAPTERS)} capítulos ya están en español.</div></a>
   <a class="card" href="{HOME_URL}"><div class="card-t">\U0001F310 Edición en inglés</div>
-  <div class="card-d">La edición más adelantada, con la cronología y el aparato de notas completo.</div></a>
+  <div class="card-d">La edición original, con la cronología y notas más extensas.</div></a>
 </div>
 <p class="muted" style="margin:10px 0 0"><a href="biblioteca.html">\U0001F4DA Entrar en la biblioteca →</a></p>
 
@@ -8537,6 +8704,7 @@ def main():
     build_chronology()
     n_ask_redirects = build_ask_redirects()
     build_es()
+    build_book_intros_es()
     build_contact_es()
     build_thanks_es()
     n_words, n_refs = build_concordance(chapters)
