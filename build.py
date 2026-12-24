@@ -6043,6 +6043,9 @@ function toggleHeb(){{
 
 
 _BOOK_INTRO_CSS = """<style>
+/* Chapter buttons: at least 44px, a comfortable finger target on a phone */
+.chgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:9px}
+.chgrid .chch{width:auto;height:48px;border-radius:11px;font-size:17px}
 .bi-head{margin:0 0 4px}
 .bi-names{color:var(--muted);font-size:14px;margin:0 0 18px}
 .bi-heb{font-size:20px;font-family:'SBL Hebrew','Times New Roman',serif}
