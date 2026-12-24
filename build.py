@@ -8151,13 +8151,13 @@ def _chron_es_clock(val):
     if not val:
         return val
     if val in _CHRON_ES_CLOCK_SPECIAL:
-        return _CHRON_ES_CLOCK_SPECIAL[val]
+        return _CHRON_ES_CLOCK_SPECIAL[val].replace("a. C.", "a.\u00a0C.")
     out = val.replace("(or ", "(o ").replace(" / disputed", " / en disputa")
     out = re.sub(r"\bAD ([0-9][0-9–\-]*)", r"\1 d. C.", out)
     out = re.sub(r" BC\b", " a. C.", out)
     if re.search(r"\b(BC|AD|or|disputed)\b|\d(st|nd|rd|th|s)\b", re.sub(r"<[^>]+>", "", out)):
         raise SystemExit(f"CHRONOLOGY (ES): no Spanish for the clock value {val!r}; add it to _CHRON_ES_CLOCK_SPECIAL")
-    return out
+    return out.replace("a. C.", "a.\u00a0C.").replace("d. C.", "d.\u00a0C.")
 
 
 def _chron_spanish_rows():
@@ -8190,11 +8190,13 @@ def _chron_sections(lang="en"):
         h_am = 'Años desde Adán<span class="ch-sub">la cuenta del propio texto</span>'
         h_trad = 'Fecha tradicional<span class="ch-sub">Ussher, 1650</span>'
         h_hist = 'Fecha<span class="ch-sub">de los historiadores, por registros externos</span>'
+        h_exod = 'Fecha tradicional<span class="ch-sub">por los 480 años de 1 Reyes 6:1</span>'
         h_ev, h_ch = "Acontecimiento", "Capítulo"
     else:
         h_am = 'Years from Adam<span class="ch-sub">the text\'s own count</span>'
         h_trad = 'Traditional BC<span class="ch-sub">Ussher, 1650</span>'
         h_hist = 'Date<span class="ch-sub">historians\', from outside records</span>'
+        h_exod = 'Traditional BC<span class="ch-sub">from the 480 years of 1 Kings 6:1</span>'
         h_ev, h_ch = "Event", "Chapter"
     sections = []
     for key, _label in CHRON_ERAS:
@@ -8221,7 +8223,7 @@ def _chron_sections(lang="en"):
 <h2>{labels[key]}</h2>
 <div class="chron-scroll"><table class="chron-table">
 <thead><tr><th>{h_am}</th>
-<th>{h_hist if key in _CHRON_HIST_ERAS else h_trad}</th>
+<th>{h_hist if key in _CHRON_HIST_ERAS else h_exod if key == "exodus" else h_trad}</th>
 <th>{h_ev}</th><th>{h_ch}</th></tr></thead>
 <tbody>{''.join(out)}</tbody></table></div>
 </section>""")
@@ -8273,12 +8275,13 @@ and a third voice, the archaeologists', explained below.</p>
   </div>
   <div class="chron-clock">
     <h3>② The traditional BC dates</h3>
-    <p>Up to the Exodus, the second column gives the dates <strong>Archbishop James Ussher</strong> published in his
+    <p>Through Genesis, the second column gives the dates <strong>Archbishop James Ussher</strong> published in his
     <em>Annals</em> (1650) — creation in 4004 BC, the flood in 2348, Abram's call in 1921 — the numbers the
     margins of old English Bibles carried for centuries. They are a <em>reconstruction built on clock ①</em>
     plus a chain of assumptions about the later periods, and they are offered here as the classic tradition,
     not as fact. (For everything before Terah, Ussher's date is simply 4004 minus the first column; from Abram
-    on the two columns run sixty years apart — the Terah crux, below, explains why.)</p>
+    on the two columns run sixty years apart — the Terah crux, below, explains why.) For the Exodus the column
+    counts back instead from the 480 years of 1 Kings 6:1, the early date (c. 1446 BC; Ussher had 1491).</p>
   </div>
   <div class="chron-clock">
     <h3>③ What the archaeologists can date</h3>
@@ -8361,14 +8364,15 @@ arqueólogos, que se explica más abajo.</p>
     cuenta del tiempo.</p>
   </div>
   <div class="chron-clock">
-    <h3>② Las fechas tradicionales a. C.</h3>
-    <p>Hasta el Éxodo, la segunda columna da las fechas que el <strong>arzobispo James Ussher</strong> publicó en
+    <h3>② Las fechas tradicionales a.&nbsp;C.</h3>
+    <p>En el Génesis, la segunda columna da las fechas que el <strong>arzobispo James Ussher</strong> publicó en
     sus <em>Anales</em> (1650) —la creación en 4004 a. C., el diluvio en 2348, el llamado de Abram en 1921—, las
     cifras que durante siglos llevaron los márgenes de las viejas Biblias inglesas. Son una <em>reconstrucción
     construida sobre el reloj ①</em> más una cadena de suposiciones sobre los periodos posteriores, y se ofrecen
     aquí como la tradición clásica, no como un hecho. (Para todo lo anterior a Taré, la fecha de Ussher es
     simplemente 4004 menos la primera columna; desde Abram, las dos columnas van separadas por sesenta años: la
-    encrucijada de Taré, más abajo, explica por qué.)</p>
+    encrucijada de Taré, más abajo, explica por qué.) Para el Éxodo, la columna cuenta en cambio hacia atrás desde
+    los 480 años de 1 Reyes 6:1, la fecha temprana (c. 1446 a. C.; Ussher daba 1491).</p>
   </div>
   <div class="chron-clock">
     <h3>③ Lo que pueden fechar los arqueólogos</h3>

@@ -15149,7 +15149,7 @@ CHRON_EVENTS = [
          ref=("Numbers", 1, 46)),
     # -- The Kingdom --
     dict(era="monarchy", am="—", trad="c. 762–760 BC", event="Amos of Tekoa goes north — and dates his own book two years before an earthquake",
-         note="A Judean sheep-breeder preaching at Bethel in the reign of Jeroboam II, when the northern kingdom was as rich and as large as it ever became. On most reckonings the EARLIEST of the writing prophets. ⚠ Uniquely, he fixes his date by a natural disaster as well as by two kings: 'two years before THE earthquake' — still a landmark for Zechariah two and a half centuries later (14:5), and commonly identified with the mid-eighth-century destruction layers at Hazor, Lachish, Gezer, Deir Alla and in the City of David. He opens by sentencing six foreign nations, and his audience agrees with every word until the eighth oracle turns on them.",
+         note="A Judean sheep-breeder preaching at Bethel in the reign of Jeroboam II, when the northern kingdom was as rich and as large as it ever became. On most reckonings the EARLIEST of the writing prophets. ⚠ Uniquely, he fixes his date by a natural disaster as well as by two kings: 'two years before THE earthquake' — still a landmark for Zechariah two and a half centuries later (14:5), and commonly identified with the mid-eighth-century destruction layers at Hazor, Lachish, Gezer, Deir Alla and in the City of David. He opens by sentencing five foreign nations, and his audience agrees with every word until the eighth oracle turns on them.",
          ref=("Amos", 1, 1)),
     dict(era="monarchy", am="—", trad="c. 780 BC", event="Jonah son of Amittai prophesies under Jeroboam II — later the runaway of his own book",
          note="2 Kings 14:25 has the historical Jonah, of Gath-hepher near Nazareth, foretell Jeroboam II's restoration of Israel's borders — a nationalist good-news prophet. ⚠ The BOOK of Jonah, which sends that same prophet to save Nineveh and has him flee to Tarshish and be swallowed by a great fish, is widely dated centuries later (post-exilic), a pointed tale built on his name. Filed here for the man; the book is a later telling.",
@@ -15634,7 +15634,7 @@ CHRON_EVENTS_ES = {
                 "ANTIGUO de los profetas escritores. ⚠ Caso único: fija su fecha por un desastre natural además de por "
                 "dos reyes —«dos años antes del terremoto»—, todavía un punto de referencia para Zacarías dos siglos y "
                 "medio después (14:5), y comúnmente identificado con los estratos de destrucción de mediados del siglo "
-                "VIII en Hazor, Laquis, Gezer, Deir Alla y en la Ciudad de David. Comienza sentenciando a seis naciones "
+                "VIII en Hazor, Laquis, Gezer, Deir Alla y en la Ciudad de David. Comienza sentenciando a cinco naciones "
                 "extranjeras, y su auditorio está de acuerdo con cada palabra hasta que el octavo oráculo se vuelve "
                 "contra ellos."},
     "jonah-1-1": {
