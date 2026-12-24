@@ -28828,6 +28828,43 @@ CHAPTER_ART = {
         license="Public domain",
         source_url="https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
     )],
+    "gen1": [dict(
+        file="creation-of-light-dore-1866.jpg",
+        title="The Creation of Light",
+        title_es="La creación de la luz",
+        artist="Gustave Doré (engraved by H. Pisan)",
+        year="1866",
+        location="Wood engraving, from Doré&rsquo;s illustrated Bible",
+        location_es="Grabado en madera, de la Biblia ilustrada de Doré",
+        alt="A black-and-white engraving of a sky full of heavy clouds. At the upper left a blaze of "
+            "straight rays bursts out from behind the edge of a dark cloud bank and fans across the "
+            "sky. Below, a dim, flat expanse of water or land runs to the lower right under the "
+            "clouds, with no figure or building in it.",
+        alt_es="Un grabado en blanco y negro de un cielo cargado de nubes densas. En la parte superior "
+               "izquierda, un haz de rayos rectos brota por detrás del borde de un banco de nubes "
+               "oscuras y se abre en abanico por el cielo. Abajo, una extensión tenue y plana, de agua "
+               "o de tierra, corre hacia la esquina inferior derecha bajo las nubes, sin ninguna figura "
+               "ni edificio.",
+        note="Doré draws verse 3 and nothing else: light as a thing that happens, not a lamp "
+             "hung somewhere. The rays come from no sun and no source &mdash; the clouds hold the "
+             "edge of the dark, and the light pushes out past it &mdash; which is how the chapter "
+             "itself has it, with light on day one and the sun, moon and stars not set in the "
+             "vault until day four (v14&ndash;19). The darkness is not removed; it is divided "
+             "from the light (v4), and the engraving keeps both in one frame. &#9888; The mass "
+             "of cloud and the dim surface below are Doré&rsquo;s own staging of the "
+             "<em>formless and empty</em> deep of v2, not anything the text describes.",
+        note_es="Doré dibuja el versículo 3 y nada más: la luz como algo que sucede, no como una "
+                "lámpara colgada en algún sitio. Los rayos no vienen de ningún sol ni de ninguna "
+                "fuente &mdash; las nubes retienen el borde de la oscuridad y la luz sale "
+                "empujando más allá &mdash;, que es como lo tiene el capítulo mismo, con la luz "
+                "el primer día y el sol, la luna y las estrellas sin colocar en la bóveda hasta "
+                "el cuarto (v14&ndash;19). La oscuridad no se elimina; se separa de la luz (v4), "
+                "y el grabado conserva ambas en un mismo cuadro. &#9888; La masa de nubes y la "
+                "superficie tenue de abajo son la puesta en escena de Doré para lo "
+                "<em>desordenado y vacío</em> del abismo del v2, no algo que el texto describa.",
+        license="Public domain (1866)",
+        source_url="https://commons.wikimedia.org/wiki/File:001.The_Creation_of_Light.jpg",
+    )],
     "gen22": [dict(
         file="caravaggio-sacrifice-isaac.jpg",
         title="The Sacrifice of Isaac",
@@ -29910,7 +29947,7 @@ _PRE_ENFORCEMENT_BACKLOG = [
     'deut4', 'deut5', 'deut7', 'deut8', 'deut9', 'eph1', 'est1', 'exod1',
     'exod10', 'exod11', 'exod12', 'exod13', 'exod14', 'exod2', 'exod23', 'exod24',
     'exod25', 'exod26', 'exod27', 'exod28', 'exod3', 'exod4', 'exod5', 'exod6',
-    'exod7', 'exod8', 'exod9', 'ezek1', 'ezra1', 'gal1', 'gen1', 'gen10',
+    'exod7', 'exod8', 'exod9', 'ezek1', 'ezra1', 'gal1', 'gen10',
     'gen11', 'gen12', 'gen13', 'gen14', 'gen15', 'gen16', 'gen17', 'gen18',
     'gen19', 'gen2', 'gen20', 'gen21', 'gen23', 'gen24', 'gen25', 'gen26',
     'gen27', 'gen28', 'gen29', 'gen3', 'gen30', 'gen31', 'gen33', 'gen34',
