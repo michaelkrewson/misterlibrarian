@@ -83,3 +83,22 @@ document.addEventListener("DOMContentLoaded", function(){
   // container on the page gets its own independent button+toast.
   document.querySelectorAll(".share-widget").forEach(function(root){ _shareInit(root); });
 });
+
+// The 🌐 language menu (<details class="langsel"> in build.py's header) is a plain <details>,
+// which on its own stays open until its own summary is clicked again. Michael, 2026-12-24:
+// it should close when you click or tap anywhere else, or press Escape, like any menu.
+// Every page built by build.py loads this file, and the header (with the menu) comes before it.
+(function () {
+  function closeOthers(target) {
+    document.querySelectorAll("details.langsel[open]").forEach(function (d) {
+      if (!target || !d.contains(target)) d.removeAttribute("open");
+    });
+  }
+  document.addEventListener("click", function (e) { closeOthers(e.target); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") {
+      var open = document.querySelector("details.langsel[open]");
+      if (open) { open.removeAttribute("open"); var s = open.querySelector("summary"); if (s) s.focus(); }
+    }
+  });
+})();

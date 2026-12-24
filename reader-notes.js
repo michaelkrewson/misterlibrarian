@@ -15,9 +15,15 @@
 // A verse is one verse in both editions, so a note taken on either side of the
 // 🌐 toggle is the same note (see KEY_PATH).
 //
-// All storage goes through the tiny load/save/get/set interface below, so a future
-// cross-device sync (e.g. a Supabase-backed account) is a drop-in swap of those
-// four functions — the UI never touches localStorage directly.
+// All storage goes through the tiny load/save/get/set interface below; the UI never
+// touches localStorage directly.
+//
+// Since 2026-12-24 (AR-1627) a reader MAY press "Sign in with Micwyn" in a verse's ⋯
+// menu: their notes and highlights are then also kept in their Micwyn account, on every
+// device they connect. That code is a file of its own, micwyn-sync.js, fetched only when
+// a reader connects or already has: for everyone else nothing here sends anything. It
+// reaches the notebook only through window.mlNotes (below), and this browser's copy
+// stays, whatever happens to the account.
 (function () {
   "use strict";
 
@@ -39,22 +45,34 @@
     try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; }
     catch (e) { return {}; }
   }
+  var unsaved = false;   // the last write didn't fit: what's in memory is newer than what's stored
   function saveAll(obj) {
-    try { localStorage.setItem(STORE_KEY, JSON.stringify(obj)); return true; }
-    catch (e) { return false; } // quota / private-mode — fail quietly, never throw
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(obj)); unsaved = false; return true; }
+    catch (e) { unsaved = true; return false; } // quota / private-mode — fail quietly, never throw
   }
   var data = loadAll();
+  // The notebook as it is now: another tab (or a sync) may have written since this page
+  // opened, and saving this page's older copy over it would lose those notes.
+  function latest() {
+    try {
+      var raw = unsaved ? null : localStorage.getItem(STORE_KEY);
+      if (raw) return JSON.parse(raw) || data;
+    } catch (e) {}
+    return data;
+  }
 
   function keyFor(verseId) { return KEY_PATH + "#" + verseId; }
   function get(verseId) { return data[keyFor(verseId)] || null; }
   function set(verseId, patch) {
     var k = keyFor(verseId);
+    data = latest();
     var next = Object.assign({}, data[k] || {}, patch, { updated: Date.now() });
     if (!next.note) delete next.note;
     if (!next.color) delete next.color;
     if (!next.note && !next.color) { delete data[k]; } // fully cleared → drop the row
     else data[k] = next;
     saveAll(data);
+    document.dispatchEvent(new CustomEvent("ml:notes-changed"));
   }
   // ---- one-time migration: two per-edition notebooks -> one per verse -------
   // LOSSLESS BY CONSTRUCTION. Where only one edition holds a row it simply moves
@@ -114,6 +132,11 @@
       save: "Save", del: "Delete", cancel: "Cancel",
       noteSaved: "Note saved", noteDeleted: "Note deleted",
       addNote: "Add note", editNote: "Edit note",
+      chapterNote: "📝 Note on this chapter",
+      ask: "✨ Ask Micwyn",
+      connect: "Sign in with Micwyn", connectWhy: "to have your notes on every device",
+      connected: "✓ Kept in your Micwyn account", disconnect: "Disconnect",
+      offline: "Couldn't reach Micwyn. Your notes are safe in this browser.",
       share: "🔗 Share",
       shareImage: "🖼 Share as image",
       copyVerse: "📋 Copy verse",
@@ -144,6 +167,11 @@
       save: "Guardar", del: "Borrar", cancel: "Cancelar",
       noteSaved: "Nota guardada", noteDeleted: "Nota borrada",
       addNote: "Añadir una nota", editNote: "Editar la nota",
+      chapterNote: "📝 Nota sobre este capítulo",
+      ask: "✨ Preguntar a Micwyn",
+      connect: "Iniciar sesión con Micwyn", connectWhy: "para tener tus notas en todos tus dispositivos",
+      connected: "✓ En tu cuenta de Micwyn", disconnect: "Desconectar",
+      offline: "No se pudo conectar con Micwyn. Tus notas siguen a salvo en este navegador.",
       share: "🔗 Compartir",
       shareImage: "🖼 Compartir como imagen",
       copyVerse: "📋 Copiar el versículo",
@@ -315,6 +343,9 @@
         '<button class="v-btn v-save">' + T.save + "</button>" +
         '<button class="v-btn v-del">' + T.del + "</button>" +
         '<button class="v-btn v-cancel">' + T.cancel + "</button>" +
+        // Only where the page has a public conversation (agorai-verses.js), and never automatic: Micwyn opens with the note in the box, and the
+        // reader posts it there, by name or anonymously, or not at all.
+        (window.mlAgorai ? '<button class="v-btn v-cancel v-pub">💬 Share in the discussion</button>' : "") +
       "</div>";
     body.appendChild(wrap);
     var ta = wrap.querySelector(".v-ta");
@@ -330,6 +361,13 @@
       wrap.remove(); renderNote(vrs, verseId); toast(T.noteDeleted);
     });
     wrap.querySelector(".v-cancel").addEventListener("click", function () { wrap.remove(); });
+    var pub = wrap.querySelector(".v-pub");
+    if (pub) pub.addEventListener("click", function () {
+      var text = ta.value.trim();
+      if (!text) { ta.focus(); return; }
+      wrap.querySelector(".v-save").click();
+      document.dispatchEvent(new CustomEvent("ml:discuss", { detail: { verseId: verseId, draft: text } }));
+    });
     ta.addEventListener("keydown", function (e) {
       if (e.key === "Escape") wrap.remove();
       if ((e.metaKey || e.ctrlKey) && e.key === "Enter") wrap.querySelector(".v-save").click();
@@ -367,12 +405,18 @@
       '<div class="v-sw-row">' + swatches + "</div>" +
       '<div class="v-menu-acts">' +
         '<button class="v-mi" data-act="note">📝 ' + (rec.note ? T.editNote : T.addNote) + "</button>" +
+        '<button class="v-mi" data-act="ask">' + T.ask + "</button>" +
+        // Public discussion lives on Micwyn (agorai-verses.js), not here. Offered only where that script is active.
+        (window.mlAgorai ? '<button class="v-mi" data-act="discuss">💬 Discuss</button>' : "") +
         '<button class="v-mi" data-act="share">' + T.share + "</button>" +
         '<button class="v-mi" data-act="image">' + T.shareImage + "</button>" +
         '<button class="v-mi" data-act="copytext">' + T.copyVerse + "</button>" +
-        // Public discussion lives on Agorai (agorai-verses.js), not here: this file keeps
-        // everything in the reader's browser. Offered only where that script is active.
-        (window.mlAgorai ? '<button class="v-mi" data-act="discuss">💬 Discuss</button>' : "") +
+      "</div>" +
+      '<div class="v-menu-acts" style="margin-top:6px">' + (isConnected()
+        ? '<div style="font-size:12px;color:var(--muted);padding:4px 8px">' + T.connected + "</div>" +
+          '<button class="v-mi" data-act="disconnect">' + T.disconnect + "</button>"
+        : '<button class="v-mi" data-act="connect">☁️ ' + T.connect +
+          '<span style="display:block;font-size:11.5px;color:var(--muted)">' + T.connectWhy + "</span></button>") +
       "</div>";
 
     document.body.appendChild(menu);
@@ -392,6 +436,13 @@
         var act = b.getAttribute("data-act");
         closeMenu();
         if (act === "note") openEditor(vrs, verseId);
+        else if (act === "ask") askMicwyn(vrs, verseId);
+        else if (act === "connect") {
+          // The window opens in the click itself (later, browsers block it); micwyn-sync.js then takes it to Micwyn.
+          var win = window.open("", "micwyn-connect", "popup,width=500,height=720");
+          loadSync(function (sync) { sync.connect(win); }, function () { if (win) win.close(); toast(T.offline); });
+        }
+        else if (act === "disconnect") loadSync(function (sync) { sync.disconnect(); }, function () { toast(T.offline); });
         else if (act === "share") shareVerse(vrs, verseId);
         else if (act === "image") shareImage(vrs, verseId);
         else if (act === "discuss") {
@@ -424,6 +475,12 @@
     }
     menu.style.top = top + "px";
     menu.style.left = left + "px";
+  }
+
+  // Micwyn's Ask page with the verse filled in; nothing is asked until the reader sends it there.
+  function askMicwyn(vrs, verseId) {
+    var q = "\n\n“" + verseText(vrs).slice(0, 1200) + "”\n\n[" + refOf(verseId) + "](" + location.origin + PATH + "#" + verseId + ")";
+    window.open("https://micwyn.com/ask?q=" + encodeURIComponent(q), "_blank", "noopener");
   }
 
   function shareVerse(vrs, verseId) {
@@ -626,13 +683,82 @@
     else refreshTrigger(vrs, verseId);
   });
 
-  // The chapter-level "My notes for X" panel that used to live here (a
-  // collapsible textarea + share + export/import backup, inserted right
-  // before the first verse) was REMOVED 2026-09-09 (Michael's call) — that
-  // exact spot, above verse 1, is now the static "Take a Note" / "View
-  // Notes by Others" button row build.py renders (see _note_nudge() there).
-  // Per-verse notes/highlights above are untouched; only this chapter-wide
-  // panel is gone, and with it the site's only export/import backup for the
-  // whole notebook — a deliberate tradeoff, not an oversight (see CLAUDE.md's
-  // "Public notes (X)" section for the record).
+  // ------------------------------------------------- a note on the chapter --
+  // One button above verse 1, beside "Discuss this chapter" (AR-1627). It opens the same
+  // editor on the key the old "My notes" panel used until 2026-09-09 ("#chapter"), so a
+  // note written there then, unseen since, is back under it. (The export/import backup
+  // that went with that panel is still gone; a Micwyn account is the way to keep a copy.)
+  var CHAPTER_ID = "chapter";
+  var chap = document.createElement("div");
+  (function chapterNote() {
+    var row = document.querySelector(".notebtns-top");
+    if (!row) {   // the Spanish pages have no Discuss button yet
+      row = document.createElement("div");
+      row.className = "notebtns notebtns-top";
+      verses[0].parentNode.insertBefore(row, verses[0]);
+    }
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "respond-btn respond-btn-secondary";
+    b.style.cssText = "font-family:inherit;cursor:pointer";
+    b.textContent = T.chapterNote;
+    b.addEventListener("click", function () { openEditor(chap, CHAPTER_ID); });
+    row.insertBefore(b, row.firstChild);
+    chap.className = "ml-chap";
+    chap.style.cssText = "max-width:760px;margin:0 auto 16px";
+    row.insertAdjacentElement("afterend", chap);
+    renderNote(chap, CHAPTER_ID);
+  })();
+
+  // ---------------------------------------- when the notebook changes elsewhere --
+  function show(key) {   // one row of the notebook, if it is on this page
+    if (key.indexOf(KEY_PATH + "#") !== 0) return;
+    var id = key.slice(KEY_PATH.length + 1), at = id === CHAPTER_ID ? chap : document.getElementById(id);
+    if (!at) return;
+    var rec = get(id);
+    if (at !== chap) applyColor(at, rec && rec.color);
+    renderNote(at, id);
+  }
+  window.addEventListener("storage", function (e) {   // another tab of this browser
+    if (e.key !== STORE_KEY) return;
+    var before = data;
+    data = latest();
+    Object.keys(Object.assign({}, before, data)).forEach(show);
+  });
+
+  // ------------------------------------------------------ Micwyn (optional) --
+  function isConnected() { try { return !!localStorage.getItem("ml-micwyn-v1"); } catch (e) { return false; } }
+  function same(a, b) { a = a || {}; b = b || {}; return (a.note || "") === (b.note || "") && (a.color || "") === (b.color || ""); }
+  // All that micwyn-sync.js may do to the notebook: read it, and change one row, provided the
+  // row still says what it said when the change was worked out and isn't being edited here.
+  window.mlNotes = {
+    es: ES, back: PATH, toast: toast,
+    all: function () { data = latest(); return JSON.parse(JSON.stringify(data)); },
+    apply: function (key, expected, rec) {
+      data = latest();
+      if (!same(data[key], expected)) return false;
+      var id = key.indexOf(KEY_PATH + "#") === 0 ? key.slice(KEY_PATH.length + 1) : "";
+      var at = id === CHAPTER_ID ? chap : id && document.getElementById(id);
+      if (at && at.querySelector(".v-editor")) return false;
+      var old = data[key];
+      if (rec) data[key] = rec; else delete data[key];
+      if (!saveAll(data)) { if (old) data[key] = old; else delete data[key]; saveAll(data); return false; }
+      show(key);
+      return true;
+    },
+    text: function (key) {   // the verse's words, for a verse on this page
+      var v = key.indexOf(KEY_PATH + "#v") === 0 && document.getElementById(key.slice(KEY_PATH.length + 1));
+      return v ? verseText(v) : "";
+    }
+  };
+  // The address changes daily, so a fix there reaches readers without rebuilding every page.
+  function loadSync(ready, failed) {
+    if (window.mlSync) return ready(window.mlSync);
+    var s = document.createElement("script");
+    s.src = "micwyn-sync.js?d=" + new Date().toISOString().slice(0, 10);
+    s.onload = function () { if (window.mlSync) ready(window.mlSync); else if (failed) failed(); };
+    s.onerror = function () { s.remove(); if (failed) failed(); };
+    document.head.appendChild(s);
+  }
+  if (isConnected() || /^#micwyn=/.test(location.hash)) loadSync(function (sync) { sync.start(); });
 })();
