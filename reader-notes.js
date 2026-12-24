@@ -18,6 +18,9 @@
 // All storage goes through the tiny load/save/get/set interface below; the UI never
 // touches localStorage directly.
 //
+// Selecting words in a verse opens a small card (2026-12-24, AR-1630): highlight or note exactly those words, ask Micwyn, or
+// discuss the verse. Such a row sits beside the verse's own, under a key of its own, and never touches it.
+//
 // Since 2026-12-24 (AR-1627) a reader MAY press "Sign in with Micwyn" in a verse's ⋯
 // menu: their notes and highlights are then also kept in their Micwyn account, on every
 // device they connect. That code is a file of its own, micwyn-sync.js, fetched only when
@@ -128,11 +131,13 @@
       removeHighlight: "Remove highlight",
       toolsFor: function (r) { return "Notes & sharing for " + r; },
       edit: "edit",
-      noteOn: function (r) { return "Your note on " + r + "…"; },
+      noteOn: function (r) { return "Your note on " + r + ". Only you can see it."; },
       save: "Save", del: "Delete", cancel: "Cancel",
       noteSaved: "Note saved", noteDeleted: "Note deleted",
-      addNote: "Add note", editNote: "Edit note",
-      chapterNote: "📝 Note on this chapter",
+      addNote: "Private note", editNote: "Edit private note",
+      chapterNote: "📝 Private note on this chapter",
+      post: "💬 Post this note publicly…", discuss: "💬 Discuss publicly",
+      selected: "What to do with the selected words",
       ask: "✨ Ask Micwyn",
       connect: "Sign in with Micwyn", connectWhy: "to have your notes on every device",
       connected: "✓ Kept in your Micwyn account", disconnect: "Disconnect",
@@ -163,11 +168,13 @@
       removeHighlight: "Quitar el resaltado",
       toolsFor: function (r) { return "Notas y compartir: " + r; },
       edit: "editar",
-      noteOn: function (r) { return "Tu nota sobre " + r + "…"; },
+      noteOn: function (r) { return "Tu nota sobre " + r + ". Solo tú puedes verla."; },
       save: "Guardar", del: "Borrar", cancel: "Cancelar",
       noteSaved: "Nota guardada", noteDeleted: "Nota borrada",
-      addNote: "Añadir una nota", editNote: "Editar la nota",
-      chapterNote: "📝 Nota sobre este capítulo",
+      addNote: "Nota privada", editNote: "Editar la nota privada",
+      chapterNote: "📝 Nota privada sobre este capítulo",
+      post: "💬 Publicar esta nota…", discuss: "💬 Comentar en público",
+      selected: "Qué hacer con las palabras seleccionadas",
       ask: "✨ Preguntar a Micwyn",
       connect: "Iniciar sesión con Micwyn", connectWhy: "para tener tus notas en todos tus dispositivos",
       connected: "✓ En tu cuenta de Micwyn", disconnect: "Desconectar",
@@ -238,9 +245,12 @@
     return m ? m[1] : "";
   }
   function refOf(verseId) {
-    var v = verseNum(verseId);
-    return REF + (v ? ":" + v : "");
+    var v = verseNum(baseOf(verseId)), to = isWords(verseId) && (get(verseId) || {}).to;
+    return REF + (v ? ":" + v + (to ? "–" + to : "") : "");
   }
+  // A row on words selected in a verse (see "words selected" below) is named "v3-16~e1a2b3c4d"; its verse is "v3-16".
+  function isWords(id) { return id.indexOf("~") > 0; }
+  function baseOf(id) { return id.split("~")[0]; }
   // Share the /v/ stub, not the raw #fragment: the stub carries this verse's own
   // Open Graph tags so the link unfurls with the verse text, then redirects a human
   // straight to the chapter anchor. STEM matches build.py's chapter_filename stem.
@@ -258,11 +268,12 @@
   // Clean text of a verse, in whichever language this edition is — drops the
   // "note" link, any cross-ref chips and the 💬/🔗 counts of agorai-verses.js, keeps the words (including linked
   // entity words), collapses whitespace.
+  var CHROME = ".notelink, .xrefs, .vclip, .v-tools, .v-note, .v-editor, .agv-bub";
   function verseText(vrs) {
     var line = verseLine(vrs);
     if (!line) return "";
     var clone = line.cloneNode(true);
-    clone.querySelectorAll(".notelink, .xrefs, .vclip, .v-tools, .v-note, .v-editor, .agv-bub")
+    clone.querySelectorAll(CHROME)
       .forEach(function (n) { n.remove(); });
     return (clone.textContent || "").replace(/\s+/g, " ").trim();
   }
@@ -303,7 +314,8 @@
   // Render (or refresh) the saved-note block that shows under a verse.
   function renderNote(vrs, verseId) {
     var body = vrs.querySelector(".vbody") || vrs;
-    var existing = vrs.querySelector(".v-note");
+    if (isWords(verseId)) return paintWords();
+    var existing = vrs.querySelector(".v-note:not(.v-wn)");
     var rec = get(verseId);
     var noteText = rec && rec.note;
     if (!noteText) { if (existing) existing.remove(); refreshTrigger(vrs, verseId); return; }
@@ -311,7 +323,7 @@
       existing = document.createElement("div");
       existing.className = "v-note";
       existing.addEventListener("click", function () { openEditor(vrs, verseId); });
-      body.appendChild(existing);
+      body.insertBefore(existing, body.querySelector(".v-wn"));
     }
     existing.innerHTML = '<span class="v-note-ic">📝</span><span class="v-note-tx"></span>' +
       '<span class="v-note-edit">' + T.edit + "</span>";
@@ -329,31 +341,38 @@
   }
 
   // The inline note editor (textarea + save / delete).
-  function openEditor(vrs, verseId) {
+  // words: for a new note on selected words, what the row must say about them ({ quote, before, after } or { quote, to }).
+  function openEditor(vrs, verseId, words) {
     closeMenu();
     var body = vrs.querySelector(".vbody") || vrs;
-    if (vrs.querySelector(".v-editor")) return;
+    if (vrs.querySelector(".v-editor")) { vrs.querySelector(".v-ta").focus(); return; }
     var rec = get(verseId) || {};
-    var wrap = document.createElement("div");
+    words = words || (isWords(verseId) ? rec : null);
+    var wrap = document.createElement("div"), ref = words && words.to ? REF + ":" + verseNum(baseOf(verseId)) + "–" + words.to : refOf(verseId);
     wrap.className = "v-editor";
     wrap.innerHTML =
       '<textarea class="v-ta" rows="3" placeholder="' +
-        T.noteOn(refOf(verseId)).replace(/"/g, "&quot;") + '"></textarea>' +
+        T.noteOn(ref).replace(/"/g, "&quot;") + '"></textarea>' +
       '<div class="v-ed-row">' +
         '<button class="v-btn v-save">' + T.save + "</button>" +
         '<button class="v-btn v-del">' + T.del + "</button>" +
         '<button class="v-btn v-cancel">' + T.cancel + "</button>" +
         // Only where the page has a public conversation (agorai-verses.js), and never automatic: Micwyn opens with the note in the box, and the
         // reader posts it there, by name or anonymously, or not at all.
-        (window.mlAgorai ? '<button class="v-btn v-cancel v-pub">💬 Share in the discussion</button>' : "") +
+        (window.mlAgorai ? '<button class="v-btn v-cancel v-pub">' + T.post + "</button>" : "") +
       "</div>";
+    if (words) {
+      var on = document.createElement("div");
+      on.className = "v-wq"; on.textContent = words.to ? ref : "“" + words.quote + "”";
+      wrap.insertBefore(on, wrap.firstChild);
+    }
     body.appendChild(wrap);
     var ta = wrap.querySelector(".v-ta");
     ta.value = rec.note || "";
     ta.focus();
     ta.setSelectionRange(ta.value.length, ta.value.length);
     wrap.querySelector(".v-save").addEventListener("click", function () {
-      set(verseId, { note: ta.value.trim() });
+      set(verseId, Object.assign({}, get(verseId) ? null : words, { note: ta.value.trim() }));
       wrap.remove(); renderNote(vrs, verseId); toast(T.noteSaved);
     });
     wrap.querySelector(".v-del").addEventListener("click", function () {
@@ -366,7 +385,8 @@
       var text = ta.value.trim();
       if (!text) { ta.focus(); return; }
       wrap.querySelector(".v-save").click();
-      document.dispatchEvent(new CustomEvent("ml:discuss", { detail: { verseId: verseId, draft: text } }));
+      document.dispatchEvent(new CustomEvent("ml:discuss", { detail: { verseId: baseOf(verseId), to: words && words.to,
+        draft: words && !words.to ? "“" + words.quote + "”\n\n" + text : text } }));
     });
     ta.addEventListener("keydown", function (e) {
       if (e.key === "Escape") wrap.remove();
@@ -407,7 +427,7 @@
         '<button class="v-mi" data-act="note">📝 ' + (rec.note ? T.editNote : T.addNote) + "</button>" +
         '<button class="v-mi" data-act="ask">' + T.ask + "</button>" +
         // Public discussion lives on Micwyn (agorai-verses.js), not here. Offered only where that script is active.
-        (window.mlAgorai ? '<button class="v-mi" data-act="discuss">💬 Discuss</button>' : "") +
+        (window.mlAgorai ? '<button class="v-mi" data-act="discuss">' + T.discuss + "</button>" : "") +
         '<button class="v-mi" data-act="share">' + T.share + "</button>" +
         '<button class="v-mi" data-act="image">' + T.shareImage + "</button>" +
         '<button class="v-mi" data-act="copytext">' + T.copyVerse + "</button>" +
@@ -436,7 +456,7 @@
         var act = b.getAttribute("data-act");
         closeMenu();
         if (act === "note") openEditor(vrs, verseId);
-        else if (act === "ask") askMicwyn(vrs, verseId);
+        else if (act === "ask") askMicwyn(verseText(vrs), refOf(verseId), verseId);
         else if (act === "connect") {
           // The window opens in the click itself (later, browsers block it); micwyn-sync.js then takes it to Micwyn.
           var win = window.open("", "micwyn-connect", "popup,width=500,height=720");
@@ -478,8 +498,8 @@
   }
 
   // Micwyn's Ask page with the verse filled in; nothing is asked until the reader sends it there.
-  function askMicwyn(vrs, verseId) {
-    var q = "\n\n“" + verseText(vrs).slice(0, 1200) + "”\n\n[" + refOf(verseId) + "](" + location.origin + PATH + "#" + verseId + ")";
+  function askMicwyn(words, ref, verseId) {
+    var q = "\n\n“" + words.slice(0, 1200) + "”\n\n[" + ref + "](" + location.origin + PATH + "#" + verseId + ")";
     window.open("https://micwyn.com/ask?q=" + encodeURIComponent(q), "_blank", "noopener");
   }
 
@@ -497,6 +517,261 @@
       copyText(url, T.linkCopied);
     }
   }
+
+  // ---------------------------------------------- words selected in a verse --
+  // A highlight or note on selected words (AR-1630) is a row of its own: "/john-3.html#v3-16~e1a2b3c4d" is the verse, the language of
+  // the words (e English, s Spanish, o the Hebrew or Greek) and a random name. The row says which words: { quote, before, after }. A
+  // selection that runs over several verses belongs to those verses, not to words: { quote, to: 18 }, kept under the first of them.
+  // The other edition has other words, and a translation can be revised: where a row's words aren't on the page, nothing is marked by
+  // guesswork; the row shows under its verse, with its words quoted. It is never dropped.
+  var LINES = { e: ".eng", s: ".esp", o: ".heb, .grk" }, MAX_RUN = 40;
+  // A line's words with the spaces evened out, and where in the page each letter stands.
+  function readLine(line) {
+    var text = "", at = [], w = document.createTreeWalker(line, NodeFilter.SHOW_TEXT), n;
+    while ((n = w.nextNode())) {
+      var chrome = n.parentNode.closest(CHROME);
+      if (chrome && line.contains(chrome)) continue;
+      for (var i = 0; i < n.data.length; i++) {
+        var c = /\s/.test(n.data[i]) ? " " : n.data[i];
+        if (c === " " && (!text || text[text.length - 1] === " ")) continue;
+        text += c; at.push([n, i]);
+      }
+    }
+    return { text: text, at: at };
+  }
+  // Where a row's words stand in their line now, or null. The same words twice in a verse: the letters around them say which.
+  function findWords(vrs, id, rec) {
+    var line = !rec.to && rec.quote && vrs.querySelector(LINES[id.split("~")[1][0]]);
+    if (!line) return null;
+    var L = readLine(line), best = null, top = -1;
+    for (var i = L.text.indexOf(rec.quote); i >= 0; i = L.text.indexOf(rec.quote, i + 1)) {
+      var b = rec.before || "", a = rec.after || "", n = 0, m = 0;
+      while (n < b.length && L.text[i - 1 - n] === b[b.length - 1 - n]) n++;
+      while (m < a.length && L.text[i + rec.quote.length + m] === a[m]) m++;
+      if (n + m > top) { top = n + m; best = { at: L.at, from: i, end: i + rec.quote.length }; }
+    }
+    return best;
+  }
+  function markWords(place, id, color) {
+    var runs = [];
+    for (var i = place.from; i < place.end; i++) {
+      var p = place.at[i], last = runs[runs.length - 1];
+      if (last && last.n === p[0]) last.b = p[1] + 1; else runs.push({ n: p[0], a: p[1], b: p[1] + 1 });
+    }
+    runs.forEach(function (r) {
+      var m = document.createElement("mark"), range = document.createRange();
+      m.className = "v-w"; m.setAttribute("data-w", id); if (color) m.setAttribute("data-c", color);
+      range.setStart(r.n, r.a); range.setEnd(r.n, r.b); range.surroundContents(m);
+    });
+  }
+  function lastOf(id, rec) { return rec && rec.to ? baseOf(id).replace(/\d+$/, rec.to) : baseOf(id); }   // a run's note shows under its last verse
+  function hostOf(id, rec) { return document.getElementById(isWords(id) ? lastOf(id, rec) : id) || document.getElementById(baseOf(id)); }
+  function wordRows() {   // this chapter's, by the verse they show under, oldest first (the newest colour on top)
+    var by = {};
+    Object.keys(data).forEach(function (k) {
+      if (!isWords(k) || k.indexOf(KEY_PATH + "#") !== 0) return;
+      var id = k.slice(KEY_PATH.length + 1), at = hostOf(id, data[k]);
+      if (at) (by[at.id] = by[at.id] || []).push({ id: id, rec: data[k] });
+    });
+    Object.keys(by).forEach(function (v) { by[v].sort(function (a, b) { return (a.rec.updated || 0) - (b.rec.updated || 0); }); });
+    return by;
+  }
+  var painted = {};
+  function paintWords() {
+    var by = wordRows();
+    Object.keys(Object.assign({}, painted, by)).forEach(function (v) {
+      var rows = by[v] || [], now = JSON.stringify(rows), vrs = document.getElementById(v), body = vrs.querySelector(".vbody") || vrs;
+      if (painted[v] === now) return;   // nothing new here: leave the page (and a selection in it) alone
+      if (rows.length) painted[v] = now; else delete painted[v];
+      vrs.querySelectorAll(".v-wn").forEach(function (n) { n.remove(); });
+      vrs.querySelectorAll("mark.v-w").forEach(function (m) {
+        var up = m.parentNode;
+        while (m.firstChild) up.insertBefore(m.firstChild, m);
+        m.remove(); up.normalize();
+      });
+      rows.forEach(function (r) {
+        var place = findWords(vrs, r.id, r.rec);
+        if (place) markWords(place, r.id, r.rec.color);
+        if (!r.rec.note && place && place.at[place.from][0].parentNode.offsetParent) return;   // marked, and in plain sight (an English page holds the Spanish line too, hidden)
+        var el = document.createElement("div");
+        el.className = "v-note v-wn"; el.tabIndex = 0; el.setAttribute("role", "button");
+        if (r.rec.color) el.setAttribute("data-c", r.rec.color);
+        el.innerHTML = '<span class="v-note-ic">' + (r.rec.note ? "📝" : "🖍") + '</span><span class="v-note-tx"><span class="v-wq"></span></span><span class="v-note-edit">' + T.edit + "</span>";
+        el.querySelector(".v-wq").textContent = r.rec.to ? refOf(r.id) : "“" + r.rec.quote + "”";
+        if (r.rec.note) el.querySelector(".v-note-tx").appendChild(document.createTextNode(r.rec.note));
+        var open = function () { if (r.rec.note) openEditor(vrs, r.id); else openCard(savedWords(r.id), el.getBoundingClientRect(), false); };
+        el.addEventListener("click", open);
+        el.addEventListener("keydown", function (e) { if (e.key === "Enter" && e.target === el) { e.preventDefault(); open(); } });
+        body.appendChild(el);
+      });
+    });
+  }
+  function savedWords(id) {
+    var rec = get(id);
+    return { first: baseOf(id), id: id, ids: [baseOf(id)], row: { quote: rec.quote, before: rec.before, after: rec.after }, text: rec.quote };
+  }
+  // What a selection covers: { first, ids: the verses, text: the words }, and for words inside one line of one verse, row (what to keep)
+  // and id (the row already on exactly those words, or a new name). null: no verse text in it.
+  function selectedWords(range) {
+    var from = range.startContainer.nodeType === 1 ? range.startContainer : range.startContainer.parentNode;
+    if (!from.closest(".vrs[id]")) return null;   // Select All, or a drag from elsewhere on the page
+    var parts = [], ids = [];
+    verses.forEach(function (vrs) {
+      if (!range.intersectsNode(vrs)) return;
+      Object.keys(LINES).forEach(function (k) {
+        var line = vrs.querySelector(LINES[k]);
+        if (!line || !line.offsetParent || !range.intersectsNode(line)) return;
+        var L = readLine(line), a = -1, b = -1;
+        L.at.forEach(function (p, i) {
+          var n = p[0];
+          if (!range.intersectsNode(n) || (n === range.startContainer && p[1] < range.startOffset) || (n === range.endContainer && p[1] >= range.endOffset)) return;
+          if (a < 0) a = i;
+          b = i + 1;
+        });
+        while (a >= 0 && a < b && L.text[a] === " ") a++;
+        while (b > a && L.text[b - 1] === " ") b--;
+        if (a < 0 || a >= b) return;
+        parts.push({ vrs: vrs, k: k, a: a, b: b, L: L });
+        if (ids.indexOf(vrs.id) < 0) ids.push(vrs.id);
+      });
+    });
+    if (!parts.length || ids.length > MAX_RUN) return null;
+    var p = parts[0], L = p.L, w = { first: ids[0], ids: ids };
+    if (parts.length > 1 || (p.a === 0 && p.b >= L.text.trim().length)) {   // whole verses
+      w.text = ids.map(function (id) { return verseText(document.getElementById(id)); }).join(" ");
+      return w;
+    }
+    w.text = L.text.slice(p.a, p.b);
+    w.row = { quote: w.text, before: L.text.slice(Math.max(0, p.a - 40), p.a), after: L.text.slice(p.b, p.b + 40) };
+    w.over = [];   // rows already on some of these words
+    Object.keys(data).forEach(function (key) {
+      if (key.indexOf(keyFor(w.first) + "~" + p.k) !== 0) return;
+      var id = key.slice(KEY_PATH.length + 1), at = findWords(p.vrs, id, data[key]);
+      if (!at || at.from >= p.b || at.end <= p.a) return;
+      w.over.push(id);
+      if (at.from === p.a && at.end === p.b) w.id = id;
+    });
+    w.id = w.id || w.first + "~" + p.k + newName();
+    return w;
+  }
+  function newName() { var s = ""; while (s.length < 8) s += Math.floor(Math.random() * 36).toString(36); return s; }
+
+  // The card: colours, a private note, Ask Micwyn, Discuss. sel: opened by a selection (so it goes when the selection does).
+  var card = null, cardTouched = 0;
+  function closeCard() {
+    if (!card) return;
+    card.el.remove(); card = null;
+    document.removeEventListener("click", onCardOutside, true);
+  }
+  function onCardOutside(e) { if (card && !card.sel && !card.el.contains(e.target)) closeCard(); }
+  function colorOf(w) {   // the colour on these words now; "mixed" when they have several
+    var all = (w.row ? [w.id] : w.ids).map(function (id) { return (get(id) || {}).color || ""; });
+    return all.every(function (c) { return c === all[0]; }) ? all[0] : "mixed";
+  }
+  function setColor(w, color) {
+    if (!w.row) w.ids.forEach(function (id) { set(id, { color: color }); applyColor(document.getElementById(id), color); refreshTrigger(document.getElementById(id), id); });
+    else if (color) set(w.id, Object.assign({}, get(w.id) ? null : w.row, { color: color }));
+    else {   // off every highlight these words touch; none, but the verse is coloured: off the verse
+      var on = (w.over || [w.id]).filter(function (id) { return (get(id) || {}).color; });
+      on.forEach(function (id) { set(id, { color: "" }); });
+      if (!on.length) { var v = document.getElementById(w.first); set(w.first, { color: "" }); applyColor(v, ""); refreshTrigger(v, w.first); }
+    }
+    paintWords();
+  }
+  function noteOnWords(w) {
+    if (w.row) return openEditor(document.getElementById(w.first), w.id, get(w.id) ? null : w.row);
+    if (w.ids.length === 1) return openEditor(document.getElementById(w.first), w.first);
+    var to = +verseNum(w.ids[w.ids.length - 1]), at = document.getElementById(w.ids[w.ids.length - 1]);
+    var had = Object.keys(data).filter(function (k) { return k.indexOf(keyFor(w.first) + "~") === 0 && data[k].to === to; })[0];
+    if (had) return openEditor(at, had.slice(KEY_PATH.length + 1));
+    openEditor(at, w.first + "~" + (ES ? "s" : "e") + newName(), { quote: w.text.slice(0, 1000), to: to });
+  }
+  function openCard(w, rect, sel) {
+    closeMenu(); closeCard();
+    var last = w.ids[w.ids.length - 1], ref = REF + ":" + verseNum(w.first) + (last !== w.first ? "–" + verseNum(last) : "");
+    var now = colorOf(w), lit = now || (w.over || []).some(function (id) { return (get(id) || {}).color; }) || (w.row && (get(w.first) || {}).color);
+    var el = document.createElement("div");
+    el.className = "v-menu v-pop"; el.setAttribute("role", "dialog"); el.setAttribute("aria-label", T.selected);
+    el.innerHTML = '<div class="v-menu-ref"><span></span> <q class="v-pop-q"></q></div><div class="v-sw-row">' + COLORS.map(function (c) {
+        return '<button type="button" class="v-sw v-sw-' + c.id + (now === c.id ? " on" : "") + '" data-color="' + c.id + '" title="' + c.label + '" aria-label="' + T.highlightAs(c.label) + '"></button>';
+      }).join("") + (lit ? '<button type="button" class="v-sw v-sw-clear" data-color="" title="' + T.noHighlight + '" aria-label="' + T.removeHighlight + '">✕</button>' : "") + "</div>" +
+      '<div class="v-menu-acts"><button type="button" class="v-mi" data-act="note">📝 ' + ((get(w.id || w.first) || {}).note && w.ids.length === 1 ? T.editNote : T.addNote) + "</button>" +
+      '<button type="button" class="v-mi" data-act="ask">' + T.ask + "</button>" +
+      (window.mlAgorai ? '<button type="button" class="v-mi" data-act="discuss">' + T.discuss + "</button>" : "") + "</div>";
+    el.querySelector("span").textContent = ref;
+    if (w.row) el.querySelector("q").textContent = w.text.length > 60 ? w.text.slice(0, 58).trim() + "…" : w.text; else el.querySelector("q").remove();
+    var touch = function () { cardTouched = Date.now(); };   // a tap here may drop the selection first: the card stays for the tap
+    el.addEventListener("pointerdown", touch); el.addEventListener("touchstart", touch, { passive: true });
+    el.addEventListener("mousedown", function (e) { e.preventDefault(); });
+    el.addEventListener("click", function (e) {
+      var b = e.target.closest("button"); if (!b) return;
+      var act = b.getAttribute("data-act"), color = b.getAttribute("data-color");
+      closeCard();
+      try { window.getSelection().removeAllRanges(); } catch (x) {}
+      if (act === "note") noteOnWords(w);
+      else if (act === "ask") askMicwyn(w.text, ref, w.first);
+      else if (act === "discuss") document.dispatchEvent(new CustomEvent("ml:discuss", { detail: { verseId: w.first, to: +verseNum(last), go: true, draft: w.row ? "“" + w.text + "”\n\n" : "" } }));
+      else { setColor(w, color); toast(color ? T.highlighted : T.highlightCleared); }
+    });
+    document.body.appendChild(el);
+    card = { el: el, sel: sel, words: w };
+    placeCard(el, rect);
+    if (!sel) setTimeout(function () { document.addEventListener("click", onCardOutside, true); }, 0);
+  }
+  // Beside the words with a mouse. On a phone or tablet the system's own Copy menu sits there, so the card keeps to an edge of the
+  // screen: the bottom, or the top when the words (and that menu) are down there.
+  function placeCard(el, r) {
+    var h = el.offsetHeight, wide = document.documentElement.clientWidth;
+    if ((window.matchMedia && matchMedia("(pointer: coarse)").matches) || window.innerWidth <= 640) {
+      el.classList.add("v-pop-dock");
+      h = el.offsetHeight;
+      if (r.bottom + 70 > window.innerHeight - h - 80 && r.top - 70 > h + 12) el.classList.add("v-pop-top");
+      return;
+    }
+    var top = r.bottom + h + 14 > window.innerHeight && r.top - h - 8 > 0 ? r.top - h - 8 : r.bottom + 8;
+    el.style.top = window.scrollY + top + "px";
+    el.style.left = window.scrollX + Math.max(8, Math.min(r.left, wide - el.offsetWidth - 8)) + "px";
+  }
+  (function watchSelection() {
+    var css = document.createElement("style");
+    css.textContent = "mark.v-w{background:none;color:inherit;border-bottom:2px dotted rgba(167,139,250,.8);border-radius:3px;cursor:pointer;padding:1px 0}" +
+      [["amber", "232,201,104"], ["green", "52,211,153"], ["blue", "74,159,212"], ["rose", "244,114,114"], ["purple", "167,139,250"]].map(function (c) {
+        return "mark.v-w[data-c=" + c[0] + "]{background:rgba(" + c[1] + ",.3);border-bottom-color:transparent}.v-wn[data-c=" + c[0] + "]{border-left:3px solid rgba(" + c[1] + ",.85)}";
+      }).join("") +
+      ".v-wq{display:block;color:var(--muted);font-style:italic;font-size:12.5px;margin-bottom:3px}.v-editor .v-wq{margin:0 0 6px}" +
+      ".v-pop{z-index:70}.v-pop-q{color:var(--muted);font-weight:400;letter-spacing:0;font-style:italic;quotes:'“' '”'}" +
+      ".v-pop-dock{position:fixed;left:10px;right:10px;bottom:calc(12px + env(safe-area-inset-bottom));max-width:460px;margin:0 auto;-webkit-user-select:none;user-select:none}" +
+      ".v-pop-dock.v-pop-top{bottom:auto;top:calc(10px + env(safe-area-inset-top))}" +
+      ".v-pop-dock .v-sw-row{gap:12px}.v-pop-dock .v-sw{width:36px;height:36px}.v-pop-dock .v-menu-acts{flex-direction:row;flex-wrap:wrap;gap:6px}" +
+      ".v-pop-dock .v-mi{width:auto;flex:1 1 auto;min-height:44px;text-align:center;font-size:14px;background:rgba(255,255,255,.05)}" +
+      ".v-ed-row{flex-wrap:wrap}" +
+      "@media (max-width:700px){.v-pop-dock{bottom:calc(76px + env(safe-area-inset-bottom))}}";
+    document.head.appendChild(css);
+    var wait = null, pressing = false, touched = false;
+    function look() {
+      if (card && Date.now() - cardTouched < 700) return soon();
+      var s = window.getSelection(), r = s && s.rangeCount && !s.isCollapsed ? s.getRangeAt(0) : null;
+      var w = r && !document.documentElement.classList.contains("agv-on") ? selectedWords(r) : null;   // agv-on: picking verses to discuss
+      if (!w) { if (card && card.sel) closeCard(); return; }
+      if (card && card.sel && card.words.text === w.text && card.words.first === w.first) return;
+      openCard(w, r.getBoundingClientRect(), true);
+    }
+    function soon() { clearTimeout(wait); wait = setTimeout(look, 320); }
+    document.addEventListener("selectionchange", function () { if (!pressing) soon(); });
+    // A mouse holds the card back until its button is up; a finger has no such moment.
+    document.addEventListener("touchstart", function () { touched = true; pressing = false; }, { passive: true, capture: true });
+    document.addEventListener("mousedown", function (e) { if (!touched && !(card && card.el.contains(e.target))) pressing = true; });
+    document.addEventListener("mousemove", function (e) { if (e.movementX || e.movementY) touched = false; }, { passive: true });
+    document.addEventListener("mouseup", function () { if (pressing) { pressing = false; soon(); } });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeCard(); });
+    // A tap on marked words opens the card on them; a link among them is still a link.
+    document.addEventListener("click", function (e) {
+      var m = e.target.closest && e.target.closest("mark.v-w"), s = window.getSelection();
+      if (!m || m.closest("a") || (s && !s.isCollapsed) || document.documentElement.classList.contains("agv-on")) return;
+      var id = m.getAttribute("data-w");
+      if (get(id)) openCard(savedWords(id), m.getBoundingClientRect(), false);
+    });
+  })();
 
   // ------------------------------------------------- share as an image card --
   function wrapLines(ctx, text, maxW) {
@@ -683,6 +958,8 @@
     else refreshTrigger(vrs, verseId);
   });
 
+  paintWords();
+
   // ------------------------------------------------- a note on the chapter --
   // One button above verse 1, beside "Discuss this chapter" (AR-1627). It opens the same
   // editor on the key the old "My notes" panel used until 2026-09-09 ("#chapter"), so a
@@ -713,6 +990,7 @@
   // ---------------------------------------- when the notebook changes elsewhere --
   function show(key) {   // one row of the notebook, if it is on this page
     if (key.indexOf(KEY_PATH + "#") !== 0) return;
+    if (isWords(key)) return paintWords();
     var id = key.slice(KEY_PATH.length + 1), at = id === CHAPTER_ID ? chap : document.getElementById(id);
     if (!at) return;
     var rec = get(id);
@@ -738,7 +1016,7 @@
       data = latest();
       if (!same(data[key], expected)) return false;
       var id = key.indexOf(KEY_PATH + "#") === 0 ? key.slice(KEY_PATH.length + 1) : "";
-      var at = id === CHAPTER_ID ? chap : id && document.getElementById(id);
+      var at = id === CHAPTER_ID ? chap : id && hostOf(id, data[key] || rec);
       if (at && at.querySelector(".v-editor")) return false;
       var old = data[key];
       if (rec) data[key] = rec; else delete data[key];
