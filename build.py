@@ -2684,6 +2684,7 @@ def header(active="", lang="en"):
     <div class="mobmenu-panel">
       <a href="es.html"{cls('home')}>Inicio</a>
       <a href="biblioteca.html"{cls('biblioteca')}>Biblioteca</a>
+      <a href="about.es.html"{cls('about')}>Acerca de</a>
       <div class="mobmenu-sep"></div>
       <a href="contact.es.html">\U00002709\U0000FE0F Preguntar</a>
       <div class="mobmenu-sep"></div>
@@ -2696,6 +2697,7 @@ def header(active="", lang="en"):
   <nav class="topnav">
     <a href="es.html"{cls('home')}>Inicio</a>
     <a href="biblioteca.html"{cls('biblioteca')}>Biblioteca</a>
+    <a href="about.es.html"{cls('about')}>Acerca de</a>
     {share_item}
   </nav>
 </header>"""
@@ -2794,8 +2796,8 @@ FOOTER = f"""<footer class="site-foot">
 ES_FOOTER = f"""<footer class="site-foot">
   <p>La Traducción Mister — una nueva traducción de la Biblia al español, hecha desde el hebreo y el griego
   originales (el Texto Masorético y el texto crítico griego), capítulo por capítulo, con notas del traductor
-  que comparan cada decisión con la Reina-Valera y otras versiones. Cuidada por Mr. Librarian. Esta edición está creciendo capítulo por capítulo.</p>
-  <p><a href="es.html">Inicio</a> · <a href="{HOME_URL}">English edition</a> · {_FOOT_M8K} · <a href="privacy.html">Privacidad</a></p>{_FOOT_VIEWS_LINE}
+  que comparan cada decisión con la Reina-Valera y otras versiones. Cuidada por Mr. Librarian.</p>
+  <p><a href="es.html">Inicio</a> · <a href="biblioteca.html">Biblioteca</a> · <a href="old-testament.es.html">Antiguo Testamento</a> · <a href="new-testament.es.html">Nuevo Testamento</a> · <a href="contact.es.html">Preguntar a Mr. Librarian</a> · <a href="about.es.html">Acerca de</a> · <a href="librarian.es.html">Contacto</a> · <a href="{HOME_URL}">English edition</a> · {_FOOT_M8K} · <a href="privacy.es.html">Privacidad</a></p>{_FOOT_VIEWS_LINE}
 </footer>"""
 
 
@@ -6511,12 +6513,15 @@ var MTLIB_VOTD = {votd_json};
 
 def build_about():
     body = f"""<h1 class="pagetitle">About the project</h1>
+{_en_twin_link("about.es.html")}
 <div class="panel prose">
   <p><strong>What this is.</strong> A fresh translation of the Bible into modern English, made one chapter
-  at a time, directly from the <strong>Masoretic Text</strong> — the traditional Hebrew text of the Bible,
-  as printed at <a href="https://mechon-mamre.org" rel="noopener">Mechon-Mamre</a>. The pointed Hebrew is
-  reproduced verse-by-verse on every chapter page (a Hide&nbsp;Hebrew toggle is there for English-only
-  reading), so every choice is checkable against the source.</p>
+  at a time, directly from the original languages: for the Old Testament the <strong>Masoretic Text</strong> — the
+  traditional Hebrew text of the Bible, as printed at <a href="https://mechon-mamre.org" rel="noopener">Mechon-Mamre</a> —
+  and for the New the <strong>critical Greek text</strong>. The original is reproduced verse-by-verse on every chapter
+  page (a Hide&nbsp;Hebrew toggle is there for English-only reading), so every choice is checkable against the source.
+  A <a href="about.es.html" hreflang="es">Spanish edition</a> follows the same text and notes, compared against the
+  Spanish versions.</p>
   <p><strong>The philosophy: essentially literal, in a natural modern register.</strong> Keep the Hebrew's
   word-plays, repetitions and structure wherever English can bear them; where it can't, say so in the notes
   rather than silently smoothing it over. Where the text is genuinely uncertain — a word that appears once
@@ -6563,14 +6568,14 @@ def build_old_testament():
     signature decision — rendering the divine Name as Jehovah. A living page: edit this
     function as the method for the Hebrew Scriptures develops."""
     body = """<h1 class="pagetitle">The Old Testament</h1>
+""" + _en_twin_link("old-testament.es.html") + """
 <div class="nt-intro">
-<p class="lede nt-lede">This is where the project begins — in the <strong>Hebrew of the Tanakh</strong>, the
+<p class="lede nt-lede">This is where the translation begins — in the <strong>Hebrew of the Tanakh</strong>, the
 Scriptures Jesus and the apostles called simply "the Law and the Prophets." Most of this library's work lives
 here: the five books of Moses, the histories, the poetry and wisdom, and the prophets. This page is the
 reference desk for the Hebrew Scriptures — what the collection is and how it is arranged, the text we translate
 from and the scribal marks we keep, the older witnesses the notes weigh, and the one decision that marks nearly
-every page: rendering the divine Name as <strong>Jehovah</strong>, not "the LORD." It's a <strong>living
-page</strong> — updated as the method takes shape.</p>
+every page: rendering the divine Name as <strong>Jehovah</strong>, not "the LORD."</p>
 
 <figure class="ms-figure">
   <img src="img/great-isaiah-scroll.jpg" width="1040" height="639" loading="lazy"
@@ -6696,22 +6701,21 @@ page</strong> — updated as the method takes shape.</p>
   contested readings (the sons of God in Genesis 6, the date of the Exodus, the authorship of the Torah) with
   their pedigrees and casting no vote; the <strong>echo system</strong>, flagging a word or motif when it first
   appears and paying it off when it returns; and the <strong>honesty habits</strong> — hapax and uncertain
-  words called uncertain, anachronisms and source-critical seams shown, not sanded. The Library grows a
+  words called uncertain, anachronisms and source-critical seams shown, not sanded. The Library holds a
   dictionary, an encyclopedia, an atlas, a chronology, and a concordance built from this translation's own
-  English as the chapters arrive.</p>
+  English.</p>
 </div>
 
 <div class="panel">
   <p style="margin:0 0 6px"><strong>The Hebrew Scriptures begin at the beginning — Genesis 1.</strong></p>
   <p class="muted" style="margin:0 0 12px">"In the beginning God created the heavens and the earth." From the
   seven days and the garden through the flood, Babel, and the call of Abraham, the first book lays the ground
-  the whole Bible builds on. Browse everything published so far in the Table of Contents.</p>
+  the whole Bible builds on. All 929 chapters are in the Table of Contents.</p>
   <a class="btn" href="genesis-1.html">Read Genesis 1 →</a>
   <a class="btn" href="toc.html" style="margin-left:8px">Table of Contents →</a>
 </div>"""
     out = page(f"The Old Testament — {SITE_NAME}", body, active="ot",
-               desc="Introducing the Old Testament (the Hebrew Scriptures / Tanakh) in The MisterLibrarian "
-                    "Bible Project: what the Hebrew Bible is and how it is arranged, the Masoretic source text "
+               desc="Introducing the Old Testament (the Hebrew Scriptures / Tanakh) on Mister Translation: what the Hebrew Bible is and how it is arranged, the Masoretic source text "
                     "and its scribal apparatus, the witnesses the notes weigh (the Dead Sea Scrolls, the "
                     "Septuagint, the Samaritan Pentateuch, the Targums), how we know the text is reliable, and "
                     "why the translation renders the divine Name as Jehovah.", url="old-testament.html")
@@ -6725,13 +6729,13 @@ def build_new_testament():
     actually weighed, and what carries over from the Hebrew chapters. A living page:
     edit this function as the method for the Greek Scriptures develops."""
     body = """<h1 class="pagetitle">The New Testament</h1>
+""" + _en_twin_link("new-testament.es.html") + """
 <div class="nt-intro">
-<p class="lede nt-lede">Here the project crosses a threshold — out of the Hebrew of the Tanakh and into the
+<p class="lede nt-lede">Here the translation crosses a threshold — out of the Hebrew of the Tanakh and into the
 <strong>Koine Greek of the New Testament</strong>, what a number of traditions call the
 <em>Greek Scriptures</em>. The ethos doesn't change; the language, the manuscripts, and one or two famous
 arguments do. This page is the reference desk for that crossing: the texts we translate from, how a body of
-roughly 5,800 Greek manuscripts is actually weighed, and what carries over from the Hebrew chapters. It's a
-<strong>living page</strong> — updated as the method for the Greek Scriptures takes shape.</p>
+roughly 5,800 Greek manuscripts is actually weighed, and what carries over from the Hebrew chapters.</p>
 
 <figure class="ms-figure">
   <img src="img/p52-john-rylands.jpg" width="960" height="1280" loading="lazy"
@@ -6739,7 +6743,7 @@ roughly 5,800 Greek manuscripts is actually weighed, and what carries over from 
   <figcaption>
     <span class="ms-name">P52 — the Rylands fragment</span>
     A scrap of <em>John 18:31–33</em> in Greek, c. 125–150 CE — the oldest surviving piece of any New
-    Testament book, and part of the very Gospel this phase begins with.
+    Testament book, and part of the Gospel of John.
     <span class="ms-credit">John Rylands Library, Manchester — via
     <a href="https://commons.wikimedia.org/wiki/File:Manchester,_John_Rylands_Library_Ms_Greek_P_457_(Papyrus_52)_recto_John_18,_31-33.jpg" rel="noopener">Wikimedia Commons</a> · public domain</span>
   </figcaption>
@@ -6752,14 +6756,14 @@ roughly 5,800 Greek manuscripts is actually weighed, and what carries over from 
   Text). The Greek New Testament has no single such text — instead there are thousands of manuscripts, the
   oldest on papyrus from within a century or so of the writing, and the base for translation is a
   <strong>critical text</strong> that weighs them against one another. One more thing changes: the
-  <strong>words of Jesus will be set in red</strong>, the convention this library has promised since Genesis.</p>
+  <strong>words of Jesus are set in red</strong>.</p>
   <p><strong>What stays.</strong> Everything that makes this a librarian's Bible and not a preacher's.
   Essentially literal, in a natural modern register. The same <strong>seven-version shelf</strong> under every
   chapter — the NIV, KJV, Douay-Rheims, Living Bible, 1599 Geneva, ASV, and NWT all carry the New Testament,
   so the comparison continues unbroken. The <strong>neutrality rule</strong>: where traditions divide, the
   notes give the readings with their pedigrees and <em>don't vote</em>. The <strong>echo system</strong> —
   and here it grows a new dimension, because the New Testament quotes the Old on nearly every page, so the
-  cross-references will finally run between books. And the honesty habits: where a word is uncertain or the
+  cross-references run between the two Testaments. And the honesty habits: where a word is uncertain or the
   manuscripts disagree, the notes say so plainly instead of pretending to a confidence the evidence can't
   support.</p>
 </div>
@@ -6854,23 +6858,400 @@ roughly 5,800 Greek manuscripts is actually weighed, and what carries over from 
   god</em>." That difference turns on a fine point of Greek grammar — a predicate noun with no article, standing
   before its verb — and it is exactly the kind of place this translation exists to handle honestly. The
   <a href="john-1.html">John 1</a> note lays out the grammar and the readings <strong>with their pedigrees, and
-  doesn't cast a vote</strong>. That is the method the whole Old Testament has followed, carried across the threshold intact.</p>
+  doesn't cast a vote</strong>; this translation prints "and the Word was divine," and the note gives the reasons. That is the method the whole Old Testament has followed, carried across the threshold intact.</p>
 </div>
 
 <div class="panel">
-  <p style="margin:0 0 6px"><strong>The Greek Scriptures begin with the Gospel of John.</strong></p>
-  <p class="muted" style="margin:0 0 12px">Its first chapter — the Prologue, John the Baptist's testimony, and
-  the calling of the first disciples — is now live, the first to arrive with the full apparatus above behind it:
-  from the Prologue's "was God / a god" to the manuscript decision at John 1:18, where the earliest papyri decide
-  the reading.</p>
-  <a class="btn" href="john-1.html">Read John 1 →</a>
+  <p style="margin:0 0 6px"><strong>The Greek Scriptures begin with Matthew 1.</strong></p>
+  <p class="muted" style="margin:0 0 12px">The genealogy of "Jesus Christ, son of David, son of Abraham" opens the
+  New Testament; John 1 opens on the crux above and on the manuscript decision at John 1:18, where the earliest
+  papyri decide the reading. All 260 chapters are in the Table of Contents.</p>
+  <a class="btn" href="matthew-1.html">Read Matthew 1 →</a>
+  <a class="btn" href="john-1.html" style="margin-left:8px">Read John 1 →</a>
+  <a class="btn" href="toc.html" style="margin-left:8px">Table of Contents →</a>
 </div>"""
     out = page(f"The New Testament — {SITE_NAME}", body, active="nt",
-               desc="Introducing the New Testament (the Greek Scriptures) in The MisterLibrarian Bible "
-                    "Project: the critical Greek text and manuscript apparatus behind the translation "
+               desc="Introducing the New Testament (the Greek Scriptures) on Mister Translation: the critical Greek text and manuscript apparatus behind the translation "
                     "(Vaticanus, Sinaiticus, the early papyri P52/P66/P75/P46), how thousands of manuscripts "
                     "are weighed, and what carries over from the Hebrew.", url="new-testament.html")
     open(os.path.join(OUT, "new-testament.html"), "w", encoding="utf-8").write(out)
+
+
+def _es_twin_link(en_file):
+    """The small '🌐 English' line at the top of a Spanish reference page."""
+    return (f'<p class="muted" style="margin:0 0 6px"><a href="{en_file}" hreflang="en" '
+            f'title="Ver en inglés">\U0001F310 English</a></p>')
+
+
+def _en_twin_link(es_file):
+    """The small '🌐 Español' line at the top of an English page that has a Spanish twin."""
+    return (f'<p class="muted" style="margin:0 0 6px"><a href="{es_file}" hreflang="es" '
+            f'title="Edición en español">\U0001F310 Español</a></p>')
+
+
+def build_about_es():
+    """about.es.html: the Spanish twin of build_about(). Same facts, with the Spanish shelf
+    (RV60, RV 1909, NVI, TNM) in place of the seven English versions."""
+    body = f"""<h1 class="pagetitle">Acerca de la traducción</h1>
+{_es_twin_link("about.html")}
+<div class="panel prose">
+  <p><strong>Qué es.</strong> Una nueva traducción de la Biblia al español actual, hecha capítulo por capítulo
+  directamente desde los textos originales: para el Antiguo Testamento, el <strong>Texto Masorético</strong>, el
+  texto hebreo tradicional de la Biblia, tal como lo imprime
+  <a href="https://mechon-mamre.org" rel="noopener">Mechon-Mamre</a>; para el Nuevo, el <strong>texto crítico
+  griego</strong>. El original se reproduce versículo por versículo en cada página de capítulo (un botón permite
+  ocultarlo para leer solo el español), de modo que cada decisión puede comprobarse contra la fuente. La edición
+  en español es gemela de la inglesa: el mismo texto fuente y las mismas notas del traductor, con las
+  comparaciones hechas con las versiones españolas.</p>
+  <p><strong>La filosofía: esencialmente literal, en un registro natural y actual.</strong> Conservar los juegos de
+  palabras, las repeticiones y la estructura del hebreo y del griego dondequiera que el español pueda llevarlos;
+  donde no puede, decirlo en las notas en lugar de alisarlo en silencio. Donde el texto es de verdad incierto (una
+  palabra que aparece una sola vez en toda la Biblia, una línea en la que los manuscritos antiguos no coinciden),
+  las notas también lo dicen, en vez de fingir una seguridad que la evidencia no sostiene.</p>
+  <p><strong>«Ustedes», no «vosotros».</strong> Para el plural de la segunda persona esta traducción usa
+  «ustedes», la forma común a la mayor parte de los hispanohablantes. Las citas de otras versiones se dan tal como
+  ellas las imprimen, así que la Reina-Valera conserva su «vosotros».</p>
+  <p><strong>Las versiones con que se compara.</strong> Debajo de cada capítulo, las notas del traductor comparan,
+  versículo por versículo, las decisiones de esta traducción con las versiones españolas más leídas:</p>
+  <div class="shelf">
+    <div class="sv"><b>RV60</b> Reina-Valera 1960: la revisión más leída en el mundo protestante de habla hispana.</div>
+    <div class="sv"><b>RV&nbsp;1909</b> Reina-Valera 1909: la revisión anterior, de dominio público, más cercana al texto de Casiodoro de Reina (1569) y Cipriano de Valera (1602).</div>
+    <div class="sv"><b>NVI</b> Nueva Versión Internacional: traducción de comité, de equivalencia más dinámica.</div>
+    <div class="sv"><b>TNM</b> Traducción del Nuevo Mundo, de la Sociedad Watchtower: la edición de 1987 (con referencias) y la revisión de 2019.</div>
+  </div>
+  <p style="margin-top:14px">La <a href="about.html" hreflang="en">edición en inglés</a> compara cada capítulo con
+  siete versiones inglesas (NIV, KJV, Douay-Rheims, The Living Bible, Ginebra 1599, ASV y NWT 1984), y las notas
+  en español a veces las citan también.</p>
+  <p><strong>Nota de honestidad.</strong> Esta traducción la hace Mr. Librarian, trabajando desde el hebreo
+  vocalizado y el texto crítico griego. Es una traducción de estudio, no el producto de un comité de traducción:
+  lea las notas como el argumento de cada decisión, y compárelas con las versiones. Las citas de versiones con
+  derechos de autor se limitan a frases breves de comparación; la Reina-Valera 1909 es de dominio público.</p>
+  <p><strong>El nombre.</strong> El oficio de un bibliotecario es catalogar, citar las fuentes y comparar, no
+  predicar. Ese es el espíritu aquí: cada afirmación con su fuente, cada alternativa a la vista, y los desacuerdos
+  entre tradiciones presentados, no zanjados.</p>
+  <p><strong>Privacidad.</strong> Los botones de una página de capítulo (ocultar el hebreo o el griego, abrir el
+  panel de la otra lengua) se recuerdan en su propio navegador (un poco de <em>localStorage</em>): no hay inicio de
+  sesión ni registro de sus preferencias en un servidor; si borra los datos del navegador, desaparecen. Lo único que
+  <em>sí</em> se mide es un recuento anónimo de visitas, sin cookies: ningún dato personal, ningún seguimiento entre
+  sitios, nada vendido, y por eso no hace falta ningún aviso de consentimiento. La
+  <a href="privacy.es.html">política de privacidad</a> completa de todo el sitio dice lo mismo con más detalle.</p>
+</div>"""
+    out = page(f"Acerca de — La Traducción Mister", body, active="about", lang="es",
+               desc="Cómo se hace La Traducción Mister: desde el hebreo masorético y el griego crítico, "
+                    "esencialmente literal en un español actual, comparada con la Reina-Valera, la NVI y la TNM.",
+               url="about.es.html", og_type="website")
+    open(os.path.join(OUT, "about.es.html"), "w", encoding="utf-8").write(out)
+
+
+def build_old_testament_es():
+    """old-testament.es.html: the Spanish twin of build_old_testament()."""
+    body = f"""<h1 class="pagetitle">El Antiguo Testamento</h1>
+{_es_twin_link("old-testament.html")}
+<div class="nt-intro">
+<p class="lede nt-lede">Aquí empieza la traducción: en el <strong>hebreo del Tanaj</strong>, las Escrituras que
+Jesús y los apóstoles llamaban sencillamente «la Ley y los Profetas». La mayor parte del trabajo de esta biblioteca
+está aquí: los cinco libros de Moisés, los libros históricos, la poesía y la sabiduría, y los profetas. Esta página
+es el mostrador de consulta de las Escrituras Hebreas: qué es la colección y cómo está ordenada, el texto desde el que
+traducimos y las marcas de los escribas que conservamos, los testigos más antiguos que sopesan las notas, y la única
+decisión que marca casi cada página: dar el nombre divino como <strong>Jehová</strong>.</p>
+
+<figure class="ms-figure">
+  <img src="img/great-isaiah-scroll.jpg" width="1040" height="639" loading="lazy"
+    alt="Dos columnas del Gran Rollo de Isaías de Qumrán: hebreo escrito a mano sobre pergamino, con una grieta antigua entre las hojas"/>
+  <figcaption>
+    <span class="ms-name">El Gran Rollo de Isaías — Qumrán, siglo II a. C.</span>
+    Dos columnas del <em>Gran Rollo de Isaías</em> (1QIsa<sup>a</sup>), de la Cueva 1 de Qumrán: la copia completa
+    más antigua de un libro de la Biblia, unos mil años anterior a los manuscritos medievales que están detrás del
+    texto hebreo corriente, y sin embargo casi idéntica palabra por palabra.
+    <span class="ms-credit">Fotografía: Ardon Bar Hama — vía
+    <a href="https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg" rel="noopener">Wikimedia Commons</a> · dominio público (detalle)</span>
+  </figcaption>
+</figure>
+
+<div class="panel prose nt-panel1">
+  <h2 style="margin-top:2px">Qué es, y cómo está ordenado</h2>
+  <p><strong>Dos nombres para una sola biblioteca.</strong> Los cristianos lo llaman <strong>Antiguo
+  Testamento</strong>; la tradición judía lo llama <strong>Tanaj</strong>, una sigla de sus tres partes:
+  <em>Torá</em> (la Ley), <em>Nevi'im</em> (los Profetas) y <em>Ketuvim</em> (los Escritos). Es la misma colección
+  de Escrituras contada de dos maneras: <strong>39 libros</strong> en la cuenta cristiana corriente, o
+  <strong>24</strong> en la judía, que agrupa el material de otro modo (los doce Profetas Menores son un solo rollo,
+  «los Doce»; Samuel, Reyes y Crónicas son un libro cada uno). Escrito a lo largo de unos mil años, casi todo en
+  hebreo, con algunos pasajes en arameo (partes de Daniel y de Esdras).</p>
+  <p><strong>También cambia el orden.</strong> El Tanaj judío va Ley → Profetas → Escritos y termina en Crónicas,
+  mirando hacia un regreso. El Antiguo Testamento cristiano reagrupa los mismos libros por clase (Ley, Historia,
+  Poesía y Sabiduría, Profetas) y termina en Malaquías, mirando hacia un mensajero que ha de venir. Esta traducción
+  sigue el orden cristiano habitual de los libros para la navegación, y señala el orden hebreo donde importa (el
+  lugar de Daniel entre los Escritos, por ejemplo).</p>
+</div>
+</div>
+
+<div class="panel prose">
+  <h2 style="margin-top:2px">El texto fuente: el Texto Masorético</h2>
+  <p>El hebreo se traduce desde un texto tradicional notablemente estable: el <strong>Texto Masorético</strong>, la
+  edición fijada y custodiada por los <em>masoretas</em>, generaciones de escribas y eruditos judíos que trabajaron
+  aproximadamente entre los siglos VII y X d. C. El hebreo se escribió al principio solo con consonantes; los
+  masoretas añadieron, encima y debajo de las letras antiguas, un sistema preciso de <strong>puntos
+  vocálicos</strong> y de <strong>signos de cantilación</strong> (los <em>te'amim</em>, que sirven a la vez de signos
+  musicales y de puntuación), y así conservaron no solo las letras sino exactamente cómo había de leerse y cantarse el
+  texto. Su normalización fue tan completa que manuscritos medievales separados por un continente coinciden letra por
+  letra.</p>
+  <p>Esta traducción se hace desde el hebreo digital de <strong>Mechon-Mamre</strong> (la tradición de Leningrado y
+  Alepo), y deja a la vista, a propósito, las marcas de los propios escribas en lugar de borrarlas:</p>
+  <ul class="prose-list">
+    <li>Las divisiones de párrafo del rollo, <strong>petujá</strong> <span class="hebph">{{פ}}</span> («abierta») y
+    <strong>setumá</strong> <span class="hebph">{{ס}}</span> («cerrada»), se muestran donde el texto las marca.</li>
+    <li><strong>Ketiv y qeré</strong>: los lugares donde la tradición <em>escribe</em> una cosa (ketiv) y <em>lee</em>
+    otra (qeré) se conservan y se anotan, no se armonizan en silencio.</li>
+    <li>Las famosas <strong>rarezas de las letras</strong> se conservan y se explican: la pequeña <strong>álef
+    reducida</strong> que abre Levítico (<a href="leviticus-1.es.html#v1">Vayiqrá</a>, 1:1), las dos <strong>nun
+    invertidas</strong> que enmarcan el Canto del Arca en Números (10:35–36), las letras agrandadas y las punteadas en
+    otros lugares: señales antiguas de los escribas que la tradición ha llevado durante dos milenios.</li>
+  </ul>
+</div>
+
+<div class="panel prose">
+  <h2 style="margin-top:2px">Los testigos que consultan las notas</h2>
+  <p>El Texto Masorético es la base, pero no es la única copia antigua. Donde una lectura se discute, las notas
+  sopesan los testigos más antiguos e independientes, siempre <strong>anotados, nunca adoptados en silencio</strong>
+  (la lectura masorética se mantiene salvo que la nota argumente lo contrario):</p>
+  <div class="shelf">
+    <div class="sv"><b>Los Rollos del Mar Muerto</b> (c. 250 a. C. – 68 d. C.): los manuscritos de Qumrán, mil años
+    anteriores a los códices masoréticos medievales; el Gran Rollo de Isaías de arriba es la pieza estrella.</div>
+    <div class="sv"><b>La Septuaginta (LXX)</b>: la traducción griega precristiana del hebreo, citada constantemente
+    en el Nuevo Testamento; se consulta a través de las ediciones <em>críticas</em> impresas (Gotinga,
+    Rahlfs-Hanhart), porque los grandes códices griegos (Vaticano, Sinaítico) están dañados en el principio del
+    Génesis.</div>
+    <div class="sv"><b>El Pentateuco samaritano</b>: la Torá tal como la conservó la comunidad samaritana en su
+    propia escritura, una línea de transmisión independiente.</div>
+    <div class="sv"><b>Los Targumim</b>: las antiguas traducciones-paráfrasis arameas (Onquelos, Jonatán), una
+    ventana a cómo se entendía el texto en la sinagoga.</div>
+    <div class="sv"><b>La Peshitta</b>: la traducción siríaca (aramea), un testigo temprano de la iglesia de
+    Oriente.</div>
+    <div class="sv"><b>La Vulgata</b>: el latín de Jerónimo, hecho en parte desde el hebreo de su tiempo; es
+    exactamente lo que la <strong>Douay-Rheims</strong> de la edición inglesa vierte al inglés, y la base de las
+    antiguas biblias católicas en español de Scío y de Torres Amat.</div>
+  </div>
+</div>
+
+<div class="panel prose">
+  <h2 style="margin-top:2px">¿Cómo sabemos que el texto hebreo es fiable?</h2>
+  <p>La duda es natural: si los manuscritos medievales completos más antiguos del Texto Masorético son de hacia los
+  siglos X y XI d. C., ¿cómo sabemos que conservan lo que se escribió mil años antes, o más? Dos cosas responden.</p>
+  <ul class="prose-list">
+    <li><strong>Los masoretas fueron copistas obsesivos.</strong> Contaban las letras de cada libro, marcaban su
+    letra y su palabra centrales y anotaban la cuenta en los márgenes, de modo que una sola letra perdida se
+    delataba. Todo su oficio estaba hecho para transmitir sin desvío un texto ya fijado, y funcionó: sus
+    manuscritos coinciden entre sí en un grado asombroso.</li>
+    <li><strong>Los Rollos del Mar Muerto permiten comprobarlo.</strong> Cuando aparecieron los rollos de Qumrán en
+    1947, nos dieron manuscritos de la Biblia hebrea <em>mil años más antiguos</em> que todo lo conocido hasta
+    entonces. El veredicto, sobre todo en el Gran Rollo de Isaías: sustancialmente el mismo texto. Las diferencias
+    son sobre todo de ortografía y pequeñas variantes; el libro que usted lee es el libro que ellos leían.</li>
+  </ul>
+  <p>La honestidad exige también la otra mitad. En unos pocos libros las <strong>versiones antiguas conservan una
+  edición de verdad distinta</strong>: la Septuaginta de Jeremías, por ejemplo, es alrededor de una séptima parte más
+  breve que el hebreo y está ordenada de otro modo, y algunas copias de Qumrán coinciden con ella; la Torá samaritana
+  tiene sus propias ampliaciones armonizadoras. Esta traducción sigue el Texto Masorético pero <strong>señala esas
+  divergencias donde importan</strong>, exponiendo las lecturas con su procedencia en vez de fingir que la tradición
+  no tiene costuras.</p>
+</div>
+
+<div class="panel prose">
+  <h2 style="margin-top:2px">El Nombre: por qué esta traducción dice «Jehová»</h2>
+  <p>La decisión que define este Antiguo Testamento es qué hacer con el nombre personal de Dios. Unas 6.800 veces el
+  hebreo escribe cuatro consonantes, <span class="hebph" dir="rtl">יהוה</span>, <strong>YHWH</strong>, el
+  <em>Tetragrámaton</em> («cuatro letras»). Por reverencia, la tradición judía de lectura dejó hace mucho de
+  pronunciarlo y dice en su lugar <em>Adonai</em> («mi Señor»); los masoretas lo marcaron puntuando el YHWH escrito
+  con las vocales de Adonai, una instrucción permanente de «léase Señor» (un <em>qeré perpetuum</em>). Siguiendo esa
+  tradición, la mayoría de las Biblias inglesas imprimen «the LORD». En español la tradición se divide: la
+  Reina-Valera conserva el Nombre desde Casiodoro de Reina, que en 1569 imprimió <em>Iehova</em>, y la TNM también
+  lo usa, mientras que la NVI pone «el Señor».</p>
+  <p>Esta traducción <strong>mantiene el Nombre a la vista</strong> y lo da como <strong>Jehová</strong>, la forma
+  tradicional en español. La forma <em>Jehová</em> nace de leer las consonantes de YHWH con las vocales prestadas de
+  Adonai; los eruditos reconstruyen la pronunciación original como <em>Yahvé</em>. Esta biblioteca usa «Jehová»
+  como el nombre establecido en español, no como una afirmación sobre la pronunciación exacta, y en el texto
+  traducido nunca lo sustituye por «el Señor», para que el lector vea siempre dónde está de verdad el nombre
+  personal de Dios. Esa sola decisión da forma a toda la traducción, y es la contrapartida, en las Escrituras
+  Hebreas, del problema de neutralidad con que se abren las Escrituras Griegas.</p>
+</div>
+
+<div class="panel prose">
+  <h2 style="margin-top:2px">Lo que se mantiene: el método</h2>
+  <p>Todo lo que hace de esta una Biblia de bibliotecario y no de predicador vale desde el primer versículo del
+  Génesis: una traducción <strong>esencialmente literal</strong> en un español natural y actual (<em>bóveda</em>, no
+  «firmamento»; <em>costado</em>, no «costilla»); la <strong>comparación con las versiones</strong> (la Reina-Valera
+  1960 y 1909, la NVI y la TNM) debajo de cada capítulo; la <strong>regla de neutralidad</strong>, que expone las
+  lecturas discutidas (los hijos de Dios de Génesis 6, la fecha del Éxodo, la autoría de la Torá) con su procedencia y
+  sin votar; el <strong>sistema de ecos</strong>, que señala una palabra o un motivo cuando aparece por primera vez y
+  lo retoma cuando vuelve; y los <strong>hábitos de honestidad</strong>: las palabras únicas e inciertas se llaman
+  inciertas, y los anacronismos y las costuras de las fuentes se muestran, no se lijan. La
+  <a href="biblioteca.html">Biblioteca</a> reúne un diccionario, una enciclopedia, un atlas y una concordancia
+  construidos desde el propio texto de esta traducción.</p>
+</div>
+
+<div class="panel">
+  <p style="margin:0 0 6px"><strong>Las Escrituras Hebreas empiezan por el principio: Génesis 1.</strong></p>
+  <p class="muted" style="margin:0 0 12px">«En el principio, Dios creó los cielos y la tierra». De los siete días y
+  el jardín, pasando por el diluvio, Babel y el llamamiento de Abraham, el primer libro pone el suelo sobre el que
+  se construye toda la Biblia. Los 929 capítulos están en el índice.</p>
+  <a class="btn" href="genesis-1.es.html">Leer Génesis 1 →</a>
+  <a class="btn" href="es.html#capitulos" style="margin-left:8px">Índice →</a>
+</div>"""
+    out = page(f"El Antiguo Testamento — La Traducción Mister", body, active="ot", lang="es",
+               desc="El Antiguo Testamento (las Escrituras Hebreas, el Tanaj) en La Traducción Mister: qué es y "
+                    "cómo está ordenado, el Texto Masorético y las marcas de sus escribas, los testigos que sopesan "
+                    "las notas, cómo sabemos que el texto es fiable, y por qué la traducción dice Jehová.",
+               url="old-testament.es.html")
+    open(os.path.join(OUT, "old-testament.es.html"), "w", encoding="utf-8").write(out)
+
+
+def build_new_testament_es():
+    """new-testament.es.html: the Spanish twin of build_new_testament()."""
+    body = f"""<h1 class="pagetitle">El Nuevo Testamento</h1>
+{_es_twin_link("new-testament.html")}
+<div class="nt-intro">
+<p class="lede nt-lede">Aquí la traducción cruza un umbral: sale del hebreo del Tanaj y entra en el <strong>griego
+koiné del Nuevo Testamento</strong>, lo que varias tradiciones llaman las <em>Escrituras Griegas</em>. El espíritu
+no cambia; cambian la lengua, los manuscritos y una o dos discusiones famosas. Esta página es el mostrador de consulta
+para ese cruce: los textos desde los que traducimos, cómo se sopesa de verdad un conjunto de unos 5.800 manuscritos
+griegos, y lo que pasa de los capítulos hebreos a los griegos.</p>
+
+<figure class="ms-figure">
+  <img src="img/p52-john-rylands.jpg" width="960" height="1280" loading="lazy"
+    alt="El Papiro 52 (P52), el fragmento Rylands: un trozo del Evangelio de Juan 18:31–33 en griego, c. 125–150 d. C."/>
+  <figcaption>
+    <span class="ms-name">P52: el fragmento Rylands</span>
+    Un trozo de <em>Juan 18:31–33</em> en griego, c. 125–150 d. C.: el fragmento más antiguo que se conserva de un
+    libro del Nuevo Testamento, y parte del Evangelio de Juan.
+    <span class="ms-credit">John Rylands Library, Mánchester — vía
+    <a href="https://commons.wikimedia.org/wiki/File:Manchester,_John_Rylands_Library_Ms_Greek_P_457_(Papyrus_52)_recto_John_18,_31-33.jpg" rel="noopener">Wikimedia Commons</a> · dominio público</span>
+  </figcaption>
+</figure>
+
+<div class="panel prose nt-panel1">
+  <h2 style="margin-top:2px">Lo que cambia, y lo que se mantiene</h2>
+  <p><strong>Lo que cambia.</strong> La lengua fuente es ahora el griego, no el hebreo. Y el <em>texto</em> fuente
+  funciona de otro modo: los capítulos hebreos traducen un único texto tradicional notablemente normalizado (el Texto
+  Masorético). El Nuevo Testamento griego no tiene un texto así: hay miles de manuscritos, los más antiguos en papiro,
+  de apenas un siglo después de los escritos, y la base para traducir es un <strong>texto crítico</strong> que los
+  sopesa unos contra otros. Una cosa más cambia: las <strong>palabras de Jesús van en rojo</strong>.</p>
+  <p><strong>Lo que se mantiene.</strong> Todo lo que hace de esta una Biblia de bibliotecario y no de predicador.
+  Esencialmente literal, en un registro natural y actual. La misma <strong>comparación con las versiones</strong>
+  debajo de cada capítulo: la Reina-Valera 1960 y 1909, la NVI y la TNM traen todas el Nuevo Testamento, así que la
+  comparación sigue sin cortes. La <strong>regla de neutralidad</strong>: donde las tradiciones se dividen, las notas
+  dan las lecturas con su procedencia y <em>no votan</em>. El <strong>sistema de ecos</strong>, que aquí gana una
+  dimensión nueva, porque el Nuevo Testamento cita el Antiguo casi en cada página, y las referencias cruzadas corren
+  entre los dos Testamentos. Y los hábitos de honestidad: donde una palabra es incierta o los manuscritos no coinciden,
+  las notas lo dicen con claridad en vez de fingir una seguridad que la evidencia no puede sostener.</p>
+</div>
+</div>
+
+<div class="panel prose">
+  <h2 style="margin-top:2px">Los textos fuente</h2>
+  <p>La base para traducir es el <strong>Nuevo Testamento griego crítico</strong> de la tradición de Nestle: un texto
+  <em>ecléctico</em> que no reimprime ningún manuscrito concreto sino que reconstruye, variante por variante, la
+  lectura más antigua recuperable, apoyándose sobre todo en los testigos alejandrinos más antiguos. Junto a él, las
+  notas consultan las ediciones críticas impresas y los manuscritos principales que están detrás de ellas:</p>
+
+  <h3>Ediciones críticas impresas</h3>
+  <div class="shelf">
+    <div class="sv"><b>Nestle</b> Novum Testamentum Graece, 18.ª ed. (1948): el texto griego ecléctico de la línea que
+    llegó a ser la norma moderna.</div>
+    <div class="sv"><b>Bover</b> el Nuevo Testamento griego crítico de José María Bover: la edición independiente de
+    un erudito católico español.</div>
+    <div class="sv"><b>Merk</b> el Novum Testamentum Graece et Latine de Augustinus Merk: el griego con el latín al
+    lado.</div>
+  </div>
+
+  <h3>Los grandes unciales: los códices del siglo IV</h3>
+  <div class="shelf">
+    <div class="sv"><b>Vaticano (B / 03)</b> mediados del siglo IV (c. 325–350): uno de los dos grandes códices
+    unciales, y pilar principal del texto alejandrino.</div>
+    <div class="sv"><b>Sinaítico (א / 01)</b> mediados del siglo IV (c. 330–360), hallado en el monasterio de Santa
+    Catalina del Sinaí: un Nuevo Testamento casi completo.</div>
+  </div>
+
+  <h3>Los papiros antiguos: siglos II y III</h3>
+  <p>Más antiguos aún que los códices, y la razón por la que podemos decir que el texto alejandrino es temprano y no
+  una invención editorial tardía:</p>
+  <div class="shelf">
+    <div class="sv"><b>P52</b> (el fragmento Rylands): un trozo de <em>Juan 18</em>, c. 125–150, el fragmento más
+    antiguo conocido de un libro del Nuevo Testamento.</div>
+    <div class="sv"><b>P66</b> (Bodmer II): buena parte de <em>Juan</em>, c. 200.</div>
+    <div class="sv"><b>P75</b> (Bodmer XIV–XV): <em>Lucas y Juan</em>, c. 175–225, textualmente casi idéntico al
+    Vaticano aunque unos 150 años más antiguo, y por eso sabemos que ese texto no es una recensión tardía.</div>
+    <div class="sv"><b>P46</b> (Chester Beatty II): las <em>cartas de Pablo</em>, c. 200.</div>
+  </div>
+
+  <h3>Las versiones antiguas</h3>
+  <p>Traducciones tempranas e independientes confirman el griego desde fuera: la <strong>latina</strong> (la Vulgata,
+  que es exactamente lo que la Douay-Rheims de la edición inglesa vierte al inglés), junto con las tradiciones
+  <strong>copta</strong> (egipcia) y <strong>siríaca</strong>. Cuando una lectura griega aparece ya en una versión del
+  siglo III o IV en otra lengua, es un segundo voto, independiente, a favor de su antigüedad.</p>
+  <p class="muted" style="margin-top:10px">Una nota práctica: se sopesan los testigos que de verdad conservan el libro
+  que se tiene delante. Los papiros de Juan (P52, P66, P75) son oro para el Evangelio de Juan y no dicen nada de
+  Pablo; P46 es lo contrario. Y aunque los dos grandes códices traen también el Antiguo Testamento griego, a los dos
+  les falta el principio del Génesis (el Vaticano empieza en Génesis 46:28), y por eso los capítulos hebreos se
+  apoyan en la Septuaginta crítica impresa y no directamente en B y א.</p>
+</div>
+
+<div class="panel prose">
+  <h2 style="margin-top:2px">¿No es imposible sopesar miles de manuscritos?</h2>
+  <p>Parece imposible: unos 5.800 manuscritos griegos, más miles en latín, leccionarios y citas de los escritores
+  antiguos, y en torno a 400.000 puntos de variación entre ellos. Pero nunca se sopesan en plano, un voto cada uno, y
+  cuatro cosas reducen el problema a algo que una persona puede abarcar:</p>
+  <ul class="prose-list">
+    <li><strong>Los manuscritos se agrupan en familias, así que se sopesan <em>corrientes</em>, no copias.</strong>
+    La inmensa mayoría son copias medievales tardías de copias, y se agrupan en unos pocos tipos de texto: el
+    alejandrino (el más antiguo, P75 y los grandes códices), el bizantino (la gran mayoría tardía) y el occidental.
+    Mil copias tardías casi idénticas cuentan más o menos como un solo testigo con mil huellas.</li>
+    <li><strong>Casi todas las variantes son triviales.</strong> Ortografía, un desliz de la pluma, un cambio en el
+    orden de las palabras (el griego es una lengua flexiva, así que el orden rara vez cambia el sentido). De todas
+    esas variantes, las que son a la vez <em>significativas y viables</em> (una lectura real, con apoyo real, que
+    cambia el sentido) quedan muy por debajo del uno por ciento; las que de verdad alterarían una traducción son
+    menos todavía.</li>
+    <li><strong>La ponderación tiene principios; no es fuerza bruta.</strong> Dos preguntas deciden cada variante
+    real: qué lectura <em>explica mejor cómo surgieron las demás</em> (es más probable que un escriba suavice una
+    lectura difícil que no que complique una fácil), y cuál tiene el apoyo <em>más antiguo y más extendido</em>. Es
+    lo que ya han hecho las ediciones críticas de arriba.</li>
+    <li><strong>La parte de verdad combinatoria la hace hoy un ordenador.</strong> Las ediciones críticas modernas
+    usan un método llamado CBGM para modelar el árbol genealógico de las variantes en toda la tradición: justo la
+    parte que sería imposible a mano.</li>
+  </ul>
+  <p>Así que, honestamente: no se juzgan 5.800 manuscritos; se lee un aparato crítico que ya ha hecho la ponderación
+  y que muestra, versículo por versículo, el puñado de variantes que importan, con su procedencia. La cantidad de
+  texto realmente en duda es pequeña, y los pocos pasajes largos discutidos son famosos y están señalados
+  abiertamente en toda edición seria: el final largo de Marcos (16:9–20), la mujer sorprendida en adulterio (Juan
+  7:53–8:11), la «coma joánica» (1 Juan 5:7–8). Nada escondido; las notas marcan cada uno donde está.</p>
+</div>
+
+<div class="panel prose">
+  <h2 style="margin-top:2px">La primera prueba: Juan 1:1</h2>
+  <p>El Evangelio de Juan se abre con el problema de neutralidad más difícil de esta traducción. Empieza
+  <span class="greek">Ἐν ἀρχῇ ἦν ὁ λόγος</span>, «En el principio era la Palabra», en eco deliberado de las primeras
+  palabras del Génesis, y luego llega a su famoso nudo: <span class="greek">καὶ θεὸς ἦν ὁ λόγος</span>. La mayoría
+  de las versiones traducen «y el Verbo era Dios» (así la RV60 y la NVI); la TNM dice «y la Palabra era <em>un
+  dios</em>». La diferencia depende de un detalle fino de la gramática griega (un sustantivo predicado sin artículo,
+  puesto antes del verbo), y es exactamente la clase de lugar que esta traducción existe para tratar con honestidad.
+  Esta traducción imprime «y la Palabra era divina», y la nota de <a href="john-1.es.html">Juan 1</a> expone la
+  gramática y las lecturas <strong>con su procedencia, sin emitir un voto</strong>. Es el método que ha seguido todo el
+  Antiguo Testamento, que cruza el umbral intacto.</p>
+</div>
+
+<div class="panel">
+  <p style="margin:0 0 6px"><strong>Las Escrituras Griegas empiezan con Mateo 1.</strong></p>
+  <p class="muted" style="margin:0 0 12px">La genealogía de «Jesucristo, hijo de David, hijo de Abraham» abre el
+  Nuevo Testamento; Juan 1 abre con el nudo de arriba y con la decisión manuscrita de Juan 1:18, donde los papiros
+  más antiguos deciden la lectura. Los 260 capítulos están en el índice.</p>
+  <a class="btn" href="matthew-1.es.html">Leer Mateo 1 →</a>
+  <a class="btn" href="john-1.es.html" style="margin-left:8px">Leer Juan 1 →</a>
+  <a class="btn" href="es.html#capitulos" style="margin-left:8px">Índice →</a>
+</div>"""
+    out = page(f"El Nuevo Testamento — La Traducción Mister", body, active="nt", lang="es",
+               desc="El Nuevo Testamento (las Escrituras Griegas) en La Traducción Mister: el texto griego crítico "
+                    "y los manuscritos detrás de la traducción (Vaticano, Sinaítico, los papiros P52, P66, P75 y P46), "
+                    "cómo se sopesan miles de manuscritos, y lo que pasa del hebreo al griego.",
+               url="new-testament.es.html")
+    open(os.path.join(OUT, "new-testament.es.html"), "w", encoding="utf-8").write(out)
 
 
 ES_BOOK = {"Genesis": "Génesis", "Exodus": "Éxodo", "Leviticus": "Levítico",
@@ -7575,8 +7956,10 @@ function toggleHeb(){{
                 f' title="{total} capítulos">{es_name}{count}</a>')
     es_books = f"""<div class="panel" style="margin-bottom:18px">
   <div class="testament">Antiguo Testamento · 39 libros</div>
+  <p class="muted" style="margin:2px 0 12px"><a href="old-testament.es.html">📜 Introducción al Antiguo Testamento: las Escrituras Hebreas →</a></p>
   <div class="bookgrid">{"".join(_es_chip(n, c) for n, c in BOOKS_OT)}</div>
   <div class="testament">Nuevo Testamento · 27 libros</div>
+  <p class="muted" style="margin:2px 0 12px"><a href="new-testament.es.html">📜 Introducción al Nuevo Testamento: las Escrituras Griegas →</a></p>
   <div class="bookgrid">{"".join(_es_chip(n, c) for n, c in BOOKS_NT)}</div>
 </div>"""
     # Reworked 2026-10-10 to mirror the English home (now the site's front page):
@@ -8707,6 +9090,9 @@ def main():
     n_ask_redirects = build_ask_redirects()
     build_es()
     build_book_intros_es()
+    build_about_es()
+    build_old_testament_es()
+    build_new_testament_es()
     build_contact_es()
     build_thanks_es()
     n_words, n_refs = build_concordance(chapters)
