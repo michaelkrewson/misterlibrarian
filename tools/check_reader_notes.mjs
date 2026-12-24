@@ -318,6 +318,51 @@ check("disconnecting, here or on Micwyn, leaves every note in the browser; anoth
   m.w.q("DELETE FROM mt_tokens"); await synced(p); await said(p, /Micwyn was disconnected/); assert.deepEqual(await kept(p), was);
   await write(p, "v3-17", "after"); assert.equal((await kept(p))["/john-3.html#v3-17"].note, "after");
 });
+// AR-1630: what they wrote and coloured in the Bibles of Micwyn's Library.
+const library = async (m) => {
+  const ref = (sql, ...a) => m.w.env.REFERENCE.prepare(sql).bind(...a).run(), v = (...ns) => ns.map((n) => `3:${n} Words of verse ${n}.`).join("\n\n");
+  await ref("INSERT INTO stacks_catalog (id, title, author, lang, tkey, cats, rank) VALUES (5001, 'The Bible, American Standard Version, Book 43: John', '', 'en', 'k', 'scripture', 1)");
+  await ref("INSERT INTO stacks_pages (book_id, n, title, body) VALUES (5001, 3, 'Chapter 3', ?1)", v(15, 16, 17, 36));
+  m.w.q("INSERT INTO reading_notes (user_id, folder, book, chapter, verse_from, verse_to, page, title, quote, note, created_at, updated_at) VALUES (9502, 'scripture', 'john', 3, 16, 17, '/read/5001/3', 'The Bible, American Standard Version, Book 43: John', 'Words of', 'from the <b>Library</b>', 1, 1)");
+  m.w.q("INSERT INTO book_highlights (user_id, book_id, page, para_start, off_start, para_end, off_end, quote, color, note, created_at, updated_at) VALUES (9502, 5001, 3, 0, 0, 0, 9, 'Words of', 'yellow', '', 1, 1)");
+  m.w.q("INSERT INTO reading_notes (user_id, folder, page, title, quote, note, created_at, updated_at) VALUES (9502, 'reading', '/t/7500', 'herons', 'q', 'not a verse', 1, 1)");
+};
+const lib = (p, id) => p.$$eval(`#${id} .v-lib`, (l) => l.map((x) => x.textContent.replace(/\s+/g, " ").trim())), tint = (p, id) => p.$eval(`#${id}`, (v) => getComputedStyle(v).backgroundColor);
+check("notes and highlights from Micwyn's Library show on their verses, to read, and are never put in this browser's notebook", async () => {
+  const m = micwyn(); await library(m);
+  const r = await reader({ store: { [K16]: { note: "mine", updated: 5 } }, micwyn: m }), p = await r.open("john-3.html"), was = await kept(p), plain = await tint(p, "v3-15");
+  await connect(p); await p.waitForSelector("#v3-17 .v-lib");
+  assert.match((await lib(p, "v3-17"))[0], /from the <b>Library<\/b>/); assert.deepEqual(await lib(p, "v3-16"), [], "once, under the last of its verses");
+  assert.equal(await p.getAttribute("#v3-17 .v-lib a", "href"), "https://x/read/5001/3?peek=1#note-1".replace("note-1", (await p.getAttribute("#v3-17 .v-lib a", "href")).split("#")[1]));
+  assert.notEqual(await tint(p, "v3-15"), plain); assert.equal(await p.getAttribute("#v3-15", "data-hl"), null, "not this notebook's colour");
+  assert.doesNotMatch(await p.textContent("body"), /not a verse/);
+  await synced(p); assert.deepEqual(await kept(p), was); assert.deepEqual(Object.keys(m.rows()), [K16]);
+  // The reader's own colour wins, and taking it off gives the Library's back.
+  const theirs = await tint(p, "v3-15"); await menu(p, "v3-15"); await p.click('.v-sw[data-color="blue"]'); await p.waitForFunction(() => getComputedStyle(document.querySelector("#v3-15")).backgroundColor.startsWith("rgba(74, 159, 212"));
+  await menu(p, "v3-15"); await p.click('.v-sw[data-color=""]'); await p.mouse.move(0, 0); await p.waitForFunction((c) => getComputedStyle(document.querySelector("#v3-15")).backgroundColor === c, theirs);
+  // Their own note on the same verse is written, shown and deleted as ever.
+  await write(p, "v3-17", "mine too"); assert.equal(await p.textContent("#v3-17 .v-note-tx"), "mine too"); assert.equal((await lib(p, "v3-17")).length, 1);
+  await menu(p, "v3-17"); await p.click('.v-mi[data-act="copytext"]'); await p.waitForSelector(".ml-toast.show"); assert.doesNotMatch(await p.evaluate(() => navigator.clipboard.readText()), /Library|mine/);
+  assert.deepEqual(r.errors, []);
+});
+check("one from a Bible that numbers the chapter differently goes with the chapter, never on a verse", async () => {
+  const m = micwyn(), ref = (sql, ...a) => m.w.env.REFERENCE.prepare(sql).bind(...a).run();
+  await ref("INSERT INTO stacks_catalog (id, title, author, lang, tkey, cats, rank) VALUES (5002, 'La Bible, J. N. Darby, Livre 19: Psaumes', '', 'fr', 'k2', 'scripture', 1)");
+  await ref("INSERT INTO stacks_pages (book_id, n, title, body) VALUES (5002, 51, 'Chapitre 51', '51:1 a\n\n51:3 b\n\n51:21 c')");
+  m.w.q("INSERT INTO reading_notes (user_id, folder, book, chapter, verse_from, verse_to, page, title, quote, note, created_at, updated_at) VALUES (9502, 'scripture', 'psalms', 51, 3, 3, '/read/5002/51', 'La Bible, J. N. Darby, Livre 19: Psaumes', 'b', 'aie pitié', 1, 1)");
+  const r = await reader({ micwyn: m }), p = await r.open("psalms-51.html"); await connect(p, await p.$eval(".vrs", (v) => v.id)); await p.waitForSelector(".v-lib");
+  assert.equal(await p.locator(".ml-chap .v-lib").count(), 1); assert.equal(await p.locator(".vrs .v-lib").count(), 0);
+  assert.match(await p.textContent(".ml-chap .v-lib"), /aie pitié.*From Micwyn's Library · 51:3 · La Bible, J\. N\. Darby/);
+});
+check("they show in the Spanish edition, on a phone, and go when the account does", async () => {
+  const m = micwyn(); await library(m);
+  const r = await reader({ micwyn: m, phone: true }), p = await r.open("john-3.html"); await connect(p); await p.waitForSelector("#v3-17 .v-lib");
+  await r.open("john-3.es.html", p); await p.waitForSelector("#v3-17 .v-lib"); assert.match((await lib(p, "v3-17"))[0], /Biblioteca de Micwyn · 3:16-17/);
+  assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), "no sideways scroll");
+  await r.open("genesis-1.html", p); await synced(p); assert.equal(await p.locator(".v-lib").count(), 0);
+  await r.open("john-3.html", p); await p.waitForSelector("#v3-17 .v-lib"); await menu(p, "v3-16"); await p.click('.v-mi[data-act="disconnect"]'); await said(p, /still in this browser/);
+  assert.equal(await p.locator(".v-lib, .vrs[data-lib]").count(), 0); assert.deepEqual(r.errors, []);
+});
 check("an account that suddenly comes back empty doesn't empty the browser", async () => {
   const store = Object.fromEntries(Array.from({ length: 60 }, (_, i) => [`/psalms-${i + 1}.html#v${i + 1}-1`, { note: `n${i}`, updated: i + 1 }]));
   const m = micwyn(), r = await reader({ store, micwyn: m }), p = await r.open("john-3.html"); await connect(p); await said(p, /60 notes/);

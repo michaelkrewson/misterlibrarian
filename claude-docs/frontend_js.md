@@ -96,6 +96,7 @@ Editing any of these `.js` files does **nothing** for a real reader until you re
 - **Syncing** compares this browser, the account and what both held last time (`ml-micwyn-base-v1`: marks, not words). One side changed: the
   other takes it. Both changed: both notes are kept, newer first. A row is removed here only if it is exactly what the account
   held. `ml-annotations-before-micwyn` is the notebook as it was at the first connect.
+- **From Micwyn's Library (AR-1630):** `micwyn-sync.js` also shows what the reader wrote and coloured in the Bibles of Micwyn's Library (`GET /api/mt/library`), on the same verses, with a link back. It is only drawn on the page: never put in `ml-annotations-v1` or any storage, never synced back, gone on disconnect. The reader's own colour on a verse wins.
 - `micwyn-sync.js` is loaded by date (`?d=`), not by hash, so a fix to it needs no rebuild. `reader-notes.js` does: its hash is in every page.
 - **Post this note publicly…** (under the note box, both editions; "Share in the discussion" until AR-1630): saves the note, then opens Micwyn's `/discuss` for that verse (or the chapter) with
   the words in `#draft=`, which no server sees. Nothing is posted until the reader presses the button there, by name or anonymously. There is no
