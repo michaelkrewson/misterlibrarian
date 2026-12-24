@@ -65,10 +65,10 @@ from datetime import datetime, timezone
 import blogkit
 
 SITE_NAME = "Dear Mr. Librarian"
-TAGLINE = "Reader questions about the Bible project, answered one at a time"
+TAGLINE = "Reader questions about the Bible translation, answered one at a time"
 BLURB = ("Reader questions about the translation — a word-choice, the text, the canon, a "
          "comparison between versions — answered one at a time, the way everything in this "
-         "project is done: sourced, compared, and left for you to weigh rather than settled "
+         "library is done: sourced, compared, and left for you to weigh rather than settled "
          "from the desk.")
 
 SITE_URL = "https://mistertranslation.com"
