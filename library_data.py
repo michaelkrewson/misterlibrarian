@@ -11467,16 +11467,16 @@ XREFS = [
     ((("2 Chronicles", 1, 1)), (("1 Kings", 1, 1)), "Chronicles begins the reign where 1 Kings 2 ended it — and does not tell you what the two intervening chapters cost"),
     ((("2 Chronicles", 1, 10)), (("2 Chronicles", 1, 12)), "'wisdom and knowledge' — where 1 Kings 3:9 has Solomon ask for a LISTENING HEART to discern good and evil"),
     ((("2 Chronicles", 1, 16)), (("2 Chronicles", 1, 17)), "horses out of Egypt — the two things Deuteronomy 17:16 forbids a king by name, recorded here without comment"),
-    ((("2 Chronicles", 1, 18)), (("1 Kings", 1, 13)), "a house for the Name and a house for his kingdom — the temple this book exists for, and the palace it will barely mention"),
+    ((("2 Chronicles", 2, 1)), (("1 Kings", 1, 13)), "a house for the Name and a house for his kingdom — the temple this book exists for, and the palace it will barely mention"),
     # ---- Ezra 1 ----
     ((("Ezra", 1, 1)), (("Jeremiah", 1, 5)), "'so that the word of Jehovah from the mouth of Jeremiah might be completed' — the seventy years, treated as an account come due"),
-    ((("Ezra", 1, 3)), (("2 Chronicles", 1, 18)), "'let him go up' is the LAST WORD OF THE HEBREW BIBLE — Chronicles closes the canon mid-sentence, and Ezra finishes it"),
+    ((("Ezra", 1, 3)), (("2 Chronicles", 36, 23)), "'let him go up' is the LAST WORD OF THE HEBREW BIBLE — Chronicles closes the canon mid-sentence, and Ezra finishes it"),
     ((("Ezra", 1, 4)), (("Exodus", 12, 35)), "the neighbours hand over silver and gold — a second exodus, signalled by the shape of the sentence and never named"),
     ((("Ezra", 1, 7)), (("Daniel", 1, 2)), "the vessels Nebuchadnezzar put in the treasure house of his god, now counted back out of it"),
     # ---- Nehemiah 1 ----
     ((("Nehemiah", 1, 2)), (45, 7), "peletah, 'the escaped remnant' — Joseph's word for what God sent him ahead to preserve, now the administrative term for the people left in Judah"),
     ((("Nehemiah", 1, 4)), (("Ezra", 1, 2)), "'the God of the heavens' — the Persian-period official title, used by Cyrus in his decree and here by a Judean who works at that court"),
-    ((("Nehemiah", 1, 9)), (("2 Chronicles", 1, 18)), "'the place I have chosen to make my name dwell' — the Deuteronomic formula: a building can house the NAME without housing God"),
+    ((("Nehemiah", 1, 9)), (("2 Chronicles", 2, 1)), "'the place I have chosen to make my name dwell' — the Deuteronomic formula: a building can house the NAME without housing God"),
     ((("Nehemiah", 1, 11)), (("Genesis", 40, 1)), "cupbearer to the king — the office that was the hinge of Joseph's story too, in the other empire"),
     # ---- Esther 1 ----
     ((("Esther", 1, 2)), (("Nehemiah", 1, 1)), "'Susa the citadel' — the same fortified palace complex, two Judeans and two generations apart"),
@@ -13291,7 +13291,7 @@ VERSE_OF_DAY = [
     ("1 Chronicles", 1, 43, "“Before any king reigned over the sons of Israel.” Recorded, without comment, for a people who had no king at all."),
     ("2 Chronicles", 1, 10, "“Now give me wisdom and knowledge.” In 1 Kings he asks for a listening heart; the same night, told twice."),
     ("2 Chronicles", 1, 12, "“Such as none of the kings before you has had, and none after you shall have.” Written for readers who knew how the line ended."),
-    ("2 Chronicles", 1, 18, "“A house for the name of Jehovah, and a house for his kingdom.” Two buildings; this book cares about one of them."),
+    ("2 Chronicles", 2, 1, "“A house for the name of Jehovah, and a house for his kingdom.” Two buildings; this book cares about one of them."),
     ("Ezra", 1, 1, "“Jehovah stirred up the spirit of Cyrus king of Persia.” The same verb, four verses later, is used of ordinary householders."),
     ("Ezra", 1, 3, "“Let him go up to Jerusalem.” The last words of the Hebrew Bible, here finished into a sentence."),
     ("Ezra", 1, 11, "“All this Sheshbazzar brought up when the exiles were brought up.” Gold, silver and people, going up the same road."),
