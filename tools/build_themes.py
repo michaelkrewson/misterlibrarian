@@ -20,7 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CLASSIC = ("--b:#22d3ee;--blue:#4a9fd4;--purple:#a78bfa;--gold:#e8c968;--bg:#060b14;--bg1:#0a0f1a;"
            "--bg2:#0d1520;--text:#e2e8f0;--muted:#94a3b8;--dim:#94a3b8;--border:rgba(255,255,255,0.08)")
 T = {
-    "light": dict(vars="--b:#b33e1a;--blue:#1f648f;--purple:#6a46b5;--gold:#8a6400;--bg:#fbf7f3;--bg1:#ffffff;"
+    "light": dict(vars="--b:#b33e1a;--blue:#1f648f;--purple:#6a46b5;--gold:#7d5a00;--bg:#fbf7f3;--bg1:#ffffff;"
                        "--bg2:#f6f0ea;--text:#2a2140;--muted:#5f5573;--dim:#6a6080;--border:#e8ded5",
                   fill="#c4461f", fill2="#a93a18", on="#ffffff", strong="#1b1033", text="#2a2140", muted="#5f5573",
                   panel="#ffffff", panel2="#f6f0ea", gold="138,100,0", hl="27,16,51"),
@@ -47,7 +47,7 @@ HAND = """
 /* Rules and boxes written into a few pages by hand. */
 :root[data-mt] [style*="rgba(255,255,255,.1"]{border-color:var(--border)!important}
 :root[data-mt="light"] .cs-era:not(.cs-on){background:#fff;color:#5f5573;border-color:#dccfc3}
-:root[data-mt="light"] .t-mine{color:#6e5000}
+:root[data-mt="light"] .t-mine{color:#6a4c00}
 """ % CLASSIC
 
 
@@ -82,8 +82,8 @@ def _convert(prop, val, theme):
         c = _rgb(m[0])
         light = colorsys.rgb_to_hls(*(x / 255 for x in c))[1]
         spread = max(c) - min(c)
-        if c == (11, 25, 41):                       # navy lettering on a gold button
-            return k["on"] if text else k["panel"]
+        if text and max(c) < 45:                    # near-black lettering on a gold button
+            return k["on"]
         if c == (243, 217, 138) and ground:         # a gold button, hovered
             return k["fill2"]
         if text or prop.startswith(("border", "stroke", "outline")):
@@ -106,7 +106,8 @@ def _convert(prop, val, theme):
         if c == (255, 255, 255):
             return f"rgba({k['hl']},{a})"
         if c == (0, 0, 0):
-            return f"rgba(27,16,51,{alpha * .35:.2f})" if theme == "light" and "shadow" in prop else m[0]
+            soft = "shadow" in prop or (ground and alpha <= .35)   # a shade on dark is a smudge on white
+            return f"rgba(27,16,51,{alpha * .25:.2f})" if theme == "light" and soft else m[0]
         if max(c) < 30:
             return f"rgba({','.join(map(str, _rgb(k['panel'])))},{a})" if alpha > .9 else m[0]
         if theme == "light" and text and alpha >= .6:

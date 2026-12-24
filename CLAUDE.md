@@ -75,6 +75,11 @@ bare root, refreshed by `build_hub.py`; both retired when the Bible home took th
    parts, read in order), not a blog. Added 2026-09-11; see its own section below.
    (Blogs 2–5 also moved to m8k.io subdomains the same day — see the table at the top.)
 
+**Themes (2026-12-24, Michael):** Classic (style.css alone, the default), Light and Dark (Micwyn's colors). `themes.css` is
+GENERATED from style.css by `python3 tools/build_themes.py` (build.py runs it too): run it after any style.css edit, never edit it
+by hand. `theme.js` draws the picker; `THEME_HEAD` in build.py sets the choice before drawing. Neither file is stamped, so color
+fixes don't rewrite pages. Not themed: Dear Mr. Librarian, privacy/contact/shop, and the English Hebrew `dict/` pages (moving to Micwyn).
+
 **Read `README.md` first** for the mechanical how-to (build commands, how to add a chapter
 or a travel entry, publishing). It's well-maintained and this file doesn't repeat it. This
 file is the layer README doesn't cover: translation doctrine, editorial judgment calls,
