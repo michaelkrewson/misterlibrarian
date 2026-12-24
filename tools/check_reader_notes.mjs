@@ -345,6 +345,15 @@ check("notes and highlights from Micwyn's Library show on their verses, to read,
   await menu(p, "v3-17"); await p.click('.v-mi[data-act="copytext"]'); await p.waitForSelector(".ml-toast.show"); assert.doesNotMatch(await p.evaluate(() => navigator.clipboard.readText()), /Library|mine/);
   assert.deepEqual(r.errors, []);
 });
+check("one from a Bible that numbers the chapter differently goes with the chapter, never on a verse", async () => {
+  const m = micwyn(), ref = (sql, ...a) => m.w.env.REFERENCE.prepare(sql).bind(...a).run();
+  await ref("INSERT INTO stacks_catalog (id, title, author, lang, tkey, cats, rank) VALUES (5002, 'La Bible, J. N. Darby, Livre 19: Psaumes', '', 'fr', 'k2', 'scripture', 1)");
+  await ref("INSERT INTO stacks_pages (book_id, n, title, body) VALUES (5002, 51, 'Chapitre 51', '51:1 a\n\n51:3 b\n\n51:21 c')");
+  m.w.q("INSERT INTO reading_notes (user_id, folder, book, chapter, verse_from, verse_to, page, title, quote, note, created_at, updated_at) VALUES (9502, 'scripture', 'psalms', 51, 3, 3, '/read/5002/51', 'La Bible, J. N. Darby, Livre 19: Psaumes', 'b', 'aie pitié', 1, 1)");
+  const r = await reader({ micwyn: m }), p = await r.open("psalms-51.html"); await connect(p, await p.$eval(".vrs", (v) => v.id)); await p.waitForSelector(".v-lib");
+  assert.equal(await p.locator(".ml-chap .v-lib").count(), 1); assert.equal(await p.locator(".vrs .v-lib").count(), 0);
+  assert.match(await p.textContent(".ml-chap .v-lib"), /aie pitié.*From Micwyn's Library · 51:3 · La Bible, J\. N\. Darby/);
+});
 check("they show in the Spanish edition, on a phone, and go when the account does", async () => {
   const m = micwyn(); await library(m);
   const r = await reader({ micwyn: m, phone: true }), p = await r.open("john-3.html"); await connect(p); await p.waitForSelector("#v3-17 .v-lib");
