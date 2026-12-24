@@ -85035,4 +85035,51 @@ def _sweep_pending_tags():
         g[name] = norm(g[name])
 
 
+
+# ---------------------------------------------------------------------------
+# BOOK_INTROS_ES — the Spanish front page for each book (build.py ->
+# book-<slug>.es.html). Same keys and the SAME slugs as BOOK_INTROS. Written in
+# Spanish against the Spanish edition, not translated line by line from the
+# English entry: verse quotations match the Spanish chapter pages, and the
+# "source_text" names the versions the SPANISH notes compare. Only books with an
+# entry here get a Spanish book page; the rest keep their es.html anchor.
+# ---------------------------------------------------------------------------
+BOOK_INTROS_ES = {
+    "Genesis": {
+        "hebrew_name": "בְּרֵאשִׁית",
+        "hebrew_translit": "Bereshit",
+        "hebrew_meaning": "«En el principio»: la Biblia hebrea nombra cada libro por su primera palabra.",
+        "greek_name": "Γένεσις (Génesis)",
+        "greek_meaning": "«Origen, generación»: el título griego, tomado de la fórmula que el libro repite una y otra vez, «estas son las generaciones (toldot) de…».",
+        "tagline": "El libro de los comienzos: del mundo, de la humanidad y de la familia del pacto por medio de la cual Dios empieza a enderezarlo todo.",
+        "genre": "Narración: historia primitiva (caps. 1–11) y saga patriarcal (caps. 12–50), enmarcadas por genealogías (los encabezados toldot), con algunos poemas y escenas de pacto.",
+        "canon": "El primer libro de la TORÁ (la Ley o Pentateuco, los cinco libros de Moisés) y el primer libro del Antiguo Testamento cristiano.",
+        "author": "Según el cómputo antiguo y tradicional, tanto judío como cristiano, Génesis es el primero de los cinco libros de MOISÉS, el legislador del Éxodo (siglo XV a. C., según la fecha temprana que sigue esta traducción). El libro mismo es anónimo: nunca nombra a su autor, y sus encabezados recurrentes, «estas son las generaciones (toldot) de…», se leen como registros más antiguos cosidos en un solo relato, que un autor mosaico habría reunido y puesto por escrito. Desde los siglos XVIII y XIX, una lectura crítica ve en cambio el Pentateuco como un compuesto de varias fuentes entretejidas a lo largo de siglos. Esta traducción pone primero la autoría mosaica tradicional; véase «Dónde están los debates», más abajo.",
+        "date": "Según la visión tradicional, esencialmente mosaico: mediados del siglo XV a. C. (hacia 1446–1406, los años del desierto), con un relato que se remonta hasta la creación y recorre a los patriarcas. Las historias de los capítulos 12–50 se sitúan a comienzos del segundo milenio a. C. (Abraham hacia el año 2000 a. C., según la cronología tradicional); la historia primitiva de los capítulos 1–11 queda antes de toda historia fechable. (La visión crítica fecha la composición final del libro mucho más tarde, hacia los siglos VI–V a. C.)",
+        "place": "Se recuerda como reunido y escrito por Moisés en el desierto, en el Sinaí y en las llanuras de Moab, entre Egipto y la tierra prometida. Los sucesos mismos van de Mesopotamia (Ur, Harán) a Canaán, y bajan hasta Egipto.",
+        "audience": "Israel recién rescatado de Egipto: un pueblo a las puertas de Canaán que necesita saber de quién es este mundo, de dónde viene y qué les juró Dios a sus padres. Génesis responde exactamente a esas preguntas.",
+        "structure": [
+            ("1–11", "Historia primitiva: la creación, el Edén y la caída, Caín y Abel, el diluvio, la Tabla de las Naciones y Babel; toda la raza humana a grandes trazos."),
+            ("12–25", "Abraham: el llamado y la triple promesa, Sodoma, el nacimiento y la atadura de Isaac, y la muerte de Sara y la de Abraham."),
+            ("25–28", "Isaac y los gemelos: Esaú y Jacob, la primogenitura y la bendición robada."),
+            ("28–36", "Jacob: Betel, los años con Labán y la lucha junto al Jaboc que lo convierte en Israel."),
+            ("37–50", "José: vendido a Egipto, elevado al poder, la familia reunida y la promesa llevada hasta Egipto: «ustedes pensaron mal contra mí; Dios lo pensó para bien»."),
+        ],
+        "themes": [
+            "La bendición y la promesa: «sean fecundos y multiplíquense», y el triple juramento a Abraham —tierra, descendencia y bendición para todas las naciones—.",
+            "La inversión del primogénito: una y otra vez Dios escoge al menor —Isaac antes que Ismael, Jacob antes que Esaú, Efraín antes que Manasés—.",
+            "El pacto: Dios que se obliga a sí mismo con juramento, y las señales que da (el arco en la nube, la circuncisión).",
+            "El pecado y su expansión (caps. 3–11), respondidos por la gracia y la elección (caps. 12–50).",
+            "La providencia: un Dios que obra a través del hambre, la esterilidad y la traición para cumplir su palabra.",
+        ],
+        "key_words": ["toldot", "bara", "tehom", "ruach", "tselem", "brit", "chesed", "tsachaq", "hineni", "aqad", "ger", "bekhorah", "aqev", "yhvh"],
+        "key_people": ["abram", "sarai", "hagar", "ishmael", "isaac", "rebekah", "esau", "jacob", "noah", "melchizedek", "lot", "keturah", "eliezer"],
+        "source_text": "Traducido del TEXTO MASORÉTICO hebreo: el hebreo digital de Mechon-Mamre (la tradición de Leningrado y Alepo), con las consonantes, los puntos vocálicos de los masoretas y la cantilación. Se conservan los cortes de párrafo del propio rollo, mostrados tal como él los marca: petujá {פ} (abierto) y setumá {ס} (cerrado). Las notas en español comparan cada decisión sobre todo con la Reina-Valera 1960 (RV60), la Nueva Versión Internacional (NVI) y la Traducción del Nuevo Mundo (TNM), y a veces con la Reina-Valera 1909; la edición en inglés compara cada capítulo con siete versiones inglesas.",
+        "christ": "Para el lector cristiano, Génesis siembra las semillas que el resto de la Biblia hace crecer: la descendencia de la mujer que aplastará la cabeza de la serpiente (3:15), la bendición para todas las familias del suelo por medio de Abraham (12:3), el casi sacrificio del hijo amado en Moriah (cap. 22) y el cetro que no se apartará de Judá (49:10). Esta traducción señala esos ecos a medida que llegan; no los fuerza.",
+        "debates": "Las dos preguntas vivas son la AUTORÍA y la FECHA, y van juntas. La visión tradicional, judía y cristiana durante más de dos milenios, es la autoría mosaica entre los siglos XV y XIII a. C. La visión académica dominante desde Wellhausen —la «hipótesis documentaria» y sus sucesoras— lee el Pentateuco como un compuesto de fuentes (convencionalmente J, E, D y P) editado en su forma final en torno al exilio babilónico (siglos VI–V a. C.), y señala como costuras los dobletes del libro, sus dos nombres divinos (Jehová / YHWH y Elohim) y aparentes anacronismos: «Dan» (14:14), «Ur de los caldeos», los filisteos, los camellos domesticados. Los conservadores responden que un Moisés del siglo XV pudo reunir y actualizar registros más antiguos, que esos «anacronismos» son modernizaciones editoriales de nombres de lugar (esta traducción señala varios; véanse las notas de Génesis 14 y Éxodo 1) y que los paralelos del antiguo Oriente Próximo cortan en ambos sentidos. La regla de esta biblioteca se mantiene: las lecturas se exponen con sus credenciales, sin votar por ninguna; la misma postura que adopta ante la fecha de Daniel y la del Éxodo.",
+    },
+}
+
+
+
 _sweep_pending_tags()
