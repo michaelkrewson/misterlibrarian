@@ -100,7 +100,9 @@ check("copy, share and Share as image carry the verse and its own address, in bo
   const r = await reader(), p = await r.open("john-3.html"), clip = () => p.evaluate(() => navigator.clipboard.readText());
   // the name on the link the page presses to save the picture
   const save = async () => { await p.evaluate(() => { window.saved = ""; HTMLAnchorElement.prototype.click = function () { window.saved = /^blob:/.test(this.href) ? this.download : "not a picture"; }; }); await p.click(".ml-modal-row .v-btn:not(.v-cancel)"); await p.waitForFunction(() => window.saved); return p.evaluate(() => window.saved); };
+  await p.evaluate(() => { const b = document.createElement("button"); b.className = "agv-bub agv-link"; b.textContent = "🔗 2"; document.querySelector("#v3-16 .v-tools").insertAdjacentElement("afterend", b); });   // as on a verse people talk about
   await menu(p, "v3-16"); await p.click('.v-mi[data-act="copytext"]'); await p.waitForSelector(".ml-toast.show");
+  assert.doesNotMatch(await clip(), /🔗/, "the count beside a verse is not its words");
   assert.match(await clip(), /\n— John 3:16, Mister Translation\nhttps:\/\/mistertranslation\.com\/v\/john-3-16\.html$/);
   await menu(p, "v3-16"); await p.click('.v-mi[data-act="share"]'); await p.waitForTimeout(100); assert.equal(await clip(), `${SITE}/v/john-3-16.html`);
   await menu(p, "v3-16"); await p.click('.v-mi[data-act="image"]');
