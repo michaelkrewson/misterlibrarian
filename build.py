@@ -4167,7 +4167,7 @@ def build_encyclopedia_entry_pages():
 # categories below.
 STATIC_PAGES = [
     ("Table of Contents", "toc.html",
-     "Every book of the Bible and how far the translation has reached in each."),
+     "Every book of the Bible, each with its chapters and a short summary of each."),
     ("Library", "library.html",
      "The dictionary, encyclopedia, atlas, concordance, and cross-references built alongside the translation."),
     ("Chronology", "chronology.html",
@@ -6043,6 +6043,9 @@ function toggleHeb(){{
 
 
 _BOOK_INTRO_CSS = """<style>
+/* Chapter buttons: at least 44px, a comfortable finger target on a phone */
+.chgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:9px}
+.chgrid .chch{width:auto;height:48px;border-radius:11px;font-size:17px}
 .bi-head{margin:0 0 4px}
 .bi-names{color:var(--muted);font-size:14px;margin:0 0 18px}
 .bi-heb{font-size:20px;font-family:'SBL Hebrew','Times New Roman',serif}
@@ -6426,32 +6429,18 @@ def _all_books_panel():
 
 
 def build_toc():
-    done = len(CHAPTERS)
-    pct = round(done / TOTAL_BIBLE_CHAPTERS * 1000) / 10
     # The per-book chapter grids and the per-chapter commentary that used to be
     # duplicated here now live on each book's own page, where they belong. This
-    # page is the navigator: progress, then all 66 books.
+    # page is the navigator: all 66 books.
     body = f"""<h1 class="pagetitle">\U0001F4DC Table of Contents</h1>
-<p class="lede">Every book of the Bible, and how far the translation has reached in each. A book in
-gold has been started — open it for its chapters and the commentary on each one. Everything else is
-still ahead.</p>
+<p class="lede">Every book of the Bible. Open one for its chapters and a short summary of each.</p>
 
-<h2>Progress</h2>
-<div class="panel">
-  <div class="progress-row">
-    <div class="progress-num"><span>{done}</span> of {TOTAL_BIBLE_CHAPTERS} chapters</div>
-    <div class="progress-label">{pct}% of the Bible</div>
-  </div>
-  <div class="bar"><div class="bar-fill" style="width:{pct}%"></div></div>
-</div>
-
-<h2>All 66 Books</h2>
 {_all_books_panel()}
 
 {_note_nudge("Table of Contents", "toc.html")}"""
     out = page(f"Table of Contents — {SITE_NAME}", body, active="toc",
-               desc="Progress tracker for Mister Translation: every published chapter of "
-                    "the fresh-from-the-Hebrew translation, and everything still ahead.", url="toc.html",
+               desc="Table of contents for Mister Translation: all 66 books of the Bible, freshly "
+                    "translated from the Hebrew and Greek, each with its chapters and summaries.", url="toc.html",
                og_type="website")
     open(os.path.join(OUT, "toc.html"), "w", encoding="utf-8").write(out)
 
@@ -6501,7 +6490,7 @@ def build_index(chapters, ref):
 <div style="margin-top:22px">
 {_all_books_panel()}
 </div>
-<p class="muted" style="margin:10px 0 0"><a href="toc.html">\U0001F4DC Full Table of Contents, with progress →</a></p>
+<p class="muted" style="margin:10px 0 0"><a href="toc.html">\U0001F4DC Full Table of Contents →</a></p>
 
 <div class="panel votd" id="votd">
   <div class="votd-label">Verse of the Day · from this translation</div>
