@@ -122,7 +122,9 @@ All 1,745 entries have live Spanish text on Micwyn, and all 1,748 old Hebrew dic
 (the other 71 Hebrew slugs never had a Spanish page).
 Tools: ~/.cache/micwyn_entries/heb_es/ (auto2.py builds; p4.py with tr4/ built the last 87; bulk.mjs uploads;
 redirect_es.py redirects; vq1.py checks quotations against the Spanish verse text).
-Still open: in the longer entries from the first round, quotations with no verse link or footnote are our own Spanish.
+Quotations with no verse link or footnote were then checked (2026-12-25): 170 got the chapter text's wording and a link;
+the rest are listed in research/spanish_quotes_unlinked.md. Seven more open entries under the hebrew-word tag, which no
+dictionary page points to, got Spanish the same day.
 
 Noticed on the way, not changed:
 - Spanish Genesis 50:10 prints "era de Aten" where the place is Atad (Atad entry, /t/8790).
