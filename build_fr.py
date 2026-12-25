@@ -112,9 +112,11 @@ def render(src, book, ch):
         pos = m.end()
     h = "".join(out) + src[pos:]
     h = h.replace("{m}", '<span class="tag t-mine">Mister</span>')
+    used = {v for _, qs in quotes(src, book, ch) for v, _, _ in qs}
+    tmn = "TMN" in src   # a page whose own text never mentions the TMN does not list it (or a Semeur it never quotes) in its key
     h = h.replace("{legende}", '<p class="muted fr-legend">' + " ".join(
-        f'<span>{tag(v)} {SHELF[v][1]}</span>' for v in SHELF if not v.startswith("TMN"))
-        + f' <span>{tag("TMN95")} et {tag("TMN18")} Traduction du monde nouveau</span></p>')
+        f'<span>{tag(v)} {SHELF[v][1]}</span>' for v in SHELF if not v.startswith("TMN") and (tmn or v != "BDS" or v in used))
+        + (f' <span>{tag("TMN95")} et {tag("TMN18")} Traduction du monde nouveau</span>' if tmn else "") + '</p>')
     h = re.sub(r"\{(gen|jean):(\d+)\|([^}]+)\}", lambda m: f'<a href="{LINK[m[1]]}#v{m[2]}">{m[3]}</a>', h)
     for k, (name, path) in ENTRY.items():
         h = h.replace("{" + k + "}", f'<a href="https://micwyn.com/t/{path}?lang=fr">{name}</a>')
@@ -202,6 +204,7 @@ def verses(name):
     out = []
     for v, t in re.findall(r'<div class="vrs" id="v(?:\d+-)?(\d+)">.*?<div class="eng fra">(.*?)</div>', src, re.S):
         t = re.sub(r'<a class="notelink".*?</a>', "", t)
+        t = re.sub(r"\s*<br\s*/?>\s*", " ", t)   # poetry: a line break is a word break
         out.append((int(v), typo(html.unescape(re.sub(r"<[^>]+>", "", t))).strip()))
     return out
 
