@@ -87,3 +87,8 @@ been edited on the English or Spanish pages. Add rows; don't rewrite another ses
 | mister_translation.html, John 19 | note on vv28–30 and summary (**a real error**) | tetelestai is the verb already used at 4:34 and 17:4 | those are teleioō; tetelestai is teleō | read the Greek |
 | mister_translation.html, John 19 | note on vv31–37 | refers to v14's note for the lambs being slaughtered at that hour | that note says nothing about the lambs | read the note |
 | mister_translation.html, John 19 | summary | v40 is listed among "the Jewish leaders" verses | v40 is the Jews' burial custom, the people | read v40 |
+| mister_translation.html, John 20 | note on vv1–10 | "the same four Greek words that open Luke's resurrection chapter (tē de mia tōn sabbatōn)" | five words | counted |
+| mister_translation.html, John 20 | note on vv11–18 | "'My God' on Jesus's lips is rare... and then in Thomas's mouth" | Thomas's words are not on Jesus's lips; reword | read v28 |
+| mister_translation.html, John 21 | note on vv1–3 | seven disciples "five of them named" | three are named; the sons of Zebedee are designated, not named | read v2 |
+| mister_translation.html, John 21 | note on vv20–23 | v21's question "is, in the Greek, four words: houtos de ti" | the four include Kyrie | read the Greek |
+| mister_translation.html, John 21 | note and heading on vv24–25 | "I suppose" (oimai) "occurs only here in the New Testament" | the form only; the verb oiomai also at Phil 1:17 and Jas 1:7 | recall of the Greek text, not counted on a full NT here |

@@ -146,6 +146,11 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | murmur (hagah) | méditer, murmurer, marmonner | as the English verse has it |
 | goodness (tuv) | le bien, la bienveillance | keeps « bonté » for chesed |
 | Words left in Hebrew | aréshet, ba‘alil, zoulloute, re'em, ségor, tigrat | where the English leaves them |
+| egennēsen (genealogies) / egennēthē | engendra / est né | Matthew 1: the change at 1:16 stays visible |
+| magoi | les mages | not « sages » or « rois » |
+| proskyneō | se prosterner | the gesture, in every mouth that uses it |
+| anachōreō | se retirer | Matthew 2:12–14, 22 |
+| akriboō | (préciser, s'informer) exactement | the same « exactement » at Matthew 2:7, 8, 16 |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
 | tsela | côté | not « côte » (rib) |
