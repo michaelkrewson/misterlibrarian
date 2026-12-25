@@ -9021,13 +9021,19 @@ def build_sitemap():
         alts = []
         if f.endswith(".es.html"):
             en = f[:-8] + ".html"
-            # An English ency page that now redirects to Micwyn is no twin to point at.
-            if en in pages and not (en.startswith("ency/") and en[5:-5] in MICWYN_STUBS):
+            # An English ency or dict page that now redirects to Micwyn is no twin to point at.
+            if en in pages and not (en.startswith("ency/") and en[5:-5] in MICWYN_STUBS
+                                    or en.startswith("dict/") and en[5:-5] in MICWYN_DICT_STUBS):
                 alts = [("es", loc), ("en", f"{SITE_URL}/{en}")]
-        else:
+        elif not f.endswith(".fr.html"):
             es = f[:-5] + ".es.html"
             if es in pages:
                 alts = [("en", loc), ("es", f"{SITE_URL}/{es}")]
+        # The French twin (build_fr.py): each of the three pages names the other two.
+        stem = re.sub(r"(\.(es|fr))?\.html$", "", f)
+        if stem + ".fr.html" in pages:
+            alts = [(c, f"{SITE_URL}/{stem}{x}.html") for c, x in (("en", ""), ("es", ".es"), ("fr", ".fr"))
+                    if f"{stem}{x}.html" in pages]
 
         row = [f"  <url><loc>{loc}</loc>"]
         if f in dates:
@@ -9436,6 +9442,7 @@ def main():
     n_feed = build_feed_page()
     n_tidy = tidy_pending_notes()        # after every page is written, before the sitemap
     print(f"pending-chapter notes reworded on {n_tidy} pages")
+    subprocess.run([sys.executable, os.path.join(OUT, "build_fr.py")], check=True)   # the French edition, before the sitemap
     n_sitemap = build_sitemap()
     check_canonicals()
     check_built_descriptions()

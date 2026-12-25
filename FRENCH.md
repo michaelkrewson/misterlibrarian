@@ -1,6 +1,6 @@
 # The French edition: choices, word list and plan
 
-Status: Genesis 1, John 1 and the front page and menus exist on the branch `french-pilot` and are not published.
+Status: published 2026-12-25: the front page and menus, Genesis 1 and John 1. `build.py` runs `build_fr.py` before the sitemap.
 
 - Text: `source/fr/genesis-1.html`, `source/fr/john-1.html`
 - Build: `python3 build_fr.py` (writes only `*.fr.html` and `verses-fr/`, which the search reads)
@@ -111,7 +111,7 @@ English. The one on verse 6 (naming as ordering, and what "good" means) is in th
 
 ## Verses that match a French Bible word for word
 
-Genesis 1:1 (Segond, Darby, Ostervald, Martin) and 1:3 (Darby, Ostervald, Martin); John 1:2 (Segond, Ostervald, Martin), 1:37 and 1:49
+Genesis 1:1 (Segond, Darby, Ostervald, Martin) and 1:3 (Darby, Ostervald, Martin); John 1:2 (Segond, Ostervald, Martin), 1:4 (Segond, Darby, Ostervald, Martin), 1:37 and 1:49
 (néo-Crampon), 1:44 (Ostervald, Martin). Genesis 1:4 and 1:31 and John 1:26 come within a word or two. All are short sentences where the
 literal French leaves little choice.
 
@@ -122,7 +122,7 @@ same length.
 
 | Step | What | Size |
 |---|---|---|
-| 1. Front page and menus (**built locally**, except the shared scripts and the English and Spanish language menus) | Header, tab bar, footer, `fr.html`, contents, search, about, contact, privacy, two testament pages. French in the shared scripts (nine handle Spanish today) and in the language menu on English and Spanish pages. | About 10,000 words. Mostly code: 69 lines in `build.py` test for Spanish. |
+| 1. Front page and menus (**published**, except the shared scripts and the English and Spanish language menus) | Header, tab bar, footer, `fr.html`, contents, search, about, contact, privacy, two testament pages. French in the shared scripts (nine handle Spanish today) and in the language menu on English and Spanish pages. | About 10,000 words. Mostly code: 69 lines in `build.py` test for Spanish. |
 | 2. Verses | 1,189 chapters, 31,083 verses | 782,000 words |
 | 2b. One-line chapter summaries | 1,189 | 150,000 words (Spanish count) |
 | 3. Notes | 8,017 notes | 1,553,000 words |

@@ -2,8 +2,8 @@
 """The French edition: source/fr/<chapter>.html -> <chapter>.fr.html, and the front page, contents, search and
 introductions (fr.html, toc.fr.html, ...; their text is in source/fr/pages/).
 
-Run it alone: `python3 build_fr.py`. It never writes an English or Spanish page and is not
-called by build.py. `python3 tools/check_fr.py` checks the result.
+Run it alone: `python3 build_fr.py`. It never writes an English or Spanish page and is run
+by build.py before the sitemap. `python3 tools/check_fr.py` checks the result.
 
 Markup used only in source/fr/:
   [[LSG,DBY 3|texte]]            a quotation; "3" is a verse of the same chapter, "DEU 32:11" any other.
@@ -118,6 +118,10 @@ def theme_js():
     new, n = re.subn(r"var L = es \?.*?;", 'var L = { label: "Thème", classic: "Classique", light: "Clair", dark: "Sombre" };', s, count=1, flags=re.S)
     if n != 1:
         raise SystemExit("theme.js changed: update theme_js()")
+    # Its language links look for <page>.fr.es.html; ours already point at the right page.
+    new, n = re.subn(r"var twin = function \(\) \{", "var twin = function () { return '';", new)
+    if n != 1:
+        raise SystemExit("theme.js changed: update theme_js()")
     return f"<script>{new}</script>"
 
 
@@ -142,6 +146,7 @@ CSS = """<style>
 FR_BOOK = dict(zip([n for n, _ in B.BOOKS_OT + B.BOOKS_NT], """Genèse|Exode|Lévitique|Nombres|Deutéronome|Josué|Juges|Ruth|1 Samuel|2 Samuel|1 Rois|2 Rois|1 Chroniques|2 Chroniques|Esdras|Néhémie|Esther|Job|Psaumes|Proverbes|Ecclésiaste|Cantique des cantiques|Ésaïe|Jérémie|Lamentations|Ézéchiel|Daniel|Osée|Joël|Amos|Abdias|Jonas|Michée|Nahum|Habacuc|Sophonie|Aggée|Zacharie|Malachie|Matthieu|Marc|Luc|Jean|Actes|Romains|1 Corinthiens|2 Corinthiens|Galates|Éphésiens|Philippiens|Colossiens|1 Thessaloniciens|2 Thessaloniciens|1 Timothée|2 Timothée|Tite|Philémon|Hébreux|Jacques|1 Pierre|2 Pierre|1 Jean|2 Jean|3 Jean|Jude|Apocalypse""".split("|")))
 assert len(FR_BOOK) == 66 and FR_BOOK["Revelation"] == "Apocalypse" and FR_BOOK["Matthew"] == "Matthieu"
 # The other pages: file stem -> (title, tab/menu key, description, English page)
+NO_ADS = {"privacy", "librarian"}      # the privacy page promises no ads on these
 PAGES = {
     "fr": ("La Traduction Mister — La Bible en français", "home", "Une nouvelle traduction de la Bible en français d'aujourd'hui, depuis l'hébreu et le grec, chapitre par chapitre, avec des notes.", "./"),
     "toc": ("Index", "toc", "Les 66 livres de la Bible dans La Traduction Mister, et les chapitres déjà traduits en français.", "toc.html"),
@@ -300,6 +305,10 @@ def shell(stem, title, desc, body, active, en):
     nav = "".join(f'<a href="{h}"{" class=on" if k == active else ""}>{t}</a>\n' for k, h, t in MENU)
     theme_head = re.sub(r'<script[^>]*src="[^"]*theme\.js[^"]*"[^>]*></script>', "", B.THEME_HEAD)
     first = next(iter(CHAPTERS))
+    image = f"{B.SITE_URL}/img/" + ("art/" + ART[stem]["file"] if stem in ART else "great-isaiah-scroll.jpg")
+    og = B._og_tags(title, desc, out, image, "article" if stem in CHAPTERS else "website").replace(
+        'content="Mister Translation"', 'content="La Traduction Mister"')
+    og += '\n<meta property="og:locale" content="fr_FR"/>'
     box = lambda i: (f'<form class="headersearch" action="search.fr.html" method="get" role="search"><input type="search" name="q" id="{i}" '
                      'placeholder="Chercher" aria-label="Chercher dans la Bible ou aller à un verset"/></form>')
     tabs = "".join(
@@ -313,12 +322,11 @@ def shell(stem, title, desc, body, active, en):
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<meta name="robots" content="noindex,nofollow"/>
 <title>{title}</title>
-<meta name="description" content="{html.escape(desc)}"/>
+<meta name="description" content="{html.escape(desc)}"/>{og}
 <link rel="icon" href="{B.FAVICON}"/>
 {theme_head}
-<link rel="stylesheet" href="style.css?v={B.CSS_VER}"/>
+<link rel="stylesheet" href="style.css?v={B.CSS_VER}"/>{B._goatcounter_script(ads=stem not in NO_ADS)}
 {CSS}
 </head>
 <body>
@@ -342,8 +350,9 @@ def shell(stem, title, desc, body, active, en):
 {body}
 <footer class="site-foot"><p>La Traduction Mister : une nouvelle traduction de la Bible en français, faite depuis l'hébreu et le grec
 (le texte massorétique et le texte grec critique), avec des notes qui comparent chaque choix aux Bibles françaises.</p>
-<p><a href="fr.html">Accueil</a> · <a href="toc.fr.html">Index</a> · <a href="old-testament.fr.html">Ancien Testament</a> · <a href="new-testament.fr.html">Nouveau Testament</a> · <a href="about.fr.html">À propos</a> · <a href="librarian.fr.html">Contact</a> · <a href="privacy.fr.html">Confidentialité</a></p></footer>
+<p><a href="fr.html">Accueil</a> · <a href="toc.fr.html">Index</a> · <a href="old-testament.fr.html">Ancien Testament</a> · <a href="new-testament.fr.html">Nouveau Testament</a> · <a href="about.fr.html">À propos</a> · <a href="librarian.fr.html">Contact</a> · <a href="privacy.fr.html">Confidentialité</a></p>{B._FOOT_VIEWS_LINE}</footer>
 </div>
+{B._page_view_script("fr").replace(" views", " vues")}
 <nav class="mt-tabbar" aria-label="Sections">{tabs}</nav>
 <script>
 (function(){{
