@@ -113,13 +113,9 @@ def art(name):
 
 
 def theme_js():
-    """theme.js knows English and Spanish only; the pilot inlines it with French labels so the shared file stays as it is."""
+    """theme.js has English and Spanish labels; the French pages inline it with French ones."""
     s = open(os.path.join(OUT, "theme.js"), encoding="utf-8").read()
     new, n = re.subn(r"var L = es \?.*?;", 'var L = { label: "Thème", classic: "Classique", light: "Clair", dark: "Sombre" };', s, count=1, flags=re.S)
-    if n != 1:
-        raise SystemExit("theme.js changed: update theme_js()")
-    # Its language links look for <page>.fr.es.html; ours already point at the right page.
-    new, n = re.subn(r"var twin = function \(\) \{", "var twin = function () { return '';", new)
     if n != 1:
         raise SystemExit("theme.js changed: update theme_js()")
     return f"<script>{new}</script>"

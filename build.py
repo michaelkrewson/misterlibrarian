@@ -2710,6 +2710,7 @@ def header(active="", lang="en"):
       <div class="langlist">
         <a href="{HOME_URL}">English</a>
         <a href="es.html" class="cur">Español</a>
+        <a href="fr.html">Français</a>
       </div>
     </details>
   </div>
@@ -2735,6 +2736,7 @@ def header(active="", lang="en"):
       <div class="mobmenu-sep"></div>
       <a href="{HOME_URL}">English</a>
       <a href="es.html" class="cur">Español</a>
+      <a href="fr.html">Français</a>
       <div class="mobmenu-sep"></div>
       <span class="share-widget"></span>
     </div>
@@ -2771,6 +2773,7 @@ def header(active="", lang="en"):
       <div class="langlist">
         <a href="{HOME_URL}" class="cur">English</a>
         <a href="es.html">Español</a>
+        <a href="fr.html">Français</a>
       </div>
     </details>
   </div>
@@ -2797,6 +2800,7 @@ def header(active="", lang="en"):
       <div class="mobmenu-sep"></div>
       <a href="{HOME_URL}" class="cur">English</a>
       <a href="es.html">Español</a>
+      <a href="fr.html">Français</a>
       <div class="mobmenu-sep"></div>
       <span class="share-widget"></span>
     </div>
@@ -8968,13 +8972,23 @@ def build_sitemap():
         cur, batch = None, []
 
         page_set = set(pages)
-        bulk_at = max(1, int(len(page_set) * _WHOLE_SITE_SHARE))
+        # The share is of pages that can be listed: redirect stubs never change with a header, and counting them let a
+        # whole-site change slip under the line and date every page.
+        listed = set()
+        for f in pages:
+            with open(os.path.join(OUT, f), encoding="utf-8") as fh:
+                head = fh.read(2500)
+            cm = re.search(r'<link rel="canonical" href="([^"]+)"', head)
+            if cm and cm.group(1) == (f"{SITE_URL}/" if f == "index.html" else f"{SITE_URL}/{f}") \
+                    and 'name="robots" content="noindex' not in head:
+                listed.add(f)
+        bulk_at = max(1, int(len(listed) * _WHOLE_SITE_SHARE))
 
         def _flush(date, files):
             if not date or not files:
                 return
             touched = page_set.intersection(files)   # ignore .py/.js/.json noise
-            if len(touched) >= bulk_at:
+            if len(listed.intersection(files)) >= bulk_at:
                 return                      # whole-site bump — dates nothing
             for f in touched:
                 dates.setdefault(f, date)   # newest genuine commit wins

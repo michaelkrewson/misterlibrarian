@@ -258,30 +258,31 @@ document.addEventListener("DOMContentLoaded", function(){
   // pages; here a click goes to this page in the other language, at the same verse. No such page: the home page.
   var PAIRS = { dictionary: "diccionario", encyclopedia: "enciclopedia", library: "biblioteca",
                 concordance: "concordancia", atlas: "atlas-es" };
-  var twin = function () { return '';
+  var LANGS = { English: "", "Español": ".es", "Français": ".fr" };   // the link's name -> the page suffix
+  var twin = function (to) {
     var p = location.pathname, k;
-    if (/\/$/.test(p) || /\/(index|es)(\.html)?$/.test(p)) return "";
-    var base = p.replace(/\.html$/, "");
-    if (/\.es$/.test(base)) return base.replace(/\.es$/, "") + ".html";
+    if (/\/$/.test(p) || /\/(index|es|fr)(\.html)?$/.test(p)) return "";
+    var base = p.replace(/\.html$/, "").replace(/\.(es|fr)$/, "");
+    // Pages whose Spanish copy has its own name. They have no French copy, so French falls back to its home page.
     for (k in PAIRS) {
-      if (base === "/" + k) return "/" + PAIRS[k] + ".html";
-      if (base === "/" + PAIRS[k]) return "/" + k + ".html";
+      if (base === "/" + k && to === ".es") return "/" + PAIRS[k] + ".html";
+      if (base === "/" + PAIRS[k]) return to === "" ? "/" + k + ".html" : "/" + k + to + ".html";
     }
-    return base + ".es.html";
+    return base + to + ".html";
   };
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest(".langlist a, .mobmenu-panel a");
     if (!a || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     var name = a.textContent.trim();
-    if (name !== "English" && name !== "Español") return;
+    if (!LANGS.hasOwnProperty(name)) return;
     var box = a.closest("details");
     if (a.classList.contains("cur")) { e.preventDefault(); if (box) box.open = false; return; }
-    var to = twin();
+    var to = twin(LANGS[name]);
     if (!to) return;
     e.preventDefault();
     var home = a.href, hash = location.hash;
     fetch(to, { method: "HEAD" }).then(function (r) { location.href = r.ok ? to + hash : home; },
-                                       function () { location.href = to + hash; });
+                                       function () { location.href = home; });
   });
   draw();
 })();
