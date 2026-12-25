@@ -132,6 +132,11 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | "very, very much" | beaucoup, beaucoup / très, très | The doubled word is kept (Genesis 17:2, 6, 20) |
 | "go, you yourself" (lekh-lekha) | pars — toi-même — | The pair at Genesis 12:1 and 22:2 echo each other; « va de ton pays » is not French |
 | justice / righteousness (mishpat / tsedaqah) | le droit / la justice | Genesis 18:19 and 18:25 echo each other |
+| chesed (loyal love, steadfast love) | bonté | with emet, « bonté et fidélité » |
+| Psalm headings | « Au chef de chœur ; avec instruments à cordes. Psaume de David. » | inside verse 1, as in English |
+| Selah / Sheol | Sélah / le Shéol | |
+| the wicked / workers of iniquity | les méchants / les artisans d'iniquité | |
+| his anointed | son oint | |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
 | tsela | côté | not « côte » (rib) |
