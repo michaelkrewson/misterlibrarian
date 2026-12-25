@@ -41,7 +41,8 @@ What has bitten so far:
 Notes: `python3 tools/fr_chapter.py notes john-2 notes.html` adds them to a verses-only chapter (same note ids as the English; the note
 links are copied from it). Quote French Bibles as `[[LSG,DBY 4|…]]` or `[[LSG PSA 69:10|…]]`; `check_fr.py` verifies every one, after
 `fr_shelf_add.py` has put that chapter on the shelf (it also takes the TMN from the downloaded editions when they are there). The Semeur
-Bible is on hand for Genesis 1 and John 1 only; later notes leave it out. `{m}` is the Mister tag.
+Bible is on hand for Genesis 1 and John 1 only; later notes leave it out. `{m}` is the Mister tag. A chapter whose notes
+quote no TMN leaves the TMN out of its introduction too (Genesis 2 on, written where those editions are not on hand).
 
 ## Choices that affect every page
 
