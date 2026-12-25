@@ -3,33 +3,52 @@
 A running list, kept by the French sessions (Central Command fixes them in one batch, with Michael's OK). Nothing here has
 been edited on the English or Spanish pages. Add rows; don't rewrite another session's.
 
+## Mistake kinds that repeated in John (check these first in other books)
+
+Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spanish notes often carried the same claim).
+
+1. **Counts of a word** ("ten times", "six times running"): count the forms in the page's own Greek lines, and keep verb and
+   noun, or verb and adverb, apart.
+2. **Distances** ("three verses later", "eight words apart", "nine chapters ago"): subtract the verse numbers, count the words.
+3. **"Word for word", "the same words", "down to the word order"**: put both Greek lines side by side; one added word or one
+   moved pronoun breaks the claim.
+4. **"Only here", "never again", "the last time"**: say what is unique (this form, this verb, New Testament or whole Bible)
+   and run `tools/grk_search.py` over the whole New Testament.
+5. **"Every shelf version prints"**: often contradicted by the versions the same note goes on to quote. Check with
+   `tools/shelf_text.py`.
+6. **Numbers of things** (Greek words in a phrase, people named): count them again.
+7. **Claims about the other Gospels** ("only Matthew has"): read the parallels.
+8. **Summary boxes** repeat a note's claim, so fix both.
+9. **Manuscript, dating and history claims made from memory** ("Sinaiticus and Vaticanus read", "on the most common
+   datings"): find a source before repeating them.
+
 | Page | Verse or note | What it says | What it should say | How checked |
 |---|---|---|---|---|
 | ✅ done (batch 1): mister_translation.html, John 4 | note on vv20–24 | *proskyneō* is used ten times in the passage | nine times | counted in the page's Greek lines, vv20–24 |
 | ✅ done (batch 1): mister_translation.html, John 4 | note on vv31–38, and the chapter's "Left open" summary | verse 38 comes four verses after the woman goes to fetch the town | ten verses (she leaves at v28) | verse numbers |
 | ✅ done (batch 1): mister_translation.html, John 6 | note on vv52–59 | *trōgō* comes "six times running (vv54, 56, 57, 58)" | four times | counted in the page's Greek lines |
 | ✅ done (batch 1): mister_translation.html, John 13 | note on vv18–20 | the same verb was "used six times running" in John 6 | four times | same count |
-| ✅ done (batch 1): mister_translation.html, John 7 | note on vv1–9 | Sinaiticus and Vaticanus read *ouk* at v8 | Vaticanus reads *oupō*, with P66 and P75; *ouk* is Sinaiticus, D, the Old Latin | published summaries of the textual commentary, not the apparatus itself |
+| ✅ done (batch 1): mister_translation.html, John 7 | note on vv1–9 | Sinaiticus and Vaticanus read *ouk* at v8 | Vaticanus reads *oupō*, with P66 and P75; *ouk* is Sinaiticus, D, the Old Latin | general knowledge; source: thetextofthegospels.com (2019) on John 7:8, manuscripts listed |
 | ✅ done (batch 1): mister_translation.html, John 7 | same note | Jesus goes up "nine verses later (v10)" | two verses later | verse numbers |
 | ✅ done, verse kept, note fixed (batch 3): mister_translation.html, John 12 | note on vv20–26 | the translation keeps both "life" and "soul" for *psychē* in v25 | the verse prints "life" both times (and the second "life" in "everlasting life" is *zōē*); change the note or the verse | read the verse and its Greek |
 | ✅ done (batch 3): mister_translation.html, John 12 and 18 | 12:33 and 18:32 | "to show by what kind of death" / "to signify by what kind of death" | the note at 18:28–32 calls it the same sentence word for word, so one verb in both | read both verses |
-| mister_translation.html, John 11, 20, 21 | 11:16, 20:24, 21:2 | Thomas "called Didymus" at 11:16 and 21:2, "called the Twin" at 20:24 | one form; the John 20 note says this translation prints "the Twin" | read the three verses and the note |
+| ✅ done (batch 4): mister_translation.html, John 11, 20, 21 | 11:16, 20:24, 21:2 | Thomas "called Didymus" at 11:16 and 21:2, "called the Twin" at 20:24 | one form; the John 20 note says this translation prints "the Twin" | read the three verses and the note |
 | ✅ done (batch 1): mister_translation.html, John 8 | note on vv48–53 | "the next eight verses answer it" (the question at v53) | six verses remain (vv54–59) | verse numbers |
 | ✅ done (batch 2): mister_translation.html, John 9 | note on vv18–23 | "The parents answer three questions and dodge the fourth" | v19 asks three (your son? born blind? how does he see?); they answer two and dodge the third | read vv19–21 |
 | ✅ done (batch 2): mister_translation.html, John 9 | note on vv18–23 | 16:2 is a prediction "to the Twelve themselves" | to the disciples: eleven, since Judas left at 13:30 | read 13:30 and 16:2 |
 | ✅ done (batch 2): mister_translation.html, John 10 | note on vv7–10 | NWT on this shelf keeps "before me" at v8 | NWT 1984 prints "All those that have come in place of me" (2013: check the same verse) | read the archived NWT chapter |
 | ✅ done (batch 2): mister_translation.html, John 10 | note on vv19–21 | "Each time the split runs along the identical fault line: behavior-to-origin against sign-to-origin" | true of 9:16 and 10:19–21; the 7:40–43 split is over Galilee and Bethlehem | read the three passages |
-| mister_translation.html, John 11 | note on vv1–6 | phileis (v3) and ēgapa (v5) are "three verses apart" | two verses | verse numbers |
-| mister_translation.html, John 11 | note on vv7–16 | "light of this world" (v9) repeats 8:12 and 9:5 "word for word" | 8:12 and 9:5 say "light of the world"; v9 adds "this" | read the Greek |
-| mister_translation.html, John 11 | note on vv28–32 | Mary's sentence matches Martha's "down to the word order" | the words match but mou moves: v32 ouk an mou apethanen ho adelphos, v21 ouk an apethanen ho adelphos mou | read the Greek of v21 and v32 |
-| mister_translation.html, John 11 | note on vv33–37, heading and text | two words for weeping "eight words apart"; the verb returns "three verses later (v38)" after v33; every shelf version prints "moved" | the klaiō and dakryō forms are about 17 words apart; v38 is five verses after v33; KJV, ASV and NWT print "groaned" (as the note itself says) | counted the Greek; read the note |
-| mister_translation.html, John 11 | summary box | Ephraim (v54) is "named once and never again in the whole Bible" | the town is named once in the NT; the name Ephraim is everywhere in the OT, and 2 Samuel 13:23 names a place near Ephraim | read 2 Samuel 13:23 |
+| ✅ done (batch 4): mister_translation.html, John 11 | note on vv1–6 | phileis (v3) and ēgapa (v5) are "three verses apart" | two verses | verse numbers |
+| ✅ done (batch 4): mister_translation.html, John 11 | note on vv7–16 | "light of this world" (v9) repeats 8:12 and 9:5 "word for word" | 8:12 and 9:5 say "light of the world"; v9 adds "this" | read the Greek |
+| ✅ done (batch 4): mister_translation.html, John 11 | note on vv28–32 | Mary's sentence matches Martha's "down to the word order" | the words match but mou moves: v32 ouk an mou apethanen ho adelphos, v21 ouk an apethanen ho adelphos mou | read the Greek of v21 and v32 |
+| ✅ done (batch 4): mister_translation.html, John 11 | note on vv33–37, heading and text | two words for weeping "eight words apart"; the verb returns "three verses later (v38)" after v33; every shelf version prints "moved" | the klaiō and dakryō forms are about 17 words apart; v38 is five verses after v33; KJV, ASV and NWT print "groaned" (as the note itself says) | counted the Greek; read the note |
+| ✅ done (batch 4): mister_translation.html, John 11 | summary box | Ephraim (v54) is "named once and never again in the whole Bible" | the town is named once in the NT; the name Ephraim is everywhere in the OT, and 2 Samuel 13:23 names a place near Ephraim | read 2 Samuel 13:23 |
 | ✅ done (batch 3): mister_translation.html, John 12 | note on vv1–8 | John had assumed the anointing "two chapters earlier", as "a flat future-tense fact" at 11:2 | one chapter earlier; 11:2 is past tense ("was the one who anointed") | read 11:2 |
 | ✅ done (batch 3): mister_translation.html, John 12 | note on vv12–16 (**a real error**) | Luke's crowd "never mentions a king in its own shout, saving 'king' for a separate line two verses later" | Luke 19:38 puts it inside the shout: "Blessed is the king who comes in the name of the Lord"; so John is not the only one with the title inside the psalm | read Luke 19:38 |
 | ✅ done (batch 3): mister_translation.html, John 12 | note on vv12–16 | the disciples "remembered" the zeal psalm only once Jesus was raised | that is 2:22, about his saying; 2:17's remembering is not dated | read 2:17 and 2:22 |
 | ✅ done (batch 3): mister_translation.html, John 12 | note on vv31–34 | 12:32 is the "third and final use" of hypsoō | the crowd uses it again at v34 (and 3:14 has it twice) | read the Greek |
 | ✅ done (batch 3): mister_translation.html, John 12 | note on vv35–36 | these are Jesus's last public words; everything from ch.13 is private | vv44–50 follow as a public cry; say "last words to the crowd before he hides" | read vv36 and 44 |
-| ✅ done (batch 3): mister_translation.html, John 12 | note on vv37–43 | Isaiah's halves are "decades apart in the traditional dating" | tradition dates the whole book to one prophet; critical scholarship separates them by more than a century | general knowledge |
+| ✅ done (batch 3): mister_translation.html, John 12 | note on vv37–43 | Isaiah's halves are "decades apart in the traditional dating" | tradition dates the whole book to one prophet; critical scholarship separates them by more than a century | general knowledge; source: Wikipedia / encyclopedia.com on the dating of Isaiah (c.740–700 and c.550–539 BCE) |
 | ✅ done (batch 3): mister_translation.html, John 12 | summary box | after the plot the text "never again mentions Lazarus by name" | v17 names him | read v17 |
 | ✅ done (batch 1): mister_translation.html, John 13 | note on vv18–20 (**a real error**) | "the psalm's own next line... calls him 'my close friend, in whom I trusted'" | those words open the same verse, Psalm 41:9, before the line quoted | read Psalm 41:9 |
 | ✅ done (batch 1): mister_translation.html, John 13 | note on vv21–30 and summary (**a real error**) | tarassō at 14:1 and 27 is used "of Jesus" | those two are about the disciples' hearts | read 14:1 and 27 |
@@ -76,19 +95,19 @@ been edited on the English or Spanish pages. Add rows; don't rewrite another ses
 | ✅ done (batch 3): mister_translation.html, John 18 | summary | v35 is listed among "the Jewish leaders" verses | v35 has no hoi Ioudaioi (it is Ioudaios, "a Jew") | read the Greek |
 | ✅ done (batch 3): mister_translation.html, John 19 | note on vv1–3 (**a real error**) | crown, purple and salute all return "worn in earnest ... by the end of this very book" | John's Gospel has no such scene | read John 20–21 |
 | ✅ done (batch 3): mister_translation.html, John 19 | note on vv8–11 | 10:18 was said "weeks earlier" | months (before the Dedication, 10:22) | read John 10 |
-| ✅ done (batch 3): mister_translation.html, John 19 | note on vv12–16 (**a real error**) | Sejanus had fallen a few years before the trial "on the most common datings" | true for a 33 CE dating; 30 CE, the other common date, is before his fall in 31 | dates |
-| ✅ done (batch 3): mister_translation.html, John 19 | note on vv17–22 | only John reports the inscription in three languages | many manuscripts of Luke 23:38 (KJV) say so too | textual tradition, not checked against an apparatus |
+| ✅ done (batch 3): mister_translation.html, John 19 | note on vv12–16 (**a real error**) | Sejanus had fallen a few years before the trial "on the most common datings" | true for a 33 CE dating; 30 CE, the other common date, is before his fall in 31 | general knowledge; source: Wikipedia on Sejanus (executed AD 31) and the date of the crucifixion (30 or 33) |
+| ✅ done (batch 3): mister_translation.html, John 19 | note on vv17–22 | only John reports the inscription in three languages | many manuscripts of Luke 23:38 (KJV) say so too | general knowledge; source: Open Bible Data apparatus notes (freely-given.org): clause in ℵ A D W Byz, absent from P75 B C |
 | ✅ done, reworded: the Greek has seven words, not eight (batch 3): mister_translation.html, John 19 | note on vv17–22 | Pilate refuses to undo "six words on a sign" | the inscription is eight words in Greek and English | counted |
 | ✅ done (batch 3): mister_translation.html, John 19 | heading of vv25–27 (**a real error**) | "the only two verses in this entire Gospel where Jesus's mother appears"; body names only Cana besides | also 2:1–12 and 6:42 | read the passages |
 | ✅ done (batch 3): mister_translation.html, John 19 | note on vv25–27 | the beloved disciple "already identified at the arrest (18:15)" | 18:15 is "another disciple"; the title is at 13:23 | read the verses |
 | ✅ done (batch 3): mister_translation.html, John 19 | note on vv25–27 | "four independent lists" of the women | Luke 23:49 names none | read the verse |
 | ✅ done (batch 3): mister_translation.html, John 19 | note on vv28–30 (**a real error**) | "I am thirsty" and "It is finished" are the Gospel's only words from the cross | vv26–27 are also spoken from the cross | read the chapter |
-| ✅ done (batch 3): mister_translation.html, John 19 | note on vv28–30 | hyssos / hyssōpō is "a one-letter difference" | two letters (ὑσσῷ / ὑσσώπῳ); the reading is very rare | read the Greek |
+| ✅ done (batch 3): mister_translation.html, John 19 | note on vv28–30 | hyssos / hyssōpō is "a one-letter difference" | two letters (ὑσσῷ / ὑσσώπῳ); the reading is very rare | read the Greek; rarity is general knowledge, source: one minuscule (476), per tips.translation.bible and a summary of Zeichmann/Metzger |
 | ✅ done (batch 3): mister_translation.html, John 19 | note on vv28–30 and summary (**a real error**) | tetelestai is the verb already used at 4:34 and 17:4 | those are teleioō; tetelestai is teleō | read the Greek |
 | ✅ done (batch 3): mister_translation.html, John 19 | note on vv31–37 | refers to v14's note for the lambs being slaughtered at that hour | that note says nothing about the lambs | read the note |
 | ✅ done (batch 3): mister_translation.html, John 19 | summary | v40 is listed among "the Jewish leaders" verses | v40 is the Jews' burial custom, the people | read v40 |
-| mister_translation.html, John 20 | note on vv1–10 | "the same four Greek words that open Luke's resurrection chapter (tē de mia tōn sabbatōn)" | five words | counted |
-| mister_translation.html, John 20 | note on vv11–18 | "'My God' on Jesus's lips is rare... and then in Thomas's mouth" | Thomas's words are not on Jesus's lips; reword | read v28 |
-| mister_translation.html, John 21 | note on vv1–3 | seven disciples "five of them named" | three are named; the sons of Zebedee are designated, not named | read v2 |
-| mister_translation.html, John 21 | note on vv20–23 | v21's question "is, in the Greek, four words: houtos de ti" | the four include Kyrie | read the Greek |
-| mister_translation.html, John 21 | note and heading on vv24–25 | "I suppose" (oimai) "occurs only here in the New Testament" | the form only; the verb oiomai also at Phil 1:17 and Jas 1:7 | recall of the Greek text, not counted on a full NT here |
+| ✅ done (batch 4): mister_translation.html, John 20 | note on vv1–10 | "the same four Greek words that open Luke's resurrection chapter (tē de mia tōn sabbatōn)" | five words | counted |
+| ✅ done (batch 4): mister_translation.html, John 20 | note on vv11–18 | "'My God' on Jesus's lips is rare... and then in Thomas's mouth" | Thomas's words are not on Jesus's lips; reword | read v28 |
+| ✅ done (batch 4): mister_translation.html, John 21 | note on vv1–3 | seven disciples "five of them named" | three are named; the sons of Zebedee are designated, not named | read v2 |
+| ✅ done (batch 4): mister_translation.html, John 21 | note on vv20–23 | v21's question "is, in the Greek, four words: houtos de ti" | the four include Kyrie | read the Greek |
+| ✅ done (batch 4): mister_translation.html, John 21 | note and heading on vv24–25 | "I suppose" (oimai) "occurs only here in the New Testament" | the form only; the verb oiomai also at Phil 1:17 and Jas 1:7 | tools/grk_search.py over the whole SBLGNT: οἶμαι only John 21:25; οἰόμενοι Phil 1:17, οἰέσθω Jas 1:7 |
