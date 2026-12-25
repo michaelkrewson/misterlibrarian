@@ -152,6 +152,17 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | proskyneō | se prosterner | the gesture, in every mouth that uses it |
 | anachōreō | se retirer | Matthew 2:12–14, 22 |
 | akriboō | (préciser, s'informer) exactement | the same « exactement » at Matthew 2:7, 8, 16 |
+| chokmah / binah / tevunah / da'at (Proverbs) | la sagesse / l'intelligence / le discernement / la connaissance | four words, four French words |
+| musar / tokhachat / torah of a parent / leqach | la discipline / la réprimande / l'enseignement / le savoir | |
+| tushiyyah / mezimmah / sekhel | la sagesse pratique / la clairvoyance / le bon sens | « discrétion » means reticence in French |
+| ormah / arum (Proverbs) | la ruse / l'homme rusé | keeps the serpent's word of Genesis 3:1 |
+| peti / kesil / evil / lets / atsel | le simple / le sot / l'insensé / le moqueur / le paresseux | nabal is also « insensé » |
+| ivvelet (folly) | la folie | |
+| zarah / nokriyah (the woman) | la femme étrangère / la femme venue d'ailleurs | |
+| orach, netivah / derekh / ma'gal | sentier / chemin / piste | |
+| lev-lacking (chasar lev) | qui manque de cœur | literal, as in English |
+| toevah | une abomination | |
+| Line breaks inside a verse | `<br>`, where the English has one | poetry |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
 | tsela | côté | not « côte » (rib) |
