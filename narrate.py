@@ -66,7 +66,7 @@ def pages(lang):
     out = []
     for p in sorted(glob.glob(os.path.join(HERE, "*.es.html" if lang == "es" else "*.html"))):
         name = os.path.basename(p)
-        if lang == "en" and name.endswith(".es.html"):
+        if lang == "en" and name.endswith((".es.html", ".fr.html")):
             continue
         slug = name[: -len(".es.html" if lang == "es" else ".html")]
         out.append((slug, p))

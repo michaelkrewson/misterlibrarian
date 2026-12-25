@@ -119,6 +119,8 @@ def _classify(host, path):
     folder, pub = HOSTS[host]
     name = path.rsplit("/", 1)[-1] or "index.html"
     lang = "es" if name.endswith(".es.html") or path.startswith("es") else "en"
+    if name.endswith(".fr.html") or name == "fr.html":
+        lang = "fr"
     if pub == "bible":
         first = path.split("/", 1)[0] if "/" in path else ""
         if first == "ask":
@@ -195,6 +197,8 @@ def collect():
             descr = re.sub(r"\s+", " ", html.unescape(p.descr)).strip()
             body = p.main_text()[:BODY_MAX]
             pub, kind, lang = _classify(host, path)
+            if lang == "fr":
+                continue          # m8k search ranks English and Spanish only; the French pages have their own search
             if pub in MOVED_TO_AGORAI or (pub == "ledger" and kind != "board" and path not in ("", "index.html")):
                 continue          # their entries are Agorai articles now; Agorai indexes those
             anchor = ""
