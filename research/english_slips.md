@@ -1,0 +1,16 @@
+# Slips found in the English and Spanish pages
+
+A running list, kept by the French sessions (Central Command fixes them in one batch, with Michael's OK). Nothing here has
+been edited on the English or Spanish pages. Add rows; don't rewrite another session's.
+
+| Page | Verse or note | What it says | What it should say | How checked |
+|---|---|---|---|---|
+| mister_translation.html, John 4 | note on vv20–24 | *proskyneō* is used ten times in the passage | nine times | counted in the page's Greek lines, vv20–24 |
+| mister_translation.html, John 4 | note on vv31–38, and the chapter's "Left open" summary | verse 38 comes four verses after the woman goes to fetch the town | ten verses (she leaves at v28) | verse numbers |
+| mister_translation.html, John 6 | note on vv52–59 | *trōgō* comes "six times running (vv54, 56, 57, 58)" | four times | counted in the page's Greek lines |
+| mister_translation.html, John 13 | note on vv18–20 | the same verb was "used six times running" in John 6 | four times | same count |
+| mister_translation.html, John 7 | note on vv1–9 | Sinaiticus and Vaticanus read *ouk* at v8 | Vaticanus reads *oupō*, with P66 and P75; *ouk* is Sinaiticus, D, the Old Latin | published summaries of the textual commentary, not the apparatus itself |
+| mister_translation.html, John 7 | same note | Jesus goes up "nine verses later (v10)" | two verses later | verse numbers |
+| mister_translation.html, John 12 | note on vv20–26 | the translation keeps both "life" and "soul" for *psychē* in v25 | the verse prints "life" both times (and the second "life" in "everlasting life" is *zōē*); change the note or the verse | read the verse and its Greek |
+| mister_translation.html, John 12 and 18 | 12:33 and 18:32 | "to show by what kind of death" / "to signify by what kind of death" | the note at 18:28–32 calls it the same sentence word for word, so one verb in both | read both verses |
+| mister_translation.html, John 11, 20, 21 | 11:16, 20:24, 21:2 | Thomas "called Didymus" at 11:16 and 21:2, "called the Twin" at 20:24 | one form; the John 20 note says this translation prints "the Twin" | read the three verses and the note |
