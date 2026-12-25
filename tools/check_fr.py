@@ -39,15 +39,20 @@ for name, (book, ch, slug, title, _) in F.CHAPTERS.items():
     for t in re.findall(r'title="([^"]*<[^"]*)"', built):
         bad += 1
         print(f"TITLE {name}: a tag inside a title attribute: {t[:80]!r}")
-    for what, pat in (("anchors", r'id="([vn]\d+)"'), ("Hebrew/Greek", r'<div class="(?:heb|grk)">(.*?)</div>'),
+    for what, pat in (("anchors", r'id="([vn][\d-]+)"'), ("Hebrew/Greek", r'<div class="(?:heb|grk)">(.*?)</div>'),
                       ("note links", r'class="notelink" href="([^"]+)"'), ("words of Jesus", r'<span class="(rl)">')):
         a, b = re.findall(pat, e, re.S), re.findall(pat, built, re.S)
+        if 'class="note"' not in src:          # notes still to come: the verses keep their anchors, with no note links
+            if what == "anchors":
+                a = [x for x in a if x.startswith("v")]
+            if what == "note links":
+                a = []
         if a != b:
             bad += 1
             print(f"PARITY {name} {what}: English {len(a)}, French {len(b)}", sorted(set(a) ^ set(b))[:5])
         else:
             print(f"{name}: {what} match ({len(a)})")
-    vs = re.findall(r'<div class="vrs" id="v(\d+)">.*?<div class="fra">(.*?)</div>', src, re.S)
+    vs = re.findall(r'<div class="vrs" id="v(?:\d+-)?(\d+)">.*?<div class="fra">(.*?)</div>', src, re.S)
     same = []
     for num, t in vs:
         w = words(re.sub(r"<a class=\"notelink.*", "", re.sub(r"\{(\w+)\}", lambda m: F.ENTRY[m[1]][0], t)))
