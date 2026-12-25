@@ -5085,7 +5085,7 @@ of the Bible.</p>
   entries, with a film shelf on every place for archaeology &amp; geography videos.</div></a>
   <a class="card" href="atlas.html"><div class="card-t">🗺️ Atlas</div>
   <div class="card-d">{n_mapped} of {n_atlas_places} places mapped so far, chapter by chapter — a live map
-  for every located site, with an ancient-world overlay shelf still growing.</div></a>
+  for every located site.</div></a>
 </div>
 
 <h2>Cross-references</h2>
