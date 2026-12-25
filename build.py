@@ -6561,24 +6561,6 @@ def build_index(chapters, ref):
   <div class="card-d">The method, the seven-version shelf, and what "essentially literal, modern register" means here.</div></a>
 </div>
 
-<h2>The reference room</h2>
-<p class="lede">Every shelf grows as each chapter is translated, so the library is always exactly as deep
-as the translation itself.</p>
-<div class="cardgrid refroom">
-  <a class="card" href="dictionary.html"><div class="card-t">\U0001F4D6 Dictionary</div>
-  <div class="card-d">{ref["dict"]:,} terms behind the translation, each linked to the note that first discussed it.</div></a>
-  <a class="card" href="encyclopedia.html"><div class="card-t">\U0001F3FA Encyclopedia</div>
-  <div class="card-d">{ref["ency"]:,} people, places and crafts, every entry verse-linked.</div></a>
-  <a class="card" href="atlas.html"><div class="card-t">\U0001F5FA\uFE0F Atlas</div>
-  <div class="card-d">{ref["mapped"]:,} places mapped so far, plus the big journeys traced in full.</div></a>
-  <a class="card" href="concordance.html"><div class="card-t">\U0001F520 Concordance</div>
-  <div class="card-d">{ref["words"]:,} English words, each indexed to every verse it appears in.</div></a>
-  <a class="card" href="chronology.html"><div class="card-t">\U0001F570 Chronology</div>
-  <div class="card-d">Where you are in time: the Bible's own year-count, Ussher's dates, and what archaeology can date.</div></a>
-</div>
-<p class="muted" style="margin:10px 0 0"><a href="library.html">\U0001F4DA Enter the library →</a></p>
-
-
 <script>
 var MTLIB_VOTD = {votd_json};
 (function(){{
@@ -8071,23 +8053,6 @@ function toggleHeb(){{
   versículo por versículo.</p>
   </div>
 </section>
-
-<h2>La sala de consulta</h2>
-<p class="lede">Cada estante crece con cada capítulo traducido, así que la biblioteca siempre tiene
-exactamente la profundidad de la traducción.</p>
-<div class="cardgrid refroom">
-  <a class="card" href="diccionario.html"><div class="card-t">\U0001F4D6 Diccionario</div>
-  <div class="card-d">{_n(es_lib[2])} términos detrás de la traducción, cada uno enlazado a la nota que lo trató primero.</div></a>
-  <a class="card" href="enciclopedia.html"><div class="card-t">\U0001F3FA Enciclopedia</div>
-  <div class="card-d">{_n(es_lib[3])} personas, lugares y oficios, cada entrada enlazada a sus versículos.</div></a>
-  <a class="card" href="atlas-es.html"><div class="card-t">\U0001F5FA\uFE0F Atlas</div>
-  <div class="card-d">{_n(es_lib[4])} lugares en el mapa hasta ahora, capítulo por capítulo.</div></a>
-  <a class="card" href="concordancia.html"><div class="card-t">\U0001F520 Concordancia</div>
-  <div class="card-d">{_n(es_lib[0])} palabras en español, cada una con todos los versículos donde aparece.</div></a>
-  <a class="card" href="{HOME_URL}"><div class="card-t">\U0001F310 Edición en inglés</div>
-  <div class="card-d">La edición original, con la cronología y notas más extensas.</div></a>
-</div>
-<p class="muted" style="margin:10px 0 0"><a href="biblioteca.html">\U0001F4DA Entrar en la biblioteca →</a></p>
 
 <h2 id="capitulos">Capítulos en español</h2>
 {es_books}
