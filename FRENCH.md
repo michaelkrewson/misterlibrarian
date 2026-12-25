@@ -129,7 +129,7 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | olah | holocauste | |
 | slave-girl, slave-woman / maidservant | esclave / servante | The English keeps them apart and names slavery plainly (Genesis 16:1; 17:9 note) |
 | "very, very much" | beaucoup, beaucoup / très, très | The doubled word is kept (Genesis 17:2, 6, 20) |
-| "go, you yourself" (lekh-lekha) | va — toi-même — | The pair at Genesis 12:1 and 22:2 |
+| "go, you yourself" (lekh-lekha) | pars — toi-même — | The pair at Genesis 12:1 and 22:2 echo each other; « va de ton pays » is not French |
 | justice / righteousness (mishpat / tsedaqah) | le droit / la justice | Genesis 18:19 and 18:25 echo each other |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
