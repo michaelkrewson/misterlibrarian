@@ -41,7 +41,8 @@ What has bitten so far:
 Notes: `python3 tools/fr_chapter.py notes john-2 notes.html` adds them to a verses-only chapter (same note ids as the English; the note
 links are copied from it). Quote French Bibles as `[[LSG,DBY 4|…]]` or `[[LSG PSA 69:10|…]]`; `check_fr.py` verifies every one, after
 `fr_shelf_add.py` has put that chapter on the shelf (it also takes the TMN from the downloaded editions when they are there). The Semeur
-Bible is on hand for Genesis 1 and John 1 only; later notes leave it out. `{m}` is the Mister tag.
+Bible is on hand for Genesis 1 and John 1 only; later notes leave it out. `{m}` is the Mister tag. A chapter whose notes
+quote no TMN leaves the TMN out of its introduction too (Genesis 2 on, written where those editions are not on hand).
 
 ## Choices that affect every page
 
@@ -151,6 +152,17 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | proskyneō | se prosterner | the gesture, in every mouth that uses it |
 | anachōreō | se retirer | Matthew 2:12–14, 22 |
 | akriboō | (préciser, s'informer) exactement | the same « exactement » at Matthew 2:7, 8, 16 |
+| chokmah / binah / tevunah / da'at (Proverbs) | la sagesse / l'intelligence / le discernement / la connaissance | four words, four French words |
+| musar / tokhachat / torah of a parent / leqach | la discipline / la réprimande / l'enseignement / le savoir | |
+| tushiyyah / mezimmah / sekhel | la sagesse pratique / la clairvoyance / le bon sens | « discrétion » means reticence in French |
+| ormah / arum (Proverbs) | la ruse / l'homme rusé | keeps the serpent's word of Genesis 3:1 |
+| peti / kesil / evil / lets / atsel | le simple / le sot / l'insensé / le moqueur / le paresseux | nabal is also « insensé » |
+| ivvelet (folly) | la folie | |
+| zarah / nokriyah (the woman) | la femme étrangère / la femme venue d'ailleurs | |
+| orach, netivah / derekh / ma'gal | sentier / chemin / piste | |
+| lev-lacking (chasar lev) | qui manque de cœur | literal, as in English |
+| toevah | une abomination | |
+| Line breaks inside a verse | `<br>`, where the English has one | poetry |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
 | tsela | côté | not « côte » (rib) |
