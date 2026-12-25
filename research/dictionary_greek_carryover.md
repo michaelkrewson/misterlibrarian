@@ -88,3 +88,13 @@ under "How Mister Translation translates it", Every verse (MorphGNT lemmas), Sou
   were not found there (other versions, glosses, or slips). Re-run the check before citing one.
 - Historical and textual statements (manuscript readings, early versions, Josephus, the Septuagint).
 - Claims about word families and subsets were checked for the words the count check stopped on, not for every page.
+
+## Spanish copies and Spanish redirects (2026-12-24)
+
+- All 1,382 Greek entries have a Spanish copy (post_translations, lang es; no new threads), read at <entry url>?lang=es.
+- All 1,360 old dict/<slug>.es.html pages of those words 301 there (keys <slug>.es in micwyn_dict_stubs.json), in 13 batches, each checked live.
+- Text: the old Spanish page where it was as full as the English; 128 words translated from the English entry, with the Spanish-only lines of the old page added back. English count corrections applied to the Spanish too.
+- A saved copy goes stale if the English first post is edited (the reader gets English): save it again after edits.
+- Micwyn links a plain Juan 4:26 in prose to the English chapter with no verse, so the uploader rewrites those links. A row over D1's ~99 KB statement limit needs its text column written in a second statement.
+- Scripts are local, outside the repo (es.py, up.mjs, redirect_es.py, batch_es.sh).
+- Open: 56 Greek entries carry the auto-added category 'Hebrew word'.
