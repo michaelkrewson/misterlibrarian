@@ -42,7 +42,16 @@
     ".langlist.mt-th button[aria-pressed=true]::after{content:' ✓';font-size:11px;opacity:.85}" +
     ".mt-th-m{padding:4px 8px 8px}.mt-th-m>span{display:block;font-size:12px;font-weight:600;color:var(--muted);padding:4px 6px 6px}" +
     ".mt-th-m>div{display:flex;gap:6px}.mt-th-m button{flex:1 1 0;min-width:0;min-height:44px;padding:0 4px;text-align:center;font-size:14px;border:1px solid var(--border);background:var(--bg2);color:var(--text)}" +
-    ".mt-th-m button[aria-pressed=true]{border-color:var(--gold)}";
+    ".mt-th-m button[aria-pressed=true]{border-color:var(--gold)}" +
+    // The controls at the top right: the two pickers filled, the search box a paler shade of the same (Michael, 2026-12-24).
+    ":root{--ctl:#22385a;--ctl-h:#2c4873;--ctl-t:#f1f5f9;--ctl-l:#41618f;--box:#121e32;--box-l:#33496b}" +
+    ":root[data-mt=light]{--ctl:#f0d3c3;--ctl-h:#eac4b0;--ctl-t:#4a1d0c;--ctl-l:#d9ab93;--box:#fdf1ea;--box-l:#dcbfae}" +
+    ":root[data-mt=dark]{--ctl:#432e70;--ctl-h:#523a87;--ctl-t:#fbf8fd;--ctl-l:#6a50a3;--box:#281a45;--box-l:#51397f}" +
+    ":root .utilnav .langsel>summary{background:var(--ctl);color:var(--ctl-t);border-color:var(--ctl-l)}" +
+    ":root .utilnav .langsel>summary:hover,:root .utilnav .langsel[open]>summary{background:var(--ctl-h);color:var(--ctl-t)}" +
+    ":root .headersearch input[type=search]{background:var(--box);border-color:var(--box-l)}" +
+    ":root:not([data-mt]) .headersearch input[type=search]::placeholder{color:#a9b8cf;opacity:1}" +
+    ":root .headersearch input[type=search]:focus{border-color:var(--gold)}";
   document.head.appendChild(css);
 
   // Wide screens: beside the language picker.
