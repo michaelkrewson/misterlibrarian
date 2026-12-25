@@ -6504,8 +6504,6 @@ as the translation itself.</p>
   <div class="card-d">{ref["words"]:,} English words, each indexed to every verse it appears in.</div></a>
   <a class="card" href="chronology.html"><div class="card-t">\U0001F570 Chronology</div>
   <div class="card-d">Where you are in time: the Bible's own year-count, Ussher's dates, and what archaeology can date.</div></a>
-  <a class="card" href="toc.html"><div class="card-t">\U0001F4DC Progress</div>
-  <div class="card-d">{len(CHAPTERS):,} of {TOTAL_BIBLE_CHAPTERS:,} chapters translated, book by book, in the full Table of Contents.</div></a>
 </div>
 <p class="muted" style="margin:10px 0 0"><a href="library.html">\U0001F4DA Enter the library →</a></p>
 
