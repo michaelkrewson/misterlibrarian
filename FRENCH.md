@@ -164,6 +164,8 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | orach, netivah / derekh / ma'gal | sentier / chemin / piste | |
 | lev-lacking (chasar lev) | qui manque de cœur | literal, as in English |
 | toevah | une abomination | |
+| word / saying (davar / imrah, Psalm 119) | la parole / la déclaration | two words, kept apart as in English |
+| law, testimonies, precepts, statutes, commandments, ordinances | la loi, les témoignages, les préceptes, les décrets, les commandements, les ordonnances | |
 | Line breaks inside a verse | `<br>`, where the English has one | poetry |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
