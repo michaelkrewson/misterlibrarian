@@ -2697,10 +2697,9 @@ def header(active="", lang="en"):
     <div class="mobmenu-panel">
       <a href="es.html"{cls('home')}>Inicio</a>
       <a href="biblioteca.html"{cls('biblioteca')}>Biblioteca</a>
+      <a href="https://micwyn.com/s/scripture">\U0001F4AC Comunidad</a>
       <a href="chronology.es.html"{cls('chronology')}>🕰 Cronología</a>
       <a href="about.es.html"{cls('about')}>Acerca de</a>
-      <div class="mobmenu-sep"></div>
-      <a href="contact.es.html">\U00002709\U0000FE0F Preguntar</a>
       <div class="mobmenu-sep"></div>
       <a href="{HOME_URL}">English</a>
       <a href="es.html" class="cur">Español</a>
@@ -2711,6 +2710,7 @@ def header(active="", lang="en"):
   <nav class="topnav">
     <a href="es.html"{cls('home')}>Inicio</a>
     <a href="biblioteca.html"{cls('biblioteca')}>Biblioteca</a>
+    <a href="https://micwyn.com/s/scripture">\U0001F4AC Comunidad</a>
     <a href="chronology.es.html"{cls('chronology')}>🕰 Cronología</a>
     <a href="about.es.html"{cls('about')}>Acerca de</a>
     {share_item}
@@ -8010,7 +8010,6 @@ function toggleHeb(){{
   <strong>notas del traductor</strong> que comparan cada decisión con la Reina-Valera, la NVI, La Biblia de las
   Américas y Dios Habla Hoy.</p>
   <div class="hero-cta">
-    <a class="btn" href="genesis-1.es.html">Empezar en Génesis 1</a>
     <a class="btn btn-2" href="#capitulos">Capítulos en español: {_n(len(built))}</a>
   </div>
   <p class="hero-more">El Nombre de Dios se traduce «<strong>Jehová</strong>», como en la Reina-Valera. Nada se
@@ -8032,8 +8031,6 @@ exactamente la profundidad de la traducción.</p>
   <div class="card-d">{_n(es_lib[4])} lugares en el mapa hasta ahora, capítulo por capítulo.</div></a>
   <a class="card" href="concordancia.html"><div class="card-t">\U0001F520 Concordancia</div>
   <div class="card-d">{_n(es_lib[0])} palabras en español, cada una con todos los versículos donde aparece.</div></a>
-  <a class="card" href="#capitulos"><div class="card-t">\U0001F4DC Progreso</div>
-  <div class="card-d">{_n(len(built))} de {_n(TOTAL_BIBLE_CHAPTERS)} capítulos ya están en español.</div></a>
   <a class="card" href="{HOME_URL}"><div class="card-t">\U0001F310 Edición en inglés</div>
   <div class="card-d">La edición original, con la cronología y notas más extensas.</div></a>
 </div>
