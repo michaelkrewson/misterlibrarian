@@ -1,12 +1,36 @@
 # The French edition: choices, word list and plan
 
-Status: published 2026-12-25: the front page and menus, Genesis 1, John 1–12 (John 2–12 verses only, notes to come) and the language menu. `build.py` runs `build_fr.py` before the sitemap.
+Status: live since 2026-12-25. Which chapters exist is whatever is in `source/fr/`. `build.py` runs `build_fr.py` before the sitemap. Two sessions translate: the New Testament and Genesis 1 in one, the Old Testament from Genesis 2 in the other.
 
 - Text: `source/fr/genesis-1.html`, `source/fr/john-1.html`
 - Build: `python3 build_fr.py` (writes only `*.fr.html` and `verses-fr/`, which the search reads)
 - Front page, contents, search and introductions: `source/fr/pages/`, `search-fr.js`
 - Check: `python3 tools/check_fr.py ~/projects/misterlibrarian/source/shelf/fr/fr_shelf.json` (every quotation against the real verse; verse numbers, anchors, Hebrew/Greek and
   words of Jesus against the English source; verses that match a French Bible word for word)
+
+## Adding chapters (the batch method)
+
+One batch is one or two chapters (about 130 verses at most), on its own branch and PR.
+
+1. Branch from a fresh `origin/main`.
+2. `python3 tools/fr_chapter.py show genesis-2` (the English page's name without `.html`) prints each verse with the Hebrew or Greek; `{…}` marks the words of Jesus.
+3. Translate from our English, checking each verse against the Hebrew or Greek. One verse per line in a text file, `⟦…⟧` where `show` had `{…}`.
+4. `python3 tools/fr_chapter.py make genesis-2 verses.txt "what happens in the chapter"` writes `source/fr/genesis-2.html`. There is nothing to register: `build_fr.py` reads the chapters from `source/fr/`, and each file's first line is its `<!-- desc: ... -->`. The file says the notes are still to come and has no note links.
+5. By hand in that file: first-mention links whose Micwyn entry has a French copy, written `{jesus}`, `{moise}`, `{philippe}`, `{nazareth}` (see `build_fr.py`).
+6. `python3 tools/fr_shelf_add.py GEN 2` (book code as in `build_fr.USFM`) puts the chapter's French Bibles on the private shelf.
+7. `python3 build_fr.py && python3 tools/check_fr.py ~/projects/misterlibrarian/source/shelf/fr/fr_shelf.json` must end `ALL OK`. Read the verses it reports as identical to a French Bible: short ones are expected, long ones get reworded.
+8. `python3 -c "import build; build.build_sitemap(); build.check_canonicals()"`.
+9. Look at the page on a desktop and a phone width.
+10. Commit, `git fetch && git merge origin/main` (if it moved, rebuild and check again; never hand-merge a generated file), push, PR, merge, and check the live page.
+
+Add new recurring terms to the word list below (add rows; don't rewrite the other session's).
+
+What has bitten so far:
+
+- The English sometimes departs from its own printed Hebrew or Greek (a different subject, a sentence in the neighbouring verse, a missing red-letter span). Report it to Central Command; don't edit the English here.
+- The `⟦…⟧` count must equal the English spans, even where the English missed one.
+- `check_fr.py` compares the Hebrew and Greek lines and the verse ids with the English, so copy them exactly, skipped verse numbers included.
+- Psalm headings and poetry have not been through this yet.
 
 ## Choices that affect every page
 
