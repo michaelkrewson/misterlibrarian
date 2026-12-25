@@ -2755,8 +2755,6 @@ def header(active="", lang="en"):
       <a href="chronology.html"{cls('chronology')}>🕰 Chronology</a>
       <a href="about.html"{cls('about')}>About</a>
       <div class="mobmenu-sep"></div>
-      <a href="ask/ask.html">✉️ Ask a Question</a>
-      <div class="mobmenu-sep"></div>
       <form class="headersearch" action="{BIBLE_SEARCH_URL}" method="get" role="search">
         <input type="hidden" name="pub" value="bible"/>
         <input type="search" name="q" id="headerSearchMob" placeholder="Search or John 3:16" aria-label="Search the Bible, or jump to a verse"/>
@@ -2793,7 +2791,7 @@ _FOOT_VIEWS_LINE = ('\n  <p class="foot-views"><span class="pageviews" id="pgvie
 FOOTER = f"""<footer class="site-foot">
   <p>Mister Translation — a fresh translation of the Bible into modern English, made from
   the original Hebrew and Greek (the Masoretic Text and the critical Greek text) one chapter at a time,
-  with translator's notes comparing every choice against seven landmark versions. Kept by Mr. Librarian.</p>
+  with translator's notes comparing every choice against seven landmark versions.</p>
   <p><a href="toc.html">Table of Contents</a> · <a href="library.html">Library</a> · <a href="chronology.html">Chronology</a> · <a href="about.html">About the project</a> · <a href="feed.xml">RSS</a> · <a href="privacy.html">Privacy</a></p>{_FOOT_VIEWS_LINE}
 </footer>"""
 
@@ -2802,7 +2800,7 @@ FOOTER = f"""<footer class="site-foot">
 ES_FOOTER = f"""<footer class="site-foot">
   <p>La Traducción Mister — una nueva traducción de la Biblia al español, hecha desde el hebreo y el griego
   originales (el Texto Masorético y el texto crítico griego), capítulo por capítulo, con notas del traductor
-  que comparan cada decisión con la Reina-Valera y otras versiones. Cuidada por Mr. Librarian.</p>
+  que comparan cada decisión con la Reina-Valera y otras versiones.</p>
   <p><a href="es.html">Inicio</a> · <a href="biblioteca.html">Biblioteca</a> · <a href="old-testament.es.html">Antiguo Testamento</a> · <a href="new-testament.es.html">Nuevo Testamento</a> · <a href="chronology.es.html">Cronología</a> · <a href="about.es.html">Acerca de</a> · <a href="librarian.es.html">Contacto</a> · <a href="{HOME_URL}">English edition</a> · <a href="privacy.es.html">Privacidad</a></p>{_FOOT_VIEWS_LINE}
 </footer>"""
 
@@ -6464,16 +6462,7 @@ def build_index(chapters, ref):
       <a href="https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg" rel="noopener">Wikimedia Commons</a> · public domain (detail)</span>
     </figcaption>
   </figure>
-<section class="hero">
-  <h1 style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap">A new translation of the Bible, made one chapter at a time.</h1>
-  <div class="hero-copy">
-  <p>Modern English, straight from the Hebrew and the Greek, with the original text beside every verse and
-  <strong>translator's notes</strong> weighing each choice against seven landmark versions.</p>
-  <div class="hero-cta">
-    <a class="btn" href="genesis-1.html">Start at Genesis 1</a>
-  </div>
-  </div>
-</section>
+<h1 style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap">A new translation of the Bible, made one chapter at a time.</h1>
 
 <div style="margin-top:22px">
 {_all_books_panel()}
@@ -6494,8 +6483,6 @@ def build_index(chapters, ref):
   <div class="card-d">The Hebrew Scriptures: what the Tanakh is and how it's arranged, the Masoretic text and its scribal marks, the older witnesses, and why the Name is rendered Jehovah.</div></a>
   <a class="card" href="new-testament.html"><div class="card-t">\U0001F4DC The New Testament</div>
   <div class="card-d">Crossing from Hebrew into Greek: the critical text, the manuscript apparatus behind the translation, and the method for the Greek Scriptures.</div></a>
-  <a class="card" href="ask/"><div class="card-t">\U0001F4D6 Dear Mr. Librarian</div>
-  <div class="card-d">Ask a question, or browse what's already been answered — was the Word "God" or "a god" (John 1:1 and the deity of Christ), and why the Book of Enoch isn't included.</div></a>
   <a class="card" href="about.html"><div class="card-t">ℹ️ About the project</div>
   <div class="card-d">The method, the seven-version shelf, and what "essentially literal, modern register" means here.</div></a>
 </div>
@@ -6519,10 +6506,6 @@ as the translation itself.</p>
 </div>
 <p class="muted" style="margin:10px 0 0"><a href="library.html">\U0001F4DA Enter the library →</a></p>
 
-<p class="muted" style="margin:28px 0 0;font-size:13px;line-height:1.75">No verse is smoothed over and no difficulty hidden: where the Hebrew puns, the
-  translation puns or the notes admit it can't; where the manuscripts disagree, the notes say so. The seven
-  versions are the NIV, the KJV, the Douay-Rheims, The Living Bible, the 1599 Geneva, the ASV and the New
-  World Translation. <a href="about.html">More on the method →</a></p>
 
 <script>
 var MTLIB_VOTD = {votd_json};
