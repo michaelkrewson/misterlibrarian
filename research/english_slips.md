@@ -17,3 +17,5 @@ been edited on the English or Spanish pages. Add rows; don't rewrite another ses
 | mister_translation.html, John 8 | note on vv48–53 | "the next eight verses answer it" (the question at v53) | six verses remain (vv54–59) | verse numbers |
 | mister_translation.html, John 9 | note on vv18–23 | "The parents answer three questions and dodge the fourth" | v19 asks three (your son? born blind? how does he see?); they answer two and dodge the third | read vv19–21 |
 | mister_translation.html, John 9 | note on vv18–23 | 16:2 is a prediction "to the Twelve themselves" | to the disciples: eleven, since Judas left at 13:30 | read 13:30 and 16:2 |
+| mister_translation.html, John 10 | note on vv7–10 | NWT on this shelf keeps "before me" at v8 | NWT 1984 prints "All those that have come in place of me" (2013: check the same verse) | read the archived NWT chapter |
+| mister_translation.html, John 10 | note on vv19–21 | "Each time the split runs along the identical fault line: behavior-to-origin against sign-to-origin" | true of 9:16 and 10:19–21; the 7:40–43 split is over Galilee and Bethlehem | read the three passages |
