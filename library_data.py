@@ -14272,7 +14272,7 @@ CHRON_CHAPTERS = {
                   clock="Attributed to Solomon, son of David (reigned c. 970–931 BC) — the wisdom gathered at Israel's royal court, though the book collects sayings from several hands across the monarchy. Wisdom literature keeps no calendar of its own: this is timeless counsel filed under the king who made the court famous for it."),
     "jer20": dict(era="exile",
                   when="Pashhur puts Jeremiah in the stocks; the prophet renames him Terror-All-Around, names Babylon at last — and curses the day he was born.",
-                  clock="c. 605–598 BC, Jehoiakim's Jerusalem — after Carchemish (Babylon is finally named as the exile's destination, five times in three verses), before the first deportation arrives to prove it."),
+                  clock="c. 605–598 BC, Jehoiakim's Jerusalem — after Carchemish (Babylon is finally named as the exile's destination, four times in three verses), before the first deportation arrives to prove it."),
     "jer21": dict(era="exile",
                   when="Zedekiah's delegation asks for a miracle; the answer is the bleakest in the book — God fights on the siege's side, and life is outside the walls.",
                   clock="588–586 BC, the final siege — the book has jumped seventeen years past ch. 20 (its chapters are filed by theme and catchword, not by calendar). The city and its cedar 'forest' burn in the summer of 586."),
@@ -14280,7 +14280,7 @@ CHRON_CHAPTERS = {
                   when="The New Covenant, Rachel weeping at Ramah, and the promise of a rebuilt Jerusalem — the center of chs. 30–31's 'Book of Consolation,' the one sustained block of pure hope in the book.",
                   clock="⚠ Undated, like the rest of the Book of Consolation. Traditional placements range from early in Josiah's reign (linking it to Jeremiah's youthful ministry to the fallen northern kingdom, addressed here by name as 'Ephraim') to the depths of the Babylonian siege itself, when hope would have cost the most to speak. The text gives no anchor of its own; this library does not choose between them."),
     "jer22": dict(era="exile",
-                  when="The tariff of the last four kings — Shallum carried to Egypt, Jehoiakim's donkey-burial, Coniah the signet torn off; 'is that not to know me?' and 'write this man childless.'",
+                  when="The reckoning of Josiah's three heirs — Shallum carried to Egypt, Jehoiakim's donkey-burial, Coniah the signet torn off; 'is that not to know me?' and 'write this man childless.'",
                   clock="Delivered across Jehoiakim's reign (c. 609–598 BC), with its Coniah oracle reaching the deportation of 597 — the chapter surveys Josiah's dead and his three heirs in turn: Jehoahaz already in Egypt, Jehoiakim reigning, and Jehoiachin's fall previewed. The kings run in the reverse of Abraham: called out of their homeland by force, not promise."),
     "jer24": dict(era="exile",
                   when="Two baskets of figs, one very good and one too rotten to eat — the exiles already in Babylon are the good figs, Zedekiah and those left in the land are the bad.",
@@ -14292,7 +14292,7 @@ CHRON_CHAPTERS = {
                   when="Jeremiah is seized in the temple court and tried for his life over the Shiloh sermon; the elders cite Micah as precedent, and Ahikam's hand keeps him alive.",
                   clock="⚠ 'The beginning of the reign of Jehoiakim' — c. 609/608 BC, which puts this chapter three or four years EARLIER than ch. 25, another sign the book is filed by theme and catchword rather than by calendar. The prophet Uriah's execution, told in vv20-23, happens later in the same reign."),
     "jer27": dict(era="exile",
-                  when="Jeremiah wears a wooden yoke in the temple and sends its pieces to five allied kings, telling all of them and Zedekiah to submit to Babylon; the false prophets promising a quick return of the temple vessels are named liars.",
+                  when="Jeremiah wears a wooden yoke in the temple and sends straps and bars like it to five kings, telling all of them and Zedekiah to submit to Babylon; the false prophets promising a quick return of the temple vessels are named liars.",
                   clock="⚠ v1 dates this to 'the beginning of the reign of Jehoiakim,' but vv3, 12 and 20 all address Zedekiah and events of his reign — a well-known scribal duplication of 26:1's opening formula. The envoys' visit (v3) is usually placed c. 594 BC, the year of a known anti-Babylonian coalition among these same five nations."),
     "jer28": dict(era="exile",
                   when="Hananiah breaks Jeremiah's wooden yoke and promises Babylon's own fall within two years; Jeremiah answers with a yoke of iron and predicts Hananiah's death within the year -- which happens.",
@@ -14302,10 +14302,10 @@ CHRON_CHAPTERS = {
                   clock="⚠ Undated, like the rest of the Book of Consolation -- see ch. 31's own note. This library does not choose a placement between them."),
     "dan1": dict(era="exile",
                  when="Nebuchadnezzar takes Jerusalem's first captives — Daniel and his three friends enter Babylon's court.",
-                 clock="605 BC — the year of Carchemish, fixed by the Babylonian Chronicle: the first date on this site pinned by a document outside the Bible. Verse 21 spans the whole exile in one line, 'until the first year of King Cyrus' — 539 BC."),
+                 clock="605 BC — the year of Carchemish, fixed by the Babylonian Chronicle, a document outside the Bible. Verse 21 spans the whole exile in one line, 'until the first year of King Cyrus' — 539 BC."),
     "dan3": dict(era="exile",
                  when="Nebuchadnezzar's golden image on the plain of Dura; Shadrach, Meshach, and Abednego refuse to bow and walk unburned from the furnace.",
-                 clock="⚠ No date is given — unlike chs. 1, 2, 5, and 6, which all open on a numbered year or a named night. Most placements put it early in the reign, after ch. 2's dream (c. 603 BC) supplies a plausible occasion for the image, but that is inference from the book's order, not a date in the text."),
+                 clock="⚠ No date is given — unlike chs. 1 and 2, which both open on a numbered year. Most placements put it early in the reign, after ch. 2's dream (c. 603 BC) supplies a plausible occasion for the image, but that is inference from the book's order, not a date in the text."),
     "dan11": dict(era="exile",
                   when="The angel's scroll of wars — from Persia through Alexander to the abomination that desolates.",
                   clock="The vision stands in Cyrus's first Persian years (ch. 10 dates it ~536 BC) and sweeps 370 years forward — to Antiochus IV's desecration, 15 Kislev 167 BC. Where its accuracy stops (v40) is the hinge of the whole dating debate."),
@@ -14515,19 +14515,19 @@ CHRON_CHAPTERS = {
                   clock="⚠ UNDATABLE, and this is the most disputed date in the Bible. Joel's heading names NO king, and nothing in the book supplies one: proposals run from the ninth century BC to the fourth, argued from the same silences in opposite directions (no king mentioned because Joash was a minor; or because there was no longer a monarchy). Filed under the monarchy for want of a better slot, with the argument left open in the book introduction. ⚠ This book has FOUR chapters in Hebrew; English Bibles fold Hebrew 3:1-5 into 2:28-32 and renumber Hebrew 4 as 3."),
     "amos1": dict(era="monarchy",
                   when="Five foreign nations sentenced in turn — Damascus, Gaza, Tyre, Edom, Ammon — by a Judean sheep-breeder standing in the northern kingdom at the height of its prosperity.",
-                  clock="≈760 BC, and this is one of the most precisely dated books in the Bible: Uzziah is on the throne in Judah, Jeroboam II in Israel, and Amos adds a second fix nobody else uses — 'two years before THE earthquake', with the definite article, because his readers could count from it. Zechariah 14:5 was still measuring by that earthquake two and a half centuries later, and mid-eighth-century destruction layers at Hazor, Lachish, Gezer and in the City of David are commonly identified with it. Amos is, on most reckonings, the EARLIEST of the writing prophets — about thirty years before Samaria falls."),
+                  clock="≈760 BC, and this is one of the most precisely dated books in the Bible: Uzziah is on the throne in Judah, Jeroboam II in Israel, and Amos adds a second fix nobody else uses — 'two years before THE earthquake', with the definite article, because his readers could count from it. Zechariah 14:5 was still measuring by that earthquake two and a half centuries later, and mid-eighth-century destruction layers at Hazor, Lachish, Gezer and in the City of David are commonly identified with it. Amos is, on most reckonings, the EARLIEST of the writing prophets — nearly forty years before Samaria falls."),
     "zechariah1": dict(era="return",
                   when="The first of Zechariah's eight night visions — apocalyptic's first flowering. A divine patrol on horseback stands among the myrtles in a shadowed hollow, reports that 'all the earth is at rest' (while Zion still mourns), and the interpreting angel cries 'How long?' God answers with a jealous love for Jerusalem: 'my house will be built in it, and a measuring line stretched over it.' The whole is framed by the opening call, 'Return to me, and I will return to you.' The chapter closes on the second vision, the four horns and the four craftsmen (1:18-21).",
-                  clock="520 BC — the eighth and eleventh months of Darius's second year, interleaved with Haggai's oracles (Zechariah's opening call falls between Haggai's second and third). Zechariah son of Berechiah, a priest as well as a prophet, is Haggai's exact contemporary, and Ezra 5:1 names the two together as the prophets whose preaching rebuilt the temple. Where Haggai is plain, Zechariah opens the age of APOCALYPTIC — the interpreting angel, the symbolic visions, the heavenly court — the seedbed of Daniel and Revelation."),
+                  clock="520–519 BC — the eighth and eleventh months of Darius's second year, interleaved with Haggai's oracles (Zechariah's opening call falls between Haggai's second and third). Zechariah son of Berechiah, a priest as well as a prophet, is Haggai's exact contemporary, and Ezra 5:1 names the two together as the prophets whose preaching rebuilt the temple. Where Haggai is plain, Zechariah opens the age of APOCALYPTIC — the interpreting angel, the symbolic visions, the heavenly court — the seedbed of Daniel and Revelation."),
     "haggai1": dict(era="return",
                   when="The word that restarted the temple: a discouraged remnant, busy roofing its own houses while God's house lies a ruin, is asked to 'set your heart on your ways' — and, uniquely among the prophets, OBEYS, breaking ground twenty-three days later. The chapter's engine is not a threat but a presence: 'I am with you, declares Jehovah.'",
                   clock="The first day of the sixth month in the second year of Darius the king — 29 August 520 BC, dated to the day. Eighteen years after the first exiles came home under Cyrus (538) and laid a foundation that then sat untouched for some sixteen years; Haggai and his contemporary Zechariah rouse the rebuilding, and the second temple is finished in 516 (Ezra 6:15). The calendar now runs by a Persian emperor, for there is no king in Jerusalem."),
     "zephaniah1": dict(era="monarchy",
                   when="The 'day of Jehovah' at its most total — a de-creation that undoes Genesis 1 ('I will sweep away human and beast, the birds and the fish'), narrowing to a Jerusalem searched with lamps for the complacent, and widening back out to 'the whole earth consumed in the fire of his jealousy.'",
-                  clock="c. 630 BC, in the reign of Josiah (640-609) and probably BEFORE his great reform of 622 — since Zephaniah still condemns live Baal-worship, rooftop star-worship, and swearing by Milcom, the very things the reform would sweep out. That makes him a herald of Josiah's reform and an older contemporary of the young Jeremiah, a couple of decades before Babylon (whom the chapter's world-ending scope anticipates) would end the kingdom. ⚠ A prophet of royal blood: his heading traces him four generations back to King Hezekiah."),
+                  clock="c. 630 BC, in the reign of Josiah (640-609) and probably BEFORE his great reform of 622 — since Zephaniah still condemns live Baal-worship, rooftop star-worship, and swearing by Milcom, the very things the reform would sweep out. That makes him a herald of Josiah's reform and an older contemporary of the young Jeremiah, some four decades before Babylon (whom the chapter's world-ending scope anticipates) would end the kingdom. ⚠ A prophet of royal blood: his heading traces him four generations back to King Hezekiah."),
     "habakkuk1": dict(era="monarchy",
                   when="A prophet argues with God: how long will you tolerate the violence rotting Judah? — and God's answer, that he is raising up the Chaldeans, only sharpens the question, since a holy God should not use a nation more wicked than the one it punishes.",
-                  clock="c. 605 BC — the book turns on the rise of Babylon: the Chaldeans, who under Nebuchadnezzar crushed Egypt at Carchemish in 605 and were sweeping west toward a Jerusalem they would burn in 587. Habakkuk is a contemporary of Jeremiah, standing at the very end of Judah's independence, wrestling with the God who is about to hand his people to the empire. The chapter's question is answered in chapter 2 ('the righteous will live by his faithfulness') and resolved in chapter 3's psalm of trust-in-the-dark."),
+                  clock="c. 605 BC — the book turns on the rise of Babylon: the Chaldeans, who under Nebuchadnezzar crushed Egypt at Carchemish in 605 and were sweeping west toward a Jerusalem they would burn in 586. Habakkuk is a contemporary of Jeremiah, standing at the very end of Judah's independence, wrestling with the God who is about to hand his people to the empire. The chapter's question is answered in chapter 2 ('the righteous will live by his faithfulness') and resolved in chapter 3's psalm of trust-in-the-dark."),
     "nahum1": dict(era="monarchy",
                   when="A wrath-hymn (an alphabetic acrostic that breaks off halfway) announces the fall of Nineveh — the God who is 'slow to anger and great in power' will make a full end of Assyria, break its yoke off Judah, and dig the king's grave.",
                   clock="c. 663–612 BC, late in the window — Nahum names the fall of Thebes (663) as past (3:8) and foresees the fall of Nineveh, which came in 612 when the Babylonians and Medes destroyed it. He is a century and a half after Jonah preached to the same city; between them Assyria had crushed the northern kingdom (722) and besieged Jerusalem (701), and by Nahum's day its collapse was in the air. The book is comfort for a Judah still under the Assyrian yoke."),
@@ -14706,11 +14706,11 @@ CHRON_CHAPTERS = {
                   when="'For everything a season, and a time for every purpose under the heavens' — the famous catalogue of opposites, a time to be born and a time to die, to plant and to uproot, to keep silence and to speak — followed by the same reflection on futility as chapter 1, and the observation that man and beast share the same breath and the same end.",
                   clock="Same voice, same setting as chapter 1 — filed under the monarchy because the speaker claims it (traditionally Solomon), with the same late-Hebrew composition evidence noted there. This chapter's famous catalogue of opposites (v1-8) is itself timeless in form, a poem about every season deliberately untethered to any one moment."),
     "isa53": dict(era="exile",
-                  when="The fourth and most famous of the Servant Songs — 'he was despised and rejected by men... he was wounded for our transgressions... like a lamb that is led to the slaughter' — a suffering, silent figure who bears others' guilt and is vindicated after death.",
+                  when="The fourth and most famous of the Servant Songs — 'despised and ceasing of men... pierced from our transgressions... like a lamb to the slaughter' — a suffering, silent figure who bears others' guilt and is vindicated after death.",
                   clock="Part of the same disputed section as chapter 40 (see that chapter's note): traditionally read as the eighth-century Isaiah speaking prophetically of an event centuries ahead, and by much modern scholarship as written in or near the Babylonian exile itself, c. 540s BC. Identified by the earliest church with Jesus (Acts 8:32-35 already reads it this way); Jewish interpretation has more often read the servant as Israel itself, corporately, in exile."),
     "lam3": dict(era="exile",
                   when="The longest and most personal chapter of the book, a triple acrostic — every Hebrew letter gets three verses instead of one — opening on a single man's own affliction ('I am the man who has seen affliction') before the book's one turn to hope at its structural center: 'his mercies are new every morning; great is your faithfulness' — then back to lament.",
-                  clock="Same setting as chapters 1 and 2 — Jerusalem in the immediate aftermath of the 586 BC fall — but the voice shifts from the city's own lament to a single man's, traditionally read as Jeremiah's. Undated within the chapter itself, like the rest of the book; its triple-acrostic form, doubling the book's usual one-verse-per-letter pattern, marks it as the book's structural and emotional center regardless of exactly when it was composed."),
+                  clock="Same setting as chapters 1 and 2 — Jerusalem in the immediate aftermath of the 586 BC fall — but the voice shifts from the city's own lament to a single man's, traditionally read as Jeremiah's. Undated within the chapter itself, like the rest of the book; its triple-acrostic form, tripling the book's usual one-verse-per-letter pattern, marks it as the book's structural and emotional center regardless of exactly when it was composed."),
     "jer18": dict(era="exile",
                   when="Jeremiah watches a potter rework a spoiled vessel on the wheel into something else entirely, and hears it as a parable of Jehovah's sovereignty over nations — able to unmake and remake his plan the way the potter reshapes the clay. A plot against Jeremiah's own life surfaces for the first time.",
                   clock="Undated within the chapter itself, like ch. 2. Conventionally placed within the reign of Jehoiakim, given the plot against Jeremiah's life that surfaces here (v18) and recurs through the following chapters; the text gives no year of its own."),
@@ -14721,20 +14721,20 @@ CHRON_CHAPTERS = {
                   when="A woe against the royal 'shepherds' who scatter Jehovah's flock, followed by the promise of a righteous Branch of David who will reign wisely and be called 'Jehovah is our righteousness.' The chapter closes with a scathing polemic against false prophets who claim to speak 'the burden of Jehovah' without having stood in his council.",
                   clock="Undated within the chapter itself. Its indictment of the royal 'shepherds' reads most naturally against the last kings of Judah — Jehoiakim, Jehoiachin, Zedekiah — rather than any one reign, and its Davidic 'Branch' oracle (v5-6) looks past the monarchy's coming collapse entirely."),
     "jer29": dict(era="exile",
-                  when="Jeremiah's letter to the exiles already deported to Babylon, countering the false prophets among them who promise a quick return: 'build houses and live in them; plant gardens... seek the welfare of the city.' It contains the promise later ages have leaned on most — 'I know the plans I have for you... plans for welfare and not for evil, to give you a future and a hope' — and the specific seventy-year timeline for the exile.",
+                  when="Jeremiah's letter to the exiles already deported to Babylon, countering the false prophets among them who promise a quick return: 'Build houses and live in them; plant gardens... seek the shalom of the city.' It contains the promise later ages have leaned on most — 'I myself know the plans that I am planning for you... plans of shalom and not for harm, to give you an outcome and a hope' — and the specific seventy-year timeline for the exile.",
                   clock="Written after the first deportation of 597 BC — Jeremiah's letter addresses the exiles already taken to Babylon with Jehoiachin, the king, the queen mother, and the craftsmen (2 Kings 24:14-16), years before Jerusalem's final fall in 586. The 'seventy years' named here (v10) becomes the fixed point later chronologies count from, including Daniel's own reading of it (Daniel 9:2)."),
     "zechariah2": dict(era="return",
                   when="The third night vision: a man with a measuring line sets out to measure Jerusalem, but is told the city will be too full to wall — 'I will be a wall of fire around her, declares Jehovah, and I will be the glory in her midst.' A call goes out for the exiles still in Babylon to flee: 'I have spread you abroad like the four winds of heaven.'",
-                  clock="The third of Zechariah's eight night visions, part of the same single night as chapters 1, 3, and 4 — 520 BC, the eighth month of Darius's second year, alongside Haggai's contemporary oracles."),
+                  clock="The third of Zechariah's eight night visions, part of the same single night as chapters 1, 3, and 4 — early 519 BC, the twenty-fourth of the eleventh month of Darius's second year (1:7), two months after Haggai's last oracle."),
     "zechariah3": dict(era="return",
-                  when="The fourth night vision: Joshua the high priest stands before the angel of Jehovah in filthy garments, Satan accusing him, until Jehovah rebukes the accuser and has the filthy garments removed and a clean turban set on his head. The chapter closes on the promise of 'my servant the Branch' and a single stone engraved with seven eyes.",
-                  clock="The fourth of the eight night visions, same setting as chapters 1-2 and 4 — 520 BC. Joshua the high priest, the vision's central figure, is Haggai's own contemporary and partner in the temple rebuilding (Haggai 1:1, Ezra 5:2)."),
+                  when="The fourth night vision: Joshua the high priest stands before the angel of Jehovah in filthy garments, Satan accusing him, until Jehovah rebukes the accuser and has the filthy garments removed and a clean turban set on his head. The chapter closes on the promise of 'my servant, Sprout' and a single stone with seven eyes on it.",
+                  clock="The fourth of the eight night visions, same setting as chapters 1-2 and 4 — early 519 BC. Joshua the high priest, the vision's central figure, is Haggai's own contemporary and partner in the temple rebuilding (Haggai 1:1, Ezra 5:2)."),
     "zechariah4": dict(era="return",
                   when="The fifth night vision: a golden lampstand fed continually by two olive trees on either side, interpreted for Zerubbabel the governor as a promise that the temple's rebuilding will not depend on human strength — 'not by might, nor by power, but by my Spirit' — and that the same hands that laid its foundation will finish it.",
-                  clock="The fifth of the eight night visions, same night as chapters 1-3 — 520 BC. Zerubbabel, the vision's other central figure alongside Joshua, is the Persian-appointed governor overseeing the temple's reconstruction, Haggai's own addressee (Haggai 1:1)."),
+                  clock="The fifth of the eight night visions, same night as chapters 1-3 — early 519 BC. Zerubbabel, the vision's other central figure alongside Joshua, is the Persian-appointed governor overseeing the temple's reconstruction, Haggai's own addressee (Haggai 1:1)."),
     "zechariah5": dict(era="return",
                   when="The sixth and seventh night visions: a flying scroll, inscribed on both sides, carrying a curse against every thief and every false swearer in the land; and a woman named Wickedness, sealed inside a grain-basket and carried off by two winged women to be set up in Shinar — Babylon.",
-                  clock="The sixth and seventh of the eight night visions, same night as chapters 1-4 — 520 BC, the last of the visions before the eighth (the four chariots, ch. 6) closes the sequence."),
+                  clock="The sixth and seventh of the eight night visions, same night as chapters 1-4 — early 519 BC, the last of the visions before the eighth (the four chariots, ch. 6) closes the sequence."),
     "mat2": dict(era="gospels",
                   when="Magi from the east follow a star to Bethlehem and worship the child with gold, frankincense, and myrrh; Herod, deceived, orders every boy in Bethlehem two years old and under killed. Warned in dreams, Joseph flees with Mary and Jesus to Egypt, then later settles the family in Nazareth rather than returning to Judea.",
                   clock="c. 6-4 BC, before Herod the Great's death in 4 BC, which the chapter's own narrative requires since Herod is alive and reigning throughout it — the same infancy period chapter 1 opens on, continuing directly from it."),
@@ -61520,7 +61520,7 @@ for _a, _b, _n in [
 
 CHRON_CHAPTERS["dan6"] = dict(era='exile',
     when='Darius the Mede sets a hundred and twenty satraps and three presidents over the kingdom, with Daniel one of the three; his rivals, finding no fault, trap him in the law of his God with a thirty-day interdict that the king signs; Daniel prays three times a day toward Jerusalem and is thrown into the den of lions, the stone sealed; the king fasts, runs at dawn, and finds him unhurt, because he trusted in his God; the accusers are thrown in and killed, and the king writes to all peoples that the God of Daniel is the living God, whose kingdom is not destroyed.',
-    clock='Placed in the first year of Darius the Mede, after the fall of Babylon (about 539 BC by the book&rsquo;s own sequence); the same chapter ends with Daniel prospering under Cyrus the Persian. &#9888; Darius the Mede is not named in any other source, and who he is has been disputed; the Hebrew gives only the name and the age of sixty-two.')
+    clock='Placed in the first year of Darius the Mede, after the fall of Babylon (about 539 BC by the book&rsquo;s own sequence); the same chapter ends with Daniel prospering under Cyrus the Persian. &#9888; Darius the Mede is not named in any other source, and who he is has been disputed; the Aramaic here gives only the name and, at 5:31, the age of sixty-two.')
 
 CHAPTER_ART["dan6"] = [dict(
     file='rubens-daniel-in-the-lions-den.jpg',
@@ -64871,7 +64871,7 @@ for _a, _b, _n in [
 
 CHRON_CHAPTERS["ezek36"] = dict(era='exile',
     when='A word to the mountains of Israel: the nations that gloated over the land will bear their own shame, and the mountains will bear fruit for the people who are about to come home. The house of Israel defiled the ground by their way and were scattered, and the nations said of them that the people of Jehovah had to leave his land. Jehovah acts for his holy name, not for their sake: he will take them from the nations, sprinkle clean water on them, give them a new heart and put his spirit within them, call to the grain, and rebuild the ruined cities until the land is like the garden of Eden and the cities are full of people like a flock.',
-    clock='Undated in the chapter itself. It sits in the book among the words of restoration that follow the news that Jerusalem has been struck (Ezekiel 33:21, now on these pages, dated to the twelfth year of the exile), and it speaks of the land lying desolate and of the people scattered among the nations. &#9888; Nothing in the chapter fixes a day, and the order of the book is the only guide.')
+    clock='Undated in the chapter itself. It sits in the book among the words of restoration that follow the news that Jerusalem has been struck (Ezekiel 33:21, dated to the twelfth year of the exile), and it speaks of the land lying desolate and of the people scattered among the nations. &#9888; Nothing in the chapter fixes a day, and the order of the book is the only guide.')
 
 CHAPTER_ART["ezek36"] = [dict(
     file='dore-ezekiel-prophesying.jpg',
@@ -64986,7 +64986,7 @@ _dict34_es("tsemach", add=' &#11088; <a href="ezekiel-34.es.html#v34-29">Ezequie
 
 CHRON_CHAPTERS["ezek34"] = dict(era="exile",
     when="&ldquo;Woe to the shepherds of Israel who have been shepherding themselves&rdquo;: the indictment of Israel&rsquo;s own rulers, five failures with a flock scattered on the mountains, and the answer, &ldquo;I myself will search for my sheep&rdquo;; a judgment between sheep and sheep, one shepherd, my servant David, a covenant of peace, and a flock that is humankind.",
-    clock="Undated in the chapter itself, and placed with the exile because it speaks of a flock scattered among the peoples and gathered back to its own ground, as Rashi and Radak read it. Ezekiel 36 and 37, which come after it in the book, are on these pages beside it.")
+    clock="Undated in the chapter itself, and placed with the exile because it speaks of a flock scattered among the peoples and gathered back to its own ground, as Rashi and Radak read it. Ezekiel 36 and 37 come after it in the book and speak of the same return.")
 
 CHAPTER_ART["ezek34"] = [dict(
     file="holman-hunt-the-hireling-shepherd.jpg",
@@ -65087,7 +65087,7 @@ _ency60_es("lebanon", add=" &#11088; «La gloria del Líbano» llega al santuari
 
 CHRON_CHAPTERS["isa60"] = dict(era="exile",
     when="&ldquo;Arise, shine, for your light has come&rdquo;: Zion called up out of the dark while thick darkness covers the peoples, nations walking to her light, her sons and daughters carried home, camels, gold and frankincense, ships of Tarshish, foreign builders, gates that stay open, the sun and moon no longer needed because Jehovah is the everlasting light, and the branch of his planting, the smallest becoming a thousand.",
-    clock="Undated in the chapter itself, and filed with the exile and return because it addresses a ruined Zion whose children are still far off. The chapter names no king, year or event. &#9888; Isaiah 61, which follows it, is on these pages beside it.")
+    clock="Undated in the chapter itself, and filed with the exile and return because it addresses a ruined Zion whose children are still far off. The chapter names no king, year or event. &#9888; Isaiah 61, which follows it, speaks to the mourners of Zion.")
 
 CHAPTER_ART["isa60"] = [dict(
     file="claude-lorrain-embarkation-of-the-queen-of-sheba.jpg",
@@ -65114,7 +65114,7 @@ DICTIONARY_ES["chaqah"] = ("chaqah",
 
 CHRON_CHAPTERS["isa49"] = dict(era="exile",
     when="&ldquo;Listen to me, you islands&rdquo;: the servant who was called from the womb, hidden like an arrow in a quiver, named Israel and sent to Israel, and told that the task is too light, so he is made a light of nations. A time of favor, prisoners told to come out, a road made of mountains; Zion says she is forsaken, a nursing mother cannot forget, and the barren city is too cramped for the children who come back.",
-    clock="Undated in the chapter itself, and filed with the exile and return because it speaks to a Zion with no children and a gathering still to come. The chapter names no king, year or event. &#9888; Isaiah 53, with the same servant, and Isaiah 54, with the same barren woman, are on these pages beside it.")
+    clock="Undated in the chapter itself, and filed with the exile and return because it speaks to a Zion with no children and a gathering still to come. The chapter names no king, year or event. &#9888; Isaiah 53 has the servant again, and Isaiah 54 the barren woman.")
 
 CHAPTER_ART["isa49"] = [dict(
     file="dore-the-prophet-isaiah.jpg",
@@ -65169,7 +65169,7 @@ _enc_l4_en("zedekiah", " &#11088; <a href=\"lamentations-4.html#v20\">Lamentatio
 _enc_l4_es("zedekiah", " &#11088; <a href=\"lamentations-4.es.html#v20\">Lamentaciones 4:20</a> (ya en estas páginas) habla del «ungido de Jehová» apresado en sus fosas y no nombra a ningún rey; la captura que se cuenta de Sedequías (39:4&ndash;7) es la que encaja con la historia.")
 
 CHRON_CHAPTERS["lam4"] = dict(era="exile",
-    when="The second single acrostic and the book's most graphic chapter after chapter 2: gold dimmed and holy stones poured out in every street, children without bread, women who boiled their own children, the anointed of Jehovah taken in a pit, and a closing turn to Edom: Zion's iniquity is finished, Edom's is still to be uncovered.",
+    when="The third single acrostic, after chapters 1 and 2, and the book's most graphic chapter after chapter 2: gold dimmed and holy stones poured out in every street, children without bread, women who boiled their own children, the anointed of Jehovah taken in a pit, and a closing turn to Edom: Zion's iniquity is finished, Edom's is still to be uncovered.",
     clock="Same setting as chapters 1 to 3, Jerusalem after the siege that ended in 586 BC, and undated within the chapter itself. Verse 20 speaks of the capture of 'the anointed of Jehovah' without naming him; the capture of Zedekiah is told at 2 Kings 25:4-7 (not yet on these pages).")
 
 CHAPTER_ART["lam4"] = [dict(
@@ -65920,7 +65920,7 @@ _enc_l4_es('ezekiel', ' &#11088; <a href="ezekiel-20.es.html">Ezequiel 20</a> (y
 
 CHRON_CHAPTERS["ezek20"] = dict(era="exile",
     when="In the seventh year, fifth month, tenth day, elders of Israel come to inquire of Jehovah, and Ezekiel answers with the history of their fathers from Egypt onward.",
-    clock="The seventh year of King Jehoiachin's exile as the book counts, usually reckoned as 591 BCE.")
+    clock="The seventh year of King Jehoiachin's exile as the book counts, usually reckoned as 591 BC.")
 
 CHAPTER_ART["ezek20"] = [dict(
     file="jacque-shepherd-with-his-flock.jpg",
@@ -66074,7 +66074,7 @@ _enc_l4_es('ezekiel', ' &#11088; <a href="ezekiel-24.es.html">Ezequiel 24</a> (y
 
 CHRON_CHAPTERS["ezek24"] = dict(era="exile",
     when="On the day the king of Babylon presses against Jerusalem, Ezekiel speaks the parable of the pot; his wife dies, and he is told not to mourn.",
-    clock="The ninth year, tenth month, tenth day as the book counts, often reckoned as early 588 BCE.")
+    clock="The ninth year, tenth month, tenth day as the book counts, often reckoned as early 588 BC.")
 
 CHAPTER_ART["ezek24"] = [dict(
     file="cma-bronze-age-cauldron.jpg",
@@ -66568,7 +66568,7 @@ _enc_l4_es('edom', ' &#11088; <a href="ezekiel-35.es.html#v35-3">Ezequiel 35</a>
 
 CHRON_CHAPTERS["ezek35"] = dict(era="exile",
     when="A word against Mount Seir and all Edom: for an ancient enmity, for handing over the sons of Israel to the sword in their calamity, and for claiming the two lands.",
-    clock="Undated in the chapter itself. It speaks of the inheritance of the house of Israel as desolate (verse 15), and stands in the book after the news that Jerusalem has been struck down (Ezekiel 33:21, now on these pages). &#9888; Nothing in the chapter fixes a day.")
+    clock="Undated in the chapter itself. It speaks of the inheritance of the house of Israel as desolate (verse 15), and stands in the book after the news that Jerusalem has been struck down (Ezekiel 33:21). &#9888; Nothing in the chapter fixes a day.")
 
 CHAPTER_ART["ezek35"] = [dict(
     file="cma-roberts-mount-seir.jpg",
@@ -66698,7 +66698,7 @@ _enc_l4_es('zadok', ' &#11088; <a href="ezekiel-40.es.html#v40-46">Ezequiel 40:4
 
 CHRON_CHAPTERS["ezek40"] = dict(era="exile",
     when="In the twenty-fifth year of the exile the prophet is taken in visions to a very high mountain in the land of Israel, where a man with a measuring reed measures the gates and courts of a temple.",
-    clock="The twenty-fifth year of the exile, the head of the year, the tenth of the month (the date the chapter gives at verse 1), often reckoned as 573 BCE.")
+    clock="The twenty-fifth year of the exile, the head of the year, the tenth of the month (the date the chapter gives at verse 1), often reckoned as 573 BC.")
 
 CHAPTER_ART["ezek40"] = [dict(
     file="cma-duvet-angel-new-jerusalem.jpg",
@@ -66745,7 +66745,7 @@ _dict155_es('ketef', add=' &#11088; <a href="ezekiel-41.es.html#v41-2">Ezequiel 
 
 CHRON_CHAPTERS["ezek41"] = dict(era="exile",
     when="In the same vision, in the twenty-fifth year of the exile, the man with the measuring reed goes on into the temple: the most holy place, the side rooms, the building at the back and the wooden walls.",
-    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BCE; chapter 41 gives no new date.")
+    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BC; chapter 41 gives no new date.")
 
 CHAPTER_ART["ezek41"] = [dict(
     file="met-ivory-sphinx-at-palm.jpg",
@@ -66780,7 +66780,7 @@ _dict155_es('ritspah', add=' &#11088; <a href="ezekiel-42.es.html#v42-3">Ezequie
 
 CHRON_CHAPTERS["ezek42"] = dict(era="exile",
     when="In the same vision, in the twenty-fifth year of the exile, the man shows the priests\u2019 chambers and then measures the whole enclosure on its four sides.",
-    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BCE; chapter 42 gives no new date.")
+    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BC; chapter 42 gives no new date.")
 
 CHAPTER_ART["ezek42"] = [dict(
     file="met-salzmann-temple-enclosure-west.jpg",
@@ -66842,7 +66842,7 @@ _dict155_es('kalam', add=' &#11088; <a href="ezekiel-43.es.html#v43-10">Ezequiel
 
 CHRON_CHAPTERS["ezek43"] = dict(era="exile",
     when="In the same vision, in the twenty-fifth year of the exile, the glory returns to the house from the east, and the altar is measured and its consecration laid down.",
-    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BCE; chapter 43 gives no new date.")
+    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BC; chapter 43 gives no new date.")
 
 CHAPTER_ART["ezek43"] = [dict(
     file="turin-relief-bull-horned-altar.jpg",
@@ -66907,7 +66907,7 @@ _dict155_es('trefah', add=' &#11088; <a href="ezekiel-44.es.html#v44-31">Ezequie
 
 CHRON_CHAPTERS["ezek44"] = dict(era="exile",
     when="In the same vision, in the twenty-fifth year of the exile, the outer east gate is found shut, and rules are given for who may enter the sanctuary and how the priests are to live.",
-    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BCE; chapter 44 gives no new date.")
+    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BC; chapter 44 gives no new date.")
 
 CHAPTER_ART["ezek44"] = [dict(
     file="met-salzmann-golden-gate.jpg",
@@ -66997,7 +66997,7 @@ DICTIONARY_ES['yanah'] = (_d[0], _flip45(_d[1], [
 
 CHRON_CHAPTERS["ezek45"] = dict(era="exile",
     when="In the same vision, in the twenty-fifth year of the exile, a holy portion of the land is set apart, honest measures are required of the princes, and the offerings of the year are laid down.",
-    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BCE; chapter 45 gives no new date.")
+    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BC; chapter 45 gives no new date.")
 
 CHAPTER_ART["ezek45"] = [dict(
     file="met-duck-weight-assyrian.jpg",
@@ -67056,7 +67056,7 @@ _dict155_es('zevach', add=' &#11088; <a href="ezekiel-46.es.html#v46-24">Ezequie
 
 CHRON_CHAPTERS["ezek46"] = dict(era="exile",
     when="In the same vision, in the twenty-fifth year of the exile, rules are given for the prince and the people at the gates, for his gifts of land, and the guide shows the temple kitchens.",
-    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BCE; chapter 46 gives no new date.")
+    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BC; chapter 46 gives no new date.")
 
 CHAPTER_ART["ezek46"] = [dict(
     file="met-israelite-cooking-pot.jpg",
@@ -67161,7 +67161,7 @@ _ency155_es('hazar-enan', add=' &#11088; <a href="ezekiel-47.es.html#v47-17">Eze
 
 CHRON_CHAPTERS["ezek47"] = dict(era="exile",
     when="In the same vision, in the twenty-fifth year of the exile, a stream comes out from under the threshold of the house and deepens as it is measured; it heals the sea, and trees grow beside it. Then the borders of the land are given, with an inheritance for the strangers among the tribes.",
-    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BCE; chapter 47 gives no new date.")
+    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BC; chapter 47 gives no new date.")
 
 CHAPTER_ART["ezek47"] = [dict(
     file="wellcome-dead-sea-from-engedi.jpg",
@@ -67270,7 +67270,7 @@ _ency155_es('jerusalem', add=' &#11088; <a href="ezekiel-48.es.html#v48-35">Ezeq
 
 CHRON_CHAPTERS["ezek48"] = dict(era="exile",
     when="In the same vision, in the twenty-fifth year of the exile, the tribes are given their strips of land from north to south, with the holy contribution, the Levites&rsquo; strip, the city and the prince&rsquo;s land between Judah and Benjamin. The city has twelve gates named for the tribes, and its name is &lsquo;Jehovah is there&rsquo;.",
-    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BCE; chapter 48 gives no new date.")
+    clock="The vision dated at Ezekiel 40:1, the twenty-fifth year of the exile, often reckoned as 573 BC; chapter 48 gives no new date.")
 
 CHAPTER_ART["ezek48"] = [dict(
     file="holy-oblation-tribal-divisions-map.jpg",
@@ -70117,7 +70117,7 @@ CHAPTER_ART["zechariah12"] = [dict(
 )]
 CHRON_CHAPTERS["zechariah12"] = dict(era="return",
     when="An oracle about Jerusalem on a single day: a cup of reeling and a stone of burden for the nations, every horse struck blind, the chieftains of Judah like fire among sheaves, a spirit of grace poured out, and a mourning, family by family, for one they have pierced.",
-    clock="Undated in the chapter. It belongs to the later section of the book, opened by the second &lsquo;burden&rsquo; of Zechariah 9:1, and the text gives no year (reported, not checked). The mourning of Hadad-rimmon (verse 11) is tied by some readers to the death of Josiah at Megiddo, which the chapter itself does not say.")
+    clock="Undated in the chapter. It belongs to the later section of the book, opened by the &lsquo;burden&rsquo; of Zechariah 9:1; a second &lsquo;burden&rsquo; opens this chapter, and the text gives no year (reported, not checked). The mourning of Hadad-rimmon (verse 11) is tied by some readers to the death of Josiah at Megiddo, which the chapter itself does not say.")
 
 # --- Psalm 4 ---------------------------------------------------------------------------------------------
 def _P4(es, v=1):
@@ -70763,7 +70763,7 @@ _ency155_es("egypt", add=' &#11088; ' + _Z10(True, 10) + ' y ' + _Z10(True, 11) 
 
 CHRON_CHAPTERS["zechariah10"] = dict(era="return",
     when="An oracle that begins with the command to ask Jehovah for the late rain, then turns on the shepherds and the teraphim, makes Judah his horse and Joseph mighty, whistles for the scattered from Egypt and Assyria, and promises a crossing of the sea of distress and a people that walks in his name.",
-    clock="Undated in the chapter. It belongs to the later section of the book, opened by the second &lsquo;burden&rsquo; of Zechariah 9:1, and the text gives no year (reported, not checked). Dates in years BC for Darius come from sources outside the Bible that are not checked here.")
+    clock="Undated in the chapter. It belongs to the later section of the book, opened by the &lsquo;burden&rsquo; of Zechariah 9:1, and the text gives no year (reported, not checked). Dates in years BC for Darius come from sources outside the Bible that are not checked here.")
 ART_SKIPPED['zechariah10'] = ("Searched Wikimedia Commons on 2026-12-09 for art of the prophet Zechariah, for a Doré plate of this chapter and for shepherds with sheep that have no shepherd; the results were a Doré family Bible scan too large to use, a prophets series, and genre paintings of a shepherd and sheep that do not illustrate this chapter's oracle. The chapter's portrait of the prophet is already used for Zechariah 12. No image is recorded here.")
 # --- Proverbs 24 ---
 def _P24(es, v):
@@ -70999,7 +70999,7 @@ _ency155_es("jordan", add=' &#11088; ' + _Z11(True, 3) + ': &laquo;el orgullo de
 
 CHRON_CHAPTERS["zechariah11"] = dict(era="return",
     when="An oracle that opens on a burning forest, tells the prophet to shepherd a flock marked for slaughter with two staffs, Pleasantness and Binders, has him cut down both, takes his hire as thirty of silver thrown to the potter, and ends with the gear of a foolish shepherd and a woe on the worthless one.",
-    clock="Undated in the chapter. It belongs to the later section of the book, opened by the second &lsquo;burden&rsquo; of Zechariah 9:1, and the text gives no year (reported, not checked). The three shepherds of verse 8 are not named here, and no period is assigned to the cutting of the second staff.")
+    clock="Undated in the chapter. It belongs to the later section of the book, opened by the &lsquo;burden&rsquo; of Zechariah 9:1, and the text gives no year (reported, not checked). The three shepherds of verse 8 are not named here, and no period is assigned to the cutting of the second staff.")
 ART_SKIPPED['zechariah11'] = ("Searched Wikimedia Commons on 2026-12-09 for the thirty pieces of silver thrown to the potter, for Judas returning the silver, for the two staves of Zechariah 11 and for a Doré plate of the prophet; the results were scanned books and sermons (a Doré family Bible scan too large to use, a Brighton catalogue, a sermon on the staff of beauty and the staff of bands) and none is a picture of this chapter's scenes. The chapter's portrait of the prophet is already used for Zechariah 12. No image is recorded here.")
 
 
@@ -71182,7 +71182,7 @@ _ency155_es("zechariah", add=' &#11088; ' + _Z13(True, 1) + ': el último capít
 
 CHRON_CHAPTERS["zechariah13"] = dict(era="return",
     when="An oracle of the same day as chapter 12: a fountain opened for the house of David and Jerusalem, the idols and the prophets removed, a prophet whose parents kill him, the sword told to wake against my shepherd, and two parts of the land cut off while a third is refined and answered.",
-    clock="Undated in the chapter. It belongs to the later section of the book, opened by the second &lsquo;burden&rsquo; of Zechariah 9:1, and the text gives no year (reported, not checked). The text does not say who the shepherd of verse 7 is or when the day falls.")
+    clock="Undated in the chapter. It belongs to the later section of the book, opened by the &lsquo;burden&rsquo; of Zechariah 9:1; a second &lsquo;burden&rsquo; opened chapter 12, and the text gives no year (reported, not checked). The text does not say who the shepherd of verse 7 is or when the day falls.")
 ART_SKIPPED['zechariah13'] = ("Searched Wikimedia Commons on 2026-12-09 for the fountain opened for the house of David, for the sword against the shepherd and for a Doré plate of the prophet; the results were scanned books and sermons and none is a picture of this chapter's scenes. The chapter's portrait of the prophet is already used for Zechariah 12. No image is recorded here.")
 
 # --- Psalms 20 ---------------------------------------------------------------------------------------------
@@ -82875,7 +82875,7 @@ CHAPTER_ART["jer41"] = [dict(CHAPTER_ART["jer1"][0],
     note="Chosen because the chapter is the aftermath of Jerusalem’s fall, a bereaved remnant at Mizpah. It shows the prophet lamenting, not a scene from this chapter.",
     note_es="Elegido porque el cap&iacute;tulo es la secuela de la ca&iacute;da de Jerusal&eacute;n, un resto en duelo en Mizpa. Muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
 CHRON_CHAPTERS["jer41"] = dict(era='monarchy',
-    when='In the seventh month Ishmael son of Nethaniah kills Gedaliah and the men with him at Mizpah, slaughters eighty pilgrims into a cistern, takes the remnant captive toward Ammon, and is caught by Johanan at Gibeon; Johanan&rsquo;s people stop near Bethlehem on the way to Egypt.',
+    when='In the seventh month Ishmael son of Nethaniah kills Gedaliah and the men with him at Mizpah, slaughters seventy of eighty pilgrims into a cistern, takes the remnant captive toward Ammon, and is caught by Johanan at Gibeon; Johanan&rsquo;s people stop near Bethlehem on the way to Egypt.',
     clock='Dated only by the events: the seventh month, after Gedaliah&rsquo;s appointment, the year not stated.')
 
 
@@ -82953,7 +82953,7 @@ CHAPTER_ART["jer48"] = [dict(CHAPTER_ART["jer1"][0],
     note="Chosen because the chapter is the longest word of Jeremiah against a nation, and the picture shows the prophet lamenting, not a scene from this chapter.",
     note_es="Elegido porque el cap&iacute;tulo es la palabra m&aacute;s larga de Jerem&iacute;as contra una naci&oacute;n, y la imagen muestra al profeta lamentando, no una escena de este cap&iacute;tulo.")]
 CHRON_CHAPTERS["jer48"] = dict(era='monarchy',
-    when='The word against Moab: the cities of the plateau fall, Moab is tilted out of his vessel, Chemosh goes into exile, and the fortunes of Moab are to be restored in the latter days.',
+    when='The word against Moab: the cities of the plateau fall, Moab is tilted and his vessels emptied, Chemosh goes into exile, and the fortunes of Moab are to be restored in the latter days.',
     clock='Undated in the chapter.')
 
 def _ency48(slug, old_en, new_en, old_es, new_es):
