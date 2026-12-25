@@ -23,6 +23,8 @@ import json
 import math
 import os
 import re
+import subprocess
+import sys
 from collections import defaultdict
 
 
@@ -54,6 +56,14 @@ def _asset_ver(name):
 
 
 CSS_VER = _asset_ver("style.css")
+# The reader's theme (2026-12-24): Classic is style.css alone and the default; Light and Dark add themes.css
+# (written from style.css by tools/build_themes.py; run it after any style.css edit). This line puts the
+# choice on before anything is drawn, so a page never flashes. Neither file is stamped, on purpose: a color
+# fix must not mean rewriting ~10,000 pages.
+THEME_HEAD = ("""<script>try{var t=localStorage.getItem("mt-theme");if(t=="light"||t=="dark"){"""
+              """document.documentElement.setAttribute("data-mt",t);"""
+              """document.write('<link rel="stylesheet" href="/themes.css">')}}catch(e){}</script>"""
+              """<script src="/theme.js" defer></script>""")
 JS_VER = _asset_ver("player-clips.js")
 AUDIO_JS_VER = _asset_ver("audio-reader.js")
 # The Listen button falls back to the browser's own robotic SpeechSynthesis voice
@@ -3113,6 +3123,7 @@ def page(title, body, active="", desc="", url="", image="", lang="en", base="", 
 <meta name="viewport" content="width=device-width, initial-scale=1"/>{robots}
 <title>{_hesc(title)}</title>{d}{og}{rss_tag}
 <link rel="icon" href="{FAVICON}"/>{APP_TAGS}
+{THEME_HEAD}
 <link rel="stylesheet" href="style.css?v={CSS_VER}"/>{_goatcounter_script(ads=url not in NO_AD_PAGES)}
 </head>
 <body>
@@ -5059,15 +5070,15 @@ def build_route_pages():
 def build_library(stats):
     n_words, n_refs, n_dict, n_places, n_people, n_things, n_xrefs, n_mapped, n_atlas_places = stats
     body = f"""<h1 class="pagetitle">📚 The Library</h1>
-<p class="lede">The reference room of the project — every shelf grows automatically or by hand as each
-chapter is translated, so the library is always exactly as deep as the translation itself.</p>
+<p class="lede">The reference room of the project: the tools behind the translation, covering every chapter
+of the Bible.</p>
 
 <div class="cardgrid">
   <a class="card" href="concordance.html"><div class="card-t">🔠 Concordance</div>
   <div class="card-d">{n_words} words · {n_refs} occurrences — every significant English word in the
   translation, indexed to every verse. Generated automatically from the text at every build.</div></a>
   <a class="card" href="dictionary.html"><div class="card-t">📖 Dictionary</div>
-  <div class="card-d">{n_dict} Hebrew terms — the working vocabulary behind the translation, each linked
+  <div class="card-d">{n_dict} Hebrew and Greek words — the working vocabulary behind the translation, each linked
   to the note that first discussed it.</div></a>
   <a class="card" href="encyclopedia.html"><div class="card-t">🏺 Encyclopedia</div>
   <div class="card-d">{n_places} places · {n_people} people · {n_things} {'craft' if n_things == 1 else 'crafts'} — verse-linked
@@ -5079,37 +5090,21 @@ chapter is translated, so the library is always exactly as deep as the translati
 
 <h2>Cross-references</h2>
 <div class="panel prose">
-  <p><strong>{n_xrefs} connections and counting.</strong> The translator's notes keep catching the text
+  <p><strong>{n_xrefs} connections.</strong> The translator's notes keep catching the text
   quoting itself — the naked/crafty pun across the Genesis 2/3 break, "desire and mastery" recurring from
   Eve to Cain, Babel's grasped-at name answered by Abram's given one. Each of those connections is now a
   live link: look for the <span class="xref" style="cursor:default">⤷ 11:4</span> chips under verses on
   the chapter pages — every link runs both directions, and hovering shows why the two verses are
-  connected. New chains are added as each chapter lands.</p>
+  connected.</p>
 </div>
 
-<h2>Where this library is heading</h2>
+<h2>Red letters</h2>
 <div class="panel prose">
-  <p><strong>🔴 Red letters — live.</strong> The recorded words of Jesus are set in red — a promise
-  declared on this page "so the convention is ready the day Matthew begins," and kept the day Matthew
-  began: the Sermon on the Mount (Matthew 5), with John 1–2 and the risen Christ's words in
-  Revelation 1–2 retrofitted the same day. (The Hebrew Bible's direct divine speech stays in ordinary
-  type, as in nearly all red-letter editions.)</p>
-  <p><strong>▶ The film shelf.</strong> Every place entry in the encyclopedia has a slot for curated
-  archaeology and geography videos — excavations, site walk-throughs, museum pieces. Mr. Librarian
-  curates; the encyclopedia is where they live.</p>
-  <p><strong>🗺️ Ancient-world overlays.</strong> The atlas's live maps show where these places sit today;
-  a period-accurate overlay — cities, kingdoms, and borders as they stood in the biblical world — is the
-  next layer, added site by site as real sources are found rather than guessed at.</p>
-  <p><strong>⤷ Deeper cross-references.</strong> As the translation grows, the chains multiply — they
-  already connect across books the way study Bibles do, but built only from connections the notes
-  themselves have actually argued for.</p>
-  <p><strong>🔠 A Hebrew concordance.</strong> The current concordance indexes the English; a
-  Hebrew-side index (every occurrence of <em>nefesh</em>, every <em>toldot</em>) is the natural next
-  shelf.</p>
+  <p>The recorded words of Jesus are set in red, from Matthew to Revelation.</p>
 </div>"""
     out = page(f"Library — {SITE_NAME}", body, active="library",
                desc="The reference room of Mister Translation: concordance, dictionary, "
-                    "encyclopedia, and cross-references — all growing with the translation.", url="library.html",
+                    "encyclopedia, atlas, and cross-references.", url="library.html",
                og_type="website")
     open(os.path.join(OUT, "library.html"), "w", encoding="utf-8").write(out)
 
@@ -7816,9 +7811,8 @@ def build_atlas_entry_pages_es(panels):
 def build_library_es(stats):
     n_words, n_refs, n_dict, n_ency, n_mapped, n_places = stats
     body = f"""<h1 class="pagetitle">\U0001F4DA La Biblioteca</h1>
-<p class="lede">La sala de consulta de la edición española. Cada estante crece —
-automáticamente o a mano — a medida que se traduce cada capítulo, así que la biblioteca es
-siempre exactamente tan honda como la traducción misma.</p>
+<p class="lede">La sala de consulta de la edición española: las herramientas que acompañan a la traducción,
+capítulo por capítulo.</p>
 
 <div class="cardgrid">
   <a class="card" href="concordancia.html"><div class="card-t">\U0001F520 Concordancia</div>
@@ -9342,6 +9336,7 @@ def main():
     save_card_manifest()
     report_card_budget()
     check_no_ad_pages()
+    subprocess.run([sys.executable, os.path.join(OUT, "tools", "build_themes.py")], check=True)   # Light and Dark, from style.css
     print(f"built {len(CHAPTERS)} chapters + core pages + library "
           f"(concordance {n_words}w/{n_refs}refs, dict {n_dict}, ency {n_places}p/{n_people}pp/{n_things}c, "
           f"atlas {n_mapped}/{n_atlas_places} mapped, xrefs {len(XREFS)}), search index {n_search} items, "
