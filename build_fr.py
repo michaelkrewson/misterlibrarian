@@ -402,8 +402,9 @@ def chapter(name):
     ns = ready()[en_book]
     i = ns.index(ch)
     near = lambda j, text: f'<a href="{B.chapter_filename(en_book, ns[j])[:-5]}.fr.html">{text}</a>'
-    prev = near(i - 1, f"◄ {FR_BOOK[en_book]} {ns[i - 1]}") if i else ""
-    nxt = near(i + 1, f"{FR_BOOK[en_book]} {ns[i + 1]} ►") if i + 1 < len(ns) else ""
+    one = "Psaume" if en_book == "Psalms" else FR_BOOK[en_book]
+    prev = near(i - 1, f"◄ {one} {ns[i - 1]}") if i else ""
+    nxt = near(i + 1, f"{one} {ns[i + 1]} ►") if i + 1 < len(ns) else ""
     strip = lambda pos: (f'<div class="chnav {pos}"><div class="side left">{prev}</div><div class="mid"><a href="toc.fr.html#livre-{B.book_slug(en_book)}">'
                          f'\U0001F4DC Index</a></div><div class="side right">{nxt}</div></div>')
     en, es = f"{name}.html", f"{name}.es.html"
