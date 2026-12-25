@@ -36,5 +36,5 @@ under "How Mister Translation translates it", Every verse (MorphGNT lemmas), Sou
 
 ## Still to account for
 
-`hypotasso`, `phoros`, `hoplon` and `pronoia` have no original-script form in DICTIONARY, so the 1,389 count leaves them out;
-they look Greek and need checking before this run is called done.
+`hypotasso`, `phoros`, `hoplon` and `pronoia` are Greek words whose headwords are written as HTML entities in DICTIONARY, so
+the 1,389 count leaves them out. With them the Greek run is 1,393 words. The builder must unescape the headword for these.
