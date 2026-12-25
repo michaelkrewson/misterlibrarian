@@ -62,6 +62,7 @@
     var t = document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (t && t.hidden) { letter = ""; q.value = ""; show(); t.scrollIntoView(); }
   });
+  q.value = (new URLSearchParams(location.search).get("q") || "").slice(0, 120);   // from the Spanish search page
   show();
   if (location.hash.length > 1) { var t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) t.scrollIntoView(); }
 })();

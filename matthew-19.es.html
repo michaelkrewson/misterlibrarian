@@ -35,6 +35,9 @@
 <div class="wrap">
 <header class="site-head">
   <div class="utilnav utilnav-right">
+    <form class="headersearch" action="search.es.html" method="get" role="search">
+      <input type="search" name="q" id="headerSearch" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+    </form>
     <details class="langsel">
       <summary title="Idioma">🌐 Español</summary>
       <div class="langlist">
@@ -70,10 +73,15 @@
     <summary>☰ Menú</summary>
     <div class="mobmenu-panel">
       <a href="es.html">Inicio</a>
+      <a href="toc.es.html">Índice</a>
       <a href="biblioteca.html">Biblioteca</a>
       <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
       <a href="chronology.es.html">🕰 Cronología</a>
       <a href="about.es.html">Acerca de</a>
+      <div class="mobmenu-sep"></div>
+      <form class="headersearch" action="search.es.html" method="get" role="search">
+        <input type="search" name="q" id="headerSearchMob" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+      </form>
       <div class="mobmenu-sep"></div>
       <a href="./">English</a>
       <a href="es.html" class="cur">Español</a>
@@ -83,6 +91,7 @@
   </details>
   <nav class="topnav">
     <a href="es.html">Inicio</a>
+    <a href="toc.es.html">Índice</a>
     <a href="biblioteca.html">Biblioteca</a>
     <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
     <a href="chronology.es.html">🕰 Cronología</a>
@@ -288,7 +297,7 @@ document.addEventListener("DOMContentLoaded", function(){
     <div class="nhead"><a href="#v19-1">Versículos 1–2</a> · <span class="hebph">ὅτε ἐτέλεσεν ὁ Ἰησοῦς τοὺς λόγους τούτους</span> <em>hote etelesen ho Iēsous tous logous toutous</em> — la cuarta juntura de la arquitectura</div>
     <p><strong>Una fórmula, y la cuarta de cinco.</strong> «Y sucedió que, cuando Jesús terminó estas
     palabras» no es una transición improvisada: es una frase fija que Mateo coloca exactamente cinco veces —
-    7:28, <a href="matthew-11.es.html#v11-1">11:1</a>, <a href="matthew-13.es.html#v13-53">13:53</a>, aquí y
+    <a href="matthew-7.es.html#v7-28">7:28</a>, <a href="matthew-11.es.html#v11-1">11:1</a>, <a href="matthew-13.es.html#v13-53">13:53</a>, aquí y
     <a href="matthew-26.es.html#v26-1">26:1</a> — una al cierre de cada uno de los cinco grandes discursos. Esta es la cuarta, y cierra el discurso
     sobre la vida en comunidad que ocupó el <a href="matthew-18.es.html#v18-35">capítulo 18</a>. Queda una.</p>
     <p><strong>Y un cambio de país.</strong> «Salió de Galilea»: el ministerio galileo de Mateo ha terminado,
@@ -402,7 +411,7 @@ document.addEventListener("DOMContentLoaded", function(){
     enteramente de otras personas. De Dios no se menciona nada.</p>
     <p><strong>«Completo».</strong> <em>Teleios</em> — no impecabilidad moral, sino haber alcanzado el
     <em>telos</em>, el fin o propósito: acabado, entero, llevado a término. Es la misma palabra del Sermón,
-    «sean <em>teleios</em> como su Padre celestial es <em>teleios</em>» (5:48). La
+    «sean <em>teleios</em> como su Padre celestial es <em>teleios</em>» (<a href="matthew-5.es.html#v5-48">5:48</a>). La
     <span class="tag t-rv">RV</span> y la <span class="tag t-tnm">TNM</span> dicen «perfecto», que en español
     moderno se ha ido casi del todo hacia la impecabilidad; esta traducción lee <strong>completo</strong>, que
     es hacia donde apuntaba la propia pregunta del joven: «¿qué me <em>falta</em> todavía?».</p>
@@ -473,11 +482,11 @@ document.addEventListener("DOMContentLoaded", function(){
     el «¿qué me falta?» del joven; «<strong>la renovación de todas las cosas</strong>» para
     <em>palingenesia</em>; y el <strong>camello</strong> y la <strong>aguja</strong> impresos sin rescate.</p>
     <p><strong>Ecos pagados.</strong> La <strong>fórmula del discurso</strong> (v 1) — la cuarta de las cinco
-    junturas, tras 7:28, <a href="matthew-11.es.html#v11-1">11:1</a> y
+    junturas, tras <a href="matthew-7.es.html#v7-28">7:28</a>, <a href="matthew-11.es.html#v11-1">11:1</a> y
     <a href="matthew-13.es.html#v13-53">13:53</a>; la <strong>cláusula de excepción</strong> (v 9) — la
-    segunda y última de las dos de Mateo, tras 5:32; <strong><em>paidia</em></strong> (v 13) — la misma
+    segunda y última de las dos de Mateo, tras <a href="matthew-5.es.html#v5-32">5:32</a>; <strong><em>paidia</em></strong> (v 13) — la misma
     palabra que <a href="matthew-18.es.html#v18-2">18:2</a>, y los discípulos los apartan un capítulo después
-    de que se les dijera que no lo hicieran; el <strong>tesoro en los cielos</strong> (v 21) — el 6:20 del
+    de que se les dijera que no lo hicieran; el <strong>tesoro en los cielos</strong> (v 21) — el <a href="matthew-6.es.html#v6-20">6:20</a> del
     Sermón, y el mercader que vendió todo por una perla en
     <a href="matthew-13.es.html#v13-45">13:45</a>; «<strong>sígueme</strong>» (v 21) — el llamado de
     <a href="matthew-4.es.html#v4-19">4:19</a> y su costo en
@@ -523,6 +532,6 @@ function toggleHeb(){
   <p class="foot-views"><span class="pageviews" id="pgviews"></span></p>
 </footer>
 </div>
-<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/es.html#capitulos"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
+<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/toc.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
 </body>
 </html>

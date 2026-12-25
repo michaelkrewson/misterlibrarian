@@ -35,6 +35,9 @@
 <div class="wrap">
 <header class="site-head">
   <div class="utilnav utilnav-right">
+    <form class="headersearch" action="search.es.html" method="get" role="search">
+      <input type="search" name="q" id="headerSearch" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+    </form>
     <details class="langsel">
       <summary title="Idioma">🌐 Español</summary>
       <div class="langlist">
@@ -70,10 +73,15 @@
     <summary>☰ Menú</summary>
     <div class="mobmenu-panel">
       <a href="es.html">Inicio</a>
+      <a href="toc.es.html">Índice</a>
       <a href="biblioteca.html">Biblioteca</a>
       <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
       <a href="chronology.es.html">🕰 Cronología</a>
       <a href="about.es.html">Acerca de</a>
+      <div class="mobmenu-sep"></div>
+      <form class="headersearch" action="search.es.html" method="get" role="search">
+        <input type="search" name="q" id="headerSearchMob" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+      </form>
       <div class="mobmenu-sep"></div>
       <a href="./">English</a>
       <a href="es.html" class="cur">Español</a>
@@ -83,6 +91,7 @@
   </details>
   <nav class="topnav">
     <a href="es.html">Inicio</a>
+    <a href="toc.es.html">Índice</a>
     <a href="biblioteca.html">Biblioteca</a>
     <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
     <a href="chronology.es.html">🕰 Cronología</a>
@@ -186,7 +195,7 @@ document.addEventListener("DOMContentLoaded", function(){
 
   <div class="note" id="n2-1">
     <div class="nhead"><a href="#v2-1">Vers&iacute;culos 1&ndash;2</a> &middot; un cordel de medida &mdash;una palabra distinta del qav del cap&iacute;tulo 1</div>
-<p>&#9888; La TERCERA visi&oacute;n abre con un instrumento de medir distinto del que promet&iacute;a el cap&iacute;tulo 1. All&iacute;, la imagen de cierre era un <em>qav</em>, el cordel del constructor, &laquo;tendido sobre Jerusal&eacute;n&raquo; para RECONSTRUIR (1:16). Aqu&iacute; la palabra es <em><a href="diccionario.html#chevel-middah">chevel middah</a></em>, &laquo;un cordel de medida&raquo; &mdash;la herramienta del agrimensor para tomar las dimensiones reales de una ciudad, su anchura y su longitud (v2), no para trazar una sola l&iacute;nea recta de construcci&oacute;n&mdash;. Las dos visiones est&aacute;n unidas pero no son id&eacute;nticas: el cap&iacute;tulo 1 promete el cordel de edificar; el cap&iacute;tulo 2 lo env&iacute;a a tomar la medida real de la ciudad &mdash;y la medida, como mostrar&aacute; el v4, vuelve in&uacute;til todo el proyecto&mdash;. <span class="tag t-rv">RV1909</span> &laquo;Alc&eacute; despu&eacute;s mis ojos, y mir&eacute; y he aqu&iacute; un var&oacute;n que ten&iacute;a en su mano un cordel de medir&raquo;, casi id&eacute;ntica a esta traducci&oacute;n.</p>
+<p>&#9888; La TERCERA visi&oacute;n abre con un instrumento de medir distinto del que promet&iacute;a el cap&iacute;tulo 1. All&iacute;, la imagen de cierre era un <em><a href="diccionario.html#qav">qav</a></em>, el cordel del constructor, &laquo;tendido sobre Jerusal&eacute;n&raquo; para RECONSTRUIR (1:16). Aqu&iacute; la palabra es <em><a href="diccionario.html#chevel-middah">chevel middah</a></em>, &laquo;un cordel de medida&raquo; &mdash;la herramienta del agrimensor para tomar las dimensiones reales de una ciudad, su anchura y su longitud (v2), no para trazar una sola l&iacute;nea recta de construcci&oacute;n&mdash;. Las dos visiones est&aacute;n unidas pero no son id&eacute;nticas: el cap&iacute;tulo 1 promete el cordel de edificar; el cap&iacute;tulo 2 lo env&iacute;a a tomar la medida real de la ciudad &mdash;y la medida, como mostrar&aacute; el v4, vuelve in&uacute;til todo el proyecto&mdash;. <span class="tag t-rv">RV1909</span> &laquo;Alc&eacute; despu&eacute;s mis ojos, y mir&eacute; y he aqu&iacute; un var&oacute;n que ten&iacute;a en su mano un cordel de medir&raquo;, casi id&eacute;ntica a esta traducci&oacute;n.</p>
   </div>
 
   <div class="note" id="n2-3">
@@ -243,6 +252,6 @@ function toggleHeb(){
   <p class="foot-views"><span class="pageviews" id="pgviews"></span></p>
 </footer>
 </div>
-<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/es.html#capitulos"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
+<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/toc.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
 </body>
 </html>

@@ -35,6 +35,9 @@
 <div class="wrap">
 <header class="site-head">
   <div class="utilnav utilnav-right">
+    <form class="headersearch" action="search.es.html" method="get" role="search">
+      <input type="search" name="q" id="headerSearch" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+    </form>
     <details class="langsel">
       <summary title="Idioma">🌐 Español</summary>
       <div class="langlist">
@@ -70,10 +73,15 @@
     <summary>☰ Menú</summary>
     <div class="mobmenu-panel">
       <a href="es.html">Inicio</a>
+      <a href="toc.es.html">Índice</a>
       <a href="biblioteca.html">Biblioteca</a>
       <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
       <a href="chronology.es.html">🕰 Cronología</a>
       <a href="about.es.html">Acerca de</a>
+      <div class="mobmenu-sep"></div>
+      <form class="headersearch" action="search.es.html" method="get" role="search">
+        <input type="search" name="q" id="headerSearchMob" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+      </form>
       <div class="mobmenu-sep"></div>
       <a href="./">English</a>
       <a href="es.html" class="cur">Español</a>
@@ -83,6 +91,7 @@
   </details>
   <nav class="topnav">
     <a href="es.html">Inicio</a>
+    <a href="toc.es.html">Índice</a>
     <a href="biblioteca.html">Biblioteca</a>
     <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
     <a href="chronology.es.html">🕰 Cronología</a>
@@ -294,7 +303,7 @@ document.addEventListener("DOMContentLoaded", function(){
 <p><strong>La octava plaga la trae el clima,</strong> y Éxodo se cuida de decirlo dos veces: un viento del ESTE sopla todo el día y toda la noche para meter las <a href="diccionario.html#arbeh">langostas</a>, y un viento del MAR muy fuerte &mdash; del oeste, desde el Mediterráneo &mdash; para sacarlas. Nada aquí queda fuera de lo que el propio clima de Egipto puede hacer. Lo que queda fuera es la puntualidad: anunciada la víspera y revertida a petición.</p>
 <p><strong>La devastación es total y se enuncia en negativo:</strong> «no quedó nada verde, ni en árbol ni en planta del campo». El granizo se llevó el lino y la cebada; las langostas se llevan el trigo y la espelta que el granizo perdonó (9:32) y además los frutales. Entre las dos plagas desaparece un año agrícola egipcio.</p>
 <p><strong>&#9888; Y «cubrieron el ojo de la tierra&hellip; y la tierra se OSCURECIÓ»</strong> (v. 15). La novena plaga ya proyecta su sombra en la octava: una nube de insectos lo bastante espesa como para tapar el sol es el ensayo de una oscuridad que no necesitará insectos.</p>
-<p><strong>&#9888; Dónde se arrojan las langostas no es casual.</strong> El viento las mete en el <strong>mar Rojo</strong> (<em>yam suf</em>), su primera aparición en el libro. Esa agua está presente en silencio desde el capítulo 2, donde la misma palabra nombraba los JUNCOS entre los que una madre hebrea escondió a su bebé; está a punto de tragarse un ejército. Aquí se traga primero las langostas. &#9888; El hebreo dice literalmente «mar de JUNCOS». El Antiguo Testamento griego lo vertió «mar Rojo», y por el latín y la <span class="tag t-kjv">KJV</span> así lo heredó el español &mdash;y estas páginas siguen esa convención en el versículo, dejando el sentido literal aquí en la nota, que es lo mismo que hace la <span class="tag t-rv60">RV60</span>.</p>
+<p><strong>&#9888; Dónde se arrojan las langostas no es casual.</strong> El viento las mete en el <strong>mar Rojo</strong> (<em>yam <a href="diccionario.html#suph">suf</a></em>), su primera aparición en el libro. Esa agua está presente en silencio desde el capítulo 2, donde la misma palabra nombraba los JUNCOS entre los que una madre hebrea escondió a su bebé; está a punto de tragarse un ejército. Aquí se traga primero las langostas. &#9888; El hebreo dice literalmente «mar de JUNCOS». El Antiguo Testamento griego lo vertió «mar Rojo», y por el latín y la <span class="tag t-kjv">KJV</span> así lo heredó el español &mdash;y estas páginas siguen esa convención en el versículo, dejando el sentido literal aquí en la nota, que es lo mismo que hace la <span class="tag t-rv60">RV60</span>.</p>
 <p><strong>La segunda confesión del faraón es más rápida y más pequeña que la primera.</strong> «He pecado» &mdash; pero la petición es «perdonen mi pecado solo ESTA VEZ», y lo que quiere que le quiten no es su culpa sino «esta muerte». Confiesa para que cese la plaga, y el alivio vuelve a endurecerlo, exactamente como con las ranas.</p>
   </div>
 
@@ -336,6 +345,6 @@ function toggleHeb(){
   <p class="foot-views"><span class="pageviews" id="pgviews"></span></p>
 </footer>
 </div>
-<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/es.html#capitulos"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
+<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/toc.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
 </body>
 </html>

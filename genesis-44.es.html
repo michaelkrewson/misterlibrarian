@@ -35,6 +35,9 @@
 <div class="wrap">
 <header class="site-head">
   <div class="utilnav utilnav-right">
+    <form class="headersearch" action="search.es.html" method="get" role="search">
+      <input type="search" name="q" id="headerSearch" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+    </form>
     <details class="langsel">
       <summary title="Idioma">🌐 Español</summary>
       <div class="langlist">
@@ -70,10 +73,15 @@
     <summary>☰ Menú</summary>
     <div class="mobmenu-panel">
       <a href="es.html">Inicio</a>
+      <a href="toc.es.html">Índice</a>
       <a href="biblioteca.html">Biblioteca</a>
       <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
       <a href="chronology.es.html">🕰 Cronología</a>
       <a href="about.es.html">Acerca de</a>
+      <div class="mobmenu-sep"></div>
+      <form class="headersearch" action="search.es.html" method="get" role="search">
+        <input type="search" name="q" id="headerSearchMob" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+      </form>
       <div class="mobmenu-sep"></div>
       <a href="./">English</a>
       <a href="es.html" class="cur">Español</a>
@@ -83,6 +91,7 @@
   </details>
   <nav class="topnav">
     <a href="es.html">Inicio</a>
+    <a href="toc.es.html">Índice</a>
     <a href="biblioteca.html">Biblioteca</a>
     <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
     <a href="chronology.es.html">🕰 Cronología</a>
@@ -318,7 +327,7 @@ document.addEventListener("DOMContentLoaded", function(){
     y nunca la comenta.</p>
     <p><strong>Juran su propia inocencia, y fijan la pena.</strong> «Que muera; y nosotros seremos esclavos» — un juramento de confiados. Es la segunda
     vez que esta familia ofrece una sentencia de muerte por un delito que no entiende: Jacob dijo lo mismo sobre los dioses domésticos robados a Labán
-    (31:32) sin saber que Raquel los tenía debajo. El mayordomo, que sabe exactamente dónde está la copa, negocia de inmediato los términos <em>a la
+    (<a href="genesis-31.es.html#v31-32">31:32</a>) sin saber que Raquel los tenía debajo. El mayordomo, que sabe exactamente dónde está la copa, negocia de inmediato los términos <em>a la
     baja</em> — nadie muere, solo el culpable queda esclavizado, los demás quedan libres. No está siendo misericordioso. Está poniendo el pestillo de
     escape de la trampa para que los otros nueve puedan marcharse.</p>
     <p><strong>«Comenzó por el mayor y terminó por el menor».</strong> Una sola cláusula, y es pura crueldad de ritmo — un registro que recorre toda la
@@ -337,7 +346,7 @@ document.addEventListener("DOMContentLoaded", function(){
     lector sabe cuál, y el hombre que tiene delante sabe cuál. Es la misma lectura de los hechos que hicieron los hermanos en <a href="genesis-42.es.html#v42-21">42:21</a>: un libro de cuentas
     saldándose por fin. Vuelven a equivocarse sobre el mecanismo — no es el cielo atrapándolos, es su hermano — y aciertan sobre la deuda.</p>
     <p><strong>Y José rechaza la oferta colectiva.</strong> «Lejos esté de mí» — <em>jalilá</em>, la misma protesta que usó Abraham al discutir con Dios
-    por Sodoma («lejos esté de ti hacer tal cosa, matar al justo con el impío», 18:25) y la palabra que los propios hermanos usaron tres versículos antes.
+    por Sodoma («lejos esté de ti hacer tal cosa, matar al justo con el impío», <a href="genesis-18.es.html#v18-25">18:25</a>) y la palabra que los propios hermanos usaron tres versículos antes.
     José tampoco está siendo misericordioso. Una sentencia colectiva arruinaría el experimento. Insiste precisamente en el desenlace que da a los diez lo
     que una vez quisieron: <strong>«el hombre en cuya mano fue hallada la copa, él será mi esclavo; y ustedes, suban en paz a su padre»</strong>. El hijo
     de Raquel esclavizado; los demás, márchense limpios. Hasta dice <em>shalom</em> — suban <em>en paz</em>. Es la oferta más cruel de Génesis, y la hace
@@ -430,6 +439,6 @@ function toggleHeb(){
   <p class="foot-views"><span class="pageviews" id="pgviews"></span></p>
 </footer>
 </div>
-<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/es.html#capitulos"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
+<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/toc.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
 </body>
 </html>
