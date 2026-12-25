@@ -17,9 +17,13 @@ import build as B
 OUT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(OUT, "source", "fr")
 CHAPTERS = {"genesis-1": ("GEN", 1, "gen1", "Genèse 1", "hébreu"),
-            "john-1": ("JHN", 1, "john1", "Jean 1", "grec")}
+            "john-1": ("JHN", 1, "john1", "Jean 1", "grec"),
+            "john-2": ("JHN", 2, "john2", "Jean 2", "grec"),
+            "john-3": ("JHN", 3, "jhn3", "Jean 3", "grec")}
 DESC = {"genesis-1": "Genèse 1 traduit de l'hébreu en français d'aujourd'hui, verset par verset, avec des notes qui comparent Segond, Darby, Ostervald et Martin.",
-        "john-1": "Jean 1 traduit du grec en français d'aujourd'hui, verset par verset, avec des notes qui comparent Segond, Darby, Ostervald et Martin."}
+        "john-1": "Jean 1 traduit du grec en français d'aujourd'hui, verset par verset, avec des notes qui comparent Segond, Darby, Ostervald et Martin.",
+        "john-2": "Jean 2 traduit du grec en français d'aujourd'hui, verset par verset : les noces de Cana et les marchands chassés du temple.",
+        "john-3": "Jean 3 traduit du grec en français d'aujourd'hui, verset par verset : Nicodème, la naissance d'en haut et « Dieu a tant aimé le monde »."}
 # version: (label, full name, colour class already in style.css and themes.css)
 SHELF = {"LSG": ("LSG", "Louis Segond, 1910", "t-kjv"), "DBY": ("DBY", "Darby, révision de 2024", "t-asv"),
          "OST": ("OST", "Ostervald", "t-gnv"), "MAR": ("MAR", "Martin, 1744", "t-drb"),
