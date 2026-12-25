@@ -111,6 +111,7 @@ Not redirected: `chemah` (curds) and `saphah` (sweep away) were linked to entrie
 
 - Every Hebrew dictionary page except `panim` now 301s to Micwyn. `panim` stays: its entry is too long to take the old text.
 - Existing entries that lacked the old text had it added under subheadings (PR #1796). Words that only share spelling with an entry got their own, including `chemah` (curds) and `saphah` (sweep away), now redirected (PR #1798).
-- Counts were not re-run for the homograph entries beyond the generated verse lists.
-- Word links for the Micwyn panel landed in agorai. Three underscore slugs (such as `rav_lakhem`) cannot be linked by the panel.
+- The count checker passes on the homograph pages' text.
+- Word links for the Micwyn panel landed in agorai. Two underscore slugs (`rav_lakhem`, `yad_ramah`) cannot be linked by the panel.
 - Greek pages are handled by the Greek migration session.
+- Review after the fact: `naval` (the fool) had been joined to the verb nabel (to wither); it now has its own entry (PR #1802) and the text was removed from the other. Generated verse lists built on the wrong lemma were rebuilt (chadash, pisseach, shakal) or removed (10 entries). The word pages could not be viewed from a script (bot check).
