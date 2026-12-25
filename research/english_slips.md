@@ -37,3 +37,7 @@ been edited on the English or Spanish pages. Add rows; don't rewrite another ses
 | mister_translation.html, John 13 | note on vv36–38 | the group does not rise until 14:31, "three chapters later" | one chapter later (three chapters of speech follow it) | read 14:31 |
 | mister_translation.html, John 13 | note on vv36–38 (**a real error**) | placing Peter's denial at supper is distinct from the Synoptic timing | Luke 22:31–34 is also at the table | read Luke 22:14–39 |
 | mister_translation.html, John 13 | note on vv36–38 (**a real error**) | "lay down my life" is a verb "this chapter has not yet used of Jesus himself but soon will (15:13)" | Jesus has already used it of himself at 10:11–18 | read 10:11–18 |
+| mister_translation.html, John 14 | note on v1 | 13:21 is "ten verses before this one" | eighteen verses before (13:22–38, then 14:1) | counted |
+| mister_translation.html, John 14 | note on vv12–14 (**a real error**) | aiteō and erōtaō "never swap places"; when disciples ask it is aiteō | disciples use erōtaō at 16:19 and 16:23 (questioning) | read the Greek |
+| mister_translation.html, John 14 | note on vv18–24 | Judas "walked out thirteen verses earlier" | 13:30 is thirty verses before 14:22 | counted |
+| mister_translation.html, John 14 | note on vv28–31 | "The ruler of this world. Third and last time in John — 12:31, here, and 16:11" | 14:30 is the second of the three | the note's own list |
