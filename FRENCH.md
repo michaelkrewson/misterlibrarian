@@ -31,6 +31,12 @@ What has bitten so far:
 - The `⟦…⟧` count must equal the English spans, even where the English missed one.
 - `check_fr.py` compares the Hebrew and Greek lines and the verse ids with the English, so copy them exactly, skipped verse numbers included.
 - Psalm headings and poetry have not been through this yet.
+- French Bibles count a Psalm's heading as verse 1, so their number is often one higher than ours (our Psalm 69:9 is their 69:10).
+
+Notes: `python3 tools/fr_chapter.py notes john-2 notes.html` adds them to a verses-only chapter (same note ids as the English; the note
+links are copied from it). Quote French Bibles as `[[LSG,DBY 4|…]]` or `[[LSG PSA 69:10|…]]`; `check_fr.py` verifies every one, after
+`fr_shelf_add.py` has put that chapter on the shelf (it also takes the TMN from the downloaded editions when they are there). The Semeur
+Bible is on hand for Genesis 1 and John 1 only; later notes leave it out. `{m}` is the Mister tag.
 
 ## Choices that affect every page
 
