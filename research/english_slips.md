@@ -41,3 +41,6 @@ been edited on the English or Spanish pages. Add rows; don't rewrite another ses
 | mister_translation.html, John 14 | note on vv12–14 (**a real error**) | aiteō and erōtaō "never swap places"; when disciples ask it is aiteō | disciples use erōtaō at 16:19 and 16:23 (questioning) | read the Greek |
 | mister_translation.html, John 14 | note on vv18–24 | Judas "walked out thirteen verses earlier" | 13:30 is thirty verses before 14:22 | counted |
 | mister_translation.html, John 14 | note on vv28–31 | "The ruler of this world. Third and last time in John — 12:31, here, and 16:11" | 14:30 is the second of the three | the note's own list |
+| mister_translation.html, John 15 | note on vv1–3 | 1:29 is "eleven chapters earlier" | fourteen chapters | counted |
+| mister_translation.html, John 15 | note on vv4–8 and summary (**a real error**) | menō appears "eleven times in these five verses", all imperatives or conditions | eleven in the chapter; seven in vv4–8 | counted the Greek |
+| mister_translation.html, John 15 | note on vv22–25 (**a real error**) | dōrean occurs fourteen times in the New Testament | nine (Matt 10:8 twice, John 15:25, Rom 3:24, 2 Cor 11:7, Gal 2:21, 2 Thess 3:8, Rev 21:6, 22:17); Gal 2:21 means "for nothing" | searched the Greek on the site: 14 hits for the spelling, 5 of them the noun "gift" (John 4:10, Acts 2:38, 8:20, 11:17, Eph 3:7) |
