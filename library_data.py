@@ -31072,6 +31072,22 @@ CHAPTER_ART = {
         license="CC BY-SA 3.0 (photograph by Philip De Vere, The Phillip Medhurst Collection)",
         source_url="https://commons.wikimedia.org/wiki/File:The_Phillip_Medhurst_Picture_Torah_169._Meeting_of_Jacob_and_Esau._Genesis_cap_33_v_4._Heuman.jpg",
     )],
+    "gen34": [dict(
+        file="medhurst-g170.jpg",
+        title="Dinah and Shechem",
+        title_es="Dina y Siquem",
+        artist="Borcht",
+        artist_es="Borcht",
+        year="18th century or earlier",
+        location="The Phillip Medhurst Collection, St. George&rsquo;s Court, Kidderminster, England",
+        location_es="La Colección Phillip Medhurst, St. George&rsquo;s Court, Kidderminster, Inglaterra",
+        alt="A black-and-white engraving of a wide landscape with a walled city on the left and tents and flocks on the right. In the foreground a man seizes a woman around the waist as she raises her arms, while others run toward them. To the right a group of men stand talking. Three women walk near the city gate. The words OCCASIO FACIT FUREM are printed across the top.",
+        alt_es="Un grabado en blanco y negro de un amplio paisaje con una ciudad amurallada a la izquierda y tiendas y rebaños a la derecha. En primer plano un hombre agarra por la cintura a una mujer que alza los brazos, mientras otros corren hacia ellos. A la derecha un grupo de hombres conversa. Tres mujeres caminan cerca de la puerta de la ciudad. Arriba se lee OCCASIO FACIT FUREM.",
+        note="Verses 1&ndash;2: Dinah goes out to see the women of the land, and Shechem son of Hamor sees her, takes her and violates her. The plate sets several moments in one landscape: the women near the city, the seizure in front, and men talking by the tents, as Hamor comes out to speak with Jacob (v6). The Latin motto, &lsquo;opportunity makes the thief&rsquo;, is the engraver&rsquo;s comment. The chapter puts the wrong on Shechem, and calls it an outrage (v7).",
+        note_es="Versículos 1&ndash;2: Dina sale a ver a las mujeres del país, y Siquem, hijo de Hamor, la ve, la toma y la viola. La lámina reúne varios momentos en un solo paisaje: las mujeres cerca de la ciudad, el rapto en primer plano y unos hombres que conversan junto a las tiendas, como cuando Hamor sale a hablar con Jacob (v6). El lema latino, «la ocasión hace al ladrón», es un comentario del grabador. El capítulo atribuye la culpa a Siquem y llama a lo sucedido una infamia (v7).",
+        license="CC BY-SA 3.0 (photograph by Philip De Vere, The Phillip Medhurst Collection)",
+        source_url="https://commons.wikimedia.org/wiki/The_Phillip_Medhurst_Picture_Torah_170._Dinah_and_Shechem._Genesis_cap_34_v_1._Borcht.jpg",
+    )],
     "gen22": [dict(
         file="caravaggio-sacrifice-isaac.jpg",
         title="The Sacrifice of Isaac",
@@ -32179,7 +32195,6 @@ for _slug in _PRE_ENFORCEMENT_BACKLOG:
     ART_SKIPPED[_slug] = ("Shipped before the 2026-09-28 art-coverage check existed; "
                           "never reviewed for a candidate painting or artifact.")
 del _slug, _PRE_ENFORCEMENT_BACKLOG
-ART_SKIPPED['gen34'] = ('No illustration: the Phillip Medhurst plates for this chapter show Dinah being seized and the killing of the men of Shechem, and none of them was used.')
 ART_SKIPPED['gen36'] = ("No picture was found. The chapter is Esau's genealogy and the Edomite chiefs, and the Phillip Medhurst Picture Torah list on Commons has no plate for it.")
 ART_SKIPPED['gen17'] = ('No picture was used. The chapter is the covenant of circumcision, and the plate found for it (Medhurst 91) shows the operation itself, which this site does not print.')
 ART_SKIPPED['deut33'] = ('No picture was found for this chapter. The Phillip Medhurst Picture Torah list on Commons has no plate for it, and none turned up among the Tissot drawings or Foster plates.')
