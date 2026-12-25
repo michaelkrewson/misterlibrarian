@@ -20,9 +20,9 @@ CHAPTERS = {"genesis-1": ("GEN", 1, "gen1", "Genèse 1", "hébreu"),
 DESC = {"genesis-1": "Genèse 1 traduit de l'hébreu en français d'aujourd'hui, verset par verset, avec des notes qui comparent Segond, Darby, Ostervald et Martin.",
         "john-1": "Jean 1 traduit du grec en français d'aujourd'hui, verset par verset, avec des notes qui comparent Segond, Darby, Ostervald et Martin."}
 # version: (label, full name, colour class already in style.css and themes.css)
-SHELF = {"LSG": ("LSG", "Louis Segond, 1910", "t-kjv"), "DBY": ("DBY", "Darby", "t-asv"),
+SHELF = {"LSG": ("LSG", "Louis Segond, 1910", "t-kjv"), "DBY": ("DBY", "Darby, révision de 2024", "t-asv"),
          "OST": ("OST", "Ostervald", "t-gnv"), "MAR": ("MAR", "Martin, 1744", "t-drb"),
-         "BDS": ("BDS", "Bible du Semeur", "t-tlb"), "CRA": ("CRA", "Bible Crampon, révision de 2022", "t-niv"),
+         "BDS": ("BDS", "Bible du Semeur", "t-tlb"), "CRA": ("CRA", "néo-Crampon Libre, 2022", "t-niv"),
          "TMN95": ("TMN 1995", "Traduction du monde nouveau, 1995", "t-nwt"),
          "TMN18": ("TMN 2018", "Traduction du monde nouveau, 2018", "t-nwt")}
 ENTRY = {"jesus": ("Jésus", "4193/jesus-of-nazareth"), "philippe": ("Philippe", "4444/philip-the-apostle"),

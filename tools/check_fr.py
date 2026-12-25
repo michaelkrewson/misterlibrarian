@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Checks the French chapters: every quotation is really in that version at that verse; verses, notes, Hebrew/Greek
 and the words of Jesus match the English source; and which of our verses are word for word a French Bible's.
-Needs source/shelf/fr/fr_shelf.json (private, never committed); pass another path as the first argument."""
+Needs fr_shelf.json, which is private and never committed. From another worktree, pass its path as the first argument:
+  python3 tools/check_fr.py ~/projects/misterlibrarian/source/shelf/fr/fr_shelf.json"""
 import json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)

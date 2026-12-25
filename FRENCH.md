@@ -4,7 +4,7 @@ Status: pilot. Genesis 1 and John 1 exist on the branch `french-pilot` and are n
 
 - Text: `source/fr/genesis-1.html`, `source/fr/john-1.html`
 - Build: `python3 build_fr.py` (writes only `genesis-1.fr.html` and `john-1.fr.html`)
-- Check: `python3 tools/check_fr.py` (every quotation against the real verse; verse numbers, anchors, Hebrew/Greek and
+- Check: `python3 tools/check_fr.py ~/projects/misterlibrarian/source/shelf/fr/fr_shelf.json` (every quotation against the real verse; verse numbers, anchors, Hebrew/Greek and
   words of Jesus against the English source; verses that match a French Bible word for word)
 
 ## Choices that affect every page
@@ -12,6 +12,7 @@ Status: pilot. Genesis 1 and John 1 exist on the branch `french-pilot` and are n
 | Choice | Decision | Why |
 |---|---|---|
 | Divine name | **Jéhovah** | Matches Jehovah in English and Jehová in Spanish. Most Protestant French Bibles print the title « l'Éternel »; the TMN prints Jéhovah. **Michael to confirm.** |
+| The name in the New Testament | Jéhovah where *kyrios* is plainly the God of Israel, « Seigneur » where it is Jesus or open | The English rule, unchanged. |
 | Quoting « l'Éternel » | Avoid it inside a quotation when a shorter quotation makes the point. Never change it inside a quotation. | Keeps one name on our pages and keeps quotations exact. |
 | *Logos* | **la Parole**, not « le Verbe » | The everyday word, and it echoes « Et Dieu dit ». It is feminine: « elle » in John 1:2–4, then « il » from verse 10, where the Greek pronoun turns masculine. |
 | tu / vous | By number only: one person is « tu », several are « vous ». No polite « vous » in Scripture. Notes and menus address the reader as « vous ». | The Greek and Hebrew mark number, not politeness. It shows the change from one to many in John 1:50–51, which English hides. |
@@ -29,12 +30,12 @@ Status: pilot. Genesis 1 and John 1 exist on the branch `french-pilot` and are n
 
 ## The French versions in the notes
 
-Public domain: **LSG** Segond 1910, **DBY** Darby, **OST** Ostervald, **MAR** Martin 1744. **CRA** is the 2022 revision of
-Crampon, used for the Catholic tradition. Short quotations only: **BDS** Semeur, **TMN 1995** and **TMN 2018** (cited
+Public domain: **LSG** Segond 1910, **DBY** Darby, **OST** Ostervald, **MAR** Martin 1744. **CRA** is the
+néo-Crampon Libre (© 2022 Fraternité de Tibériade, Creative Commons BY-SA 4.0), a modernised Catholic translation. Short quotations only: **BDS** Semeur, **TMN 1995** and **TMN 2018** (cited
 separately because they often differ).
 
-Two of our digital copies are not the old printings. The Darby text is a recent revision, and the Ostervald text reads as
-modernised; I could not confirm its year. The notes therefore give no year for either one.
+Two of our digital copies are not the old printings. The Darby text is the publisher's 2024 revision, and the list of versions
+on each page says so. The Ostervald text reads as modernised; its source gives no year, so the pages give none.
 
 ## Word list
 
@@ -94,12 +95,24 @@ Dropped because they only make sense in English:
 6. KJV "sons of God" (John 1:12). Every French version already says « enfants ».
 7. "Verily, verily". Replaced by « En vérité, en vérité ».
 
+Shortened, not English-only: the list of versions on each side at John 1:34, and in Genesis 1 the Vulgate's *ferebatur* and
+the TMN's doctrinal reasoning beyond one sentence.
+
 Dropped because there is no French page yet: links to Ask Mr. Librarian posts, the library and the timeline; the
 Ussher sentence; verse videos; narration.
 
-**The pattern:** notes on the Hebrew and Greek carry over almost whole. About one comparison in three has to be rebuilt, because
-the French Bibles fail and succeed in different places. French also needs a few notes English does not: « reptiles », « Croissez et
+**The pattern:** notes on the Hebrew and Greek carry over almost whole. The comparisons had to be rebuilt, because
+the French Bibles succeed and fail in different places. French also needs a few notes English does not: « reptiles », « Croissez et
 multipliez », tohu-bohu, « le Verbe », « sacrificateurs », « baptiser d'eau », tu and vous.
+
+The English Genesis 1 also has three stray paragraphs, at the end of the notes on verses 6, 14 and 20. They repeat other notes and
+say "great sea creatures" where the fixed wording is "great sea-beasts". They were not carried over.
+
+## Verses that match a French Bible word for word
+
+Genesis 1:1 (Segond, Darby, Ostervald, Martin) and 1:3 (Darby, Ostervald, Martin); John 1:2 (Segond, Ostervald, Martin), 1:37 and 1:49
+(néo-Crampon), 1:44 (Ostervald, Martin). Genesis 1:4 and 1:31 and John 1:26 come within a word or two. All are short sentences where the
+literal French leaves little choice.
 
 ## Proposed order, with sizes
 
