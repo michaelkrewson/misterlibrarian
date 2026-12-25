@@ -616,7 +616,8 @@ from `CHAPTERS` and orders it by demand (the order is a judgment kept in `tools/
 ## Library architecture
 
 - **Concordance is generated**, not curated — indexes this translation's actual English
-  ("vault," not "firmament") at build time. Never hand-edit it.
+  ("vault," not "firmament") at build time. Never hand-edit it. Pages = word lists; verses in `conc/` (commit both);
+  rebuild alone: `tools/build_concordance.py`.
 - **Dictionary / Encyclopedia / XREFS are curated** in `library_data.py`, grown per chapter
   per the checklist above.
 - **A PLACE link goes to the atlas, and the BUILD decides that — in both languages.**

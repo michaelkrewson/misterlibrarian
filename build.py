@@ -3817,6 +3817,73 @@ def extract_verses_english(chapters):
     return rows
 
 
+# Both concordances are light pages (2026-12-24): the HTML holds only the words and their counts; each
+# letter's verses sit in conc/<lang>/<letter>.json and concordance.js fetches them when a word is opened.
+# One page with every link in it had reached 15-19 MB and nearly a minute to load on a phone.
+_CONC_CSS = """<style>
+.conc-q{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:10px 14px;margin:12px 0;color:var(--text);background:var(--bg1);border:1px solid var(--border);border-radius:10px}
+.conc-az{display:flex;flex-wrap:wrap;gap:5px}
+.conc-az button,.conc-more{font:inherit;font-size:13px;font-weight:700;min-width:36px;min-height:36px;padding:4px 10px;color:var(--gold);background:var(--bg1);border:1px solid var(--border);border-radius:8px;cursor:pointer}
+.conc-az button[aria-pressed="true"]{border-color:var(--gold);background:var(--bg2)}
+.conc-h{font-size:15px;margin:18px 0 8px}
+.conc-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));grid-auto-flow:row dense;gap:5px}
+.conc-w{display:flex;justify-content:space-between;align-items:baseline;gap:8px;min-width:0;min-height:38px;font:inherit;text-align:left;padding:7px 10px;color:var(--text);background:var(--bg1);border:1px solid var(--border);border-radius:8px;cursor:pointer}
+.conc-w[aria-expanded="true"]{border-color:var(--gold);background:var(--bg2)}
+.conc-t{font-weight:700;font-size:13px;color:var(--gold);overflow-wrap:anywhere}
+.conc-n{font-size:11px;color:var(--muted)}
+.conc-v,.conc-msg,.conc-list>.conc-more{grid-column:1/-1}
+.conc-v{padding:10px 14px;font-size:12.5px;color:var(--muted);background:var(--bg2);border:1px solid var(--border);border-radius:10px}
+.conc-ph{font-weight:800;color:var(--text);margin-bottom:6px}
+.conc-links{display:flex;flex-wrap:wrap;gap:2px 4px}
+.conc-links a{white-space:nowrap;padding:5px 6px}
+.conc-v .conc-more{margin-top:8px}
+#conc-words p{font-size:12.5px;line-height:1.9;color:var(--muted)}
+</style>"""
+
+
+def _write_concordance(lang, index):
+    """index: {word: [(book_slug, book_label, chapter, verse, anchor), ...]}. Writes the letter files and
+    returns (the page's app markup, the total number of word-in-verse references)."""
+    folder = os.path.join(OUT, "conc", lang)
+    os.makedirs(folder, exist_ok=True)
+    letters = defaultdict(list)
+    for w in sorted(index):
+        letters[w[0].upper()].append(w)
+    files, blocks, total = {}, [], 0
+    for L, words in sorted(letters.items()):
+        key = L.lower() if "A" <= L <= "Z" else "u%04x" % ord(L)
+        chapters, seen, out = [], {}, {}
+        for w in words:
+            groups = out[w] = []
+            for slug, label, ch, v, anchor in index[w]:
+                if anchor not in (f"v{v}", f"v{ch}-{v}"):
+                    raise SystemExit(f"concordance: unexpected verse anchor {slug} {ch} #{anchor}")
+                chap = (slug, label, ch, 0 if anchor == f"v{v}" else 1)
+                if chap not in seen:
+                    seen[chap] = len(chapters)
+                    chapters.append(chap)
+                if not groups or groups[-1][0] != seen[chap]:
+                    groups.append([seen[chap]])
+                groups[-1].append(v)
+                total += 1
+        data = json.dumps({"c": chapters, "w": out}, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+        with open(os.path.join(folder, key + ".json"), "wb") as f:
+            f.write(data)
+        files[key] = hashlib.sha1(data).hexdigest()[:10]
+        anchor_id = _hesc(L)
+        blocks.append(f'<h2 class="conc-h" id="L{anchor_id}">{anchor_id}</h2>'
+                      f'<p data-k="{key}" data-l="{anchor_id}">'
+                      + ", ".join(f"{_hesc(w)} {len(index[w])}" for w in words) + "</p>")
+    for name in os.listdir(folder):           # a letter that no longer has words
+        if name.endswith(".json") and name[:-5] not in files:
+            os.remove(os.path.join(folder, name))
+    files_attr = _hesc(json.dumps(files, separators=(",", ":")), quote=True)
+    app = (f'{_CONC_CSS}\n<div id="conc-app" data-lang="{lang}" data-files="{files_attr}"></div>\n'
+           f'<div id="conc-words">{"".join(blocks)}</div>\n'
+           f'<script src="concordance.js?v={_asset_ver("concordance.js")}"></script>')
+    return app, total
+
+
 def build_concordance(chapters):
     rows = extract_verses_english(chapters)
     index = defaultdict(list)          # word -> [(book, ch, v), ...]
@@ -3827,44 +3894,23 @@ def build_concordance(chapters):
             if len(w) < 3 or w in _STOPWORDS or w in seen:
                 continue
             seen.add(w)
-            index[w].append((book, ch, v))
-    words = sorted(index.keys())
-    total_refs = sum(len(vs) for vs in index.values())
-
-    letters = sorted({w[0].upper() for w in words})
-    jump = " ".join(f'<a href="#L{L}">{L}</a>' for L in letters)
-    sections = []
-    cur = None
-    for w in words:
-        L = w[0].upper()
-        if L != cur:
-            if cur is not None:
-                sections.append("</div>")
-            sections.append(f'<h2 id="L{L}">{L}</h2><div class="panel conc">')
-            cur = L
-        refs = index[w]
-        links = " ".join(
-            ref_link(b, c, v) for b, c, v in refs)
-        sections.append(
-            f'<div class="cw"><span class="cw-w">{_hesc(w)}</span>'
-            f'<span class="cw-n">×{len(refs)}</span>'
-            f'<span class="cw-refs">{links}</span></div>')
-    if cur is not None:
-        sections.append("</div>")
+            index[w].append((book_slug(book), book_abbr(book), ch, v, verse_anchor(book, ch, v)))
+    app, total_refs = _write_concordance("en", index)
 
     body = f"""<h1 class="pagetitle">🔠 Concordance</h1>
 <p class="lede">Every significant English word in the translation so far, with every verse it appears in —
-<strong>{len(words)} words, {total_refs} occurrences, generated automatically from the translation text
+<strong>{len(index)} words, {total_refs} occurrences, generated automatically from the translation text
 itself</strong> each time a chapter is added (common function words are skipped). Because it indexes THIS
 translation, it reflects the translation's actual renderings: look up <em>vault</em>, not <em>firmament</em>.</p>
-<p class="lede jump">Jump to: {jump}</p>
-{''.join(sections)}"""
+<noscript><p class="lede">Below is every word with the number of verses it appears in. Turn on JavaScript to
+search and to open the verses.</p></noscript>
+{app}"""
     out = page(f"Concordance — {SITE_NAME}", body, active="library",
                desc="Auto-generated concordance of the MisterLibrarian translation — every significant "
                     "word, every verse, rebuilt as each chapter is added.", url="concordance.html",
                og_type="website")
     open(os.path.join(OUT, "concordance.html"), "w", encoding="utf-8").write(out)
-    return len(words), total_refs
+    return len(index), total_refs
 
 
 def _dict_card(slug, term, orig, translit, gloss, ref, permalink=True):
@@ -7480,7 +7526,8 @@ def build_concordance_es(panels):
     behind the chapters."""
     rows = extract_verses_spanish(panels)
     index = defaultdict(list)
-    for book, ch, anchor, vnum, text in rows:
+    order = {(book, num): i for i, (_, book, num, _) in enumerate(CHAPTERS)}    # Bible order, not file order
+    for book, ch, anchor, vnum, text in sorted(rows, key=lambda r: order[(r[0], r[1])]):
         seen = set()
         for raw in re.findall(
                 r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]"
@@ -7490,42 +7537,23 @@ def build_concordance_es(panels):
             if len(w) < 3 or w in _STOPWORDS_ES or w in seen:
                 continue
             seen.add(w)
-            index[w].append((book, ch, anchor, vnum))
-    words = sorted(index.keys())
-    total_refs = sum(len(v) for v in index.values())
-
-    letters = sorted({w[0].upper() for w in words})
-    jump = " ".join(f'<a href="#L{L}">{L}</a>' for L in letters)
-    sections, cur = [], None
-    for w in words:
-        L = w[0].upper()
-        if L != cur:
-            if cur is not None:
-                sections.append("</div>")
-            sections.append(f'<h2 id="L{L}">{L}</h2><div class="panel conc">')
-            cur = L
-        refs = index[w]
-        links = " ".join(es_ref_link(b, c, a, v) for b, c, a, v in refs)
-        sections.append(
-            f'<div class="cw"><span class="cw-w">{_hesc(w)}</span>'
-            f'<span class="cw-n">×{len(refs)}</span>'
-            f'<span class="cw-refs">{links}</span></div>')
-    if cur is not None:
-        sections.append("</div>")
+            index[w].append((book_slug(book), book_es(book), ch, vnum, anchor))
+    app, total_refs = _write_concordance("es", index)
 
     body = f"""<h1 class="pagetitle">\U0001F520 Concordancia</h1>
 <p class="lede">Todas las palabras significativas de la traducción española, indexadas a cada
-versículo donde aparecen — <strong>{len(words)} palabras · {total_refs} apariciones</strong>
+versículo donde aparecen — <strong>{len(index)} palabras · {total_refs} apariciones</strong>
 en {len(rows)} versículos. Se genera automáticamente del texto español en cada compilación,
 así que nunca se queda atrás: es la única página de esta biblioteca que está
 <strong>completa</strong> desde el primer día.</p>
-<div class="panel alpha">{jump}</div>
-{"".join(sections)}"""
+<noscript><p class="lede">Abajo está cada palabra con el número de versículos en que aparece. Active
+JavaScript para buscar y abrir los versículos.</p></noscript>
+{app}"""
     out = page(f"Concordancia — {SITE_NAME_ES}", body, active="biblioteca", lang="es",
                desc="Concordancia completa de la traducción española, generada del texto mismo.",
                url="concordancia.html", og_type="website")
     open(os.path.join(OUT, "concordancia.html"), "w", encoding="utf-8").write(out)
-    return len(words), total_refs
+    return len(index), total_refs
 
 
 def _dict_card_es(slug, term_es, orig, translit, desc_es, book, ch, v, es_slugs, permalink=True):
