@@ -171,7 +171,7 @@ var MTLIB_VOTD = [{"ref": "Matthew 13:44", "text": "The kingdom of the heavens i
   var v = MTLIB_VOTD[doy % MTLIB_VOTD.length];
   document.getElementById("votdText").textContent = "\u201c" + v.text + "\u201d";
   document.getElementById("votdRef").textContent = "\u2014 " + v.ref;
-  document.getElementById("votdBlurb").textContent = v.blurb;
+  document.getElementById("votdBlurb").innerHTML = v.blurb;   // our own text; a few carry <em>
   document.getElementById("votdLink").href = v.href;
 })();
 </script>
