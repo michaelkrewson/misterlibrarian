@@ -204,6 +204,7 @@ def verses(name):
     out = []
     for v, t in re.findall(r'<div class="vrs" id="v(?:\d+-)?(\d+)">.*?<div class="eng fra">(.*?)</div>', src, re.S):
         t = re.sub(r'<a class="notelink".*?</a>', "", t)
+        t = re.sub(r"\s*<br\s*/?>\s*", " ", t)   # poetry: a line break is a word break
         out.append((int(v), typo(html.unescape(re.sub(r"<[^>]+>", "", t))).strip()))
     return out
 
