@@ -1,0 +1,126 @@
+# The French edition: choices, word list and plan
+
+Status: pilot. Genesis 1 and John 1 exist on the branch `french-pilot` and are not published.
+
+- Text: `source/fr/genesis-1.html`, `source/fr/john-1.html`
+- Build: `python3 build_fr.py` (writes only `genesis-1.fr.html` and `john-1.fr.html`)
+- Check: `python3 tools/check_fr.py` (every quotation against the real verse; verse numbers, anchors, Hebrew/Greek and
+  words of Jesus against the English source; verses that match a French Bible word for word)
+
+## Choices that affect every page
+
+| Choice | Decision | Why |
+|---|---|---|
+| Divine name | **Jéhovah** | Matches Jehovah in English and Jehová in Spanish. Most Protestant French Bibles print the title « l'Éternel »; the TMN prints Jéhovah. **Michael to confirm.** |
+| Quoting « l'Éternel » | Avoid it inside a quotation when a shorter quotation makes the point. Never change it inside a quotation. | Keeps one name on our pages and keeps quotations exact. |
+| *Logos* | **la Parole**, not « le Verbe » | The everyday word, and it echoes « Et Dieu dit ». It is feminine: « elle » in John 1:2–4, then « il » from verse 10, where the Greek pronoun turns masculine. |
+| tu / vous | By number only: one person is « tu », several are « vous ». No polite « vous » in Scripture. Notes and menus address the reader as « vous ». | The Greek and Hebrew mark number, not politeness. It shows the change from one to many in John 1:50–51, which English hides. |
+| Story tense | Passé simple for narrative; passé composé in speech; Greek presents stay present | The normal French written style. |
+| Book names | Protestant tradition: Ésaïe, Ézéchiel, Osée, Aggée, Actes, Apocalypse | Same as Segond, Darby, Ostervald and Martin. |
+| Jésus Christ | No hyphen | Christ is a title. |
+| Quotation marks | « … », and “ … ” inside them | French usage. |
+| Spacing | Type plain spaces and straight apostrophes. The build adds the no-break spaces and curly apostrophes. | One rule, in one place. |
+| Humanity | **l'humain** for *adam*, « humains » for *anthrōpoi* | The verse itself says male and female. « Humain » and « humus » are related, which suits Genesis 2:7. |
+| The Jewish authorities | « les autorités juives » where the authorities are meant; « les Juifs » for the people, a festival or a custom | Same rule as English. |
+| Site name | La Traduction Mister | |
+| File names | `<page>.fr.html`; the front page will be `fr.html` | |
+| Links to other chapters | Plain text until the French chapter exists | No French reader is sent to an English page by surprise. |
+| Links to Micwyn | Only entries with a current French copy, with `?lang=fr` | So far Jésus, Moïse, Philippe and Nazareth. |
+
+## The French versions in the notes
+
+Public domain: **LSG** Segond 1910, **DBY** Darby, **OST** Ostervald, **MAR** Martin 1744. **CRA** is the 2022 revision of
+Crampon, used for the Catholic tradition. Short quotations only: **BDS** Semeur, **TMN 1995** and **TMN 2018** (cited
+separately because they often differ).
+
+Two of our digital copies are not the old printings. The Darby text is a recent revision, and the Ostervald text reads as
+modernised; I could not confirm its year. The notes therefore give no year for either one.
+
+## Word list
+
+| Hebrew / Greek | French | Note |
+|---|---|---|
+| bereshit / en archē | au commencement | same words in both books |
+| shamayim | les cieux (1:1), le ciel (1:8 on) | singular and plural of one French word |
+| tohu vavohu | informe et vide | « tohu-bohu » now means noise and mess |
+| tehom | l'abîme | |
+| ruach Elohim | l'Esprit de Dieu | |
+| rachaf | planer | |
+| hivdil | séparer | every time |
+| qara l- | nommer | |
+| yom echad … yom hashishi | jour un, un deuxième jour … le sixième jour | follows the Hebrew article |
+| raqia | voûte | |
+| yabbashah / miqveh | le sec / le rassemblement | |
+| vayehi-khen | Et il en fut ainsi | |
+| tadshe deshe | verdoyer de verdure | keeps the wordplay |
+| min | espèce | not the biological term |
+| me'orot | luminaires | |
+| mo'adim | temps fixés | |
+| mashal / radah / kavash | gouverner / régner sur / soumettre | three verbs, kept apart |
+| sharats | grouiller | |
+| nefesh chayah | être vivant | |
+| of | créature volante | includes bats and insects |
+| tanninim | grandes bêtes marines | |
+| behemah / remes / chayyat ha'arets | bétail / bêtes rampantes / animaux sauvages | |
+| hineh / ide | voici | |
+| adam | l'humain | |
+| egeneto | venir à l'existence, venir, devenir | the repeated verb of the prologue |
+| katalambanō | saisir | both senses: seize and understand |
+| martyria, martyreō | témoin, témoigner, témoignage | |
+| tekna / huios | enfants / Fils | |
+| skēnoō | planter sa tente | |
+| monogenēs | unique | |
+| ho christos (in Jewish speech) | le Messie | |
+| hiereis | prêtres | not « sacrificateurs » |
+| en hydati | dans l'eau | |
+| airō | enlever | |
+| menō | demeurer | every time |
+| dolos | ruse | links John 1:47 to Genesis 27:35 |
+| eklektos | l'Élu | |
+| amēn amēn | Amen, amen | |
+| *Proposed for later chapters:* | | |
+| ekklēsia | assemblée | not « église » |
+| tsela | côté | not « côte » (rib) |
+
+## English points left out of the French
+
+Dropped because they only make sense in English:
+
+1. KJV "replenish the earth" (Genesis 1:28). Every French version already says « remplissez ».
+2. KJV "meat" for food (1:29), and "after his kind".
+3. The Geneva Bible's marginal notes.
+4. All remarks about the TLB paraphrase.
+5. The history of "only-begotten". French already says « unique »; one sentence remains.
+6. KJV "sons of God" (John 1:12). Every French version already says « enfants ».
+7. "Verily, verily". Replaced by « En vérité, en vérité ».
+
+Dropped because there is no French page yet: links to Ask Mr. Librarian posts, the library and the timeline; the
+Ussher sentence; verse videos; narration.
+
+**The pattern:** notes on the Hebrew and Greek carry over almost whole. About one comparison in three has to be rebuilt, because
+the French Bibles fail and succeed in different places. French also needs a few notes English does not: « reptiles », « Croissez et
+multipliez », tohu-bohu, « le Verbe », « sacrificateurs », « baptiser d'eau », tu and vous.
+
+## Proposed order, with sizes
+
+Counted from the source files on 2026-12-24. Words are the English words to be turned into French; the pilot came out at about the
+same length.
+
+| Step | What | Size |
+|---|---|---|
+| 1. Front page and menus | Header, tab bar, footer, `fr.html`, contents, search, about, contact, privacy, two testament pages. French in the shared scripts (nine handle Spanish today) and in the language menu on English and Spanish pages. | About 10,000 words. Mostly code: 69 lines in `build.py` test for Spanish. |
+| 2. Verses | 1,189 chapters, 31,083 verses | 782,000 words |
+| 2b. One-line chapter summaries | 1,189 | 150,000 words (Spanish count) |
+| 3. Notes | 8,017 notes | 1,553,000 words |
+| 3b. Book introductions | 66 | 87,000 words |
+| 4. Dictionary | 3,212 entries | up to 538,000 words |
+| 4b. Encyclopedia | 1,162 entries | up to 199,000 words |
+
+Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, Psalms, then the rest.
+
+- **The Spanish edition is a warning about notes.** Its verses are full length, but its notes come to 826,000 words, about half of the
+  English. Shorter French notes would cut step 3 to that size.
+- **Verses can go live before their notes**, if the page says the notes are coming and the "note" links are hidden until then.
+- **The language menu changes every English and Spanish page once.** It should be done when no other session is editing Spanish.
+- **A French-speaking reader should check a few chapters before step 2.** The checks prove that quotations are exact and nothing is missing.
+  They cannot judge whether the French sounds natural.
