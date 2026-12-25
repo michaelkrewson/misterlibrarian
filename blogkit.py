@@ -481,7 +481,7 @@ def agorai_discuss_box(title, url, square=None, label="💬 Discuss on Micwyn"):
 
 # ---------------------------------------------------------------- redirects ---
 
-def redirect_stub(to_url, *, title, note=""):
+def redirect_stub(to_url, *, title, note="", lang="en"):
     """A standing-in page for a URL that has moved.
 
     GitHub Pages serves static files and cannot issue a 301, so this is the only
@@ -494,12 +494,13 @@ def redirect_stub(to_url, *, title, note=""):
     t = html.escape(title, quote=True)
     u = html.escape(to_url, quote=True)
     extra = f"<p>{html.escape(note)}</p>" if note else ""
+    moved, said = ("Trasladado", "Esta entrada se ha trasladado.") if lang == "es" else ("Moved", "This entry has moved.")
     return f"""<!doctype html>
-<html lang="en">
+<html lang="{lang}">
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Moved — {t}</title>
+<title>{moved} — {t}</title>
 <link rel="canonical" href="{u}"/>
 <meta http-equiv="refresh" content="0; url={u}"/>
 <style>
@@ -510,7 +511,7 @@ a{{color:#5eb3d6}}
 </head>
 <body>
 <div>
-  <p>This entry has moved.</p>
+  <p>{said}</p>
   {extra}
   <p><a href="{u}">{t} →</a></p>
 </div>

@@ -7708,6 +7708,13 @@ def build_dictionary_entry_pages_es(panels):
         src = by_slug.get(slug)
         if not src:
             continue
+        stub = MICWYN_DICT_STUBS.get(f"{slug}.es")
+        if stub:
+            # Folded into the Spanish copy of its Micwyn entry; the real 301 is cf/mt-redirects.js ("dict" map).
+            out = blogkit.redirect_stub(stub["url"], title=stub["title"], note="Esta entrada del diccionario está en Micwyn.", lang="es")
+            open(os.path.join(outdir, f"{slug}.es.html"), "w", encoding="utf-8").write(out)
+            n += 1
+            continue
         _, term, orig, translit, _gloss, ref = src
         book, ch, v = _ref(ref)
         body = f"""<p style="font-size:12px;opacity:.6;margin:0 0 12px">
