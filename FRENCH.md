@@ -56,6 +56,7 @@ Bible is on hand for Genesis 1 and John 1 only; later notes leave it out. `{m}` 
 | Book names | Protestant tradition: Ésaïe, Ézéchiel, Osée, Aggée, Actes, Apocalypse | Same as Segond, Darby, Ostervald and Martin. |
 | Jésus Christ | No hyphen | Christ is a title. |
 | Quotation marks | « … », and “ … ” inside them | French usage. |
+| Numbers in verses | Verse by verse as the English has them: figures where it has figures (Genesis 5), words where it has words (« quatre cents ans »). And the divine name only where the text has it: « il dit » stays « il dit ». | The page shows the two side by side. |
 | Spacing | Type plain spaces and straight apostrophes. The build adds the no-break spaces and curly apostrophes. | One rule, in one place. |
 | Humanity | **l'homme** for *adam*, « les hommes » for *anthrōpoi* | The traditional wording of the French Bibles. The note on Genesis 1:26 says it means male and female. |
 | The Jewish authorities | « les autorités juives » where the authorities are meant; « les Juifs » for the people, a festival or a custom | Same rule as English. |
