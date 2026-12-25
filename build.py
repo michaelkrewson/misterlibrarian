@@ -3866,7 +3866,10 @@ _CONC_CSS = """<style>
 
 def _write_concordance(lang, index):
     """index: {word: [(book_slug, book_label, chapter, verse, anchor), ...]}. Writes the letter files and
-    returns (the page's app markup, the total number of word-in-verse references)."""
+    returns (the page's app markup, the total number of word-in-verse references).
+    Each word's verses are written in Bible order, whatever order the chapters were built in."""
+    pos = {book_slug(name): i for i, (name, _) in enumerate(BOOKS_OT + BOOKS_NT)}
+    index = {w: sorted(refs, key=lambda r: (pos[r[0]], r[2], r[3])) for w, refs in index.items()}
     folder = os.path.join(OUT, "conc", lang)
     os.makedirs(folder, exist_ok=True)
     letters = defaultdict(list)
@@ -7549,8 +7552,7 @@ def build_concordance_es(panels):
     behind the chapters."""
     rows = extract_verses_spanish(panels)
     index = defaultdict(list)
-    order = {(book, num): i for i, (_, book, num, _) in enumerate(CHAPTERS)}    # Bible order, not file order
-    for book, ch, anchor, vnum, text in sorted(rows, key=lambda r: order[(r[0], r[1])]):
+    for book, ch, anchor, vnum, text in rows:
         seen = set()
         for raw in re.findall(
                 r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]"
