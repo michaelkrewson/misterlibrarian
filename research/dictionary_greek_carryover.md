@@ -98,3 +98,4 @@ under "How Mister Translation translates it", Every verse (MorphGNT lemmas), Sou
 - Micwyn links a plain Juan 4:26 in prose to the English chapter with no verse, so the uploader rewrites those links. A row over D1's ~99 KB statement limit needs its text column written in a second statement.
 - Scripts are local, outside the repo (es.py, up.mjs, redirect_es.py, batch_es.sh).
 - Closed 2026-12-24: the auto-added 'Hebrew word' category is no longer on any Greek entry (it was on 56).
+- 2026-12-24: `diccionario.html#slug` forwards to the Micwyn entry when micwyn_dict_stubs.json has `<slug>.es` (script in build.py `_DICT_ES_FORWARD`). Source pages keep the plain link.
