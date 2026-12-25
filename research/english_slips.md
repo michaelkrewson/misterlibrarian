@@ -114,3 +114,4 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | mister_translation.html, Matthew 26 | verse 39 | the words-of-Jesus colouring covers the narration 'And going forward a little he fell on his face' | colour only the speech | read the verse and its Greek |
 | mister_translation.html, Matthew 26 | verse 42 | the words-of-Jesus colouring covers the narration 'Again a second time he went off and prayed, saying' | colour only the speech | read the verse and its Greek |
 | mister_translation.html, Matthew 26 | verse 55 | the words-of-Jesus colouring covers the narration 'In that hour Jesus said to the crowds' | colour only the speech | read the verse and its Greek |
+| mister_translation.html, Mark 4 | verse 9 | the words-of-Jesus colouring covers the narration "And he said" | colour only the saying | read the verse and its Greek |

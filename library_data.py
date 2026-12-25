@@ -91364,3 +91364,75 @@ ART_SKIPPED["2john1"] = ("Searched 2026-12-25: no manuscript leaf or picture for
 ART_SKIPPED["3john1"] = ("Searched 2026-12-25: no manuscript leaf or picture for 3 John was found on Commons. No image is recorded.")
 ART_SKIPPED["zechariah5"] = ("Searched 2026-12-25: Commons searches for the flying scroll and the woman in the measure returned nothing. No image is recorded.")
 ART_SKIPPED["heb1"] = ("Searched 2026-12-25: the Papyrus 46 leaf on Commons is from 2 Corinthians, not Hebrews, and nothing else fitting was found. No image is recorded.")
+
+
+# 2026-12-25: claims found wrong in the John notes and re-checked against the Greek; the Micwyn copies carry the same
+# wording. Applied last, so the earlier patches still match their own text.
+_gal2_edit('basileia', 'and then not again until Jesus says it FIVE times in six verses to Pilate, also by night:',
+    'and then not again until Jesus says it three times in a single verse to Pilate:')
+_gal2_edit('basileia', 'Three total uses in twenty-one chapters, each time addressed to exactly one man, alone.',
+    'Five uses in twenty-one chapters, each time addressed to one man.')
+_gal2_edit('embrimaomai', "'he was deeply moved in spirit and troubled,' on nearly every shelf version, a rendering every English and Spanish translation checked here agrees on and every one of them softens.",
+    "'he was deeply moved in spirit and troubled.'")
+_gal2_edit('embrimaomai', "than to the gentler 'moved' nearly every shelf prints;",
+    "than to a gentle 'moved': the KJV, the ASV and the NWT have Jesus 'groan' here.")
+_gal2_edit('dakryo', 'uses three verses earlier of Mary',
+    'uses two verses earlier of Mary')
+_gal2_edit('dakryo', " &mdash; the two words standing eight words apart in the Greek, describing two different kinds of grief in the same scene, and both flattened to the identical English 'wept'/'weeping' on nearly every shelf version. The whole English tradition's 'Jesus wept'",
+    ", describing two different kinds of grief in the same scene. 'Wept' does not show the difference; the NWT's 'gave way to tears' keeps this verb apart from the weeping of v33. The familiar 'Jesus wept'")
+_gal2_edit('klaio', "Two different Greek words for two different Gospel writers' tears, both flattened to the identical English 'wept' on nearly every shelf version, this translation included &mdash; the distinction survives only in a note like this one.",
+    "Two different Greek words for two different Gospel writers' tears. The KJV and the ASV print 'wept' for both; the NWT has 'gave way to tears' at John 11:35, and this translation 'shed tears,' which keeps them apart.")
+_gal2_edit('aiteo', "one of John's two verbs for asking, and in this Gospel it never swaps places with the other.",
+    "one of John's two verbs for asking, and where the asking is prayer John keeps the two apart.")
+_gal2_edit('aiteo', 'When the DISCIPLES ask, it is always aiteō',
+    'For what the DISCIPLES ask for in prayer it is aiteō')
+_gal2_edit('aiteo', 'When JESUS asks the Father it is always erōtaō, never aiteō.',
+    'When JESUS speaks of his own asking the Father it is always erōtaō (Martha, at 11:22, uses aiteō of it).')
+_gal2_edit('aiteo', 'At 16:26 both stand in one verse.',
+    'At 16:26 both stand in one verse. The disciples do get erōtaō when what they are doing is putting a question (16:19, 16:23).')
+_gal2_edit('aiteo', 'in Koine — that it is perfectly consistent across John is not in doubt.',
+    'in Koine; what John does with the two in these verses is plain to see.')
+_gal2_edit('aiteo', 'uno de los dos verbos de Juan para pedir, y en este Evangelio nunca se intercambian.',
+    'uno de los dos verbos de Juan para pedir, y cuando se trata de la oración Juan los mantiene aparte.', es=True)
+_gal2_edit('aiteo', 'Cuando piden los DISCÍPULOS es siempre aitéō',
+    'Para lo que los DISCÍPULOS piden en oración es aitéō', es=True)
+_gal2_edit('aiteo', 'cuando pide JESÚS al Padre es siempre erōtáō.',
+    'cuando JESÚS habla de pedir él al Padre es siempre erōtáō (Marta, en 11:22, usa aitéō para ello).', es=True)
+_gal2_edit('erotao', "every time Jesus asks the Father it is this verb (14:16, 16:26, 17:9, 17:15, 17:20) and never aiteō, which is reserved for the disciples' asking.",
+    'every time Jesus speaks of asking the Father he uses this verb (14:16, 16:26, 17:9, 17:15, 17:20) and never aiteō, the verb for what the disciples ask for in prayer (Martha, at 11:22, does use aiteō of Jesus asking God).')
+_gal2_edit('titlos', " &mdash; and only this Gospel reports it posted in three languages at once, or records the chief priests' own objection to its wording (19:21).",
+    ". This Gospel says it was posted in three languages, as many manuscripts of Luke 23:38 (the ones behind the KJV) also do, and only this Gospel records the chief priests' own objection to its wording (19:21).")
+_gal2_edit('titlos', ' &mdash;y solo este Evangelio reporta que se fijó en tres idiomas a la vez, o registra la propia objeción de los sacerdotes principales a su redacción (19:21).',
+    '. Este Evangelio dice que se fijó en tres idiomas, como también lo hacen muchos manuscritos de Lucas 23:38 (los que están detrás de la KJV), y solo él registra la objeción de los sacerdotes principales a su redacción (19:21).', es=True)
+_gal2_edit('speira', 'paired one verse later with',
+    'paired, nine verses later, with')
+_gal2_edit('speira', 'emparejado un versículo después con',
+    'emparejado, nueve versículos después, con', es=True)
+_gal2_edit('krisis', 'is only the second time this Gospel uses the noun at all, and the first time answers it almost exactly:',
+    'is far from the first time this Gospel uses the noun, and its first use, at 3:19, answers it almost exactly:')
+_gal2_edit('krisis', 'es solo la segunda vez que este Evangelio usa el sustantivo, y la primera lo contesta casi exactamente:',
+    'está lejos de ser la primera vez que este Evangelio usa el sustantivo, y su primer uso, en 3:19, lo contesta casi exactamente:', es=True)
+_gal2_edit('katharos', 'lands twice, ten verses apart, and the second',
+    'lands at the footwashing and again in the vine, and the second')
+_gal2_edit('katharos', 'cae dos veces, con diez versículos de por medio, y la segunda',
+    'cae en el lavatorio y otra vez en la vid, y la segunda', es=True)
+_gal2_edit('aletheia', 'uses the noun four times in two verses',
+    'uses the noun three times in two verses')
+_gal2_edit('aletheia', 'dicho cuatro veces en dos versículos',
+    'dicho tres veces en dos versículos', es=True)
+_gal2_edit('sabbaton', ', each in a slightly different form.',
+    ', in forms that differ slightly, though Luke and John use the same words.')
+_gal2_edit('sabbaton', ', cada una en una forma ligeramente distinta.',
+    ', en formas que varían un poco, aunque Lucas y Juan usan las mismas palabras.', es=True)
+_gal2_edit('tetelestai', 'three other times for the same idea',
+    'four other times for the same idea')
+_gal2_edit('tetelestai', "the prayer's 'I have FINISHED",
+    "the works the Father has given him to complete (5:36), the prayer's 'I have FINISHED")
+_gal2_edit('tetelestai', 'and switches, only once, to this different though closely related verb for the very last word of all',
+    'and turns to this different though closely related verb twice: at 19:28, where ‘everything had now been accomplished,’ and for the very last word of all')
+_gal2_edit('tetelestai', 'otras tres veces para la misma idea',
+    'otras cuatro veces para la misma idea', es=True)
+_gal2_edit('tetelestai', 'el propio «para que se TERMINARA',
+    'las obras que el Padre le ha dado para terminar (5:36), el propio «para que se TERMINARA', es=True)
+_gal2_edit('tetelestai', 'y cambia, una sola vez, a este verbo distinto aunque emparentado para la última palabra de todas',
+    'y pasa a este verbo distinto aunque emparentado dos veces: en 19:28, cuando «ya todo se había cumplido», y para la última palabra de todas', es=True)
