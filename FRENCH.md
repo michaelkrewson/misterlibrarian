@@ -18,6 +18,11 @@ One batch is one or two chapters (about 130 verses at most), on its own branch a
 4. `python3 tools/fr_chapter.py make genesis-2 verses.txt "what happens in the chapter"` writes `source/fr/genesis-2.html`. There is nothing to register: `build_fr.py` reads the chapters from `source/fr/`, and each file's first line is its `<!-- desc: ... -->`. The file says the notes are still to come and has no note links.
 5. By hand in that file: first-mention links whose Micwyn entry has a French copy, written `{jesus}`, `{moise}`, `{philippe}`, `{nazareth}` (see `build_fr.py`).
 6. `python3 tools/fr_shelf_add.py GEN 2` (book code as in `build_fr.USFM`) puts the chapter's French Bibles on the private shelf.
+**Wording check** (every chapter, before it is published): read the chapter's English notes and list each place they defend a
+wording or reject another. The French verse must carry that choice; matching the English verse by sense is not enough (John 3:16
+« a tant aimé » slipped through that way). Where French cannot carry it, keep the sense and say so in the French note (for a chapter
+with no French notes yet, record it under "Choices French carries differently" below). Familiar verses are the riskiest.
+
 7. `python3 build_fr.py && python3 tools/check_fr.py ~/projects/misterlibrarian/source/shelf/fr/fr_shelf.json` must end `ALL OK`. Read the verses it reports as identical to a French Bible: short ones are expected, long ones get reworded.
 8. `python3 -c "import build; build.build_sitemap(); build.check_canonicals()"`.
 9. Look at the page on a desktop and a phone width.
@@ -122,6 +127,10 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | mabbul / tevah / berit | le déluge / l'arche / l'alliance | |
 | shachat (Genesis 6) | ruiner | the earth is ruined, so God will ruin it |
 | olah | holocauste | |
+| slave-girl, slave-woman / maidservant | esclave / servante | The English keeps them apart and names slavery plainly (Genesis 16:1; 17:9 note) |
+| "very, very much" | beaucoup, beaucoup / très, très | The doubled word is kept (Genesis 17:2, 6, 20) |
+| "go, you yourself" (lekh-lekha) | va — toi-même — | The pair at Genesis 12:1 and 22:2 |
+| justice / righteousness (mishpat / tsedaqah) | le droit / la justice | Genesis 18:19 and 18:25 echo each other |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
 | tsela | côté | not « côte » (rib) |
@@ -180,3 +189,9 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
 - **The language menu changes every English and Spanish page once.** It should be done when no other session is editing Spanish.
 - **A French-speaking reader should check a few chapters before step 2.** The checks prove that quotations are exact and nothing is missing.
   They cannot judge whether the French sounds natural.
+
+## Choices French carries differently
+
+- Genesis 13:2, "very heavy": « très chargé ». « Lourd » is not said of a man's wealth; « chargé » still sets up « porter » in 13:6.
+- Genesis 14:19, 22, "Maker": « qui a fait le ciel et la terre ». The English rejects "Creator", and French has no natural noun for "maker".
+- Genesis 22:14, "it is seen to": « il y sera vu », keeping the verb « voir » of 22:8.
