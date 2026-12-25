@@ -137,6 +137,11 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | Selah / Sheol | Sélah / le Shéol | |
 | the wicked / workers of iniquity | les méchants / les artisans d'iniquité | |
 | his anointed | son oint | |
+| enosh (mortal) | le mortel | |
+| kavod / hadar, hod | gloire / splendeur, majesté | kept apart |
+| nabal (the fool) | l'insensé | |
+| tamim (blameless, whole) | irréprochable ; intègre | |
+| rock (tsur) / crag (sela) | rocher / roc escarpé | |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
 | tsela | côté | not « côte » (rib) |
