@@ -1,6 +1,6 @@
 # The French edition: choices, word list and plan
 
-Status: published 2026-12-25: the front page and menus, Genesis 1, John 1–3 (John 2 and 3 verses only, notes to come) and the language menu. `build.py` runs `build_fr.py` before the sitemap.
+Status: published 2026-12-25: the front page and menus, Genesis 1, John 1–5 (John 2–5 verses only, notes to come) and the language menu. `build.py` runs `build_fr.py` before the sitemap.
 
 - Text: `source/fr/genesis-1.html`, `source/fr/john-1.html`
 - Build: `python3 build_fr.py` (writes only `*.fr.html` and `verses-fr/`, which the search reads)
