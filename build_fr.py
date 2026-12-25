@@ -16,28 +16,37 @@ import build as B
 
 OUT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(OUT, "source", "fr")
-CHAPTERS = {"genesis-1": ("GEN", 1, "gen1", "Genèse 1", "hébreu"),
-            "john-1": ("JHN", 1, "john1", "Jean 1", "grec"),
-            "john-2": ("JHN", 2, "john2", "Jean 2", "grec"),
-            "john-3": ("JHN", 3, "jhn3", "Jean 3", "grec"),
-            "john-4": ("JHN", 4, "jhn4", "Jean 4", "grec"),
-            "john-5": ("JHN", 5, "jhn5", "Jean 5", "grec"),
-            "john-6": ("JHN", 6, "jhn6", "Jean 6", "grec"),
-            "john-7": ("JHN", 7, "jhn7", "Jean 7", "grec"),
-            "john-8": ("JHN", 8, "jhn8", "Jean 8", "grec"),
-            "john-9": ("JHN", 9, "jhn9", "Jean 9", "grec"),
-            "john-10": ("JHN", 10, "jhn10", "Jean 10", "grec")}
-DESC = {"genesis-1": "Genèse 1 traduit de l'hébreu en français d'aujourd'hui, verset par verset, avec des notes qui comparent Segond, Darby, Ostervald et Martin.",
-        "john-1": "Jean 1 traduit du grec en français d'aujourd'hui, verset par verset, avec des notes qui comparent Segond, Darby, Ostervald et Martin.",
-        "john-2": "Jean 2 traduit du grec en français d'aujourd'hui, verset par verset : les noces de Cana et les marchands chassés du temple.",
-        "john-3": "Jean 3 traduit du grec en français d'aujourd'hui, verset par verset : Nicodème, la naissance d'en haut et « Dieu a tant aimé le monde ».",
-        "john-4": "Jean 4 traduit du grec en français d'aujourd'hui, verset par verset : la Samaritaine au puits et le fils de l'officier royal.",
-        "john-5": "Jean 5 traduit du grec en français d'aujourd'hui, verset par verset : le malade de Béthesda et le témoignage rendu au Fils.",
-        "john-6": "Jean 6 traduit du grec en français d'aujourd'hui, verset par verset : les pains multipliés, la marche sur la mer et le pain de la vie.",
-        "john-7": "Jean 7 traduit du grec en français d'aujourd'hui, verset par verset : la fête des Huttes et les fleuves d'eau vive.",
-        "john-8": "Jean 8 traduit du grec en français d'aujourd'hui, verset par verset : la femme adultère, la lumière du monde et « avant qu'Abraham fût, je suis ».",
-        "john-9": "Jean 9 traduit du grec en français d'aujourd'hui, verset par verset : l'aveugle de naissance.",
-        "john-10": "Jean 10 traduit du grec en français d'aujourd'hui, verset par verset : le bon berger et la fête de la Dédicace."}
+FR_BOOK = dict(zip([n for n, _ in B.BOOKS_OT + B.BOOKS_NT], """Genèse|Exode|Lévitique|Nombres|Deutéronome|Josué|Juges|Ruth|1 Samuel|2 Samuel|1 Rois|2 Rois|1 Chroniques|2 Chroniques|Esdras|Néhémie|Esther|Job|Psaumes|Proverbes|Ecclésiaste|Cantique des cantiques|Ésaïe|Jérémie|Lamentations|Ézéchiel|Daniel|Osée|Joël|Amos|Abdias|Jonas|Michée|Nahum|Habacuc|Sophonie|Aggée|Zacharie|Malachie|Matthieu|Marc|Luc|Jean|Actes|Romains|1 Corinthiens|2 Corinthiens|Galates|Éphésiens|Philippiens|Colossiens|1 Thessaloniciens|2 Thessaloniciens|1 Timothée|2 Timothée|Tite|Philémon|Hébreux|Jacques|1 Pierre|2 Pierre|1 Jean|2 Jean|3 Jean|Jude|Apocalypse""".split("|")))
+assert len(FR_BOOK) == 66 and FR_BOOK["Revelation"] == "Apocalypse" and FR_BOOK["Matthew"] == "Matthieu"
+# Bible book codes, in the same order as build.BOOKS_OT + BOOKS_NT.
+USFM = dict(zip(FR_BOOK, """GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH EZR NEH EST JOB PSA PRO ECC SNG ISA JER LAM EZK DAN HOS JOL AMO OBA JON MIC NAM HAB ZEP HAG ZEC MAL MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV""".split()))
+assert len(USFM) == 66 and USFM["John"] == "JHN" and USFM["Matthew"] == "MAT"
+
+
+def _chapters():
+    """A chapter is published by adding source/fr/<stem>.html; its first line is <!-- desc: the search description -->.
+    Nothing to register here. Returns {stem: (book code, chapter, English slug, French title, tongue)} and the descriptions."""
+    order, ot = list(FR_BOOK), {n for n, _ in B.BOOKS_OT}
+    chapters, desc = {}, {}
+    for slug, book, num, _ in sorted(B.CHAPTERS, key=lambda c: (order.index(c[1]), c[2])):
+        stem = B.chapter_filename(book, num)[:-5]
+        path = os.path.join(SRC, stem + ".html")
+        if not os.path.exists(path):
+            continue
+        with open(path, encoding="utf-8") as fh:
+            m = re.match(r"<!-- desc: (.+?) -->\n", fh.read(600))
+        if not m:
+            raise SystemExit(f"source/fr/{stem}.html: the first line must be <!-- desc: ... -->")
+        name = "Psaume" if book == "Psalms" else FR_BOOK[book]
+        chapters[stem] = (USFM[book], num, slug, f"{name} {num}", "hébreu" if book in ot else "grec")
+        desc[stem] = m[1]
+    stray = {f[:-5] for f in os.listdir(SRC) if f.endswith(".html")} - set(chapters)
+    if stray:
+        raise SystemExit(f"source/fr/ has files that are not a chapter's name: {sorted(stray)}")
+    return chapters, desc
+
+
+CHAPTERS, DESC = _chapters()
 # version: (label, full name, colour class already in style.css and themes.css)
 SHELF = {"LSG": ("LSG", "Louis Segond, 1910", "t-kjv"), "DBY": ("DBY", "Darby, révision de 2024", "t-asv"),
          "OST": ("OST", "Ostervald", "t-gnv"), "MAR": ("MAR", "Martin, 1744", "t-drb"),
@@ -157,8 +166,6 @@ CSS = """<style>
 .bq-list mark{background:none;color:var(--gold);font-weight:700}
 </style>"""
 
-FR_BOOK = dict(zip([n for n, _ in B.BOOKS_OT + B.BOOKS_NT], """Genèse|Exode|Lévitique|Nombres|Deutéronome|Josué|Juges|Ruth|1 Samuel|2 Samuel|1 Rois|2 Rois|1 Chroniques|2 Chroniques|Esdras|Néhémie|Esther|Job|Psaumes|Proverbes|Ecclésiaste|Cantique des cantiques|Ésaïe|Jérémie|Lamentations|Ézéchiel|Daniel|Osée|Joël|Amos|Abdias|Jonas|Michée|Nahum|Habacuc|Sophonie|Aggée|Zacharie|Malachie|Matthieu|Marc|Luc|Jean|Actes|Romains|1 Corinthiens|2 Corinthiens|Galates|Éphésiens|Philippiens|Colossiens|1 Thessaloniciens|2 Thessaloniciens|1 Timothée|2 Timothée|Tite|Philémon|Hébreux|Jacques|1 Pierre|2 Pierre|1 Jean|2 Jean|3 Jean|Jude|Apocalypse""".split("|")))
-assert len(FR_BOOK) == 66 and FR_BOOK["Revelation"] == "Apocalypse" and FR_BOOK["Matthew"] == "Matthieu"
 # The other pages: file stem -> (title, tab/menu key, description, English page)
 NO_ADS = {"privacy", "librarian"}      # the privacy page promises no ads on these
 PAGES = {
