@@ -2751,8 +2751,8 @@ def header(active="", lang="en"):
       <a href="{HOME_URL}"{cls('home')}>Home</a>
       <a href="toc.html"{cls('toc')}>Table of Contents</a>
       <a href="library.html"{cls('library')}>📚 Library</a>
+      <a href="https://micwyn.com/s/scripture">\U0001F4AC Community</a>
       <a href="chronology.html"{cls('chronology')}>🕰 Chronology</a>
-      <a href="ask/"{cls('ask')}>\U0001F4D6 Dear Mr. Librarian</a>
       <a href="about.html"{cls('about')}>About</a>
       <div class="mobmenu-sep"></div>
       <a href="ask/ask.html">✉️ Ask a Question</a>
@@ -2772,8 +2772,8 @@ def header(active="", lang="en"):
     <a href="{HOME_URL}"{cls('home')}>Home</a>
     <a href="toc.html"{cls('toc')}>Table of Contents</a>
     <a href="library.html"{cls('library')}>📚 Library</a>
+    <a href="https://micwyn.com/s/scripture">\U0001F4AC Community</a>
     <a href="chronology.html"{cls('chronology')}>🕰 Chronology</a>
-    <a href="ask/"{cls('ask')}>\U0001F4D6 Dear Mr. Librarian</a>
     <a href="about.html"{cls('about')}>About</a>
     {share_item}
   </nav>
