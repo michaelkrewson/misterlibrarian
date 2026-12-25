@@ -88,3 +88,21 @@ No wording changes.
 - old: `first here on Lot's lips` → new: `first on Lot's lips`
 - old: `this translation does not choose` → new: `Mister Translation does not choose`
 - old: `'a wicked thing' here;` → new: `'a wicked thing' at Leviticus 20:17;`
+
+## The batches (2026-12-24, after the trial)
+
+Michael approved redirecting each remaining old English page once its text was confirmed live. 1,245 pages redirect in all, the ten included.
+PRs #1765, #1769, #1773, one small follow-up, and #1776. Each redirect commit names its undo base.
+
+Each entry carries the old page's whole dictionary text. Light edits applied to all of them:
+
+- "(now / already / both on these pages)" asides removed.
+- Other "these pages" → "Mister Translation" / "Mister Translation's pages"; "this translation" → "Mister Translation"; "this entry" → "this note".
+- "the shelf" is kept, and defined once per entry: "(the Bibles Mister Translation compares)".
+- Where one entry covers two spellings of a word, each old page's text stands under its own subheading.
+- The source footnote that pointed at the old page now points at the chapter notes.
+
+No claim was changed. Corpus counts were re-run by `tools/count_check.py`; eight it flagged (davaq, barzel, otsar, nechoshet, makkah, nezem, chippazon, anakh) were recounted as whole words with prefixes and are correct.
+Wording attributed to other Bibles was fetched and compared for the trial ten only; in the batches it is carried as the old pages state it.
+
+Not redirected: `chemah` (curds) and `saphah` (sweep away) were linked to entries for different words.
