@@ -6410,11 +6410,9 @@ def _all_books_panel():
     ot = "".join(book_chip(n, c) for n, c in BOOKS_OT)
     nt = "".join(book_chip(n, c) for n, c in BOOKS_NT)
     return f"""<div class="panel">
-  <div class="testament">Old Testament · 39 books</div>
-  <p class="muted" style="margin:2px 0 12px"><a href="old-testament.html">📜 Introduction to the Old Testament — the Hebrew Scriptures →</a></p>
+  <div class="testament" style="font-size:13.5px;letter-spacing:.05em;margin-bottom:12px"><a href="old-testament.html" style="color:inherit;text-decoration:none">📜 Old Testament · 39 books →</a></div>
   <div class="bookgrid">{ot}</div>
-  <div class="testament">New Testament · 27 books</div>
-  <p class="muted" style="margin:2px 0 12px"><a href="new-testament.html">📜 Introduction to the New Testament — the Greek Scriptures →</a></p>
+  <div class="testament" style="font-size:13.5px;letter-spacing:.05em;margin-bottom:12px"><a href="new-testament.html" style="color:inherit;text-decoration:none">📜 New Testament · 27 books →</a></div>
   <div class="bookgrid">{nt}</div>
 </div>"""
 
@@ -6472,7 +6470,6 @@ def build_index(chapters, ref):
 <div style="margin-top:22px">
 {_all_books_panel()}
 </div>
-<p class="muted" style="margin:10px 0 0"><a href="toc.html">\U0001F4DC Full Table of Contents →</a></p>
 
 <div class="panel votd" id="votd">
   <div class="votd-label">Verse of the Day · from this translation</div>
@@ -7984,11 +7981,9 @@ function toggleHeb(){{
         return (f'<a class="book book-active" href="{href}"'
                 f' title="{total} capítulos">{es_name}{count}</a>')
     es_books = f"""<div class="panel" style="margin-bottom:18px">
-  <div class="testament">Antiguo Testamento · 39 libros</div>
-  <p class="muted" style="margin:2px 0 12px"><a href="old-testament.es.html">📜 Introducción al Antiguo Testamento: las Escrituras Hebreas →</a></p>
+  <div class="testament" style="font-size:13.5px;letter-spacing:.05em;margin-bottom:12px"><a href="old-testament.es.html" style="color:inherit;text-decoration:none">📜 Antiguo Testamento · 39 libros →</a></div>
   <div class="bookgrid">{"".join(_es_chip(n, c) for n, c in BOOKS_OT)}</div>
-  <div class="testament">Nuevo Testamento · 27 libros</div>
-  <p class="muted" style="margin:2px 0 12px"><a href="new-testament.es.html">📜 Introducción al Nuevo Testamento: las Escrituras Griegas →</a></p>
+  <div class="testament" style="font-size:13.5px;letter-spacing:.05em;margin-bottom:12px"><a href="new-testament.es.html" style="color:inherit;text-decoration:none">📜 Nuevo Testamento · 27 libros →</a></div>
   <div class="bookgrid">{"".join(_es_chip(n, c) for n, c in BOOKS_NT)}</div>
 </div>"""
     # Reworked 2026-10-10 to mirror the English home (now the site's front page):
