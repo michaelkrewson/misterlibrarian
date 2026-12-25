@@ -79,6 +79,8 @@ for (vid, n, cls, orig, eng), t in zip(verses, fr):
       <div class="fra">{t}</div>
     </div></div>''')
 full = f"{name} {num} traduit {'de l’hébreu' if ot else 'du grec'} en français d'aujourd'hui, verset par verset : {desc}.".replace("’", "'")
+if len(full) > 160:
+    raise SystemExit(f"page description is {len(full)} characters; the limit is 160: shorten <desc>")
 out = f'''<!-- desc: {full} -->
 <div class="chapter-panel" id="chapter-{slug}">
   <h2 id="text">{name} {num} — La Traduction Mister</h2>
