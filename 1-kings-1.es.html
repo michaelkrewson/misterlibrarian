@@ -35,6 +35,9 @@
 <div class="wrap">
 <header class="site-head">
   <div class="utilnav utilnav-right">
+    <form class="headersearch" action="search.es.html" method="get" role="search">
+      <input type="search" name="q" id="headerSearch" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+    </form>
     <details class="langsel">
       <summary title="Idioma">🌐 Español</summary>
       <div class="langlist">
@@ -70,10 +73,15 @@
     <summary>☰ Menú</summary>
     <div class="mobmenu-panel">
       <a href="es.html">Inicio</a>
+      <a href="toc.es.html">Índice</a>
       <a href="biblioteca.html">Biblioteca</a>
       <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
       <a href="chronology.es.html">🕰 Cronología</a>
       <a href="about.es.html">Acerca de</a>
+      <div class="mobmenu-sep"></div>
+      <form class="headersearch" action="search.es.html" method="get" role="search">
+        <input type="search" name="q" id="headerSearchMob" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+      </form>
       <div class="mobmenu-sep"></div>
       <a href="./">English</a>
       <a href="es.html" class="cur">Español</a>
@@ -83,6 +91,7 @@
   </details>
   <nav class="topnav">
     <a href="es.html">Inicio</a>
+    <a href="toc.es.html">Índice</a>
     <a href="biblioteca.html">Biblioteca</a>
     <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
     <a href="chronology.es.html">🕰 Cronología</a>
@@ -395,7 +404,7 @@ document.addEventListener("DOMContentLoaded", function(){
   <div class="note" id="n5">
     <div class="nhead"><a href="#v5">Versículos 5&ndash;10</a> &middot; un golpe de Estado ya leído &mdash; y un padre que jamás preguntó por qué</div>
 <p><strong>&#9888; El narrador hace su observación más afilada repitiendo una frase y sin decir nada.</strong> «Hizo para sí carro y jinetes, y cincuenta hombres que corrieran delante de él» es, casi palabra por palabra, lo que hizo Absalón cuando se propuso tomar el trono (2 Samuel 15:1). Y entonces el v. 6 añade, como si fuera una nota genealógica: «y ella lo había dado a luz después de Absalón». El libro no dice <em>Adonías estaba imitando a su hermano</em>, y no le hace falta. Al lector que sabe cómo acabó el intento de Absalón se le ha entregado el desenlace por adelantado.</p>
-<p><strong>&laquo;Se ensalzaba a sí mismo&raquo;</strong> &mdash; <em>mitnassé</em>, el reflexivo de <em>nasá</em>, levantar. Se levanta <em>a sí mismo</em>. La <span class="tag t-rv60">RV60</span> dice «se rebeló», que traslada el sentido político pero pierde el verbo: el hebreo dice que <em>se alzaba a sí mismo</em>. A todos los demás reyes de este capítulo los levanta otro &mdash; a una mula, a un trono, un sacerdote con un cuerno de aceite &mdash; y este se levanta solo.</p>
+<p><strong>&laquo;Se ensalzaba a sí mismo&raquo;</strong> &mdash; <em>mitnassé</em>, el reflexivo de <em><a href="diccionario.html#nasa">nasá</a></em>, levantar. Se levanta <em>a sí mismo</em>. La <span class="tag t-rv60">RV60</span> dice «se rebeló», que traslada el sentido político pero pierde el verbo: el hebreo dice que <em>se alzaba a sí mismo</em>. A todos los demás reyes de este capítulo los levanta otro &mdash; a una mula, a un trono, un sacerdote con un cuerno de aceite &mdash; y este se levanta solo.</p>
 <p><strong>&#9888; &laquo;Su padre nunca lo había apenado&raquo;.</strong> El verbo <em>atsav</em> es doler o afligir, y la frase es una de las acusaciones más calladas del Antiguo Testamento: David no le dijo ni una sola vez a este hijo «¿por qué has hecho eso?». Es exactamente la misma falta que el libro de Samuel imputó a Elí &mdash; cuyos hijos «se hicieron viles, y él no los estorbó» (1 Samuel 3:13) &mdash; y con el mismo resultado. La <span class="tag t-rv60">RV60</span> traduce «nunca le había entristecido en todos sus días». Y la pequeña cláusula que sigue, «él también era de muy buen parecer», ya se ha dicho en esta familia, de Absalón y del propio David. En estos libros la hermosura en un joven nunca es un elogio: es un aviso.</p>
 <p><strong>Dos listas, y son las líneas de fractura del reino.</strong> Con Adonías: <strong>Joab</strong>, el general que ha dirigido las guerras de David y ha matado por él, y <strong>Abiatar</strong>, el sacerdote que escapó de la matanza de Nob y lleva el arca desde los años del desierto &mdash; los viejos camaradas. Contra él: <strong>Sadoc</strong> el sacerdote, <strong>Benaía</strong>, que manda a los cereteos y peleteos (la guardia profesional extranjera), y <strong>Natán</strong> el profeta &mdash; el aparato de Jerusalén, los hombres del orden nuevo. No es una riña familiar: es la vieja guardia contra la administración, y para el final del capítulo 2 todos los de la primera lista están muertos o desterrados.</p>
 <p><strong>La fiesta de En-rogel es una coronación.</strong> Sacrificar ovejas y bueyes, con los hijos del rey y los hombres de Judá invitados, en un paraje con nombre y fuera de la ciudad: es un banquete con un propósito, y la lista de invitados es el sentido. El capítulo dice cuatro veces que a Salomón <em>no lo invitaron</em>. En una sucesión, una omisión en la lista de invitados es una sentencia.</p>
@@ -468,6 +477,6 @@ function toggleHeb(){
   <p class="foot-views"><span class="pageviews" id="pgviews"></span></p>
 </footer>
 </div>
-<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/es.html#capitulos"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
+<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/toc.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
 </body>
 </html>

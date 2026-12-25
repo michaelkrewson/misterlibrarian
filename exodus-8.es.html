@@ -35,6 +35,9 @@
 <div class="wrap">
 <header class="site-head">
   <div class="utilnav utilnav-right">
+    <form class="headersearch" action="search.es.html" method="get" role="search">
+      <input type="search" name="q" id="headerSearch" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+    </form>
     <details class="langsel">
       <summary title="Idioma">🌐 Español</summary>
       <div class="langlist">
@@ -70,10 +73,15 @@
     <summary>☰ Menú</summary>
     <div class="mobmenu-panel">
       <a href="es.html">Inicio</a>
+      <a href="toc.es.html">Índice</a>
       <a href="biblioteca.html">Biblioteca</a>
       <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
       <a href="chronology.es.html">🕰 Cronología</a>
       <a href="about.es.html">Acerca de</a>
+      <div class="mobmenu-sep"></div>
+      <form class="headersearch" action="search.es.html" method="get" role="search">
+        <input type="search" name="q" id="headerSearchMob" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+      </form>
       <div class="mobmenu-sep"></div>
       <a href="./">English</a>
       <a href="es.html" class="cur">Español</a>
@@ -83,6 +91,7 @@
   </details>
   <nav class="topnav">
     <a href="es.html">Inicio</a>
+    <a href="toc.es.html">Índice</a>
     <a href="biblioteca.html">Biblioteca</a>
     <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
     <a href="chronology.es.html">🕰 Cronología</a>
@@ -299,7 +308,7 @@ document.addEventListener("DOMContentLoaded", function(){
 <p><strong>Suben las ranas &mdash; y los magos hacen subir más.</strong> Por tercera vez los expertos de Egipto pueden duplicar la plaga, y ese es justamente el problema: su arte puede <em>añadir</em> ranas, no quitar una sola.</p>
 <p><strong>&laquo;Ten tú la honra sobre mí&raquo;</strong> (v9). Un modismo genuinamente extraño (<em>hitpa&rsquo;er alai</em>): Moisés cede al faraón la ventaja, dejándole fijar la hora de su propio alivio. <span class="tag t-rv60">RV60</span> «Dígnate indicarme cuándo».</p>
 <p><strong>&#9888; Y el faraón responde: «MAÑANA».</strong> Ofrecido el fin de la plaga, escoge una noche más con las ranas &mdash; una de las respuestas más extrañas de la Biblia. Dos lecturas, ambas antiguas: que esperaba que las ranas se fueran solas por la mañana (y así la hora no probaría nada), o simplemente que no podía rebajarse a suplicar <em>ahora</em>. La respuesta de Moisés nombra el sentido de dejarlo elegir: una hora fijada de antemano es lo que prueba «que no hay como Jehová nuestro Dios». Y el alivio, cuando llega, llega como podredumbre: ranas «en montones, y la tierra hedió».</p>
-<p><strong>&#9888; El versículo 15 es todo el ciclo en miniatura:</strong> «cuando el faraón vio que había ALIVIO, hizo PESADO su corazón». El alivio produce endurecimiento, no gratitud &mdash; la misericordia que debía ablandarlo es justo lo que usa para endurecerse. Nótese que aquí el verbo es <em>kaved</em>, «hacer pesado», y es <em>acto del propio faraón</em>; cuatro versículos después es <em><a href="diccionario.html#chazak">jazaq</a></em>, «fuerte». El Éxodo sostiene las dos manos sobre esto &mdash; el hombre se endurece, y Dios lo endurece &mdash; y nunca lo resuelve.</p>
+<p><strong>&#9888; El versículo 15 es todo el ciclo en miniatura:</strong> «cuando el faraón vio que había ALIVIO, hizo PESADO su corazón». El alivio produce endurecimiento, no gratitud &mdash; la misericordia que debía ablandarlo es justo lo que usa para endurecerse. Nótese que aquí el verbo es <em><a href="diccionario.html#kaved">kaved</a></em>, «hacer pesado», y es <em>acto del propio faraón</em>; cuatro versículos después es <em><a href="diccionario.html#chazak">jazaq</a></em>, «fuerte». El Éxodo sostiene las dos manos sobre esto &mdash; el hombre se endurece, y Dios lo endurece &mdash; y nunca lo resuelve.</p>
   </div>
 
   <div class="note" id="n16">
@@ -346,6 +355,6 @@ function toggleHeb(){
   <p class="foot-views"><span class="pageviews" id="pgviews"></span></p>
 </footer>
 </div>
-<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/es.html#capitulos"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
+<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/toc.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
 </body>
 </html>

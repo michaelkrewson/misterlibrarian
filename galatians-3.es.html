@@ -35,6 +35,9 @@
 <div class="wrap">
 <header class="site-head">
   <div class="utilnav utilnav-right">
+    <form class="headersearch" action="search.es.html" method="get" role="search">
+      <input type="search" name="q" id="headerSearch" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+    </form>
     <details class="langsel">
       <summary title="Idioma">🌐 Español</summary>
       <div class="langlist">
@@ -70,10 +73,15 @@
     <summary>☰ Menú</summary>
     <div class="mobmenu-panel">
       <a href="es.html">Inicio</a>
+      <a href="toc.es.html">Índice</a>
       <a href="biblioteca.html">Biblioteca</a>
       <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
       <a href="chronology.es.html">🕰 Cronología</a>
       <a href="about.es.html">Acerca de</a>
+      <div class="mobmenu-sep"></div>
+      <form class="headersearch" action="search.es.html" method="get" role="search">
+        <input type="search" name="q" id="headerSearchMob" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+      </form>
       <div class="mobmenu-sep"></div>
       <a href="./">English</a>
       <a href="es.html" class="cur">Español</a>
@@ -83,6 +91,7 @@
   </details>
   <nav class="topnav">
     <a href="es.html">Inicio</a>
+    <a href="toc.es.html">Índice</a>
     <a href="biblioteca.html">Biblioteca</a>
     <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
     <a href="chronology.es.html">🕰 Cronología</a>
@@ -326,7 +335,7 @@ document.addEventListener("DOMContentLoaded", function(){
   <div class="info-block">
     <h3>Patrones que vale la pena recordar</h3>
     <p><strong>Donde esta traducción conserva las palabras exactas:</strong> el <strong>mal de ojo</strong> y los <strong>ojos</strong> de 3:1; «<strong>insensatos</strong>» para <em>anoētos</em> en 3:1 y 3:3, como en Lucas 24:25; «<strong>el oír de la fe</strong>» en 3:2 y 3:5; «<strong>comenzado</strong>» y «<strong>llevados a término</strong>» en 3:3, como en Filipenses 1:6; «<strong>le fue contado</strong>» en 3:6, como en Romanos 4:3, y «<strong>Dios</strong>» donde el griego tiene <em>theos</em>; «<strong>obras de ley</strong>» sin artículo; «<strong>maldito</strong>» para <em>epikataratos</em> en 3:10 y 3:13; «<strong>El justo por la fe vivirá</strong>», como en Romanos 1:17; «<strong>de un madero</strong>», como en Hechos 5:30; «<strong>pacto</strong>» para <em>diathēkē</em>; «<strong>simiente</strong>» para <em>sperma</em> en todo el capítulo; «<strong>encerró</strong>» para <em>synkleiō</em> en 3:22 y 3:23, como en Romanos 11:32; «<strong>ayo</strong>» para <em>paidagōgos</em>, como en 1 Corintios 4:15; «<strong>revestido</strong>» de Cristo, como en Romanos 13:14; y «<strong>varón y hembra</strong>» con la «y» del griego.</p>
-    <p><strong>Ecos pagados.</strong> Las <strong>obras de ley</strong> y <strong>la fe en Jesucristo</strong> de <a href="galatians-2.es.html#v16">2:16</a>; <strong>¡Que nunca suceda!</strong> de <a href="galatians-2.es.html#v17">2:17</a>; <strong>desechar</strong> de <a href="galatians-2.es.html#v21">2:21</a>; <strong>Abraham creyó a Dios</strong> de <a href="genesis-15.es.html#v15-6">Génesis 15:6</a> y <a href="romans-4.es.html#v4-3">Romanos 4:3</a>; la bendición de las naciones de <a href="genesis-12.es.html#v12-3">Génesis 12:3</a> y 18:18; la maldición de <a href="deuteronomy-27.es.html#v27-26">Deuteronomio 27:26</a> y el colgado de <a href="deuteronomy-21.es.html#v21-23">Deuteronomio 21:23</a>; <strong>el justo por la fe vivirá</strong> de <a href="romans-1.es.html#v17">Romanos 1:17</a>; <strong>el que los cumpla</strong> de <a href="leviticus-18.es.html#v18-5">Levítico 18:5</a> y <a href="romans-10.es.html#v10-5">Romanos 10:5</a>; los <strong>430 años</strong> de <a href="exodus-12.es.html#v12-40">Éxodo 12:40</a>; los <strong>ángeles</strong> de <a href="acts-7.es.html#v7-53">Hechos 7:53</a>; <strong>encerrar</strong> de <a href="romans-11.es.html#v11-32">Romanos 11:32</a>; los <strong>ayos</strong> de <a href="1-corinthians-4.es.html#v15">1 Corintios 4:15</a>; y <strong>varón y hembra</strong> de <a href="genesis-1.es.html#v27">Génesis 1:27</a>.</p>
+    <p><strong>Ecos pagados.</strong> Las <strong>obras de ley</strong> y <strong>la fe en Jesucristo</strong> de <a href="galatians-2.es.html#v16">2:16</a>; <strong>¡Que nunca suceda!</strong> de <a href="galatians-2.es.html#v17">2:17</a>; <strong>desechar</strong> de <a href="galatians-2.es.html#v21">2:21</a>; <strong>Abraham creyó a Dios</strong> de <a href="genesis-15.es.html#v15-6">Génesis 15:6</a> y <a href="romans-4.es.html#v4-3">Romanos 4:3</a>; la bendición de las naciones de <a href="genesis-12.es.html#v12-3">Génesis 12:3</a> y <a href="genesis-18.es.html#v18-18">18:18</a>; la maldición de <a href="deuteronomy-27.es.html#v27-26">Deuteronomio 27:26</a> y el colgado de <a href="deuteronomy-21.es.html#v21-23">Deuteronomio 21:23</a>; <strong>el justo por la fe vivirá</strong> de <a href="romans-1.es.html#v17">Romanos 1:17</a>; <strong>el que los cumpla</strong> de <a href="leviticus-18.es.html#v18-5">Levítico 18:5</a> y <a href="romans-10.es.html#v10-5">Romanos 10:5</a>; los <strong>430 años</strong> de <a href="exodus-12.es.html#v12-40">Éxodo 12:40</a>; los <strong>ángeles</strong> de <a href="acts-7.es.html#v7-53">Hechos 7:53</a>; <strong>encerrar</strong> de <a href="romans-11.es.html#v11-32">Romanos 11:32</a>; los <strong>ayos</strong> de <a href="1-corinthians-4.es.html#v15">1 Corintios 4:15</a>; y <strong>varón y hembra</strong> de <a href="genesis-1.es.html#v27">Génesis 1:27</a>.</p>
     <p><strong>Ecos sembrados.</strong> <strong>Comprar y sacar</strong> a los que están bajo ley, y los <strong>hijos</strong> que claman «Abba», en 4:5&ndash;6; el <strong>heredero</strong> que es niño bajo tutores en 4:1&ndash;2; los dos hijos y los dos pactos de Abraham en 4:21&ndash;31; <strong>el Espíritu</strong> frente a <strong>la carne</strong> en 5:16&ndash;25; Habacuc 2:4 en Hebreos 10:38; el testamento y el pacto en Hebreos 9:16&ndash;17; y el único <strong>mediador</strong> de 1 Timoteo 2:5.</p>
     <p class="muted" style="font-size:11.5px">Próxima entrega: <a href="galatians-4.es.html">Gálatas 4</a>, ya en estas páginas. El heredero bajo tutores, «¡Abba, Padre!», y Agar y Sara.</p>
   </div>
@@ -354,6 +363,6 @@ function toggleHeb(){
   <p class="foot-views"><span class="pageviews" id="pgviews"></span></p>
 </footer>
 </div>
-<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/es.html#capitulos"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
+<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/toc.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
 </body>
 </html>

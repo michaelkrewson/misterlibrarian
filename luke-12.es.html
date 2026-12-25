@@ -35,6 +35,9 @@
 <div class="wrap">
 <header class="site-head">
   <div class="utilnav utilnav-right">
+    <form class="headersearch" action="search.es.html" method="get" role="search">
+      <input type="search" name="q" id="headerSearch" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+    </form>
     <details class="langsel">
       <summary title="Idioma">🌐 Español</summary>
       <div class="langlist">
@@ -70,10 +73,15 @@
     <summary>☰ Menú</summary>
     <div class="mobmenu-panel">
       <a href="es.html">Inicio</a>
+      <a href="toc.es.html">Índice</a>
       <a href="biblioteca.html">Biblioteca</a>
       <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
       <a href="chronology.es.html">🕰 Cronología</a>
       <a href="about.es.html">Acerca de</a>
+      <div class="mobmenu-sep"></div>
+      <form class="headersearch" action="search.es.html" method="get" role="search">
+        <input type="search" name="q" id="headerSearchMob" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+      </form>
       <div class="mobmenu-sep"></div>
       <a href="./">English</a>
       <a href="es.html" class="cur">Español</a>
@@ -83,6 +91,7 @@
   </details>
   <nav class="topnav">
     <a href="es.html">Inicio</a>
+    <a href="toc.es.html">Índice</a>
     <a href="biblioteca.html">Biblioteca</a>
     <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
     <a href="chronology.es.html">🕰 Cronología</a>
@@ -432,7 +441,7 @@ document.addEventListener("DOMContentLoaded", function(){
   <div class="note" id="n12-4">
     <div class="nhead"><a href="#v12-4">Vers&iacute;culos 4&ndash;7</a> &middot; <span class="grkph">μὴ φοβηθῆτε &hellip; ἐμβαλεῖν εἰς τὴν γέενναν &hellip; πέντε στρουθία &hellip; ἀσσαρίων δύο</span> <em>m&emacr; phob&emacr;th&emacr;te &hellip; embalein eis t&emacr;n geennan &hellip; pente strouthia &hellip; assari&omacr;n dyo</em> &mdash; el mismo argumento de los gorriones que ya hizo Mateo, a mejor precio</div>
     <p>⭐⭐ <strong>La cuenta cambia, y el trato mejora.</strong> Este es el mismo argumento de <a href="matthew-10.es.html#v10-28">Mateo 10:28–31</a> (con su propia nota sobre el <em>assarion</em> y el Guehen&aacute;) &mdash;los mismos dos temores distinguidos, los mismos gorriones, los mismos cabellos contados&mdash;, pero la moneda hace un trabajo distinto. La aritm&eacute;tica de Mateo es dos gorriones por un <em>assarion</em>; la de Lucas es cinco por dos. Recalculado: la tasa de Mateo es dos aves por moneda; la de Lucas, dos y media &mdash;el quinto gorri&oacute;n va, en la pr&aacute;ctica, de regalo, un descuento por volumen que deja el argumento de &laquo;ni uno est&aacute; olvidado&raquo; todav&iacute;a m&aacute;s barato de comprar que en la versi&oacute;n de Mateo del mismo dicho.</p>
-    <p>El <a href="atlas/topheth.es.html">Guehen&aacute;</a> es el valle de Hinom que estas páginas ya siguieron desde los altares de cenizas de Tofet hasta la advertencia de Mateo 5:22 &mdash;nombrado aqu&iacute; como lo &Uacute;NICO que vale la pena temer en vez de un ejecutor que, insiste este cap&iacute;tulo, &laquo;ya no puede hacer nada m&aacute;s&raquo; una vez muerto el cuerpo.</p>
+    <p>El <a href="atlas/topheth.es.html">Guehen&aacute;</a> es el valle de Hinom que estas páginas ya siguieron desde los altares de cenizas de Tofet hasta la advertencia de <a href="matthew-5.es.html#v5-22">Mateo 5:22</a> &mdash;nombrado aqu&iacute; como lo &Uacute;NICO que vale la pena temer en vez de un ejecutor que, insiste este cap&iacute;tulo, &laquo;ya no puede hacer nada m&aacute;s&raquo; una vez muerto el cuerpo.</p>
   </div>
 
   <div class="note" id="n12-8">
@@ -537,6 +546,6 @@ function toggleHeb(){
   <p class="foot-views"><span class="pageviews" id="pgviews"></span></p>
 </footer>
 </div>
-<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/es.html#capitulos"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
+<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/toc.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
 </body>
 </html>

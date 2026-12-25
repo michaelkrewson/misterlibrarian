@@ -35,6 +35,9 @@
 <div class="wrap">
 <header class="site-head">
   <div class="utilnav utilnav-right">
+    <form class="headersearch" action="search.es.html" method="get" role="search">
+      <input type="search" name="q" id="headerSearch" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+    </form>
     <details class="langsel">
       <summary title="Idioma">🌐 Español</summary>
       <div class="langlist">
@@ -70,10 +73,15 @@
     <summary>☰ Menú</summary>
     <div class="mobmenu-panel">
       <a href="es.html">Inicio</a>
+      <a href="toc.es.html">Índice</a>
       <a href="biblioteca.html">Biblioteca</a>
       <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
       <a href="chronology.es.html">🕰 Cronología</a>
       <a href="about.es.html">Acerca de</a>
+      <div class="mobmenu-sep"></div>
+      <form class="headersearch" action="search.es.html" method="get" role="search">
+        <input type="search" name="q" id="headerSearchMob" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+      </form>
       <div class="mobmenu-sep"></div>
       <a href="./">English</a>
       <a href="es.html" class="cur">Español</a>
@@ -83,6 +91,7 @@
   </details>
   <nav class="topnav">
     <a href="es.html">Inicio</a>
+    <a href="toc.es.html">Índice</a>
     <a href="biblioteca.html">Biblioteca</a>
     <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
     <a href="chronology.es.html">🕰 Cronología</a>
@@ -228,7 +237,7 @@ document.addEventListener("DOMContentLoaded", function(){
     <h3>Patrones que vale la pena recordar</h3>
     <p><strong>D&oacute;nde esta traducci&oacute;n conserva las palabras exactas / distintas:</strong> <strong>&laquo;casas artesonadas&raquo;</strong> por <em>batim sefunim</em> (v4), frente a <strong>&laquo;en ruinas&raquo;</strong> por <em>charev</em>, para que aterrice el reproche del techo-sobre-mi-propia-cabeza; <strong>&laquo;pongan su coraz&oacute;n sobre sus caminos&raquo;</strong> por <em>simu levavjem</em> (vv5, 7), el estribillo que pide <em>hacer cuentas</em>, no correr m&aacute;s; <strong>&laquo;en saco roto&raquo;</strong> por <em>tzeror naqub</em> (v6), el jornal que se fuga apenas ganado; <strong>&laquo;gobernador&raquo;</strong> por el cargo persa <em>pechah</em>; <strong>&laquo;el mensajero de Jehov&aacute;&raquo;</strong> por <em>mal&rsquo;aj YHVH</em> (v13), el t&iacute;tulo que en otra parte es un NOMBRE; y <strong>&laquo;yo estoy con ustedes&raquo;</strong> por <em>&rsquo;ani &rsquo;itjem</em>, dejado desnudo porque su desnudez es su fuerza.</p>
     <p><strong>El juego de palabras pagado.</strong> <span dir="rtl">ח&#8209;ר&#8209;ב</span> &mdash;la casa dejada <strong>en ruinas</strong> (<em>charev</em>, vv4, 9) respondida por la tierra herida de <strong>sequ&iacute;a</strong> (<em>chorev</em>, v11): la desolaci&oacute;n que dejaron sobre la casa de Dios devuelta, letra por letra, sobre sus campos&mdash;. Y la lista-de-creaci&oacute;n del v11 (grano, vino, aceite, tierra, hombre, bestia) le&iacute;da contra la des-creaci&oacute;n de <a href="zephaniah-1.es.html#v2">Sofon&iacute;as</a> de las mismas categor&iacute;as &mdash;all&iacute; Dios las <em>barre</em> de la tierra, aqu&iacute; las <em>seca</em>&mdash;.</p>
-    <p><strong>Ecos plantados.</strong> <strong>&laquo;Yo estoy con ustedes&raquo;</strong> (v13) &mdash;el hilo del pacto desde la zarza ardiente (<a href="exodus-3.es.html#v3-12">&Eacute;xodo 3:12</a>) en adelante, y el horizonte lejano de Emanuel&mdash;. <strong>Los dos olivos</strong> &mdash;Zorobabel el gobernador y Josu&eacute; el sacerdote, a quienes el contemporáneo Zacarías (caps 3–4, <a href="zechariah-6.es.html">6</a>) mostrará purificado y coronado (a Josué) y prometerá como «Brote» (a Zorobabel, en la lectura de Rashi y de Radak), y a quien el propio &uacute;ltimo or&aacute;culo de Hageo (<a href="haggai-2.es.html#v2-23">2:23</a>) har&aacute; el anillo de sellar&mdash; invirtiendo el des-sellado del abuelo de Zorobabel, Joaqu&iacute;n, en Jerem&iacute;as 22:24. Y <strong>la gloria posterior de esta casa</strong> (<a href="haggai-2.es.html#v2-7">2:7-9</a>), la <em>kavod</em> que vuelve: la promesa de que el templo peque&ntilde;o y sencillo que estas manos comenzaron guardar&iacute;a, al final, una gloria mayor que la de Salom&oacute;n.</p>
+    <p><strong>Ecos plantados.</strong> <strong>&laquo;Yo estoy con ustedes&raquo;</strong> (v13) &mdash;el hilo del pacto desde la zarza ardiente (<a href="exodus-3.es.html#v3-12">&Eacute;xodo 3:12</a>) en adelante, y el horizonte lejano de Emanuel&mdash;. <strong>Los dos olivos</strong> &mdash;Zorobabel el gobernador y Josu&eacute; el sacerdote, a quienes el contemporáneo Zacarías (caps 3–4, <a href="zechariah-6.es.html">6</a>) mostrará purificado y coronado (a Josué) y prometerá como «Brote» (a Zorobabel, en la lectura de Rashi y de Radak), y a quien el propio &uacute;ltimo or&aacute;culo de Hageo (<a href="haggai-2.es.html#v2-23">2:23</a>) har&aacute; el anillo de sellar&mdash; invirtiendo el des-sellado del abuelo de Zorobabel, Joaqu&iacute;n, en <a href="jeremiah-22.es.html#v22-24">Jerem&iacute;as 22:24</a>. Y <strong>la gloria posterior de esta casa</strong> (<a href="haggai-2.es.html#v2-7">2:7-9</a>), la <em>kavod</em> que vuelve: la promesa de que el templo peque&ntilde;o y sencillo que estas manos comenzaron guardar&iacute;a, al final, una gloria mayor que la de Salom&oacute;n.</p>
     <p class="muted" style="font-size:11.5px"><a href="haggai-2.es.html">Hageo 2</a>, ya en estas p&aacute;ginas: los ancianos que recuerdan la primera casa, un sacudimiento de los cielos y la tierra, y un sello para Zorobabel.</p>
   </div>
 
@@ -255,6 +264,6 @@ function toggleHeb(){
   <p class="foot-views"><span class="pageviews" id="pgviews"></span></p>
 </footer>
 </div>
-<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/es.html#capitulos"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
+<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/toc.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
 </body>
 </html>

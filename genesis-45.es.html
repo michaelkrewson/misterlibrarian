@@ -35,6 +35,9 @@
 <div class="wrap">
 <header class="site-head">
   <div class="utilnav utilnav-right">
+    <form class="headersearch" action="search.es.html" method="get" role="search">
+      <input type="search" name="q" id="headerSearch" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+    </form>
     <details class="langsel">
       <summary title="Idioma">🌐 Español</summary>
       <div class="langlist">
@@ -70,10 +73,15 @@
     <summary>☰ Menú</summary>
     <div class="mobmenu-panel">
       <a href="es.html">Inicio</a>
+      <a href="toc.es.html">Índice</a>
       <a href="biblioteca.html">Biblioteca</a>
       <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
       <a href="chronology.es.html">🕰 Cronología</a>
       <a href="about.es.html">Acerca de</a>
+      <div class="mobmenu-sep"></div>
+      <form class="headersearch" action="search.es.html" method="get" role="search">
+        <input type="search" name="q" id="headerSearchMob" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+      </form>
       <div class="mobmenu-sep"></div>
       <a href="./">English</a>
       <a href="es.html" class="cur">Español</a>
@@ -83,6 +91,7 @@
   </details>
   <nav class="topnav">
     <a href="es.html">Inicio</a>
+    <a href="toc.es.html">Índice</a>
     <a href="biblioteca.html">Biblioteca</a>
     <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
     <a href="chronology.es.html">🕰 Cronología</a>
@@ -308,7 +317,7 @@ document.addEventListener("DOMContentLoaded", function(){
     imaginaria. Les está diciendo que no se dejen destruir por ella — porque un grupo de hombres paralizados por la vergüenza en plena hambruna no va a
     volver a casa a buscar a su padre. Los necesita funcionando. La teología del versículo 8 está trabajando en la sala, no solo en el comentario.</p>
     <p><strong>Aquí llega el vocabulario de la salvación.</strong> Tres palabras en tres versículos, y las tres cargarán después un peso enorme en la
-    Biblia hebrea: <em>mijiá</em>, «para preservar la vida» (v. 5); <em>she'erit</em>, «un <strong>remanente</strong>» (v. 7) — la palabra que los
+    Biblia hebrea: <em>mijiá</em>, «para preservar la vida» (v. 5); <em><a href="diccionario.html#sheerit">she'erit</a></em>, «un <strong>remanente</strong>» (v. 7) — la palabra que los
     profetas usarán para el fragmento sobreviviente de Israel; y <em>peletá</em>, «una gran <strong>liberación</strong>» o escape (v. 7). Esta traducción
     mantiene las tres distintas en vez de aplanarlas en «para salvarles la vida». <span class="tag t-rv60">RV60</span> «para preservarles posteridad
     sobre la tierra, y para daros vida por medio de gran liberación» — que conserva las tres; <span class="tag t-nvi">NVI</span> «para salvarles la vida
@@ -377,7 +386,7 @@ document.addEventListener("DOMContentLoaded", function(){
     <h3>Patrones que vale la pena recordar</h3>
     <p><strong>Dónde esta traducción mantiene las palabras exactas / distintas:</strong> «<strong>ya no pudo contenerse</strong>», el mismo verbo que en
     <a href="genesis-43.es.html#v43-31">43:31</a>, para que el fallo de la contención se vea como un fallo; «<strong>preservar la vida</strong>» / «<strong>un remanente</strong>» /
-    «<strong>una gran liberación</strong>» conservadas como tres palabras distintas (<em>mijiá</em>, <em>she'erit</em>, <em>peletá</em>) en vez de
+    «<strong>una gran liberación</strong>» conservadas como tres palabras distintas (<em>mijiá</em>, <em><a href="diccionario.html#sheerit">she'erit</a></em>, <em>peletá</em>) en vez de
     fundidas en una sola idea; «<strong>padre del faraón</strong>» dejado como el título de corte que es; «<strong><a href="diccionario.html#ragaz">agitarse</a></strong>» para <em>ragaz</em>,
     manteniendo abierta la ambigüedad reñir/temblar; «<strong>su corazón se quedó entumecido</strong>» por el sentido físico de <em>pug</em>; y
     «<strong>¡Basta!</strong>» para <em>rav</em>, tan brusco como el hebreo.</p>
@@ -414,6 +423,6 @@ function toggleHeb(){
   <p class="foot-views"><span class="pageviews" id="pgviews"></span></p>
 </footer>
 </div>
-<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/es.html#capitulos"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
+<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/toc.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
 </body>
 </html>

@@ -35,6 +35,9 @@
 <div class="wrap">
 <header class="site-head">
   <div class="utilnav utilnav-right">
+    <form class="headersearch" action="search.es.html" method="get" role="search">
+      <input type="search" name="q" id="headerSearch" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+    </form>
     <details class="langsel">
       <summary title="Idioma">🌐 Español</summary>
       <div class="langlist">
@@ -70,10 +73,15 @@
     <summary>☰ Menú</summary>
     <div class="mobmenu-panel">
       <a href="es.html">Inicio</a>
+      <a href="toc.es.html">Índice</a>
       <a href="biblioteca.html">Biblioteca</a>
       <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
       <a href="chronology.es.html">🕰 Cronología</a>
       <a href="about.es.html">Acerca de</a>
+      <div class="mobmenu-sep"></div>
+      <form class="headersearch" action="search.es.html" method="get" role="search">
+        <input type="search" name="q" id="headerSearchMob" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+      </form>
       <div class="mobmenu-sep"></div>
       <a href="./">English</a>
       <a href="es.html" class="cur">Español</a>
@@ -83,6 +91,7 @@
   </details>
   <nav class="topnav">
     <a href="es.html">Inicio</a>
+    <a href="toc.es.html">Índice</a>
     <a href="biblioteca.html">Biblioteca</a>
     <a href="https://micwyn.com/s/scripture">💬 Comunidad</a>
     <a href="chronology.es.html">🕰 Cronología</a>
@@ -187,7 +196,7 @@ document.addEventListener("DOMContentLoaded", function(){
     <div class="nhead"><a href="#v10-1">Vers&iacute;culos 1&ndash;2 &middot; una figura que parece Cristo, y una palabra que dice que no lo es</a> &middot; <span class="grkph">ἄλλον ἄγγελον ἰσχυρὸν&hellip; ὡς ὁ ἥλιος</span> <em>allon angelon ischyron&hellip; hōs ho hēlios</em></div>
 <p>&#9888; <strong>&iquest;Es Cristo este &aacute;ngel?</strong> La descripci&oacute;n toma
 piezas reales de &eacute;l: un rostro &laquo;como el sol&raquo; coincide casi palabra por palabra
-con el Cristo resucitado (&laquo;su rostro era como el sol que brilla con su fuerza&raquo;, 1:16), y el arco iris recuerda al
+con el Cristo resucitado (&laquo;su rostro era como el sol que brilla con su fuerza&raquo;, <a href="revelation-1.es.html#v12">1:16</a>), y el arco iris recuerda al
 que ya rodea el propio trono de Dios (<a href="revelation-4.es.html#v4-1">4:3</a>, ya en estas
 p&aacute;ginas) &mdash;aunque all&iacute; rodea todo el trono, aqu&iacute; se posa sobre la cabeza
 de una sola figura, y los pies aqu&iacute; son columnas de fuego, no el bronce fino de 1:15. Dos
@@ -210,7 +219,7 @@ divide incluso dentro de los manuscritos de este &uacute;nico cap&iacute;tulo.</
     <div class="nhead"><a href="#v10-3">Vers&iacute;culos 3&ndash;7 &middot; lo &uacute;nico que un Apocalipsis mantiene velado, y una palabra griega que vale todo un estante de desacuerdo</a> &middot; <span class="grkph">Σφράγισον&hellip; χρόνος οὐκέτι ἔσται</span> <em>Sphragison&hellip; chronos ouketi estai</em></div>
 <p>&#9888; <strong>Sellado a prop&oacute;sito, en un libro que lleva por nombre &laquo;develar&raquo;.</strong>
 Todo este libro se llama a s&iacute; mismo <em>apokalypsis</em> &mdash;un develar, un correr la
-cortina hacia atr&aacute;s (v&eacute;ase la nota de 1:1, ya
+cortina hacia atr&aacute;s (v&eacute;ase la nota de <a href="revelation-1.es.html#v1">1:1</a>, ya
 en estas p&aacute;ginas)&mdash;, y aqu&iacute;, una sola vez, esa cortina se corre un poco
 m&aacute;s solo para volver a caer: a Juan se le dice que oiga los siete truenos, empiece a
 escribir, y luego <strong>selle</strong> exactamente lo que oy&oacute; y nunca lo escriba. El
@@ -274,7 +283,7 @@ cielo. El <em>legousin</em> del v. 11 es plural, sin que se introduzca ning&uacu
 nuevo &mdash;un cambio sin marcar que el texto no explica. Pueblos, naciones, lenguas y reyes es
 casi una f&oacute;rmula fija en este libro (vuelve a aparecer en <a href="revelation-11.es.html#v11-9">11:9</a>, <a href="revelation-13.es.html#v13-7">13:7</a> y <a href="revelation-17.es.html#v17-15">17:15</a>), y nombra todo el alcance de una comisi&oacute;n prof&eacute;tica
 que se extiende mucho m&aacute;s all&aacute; de las siete congregaciones a las que esta carta iba
-originalmente dirigida (1:11).
+originalmente dirigida (<a href="revelation-1.es.html#v9">1:11</a>).
 Comerse el rollo no fue el final de la tarea. Fue la calificaci&oacute;n para una m&aacute;s
 grande.</p>
   </div>
@@ -337,6 +346,6 @@ function toggleHeb(){
   <p class="foot-views"><span class="pageviews" id="pgviews"></span></p>
 </footer>
 </div>
-<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/es.html#capitulos"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
+<nav class="mt-tabbar" aria-label="Secciones"><a class="mt-tab" href="/es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span></a><a class="mt-tab" href="/toc.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Libros</span></a><a class="mt-tab" href="/genesis-1.es.html" data-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguir</span></a><a class="mt-tab" href="/biblioteca.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4v16M9.5 4v16M14 5l4.5 15M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biblioteca</span></a><a class="mt-tab" href="/search.es.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buscar</span></a></nav>
 </body>
 </html>
