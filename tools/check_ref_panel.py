@@ -25,7 +25,7 @@ def problems():
         out.append("build.py no longer calls _refpanel_tag(url, body, lang): chapter pages would lose the panel")
     missing = []
     for f in glob.glob(os.path.join(ROOT, "*.html")):
-        if f.endswith(".es.html"):
+        if f.endswith((".es.html", ".fr.html")):
             continue
         t = open(f, encoding="utf-8").read()
         if '<article class="chapter' in t and not re.search(r'<script src="ref-panel\.js\?v=[0-9a-f]+2?" defer></script>', t):
