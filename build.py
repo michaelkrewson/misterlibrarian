@@ -7596,6 +7596,26 @@ def _dict_index_row_es(slug, term_es, desc_es):
             f'<span class="ei-teaser">{_hesc(teaser)}</span></a>')
 
 
+# Words that moved to Micwyn: diccionario.html#slug (linked all over the Spanish pages) forwards to the entry.
+# Read at click time from micwyn_dict_stubs.json, so a new batch of stubs needs no rebuild.
+_DICT_ES_FORWARD = """<script>
+(function () {
+  function go() {
+    var hash = location.hash, slug;
+    try { slug = decodeURIComponent(hash.slice(1)); } catch (e) { return; }
+    if (!slug) return;
+    fetch("micwyn_dict_stubs.json").then(function (r) { return r.json(); }).then(function (moved) {
+      var key = slug + ".es";
+      if (location.hash === hash && Object.prototype.hasOwnProperty.call(moved, key)) location.replace(moved[key].url);
+    }).catch(function () {});
+  }
+  window.addEventListener("hashchange", go);
+  go();
+})();
+</script>
+"""
+
+
 def build_dictionary_es(panels):
     es_slugs = _es_slugs_available(panels)
     by_slug = {d[0]: d for d in DICTIONARY}
@@ -7618,6 +7638,7 @@ término para ver la entrada completa.</p>
   añadiendo a medida que se traduce cada capítulo nuevo.</p>
 </div>
 {AZ_INDEX}<div class="panel eilist">{"".join(items)}</div>"""
+    body += _DICT_ES_FORWARD
     out = page(f"Diccionario — {SITE_NAME_ES}", body, active="biblioteca", lang="es",
                desc="Diccionario hebreo y griego de la traducción, en español.", url="diccionario.html",
                og_type="website")
