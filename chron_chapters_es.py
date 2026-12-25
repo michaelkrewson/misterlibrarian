@@ -3388,7 +3388,7 @@ CHRON_CHAPTERS_ES.update({
     "2cor8": dict(src="625ee0ac4d",
         when="La misma carta, escrita desde Macedonia. Pablo les cuenta a los corintios la generosidad de las congregaciones de Macedonia en su pobreza, y los anima a terminar la donación para los santos que empezaron un año antes. Envía a Tito con dos hermanos, uno de ellos elegido por las congregaciones, para recibir la donación y evitar toda censura al administrarla.",
         clock="El texto no da fecha: el capítulo no nombra ningún año. Continúa sin interrupción la carta de los capítulos 2 a 7; su única señal de tiempo es el año transcurrido desde que los corintios empezaron la donación (8:10)."),
-    "2cor9": dict(src="1d0098be9d",
+    "2cor9": dict(src="417d760c15",
         when="La misma carta, escrita desde Macedonia mientras Pablo envía por delante a los hermanos a Corinto. Escribe sobre el ministerio para los santos, les dice a los corintios lo que se contó a los macedonios de su buena voluntad y presenta la imagen de sembrar escasa o generosamente. Termina dando gracias a Dios por el don.",
         clock="El texto no da fecha: el capítulo no nombra ningún año. Continúa sin interrupción la carta de los capítulos 2 a 8; su señal de tiempo es el año transcurrido desde que Acaya empezó la donación (9:2)."),
     "2cor10": dict(src="146a7a0643",
