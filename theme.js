@@ -89,5 +89,34 @@
     if (!e.persisted) return;
     try { set(localStorage.getItem(KEY) || "classic"); } catch (x) { /* storage off */ }
   });
+  // The language menu keeps you on the page you are reading (Michael, 2026-12-24). Its links point at the two home
+  // pages; here a click goes to this page in the other language, at the same verse. No such page: the home page.
+  var PAIRS = { dictionary: "diccionario", encyclopedia: "enciclopedia", library: "biblioteca",
+                concordance: "concordancia", atlas: "atlas-es" };
+  var twin = function () {
+    var p = location.pathname, k;
+    if (/\/$/.test(p) || /\/(index|es)(\.html)?$/.test(p)) return "";
+    var base = p.replace(/\.html$/, "");
+    if (/\.es$/.test(base)) return base.replace(/\.es$/, "") + ".html";
+    for (k in PAIRS) {
+      if (base === "/" + k) return "/" + PAIRS[k] + ".html";
+      if (base === "/" + PAIRS[k]) return "/" + k + ".html";
+    }
+    return base + ".es.html";
+  };
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest(".langlist a, .mobmenu-panel a");
+    if (!a || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var name = a.textContent.trim();
+    if (name !== "English" && name !== "Español") return;
+    var box = a.closest("details");
+    if (a.classList.contains("cur")) { e.preventDefault(); if (box) box.open = false; return; }
+    var to = twin();
+    if (!to) return;
+    e.preventDefault();
+    var home = a.href, hash = location.hash;
+    fetch(to, { method: "HEAD" }).then(function (r) { location.href = r.ok ? to + hash : home; },
+                                       function () { location.href = to + hash; });
+  });
   draw();
 })();
