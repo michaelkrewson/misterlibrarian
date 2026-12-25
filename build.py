@@ -25,6 +25,7 @@ import os
 import re
 import subprocess
 import sys
+import unicodedata
 from collections import defaultdict
 
 
@@ -90,6 +91,28 @@ def narration_url(lang, slug):
 NOTES_JS_VER = _asset_ver("reader-notes.js")
 AGORAI_JS_VER = _asset_ver("agorai-verses.js")
 SHARE_JS_VER = _asset_ver("share.js")
+# The A to Z index and search on the Dictionary and Encyclopedia pages, both languages (2026-12-24). Styled inline on
+# purpose: a style.css edit re-stamps every page. The rows stay in the page as plain links; the script only filters.
+AZ_INDEX = f"""<style>
+.eirow[hidden]{{display:none}}
+.az-q{{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:10px 14px;margin:6px 0 10px;color:var(--text);background:var(--bg1);border:1px solid var(--border);border-radius:10px}}
+.az-l{{display:flex;flex-wrap:wrap;gap:5px}}
+.az-l button{{font:inherit;font-size:13px;font-weight:700;min-width:38px;min-height:38px;padding:4px 10px;color:var(--gold);background:var(--bg1);border:1px solid var(--border);border-radius:8px;cursor:pointer}}
+.az-l button[aria-pressed="true"]{{border-color:var(--gold);background:var(--bg2)}}
+.az-n{{margin:12px 0 8px;font-size:12.5px;color:var(--muted)}}
+@media(max-width:640px){{.eirow{{flex-wrap:wrap;gap:2px 10px}}.ei-name{{white-space:normal;flex:1 1 100%}}.ei-teaser{{white-space:normal}}}}
+</style>
+<div id="az-index"></div>
+<script src="index-az.js?v={_asset_ver("index-az.js")}" defer></script>
+"""
+
+
+def _az_key(name):
+    """Sort names the way the A to Z index files them: accents and the alef and ayin marks don't count."""
+    s = "".join(c for c in unicodedata.normalize("NFD", name) if not unicodedata.combining(c))
+    return re.sub("[\u02b0-\u02ff\u2018\u2019'`\u00b4]", "", s).lower(), name
+
+
 APP_JS_VER = _asset_ver("app-install.js")   # offline reading + the get-the-app bar (2026-10-22)
 READBAR_JS_VER = _asset_ver("reading-bar.js")   # the reading-progress line (2026-11-24)
 REFPANEL_JS_VER = _asset_ver("ref-panel.js") + "3"   # Encyclopedia/Dictionary links open the Micwyn entry in a new tab (2026-12-23); "3" = fresh cache key (the edge once held an old script under the bare hash)
@@ -3945,13 +3968,13 @@ def _dict_index_row(slug, term, orig, translit, gloss, ref):
 
 
 def build_dictionary():
-    entries = sorted(DICTIONARY, key=lambda e: e[1].lower())
+    entries = sorted(DICTIONARY, key=lambda e: _az_key(e[1]))
     items = [_dict_index_row(*e) for e in entries]
     body = f"""<h1 class="pagetitle">📖 Dictionary</h1>
 <p class="lede">The original-language words this translation has met so far — Hebrew for the Tanakh, Greek for
 the New Testament — <strong>{len(entries)} terms</strong>. Click a term for its full entry — original script,
 transliteration, gloss, and a link back to the chapter that first discussed it.</p>
-<div class="panel eilist">
+{AZ_INDEX}<div class="panel eilist">
 {''.join(items)}
 </div>"""
     out = page(f"Dictionary — {SITE_NAME}", body, active="library",
@@ -4126,7 +4149,7 @@ def build_encyclopedia():
                          f"add a section in build_encyclopedia() or fix the entry")
 
     def render(entries):
-        return "".join(_ency_index_row(e) for e in sorted(entries, key=lambda x: x["name"].lower()))
+        return "".join(_ency_index_row(e) for e in sorted(entries, key=lambda x: _az_key(x["name"])))
 
     queue_rows = "".join(
         f"""<div class="qrow"><div class="qrow-t"><a href="{html.escape(u, quote=True)}" rel="noopener">▶ {_hesc(t)}</a></div>
@@ -4157,7 +4180,7 @@ usually where the metaphor's force is hiding.</p>
 <p class="lede">The people and places the translation has reached — {counts}. Click a name for the full
 entry — description, every verse it appears in, and (for places) a growing film shelf of archaeology
 and geography footage from Expedition Bible.</p>
-
+{AZ_INDEX}
 <h2>Places</h2>
 <div class="panel eilist">{render(places)}</div>
 
@@ -7585,7 +7608,7 @@ def build_dictionary_es(panels):
     es_slugs = _es_slugs_available(panels)
     by_slug = {d[0]: d for d in DICTIONARY}
     items = []
-    for slug in sorted(DICTIONARY_ES, key=lambda k: DICTIONARY_ES[k][0].lower()):
+    for slug in sorted(DICTIONARY_ES, key=lambda k: _az_key(DICTIONARY_ES[k][0])):
         term_es, desc_es = DICTIONARY_ES[slug]
         src = by_slug.get(slug)
         if not src:
@@ -7602,7 +7625,7 @@ término para ver la entrada completa.</p>
   dentro de una página española no le sirve a nadie que lea solo español. Los que faltan se van
   añadiendo a medida que se traduce cada capítulo nuevo.</p>
 </div>
-<div class="panel eilist">{"".join(items)}</div>"""
+{AZ_INDEX}<div class="panel eilist">{"".join(items)}</div>"""
     out = page(f"Diccionario — {SITE_NAME_ES}", body, active="biblioteca", lang="es",
                desc="Diccionario hebreo y griego de la traducción, en español.", url="diccionario.html",
                og_type="website")
@@ -7654,7 +7677,7 @@ def build_encyclopedia_es(panels):
 
     def render(entries):
         return "".join(_ency_index_row_es(slug, name_es, desc_es)
-                       for slug, name_es, desc_es in sorted(entries, key=lambda x: x[1].lower()))
+                       for slug, name_es, desc_es in sorted(entries, key=lambda x: _az_key(x[1])))
 
     total = sum(len(v) for v in groups.values())
     secs = []
@@ -7671,7 +7694,7 @@ nombre para ver la entrada completa.</p>
   <p style="margin:0"><strong>Esta página crece capítulo a capítulo.</strong> Solo se muestran las
   entradas que ya tienen texto español; nada se rellena con inglés.</p>
 </div>
-{"".join(secs)}"""
+{AZ_INDEX}{"".join(secs)}"""
     out = page(f"Enciclopedia — {SITE_NAME_ES}", body, active="biblioteca", lang="es",
                desc="Personas, lugares y oficios de la traducción, en español.", url="enciclopedia.html",
                og_type="website")
