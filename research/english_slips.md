@@ -5,16 +5,16 @@ been edited on the English or Spanish pages. Add rows; don't rewrite another ses
 
 | Page | Verse or note | What it says | What it should say | How checked |
 |---|---|---|---|---|
-| mister_translation.html, John 4 | note on vv20–24 | *proskyneō* is used ten times in the passage | nine times | counted in the page's Greek lines, vv20–24 |
-| mister_translation.html, John 4 | note on vv31–38, and the chapter's "Left open" summary | verse 38 comes four verses after the woman goes to fetch the town | ten verses (she leaves at v28) | verse numbers |
-| mister_translation.html, John 6 | note on vv52–59 | *trōgō* comes "six times running (vv54, 56, 57, 58)" | four times | counted in the page's Greek lines |
-| mister_translation.html, John 13 | note on vv18–20 | the same verb was "used six times running" in John 6 | four times | same count |
-| mister_translation.html, John 7 | note on vv1–9 | Sinaiticus and Vaticanus read *ouk* at v8 | Vaticanus reads *oupō*, with P66 and P75; *ouk* is Sinaiticus, D, the Old Latin | published summaries of the textual commentary, not the apparatus itself |
-| mister_translation.html, John 7 | same note | Jesus goes up "nine verses later (v10)" | two verses later | verse numbers |
+| ✅ done (batch 1): mister_translation.html, John 4 | note on vv20–24 | *proskyneō* is used ten times in the passage | nine times | counted in the page's Greek lines, vv20–24 |
+| ✅ done (batch 1): mister_translation.html, John 4 | note on vv31–38, and the chapter's "Left open" summary | verse 38 comes four verses after the woman goes to fetch the town | ten verses (she leaves at v28) | verse numbers |
+| ✅ done (batch 1): mister_translation.html, John 6 | note on vv52–59 | *trōgō* comes "six times running (vv54, 56, 57, 58)" | four times | counted in the page's Greek lines |
+| ✅ done (batch 1): mister_translation.html, John 13 | note on vv18–20 | the same verb was "used six times running" in John 6 | four times | same count |
+| ✅ done (batch 1): mister_translation.html, John 7 | note on vv1–9 | Sinaiticus and Vaticanus read *ouk* at v8 | Vaticanus reads *oupō*, with P66 and P75; *ouk* is Sinaiticus, D, the Old Latin | published summaries of the textual commentary, not the apparatus itself |
+| ✅ done (batch 1): mister_translation.html, John 7 | same note | Jesus goes up "nine verses later (v10)" | two verses later | verse numbers |
 | mister_translation.html, John 12 | note on vv20–26 | the translation keeps both "life" and "soul" for *psychē* in v25 | the verse prints "life" both times (and the second "life" in "everlasting life" is *zōē*); change the note or the verse | read the verse and its Greek |
 | mister_translation.html, John 12 and 18 | 12:33 and 18:32 | "to show by what kind of death" / "to signify by what kind of death" | the note at 18:28–32 calls it the same sentence word for word, so one verb in both | read both verses |
 | mister_translation.html, John 11, 20, 21 | 11:16, 20:24, 21:2 | Thomas "called Didymus" at 11:16 and 21:2, "called the Twin" at 20:24 | one form; the John 20 note says this translation prints "the Twin" | read the three verses and the note |
-| mister_translation.html, John 8 | note on vv48–53 | "the next eight verses answer it" (the question at v53) | six verses remain (vv54–59) | verse numbers |
+| ✅ done (batch 1): mister_translation.html, John 8 | note on vv48–53 | "the next eight verses answer it" (the question at v53) | six verses remain (vv54–59) | verse numbers |
 | mister_translation.html, John 9 | note on vv18–23 | "The parents answer three questions and dodge the fourth" | v19 asks three (your son? born blind? how does he see?); they answer two and dodge the third | read vv19–21 |
 | mister_translation.html, John 9 | note on vv18–23 | 16:2 is a prediction "to the Twelve themselves" | to the disciples: eleven, since Judas left at 13:30 | read 13:30 and 16:2 |
 | mister_translation.html, John 10 | note on vv7–10 | NWT on this shelf keeps "before me" at v8 | NWT 1984 prints "All those that have come in place of me" (2013: check the same verse) | read the archived NWT chapter |
@@ -31,12 +31,12 @@ been edited on the English or Spanish pages. Add rows; don't rewrite another ses
 | mister_translation.html, John 12 | note on vv35–36 | these are Jesus's last public words; everything from ch.13 is private | vv44–50 follow as a public cry; say "last words to the crowd before he hides" | read vv36 and 44 |
 | mister_translation.html, John 12 | note on vv37–43 | Isaiah's halves are "decades apart in the traditional dating" | tradition dates the whole book to one prophet; critical scholarship separates them by more than a century | general knowledge |
 | mister_translation.html, John 12 | summary box | after the plot the text "never again mentions Lazarus by name" | v17 names him | read v17 |
-| mister_translation.html, John 13 | note on vv18–20 (**a real error**) | "the psalm's own next line... calls him 'my close friend, in whom I trusted'" | those words open the same verse, Psalm 41:9, before the line quoted | read Psalm 41:9 |
-| mister_translation.html, John 13 | note on vv21–30 and summary (**a real error**) | tarassō at 14:1 and 27 is used "of Jesus" | those two are about the disciples' hearts | read 14:1 and 27 |
-| mister_translation.html, John 13 | note on vv21–30 and summary | the beloved disciple title recurs "three more times" / "twice more" (the lists name four verses); "a identity" | four more verses: 19:26, 20:2, 21:7, 21:20; "an identity" | counted |
-| mister_translation.html, John 13 | note on vv36–38 | the group does not rise until 14:31, "three chapters later" | one chapter later (three chapters of speech follow it) | read 14:31 |
-| mister_translation.html, John 13 | note on vv36–38 (**a real error**) | placing Peter's denial at supper is distinct from the Synoptic timing | Luke 22:31–34 is also at the table | read Luke 22:14–39 |
-| mister_translation.html, John 13 | note on vv36–38 (**a real error**) | "lay down my life" is a verb "this chapter has not yet used of Jesus himself but soon will (15:13)" | Jesus has already used it of himself at 10:11–18 | read 10:11–18 |
+| ✅ done (batch 1): mister_translation.html, John 13 | note on vv18–20 (**a real error**) | "the psalm's own next line... calls him 'my close friend, in whom I trusted'" | those words open the same verse, Psalm 41:9, before the line quoted | read Psalm 41:9 |
+| ✅ done (batch 1): mister_translation.html, John 13 | note on vv21–30 and summary (**a real error**) | tarassō at 14:1 and 27 is used "of Jesus" | those two are about the disciples' hearts | read 14:1 and 27 |
+| ✅ done (batch 1): mister_translation.html, John 13 | note on vv21–30 and summary | the beloved disciple title recurs "three more times" / "twice more" (the lists name four verses); "a identity" | four more verses: 19:26, 20:2, 21:7, 21:20; "an identity" | counted |
+| ✅ done (batch 1): mister_translation.html, John 13 | note on vv36–38 | the group does not rise until 14:31, "three chapters later" | one chapter later (three chapters of speech follow it) | read 14:31 |
+| ✅ done (batch 1): mister_translation.html, John 13 | note on vv36–38 (**a real error**) | placing Peter's denial at supper is distinct from the Synoptic timing | Luke 22:31–34 is also at the table | read Luke 22:14–39 |
+| ✅ done (batch 1): mister_translation.html, John 13 | note on vv36–38 (**a real error**) | "lay down my life" is a verb "this chapter has not yet used of Jesus himself but soon will (15:13)" | Jesus has already used it of himself at 10:11–18 | read 10:11–18 |
 | mister_translation.html, John 14 | note on v1 | 13:21 is "ten verses before this one" | eighteen verses before (13:22–38, then 14:1) | counted |
 | mister_translation.html, John 14 | note on vv12–14 (**a real error**) | aiteō and erōtaō "never swap places"; when disciples ask it is aiteō | disciples use erōtaō at 16:19 and 16:23 (questioning) | read the Greek |
 | mister_translation.html, John 14 | note on vv18–24 | Judas "walked out thirteen verses earlier" | 13:30 is thirty verses before 14:22 | counted |
