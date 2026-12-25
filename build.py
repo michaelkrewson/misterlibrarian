@@ -58,12 +58,14 @@ def _asset_ver(name):
 CSS_VER = _asset_ver("style.css")
 # The reader's theme (2026-12-24): Classic is style.css alone and the default; Light and Dark add themes.css
 # (written from style.css by tools/build_themes.py; run it after any style.css edit). This line puts the
-# choice on before anything is drawn, so a page never flashes. Neither file is stamped, on purpose: a color
-# fix must not mean rewriting ~10,000 pages.
+# choice on before anything is drawn, so a page never flashes. Neither file carries a hash, on purpose: a
+# color fix must not mean rewriting ~10,000 pages. The catch: Cloudflare and browsers keep an unchanged address
+# for up to 4 hours. When theme.js has to show at once, raise THEME_JS_VER (every page is rewritten).
+THEME_JS_VER = "2"
 THEME_HEAD = ("""<script>try{var t=localStorage.getItem("mt-theme");if(t=="light"||t=="dark"){"""
               """document.documentElement.setAttribute("data-mt",t);"""
               """document.write('<link rel="stylesheet" href="/themes.css">')}}catch(e){}</script>"""
-              """<script src="/theme.js" defer></script>""")
+              f"""<script src="/theme.js?v={THEME_JS_VER}" defer></script>""")
 JS_VER = _asset_ver("player-clips.js")
 AUDIO_JS_VER = _asset_ver("audio-reader.js")
 # The Listen button falls back to the browser's own robotic SpeechSynthesis voice
@@ -6457,12 +6459,12 @@ def build_index(chapters, ref):
     <img src="img/great-isaiah-scroll.jpg" width="1040" height="639" loading="eager"
       alt="Two columns of the Great Isaiah Scroll from Qumran — dense hand-written Hebrew on warm parchment, with an ancient crack running between the sheets"/>
     <figcaption>
+      <span class="ms-credit" style="margin:-4px 0 10px;text-align:center;font-size:8.5px;line-height:1.3">Photograph: Ardon Bar Hama — via
+      <a href="https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg" rel="noopener">Wikimedia Commons</a> · public domain (detail)</span>
       <span class="ms-name">The Great Isaiah Scroll — Qumran, 2nd century BC</span>
       Two columns of the <em>Great Isaiah Scroll</em> (1QIsa<sup>a</sup>), from Cave 1 at Qumran — the oldest
       complete copy of any book of the Bible, and the treasure the Shrine of the Book in Jerusalem was built
       to house.
-      <span class="ms-credit">Photograph: Ardon Bar Hama — via
-      <a href="https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg" rel="noopener">Wikimedia Commons</a> · public domain (detail)</span>
     </figcaption>
   </figure>
 <h1 style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap">A new translation of the Bible, made one chapter at a time.</h1>
@@ -7999,11 +8001,11 @@ function toggleHeb(){{
     <img src="img/great-isaiah-scroll.jpg" width="1040" height="639" loading="eager"
       alt="Dos columnas del Gran Rollo de Isaías de Qumrán: hebreo escrito a mano sobre pergamino, con una grieta antigua entre las hojas"/>
     <figcaption>
+      <span class="ms-credit" style="margin:-4px 0 10px;text-align:center;font-size:8.5px;line-height:1.3">Fotografía: Ardon Bar Hama — vía
+      <a href="https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg" rel="noopener">Wikimedia Commons</a> · dominio público (detalle)</span>
       <span class="ms-name">El Gran Rollo de Isaías — Qumrán, siglo II a. C.</span>
       Dos columnas del <em>Gran Rollo de Isaías</em> (1QIsa<sup>a</sup>), de la Cueva 1 de Qumrán: la copia completa
       más antigua de un libro de la Biblia, el tesoro para el que se construyó el Santuario del Libro en Jerusalén.
-      <span class="ms-credit">Fotografía: Ardon Bar Hama — vía
-      <a href="https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg" rel="noopener">Wikimedia Commons</a> · dominio público (detalle)</span>
     </figcaption>
   </figure>
 <section class="hero">
