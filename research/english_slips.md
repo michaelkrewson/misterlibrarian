@@ -52,3 +52,11 @@ been edited on the English or Spanish pages. Add rows; don't rewrite another ses
 | mister_translation.html, John 16 | note on vv20–22 (**a real error**) | nothing in the Greek links the woman in labor to the disciples' grief | v22 applies it: kai hymeis oun ("so you too") | read v22 |
 | mister_translation.html, John 16 | note on vv29–32 (**a real error**) | Jesus's "Do you believe now?" repeats the disciples' own word arti | the disciples said nyn (vv29, 30); Jesus says arti | read the Greek |
 | mister_translation.html, John 16 | note on vv29–32 | Zechariah 13:7 is quoted "at the moment of arrest" | on the way to the Mount of Olives, before the arrest | read Matthew 26:30–31 |
+| mister_translation.html, John 17 | note on vv1–5 | 13:1 has "the identical perfect tense" as 17:1 | 13:1 is ēlthen (aorist); 17:1 is elēlythen (perfect) | read the Greek |
+| mister_translation.html, John 17 | note on vv1–5 | 12:23 was said "at the triumphal entry" | said after the Greeks asked to see him | read 12:20–23 |
+| mister_translation.html, John 17 | note on vv1–5 | "eternal life" used "FOURTEEN times" before | fifteen | counted the Greek in John 3–12 |
+| mister_translation.html, John 17 | note on vv1–5 and summary | 17:3 is the "fifth" of nine uses of alēthinos | the eighth (1:9, 4:23, 4:37, 6:32, 7:28, 8:16, 15:1, 17:3; then 19:35) | counted the Greek |
+| mister_translation.html, John 17 | heading of vv11–16 | the fulfillment formula was used of Judas "three chapters earlier" | four (13:18) | counted |
+| mister_translation.html, John 17 | note on vv20–23 | the purpose is stated three times, at vv21, 22 and 23 | v22's purpose is "that they may be one"; "that the world may believe / know" is at vv21 and 23 | read vv21–23 |
+| mister_translation.html, John 17 | note on vv24–26 (**a real error**) | NIV's "creation" at v24 and "began" at v5 render "the identical Greek word" | v5 is pro tou ton kosmon einai; only v24 has katabolē | read the Greek |
+| mister_translation.html, John 17 | note on vv24–26 | the prayer stops "on an unfinished clause" | v26 ends a complete sentence; say "without amen or comment" | read v26 |
