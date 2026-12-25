@@ -12,17 +12,31 @@
 <style>
 .fr-legend{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0 0 16px;font-size:11.5px}
 .fr-nav{display:flex;justify-content:center;gap:20px;flex-wrap:wrap}
+.fr-chaps{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.fr-chaps a{min-width:44px;box-sizing:border-box;text-align:center;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--bg1);text-decoration:none}
+.bq{display:flex;gap:8px;margin:12px 0 18px}
+.bq input{flex:1 1 0;min-width:0;box-sizing:border-box;font:inherit;font-size:16px;padding:10px 14px;color:var(--text);background:var(--bg1);border:1px solid var(--border);border-radius:10px}
+.bq button,.bq-more{font:inherit;font-size:14px;font-weight:700;min-height:44px;padding:8px 18px;color:var(--gold);background:var(--bg1);border:1px solid var(--border);border-radius:10px;cursor:pointer}
+.bq-go{display:block;margin:0 0 16px;padding:14px 18px;color:var(--text);background:var(--bg2);border:1px solid var(--gold);border-radius:12px;text-decoration:none}
+.bq-go strong{color:var(--gold)}
+.bq-go span{display:block;margin-top:6px}
+.bq-n{margin:0 0 14px;font-weight:700}
+.bq-list{list-style:none;margin:0;padding:0}
+.bq-list li{padding:12px 0;border-top:1px solid var(--border)}
+.bq-list p{margin:4px 0 0}
+.bq-list mark{background:none;color:var(--gold);font-weight:700}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header class="site-head">
   <div class="utilnav utilnav-right">
+    <form class="headersearch" action="search.fr.html" method="get" role="search"><input type="search" name="q" id="headerSearch" placeholder="Chercher" aria-label="Chercher dans la Bible ou aller à un verset"/></form>
     <details class="langsel"><summary title="Langue">🌐 Français</summary><div class="langlist"><a href="genesis-1.html">English</a>
 <a href="genesis-1.es.html">Español</a>
 <a href="genesis-1.fr.html" class="cur">Français</a></div></details>
   </div>
-  <a class="brand" href="genesis-1.fr.html"><svg class="mtlib-icon" viewBox="0 0 46 46" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <a class="brand" href="fr.html"><svg class="mtlib-icon" viewBox="0 0 46 46" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
   <circle cx="23" cy="23" r="22.5" fill="#0b1929"/>
   <circle cx="23" cy="23" r="22.5" fill="none" stroke="#e8c968" stroke-width="0.7" opacity="0.4"/>
   <!-- the unrolled sheet and its writing: squeezes toward the centre as the rollers wind it up -->
@@ -43,18 +57,27 @@
   <div class="rule"></div>
   <div class="tag">Une nouvelle traduction de la Bible, depuis l’hébreu et le grec</div>
   <details class="mobmenu"><summary>☰ Menu</summary><div class="mobmenu-panel">
-<a href="genesis-1.fr.html" class=on>Genèse 1</a>
-<a href="john-1.fr.html">Jean 1</a>
+<a href="fr.html">Accueil</a>
+<a href="toc.fr.html">Index</a>
+<a href="old-testament.fr.html">Ancien Testament</a>
+<a href="new-testament.fr.html">Nouveau Testament</a>
+<a href="about.fr.html">À propos</a>
+<div class="mobmenu-sep"></div>
+<form class="headersearch" action="search.fr.html" method="get" role="search"><input type="search" name="q" id="headerSearchMob" placeholder="Chercher" aria-label="Chercher dans la Bible ou aller à un verset"/></form>
 <div class="mobmenu-sep"></div>
 <a href="genesis-1.html">English</a>
 <a href="genesis-1.es.html">Español</a>
 <a href="genesis-1.fr.html" class="cur">Français</a>
   </div></details>
-  <nav class="topnav"><a href="genesis-1.fr.html" class=on>Genèse 1</a>
-<a href="john-1.fr.html">Jean 1</a>
+  <nav class="topnav"><a href="fr.html">Accueil</a>
+<a href="toc.fr.html">Index</a>
+<a href="old-testament.fr.html">Ancien Testament</a>
+<a href="new-testament.fr.html">Nouveau Testament</a>
+<a href="about.fr.html">À propos</a>
 </nav>
 </header>
 <div class="togglebar"><div class="tgl-group"><button class="tgl" id="hebtgl">Masquer l’hébreu</button></div></div>
+<div class="chnav top"><div class="side left"></div><div class="mid"><a href="toc.fr.html#livre-genesis">📜 Index</a></div><div class="side right"></div></div>
 <article class="chapter fra-page">
 <h2 id="text">Genèse 1 — La Traduction Mister</h2>
 <figure class="chapter-art">
@@ -193,12 +216,12 @@
 
     <div class="vrs" id="v26"><span class="vnum"><a href="#n26">26</a></span><div class="vbody">
       <div class="heb">וַיֹּאמֶר אֱלֹהִים, נַעֲשֶׂה אָדָם בְּצַלְמֵנוּ כִּדְמוּתֵנוּ; וְיִרְדּוּ בִדְגַת הַיָּם וּבְעוֹף הַשָּׁמַיִם, וּבַבְּהֵמָה וּבְכָל-הָאָרֶץ, וּבְכָל-הָרֶמֶשׂ, הָרֹמֵשׂ עַל-הָאָרֶץ.</div>
-      <div class="eng fra">Puis Dieu dit : « Faisons l’humain à notre image, selon notre ressemblance, et qu’ils règnent sur les poissons de la mer, sur les créatures volantes du ciel, sur le bétail, sur toute la terre et sur toutes les bêtes rampantes qui rampent sur la terre. »<a class="notelink" href="#n26">note</a></div>
+      <div class="eng fra">Puis Dieu dit : « Faisons l’homme à notre image, selon notre ressemblance, et qu’ils règnent sur les poissons de la mer, sur les créatures volantes du ciel, sur le bétail, sur toute la terre et sur toutes les bêtes rampantes qui rampent sur la terre. »<a class="notelink" href="#n26">note</a></div>
     </div></div>
 
     <div class="vrs" id="v27"><span class="vnum"><a href="#n27">27</a></span><div class="vbody">
       <div class="heb">וַיִּבְרָא אֱלֹהִים אֶת-הָאָדָם בְּצַלְמוֹ, בְּצֶלֶם אֱלֹהִים בָּרָא אֹתוֹ: זָכָר וּנְקֵבָה, בָּרָא אֹתָם.</div>
-      <div class="eng fra">Dieu créa donc l’humain à son image — à l’image de Dieu il le créa ; mâle et femelle il les créa.<a class="notelink" href="#n27">note</a></div>
+      <div class="eng fra">Dieu créa donc l’homme à son image — à l’image de Dieu il le créa ; mâle et femelle il les créa.<a class="notelink" href="#n27">note</a></div>
     </div></div>
 
     <div class="vrs" id="v28"><span class="vnum"><a href="#n28">28</a></span><div class="vbody">
@@ -301,7 +324,7 @@ Bibles françaises comparées ici ne le montre : <span class="tag t-kjv" title=
 <span class="tag t-asv" title="Darby, révision de 2024">DBY</span> <span class="tag t-nwt" title="Traduction du monde nouveau, 1995">TMN 1995</span> <span class="tag t-nwt" title="Traduction du monde nouveau, 2018">TMN 2018</span> « premier jour ». La Vulgate l’avait pourtant gardé : <em>dies unus</em>. <span class="tag t-mine">Mister</span> écrit
 <strong>« jour un »</strong>, un peu abrupt en français, comme en hébreu.</p>
     <p><strong>« Nommer » plutôt qu’« appeler ».</strong> <em>Qara l-</em> est la formule par laquelle on donne un nom ; c’est
-celle de l’humain qui nomme les animaux au chapitre suivant. <span class="tag t-gnv" title="Ostervald">OST</span> <span class="tag t-drb" title="Martin, 1744">MAR</span> « nomma la lumière » a le verbe juste ;
+celle de l’homme qui nomme les animaux au chapitre suivant. <span class="tag t-gnv" title="Ostervald">OST</span> <span class="tag t-drb" title="Martin, 1744">MAR</span> « nomma la lumière » a le verbe juste ;
 <span class="tag t-kjv" title="Louis Segond, 1910">LSG</span> <span class="tag t-asv" title="Darby, révision de 2024">DBY</span> « appela la lumière » s’entend aussi comme « fit venir ».</p>
     <p><strong>Le refrain.</strong> L’hébreu frappe deux coups égaux : « et il y eut un soir, et il y eut un matin ».
 Segond et Ostervald les gardent, et Darby plus nettement encore : <span class="tag t-asv" title="Darby, révision de 2024">DBY</span> « Et il y eut soir, et il y eut matin ».
@@ -319,7 +342,7 @@ est une époque immense. Ce n’est pas une parade inventée contre la géologie
 n’étaient pas des jours ordinaires, et Philon puis Origène les lisaient autrement qu’au pied de la lettre bien avant lui.
 <strong>(3) Un cadre littéraire</strong> : les jours sont rangés par thèmes. Les trois premiers forment les domaines (la
 lumière ; le ciel et la mer ; la terre), les trois suivants les peuplent (les luminaires ; les poissons et les créatures
-volantes ; les animaux et l’humain). « Combien d’heures ? » n’est alors peut-être pas la bonne question.</p>
+volantes ; les animaux et l’homme). « Combien d’heures ? » n’est alors peut-être pas la bonne question.</p>
     <p><strong>Ce que fait cette traduction.</strong> Elle écrit simplement <strong>« jour »</strong>, avec toute l’étendue du mot,
 et ne lui impose pas de durée. L’âge de la Terre et celui de l’univers (environ 13,8 milliards d’années) sont une autre
 question, à laquelle les sciences répondent avec une constance qu’il faut prendre au sérieux. Lire un « jour » de Genèse 1
@@ -337,6 +360,10 @@ honnête, et la racine parle bien d’étendre, mais le mot reste vague : on n�
 <span class="tag t-mine">Mister</span> écrit <strong>« voûte »</strong>, un mot vivant qui garde l’architecture de l’image. Le français le connaissait déjà : au
 verset de Job, Darby écrit <span class="tag t-asv" title="Darby, révision de 2024">DBY</span> « la voûte céleste ». Une traduction doit laisser le texte décrire le ciel tel que
 son auteur le voyait.</p>
+    <p><strong>Nommer, c’est gouverner.</strong> Trois fois, Dieu nomme ce qu’il a fait : « jour » et « nuit », « ciel », « terre » et
+« mers » (v. 5, 8, 10). Avec le nom, chaque chose reçoit sa place et son maître. Et le refrain « Dieu vit que c’était bon »
+(<em>tov</em>) ponctue l’ouvrage : « bon » n’y est pas seulement un mot de morale, il dit une chose achevée, juste, telle
+qu’elle devait être.</p>
   </div>
 
   <div class="note" id="n8">
@@ -452,12 +479,12 @@ l’allusion. Segond traduit pourtant le même mot autrement au psaume : <span 
 <strong>« les grandes bêtes marines »</strong> : plus que des poissons, sans attribuer au texte une mythologie qu’il semble
 justement congédier.</p>
     <p>C’est aussi la deuxième apparition de <em>bara</em>, « créer » : au verset 1 pour l’univers, ici pour la première vie
-animale, au verset 27 pour l’humain. Le verbe marque les seuils.</p>
+animale, au verset 27 pour l’homme. Le verbe marque les seuils.</p>
   </div>
 
   <div class="note" id="n22">
     <div class="nhead"><a href="#v22">Verset 22</a> · <span class="hebph">פְּרוּ וּרְבוּ</span> <em>peru urevu</em></div>
-    <p><strong>La première bénédiction de la Bible</strong> va aux poissons et aux créatures ailées, avant l’humain. En français, la formule
+    <p><strong>La première bénédiction de la Bible</strong> va aux poissons et aux créatures ailées, avant l’homme. En français, la formule
 célèbre est <span class="tag t-gnv" title="Ostervald">OST</span> <span class="tag t-drb" title="Martin, 1744">MAR</span> « Croissez et multipliez ». Mais <em>parah</em> ne veut pas dire grandir : c’est porter du fruit, de la
 même racine que le « fruit » des versets 11 et 12. <span class="tag t-asv" title="Darby, révision de 2024">DBY</span> « Fructifiez » le dit à la lettre ; on l’entend aujourd’hui surtout d’un capital.
 <span class="tag t-mine">Mister</span> écrit <strong>« Soyez féconds et multipliez-vous »</strong>, près de <span class="tag t-kjv" title="Louis Segond, 1910">LSG</span> « Soyez féconds, multipliez ». Le sens est juste ;
@@ -482,11 +509,11 @@ les plantes au troisième jour.</p>
     <p><strong>« Faisons ».</strong> Le pluriel est célèbre. On y a vu Dieu s’adressant à sa cour céleste (comme en Job 1 et Ésaïe 6),
 un pluriel de délibération, ou, dans la tradition chrétienne depuis les Pères, une première lueur de la Trinité. Le
 traducteur garde le pluriel et laisse le lecteur devant la question. Toutes les versions le font.</p>
-    <p><strong>« L’humain ».</strong> <em>Adam</em> n’est pas ici un nom propre, et ne désigne pas les seuls mâles : le verset 27
-l’explique aussitôt, « mâle et femelle ». <span class="tag t-kjv" title="Louis Segond, 1910">LSG</span> <span class="tag t-gnv" title="Ostervald">OST</span> <span class="tag t-drb" title="Martin, 1744">MAR</span> <span class="tag t-nwt" title="Traduction du monde nouveau, 1995">TMN 1995</span> « Faisons l’homme » pouvait autrefois s’entendre de tous ; le mot
-est devenu ambigu. <span class="tag t-tlb" title="Bible du Semeur">BDS</span> « Faisons les hommes » ne règle rien, <span class="tag t-nwt" title="Traduction du monde nouveau, 2018">TMN 2018</span> « Faisons l’être humain » est clair. <span class="tag t-mine">Mister</span> choisit
-<strong>« l’humain »</strong>, plus bref, qui permettra au chapitre 2 de garder un écho : l’humain (<em>adam</em>) est tiré du
-sol (<em>adamah</em>), comme en français <em>humain</em> est parent d’<em>humus</em>.</p>
+    <p><strong>« L’homme », c’est-à-dire l’humanité.</strong> <em>Adam</em> n’est pas ici un nom propre, et ne désigne pas les seuls mâles :
+le verset 27 l’explique aussitôt, « mâle et femelle ». <span class="tag t-mine">Mister</span> garde le mot de la tradition, avec
+<span class="tag t-kjv" title="Louis Segond, 1910">LSG</span> <span class="tag t-gnv" title="Ostervald">OST</span> <span class="tag t-drb" title="Martin, 1744">MAR</span> <span class="tag t-nwt" title="Traduction du monde nouveau, 1995">TMN 1995</span> <span class="tag t-niv" title="néo-Crampon Libre, 2022">CRA</span> « Faisons l’homme » ; « l’homme » s’y entend de tous, hommes et femmes. <span class="tag t-tlb" title="Bible du Semeur">BDS</span> « Faisons les hommes » passe
+au pluriel, <span class="tag t-nwt" title="Traduction du monde nouveau, 2018">TMN 2018</span> « Faisons l’être humain » le dit avec un mot d’aujourd’hui. Le chapitre 2 jouera sur <em>adam</em>, tiré du sol,
+<em>adamah</em>.</p>
     <p><strong>« Qu’ils règnent ».</strong> Le verbe hébreu est au <em>pluriel</em>. <span class="tag t-asv" title="Darby, révision de 2024">DBY</span> <span class="tag t-tlb" title="Bible du Semeur">BDS</span> « qu’ils dominent » le suivent ;
 <span class="tag t-kjv" title="Louis Segond, 1910">LSG</span> <span class="tag t-gnv" title="Ostervald">OST</span> <span class="tag t-drb" title="Martin, 1744">MAR</span> « qu’il domine » passe au singulier, comme la Vulgate. Le verbe, <em>radah</em>, est un verbe de roi. Dans
 l’Antiquité, un roi dressait son <em>image</em> dans les provinces qu’il gouvernait, pour y représenter son autorité ;
@@ -501,7 +528,7 @@ retentit trois fois. <span class="tag t-mine">Mister</span> garde les trois.</p>
     <p><strong>Le… les.</strong> L’hébreu change de nombre en chemin : « il <em>le</em> créa », l’humanité comme un seul être, puis
 « mâle et femelle il <em>les</em> créa ». <span class="tag t-asv" title="Darby, révision de 2024">DBY</span> <span class="tag t-gnv" title="Ostervald">OST</span> <span class="tag t-drb" title="Martin, 1744">MAR</span> « il les créa mâle et femelle » garde ce passage. Segond le manque :
 <span class="tag t-kjv" title="Louis Segond, 1910">LSG</span> « il créa l’homme et la femme » fait disparaître « les », et l’on pourrait croire à deux créations. Le Semeur met tout
-au pluriel : <span class="tag t-tlb" title="Bible du Semeur">BDS</span> « Dieu créa les hommes ». L’unité et la dualité sont toutes deux dans le texte. « Le » renvoie à l’humain, non à un mâle.</p>
+au pluriel : <span class="tag t-tlb" title="Bible du Semeur">BDS</span> « Dieu créa les hommes ». L’unité et la dualité sont toutes deux dans le texte. « Le » renvoie à l’humanité, non à un mâle.</p>
     <p><strong>« Mâle et femelle ».</strong> <em>Zakhar uneqevah</em> sont les mots du sexe, qui servent aussi pour les animaux de
 l’arche ; « homme et femme », <em>ish</em> et <em>ishah</em>, viendront au chapitre 2. <span class="tag t-nwt" title="Traduction du monde nouveau, 2018">TMN 2018</span> <span class="tag t-tlb" title="Bible du Semeur">BDS</span> « homme et femme » adoucit et confond les deux.</p>
   </div>
@@ -510,7 +537,7 @@ l’arche ; « homme et femme », <em>ish</em> et <em>ishah</em>, viendron
     <div class="nhead"><a href="#v28">Verset 28</a> · <span class="hebph">וּמִלְאוּ אֶת-הָאָרֶץ וְכִבְשֻׁהָ</span> <em>umil’u et-ha’arets v’khivshuha</em></div>
     <p><strong>« Soumettez-la » reste fort.</strong> <em>Kavash</em> est un verbe énergique : prendre le contrôle d’un pays. L’adoucir
 serait un commentaire ; en tirer une licence de tout détruire en serait un autre. L’autorité donnée est celle d’un roi responsable, dans
-un chapitre où l’humain ne reçoit que des plantes à manger (v. 29). <span class="tag t-kjv" title="Louis Segond, 1910">LSG</span> <span class="tag t-asv" title="Darby, révision de 2024">DBY</span> <span class="tag t-gnv" title="Ostervald">OST</span> <span class="tag t-drb" title="Martin, 1744">MAR</span> « l’assujettissez » est le même choix en
+un chapitre où l’homme ne reçoit que des plantes à manger (v. 29). <span class="tag t-kjv" title="Louis Segond, 1910">LSG</span> <span class="tag t-asv" title="Darby, révision de 2024">DBY</span> <span class="tag t-gnv" title="Ostervald">OST</span> <span class="tag t-drb" title="Martin, 1744">MAR</span> « l’assujettissez » est le même choix en
 langue ancienne ; <span class="tag t-nwt" title="Traduction du monde nouveau, 1995">TMN 1995</span> <span class="tag t-nwt" title="Traduction du monde nouveau, 2018">TMN 2018</span> « soumettez-la » est celui d’aujourd’hui. <span class="tag t-tlb" title="Bible du Semeur">BDS</span> « rendez-vous en maîtres » paraphrase.</p>
     <p>Dieu parle ici à plusieurs, « <em>leur</em> dit » : les verbes sont au pluriel, et la bénédiction comme la charge vont à
 l’homme et à la femme ensemble.</p>
@@ -518,7 +545,7 @@ l’homme et à la femme ensemble.</p>
 
   <div class="note" id="n29">
     <div class="nhead"><a href="#v29">Versets 29–30</a> · <span class="hebph">לְאָכְלָה</span> <em>l’okhlah</em></div>
-    <p><strong>Un régime végétal.</strong> L’humain reçoit les plantes à semence et les fruits ; les animaux, les plantes vertes. On ne
+    <p><strong>Un régime végétal.</strong> L’homme reçoit les plantes à semence et les fruits ; les animaux, les plantes vertes. On ne
 mangera de la viande qu’après le déluge (Genèse 9:3). Toutes les versions conservent ce détail, que peu de lecteurs remarquent.</p>
     <p><strong>« Voici ».</strong> <em>Hineh</em> attire le regard. Le français a un mot fait pour cela, et toujours vivant :
 <em>voici</em>, c’est-à-dire « vois ici ». <span class="tag t-kjv" title="Louis Segond, 1910">LSG</span> <span class="tag t-asv" title="Darby, révision de 2024">DBY</span> <span class="tag t-gnv" title="Ostervald">OST</span> <span class="tag t-drb" title="Martin, 1744">MAR</span> « Voici » l’ont tous, et <span class="tag t-mine">Mister</span> le garde partout où le mot revient.</p>
@@ -544,18 +571,16 @@ rayon le montre, et c’est à son honneur : Darby laisse les cinq premiers san
     <h3>Ce qu’il faut retenir</h3>
     <p><strong>Avec les versions les plus littérales</strong> (Darby surtout) : l’Esprit qui « planait », les jours sans article
 jusqu’au « sixième jour », « ce qui rampe » plutôt que les « reptiles », « qu’ils » au pluriel au verset 26.</p>
-    <p><strong>Avec l’usage français établi</strong>, quand il est aussi le plus exact : « Que la lumière soit », « informe et vide »,
+    <p><strong>Avec l’usage français établi</strong>, quand il est clair et exact : « l’homme » pour l’humanité, « Que la lumière soit », « informe et vide »,
 « luminaires », « le sec », « voici ».</p>
     <p><strong>Par son propre chemin</strong> : « jour un », « voûte » pour <em>raqia</em>, « que la terre verdoie de verdure »,
-« les temps fixés », « les grandes bêtes marines », « l’humain ».</p>
+« les temps fixés », « les grandes bêtes marines ».</p>
     <p><strong>La suite :</strong> Genèse 2, le septième jour, le second récit de la création et la première apparition du nom divin,
 que cette traduction écrit <strong>Jéhovah</strong>.</p>
   </div>
 </article>
-<p class="fr-nav"><a href="john-1.fr.html">Jean 1 →</a><a href="genesis-1.html">Ce chapitre en anglais</a><a href="genesis-1.es.html">Ce chapitre en espagnol</a></p>
-<footer class="site-foot"><p>La Traduction Mister : une nouvelle traduction de la Bible en français, faite depuis l’hébreu et le grec
-(le texte massorétique et le texte grec critique), avec des notes qui comparent chaque choix aux Bibles françaises.</p></footer>
-</div>
+<div class="chnav bottom"><div class="side left"></div><div class="mid"><a href="toc.fr.html#livre-genesis">📜 Index</a></div><div class="side right"></div></div>
+<p class="fr-nav"><a href="genesis-1.html">Ce chapitre en anglais</a><a href="genesis-1.es.html">Ce chapitre en espagnol</a></p>
 <script>
 (function(){
   var b = document.getElementById("hebtgl"), t = b.textContent.replace("Masquer ", "");
@@ -563,6 +588,21 @@ que cette traduction écrit <strong>Jéhovah</strong>.</p>
   b.addEventListener("click", function(){ var h = !document.body.classList.contains("hide-heb"); put(h);
     try{ localStorage.setItem("mtlib_hideheb", h ? "1" : "0"); }catch(e){} });
   try{ if(localStorage.getItem("mtlib_hideheb") === "1") put(true); }catch(e){}
+})();
+</script>
+<footer class="site-foot"><p>La Traduction Mister : une nouvelle traduction de la Bible en français, faite depuis l’hébreu et le grec
+(le texte massorétique et le texte grec critique), avec des notes qui comparent chaque choix aux Bibles françaises.</p>
+<p><a href="fr.html">Accueil</a> · <a href="toc.fr.html">Index</a> · <a href="old-testament.fr.html">Ancien Testament</a> · <a href="new-testament.fr.html">Nouveau Testament</a> · <a href="about.fr.html">À propos</a> · <a href="librarian.fr.html">Contact</a> · <a href="privacy.fr.html">Confidentialité</a></p></footer>
+</div>
+<nav class="mt-tabbar" aria-label="Sections"><a class="mt-tab" href="fr.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Accueil</span></a><a class="mt-tab" href="toc.fr.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 5.8c2.5-1.6 5.5-1.6 8-.3V19c-2.5-1.3-5.5-1.3-8 .3-2.5-1.6-5.5-1.6-8-.3zM12 5.8V19.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Livres</span></a><a class="mt-tab" href="genesis-1.fr.html" data-fr-continue><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Continuer</span></a><a class="mt-tab" href="search.fr.html"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Chercher</span></a></nav>
+<script>
+(function(){
+  var KEY = "mt-fr-last", here = "genesis-1";
+  try{
+    if (here) localStorage.setItem(KEY, here);
+    var last = localStorage.getItem(KEY), a = document.querySelector("[data-fr-continue]");
+    if (last && /^[a-z0-9-]+$/.test(last)) a.href = last + ".fr.html";
+  }catch(e){}
 })();
 </script>
 <script>// The theme picker (Michael, 2026-12-24): Classic (the site's own look, and the default), Light and Dark

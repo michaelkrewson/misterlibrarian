@@ -1,9 +1,10 @@
 # The French edition: choices, word list and plan
 
-Status: pilot. Genesis 1 and John 1 exist on the branch `french-pilot` and are not published.
+Status: Genesis 1, John 1 and the front page and menus exist on the branch `french-pilot` and are not published.
 
 - Text: `source/fr/genesis-1.html`, `source/fr/john-1.html`
-- Build: `python3 build_fr.py` (writes only `genesis-1.fr.html` and `john-1.fr.html`)
+- Build: `python3 build_fr.py` (writes only `*.fr.html` and `verses-fr/`, which the search reads)
+- Front page, contents, search and introductions: `source/fr/pages/`, `search-fr.js`
 - Check: `python3 tools/check_fr.py ~/projects/misterlibrarian/source/shelf/fr/fr_shelf.json` (every quotation against the real verse; verse numbers, anchors, Hebrew/Greek and
   words of Jesus against the English source; verses that match a French Bible word for word)
 
@@ -11,7 +12,7 @@ Status: pilot. Genesis 1 and John 1 exist on the branch `french-pilot` and are n
 
 | Choice | Decision | Why |
 |---|---|---|
-| Divine name | **Jéhovah** | Matches Jehovah in English and Jehová in Spanish. Most Protestant French Bibles print the title « l'Éternel »; the TMN prints Jéhovah. **Michael to confirm.** |
+| Divine name | **Jéhovah** (Michael, 2026-12-24) | Matches Jehovah in English and Jehová in Spanish. Most Protestant French Bibles print the title « l'Éternel »; the TMN prints Jéhovah. |
 | The name in the New Testament | Jéhovah where *kyrios* is plainly the God of Israel, « Seigneur » where it is Jesus or open | The English rule, unchanged. |
 | Quoting « l'Éternel » | Avoid it inside a quotation when a shorter quotation makes the point. Never change it inside a quotation. | Keeps one name on our pages and keeps quotations exact. |
 | *Logos* | **la Parole**, not « le Verbe » | The everyday word, and it echoes « Et Dieu dit ». It is feminine: « elle » in John 1:2–4, then « il » from verse 10, where the Greek pronoun turns masculine. |
@@ -21,7 +22,7 @@ Status: pilot. Genesis 1 and John 1 exist on the branch `french-pilot` and are n
 | Jésus Christ | No hyphen | Christ is a title. |
 | Quotation marks | « … », and “ … ” inside them | French usage. |
 | Spacing | Type plain spaces and straight apostrophes. The build adds the no-break spaces and curly apostrophes. | One rule, in one place. |
-| Humanity | **l'humain** for *adam*, « humains » for *anthrōpoi* | The verse itself says male and female. « Humain » and « humus » are related, which suits Genesis 2:7. |
+| Humanity | **l'homme** for *adam*, « les hommes » for *anthrōpoi* | The traditional wording of the French Bibles. The note on Genesis 1:26 says it means male and female. |
 | The Jewish authorities | « les autorités juives » where the authorities are meant; « les Juifs » for the people, a festival or a custom | Same rule as English. |
 | Site name | La Traduction Mister | |
 | File names | `<page>.fr.html`; the front page will be `fr.html` | |
@@ -64,7 +65,7 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | tanninim | grandes bêtes marines | |
 | behemah / remes / chayyat ha'arets | bétail / bêtes rampantes / animaux sauvages | |
 | hineh / ide | voici | |
-| adam | l'humain | |
+| adam / anthrōpos | l'homme / l'homme, les hommes | humanity, male and female |
 | egeneto | venir à l'existence, venir, devenir | the repeated verb of the prologue |
 | katalambanō | saisir | both senses: seize and understand |
 | martyria, martyreō | témoin, témoigner, témoignage | |
@@ -105,8 +106,8 @@ Ussher sentence; verse videos; narration.
 the French Bibles succeed and fail in different places. French also needs a few notes English does not: « reptiles », « Croissez et
 multipliez », tohu-bohu, « le Verbe », « sacrificateurs », « baptiser d'eau », tu and vous.
 
-The English Genesis 1 also has three stray paragraphs, at the end of the notes on verses 6, 14 and 20. They repeat other notes and
-say "great sea creatures" where the fixed wording is "great sea-beasts". They were not carried over.
+Two repeated paragraphs in the English Genesis 1 notes (verses 14 and 20) were not carried over, and have since been removed from the
+English. The one on verse 6 (naming as ordering, and what "good" means) is in the French.
 
 ## Verses that match a French Bible word for word
 
@@ -121,7 +122,7 @@ same length.
 
 | Step | What | Size |
 |---|---|---|
-| 1. Front page and menus | Header, tab bar, footer, `fr.html`, contents, search, about, contact, privacy, two testament pages. French in the shared scripts (nine handle Spanish today) and in the language menu on English and Spanish pages. | About 10,000 words. Mostly code: 69 lines in `build.py` test for Spanish. |
+| 1. Front page and menus (**built locally**, except the shared scripts and the English and Spanish language menus) | Header, tab bar, footer, `fr.html`, contents, search, about, contact, privacy, two testament pages. French in the shared scripts (nine handle Spanish today) and in the language menu on English and Spanish pages. | About 10,000 words. Mostly code: 69 lines in `build.py` test for Spanish. |
 | 2. Verses | 1,189 chapters, 31,083 verses | 782,000 words |
 | 2b. One-line chapter summaries | 1,189 | 150,000 words (Spanish count) |
 | 3. Notes | 8,017 notes | 1,553,000 words |
