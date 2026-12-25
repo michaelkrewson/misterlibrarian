@@ -30,6 +30,7 @@ from collections import defaultdict
 
 
 import blogkit
+from votd_es import VOTD_ES
 from library_data import (DICTIONARY, ENCYCLOPEDIA, XREFS, VIDEO_CREDITS, VIDEO_QUEUE,
                            LINK_OVERRIDES, VERSE_OF_DAY, ROUTES, REGIONS,
                            CHRON_ERAS, CHRON_CHAPTERS, CHRON_EVENTS, CHRON_ERAS_ES, CHRON_EVENTS_ES, BOOK_INTROS, BOOK_INTROS_ES,
@@ -6570,7 +6571,7 @@ var MTLIB_VOTD = {votd_json};
   var v = MTLIB_VOTD[doy % MTLIB_VOTD.length];
   document.getElementById("votdText").textContent = "\\u201c" + v.text + "\\u201d";
   document.getElementById("votdRef").textContent = "\\u2014 " + v.ref;
-  document.getElementById("votdBlurb").textContent = v.blurb;
+  document.getElementById("votdBlurb").innerHTML = v.blurb;   // our own text; a few carry <em>
   document.getElementById("votdLink").href = v.href;
 }})();
 </script>
@@ -7880,6 +7881,109 @@ def build_library_es_all(panels):
     return n_words, n_refs, n_dict, n_ency, n_mapped, n_places
 
 
+def votd_entries_es(panels):
+    """The Spanish Verse of the Day: the same verses in the same order as votd_entries(), so both home pages show the
+    same one each day. The verse comes from the Spanish chapter, the comment from votd_es.py."""
+    verses = {(b, c, v): (text, anchor) for b, c, anchor, v, text in extract_verses_spanish(panels)}
+    entries = []
+    for e in VERSE_OF_DAY:
+        book, ch, v = e[:3] if len(e) == 4 else ("Genesis", e[0], e[1])
+        if (book, ch, v) not in verses:
+            print(f"   \u26a0 verse of the day {book} {ch}:{v} has no Spanish text: the two home pages will differ")
+            continue
+        text, anchor = verses[(book, ch, v)]
+        text = re.sub(r"\s+([,.;:»])", r"\1", text)
+        if text.count("«") > text.count("»"):        # speech that runs on into the next verse
+            text += "»"
+        elif text.count("»") > text.count("«"):      # speech that began in an earlier verse
+            text = "«" + text
+        entries.append({"ref": f"{book_es(book)} {ch}:{v}", "text": text,
+                        "blurb": VOTD_ES.get(f"{book} {ch}:{v}", ""), "href": es_verse_url(book, ch, anchor)})
+    return entries
+
+
+def build_home_es(panels):
+    """es.html, the Spanish home. The same page as build_index() makes in English, part for part (Michael, 2026-12-24:
+    "basically exactly the same"): change one, change the other. The 1,189 chapter cards it used to list are on the
+    Spanish book pages. Old links to es.html#capitulos and es.html#libro-<book> land on the book buttons."""
+    en_by_slug = {slug: (book, num) for slug, book, num, _ in CHAPTERS}
+    done = defaultdict(int)
+    for slug in panels:
+        if slug in en_by_slug:
+            done[en_by_slug[slug][0]] += 1
+
+    def chip(name, total):
+        # A finished book shows only its name; one still in progress keeps its "12/29"; one not begun is dim.
+        have, slug = done.get(name, 0), book_slug(name)
+        if not have:
+            return f'<span class="book">{book_es(name)}</span>'
+        count = f' <b>{have}/{total}</b>' if have < total else ''
+        href = f"book-{slug}.es.html" if name in BOOK_INTROS_ES else f"{slug}-1.es.html"
+        return (f'<a class="book book-active" id="libro-{slug}" href="{href}"'
+                f' title="{total} capítulos">{book_es(name)}{count}</a>')
+    votd_json = json.dumps(votd_entries_es(panels), ensure_ascii=False).replace("</", "<\\/")
+    discuss = _note_nudge(SITE_NAME_ES, "es.html").replace("Discuss on Micwyn", "Comentar en Micwyn")
+    home = f"""<figure class="fronthero">
+    <img src="img/great-isaiah-scroll.jpg" width="1040" height="639" loading="eager"
+      alt="Dos columnas del Gran Rollo de Isaías de Qumrán: hebreo escrito a mano sobre pergamino, con una grieta antigua entre las hojas"/>
+    <figcaption>
+      <span class="ms-credit" style="margin:-4px 0 10px;text-align:center;font-size:8.5px;line-height:1.3">Fotografía: Ardon Bar Hama — vía
+      <a href="https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg" rel="noopener">Wikimedia Commons</a> · dominio público (detalle)</span>
+      <span class="ms-name">El Gran Rollo de Isaías — Qumrán, siglo II a. C.</span>
+      Dos columnas del <em>Gran Rollo de Isaías</em> (1QIsa<sup>a</sup>), de la Cueva 1 de Qumrán: la copia completa
+      más antigua de un libro de la Biblia, el tesoro para el que se construyó el Santuario del Libro en Jerusalén.
+    </figcaption>
+  </figure>
+<h1 style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap">Una nueva traducción de la Biblia, hecha capítulo por capítulo.</h1>
+
+<div id="capitulos" style="margin-top:22px">
+<div class="panel">
+  <div class="testament" style="font-size:13.5px;letter-spacing:.05em;margin-bottom:12px"><a href="old-testament.es.html" style="color:inherit;text-decoration:none">\U0001F4DC Antiguo Testamento · 39 libros →</a></div>
+  <div class="bookgrid">{"".join(chip(n, c) for n, c in BOOKS_OT)}</div>
+  <div class="testament" style="font-size:13.5px;letter-spacing:.05em;margin-bottom:12px"><a href="new-testament.es.html" style="color:inherit;text-decoration:none">\U0001F4DC Nuevo Testamento · 27 libros →</a></div>
+  <div class="bookgrid">{"".join(chip(n, c) for n, c in BOOKS_NT)}</div>
+</div>
+</div>
+
+<div class="panel votd" id="votd">
+  <div class="votd-label">Versículo del día · de esta traducción</div>
+  <div class="votd-q" id="votdText">—</div>
+  <div class="votd-ref" id="votdRef"></div>
+  <div class="votd-blurb" id="votdBlurb"></div>
+  <a class="votd-link" id="votdLink" href="#">Leerlo en su contexto →</a>
+</div>
+
+<h2>Desde el escritorio</h2>
+<div class="cardgrid">
+  <a class="card" href="old-testament.es.html"><div class="card-t">\U0001F4DC El Antiguo Testamento</div>
+  <div class="card-d">Las Escrituras Hebreas: qué es el Tanaj y cómo está ordenado, el Texto Masorético y las marcas de sus escribas, los testigos más antiguos, y por qué el Nombre se traduce Jehová.</div></a>
+  <a class="card" href="new-testament.es.html"><div class="card-t">\U0001F4DC El Nuevo Testamento</div>
+  <div class="card-d">Del hebreo al griego: el texto crítico, los manuscritos que hay detrás de la traducción, y el método para las Escrituras Griegas.</div></a>
+  <a class="card" href="about.es.html"><div class="card-t">ℹ️ Acerca del proyecto</div>
+  <div class="card-d">El método, las versiones con las que se compara, y qué significa aquí «esencialmente literal, en lenguaje moderno».</div></a>
+</div>
+
+<script>
+var MTLIB_VOTD = {votd_json};
+(function(){{
+  if (!MTLIB_VOTD.length) return;
+  var now = new Date();
+  var doy = Math.floor((now - new Date(now.getFullYear(), 0, 0)) / 86400000);
+  var v = MTLIB_VOTD[doy % MTLIB_VOTD.length];
+  document.getElementById("votdText").textContent = /[«»]/.test(v.text) ? v.text : "«" + v.text + "»";
+  document.getElementById("votdRef").textContent = "\\u2014 " + v.ref;
+  document.getElementById("votdBlurb").innerHTML = v.blurb;   // our own text; a few carry <em>
+  document.getElementById("votdLink").href = v.href;
+}})();
+</script>
+
+{discuss}"""
+    out = page("La Traducción Mister — La Biblia en español", home, active="home", lang="es", url="es.html",
+               desc="La Traducción Mister en español: la Biblia desde el hebreo, capítulo por capítulo, con notas "
+                    "y comparación con la Reina-Valera. El Nombre de Dios se traduce «Jehová».")
+    open(os.path.join(OUT, "es.html"), "w", encoding="utf-8").write(out)
+
+
 def build_es():
     """The Spanish locale — a parallel edition built chapter by chapter from
     source/es/*.html. Each Spanish chapter renders to <slug>.es.html with Spanish
@@ -7897,19 +8001,6 @@ def build_es():
           f"atlas {es_lib[4]}/{es_lib[5]}")
     en_by_slug = {slug: (book, num) for slug, book, num, _ in CHAPTERS}
     es_have = {en_by_slug[s] for s in panels if s in en_by_slug}
-    def es_teaser(slug):
-        """Spanish description for a Spanish card. Never falls back to English —
-        a missing teaser prints a warning and an empty description instead."""
-        t = TEASERS_ES.get(slug)
-        if t:
-            t = html.unescape(t)             # some teasers carry entities: decode, then escape once below
-        if not t:
-            print(f"   \u26a0 no Spanish teaser for {slug} — add one to TEASERS_ES")
-            return ""
-        if len(t) > 160:                     # truncate the TEXT, then escape:
-            t = t[:160].rsplit(" ", 1)[0] + "\u2026"   # escaping first can cut an
-        return html.escape(t)                # HTML entity in half (&#x27; -> &#x2)
-    built = []
     for slug, content in panels.items():
         bk = en_by_slug.get(slug)
         if not bk:
@@ -7979,90 +8070,11 @@ function toggleHeb(){{
                                                      lang="es", label=es_title) + "\n</head>", 1)
         open(os.path.join(OUT, es_file), "w", encoding="utf-8").write(out)
         build_verse_stubs(book, num, content, "es")
-        built.append((slug, book, num, es_title))
 
-    # Spanish home / índice
-    _book_pos = {b: i for i, (b, _n) in enumerate(BOOKS_OT + BOOKS_NT)}   # Bible order, not A-Z
-    built.sort(key=lambda x: (_book_pos.get(x[1], 999), x[2]))
-    # Book picker above the 1,100+ chapter cards (2026-12-22, Michael: "do the same
-    # for the Spanish home page" as the English grid). There are no Spanish book
-    # pages, so each chip jumps to its book's first card (id="libro-<slug>").
-    # Since 2026-12-24 a book with a BOOK_INTROS_ES entry has one, and its chip
-    # goes there instead (build_book_intros_es).
-    # Finished books show only the name; a book still being translated keeps its
-    # "12/29" count; a book with no Spanish chapter yet is a dim, unlinked chip.
-    _es_done = defaultdict(int)
-    _first = set()
-    for (_s, b, _n2, _t) in built:
-        _es_done[b] += 1
-
-    def _card(s, b, n, t):
-        anchor = ""
-        if b not in _first:
-            _first.add(b)
-            anchor = f' id="libro-{book_slug(b)}"'
-        return (f'  <a class="card"{anchor} href="{chapter_filename(b, n)[:-5]}.es.html"><div class="card-t">{t}</div>'
-                f'<div class="card-d">{es_teaser(s)}</div></a>')
-    cards = "\n".join(_card(*row) for row in built)
-
-    def _es_chip(name, total):
-        es_name = ES_BOOK.get(name, name)
-        done = _es_done.get(name, 0)
-        if not done:
-            return f'<span class="book">{es_name}</span>'
-        count = f' <b>{done}/{total}</b>' if done < total else ''
-        href = (f"book-{book_slug(name)}.es.html" if name in BOOK_INTROS_ES
-                else f"#libro-{book_slug(name)}")
-        return (f'<a class="book book-active" href="{href}"'
-                f' title="{total} capítulos">{es_name}{count}</a>')
-    es_books = f"""<div class="panel" style="margin-bottom:18px">
-  <div class="testament" style="font-size:13.5px;letter-spacing:.05em;margin-bottom:12px"><a href="old-testament.es.html" style="color:inherit;text-decoration:none">📜 Antiguo Testamento · 39 libros →</a></div>
-  <div class="bookgrid">{"".join(_es_chip(n, c) for n, c in BOOKS_OT)}</div>
-  <div class="testament" style="font-size:13.5px;letter-spacing:.05em;margin-bottom:12px"><a href="new-testament.es.html" style="color:inherit;text-decoration:none">📜 Nuevo Testamento · 27 libros →</a></div>
-  <div class="bookgrid">{"".join(_es_chip(n, c) for n, c in BOOKS_NT)}</div>
-</div>"""
-    # Reworked 2026-10-10 to mirror the English home (now the site's front page):
-    # the same Isaiah-scroll hero, a short welcome above the buttons, the rest below
-    # them, and a reference-room row -- the Spanish biblioteca is real now, so the
-    # old "the library lives in English for now" note is gone.
-    def _n(x):                               # Spanish digit grouping: 1.189
-        return f"{x:,}".replace(",", ".")
-    home = f"""<figure class="fronthero">
-    <img src="img/great-isaiah-scroll.jpg" width="1040" height="639" loading="eager"
-      alt="Dos columnas del Gran Rollo de Isaías de Qumrán: hebreo escrito a mano sobre pergamino, con una grieta antigua entre las hojas"/>
-    <figcaption>
-      <span class="ms-credit" style="margin:-4px 0 10px;text-align:center;font-size:8.5px;line-height:1.3">Fotografía: Ardon Bar Hama — vía
-      <a href="https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg" rel="noopener">Wikimedia Commons</a> · dominio público (detalle)</span>
-      <span class="ms-name">El Gran Rollo de Isaías — Qumrán, siglo II a. C.</span>
-      Dos columnas del <em>Gran Rollo de Isaías</em> (1QIsa<sup>a</sup>), de la Cueva 1 de Qumrán: la copia completa
-      más antigua de un libro de la Biblia, el tesoro para el que se construyó el Santuario del Libro en Jerusalén.
-    </figcaption>
-  </figure>
-<section class="hero">
-  <h1>Una nueva traducción de la Biblia,<br/>hecha capítulo por capítulo.</h1>
-  <div class="hero-copy">
-  <p>Español moderno, directo del hebreo y del griego, con el texto original junto a cada versículo y
-  <strong>notas del traductor</strong> que comparan cada decisión con la Reina-Valera, la NVI, La Biblia de las
-  Américas y Dios Habla Hoy.</p>
-  <div class="hero-cta">
-    <a class="btn btn-2" href="#capitulos">Capítulos en español: {_n(len(built))}</a>
-  </div>
-  <p class="hero-more">El Nombre de Dios se traduce «<strong>Jehová</strong>», como en la Reina-Valera. Nada se
-  traduce a la ligera: «bóveda», no «expansión»; «la humanidad», no «el hombre». Si además lees inglés, en la
-  <a href="{HOME_URL}">edición en inglés</a> puedes mostrar u ocultar el hebreo, el inglés y el español,
-  versículo por versículo.</p>
-  </div>
-</section>
-
-<h2 id="capitulos">Capítulos en español</h2>
-{es_books}
-<div class="cardgrid">
-{cards}
-</div>"""
-    out = page("La Traducción Mister — La Biblia en español", home, active="home", lang="es", url="es.html",
-               desc="La Traducción Mister en español: la Biblia desde el hebreo, capítulo por capítulo, con notas "
-                    "y comparación con la Reina-Valera. El Nombre de Dios se traduce «Jehová».")
-    open(os.path.join(OUT, "es.html"), "w", encoding="utf-8").write(out)
+    for slug in panels:
+        if slug in en_by_slug and not TEASERS_ES.get(slug):
+            print(f"   \u26a0 no Spanish teaser for {slug} — add one to TEASERS_ES")
+    build_home_es(panels)
 
 
 # Dear Mr. Librarian split into its own blog at /ask/ (2026-09-19, build_ask.py) —
