@@ -7893,6 +7893,7 @@ def votd_entries_es(panels):
             continue
         text, anchor = verses[(book, ch, v)]
         text = re.sub(r"\s+([,.;:»])", r"\1", text)
+        text = re.sub("^[\u0590-\u05ff]+\\s*", "", text)     # the acrostic letter that heads a verse
         if text.count("«") > text.count("»"):        # speech that runs on into the next verse
             text += "»"
         elif text.count("»") > text.count("«"):      # speech that began in an earlier verse
