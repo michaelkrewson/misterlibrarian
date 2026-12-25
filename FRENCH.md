@@ -101,6 +101,7 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | en hydati | dans l'eau | |
 | airō | enlever | |
 | menō | demeurer | every time |
+| pneuma hagion without the article | de l'esprit saint | lower case, like our English « holy spirit »; with the article, l'Esprit saint |
 | dolos | ruse | links John 1:47 to Genesis 27:35 |
 | eklektos | l'Élu | |
 | amēn amēn | Amen, amen | |
