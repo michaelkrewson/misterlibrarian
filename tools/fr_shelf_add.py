@@ -2,7 +2,7 @@
 """Add whole chapters of the public-domain French Bibles (and CRA) to the private shelf that check_fr.py reads:
   python3 tools/fr_shelf_add.py GEN 2 3        book codes are build_fr.USFM's: GEN, PSA, MAT, JHN ...
 The shelf is never committed. Safe to run from two sessions at once."""
-import fcntl, json, os, sys, urllib.request
+import fcntl, html, json, os, re, sys, urllib.request, zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import build_fr as F
@@ -26,6 +26,30 @@ for c in map(int, sys.argv[2:]):
     for v in get(f"https://api.getbible.net/v2/martin/{number}/{c}.json")["verses"]:
         new.setdefault("MAR", {})[f"{code} {c}:{v['verse']}"] = " ".join(v["text"].split())
     print(code, c, {k: sum(r.startswith(f"{code} {c}:") for r in d) for k, d in new.items()})
+
+# The two French New World Translations, from the downloaded editions beside the shelf, where they are on hand.
+want = {f"{F.FR_BOOK[book]} {c}": c for book, b in F.USFM.items() if b == code for c in map(int, sys.argv[2:])}
+for key, rel in {"TMN95": "dl/b/bi12_F.epub", "TMN18": "dl/a/nwt_F.epub"}.items():
+    path = os.path.join(os.path.dirname(SHELF), rel)
+    if not os.path.exists(path):
+        continue
+    z = zipfile.ZipFile(path)
+    for n in z.namelist():
+        if not n.endswith(".xhtml"):
+            continue
+        s = z.read(n).decode("utf-8", "replace")
+        t = re.search(r"<title>([^<]*)", s)
+        c = want.get(html.unescape(t.group(1)) if t else "")
+        if c is None:
+            continue
+        x = re.sub(r'<a epub:type="noteref".*?</a>', "", s[s.find("<body"):], flags=re.S)
+        x = re.sub(r"<sup>\s*(?:<[^>]+>\s*)*(\d+)\s*(?:<[^>]+>\s*)*</sup>", r" ⟨\1⟩ ", x, flags=re.S)
+        x = " ".join(html.unescape(re.sub("<[^>]+>", "", x)).split()).replace("\u2060", "").replace("\u200b", "")
+        parts = re.split(r"⟨(\d+)⟩", x.split("^ ")[0])
+        new.setdefault(key, {})[f"{code} {c}:1"] = re.sub(rf"^.*?\b{c} : 1 - \d+ {c} ", "", parts[0]).strip()
+        for i in range(1, len(parts) - 1, 2):
+            new[key][f"{code} {c}:{parts[i]}"] = parts[i + 1].strip()
+
 with open(SHELF + ".lock", "w") as lock:
     fcntl.flock(lock, fcntl.LOCK_EX)
     shelf = json.load(open(SHELF, encoding="utf-8"))
