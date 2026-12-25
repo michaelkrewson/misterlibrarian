@@ -36,6 +36,9 @@ for name, (book, ch, slug, title, _) in F.CHAPTERS.items():
                 print(f"QUOTE {v} {ref}: {t!r}\n      has {have!r}")
     e = re.search(rf'id="chapter-{slug}">(.*?)</div><!-- /chapter-{slug} -->', en, re.S).group(1)
     built = open(os.path.join(ROOT, name + ".fr.html"), encoding="utf-8").read()
+    for t in re.findall(r'title="([^"]*<[^"]*)"', built):
+        bad += 1
+        print(f"TITLE {name}: a tag inside a title attribute: {t[:80]!r}")
     for what, pat in (("anchors", r'id="([vn]\d+)"'), ("Hebrew/Greek", r'<div class="(?:heb|grk)">(.*?)</div>'),
                       ("note links", r'class="notelink" href="([^"]+)"'), ("words of Jesus", r'<span class="(rl)">')):
         a, b = re.findall(pat, e, re.S), re.findall(pat, built, re.S)

@@ -82,8 +82,8 @@ def render(src, book, ch):
     h = "".join(out) + src[pos:]
     h = h.replace("{m}", '<span class="tag t-mine">Mister</span>')
     h = h.replace("{legende}", '<p class="muted fr-legend">' + " ".join(
-        f'<span>{tag(v)} {SHELF[v][1]}</span>' for v in SHELF if v != "TMN18")
-        .replace("Traduction du monde nouveau, 1995", "et " + tag("TMN18") + " Traduction du monde nouveau") + "</p>")
+        f'<span>{tag(v)} {SHELF[v][1]}</span>' for v in SHELF if not v.startswith("TMN"))
+        + f' <span>{tag("TMN95")} et {tag("TMN18")} Traduction du monde nouveau</span></p>')
     h = re.sub(r"\{(gen|jean):(\d+)\|([^}]+)\}", lambda m: f'<a href="{LINK[m[1]]}#v{m[2]}">{m[3]}</a>', h)
     for k, (name, path) in ENTRY.items():
         h = h.replace("{" + k + "}", f'<a href="https://micwyn.com/t/{path}?lang=fr">{name}</a>')
