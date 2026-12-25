@@ -216,7 +216,7 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
 - Genesis 14:19, 22, "Maker": « qui a fait le ciel et la terre ». The English rejects "Creator", and French has no natural noun for "maker".
 - Genesis 22:14, "it is seen to": « il y sera vu », keeping the verb « voir » of 22:8.
 - John 5:7, the water is "troubled" (the verb of 14:1): « agitée ». « Troublée » would mean muddy water.
-- John 9:36, "sir": « monsieur », so that 9:38 « Seigneur » shows the change. Other "sir"s (John 4:11, 15, 19, 49; 5:7;
-  12:21; 20:15) stay « Seigneur »; at 20:15 the one word carries both senses.
+- John 4:11, 15, 19, 49; 5:7; 9:36; 12:21; 20:15, *kyrie* from someone who does not (or may not) yet know Jesus: « Seigneur »;
+  the one word carries both senses, and the note on 9:36 says so.
 - John 11:27 and 20:31, the same two titles: « le Messie » in Martha's mouth (word list), « le Christ » in the narrator's.
 - John 19:19–20, *titlos*, "title": « écriteau ». French « titre » would not say a placard.
