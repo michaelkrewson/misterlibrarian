@@ -112,6 +112,9 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | arum (3:1) | rusé | the pun with « nus » does not carry over |
 | itsavon | peine | Genesis 3:16–17, 5:29; « le cœur peiné » at 6:6 |
 | Proper names | as in Segond, simplified: Hénoc, Lémec, Énosh, Koush, Pishon, Guihon | |
+| mabbul / tevah / berit | le déluge / l'arche / l'alliance | |
+| shachat (Genesis 6) | ruiner | the earth is ruined, so God will ruin it |
+| olah | holocauste | |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
 | tsela | côté | not « côte » (rib) |
