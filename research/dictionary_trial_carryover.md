@@ -106,3 +106,11 @@ No claim was changed. Corpus counts were re-run by `tools/count_check.py`; eight
 Wording attributed to other Bibles was fetched and compared for the trial ten only; in the batches it is carried as the old pages state it.
 
 Not redirected: `chemah` (curds) and `saphah` (sweep away) were linked to entries for different words.
+
+## Hebrew finished (2026-12-24)
+
+- Every Hebrew dictionary page except `panim` now 301s to Micwyn. `panim` stays: its entry is too long to take the old text.
+- Existing entries that lacked the old text had it added under subheadings (PR #1796). Words that only share spelling with an entry got their own, including `chemah` (curds) and `saphah` (sweep away), now redirected (PR #1798).
+- Counts were not re-run for the homograph entries beyond the generated verse lists.
+- Word links for the Micwyn panel landed in agorai. Three underscore slugs (such as `rav_lakhem`) cannot be linked by the panel.
+- Greek pages are handled by the Greek migration session.
