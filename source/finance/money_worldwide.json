@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 21:11 UTC",
+ "generated": "2026-12-25 04:11 UTC",
  "fx": {
   "base": "USD",
   "date": "2026-12-24",
@@ -602,7 +602,7 @@
   "total_usd": 3142963287192.824,
   "world_official_tonnes_estimate": 36600,
   "price_usd_oz": 3646.699951171875,
-  "price_as_of": "2026-12-24 21:07 UTC",
+  "price_as_of": "2026-12-25 04:08 UTC",
   "world_market_value_usd": 25355800921578.547,
   "source_note": "World Gold Council, compiled from IMF International Financial Statistics reporting; most recent WGC compilation as of early 2026 (Q4 2025 / Q1 2026 reporting round, per-country update cadence varies — several countries report only quarterly or annually). Tonnages are official-sector holdings only — they exclude private and unofficial holdings entirely."
  },
@@ -1981,12 +1981,12 @@
   "world_debt_usd_b": 120669.37616820235
  },
  "bitcoin": {
-  "price_usd": 48460.66015625,
-  "market_cap_usd": 975491432845.502,
-  "btc_rank": 16,
-  "volatility_pct": 41.44653303230235,
-  "turnover_usd": 34117631890.035892,
-  "broad_yoy_pct": 0.8165233426702122,
+  "price_usd": 49302.37109375,
+  "market_cap_usd": 992440398706.7627,
+  "btc_rank": 15,
+  "volatility_pct": 41.55185506274333,
+  "turnover_usd": 37005712744.649284,
+  "broad_yoy_pct": 0.8165186523499051,
   "lineup": [
    {
     "label": "Broad money — 14 economies with live data",
@@ -2000,7 +2000,7 @@
    },
    {
     "label": "Bitcoin — total market cap",
-    "usd": 975491432845.502,
+    "usd": 992440398706.7627,
     "note": "21 million coins, fixed by consensus rule — the fixed point this whole lineup is measured against."
    }
   ]
