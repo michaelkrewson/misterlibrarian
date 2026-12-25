@@ -24,7 +24,11 @@ CHAPTERS = {"genesis-1": ("GEN", 1, "gen1", "Genèse 1", "hébreu"),
             "john-5": ("JHN", 5, "jhn5", "Jean 5", "grec"),
             "john-6": ("JHN", 6, "jhn6", "Jean 6", "grec"),
             "john-7": ("JHN", 7, "jhn7", "Jean 7", "grec"),
-            "john-8": ("JHN", 8, "jhn8", "Jean 8", "grec")}
+            "john-8": ("JHN", 8, "jhn8", "Jean 8", "grec"),
+            "john-9": ("JHN", 9, "jhn9", "Jean 9", "grec"),
+            "john-10": ("JHN", 10, "jhn10", "Jean 10", "grec"),
+            "john-11": ("JHN", 11, "jhn11", "Jean 11", "grec"),
+            "john-12": ("JHN", 12, "jhn12", "Jean 12", "grec")}
 DESC = {"genesis-1": "Genèse 1 traduit de l'hébreu en français d'aujourd'hui, verset par verset, avec des notes qui comparent Segond, Darby, Ostervald et Martin.",
         "john-1": "Jean 1 traduit du grec en français d'aujourd'hui, verset par verset, avec des notes qui comparent Segond, Darby, Ostervald et Martin.",
         "john-2": "Jean 2 traduit du grec en français d'aujourd'hui, verset par verset : les noces de Cana et les marchands chassés du temple.",
@@ -33,7 +37,11 @@ DESC = {"genesis-1": "Genèse 1 traduit de l'hébreu en français d'aujourd'hui,
         "john-5": "Jean 5 traduit du grec en français d'aujourd'hui, verset par verset : le malade de Béthesda et le témoignage rendu au Fils.",
         "john-6": "Jean 6 traduit du grec en français d'aujourd'hui, verset par verset : les pains multipliés, la marche sur la mer et le pain de la vie.",
         "john-7": "Jean 7 traduit du grec en français d'aujourd'hui, verset par verset : la fête des Huttes et les fleuves d'eau vive.",
-        "john-8": "Jean 8 traduit du grec en français d'aujourd'hui, verset par verset : la femme adultère, la lumière du monde et « avant qu'Abraham fût, je suis »."}
+        "john-8": "Jean 8 traduit du grec en français d'aujourd'hui, verset par verset : la femme adultère, la lumière du monde et « avant qu'Abraham fût, je suis ».",
+        "john-9": "Jean 9 traduit du grec en français d'aujourd'hui, verset par verset : l'aveugle de naissance.",
+        "john-10": "Jean 10 traduit du grec en français d'aujourd'hui, verset par verset : le bon berger et la fête de la Dédicace.",
+        "john-11": "Jean 11 traduit du grec en français d'aujourd'hui, verset par verset : la mort et le relèvement de Lazare.",
+        "john-12": "Jean 12 traduit du grec en français d'aujourd'hui, verset par verset : l'onction à Béthanie, l'entrée à Jérusalem et le grain de blé."}
 # version: (label, full name, colour class already in style.css and themes.css)
 SHELF = {"LSG": ("LSG", "Louis Segond, 1910", "t-kjv"), "DBY": ("DBY", "Darby, révision de 2024", "t-asv"),
          "OST": ("OST", "Ostervald", "t-gnv"), "MAR": ("MAR", "Martin, 1744", "t-drb"),
