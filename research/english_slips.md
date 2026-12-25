@@ -15,3 +15,5 @@ been edited on the English or Spanish pages. Add rows; don't rewrite another ses
 | mister_translation.html, John 12 and 18 | 12:33 and 18:32 | "to show by what kind of death" / "to signify by what kind of death" | the note at 18:28–32 calls it the same sentence word for word, so one verb in both | read both verses |
 | mister_translation.html, John 11, 20, 21 | 11:16, 20:24, 21:2 | Thomas "called Didymus" at 11:16 and 21:2, "called the Twin" at 20:24 | one form; the John 20 note says this translation prints "the Twin" | read the three verses and the note |
 | mister_translation.html, John 8 | note on vv48–53 | "the next eight verses answer it" (the question at v53) | six verses remain (vv54–59) | verse numbers |
+| mister_translation.html, John 9 | note on vv18–23 | "The parents answer three questions and dodge the fourth" | v19 asks three (your son? born blind? how does he see?); they answer two and dodge the third | read vv19–21 |
+| mister_translation.html, John 9 | note on vv18–23 | 16:2 is a prediction "to the Twelve themselves" | to the disciples: eleven, since Judas left at 13:30 | read 13:30 and 16:2 |
