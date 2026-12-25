@@ -2702,6 +2702,9 @@ def header(active="", lang="en"):
         # side -- see _foot_actions, which puts it in the boxed pair above the footer.
         return f"""<header class="site-head">
   <div class="utilnav utilnav-right">
+    <form class="headersearch" action="search.es.html" method="get" role="search">
+      <input type="search" name="q" id="headerSearch" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+    </form>
     <details class="langsel">
       <summary title="Idioma">\U0001F310 Español</summary>
       <div class="langlist">
@@ -2720,10 +2723,15 @@ def header(active="", lang="en"):
     <summary>\U00002630 Menú</summary>
     <div class="mobmenu-panel">
       <a href="es.html"{cls('home')}>Inicio</a>
+      <a href="toc.es.html"{cls('toc')}>Índice</a>
       <a href="biblioteca.html"{cls('biblioteca')}>Biblioteca</a>
       <a href="https://micwyn.com/s/scripture">\U0001F4AC Comunidad</a>
       <a href="chronology.es.html"{cls('chronology')}>🕰 Cronología</a>
       <a href="about.es.html"{cls('about')}>Acerca de</a>
+      <div class="mobmenu-sep"></div>
+      <form class="headersearch" action="search.es.html" method="get" role="search">
+        <input type="search" name="q" id="headerSearchMob" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+      </form>
       <div class="mobmenu-sep"></div>
       <a href="{HOME_URL}">English</a>
       <a href="es.html" class="cur">Español</a>
@@ -2733,6 +2741,7 @@ def header(active="", lang="en"):
   </details>
   <nav class="topnav">
     <a href="es.html"{cls('home')}>Inicio</a>
+    <a href="toc.es.html"{cls('toc')}>Índice</a>
     <a href="biblioteca.html"{cls('biblioteca')}>Biblioteca</a>
     <a href="https://micwyn.com/s/scripture">\U0001F4AC Comunidad</a>
     <a href="chronology.es.html"{cls('chronology')}>🕰 Cronología</a>
@@ -3094,10 +3103,10 @@ def tab_bar(active, lang):
     CURRENT = ' aria-current="page"'
     tabs = [
         ("home", "es.html" if es else "", "Inicio" if es else "Home", active in ("home",)),
-        ("books", "es.html#capitulos" if es else "toc.html", "Libros" if es else "Books", active in ("toc",)),
+        ("books", "toc.es.html" if es else "toc.html", "Libros" if es else "Books", active in ("toc",)),
         ("continue", "genesis-1.es.html" if es else "genesis-1.html", "Seguir" if es else "Continue", False),
         ("library", "biblioteca.html" if es else "library.html", "Biblioteca" if es else "Library", active in ("library", "biblioteca")),
-        ("search", "search.html", "Buscar" if es else "Search", active in ("search",)),
+        ("search", "search.es.html" if es else "search.html", "Buscar" if es else "Search", active in ("search",)),
     ]
     items = "".join(
         f'<a class="mt-tab{" on" if on else ""}" href="/{href}"{" data-continue" if key == "continue" else ""}'
@@ -7903,10 +7912,8 @@ def votd_entries_es(panels):
     return entries
 
 
-def build_home_es(panels):
-    """es.html, the Spanish home. The same page as build_index() makes in English, part for part (Michael, 2026-12-24:
-    "basically exactly the same"): change one, change the other. The 1,189 chapter cards it used to list are on the
-    Spanish book pages. Old links to es.html#capitulos and es.html#libro-<book> land on the book buttons."""
+def _all_books_panel_es(panels):
+    """The 66 books in Spanish, for the Spanish home page and Table of Contents (the twin of _all_books_panel)."""
     en_by_slug = {slug: (book, num) for slug, book, num, _ in CHAPTERS}
     done = defaultdict(int)
     for slug in panels:
@@ -7922,6 +7929,72 @@ def build_home_es(panels):
         href = f"book-{slug}.es.html" if name in BOOK_INTROS_ES else f"{slug}-1.es.html"
         return (f'<a class="book book-active" id="libro-{slug}" href="{href}"'
                 f' title="{total} capítulos">{book_es(name)}{count}</a>')
+    return f"""<div class="panel">
+  <div class="testament" style="font-size:13.5px;letter-spacing:.05em;margin-bottom:12px"><a href="old-testament.es.html" style="color:inherit;text-decoration:none">\U0001F4DC Antiguo Testamento · 39 libros →</a></div>
+  <div class="bookgrid">{"".join(chip(n, c) for n, c in BOOKS_OT)}</div>
+  <div class="testament" style="font-size:13.5px;letter-spacing:.05em;margin-bottom:12px"><a href="new-testament.es.html" style="color:inherit;text-decoration:none">\U0001F4DC Nuevo Testamento · 27 libros →</a></div>
+  <div class="bookgrid">{"".join(chip(n, c) for n, c in BOOKS_NT)}</div>
+</div>"""
+
+
+def build_toc_es(panels):
+    """toc.es.html, the twin of build_toc()."""
+    nudge = _note_nudge("Índice", "toc.es.html").replace("Discuss on Micwyn", "Comentar en Micwyn")
+    body = f"""<h1 class="pagetitle">\U0001F4DC Índice</h1>
+<p class="lede">Todos los libros de la Biblia. Abra uno para ver sus capítulos y un breve resumen de cada uno.</p>
+
+{_all_books_panel_es(panels)}
+
+{nudge}"""
+    out = page(f"Índice — {SITE_NAME_ES}", body, active="toc", lang="es", url="toc.es.html",
+               desc="Índice de La Traducción Mister: los 66 libros de la Biblia, traducidos de nuevo del hebreo y del "
+                    "griego, cada uno con sus capítulos y resúmenes.", og_type="website")
+    open(os.path.join(OUT, "toc.es.html"), "w", encoding="utf-8").write(out)
+
+
+def build_search_es():
+    """search.es.html, where the Spanish header's search box leads. The English box uses m8k.io's search, which ranks
+    English pages first and doesn't know Spanish book names; this one (search-es.js) uses the Spanish concordance's
+    word files and reads each verse from its chapter page, so nothing here goes stale when a verse changes."""
+    keys = sorted(f[:-5] for f in subprocess.run(["git", "ls-files", "conc/es"], cwd=OUT, capture_output=True, text=True)
+                  .stdout.replace("conc/es/", "").split() if f.endswith(".json"))
+    assert len(keys) > 20, "conc/es is missing: build the Spanish concordance first"
+    fold = lambda s: "".join(c for c in unicodedata.normalize("NFD", s) if not unicodedata.combining(c))
+    data = json.dumps({"books": [[book_slug(n), book_es(n), c] for n, c in BOOKS_OT + BOOKS_NT],
+                       "stop": sorted({fold(w) for w in _STOPWORDS_ES}), "keys": keys},
+                      ensure_ascii=False, separators=(",", ":"))
+    body = f"""<h1 class="pagetitle">\U0001F50E Buscar</h1>
+<p class="lede">Escriba una o varias palabras para ver los versículos que las tienen, o un pasaje como <strong>Juan 3:16</strong> o <strong>Salmo 23</strong> para ir a él.</p>
+<style>
+.bq{{display:flex;gap:8px;margin:12px 0 18px}}
+.bq input{{flex:1 1 0;min-width:0;box-sizing:border-box;font:inherit;font-size:16px;padding:10px 14px;color:var(--text);background:var(--bg1);border:1px solid var(--border);border-radius:10px}}
+.bq button,.bq-more{{font:inherit;font-size:14px;font-weight:700;min-height:44px;padding:8px 18px;color:var(--gold);background:var(--bg1);border:1px solid var(--border);border-radius:10px;cursor:pointer}}
+.bq-go{{display:block;margin:0 0 16px;padding:14px 18px;color:var(--text);background:var(--bg2);border:1px solid var(--gold);border-radius:12px;text-decoration:none}}
+.bq-go strong{{color:var(--gold)}}
+.bq-go span{{display:block;margin-top:6px}}
+.bq-n{{margin:0 0 4px;font-weight:700}}
+.bq-also{{margin:0 0 14px;font-size:13.5px;color:var(--muted)}}
+.bq-list{{list-style:none;margin:0;padding:0}}
+.bq-list li{{padding:12px 0;border-top:1px solid var(--border)}}
+.bq-list p{{margin:4px 0 0}}
+.bq-list mark{{background:none;color:var(--gold);font-weight:700}}
+</style>
+<form class="bq" action="search.es.html" method="get" role="search">
+  <input type="search" name="q" id="buscaQ" placeholder="Buscar o Juan 3:16" aria-label="Buscar en la Biblia o ir a un versículo"/>
+  <button type="submit">Buscar</button>
+</form>
+<div id="busca" data-busca="{html.escape(data, quote=True)}"></div>
+<noscript><p>La búsqueda necesita JavaScript. Sin él puede usar el <a href="toc.es.html">Índice</a> y la <a href="concordancia.html">Concordancia</a>.</p></noscript>
+<script src="search-es.js?v={_asset_ver("search-es.js")}"></script>"""
+    out = page(f"Buscar — {SITE_NAME_ES}", body, active="search", lang="es", url="search.es.html",
+               desc="Busque palabras y pasajes en La Traducción Mister, la Biblia en español.", og_type="website")
+    open(os.path.join(OUT, "search.es.html"), "w", encoding="utf-8").write(out)
+
+
+def build_home_es(panels):
+    """es.html, the Spanish home. The same page as build_index() makes in English, part for part (Michael, 2026-12-24:
+    "basically exactly the same"): change one, change the other. The 1,189 chapter cards it used to list are on the
+    Spanish book pages. Old links to es.html#capitulos and es.html#libro-<book> land on the book buttons."""
     votd_json = json.dumps(votd_entries_es(panels), ensure_ascii=False).replace("</", "<\\/")
     discuss = _note_nudge(SITE_NAME_ES, "es.html").replace("Discuss on Micwyn", "Comentar en Micwyn")
     home = f"""<figure class="fronthero">
@@ -7938,12 +8011,7 @@ def build_home_es(panels):
 <h1 style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap">Una nueva traducción de la Biblia, hecha capítulo por capítulo.</h1>
 
 <div id="capitulos" style="margin-top:22px">
-<div class="panel">
-  <div class="testament" style="font-size:13.5px;letter-spacing:.05em;margin-bottom:12px"><a href="old-testament.es.html" style="color:inherit;text-decoration:none">\U0001F4DC Antiguo Testamento · 39 libros →</a></div>
-  <div class="bookgrid">{"".join(chip(n, c) for n, c in BOOKS_OT)}</div>
-  <div class="testament" style="font-size:13.5px;letter-spacing:.05em;margin-bottom:12px"><a href="new-testament.es.html" style="color:inherit;text-decoration:none">\U0001F4DC Nuevo Testamento · 27 libros →</a></div>
-  <div class="bookgrid">{"".join(chip(n, c) for n, c in BOOKS_NT)}</div>
-</div>
+{_all_books_panel_es(panels)}
 </div>
 
 <div class="panel votd" id="votd">
@@ -8076,6 +8144,8 @@ function toggleHeb(){{
         if slug in en_by_slug and not TEASERS_ES.get(slug):
             print(f"   \u26a0 no Spanish teaser for {slug} — add one to TEASERS_ES")
     build_home_es(panels)
+    build_toc_es(panels)
+    build_search_es()
 
 
 # Dear Mr. Librarian split into its own blog at /ask/ (2026-09-19, build_ask.py) —
