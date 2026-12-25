@@ -5188,8 +5188,8 @@ def strip_src(slug):
 
 
 def check_chron_es():
-    """Spanish timeline strips (chron_chapters_es.py). Stops the build on an entry for a
-    chapter with no English strip, a clock present on one side only, a missing src, or a
+    """Spanish timeline strips (chron_chapters_es.py). Stops the build on an English strip
+    with no Spanish entry, an entry for a chapter with no English strip, a clock present on one side only, a missing src, or a
     link that is not an existing Spanish page; prints how many Spanish chapters have a
     strip and which entries were written from English text that has since changed."""
     bad, stale = [], []
@@ -5207,6 +5207,9 @@ def check_chron_es():
             f = h.split("#")[0]
             if not f.endswith(".es.html") or not os.path.exists(os.path.join(OUT, f)):
                 bad.append(f"{slug}: link {h} is not an existing Spanish page")
+    for slug in CHRON_CHAPTERS:
+        if slug not in CHRON_CHAPTERS_ES:
+            bad.append(f"{slug}: English strip with no Spanish entry; add one to chron_chapters_es.py")
     if bad:
         raise SystemExit("SPANISH TIMELINE-STRIP CHECK FAILED:\n" + "\n".join("  " + b for b in bad))
     print(f"   timeline strips es: {len(CHRON_CHAPTERS_ES)}/{len(CHRON_CHAPTERS)}"
@@ -8379,15 +8382,14 @@ treatment: Herod, Pilate, and "the fifteenth year of Tiberius."</p>
 
 def build_chronology_es():
     """chronology.es.html — the same ledger in Spanish: CHRON_EVENTS_ES for the rows (keyed by the row id, see
-    _chron_spanish_rows), _chron_es_clock for the two clock columns, Spanish chapter links. Spanish chapter pages
-    carry no timeline strip, so the lede does not promise one."""
+    _chron_spanish_rows), _chron_es_clock for the two clock columns, Spanish chapter links."""
     video = youtube_embed("https://www.youtube.com/watch?v=3DJtVlLRMGw",
                           "How we KNOW the dates for the Old Testament! — Expedition Bible (Joel Kramer)")
     nrows = len(_chron_spanish_rows())
     body = f"""{_es_twin_link("chronology.html")}<h1 class="pagetitle">La Cronología</h1>
 <div class="prose chron-intro">
-<p class="lede">¿En qué punto del tiempo estás? Esta página es el registro completo, del Génesis al Apocalipsis.
-Funciona con <strong>dos relojes, mantenidos honestamente aparte</strong>, y una tercera voz, la de los
+<p class="lede">¿En qué punto del tiempo estás? Cada página de capítulo lleva una pequeña franja de tiempo que lo
+responde para ese capítulo; esta página es el registro completo, del Génesis al Apocalipsis. Funciona con <strong>dos relojes, mantenidos honestamente aparte</strong>, y una tercera voz, la de los
 arqueólogos, que se explica más abajo.</p>
 
 <div class="chron-clocks">
