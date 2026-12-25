@@ -60,3 +60,30 @@ been edited on the English or Spanish pages. Add rows; don't rewrite another ses
 | mister_translation.html, John 17 | note on vv20–23 | the purpose is stated three times, at vv21, 22 and 23 | v22's purpose is "that they may be one"; "that the world may believe / know" is at vv21 and 23 | read vv21–23 |
 | mister_translation.html, John 17 | note on vv24–26 (**a real error**) | NIV's "creation" at v24 and "began" at v5 render "the identical Greek word" | v5 is pro tou ton kosmon einai; only v24 has katabolē | read the Greek |
 | mister_translation.html, John 17 | note on vv24–26 | the prayer stops "on an unfinished clause" | v26 ends a complete sentence; say "without amen or comment" | read v26 |
+| mister_translation.html, John 18 | note on vv1–3 | David crossed the Kidron "weeping" (2 Sam 15:23) | at 15:23 the country weeps as he crosses; David weeps at 15:30 | read the passage |
+| mister_translation.html, John 18 | note on vv1–3 | three kings dumped idols "they tore out of the temple" | only Josiah's (2 Kgs 23) are all from the temple; Asa burned his mother's image; 2 Chr 30:14 is altars from Jerusalem | read the passages |
+| mister_translation.html, John 18 | note on vv1–3 | a chiliarchos "one verse later" (v12) | nine verses after v3 | counted |
+| mister_translation.html, John 18 | note on vv4–9 | ego eimi said three times "in five verses (vv5, 6, 8)" | vv5–8 is four verses | counted |
+| mister_translation.html, John 18 | note on vv4–9 (**a real error**) | the fulfillment formula is applied to Jesus's own word "for the only time in this book" | also at 18:32 (hina ho logos tou Iēsou plērōthē) | read the Greek |
+| mister_translation.html, John 18 | heading of vv12–14 | Caiaphas's words are from "four chapters ago" | seven (11:50) | counted |
+| mister_translation.html, John 18 | note on vv12–14 | heis anthrōpos is "the same object" | it is the subject of the infinitive | read the Greek |
+| mister_translation.html, John 18 | note on vv19–23 (**a real error**) | openness was "withheld at the Feast of Tabernacles (7:26)" | at 7:26 people say he IS speaking openly; the reticence is 7:4, 7:10, 7:13 | read the Greek |
+| mister_translation.html, John 18 | note on vv24–27 | Luke "alone adds" the look AND that Peter wept bitterly | Matthew 26:75 and Mark 14:72 also have the weeping | read the passages |
+| mister_translation.html, John 18 | note on vv28–32 | 12:33 was said "at the triumphal entry" | said in the discourse after the Greeks asked to see him | read John 12 |
+| mister_translation.html, John 18 | note on vv33–38 (**a real error**) | basileia "five times in these six verses (v36 three times, 36–37)"; "three uses in twenty-one chapters" | three times here (all v36), five in the Gospel (3:3, 3:5, 18:36 ×3) | counted the Greek |
+| mister_translation.html, John 18 | note on vv33–38 | 18:38's verdict is repeated "word for word" at 19:4 and 19:6 | same sense, different word order; 19:6 has egō gar ouch heuriskō | read the Greek |
+| mister_translation.html, John 18 | note on vv39–40 | "the Synoptic accounts" call the two crucified men lēstai | Matthew and Mark do; Luke says kakourgoi | read the passages |
+| mister_translation.html, John 18 | summary | v35 is listed among "the Jewish leaders" verses | v35 has no hoi Ioudaioi (it is Ioudaios, "a Jew") | read the Greek |
+| mister_translation.html, John 19 | note on vv1–3 (**a real error**) | crown, purple and salute all return "worn in earnest ... by the end of this very book" | John's Gospel has no such scene | read John 20–21 |
+| mister_translation.html, John 19 | note on vv8–11 | 10:18 was said "weeks earlier" | months (before the Dedication, 10:22) | read John 10 |
+| mister_translation.html, John 19 | note on vv12–16 (**a real error**) | Sejanus had fallen a few years before the trial "on the most common datings" | true for a 33 CE dating; 30 CE, the other common date, is before his fall in 31 | dates |
+| mister_translation.html, John 19 | note on vv17–22 | only John reports the inscription in three languages | many manuscripts of Luke 23:38 (KJV) say so too | textual tradition, not checked against an apparatus |
+| mister_translation.html, John 19 | note on vv17–22 | Pilate refuses to undo "six words on a sign" | the inscription is eight words in Greek and English | counted |
+| mister_translation.html, John 19 | heading of vv25–27 (**a real error**) | "the only two verses in this entire Gospel where Jesus's mother appears"; body names only Cana besides | also 2:1–12 and 6:42 | read the passages |
+| mister_translation.html, John 19 | note on vv25–27 | the beloved disciple "already identified at the arrest (18:15)" | 18:15 is "another disciple"; the title is at 13:23 | read the verses |
+| mister_translation.html, John 19 | note on vv25–27 | "four independent lists" of the women | Luke 23:49 names none | read the verse |
+| mister_translation.html, John 19 | note on vv28–30 (**a real error**) | "I am thirsty" and "It is finished" are the Gospel's only words from the cross | vv26–27 are also spoken from the cross | read the chapter |
+| mister_translation.html, John 19 | note on vv28–30 | hyssos / hyssōpō is "a one-letter difference" | two letters (ὑσσῷ / ὑσσώπῳ); the reading is very rare | read the Greek |
+| mister_translation.html, John 19 | note on vv28–30 and summary (**a real error**) | tetelestai is the verb already used at 4:34 and 17:4 | those are teleioō; tetelestai is teleō | read the Greek |
+| mister_translation.html, John 19 | note on vv31–37 | refers to v14's note for the lambs being slaughtered at that hour | that note says nothing about the lambs | read the note |
+| mister_translation.html, John 19 | summary | v40 is listed among "the Jewish leaders" verses | v40 is the Jews' burial custom, the people | read v40 |
