@@ -104,6 +104,14 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | dolos | ruse | links John 1:47 to Genesis 27:35 |
 | eklektos | l'Élu | |
 | amēn amēn | Amen, amen | |
+| toledot | les générations | « Voici les générations de… », every time |
+| adamah / erets | le sol / la terre | kept apart |
+| adam and ish | l'homme | French cannot keep them apart; the notes on Genesis 2:23 will say so |
+| nishmat chayyim / nefesh chayah | souffle de vie / être vivant | |
+| ezer kenegdo | une aide qui lui corresponde | |
+| arum (3:1) | rusé | the pun with « nus » does not carry over |
+| itsavon | peine | Genesis 3:16–17, 5:29; « le cœur peiné » at 6:6 |
+| Proper names | as in Segond, simplified: Hénoc, Lémec, Énosh, Koush, Pishon, Guihon | |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
 | tsela | côté | not « côte » (rib) |
