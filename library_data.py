@@ -59540,7 +59540,7 @@ _dict9k_en("saq", ' &#11088; Ben-hadad&rsquo;s servants gird it on, with ropes o
 
 CHRON_CHAPTERS["1kgs20"] = dict(era="monarchy",
     when="Ben-hadad of Aram besieges Samaria with thirty-two kings. An unnamed prophet promises Ahab the victory, and the young men of the princes of the provinces go out at noon. At the return of the year Aram comes again to Aphek and loses again. Ahab calls Ben-hadad his brother and cuts a covenant, and a prophet in a bandage tells him what that will cost.",
-    clock="Two campaigns a year apart, joined by &lsquo;at the return of the year&rsquo;. 1 Kings 22:1 will count three years without war after them (not yet on these pages). The Assyrian account puts Ahab at Qarqar in 853 BC, as reported.")
+    clock="Two campaigns a year apart, joined by &lsquo;at the return of the year&rsquo;. 1 Kings 22:1 will count three years without war after them (not yet on these pages). The Assyrian account, on the Kurkh Monolith, puts Ahab at Qarqar in 853 BC.")
 
 CHAPTER_ART["1kgs20"] = [dict(
     file="tissot-hoffbauer-kings-drinking-in-the-tent.jpg",
