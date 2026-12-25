@@ -97,4 +97,4 @@ under "How Mister Translation translates it", Every verse (MorphGNT lemmas), Sou
 - A saved copy goes stale if the English first post is edited (the reader gets English): save it again after edits.
 - Micwyn links a plain Juan 4:26 in prose to the English chapter with no verse, so the uploader rewrites those links. A row over D1's ~99 KB statement limit needs its text column written in a second statement.
 - Scripts are local, outside the repo (es.py, up.mjs, redirect_es.py, batch_es.sh).
-- Open: 56 Greek entries carry the auto-added category 'Hebrew word'.
+- Closed 2026-12-24: the auto-added 'Hebrew word' category is no longer on any Greek entry (it was on 56).
