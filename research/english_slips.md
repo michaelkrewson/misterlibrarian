@@ -204,3 +204,6 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | mister_translation.html, Matthew 28 | note n28-1 | every version on the shelf has an active verb, then NWT is named as the exact passive | say "every version but NWT" | reading |
 | mister_translation.html, Matthew 28 | note n28-20 | 1:23 and 28:20 are "the same three words" | the phrases share only the preposition meta | Greek on the page |
 | mister_translation.html, Matthew 28 | note n28-20 | the risen Jesus says four sentences | he speaks at v9, v10 and vv18-20, more than four sentences | counted |
+| mister_translation.html, Mark 1 | note n1 | the oldest and best manuscripts, including "the great early witnesses this critical text follows", stop at "Jesus Christ" | the omission rests mainly on Sinaiticus' first hand and a few others; Vaticanus and Bezae have "Son of God" | from knowledge |
+| mister_translation.html, Mark 1 | note n40 | NIV reads "moved with compassion" | NIV 2011 reads "Jesus was indignant" (1984: "Filled with compassion") | from knowledge |
+| mister_translation.html, Mark 1 | note n40 and note n1 | orgistheis / the shorter v1 reading is what "the SBL text adopts" | check against SBLGNT: it may print splanchnistheis; the page itself prints orgistheis | NOT verified; from knowledge |
