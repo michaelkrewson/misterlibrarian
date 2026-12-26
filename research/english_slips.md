@@ -228,3 +228,7 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | mister_translation.html, Mark 8 | note n8-14 | the disciples answer "with the right container word for each" | they answer only "twelve" and "seven"; the container words are in Jesus's questions | read vv19-20 |
 | mister_translation.html, Mark 8 | note n8-34 | the generation's sign "it is finally given is the one Peter has just tried to talk Jesus out of" | v12 says no sign will be given; Mark has no such sign statement | read v12 and v38 |
 | mister_translation.html, Mark 8 | note n8-27 | Caesarea Philippi carries Caesar's name "twice over" | the name has Caesar once and Philip once | from the name |
+| mister_translation.html, Mark 9 | note n9-14 | the father has "a childhood of failed cures behind it (v21)" | v21 says the affliction dates from childhood; no cures are mentioned | read v21 |
+| mister_translation.html, Mark 9 | note n9-33 | Mark reaches one step further toward the Father than his parallel material, as at the Transfiguration | Matthew's voice keeps more (17:5), and Matthew 10:40 has "him who sent me" | read Matthew 17 and 10 |
+| mister_translation.html, Mark 9 | note n9-42 | each of the three cases "originally" closed on the same sentence | the same note says the earliest manuscripts have it once | read the note |
+| mister_translation.html, Mark 9 | note n9-49 | the chapter "opened on an argument over who was greatest" | it opens with v1 and the Transfiguration; the argument is at v33 | read the chapter |
