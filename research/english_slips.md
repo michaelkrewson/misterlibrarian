@@ -115,3 +115,5 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | mister_translation.html, Matthew 26 | verse 42 | the words-of-Jesus colouring covers the narration 'Again a second time he went off and prayed, saying' | colour only the speech | read the verse and its Greek |
 | mister_translation.html, Matthew 26 | verse 55 | the words-of-Jesus colouring covers the narration 'In that hour Jesus said to the crowds' | colour only the speech | read the verse and its Greek |
 | mister_translation.html, Mark 4 | verse 9 | the words-of-Jesus colouring covers the narration "And he said" | colour only the saying | read the verse and its Greek |
+| mister_translation.html, Matthew 8 | note on vv5–13 and "Echoes planted" | "the weeping and the gnashing of teeth" occurs seven times in Matthew | six times (8:12; 13:42, 50; 22:13; 24:51; 25:30) | searched those chapters' verse lines |
+| mister_translation.html, Matthew 8 | note on vv28–34 | "A herd of two thousand unclean animals" | Matthew gives no number ("a large herd", v30); two thousand is Mark 5:13 | read the verses |
