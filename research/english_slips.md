@@ -232,3 +232,7 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | mister_translation.html, Mark 9 | note n9-33 | Mark reaches one step further toward the Father than his parallel material, as at the Transfiguration | Matthew's voice keeps more (17:5), and Matthew 10:40 has "him who sent me" | read Matthew 17 and 10 |
 | mister_translation.html, Mark 9 | note n9-42 | each of the three cases "originally" closed on the same sentence | the same note says the earliest manuscripts have it once | read the note |
 | mister_translation.html, Mark 9 | note n9-49 | the chapter "opened on an argument over who was greatest" | it opens with v1 and the Transfiguration; the argument is at v33 | read the chapter |
+| mister_translation.html, Mark 10 | note n10-28 | only Mark sets the hundredfold "now, in this present time" | Luke 18:30 also says "in this time"; only Matthew lacks it | read Luke 18:30 |
+| mister_translation.html, Mark 10 | note n10-28 | the chapter "opened with children over adults" | it opens with the divorce question; the children come at v13 | read the chapter |
+| mister_translation.html, Mark 10 | note n10-23 | Luke's belonē is "a surgeon's needle rather than a tailor's" | belonē is an ordinary word for a needle | from knowledge |
+| mister_translation.html, Mark 10 | note n10-9 | the v9 line is still spoken "four centuries after the King James" | garbled sentence: it dates the weddings, not the rendering | read the sentence |
