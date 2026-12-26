@@ -245,3 +245,4 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | mister_translation.html, Mark 15 | note n15-40 | every named male disciple has fled since 14:50 | Peter still followed at a distance to the courtyard (14:54–72) | chapter 14 text |
 | mister_translation.html, John 13 | note on vv31–35 | the page follows a shorter reading with four uses of doxazō, the fifth being bracketed | v32 as printed includes "If God is glorified in him", so there are five | read v31–32 |
 | pending | mister_translation.html, John 16 | note on v33 | the perfect tense is "the same grammar this Gospel has already used of it is finished before it is finished" | "it is finished" is at 19:30, later in the book, and spoken on the cross | read the chapters |
+| pending | mister_translation.html, John 3 | summary box, "Echoes planted" | "The bronze serpent of Numbers 21, ." | stray comma and full stop, probably a dropped phrase or link | read john-3.html |
