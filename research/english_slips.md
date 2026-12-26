@@ -239,3 +239,5 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | mister_translation.html, Mark 11 | note n11-15 | "the plot to destroy him begins here" | the plot begins at 3:6; this is the chief priests' and scribes' turn | read 3:6 |
 | mister_translation.html, Mark 11 | note n11-20 | Peter's remembering implies the curse itself passed unnoticed | v14 says his disciples heard it | read v14 |
 | mister_translation.html, Mark 12 | note n12-13 | Matthew's narrator says malice where Mark says hypocrisy, a sharper diagnosis | in Matthew 22:18 Jesus himself also calls them hypocrites | read Matthew 22:18 |
+| mister_translation.html, Mark 13 | info-block vs note n13-14 | info-block says "Lord", not "Jehovah", is kept at v20 and the NWT reading is not adopted | note n13-14 says this translation prints "Jehovah" at v20 | read both |
+| mister_translation.html, Mark 13 | note n13-1 | the temple's destruction "was predicted one chapter ago" in 12:1-9 | the parable foretells the tenants' destruction, not the temple's | read 12:1-9 |
