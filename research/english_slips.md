@@ -187,3 +187,16 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | mister_translation.html, Matthew 26 | note n26-69 | Peter denies "before a servant girl's fire" | Matthew has no fire (Mark, Luke, John do) | read the chapter |
 | mister_translation.html, Matthew 26 | note n26-69 | aulē (v58, v69) shows where each of them is standing | both verses place Peter; Jesus is inside | read the verses |
 | mister_translation.html, Matthew 26 | note n26-69 and info-block | the Gospel returns to Peter by name after the resurrection | Matthew never names him again after 26:75 | from knowledge; no Peter in French Matthew 27-28 |
+| mister_translation.html, Matthew 27 | note n27-1 | "Matthew never uses his title correctly" | hēgemōn is a general word, not a wrong title; the sentence should say he never uses the exact one | reading |
+| mister_translation.html, Matthew 27 | note n27-3 | no version on the shelf prints "you will see to it" the same at v4 and v24 | KJV "see thou to that / see ye to it" is parallel, as is French Segond | KJV from knowledge; Segond read |
+| mister_translation.html, Matthew 27 | note n27-3 | the korban dodge is at Matthew 15:5 | 15:5 says dōron; the word korban is Mark 7:11 | read the Greek on the page |
+| mister_translation.html, Matthew 27 | note n27-15 | Origen found "Jesus Barabbas" and said it ought not to be there; the reading is what "the earliest recoverable text" has | Origen reports many copies lack it and thinks perhaps rightly; the reading has thin support (chiefly Θ, f1, some Syriac) | from knowledge |
+| mister_translation.html, Matthew 27 | note n27-24 | the priests "plotted at night" (26:5) | 26:3-5 gives no time of day | read the verses |
+| mister_translation.html, Matthew 27 | note n27-39 | "If you are the Son of God" is made by passers-by, chief priests and the two men | only the passers-by use the formula (v40); the priests say "if he is king of Israel" | read the verses |
+| mister_translation.html, Matthew 27 | note n27-45 | the bystanders mishear "two verses later" | one verse later (v47) | counted |
+| mister_translation.html, Matthew 27 | note n27-45 | Matthew stops to translate four times | three are named (1:23, 27:33, 27:46) | counted; fourth not found |
+| mister_translation.html, Matthew 27 | note n27-45 | NWT "expired" at v50 | NWT reads "yielded up [his] spirit" (1984) / "gave up his spirit" (2013); "expired" is Mark/Luke | from knowledge; French TMN "rendit son esprit" read |
+| mister_translation.html, Matthew 27 | note n27-51 | the Septuagint renders both curtains katapetasma | Exodus 26:36 LXX calls the outer screen epispastron; katapetasma is used for it elsewhere | from knowledge |
+| mister_translation.html, Matthew 27 | note n27-51 | the mockers used the articular "son of God" twice (vv40, 43) | v43 Theou eimi huios has no article | Greek on the page |
+| mister_translation.html, Matthew 27 | note n27-57 | 19:24 is "nineteen chapters" earlier | eight chapters | counted |
+| mister_translation.html, Matthew 27 | note n27-57 | custodia is "the third Roman loanword in two chapters" | praetorium (27:27) is another, so at least fourth | from the text |
