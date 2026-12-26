@@ -154,6 +154,10 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | akriboō | (préciser, s'informer) exactement | the same « exactement » at Matthew 2:7, 8, 16 |
 | aiōn (« age ») | époque : « dans cette époque », « l'achèvement de l'époque » | never « siècle » (a reader hears “century”) or « monde » (kosmos) |
 | synteleia tou aiōnos (« the completion of the age ») | l'achèvement de l'époque | Matthew 13:39, 40, 49; 24:3; 28:20 |
+| baptized "into the name" (eis to onoma) | au nom | French has no natural "into the name"; same in Matthew 28:19 and Acts 8:16 |
+| Romans: dikaiosynē theou, dikaioō | la justice de Dieu, justifier | follow the English "God's righteousness", "justified" |
+| Romans: nomos, sarx | la loi (lower case where English has "law"), la chair | |
+| Romans 3:25, hilastērion | lieu d'expiation | English "place of atonement" |
 | chokmah / binah / tevunah / da'at (Proverbs) | la sagesse / l'intelligence / le discernement / la connaissance | four words, four French words |
 | musar / tokhachat / torah of a parent / leqach | la discipline / la réprimande / l'enseignement / le savoir | |
 | tushiyyah / mezimmah / sekhel | la sagesse pratique / la clairvoyance / le bon sens | « discrétion » means reticence in French |
