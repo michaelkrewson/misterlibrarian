@@ -200,3 +200,7 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | mister_translation.html, Matthew 27 | note n27-51 | the mockers used the articular "son of God" twice (vv40, 43) | v43 Theou eimi huios has no article | Greek on the page |
 | mister_translation.html, Matthew 27 | note n27-57 | 19:24 is "nineteen chapters" earlier | eight chapters | counted |
 | mister_translation.html, Matthew 27 | note n27-57 | custodia is "the third Roman loanword in two chapters" | praetorium (27:27) is another, so at least fourth | from the text |
+| mister_translation.html, Matthew 28 | note n28-1 | Matthew is the only Gospel that has the angel sit down | Mark 16:5 has a young man sitting, John 20:12 two angels; only Matthew seats him on the stone | from knowledge |
+| mister_translation.html, Matthew 28 | note n28-1 | every version on the shelf has an active verb, then NWT is named as the exact passive | say "every version but NWT" | reading |
+| mister_translation.html, Matthew 28 | note n28-20 | 1:23 and 28:20 are "the same three words" | the phrases share only the preposition meta | Greek on the page |
+| mister_translation.html, Matthew 28 | note n28-20 | the risen Jesus says four sentences | he speaks at v9, v10 and vv18-20, more than four sentences | counted |
