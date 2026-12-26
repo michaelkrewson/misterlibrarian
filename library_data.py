@@ -12351,7 +12351,7 @@ XREFS = [
     # ---- Luke 24 ----
     (('Luke', 24, 1), ('Mark', 16, 2), "'the first day of the week' -- one of the few dating details all four Gospels agree on, repeated in this Gospel's own words at 18:12"),
     (('Luke', 24, 1), ('Matthew', 28, 1), 'the identical dating formula, near-identical wording, a third Gospel keeping the same day'),
-    (('Luke', 24, 5), ('Matthew', 28, 5), "'why do you seek the living among the dead?' -- a question with no parallel; Matthew's own messenger simply announces"),
+    (('Luke', 24, 5), ('Matthew', 28, 5), "'why do you seek the living among the dead?' -- a question with no parallel; Matthew's own angel simply announces"),
     (('Luke', 24, 5), ('Luke', 20, 38), "ho zōn, 'the living one' -- the identical participle, once of the patriarchs at the burning bush, now of Jesus himself"),
     (('Luke', 24, 4), ('Luke', 9, 29), "dazzling clothing here, a dazzling garment there -- the same flashing verb, once of Jesus at the Transfiguration"),
     (('Luke', 24, 8), ('Luke', 2, 19), "'they remembered his words' -- the promise Mary's own pondering planted at the nativity, paid off for the first time in the narrative"),
