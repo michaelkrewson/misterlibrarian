@@ -211,3 +211,7 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | mister_translation.html, Mark 2 | note n2-27 | NIV has "people" at v27 | NIV 2011 reads "man"; "people" is TNIV | from knowledge |
 | mister_translation.html, Mark 3 | note n3-1 | the undisputed anger at 3:5 is "the best corroboration" for orgistheis at 1:41 | it cuts both ways: copyists left anger alone here, so they were not bound to soften it at 1:41 | reasoning |
 | mister_translation.html, Mark 3 | note n3-31 | Luke keeps both the saying and the accusation of madness | Luke has no accusation of madness (the same note says neither Matthew nor Luke has v20-21) | read the note |
+| mister_translation.html, Mark 4 | note n4-1 | thirty, sixty, a hundred: "each doubling-or-more the last" | 100 is less than double 60 | arithmetic |
+| mister_translation.html, Mark 4 | note n4-30 | verses 33-34 state the chapter's method "as its final sentence" | the chapter continues to v41; they close the teaching section | read the chapter |
+| mister_translation.html, Mark 4 | note n4-35 | NVI loses the command to silence entirely | NVI reads "¡Silencio! ¡Cálmate!" | from knowledge |
+| mister_translation.html, Mark 4 | info-block | the boat was planted "three chapters back" | 3:9, one chapter back | counted |
