@@ -20758,14 +20758,14 @@ DICTIONARY_ES = {
         "«presencia» y los mantiene distintos, y aquí se la sigue. Nótese que los discípulos piden la SEÑAL de "
         "la parousia (v 3) y se les dice que es como el relámpago (v 27): algo de lo que nadie necesita ser "
         "informado."),
-    "synteleia": ("conclusión del siglo",
-        "LA CONCLUSIÓN DEL SIGLO — syn («juntamente») + teleia (de telos, fin o meta): un llevar-a-término, no "
+    "synteleia": ("consumación del siglo",
+        "LA CONSUMACIÓN DEL SIGLO — syn («juntamente») + teleia (de telos, fin o meta): un llevar-a-término, no "
         "un simple detenerse. ⚠ Es una expresión propia de Mateo: la usa cinco veces (13:39, 40, 49; 24:3; "
         "28:20) y ningún otro evangelista la tiene. AIŌN es una era o un siglo más que «el mundo» — razón por "
         "la cual «el fin del mundo» importa una cosmología que el griego no afirma, y por la que conviene leer "
         "«siglo» o «era». Nótese dónde aparece la expresión por última vez: en la frase final del Evangelio, "
         "«yo estoy con ustedes todos los días hasta la synteleia del siglo» (28:20), lo que convierte la "
-        "conclusión en algo con lo que Mateo termina y no en algo que teme."),
+        "consumación en algo con lo que Mateo termina y no en algo que teme."),
     "odin": ("dolor de parto",
         "UN DOLOR DE PARTO — específicamente las contracciones del alumbramiento, no el dolor en general. ⚠ En "
         "Mateo 24:8 las guerras, las hambres y los terremotos son «principio de ōdinōn», y toda la fuerza de "
