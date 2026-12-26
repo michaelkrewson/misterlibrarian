@@ -247,3 +247,4 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | pending | mister_translation.html, John 16 | note on v33 | the perfect tense is "the same grammar this Gospel has already used of it is finished before it is finished" | "it is finished" is at 19:30, later in the book, and spoken on the cross | read the chapters |
 | pending | mister_translation.html, John 3 | summary box, "Echoes planted" | "The bronze serpent of Numbers 21, ." | stray comma and full stop, probably a dropped phrase or link | read john-3.html |
 | pending | mister_translation.html, Luke 1 | note n34 | Mary's yes becomes a song "twelve verses later" | v38 to v46 is eight verses | count the verses |
+| pending | mister_translation.html, Luke 2 | note n2-15 | the shepherds get the verb Luke gives "to angels three verses earlier" | it is two verses earlier (v15), and the subject there is Jehovah, not the angels | read v15 and v17 |
