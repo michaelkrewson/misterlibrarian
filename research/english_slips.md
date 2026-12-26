@@ -241,3 +241,5 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | mister_translation.html, Mark 12 | note n12-13 | Matthew's narrator says malice where Mark says hypocrisy, a sharper diagnosis | in Matthew 22:18 Jesus himself also calls them hypocrites | read Matthew 22:18 |
 | mister_translation.html, Mark 13 | info-block vs note n13-14 | info-block says "Lord", not "Jehovah", is kept at v20 and the NWT reading is not adopted | note n13-14 says this translation prints "Jehovah" at v20 | read both |
 | mister_translation.html, Mark 13 | note n13-1 | the temple's destruction "was predicted one chapter ago" in 12:1-9 | the parable foretells the tenants' destruction, not the temple's | read 12:1-9 |
+| mister_translation.html, Mark 15 | note n15-33 | the apparatus shows no Ēli/Elōi split at 15:34 | a few witnesses (Codex Bezae D among them) read Ēli at Mark 15:34; say the text followed reads Elōi | from memory of the NA28 apparatus, not rechecked |
+| mister_translation.html, Mark 15 | note n15-40 | every named male disciple has fled since 14:50 | Peter still followed at a distance to the courtyard (14:54–72) | chapter 14 text |
