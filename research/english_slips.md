@@ -119,3 +119,5 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | mister_translation.html, Matthew 8 | note on vv28–34 | "A herd of two thousand unclean animals" | Matthew gives no number ("a large herd", v30); two thousand is Mark 5:13 | read the verses |
 | mister_translation.html, Matthew 11 | note on vv28–30 | praus: 5:5 and here are "the only two places in this Gospel the word appears" | three places: 5:5, 11:29, 21:5 | read 21:5 and its Greek |
 | mister_translation.html, Matthew 11 | "Echoes planted" | 11:27 and 28:18 are "thirty-one chapters apart" | seventeen chapters | subtraction |
+| mister_translation.html, Matthew 12 | note on vv9–14 | apolesōsin (12:14) is "the identical verb" used of what moths and rust do to treasure (6:19–20) | 6:19–20 uses aphanizō; apollymi/apōleia is at 5:29–30 and 7:13 | read the Greek of 6:19–20 and the French Matthew 6 note on aphanizei |
+| mister_translation.html, Matthew 12 | note on vv43–45 | ponēros is "the same adjective John used of the fruit-tree audience three sections back" | it is Jesus who uses it (12:34–35); John's speech in 3:7–10 does not have it | read both passages |
