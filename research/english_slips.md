@@ -225,3 +225,6 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | mister_translation.html, Mark 6 | note n6-53 | the woman's hope was "told and retold by everyone who saw it" | the text does not say it was retold | read 5:25-34 |
 | mister_translation.html, Mark 7 | note n7-24 | "Canaanite" was a thousand years out of everyday use by the first century | Phoenicians still used "Canaan" of themselves in Hellenistic times | from knowledge |
 | mister_translation.html, Mark 7 | note n7-1 | records the v4 variant without saying which reading current critical editions print | NA28 prints "immerse" (baptisōntai) in its text | from knowledge |
+| mister_translation.html, Mark 8 | note n8-14 | the disciples answer "with the right container word for each" | they answer only "twelve" and "seven"; the container words are in Jesus's questions | read vv19-20 |
+| mister_translation.html, Mark 8 | note n8-34 | the generation's sign "it is finally given is the one Peter has just tried to talk Jesus out of" | v12 says no sign will be given; Mark has no such sign statement | read v12 and v38 |
+| mister_translation.html, Mark 8 | note n8-27 | Caesarea Philippi carries Caesar's name "twice over" | the name has Caesar once and Philip once | from the name |
