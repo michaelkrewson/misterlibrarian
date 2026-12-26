@@ -221,3 +221,5 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | mister_translation.html, Mark 5 | note n5-21 | synagogue rulers are the class that argued since ch 2 and plotted since ch 3 | those are scribes, Pharisees and Herodians (2:6, 2:24, 3:6) | read chs 2-3 |
 | mister_translation.html, Mark 5 | info-block | Jairus's house is in Capernaum | the chapter does not name the town | read vv21-43 |
 | mister_translation.html, Mark 5 | heading n5-35 | phrase "left untranslated on purpose" | Mark translates it at once (v41) | read the verse |
+| mister_translation.html, Mark 6 | note n6-14 | Matthew's parallel gets Antipas's title right ("tetrarch", 14:1) | true, but Matthew 14:9 also calls him "king" | read Matthew 14 |
+| mister_translation.html, Mark 6 | note n6-53 | the woman's hope was "told and retold by everyone who saw it" | the text does not say it was retold | read 5:25-34 |
