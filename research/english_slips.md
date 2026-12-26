@@ -238,3 +238,4 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | mister_translation.html, Mark 10 | note n10-9 | the v9 line is still spoken "four centuries after the King James" | garbled sentence: it dates the weddings, not the rendering | read the sentence |
 | mister_translation.html, Mark 11 | note n11-15 | "the plot to destroy him begins here" | the plot begins at 3:6; this is the chief priests' and scribes' turn | read 3:6 |
 | mister_translation.html, Mark 11 | note n11-20 | Peter's remembering implies the curse itself passed unnoticed | v14 says his disciples heard it | read v14 |
+| mister_translation.html, Mark 12 | note n12-13 | Matthew's narrator says malice where Mark says hypocrisy, a sharper diagnosis | in Matthew 22:18 Jesus himself also calls them hypocrites | read Matthew 22:18 |
