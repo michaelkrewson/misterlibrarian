@@ -171,3 +171,19 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | mister_translation.html, Matthew 25 | note n25-41 | KJV and ASV read "everlasting punishment" | ASV reads "eternal punishment" | from knowledge |
 | mister_translation.html, Matthew 25 | info-block | outer darkness and grinding of teeth "last used at 22:13" | grinding of teeth was last used at 24:51; only outer darkness goes back to 22:13 | read the chapter 24 page |
 | mister_translation.html, Matthew 25 | info-block | the Son of Man's next appearance is under interrogation | the next is 26:2; the interrogation saying is 26:64 (also 26:24, 26:45 before it) | from knowledge |
+| mister_translation.html, Matthew 26 | note n26-26 and info-block | took, blessed, broke, gave is "word for word" the same at 15:36 | 15:36 has "gave thanks" (eucharistēsas), not "blessed" | Greek; 15:36 from knowledge |
+| mister_translation.html, Matthew 26 | note n26-26 | KJV follows the Byzantine text and reads "blessed ... gave thanks" because the translators distinguished the verbs "at Mark" | KJV's Textus Receptus reads eulogēsas at 26:26; the Majority text's reading is not what KJV translated | from knowledge |
+| mister_translation.html, Matthew 26 | note n26-26 | Luke 22:20 has "new covenant" with no dispute at all | Luke 22:19b-20 is missing from Codex Bezae and some Latin witnesses; 1 Cor 11:25 is undisputed | from knowledge |
+| mister_translation.html, Matthew 26 | note n26-30 | no version connects the quotation; all three print "smite" | NIV reads "strike" | from knowledge |
+| mister_translation.html, Matthew 26 | note n26-30 | "deny himself" is the sentence Peter "answered by being told he was thinking as men think" | the rebuke (16:23) comes before 16:24 | read the verses |
+| mister_translation.html, Matthew 26 | note n26-36 | Matthew gives Golgotha without translating it, "two chapters on" | 27:33 translates it, and it is one chapter on | from the text |
+| mister_translation.html, Matthew 26 | note n26-36 | he handed the cup to the Twelve "nine verses ago" (v27 to v39) | twelve verses | counted the verses |
+| mister_translation.html, Matthew 26 | note n26-36 | grēgoreite three times "in nine verses (vv38, 40, 41)" | four verses | counted the verses |
+| mister_translation.html, Matthew 26 | note n26-36 | NWT takes v45 as an imperative | NWT reads a statement ("you are sleeping and resting"), as French TMN does | French TMN read; English from knowledge |
+| mister_translation.html, Matthew 26 | note n26-47 | the crucified bandits come "two chapters from now" | next chapter (27:38) | counted |
+| mister_translation.html, Matthew 26 | note n26-57 | Peter denies under oath "forty verses later" (v63 to v72) | nine verses | counted the verses |
+| mister_translation.html, Matthew 26 | note n26-57 | 25:31 is "four chapters earlier" | one chapter earlier | counted |
+| mister_translation.html, Matthew 26 | note n26-57 | later tradition "discussed this very case" (the high priest's tear) | unsupported as written; m. Sanhedrin 7:5 says the judges rend their garments, about any blasphemy trial | from knowledge |
+| mister_translation.html, Matthew 26 | note n26-69 | Peter denies "before a servant girl's fire" | Matthew has no fire (Mark, Luke, John do) | read the chapter |
+| mister_translation.html, Matthew 26 | note n26-69 | aulē (v58, v69) shows where each of them is standing | both verses place Peter; Jesus is inside | read the verses |
+| mister_translation.html, Matthew 26 | note n26-69 and info-block | the Gospel returns to Peter by name after the resurrection | Matthew never names him again after 26:75 | from knowledge; no Peter in French Matthew 27-28 |
