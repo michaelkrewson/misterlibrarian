@@ -52,6 +52,10 @@ _SEPS = re.compile(r"[־׀׃,.;:!?()\[\] \-]+")
 # word, so the whole marker goes.
 _SECTION = re.compile(r"\{[^}]*\}")
 _HEB_VERSE = re.compile(r"^([א-ת]{1,4})\s+(.*)$")
+# Two verses printed on one line under a joined number, "א-ב" (Psalms 70 and 108:
+# the title and the first verse of the psalm). A wide gap separates the two.
+_HEB_JOINED = re.compile(r"^[א-ת]{1,4}-[א-ת]{1,4}\s+(.*)$")
+_VERSE_GAP = re.compile(r"\s{2,}")
 _ENG_VERSE = re.compile(r"^\d+\s")
 _HAS_HEB = re.compile(r"[א-ת]")
 
@@ -74,7 +78,15 @@ def chapter_verses(book: str, chapter: int) -> list[tuple[int, str]]:
         line = line.strip()
         # Mechon prints the Hebrew line (numbered with a Hebrew letter) then the
         # English (numbered with digits). We want the Hebrew ones.
-        if _HEB_VERSE.match(line):
+        if joined := _HEB_JOINED.match(line):
+            parts = _VERSE_GAP.split(joined.group(1), maxsplit=1)
+            if len(parts) != 2:
+                raise ValueError(f"{book} {chapter}: cannot split joined verses: {line}")
+            for part in parts:
+                n += 1
+                out.append((n, part))
+            open_heb = True
+        elif _HEB_VERSE.match(line):
             n += 1
             out.append((n, _HEB_VERSE.match(line).group(2)))
             open_heb = True
