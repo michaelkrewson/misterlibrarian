@@ -165,3 +165,9 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | mister_translation.html, Matthew 24 | note n24-36 | "they did not know" is quoted from v38; flood "took them all away" set against paralambanetai | the words are in v39; v39 uses a different verb (ēren, airō), which the argument should say | Greek verbs from knowledge |
 | mister_translation.html, Matthew 24 | note n24-42 | "Revelation uses it twice" with a link to revelation-2.html#v2-25 | the thief sayings are Revelation 3:3 and 16:15; 2:25 has none | from knowledge |
 | mister_translation.html, Matthew 24 | note n24-23 | eagles do not gather at corpses | many eagles do eat carrion; griffon vultures gather far more | from knowledge |
+| mister_translation.html, Matthew 25 | note n25-1 | 24:45 is "eleven verses before this chapter" | seven verses before 25:1 (chapter 24 has 51 verses) | counted the verses |
+| mister_translation.html, Matthew 25 | note n25-1 and info-block | "I do not know you" is "the formula" of 7:23 | 7:23 says "I never knew you", a different verb (egnōn, not oida) | Greek from knowledge |
+| mister_translation.html, Matthew 25 | note n25-1 and info-block | chapter 24 "ended" on grēgoreite at 24:42 | 24:42 opens the closing section; nine verses follow | counted the verses |
+| mister_translation.html, Matthew 25 | note n25-41 | KJV and ASV read "everlasting punishment" | ASV reads "eternal punishment" | from knowledge |
+| mister_translation.html, Matthew 25 | info-block | outer darkness and grinding of teeth "last used at 22:13" | grinding of teeth was last used at 24:51; only outer darkness goes back to 22:13 | read the chapter 24 page |
+| mister_translation.html, Matthew 25 | info-block | the Son of Man's next appearance is under interrogation | the next is 26:2; the interrogation saying is 26:64 (also 26:24, 26:45 before it) | from knowledge |
