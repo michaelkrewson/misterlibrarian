@@ -152,8 +152,8 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | proskyneō | se prosterner | the gesture, in every mouth that uses it |
 | anachōreō | se retirer | Matthew 2:12–14, 22 |
 | akriboō | (préciser, s'informer) exactement | the same « exactement » at Matthew 2:7, 8, 16 |
-| aiōn (« age ») | époque : « dans cette époque », « la fin de l'époque » | never « siècle » (a reader hears “century”) or « monde » (kosmos) |
-| synteleia tou aiōnos (« the completion of the age ») | l'achèvement de l'époque | Matthew 24:3, 28:20; where the English says « the end of the age » (13:39, 40, 49): la fin de l'époque |
+| aiōn (« age ») | époque : « dans cette époque », « l'achèvement de l'époque » | never « siècle » (a reader hears “century”) or « monde » (kosmos) |
+| synteleia tou aiōnos (« the completion of the age ») | l'achèvement de l'époque | Matthew 13:39, 40, 49; 24:3; 28:20 |
 | chokmah / binah / tevunah / da'at (Proverbs) | la sagesse / l'intelligence / le discernement / la connaissance | four words, four French words |
 | musar / tokhachat / torah of a parent / leqach | la discipline / la réprimande / l'enseignement / le savoir | |
 | tushiyyah / mezimmah / sekhel | la sagesse pratique / la clairvoyance / le bon sens | « discrétion » means reticence in French |
