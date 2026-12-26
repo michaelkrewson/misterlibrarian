@@ -215,3 +215,9 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | mister_translation.html, Mark 4 | note n4-30 | verses 33-34 state the chapter's method "as its final sentence" | the chapter continues to v41; they close the teaching section | read the chapter |
 | mister_translation.html, Mark 4 | note n4-35 | NVI loses the command to silence entirely | NVI reads "¡Silencio! ¡Cálmate!" | from knowledge |
 | mister_translation.html, Mark 4 | info-block | the boat was planted "three chapters back" | 3:9, one chapter back | counted |
+| mister_translation.html, Mark 5 | note n5-1 and info-block | the spirits' second request is granted "when the first is refused" | v10 records the plea with no explicit refusal | read vv10-13 |
+| mister_translation.html, Mark 5 | note n5-14 | the town's request is "the only request in this chapter he does not argue with" | he also grants the spirits' request (v13) | read the chapter |
+| mister_translation.html, Mark 5 | note n5-14 | every cleansed or delivered person so far was told to be silent or spread the word against instruction | no such order to the paralytic (2:11) or the man with the withered hand (3:5) | read chs 1-3 |
+| mister_translation.html, Mark 5 | note n5-21 | synagogue rulers are the class that argued since ch 2 and plotted since ch 3 | those are scribes, Pharisees and Herodians (2:6, 2:24, 3:6) | read chs 2-3 |
+| mister_translation.html, Mark 5 | info-block | Jairus's house is in Capernaum | the chapter does not name the town | read vv21-43 |
+| mister_translation.html, Mark 5 | heading n5-35 | phrase "left untranslated on purpose" | Mark translates it at once (v41) | read the verse |
