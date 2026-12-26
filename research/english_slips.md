@@ -236,3 +236,5 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | mister_translation.html, Mark 10 | note n10-28 | the chapter "opened with children over adults" | it opens with the divorce question; the children come at v13 | read the chapter |
 | mister_translation.html, Mark 10 | note n10-23 | Luke's belonē is "a surgeon's needle rather than a tailor's" | belonē is an ordinary word for a needle | from knowledge |
 | mister_translation.html, Mark 10 | note n10-9 | the v9 line is still spoken "four centuries after the King James" | garbled sentence: it dates the weddings, not the rendering | read the sentence |
+| mister_translation.html, Mark 11 | note n11-15 | "the plot to destroy him begins here" | the plot begins at 3:6; this is the chief priests' and scribes' turn | read 3:6 |
+| mister_translation.html, Mark 11 | note n11-20 | Peter's remembering implies the curse itself passed unnoticed | v14 says his disciples heard it | read v14 |
