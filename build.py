@@ -91,6 +91,15 @@ def narration_url(lang, slug):
     return f"{NARRATION_BASE}/{lang}/{slug}.mp3" if slug in NARRATED.get(lang, ()) else ""
 NOTES_JS_VER = _asset_ver("reader-notes.js")
 AGORAI_JS_VER = _asset_ver("agorai-verses.js")
+# Tap-a-word and the Great Isaiah Scroll: only the chapter whose matches exist (manuscript/*.json).
+MANUSCRIPT_JS_VER = _asset_ver("manuscript.js")
+MANUSCRIPT_PAGES = {"isaiah-53.html", "isaiah-53.es.html"}
+
+
+def _manuscript_tag(url):
+    return (f'\n<script src="manuscript.js?v={MANUSCRIPT_JS_VER}" defer></script>'
+            if url in MANUSCRIPT_PAGES else "")
+
 SHARE_JS_VER = _asset_ver("share.js")
 # The A to Z index and search on the Dictionary and Encyclopedia pages, both languages (2026-12-24). Styled inline on
 # purpose: a style.css edit re-stamps every page. The rows stay in the page as plain links; the script only filters.
@@ -3169,7 +3178,7 @@ def page(title, body, active="", desc="", url="", image="", lang="en", base="", 
 <script src="player-clips.js?v={JS_VER}"></script>
 <script src="audio-reader.js?v={AUDIO_JS_VER}"></script>
 <script src="reader-notes.js?v={NOTES_JS_VER}" defer></script>{_readbar_tag(body)}
-<script src="agorai-verses.js?v={AGORAI_JS_VER}" defer></script>{_refpanel_tag(url, body, lang)}
+<script src="agorai-verses.js?v={AGORAI_JS_VER}" defer></script>{_manuscript_tag(url)}{_refpanel_tag(url, body, lang)}
 <script src="https://www.youtube.com/iframe_api"></script>
 {body}
 {ES_FOOTER if lang == "es" else FOOTER}

@@ -1,5 +1,5 @@
 // Tap a word to see its match across Hebrew, English and Spanish, with the Great Isaiah Scroll
-// beside it. A pilot on Isaiah 53. The verse lines are never rewritten: words are found where the
+// beside it. On Isaiah 53 only. The verse lines are never rewritten: words are found where the
 // reader taps and tinted with the CSS Highlight API, so highlights, notes and audio are unaffected.
 (function () {
   "use strict";
@@ -10,22 +10,22 @@
     nothing: "ninguna palabra la traduce", added: function (w) { return "Ninguna palabra hebrea está detrás de «" + w + "»: se añadió para que la frase se lea bien."; },
     unsure: "Esta correspondencia es una decisión discutible.",
     scroll: "Gran Rollo de Isaías (1QIsa-a) · hacia 125 a. C.",
-    diff: "Cambian las palabras", spell: "Escrito de otro modo",
-    lines: function (a, b) { return (a === b ? "Línea " + a : "Líneas " + a + "–" + b) + " de esta columna. El hebreo se lee de derecha a izquierda, y un versículo puede empezar o acabar a media línea. Desliza la imagen hacia los lados para seguirlo."; },
+    theirs: "El rollo", ours: "El nuestro", absent: "no está", disputed: "discutido", find: "Ver esta palabra en la foto",
+    lines: function (a, b) { return (a === b ? "Línea " + a : "Líneas " + a + "–" + b) + " de esta columna. El hebreo se lee de derecha a izquierda, y un versículo puede empezar o acabar a media línea. Los recuadros señalan las palabras distintas. Desliza la imagen hacia los lados para seguir las líneas."; },
     whole: "Columna entera", zoom: "Acercar el versículo", alt: "Columna del Gran Rollo de Isaías con el capítulo 53",
     photo: "Foto: Ardon Bar-Hama, dominio público, vía ", words: "Datos de palabras adaptados de: ",
-    trial: "Versión de prueba: ningún especialista en hebreo ha revisado todavía las correspondencias."
+    trial: "Las correspondencias entre palabras y la lectura del rollo son nuestras; todavía no las ha revisado ningún especialista en hebreo. El hebreo del rollo se ha copiado de la foto."
   } : {
     hint: "Tap any word to see what it matches, and where the verse sits in the Great Isaiah Scroll.",
     open: "📜 See it in the scroll", close: "Close", ref: "Isaiah 53:", en: "English", es: "Spanish", heb: "Hebrew",
     nothing: "no word stands for it", added: function (w) { return "No Hebrew word stands behind “" + w + "”: it was added so the sentence reads."; },
     unsure: "This match is a judgement call.",
     scroll: "Great Isaiah Scroll (1QIsaᵃ) · about 125 BC",
-    diff: "Words differ", spell: "Spelled differently",
-    lines: function (a, b) { return (a === b ? "Line " + a : "Lines " + a + "–" + b) + " of this column. Hebrew reads right to left, and a verse can start or end partway along a line. Swipe the picture sideways to follow it."; },
+    theirs: "The scroll", ours: "Ours", absent: "not there", disputed: "disputed", find: "Show this word on the photo",
+    lines: function (a, b) { return (a === b ? "Line " + a : "Lines " + a + "–" + b) + " of this column. Hebrew reads right to left, and a verse can start or end partway along a line. Boxes show the words that differ. Swipe the picture sideways to follow the lines."; },
     whole: "Whole column", zoom: "Zoom to the verse", alt: "The column of the Great Isaiah Scroll holding chapter 53",
     photo: "Photo: Ardon Bar-Hama, public domain, via ", words: "Word data adapted from: ",
-    trial: "Trial version: no Hebrew specialist has checked the matches yet."
+    trial: "The word matches and the reading of the scroll are our own; a Hebrew specialist has not yet checked them. The scroll’s Hebrew is typed from the photo."
   };
   var SEL = { h: ".heb", e: ".eng", s: ".esp" };
   var SKIP = ".notelink, .xrefs, .pe, .v-tools, .v-note, .v-editor";
@@ -109,8 +109,54 @@
     return box;
   }
 
+  // A word's outline on the slanted line: [line number, left x, right x] in photo pixels.
+  function outline(box) {
+    var l = data.lines[box[0] - 1], half = data.half - 2;
+    var y = function (x) { return l[1] + (l[3] - l[1]) * (x - l[0]) / (l[2] - l[0]); };
+    return { x0: box[1], x1: box[2], top: Math.min(y(box[1]), y(box[2])) - half, bot: Math.max(y(box[1]), y(box[2])) + half,
+      points: [box[1], y(box[1]) - half, box[2], y(box[2]) - half, box[2], y(box[2]) + half, box[1], y(box[1]) + half].join(" ") };
+  }
+  function crop(box) {
+    var NS = "http://www.w3.org/2000/svg", o = outline(box), w = o.x1 - o.x0 + 16, h = o.bot - o.top;
+    var svg = document.createElementNS(NS, "svg"), img = document.createElementNS(NS, "image");
+    var scale = Math.min(0.5, 140 / w);
+    svg.setAttribute("viewBox", [o.x0 - 8, o.top, w, h].join(" "));
+    svg.setAttribute("width", Math.round(w * scale)); svg.setAttribute("height", Math.round(h * scale));
+    svg.setAttribute("class", "ms-crop"); svg.setAttribute("aria-hidden", "true");
+    img.setAttribute("href", data.img); img.setAttribute("width", data.w); img.setAttribute("height", data.h);
+    svg.appendChild(img);
+    return svg;
+  }
+  // What differs, biggest first: the scroll's word and ours side by side.
+  function differences(v, pick) {
+    var lang = ES ? 1 : 0, box = el("div", "ms-diffs");
+    box.appendChild(el("div", "ms-headline", v.head[lang]));
+    v.diffs.forEach(function (d) {
+      var row = el("button", "ms-diff");
+      row.type = "button"; row.title = T.find;
+      var side = function (label, heb, gloss, picture) {
+        var c = el("span", "ms-side");
+        c.appendChild(el("span", "ms-lang", label));
+        if (picture) c.appendChild(picture);
+        if (heb) { var h = el("span", "ms-dheb", heb); h.lang = "he"; h.dir = "rtl"; c.appendChild(h); }
+        c.appendChild(el("span", heb ? "ms-dgloss" : "ms-none", gloss));
+        row.appendChild(c);
+      };
+      side(T.theirs, d.sh, d.sg[lang], crop(d.box));
+      if (d.o == null) side(T.ours, "", T.absent);
+      else side(T.ours, v.w[d.o].h.replace(/[.,;:]+$/, ""), d.og[lang]);
+      var why = el("span", "ms-why", d.n[lang]);
+      if (d.q) why.insertBefore(el("span", "ms-q", T.disputed), why.firstChild);
+      row.appendChild(why);
+      row.addEventListener("click", function () { pick(d); });
+      box.appendChild(row);
+    });
+    box.appendChild(el("p", "ms-minor", v.minor[lang]));
+    return box;
+  }
+
   // The photograph, zoomed to the verse's lines (or the whole column), with those lines marked.
-  function drawPhoto(holder, v, whole) {
+  function drawPhoto(holder, v, whole, focus) {
     holder.textContent = "";
     var NS = "http://www.w3.org/2000/svg", room = holder.clientWidth || 320, half = data.half;
     var ys = [];
@@ -135,8 +181,15 @@
       p.setAttribute("class", "ms-line");
       svg.appendChild(p);
     });
+    v.diffs.forEach(function (d) {
+      var p = document.createElementNS(NS, "polygon");
+      p.setAttribute("points", outline(d.box).points);
+      p.setAttribute("class", d === focus ? "ms-mark ms-focus" : "ms-mark");
+      svg.appendChild(p);
+    });
     holder.appendChild(svg);
-    holder.scrollLeft = holder.scrollWidth;   // Hebrew starts at the right
+    // Centre the word being shown; with none, start at the right, where Hebrew starts.
+    holder.scrollLeft = focus ? (focus.box[1] + focus.box[2]) / 2 * scale - room / 2 : holder.scrollWidth;
   }
 
   function close() {
@@ -154,7 +207,7 @@
       document.body.appendChild(panel);
       document.body.classList.add("ms-open");
     }
-    state = { vrs: vrs, whole: false };
+    state = { vrs: vrs, whole: false, focus: v.diffs[0] };
     panel.textContent = "";
     var head = el("div", "ms-head");
     head.appendChild(el("strong", null, T.ref + num));
@@ -165,20 +218,21 @@
     if (word != null) panel.appendChild(wordCard(v, hebrew, tapped, word));
 
     panel.appendChild(el("div", "ms-title", T.scroll));
-    panel.appendChild(el("span", "ms-badge ms-" + v.label, T[v.label]));
     var holder = el("div", "ms-photo");
+    panel.appendChild(differences(v, function (d) {
+      state.focus = d;
+      drawPhoto(holder, v, state.whole, d);
+      holder.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    }));
     panel.appendChild(holder);
     var toggle = el("button", "ms-btn", T.whole);
     toggle.type = "button";
     toggle.addEventListener("click", function () {
       state.whole = !state.whole;
       toggle.textContent = state.whole ? T.zoom : T.whole;
-      drawPhoto(holder, v, state.whole);
+      drawPhoto(holder, v, state.whole, state.focus);
     });
     panel.appendChild(toggle);
-    var note = el("p", "ms-note");
-    note.innerHTML = ES ? v.ns : v.ne;   // our own file: only <i> and <b>
-    panel.appendChild(note);
     panel.appendChild(el("p", "ms-small", T.lines(v.lines[0], v.lines[v.lines.length - 1])));
 
     var credit = el("p", "ms-small");
@@ -192,7 +246,7 @@
     credit.appendChild(document.createTextNode("). " + T.trial));
     panel.appendChild(credit);
 
-    drawPhoto(holder, v, false);
+    drawPhoto(holder, v, false, state.focus);
     panel.scrollTop = 0;
     if (word != null) tint(vrs, hebrew, tapped); else untint();
     // On a phone the sheet covers the lower screen: bring the verse above it.
@@ -242,19 +296,24 @@
       ".ms-gloss{font-size:13px;color:var(--muted);margin-bottom:6px}.ms-row{display:flex;gap:10px;font-size:15px;line-height:1.6}" +
       ".ms-lang{flex:0 0 62px;font-size:12px;color:var(--muted);padding-top:2px}.ms-phrase{font-weight:600}.ms-none{color:var(--muted);font-style:italic}" +
       ".ms-unsure,.ms-added{font-size:13px;margin:6px 0}.ms-unsure{color:var(--muted)}" +
-      ".ms-title{font-size:13px;font-weight:600;margin-bottom:6px}" +
-      ".ms-badge{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;border:1px solid var(--gold);color:var(--gold)}" +
-      ".ms-spell{border-color:var(--border);color:var(--muted)}" +
-      ".ms-note{font-size:14px;line-height:1.6;margin:8px 0 10px}" +
+      ".ms-title{font-size:12.5px;color:var(--muted);margin-bottom:4px}" +
+      ".ms-headline{font-size:16.5px;line-height:1.35;font-weight:700;margin:0 0 8px}" +
+      ".ms-diff{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;width:100%;margin:0 0 8px;padding:8px 10px;font:inherit;text-align:left;color:var(--text);background:var(--bg2);border:1px solid var(--border);border-radius:10px;cursor:pointer}" +
+      ".ms-diff:hover{border-color:var(--gold)}.ms-side{display:flex;flex-direction:column;gap:2px;align-items:flex-start;min-width:0}.ms-side .ms-lang{flex:none;padding:0}" +
+      ".ms-crop{display:block;border-radius:4px}.ms-dheb{font-family:'SBL Hebrew','Ezra SIL','Frank Ruehl','Times New Roman',serif;font-size:23px;line-height:1.35}" +
+      ".ms-dgloss{font-size:14px;line-height:1.35;font-weight:600}.ms-why{grid-column:1/-1;font-size:13px;line-height:1.5}" +
+      ".ms-q{font-size:11px;font-weight:700;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:0 7px;margin-right:6px}" +
+      ".ms-minor{font-size:13px;line-height:1.5;color:var(--muted);margin:0 0 6px}" +
       ".ms-photo{margin-top:8px;overflow:auto;border-radius:8px;border:1px solid var(--border);direction:ltr}.ms-photo svg{display:block}" +
-      ".ms-line{fill:rgba(232,180,40,.14);stroke:#b07a00;stroke-width:4}" +
+      ".ms-line{fill:rgba(232,180,40,.10);stroke:#b07a00;stroke-width:3}" +
+      ".ms-mark{fill:none;stroke:#b3261e;stroke-width:6}.ms-focus{fill:rgba(179,38,30,.10);stroke-width:10}" +
       ".ms-btn{margin-top:8px;font:inherit;font-size:13px;color:var(--muted);background:var(--bg2);border:1px solid var(--border);border-radius:999px;padding:7px 14px;cursor:pointer}" +
       ".ms-small{font-size:11.5px;line-height:1.55;color:var(--muted);margin:8px 0 0;overflow-wrap:anywhere}" +
       "@media (min-width:1000px){body.ms-open .wrap{margin-left:max(12px,calc((100% - 444px - 760px)/2));margin-right:444px}}" +
       "@media (max-width:999px){.ms-panel{left:0;right:0;top:auto;bottom:0;width:auto;max-height:62vh;border-radius:16px 16px 0 0;padding-bottom:calc(16px + env(safe-area-inset-bottom))}body.ms-open{padding-bottom:62vh}}" +
       "@media (max-width:700px){.ms-panel{bottom:calc(62px + env(safe-area-inset-bottom));max-height:58vh;padding:0 12px 16px}" +
       ".ms-head{padding:2px 0}.ms-item{margin-bottom:4px}.ms-heb{float:right;font-size:26px;margin-left:12px}.ms-gloss{padding-top:6px;margin-bottom:2px}" +
-      ".ms-row{font-size:14px;line-height:1.45}.ms-word{display:flow-root;margin-bottom:8px}.ms-title{font-size:12.5px;margin-bottom:4px}}";
+      ".ms-row{font-size:14px;line-height:1.45}.ms-word{display:flow-root;margin-bottom:8px}.ms-title{font-size:12px;margin-bottom:2px}.ms-headline{font-size:15.5px;margin-bottom:6px}}";
     document.head.appendChild(css);
   }
 
@@ -279,13 +338,13 @@
       clearTimeout(wait);
       wait = setTimeout(function () {
         var holder = panel && panel.querySelector(".ms-photo");
-        if (holder) drawPhoto(holder, verseData(state.vrs), state.whole);
+        if (holder) drawPhoto(holder, verseData(state.vrs), state.whole, state.focus);
       }, 200);
     });
   }
 
-  fetch("manuscript/isaiah-53.json?v=3")
+  fetch("manuscript/isaiah-53.json?v=4")
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(start)
-    .catch(function () {});   // no data, no pilot: the page reads as before
+    .catch(function () {});   // no data, nothing added: the page reads as before
 })();
