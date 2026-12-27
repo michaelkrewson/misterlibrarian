@@ -229,6 +229,8 @@
     var css = document.createElement("style");
     css.textContent =
       "::highlight(ms-hit){background-color:rgba(232,201,104,.34)}::highlight(ms-tap){background-color:rgba(232,201,104,.62)}" +
+      // iOS only sends a tap's click for plain text when it looks tappable
+      '.vrs[id^="v53-"] .heb,.vrs[id^="v53-"] .eng,.vrs[id^="v53-"] .esp{cursor:pointer;-webkit-tap-highlight-color:transparent}' +
       ".ms-hint{margin:2px 4px 10px;font-size:13px;color:var(--muted)}" +
       ".ms-open-btn{margin-top:7px;font:inherit;font-size:12px;color:var(--muted);background:none;border:1px solid var(--border);border-radius:999px;padding:4px 11px;cursor:pointer}" +
       ".ms-open-btn:hover,.ms-btn:hover{color:var(--text);border-color:var(--gold)}" +
@@ -282,7 +284,7 @@
     });
   }
 
-  fetch("manuscript/isaiah-53.json?v=1")
+  fetch("manuscript/isaiah-53.json?v=2")
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(start)
     .catch(function () {});   // no data, no pilot: the page reads as before
