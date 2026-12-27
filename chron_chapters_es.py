@@ -2096,7 +2096,7 @@ CHRON_CHAPTERS_ES.update({
         when="Los tres amigos dejan de responder a Job, y habla un hombre más joven, Eliú hijo de Baraquel el buzita, que ha esperado porque ellos eran mayores: la edad no da sabiduría, la da un espíritu en el mortal, y él está tan lleno de palabras que hablará, sin parcialidad y sin lisonja. Su discurso llega hasta el fin del capítulo 37.",
         clock="Sin fecha. El libro no da fecha ni nombra a ningún rey; Eliú solo aparece aquí, después de que los tres amigos han guardado silencio."),
     "job33": dict(src="a7014aa260",
-        when="Eliú llama a Job por su nombre, le repite sus propias palabras, dice que Dios habla en un sueño y sobre un lecho de dolor, y describe a un mensajero, un intérprete, uno entre mil, que halla un rescate.",
+        when="Eliú llama a Job por su nombre, le repite sus propias palabras, dice que Dios habla en un sueño y sobre un lecho de dolor, y describe a un ángel, un intérprete, uno entre mil, que halla un rescate.",
         clock="Sin fecha. El libro no da fecha ni nombra a ningún rey; este capítulo está después del debate con los tres amigos."),
     "job34": dict(src="368a679141",
         when="Eliú habla otra vez. Repite a Job lo que Job ha dicho, dice que Dios no puede obrar con maldad ni torcer la justicia, pregunta si Job condenará al Poderoso, describe a un Dios cuyos ojos están sobre todos los caminos, y termina con un veredicto sobre Job: habla sin conocimiento.",
