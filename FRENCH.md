@@ -319,3 +319,8 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
 - Isaiah 54-66: kohl, eunuch, netzurim, Gad, Meni, Achor, Tarshish, Pul, Lud, Tubal, Javan, Nebaioth, Ephah: « le khôl, eunuque, netsourim, Gad, Meni, Acor, Tarsis, Poul, Loud, Toubal, Yavân, Nebayoth, Épha ».
 - Jeremiah 1-3: Anathoth, Hilkiah, Josiah, Noph, Tahpanhes, Kittites, the Baals, apostasy, certificate of severance: « Anathoth, Hilqiya, Josias, Noph, Tahpanhès, Kittim, les Baals, apostasie, lettre de rupture ».
 - Jeremiah 4-6: detestable things, shofar, Tekoa, Beth-hakkerem, tester: « choses détestables, shofar, Teqoa, Beth-Hakkérem, essayeur ».
+- Jeremiah 7-10: Shiloh, Topheth, Hinnom, Gilead, Uphaz, queen of the heavens, kavvanim, ta'tu'im, kin'ah: « Silo, Topheth, Hinnom, Galaad, Ouphaz, la reine du ciel, kavvanim, ta'tou'im, kin'ah ».
+- Jeremiah 11-14: ringing cry, the shameful thing, Perath, Cushite, detestable things: « cri, la honte, Perath, Koushite, choses détestables ».
+- Jeremiah 15-18: winnowing fork, funeral feast, stylus, Asherim, sabbath, potter's two stones: « fourche à vanner, repas funèbre, stylet, ashérim, sabbat, les deux pierres ».
+- Jeremiah 19-22: Potsherd Gate, stocks, Pashhur, Magor-Missaviv, Coniah, Jehoiakim, Shallum, Abarim: « porte des Tessons, entraves, Pashhour, Magor-Missabib, Konyahou, Yehoyaqim, Shalloum, Abarim ».
+- Jeremiah 23-25: Sprout, "Jehovah is our Righteousness", burden of Jehovah, Sheshach, Uz: « Germe, Jéhovah est notre justice, fardeau de Jéhovah, Shéshak, Outs ».
