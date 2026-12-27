@@ -227,6 +227,9 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | Ish-Bosheth / Mephibosheth / Bathsheba / Uriah / Ahithophel / Hushai / Ittai / Kidron / Cushite | Ish-Bosheth / Mephibosheth / Bath-Shéba / Urie / Ahitophel / Houshaï / Ittaï / Cédron / Koushite | 2 Samuel |
 | recorder (mazkir) / scribe / forced labour / Cherethites and Pelethites / Gittite | archiviste / scribe / corvée / Kéréthiens et Péléthiens / Guittite | 2 Samuel |
 | the Name is called over / Perez-uzzah / Lord Jehovah / the River | sur laquelle est invoqué le Nom / Pérets-Ouzza / Seigneur Jéhovah / le Fleuve | 2 Samuel |
+| Queen of Sheba / Rehoboam / Jeroboam son of Nebat / Ahijah / Obadiah / Micaiah / Zedekiah / Shishak / Zarephath | la reine de Saba / Roboam / Jéroboam fils de Nebath / Ahiya / Obadia / Michée / Sédécias / Shishaq / Sarepta | 1 Kings |
+| officers over districts / forced labour / consecrated man (qadesh) / urinates against the wall | préfets / corvée / homme consacré / urine contre le mur | 1 Kings |
+| Ashtoreth, Milcom, Chemosh, Molech, Baals, Asherah(s) / vapors (idols) | Ashtoreth, Milkom, Kemosh, Molek, les Baals, Ashéra(s) / vapeurs | 1 Kings |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
 | tsela | côté | not « côte » (rib) |
