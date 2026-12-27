@@ -233,6 +233,7 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | Elisha / Gehazi / Naaman / Hazael / Jehu son of Nimshi / Athaliah / Jehoiada / Jehoash (Joash) / Amaziah / Azariah (Uzziah) / Jotham / Ahaz / Hezekiah / Manasseh / Amon / Josiah | Élisée / Guéhazi / Naaman / Hazaël / Jéhu fils de Nimshi / Athalie / Yehoyada / Yehoash (Joas) / Amatsia / Azaria (Ozias) / Yotham / Achaz / Ézéchias / Manassé / Amôn / Josias | 2 Kings |
 | Hoshea (king) / Jehoahaz / Jehoiakim / Jehoiachin / Zedekiah / Gedaliah | Hoshéa / Yehoahaz / Yehoyaqim / Yehoyakîn / Sédécias / Guedalia | 2 Kings |
 | Shalmaneser / Tiglath-pileser / Sennacherib / Pharaoh Necho / Nebuchadnezzar / Nebuzaradan / Rabshakeh | Salmanasar / Tiglath-Piléser / Sennachérib / Pharaon Néco / Nabuchodonosor / Nebouzaradân / Rabshaqé | 2 Kings |
+| Tribe names: Issachar / Asher / Naphtali / Zebulun; Levi's sons Gershon (Gershom) / Kohath / Korah (Levite) | Issacar / Aser / Nephtali / Zabulon; Guershôn (Guershom) / Qehath / Coré | all books |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
 | tsela | côté | not « côte » (rib) |
