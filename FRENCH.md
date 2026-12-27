@@ -188,6 +188,14 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | mille'im (ordination) | « remplir la main » ; le bélier de remplissage | kept literal as in English |
 | edut / anan / kavod Yehovah | le témoignage / la nuée / la gloire de Jéhovah |  |
 | qesheh oref / massekhah | à la nuque raide / métal fondu |  |
+| asham / millu'im / chelev haelyah | sacrifice de culpabilité / sacrifice de remplissage / la queue grasse | Leviticus; hiqtir = « faire fumer » |
+| tsara'at / netheq / bohaq / zav | maladie squameuse / teigne / bohaq / écoulement |  |
+| azazel / se'irim / ob, yiddeoni | Azazel / démons-boucs / médiums et spirites |  |
+| ezrach / toshav | l'autochtone / le résident |  |
+| innah nefesh / shabbat shabbaton / nikhrat | affliger son âme / sabbat (repos) de repos complet / retranché de son peuple |  |
+| mo'adim / miqra qodesh / atseret / avodah melakhah | les temps fixés / convocation sainte / assemblée solennelle / travail pénible |  |
+| Yom Kippurim / Sukkot (feast) / yovel / go'el, geullah | le jour des Expiations / la fête des Huttes / le jubilé / proche parent qui a le droit de rachat, rachat |  |
+| cherem (Lev 27) / halakh qeri | chose vouée, voué à la destruction / marcher en opposition avec |  |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
 | tsela | côté | not « côte » (rib) |
