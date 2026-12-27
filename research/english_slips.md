@@ -350,3 +350,5 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, Acts 7 | n7-1, n7-49 | 7:3 "word for word" with LXX Gen 12:1; Isa 66:1 differences true of one edition only; Num 9:15 as a Greek phrase | Acts adds kai deuro; Rahlfs and Swete differ; Hebrew | Rahlfs, Swete |
 | ✅ done | mister_translation.html + es, Acts 7 | several | Isa 63:10 "the same three words"; "four Greek words"; "Thes ta gonata"; NA28 also reads hymōn at 7:43 | as said | read the Greek, apparatus |
 | ✅ done | mister_translation.html + es, Acts 7 | n7-35 | Ps 19 reference gave only the Greek and Hebrew numbers (numbering alignment, not a slip) | 19:14 | numbering rule |
+| ✅ done | mister_translation.html + es, Romans 15 | n15-1, n15-5, n15-7, n15-17 | ērese; areskō "both verses"; Acts 2:46 as prayer; Christos diakonos in the head; kai terata; katērgasato | ēresen; all three; temple; Christon diakonon; teratōn; kateirgasato | read the Greek |
+| ✅ done | mister_translation.html + es, Romans 15 | n15-10, n15-23, end | "the English versions say Gentiles" after "nations"; Spain "a province" named once; Phoebēn | versions named; reworded; Phoibēn | shelf, Greek |
