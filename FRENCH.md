@@ -328,3 +328,4 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
 - Jeremiah 30-32: sour grapes, new covenant, Tower of Hananel, Gareb, Goah, Hanamel, Baruch, Molech: « raisins verts, alliance nouvelle, tour de Hananéel, Gareb, Goah, Hanaméel, Baruch, Molek ».
 - Jeremiah 33-36: Branch of righteousness, Lachish, Azekah, Rechabites, Jehonadab, brazier, scribe's knife: « germe de justice, Lakish, Azéqa, Rékabites, Yonadab, brasier, canif du scribe ».
 - Jeremiah 37-41: Jehucal, Irijah, Ebed-melech, Cushite, Rab-saris, Rab-mag, Gedaliah at Mizpah, Ishmael, Johanan: « Yehoukal, Yiriya, Ébed-Mélek, Koushite, Rab-Saris, Rab-Mag, Guedalia à Mitspa, Ismaël, Yohanân ».
+- Jeremiah 42-44: Azariah, Tahpanhes, Migdol, Noph, Pathros, Hophra, queen of the skies: « Azaria, Tahpanhès, Migdol, Noph, Pathros, Hophra, reine des cieux ».
