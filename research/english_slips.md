@@ -478,3 +478,14 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, Acts 20 | v10, v26, v33–35, v16–23, v30, v32 | quotes of 1 Kings 17:21–22, 2 Kings 4:34, Ezekiel 3:18–19, 1 Samuel 12:3, Acts 18:21, 21:11, 5:37, 7:5, 1 Cor 4:12, 9:14, 11:23, Eph 4:28, Luke 12:27 not as our pages have them | our words | v.py |
 | ✅ done | mister_translation.html + es, Acts 20 | v5 | sent to encourage “your hearts” cited at Eph 6:21 / Col 4:7, the words are in the next verses | said so | v.py colossians 4:8 |
 | ✅ done | mister_translation.html + es, Acts 20 | v13 | analambanō active “again at 23:31” only | 7:43 too | grk_search |
+| ✅ done | mister_translation.html + es, Acts 21 | 21:2 note | diaperaō "five verses" | six, Matthew 9:1 added; wrong count | grk_search |
+| ✅ done | mister_translation.html + es, Acts 21 | 21:7 note | plous "two verses of Acts" | three, Acts 27:9 added; wrong count | grk_search |
+| ✅ done | mister_translation.html + es, Acts 21 | 21:13 note | hyper tou onomatos "five verses" | six, 3 John 7; wrong count | grk_search |
+| ✅ done | mister_translation.html + es, Acts 21 | 21:17 note | apodechomai "six verses" | seven, Acts 28:30; wrong count | grk_search |
+| ✅ done | mister_translation.html + es, Acts 21 | 21:39 note | Tarsos "five verses" | the noun is in three; the other two have Tarseus; wrong word counted | grk_search |
+| ✅ done | mister_translation.html + es, Acts 21 | 21:20 note | myriads "exact in one verse", the rest uncounted | Revelation 9:16 also states a total; false absolute | our page |
+| ✅ done | mister_translation.html + es, Acts 21 | 21:40 note | kataseiō: speaker getting quiet (Alexander got none) | asking for silence or a hearing; wrong description | Acts 19:33-34 |
+| ✅ done | mister_translation.html + es, Acts 21 | 21:11 note | quotes "girdle", "marred", "bands" | belt, ruined, cords (ES ataduras → cuerdas); quote not on our page | our pages |
+| ✅ done | mister_translation.html + es, Acts 21 | 21:13, 21:19, 21:21, 21:24, 21:26 notes | quotes of Romans 15:31, Galatians 5:2/5:6, Acts 28:17, Romans 4:12, Acts 24:17 | quoted our pages' wording; quote not on our page | our pages EN+ES |
+| ✅ done | mister_translation.html + es, Acts 21 | 21:4 note | "see the note at v1" for the unloading | v3; wrong cross-reference | page |
+| ✅ done | mister_translation.html + es, Acts 21 | chapter notes | writer's notes: searched, counted by reading, "on these pages", "as fetched", "read for this note" | removed; writer's note | Michael's rule |
