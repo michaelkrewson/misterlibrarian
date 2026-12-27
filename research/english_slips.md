@@ -22,6 +22,12 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 9. **Manuscript, dating and history claims made from memory** ("Sinaiticus and Vaticanus read", "on the most common
    datings"): find a source before repeating them.
 
+Added 2026-12-27 from Romans 12:
+
+10. **Verb forms** (tense and voice), and any conclusion drawn from them ("the aorist, so once and for all"): parse each verb.
+11. **"The root of the English word"**: the root is often Latin, with only the sense in common. Check an etymology.
+12. **"The Septuagint has the same words"**: editions differ (Rahlfs, Swete); read the verse in a named one.
+
 | Page | Verse or note | What it says | What it should say | How checked |
 |---|---|---|---|---|
 | ✅ done (batch 1): mister_translation.html, John 4 | note on vv20–24 | *proskyneō* is used ten times in the passage | nine times | counted in the page's Greek lines, vv20–24 |
