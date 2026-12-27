@@ -363,3 +363,20 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, Romans 16 | n16-21, n16-25 | 16:24 "in brackets"; "the KJV and ASV keep it"; "the critical text ends at verse 24" | variant mark, not brackets; the ASV footnotes it; SBLGNT only, WH Treg NA print the doxology, Byzantine after 14:23 | SBLGNT apparatus, ebible.org ASV, five Greek editions |
 | ✅ done | mister_translation.html + es, Acts 8 | n8-4, n8-27 | euangelizomai "sixteen verses of Acts"; "Psalm 68:32" | fifteen (21:8 is the noun euangelistēs); 68:31 in this numbering | grk_search, psalms-68.html |
 | ✅ done | mister_translation.html + es, Acts 8 | n8-32, n8-39 | Isa 53:7 differences given as the Septuagint's, true of Brenton only for the pronouns; a 2 Kings 2:16 quote that is not this site's text | editions named; the page's own wording | Rahlfs, Swete, Brenton; 2-kings-2.html |
+| ✅ done | mister_translation.html + es, Acts 9 | n9-13 | "Dei … pathein" given as the phrase of Luke 24:46 with no edition named | true of TR and Byzantine (edei pathein), not of the text on our Luke 24 page; both named; kind: edition not named | grc_gtr, grc_byz, luke-24.html |
+| ✅ done | mister_translation.html + es, Acts 9 | n9-13 | skeuos list after this verse omits 27:17 | added (ship's gear); kind: incomplete list | grk_search |
+| ✅ done | mister_translation.html + es, Acts 9 | n9-10 | "one more Judas, after Iscariot and Judas Barsabbas" | Barsabbas first appears at 15:22; earlier are Iscariot, son of James, the Galilean; kind: order in the book | grk_search |
+| ✅ done | mister_translation.html + es, Acts 9 | n9-17 | Ananias "was told at vv10-12" of the road | nothing in vv10-16 mentions it; kind: event the text does not report | read the verses |
+| ✅ done | mister_translation.html + es, Acts 9 | n9-31 | Galileans named by "the crowd at 2:7" | at 2:7 they are the speakers; kind: speaker misattributed | read Acts 2:7 |
+| ✅ done | mister_translation.html + es, Acts 9 | n9-7 | Esther 4:16 quoted in words not on our page | quote now matches the page, EN and ES; kind: quotation not ours | esther-4 pages |
+| ✅ done | mister_translation.html + es, Acts 9 | n9-36 | eleēmosynē "eight verses", seven listed | 24:17 added; kind: count against its own list | grk_search |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-3, closing | "The speaker is an angel" at v4 | Cornelius speaks; the angel is addressed (French had it right); kind: speaker misattributed | read Acts 10:4 |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-17 | "four people" vouched for, three named besides the Seven | three; kind: count against its own list | grk_search |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-24 | "two echoes, one before and one after" | both Rev 22:9 and Acts 14:15 are later; kind: order in the book | read both |
+| ✅ done | mister_translation.html, Acts 10 | n10-3 | "and here, here" | doubled word removed (EN only); kind: typo | read |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-9 | Matt 15:11 quoted with "it is not" dropped, reversing it | page wording quoted in full; kind: elided quote reverses the sense | matthew-15 pages |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-37 | Luke 2:15 "printed the thing that happened at both" (EN); our page reads "this thing that has happened" | quoted each page; kind: quotation not ours | luke-2.html |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-3 | "your name" given for 9:21 too | 9:21 reads "this name"; kind: quotation not ours | acts-9 pages |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-42, closing | 17:31 "a man whom he determined" | page reads "appointed" / «designó»; kind: quotation not ours | acts-17 pages |
+| ✅ done | es, Acts 10 | n10-44 | Luke 1:46 quoted «al Señor» | page reads «a Jehová»; kind: quotation not ours | luke-1.es.html |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-34 | "(searched)" left on the page | removed; kind: writer's note | read |
