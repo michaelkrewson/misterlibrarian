@@ -10,6 +10,15 @@ import build_fr as F
 SHELF = os.path.expanduser("~/projects/misterlibrarian/source/shelf/fr/fr_shelf.json")
 code = sys.argv[1]
 number = list(F.USFM.values()).index(code) + 1
+# --tmn-only: fill just the two New World Translations from the downloaded editions (no network).
+tmn_only = "--tmn-only" in sys.argv
+chapters = [int(a) for a in sys.argv[2:] if a != "--tmn-only"]
+# The editions' own book titles where they differ from build_fr.FR_BOOK (2018, then 1995).
+TITLES = {"Psalms": ["Psaume"], "Isaiah": ["Isaïe"], "Song of Solomon": ["Chant de Salomon"], "Ezra": ["Ezra"],
+          "Nehemiah": ["Nehémia"], "Ezekiel": ["Ézékiel"], "Hosea": ["Hoshéa"], "Joel": ["Yoël"], "Obadiah": ["Obadia"],
+          "Jonah": ["Yona"], "Micah": ["Mika"], "Nahum": ["Nahoum"], "Habakkuk": ["Habaqouq"], "Zephaniah": ["Tsephania"],
+          "Haggai": ["Haggaï"], "Zechariah": ["Zekaria"], "Malachi": ["Malaki"], "Revelation": ["Révélation"]}
+ONE_CHAPTER = {"OBA", "PHM", "2JN", "3JN", "JUD"}
 
 
 def get(url):
@@ -17,7 +26,7 @@ def get(url):
 
 
 new = {}
-for c in map(int, sys.argv[2:]):
+for c in [] if tmn_only else chapters:
     for key, tr in {"LSG": "fra_lsg", "DBY": "fra_jnd", "OST": "fra_ost", "CRA": "fra_ncl"}.items():
         try:
             content = get(f"https://bible.helloao.org/api/{tr}/{code}/{c}.json")["chapter"]["content"]
@@ -35,14 +44,17 @@ for c in map(int, sys.argv[2:]):
     print(code, c, {k: sum(r.startswith(f"{code} {c}:") for r in d) for k, d in new.items()})
 
 # The two French New World Translations, from the downloaded editions beside the shelf, where they are on hand.
-want = {f"{F.FR_BOOK[book]} {c}": c for book, b in F.USFM.items() if b == code for c in map(int, sys.argv[2:])}
+names = [n for book, b in F.USFM.items() if b == code for n in [F.FR_BOOK[book]] + TITLES.get(book, [])]
+want = {f"{n} {c}": c for n in names for c in chapters}
+if code in ONE_CHAPTER:  # their pages are titled with the book name alone
+    want.update({n: 1 for n in names})
 for key, rel in {"TMN95": "dl/b/bi12_F.epub", "TMN18": "dl/a/nwt_F.epub"}.items():
     path = os.path.join(os.path.dirname(SHELF), rel)
     if not os.path.exists(path):
         continue
     z = zipfile.ZipFile(path)
     for n in z.namelist():
-        if not n.endswith(".xhtml"):
+        if not n.endswith(".xhtml") or "bibleversenav" in n:
             continue
         s = z.read(n).decode("utf-8", "replace")
         t = re.search(r"<title>([^<]*)", s)
@@ -56,6 +68,12 @@ for key, rel in {"TMN95": "dl/b/bi12_F.epub", "TMN18": "dl/a/nwt_F.epub"}.items(
         new.setdefault(key, {})[f"{code} {c}:1"] = re.sub(rf"^.*?\b{c} : 1 - \d+ {c} ", "", parts[0]).strip()
         for i in range(1, len(parts) - 1, 2):
             new[key][f"{code} {c}:{parts[i]}"] = parts[i + 1].strip()
+
+for key in ("TMN95", "TMN18"):
+    for c in chapters:
+        got = sum(r.startswith(f"{code} {c}:") for r in new.get(key, {}))
+        if got < 2:
+            print(f"WARNING: {key} gave {got} verses for {code} {c}; not compared")
 
 with open(SHELF + ".lock", "w") as lock:
     fcntl.flock(lock, fcntl.LOCK_EX)
