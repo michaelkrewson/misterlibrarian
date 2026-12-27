@@ -171,6 +171,23 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | word / saying (davar / imrah, Psalm 119) | la parole / la déclaration | two words, kept apart as in English |
 | law, testimonies, precepts, statutes, commandments, ordinances | la loi, les témoignages, les préceptes, les décrets, les commandements, les ordonnances | |
 | Line breaks inside a verse | `<br>`, where the English has one | poetry |
+| bene yisrael (Exodus on) | les fils d'Israël | also where the English says « children of Israel » |
+| ger / foreigner | étranger résident / étranger | « étranger résident » where the English says sojourner |
+| chartummim / lehatim | les prêtres-devins / les arts secrets | Exodus 7–9 |
+| Pesach / matsot / Sukkot (place) | la Pâque / les pains sans levain / Soukkoth |  |
+| chukkah / mishpatim / mitsvot | un décret / les ordonnances / les commandements |  |
+| mishkan / ohel mo'ed / qodesh / qodesh haqodashim | le tabernacle / la tente de la rencontre / le Lieu saint / le Lieu très saint |  |
+| kapporet / parokhet / masakh | le couvercle / le voile / le rideau |  |
+| menorah / lechem happanim | le porte-lampes / le pain de la présence |  |
+| yeri'ot / qerashim / adanim / beriach / qela'im | les tentures / les planches / les socles / les traverses / les toiles (du parvis) |  |
+| tekhelet, argaman, tola'at shani / shesh mashzar | fil bleu, pourpre, écarlate / lin fin retors |  |
+| tachash skins / shittim | peaux de tahash / bois d'acacia |  |
+| ephod / choshen / me'il / kuttonet / mitsnefet / tsits | l'éphod / le pectoral / la robe / la tunique / le turban / la lame d'or | Urim and Thummim: l'Ourim et le Toummim |
+| olah / shelamim / chattat / minchah / nesekh | holocauste / sacrifices de paix / sacrifice pour le péché / offrande de grain / libation |  |
+| tenufah / terumah / isheh / reach nichoach | offrande balancée / contribution / offrande consumée par le feu / odeur apaisante |  |
+| mille'im (ordination) | « remplir la main » ; le bélier de remplissage | kept literal as in English |
+| edut / anan / kavod Yehovah | le témoignage / la nuée / la gloire de Jéhovah |  |
+| qesheh oref / massekhah | à la nuque raide / métal fondu |  |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
 | tsela | côté | not « côte » (rib) |
