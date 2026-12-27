@@ -324,3 +324,4 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
 - Jeremiah 15-18: winnowing fork, funeral feast, stylus, Asherim, sabbath, potter's two stones: « fourche à vanner, repas funèbre, stylet, ashérim, sabbat, les deux pierres ».
 - Jeremiah 19-22: Potsherd Gate, stocks, Pashhur, Magor-Missaviv, Coniah, Jehoiakim, Shallum, Abarim: « porte des Tessons, entraves, Pashhour, Magor-Missabib, Konyahou, Yehoyaqim, Shalloum, Abarim ».
 - Jeremiah 23-25: Sprout, "Jehovah is our Righteousness", burden of Jehovah, Sheshach, Uz: « Germe, Jéhovah est notre justice, fardeau de Jéhovah, Shéshak, Outs ».
+- Jeremiah 26-29: straps and bars, yoke, Hananiah, stocks and collar, Shemaiah the Nehelamite: « courroies et barres, joug, Hanania, entraves et carcan, Shemaya le Néhélamite ».
