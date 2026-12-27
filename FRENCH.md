@@ -332,3 +332,4 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
 - Jeremiah 45-47: Baruch, Necho, Carchemish, Cush, Put, Ludim, Tabor, Amon of No, Caphtor, gadfly: « Baruch, Néko, Karkémish, Koush, Pout, Loudim, Thabor, Amon de No, Kaphtor, taon ».
 - Jeremiah 48-49: Kemosh, Heshbon, Malcam, Rabbah, Teman, Dedan, Bozrah, Kedar, Hazor, Elam, Sea of Reeds: « Kemosh, Heshbôn, Malkam, Rabba, Témân, Dedân, Botsra, Qédar, Hatsor, Élam, mer des Roseaux ».
 - Jeremiah 50-52: Leb-kamai, Sheshach, Merathaim, Pekod, Evil-merodach: « Leb-Qamaï, Shéshak, Merataïm, Peqod, Évil-Mérodak ».
+- Lamentations 1-5: daughter of Zion, appointed feast, acrostic letters, loving devotion: « fille de Sion, fête fixée, lettres de l'acrostiche, fidélité ».
