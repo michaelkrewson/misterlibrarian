@@ -286,3 +286,12 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | pending | mister_translation.html, Luke 23 | n23-32 | “This translation … marks the sentence, in the Greek line above, with the same double-bracket status” | the Greek line of 23:34 has no brackets | look at luke-23.html v34 |
 | pending | mister_translation.html, Luke 23 | n23-44 | Heading: the only Synoptic Gospel to give Jesus articulate last words at all | Matt 27:46 and Mark 15:34 record words from the cross; only the body’s “at the moment of death” is right | reword the heading |
 | pending | mister_translation.html, Luke 23 | n23-50 | Mark leaves Joseph’s vote open | worth noting that Mark 14:64 says all condemned him | read Mark 14:64 |
+| pending | mister_translation.html, Luke 24 | n24-4 | Heading: a verse kept “though the oldest complete Bible in Greek does not have it” | the body says Sinaiticus and Vaticanus have v6 | compare heading and body |
+| pending | mister_translation.html, Luke 24 | n24-4 | Transfiguration is “seven chapters earlier” | Luke 9 to 24 is fifteen chapters | count |
+| pending | mister_translation.html, Luke 24 | n24-10 | “Only Luke’s account names the women who carried the first report” | Mark 16:1 and Matt 28:1 name the women; John 20 names Mary Magdalene as reporter | read them |
+| pending | mister_translation.html, Luke 24 | n24-13 | What kept their eyes opens them “six verses on” | v16 to v31 is fifteen verses | count |
+| pending | mister_translation.html, Luke 24 | n24-17 | Nazarēnos is the spelling the narrator otherwise avoids; elsewhere it is Nazōraios | reversed: Nazarēnos at 4:34 and 24:19, Nazōraios only at 18:37 | search the Greek of Luke |
+| pending | mister_translation.html, Luke 24 | n24-25 | Luke 24:27 is “the verse hermeneutics is named for” | the word comes from hermēneuō in Greek generally, not from this verse | check an etymology |
+| pending | mister_translation.html, Luke 24 | n24-30 | MIND is opened “seventeen verses on” from v32 | v45 is thirteen verses on | count |
+| pending | mister_translation.html, Luke 24 | n24-50 | v51 clause “present in Sinaiticus and Vaticanus” | Sinaiticus’ first hand lacks “and was carried up into heaven” (verify) | check the NA apparatus at 24:51 |
+| pending | mister_translation.html, Luke 24 | closing | Quotes Luke 23’s closing note (“tested once more… against two men who do not yet believe”) | no such sentence on luke-23.html; the paragraph around it is garbled | search luke-23.html |
