@@ -203,6 +203,11 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | neder, issar / nia (override) / hefer | vœu, engagement / s'opposer à, faire obstacle / annuler |  |
 | go'el haddam / ir miqlat / rotseach / migrash | le racheteur du sang / ville de refuge / le meurtrier / pâturages |  |
 | mille' acharei / yotsa'ot (borders) | suivre pleinement / les aboutissements |  |
+| torah / "instruction" ; chuqqim ; mishpatim | l'instruction (la loi quand l'anglais dit « law ») ; les décrets ; les ordonnances ou les jugements | suivre l'anglais (Deutéronome) |
+| shemittah / shaatnez / mamzer | la remise / shaatnez (laine et lin ensemble) / un mamzer | |
+| the Rock / Jeshurun / wild ox | le Rocher / Yeshouroun / le bœuf sauvage | |
+| seed / resident foreigner / the western sea | la descendance / l'étranger résident / la mer occidentale | « semence » pour le grain qu'on sème |
+| Amalek | Amalek | jamais « Amalec » ; adjectif « Amalécite » |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
 | tsela | côté | not « côte » (rib) |
