@@ -436,3 +436,4 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, Acts 16 | v3 | Greek transliteration "periemen" for perietemen (EN, ES) | perietemen; kind: transliteration | our page |
 | ✅ done | mister_translation.html + es, Acts 16 | v14, vv20–21 | chapter 17 verses shown as "here, 4, 17" and "here, 8, 13", which read as verses of chapter 16 | full references 17:4, 17:17, 17:8, 17:13; kind: reference | grk_search |
 | ✅ done | mister_translation.html + es, Acts 16 | v37 | ES quote of Acts 22:25 not in page words | page words; kind: quote | our page |
+| ✅ done | mister_translation.html + es, Acts 17 | closing | v26 "appointed times" and v31 "appointed" called one verb (prostetagmenous is another); ES garbled "what the philosophers took Jesus and the resurrection to be" | names the shared root (horisas, horothesias, hōrisen); ES reworded; kind: Greek claim, translation | SBLGNT |
