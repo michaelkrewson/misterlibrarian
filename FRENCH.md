@@ -339,3 +339,4 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
 - Ezekiel 12-15: exile baggage, prince, whitewash, stumbling block, wood of the vine, trespass: « bagage d'exilé, prince, badigeon, pierre d'achoppement, bois de la vigne, infidélité ».
 - Ezekiel 16-17: tachash, high places, harlot, everlasting covenant, riddle, great eagle: « tahash, hauts lieux, prostituée, alliance éternelle, énigme, grand aigle ».
 - Ezekiel 18-20: proverb of sour grapes, dirge, glory of all lands, Bamah: « proverbe des raisins verts, complainte, joyau de tous les pays, Bama »; statutes and judgments « prescriptions, jugements ».
+- Ezekiel 21-22: sword, teraphim, city of blood, dross, stand in the breach: « épée, téraphim, ville de sang, scories, se tenir dans la brèche ».
