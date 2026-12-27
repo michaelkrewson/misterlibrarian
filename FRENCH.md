@@ -208,6 +208,10 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | the Rock / Jeshurun / wild ox | le Rocher / Yeshouroun / le bœuf sauvage | |
 | seed / resident foreigner / the western sea | la descendance / l'étranger résident / la mer occidentale | « semence » pour le grain qu'on sème |
 | Amalek | Amalek | jamais « Amalec » ; adjectif « Amalécite » |
+| Shephelah / tableland / slopes | la Shephéla / le plateau / les pentes | Josué |
+| devoted to destruction / ram's-horn trumpets / javelin | voué à la destruction / trompettes en corne de bélier / javelot | |
+| lot / towns and villages / pasture-land / fathers' houses | le lot (ce qui échoit) ou le sort (on jette le sort) / bourgs et villages / pâturages / maisons paternelles | |
+| Gibeon / Shiloh / Shechem / the Great Sea | Gabaon / Silo / Sichem / la Grande Mer | |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
 | tsela | côté | not « côte » (rib) |
