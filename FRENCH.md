@@ -333,3 +333,4 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
 - Jeremiah 48-49: Kemosh, Heshbon, Malcam, Rabbah, Teman, Dedan, Bozrah, Kedar, Hazor, Elam, Sea of Reeds: « Kemosh, Heshbôn, Malkam, Rabba, Témân, Dedân, Botsra, Qédar, Hatsor, Élam, mer des Roseaux ».
 - Jeremiah 50-52: Leb-kamai, Sheshach, Merathaim, Pekod, Evil-merodach: « Leb-Qamaï, Shéshak, Merataïm, Peqod, Évil-Mérodak ».
 - Lamentations 1-5: daughter of Zion, appointed feast, acrostic letters, loving devotion: « fille de Sion, fête fixée, lettres de l'acrostiche, fidélité ».
+- Ezekiel 1-3: living creatures, vault, chashmal, Chebar, Tel-abib, son of man, watchman: « êtres vivants, voûte, hashmal, Kebar, Tel-Abib, fils d'homme, guetteur ».
