@@ -453,3 +453,28 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, John 21 | v19 | Tertullian and Origen “neither verified here” | clause removed, “reported from” stays; kind: writer’s note | read the note |
 | ✅ done | mister_translation.html + es, Acts 20 | v29 | “the page can say … and cannot say more” | now about the Greek word only; kind: writer’s note | read the note |
 | ✅ done | mister_translation.html + es, 1 Corinthians 3 | vv5, 9 | “Diākonoi”, “Georgion” | Diakonoi, Geōrgion | printed Greek |
+| ✅ done | mister_translation.html + es, Acts 18 | v4 | dialegomai “ten verses, those three and …” listed only nine | now lists all ten | grk_search διαλεγ/διελ |
+| ✅ done | mister_translation.html + es, Acts 18 | vv5, 10, 15, 24, 25, 26 | quoted words differ from our pages (Luke 4:38, 12:50, Phil 1:23, Acts 12:1, 10:42, 7:22, Luke 24:19, Luke 3:4, Num 6:18, Jer 1:8) | our page words; Spanish Luke 3:4 too | v.py |
+| ✅ done | mister_translation.html + es, Acts 18 | v9 | “Do not be afraid, for I am with you” quoted as old speech; Genesis says “do not fear” | now the pairing of the two phrases | read Genesis 26:24 |
+| ✅ done | mister_translation.html + es, Acts 18 | v24 | “only 1:12 of the Pauline verses is on these pages” | removed (stale) | 1 Corinthians 3, 4, 16 are live |
+| ✅ done | mister_translation.html + es, Acts 18 | v26 | version list left out NWT 1984 | added to “Priscilla and Aquila” | shelf_text NWT 1984 |
+| ✅ done | mister_translation.html + es, Acts 18 | vv1, 12 | “read in the Latin” (writer’s note) | removed | CC rule |
+| ✅ done | mister_translation.html + es, Acts 19 | v9 | Matthew 15:4 quoted as “the one who speaks evil” | our words; Spanish Matthew too | v.py |
+| ✅ done | mister_translation.html + es, Acts 19 | vv17 | “(searched)”; Plutarch, Euripides, Josephus “read in the Greek” (writer’s notes) | removed | CC rule |
+| ✅ done | mister_translation.html + es, Acts 19 | v18 | “Colossians 3:9 is not yet” on these pages | it is; sentence rewritten | colossians-3.html |
+| ✅ done | mister_translation.html + es, Acts 19 | v25 | synathroizō “three verses of Luke–Acts”, counting Luke 24:33 | two; Luke 24:33 has athroizō | grk_search |
+| ✅ done | mister_translation.html + es, Acts 19 | v27, v31, v13 | misquotes of Luke 9:43, 1 Corinthians 4:9, Acts 13:2, 1 Corinthians 16:8 | our page words | v.py |
+| ✅ done | mister_translation.html + es, Acts 19 | v28 | ASV “Great is Diana of the Ephesus” | “Ephesians” | shelf ASV |
+| ✅ done | mister_translation.html + es, Acts 19 | v29 | synarpazō in three verses | four: Luke 8:29 was missing | grk_search |
+| ✅ done | mister_translation.html + es, Acts 19 | v32 | “as the archive numbers them” (writer’s note) | removed | CC rule |
+| ✅ done | mister_translation.html + es, Acts 19 | v40 | “fourth appearance of logos in the two chapters” | logos appears far more often; now the link to v38 and 18:14–15 | read chapters 18–19 |
+| ✅ done | mister_translation.html + es, Acts 19 | closing | Acts 20:1 quoted as “tumult” (English only) | “uproar” | v.py |
+| ✅ done | mister_translation.html + es, Acts 18 | v4 | “Ioudaious te kai Hellēnas” (the Greek has te after the verb) | Ioudaious kai Hellēnas | printed Greek 18:4 |
+| ✅ done | es, Acts 19 | v16, closing | Matthew 20:25 and Acts 20:1 quoted in words not on our Spanish pages | «los dominan», «tumulto» | v.py |
+| ✅ done | mister_translation.html + es, Acts 20 | v7, v28, v29, v31 | “a search … found no verse / returns this verse only” (writer’s notes) | stated plainly | CC rule |
+| ✅ done | mister_translation.html + es, Acts 20 | v20 | sympherō “in this verse alone in Acts” | also 19:19 | grk_search |
+| ✅ done | mister_translation.html + es, Acts 20 | v10 | epipiptō “five verses of Acts” | six: 8:16 was missing | grk_search |
+| ✅ done | mister_translation.html + es, Acts 20 | v5, v14 | “the two swap sides”; synebalen given for the imperfect, printed syneballen | reworded from the apparatus | SBL apparatus |
+| ✅ done | mister_translation.html + es, Acts 20 | v10, v26, v33–35, v16–23, v30, v32 | quotes of 1 Kings 17:21–22, 2 Kings 4:34, Ezekiel 3:18–19, 1 Samuel 12:3, Acts 18:21, 21:11, 5:37, 7:5, 1 Cor 4:12, 9:14, 11:23, Eph 4:28, Luke 12:27 not as our pages have them | our words | v.py |
+| ✅ done | mister_translation.html + es, Acts 20 | v5 | sent to encourage “your hearts” cited at Eph 6:21 / Col 4:7, the words are in the next verses | said so | v.py colossians 4:8 |
+| ✅ done | mister_translation.html + es, Acts 20 | v13 | analambanō active “again at 23:31” only | 7:43 too | grk_search |
