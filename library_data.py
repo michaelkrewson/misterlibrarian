@@ -64528,7 +64528,7 @@ if 'kavod' in DICTIONARY_ES:
     DICTIONARY_ES['kavod'] = (_d[0], _d[1] + ' &#11088; <a href="psalms-24.es.html#v24-7">Salmo 24:7</a> a <a href="psalms-24.es.html#v24-10">10</a> (ya en estas páginas) tienen la gloria en <span data-heb="מלך הכבוד">&laquo;el Rey de la gloria&raquo;, en cuatro versículos</span>, todos en este salmo.')
 for _i, _t in enumerate(DICTIONARY):
     if _t[0] == 'tzevaot':
-        DICTIONARY[_i] = _t[:4] + (_t[4] + ' &#11088; <a href="psalms-24.html#v24-10">Psalm 24:10</a> (now on these pages) has Jehovah of hosts as the last answer: <span data-heb="הוא מלך הכבוד">&lsquo;he is the King of glory&rsquo;, which stands in this one verse</span>.',) + _t[5:]
+        DICTIONARY[_i] = _t[:4] + (_t[4] + ' &#11088; <a href="psalms-24.html#v24-10">Psalm 24:10</a> (now on these pages) has Jehovah of armies as the last answer: <span data-heb="הוא מלך הכבוד">&lsquo;he is the King of glory&rsquo;, which stands in this one verse</span>.',) + _t[5:]
 if 'tzevaot' in DICTIONARY_ES:
     _d = DICTIONARY_ES['tzevaot']
     DICTIONARY_ES['tzevaot'] = (_d[0], _d[1] + ' &#11088; <a href="psalms-24.es.html#v24-10">Salmo 24:10</a> (ya en estas páginas) tiene a Jehová de los ejércitos como la última respuesta: <span data-heb="הוא מלך הכבוד">&laquo;él es el Rey de la gloria&raquo;, que está en este único versículo</span>.')
@@ -64561,7 +64561,7 @@ for _a, _b, _n in [
         XREFS.append((_a, _b, _n))
 
 CHRON_CHAPTERS["psalms24"] = dict(era='monarchy',
-    when='A psalm headed &ldquo;of David&rdquo;: the earth and all in it belong to Jehovah, founded on seas and rivers; who may go up his mountain (clean hands, a pure heart, the soul not lifted to what is false); the generation that seeks his face; and the gates and doors of long ago told to lift up their heads for the King of glory, Jehovah strong and mighty, Jehovah of hosts.',
+    when='A psalm headed &ldquo;of David&rdquo;: the earth and all in it belong to Jehovah, founded on seas and rivers; who may go up his mountain (clean hands, a pure heart, the soul not lifted to what is false); the generation that seeks his face; and the gates and doors of long ago told to lift up their heads for the King of glory, Jehovah strong and mighty, Jehovah of armies.',
     clock='Undated. The heading names David and gives no occasion, and the psalm names no event; later readers have set it at the going up of the ark (2 Samuel 6), which is a reading and not something the psalm says. &#9888; This page sets it among the monarchy by the name of David and says no more.')
 
 CHAPTER_ART["psalms24"] = [dict(
@@ -77288,7 +77288,7 @@ _dict155_es('kelev', add=' &#11088; ' + _P59(True, 6) + ' (ya en estas páginas)
 
 ART_SKIPPED["psalms59"] = "Searched Wikimedia Commons on 2026-12-11 for art of Psalm 59 (Michal letting David down from the window; the dogs of the evening); the searches returned no single picture that fit the psalm, so the page carries none."
 CHRON_CHAPTERS["psalms59"] = dict(era='monarchy',
-    when='&ldquo;Deliver me from my enemies, my God&rdquo;, with the heading that places it when Saul sent and they watched the house to put David to death: they lie in wait for my soul, not for my transgression; rouse yourself, Jehovah God of hosts, awake to visit all the nations. They return at evening, they growl like a dog and go around the city; you laugh at them. Do not kill them, lest my people forget; consume them, that they may know that God rules in Jacob. But I will sing of your strength in the morning; O my strength, to you I will sing praises, for God is my high refuge.',
+    when='&ldquo;Deliver me from my enemies, my God&rdquo;, with the heading that places it when Saul sent and they watched the house to put David to death: they lie in wait for my soul, not for my transgression; rouse yourself, Jehovah God of armies, awake to visit all the nations. They return at evening, they growl like a dog and go around the city; you laugh at them. Do not kill them, lest my people forget; consume them, that they may know that God rules in Jacob. But I will sing of your strength in the morning; O my strength, to you I will sing praises, for God is my high refuge.',
     clock='The heading ties the psalm to the night of 1 Samuel 19:11, when Saul sent men to watch David&rsquo;s house; the psalm itself names no one. On that heading it is filed with David&rsquo;s time under Saul.')
 
 # --- Psalms 70 ------------------------------------------------------------------------------------------------
