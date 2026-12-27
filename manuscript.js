@@ -284,7 +284,7 @@
     });
   }
 
-  fetch("manuscript/isaiah-53.json?v=2")
+  fetch("manuscript/isaiah-53.json?v=3")
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(start)
     .catch(function () {});   // no data, no pilot: the page reads as before
