@@ -407,3 +407,17 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, Acts 13 | v46 note | "Barnabas and then Saul speak boldly" at 9:27, 9:28 | it is Saul both times; kind: speaker | pages |
 | ✅ done | mister_translation.html + es, Acts 13 | v50 note and closing | diōgmos said to be the word of 11:19 | 11:19 has thlipsis; kind: word at a verse | Greek |
 | ✅ done | mister_translation.html + es, Acts 13 | v2, v43 notes | quotes of Romans 15:27 and 11:23 not in our pages' words | quote the pages; kind: our page misquoted | pages |
+| ✅ done | mister_translation.html + es, Acts 14 | v17 | amartyron and agathourgōn "stand nowhere else" without saying 1 Timothy 6:18 has the verb uncontracted | said "in this contracted spelling", with 6:18; kind: missed spelling variant | grk_search, source_text |
+| ✅ done | mister_translation.html + es, Acts 14 | v19 | lithazō "in seven verses"; list omitted John 10:32 and 10:33 | eight, plus the compound at Luke 20:6; kind: count | grk_search |
+| ✅ done | mister_translation.html + es, Acts 14 | v23 | "elders were first named at 11:30" (elders of Israel at 4:5) | "the congregation's elders"; kind: absolute | our pages |
+| ✅ done | mister_translation.html + es, Acts 14 | closing | James 5:17 echo labelled in words not on the page | page words; kind: quote | our page |
+| ✅ done | mister_translation.html, Acts 14 | v16 | Greek transliterated "Ho" for hos (Spanish was right) | "Hos"; kind: transliteration | SBLGNT |
+| ✅ done | mister_translation.html + es, Acts 14 | v9 | "idōn hoti echei pistin is the construction of Luke 5:20" (no hoti clause there) | "recalls", with Luke's words; kind: construction | SBLGNT |
+| ✅ done | mister_translation.html + es, Acts 14 | v13, v15 | "the others keep 'the gates'" (Douay has "gate"); six non-Byzantine-based versions said to "follow" the Byzantine reading | reworded; kind: absolute | shelf |
+| ✅ done | mister_translation.html + es, Acts 14 | v16 (17:30), v27 (ES), v22 (ES 20:23) | quotation marks round words not on our pages | page words; kind: quote | our pages |
+| ✅ done | mister_translation.html + es, Acts 14 | v17 | transliterated heauton for the printed hauton | hauton; kind: transliteration | SBLGNT |
+| ✅ done | es, Acts 14 | v23 | "the whole Spanish shelf uses encomendar for both verbs" (TNM 2019 does not) | each version uses one expression; kind: absolute | shelf |
+| ✅ done | mister_translation.html + es, 1 Corinthians 2 | vv1, 10, 11 | "Received Text" named alone where the apparatus gives Robinson–Pierpont | both named (TR checked); kind: witness | apparatus, TR text |
+| ✅ done | mister_translation.html + es, 1 Corinthians 2 | v4, closing | peithoi explained as "Peithos"; other reading said only to add logois | noun peithō; peithois … logois; kind: grammar/variant | apparatus |
+| ✅ done | mister_translation.html + es, 1 Corinthians 2 | v10 | "Ereunaō" for printed eraunaō | both spellings; kind: transliteration | SBLGNT |
+| ✅ done | mister_translation.html + es, 1 Corinthians 2 | v16, closing | Romans 11:34 said to quote Isaiah 40:13 "in the same words" | same opening question, different second half; kind: absolute | our pages |
