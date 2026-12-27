@@ -77,7 +77,6 @@ OG_IMAGE = f"{SITE_URL}{BASE}/img/og-default.png"
 # there's one dashboard. This is invisible to readers and creates NO public link
 # between the two sites. Set to None to disable entirely.
 GOATCOUNTER_CODE = "mistertranslation"
-ADSENSE_CLIENT = "ca-pub-2001206283779660"   # Google AdSense publisher id (pub-2001…, swapped 2026-09-18 — the 2026-09-17 pub-7435… account was duplicate-flagged); the tag rides with the GoatCounter script into every <head>
 
 # FormSubmit alias for the "write to the librarian" form — the SAME activated
 # endpoint the Bible site uses, so there was nothing to set up and it worked from
@@ -342,10 +341,7 @@ def _goatcounter(noads=False):
         return ""
     return (f'\n<script>window.goatcounter = {{path: function(p) {{ return "{STATS_PREFIX}" + p; }}}};</script>'
             f'\n<script data-goatcounter="https://{GOATCOUNTER_CODE}.goatcounter.com/count" '
-            f'async src="//gc.zgo.at/count.js"></script>'
-            + ('' if noads else
-               f'\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
-               f'?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>'))
+            f'async src="//gc.zgo.at/count.js"></script>')
 
 
 def _og(title, desc, url="", image=""):

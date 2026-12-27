@@ -163,7 +163,6 @@ FORM_ENDPOINT = "https://formsubmit.co/cea4e687d42ed1897e3ccd3753c4d75c"
 # CODE in CODE.goatcounter.com). Leave as None and every tracking hook below is a
 # silent no-op — the site behaves exactly as it does today.
 GOATCOUNTER_CODE = "mistertranslation"
-ADSENSE_CLIENT = "ca-pub-2001206283779660"   # Google AdSense publisher id (pub-2001…, swapped 2026-09-18 — the 2026-09-17 pub-7435… account was duplicate-flagged); the tag rides with the GoatCounter script into every <head>
 
 # Chapter registry: slug -> (book, chapter number, one-line teaser).
 # Add a line here when a new chapter lands in the source file.
@@ -2860,9 +2859,7 @@ def _goatcounter_script(ads=True):
     if not GOATCOUNTER_CODE:
         return ""
     return (f'\n<script data-goatcounter="https://{GOATCOUNTER_CODE}.goatcounter.com/count" '
-            f'async src="//gc.zgo.at/count.js"></script>'
-            + (f'\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
-               f'?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>' if ads else ""))
+            f'async src="//gc.zgo.at/count.js"></script>')
 
 
 def _stats_box():
@@ -6636,9 +6633,9 @@ def build_about():
   remembered locally in your own browser (a bit of localStorage) — there's no login on this site and no
   server-side record of your preferences; clear your browser data and it's gone. The one thing that <em>is</em> measured
   is an anonymous, cookie-less visit count — no personal data, no cross-site tracking, nothing sold,
-  no consent banner needed because none of that happens.{" That's it, live, right below." if GOATCOUNTER_CODE else ""} Two
-  things work differently, and the full <a href="privacy.html">privacy policy</a> for the whole site describes them: Google's
-  ads, which use cookies, and the optional "Sign in with Micwyn", which keeps your notes and highlights in a Micwyn account
+  no consent banner needed because none of that happens.{" That's it, live, right below." if GOATCOUNTER_CODE else ""} One
+  thing works differently, and the full <a href="privacy.html">privacy policy</a> for the whole site describes it:
+  the optional "Sign in with Micwyn", which keeps your notes and highlights in a Micwyn account
   as well.</p>
   {_stats_box()}
 </div>"""
@@ -7022,9 +7019,9 @@ def build_about_es():
   panel de la otra lengua) se recuerdan en su propio navegador (un poco de <em>localStorage</em>): este sitio no
   tiene inicio de sesión propio ni registro de sus preferencias en un servidor; si borra los datos del navegador, desaparecen. Lo único que
   <em>sí</em> se mide es un recuento anónimo de visitas, sin cookies: ningún dato personal, ningún seguimiento entre
-  sitios, nada vendido, y por eso no hace falta ningún aviso de consentimiento. Dos cosas funcionan de otra manera, y
-  la <a href="privacy.es.html">política de privacidad</a> completa de todo el sitio las describe: los anuncios de
-  Google, que usan cookies, y la opción «Iniciar sesión con Micwyn», que guarda también sus notas y sus resaltados en
+  sitios, nada vendido, y por eso no hace falta ningún aviso de consentimiento. Una cosa funciona de otra manera, y
+  la <a href="privacy.es.html">política de privacidad</a> completa de todo el sitio la describe:
+  la opción «Iniciar sesión con Micwyn», que guarda también sus notas y sus resaltados en
   una cuenta de Micwyn.</p>
 </div>"""
     out = page(f"Acerca de — La Traducción Mister", body, active="about", lang="es",
