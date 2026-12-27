@@ -224,6 +224,9 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | Jerubbaal, Gilboa, En-dor, Shunem, Ziklag, Keilah, Michmash, En-gedi, Adullam | Yeroubbaal, Guilboa, En-Dor, Shounem, Tsiqlag, Qéïla, Mikmas, En-Guédi, Adoullam | 1 Samuel |
 | leader (nagid) / the due of the king (mishpat) / seer / high place / lords vs commanders of the Philistines | chef / le droit du roi / voyant / haut lieu / princes vs chefs | 1 Samuel |
 | spirit of Jehovah rushes on / guilt offering / lyre (kinnor), harp (nevel) / armour-bearer | l'esprit de Jéhovah fond sur / sacrifice de culpabilité / lyre, harpe / porteur d'armes | 1 Samuel |
+| Ish-Bosheth / Mephibosheth / Bathsheba / Uriah / Ahithophel / Hushai / Ittai / Kidron / Cushite | Ish-Bosheth / Mephibosheth / Bath-Shéba / Urie / Ahitophel / Houshaï / Ittaï / Cédron / Koushite | 2 Samuel |
+| recorder (mazkir) / scribe / forced labour / Cherethites and Pelethites / Gittite | archiviste / scribe / corvée / Kéréthiens et Péléthiens / Guittite | 2 Samuel |
+| the Name is called over / Perez-uzzah / Lord Jehovah / the River | sur laquelle est invoqué le Nom / Pérets-Ouzza / Seigneur Jéhovah / le Fleuve | 2 Samuel |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
 | tsela | côté | not « côte » (rib) |
