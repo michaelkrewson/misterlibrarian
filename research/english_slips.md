@@ -255,3 +255,4 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | pending | mister_translation.html, Luke 9 | n9-1 | « the Capernaum synagogue reached for two Gospel-chapters ago » | Luke 4:36 is five chapters before 9:1. | Count chapters 4 to 9. |
 | pending | mister_translation.html, Luke 9 | n9-18 and closing block | « Nine verses from now the cloud will name Jesus » / « joined nine verses later » | Peter's confession is v20 and the cloud speaks at v35: fifteen verses. | Subtract 20 from 35. |
 | pending | mister_translation.html, Luke 9 | n9-28 | « nine verses earlier at Peter's confession (v18, above) » | v29 minus v18 is eleven. | Subtract 18 from 29. |
+| pending | mister_translation.html, Luke 11 | closing block, "Echoes planted" | says Zechariah son of Jehoiada "is still to be told in his own words, from 2 Chronicles 24" | the n11-45 note says that chapter is now on these pages | open 2-chronicles-24.html and reword the closing sentence |
