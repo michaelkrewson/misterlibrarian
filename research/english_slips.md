@@ -459,3 +459,15 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, Acts 18 | v24 | “only 1:12 of the Pauline verses is on these pages” | removed (stale) | 1 Corinthians 3, 4, 16 are live |
 | ✅ done | mister_translation.html + es, Acts 18 | v26 | version list left out NWT 1984 | added to “Priscilla and Aquila” | shelf_text NWT 1984 |
 | ✅ done | mister_translation.html + es, Acts 18 | vv1, 12 | “read in the Latin” (writer’s note) | removed | CC rule |
+| ✅ done | mister_translation.html + es, Acts 19 | v9 | Matthew 15:4 quoted as “the one who speaks evil” | our words; Spanish Matthew too | v.py |
+| ✅ done | mister_translation.html + es, Acts 19 | vv17 | “(searched)”; Plutarch, Euripides, Josephus “read in the Greek” (writer’s notes) | removed | CC rule |
+| ✅ done | mister_translation.html + es, Acts 19 | v18 | “Colossians 3:9 is not yet” on these pages | it is; sentence rewritten | colossians-3.html |
+| ✅ done | mister_translation.html + es, Acts 19 | v25 | synathroizō “three verses of Luke–Acts”, counting Luke 24:33 | two; Luke 24:33 has athroizō | grk_search |
+| ✅ done | mister_translation.html + es, Acts 19 | v27, v31, v13 | misquotes of Luke 9:43, 1 Corinthians 4:9, Acts 13:2, 1 Corinthians 16:8 | our page words | v.py |
+| ✅ done | mister_translation.html + es, Acts 19 | v28 | ASV “Great is Diana of the Ephesus” | “Ephesians” | shelf ASV |
+| ✅ done | mister_translation.html + es, Acts 19 | v29 | synarpazō in three verses | four: Luke 8:29 was missing | grk_search |
+| ✅ done | mister_translation.html + es, Acts 19 | v32 | “as the archive numbers them” (writer’s note) | removed | CC rule |
+| ✅ done | mister_translation.html + es, Acts 19 | v40 | “fourth appearance of logos in the two chapters” | logos appears far more often; now the link to v38 and 18:14–15 | read chapters 18–19 |
+| ✅ done | mister_translation.html + es, Acts 19 | closing | Acts 20:1 quoted as “tumult” (English only) | “uproar” | v.py |
+| ✅ done | mister_translation.html + es, Acts 18 | v4 | “Ioudaious te kai Hellēnas” (the Greek has te after the verb) | Ioudaious kai Hellēnas | printed Greek 18:4 |
+| ✅ done | es, Acts 19 | v16, closing | Matthew 20:25 and Acts 20:1 quoted in words not on our Spanish pages | «los dominan», «tumulto» | v.py |
