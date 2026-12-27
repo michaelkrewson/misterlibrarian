@@ -234,6 +234,10 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | Hoshea (king) / Jehoahaz / Jehoiakim / Jehoiachin / Zedekiah / Gedaliah | Hoshéa / Yehoahaz / Yehoyaqim / Yehoyakîn / Sédécias / Guedalia | 2 Kings |
 | Shalmaneser / Tiglath-pileser / Sennacherib / Pharaoh Necho / Nebuchadnezzar / Nebuzaradan / Rabshakeh | Salmanasar / Tiglath-Piléser / Sennachérib / Pharaon Néco / Nabuchodonosor / Nebouzaradân / Rabshaqé | 2 Kings |
 | Tribe names: Issachar / Asher / Naphtali / Zebulun; Levi's sons Gershon (Gershom) / Kohath / Korah (Levite) | Issacar / Aser / Nephtali / Zabulon; Guershôn (Guershom) / Qehath / Coré | all books |
+| Chronicles: fathers' houses / mighty men of valor | maisons paternelles / hommes forts et vaillants | |
+| Chronicles: divisions (priests, Levites, army) / doorkeepers, gatekeepers | classes / portiers | |
+| Chronicles: cities of refuge / pasture lands / dependent towns / Nethinim | villes de refuge / pâturages / villes dépendantes / les Nethinim | |
+| Chronicles: bread of the arrangement / the Lowland / daric | le pain disposé en rangées / la Shephéla / darique | |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
 | tsela | côté | not « côte » (rib) |
