@@ -374,3 +374,9 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, Acts 10 | n10-17 | "four people" vouched for, three named besides the Seven | three; kind: count against its own list | grk_search |
 | ✅ done | mister_translation.html + es, Acts 10 | n10-24 | "two echoes, one before and one after" | both Rev 22:9 and Acts 14:15 are later; kind: order in the book | read both |
 | ✅ done | mister_translation.html, Acts 10 | n10-3 | "and here, here" | doubled word removed (EN only); kind: typo | read |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-9 | Matt 15:11 quoted with "it is not" dropped, reversing it | page wording quoted in full; kind: elided quote reverses the sense | matthew-15 pages |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-37 | Luke 2:15 "printed the thing that happened at both" (EN); our page reads "this thing that has happened" | quoted each page; kind: quotation not ours | luke-2.html |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-3 | "your name" given for 9:21 too | 9:21 reads "this name"; kind: quotation not ours | acts-9 pages |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-42, closing | 17:31 "a man whom he determined" | page reads "appointed" / «designó»; kind: quotation not ours | acts-17 pages |
+| ✅ done | es, Acts 10 | n10-44 | Luke 1:46 quoted «al Señor» | page reads «a Jehová»; kind: quotation not ours | luke-1.es.html |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-34 | "(searched)" left on the page | removed; kind: writer's note | read |
