@@ -422,3 +422,7 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, 1 Corinthians 2 | v10 | "Ereunaō" for printed eraunaō | both spellings; kind: transliteration | SBLGNT |
 | ✅ done | mister_translation.html + es, 1 Corinthians 2 | v16, closing | Romans 11:34 said to quote Isaiah 40:13 "in the same words" | same opening question, different second half; kind: absolute | our pages |
 | ✅ done | mister_translation.html + es, Acts 4 and 7 | v4:25; ch. 7 | Old Testament quotations in wording our pages no longer have (Psalm 2:1, 1 Kings 8:27, 2 Samuel 7, Exodus 2:11, Genesis 15, 37:11, 41:40, Jeremiah 9:26, 19:5, Nehemiah 9:7) | page words; kind: quote | our pages |
+| ✅ done | mister_translation.html + es, Acts 15 | closing | "no later passage in Acts revisits" the decree (21:25 repeats it) | names 21:25; kind: absolute | our page |
+| ✅ done | mister_translation.html + es, Acts 15 | closing | 2 Timothy "when that page exists"; Peter entry quoted in words it no longer has | stated from the text; kind: stale claim | pages, Micwyn entry |
+| ✅ done | mister_translation.html + es, Acts 15 | v8 | candidates judged "in an empty room" (about 120 present, 1:15); "the eleven" | reworded; kind: invention | our page |
+| ✅ done | mister_translation.html + es, Acts 15 | vv1, 17, 34 | quotes not in page words (Galatians 2:12, v17, RV60 v34) | page words; kind: quote | pages, shelf |
