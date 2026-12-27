@@ -370,3 +370,7 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, Acts 9 | n9-31 | Galileans named by "the crowd at 2:7" | at 2:7 they are the speakers; kind: speaker misattributed | read Acts 2:7 |
 | ✅ done | mister_translation.html + es, Acts 9 | n9-7 | Esther 4:16 quoted in words not on our page | quote now matches the page, EN and ES; kind: quotation not ours | esther-4 pages |
 | ✅ done | mister_translation.html + es, Acts 9 | n9-36 | eleēmosynē "eight verses", seven listed | 24:17 added; kind: count against its own list | grk_search |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-3, closing | "The speaker is an angel" at v4 | Cornelius speaks; the angel is addressed (French had it right); kind: speaker misattributed | read Acts 10:4 |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-17 | "four people" vouched for, three named besides the Seven | three; kind: count against its own list | grk_search |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-24 | "two echoes, one before and one after" | both Rev 22:9 and Acts 14:15 are later; kind: order in the book | read both |
+| ✅ done | mister_translation.html, Acts 10 | n10-3 | "and here, here" | doubled word removed (EN only); kind: typo | read |
