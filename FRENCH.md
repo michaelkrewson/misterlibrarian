@@ -342,3 +342,4 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
 - Ezekiel 21-22: sword, teraphim, city of blood, dross, stand in the breach: « épée, téraphim, ville de sang, scories, se tenir dans la brèche ».
 - Ezekiel 23-24: Oholah, Oholibah, cooking pot, delight of your eyes: « Ohola, Oholiba, marmite, délice de tes yeux ».
 - Ezekiel 25-27: Ammon, Moab, Edom, Philistines, Tyre, dirge: « Ammon, Moab, Édom, Philistins, Tyr, complainte ».
+- Ezekiel 28-30: prince of Tyre, covering cherub, Pathros: « prince de Tyr, chérubin protecteur, Pathrôs ».
