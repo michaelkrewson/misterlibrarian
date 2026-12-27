@@ -307,3 +307,4 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
   the one word carries both senses, and the note on 9:36 says so.
 - John 11:27 and 20:31, the same two titles: « le Messie » in Martha's mouth (word list), « le Christ » in the narrator's.
 - John 19:19–20, *titlos*, "title": « écriteau ». French « titre » would not say a placard.
+- Job: the Accuser, Shaddai, Eliphaz, Bildad, Zophar (Temanite, Shuhite, Naamathite), Sheol, Abaddon, Leviathan, Rahab: « l'Accusateur, Shaddaï, Éliphaz, Bildad, Tsophar (le Témanite, le Shouhite, le Naamathite), le shéol, l'Abaddon, Léviathan, Rahab ».
