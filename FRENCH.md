@@ -343,3 +343,4 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
 - Ezekiel 23-24: Oholah, Oholibah, cooking pot, delight of your eyes: « Ohola, Oholiba, marmite, délice de tes yeux ».
 - Ezekiel 25-27: Ammon, Moab, Edom, Philistines, Tyre, dirge: « Ammon, Moab, Édom, Philistins, Tyr, complainte ».
 - Ezekiel 28-30: prince of Tyre, covering cherub, Pathros: « prince de Tyr, chérubin protecteur, Pathrôs ».
+- Ezekiel 31-33: cedar, pit, watchman: « cèdre, fosse, guetteur ».
