@@ -432,3 +432,4 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, Acts 14 / 1 Cor 2 | v23 / v10 | ES still cited Strong for the old sense; "older spelling" ereunaō | aligned with EN; named the Received Text; kind: source, variant | editions |
 | ✅ done | mister_translation.html + es, Acts 7 | notes | Old Testament quotes not in our page wording (Isaiah 63:10, 66:2, Jeremiah 6:10 "their ear is dull", Exodus 3:12, 2 Samuel 7:13, 1 Kings 4:30 label) | page words; unsourced parenthesis removed; kind: quote | our pages |
 | ✅ done | mister_translation.html + es, Acts 8 | notes | ES Genesis 50:10, Deuteronomy 29:18, Isaiah 56:5 and EN Psalm 68:31 not in page wording | page words; kind: quote | our pages |
+| ✅ done | mister_translation.html + es, Acts 1 | v24 | kardiognōstēs "only two appearances in early literature" (Christian writers after the New Testament use it) | "the New Testament has it only twice"; kind: absolute | grk_search |
