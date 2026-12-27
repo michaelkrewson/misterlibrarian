@@ -2212,7 +2212,7 @@ def build_front(entries, board, stats=None, treasuries=None, crypto=None, money_
     # Micwyn launch, 2026-10-14: the entries moved there (each old entry URL 301s to its
     # article, cf/static-site.js). The live boards stay on this site.
     intro += ('  <p class="tag ftag" style="font-style:normal">The Librarian\'s articles now live on '
-              '<a href="https://micwyn.com/u/TheLibrarian">Micwyn</a>. The live boards stay here.</p>\n')
+              '<a href="https://micwyn.com/u/Mic">Micwyn</a>. The live boards stay here.</p>\n')
     return _shell(
         title="%s — %s" % (SITE_NAME, TAGLINE),
         desc=WRITING_BLURB, url=BASE_URL, active="home", ld=_ld_front(),
