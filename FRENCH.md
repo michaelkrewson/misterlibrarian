@@ -316,3 +316,4 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
 - Isaiah 34-39: Edom, Bozrah, Lilith, Carmel, Bashan, Rabshakeh: « Édom, Botsra, Lilith, Carmel, Basan, Rabshaqé ». Isaiah 36-39 follows the French of 2 Kings 18-20 where the Hebrew is the same (Éliakim, Hilqiya).
 - Isaiah 40-45: comfort, Jeshurun, Cyrus, carved image, molten image, redeemer: « consoler, Yeshouroun, Cyrus, image sculptée, image fondue, rédempteur » (« Rédempteur » when a title).
 - Isaiah 46-53: Bel, Nebo, Sinim, Rahab, the sea-beast, arm of Jehovah, guilt offering: « Bel, Nebo, Sinim, Rahab, le monstre marin, le bras de Jéhovah, sacrifice de culpabilité ».
+- Isaiah 54-66: kohl, eunuch, netzurim, Gad, Meni, Achor, Tarshish, Pul, Lud, Tubal, Javan, Nebaioth, Ephah: « le khôl, eunuque, netsourim, Gad, Meni, Acor, Tarsis, Poul, Loud, Toubal, Yavân, Nebayoth, Épha ».
