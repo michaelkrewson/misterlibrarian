@@ -321,3 +321,4 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
 - Jeremiah 4-6: detestable things, shofar, Tekoa, Beth-hakkerem, tester: « choses détestables, shofar, Teqoa, Beth-Hakkérem, essayeur ».
 - Jeremiah 7-10: Shiloh, Topheth, Hinnom, Gilead, Uphaz, queen of the heavens, kavvanim, ta'tu'im, kin'ah: « Silo, Topheth, Hinnom, Galaad, Ouphaz, la reine du ciel, kavvanim, ta'tou'im, kin'ah ».
 - Jeremiah 11-14: ringing cry, the shameful thing, Perath, Cushite, detestable things: « cri, la honte, Perath, Koushite, choses détestables ».
+- Jeremiah 15-18: winnowing fork, funeral feast, stylus, Asherim, sabbath, potter's two stones: « fourche à vanner, repas funèbre, stylet, ashérim, sabbat, les deux pierres ».
