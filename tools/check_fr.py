@@ -18,7 +18,16 @@ def norm(t):
 
 
 def words(t):
-    return re.findall(r"\w+", re.sub(r"<[^>]+>", "", t).lower())
+    # A line break separates words: dropped with the other tags it would fuse them, and a poetry verse would never match.
+    return re.findall(r"\w+", re.sub(r"<[^>]+>", "", re.sub(r"<br\s*/?>", " ", t)).lower())
+
+
+# Every chapter must have text to compare against in each of these; a missing or differently titled book is a failure,
+# never a clean result. (BDS is only on the shelf for a few books and is used for quotations.)
+REQUIRED = ("LSG", "DBY", "OST", "MAR", "CRA", "TMN95", "TMN18")
+# Chapters the source of that version really does not have (fr_shelf_add.py warns about them). Named one by one.
+NOT_AT_SOURCE = {("CRA", c) for c in ("1SA 4", "1KI 9", "1KI 12", "2KI 10", "2KI 14", "2KI 22", "JOB 15")}
+have_text = {v: {r.split(":")[0] for r in shelf.get(v, {})} for v in REQUIRED}
 
 
 bad = 0
@@ -53,6 +62,12 @@ for name, (book, ch, slug, title, _) in F.CHAPTERS.items():
         else:
             print(f"{name}: {what} match ({len(a)})")
     vs = re.findall(r'<div class="vrs" id="v(?:\d+-)?(\d+)">.*?<div class="fra">(.*?)</div>', src, re.S)
+    counts = {v: sum(f"{book} {ch}:{num}" in shelf.get(v, {}) for num, _ in vs) for v in REQUIRED}
+    print(f"{name}: verses compared, of {len(vs)}: " + ", ".join(f"{v} {c}" for v, c in counts.items()))
+    for v in REQUIRED:
+        if (v, f"{book} {ch}") not in NOT_AT_SOURCE and (f"{book} {ch}" not in have_text[v] or not counts[v]):
+            bad += 1
+            print(f"NOTEXT {name}: {v} has no text for {book} {ch}; add it with tools/fr_shelf_add.py {book} {ch}")
     same = []
     for num, t in vs:
         w = words(re.sub(r"<a class=\"notelink.*", "", re.sub(r"\{(\w+)\}", lambda m: F.ENTRY[m[1]][0], t)))

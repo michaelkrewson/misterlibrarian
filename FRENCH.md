@@ -307,3 +307,36 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
   the one word carries both senses, and the note on 9:36 says so.
 - John 11:27 and 20:31, the same two titles: « le Messie » in Martha's mouth (word list), « le Christ » in the narrator's.
 - John 19:19–20, *titlos*, "title": « écriteau ». French « titre » would not say a placard.
+- Job: the Accuser, Shaddai, Eliphaz, Bildad, Zophar (Temanite, Shuhite, Naamathite), Sheol, Abaddon, Leviathan, Rahab: « l'Accusateur, Shaddaï, Éliphaz, Bildad, Tsophar (le Témanite, le Shouhite, le Naamathite), le shéol, l'Abaddon, Léviathan, Rahab ».
+- Isaiah: Isaiah, Amoz, Uzziah, Jotham, Ahaz, Hezekiah, the Holy One of Israel, the Mighty One of Israel, declaration of the Lord, seraphim, Rezin, Pekah, Remaliah, Shear-jashub, Tabeel, Immanuel, Maher-shalal-hash-baz, Shiloah: « Ésaïe, Amots, Ozias, Jotham, Achaz, Ézéchias, le Saint d'Israël, le Puissant d'Israël, déclaration du Seigneur, les séraphins, Retsin, Péqah, Remalia, Shear-Yashoub, Tabéel, Emmanuel, Maher-Shalal-Hash-Baz, Shiloah »; "worthless things" (elilim): « les choses sans valeur ».
+- Isaiah 9-16: burden (massa), madhevah, Helel son of the dawn, Rephaim, Most High, Medes, Chaldeans, Ophir: « la charge, la madhéva, Hélel fils de l'aurore, les Rephaïm, le Très-Haut, les Mèdes, les Chaldéens, Ophir »; Jehovah of hosts in the English is also « Jéhovah des armées ».
+- Isaiah 17-22: Asherah poles and incense altars, ram's horn, mediums (they who call up the dead), spiritists, Tartan, Cush, Zoan, Noph, Dumah, Dedanites, Kedar, Valley of Vision, Shebna, Eliakim: « les Ashéras et les autels à encens, la corne, ceux qui évoquent les morts, les devins, le Tartân, Koush, Tsoân, Noph, Douma, les Dedanites, Qédar, la vallée de la Vision, Shebna, Éliaqim ».
+- Isaiah 23-27: Tyre, Kittim, Shihor, shades (rephaim where the English says shades), Jah: « Tyr, Kittim, le Shihor, les ombres, Yah ».
+- Isaiah 28-33: black cumin, cumin, spelt, Mount Perazim, Ariel, Zoan, Hanes, Topheth, Sharon: « la nigelle, le cumin, l'épeautre, le mont Peratsim, Ariel, Tsoân, Hanès, Topheth, le Sharôn ».
+- Isaiah 34-39: Edom, Bozrah, Lilith, Carmel, Bashan, Rabshakeh: « Édom, Botsra, Lilith, Carmel, Basan, Rabshaqé ». Isaiah 36-39 follows the French of 2 Kings 18-20 where the Hebrew is the same (Éliakim, Hilqiya).
+- Isaiah 40-45: comfort, Jeshurun, Cyrus, carved image, molten image, redeemer: « consoler, Yeshouroun, Cyrus, image sculptée, image fondue, rédempteur » (« Rédempteur » when a title).
+- Isaiah 46-53: Bel, Nebo, Sinim, Rahab, the sea-beast, arm of Jehovah, guilt offering: « Bel, Nebo, Sinim, Rahab, le monstre marin, le bras de Jéhovah, sacrifice de culpabilité ».
+- Isaiah 54-66: kohl, eunuch, netzurim, Gad, Meni, Achor, Tarshish, Pul, Lud, Tubal, Javan, Nebaioth, Ephah: « le khôl, eunuque, netsourim, Gad, Meni, Acor, Tarsis, Poul, Loud, Toubal, Yavân, Nebayoth, Épha ».
+- Jeremiah 1-3: Anathoth, Hilkiah, Josiah, Noph, Tahpanhes, Kittites, the Baals, apostasy, certificate of severance: « Anathoth, Hilqiya, Josias, Noph, Tahpanhès, Kittim, les Baals, apostasie, lettre de rupture ».
+- Jeremiah 4-6: detestable things, shofar, Tekoa, Beth-hakkerem, tester: « choses détestables, shofar, Teqoa, Beth-Hakkérem, essayeur ».
+- Jeremiah 7-10: Shiloh, Topheth, Hinnom, Gilead, Uphaz, queen of the heavens, kavvanim, ta'tu'im, kin'ah: « Silo, Topheth, Hinnom, Galaad, Ouphaz, la reine du ciel, kavvanim, ta'tou'im, kin'ah ».
+- Jeremiah 11-14: ringing cry, the shameful thing, Perath, Cushite, detestable things: « cri, la honte, Perath, Koushite, choses détestables ».
+- Jeremiah 15-18: winnowing fork, funeral feast, stylus, Asherim, sabbath, potter's two stones: « fourche à vanner, repas funèbre, stylet, ashérim, sabbat, les deux pierres ».
+- Jeremiah 19-22: Potsherd Gate, stocks, Pashhur, Magor-Missaviv, Coniah, Jehoiakim, Shallum, Abarim: « porte des Tessons, entraves, Pashhour, Magor-Missabib, Konyahou, Yehoyaqim, Shalloum, Abarim ».
+- Jeremiah 23-25: Sprout, "Jehovah is our Righteousness", burden of Jehovah, Sheshach, Uz: « Germe, Jéhovah est notre justice, fardeau de Jéhovah, Shéshak, Outs ».
+- Jeremiah 26-29: straps and bars, yoke, Hananiah, stocks and collar, Shemaiah the Nehelamite: « courroies et barres, joug, Hanania, entraves et carcan, Shemaya le Néhélamite ».
+- Jeremiah 30-32: sour grapes, new covenant, Tower of Hananel, Gareb, Goah, Hanamel, Baruch, Molech: « raisins verts, alliance nouvelle, tour de Hananéel, Gareb, Goah, Hanaméel, Baruch, Molek ».
+- Jeremiah 33-36: Branch of righteousness, Lachish, Azekah, Rechabites, Jehonadab, brazier, scribe's knife: « germe de justice, Lakish, Azéqa, Rékabites, Yonadab, brasier, canif du scribe ».
+- Jeremiah 37-41: Jehucal, Irijah, Ebed-melech, Cushite, Rab-saris, Rab-mag, Gedaliah at Mizpah, Ishmael, Johanan: « Yehoukal, Yiriya, Ébed-Mélek, Koushite, Rab-Saris, Rab-Mag, Guedalia à Mitspa, Ismaël, Yohanân ».
+- Jeremiah 42-44: Azariah, Tahpanhes, Migdol, Noph, Pathros, Hophra, queen of the skies: « Azaria, Tahpanhès, Migdol, Noph, Pathros, Hophra, reine des cieux ».
+- Jeremiah 45-47: Baruch, Necho, Carchemish, Cush, Put, Ludim, Tabor, Amon of No, Caphtor, gadfly: « Baruch, Néko, Karkémish, Koush, Pout, Loudim, Thabor, Amon de No, Kaphtor, taon ».
+- Jeremiah 48-49: Kemosh, Heshbon, Malcam, Rabbah, Teman, Dedan, Bozrah, Kedar, Hazor, Elam, Sea of Reeds: « Kemosh, Heshbôn, Malkam, Rabba, Témân, Dedân, Botsra, Qédar, Hatsor, Élam, mer des Roseaux ».
+- Jeremiah 50-52: Leb-kamai, Sheshach, Merathaim, Pekod, Evil-merodach: « Leb-Qamaï, Shéshak, Merataïm, Peqod, Évil-Mérodak ».
+- Lamentations 1-5: daughter of Zion, appointed feast, acrostic letters, loving devotion: « fille de Sion, fête fixée, lettres de l'acrostiche, fidélité ».
+- Ezekiel 1-3: living creatures, vault, chashmal, Chebar, Tel-abib, son of man, watchman: « êtres vivants, voûte, hashmal, Kebar, Tel-Abib, fils d'homme, guetteur ».
+- Ezekiel 4-7: siege works, griddle, incense altars, terebinth, Diblah: « ouvrages de siège, plaque de fer, autels à encens, térébinthe, Dibla ».
+- Ezekiel 8-11: image of jealousy, Tammuz, inkhorn, cherubim, wheelwork, El Shaddai: « image de la jalousie, Tammouz, encrier de scribe, chérubins, rouages, El Shaddaï ».
+- Ezekiel 12-15: exile baggage, prince, whitewash, stumbling block, wood of the vine, trespass: « bagage d'exilé, prince, badigeon, pierre d'achoppement, bois de la vigne, infidélité ».
+- Ezekiel 16-17: tachash, high places, harlot, everlasting covenant, riddle, great eagle: « tahash, hauts lieux, prostituée, alliance éternelle, énigme, grand aigle ».
+- Ezekiel 18-20: proverb of sour grapes, dirge, glory of all lands, Bamah: « proverbe des raisins verts, complainte, joyau de tous les pays, Bama »; statutes and judgments « prescriptions, jugements ».
+- Ezekiel 21-22: sword, teraphim, city of blood, dross, stand in the breach: « épée, téraphim, ville de sang, scories, se tenir dans la brèche ».

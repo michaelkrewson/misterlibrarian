@@ -27,6 +27,7 @@ Added 2026-12-27 from Romans 12:
 10. **Verb forms** (tense and voice), and any conclusion drawn from them ("the aorist, so once and for all"): parse each verb.
 11. **"The root of the English word"**: the root is often Latin, with only the sense in common. Check an etymology.
 12. **"The Septuagint has the same words"**: editions differ (Rahlfs, Swete); read the verse in a named one.
+13. **Transliterations**: compare each with the Greek line on the page.
 
 | Page | Verse or note | What it says | What it should say | How checked |
 |---|---|---|---|---|
@@ -324,3 +325,156 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, Romans 12 | n12-1, closing | "Opens on the word the last chapter closed on"; oiktirmoi as "the plural of 11:32" | 11:32 has eleeō: same idea, another word; kind: translation echo read as a Greek echo | read Rom 11:32 |
 | ✅ done | mister_translation.html + es, Romans 12 | n12-17 | pronoeō "is the root of" English providence | the root is Latin providentia; kind: same sense called etymology | check an etymology |
 | ✅ done | mister_translation.html + es, Romans 12 | n12-20 | Septuagint has "the same words, with the same verbs"; Hebrew has the same conditions and "enemy" | Rahlfs has trephe, Swete (Vaticanus) psōmize; Hebrew says "he who hates you" and adds bread and water; kind: LXX or Hebrew wording asserted unread | Swete and Rahlfs Prov 25:21; Hebrew |
+| ✅ done | mister_translation.html + es, Romans 13 | n13-1 | tassō root "three times in two verses" | four: hypotassesthō, tetagmenai, antitassomenos, diatagē | count the Greek |
+| ✅ done | mister_translation.html + es, Romans 13 | n13-3 | agathon ergon is "the phrase of 12:17 and of the gifts list" | neither has it | read Rom 12 |
+| ✅ done | mister_translation.html + es, Romans 13 | n13-4, n13-9, n13-12 | transliterations pherei, kleipseis, touto, prokopsen | phorei, klepseis, toutō, proekopsen; kind: transliteration not matching the Greek line | read the Greek |
+| ✅ done | mister_translation.html + es, Romans 13 | n13-8, n13-10 | first clause "has no verb"; plērōma placed in verse 8 | opheilete is the verb; the noun is in verse 10 | read 13:8-10 |
+| ✅ done | mister_translation.html + es, Romans 13 | n13-9 | the Greek Exodus puts murder first | Rahlfs and Swete Exod 20:13-15: adultery, theft, murder; Paul's order is Deut 5:17-19; the Hebrew has murder first | read both Septuagint texts |
+| ✅ done | mister_translation.html + es, Romans 13 | n13-11 | 1:16 is "the chapter's thesis" (EN only) | the letter's | read |
+| ✅ done | mister_translation.html + es, Romans 13 | n13-12 | same grammatical form; Tischendorf in the apparatus; soldier's armor with hopla in Eph 6 | aorist and perfect; apparatus has WH Treg NA28 RP; Eph 6:11 has panoplia | SBLGNT apparatus |
+| ✅ done | mister_translation.html + es, Romans 13 | n13-13, n13-14 | zēlos in Rom 1:29; pronoia is "the word of 12:17" | only eris; 12:17 has the verb pronoeō | read |
+| ✅ done | es only, Romans 13 | n13-7, n13-14 | "cuatro datos"; "la sexta carta de Romanos" | cuatro dativos; the sixth chapter | compare with English |
+| ✅ done | mister_translation.html + es, Romans 14 | n14-1, n14-22 | asthenōn called an adjective; dokimos called the verb; katakrinō "the same verb" as v22's; transliterations katalyē, echē | participle asthenounta; adjective; compound of v22's krinō; katalye, eche | read the Greek |
+| ✅ done | mister_translation.html + es, Romans 14 | n14-1, n14-10 | KJV "God" at v4 given as a rendering of kyrios; "As I live" not placed; Septuagint "will confess" | Byzantine theos; Isa 45:23 opens "By myself", formula in Isa 49:18; Rahlfs confess, Swete swear | apparatus; Hebrew; both LXX texts |
+| ✅ done | mister_translation.html + es, Romans 14 | n14-10, n14-13 | v12 "to God" not in the printed Greek, unnoted; skandalon "reappears in verse 21" | note added; there it is skandalizetai, not in WH or NA28 | SBLGNT apparatus |
+| ✅ done | mister_translation.html + es, Acts 3 | n3-1 | Westcott-Hort called "the oldest single witness" at v6; not said that our Greek line lacks "rise up and" | an edition, not a witness; SBLGNT and WH omit, Treg NA28 RP read it | SBLGNT apparatus |
+| ✅ done | mister_translation.html + es, Acts 3 | n3-17 | KJV "stands alone" with "restitution" | the Douay has it too; kind: "only this version" | read DRB Acts 3:21 |
+| ✅ done | mister_translation.html + es, Acts 3 | n3-12, closing | archēgos's other occurrences are Heb 2:10 and 12:2 | also Acts 5:31 | concordance |
+| ✅ done | mister_translation.html + es, Acts 3 | closing | apostles "arrested for saying it twice" | 4:1-3: for teaching the people and announcing the resurrection; kind: garbled sentence | read Acts 4:1-3 |
+| ✅ done | mister_translation.html (EN only), Romans 12 | closing | verses 2's two verbs "kept apart as the shelf does not" | KJV, ASV, NWT, TNM all use two words | read 12:2 across the shelf |
+| ✅ done | mister_translation.html + es, Romans 12 | closing | hypomenō "as at 5:4" | 5:3-4 has the noun hypomonē, not the verb | read Rom 5:3-4 |
+| ✅ done | mister_translation.html + es, Acts 4 | n4-1, n4-13, n4-23 | Mark 6:44 "about"; hapantes "the wording of 2:4"; verse 17 text note said twice and inconsistent | no "about"; 2:4 has pantes; rewritten from the apparatus | read the Greek |
+| ✅ done | mister_translation.html + es, Acts 4 | n4-11, n4-32 | "the archive cannot say" about the Septuagint | Ps 117:22 has apedokimasan; Deut 15:4 has endees | Rahlfs, Swete |
+| ✅ done | mister_translation.html + es, Acts 5 | n5-22, n5-29, n5-33 | kremasantes given as Deuteronomy's Greek; "Holy Spirit" for KJV; a fetch artifact about the Living Bible; diaprizo | kremasēte; Holy Ghost; removed; diapriō | read the source |
+| ✅ done | mister_translation.html + es, Acts 6 | n6-8 | "one article" for the synagogue list; wonders-and-signs order "three verses" | a second article before Cilicia; 2:22 too | read the Greek |
+| ✅ done | mister_translation.html + es, Acts 7 | n7-1, n7-49 | Isa 66:1 differences true of one edition only; Num 9:15 as a Greek phrase. NOT a slip: 7:3 "word for word" with Brenton's Gen 12:1, which HAS kai deuro (Rahlfs and Swete lack it; the note now says so). Do not remove it again | editions named; "in the Hebrew" | the edition the note names, then Rahlfs, Swete |
+| ✅ done | mister_translation.html + es, Romans 13 | n13-9 | Deut 5:17-19 order given as "the Septuagint's" | Rahlfs and Swete; Brenton has murder first | all three Greek texts |
+| ✅ done | mister_translation.html + es, Acts 7 | several | Isa 63:10 "the same three words"; "four Greek words"; "Thes ta gonata"; NA28 also reads hymōn at 7:43 | as said | read the Greek, apparatus |
+| ✅ done | mister_translation.html + es, Acts 7 | n7-35 | Ps 19 reference gave only the Greek and Hebrew numbers (numbering alignment, not a slip) | 19:14 | numbering rule |
+| ✅ done | mister_translation.html + es, Romans 15 | n15-1, n15-5, n15-7, n15-17 | ērese; areskō "both verses"; Acts 2:46 as prayer; Christos diakonos in the head; kai terata; katērgasato | ēresen; all three; temple; Christon diakonon; teratōn; kateirgasato | read the Greek |
+| ✅ done | mister_translation.html + es, Romans 15 | n15-10, n15-23, end | "the English versions say Gentiles" after "nations"; Spain "a province" named once; Phoebēn | versions named; reworded; Phoibēn | shelf, Greek |
+| ✅ done | mister_translation.html + es, Acts 8 | n8-4, closing | Kēryssō in "nine verses of Acts" with 13:24 in the list | eight; 13:24 is the compound prokēryssō; kind: compound counted as the simple verb | grk_search, read Acts 13:24 |
+| ✅ done | mister_translation.html + es, Acts 8 | n8-1 | "men and women" at 9:2 called Saul's own account | 9:2 is the narrator; 22:4 is Paul's; kind: speaker misattributed | read Acts 9:2 |
+| ✅ done | mister_translation.html + es, Acts 8 | n8-7, n8-28 | all seven shelf versions read the spirits leaving; Zeph 2:4 "two cities named in it"; polylē | the Douay keeps the seam; the verse names four cities; pollē | shelf, Zeph 2:4 |
+| ✅ done | mister_translation.html + es, Acts 8 | n8-26, n8-39 | ASV said to print verse 37; "Elisha's young men" at 2 Kings 2:16; NWT "Jehovah's spirit" at Acts 5:9 and 8:39 | ASV omits it; the sons of the prophets speak; 5:9 has "the spirit of Jehovah"; editor's remarks about "the archive" removed | shelf_text, 2 Kings 2:15-16 |
+| ✅ done | mister_translation.html + es, Romans 16 | n16-3, n16-1 | hypotithēmi "in this verse only"; diakonos "of his own work" cited to Romans 15:8, which is about Christ | also 1 Tim 4:6; 15:8 is Christ, 1 Cor 3:5 added for Paul | grk_search |
+| ✅ done | mister_translation.html + es, Romans 16 | n16-3, n16-8, n16-17 | Epainetou for Epaineton; Asia/Achaia blamed on English versions; tōn ek; "God of peace ends the letter" | accusative; a difference between Greek texts; tous ek tōn; reworded | read the Greek, apparatus |
+| ✅ done | mister_translation.html + es, Romans 16 | n16-6 | Junia: "the Greek form does not decide", without saying the page prints the woman's accent | both said | apparatus |
+| ✅ done | mister_translation.html + es, Romans 16 | n16-21, n16-25 | 16:24 "in brackets"; "the KJV and ASV keep it"; "the critical text ends at verse 24" | variant mark, not brackets; the ASV footnotes it; SBLGNT only, WH Treg NA print the doxology, Byzantine after 14:23 | SBLGNT apparatus, ebible.org ASV, five Greek editions |
+| ✅ done | mister_translation.html + es, Acts 8 | n8-4, n8-27 | euangelizomai "sixteen verses of Acts"; "Psalm 68:32" | fifteen (21:8 is the noun euangelistēs); 68:31 in this numbering | grk_search, psalms-68.html |
+| ✅ done | mister_translation.html + es, Acts 8 | n8-32, n8-39 | Isa 53:7 differences given as the Septuagint's, true of Brenton only for the pronouns; a 2 Kings 2:16 quote that is not this site's text | editions named; the page's own wording | Rahlfs, Swete, Brenton; 2-kings-2.html |
+| ✅ done | mister_translation.html + es, Acts 9 | n9-13 | "Dei … pathein" given as the phrase of Luke 24:46 with no edition named | true of TR and Byzantine (edei pathein), not of the text on our Luke 24 page; both named; kind: edition not named | grc_gtr, grc_byz, luke-24.html |
+| ✅ done | mister_translation.html + es, Acts 9 | n9-13 | skeuos list after this verse omits 27:17 | added (ship's gear); kind: incomplete list | grk_search |
+| ✅ done | mister_translation.html + es, Acts 9 | n9-10 | "one more Judas, after Iscariot and Judas Barsabbas" | Barsabbas first appears at 15:22; earlier are Iscariot, son of James, the Galilean; kind: order in the book | grk_search |
+| ✅ done | mister_translation.html + es, Acts 9 | n9-17 | Ananias "was told at vv10-12" of the road | nothing in vv10-16 mentions it; kind: event the text does not report | read the verses |
+| ✅ done | mister_translation.html + es, Acts 9 | n9-31 | Galileans named by "the crowd at 2:7" | at 2:7 they are the speakers; kind: speaker misattributed | read Acts 2:7 |
+| ✅ done | mister_translation.html + es, Acts 9 | n9-7 | Esther 4:16 quoted in words not on our page | quote now matches the page, EN and ES; kind: quotation not ours | esther-4 pages |
+| ✅ done | mister_translation.html + es, Acts 9 | n9-36 | eleēmosynē "eight verses", seven listed | 24:17 added; kind: count against its own list | grk_search |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-3, closing | "The speaker is an angel" at v4 | Cornelius speaks; the angel is addressed (French had it right); kind: speaker misattributed | read Acts 10:4 |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-17 | "four people" vouched for, three named besides the Seven | three; kind: count against its own list | grk_search |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-24 | "two echoes, one before and one after" | both Rev 22:9 and Acts 14:15 are later; kind: order in the book | read both |
+| ✅ done | mister_translation.html, Acts 10 | n10-3 | "and here, here" | doubled word removed (EN only); kind: typo | read |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-9 | Matt 15:11 quoted with "it is not" dropped, reversing it | page wording quoted in full; kind: elided quote reverses the sense | matthew-15 pages |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-37 | Luke 2:15 "printed the thing that happened at both" (EN); our page reads "this thing that has happened" | quoted each page; kind: quotation not ours | luke-2.html |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-3 | "your name" given for 9:21 too | 9:21 reads "this name"; kind: quotation not ours | acts-9 pages |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-42, closing | 17:31 "a man whom he determined" | page reads "appointed" / «designó»; kind: quotation not ours | acts-17 pages |
+| ✅ done | es, Acts 10 | n10-44 | Luke 1:46 quoted «al Señor» | page reads «a Jehová»; kind: quotation not ours | luke-1.es.html |
+| ✅ done | mister_translation.html + es, Acts 10 | n10-34 | "(searched)" left on the page | removed; kind: writer's note | read |
+| ✅ done | mister_translation.html + es, Acts 11 | n11-15 | "Peter remembers a saying in three places", one of them the women at the tomb | three scenes, not all Peter's; kind: speaker misattributed | read Luke 24:8, 22:61 |
+| ✅ done | mister_translation.html + es, Acts 11 | n11-15 | en pneumati hagiō "before the verb" at Acts 1:5 | the verb splits the phrase at 1:5; kind: Greek word order | SBLGNT, apparatus |
+| ✅ done | mister_translation.html + es, Acts 11 | n11-11 | epikaloumenos called the participle of 10:5 and 10:32 | those are finite epikaleitai; kind: verb form | SBLGNT |
+| ✅ done | mister_translation.html + es, Acts 11 | n11-19 | "Two sentences later the same verse" | two clauses; kind: wording | read |
+| ✅ done | mister_translation.html, Acts 11 | n11-27 | "the one called Peter" said to be printed at 10:5, 10:18, 10:32 | those pages print "who is called Peter" (EN only); kind: quotation not ours | acts-10.html |
+| ✅ done | mister_translation.html + es, Acts 12 | n12-12 (Mary's house) | said epikaloumenos is the participle of Simon at 10:5, 10:18, 10:32 and 11:13, all printed "the one called" | the participle is at 10:18 and 11:13 only (10:5, 10:32 are finite epikaleitai); "the one called" is printed at 11:13; kind: word form claimed at verses that have another | Greek and our pages opened |
+| ✅ done | mister_translation.html + es, Acts 12 | v17 kataseiō | said Paul, Alexander and Paul motion with the hand "before they speak"; Alexander at 19:33 is shouted down and never speaks | "do it in order to speak"; kind: event in a cited verse | page 19:33-34 |
+| ✅ done | mister_translation.html + es, Acts 12 | v10, v14, v17 notes, echoes | quotes not matching our pages: ES 21:18 word order; "opened by itself" (page: opened to them by itself, both languages); "Men of like nature" at 14:15 (page: humans who share your nature, both) | quote the page; kind: our own page misquoted | pages opened |
+| ✅ done | mister_translation.html + es, Acts 12 | v15 mainomai | 26:24 and 26:25 "where Festus says it to Paul" (26:25 is Paul's denial) | add "and Paul denies it"; kind: event in a cited verse | page 26:24-25 |
+| ✅ done | mister_translation.html + es, Acts 13 | v10-v47 notes | Old Testament verses "on these pages" quoted in wording our pages no longer print (Hosea 14:9, Isaiah 49:6, 44:28, 55:3, 1 Kings 6:1, Deuteronomy 21:23, Habakkuk 1:5-6; partly Spanish too) | quote the pages; kind: OT page quoted from before it was translated | pages opened |
+| ✅ done | mister_translation.html + es, Acts 13 | v11 apparatus | epesen given to "those three" (WH, Treg, RP); it is WH, Treg, NA28 | name them; kind: apparatus witnesses | SBLGNT apparatus |
+| ✅ done | mister_translation.html + es, Acts 13 | v47 note | "synagogue again (19:8; 28:28)" at Ephesus; 28:28 is in Rome | (18:19; 19:8); kind: cross-reference | Greek |
+| ✅ done | mister_translation.html + es, Acts 13 | v23 note (English only) | broken sentence "print which is the English of" | "print the English of"; kind: garble | read |
+| ✅ done | mister_translation.html + es, 1 Corinthians 1 | n14 | verse says "I thank God"; the printed Greek has eucharistō alone | sentence added naming the editions (verse not changed); kind: verse and printed Greek differ | SBLGNT apparatus |
+| ✅ done | mister_translation.html + es, 1 Corinthians 1 | n2 | "the earliest text" order, no witness named | P46 and Vaticanus (with SBLGNT, Tregelles) named against Sinaiticus, Alexandrinus, WH, NA28, Byzantine; kind: unnamed edition | INTF transcriptions, apparatus |
+| ✅ done | mister_translation.html + es, 1 Corinthians 1 | n10 | schisma said to be used of the temple curtain | the noun is used of the garment; the verb schizō of the curtain; kind: word at a verse | Greek |
+| ✅ done | mister_translation.html + es, 1 Corinthians 1 | n20 | "eleven Greek words" | nine; kind: count | Greek |
+| ✅ done | mister_translation.html + es, 1 Corinthians 1 | n31 | Jeremiah's wise-strong-rich "precisely the trio" of v26; quote not in our page's words | close, third differs; quote from our Jeremiah 9:23-24; kind: overstatement, OT page misquoted | pages |
+| ✅ done | mister_translation.html + es, 1 Corinthians 1 | closing | letter closes on the same three names it opened with | removed; chapter 16 has Stephanas, Fortunatus, Achaicus; kind: cross-reference | 1 Corinthians 16 |
+| ✅ done | mister_translation.html + es, 1 Corinthians 1 | n23 | Christos estaurōmenos | Christon estaurōmenon (the printed case); kind: word form | Greek |
+| ✅ done | mister_translation.html + es, Acts 13 | v19 note | KJV and Geneva "by lot" treated as rendering the printed verb | they follow the Textus Receptus (kateklērodotēsen), now said; kind: edition difference | TR opened |
+| ✅ done | mister_translation.html + es, Acts 13 | v23 note | "raised" not traced to its text | the Textus Receptus reads ēgeiren; kind: edition difference | TR opened |
+| ✅ done | mister_translation.html + es, Acts 13 | v24 apparatus | RP said to read tō laō without "all" | RP reads only tō ("to Israel"); kind: apparatus witnesses | apparatus, two Byzantine-based texts |
+| ✅ done | mister_translation.html + es, Acts 13 | v35 apparatus | RP said to add the article en tō | no such reading at v35 (it belongs to v39); removed; kind: apparatus | apparatus |
+| ✅ done | mister_translation.html + es, Acts 13 | v46 note | "Barnabas and then Saul speak boldly" at 9:27, 9:28 | it is Saul both times; kind: speaker | pages |
+| ✅ done | mister_translation.html + es, Acts 13 | v50 note and closing | diōgmos said to be the word of 11:19 | 11:19 has thlipsis; kind: word at a verse | Greek |
+| ✅ done | mister_translation.html + es, Acts 13 | v2, v43 notes | quotes of Romans 15:27 and 11:23 not in our pages' words | quote the pages; kind: our page misquoted | pages |
+| ✅ done | mister_translation.html + es, Acts 14 | v17 | amartyron and agathourgōn "stand nowhere else" without saying 1 Timothy 6:18 has the verb uncontracted | said "in this contracted spelling", with 6:18; kind: missed spelling variant | grk_search, source_text |
+| ✅ done | mister_translation.html + es, Acts 14 | v19 | lithazō "in seven verses"; list omitted John 10:32 and 10:33 | eight, plus the compound at Luke 20:6; kind: count | grk_search |
+| ✅ done | mister_translation.html + es, Acts 14 | v23 | "elders were first named at 11:30" (elders of Israel at 4:5) | "the congregation's elders"; kind: absolute | our pages |
+| ✅ done | mister_translation.html + es, Acts 14 | closing | James 5:17 echo labelled in words not on the page | page words; kind: quote | our page |
+| ✅ done | mister_translation.html, Acts 14 | v16 | Greek transliterated "Ho" for hos (Spanish was right) | "Hos"; kind: transliteration | SBLGNT |
+| ✅ done | mister_translation.html + es, Acts 14 | v9 | "idōn hoti echei pistin is the construction of Luke 5:20" (no hoti clause there) | "recalls", with Luke's words; kind: construction | SBLGNT |
+| ✅ done | mister_translation.html + es, Acts 14 | v13, v15 | "the others keep 'the gates'" (Douay has "gate"); six non-Byzantine-based versions said to "follow" the Byzantine reading | reworded; kind: absolute | shelf |
+| ✅ done | mister_translation.html + es, Acts 14 | v16 (17:30), v27 (ES), v22 (ES 20:23) | quotation marks round words not on our pages | page words; kind: quote | our pages |
+| ✅ done | mister_translation.html + es, Acts 14 | v17 | transliterated heauton for the printed hauton | hauton; kind: transliteration | SBLGNT |
+| ✅ done | es, Acts 14 | v23 | "the whole Spanish shelf uses encomendar for both verbs" (TNM 2019 does not) | each version uses one expression; kind: absolute | shelf |
+| ✅ done | mister_translation.html + es, 1 Corinthians 2 | vv1, 10, 11 | "Received Text" named alone where the apparatus gives Robinson–Pierpont | both named (TR checked); kind: witness | apparatus, TR text |
+| ✅ done | mister_translation.html + es, 1 Corinthians 2 | v4, closing | peithoi explained as "Peithos"; other reading said only to add logois | noun peithō; peithois … logois; kind: grammar/variant | apparatus |
+| ✅ done | mister_translation.html + es, 1 Corinthians 2 | v10 | "Ereunaō" for printed eraunaō | both spellings; kind: transliteration | SBLGNT |
+| ✅ done | mister_translation.html + es, 1 Corinthians 2 | v16, closing | Romans 11:34 said to quote Isaiah 40:13 "in the same words" | same opening question, different second half; kind: absolute | our pages |
+| ✅ done | mister_translation.html + es, Acts 4 and 7 | v4:25; ch. 7 | Old Testament quotations in wording our pages no longer have (Psalm 2:1, 1 Kings 8:27, 2 Samuel 7, Exodus 2:11, Genesis 15, 37:11, 41:40, Jeremiah 9:26, 19:5, Nehemiah 9:7) | page words; kind: quote | our pages |
+| ✅ done | mister_translation.html + es, Acts 15 | closing | "no later passage in Acts revisits" the decree (21:25 repeats it) | names 21:25; kind: absolute | our page |
+| ✅ done | mister_translation.html + es, Acts 15 | closing | 2 Timothy "when that page exists"; Peter entry quoted in words it no longer has | stated from the text; kind: stale claim | pages, Micwyn entry |
+| ✅ done | mister_translation.html + es, Acts 15 | v8 | candidates judged "in an empty room" (about 120 present, 1:15); "the eleven" | reworded; kind: invention | our page |
+| ✅ done | mister_translation.html + es, Acts 15 | vv1, 17, 34 | quotes not in page words (Galatians 2:12, v17, RV60 v34) | page words; kind: quote | pages, shelf |
+| ✅ done | mister_translation.html + es, Acts 15 | vv7–12, v8 | ch. 10 outcome told "in advance" (ch. 10 comes before); v8 quote not in our page words | "recounts"; page words; kind: chronology, quote | our page |
+| ✅ done | mister_translation.html + es, Acts 15 | echoes, vv38–39 | claim about the kardiognōstēs dictionary entry and a paid promise; Peter "the book does not name him again" (Symeōn, 15:14); ES quoted «en Panfilia», page has «desde» | stated from the text; kind: library claim, absolute, quote | our pages |
+| ✅ done | mister_translation.html + es, Acts 7 | notes | three quotes not in page wording (tabernacle, "My name", Abram) | page words; kind: quote | our page |
+| ✅ done | mister_translation.html + es, Acts 14 / 1 Cor 2 | v23 / v10 | ES still cited Strong for the old sense; "older spelling" ereunaō | aligned with EN; named the Received Text; kind: source, variant | editions |
+| ✅ done | mister_translation.html + es, Acts 7 | notes | Old Testament quotes not in our page wording (Isaiah 63:10, 66:2, Jeremiah 6:10 "their ear is dull", Exodus 3:12, 2 Samuel 7:13, 1 Kings 4:30 label) | page words; unsourced parenthesis removed; kind: quote | our pages |
+| ✅ done | mister_translation.html + es, Acts 8 | notes | ES Genesis 50:10, Deuteronomy 29:18, Isaiah 56:5 and EN Psalm 68:31 not in page wording | page words; kind: quote | our pages |
+| ✅ done | mister_translation.html + es, Acts 1 | v24 | kardiognōstēs "only two appearances in early literature" (Christian writers after the New Testament use it) | "the New Testament has it only twice"; kind: absolute | grk_search |
+| ✅ done | mister_translation.html + es, Acts 16 | v3 | Greek transliteration "periemen" for perietemen (EN, ES) | perietemen; kind: transliteration | our page |
+| ✅ done | mister_translation.html + es, Acts 16 | v14, vv20–21 | chapter 17 verses shown as "here, 4, 17" and "here, 8, 13", which read as verses of chapter 16 | full references 17:4, 17:17, 17:8, 17:13; kind: reference | grk_search |
+| ✅ done | mister_translation.html + es, Acts 16 | v37 | ES quote of Acts 22:25 not in page words | page words; kind: quote | our page |
+| ✅ done | mister_translation.html + es, Acts 17 | closing | v26 "appointed times" and v31 "appointed" called one verb (prostetagmenous is another); ES garbled "what the philosophers took Jesus and the resurrection to be" | names the shared root (horisas, horothesias, hōrisen); ES reworded; kind: Greek claim, translation | SBLGNT |
+| ✅ done | mister_translation.html + es, 1 Corinthians 3 | v5 | Apollos helped believers “in Corinth (Acts 18:27)” | that verse says Achaia; Corinth comes at 19:1 | read Acts 18:27 and 19:1 |
+| ✅ done | mister_translation.html + es, 1 Corinthians 3 | v9 | synergos is “a word Paul has used before for Prisca and Aquila” | 1 Corinthians was written before Romans; now “also uses … in Romans 16:3” | dating; Romans 16:3 |
+| ✅ done | mister_translation.html + es, 1 Corinthians 3 | v12 | “chrysón and argóron” | chryson and argyron | printed Greek |
+| ✅ done | mister_translation.html + es, 1 Corinthians 3 | vv1, 13, 16 | “the Received Text” where the apparatus gives Robinson–Pierpont | both named; kind: apparatus attribution | SBLGNT apparatus; grc_gtr and grc_byz |
+| ✅ done | mister_translation.html + es, 1 Corinthians 3 | v18 | 1:18 is foolishness “to the wise” | “to those who are perishing” | our 1:18 |
+| ✅ done | mister_translation.html + es, 1 Corinthians 3 | v19 | Job 5:13 Greek “not confirmed by our word list” | compared: katalambanōn … phronēsei against drassomenos … panourgia; word-list sentence removed; kind: writer’s note | Rahlfs, Swete, Brenton |
+| ✅ done | mister_translation.html + es, 1 Corinthians 3 | v22 | “present or to come” closes Romans 8:38 | it closes only the Byzantine/TR order; printed Greek has “nor powers” after | SBLGNT and grc_gtr Romans 8:38 |
+| ✅ done | mister_translation.html + es, 1 Corinthians 3 | closing | judgment by fire returns at 4:5 and the letter’s end; letter ends with the same three names | 4:5 has light on hidden things, no fire: the planted echo is now the Lord’s coming to judge; names claim removed | read 4:5 |
+| ✅ done | mister_translation.html + es, 1 Corinthians 4 | vv2, 6, 9, 13, 14, 17 | “the Received Text” where the apparatus gives Robinson–Pierpont (ES vv14, 17 named only the TR); v6 ha/ho called a gender difference; v9 “dōkō” | both named; number, not gender; dokō | SBLGNT apparatus; grc_gtr |
+| ✅ done | mister_translation.html + es, 1 Corinthians 4 | v17 | “mou tekna / tekna mou” (plural) | mou teknon / teknon mou; kind: wrong Greek form | printed Greek, grc_gtr |
+| ✅ done | mister_translation.html + es, 1 Corinthians 2 | v9 | no Greek Isaiah “that this library could search” matches | “does not match the Greek of Isaiah”; kind: writer’s note | Swete Isaiah 64:3, 65:16–17; our Greek search |
+| ✅ done | mister_translation.html + es, Revelation 11 | v15 | “this project has not been able to establish … unremarked-on” (EN only; ES never had it) | removed; kind: writer’s note | read both pages |
+| ✅ done | mister_translation.html + es, John 11 | v43 | “as far as this translation can find” hedge | hedge removed; Lazarus is the only raising by name in the Gospels; kind: writer’s note | Matthew 9, Mark 5, Luke 7–8, John 11 |
+| ✅ done | mister_translation.html + es, John 21 | v19 | Tertullian and Origen “neither verified here” | clause removed, “reported from” stays; kind: writer’s note | read the note |
+| ✅ done | mister_translation.html + es, Acts 20 | v29 | “the page can say … and cannot say more” | now about the Greek word only; kind: writer’s note | read the note |
+| ✅ done | mister_translation.html + es, 1 Corinthians 3 | vv5, 9 | “Diākonoi”, “Georgion” | Diakonoi, Geōrgion | printed Greek |
+| ✅ done | mister_translation.html + es, Acts 18 | v4 | dialegomai “ten verses, those three and …” listed only nine | now lists all ten | grk_search διαλεγ/διελ |
+| ✅ done | mister_translation.html + es, Acts 18 | vv5, 10, 15, 24, 25, 26 | quoted words differ from our pages (Luke 4:38, 12:50, Phil 1:23, Acts 12:1, 10:42, 7:22, Luke 24:19, Luke 3:4, Num 6:18, Jer 1:8) | our page words; Spanish Luke 3:4 too | v.py |
+| ✅ done | mister_translation.html + es, Acts 18 | v9 | “Do not be afraid, for I am with you” quoted as old speech; Genesis says “do not fear” | now the pairing of the two phrases | read Genesis 26:24 |
+| ✅ done | mister_translation.html + es, Acts 18 | v24 | “only 1:12 of the Pauline verses is on these pages” | removed (stale) | 1 Corinthians 3, 4, 16 are live |
+| ✅ done | mister_translation.html + es, Acts 18 | v26 | version list left out NWT 1984 | added to “Priscilla and Aquila” | shelf_text NWT 1984 |
+| ✅ done | mister_translation.html + es, Acts 18 | vv1, 12 | “read in the Latin” (writer’s note) | removed | CC rule |
+| ✅ done | mister_translation.html + es, Acts 19 | v9 | Matthew 15:4 quoted as “the one who speaks evil” | our words; Spanish Matthew too | v.py |
+| ✅ done | mister_translation.html + es, Acts 19 | vv17 | “(searched)”; Plutarch, Euripides, Josephus “read in the Greek” (writer’s notes) | removed | CC rule |
+| ✅ done | mister_translation.html + es, Acts 19 | v18 | “Colossians 3:9 is not yet” on these pages | it is; sentence rewritten | colossians-3.html |
+| ✅ done | mister_translation.html + es, Acts 19 | v25 | synathroizō “three verses of Luke–Acts”, counting Luke 24:33 | two; Luke 24:33 has athroizō | grk_search |
+| ✅ done | mister_translation.html + es, Acts 19 | v27, v31, v13 | misquotes of Luke 9:43, 1 Corinthians 4:9, Acts 13:2, 1 Corinthians 16:8 | our page words | v.py |
+| ✅ done | mister_translation.html + es, Acts 19 | v28 | ASV “Great is Diana of the Ephesus” | “Ephesians” | shelf ASV |
+| ✅ done | mister_translation.html + es, Acts 19 | v29 | synarpazō in three verses | four: Luke 8:29 was missing | grk_search |
+| ✅ done | mister_translation.html + es, Acts 19 | v32 | “as the archive numbers them” (writer’s note) | removed | CC rule |
+| ✅ done | mister_translation.html + es, Acts 19 | v40 | “fourth appearance of logos in the two chapters” | logos appears far more often; now the link to v38 and 18:14–15 | read chapters 18–19 |
+| ✅ done | mister_translation.html + es, Acts 19 | closing | Acts 20:1 quoted as “tumult” (English only) | “uproar” | v.py |
+| ✅ done | mister_translation.html + es, Acts 18 | v4 | “Ioudaious te kai Hellēnas” (the Greek has te after the verb) | Ioudaious kai Hellēnas | printed Greek 18:4 |
+| ✅ done | es, Acts 19 | v16, closing | Matthew 20:25 and Acts 20:1 quoted in words not on our Spanish pages | «los dominan», «tumulto» | v.py |
+| ✅ done | mister_translation.html + es, Acts 20 | v7, v28, v29, v31 | “a search … found no verse / returns this verse only” (writer’s notes) | stated plainly | CC rule |
+| ✅ done | mister_translation.html + es, Acts 20 | v20 | sympherō “in this verse alone in Acts” | also 19:19 | grk_search |
+| ✅ done | mister_translation.html + es, Acts 20 | v10 | epipiptō “five verses of Acts” | six: 8:16 was missing | grk_search |
+| ✅ done | mister_translation.html + es, Acts 20 | v5, v14 | “the two swap sides”; synebalen given for the imperfect, printed syneballen | reworded from the apparatus | SBL apparatus |
+| ✅ done | mister_translation.html + es, Acts 20 | v10, v26, v33–35, v16–23, v30, v32 | quotes of 1 Kings 17:21–22, 2 Kings 4:34, Ezekiel 3:18–19, 1 Samuel 12:3, Acts 18:21, 21:11, 5:37, 7:5, 1 Cor 4:12, 9:14, 11:23, Eph 4:28, Luke 12:27 not as our pages have them | our words | v.py |
+| ✅ done | mister_translation.html + es, Acts 20 | v5 | sent to encourage “your hearts” cited at Eph 6:21 / Col 4:7, the words are in the next verses | said so | v.py colossians 4:8 |
+| ✅ done | mister_translation.html + es, Acts 20 | v13 | analambanō active “again at 23:31” only | 7:43 too | grk_search |
