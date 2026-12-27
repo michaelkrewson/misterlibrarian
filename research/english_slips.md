@@ -276,3 +276,9 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | pending | mister_translation.html, Luke 21 | n21-1 | Jesus “uses [ptōchē] of himself at Nazareth (Luke 4:18)” | 4:18 is good news to the poor, not a word Jesus applies to himself | read Luke 4:18 |
 | pending | mister_translation.html, Luke 21 | n21-20 | Mark and Matthew both write the abomination “standing where it ought not” | that wording is Mark 13:14; Matthew 24:15 has “in a holy place” | read both |
 | pending | mister_translation.html, Luke 21 | n21-34 | Imperfects in vv37-38 show the discourse “was not necessarily delivered in one sitting” | vv37-38 summarize Jesus’ daily routine; they say nothing about how the discourse was delivered | reword |
+| pending | mister_translation.html, Luke 22 | n22-28 | “twelve thrones promised” (heading and body) | Luke 22:30 has thrones without a number; “twelve thrones” is Matt 19:28 | read both verses |
+| pending | mister_translation.html, Luke 22 | n22-24 | Mark and Matthew “have only the earlier dispute” | they have a second one, James and John: Mark 10:35-45, Matt 20:20-28 | read them |
+| pending | mister_translation.html, Luke 22 | n22-14 | Metzger calls these “Western non-interpolations”; Vaticanus and Sinaiticus are the earliest “complete” Greek Bibles | the term is Westcott and Hort’s; Vaticanus is not complete | check a textual commentary |
+| pending | mister_translation.html, Luke 22 | n22-35 | Isaiah “cited here by name” | Jesus says “what is written”; Isaiah is not named | read Luke 22:37 |
+| pending | mister_translation.html, Luke 22 | n22-43 | The one-hour rebuke is given to Peter individually by both Matthew and Mark | Matthew 26:40 addresses Peter in the plural | read the Greek of Matt 26:40 |
+| pending | mister_translation.html, Luke 22 | n22-54 | Second paragraph’s <strong> tag is not closed | the whole paragraph prints bold | look at the page |
