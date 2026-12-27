@@ -196,6 +196,13 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | mo'adim / miqra qodesh / atseret / avodah melakhah | les temps fixés / convocation sainte / assemblée solennelle / travail pénible |  |
 | Yom Kippurim / Sukkot (feast) / yovel / go'el, geullah | le jour des Expiations / la fête des Huttes / le jubilé / proche parent qui a le droit de rachat, rachat |  |
 | cherem (Lev 27) / halakh qeri | chose vouée, voué à la destruction / marcher en opposition avec |  |
+| paqad (census) / nasi / degel / matteh (Numbers) | recenser, les recensés / chef / bannière / tribu |  |
+| mishkan ha'edut / anan / chatsotserot, teru'ah | le tabernacle du témoignage / la nuée / les trompettes, sonner l'alarme |  |
+| nazir / parah adumah / mei niddah / mayim chayyim | naziréen / la vache rousse / l'eau d'impureté / eau vive |  |
+| seraphim (serpents) / kethoret pans / Sheol | serpents brûlants / les encensoirs / le shéol |  |
+| neder, issar / nia (override) / hefer | vœu, engagement / s'opposer à, faire obstacle / annuler |  |
+| go'el haddam / ir miqlat / rotseach / migrash | le racheteur du sang / ville de refuge / le meurtrier / pâturages |  |
+| mille' acharei / yotsa'ot (borders) | suivre pleinement / les aboutissements |  |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
 | tsela | côté | not « côte » (rib) |
