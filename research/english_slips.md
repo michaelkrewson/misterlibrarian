@@ -27,6 +27,7 @@ Added 2026-12-27 from Romans 12:
 10. **Verb forms** (tense and voice), and any conclusion drawn from them ("the aorist, so once and for all"): parse each verb.
 11. **"The root of the English word"**: the root is often Latin, with only the sense in common. Check an etymology.
 12. **"The Septuagint has the same words"**: editions differ (Rahlfs, Swete); read the verse in a named one.
+13. **Transliterations**: compare each with the Greek line on the page.
 
 | Page | Verse or note | What it says | What it should say | How checked |
 |---|---|---|---|---|
@@ -324,3 +325,12 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, Romans 12 | n12-1, closing | "Opens on the word the last chapter closed on"; oiktirmoi as "the plural of 11:32" | 11:32 has eleeō: same idea, another word; kind: translation echo read as a Greek echo | read Rom 11:32 |
 | ✅ done | mister_translation.html + es, Romans 12 | n12-17 | pronoeō "is the root of" English providence | the root is Latin providentia; kind: same sense called etymology | check an etymology |
 | ✅ done | mister_translation.html + es, Romans 12 | n12-20 | Septuagint has "the same words, with the same verbs"; Hebrew has the same conditions and "enemy" | Rahlfs has trephe, Swete (Vaticanus) psōmize; Hebrew says "he who hates you" and adds bread and water; kind: LXX or Hebrew wording asserted unread | Swete and Rahlfs Prov 25:21; Hebrew |
+| ✅ done | mister_translation.html + es, Romans 13 | n13-1 | tassō root "three times in two verses" | four: hypotassesthō, tetagmenai, antitassomenos, diatagē | count the Greek |
+| ✅ done | mister_translation.html + es, Romans 13 | n13-3 | agathon ergon is "the phrase of 12:17 and of the gifts list" | neither has it | read Rom 12 |
+| ✅ done | mister_translation.html + es, Romans 13 | n13-4, n13-9, n13-12 | transliterations pherei, kleipseis, touto, prokopsen | phorei, klepseis, toutō, proekopsen; kind: transliteration not matching the Greek line | read the Greek |
+| ✅ done | mister_translation.html + es, Romans 13 | n13-8, n13-10 | first clause "has no verb"; plērōma placed in verse 8 | opheilete is the verb; the noun is in verse 10 | read 13:8-10 |
+| ✅ done | mister_translation.html + es, Romans 13 | n13-9 | the Greek Exodus puts murder first | Rahlfs and Swete Exod 20:13-15: adultery, theft, murder; Paul's order is Deut 5:17-19; the Hebrew has murder first | read both Septuagint texts |
+| ✅ done | mister_translation.html + es, Romans 13 | n13-11 | 1:16 is "the chapter's thesis" (EN only) | the letter's | read |
+| ✅ done | mister_translation.html + es, Romans 13 | n13-12 | same grammatical form; Tischendorf in the apparatus; soldier's armor with hopla in Eph 6 | aorist and perfect; apparatus has WH Treg NA28 RP; Eph 6:11 has panoplia | SBLGNT apparatus |
+| ✅ done | mister_translation.html + es, Romans 13 | n13-13, n13-14 | zēlos in Rom 1:29; pronoia is "the word of 12:17" | only eris; 12:17 has the verb pronoeō | read |
+| ✅ done | es only, Romans 13 | n13-7, n13-14 | "cuatro datos"; "la sexta carta de Romanos" | cuatro dativos; the sixth chapter | compare with English |
