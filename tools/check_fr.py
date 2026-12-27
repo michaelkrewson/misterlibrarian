@@ -18,7 +18,8 @@ def norm(t):
 
 
 def words(t):
-    return re.findall(r"\w+", re.sub(r"<[^>]+>", "", t).lower())
+    # A line break separates words: dropped with the other tags it would fuse them, and a poetry verse would never match.
+    return re.findall(r"\w+", re.sub(r"<[^>]+>", "", re.sub(r"<br\s*/?>", " ", t)).lower())
 
 
 # Every chapter must have text to compare against in each of these; a missing or differently titled book is a failure,
