@@ -380,3 +380,8 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, Acts 10 | n10-42, closing | 17:31 "a man whom he determined" | page reads "appointed" / «designó»; kind: quotation not ours | acts-17 pages |
 | ✅ done | es, Acts 10 | n10-44 | Luke 1:46 quoted «al Señor» | page reads «a Jehová»; kind: quotation not ours | luke-1.es.html |
 | ✅ done | mister_translation.html + es, Acts 10 | n10-34 | "(searched)" left on the page | removed; kind: writer's note | read |
+| ✅ done | mister_translation.html + es, Acts 11 | n11-15 | "Peter remembers a saying in three places", one of them the women at the tomb | three scenes, not all Peter's; kind: speaker misattributed | read Luke 24:8, 22:61 |
+| ✅ done | mister_translation.html + es, Acts 11 | n11-15 | en pneumati hagiō "before the verb" at Acts 1:5 | the verb splits the phrase at 1:5; kind: Greek word order | SBLGNT, apparatus |
+| ✅ done | mister_translation.html + es, Acts 11 | n11-11 | epikaloumenos called the participle of 10:5 and 10:32 | those are finite epikaleitai; kind: verb form | SBLGNT |
+| ✅ done | mister_translation.html + es, Acts 11 | n11-19 | "Two sentences later the same verse" | two clauses; kind: wording | read |
+| ✅ done | mister_translation.html, Acts 11 | n11-27 | "the one called Peter" said to be printed at 10:5, 10:18, 10:32 | those pages print "who is called Peter" (EN only); kind: quotation not ours | acts-10.html |
