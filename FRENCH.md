@@ -212,6 +212,14 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | devoted to destruction / ram's-horn trumpets / javelin | voué à la destruction / trompettes en corne de bélier / javelot | |
 | lot / towns and villages / pasture-land / fathers' houses | le lot (ce qui échoit) ou le sort (on jette le sort) / bourgs et villages / pâturages / maisons paternelles | |
 | Gibeon / Shiloh / Shechem / the Great Sea | Gabaon / Silo / Sichem / la Grande Mer | |
+| sons of the east | fils de l'Orient | Judges 6-8 |
+| empty / worthless men; sons of worthlessness | hommes de rien; vauriens | Judges 9, 19, 20 |
+| judged Israel | jugea Israël | Judges |
+| Nazirite | naziréen | Judges 13, 16 |
+| strong drink | boisson forte | Judges 13 |
+| Jephthah, Gideon, Samson, Delilah, Micah (of Ephraim) | Jephté, Gédéon, Samson, Dalila, Mika | Judges |
+| Mizpah / Mizpeh | Mitspa / Mitspé | Judges 10-11, 20-21 |
+| filled the hand (installed a priest) | remplit la main | Judges 17 |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
 | tsela | côté | not « côte » (rib) |
