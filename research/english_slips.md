@@ -421,3 +421,4 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, 1 Corinthians 2 | v4, closing | peithoi explained as "Peithos"; other reading said only to add logois | noun peithō; peithois … logois; kind: grammar/variant | apparatus |
 | ✅ done | mister_translation.html + es, 1 Corinthians 2 | v10 | "Ereunaō" for printed eraunaō | both spellings; kind: transliteration | SBLGNT |
 | ✅ done | mister_translation.html + es, 1 Corinthians 2 | v16, closing | Romans 11:34 said to quote Isaiah 40:13 "in the same words" | same opening question, different second half; kind: absolute | our pages |
+| ✅ done | mister_translation.html + es, Acts 4 and 7 | v4:25; ch. 7 | Old Testament quotations in wording our pages no longer have (Psalm 2:1, 1 Kings 8:27, 2 Samuel 7, Exodus 2:11, Genesis 15, 37:11, 41:40, Jeremiah 9:26, 19:5, Nehemiah 9:7) | page words; kind: quote | our pages |
