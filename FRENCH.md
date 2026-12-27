@@ -326,3 +326,4 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
 - Jeremiah 23-25: Sprout, "Jehovah is our Righteousness", burden of Jehovah, Sheshach, Uz: « Germe, Jéhovah est notre justice, fardeau de Jéhovah, Shéshak, Outs ».
 - Jeremiah 26-29: straps and bars, yoke, Hananiah, stocks and collar, Shemaiah the Nehelamite: « courroies et barres, joug, Hanania, entraves et carcan, Shemaya le Néhélamite ».
 - Jeremiah 30-32: sour grapes, new covenant, Tower of Hananel, Gareb, Goah, Hanamel, Baruch, Molech: « raisins verts, alliance nouvelle, tour de Hananéel, Gareb, Goah, Hanaméel, Baruch, Molek ».
+- Jeremiah 33-36: Branch of righteousness, Lachish, Azekah, Rechabites, Jehonadab, brazier, scribe's knife: « germe de justice, Lakish, Azéqa, Rékabites, Yonadab, brasier, canif du scribe ».
