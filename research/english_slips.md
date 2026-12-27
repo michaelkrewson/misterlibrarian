@@ -426,3 +426,9 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, Acts 15 | closing | 2 Timothy "when that page exists"; Peter entry quoted in words it no longer has | stated from the text; kind: stale claim | pages, Micwyn entry |
 | ✅ done | mister_translation.html + es, Acts 15 | v8 | candidates judged "in an empty room" (about 120 present, 1:15); "the eleven" | reworded; kind: invention | our page |
 | ✅ done | mister_translation.html + es, Acts 15 | vv1, 17, 34 | quotes not in page words (Galatians 2:12, v17, RV60 v34) | page words; kind: quote | pages, shelf |
+| ✅ done | mister_translation.html + es, Acts 15 | vv7–12, v8 | ch. 10 outcome told "in advance" (ch. 10 comes before); v8 quote not in our page words | "recounts"; page words; kind: chronology, quote | our page |
+| ✅ done | mister_translation.html + es, Acts 15 | echoes, vv38–39 | claim about the kardiognōstēs dictionary entry and a paid promise; Peter "the book does not name him again" (Symeōn, 15:14); ES quoted «en Panfilia», page has «desde» | stated from the text; kind: library claim, absolute, quote | our pages |
+| ✅ done | mister_translation.html + es, Acts 7 | notes | three quotes not in page wording (tabernacle, "My name", Abram) | page words; kind: quote | our page |
+| ✅ done | mister_translation.html + es, Acts 14 / 1 Cor 2 | v23 / v10 | ES still cited Strong for the old sense; "older spelling" ereunaō | aligned with EN; named the Received Text; kind: source, variant | editions |
+| ✅ done | mister_translation.html + es, Acts 7 | notes | Old Testament quotes not in our page wording (Isaiah 63:10, 66:2, Jeremiah 6:10 "their ear is dull", Exodus 3:12, 2 Samuel 7:13, 1 Kings 4:30 label) | page words; unsourced parenthesis removed; kind: quote | our pages |
+| ✅ done | mister_translation.html + es, Acts 8 | notes | ES Genesis 50:10, Deuteronomy 29:18, Isaiah 56:5 and EN Psalm 68:31 not in page wording | page words; kind: quote | our pages |
