@@ -471,3 +471,10 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, Acts 19 | closing | Acts 20:1 quoted as “tumult” (English only) | “uproar” | v.py |
 | ✅ done | mister_translation.html + es, Acts 18 | v4 | “Ioudaious te kai Hellēnas” (the Greek has te after the verb) | Ioudaious kai Hellēnas | printed Greek 18:4 |
 | ✅ done | es, Acts 19 | v16, closing | Matthew 20:25 and Acts 20:1 quoted in words not on our Spanish pages | «los dominan», «tumulto» | v.py |
+| ✅ done | mister_translation.html + es, Acts 20 | v7, v28, v29, v31 | “a search … found no verse / returns this verse only” (writer’s notes) | stated plainly | CC rule |
+| ✅ done | mister_translation.html + es, Acts 20 | v20 | sympherō “in this verse alone in Acts” | also 19:19 | grk_search |
+| ✅ done | mister_translation.html + es, Acts 20 | v10 | epipiptō “five verses of Acts” | six: 8:16 was missing | grk_search |
+| ✅ done | mister_translation.html + es, Acts 20 | v5, v14 | “the two swap sides”; synebalen given for the imperfect, printed syneballen | reworded from the apparatus | SBL apparatus |
+| ✅ done | mister_translation.html + es, Acts 20 | v10, v26, v33–35, v16–23, v30, v32 | quotes of 1 Kings 17:21–22, 2 Kings 4:34, Ezekiel 3:18–19, 1 Samuel 12:3, Acts 18:21, 21:11, 5:37, 7:5, 1 Cor 4:12, 9:14, 11:23, Eph 4:28, Luke 12:27 not as our pages have them | our words | v.py |
+| ✅ done | mister_translation.html + es, Acts 20 | v5 | sent to encourage “your hearts” cited at Eph 6:21 / Col 4:7, the words are in the next verses | said so | v.py colossians 4:8 |
+| ✅ done | mister_translation.html + es, Acts 20 | v13 | analambanō active “again at 23:31” only | 7:43 too | grk_search |
