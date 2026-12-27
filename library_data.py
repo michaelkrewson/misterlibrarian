@@ -10479,7 +10479,7 @@ XREFS = [
     (('John', 7, 23), ('John', 5, 9), "'I did one work, and you are all astonished' — the Bethesda healing, left as an open charge at the end of that chapter, finally gets its Sabbath defense argued out loud here"),
     (('Exodus', 23, 6), ('Leviticus', 19, 15), "the same rare verb, hadar — do not show deference (hadar) to the poor in a lawsuit, matched by Leviticus 19's do not show deference to the great — one principle stated from both sides, in two different books"),
     (('Acts', 2, 1), ('Acts', 1, 4), "Pentecost is the payment of the promise chapter 1 said was days away — the baptism in the Spirit, not dated by Jesus and arriving on a fixed feast"),
-    (('Acts', 2, 24), ('Psalms', 18, 5), "'the birth pangs of death' — Hebrew chevlei mavet, the CORDS of death, where chevel means both a cord and a birth pang, and the Greek took the second"),
+    (('Acts', 2, 24), ('Psalms', 18, 4), "'the birth pangs of death' — Hebrew chevlei mavet, the CORDS of death, where chevel means both a cord and a birth pang, and the Greek took the second"),
     (('Acts', 2, 27), ('Psalms', 16, 10), "'see DECAY' in Greek where the Hebrew shachat is 'the pit' — the sermon's argument runs on the Greek sense"),
     (('Acts', 2, 34), ('Psalms', 110, 1), "'Jehovah said to my lord' — the same psalm Jesus used against the scribes, now used of him"),
     (('Acts', 2, 38), ('Matthew', 28, 19), "baptism 'on the name of Jesus Christ' — the Acts pattern set against Matthew's triadic formula, with neither harmonized"),
