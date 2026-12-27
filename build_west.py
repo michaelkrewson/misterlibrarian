@@ -118,7 +118,6 @@ HUB_URL = "https://m8k.io"   # the m8k mark at the top of every page (was the Mi
 STATS_PREFIX = "/west"
 
 GOATCOUNTER_CODE = "mistertranslation"
-ADSENSE_CLIENT = "ca-pub-2001206283779660"   # Google AdSense publisher id (pub-2001…, swapped 2026-09-18 — the 2026-09-17 pub-7435… account was duplicate-flagged); the tag rides with the GoatCounter script into every <head>
 
 # Front-matter vocabulary. `part` and the chapter number (from the filename)
 # give the reading order; `date` is the PUBLISH date (feed + sitemap) and says
@@ -339,9 +338,7 @@ def _goatcounter():
         return ""
     return (f'\n<script>window.goatcounter = {{path: function(p) {{ return "{STATS_PREFIX}" + p; }}}};</script>'
             f'\n<script data-goatcounter="https://{GOATCOUNTER_CODE}.goatcounter.com/count" '
-            f'async src="//gc.zgo.at/count.js"></script>'
-            f'\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
-            f'?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>')
+            f'async src="//gc.zgo.at/count.js"></script>')
 
 
 def _hits_id(path):

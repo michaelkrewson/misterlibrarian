@@ -176,14 +176,11 @@ Ledger, Notebook, Travel — not just the one this was caught on):
   Don't independently decide to set up credentials or spend money on this without him raising
   it again.
 
-## Monetization — Google AdSense publisher policy binds EVERY publication (2026-09-17)
+## Content rules, and no ads (the AdSense code was removed 2026-12-26)
 
-Michael applied for Google AdSense on 2026-09-17 (privacy.html / librarian.html were built
-for it — see the hub section above). From that day the whole domain is a Google publisher
-property, and **AdSense can demonetize a page, or drop the whole site, for content that
-breaks its publisher policies — retroactively, on any page, on any of the six publications.**
-This is a standing editorial constraint, not a one-off. The note Michael asked for on
-application day, seeing the AdSense home-page banner:
+**Do not add the AdSense tag back** to any builder or page, or restore `ads.txt`, unless Michael asks (he approved
+the removal; no ad ever showed). The privacy pages say the site carries no advertising; change them first if that
+ever changes. These Google Publisher Policy rules still bind all six publications, ads or not:
 
 - **Ukraine / Russia.** Google's standing notice: *"Due to the war in Ukraine, we will pause
   monetization of content that exploits, dismisses, or condones the war."* Read it exactly —
@@ -207,22 +204,10 @@ application day, seeing the AdSense home-page banner:
   explicit, no shocking content, no promotion of dangerous products. Financial content is
   allowed; **financial advice** and "get rich" framing is where the Ledger's own "measurement,
   never a recommendation" rule does the work.
-- **Per-entry `ads: off` (2026-10-11).** Google *restricts* ads on sensitive topics (war, disasters) but
-  treats **sexually explicit** content as a policy violation that can suspend the account, and the AdSense
-  tag rides in every page `<head>`. A Ledger / Notebook / Regimen / Abroad entry can now carry
-  `ads: off` in its front matter (`blogkit.ads_off`; a typo like `ads: of` fails the build). It drops ONLY
-  the AdSense tag on that entry's page; GoatCounter and everything else stay. Bible chapters use
-  `NO_AD_PAGES` in `build.py` instead (list both language filenames; Ezekiel 16 and 23 and 1 Kings 10
-  are on it). Not wired for Ask or West. **Explicit material never goes on any of these sites** — Michael's call
-  2026-10-11: it lives on a free `pages.dev` annex with no ad code, NOT in the m8k.io search index and
-  NOT linked from any page here (ask Michael for the link; don't add it to `PUBS`, sitemaps or footers).
-- **Mechanics to remember:** don't click your own ads (an instant ban); don't place ads on
-  the 404/thanks/contact pages or pop them into the middle of a form; if ads ever go on the
-  Bible chapters, keep them out of the Hebrew/Greek source panels. `privacy.html` §6 already
-  carries the required cookie/opt-out language and says "no ads running as of the date at
-  the top" — **flip that sentence and its date the day ads go live.** The verification
-  `<script>` goes in every page shell (`build.py`'s `page()`, the five blog `_shell`s, and the
-  hand-written `index.html` / `privacy.html` / `librarian.html`), never pasted per page.
+- **Explicit material never goes on any of these sites** — Michael's call 2026-10-11: it lives on a free
+  `pages.dev` annex with no ad code, NOT in the m8k.io search index and NOT linked from any page here (ask Michael
+  for the link; don't add it to `PUBS`, sitemaps or footers). `ads: off`, `noads` and `NO_AD_PAGES` now do nothing;
+  they stay so old front matter parses and the list of sensitive pages is kept.
 
 **Amazon Associates (2026-09-17) — text links only, tagged at build time.** One tracking ID per
 blog in `blogkit.AMAZON_TAGS` (`librarianledger-20` / `librarianregimen-20` / `librarianabroad-20`;
