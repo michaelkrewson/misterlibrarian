@@ -12244,7 +12244,7 @@ XREFS = [
     (('Luke', 18, 42), ('Luke', 17, 19), "'your faith has saved you' -- the identical sentence, the third and final of three occurrences this library promised in advance"),
     (('Luke', 18, 39), ('Luke', 1, 32), "'Son of David' -- the throne an angel once promised, now the title a beggar is the first to speak to Jesus's face"),
     (('Luke', 18, 39), ('Luke', 6, 3), "David's own example of eating the bread of the Presence -- named seven times in this Gospel before anyone calls Jesus his son"),
-    (('Luke', 18, 39), ('Luke', 20, 41), "'Son of David' -- the very title a scholarly puzzle about David's own son will unsettle three chapters ahead"),
+    (('Luke', 18, 39), ('Luke', 20, 41), "'Son of David' -- the very title a scholarly puzzle about David's own son will unsettle two chapters ahead"),
     (('Luke', 18, 37), ('Luke', 4, 34), "Nazōraios here, Nazarēnos everywhere else in this Gospel -- the one place the alternate spelling appears"),
     (('Luke', 18, 37), ('Luke', 24, 19), 'the ordinary spelling this Gospel otherwise keeps for the same town, spoken once more at Emmaus'),
     # ---- Luke 19 ----
