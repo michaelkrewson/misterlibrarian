@@ -64347,7 +64347,7 @@ if 'medinah' in DICTIONARY_ES:
     DICTIONARY_ES['medinah'] = (_d[0], _d[1] + ' &#11088; <a href="esther-4.es.html#v4-3">Ester 4:3</a> (ya en estas páginas) tiene la palabra doblada, «provincia y provincia», dondequiera que llegaba la palabra del rey; <a href="esther-4.es.html#v4-11">el versículo 11</a> tiene «las provincias del rey».')
 for _i, _t in enumerate(DICTIONARY):
     if _t[0] == 'tsom':
-        DICTIONARY[_i] = _t[:4] + (_t[4] + ' &#11088; <a href="esther-4.html#v4-3">Esther 4:3</a> and <a href="esther-4.html#v4-16">verse 16</a> (now on these pages) have the fast: in every province, and the three days Esther asks of the Jews of Shushan.',) + _t[5:]
+        DICTIONARY[_i] = _t[:4] + (_t[4] + ' &#11088; <a href="esther-4.html#v4-3">Esther 4:3</a> and <a href="esther-4.html#v4-16">verse 16</a> (now on these pages) have the fast: in every province, and the three days Esther asks of the Jews of Susa.',) + _t[5:]
 if 'tsom' in DICTIONARY_ES:
     _d = DICTIONARY_ES['tsom']
     DICTIONARY_ES['tsom'] = (_d[0], _d[1] + ' &#11088; <a href="esther-4.es.html#v4-3">Ester 4:3</a> y <a href="esther-4.es.html#v4-16">el versículo 16</a> (ya en estas páginas) tienen el ayuno: en cada provincia, y los tres días que Ester pide a los judíos de Susa.')
@@ -74838,7 +74838,7 @@ _dict155_en('hishtachavah', add=' &#11088; <a href="esther-3.html#v3-2">Esther 3
 _dict155_es('hishtachavah', add=' &#11088; <a href="esther-3.es.html#v3-2">Ester 3:2</a> y el <a href="esther-3.es.html#v3-5">versículo 5</a> (ya en estas páginas) lo tienen emparejado con <a href="diccionario.html#karaa">arrodillarse</a>, los siervos que se postran ante Hamán y el único hombre que no lo hace.')
 _dict155_en('goral', add=' &#11088; <a href="esther-3.html#v3-7">Esther 3:7</a> (now on these pages) has the lot as Pur, <a href="dictionary.html#pur">&lsquo;that is, the lot&rsquo;</a>, cast before Haman from month to month.')
 _dict155_es('goral', add=' &#11088; <a href="esther-3.es.html#v3-7">Ester 3:7</a> (ya en estas páginas) tiene la suerte como Pur, <a href="diccionario.html#pur">&laquo;es decir, la suerte&raquo;</a>, echada delante de Hamán de mes en mes.')
-_dict155_en('dat', add=' &#11088; <a href="esther-3.html#v3-8">Esther 3:8</a>, <a href="esther-3.html#v3-14">verse 14</a> and <a href="esther-3.html#v3-15">verse 15</a> (now on these pages) have it: the people whose laws differ, the copy to be given as law in every province, and the law given in Shushan.')
+_dict155_en('dat', add=' &#11088; <a href="esther-3.html#v3-8">Esther 3:8</a>, <a href="esther-3.html#v3-14">verse 14</a> and <a href="esther-3.html#v3-15">verse 15</a> (now on these pages) have it: the people whose laws differ, the copy to be given as law in every province, and the law given in Susa.')
 _dict155_es('dat', add=' &#11088; <a href="esther-3.es.html#v3-8">Ester 3:8</a>, el <a href="esther-3.es.html#v3-14">versículo 14</a> y el <a href="esther-3.es.html#v3-15">versículo 15</a> (ya en estas páginas) lo tienen: el pueblo cuyas leyes difieren, la copia que se ha de dar como ley en cada provincia y la ley dada en Susa.')
 _dict155_en('shamad', add=' &#11088; <a href="esther-3.html#v3-6">Esther 3:6</a>, <a href="esther-3.html#v3-9">verse 9</a> and <a href="esther-3.html#v3-13">verse 13</a> (now on these pages) have the verb for Haman&rsquo;s plan: to destroy all the Jews, and in verse 13 the first of the three verbs of the decree.')
 _dict155_es('shamad', add=' &#11088; <a href="esther-3.es.html#v3-6">Ester 3:6</a>, el <a href="esther-3.es.html#v3-9">versículo 9</a> y el <a href="esther-3.es.html#v3-13">versículo 13</a> (ya en estas páginas) tienen el verbo del plan de Hamán: destruir a todos los judíos, y en el versículo 13 el primero de los tres verbos del decreto.')
@@ -85499,7 +85499,7 @@ _sub13('(Nehem&iacute;as 13:4&ndash;7), y como el abuelo de un hombre que lleg&o
 # --- Esther 8 ---
 
 CHRON_CHAPTERS["est8"] = dict(era='return',
-    when="Shushan the citadel: Haman&rsquo;s house is given to Esther and the ring to Mordecai, a second decree is written in the king&rsquo;s name and sent by runners to a hundred and twenty-seven provinces, and Mordecai goes out in royal apparel.",
+    when="Susa the citadel: Haman&rsquo;s house is given to Esther and the ring to Mordecai, a second decree is written in the king&rsquo;s name and sent by runners to a hundred and twenty-seven provinces, and Mordecai goes out in royal apparel.",
     clock="The second decree is written on the twenty-third of Sivan, the third month, ten days over two months after the first was written on the thirteenth of the first month (Esther 3:12); the day set for the Jews is the thirteenth of Adar, the twelfth month. The king is named Ahasuerus; dates in years BC are reckoned from the king lists of Assyria and Babylon and the Canon of Ptolemy, outside the Bible.")
 ART_SKIPPED['est8'] = ("Searched Wikimedia Commons on 2026-12-22 for paintings and prints of Esther before Ahasuerus with the golden scepter, Mordecai receiving the ring, and Mordecai in royal apparel, in English; the hits were scanned books and periodicals and no painting or print of these verses turned up. No image is recorded.")
 def _E8(es, v, t=None):
@@ -85525,8 +85525,8 @@ _sub8('y Ester 8:13 (todav\u00eda no en estas p\u00e1ginas)', 'y ' + _E8(True, 1
 # --- Esther 9 ---
 
 CHRON_CHAPTERS["est9"] = dict(era='return',
-    when="Shushan the citadel and the king&rsquo;s provinces: on the thirteenth of Adar the Jews gather and strike those who hated them, a second day is granted in Shushan, the days of rest are fixed, and Mordecai and Esther write to establish the days of Purim.",
-    clock="The day is the thirteenth of Adar, the twelfth month, with rest on the fourteenth in the provinces and on the fifteenth in Shushan; the second letter of Purim is written afterward. The king is named Ahasuerus; dates in years BC are reckoned from the king lists of Assyria and Babylon and the Canon of Ptolemy, outside the Bible.")
+    when="Susa the citadel and the king&rsquo;s provinces: on the thirteenth of Adar the Jews gather and strike those who hated them, a second day is granted in Susa, the days of rest are fixed, and Mordecai and Esther write to establish the days of Purim.",
+    clock="The day is the thirteenth of Adar, the twelfth month, with rest on the fourteenth in the provinces and on the fifteenth in Susa; the second letter of Purim is written afterward. The king is named Ahasuerus; dates in years BC are reckoned from the king lists of Assyria and Babylon and the Canon of Ptolemy, outside the Bible.")
 ART_SKIPPED['est9'] = ("A Wikimedia Commons search on 2026-12-22 for paintings and prints of the Jews of Shushan, of Esther and Mordecai writing the Purim letter, and of the ten sons of Haman returned an error and could not be completed; no image is recorded.")
 def _E9(es, v, t=None):
     return '<a href="esther-9.%shtml#v9-%d">%s</a>' % ('es.' if es else '', v, t or '%s 9:%d' % ('Ester' if es else 'Esther', v))
