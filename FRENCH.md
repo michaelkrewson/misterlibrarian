@@ -336,3 +336,4 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
 - Ezekiel 1-3: living creatures, vault, chashmal, Chebar, Tel-abib, son of man, watchman: « êtres vivants, voûte, hashmal, Kebar, Tel-Abib, fils d'homme, guetteur ».
 - Ezekiel 4-7: siege works, griddle, incense altars, terebinth, Diblah: « ouvrages de siège, plaque de fer, autels à encens, térébinthe, Dibla ».
 - Ezekiel 8-11: image of jealousy, Tammuz, inkhorn, cherubim, wheelwork, El Shaddai: « image de la jalousie, Tammouz, encrier de scribe, chérubins, rouages, El Shaddaï ».
+- Ezekiel 12-15: exile baggage, prince, whitewash, stumbling block, wood of the vine, trespass: « bagage d'exilé, prince, badigeon, pierre d'achoppement, bois de la vigne, infidélité ».
