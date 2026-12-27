@@ -330,3 +330,4 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
 - Jeremiah 37-41: Jehucal, Irijah, Ebed-melech, Cushite, Rab-saris, Rab-mag, Gedaliah at Mizpah, Ishmael, Johanan: « Yehoukal, Yiriya, Ébed-Mélek, Koushite, Rab-Saris, Rab-Mag, Guedalia à Mitspa, Ismaël, Yohanân ».
 - Jeremiah 42-44: Azariah, Tahpanhes, Migdol, Noph, Pathros, Hophra, queen of the skies: « Azaria, Tahpanhès, Migdol, Noph, Pathros, Hophra, reine des cieux ».
 - Jeremiah 45-47: Baruch, Necho, Carchemish, Cush, Put, Ludim, Tabor, Amon of No, Caphtor, gadfly: « Baruch, Néko, Karkémish, Koush, Pout, Loudim, Thabor, Amon de No, Kaphtor, taon ».
+- Jeremiah 48-49: Kemosh, Heshbon, Malcam, Rabbah, Teman, Dedan, Bozrah, Kedar, Hazor, Elam, Sea of Reeds: « Kemosh, Heshbôn, Malkam, Rabba, Témân, Dedân, Botsra, Qédar, Hatsor, Élam, mer des Roseaux ».
