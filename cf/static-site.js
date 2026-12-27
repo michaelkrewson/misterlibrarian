@@ -16,7 +16,7 @@
 import MOVED from "./agorai-redirects.json";
 
 const AGORAI = "https://micwyn.com";
-const HOME = { notebook: "/u/TheLibrarian", regimen: "/s/health", abroad: "/s/food" };
+const HOME = { notebook: "/u/Mic", regimen: "/s/health", abroad: "/s/food" };
 
 // Paths Google kept asking for that never existed here (Search Console 404s, 2026-10-25):
 // sent to the nearest real page on the same host.
