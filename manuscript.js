@@ -11,9 +11,10 @@
     unsure: "Esta correspondencia es una decisión discutible.",
     scroll: "Gran Rollo de Isaías (1QIsa-a) · hacia 125 a. C.",
     theirs: "El rollo", ours: "El nuestro", absent: "no está", disputed: "discutido", find: "Ver esta palabra en la foto",
-    lines: function (a, b) { return (a === b ? "Línea " + a : "Líneas " + a + "–" + b) + " de esta columna. El hebreo se lee de derecha a izquierda, y un versículo puede empezar o acabar a media línea. Los recuadros señalan las palabras distintas. Desliza la imagen hacia los lados para seguir las líneas."; },
+    lines: function (a, b) { return (a === b ? "Línea " + a : "Líneas " + a + "–" + b) + " de esta columna. El hebreo se lee de derecha a izquierda, y un versículo puede empezar o acabar a media línea. Desliza la imagen hacia los lados para seguir las líneas."; },
     whole: "Columna entera", zoom: "Acercar el versículo", alt: "Columna del Gran Rollo de Isaías con el capítulo 53",
     photo: "Foto: Ardon Bar-Hama, dominio público, vía ", words: "Datos de palabras adaptados de: ",
+    boxes: " Los recuadros señalan las palabras distintas.",
     trial: "Las correspondencias entre palabras y la lectura del rollo son nuestras; todavía no las ha revisado ningún especialista en hebreo. El hebreo del rollo se ha copiado de la foto."
   } : {
     hint: "Tap any word to see what it matches, and where the verse sits in the Great Isaiah Scroll.",
@@ -22,9 +23,10 @@
     unsure: "This match is a judgement call.",
     scroll: "Great Isaiah Scroll (1QIsaᵃ) · about 125 BC",
     theirs: "The scroll", ours: "Ours", absent: "not there", disputed: "disputed", find: "Show this word on the photo",
-    lines: function (a, b) { return (a === b ? "Line " + a : "Lines " + a + "–" + b) + " of this column. Hebrew reads right to left, and a verse can start or end partway along a line. Boxes show the words that differ. Swipe the picture sideways to follow the lines."; },
+    lines: function (a, b) { return (a === b ? "Line " + a : "Lines " + a + "–" + b) + " of this column. Hebrew reads right to left, and a verse can start or end partway along a line. Swipe the picture sideways to follow the lines."; },
     whole: "Whole column", zoom: "Zoom to the verse", alt: "The column of the Great Isaiah Scroll holding chapter 53",
     photo: "Photo: Ardon Bar-Hama, public domain, via ", words: "Word data adapted from: ",
+    boxes: " Boxes show the words that differ.",
     trial: "The word matches and the reading of the scroll are our own; a Hebrew specialist has not yet checked them. The scroll’s Hebrew is typed from the photo."
   };
   var SEL = { h: ".heb", e: ".eng", s: ".esp" };
@@ -137,9 +139,9 @@
       var side = function (label, heb, gloss, picture) {
         var c = el("span", "ms-side");
         c.appendChild(el("span", "ms-lang", label));
-        if (picture) c.appendChild(picture);
         if (heb) { var h = el("span", "ms-dheb", heb); h.lang = "he"; h.dir = "rtl"; c.appendChild(h); }
         c.appendChild(el("span", heb ? "ms-dgloss" : "ms-none", gloss));
+        if (picture) c.appendChild(picture);
         row.appendChild(c);
       };
       side(T.theirs, d.sh, d.sg[lang], crop(d.box));
@@ -233,7 +235,7 @@
       drawPhoto(holder, v, state.whole, state.focus);
     });
     panel.appendChild(toggle);
-    panel.appendChild(el("p", "ms-small", T.lines(v.lines[0], v.lines[v.lines.length - 1])));
+    panel.appendChild(el("p", "ms-small", T.lines(v.lines[0], v.lines[v.lines.length - 1]) + (v.diffs.length ? T.boxes : "")));
 
     var credit = el("p", "ms-small");
     var link = function (href, text) { var a = el("a", null, text); a.href = href; a.target = "_blank"; a.rel = "noopener"; return a; };
@@ -343,7 +345,7 @@
     });
   }
 
-  fetch("manuscript/isaiah-53.json?v=4")
+  fetch("manuscript/isaiah-53.json?v=5")
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(start)
     .catch(function () {});   // no data, nothing added: the page reads as before
