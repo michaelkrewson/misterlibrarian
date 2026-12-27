@@ -417,3 +417,7 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, Acts 14 | v16 (17:30), v27 (ES), v22 (ES 20:23) | quotation marks round words not on our pages | page words; kind: quote | our pages |
 | ✅ done | mister_translation.html + es, Acts 14 | v17 | transliterated heauton for the printed hauton | hauton; kind: transliteration | SBLGNT |
 | ✅ done | es, Acts 14 | v23 | "the whole Spanish shelf uses encomendar for both verbs" (TNM 2019 does not) | each version uses one expression; kind: absolute | shelf |
+| ✅ done | mister_translation.html + es, 1 Corinthians 2 | vv1, 10, 11 | "Received Text" named alone where the apparatus gives Robinson–Pierpont | both named (TR checked); kind: witness | apparatus, TR text |
+| ✅ done | mister_translation.html + es, 1 Corinthians 2 | v4, closing | peithoi explained as "Peithos"; other reading said only to add logois | noun peithō; peithois … logois; kind: grammar/variant | apparatus |
+| ✅ done | mister_translation.html + es, 1 Corinthians 2 | v10 | "Ereunaō" for printed eraunaō | both spellings; kind: transliteration | SBLGNT |
+| ✅ done | mister_translation.html + es, 1 Corinthians 2 | v16, closing | Romans 11:34 said to quote Isaiah 40:13 "in the same words" | same opening question, different second half; kind: absolute | our pages |
