@@ -334,3 +334,9 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, Romans 13 | n13-12 | same grammatical form; Tischendorf in the apparatus; soldier's armor with hopla in Eph 6 | aorist and perfect; apparatus has WH Treg NA28 RP; Eph 6:11 has panoplia | SBLGNT apparatus |
 | ✅ done | mister_translation.html + es, Romans 13 | n13-13, n13-14 | zēlos in Rom 1:29; pronoia is "the word of 12:17" | only eris; 12:17 has the verb pronoeō | read |
 | ✅ done | es only, Romans 13 | n13-7, n13-14 | "cuatro datos"; "la sexta carta de Romanos" | cuatro dativos; the sixth chapter | compare with English |
+| ✅ done | mister_translation.html + es, Acts 3 | n3-1 | Westcott-Hort called "the oldest single witness" at v6; not said that our Greek line lacks "rise up and" | an edition, not a witness; SBLGNT and WH omit, Treg NA28 RP read it | SBLGNT apparatus |
+| ✅ done | mister_translation.html + es, Acts 3 | n3-17 | KJV "stands alone" with "restitution" | the Douay has it too; kind: "only this version" | read DRB Acts 3:21 |
+| ✅ done | mister_translation.html + es, Acts 3 | n3-12, closing | archēgos's other occurrences are Heb 2:10 and 12:2 | also Acts 5:31 | concordance |
+| ✅ done | mister_translation.html + es, Acts 3 | closing | apostles "arrested for saying it twice" | 4:1-3: for teaching the people and announcing the resurrection; kind: garbled sentence | read Acts 4:1-3 |
+| ✅ done | mister_translation.html (EN only), Romans 12 | closing | verses 2's two verbs "kept apart as the shelf does not" | KJV, ASV, NWT, TNM all use two words | read 12:2 across the shelf |
+| ✅ done | mister_translation.html + es, Romans 12 | closing | hypomenō "as at 5:4" | 5:3-4 has the noun hypomonē, not the verb | read Rom 5:3-4 |
