@@ -12281,7 +12281,7 @@ XREFS = [
     (('Luke', 20, 40), ('Luke', 10, 25), "the lawyer's own double-commandment question -- already told once, ten chapters earlier, so Luke never repeats it here"),
     (('Luke', 20, 42), ('Matthew', 22, 44), "hypopodion, 'footstool' -- the Psalm's own noun, kept here where Matthew's identical quotation paraphrases it to 'underneath your feet'"),
     (('Luke', 20, 42), ('Mark', 12, 36), 'the identical Psalm quotation, the same noun lost in a third Gospel\'s own wording'),
-    (('Luke', 20, 42), ('Psalms', 118, 22), "the rejected stone becomes the head of the corner -- another psalm Jesus quotes in this same chapter, at v17"),
+    (('Luke', 20, 42), ('Psalms', 118, 22), "the rejected stone becomes the head of the corner -- another psalm Jesus quotes in Luke 20, at v17"),
     (('Luke', 20, 46), ('Mark', 12, 40), "'they devour widows' houses' -- the identical charge, word for word, the harshest either Gospel brings against the scribes"),
     (('Luke', 20, 45), ('Matthew', 23, 1), "Matthew's public, chapter-length denunciation against Luke's own quieter word, spoken to the disciples with the crowd only listening in"),
     (('Luke', 20, 47), ('Luke', 21, 1), "'they devour widows' houses' answered two verses into the next chapter -- a single poor widow giving everything she has"),
