@@ -393,3 +393,10 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, Acts 13 | v11 apparatus | epesen given to "those three" (WH, Treg, RP); it is WH, Treg, NA28 | name them; kind: apparatus witnesses | SBLGNT apparatus |
 | ✅ done | mister_translation.html + es, Acts 13 | v47 note | "synagogue again (19:8; 28:28)" at Ephesus; 28:28 is in Rome | (18:19; 19:8); kind: cross-reference | Greek |
 | ✅ done | mister_translation.html + es, Acts 13 | v23 note (English only) | broken sentence "print which is the English of" | "print the English of"; kind: garble | read |
+| ✅ done | mister_translation.html + es, 1 Corinthians 1 | n14 | verse says "I thank God"; the printed Greek has eucharistō alone | sentence added naming the editions (verse not changed); kind: verse and printed Greek differ | SBLGNT apparatus |
+| ✅ done | mister_translation.html + es, 1 Corinthians 1 | n2 | "the earliest text" order, no witness named | P46 and Vaticanus (with SBLGNT, Tregelles) named against Sinaiticus, Alexandrinus, WH, NA28, Byzantine; kind: unnamed edition | INTF transcriptions, apparatus |
+| ✅ done | mister_translation.html + es, 1 Corinthians 1 | n10 | schisma said to be used of the temple curtain | the noun is used of the garment; the verb schizō of the curtain; kind: word at a verse | Greek |
+| ✅ done | mister_translation.html + es, 1 Corinthians 1 | n20 | "eleven Greek words" | nine; kind: count | Greek |
+| ✅ done | mister_translation.html + es, 1 Corinthians 1 | n31 | Jeremiah's wise-strong-rich "precisely the trio" of v26; quote not in our page's words | close, third differs; quote from our Jeremiah 9:23-24; kind: overstatement, OT page misquoted | pages |
+| ✅ done | mister_translation.html + es, 1 Corinthians 1 | closing | letter closes on the same three names it opened with | removed; chapter 16 has Stephanas, Fortunatus, Achaicus; kind: cross-reference | 1 Corinthians 16 |
+| ✅ done | mister_translation.html + es, 1 Corinthians 1 | n23 | Christos estaurōmenos | Christon estaurōmenon (the printed case); kind: word form | Greek |
