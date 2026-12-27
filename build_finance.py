@@ -125,7 +125,6 @@ OG_IMAGE = f"{SITE_URL}{BASE}/img/og-default.png"
 # build.py / build_travel.py — same code, same rationale). Set to None to
 # disable entirely.
 GOATCOUNTER_CODE = "mistertranslation"
-ADSENSE_CLIENT = "ca-pub-2001206283779660"   # Google AdSense publisher id (pub-2001…, swapped 2026-09-18 — the 2026-09-17 pub-7435… account was duplicate-flagged); the tag rides with the GoatCounter script into every <head>
 
 # The Ledger's front-matter vocabulary. Deliberately NOT the travel blog's: an
 # entry here has no stars, no subject and no place, because it is writing about
@@ -1707,10 +1706,7 @@ def _goatcounter(noads=False):
         return ""
     return (f'\n<script>window.goatcounter = {{path: function(p) {{ return "{STATS_PREFIX}" + p; }}}};</script>'
             f'\n<script data-goatcounter="https://{GOATCOUNTER_CODE}.goatcounter.com/count" '
-            f'async src="//gc.zgo.at/count.js"></script>'
-            + ('' if noads else
-               f'\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
-               f'?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>'))
+            f'async src="//gc.zgo.at/count.js"></script>')
 
 
 def _hits_id(path):

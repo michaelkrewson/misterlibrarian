@@ -77,7 +77,6 @@ BASE = "/ask"
 BIBLE_URL = "https://mistertranslation.com/"
 
 GOATCOUNTER_CODE = "mistertranslation"
-ADSENSE_CLIENT = "ca-pub-2001206283779660"
 
 KNOWN_KEYS = {"title", "date", "tags", "summary", "meta_desc", "draft",
               "hero", "hero_alt", "hero_credit"}
@@ -473,9 +472,7 @@ def _goatcounter():
     if not GOATCOUNTER_CODE:
         return ""
     return (f'\n<script data-goatcounter="https://{GOATCOUNTER_CODE}.goatcounter.com/count" '
-            f'async src="//gc.zgo.at/count.js"></script>'
-            f'\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
-            f'?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>')
+            f'async src="//gc.zgo.at/count.js"></script>')
 
 
 def _hits_id(path):

@@ -64,8 +64,9 @@ policy:** the hub's, `build.py`'s `FOOTER`/`ES_FOOTER`, `build_travel.py`'s `FOO
 `_legal()` small print of finance/health/notebook/west (via a `PRIVACY_URL` constant, absolute
 because those live one level down). Change the policy → edit `privacy.html` and move its dated
 line; don't fork per-publication copies. The AdSense wording (cookies, Ads Settings/aboutads
-opt-outs, partner-sites link, EEA/UK consent) is what Google's program policy asks a publisher's
-policy to say — keep it if the section is ever rewritten.
+opt-outs, partner-sites link, EEA/UK consent) was what Google's program policy asked a publisher's
+policy to say. **2026-12-26: the AdSense code and that wording were removed (Michael's call); §7 now says the site
+carries no advertising.** Put the wording back only if ads ever return.
 
 ## Search-engine discovery: structured data + IndexNow (2026-10-07)
 
