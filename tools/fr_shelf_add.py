@@ -2,7 +2,7 @@
 """Add whole chapters of the public-domain French Bibles (and CRA) to the private shelf that check_fr.py reads:
   python3 tools/fr_shelf_add.py GEN 2 3        book codes are build_fr.USFM's: GEN, PSA, MAT, JHN ...
 The shelf is never committed. Safe to run from two sessions at once."""
-import fcntl, html, json, os, re, sys, urllib.request, zipfile
+import fcntl, html, json, os, re, sys, urllib.error, urllib.request, zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import build_fr as F
@@ -19,7 +19,14 @@ def get(url):
 new = {}
 for c in map(int, sys.argv[2:]):
     for key, tr in {"LSG": "fra_lsg", "DBY": "fra_jnd", "OST": "fra_ost", "CRA": "fra_ncl"}.items():
-        for x in get(f"https://bible.helloao.org/api/{tr}/{code}/{c}.json")["chapter"]["content"]:
+        try:
+            content = get(f"https://bible.helloao.org/api/{tr}/{code}/{c}.json")["chapter"]["content"]
+        except urllib.error.HTTPError as e:
+            if e.code != 404:
+                raise
+            print(f"WARNING: {key} has no {code} {c} at the source; not compared")
+            continue
+        for x in content:
             if x["type"] == "verse":
                 parts = [y if isinstance(y, str) else y.get("text", "") for y in x["content"] if isinstance(y, str) or "text" in y]
                 new.setdefault(key, {})[f"{code} {c}:{x['number']}"] = " ".join(" ".join(parts).split())
