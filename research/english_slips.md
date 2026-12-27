@@ -453,3 +453,9 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, John 21 | v19 | Tertullian and Origen “neither verified here” | clause removed, “reported from” stays; kind: writer’s note | read the note |
 | ✅ done | mister_translation.html + es, Acts 20 | v29 | “the page can say … and cannot say more” | now about the Greek word only; kind: writer’s note | read the note |
 | ✅ done | mister_translation.html + es, 1 Corinthians 3 | vv5, 9 | “Diākonoi”, “Georgion” | Diakonoi, Geōrgion | printed Greek |
+| ✅ done | mister_translation.html + es, Acts 18 | v4 | dialegomai “ten verses, those three and …” listed only nine | now lists all ten | grk_search διαλεγ/διελ |
+| ✅ done | mister_translation.html + es, Acts 18 | vv5, 10, 15, 24, 25, 26 | quoted words differ from our pages (Luke 4:38, 12:50, Phil 1:23, Acts 12:1, 10:42, 7:22, Luke 24:19, Luke 3:4, Num 6:18, Jer 1:8) | our page words; Spanish Luke 3:4 too | v.py |
+| ✅ done | mister_translation.html + es, Acts 18 | v9 | “Do not be afraid, for I am with you” quoted as old speech; Genesis says “do not fear” | now the pairing of the two phrases | read Genesis 26:24 |
+| ✅ done | mister_translation.html + es, Acts 18 | v24 | “only 1:12 of the Pauline verses is on these pages” | removed (stale) | 1 Corinthians 3, 4, 16 are live |
+| ✅ done | mister_translation.html + es, Acts 18 | v26 | version list left out NWT 1984 | added to “Priscilla and Aquila” | shelf_text NWT 1984 |
+| ✅ done | mister_translation.html + es, Acts 18 | vv1, 12 | “read in the Latin” (writer’s note) | removed | CC rule |
