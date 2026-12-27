@@ -343,3 +343,10 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, Acts 3 | closing | apostles "arrested for saying it twice" | 4:1-3: for teaching the people and announcing the resurrection; kind: garbled sentence | read Acts 4:1-3 |
 | ✅ done | mister_translation.html (EN only), Romans 12 | closing | verses 2's two verbs "kept apart as the shelf does not" | KJV, ASV, NWT, TNM all use two words | read 12:2 across the shelf |
 | ✅ done | mister_translation.html + es, Romans 12 | closing | hypomenō "as at 5:4" | 5:3-4 has the noun hypomonē, not the verb | read Rom 5:3-4 |
+| ✅ done | mister_translation.html + es, Acts 4 | n4-1, n4-13, n4-23 | Mark 6:44 "about"; hapantes "the wording of 2:4"; verse 17 text note said twice and inconsistent | no "about"; 2:4 has pantes; rewritten from the apparatus | read the Greek |
+| ✅ done | mister_translation.html + es, Acts 4 | n4-11, n4-32 | "the archive cannot say" about the Septuagint | Ps 117:22 has apedokimasan; Deut 15:4 has endees | Rahlfs, Swete |
+| ✅ done | mister_translation.html + es, Acts 5 | n5-22, n5-29, n5-33 | kremasantes given as Deuteronomy's Greek; "Holy Spirit" for KJV; a fetch artifact about the Living Bible; diaprizo | kremasēte; Holy Ghost; removed; diapriō | read the source |
+| ✅ done | mister_translation.html + es, Acts 6 | n6-8 | "one article" for the synagogue list; wonders-and-signs order "three verses" | a second article before Cilicia; 2:22 too | read the Greek |
+| ✅ done | mister_translation.html + es, Acts 7 | n7-1, n7-49 | 7:3 "word for word" with LXX Gen 12:1; Isa 66:1 differences true of one edition only; Num 9:15 as a Greek phrase | Acts adds kai deuro; Rahlfs and Swete differ; Hebrew | Rahlfs, Swete |
+| ✅ done | mister_translation.html + es, Acts 7 | several | Isa 63:10 "the same three words"; "four Greek words"; "Thes ta gonata"; NA28 also reads hymōn at 7:43 | as said | read the Greek, apparatus |
+| ✅ done | mister_translation.html + es, Acts 7 | n7-35 | Ps 19 reference gave only the Greek and Hebrew numbers (numbering alignment, not a slip) | 19:14 | numbering rule |
