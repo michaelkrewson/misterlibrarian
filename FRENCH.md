@@ -345,3 +345,4 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
 - Ezekiel 28-30: prince of Tyre, covering cherub, Pathros: « prince de Tyr, chérubin protecteur, Pathrôs ».
 - Ezekiel 31-33: cedar, pit, watchman: « cèdre, fosse, guetteur ».
 - Ezekiel 34-36: shepherds, Mount Seir, new heart: « bergers, mont Séïr, cœur nouveau ».
+- Ezekiel 37-39: dry bones, Gog, Magog: « os desséchés, Gog, Magog ».
