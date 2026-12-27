@@ -220,6 +220,10 @@ on each page says so. The Ostervald text reads as modernised; its source gives n
 | Jephthah, Gideon, Samson, Delilah, Micah (of Ephraim) | Jephté, Gédéon, Samson, Dalila, Mika | Judges |
 | Mizpah / Mizpeh | Mitspa / Mitspé | Judges 10-11, 20-21 |
 | filled the hand (installed a priest) | remplit la main | Judges 17 |
+| Saul (king), Jonathan, Samuel, Jesse, Goliath, Achish, Abigail, Nabal | Saül (Saul de Tarse keeps « Saul »), Jonathan, Samuel, Jessé, Goliath, Akish, Abigaïl, Nabal | 1 Samuel |
+| Jerubbaal, Gilboa, En-dor, Shunem, Ziklag, Keilah, Michmash, En-gedi, Adullam | Yeroubbaal, Guilboa, En-Dor, Shounem, Tsiqlag, Qéïla, Mikmas, En-Guédi, Adoullam | 1 Samuel |
+| leader (nagid) / the due of the king (mishpat) / seer / high place / lords vs commanders of the Philistines | chef / le droit du roi / voyant / haut lieu / princes vs chefs | 1 Samuel |
+| spirit of Jehovah rushes on / guilt offering / lyre (kinnor), harp (nevel) / armour-bearer | l'esprit de Jéhovah fond sur / sacrifice de culpabilité / lyre, harpe / porteur d'armes | 1 Samuel |
 | *Proposed for later chapters:* | | |
 | ekklēsia | assemblée | not « église » |
 | tsela | côté | not « côte » (rib) |
