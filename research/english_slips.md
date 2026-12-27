@@ -282,3 +282,7 @@ Added 2026-12-25 after all 87 John rows above were verified and fixed (the Spani
 | pending | mister_translation.html, Luke 22 | n22-35 | Isaiah “cited here by name” | Jesus says “what is written”; Isaiah is not named | read Luke 22:37 |
 | pending | mister_translation.html, Luke 22 | n22-43 | The one-hour rebuke is given to Peter individually by both Matthew and Mark | Matthew 26:40 addresses Peter in the plural | read the Greek of Matt 26:40 |
 | pending | mister_translation.html, Luke 22 | n22-54 | Second paragraph’s <strong> tag is not closed | the whole paragraph prints bold | look at the page |
+| pending | mister_translation.html, Luke 23 | n23-1 | Both courts “treat the reply as sufficient grounds to proceed” | Pilate’s next words are that he finds no guilt (23:4) | read 23:3-4 |
+| pending | mister_translation.html, Luke 23 | n23-32 | “This translation … marks the sentence, in the Greek line above, with the same double-bracket status” | the Greek line of 23:34 has no brackets | look at luke-23.html v34 |
+| pending | mister_translation.html, Luke 23 | n23-44 | Heading: the only Synoptic Gospel to give Jesus articulate last words at all | Matt 27:46 and Mark 15:34 record words from the cross; only the body’s “at the moment of death” is right | reword the heading |
+| pending | mister_translation.html, Luke 23 | n23-50 | Mark leaves Joseph’s vote open | worth noting that Mark 14:64 says all condemned him | read Mark 14:64 |
