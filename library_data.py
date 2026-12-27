@@ -5545,7 +5545,7 @@ ENCYCLOPEDIA = [
               "answer to the news &mdash; &lsquo;do not be afraid; only believe&rsquo; &mdash; is his direct "
               "reply to Jairus himself."),
     dict(slug="simon-of-cyrene", name="Simon of Cyrene", kind="person",
-         aliases=["Simon"],
+         aliases=[],   # never bare "Simon": he was the only candidate in Mark, so Peter's verses linked to him
          refs=[("Mark", 15, 21)],
          desc="The passer-by pressed into carrying Jesus's cross (Mark 15:21; Matthew 27:32; Luke 23:26). "
               "Cyrene was a prosperous Greek city on the coast of modern Libya, home to a substantial Jewish "
@@ -10089,6 +10089,9 @@ LINK_OVERRIDES = [
     # rather than at its first incidental mention.
     (36, 8, "Seir", 1, "edom"),             # "Esau dwelt in the hill country of Seir" — the territory verse
     (36, 8, "Edom", 1, "edom"),             # "— Esau is Edom"
+    ("Mark", 1, 16, "Simon", 1, "simon-peter"),   # "he saw Simon and Andrew"
+    ("Mark", 3, 16, "Simon", 1, "simon-peter"),   # "he laid on Simon the name Peter"
+    ("Mark", 14, 37, "Simon", 1, "simon-peter"),  # "Simon, are you sleeping?"
     ("Acts", 12, 2, "John", 1, "john-apostle"),   # "James the brother of John" is the son of Zebedee, not the Baptist
     ("Acts", 12, 12, "John", 1, "john-mark"),     # "the mother of John, the one called Mark"
     ("Acts", 12, 25, "John", 1, "john-mark"),     # "taking along with them John, the one named Mark"
