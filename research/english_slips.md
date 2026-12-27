@@ -400,3 +400,10 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, 1 Corinthians 1 | n31 | Jeremiah's wise-strong-rich "precisely the trio" of v26; quote not in our page's words | close, third differs; quote from our Jeremiah 9:23-24; kind: overstatement, OT page misquoted | pages |
 | ✅ done | mister_translation.html + es, 1 Corinthians 1 | closing | letter closes on the same three names it opened with | removed; chapter 16 has Stephanas, Fortunatus, Achaicus; kind: cross-reference | 1 Corinthians 16 |
 | ✅ done | mister_translation.html + es, 1 Corinthians 1 | n23 | Christos estaurōmenos | Christon estaurōmenon (the printed case); kind: word form | Greek |
+| ✅ done | mister_translation.html + es, Acts 13 | v19 note | KJV and Geneva "by lot" treated as rendering the printed verb | they follow the Textus Receptus (kateklērodotēsen), now said; kind: edition difference | TR opened |
+| ✅ done | mister_translation.html + es, Acts 13 | v23 note | "raised" not traced to its text | the Textus Receptus reads ēgeiren; kind: edition difference | TR opened |
+| ✅ done | mister_translation.html + es, Acts 13 | v24 apparatus | RP said to read tō laō without "all" | RP reads only tō ("to Israel"); kind: apparatus witnesses | apparatus, two Byzantine-based texts |
+| ✅ done | mister_translation.html + es, Acts 13 | v35 apparatus | RP said to add the article en tō | no such reading at v35 (it belongs to v39); removed; kind: apparatus | apparatus |
+| ✅ done | mister_translation.html + es, Acts 13 | v46 note | "Barnabas and then Saul speak boldly" at 9:27, 9:28 | it is Saul both times; kind: speaker | pages |
+| ✅ done | mister_translation.html + es, Acts 13 | v50 note and closing | diōgmos said to be the word of 11:19 | 11:19 has thlipsis; kind: word at a verse | Greek |
+| ✅ done | mister_translation.html + es, Acts 13 | v2, v43 notes | quotes of Romans 15:27 and 11:23 not in our pages' words | quote the pages; kind: our page misquoted | pages |
