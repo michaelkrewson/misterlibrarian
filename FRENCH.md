@@ -6,6 +6,7 @@ Status: live since 2026-12-25. Which chapters exist is whatever is in `source/fr
 - Build: `python3 build_fr.py` (writes only `*.fr.html` and `verses-fr/`, which the search reads)
 - Front page, contents, search and introductions: `source/fr/pages/`, `search-fr.js`
 - Check: `python3 tools/check_fr.py ~/projects/misterlibrarian/source/shelf/fr/fr_shelf.json` (every quotation against the real verse; verse numbers, anchors, Hebrew/Greek and
+- Links to chapters that are French now: `python3 tools/fr_links.py` lists the "(en anglais)" links that can point at the French page (page and anchor exist; note links wait for notes). Add page names or `--nt` to limit it, `--write` to apply, then build. Run it before publishing new chapters or notes. Do not write "déjà sur ces pages" asides.
   words of Jesus against the English source; verses that match a French Bible word for word)
 
 ## Adding chapters (the batch method)
