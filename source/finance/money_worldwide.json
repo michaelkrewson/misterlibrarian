@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 02:10 UTC",
+ "generated": "2026-12-28 09:10 UTC",
  "fx": {
   "base": "USD",
   "date": "2026-12-24",
@@ -511,99 +511,99 @@
     "country": "United States",
     "flag": "🇺🇸",
     "tonnes": 8133,
-    "usd": 948865974556.1735
+    "usd": 944996027861.4491
    },
    {
     "country": "Germany",
     "flag": "🇩🇪",
     "tonnes": 3355,
-    "usd": 391423256441.16095
+    "usd": 389826838002.602
    },
    {
     "country": "Italy",
     "flag": "🇮🇹",
     "tonnes": 2452,
-    "usd": 286071482799.9185
+    "usd": 284904741216.80475
    },
    {
     "country": "France",
     "flag": "🇫🇷",
     "tonnes": 2437,
-    "usd": 284321453337.4394
+    "usd": 283161849243.6188
    },
    {
     "country": "China",
     "flag": "🇨🇳",
     "tonnes": 2313,
-    "usd": 269854543114.27878
+    "usd": 268753942265.28122
    },
    {
     "country": "Russia",
     "flag": "🇷🇺",
     "tonnes": 2299,
-    "usd": 268221182282.63156
+    "usd": 267127243090.30756
    },
    {
     "country": "Switzerland",
     "flag": "🇨🇭",
     "tonnes": 1040,
-    "usd": 121335376065.21829
+    "usd": 120840510140.896
    },
    {
     "country": "India",
     "flag": "🇮🇳",
     "tonnes": 880,
-    "usd": 102668395132.10779
+    "usd": 102249662426.91199
    },
    {
     "country": "Japan",
     "flag": "🇯🇵",
     "tonnes": 846,
-    "usd": 98701661683.82181
+    "usd": 98299107287.6904
    },
    {
     "country": "Turkey",
     "flag": "🇹🇷",
     "tonnes": 635,
-    "usd": 74084580578.28232
+    "usd": 73782426864.874
    },
    {
     "country": "Netherlands",
     "flag": "🇳🇱",
     "tonnes": 612,
-    "usd": 71401202069.14769
+    "usd": 71109992505.9888
    },
    {
     "country": "Poland",
     "flag": "🇵🇱",
     "tonnes": 582,
-    "usd": 67901143144.18946
+    "usd": 67624208559.61679
    },
    {
     "country": "Taiwan",
     "flag": "🇹🇼",
     "tonnes": 424,
-    "usd": 49467499472.74284
+    "usd": 49265746442.0576
    },
    {
     "country": "Uzbekistan",
     "flag": "🇺🇿",
     "tonnes": 416,
-    "usd": 48534150426.08732
+    "usd": 48336204056.3584
    },
    {
     "country": "Portugal",
     "flag": "🇵🇹",
     "tonnes": 383,
-    "usd": 44684085608.63328
+    "usd": 44501841715.3492
    }
   ],
   "total_tonnes": 26807,
-  "total_usd": 3127535986711.8335,
+  "total_usd": 3114780341679.8066,
   "world_official_tonnes_estimate": 36600,
-  "price_usd_oz": 3628.800048828125,
-  "price_as_of": "2026-12-28 02:08 UTC",
-  "world_market_value_usd": 25231341446869.65,
+  "price_usd_oz": 3614.0,
+  "price_as_of": "2026-12-28 09:08 UTC",
+  "world_market_value_usd": 25128435505404.684,
   "source_note": "World Gold Council, compiled from IMF International Financial Statistics reporting; most recent WGC compilation as of early 2026 (Q4 2025 / Q1 2026 reporting round, per-country update cadence varies — several countries report only quarterly or annually). Tonnages are official-sector holdings only — they exclude private and unofficial holdings entirely."
  },
  "debt_gdp": {
@@ -1981,12 +1981,12 @@
   "world_debt_usd_b": 120669.37616820235
  },
  "bitcoin": {
-  "price_usd": 48681.80859375,
-  "market_cap_usd": 980011815120.2019,
+  "price_usd": 48161.71875,
+  "market_cap_usd": 969549881381.8359,
   "btc_rank": 16,
-  "volatility_pct": 41.5788111731862,
-  "turnover_usd": 18872820154.631886,
-  "broad_yoy_pct": 0.8164660508719304,
+  "volatility_pct": 41.60618684643006,
+  "turnover_usd": 22179738831.43834,
+  "broad_yoy_pct": 0.8164593333521682,
   "lineup": [
    {
     "label": "Broad money — 14 economies with live data",
@@ -1995,12 +1995,12 @@
    },
    {
     "label": "Gold — all above-ground supply",
-    "usd": 25231341446869.65,
+    "usd": 25128435505404.684,
     "note": "Every ounce ever mined, at today's price — not just central-bank reserves, and deliberately NOT added into the money-supply bar above it."
    },
    {
     "label": "Bitcoin — total market cap",
-    "usd": 980011815120.2019,
+    "usd": 969549881381.8359,
     "note": "21 million coins, fixed by consensus rule — the fixed point this whole lineup is measured against."
    }
   ]
