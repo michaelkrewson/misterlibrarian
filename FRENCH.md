@@ -347,3 +347,4 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
 - Ezekiel 34-36: shepherds, Mount Seir, new heart: « bergers, mont Séïr, cœur nouveau ».
 - Ezekiel 37-39: dry bones, Gog, Magog: « os desséchés, Gog, Magog ».
 - Ezekiel 40-41: gatehouse, vestibule, court, reed: « porte, vestibule, parvis, canne ».
+- Ezekiel 42-44: chambers, altar hearth, Zadok: « chambres, foyer de l'autel, Tsadoq ».
