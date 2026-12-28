@@ -26951,7 +26951,7 @@ CHAPTER_ART = {
              "is chosen for what it gets right about the METHOD on display in this chapter: Paul's "
              "raised, open hands are the gesture of a man building a case point by point for an "
              "audience that includes both the persuaded and the skeptical &mdash; the same rhetorical "
-             "structure as the four rhetorical blows of vv21-22 (steal, adultery, idols, temple "
+             "structure as the four rhetorical blows of vv21-22 (teaching, stealing, adultery, temple "
              "robbery), each one landing before the next begins. Raphael painted this as a cartoon "
              "&mdash; a full-scale design, pricked and pounced for tapestry weavers &mdash; commissioned "
              "by Pope Leo X for the Sistine Chapel; the tapestries themselves still hang there on "
@@ -26963,7 +26963,7 @@ CHAPTER_ART = {
                 "exhibe este capítulo: las manos alzadas y abiertas de Pablo son el gesto de un "
                 "hombre que construye un caso punto por punto ante un público que incluye tanto a "
                 "los persuadidos como a los escépticos &mdash; la misma estructura retórica de los "
-                "cuatro golpes de los vv. 21-22 (hurto, adulterio, ídolos, sacrilegio), cada uno "
+                "cuatro golpes de los vv. 21-22 (enseñar, hurtar, adulterar, sacrilegio), cada uno "
                 "cayendo antes de que empiece el siguiente. Rafael pintó esto como un cartón &mdash; "
                 "un diseño a tamaño completo, picado y estarcido para los tejedores de tapices "
                 "&mdash; encargado por el papa León X para la Capilla Sixtina; los propios tapices "
@@ -38143,7 +38143,7 @@ DICTIONARY_ES.update({
 
 CHRON_CHAPTERS["rom3"] = dict(era='apostolic',
     when='''The same letter, the same dictation: no narrative time passes between chapters. The argument turns from the indictment of Jew and Gentile to its consequence, the objector&rsquo;s questions about the Jew&rsquo;s advantage and God&rsquo;s faithfulness, the chain of quotations from the Psalms and Isaiah, the world made accountable, and the &lsquo;but now&rsquo; of God&rsquo;s righteousness apart from law.''',
-    clock='''Undated by the text, continuous with chapters 1 and 2; this library dates the letter no more closely than those chapters do.''')
+    clock='''Undated by the text, continuous with chapters 1 and 2; the letter is dated no more closely here than in those chapters.''')
 
 # Flip the plain "not yet on these pages" mentions of Romans 3 now that the chapter is on the site.
 def _swap_rom3(old, new):
@@ -38283,7 +38283,7 @@ del _nsr4d, _nsr4e
 # ---- Romans 4 (EN + ES) ----
 CHRON_CHAPTERS["rom4"] = dict(era='apostolic',
     when='''The same letter, the same dictation: no narrative time passes between chapters. The argument takes Abraham as its test case: what Genesis says he found, the reckoning of Genesis 15:6 and David&rsquo;s blessing in Psalm 32, the order of reckoning and circumcision, the promise and the law, the faith of a man a hundred years old, and the believers for whom the sentence was also written.''',
-    clock='''Undated by the text, continuous with chapters 1 to 3; this library dates the letter no more closely than those chapters do. The ages in the story Paul tells are Genesis&rsquo;s: Abram is seventy-five when he leaves Haran, about eighty-five when the reckoning is placed before Hagar, ninety-nine at his circumcision and a hundred when Isaac is born.''')
+    clock='''Undated by the text, continuous with chapters 1 to 3; the letter is dated no more closely here than in those chapters. The ages in the story Paul tells are Genesis&rsquo;s: Abram is seventy-five when he leaves Haran, about eighty-five when the reckoning is placed before Hagar, ninety-nine at his circumcision and a hundred when Isaac is born.''')
 
 CHAPTER_ART["rom4"] = [dict(
     file="rom4-god-promises-abraham.jpg",
@@ -38351,7 +38351,7 @@ del _nsr5d, _nsr5e
 # ---- Romans 5 (EN + ES) ----
 CHRON_CHAPTERS["rom5"] = dict(era='apostolic',
     when='''The same letter, the same dictation: no narrative time passes between chapters. Having argued from Abraham that righteousness is reckoned out of faith, the letter turns to what the justified person has (peace, access, a place to stand, a ground for boasting in hope and tribulation), then to the comparison of Adam with the one man through whom the gracious gift comes: sin and death entering the world, law coming in alongside, and grace reigning through righteousness to eternal life.''',
-    clock='''Undated by the text, continuous with chapters 1 to 4; this library dates the letter no more closely than those chapters do. The only time-line the chapter itself draws is the one it names: &ldquo;from Adam until Moses,&rdquo; death reigning before the law came in.''')
+    clock='''Undated by the text, continuous with chapters 1 to 4; the letter is dated no more closely here than in those chapters. The only time-line the chapter itself draws is the one it names: &ldquo;from Adam until Moses,&rdquo; death reigning before the law came in.''')
 
 CHAPTER_ART["rom5"] = [dict(
     file="rom5-altdorfer-adam-eve-fruit.jpg",
@@ -38435,7 +38435,7 @@ _swap6('opsonion',
 # ---- Romans 6 (EN + ES) ----
 CHRON_CHAPTERS["rom6"] = dict(era='apostolic',
     when='''The same letter, the same dictation: no narrative time passes between chapters. Having ended chapter 5 on grace reigning where sin increased, the letter takes up the objection that sentence invites, that the answer to sin is more sin, and answers it twice: first from baptism, with its burial, its likeness of death and its life with him; then from slavery, with the slave of sin, the slave of righteousness, and the pay each master gives.''',
-    clock='''Undated by the text, continuous with chapters 1 to 5; this library dates the letter no more closely than those chapters do. The only time-markers the chapter itself uses are &ldquo;when you were slaves of sin,&rdquo; &ldquo;at that time&rdquo; and &ldquo;now&rdquo; (verses 20 to 22), the readers&rsquo; own before and after.''')
+    clock='''Undated by the text, continuous with chapters 1 to 5; the letter is dated no more closely here than in those chapters. The only time-markers the chapter itself uses are &ldquo;when you were slaves of sin,&rdquo; &ldquo;at that time&rdquo; and &ldquo;now&rdquo; (verses 20 to 22), the readers&rsquo; own before and after.''')
 
 CHAPTER_ART["rom6"] = [dict(
     file="rom6-durer-entombment.jpg",
@@ -38594,7 +38594,7 @@ _swap7('kyrieuo',
 # ---- Romans 7 (EN + ES) ----
 CHRON_CHAPTERS["rom7"] = dict(era='apostolic',
     when='''The same letter, the same dictation: no narrative time passes between chapters. Chapter 6 ended on the wages of sin and the gracious gift of God; chapter 7 takes up what the last two chapters left standing, the law. It answers in three moves: a picture from marriage law, in which a death ends a claim; the objection that the law is itself sin; and a first-person speaker who finds the law holy, himself divided, and a rescue he can only thank God for.''',
-    clock='''Undated by the text, continuous with chapters 1 to 6; this library dates the letter no more closely than those chapters do. The only time-markers the chapter uses are the speaker&rsquo;s own: &ldquo;once&rdquo; and &ldquo;when the commandment came&rdquo; (verses 9&ndash;10), and the shift from past to present tense at verse 14.''')
+    clock='''Undated by the text, continuous with chapters 1 to 6; the letter is dated no more closely here than in those chapters. The only time-markers the chapter uses are the speaker&rsquo;s own: &ldquo;once&rdquo; and &ldquo;when the commandment came&rdquo; (verses 9&ndash;10), and the shift from past to present tense at verse 14.''')
 
 CHAPTER_ART["rom7"] = [dict(
     file="rom7-cranach-law-and-gospel.jpg",
@@ -38704,7 +38704,7 @@ _swap9('apoleia',
 # ---- Romans 9 (EN + ES) ----
 CHRON_CHAPTERS["rom9"] = dict(era='apostolic',
     when='''The same letter, the same dictation: no narrative time passes between chapters. Chapter 8 ended on nothing able to separate us from the love of God; chapter 9 opens, with no connecting word, on an oath and a grief for Paul&rsquo;s own people, and then answers the charge that God&rsquo;s word has &ldquo;fallen through&rdquo; in four moves: from Isaac and Rebekah&rsquo;s twins, from Pharaoh and the potter, from Hosea and Isaiah, and from a stone of stumbling.''',
-    clock='''Undated by the text, continuous with chapters 1 to 8; this library dates the letter no more closely than those chapters do. The only time-markers the chapter uses are the ones it quotes: &ldquo;at this season&rdquo; (verse 9), &ldquo;not yet born&rdquo; (verse 11) and &ldquo;in the place where it was said&rdquo; (verse 26).''')
+    clock='''Undated by the text, continuous with chapters 1 to 8; the letter is dated no more closely here than in those chapters. The only time-markers the chapter uses are the ones it quotes: &ldquo;at this season&rdquo; (verse 9), &ldquo;not yet born&rdquo; (verse 11) and &ldquo;in the place where it was said&rdquo; (verse 26).''')
 
 CHAPTER_ART["rom9"] = [dict(
     file="rom9-stom-esau-sells-birthright.jpg",
@@ -39193,7 +39193,7 @@ _add10('epikaleo',
 # ---- Romans 10 (EN + ES) ----
 CHRON_CHAPTERS["rom10"] = dict(era='apostolic',
     when='''The same letter, the same dictation: no narrative time passes between chapters. Chapter 9 ended on a stone of stumbling and a believer who will not be put to shame; chapter 10 begins with Paul&rsquo;s wish and petition for his people, names their lack (a zeal without accurate knowledge), and then walks a chain: Christ the end of law, the word that is near (Deuteronomy), a confession and a belief, one Lord rich toward all who call on him (Joel), and the questions that run backwards from calling to being sent. It closes with Israel and three quotations from Moses, the Psalms and Isaiah.''',
-    clock='''Undated by the text, continuous with chapters 1 to 9; this library dates the letter no more closely than those chapters do. The only time-words the chapter uses are the ones it quotes: &ldquo;all day long&rdquo; (verse 21), and the &ldquo;first&rdquo; of &ldquo;First Moses says&rdquo; (verse 19).''')
+    clock='''Undated by the text, continuous with chapters 1 to 9; the letter is dated no more closely here than in those chapters. The only time-words the chapter uses are the ones it quotes: &ldquo;all day long&rdquo; (verse 21), and the &ldquo;first&rdquo; of &ldquo;First Moses says&rdquo; (verse 19).''')
 
 CHAPTER_ART["rom10"] = [dict(
     file="rom10-valentin-de-boulogne-paul-writing-epistles.jpg",
