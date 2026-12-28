@@ -350,3 +350,4 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
 - Ezekiel 42-44: chambers, altar hearth, Zadok: « chambres, foyer de l'autel, Tsadoq ».
 - Ezekiel 45-48: portion, prince, Jehovah is there: « portion, prince, Jéhovah est là ».
 - Daniel 1-2: Daniel's names, Shinar, Nebuchadnezzar's statue: « Beltshatsar, Shadrak, Méshak, Abed-Négo, Shinéar ».
+- Daniel 3-6: Most High, mene tekel peres, Medes and Persians: « le Très-Haut, mené, teqel, pérès, les Mèdes et les Perses ».
