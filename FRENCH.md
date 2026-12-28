@@ -348,3 +348,4 @@ Within steps 2 and 3, the suggested order is John, Genesis, the other Gospels, P
 - Ezekiel 37-39: dry bones, Gog, Magog: « os desséchés, Gog, Magog ».
 - Ezekiel 40-41: gatehouse, vestibule, court, reed: « porte, vestibule, parvis, canne ».
 - Ezekiel 42-44: chambers, altar hearth, Zadok: « chambres, foyer de l'autel, Tsadoq ».
+- Ezekiel 45-48: portion, prince, Jehovah is there: « portion, prince, Jéhovah est là ».
