@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-29 07:59 UTC",
+ "generated": "2026-12-29 08:08 UTC",
  "assets": [
   {
    "chg_1y": -20.57,
    "ath": 5318.3999,
    "ath_date": "2026-01-29",
-   "ath_off": -31.77,
+   "ath_off": -31.83,
    "daily_at": "2026-12-29",
    "name": "Gold",
    "symbol": "GOLD",
@@ -13,9 +13,9 @@
    "country": "🌐",
    "emoji": "🥇",
    "domain": null,
-   "market_cap": 25232731723606.418,
-   "price": 3629.0,
-   "change_pct": 0.29,
+   "market_cap": 25207005662622.58,
+   "price": 3625.300048828125,
+   "change_pct": 0.19,
    "spark": [
     3853.0,
     3864.2,
@@ -46,7 +46,7 @@
     3618.6001,
     3646.7,
     3603.1001,
-    3629.0
+    3625.3
    ],
    "rank": 1
   },
@@ -314,7 +314,7 @@
    "chg_1y": -44.77,
    "ath": 115.08,
    "ath_date": "2026-01-26",
-   "ath_off": -62.8,
+   "ath_off": -62.9,
    "daily_at": "2026-12-29",
    "name": "Silver",
    "symbol": "SILVER",
@@ -322,9 +322,9 @@
    "country": "🌐",
    "emoji": "🥈",
    "domain": null,
-   "market_cap": 2408653635672.08,
-   "price": 42.810001373291016,
-   "change_pct": 0.29,
+   "market_cap": 2402183203481.899,
+   "price": 42.69499969482422,
+   "change_pct": 0.02,
    "spark": [
     46.785,
     47.288,
@@ -355,7 +355,7 @@
     41.461,
     42.424,
     41.553,
-    42.81
+    42.695
    ],
    "rank": 7
   },
@@ -519,7 +519,7 @@
    "chg_1y": 10.43,
    "ath": 10.2966,
    "ath_date": "2022-05-16",
-   "ath_off": -32.47,
+   "ath_off": -32.41,
    "employees": null,
    "revenue": 514922493510,
    "margin": 23.2,
@@ -530,9 +530,9 @@
    "country": "🇸🇦",
    "emoji": null,
    "domain": "aramco.com",
-   "market_cap": 1682161104715.6643,
-   "price": 6.9537397562689875,
-   "change_pct": -0.08,
+   "market_cap": 1683451135092.3892,
+   "price": 6.959072500851107,
+   "change_pct": 0.0,
    "spark": [
     7.0337,
     7.0497,
@@ -563,7 +563,7 @@
     7.0124,
     7.0071,
     6.9537,
-    6.9537
+    6.9591
    ],
    "rank": 11
   },
@@ -779,7 +779,7 @@
    "chg_1y": -43.84,
    "ath": 124752.5312,
    "ath_date": "2025-10-06",
-   "ath_off": -61.14,
+   "ath_off": -61.3,
    "daily_at": "2026-12-29",
    "name": "Bitcoin",
    "symbol": "BTC",
@@ -787,9 +787,9 @@
    "country": "🌐",
    "emoji": "₿",
    "domain": null,
-   "market_cap": 975884404402.3492,
-   "price": 48475.23046875,
-   "change_pct": -1.0,
+   "market_cap": 972054516366.9434,
+   "price": 48284.98046875,
+   "change_pct": -1.39,
    "spark": [
     59535.6602,
     59621.582,
@@ -820,7 +820,7 @@
     49297.6445,
     49236.9883,
     48965.0312,
-    48475.2305
+    48286.4883
    ],
    "rank": 16
   },
@@ -934,7 +934,7 @@
  "constants": {
   "gold_tonnes": 216265,
   "silver_tonnes": 1750000,
-  "btc_circulating": 20131609.38,
-  "btc_block_height": 982130
+  "btc_circulating": 20131612.5,
+  "btc_block_height": 982131
  }
 }
