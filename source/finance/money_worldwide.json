@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 16:50 UTC",
+ "generated": "2026-12-30 23:10 UTC",
  "fx": {
   "base": "USD",
   "date": "2026-12-30",
@@ -511,99 +511,99 @@
     "country": "United States",
     "flag": "🇺🇸",
     "tonnes": 8133,
-    "usd": 926613828940.297
+    "usd": 924861912159.9186
    },
    {
     "country": "Germany",
     "flag": "🇩🇪",
     "tonnes": 3355,
-    "usd": 382243870170.25653
+    "usd": 381521174879.691
    },
    {
     "country": "Italy",
     "flag": "🇮🇹",
     "tonnes": 2452,
-    "usd": 279362733131.8834
+    "usd": 278834551655.73834
    },
    {
     "country": "France",
     "flag": "🇫🇷",
     "tonnes": 2437,
-    "usd": 277653744144.53503
+    "usd": 277128793794.87537
    },
    {
     "country": "China",
     "flag": "🇨🇳",
     "tonnes": 2313,
-    "usd": 263526101849.12173
+    "usd": 263027862145.07462
    },
    {
     "country": "Russia",
     "flag": "🇷🇺",
     "tonnes": 2299,
-    "usd": 261931045460.92987
+    "usd": 261435821474.93576
    },
    {
     "country": "Switzerland",
     "flag": "🇨🇭",
     "tonnes": 1040,
-    "usd": 118489903122.82169
+    "usd": 118265878353.168
    },
    {
     "country": "India",
     "flag": "🇮🇳",
     "tonnes": 880,
-    "usd": 100260687257.7722
+    "usd": 100071127837.29599
    },
    {
     "country": "Japan",
     "flag": "🇯🇵",
     "tonnes": 846,
-    "usd": 96386978886.44919
+    "usd": 96204743352.6732
    },
    {
     "country": "Turkey",
     "flag": "🇹🇷",
     "tonnes": 635,
-    "usd": 72347200464.41516
+    "usd": 72210416109.86699
    },
    {
     "country": "Netherlands",
     "flag": "🇳🇱",
     "tonnes": 612,
-    "usd": 69726750683.8143
+    "usd": 69594920723.2104
    },
    {
     "country": "Poland",
     "flag": "🇵🇱",
     "tonnes": 582,
-    "usd": 66308772709.117516
+    "usd": 66183405001.48439
    },
    {
     "country": "Taiwan",
     "flag": "🇹🇼",
     "tonnes": 424,
-    "usd": 48307422042.38115
+    "usd": 48216088867.0608
    },
    {
     "country": "Uzbekistan",
     "flag": "🇺🇿",
     "tonnes": 416,
-    "usd": 47395961249.12868
+    "usd": 47306351341.2672
    },
    {
     "country": "Portugal",
     "flag": "🇵🇹",
     "tonnes": 383,
-    "usd": 43636185476.96222
+    "usd": 43553684047.3686
    }
   ],
   "total_tonnes": 26807,
-  "total_usd": 3054191185589.8857,
+  "total_usd": 3048416731743.6294,
   "world_official_tonnes_estimate": 36600,
-  "price_usd_oz": 3543.699951171875,
-  "price_as_of": "2026-12-30 16:48 UTC",
-  "world_market_value_usd": 24639633556593.3,
+  "price_usd_oz": 3537.0,
+  "price_as_of": "2026-12-30 23:08 UTC",
+  "world_market_value_usd": 24593048251969.113,
   "source_note": "World Gold Council, compiled from IMF International Financial Statistics reporting; most recent WGC compilation as of early 2026 (Q4 2025 / Q1 2026 reporting round, per-country update cadence varies — several countries report only quarterly or annually). Tonnages are official-sector holdings only — they exclude private and unofficial holdings entirely."
  },
  "debt_gdp": {
@@ -1981,12 +1981,12 @@
   "world_debt_usd_b": 120669.37616820235
  },
  "bitcoin": {
-  "price_usd": 48607.98046875,
-  "market_cap_usd": 978587103392.3584,
-  "btc_rank": 16,
-  "volatility_pct": 41.5909705712329,
-  "turnover_usd": 22843927211.335144,
-  "broad_yoy_pct": 0.8164147230327488,
+  "price_usd": 49764.62890625,
+  "market_cap_usd": 1001879704084.2457,
+  "btc_rank": 15,
+  "volatility_pct": 41.69110607400212,
+  "turnover_usd": 25114988914.299606,
+  "broad_yoy_pct": 0.8164092740135721,
   "lineup": [
    {
     "label": "Broad money — 14 economies with live data",
@@ -1995,12 +1995,12 @@
    },
    {
     "label": "Gold — all above-ground supply",
-    "usd": 24639633556593.3,
+    "usd": 24593048251969.113,
     "note": "Every ounce ever mined, at today's price — not just central-bank reserves, and deliberately NOT added into the money-supply bar above it."
    },
    {
     "label": "Bitcoin — total market cap",
-    "usd": 978587103392.3584,
+    "usd": 1001879704084.2457,
     "note": "21 million coins, fixed by consensus rule — the fixed point this whole lineup is measured against."
    }
   ]
