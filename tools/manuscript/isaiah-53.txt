@@ -1,0 +1,279 @@
+# Isaiah 53 and the Great Isaiah Scroll (the column 44 picture of the first edition). Format: see assemble.py.
+# Lines are counted from the top of that picture, which begins at the column's line 5.
+
+== 1 44:1-1
+head: The scroll asks ‘to whom’ where ours asks ‘upon whom’ | El rollo pregunta «a quién» donde el nuestro pregunta «sobre quién» | Le rouleau demande « à qui » là où le nôtre demande « sur qui »
+minor: Also: ‘our report’ is spelled longer. | Además: «lo que oímos» se escribe más largo. | De plus, « ce que nous avons entendu » est écrit plus longuement.
+0 who?|¿quién?|qui ? = 0 | 0 | 0
+1 has believed|ha creído|a cru = 1,2 | 1,2 | 1-2
+2 our report (what we heard)|lo que oímos|ce que nous avons entendu = 3,4,5 | 3,4,5 | 3-7
+3 and the arm of|y el brazo de|et le bras de = 6,7,8 | 6,7,8 | 8-10
+4 Jehovah|Jehová|Jéhovah = 9,10 | 9,10 | 11-12
+5 upon|sobre|sur = 11 | 11 | 13
+6 whom?|¿quién?|qui ? = 12 | 12 | 14
+7 has it been revealed|se ha revelado|s’est-il révélé = 13,14,15,16 | 13,14,15 | 15-19
+* 5 אל 44:1 782-865
+sg: to | a | à
+og: upon | sobre | sur
+why: Probably no real change: Hebrew often swaps these two words. | Probablemente no cambia nada: el hebreo intercambia a menudo estas dos palabras. | Probablement aucun vrai changement : l’hébreu échange souvent ces deux mots.
+
+== 2 44:1-3
+head: The scroll adds a second ‘to him’ | El rollo añade un segundo «para él» | Le rouleau ajoute un second « à lui »
+minor: Also: longer spellings, ‘look at him’ and ‘desire him’ written another way, and an extra letter on the first verb, whose effect is unclear. | Además: grafías más largas, «lo miremos» y «lo deseemos» escritos de otro modo, y una letra de más en el primer verbo, de efecto dudoso. | De plus : des orthographes plus longues, « le regardions » et « le désirions » écrits autrement, et une lettre en plus au premier verbe, dont l’effet n’est pas clair.
+0 and he came up|y subió|et il est monté = 0,1,2 | 0 | 0-2
+1 like the sapling|como el retoño|comme le jeune plant = 3,4,5 | 1,2,3 | 5-8
+2 before him|delante de él|devant lui = 6,7 | 4,5,6 | 3-4
+3 and like the root|y como la raíz|et comme la racine = 8,9,10,11 | 7,8,9,10 | 9-13
+4 out of ground|de tierra|hors d’une terre = 12,13,15 | 11,12 | 14-15
+5 dryness|sequedad|desséchée = 14 | 13 | 16
+6 not (no)|no (sin)|pas (sans) = 16 | 14 | 19
+7 form|forma|forme = 17 | 15 | 20
+8 to him|para él|pour lui = 18,19 | - | 17-18
+9 and not|y no|et pas = 20,21 | 16,17 | 21
+10 splendour|esplendor|éclat = 22 | 18 | 22
+11 and we should look at him|y que lo miremos|pour que nous le regardions = 23,24,25,26,27,28 | 19,20,21,22 | 23-27
+12 and not|y no|et pas = 29,30 | 23,24 | 28-29
+13 appearance|apariencia|apparence = 31 | 25 | 30
+14 and we should desire him|y que lo deseemos|pour que nous le désirions = 32,33,34,35,36 | 26,27,28,29 | 31-35
+* - לו 44:2 548-603
+sg: to him | para él | à lui
+why: No real change in meaning: it says ‘to him’ again, about the splendour. | No cambia el sentido: repite «para él» al hablar del esplendor. | Aucun vrai changement de sens : il redit « à lui », à propos de l’éclat.
+
+== 3 44:3-4
+head: Small differences: ‘we despised him’ where ours says ‘despised’ | Diferencias pequeñas: «lo despreciamos» donde el nuestro dice «despreciado» | Petites différences : « nous l’avons méprisé » là où le nôtre dit « méprisé »
+minor: Also: an extra ‘and’ before ‘a man of pains’, ‘acquainted’ in a slightly different form, and longer spellings. | Además: una «y» de más antes de «varón de dolores», «conocedor» en una forma algo distinta y grafías más largas. | De plus : un « et » en trop devant « un homme de douleurs », « familier » sous une forme un peu différente, et des orthographes plus longues.
+0 despised|despreciado|méprisé = 0 | 0 | 0
+1 and ceasing (rejected)|y cese (rechazado)|et délaissé = 1,2 | 1,2 | 1-2
+2 of men|de hombres|des hommes = 3,4 | 3,4 | 3-4
+3 a man|un hombre|un homme = 5,6 | 5 | 5
+4 of pains|de dolores|de douleurs = 7,8 | 6,7 | 6-7
+5 and acquainted|y conocedor|et familier = 9,10,11 | 8,9 | 8-9
+6 of sickness|de enfermedad|de la maladie = 12 | 10,11,12 | 10-12
+7 and like a hiding|y como un ocultar|et comme on se cache = 13,14,15,16 | 13,14,15,16 | 13-15,18-20
+8 of face|del rostro|le visage = 17,18 | 17,18 | 21-22
+9 from him, or from us|de él, o de nosotros|devant lui ou devant nous ! = 19,20 | 19,20 | 16-17
+10 despised|despreciado|méprisé = 21 | 21 | 23
+11 and not|y no|et pas = 22,25 | 22,23 | 24,26
+12 we reckoned him|lo estimamos|nous n’avons fait cas de lui = 23,24,26,27 | 24,25,26,27 | 25,27-31
+* 10 ונבוזהו 44:4 985-1215
+sg: and we despised him | y lo despreciamos | et nous l’avons méprisé
+og: despised | despreciado | méprisé
+why: It says who did the despising; the thought is much the same. | Dice quién despreció; la idea es casi la misma. | Il dit qui méprisait ; l’idée est à peu près la même.
+
+== 4 44:4-6
+head: Only small differences: one extra ‘and’ | Solo diferencias pequeñas: una «y» de más | Seulement de petites différences : un « et » en plus
+minor: The ‘and’ comes before ‘struck’; several words are also spelled longer. | La «y» está antes de «golpeado»; además varias palabras se escriben más largas. | Le « et » se trouve devant « atteint » ; plusieurs mots sont aussi écrits plus longuement.
+0 surely|ciertamente|assurément = 0 | 0 | 0
+1 our sicknesses|nuestras enfermedades|nos maladies = 3,4 | 2,3 | 3-4
+2 he|él|lui = 5 | - | 1-2
+3 bore|llevó|a portées = 6 | 6 | 5-7
+4 and our pains|y nuestros dolores|et nos douleurs = 7,8,9 | 7,8,9 | 8-10
+5 he carried them|él los cargó|il les a endossées = 10,11,12 | 10,11,12 | 11-14
+6 and we|y nosotros|et nous = 13,14,15 | 13,14,15 | 15-16
+7 we reckoned him|lo tuvimos por|nous l’avons considéré = 16,17 | 16,17,18 | 17-20
+8 stricken|herido|frappé = 18 | 19 | 21
+9 struck|golpeado|atteint = 19 | 20 | 22
+10 of God (by God)|de Dios (por Dios)|par Dieu = 20,21 | 21,22 | 23-24
+11 and afflicted|y afligido|et affligé = 22,23 | 23,24 | 25-26
+
+== 5 44:6-7
+head: Small differences: ‘welt’ may be ‘welts’, and an extra ‘and’ | Diferencias pequeñas: «verdugón» puede ser «verdugones», y una «y» de más | Petites différences : « meurtrissure » peut se lire au pluriel, et un « et » en plus
+minor: Also: an ‘and’ before ‘the discipline of our peace’, and longer spellings. | Además: una «y» antes de «la disciplina de nuestra paz» y grafías más largas. | De plus : un « et » devant « le châtiment de notre paix », et des orthographes plus longues.
+0 and he|y él|mais lui = 0,1 | 0 | 0-1
+1 pierced|atravesado|transpercé = 2,3 | 1,2 | 2-4
+2 from our transgressions|desde nuestras rebeliones|à cause de nos transgressions = 4,5,6 | 3,4,5 | 5-9
+3 crushed|molido|broyé = 7 | 6 | 10
+4 from our iniquities|desde nuestras iniquidades|à cause de nos fautes = 8,9,10 | 7,8,9 | 11-15
+5 the discipline of|la disciplina de|le châtiment de = 11,12 | 10,11 | 16-18
+6 our peace|nuestra paz|notre paix = 13,14,15 | 12,13,14 | 19-22
+7 upon him|sobre él|sur lui = 17,18 | 16,17 | 23-25
+8 and by his welt|y por su verdugón|et par sa meurtrissure = 19,20,21,22 | 18,19,20,21 | 26-29
+9 it was healed|hubo sanidad|il y a eu guérison ! = 24,25 | 22,23 | 30-33,36-37
+10 to us|para nosotros|pour nous = 26,27 | 24,25 | 34-35
+* 8 ובחבורתיו 44:7 1124-1462
+sg: and by his welts (or welt) | y por sus verdugones (o verdugón) | et par ses meurtrissures (ou sa meurtrissure)
+og: and by his welt | y por su verdugón | et par sa meurtrissure
+why: The spelling can be read as plural; the meaning barely changes. | La grafía puede leerse en plural; el sentido apenas cambia. | L’orthographe peut se lire comme un pluriel ; le sens change à peine.
+
+== 6 44:7-8
+head: Same words | Las mismas palabras | Les mêmes mots
+minor: Some are only spelled longer. | Algunas solo se escriben más largas. | Certains sont seulement écrits plus longuement.
+0 all of us|todos nosotros|nous tous = 0,1,2 | 0,1 | 0-1
+1 like the sheep|como las ovejas|comme des moutons = 3,4 | 2,3 | 2-4
+2 we have strayed|nos extraviamos|nous étions errants = 5,6 | 4,5 | 5-7
+3 each|cada cual|chacun = 7 | 6,7 | 8
+4 to his way|a su camino|vers son chemin = 8,9,10,11 | 10,11,12,13 | 10-12
+5 we have turned|nos volvimos|suivait = 12,13 | 8,9 | 9
+6 and Jehovah|y Jehová|et Jéhovah = 14,15 | 14,15 | 13-14
+7 made meet|hizo encontrarse|a fait tomber ! = 16,22 | 16,17,23,24 | 15-17
+8 on him|en él|sur lui = 23 | 25,26 | 18-19
+9 object marker (no word of its own)|señala el objeto (no tiene traducción)|(marque le complément) = - | - | -
+10 the iniquity of|la iniquidad de|la faute de = 17,18 | 18,19 | 20-22
+11 all of us|todos nosotros|nous tous = 19,20,21 | 20,21,22 | 23-24
+
+== 7 44:8-10
+head: The last line says ‘did not open’ where ours says ‘does not open’ | La última frase dice «no abrió» donde la nuestra dice «no abre» | La dernière ligne dit « il n’ouvrit pas » là où le nôtre dit « il n’ouvre pas »
+minor: Also: no ‘and’ before ‘like a ewe’, and ‘slaughter’, ‘his mouth’ and other words spelled differently. | Además: falta la «y» antes de «como una oveja», y «matadero», «su boca» y otras palabras se escriben de otro modo. | De plus : pas de « et » devant « comme une brebis », et « abattoir », « sa bouche » et d’autres mots écrits autrement.
+0 he was pressed|fue apremiado|il était pressé = 0,1,2 | 0,1 | 0-2
+1 and he|y él|et lui = 3,4,5 | 2,3,4 | 3-5
+2 was afflicted|se afligió|était affligé = 6,7 | 5,6 | 6-7
+3 and not|y no|et ne pas = 8,11 | 7,8 | 8,11
+4 he opens|abre|il ouvre = 9,10,12 | 9 | 9-10
+5 his mouth|su boca|sa bouche = 13,14 | 10,11 | 12-13
+6 like the lamb|como el cordero|comme l’agneau = 15,16,17 | 12,13 | 14-16
+7 to the slaughter|al matadero|à l’abattoir = 18,19,20 | 14,15 | 19-20
+8 is led|es llevado|qu’on mène = 21,22,23 | 16,17 | 17-18
+9 and like a ewe|y como una oveja|et comme une brebis = 24,25,26,27 | 18,19,20 | 21-24
+10 before|ante|devant = 28 | 21 | 26
+11 her shearers|sus esquiladores|ceux qui la tondent = 29,30 | 22,23 | 27-30
+12 is dumb|queda muda|muette = 31,32 | 24,25 | 25
+13 and not|y no|et ne pas = 33,36 | 26,27 | 33
+14 he opens|abre|il ouvre = 34,35,37 | 28 | 31-32
+15 his mouth|su boca|sa bouche = 38,39 | 29,30 | 34-35
+* 14 פתח 44:9 36-142
+sg: opened | abrió | il ouvrit
+og: opens | abre | il ouvre
+why: Only the tense changes: the same silence. | Solo cambia el tiempo: es el mismo silencio. | Seul le temps change : c’est le même silence.
+
+== 8 44:10-11
+head: The scroll says ‘his people’ where ours says ‘my people’ | El rollo dice «su pueblo» donde el nuestro dice «mi pueblo» | Le rouleau dit « son peuple » là où le nôtre dit « mon peuple »
+minor: Also: longer spellings. | Además: grafías más largas. | De plus : des orthographes plus longues.
+0 from restraint|de la represión|par la contrainte = 0,1 | 0,1,2 | 0-2
+1 and from judgement|y del juicio|et par le jugement = 2,3,4 | 3,4,5 | 3-6
+2 he was taken|fue quitado|il a été enlevé = 5,6,7 | 6,7 | 7-10
+3 and (marks what is spoken of)|y (señala de qué se habla)|et (marque ce dont on parle) ! = 8,9,10 | 8,9,10,11 | 11-13
+4 his generation|su generación|sa génération = 11,12 | 12,13 | 14-15
+5 who?|¿quién?|qui ? = 13 | 14 | 16
+6 will consider (meaning unsure)|considerará (sentido dudoso)|s’en soucie (sens incertain) ! = 14,15,16,17 | 15,16,17,18 | 17-18
+7 for|porque|car = 18 | 19 | 19
+8 he was cut off|fue cortado|il a été retranché = 19,20,21,22 | 20,21 | 20-23
+9 from the land of|de la tierra de|de la terre des = 23,24,25 | 22,23,24 | 24-27
+10 the living|los vivientes|vivants = 26,27,28 | 25,26,27 | 28
+11 from the transgression of|por la rebelión de|à cause de la transgression de ! = 29,32 | 28,29,30 | 29-33
+12 my people|mi pueblo|mon peuple = 30,31 | 31,32,33 | 34-36
+13 a stroke|un golpe|un coup = 33,34 | 34,35 | 37-38
+14 to them (or to him)|a ellos (o a él)|à eux (ou à lui) = 35,36 | 36,37 | 39-41
+* 12 עמו 44:11 1328-1454
+sg: his people | su pueblo | son peuple
+og: my people | mi pueblo | mon peuple
+why: This matters: it changes whose people are meant, and so perhaps who is speaking. In this scroll ‘his’ and ‘my’ can look very alike, and the reading is argued over. | Importa: cambia de quién es el pueblo y, con ello, quizá quién habla. En este rollo «su» y «mi» pueden verse casi iguales, y la lectura se discute. | C’est important : cela change de qui est le peuple, et donc peut-être qui parle. Dans ce rouleau, « son » et « mon » peuvent se ressembler beaucoup, et la lecture est discutée.
+?
+* 13 נוגע 44:11 1148-1298
+sg: a stroke, or ‘stricken’ | un golpe, o «herido» | un coup, ou « frappé »
+og: a stroke | un golpe | un coup
+why: Unclear: it may be only another spelling of the same word. | Dudoso: puede ser solo otra grafía de la misma palabra. | Peu clair : ce n’est peut-être qu’une autre orthographe du même mot.
+?
+
+== 9 44:12-13
+head: The scroll says ‘they gave’ for ‘he gave’, and may say ‘his tomb’ for ‘his deaths’ | El rollo dice «dieron» en vez de «dio», y quizá «su tumba» en vez de «sus muertes» | Le rouleau dit « ils donnèrent » au lieu de « il donna », et dit peut-être « son tombeau » au lieu de « sa mort »
+minor: Also: longer spellings, and a letter in ‘and with’ looks reworked. | Además: grafías más largas, y una letra de «y con» parece retocada. | De plus : des orthographes plus longues, et une lettre de « et avec » semble retouchée.
+0 and he gave|y dio|et on a donné = 0,1,2 | 0,1 | 0-4
+1 with|con|avec = 5 | 4 | 7
+2 wicked men|impíos|des méchants = 6,7 | 5,6 | 8-9
+3 his grave|su sepultura|sa tombe = 3,4 | 2,3 | 5-6
+4 and with|y con|et avec = 8,9 | 7,8 | 10-11
+5 a rich man|un rico|un riche = 10,11,12 | 9,10 | 12-13
+6 in his deaths|en sus muertes|dans sa mort = 13,14,15 | 11,12,13 | 14-16
+7 although (literally: upon)|aunque (literalmente: sobre)|bien que ! = 16 | 14 | 17-18
+8 not|no|ne pas = 20 | 15 | 19,21
+9 violence|violencia|violence = 21 | 17 | 22
+10 he did|hizo|il ait commis = 17,18,19 | 16 | 20
+11 and not|y no|et ne pas = 22,23 | 18 | 23-25,28
+12 deceit|engaño|tromperie = 24 | 20 | 29
+13 in his mouth|en su boca|dans sa bouche = 26,27,28 | 21,22,23 | 30-32
+* 6 בומתו 44:12 82-262
+sg: his tomb, high place or death | su tumba, lugar alto o muerte | son tombeau, lieu élevé ou mort
+og: in his deaths | en sus muertes | dans sa mort
+why: It may speak of where he lies rather than how he died. Scholars do not agree. | Quizá habla de dónde yace y no de cómo murió. Los especialistas no coinciden. | Cela parle peut-être du lieu où il repose plutôt que de la manière dont il est mort. Les spécialistes ne sont pas d’accord.
+?
+* 0 ויתנו 44:12 1176-1310
+sg: and they gave | y dieron | et ils donnèrent
+og: and he gave | y dio | et il donna
+why: Several people, not one, give him his grave. | Son varios, y no uno, quienes le dan sepultura. | Plusieurs personnes, et non une seule, lui donnent sa tombe.
+* 5 עשיר… 44:12 268-528
+sg: rich (men) | (los) ricos | des riches
+og: a rich man | un rico | un riche
+why: The end of the word is faint in the photo; it is usually read as plural, like ‘wicked men’. | El final de la palabra apenas se ve en la foto; suele leerse en plural, como «impíos». | La fin du mot est pâle sur la photo ; on la lit d’habitude comme un pluriel, à l’image de « des méchants ».
+
+== 10 44:13-15
+head: The scroll has another verb, usually read ‘he pierced him’; ours says ‘he made him sick’ | El rollo tiene otro verbo, que suele leerse «lo traspasó»; el nuestro dice «lo hizo enfermar» | Le rouleau a un autre verbe, lu d’habitude « il le transperça » ; le nôtre dit « il l’a rendu malade »
+minor: Also: an extra ‘and’ before ‘he will lengthen days’. | Además: una «y» de más antes de «prolongará días». | De plus : un « et » en plus devant « il prolongera ses jours ».
+0 and Jehovah|y Jehová|pourtant Jéhovah = 0,1 | 0,1,2 | 0,4-5
+1 was pleased|quiso|il a plu à = 2,3 | 3 | 1-3
+2 to crush him|quebrantarlo|le broyer = 4,5,6 | 4 | 6-8
+3 he made sick|hizo enfermar|il l’a rendu malade ! = 7,8,9,10 | 5,6,7 | 9-12
+4 if|si|si = 11 | 8 | 13
+5 you set (or: it sets)|pones (o: pone)|tu fais ! = 12,13 | 9 | 14-15
+6 a guilt-offering|ofrenda por la culpa|un sacrifice de culpabilité = 16,17,18,19 | 12,13,14,15,16 | 19-22
+7 his life|su vida|de sa vie = 14,15 | 10,11 | 16-18
+8 he will see|verá|il verra = 20,21,22 | 17 | 23-24
+9 seed|descendencia|une descendance = 23 | 18 | 25-26
+10 he will lengthen|prolongará|il prolongera = 24,25,26 | 19 | 27-28
+11 days|días|ses jours = 27 | 20 | 29-30
+12 and the pleasure of|y la voluntad de|et le dessein de = 28,29,30 | 21,22,23 | 31-34
+13 Jehovah|Jehová|Jéhovah = 31,32 | 24,25 | 35
+14 in his hand|en su mano|dans sa main = 35,36,37 | 27,28,29 | 37-39
+15 will prosper|prosperará|prospérera = 33,34 | 26 | 36
+* 3 ויחללהו 44:13 86-318
+sg: and he pierced (or profaned) him | y lo traspasó (o profanó) | et il le transperça (ou le profana)
+og: he made sick | hizo enfermar | il l’a rendu malade
+why: This changes what is done to him. The same letters can mean ‘profaned’, so the meaning is disputed. | Cambia lo que se le hace. Las mismas letras pueden significar «profanó», así que el sentido se discute. | Cela change ce qu’on lui fait. Les mêmes lettres peuvent signifier « profana » : le sens est discuté.
+?
+
+== 11 44:15-16
+head: The scroll adds ‘light’: ‘he will see light’ | El rollo añade «luz»: «verá luz» | Le rouleau ajoute « lumière » : « il verra la lumière »
+minor: Also: two extra ‘and’s and longer spellings. | Además: dos «y» de más y grafías más largas. | De plus : deux « et » en plus et des orthographes plus longues.
+0 from the travail of|del trabajo de|à cause de la peine de = 0,1,2 | 0,1 | 0-5
+1 his life|su alma|son âme = 3,4,5 | 2,3,4 | 6-7
+2 he will see|verá|il verra = 6,7,8 | 5 | 8-9
+3 he will be satisfied|quedará saciado|il sera rassasié = 9,10,11,12 | 6,7 | 10-12
+4 by his knowledge|por su conocimiento|par sa connaissance = 13,14,15 | 8,9,10 | 13-15
+5 will make righteous|hará justos|rendra justes ! = 21,22,23 | 15,16 | 20-21
+6 a righteous one|un justo|un juste = 18,19,20 | 13,14 | 18-19
+7 my servant|mi siervo|mon serviteur = 16,17 | 11,12 | 16-17
+8 to many|a muchos|beaucoup de gens = 24,25 | 17,18 | 22-24
+9 and their iniquities|y sus iniquidades|et leurs fautes = 26,27,28 | 19,20,21 | 25-27
+10 he|él|lui = 29,30 | 22,23 | 28-30
+11 will carry|cargará|les portera = 31,32 | 24,25 | 31-32
+* - אור 44:15 885-995
+sg: light | luz | lumière
+why: This changes the sense: it says what he will see. A second Qumran scroll and the old Greek version have it too. | Cambia el sentido: dice qué verá. También la traen otro rollo de Qumrán y la antigua versión griega. | Cela change le sens : il est dit ce qu’il verra. Un autre rouleau de Qumrân et l’ancienne version grecque l’ont aussi.
+* 7 עבדו 44:16 1522-1674
+sg: his servant | su siervo | son serviteur
+og: my servant | mi siervo | mon serviteur
+why: It changes who seems to be speaking. Again ‘his’ and ‘my’ can look very alike in this scroll. | Cambia quién parece hablar. También aquí «su» y «mi» pueden verse muy parecidos en este rollo. | Cela change qui semble parler. Ici encore, « son » et « mon » peuvent se ressembler beaucoup dans ce rouleau.
+?
+
+== 12 44:16-18
+head: The scroll says ‘sins’ and ‘their transgressions’ | El rollo dice «pecados» y «sus rebeliones» | Le rouleau dit « les péchés » et « leurs transgressions »
+minor: Also: the last verb, ‘intercedes’, is in a different form, and some words are spelled longer. | Además: el último verbo, «intercede», tiene otra forma, y algunas palabras se escriben más largas. | De plus : le dernier verbe, « intercède », a une autre forme, et certains mots sont écrits plus longuement.
+0 therefore|por tanto|c’est pourquoi = 0 | 0,1 | 0-1
+1 I will apportion a share|repartiré parte|je lui attribuerai une part ! = 1,2,3,5,6 | 3,4 | 2-6
+2 to him|le|(à) lui = 4 | 2 | -
+3 among the many|entre los muchos|parmi les nombreux = 7,8,9 | 5,6,7 | 7-9
+4 and with|y con|et avec = 10,11 | 8,9 | 10-11
+5 the mighty|los poderosos|les puissants = 12,13 | 10,11 | 12-13
+6 he will apportion|repartirá|il partagera = 14,15,16 | 12 | 14-15
+7 spoil|botín|le butin = 17 | 13 | 16-17
+8 because (with the next word)|porque (con la palabra siguiente)|parce ! = 18 | 14 | 18
+9 that|que|que ! = 18 | 14 | 19
+10 he poured out|derramó|il a répandu = 19,20,21 | 15 | 20-21
+11 to death|hasta la muerte|jusqu’à la mort = 24,25 | 18,19,20 | 24-26
+12 his life|su vida|son âme = 22,23 | 16,17 | 22-23
+13 and with|y con|et avec = 26,27 | 21,22 | 27
+14 transgressors|transgresores|les transgresseurs = 28 | 23 | 32-34
+15 he was numbered|fue contado|il a été compté = 29,30,31 | 24,25 | 28-31
+16 and he|y él|et lui = 32,33,34 | 26,27,28 | 35-37
+17 the sin of|el pecado de|le péché de = 36,37 | 30,31 | 40-42
+18 many|muchos|beaucoup = 38,39 | 32,33 | 43
+19 bore|llevó|a porté = 35 | 29 | 38-39
+20 and for the transgressors|y por los transgresores|et pour les transgresseurs = 40,41,42,43 | 34,35,36,37 | 44-47
+21 intercedes|intercede|intercède = 44,45 | 38 | 48-49
+* 20 ולפשעיהמה 44:18 612-978
+sg: and for their transgressions | y por sus rebeliones | et pour leurs transgressions
+og: and for the transgressors | y por los transgresores | et pour les transgresseurs
+why: He intercedes about their wrongs rather than for the wrongdoers: a shade of difference. | Intercede por sus faltas más que por quienes las cometieron: un matiz. | Il intercède pour leurs fautes plutôt que pour les fautifs : une nuance.
+* 17 חטאי 44:18 1316-1482
+sg: the sins of | los pecados de | les péchés de
+og: the sin of | el pecado de | le péché de
+why: Plural for singular; no real change. | Plural en vez de singular; no cambia el sentido. | Pluriel pour singulier ; aucun vrai changement.

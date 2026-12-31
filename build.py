@@ -18,6 +18,7 @@ import argparse
 import datetime
 import hashlib
 import html
+import importlib.util
 import io
 import json
 import math
@@ -91,14 +92,11 @@ def narration_url(lang, slug):
     return f"{NARRATION_BASE}/{lang}/{slug}.mp3" if slug in NARRATED.get(lang, ()) else ""
 NOTES_JS_VER = _asset_ver("reader-notes.js")
 AGORAI_JS_VER = _asset_ver("agorai-verses.js")
-# Tap-a-word and the Great Isaiah Scroll: only the chapter whose matches exist (manuscript/*.json).
-MANUSCRIPT_JS_VER = _asset_ver("manuscript.js")
-MANUSCRIPT_PAGES = {"isaiah-53.html", "isaiah-53.es.html"}
-
-
-def _manuscript_tag(url):
-    return (f'\n<script src="manuscript.js?v={MANUSCRIPT_JS_VER}" defer></script>'
-            if url in MANUSCRIPT_PAGES else "")
+# Tap-a-word and the Great Isaiah Scroll: the chapters that have data (manuscript/*.json, tools/manuscript/).
+_spec = importlib.util.spec_from_file_location("scroll_tag", os.path.join(OUT, "tools", "manuscript", "scroll_tag.py"))
+_scroll = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_scroll)
+_manuscript_tag = _scroll.tag
 
 SHARE_JS_VER = _asset_ver("share.js")
 # The A to Z index and search on the Dictionary and Encyclopedia pages, both languages (2026-12-24). Styled inline on
