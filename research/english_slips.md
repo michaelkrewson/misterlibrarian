@@ -494,13 +494,14 @@ Added 2026-12-27 from Romans 12:
 
 | status | page | where | says | should say | checked with |
 |---|---|---|---|---|---|
-| open | mister_translation.html, 1 Corinthians 13 | closing block, "A note on order" | about which chapters stand on these pages and "a deliberate jump to the most-searched chapter" | cut: writer's note, and out of date (the book is complete) | page |
-| open | mister_translation.html (+ es), 1 Corinthians 16 | closing block, "Echoes planted" | Maranatha "is the last word of the letter" / "the letter ends on" it | it is in 16:22; verses 23–24 follow | page |
-| open | mister_translation.html (+ es), 2 Corinthians 5 | note on vv18–21 | katallassō/katallagē "occur three times in these verses" | five: twice in v18, twice in v19, once in v20 | page's Greek |
-| open | mister_translation.html (+ es), 2 Corinthians 8 | closing block | "grace" for charis at 8:1, 8:4, 8:6, 8:7, 8:9 and 8:19 | the page says "grace" only at 8:1 and 8:9; 8:4 "privilege", 8:6, 8:7, 8:19 "gift" | page's English verses |
-| open | mister_translation.html (+ es), 2 Corinthians 9 | note on vv6–7 | "the same verb is used for both sowing and reaping" | two verbs: speirō (sow) and therizō (reap) | SBLGNT 2 Cor 9:6 |
-| open | mister_translation.html (+ es), Galatians 1 | note on vv1–5 | "Every other letter of Paul begins with … a paragraph of thanks" | 1 Timothy and Titus have no thanksgiving either (2 Corinthians has a blessing instead) | 1 Tim 1:3; Titus 1:5 |
-| open | mister_translation.html (+ es), Ephesians 2 | note on vv1–3 | "a corpse can improve from from the inside" | doubled word "from from" | page text |
-| open | mister_translation.html (+ es), Ephesians 6 | note on vv10–17 (breastplate) | "two in Revelation 9 Hetoimasia" | missing period after "Revelation 9" | page text |
-| open | mister_translation.html (+ es), Philippians 4 | closing block | "Philippians 3, the chapter before this one, is not yet" on these pages | Philippians 3 is published | philippians-3.html |
-| open | mister_translation.html (+ es), 1 Timothy 6 | closing block | "Next in the Pastoral letters: 2 Timothy 2" | the next chapter is 2 Timothy 1; French follows the English | 2-timothy-1.html |
+| ✅ done | mister_translation.html, 1 Corinthians 13 | closing block, "A note on order" | about which chapters stand on these pages and "a deliberate jump to the most-searched chapter" | cut: writer's note, and out of date (the book is complete) | page |
+| ✅ done | mister_translation.html (+ es), 1 Corinthians 16 | closing block, "Echoes planted" | Maranatha "is the last word of the letter" / "the letter ends on" it | it is in 16:22; verses 23–24 follow | page |
+| ✅ done | mister_translation.html (+ es), 2 Corinthians 5 | note on vv18–21 | katallassō/katallagē "occur three times in these verses" | five: twice in v18, twice in v19, once in v20 | page's Greek |
+| ✅ done | mister_translation.html (+ es), 2 Corinthians 8 | closing block | "grace" for charis at 8:1, 8:4, 8:6, 8:7, 8:9 and 8:19 | the page says "grace" only at 8:1 and 8:9; 8:4 "privilege", 8:6, 8:7, 8:19 "gift" | page's English verses |
+| ✅ done | mister_translation.html (+ es), 2 Corinthians 9 | note on vv6–7 | "the same verb is used for both sowing and reaping" | two verbs: speirō (sow) and therizō (reap) | SBLGNT 2 Cor 9:6 |
+| ✅ done | mister_translation.html (+ es), Galatians 1 | note on vv1–5 | "Every other letter of Paul begins with … a paragraph of thanks" | 1 Timothy and Titus have no thanksgiving either (2 Corinthians has a blessing instead) | 1 Tim 1:3; Titus 1:5 |
+| ✅ done | mister_translation.html (+ es), Ephesians 2 | note on vv1–3 | "a corpse can improve from from the inside" | doubled word "from from" | page text |
+| ✅ done | mister_translation.html (+ es), Ephesians 6 | note on vv10–17 (breastplate) | "two in Revelation 9 Hetoimasia" | missing period after "Revelation 9" | page text |
+| ✅ done | mister_translation.html (+ es), Philippians 4 | closing block | "Philippians 3, the chapter before this one, is not yet" on these pages | Philippians 3 is published | philippians-3.html |
+| ✅ done | mister_translation.html (+ es), 1 Timothy 6 | closing block | "Next in the Pastoral letters: 2 Timothy 2" | the next chapter is 2 Timothy 1; French follows the English | 2-timothy-1.html |
+| open | mister_translation.html (+ es), Titus 3 | closing block | "Next in the New Testament: Hebrews 2" | the next chapter is Hebrews 1; French follows the English | hebrews-1.html |
