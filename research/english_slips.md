@@ -502,3 +502,4 @@ Added 2026-12-27 from Romans 12:
 | open | mister_translation.html (+ es), Galatians 1 | note on vv1–5 | "Every other letter of Paul begins with … a paragraph of thanks" | 1 Timothy and Titus have no thanksgiving either (2 Corinthians has a blessing instead) | 1 Tim 1:3; Titus 1:5 |
 | open | mister_translation.html (+ es), Ephesians 2 | note on vv1–3 | "a corpse can improve from from the inside" | doubled word "from from" | page text |
 | open | mister_translation.html (+ es), Ephesians 6 | note on vv10–17 (breastplate) | "two in Revelation 9 Hetoimasia" | missing period after "Revelation 9" | page text |
+| open | mister_translation.html (+ es), Philippians 4 | closing block | "Philippians 3, the chapter before this one, is not yet" on these pages | Philippians 3 is published | philippians-3.html |
