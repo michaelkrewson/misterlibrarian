@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31 09:08 UTC",
+ "generated": "2026-12-31 10:08 UTC",
  "assets": [
   {
    "chg_1y": -19.42,
    "ath": 5318.3999,
    "ath_date": "2026-01-29",
-   "ath_off": -32.84,
+   "ath_off": -32.77,
    "daily_at": "2026-12-31",
    "name": "Gold",
    "symbol": "GOLD",
@@ -13,9 +13,9 @@
    "country": "🌐",
    "emoji": "🥇",
    "domain": null,
-   "market_cap": 24836406094439.83,
-   "price": 3572.0,
-   "change_pct": 1.09,
+   "market_cap": 24859351601950.13,
+   "price": 3575.300048828125,
+   "change_pct": 1.18,
    "spark": [
     3741.8999,
     3685.5,
@@ -46,7 +46,7 @@
     3603.1001,
     3564.2,
     3533.6001,
-    3572.0
+    3575.3
    ],
    "rank": 1
   },
@@ -314,7 +314,7 @@
    "chg_1y": -47.46,
    "ath": 115.08,
    "ath_date": "2026-01-26",
-   "ath_off": -63.16,
+   "ath_off": -63.09,
    "daily_at": "2026-12-31",
    "name": "Silver",
    "symbol": "SILVER",
@@ -322,9 +322,9 @@
    "country": "🌐",
    "emoji": "🥈",
    "domain": null,
-   "market_cap": 2385585483571.7554,
-   "price": 42.400001525878906,
-   "change_pct": 5.28,
+   "market_cap": 2390086476488.473,
+   "price": 42.47999954223633,
+   "change_pct": 5.48,
    "spark": [
     44.999,
     44.318,
@@ -355,7 +355,7 @@
     41.553,
     41.133,
     40.274,
-    42.4
+    42.48
    ],
    "rank": 7
   },
@@ -519,7 +519,7 @@
    "chg_1y": 10.89,
    "ath": 10.2927,
    "ath_date": "2022-05-16",
-   "ath_off": -32.13,
+   "ath_off": -32.03,
    "employees": null,
    "revenue": 514729276814,
    "margin": 23.2,
@@ -530,9 +530,9 @@
    "country": "🇸🇦",
    "emoji": null,
    "domain": "aramco.com",
-   "market_cap": 1689839314027.8152,
-   "price": 6.98548003917125,
-   "change_pct": -0.08,
+   "market_cap": 1692417312556.6248,
+   "price": 6.99613700348408,
+   "change_pct": 0.08,
    "spark": [
     6.9961,
     6.9642,
@@ -563,7 +563,7 @@
     6.9695,
     6.9908,
     7.0015,
-    6.9855
+    6.9961
    ],
    "rank": 11
   },
@@ -636,7 +636,7 @@
    "domain": "berkshirehathaway.com",
    "market_cap": 1256355662505.9927,
    "price": 591.3599853515625,
-   "change_pct": 0.13,
+   "change_pct": 0.01,
    "spark": [
     586.76,
     574.62,
@@ -727,7 +727,7 @@
    "chg_1y": -42.86,
    "ath": 124752.5312,
    "ath_date": "2025-10-06",
-   "ath_off": -59.11,
+   "ath_off": -59.26,
    "daily_at": "2026-12-31",
    "name": "Bitcoin",
    "symbol": "BTC",
@@ -735,9 +735,9 @@
    "country": "🌐",
    "emoji": "₿",
    "domain": null,
-   "market_cap": 1026878144295.3618,
-   "price": 51005.96875,
-   "change_pct": 2.12,
+   "market_cap": 1023202243497.1586,
+   "price": 50823.3203125,
+   "change_pct": 1.75,
    "spark": [
     58867.9922,
     52760.8906,
@@ -768,7 +768,7 @@
     48965.0312,
     48033.0781,
     49938.2031,
-    51005.9688
+    50823.3203
    ],
    "rank": 15
   },
@@ -841,7 +841,7 @@
    "domain": "visa.com",
    "market_cap": 826089587658.0498,
    "price": 443.1099853515625,
-   "change_pct": -0.85,
+   "change_pct": 0.03,
    "spark": [
     416.77,
     415.22,
@@ -934,7 +934,7 @@
  "constants": {
   "gold_tonnes": 216265,
   "silver_tonnes": 1750000,
-  "btc_circulating": 20132509.38,
-  "btc_block_height": 982418
+  "btc_circulating": 20132534.38,
+  "btc_block_height": 982426
  }
 }
