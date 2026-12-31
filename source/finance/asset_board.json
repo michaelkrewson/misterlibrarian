@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31 10:08 UTC",
+ "generated": "2026-12-31 11:08 UTC",
  "assets": [
   {
    "chg_1y": -19.42,
    "ath": 5318.3999,
    "ath_date": "2026-01-29",
-   "ath_off": -32.77,
+   "ath_off": -32.78,
    "daily_at": "2026-12-31",
    "name": "Gold",
    "symbol": "GOLD",
@@ -13,9 +13,9 @@
    "country": "🌐",
    "emoji": "🥇",
    "domain": null,
-   "market_cap": 24859351601950.13,
-   "price": 3575.300048828125,
-   "change_pct": 1.18,
+   "market_cap": 24856569350946.992,
+   "price": 3574.89990234375,
+   "change_pct": 1.17,
    "spark": [
     3741.8999,
     3685.5,
@@ -46,7 +46,7 @@
     3603.1001,
     3564.2,
     3533.6001,
-    3575.3
+    3574.8999
    ],
    "rank": 1
   },
@@ -314,7 +314,7 @@
    "chg_1y": -47.46,
    "ath": 115.08,
    "ath_date": "2026-01-26",
-   "ath_off": -63.09,
+   "ath_off": -63.04,
    "daily_at": "2026-12-31",
    "name": "Silver",
    "symbol": "SILVER",
@@ -322,9 +322,9 @@
    "country": "🌐",
    "emoji": "🥈",
    "domain": null,
-   "market_cap": 2390086476488.473,
-   "price": 42.47999954223633,
-   "change_pct": 5.48,
+   "market_cap": 2392899623890.095,
+   "price": 42.529998779296875,
+   "change_pct": 5.6,
    "spark": [
     44.999,
     44.318,
@@ -355,7 +355,7 @@
     41.553,
     41.133,
     40.274,
-    42.48
+    42.53
    ],
    "rank": 7
   },
@@ -727,7 +727,7 @@
    "chg_1y": -42.86,
    "ath": 124752.5312,
    "ath_date": "2025-10-06",
-   "ath_off": -59.26,
+   "ath_off": -59.21,
    "daily_at": "2026-12-31",
    "name": "Bitcoin",
    "symbol": "BTC",
@@ -735,9 +735,9 @@
    "country": "🌐",
    "emoji": "₿",
    "domain": null,
-   "market_cap": 1023202243497.1586,
-   "price": 50823.3203125,
-   "change_pct": 1.75,
+   "market_cap": 1024458415414.0869,
+   "price": 50885.66015625,
+   "change_pct": 1.88,
    "spark": [
     58867.9922,
     52760.8906,
@@ -768,7 +768,7 @@
     48965.0312,
     48033.0781,
     49938.2031,
-    50823.3203
+    50885.6602
    ],
    "rank": 15
   },
@@ -789,7 +789,7 @@
    "domain": "walmart.com",
    "market_cap": 976347362588.6523,
    "price": 123.30000305175781,
-   "change_pct": -1.12,
+   "change_pct": 0.08,
    "spark": [
     127.2662,
     127.1066,
@@ -893,7 +893,7 @@
    "domain": "jpmorganchase.com",
    "market_cap": 818511966105.6908,
    "price": 308.2200012207031,
-   "change_pct": -0.94,
+   "change_pct": -0.09,
    "spark": [
     329.96,
     324.11,
@@ -934,7 +934,7 @@
  "constants": {
   "gold_tonnes": 216265,
   "silver_tonnes": 1750000,
-  "btc_circulating": 20132534.38,
-  "btc_block_height": 982426
+  "btc_circulating": 20132556.25,
+  "btc_block_height": 982433
  }
 }
