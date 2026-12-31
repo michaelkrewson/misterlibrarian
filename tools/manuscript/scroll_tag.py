@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+"""The script tag for the scroll view (manuscript.js): a chapter's pages carry it when
+manuscript/isaiah-NN.json exists. build.py and build_fr.py call tag(); run by hand,
+
+    python3 tools/manuscript/scroll_tag.py 41 53
+
+puts the same tag into the already-built pages without a full build.
+"""
+import hashlib, os, re, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+
+def _ver(name):
+    with open(os.path.join(ROOT, name), "rb") as f:
+        return hashlib.sha1(f.read()).hexdigest()[:10]
+
+
+def tag(url):
+    m = re.fullmatch(r"isaiah-(\d+)(\.es|\.fr)?\.html", url)
+    if not m or not os.path.exists(os.path.join(ROOT, "manuscript", f"isaiah-{m[1]}.json")):
+        return ""
+    return (f'\n<script src="manuscript.js?v={_ver("manuscript.js")}" data-chapter="{m[1]}" '
+            f'data-v="{_ver(f"manuscript/isaiah-{m[1]}.json")}" defer></script>')
+
+
+def put(url):
+    path = os.path.join(ROOT, url)
+    page = re.sub(r'\n<script src="manuscript\.js[^\n]*?</script>', "", open(path, encoding="utf-8").read())
+    if url.endswith(".fr.html"):
+        at = page.rindex("\n<script>")                                    # before the theme script
+    else:
+        at = page.index("</script>", page.index('<script src="agorai-verses.js')) + len("</script>")
+    open(path, "w", encoding="utf-8").write(page[:at] + tag(url) + page[at:])
+    print("tagged", url)
+
+
+if __name__ == "__main__":
+    for chapter in sys.argv[1:]:
+        for suffix in ("", ".es", ".fr"):
+            put(f"isaiah-{chapter}{suffix}.html")

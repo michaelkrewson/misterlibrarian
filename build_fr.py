@@ -387,7 +387,7 @@ def shell(stem, title, desc, body, active, en):
     if (last && /^[a-z0-9-]+$/.test(last)) a.href = last + ".fr.html";
   }}catch(e){{}}
 }})();
-</script>
+</script>{B._manuscript_tag(out)}
 {theme_js()}
 </body>
 </html>

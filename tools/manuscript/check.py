@@ -1,0 +1,96 @@
+#!/usr/bin/env python3
+"""Check the scroll view in a phone-sized browser, for the chapters named:
+
+    python3 tools/manuscript/check.py 41 53 [--shots DIR] [--base https://mistertranslation.com]
+
+Without --base it serves this checkout on a private local port. For every page it asks the viewer which
+verse lines no longer match the data, taps a Hebrew and a translated word in every verse, opens every
+verse's panel and waits for its pictures. It fails on any mismatch, dead tap or script error.
+"""
+import argparse, functools, http.server, os, sys, threading
+from playwright.sync_api import sync_playwright
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *a):
+        pass
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("chapters", nargs="+")
+    ap.add_argument("--shots")
+    ap.add_argument("--base")
+    a = ap.parse_args()
+    server, base = None, a.base
+    if not base:
+        server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=ROOT))
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        base = f"http://127.0.0.1:{server.server_port}"
+    bad = []
+    with sync_playwright() as p:
+        exe = os.environ.get("CHROME")     # when Playwright's own browser download is out of step
+        browser = p.chromium.launch(executable_path=exe) if exe else p.chromium.launch()
+        ctx = browser.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True)
+        if server:   # local run: nothing leaves this machine
+            ctx.route("**/*", lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
+        for ch in a.chapters:
+            for suffix in ("", ".es", ".fr"):
+                name = f"isaiah-{ch}{suffix}.html"
+                page = ctx.new_page()
+                errors = []
+                page.on("pageerror", lambda e: errors.append(str(e)))
+                page.goto(f"{base}/{name}", wait_until="load")
+                page.wait_for_function("window.msMisfits", timeout=20000)
+                bad += [f"{name}: misfit {m}" for m in page.evaluate("msMisfits()")]
+                ids = page.eval_on_selector_all(f'article.chapter .vrs[id^="v{ch}-"]', "x => x.map(e => e.id)")
+                cls = {"": ".eng", ".es": ".esp", ".fr": ".fra"}[suffix]
+                for vid in ids:
+                    for sel in (".heb", cls):
+                        page.evaluate("document.querySelector('.ms-x')?.click()")
+                        line = page.locator(f"#{vid} {sel}")
+                        line.evaluate("e => e.scrollIntoView({block: 'center', behavior: 'instant'})")
+                        # the middle of the line's first plain word
+                        xy = line.evaluate("""e => { const w = document.createTreeWalker(e, NodeFilter.SHOW_TEXT); let n;
+                          while ((n = w.nextNode())) { if (n.parentNode.closest('a, mark, .notelink')) continue;
+                            const m = /[^\\s\\-־.,;:!?«»“”‘’(){}]{2,}/.exec(n.data); if (!m) continue;
+                            const r = document.createRange(); r.setStart(n, m.index); r.setEnd(n, m.index + m[0].length);
+                            const b = r.getClientRects()[0]; return [b.x + b.width / 2, b.y + b.height / 2]; } return null; }""")
+                        if not xy:
+                            continue
+                        page.touchscreen.tap(*xy)
+                        if not page.locator(".ms-panel .ms-word").count():
+                            bad.append(f"{name}: tap on {vid} {sel} opened nothing")
+                        elif not page.evaluate("CSS.highlights.has('ms-tap')"):
+                            bad.append(f"{name}: tap on {vid} {sel} lit nothing")
+                    page.evaluate("document.querySelector('.ms-x')?.click()")
+                    page.locator(f"#{vid} .ms-open-btn").evaluate("b => b.click()")
+                    info = page.evaluate("""() => ({ cards: document.querySelectorAll('.ms-diff').length,
+                        photos: document.querySelectorAll('.ms-photo svg').length,
+                        wide: document.querySelector('.ms-panel').scrollWidth - document.querySelector('.ms-panel').clientWidth })""")
+                    if not info["photos"] or info["wide"] > 1:
+                        bad.append(f"{name}: panel {vid} {info}")
+                page.evaluate("document.querySelector('.ms-x')?.click()")
+                extra = page.evaluate("""() => ({ audio: !!document.querySelector('[data-audio]'),
+                    listen: [...document.querySelectorAll('button')].some(b => /listen|escuchar|écouter/i.test(b.textContent + b.getAttribute('aria-label'))),
+                    discuss: !!document.querySelector('script[src^="agorai-verses"]') })""")
+                print(name, len(ids), "verses", extra, "errors:", errors or "none")
+                bad += [f"{name}: {e}" for e in errors]
+                if a.shots:
+                    for vid in a.__dict__.get("shot", []) or ids[:1] + ids[11:12]:
+                        page.evaluate("document.querySelector('.ms-x')?.click()")
+                        page.locator(f"#{vid} .ms-open-btn").evaluate("b => b.click()")
+                        page.wait_for_timeout(900)
+                        page.screenshot(path=os.path.join(a.shots, f"{name[:-5]}-{vid}.png"))
+                page.close()
+        browser.close()
+    if server:
+        server.shutdown()
+    print("\n".join(bad) or "all checks passed")
+    sys.exit(1 if bad else 0)
+
+
+if __name__ == "__main__":
+    main()
