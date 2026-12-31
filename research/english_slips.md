@@ -500,3 +500,5 @@ Added 2026-12-27 from Romans 12:
 | open | mister_translation.html (+ es), 2 Corinthians 8 | closing block | "grace" for charis at 8:1, 8:4, 8:6, 8:7, 8:9 and 8:19 | the page says "grace" only at 8:1 and 8:9; 8:4 "privilege", 8:6, 8:7, 8:19 "gift" | page's English verses |
 | open | mister_translation.html (+ es), 2 Corinthians 9 | note on vv6–7 | "the same verb is used for both sowing and reaping" | two verbs: speirō (sow) and therizō (reap) | SBLGNT 2 Cor 9:6 |
 | open | mister_translation.html (+ es), Galatians 1 | note on vv1–5 | "Every other letter of Paul begins with … a paragraph of thanks" | 1 Timothy and Titus have no thanksgiving either (2 Corinthians has a blessing instead) | 1 Tim 1:3; Titus 1:5 |
+| open | mister_translation.html (+ es), Ephesians 2 | note on vv1–3 | "a corpse can improve from from the inside" | doubled word "from from" | page text |
+| open | mister_translation.html (+ es), Ephesians 6 | note on vv10–17 (breastplate) | "two in Revelation 9 Hetoimasia" | missing period after "Revelation 9" | page text |
