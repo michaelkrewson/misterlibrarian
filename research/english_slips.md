@@ -504,4 +504,4 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html (+ es), Ephesians 6 | note on vv10–17 (breastplate) | "two in Revelation 9 Hetoimasia" | missing period after "Revelation 9" | page text |
 | ✅ done | mister_translation.html (+ es), Philippians 4 | closing block | "Philippians 3, the chapter before this one, is not yet" on these pages | Philippians 3 is published | philippians-3.html |
 | ✅ done | mister_translation.html (+ es), 1 Timothy 6 | closing block | "Next in the Pastoral letters: 2 Timothy 2" | the next chapter is 2 Timothy 1; French follows the English | 2-timothy-1.html |
-| open | mister_translation.html (+ es), Titus 3 | closing block | "Next in the New Testament: Hebrews 2" | the next chapter is Hebrews 1; French follows the English | hebrews-1.html |
+| ✅ done | mister_translation.html (+ es), Titus 3 | closing block | "Next in the New Testament: Hebrews 2" | the next chapter is Hebrews 1; French follows the English | hebrews-1.html |
