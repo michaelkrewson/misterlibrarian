@@ -15,7 +15,8 @@
 11 let us come near|lleguemos|avançons = 20-23 | 15 | 17
 
 == 2 34:5-6
-head: The scroll has ‘brings down’ where ours has ‘subdues’, and adds ‘and’ | El rollo dice «hace bajar» donde el nuestro dice «somete», y añade «y» | Le rouleau a « fait descendre » où le nôtre a « soumet », et ajoute « et »
+head: The scroll has ‘brings down’ where ours has ‘makes him rule over’, and adds ‘and’ | El rollo dice «hace bajar» donde el nuestro dice «lo hace dominar», y añade «y» | Le rouleau a « fait descendre » où le nôtre a « fait dominer », et ajoute « et »
+minor: ‘His foot’ is also written as ‘his feet’; other words are spelled longer. | Además, «su pie» se escribe como «sus pies»; otras palabras se escriben más largas. | De plus, « son pied » est écrit « ses pieds » ; d’autres mots sont écrits plus longuement.
 0 who?|¿quién?|qui ? = 0 | 0 | 0
 1 stirred up|despertó|a fait se lever = 1-2 | 1 | 1-4
 2 from the east|del oriente|de l’orient = 4-6 | 2-3 | 5-6
@@ -26,7 +27,7 @@ head: The scroll has ‘brings down’ where ours has ‘subdues’, and adds �
 7 before him|delante de él|devant lui = 16-17 | 15-17 | 17-18
 8 nations|naciones|des nations = 15 | 14 | 19-20
 9 and kings|y reyes|et des rois = 23 | 23 | 26-27
-10 he rules over ! |lo hace dominar|le fait dominer = 18-22 | 18-22 | 21-25
+10 makes him rule|lo hace dominar|le fait dominer ! = 18-22 | 18-22 | 21-25
 11 he makes|hace|il rend = 24-26 | 24-25 | 28-30
 12 like dust|como polvo|comme de la poussière = 27-28 | 26-27 | 31-34
 13 his sword|su espada|son épée = 29-31 | 28-30 | 35-37
@@ -87,6 +88,8 @@ sg: together | juntos | ensemble
 why: One letter is missing from our word, and what is left means ‘together’: ‘the ends of the earth together draw near’. | A nuestra palabra le falta una letra y lo que queda significa «juntos»: «los confines de la tierra juntos se acercan». | Il manque une lettre à notre mot, et ce qui reste veut dire « ensemble » : « les extrémités de la terre ensemble s’approchent ».
 
 == 6 34:8-9
+head: The scroll has no ‘and’ before ‘to his brother’ | El rollo no pone «y» antes de «a su hermano» | Le rouleau n’a pas de « et » avant « à son frère »
+minor: ‘His fellow’ is spelled in a way that could also be read ‘his fellows’. | «Su compañero» se escribe de un modo que también podría leerse «sus compañeros». | « Son compagnon » est écrit d’une façon qui pourrait aussi se lire « ses compagnons ».
 0 each one|cada uno|chacun = 0 | 0-1 | 0
 1 (marks who is helped)|(señala al ayudado)|(marque celui qu’on aide) = - | - | -
 2 his fellow|a su compañero|son compagnon = 2-3 | 3-5 | 2-3
@@ -94,9 +97,10 @@ why: One letter is missing from our word, and what is left means ‘together’:
 4 and to his brother|y a su hermano|et à son frère = 4,6-8 | 6,8-10 | 4,6-8
 5 says|dice|dit = 5 | 7 | 5
 6 be strong|sé fuerte|sois fort = 9-10 | 11-12 | 9-10
+* 4 לאחיהו 34:9 1575-1745 -and
 
 == 7 34:9-10
-head: The scroll has ‘and he says’ where ours has ‘saying’ | El rollo dice «y dice» donde el nuestro dice «diciendo» | Le rouleau dit « et il dit » où le nôtre dit « disant »
+head: The scroll spells ‘hammer’ and ‘the one who strikes’ with other letters | El rollo escribe «martillo» y «el que golpea» con otras letras | Le rouleau écrit « marteau » et « celui qui frappe » avec d’autres lettres
 0 and he encourages|y fortalece|et encourage = 0,3 | 0,3 | 0,2
 1 the craftsman|el artífice|l’artisan = 1-2 | 1-2 | 1
 2 (marks who is encouraged)|(señala al animado)|(marque celui qu’on encourage) = - | - | -
@@ -115,9 +119,6 @@ head: The scroll has ‘and he says’ where ours has ‘saying’ | El rollo di
 15 not|no|ne pas = 35 | 30 | 30,32
 16 it will be moved|se tambalee|qu’elle bouge = 31-34,36-37 | 28-29,31-32 | 28-29,31
 17 (paragraph mark)|(marca de párrafo)|(marque de paragraphe) = - | - | -
-* 9 ויואמר 34:9 60-175
-sg: and he says | y dice | et il dit
-why: A small change in grammar; the sense is the same. | Un pequeño cambio gramatical; el sentido es el mismo. | Un petit changement de grammaire ; le sens est le même.
 * 5 פלטיש 34:9 455-600
 sg: hammer, spelled with an added l | martillo, escrito con una l de más | marteau, écrit avec un l en plus
 why: Probably only another way of saying the same word. | Probablemente solo otra forma de la misma palabra. | Sans doute seulement une autre forme du même mot.
@@ -206,7 +207,7 @@ head: The scroll lacks ‘you will seek them and not find them’ | El rollo no 
 9 your war|que te hacen la guerra|qui te font la guerre = 16-19 | 20-24 | 16-20
 * 0+1+2 - 34:17 1590-1715
 og: you will seek them and not find them | los buscarás y no los hallarás | tu les chercheras et tu ne les trouveras pas
-why: The scroll goes straight from verse 11 to ‘and the men who quarrel with you’. The box marks where the words would stand. | El rollo pasa del versículo 11 a «y los hombres que riñen contigo». El recuadro señala dónde estarían las palabras. | Le rouleau passe du verset 11 à « et les hommes qui te querellent ». Le cadre marque la place où seraient les mots.
+why: After a line the writer left mostly empty, the scroll goes on with ‘and the men who quarrel with you’. The box marks where the words would stand. | Tras una línea que el escriba dejó casi vacía, el rollo sigue con «y los hombres que riñen contigo». El recuadro señala dónde estarían las palabras. | Après une ligne laissée presque vide, le rouleau passe à « et les hommes qui te querellent ». Le cadre marque la place où seraient les mots.
 * 3 ואנשי 34:17 1590-1715 +and
 
 == 13 34:17-18
@@ -226,6 +227,7 @@ damage: The scroll is stained and torn on this verse’s line, so some letters a
 12 (paragraph mark)|(marca de párrafo)|(marque de paragraphe) = - | - | -
 
 == 14 34:18-19
+damage: The scroll is stained on this verse’s lines, so some letters are hard to see. | El rollo está manchado en las líneas de este versículo, así que algunas letras cuestan de ver. | Le rouleau est taché sur les lignes de ce verset : certaines lettres se voient mal.
 head: The scroll has ‘and’ before ‘men of Israel’, and a spelling that could mean ‘dead ones’ | El rollo pone «y» antes de «hombres de Israel», con una grafía que podría significar «muertos» | Le rouleau met « et » avant « hommes d’Israël », avec une graphie qui pourrait signifier « morts »
 0 do not|no|ne pas = 0-1 | 0 | 1
 1 be afraid|tengas miedo|aie peur = 2-3 | 1-2 | 0,2
@@ -343,7 +345,7 @@ why: The two letters look alike in Hebrew. Which spelling is older is not certai
 ?
 
 == 20 34:25-27
-head: The scroll has ‘and understand’ where ours has ‘and consider’, which is added above the line | El rollo dice «y entiendan» donde el nuestro dice «y consideren», añadido encima de la línea | Le rouleau dit « et comprennent » où le nôtre dit « et considèrent », ajouté au-dessus de la ligne
+head: The scroll has ‘and discern’ where ours has ‘and consider’, which is added above the line | El rollo dice «y disciernan» donde el nuestro dice «y consideren», añadido encima de la línea | Le rouleau dit « et discernent » où le nôtre dit « et considèrent », ajouté au-dessus de la ligne
 0 so that|para que|pour que = 0-1 | 0-1 | 0
 1 they may see|vean|ils voient = 2-4 | 2 | 1-2
 2 and know|y sepan|et sachent = 5-6 | 3-4 | 3-4
@@ -360,8 +362,8 @@ head: The scroll has ‘and understand’ where ours has ‘and consider’, whi
 13 has created it|lo ha creado|l’a créé = 26-28 | 24-26 | 23-24
 14 (paragraph mark)|(marca de párrafo)|(marque de paragraphe) = - | - | -
 * 3 ויבינו 34:26 1440-1575
-sg: and understand | y entiendan | et comprennent
-why: The line itself has ‘and understand’. Our word, ‘and consider’, is written small above it, as a correction or a second reading. | La línea misma dice «y entiendan». Nuestra palabra, «y consideren», está escrita en pequeño encima, como corrección o segunda lectura. | La ligne elle-même porte « et comprennent ». Notre mot, « et considèrent », est écrit en petit au-dessus, comme correction ou seconde lecture.
+sg: and discern | y disciernan | et discernent
+why: The line itself has ‘and discern’, close in sense to the ‘and understand’ that follows. Our word, ‘and consider’, is written small above it, as a correction or a second reading. | La línea misma dice «y disciernan», de sentido cercano al «y entiendan» que sigue. Nuestra palabra, «y consideren», está escrita en pequeño encima, como corrección o segunda lectura. | La ligne elle-même porte « et comprennent ». Notre mot, « et considèrent », est écrit en petit au-dessus, comme correction ou seconde lecture.
 
 == 21 34:27-28
 0 bring near|presenten|présentez = 0-1 | 0 | 0
@@ -376,6 +378,7 @@ why: The line itself has ‘and understand’. Our word, ‘and consider’, is 
 
 == 22 34:28-29
 head: The scroll has ‘or later things’ where ours has ‘their outcome’ | El rollo dice «o cosas posteriores» donde el nuestro dice «su desenlace» | Le rouleau dit « ou les choses d’après » où le nôtre dit « leur issue »
+minor: ‘Will happen’ is also written in a way that looks like ‘will call’. | Además, «ha de suceder» se escribe de un modo que parece «llamará». | De plus, « arrivera » est écrit d’une façon qui ressemble à « appellera ».
 0 let them bring them|que las traigan|qu’ils les apportent = 0-3 | 0-2 | 0-2
 1 and tell|y anuncien|et qu’ils annoncent = 4-5 | 3,5 | 3-4,6
 2 to us|nos|nous = 6 | 4 | 5

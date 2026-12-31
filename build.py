@@ -18,6 +18,7 @@ import argparse
 import datetime
 import hashlib
 import html
+import importlib.util
 import io
 import json
 import math
@@ -92,8 +93,10 @@ def narration_url(lang, slug):
 NOTES_JS_VER = _asset_ver("reader-notes.js")
 AGORAI_JS_VER = _asset_ver("agorai-verses.js")
 # Tap-a-word and the Great Isaiah Scroll: the chapters that have data (manuscript/*.json, tools/manuscript/).
-sys.path.insert(0, os.path.join(OUT, "tools", "manuscript"))
-from scroll_tag import tag as _manuscript_tag
+_spec = importlib.util.spec_from_file_location("scroll_tag", os.path.join(OUT, "tools", "manuscript", "scroll_tag.py"))
+_scroll = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_scroll)
+_manuscript_tag = _scroll.tag
 
 SHARE_JS_VER = _asset_ver("share.js")
 # The A to Z index and search on the Dictionary and Encyclopedia pages, both languages (2026-12-24). Styled inline on

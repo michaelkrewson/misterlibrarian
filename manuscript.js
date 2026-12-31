@@ -4,7 +4,9 @@
 // tinted with the CSS Highlight API, so highlights, notes and audio are unaffected.
 (function () {
   "use strict";
-  var TAG = document.currentScript, CH = TAG.getAttribute("data-chapter"), VER = TAG.getAttribute("data-v");
+  // A page saved before data-chapter existed still works: the chapter is in its verse anchors.
+  var TAG = document.currentScript, VER = TAG.getAttribute("data-v") || "";
+  var CH = TAG.getAttribute("data-chapter") || ((document.querySelector("article.chapter .vrs[id]") || {}).id || "v53-").slice(1).split("-")[0];
   var LANG = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
   var L = LANG === "es" ? 1 : LANG === "fr" ? 2 : 0;     // which of the three texts this page is in
   var K = ["e", "s", "f"], TEXT = ["en", "es", "fr"];
@@ -175,7 +177,7 @@
         if (image) c.appendChild(image);
         row.appendChild(c);
       };
-      if (d.sh == null) side(T.theirs, "", T.absent, crop(d.box));
+      if (d.sh == null) side(T.theirs, "", T.absent);   // no picture: the word at that spot is a different one
       else side(T.theirs, d.sh, d.sg[L], crop(d.box));
       if (!d.o) side(T.ours, "", T.absent);
       else side(T.ours, d.o.map(function (i) { return bare(v.w[i].h); }).join(" "), d.og[L]);
@@ -409,7 +411,7 @@
     });
   }
 
-  fetch("manuscript/isaiah-" + CH + ".json?v=" + VER)
+  fetch("manuscript/scroll-" + CH + ".json?v=" + VER)
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(start)
     .catch(function () {});   // no data, nothing added: the page reads as before

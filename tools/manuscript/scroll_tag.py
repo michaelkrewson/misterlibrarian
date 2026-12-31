@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """The script tag for the scroll view (manuscript.js): a chapter's pages carry it when
-manuscript/isaiah-NN.json exists. build.py and build_fr.py call tag(); run by hand,
+manuscript/scroll-NN.json exists. build.py and build_fr.py call tag(); run by hand,
 
     python3 tools/manuscript/scroll_tag.py 41 53
 
@@ -18,10 +18,10 @@ def _ver(name):
 
 def tag(url):
     m = re.fullmatch(r"isaiah-(\d+)(\.es|\.fr)?\.html", url)
-    if not m or not os.path.exists(os.path.join(ROOT, "manuscript", f"isaiah-{m[1]}.json")):
+    if not m or not os.path.exists(os.path.join(ROOT, "manuscript", f"scroll-{m[1]}.json")):
         return ""
     return (f'\n<script src="manuscript.js?v={_ver("manuscript.js")}" data-chapter="{m[1]}" '
-            f'data-v="{_ver(f"manuscript/isaiah-{m[1]}.json")}" defer></script>')
+            f'data-v="{_ver(f"manuscript/scroll-{m[1]}.json")}" defer></script>')
 
 
 def put(url):

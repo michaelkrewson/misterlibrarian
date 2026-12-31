@@ -18,6 +18,82 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
         pass
 
 
+def interact(page, name, ch, cls):
+    """The reader's own tools beside the viewer: highlighting, discuss mode, Listen."""
+    bad, done = [], []
+    wait = page.wait_for_timeout
+    esc = lambda: (page.evaluate("document.querySelector('.ms-x')?.click()"), page.keyboard.press("Escape"), wait(150))
+    opened = lambda: page.locator(".ms-panel .ms-word").count()
+    vid = f"v{ch}-1"
+    # where the middle of the n-th word of a verse line is on screen
+    at = """([id, cls, n]) => { const e = document.querySelector('#' + id + ' ' + cls); e.scrollIntoView({block: 'center', behavior: 'instant'});
+        const w = document.createTreeWalker(e, NodeFilter.SHOW_TEXT); let t, i = 0;
+        while ((t = w.nextNode())) { if (t.parentNode.closest('a, .notelink')) continue;
+          for (const m of t.data.matchAll(/[^\\s\\-־.,;:!?«»“”‘’(){}]{3,}/g)) { if (i++ < n) continue;
+            const r = document.createRange(); r.setStart(t, m.index); r.setEnd(t, m.index + m[0].length); window.__r = r;
+            const b = r.getClientRects()[0]; return [b.x + b.width / 2, b.y + b.height / 2]; } } return null; }"""
+    esc()
+    for sel in (".heb", cls):
+        page.evaluate(at, [vid, sel, 1])
+        page.evaluate("() => { const s = getSelection(); s.removeAllRanges(); s.addRange(window.__r); }")
+        try:
+            page.wait_for_selector(".v-pop .v-sw", timeout=3000)
+        except Exception:
+            page.evaluate("getSelection().removeAllRanges()")
+            continue        # this page has no highlighter
+        page.locator(".v-pop .v-sw").first.click()
+        page.evaluate("getSelection().removeAllRanges()")
+        esc()
+        if not page.locator(f"#{vid} {sel} mark.v-w").count():
+            bad.append(f"{name}: highlight on {sel} did not stick")
+            continue
+        done.append("highlight " + sel)
+        page.touchscreen.tap(*page.evaluate(at, [vid, sel, 1]))
+        wait(300)
+        if opened():
+            bad.append(f"{name}: tapping a highlighted {sel} word opened the scroll panel")
+        esc()
+        page.touchscreen.tap(*page.evaluate(at, [vid, sel, 3]))
+        wait(300)
+        if not opened() or not page.evaluate("CSS.highlights.has('ms-tap')"):
+            bad.append(f"{name}: after highlighting, another {sel} word no longer opens and lights")
+        esc()
+    bad += [f"{name}: misfit after highlighting {m}" for m in page.evaluate("msMisfits()")]
+    if page.locator('script[src^="agorai-verses"]').count():
+        page.evaluate("id => document.dispatchEvent(new CustomEvent('ml:discuss', {detail: {verseId: id}}))", vid)
+        wait(300)
+        if not page.evaluate("document.documentElement.classList.contains('agv-on')"):
+            bad.append(f"{name}: discuss mode did not start")
+        else:
+            page.touchscreen.tap(*page.evaluate(at, [f"v{ch}-2", cls, 1]))
+            wait(300)
+            if opened():
+                bad.append(f"{name}: in discuss mode a tap opened the scroll panel")
+            done.append("discuss")
+            page.locator(".agv-x").click()
+            wait(150)
+    if page.locator("#audiotgl").count():
+        page.evaluate("document.querySelector('.ms-x')?.click()")
+        page.locator(f"#{vid} .ms-open-btn").evaluate("b => b.click()")
+        page.locator("#audiotgl").evaluate("b => b.click()")
+        try:
+            page.wait_for_selector(".audiobar", timeout=5000)
+            done.append("listen")
+        except Exception:
+            bad.append(f"{name}: Listen started nothing with the panel open")
+        if page.locator(".audio-el").count():
+            try:
+                page.wait_for_function("(() => { const a = document.querySelector('.audio-el'); return !a.paused && a.currentTime > 0.5; })()", timeout=15000)
+                done.append("recording plays")
+            except Exception:
+                bad.append(f"{name}: the recording did not play")
+            if not page.locator(".ms-panel .ms-photo svg").count():
+                bad.append(f"{name}: the panel closed when the recording started")
+            page.evaluate("document.querySelector('.audio-el').pause()")
+    print(name, "reader tools:", done or "none on this page")
+    return bad
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("chapters", nargs="+")
@@ -32,7 +108,7 @@ def main():
     bad = []
     with sync_playwright() as p:
         exe = os.environ.get("CHROME")     # when Playwright's own browser download is out of step
-        browser = p.chromium.launch(executable_path=exe) if exe else p.chromium.launch()
+        browser = p.chromium.launch(executable_path=exe or None, args=["--autoplay-policy=no-user-gesture-required"])
         ctx = browser.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True)
         if server:   # local run: nothing leaves this machine
             ctx.route("**/*", lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
@@ -72,6 +148,7 @@ def main():
                         wide: document.querySelector('.ms-panel').scrollWidth - document.querySelector('.ms-panel').clientWidth })""")
                     if not info["photos"] or info["wide"] > 1:
                         bad.append(f"{name}: panel {vid} {info}")
+                bad += interact(page, name, ch, cls)
                 page.evaluate("document.querySelector('.ms-x')?.click()")
                 extra = page.evaluate("""() => ({ audio: !!document.querySelector('[data-audio]'),
                     listen: [...document.querySelectorAll('button')].some(b => /listen|escuchar|écouter/i.test(b.textContent + b.getAttribute('aria-label'))),

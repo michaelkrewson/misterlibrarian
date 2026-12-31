@@ -25,7 +25,7 @@ The source file, verse by verse:
 import json, os, re, sys
 from common import HERE, ROOT, verses
 
-GAP = "https://commons.wikimedia.org/wiki/File:The_Great_Isaiah_Scroll_MS_A_(1QIsa)_-_Google_Art_Project.jpg"
+GAP = "https://commons.wikimedia.org/wiki/File:The_Great_Isaiah_Scroll_MS_A_(1QIsa)_-_Google_Art_Project-x{}-y0.jpg"
 SAME = ["The scroll has the same words as our Hebrew", "El rollo tiene las mismas palabras que nuestro hebreo",
         "Le rouleau a les mêmes mots que notre hébreu"]
 SPELL = ["Only the spelling differs: the scroll writes some words another way, often with more letters.",
@@ -96,6 +96,7 @@ def parse(path):
                 i, rest = line.split(" ", 1)
                 gloss, spots = rest.split("=")
                 gloss = gloss.strip()
+                assert "!" not in gloss.rstrip("! "), "the doubt mark goes at the end of the glosses"
                 unsure = gloss.endswith("!")
                 v["w"][int(i)] = (three(gloss.rstrip("! ")), [positions(s) for s in spots.split("|")], unsure)
         except Exception as e:
@@ -153,7 +154,7 @@ def main():
             c = str(col)
             key = f"{c}@{chapter}" if f"{c}@{chapter}" in lines else c   # a chapter may have its own picture
             assert lines[key]["lines"][n - 1], f"v{num}: {col}:{n} is an empty line"
-            images[c] = dict({"img": f"img/art/isaiah-scroll-col{c}.jpg", "file": GAP, "by": "Google Art Project"}, **lines[key])
+            images[c] = dict({"img": f"img/art/isaiah-scroll-col{c}.jpg", "file": GAP.format(json.load(open(os.path.join(HERE, "columns.json")))[c][0] if c in json.load(open(os.path.join(HERE, "columns.json"))) else ""), "by": "Google Art Project"}, **lines[key])
         out[num] = {"w": words, "en": " ".join(pages["e"][num]), "es": " ".join(pages["s"][num]), "fr": " ".join(pages["f"][num]),
                     "lines": v["lines"], "head": head, "minor": minor, "diffs": diffs}
         if v.get("damage"):
@@ -165,7 +166,7 @@ def main():
             for k in "esf":
                 free = [x for j, x in enumerate(pages[k][num]) if j not in used[k]]
                 print(f"  no Hebrew ({k}): {' '.join(free)}")
-    path = os.path.join(ROOT, "manuscript", f"isaiah-{chapter}.json")
+    path = os.path.join(ROOT, "manuscript", f"scroll-{chapter}.json")
     with open(path, "w", encoding="utf-8") as f:
         json.dump({"images": images, "verses": out}, f, ensure_ascii=False, separators=(",", ":"))
     print(path, os.path.getsize(path) // 1024, "KB,", len(out), "verses,", sum(len(v["diffs"]) for v in out.values()), "cards")
@@ -174,7 +175,8 @@ def main():
 
 
 def crops(out, images, path):
-    from PIL import Image, ImageDraw
+    from PIL import Image, ImageDraw, ImageFont
+    hebrew = ImageFont.truetype("/System/Library/Fonts/ArialHB.ttc", 46)
     open_images, tiles = {}, []
     for num, v in out.items():
         for d in v["diffs"]:
@@ -188,9 +190,11 @@ def crops(out, images, path):
             d2 = ImageDraw.Draw(piece)
             d2.polygon([(60, y(x0) - half - top + 6), (60 + x1 - x0, y(x1) - half - top + 6),
                         (60 + x1 - x0, y(x1) + half - top + 6), (60, y(x0) + half - top + 6)], outline=(200, 0, 0), width=2)
-            tile = Image.new("RGB", (420, piece.height + 22), "white")
-            tile.paste(piece, (0, 22))
-            ImageDraw.Draw(tile).text((2, 2), f"v{num}  {(d['sh'] or 'lacks')[::-1]}  {col}:{n}", fill=(0, 0, 0), font_size=16)
+            tile = Image.new("RGB", (420, piece.height + 76), "white")
+            tile.paste(piece, (0, 76))
+            pen = ImageDraw.Draw(tile)
+            pen.text((2, 2), f"v{num}  {col}:{n}", fill=(0, 0, 0), font_size=16)
+            pen.text((140, 8), (d["sh"] or "—")[::-1], fill=(0, 0, 160), font=hebrew)
             tiles.append(tile)
     cols = 4
     h = max(t.height for t in tiles) + 4
