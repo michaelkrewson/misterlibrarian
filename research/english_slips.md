@@ -496,3 +496,4 @@ Added 2026-12-27 from Romans 12:
 |---|---|---|---|---|---|
 | open | mister_translation.html, 1 Corinthians 13 | closing block, "A note on order" | about which chapters stand on these pages and "a deliberate jump to the most-searched chapter" | cut: writer's note, and out of date (the book is complete) | page |
 | open | mister_translation.html (+ es), 1 Corinthians 16 | closing block, "Echoes planted" | Maranatha "is the last word of the letter" / "the letter ends on" it | it is in 16:22; verses 23–24 follow | page |
+| open | mister_translation.html (+ es), 2 Corinthians 5 | note on vv18–21 | katallassō/katallagē "occur three times in these verses" | five: twice in v18, twice in v19, once in v20 | page's Greek |
