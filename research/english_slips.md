@@ -515,3 +515,4 @@ Added 2026-12-27 from Romans 12:
 | ✅ done (French matched to EN/ES, per Central Command) | source/fr/hebrews-8.html | 8:8, 9 | « des reproches », « délaissés » | « leur trouvant des défauts » (one root with « sans défaut »), « négligés » (the verb of 2:3) | read the Greek |
 | ✅ done (French matched to EN/ES, per Central Command) | source/fr/hebrews-9.html | 9:15 | « le rachat » | « la rédemption », as in 9:12 | EN and ES say redemption in both |
 | ✅ done (French matched to EN/ES, per Central Command) | source/fr/hebrews-10.html | 10:35 | « récompense » | « rétribution », the word of 2:2 (misthapodosia) | EN and ES keep it |
+| ✅ done (French matched to EN/ES, per Central Command) | source/fr/hebrews-11.html | 11:10, 35 | « architecte », « chevalet » | « artisan » (technitēs), « tambour » (tympanon) | EN and ES keep both |
