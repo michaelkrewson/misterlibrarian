@@ -489,3 +489,9 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html + es, Acts 21 | 21:13, 21:19, 21:21, 21:24, 21:26 notes | quotes of Romans 15:31, Galatians 5:2/5:6, Acts 28:17, Romans 4:12, Acts 24:17 | quoted our pages' wording; quote not on our page | our pages EN+ES |
 | ✅ done | mister_translation.html + es, Acts 21 | 21:4 note | "see the note at v1" for the unloading | v3; wrong cross-reference | page |
 | ✅ done | mister_translation.html + es, Acts 21 | chapter notes | writer's notes: searched, counted by reading, "on these pages", "as fetched", "read for this note" | removed; writer's note | Michael's rule |
+
+## 1 Corinthians (French notes, 2026-12-31)
+
+| status | page | where | says | should say | checked with |
+|---|---|---|---|---|---|
+| open | mister_translation.html, 1 Corinthians 13 | closing block, "A note on order" | about which chapters stand on these pages and "a deliberate jump to the most-searched chapter" | cut: writer's note, and out of date (the book is complete) | page |
