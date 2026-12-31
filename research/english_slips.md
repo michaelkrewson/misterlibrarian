@@ -511,3 +511,5 @@ Added 2026-12-27 from Romans 12:
 | status | page | where | says | should say | checked with |
 |---|---|---|---|---|---|
 | ✅ done (Central Command; French now doubles, note updated) | source/fr/hebrews-6.html | 6:14 | "je te bénirai abondamment et je te multiplierai grandement" | to match the English doubling: "en bénissant je te bénirai, et en multipliant je te multiplierai" (the French note describes the current wording) | hebrews-6.html |
+| ✅ done (French matched to EN/ES, per Central Command) | source/fr/hebrews-7.html | 7:7, 14, 20–21, 28 | « supérieur », « est issu », « serment » | « le meilleur » (kreittōn), « a surgi » (anatellō), « serment solennel » (horkōmosia, distinct from 6:16) | read the Greek |
+| ✅ done (French matched to EN/ES, per Central Command) | source/fr/hebrews-8.html | 8:8, 9 | « des reproches », « délaissés » | « leur trouvant des défauts » (one root with « sans défaut »), « négligés » (the verb of 2:3) | read the Greek |
