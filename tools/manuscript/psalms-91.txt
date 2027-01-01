@@ -1,0 +1,145 @@
+# Psalm 91 and the Madrid Hebrew Bible of 1280 (BH MSS 1): lines 2-18 of the left column of one page,
+# LoC image 0514. Format: see assemble.py. Read letter for letter against our Hebrew: one spelling difference
+# (91:12) and one letter that is a judgement call (91:6). Vowel points and accents were not compared.
+# Not checked by a Hebrew specialist.
+== 1 3:2-3 eq
+damage: A reddish stain from the red capital runs down over these lines; every letter can still be read. | Una mancha rojiza de la mayúscula en rojo baja por estas líneas; todas las letras se leen. | Une tache rougeâtre venant de la majuscule rouge descend sur ces lignes ; toutes les lettres restent lisibles.
+0 one who sits|el que se sienta|celui qui habite = 0-3 | 0-3 | 0-2
+1 in the hiding place|en el escondite|dans la retraite = 4-7 | 4-6 | 3-5
+2 Most High|Altísimo|Très-Haut = 8-11 | 7-8 | 6-8
+3 in the shadow|a la sombra|à l’ombre = 16-19 | 12-15 | 12-14
+4 Almighty|Todopoderoso|Tout-Puissant = 20-21 | 16 | 15-16
+5 will pass the night|pasará la noche|passera la nuit = 12-15 | 9-11 | 9-11
+== 2 3:3-4 eq
+damage: A reddish stain from the red capital runs down over these lines; every letter can still be read. | Una mancha rojiza de la mayúscula en rojo baja por estas líneas; todas las letras se leen. | Une tache rougeâtre venant de la majuscule rouge descend sur ces lignes ; toutes les lettres restent lisibles.
+0 I say|digo|je dis = 0-1 | 0 | 0-1
+1 of Jehovah|de Jehová|de Jéhovah = 2-3 | 1-2 | 2-3
+2 my refuge|mi refugio|mon refuge = 4-5 | 3-4 | 4-5
+3 and my stronghold|y mi fortaleza|et ma forteresse = 6-8 | 5-7 | 6-8
+4 my God|mi Dios|mon Dieu = 9-10 | 8-9 | 9-10
+5 I trust|confío|je me confie = 13-14 | 12 | 13-15
+6 in him|en él|en lui = 11-12 | 10-11 | 11-12
+== 3 3:4-5 eq
+0 for|porque|car = 0 | 0 | 0
+1 he|él|lui = 1-2 | 1-2 | 1-3
+2 he will snatch you|te arrebatará|il te délivrera = 3-5 | 3-4 | 4-5
+3 from the snare|de la trampa|du filet = 6-7,9 | 5-7 | 6-7
+4 of the fowler|del pajarero|de l’oiseleur = 8 | 8-9 | 8-9
+5 from the pestilence|de la peste|de la peste = 10-12 | 10-12 | 10-12
+6 of ruin|de la ruina|de destruction = 13-14 | 13-15 | 13
+== 4 3:5-6 eq
+damage: Faint grey marks lie in the open space of the line; no word of the verse is missing there. | Hay unas marcas grises muy tenues en el espacio libre de la línea; ahí no falta ninguna palabra del versículo. | De pâles marques grises se voient dans l’espace libre de la ligne ; aucun mot du verset n’y manque.
+0 with his pinion|con su plumón|de ses plumes = 0-2 | 0-2 | 0-2
+1 he will cover|cubrirá|il couvrira = 3-5 | 4 | 3,5
+2 you|te|te = 6 | 3 | 4
+3 and under|y bajo|et sous = 7-8 | 5-6 | 6-7
+4 his wings|sus alas|ses ailes = 9-10 | 7-8 | 8-9
+5 you will take refuge|te refugiarás|tu te réfugieras = 11-14 | 9-10 | 10-12
+6 shield|escudo|bouclier = 18 | 14 | 16-17
+7 and wall|y muralla|et rempart = 19-20 | 15-16 | 18-20
+8 his faithfulness|su fidelidad|sa fidélité = 15-17 | 11-13 | 13-15
+== 5 3:7-7 eq
+0 not|no|ne … pas = 2 | 0 | 1,3
+1 you will fear|temerás|tu craindras = 0-1,3 | 1 | 0,2
+2 of the terror|el terror|la terreur = 4-5 | 2-3 | 4-5
+3 of the night|de la noche|de la nuit = 6-8 | 4-6 | 6-8
+4 of the arrow|la flecha|la flèche = 9-11 | 7-9 | 9-11
+5 that flies|que vuela|qui vole = 12-13 | 10-11 | 12-13
+6 by day|de día|le jour = 14-15 | 12-13 | 14-15
+== 6 3:7-8
+head: We read the same words as ours; one letter can be read two ways | Leemos las mismas palabras que las nuestras; una letra se puede leer de dos maneras | Nous lisons les mêmes mots que les nôtres ; une lettre peut se lire de deux façons
+minor: In ‘lays waste’ the last letter has a rounder corner than this scribe’s clearest dalets. We read ישוד, as ours does; it could be read ישור, with a resh, which would be a different word. The other letters are the same as ours. | En «asola», la última letra tiene la esquina más redonda que los dalet más claros de este escriba. Leemos ישוד, como el nuestro; podría leerse ישור, con resh, que sería otra palabra. Las demás letras son las mismas que las nuestras. | Dans « ravage », la dernière lettre a l’angle plus arrondi que les dalet les plus nets de ce scribe. Nous lisons ישוד, comme le nôtre ; on pourrait lire ישור, avec un resh, ce qui serait un autre mot. Les autres lettres sont les mêmes que les nôtres.
+0 of the pestilence|la peste|la peste = 0-2 | 0-2 | 0-2
+1 in the dark|en la oscuridad|dans les ténèbres = 5-7 | 5-7 | 5-7
+2 that walks|que anda|qui marche = 3-4 | 3-4 | 3-4
+3 of the destruction|la destrucción|le fléau = 8-10 | 8-10 | 8-10
+4 that lays waste|que asola|qui ravage = 11-13 | 11-12 | 11-12
+5 at noon|al mediodía|en plein midi = 14-15 | 13-14 | 13-15
+== 7 3:8-9 eq
+0 it will fall|caerán|qu’il en tombe = 2-3 | 0 | 0-2
+1 at your side|a tu lado|à ton côté = 4-6 | 2-4 | 4-6
+2 a thousand|mil|mille = 0-1 | 1 | 3
+3 and ten thousand|y diez mil|et dix mille = 7-9 | 5-7 | 7-9
+4 at your right hand|a tu derecha|à ta droite = 10-13 | 8-10 | 10-12
+5 to you|a ti|toi = 18 | 11-12 | 15
+6 not|no|ne … pas = 16 | 13 | 14,16
+7 it will reach|alcanzará|il atteindra = 14-15,17 | 14-15 | 15
+== 8 3:10-10 eq
+0 only|solo|seulement = 2 | 0 | 0-3
+1 with your eyes|con tus ojos|de tes yeux = 4-6 | 2-4 | 4-6
+2 you will look|mirarás|tu regarderas = 0-1,3 | 1 | 0-3
+3 and the payment|y el pago|et le salaire = 7,11-12 | 5,7 | 7,10-11
+4 of the wicked|de los malvados|des méchants = 9-10 | 8-10 | 12-13
+5 you will see|verás|tu verras = 8 | 6 | 8-9
+== 9 3:10-11 eq
+0 for|porque|car = 0 | 0 | 0
+1 you|tú|toi = 1 | 1 | 1
+2 Jehovah|Jehová|Jéhovah = 2 | 2 | 2
+3 my refuge|mi refugio|mon refuge = 3-5 | 3-5 | 3-6
+4 Most High|Altísimo|Très-Haut = 9-11 | 8-9 | 10-12
+5 you have made|has hecho|tu as fait = 6-8 | 6-7 | 7-9
+6 your dwelling|tu morada|ta demeure = 12-13 | 10-11 | 13-14
+== 10 3:11-12 eq
+0 not|no|ne = 0 | 0 | 0
+1 it will meet|sucederá|il viendra à la rencontre = 2-3 | 2 | 2-3,6
+2 to you|te|à toi = 4 | 1 | 4-5
+3 harm|mal|malheur = 1 | 3-4 | 1
+4 and plague|ni plaga|et fléau = 5,7 | 5-6 | 7,9
+5 not|alguna (ninguna)|aucun = 6 | 7 | 8
+6 will come near|se acercará|n’approchera = 8-10 | 8-10 | 10-11
+7 your tent|tu tienda|ta tente = 11-12 | 11-12 | 12-13
+== 11 3:13-13 eq
+0 for|porque|car = 0 | 0 | 0
+1 his angels|sus ángeles|ses anges = 4-5 | 1-3 | 5-7
+2 he will command|mandará|il donnera des ordres = 1-3 | 4 | 1-4
+3 concerning you|acerca de ti|à ton sujet = 6-7 | 5-7 | 8-10
+4 to guard you|que te guarden|pour te garder = 8-10 | 8-10 | 11-13
+5 in all|en todos|dans toutes = 11-12 | 11-12 | 14-15
+6 your ways|tus caminos|tes voies = 13-14 | 13-14 | 16-17
+== 12 3:13-14
+head: The manuscript writes ‘you strike’ with one more letter; the sense is the same | El manuscrito escribe «golpees» con una letra más; el sentido es el mismo | Le manuscrit écrit « heurte » avec une lettre de plus ; le sens est le même
+minor: The other words have the same letters as ours. The vowel points and accents were not compared one by one. | Las demás palabras tienen las mismas letras que las nuestras. Los puntos vocálicos y los acentos no se han comparado uno por uno. | Les autres mots ont les mêmes lettres que les nôtres. Les points-voyelles et les accents n’ont pas été comparés un à un.
+0 on|sobre|sur = 0 | 0 | 3
+1 palms|las palmas|les paumes = 1-2 | 1-5 | 4-5
+2 they will carry you|te llevarán|ils te porteront = 3-6 | 6-7 | 0-2
+3 lest|no sea que|de peur que = 7 | 8-10 | 6-8,11
+4 you strike|golpees|tu heurtes = 8-9 | 11 | 12
+5 against the stone|contra la piedra|contre la pierre = 12-14 | 14-16 | 13-14
+6 your foot|tu pie|ton pied = 10-11 | 12-13 | 9-10
+* 4 תגוף 3:14 775-915
+sg: you strike | golpees | heurte
+og: you strike | golpees | heurte
+why: The manuscript has an extra letter, vav, carrying the ‘o’ sound with its dot: תגוף where ours has תגף. It is the same word; only the spelling differs. | El manuscrito tiene una letra de más, la vav, que lleva el sonido «o» con su punto: תגוף donde el nuestro tiene תגף. Es la misma palabra; solo cambia la ortografía. | Le manuscrit a une lettre de plus, le vav, qui porte le son « o » avec son point : תגוף là où le nôtre a תגף. C’est le même mot ; seule l’orthographe change.
+== 13 3:14-15 eq
+damage: Faint grey marks lie in the open space of the line; no word of the verse is missing there. | Hay unas marcas grises muy tenues en el espacio libre de la línea; ahí no falta ninguna palabra del versículo. | De pâles marques grises se voient dans l’espace libre de la ligne ; aucun mot du verset n’y manque.
+0 on|sobre|sur = 0 | 0 | 2
+1 lion|león|le lion = 1 | 1 | 3-4
+2 and cobra|y cobra|et le cobra = 2-3 | 2-3 | 5-7
+3 you will tread|pisarás|tu marcheras = 4-6 | 4 | 0-1
+4 you will trample|pisotearás|tu fouleras = 7-9 | 5 | 8-9
+5 young lion|leoncillo|lionceau = 10-11 | 6-7 | 10-11
+6 and serpent|y la serpiente|et le serpent = 12-13 | 8-11 | 12-14
+== 14 3:16-16 eq
+0 because|porque|parce que = 0 | 0 | 0
+1 to me|a mí|à moi = 5-6 | 4-5 | 4-5
+2 he has bound himself|se ha ceñido|il s’est attaché = 1-4 | 1-3 | 1-3
+3 and I will bring him out|lo sacaré|je le délivrerai = 7-11 | 6-7 | 6-8
+4 I will set him high|lo pondré en alto|je le mettrai en lieu élevé = 12-16 | 8-11 | 9-14
+5 because|porque|parce que = 17 | 12 | 15
+6 he knows|conoce|il connaît = 18-19 | 13 | 16-17
+7 my name|mi nombre|mon nom = 20-21 | 14-15 | 18-19
+== 15 3:17-18 eq
+minor: The same letters as ours. The small strokes at the end of line 17 only fill out the line. | Las mismas letras que el nuestro. Los trazos pequeños al final de la línea 17 solo rellenan el renglón. | Les mêmes lettres que le nôtre. Les petits traits au bout de la ligne 17 ne servent qu’à remplir la ligne.
+0 he will call me|me llamará|il m’appellera = 0-3 | 0-1 | 0-1
+1 and I will answer him|y le responderé|et je lui répondrai = 4-8 | 2-4 | 2-5
+2 with him|con él|avec lui = 11-12 | 5-6 | 8-9
+3 I (am)|(estoy) yo|je (serai) = 9-10 | 7 | 6-7
+4 in distress|en la angustia|dans la détresse = 13-14 | 8-10 | 10-12
+5 I will pull him free|lo libraré|je le tirerai de là = 15-19 | 11-12 | 13-17
+6 and honour him|y lo honraré|et je l’honorerai = 20-22 | 13-15 | 18-20
+== 16 3:18-18 eq
+0 length|largura|longueur = 0-2 | 0-2 | 3-4
+1 of days|de días|de jours = 3 | 3 | 5
+2 I will satisfy him|lo saciaré|je le rassasierai = 4-7 | 4-5 | 0-2
+3 and I will let him see|y le haré ver|et je lui ferai voir = 8-13 | 6-9 | 6-10
+4 my salvation|mi salvación|mon salut = 14-15 | 10-11 | 11-12
