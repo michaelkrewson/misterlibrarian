@@ -525,3 +525,4 @@ Added 2026-12-27 from Romans 12:
 | ✅ done (word list) | source/fr/1-peter-1.html | 1:23 | « vivante et permanente » | « vivante et qui demeure » (menō, as 1:25) | French word list |
 | ✅ done (French matched to EN/ES) | source/fr/1-peter-2.html | 2:8, 15, 18 | « rocher de scandale », « fermiez la bouche à », « domestiques » | « rocher de chute » (as Romans 9:33), « museliez » (as Mark 1:25), « esclaves de maison » (oiketēs; slavery named plainly) | EN and ES keep all three |
 | ✅ done (French matched to EN/ES) | source/fr/1-peter-3.html | 3:6, 20 | « aucune menace », « sauvées à travers l'eau » | « aucun effroi » (as Proverbs 3:25), « amenées saines et sauves » (diasōzō, as Acts 27:44) | EN and ES keep both |
+| open (German session) | matthew-16 | 16:17 | "Blessed are you" | "Happy are you" (makarios, as 5:3-11, 11:6, 13:16; German follows the Greek) | the site renders makarios "happy" elsewhere in Matthew |
