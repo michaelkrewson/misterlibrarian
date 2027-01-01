@@ -1,0 +1,98 @@
+{
+ "source": {
+  "record": "https://archiv.ub.uni-marburg.de/ubfind/Record/urn:nbn:de:hebis:04-eb2025-0383",
+  "photos": {
+   "0149.jpg": "https://archiv.ub.uni-marburg.de/eb/2025/0383/jpg/def/0149.jpg",
+   "0150.jpg": "https://archiv.ub.uni-marburg.de/eb/2025/0383/jpg/def/0150.jpg"
+  },
+  "what": "Codex Sinaiticus (4th century), Lake photographs, 1911"
+ },
+ "half": 28,
+ "columns": {
+  "3": {
+   "photo": "0149.jpg",
+   "crop": [
+    1950,
+    910,
+    2760,
+    3910
+   ],
+   "ruling": [
+    65,
+    735,
+    72,
+    72,
+    2885,
+    2885
+   ]
+  },
+  "4": {
+   "photo": "0149.jpg",
+   "crop": [
+    2750,
+    910,
+    3650,
+    3910
+   ],
+   "ruling": [
+    65,
+    735,
+    72,
+    72,
+    2885,
+    2885
+   ]
+  },
+  "5": {
+   "photo": "0150.jpg",
+   "crop": [
+    1030,
+    960,
+    1850,
+    3960
+   ],
+   "ruling": [
+    65,
+    735,
+    72,
+    72,
+    2885,
+    2885
+   ]
+  },
+  "6": {
+   "photo": "0150.jpg",
+   "crop": [
+    1840,
+    960,
+    2660,
+    3960
+   ],
+   "ruling": [
+    65,
+    735,
+    72,
+    72,
+    2885,
+    2885
+   ]
+  },
+  "7": {
+   "photo": "0150.jpg",
+   "crop": [
+    2660,
+    960,
+    3490,
+    3960
+   ],
+   "ruling": [
+    65,
+    735,
+    72,
+    72,
+    2885,
+    2885
+   ]
+  }
+ }
+}
