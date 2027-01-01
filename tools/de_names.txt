@@ -212,3 +212,5 @@ Tiberias=Tiberias
 Messiah=Messias
 Siloam=Siloah
 Solomon=Salomo
+Ephraim=Ephraim
+Hosanna=Hosanna
