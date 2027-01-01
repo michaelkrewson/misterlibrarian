@@ -119,3 +119,6 @@ Bethsaida=Bethsaida
 Gennesaret=Gennesaret
 Syrophoenician=Syrophönizierin
 Dalmanutha=Dalmanutha
+Jericho=Jericho
+Bartimaeus=Bartimäus
+Timaeus=Timäus
