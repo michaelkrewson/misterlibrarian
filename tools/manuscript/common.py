@@ -8,8 +8,17 @@ SUFFIX = {"h": "", "e": "", "s": ".es", "f": ".fr"}
 CLASSES = {"h": "heb", "e": "eng", "s": "esp", "f": "fra"}
 
 
+GREEK_BOOKS = ("matthew", "mark", "luke", "john", "romans", "corinthians", "ephesians", "philippians",
+               "colossians", "titus", "hebrews", "james", "peter", "revelation")
+
+
+def greek(chapter):
+    """A New Testament page is compared with its Greek; "41" (Isaiah) and "genesis-1" with their Hebrew."""
+    return any(b in str(chapter) for b in GREEK_BOOKS)
+
+
 def page(chapter):
-    """"41" is Isaiah 41; anything else is the page's own name, "john-1". Those pages are Greek."""
+    """"41" is Isaiah 41; anything else is the page's own name, "john-1" or "genesis-1"."""
     return f"isaiah-{chapter}" if str(chapter).isdigit() else str(chapter)
 SKIP = {"notelink", "xrefs", "pe", "v-tools", "v-note", "v-editor"}
 VOID = {"br", "img", "hr", "wbr", "input", "meta", "link", "source"}
@@ -57,10 +66,10 @@ def words(text, k, greek=False):
 
 
 def verses(chapter, k):
-    greek = not str(chapter).isdigit()
-    p = Lines("grk" if greek and k == "h" else CLASSES[k])
+    is_greek = greek(chapter)
+    p = Lines("grk" if is_greek and k == "h" else CLASSES[k])
     p.feed(open(os.path.join(ROOT, page(chapter) + SUFFIX[k] + ".html"), encoding="utf-8").read())
-    return {v: words("".join(t), k, greek) for v, t in p.out.items()}
+    return {v: words("".join(t), k, is_greek) for v, t in p.out.items()}
 
 
 def letters(h):
