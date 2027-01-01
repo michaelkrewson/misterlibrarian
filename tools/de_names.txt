@@ -210,3 +210,5 @@ Bethesda=Bethesda
 Andrew=Andreas
 Tiberias=Tiberias
 Messiah=Messias
+Siloam=Siloah
+Solomon=Salomo
