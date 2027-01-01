@@ -614,3 +614,4 @@ Added 2026-12-27 from Romans 12:
 | open (English note) | source/mister_translation.html | Exodus 39 notes (v1 and v30) | Exodus 28:6 and the plate command are "nine chapters" earlier | eleven chapters | French note says eleven or names the verse |
 | open (English note) | source/mister_translation.html | Exodus 40 notes | glory request "three chapters ago"; 29:45 promise "nine chapters ago" | seven and eleven chapters | French note gives no count |
 | open (English note) | source/mister_translation.html | Exodus 40 closing block | "Leviticus 1 and 19 are already translated here; the rest ... remains open" | Leviticus is complete (27 chapters on the site) | French note omits it |
+| open (English note) | source/mister_translation.html | Leviticus 4 notes (v27) | a commoner brings a female goat "or, if that is a hardship, a female lamb" | 4:32 gives the lamb as an alternative with no hardship condition (hardship is 5:7, 11) | French note omits the condition |
