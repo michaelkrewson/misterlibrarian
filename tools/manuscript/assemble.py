@@ -27,7 +27,7 @@ A word broken over two lines has a second box after the first: ~col:line:x0-x1.
 "manuscript" and "Greek" stand where the lines above say "scroll" and "Hebrew".
 """
 import json, os, re, sys
-from common import HERE, ROOT, page, verses
+from common import HERE, ROOT, greek as is_greek, page, verses
 
 GAP = "https://commons.wikimedia.org/wiki/File:The_Great_Isaiah_Scroll_MS_A_(1QIsa)_-_Google_Art_Project-x{}-y0.jpg"
 SAME = ["The scroll has the same words as our Hebrew", "El rollo tiene las mismas palabras que nuestro hebreo",
@@ -59,6 +59,19 @@ CODEX = {
               "Le manuscrit n’a pas ce « et » ; le sens est le même."],
 }
 RECORD = "https://archiv.ub.uni-marburg.de/ubfind/Record/urn:nbn:de:hebis:04-eb2025-0383"
+# The Madrid Hebrew Bible of 1280 (BH MSS 1). Nothing is claimed by default about a verse: each one without
+# "eq" (read letter for letter) needs its own minor: line.
+MADRID = {
+    "SAME": ["The manuscript has the same words as our Hebrew", "El manuscrito tiene las mismas palabras que nuestro hebreo",
+             "Le manuscrit a les mêmes mots que notre hébreu"],
+    "EXACT": ["The same letters as ours. The vowel points and accents were not compared one by one.",
+              "Las mismas letras que el nuestro. Los puntos vocálicos y los acentos no se han comparado uno por uno.",
+              "Les mêmes lettres que le nôtre. Les points-voyelles et les accents n’ont pas été comparés un à un."],
+}
+MADRID_RECORD = "https://patrimoniodigital.ucm.es/s/patrimonio/item/22"
+MADRID_LABEL = {1: ["right column", "columna derecha", "colonne de droite"],
+                2: ["middle column", "columna central", "colonne du milieu"],
+                3: ["left column", "columna izquierda", "colonne de gauche"]}
 # column number on our pictures -> where it is on the leaf
 SIDE = [["front of the leaf", "anverso de la hoja", "recto du feuillet"], ["back of the leaf", "reverso de la hoja", "verso du feuillet"]]
 WORD = ["column", "columna", "colonne"]
@@ -140,14 +153,17 @@ def parse(path):
 
 def main():
     chapter = sys.argv[1]
-    greek = not chapter.isdigit()
+    codex, greek = not chapter.isdigit(), is_greek(chapter)   # a codex page has its own pictures and lines
+    madrid = codex and not greek
     name = page(chapter)
     text = dict(SAME=SAME, SPELL=SPELL, EXACT=EXACT, ALSO=ALSO, MINUS=MINUS)
     if greek:
         text.update(CODEX)
+    if madrid:
+        text = dict(MADRID)
     src = parse(os.path.join(HERE, f"{name}.txt"))
     pages = {k: verses(chapter, k) for k in "hesf"}
-    lines = json.load(open(os.path.join(HERE, f"{name}.lines.json" if greek else "lines.json")))
+    lines = json.load(open(os.path.join(HERE, f"{name}.lines.json" if codex else "lines.json")))
     assert set(src) == set(pages["h"]), f"verses differ: {set(src) ^ set(pages['h'])}"
     images, out = {}, {}
     for num in sorted(src, key=int):
@@ -191,11 +207,15 @@ def main():
             diffs.append(item)
         assert not diffs or v["head"], f"v{num}: cards but no head"
         head = v["head"] or text["SAME"]
+        assert not madrid or v["minor"] or (v["eq"] and not diffs), f"v{num}: say how it differs (minor:) or mark it eq"
         minor = v["minor"] or text["ALSO" if diffs else "EXACT" if v["eq"] else "SPELL"]
         for col, n in v["lines"]:
             c = str(col)
             key = f"{c}@{chapter}" if f"{c}@{chapter}" in lines else c   # a chapter may have its own picture
             assert lines[key]["lines"][n - 1], f"v{num}: {col}:{n} is an empty line"
+            if madrid:
+                images[c] = dict({"img": f"img/art/{name}-col{c}.jpg", "file": MADRID_RECORD, "label": MADRID_LABEL[col]}, **lines[c])
+                continue
             if greek:
                 images[c] = dict({"img": f"img/art/{name}-col{c}.jpg", "file": RECORD, "by": "Universitätsbibliothek Marburg",
                                   "label": label(col)}, **lines[c])
@@ -212,9 +232,9 @@ def main():
             for k in "esf":
                 free = [x for j, x in enumerate(pages[k][num]) if j not in used[k]]
                 print(f"  no Hebrew ({k}): {' '.join(free)}")
-    path = os.path.join(ROOT, "manuscript", f"{name}.json" if greek else f"scroll-{chapter}.json")
+    path = os.path.join(ROOT, "manuscript", f"{name}.json" if codex else f"scroll-{chapter}.json")
     with open(path, "w", encoding="utf-8") as f:
-        json.dump(dict({"images": images, "verses": out}, **({"kind": "sinaiticus"} if greek else {})), f, ensure_ascii=False, separators=(",", ":"))
+        json.dump(dict({"images": images, "verses": out}, **({"kind": "madrid" if madrid else "sinaiticus"} if codex else {})), f, ensure_ascii=False, separators=(",", ":"))
     print(path, os.path.getsize(path) // 1024, "KB,", len(out), "verses,", sum(len(v["diffs"]) for v in out.values()), "cards")
     if "--crops" in sys.argv:
         crops(out, images, sys.argv[sys.argv.index("--crops") + 1], greek)
