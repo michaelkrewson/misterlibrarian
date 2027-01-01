@@ -1,0 +1,372 @@
+# Romans 12 and Codex Sinaiticus (4th century): the back of one leaf (columns 3-4, here numbered 7-8) and the front
+# of the next (column 1), Lake photographs. Cards compare the manuscript with our Greek. Format: see assemble.py.
+
+== 1 7:13-21
+head: The manuscript has ‘to God’ before ‘acceptable’ | El manuscrito pone «a Dios» antes de «agradable» | Le manuscrit met « à Dieu » avant « agréable »
+0 I urge|ruego|j’exhorte = 0-1 | 1 | 0,2
+1 then|pues|donc = 3 | 2 | 3
+2 you|les|vous = 2 | 0 | 1
+3 brothers|hermanos|frères = 4 | 3 | 4
+4 by|por|par = 5 | 4 | 5
+5 the|las|les = 6 | 5 | 6
+6 mercies|misericordias|miséricordes = 7 | 6 | 7
+7 of|de|de = 8 | 7 | 8
+8 God|Dios|Dieu = 9 | 8 | 9
+9 to present|que presenten|à présenter = 10-11 | 9-10 | 10-11
+10 the|-|- = - | - | -
+11 bodies|cuerpos|corps = 13 | 12 | 13
+12 your|sus|vos = 12 | 11 | 12
+13 a sacrifice|sacrificio|un sacrifice = 14-15,17 | 13-14 | 14-16
+14 living|vivo|vivant = 16 | 15 | 17
+15 holy|santo|saint = 18 | 16 | 18
+16 acceptable|agradable|agréable = 19 | 17 | 19
+17 to|a|à = 20 | 18 | 20
+18 God|Dios|Dieu = 21 | 19 | 21
+19 the|-|- = - | - | -
+20 reasonable|racional|raisonnable = 23 | 22 | 26
+21 service|servicio|service = 24 | 21 | 25
+22 your|su|votre = 22 | 20 | 24
+* 16+17+18 ΤΩ_ΘΩ_ΕΥΑΡΕΣΤΟΝ 7:19 228-815
+sg: to God acceptable | a Dios agradable | à Dieu agréable
+og: acceptable to God | agradable a Dios | agréable à Dieu
+why: Only the order of the words changes. Slanting pen strokes stand beside them; we do not claim to know what they mean. The last letter, Ν, is written as a stroke above the end of the line. | Solo cambia el orden de las palabras. A su lado hay unos trazos oblicuos; no pretendemos saber qué significan. La última letra, Ν, está escrita como una raya sobre el final de la línea. | Seul l’ordre des mots change. Des traits obliques les accompagnent ; nous ne prétendons pas savoir ce qu’ils signifient. La dernière lettre, Ν, est notée par un trait au-dessus de la fin de la ligne.
+
+== 2 7:22-31
+head: The manuscript says ‘your’ mind and ‘to be transformed’ | El manuscrito dice «su mente» y «ser transformados» | Le manuscrit dit « votre intelligence » et « être transformés »
+0 and|y|et = 0 | 0 | 0
+1 not|no|ne pas = 2 | 1 | 1,4
+2 be shaped|se amolden|vous laissez façonner = 1,3-4 | 2-3 | 2-3,5
+3 the|-|- = - | - | -
+4 age|siglo|époque = 7 | 6 | 8
+5 this|este|cette = 5-6 | 4-5 | 6-7
+6 but|sino|mais = 8 | 7 | 9
+7 be transformed|transfórmense|soyez transformés = 9-10 | 8 | 10-11
+8 by the|por la|par le = 11-12 | 9-10 | 12-13
+9 renewing|renovación|renouvellement = 13 | 11 | 14
+10 of the|de|de = 14 | 12 | 15
+11 mind|mente|intelligence = 16 | 14 | 17
+12 for|para|pour = 17 | 15 | 18
+13 -|-|- = - | - | -
+14 testing|comprueben|discerner = 18-21 | 16-17 | 19
+15 you|-|- = - | - | -
+16 what|cuál|quelle = 22 | 18 | 20
+17 the|la|la = 23 | 20 | 22
+18 will|voluntad|volonté = 24 | 21 | 23
+19 of|de|de = 25 | 22 | 24
+20 God|Dios|Dieu = 26 | 23 | 25
+21 the|lo|ce qui = 27-28 | 19,24 | 21,26-28
+22 good|bueno|bon = 29 | 25 | 29
+23 and|-|- = 30 | - | -
+24 acceptable|lo agradable|agréable = 31 | 26-27 | 30
+25 and|y|et = 32 | 28 | 31
+26 complete|lo perfecto|parfait = 33 | 29-30 | 32
+* 7 ΜΕΤΑΜΟΡΦΟΥΣΘΑΙ 7:24 595-778 ~7:25:125-680
+sg: to be transformed | ser transformados | être transformés
+why: Our Greek has ΜΕΤΑΜΟΡΦΟΥΣΘΕ, a command: ‘be transformed’. The two endings sounded alike when the book was copied, so this may be spelling only. | Nuestro griego tiene ΜΕΤΑΜΟΡΦΟΥΣΘΕ, una orden: «transfórmense». Las dos terminaciones sonaban igual cuando se copió el libro, así que puede ser solo ortografía. | Notre grec a ΜΕΤΑΜΟΡΦΟΥΣΘΕ, un ordre : « soyez transformés ». Les deux terminaisons se prononçaient pareil à l’époque de la copie ; ce n’est donc peut-être que de l’orthographe.
+* - ΥΜΩΝ 7:27 325-582
+sg: your | su | votre
+why: ‘The renewing of your mind’. Our Greek has ‘the mind’; our translation already says ‘your’. | «La renovación de su mente». Nuestro griego dice «la mente»; nuestra traducción ya dice «su». | « Le renouvellement de votre intelligence ». Notre grec dit « l’intelligence » ; notre traduction dit déjà « votre ».
+
+== 3 7:32-41
+damage: A dark smear crosses the ends of some lines here; the letters can still be read. | Una mancha oscura cruza algunas líneas aquí; las letras aún se leen. | Une tache sombre traverse quelques lignes ici ; les lettres restent lisibles.
+0 I say|digo|je dis = 1-2 | 2 | 1-2
+1 for|pues|car = 0 | 0 | 0
+2 through|por|par = 3 | 3 | 3
+3 the|la|la = 4 | 4 | 4
+4 grace|gracia|grâce = 5 | 5 | 5
+5 that|que|qui = - | 6 | 6
+6 given|se me ha dado|été donnée = 6 | 7,9-10 | 8-9
+7 to me|-|m’ = 7-8 | 8 | 7
+8 to everyone|a cada uno|à chacun = 9-10 | 11-13 | 10-11
+9 the|-|- = - | - | -
+10 who is|que es|- = - | - | -
+11 among|de|d’entre = 11 | 14 | 12
+12 you|ustedes|vous = 12 | 15 | 13
+13 not|no|ne pas = 14 | 17 | 14-15
+14 to think too highly|piense de sí más allá|une plus haute opinion = 13,15-17 | 18-20 | 16-22
+15 beyond|más allá de|plus que = 18 | 21-23 | 16-22
+16 what|lo que|qu’ = 19 | 24-25 | 23
+17 one ought|debe|il ne faut = 20-22 | 26 | 24-25
+18 to think|pensar|- = 23 | 27 | -
+19 but|sino|mais = 24 | 28 | 26
+20 to think|que piense|pensez = 25 | 29-30 | 27
+21 toward|con|avec = - | 31 | 28
+22 -|-|- = - | - | -
+23 soundness|sensatez|bon sens = 26 | 32 | 29-30
+24 to each|cada uno|chacun = 27 | 33-34 | 31
+25 as|según|selon = 28 | 35 | 32
+26 -|-|- = - | - | -
+27 God|Dios|Dieu = 29 | 41 | 38
+28 apportioned|ha repartido|a départie = 30-31 | 42-44 | 39-41
+29 a measure|la medida|la mesure = 32-33 | 36-37 | 33-34
+30 of faith|de fe|de foi = 34-35 | 38-39 | 35-36
+
+== 4 7:42-47
+damage: A dark smear crosses these lines; the letters can still be read. | Una mancha oscura cruza estas líneas; las letras aún se leen. | Une tache sombre traverse ces lignes ; les lettres restent lisibles.
+0 just as|así como|de même que = 1-2 | 1-2 | 1-3
+1 for|porque|car = 0 | 0 | 0
+2 in|en|dans = 3 | 3 | 8
+3 one|un solo|un seul = 4 | 4-5 | 9-10
+4 body|cuerpo|corps = 5 | 6 | 11
+5 many|muchos|plusieurs = 8 | 8 | 6
+6 members|miembros|membres = 9 | 9 | 7
+7 we have|tenemos|nous avons = 6-7 | 7 | 4-5
+8 the|los|les = 11 | 13 | 14
+9 but|pero|et = 10 | 10 | 12-13
+10 members|miembros|membres = 12 | 14 | 15
+11 all|todos|tous = 15 | 12 | 18
+12 not|no|n’ pas = 13-14 | 11 | 16-17
+13 the|la|la = 17 | 16 | 19
+14 same|misma|même = 18 | 17 | 20
+15 have|tienen|ont = 16 | 15 | -
+16 function|función|fonction = 19 | 18 | 21
+
+== 5 7:47-48 8:1-3
+0 so|así|de même = 0 | 0 | 0-1
+1 the|-|- = 2 | - | -
+2 many|muchos|plusieurs = 3 | 2-3 | 3-5
+3 one|un solo|un seul = 5 | 5-6 | 8-9
+4 body|cuerpo|corps = 6 | 7 | 10
+5 we are|somos|nous sommes = 1,4 | 1,4 | 2,6-7
+6 in|en|en = 7 | 8 | 11
+7 Christ|Cristo|Christ = 8 | 9 | 12
+8 -|-|- = - | - | -
+9 and|y|et = 9 | 10 | 13
+10 each|cada uno|chacun = 10 | 11-12 | 14
+11 one|-|- = - | - | -
+12 of one another|los unos de los otros|les uns des autres = 12-14 | 14-18 | 16-19
+13 members|miembros|membres = 11 | 13 | 15
+
+== 6 8:4-10
+0 having|teniendo|ayant = 0 | 0 | 0
+1 and|-|- = - | - | -
+2 gifts|dones|des dons = 1 | 1 | 1-2
+3 according to|según|selon = 4-5 | 3 | 4
+4 the|la|la = 6 | 4 | 5
+5 grace|gracia|grâce = 7 | 5 | 6
+6 that|que|qui = - | 6 | 7
+7 given|ha sido dada|a été accordée = 8 | 8-10 | 9-11
+8 to us|nos|nous = 9-10 | 7 | 8
+9 differing|diferentes|différents = 2-3 | 2 | 3
+10 if|si|si = 11 | 11 | 12
+11 prophecy|profecía|la prophétie = 12 | 12-13 | 13-15
+12 according to|en|en = 16 | 15 | 17
+13 the|-|- = - | - | -
+14 proportion|proporción|proportion = 17 | 16 | 18
+15 of the|a la|de la = 18 | 17-18 | 19-20
+16 faith|fe|foi = 19 | 19 | 21
+
+== 7 8:10-14
+0 if|si|si = 0 | 0 | 0
+1 ministry|ministerio|le ministère = 1 | 1-2 | 1-3
+2 in|en|au = 2 | 3 | 5
+3 the|el|- = 3 | 4 | -
+4 ministry|ministerio|ministère = 4 | 5 | 6
+5 if|o|que = 5 | 6 | 7
+6 the one|el|celui = 6-7 | 7 | 8
+7 who teaches|que enseña|qui enseigne = 8-9 | 8-9 | 9-10
+8 in|en|à = 10 | 10 | 12
+9 the|la|- = 11 | 11 | -
+10 teaching|enseñanza|l’enseignement = 12 | 12 | 13
+
+== 8 8:14-21
+minor: ‘The one who leads’ is written in another form of the same verb (ΠΡΟΙΣΤΑΝΟΜΕΝΟΣ; ours is ΠΡΟΙΣΤΑΜΕΝΟΣ). The rest is spelling. | «El que dirige» está escrito en otra forma del mismo verbo (ΠΡΟΙΣΤΑΝΟΜΕΝΟΣ; el nuestro dice ΠΡΟΙΣΤΑΜΕΝΟΣ). El resto es ortografía. | « Celui qui dirige » est écrit sous une autre forme du même verbe (ΠΡΟΙΣΤΑΝΟΜΕΝΟΣ ; le nôtre est ΠΡΟΙΣΤΑΜΕΝΟΣ). Le reste est de l’orthographe.
+0 if|o|et = 0 | 0 | 0
+1 the one|el|celui = 1-2 | 1 | 1
+2 who exhorts|que exhorta|qui exhorte = 3-4 | 2-3 | 2-3
+3 in|en|à = 5 | 4 | 4
+4 the|la|- = 6 | 5 | -
+5 exhortation|exhortación|l’exhortation = 7 | 6 | 5
+6 the one|el|celui = 8-9 | 7-8 | 6-7
+7 who gives|que da|qui donne = 10-11 | 9 | 8-9
+8 with|con|avec = 12 | 10 | 12
+9 simplicity|sencillez|simplicité = 13 | 11 | 13
+10 the one|el|celui = 14-15 | 12-13 | 14-15
+11 who leads|que dirige|qui dirige = 16-17 | 14 | 16-17
+12 with|con|avec = 18 | 15 | 20
+13 diligence|diligencia|zèle = 19 | 16 | 21
+14 the one|el|celui = 20-21 | 17-18 | 22-23
+15 who shows mercy|que muestra misericordia|qui exerce la miséricorde = 22-24 | 19-20 | 24-27
+16 with|con|avec = 25 | 21 | 30
+17 cheerfulness|alegría|joie = 26 | 22 | 31
+
+== 9 8:22-26
+0 the|el|l’ = - | 0 | -
+1 love|amor|amour = 0 | 1 | 1
+2 without hypocrisy|sin hipocresía|sans hypocrisie = 1-2 | 2-3 | 2-4
+3 abhorring|aborrezcan|ayez en horreur = 3 | 4 | 5,8-9
+4 the|lo|le = 4-5 | 5 | 6
+5 evil|malo|mal = 6 | 6 | 7
+6 clinging|aférrense|attachez vous = 7 | 7 | 10-11
+7 to the|a lo|au = 8-10 | 8-9 | 12
+8 good|bueno|bien = 11 | 10 | 13
+
+== 10 8:27-31
+0 in|con|pour = 0 | 0 | 0
+1 brotherly love|amor fraternal|l’amour fraternel = 1-2 | 1-2 | 1-2
+2 toward|con|pour = 5 | 6 | 8
+3 one another|unos con otros|les uns les autres = 6-7 | 5,7 | 6-7,9-10
+4 affectionate|sean cariñosos|soyez pleins d’affection = 3-4 | 3-4 | 3-5
+5 in|en|pour = 8 | 8 | 11
+6 honor|la honra|l’honneur = 9 | 9-10 | 12
+7 one another|unos a otros|les uns les autres = 12-13 | 12-14 | 15-18
+8 going before|adelántense|prévenez vous = 10-11 | 11 | 13-14
+
+== 11 8:32-34
+0 in|en|dans = 2 | 3 | 4
+1 zeal|la diligencia|le zèle = 3 | 4-5 | 5-6
+2 not|no|ne pas = 0 | 0 | 0,2
+3 lazy|sean perezosos|soyez paresseux = 1 | 1-2 | 1,3
+4 in the|en el|- = 5 | 7-8 | -
+5 spirit|espíritu|d’esprit = 6 | 9 | 9
+6 fervent|fervientes|soyez fervents = 4 | 6 | 7-8
+7 the|al|le = 8 | 11 | 11
+8 Lord|Señor|Seigneur = 9 | 12 | 12
+9 serving|sirviendo|servez = 7 | 10 | 10
+
+== 12 8:35-38
+0 in|en|dans = 1 | 1 | 2
+1 hope|la esperanza|l’espérance = 2 | 2-3 | 3
+2 rejoicing|gócense|réjouissez vous = 0 | 0 | 0-1
+3 in|en|dans = 4 | 6 | 6
+4 tribulation|la tribulación|la tribulation = 5 | 7-8 | 7-8
+5 enduring|sean pacientes|soyez endurants = 3 | 4-5 | 4-5
+6 in|en|dans = 7 | 10 | 10
+7 prayer|la oración|la prière = 8 | 11-12 | 11-12
+8 persevering|perseveren|persévérez = 6 | 9 | 9
+
+== 13 8:39-42
+0 in the|en|aux = 5-6 | 4-5 | 2
+1 needs|necesidades|besoins = 7 | 6 | 3
+2 of the|-|des = 2 | - | 4
+3 holy ones|los santos|saints = 3-4 | 2-3 | 5
+4 sharing|compartan con|prenez part = 0-1 | 0-1 | 0-1
+5 -|la|l’ = - | 8 | -
+6 hospitality|hospitalidad|hospitalité = 9 | 9 | 7
+7 pursuing|practiquen|pratiquez = 8 | 7 | 6
+
+== 14 8:43-46
+head: The manuscript says ‘those who persecute you’ | El manuscrito dice «los que los persiguen» | Le manuscrit dit « ceux qui vous persécutent »
+damage: Only parts of the first two letters of the added word are still clear; we read them as ΥΜ. | De las dos primeras letras de la palabra añadida solo quedan claras algunas partes; las leemos como ΥΜ. | Des deux premières lettres du mot ajouté, seules certaines parties restent nettes ; nous les lisons ΥΜ.
+0 bless|bendigan|bénissez = 0 | 0 | 0
+1 those|a los|ceux = 1 | 1-2 | 1
+2 who persecute|que persiguen|qui persécutent = 2-3 | 3,5 | 2,4
+3 bless|bendigan|bénissez = 5 | 6 | 5
+4 and|y|et = 6 | 7 | 6
+5 not|no|ne pas = 7-8 | 8 | 7,9
+6 curse|maldigan|maudissez = 9 | 9 | 8
+* - ΥΜΑΣ 8:44 575-792
+sg: you | a ustedes (los) | vous
+why: ‘Persecute you’. Our Greek has only ‘those who persecute’; our translation already says ‘you’. | «Los que los persiguen». Nuestro griego dice solo «los que persiguen»; nuestra traducción ya incluye el «los». | « Vous persécutent ». Notre grec dit seulement « ceux qui persécutent » ; notre traduction dit déjà « vous ».
+
+== 15 8:47-48 1:1-2
+0 to rejoice|alégrense|réjouissez vous = 0 | 0 | 0-1
+1 with|con|avec = 1 | 1 | 2
+2 those who rejoice|los que se alegran|ceux qui se réjouissent = 2-4 | 2-5 | 3-6
+3 to weep|lloren|pleurez = 5 | 6 | 7
+4 with|con|avec = 6 | 7 | 8
+5 those who weep|los que lloran|ceux qui pleurent = 7-9 | 8-10 | 9-11
+
+== 16 1:2-10
+head: The manuscript writes ‘to become’ | El manuscrito escribe «llegar a ser» | Le manuscrit écrit « devenir »
+0 the|el|les = 1 | 1 | 1
+1 same|mismo|mêmes = 2 | 2 | 2
+2 toward|hacia|envers = 4 | 5 | 6
+3 one another|unos otros|les uns les autres = 5-6 | 4,6 | 4-5,7-8
+4 minded|tengan sentir|ayez sentiments = 0,3 | 0,3 | 0,3
+5 not|no|ne pas = 7-8 | 7 | 10
+6 the|en lo|aux = - | 11-12 | 11
+7 high things|alto|grandeurs = 13-14 | 13 | 12
+8 setting your minds on|pongan la mira|aspirez = 9-12 | 8-10 | 9
+9 but|sino|mais = 15 | 14 | 13
+10 the|a los|- = 19 | 16-17 | -
+11 lowly|humildes|ce qui est humble = 20 | 18 | 18-21
+12 going along with|acompañen|laissez vous attirer par = 16-18 | 15 | 14-17
+13 not|no|ne pas = 22 | 19 | 22,24
+14 become|sean|soyez = 21,23 | 20 | 23
+15 wise|sabios|sages = 24 | 21 | 25
+16 in|en|à = 25 | 22 | 26
+17 your own eyes|su propia opinión|vos propres yeux = 26-28 | 23-25 | 27-29
+* 14 ΓΙΝΕΣΘΑΙ 1:8 570-735 ~1:9:55-255
+sg: to become | llegar a ser | devenir
+why: Our Greek has ΓΙΝΕΣΘΕ, a command: ‘do not become’. The two endings sounded alike when the book was copied, so this may be spelling only. | Nuestro griego tiene ΓΙΝΕΣΘΕ, una orden: «no sean». Las dos terminaciones sonaban igual cuando se copió el libro, así que puede ser solo ortografía. | Notre grec a ΓΙΝΕΣΘΕ, un ordre : « ne soyez pas ». Les deux terminaisons se prononçaient pareil à l’époque de la copie ; ce n’est donc peut-être que de l’orthographe.
+
+== 17 1:11-16
+0 to no one|a nadie|à personne = 1-2 | 0-1 | 0,2-3
+1 evil|mal|le mal = 3 | 3 | 4-5
+2 in return for|por|pour = 4 | 4 | 6
+3 evil|mal|le mal = 5 | 5 | 7-8
+4 repaying|devuelvan|rendez = 0 | 2 | 1
+5 taking thought for|procuren|ayez à cœur = 6-8 | 6 | 9-11
+6 good things|lo bueno|ce qui est bien = 9-11 | 7-8 | 12-15
+7 before|delante de|devant = 12 | 9-10 | 16
+8 all|todos|tous = 13 | 11 | 17
+9 people|los hombres|les hommes = 14 | 12-13 | 18-19
+
+== 18 1:17-20
+0 if|si|si = 0 | 0 | 0
+1 possible|posible|possible = 1-3 | 1-2 | 1-2
+2 the|en cuanto|autant que = 4-7 | 3-4 | 3-5
+3 from|de|de = 8-9 | 5-6 | 6-7
+4 you|ustedes|vous = 10 | 7 | 8
+5 with|con|avec = 14 | 11 | 12
+6 all|todos|tous = 15 | 12 | 13
+7 people|los hombres|les hommes = 16 | 13-14 | 14-15
+8 being at peace|vivan en paz|soyez en paix = 11-13 | 8-10 | 9-11
+
+== 19 1:21-28
+0 not|no|ne pas = 1 | 0 | 0,3
+1 yourselves|se|vous mêmes = 3 | 1 | 4-5
+2 avenging|vengen|vengez = 0,2 | 2 | 1-2
+3 beloved|amados|bien aimés = 4 | 3 | 6-7
+4 but|sino|mais = 5 | 4 | 8
+5 give|den|laissez = 6 | 5 | 9
+6 place|lugar|place = 7 | 6 | 10
+7 to the|a la|à la = 8-9 | 7-8 | 11-12
+8 wrath|ira|colère = 10 | 9 | 13
+9 it is written|está escrito|il est écrit = 12-14 | 11-12 | 15-17
+10 for|porque|car = 11 | 10 | 14
+11 mine|mía|à moi = 17 | 13 | 18-19
+12 vengeance|venganza|la vengeance = 15-16 | 14-16 | 20-22
+13 I|yo|moi = 18 | 17 | 23
+14 will repay|pagaré|rétribuerai = 19-20 | 18 | 24-25
+15 says|dice|dit = 21 | 19 | 26
+16 the Lord|Jehová|Jéhovah = 22 | 20 | 27
+
+== 20 1:29-36
+0 but|-|mais = 0 | - | 0
+1 if|si|si = 1 | 0 | 1
+2 is hungry|tiene hambre|a faim = 4-5 | 3-4 | 4-5
+3 the|-|- = - | - | -
+4 enemy|enemigo|ennemi = 3 | 2 | 3
+5 your|tu|ton = 2 | 1 | 2
+6 feed|dale de comer|donne à manger = 6 | 5-7 | 6,8-9
+7 him|-|lui = 7 | - | 7
+8 if|si|s’ = 8 | 8 | 10
+9 he is thirsty|tiene sed|il a soif = 9-11 | 9-10 | 11-12
+10 give a drink|dale de beber|donne à boire = 12,14-16 | 11-13 | 13,15-16
+11 him|-|lui = 13 | - | 14
+12 this|esto|ainsi = 20 | 16 | 20
+13 for|porque|car = 17 | 14 | 17
+14 doing|haciendo|en agissant = 18-19 | 15 | 18-19
+15 coals|brasas|des charbons ardents = 24 | 18 | 23-25
+16 of fire|de fuego|- = 25-26 | 19-20 | -
+17 you will heap|amontonarás|tu amasseras = 21-23 | 17 | 21-22
+18 on|sobre|sur = 27 | 21 | 26
+19 the|-|- = - | - | -
+20 head|cabeza|tête = 29 | 23 | 28
+21 his|su|sa = 28 | 22 | 27
+
+== 21 1:37-40
+0 not|no|ne pas = 1 | 0 | 0,3
+1 be overcome|te dejes vencer|te laisse vaincre = 0,2-3 | 1-3 | 1-2,4
+2 by|por|par = 4 | 4 | 5
+3 the|el|le = - | 5 | 6
+4 evil|mal|mal = 5 | 6 | 7
+5 but|sino|mais = 6 | 7 | 8
+6 overcome|vence|sois vainqueur = 7 | 8 | 9-10
+7 with|con|par = 9 | 11 | 13
+8 the|el|le = - | 12 | 14
+9 good|bien|bien = 10 | 13 | 15
+10 the|el|du = - | 9 | 11
+11 evil|mal|mal = 8 | 10 | 12
