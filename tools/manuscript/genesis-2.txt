@@ -1,7 +1,7 @@
 # Genesis 2 and the Madrid Hebrew Bible of 1280 (BH MSS 1): column 3 is the left column of one page, columns
 # 4-5 the right and middle columns of the next. Format: see assemble.py. Read letter for letter against our
-# Hebrew: no wording differences found. In 2:24 a hole takes nearly all of one letter, so that verse is not
-# marked eq. The vowel points and accents were not compared. Not checked by a Hebrew specialist.
+# Hebrew: no wording differences found. Holes damage a letter in 2:11 and take one in 2:24, so
+# those two verses are not marked eq. The vowel points and accents were not compared. Not checked by a Hebrew specialist.
 == 1 3:23 eq
 0 and they were finished|y quedaron terminados|et furent achevés = 5-6 | 5-6 | 1-2
 1 the heavens|los cielos|les cieux = 0-1 | 0-1 | 3-4
@@ -148,8 +148,10 @@
 8 and becomes|y llega a ser|et devient = - | - | -
 9 into four|en cuatro|en quatre = 15-16 | 14-15 | 14-15
 10 heads, branches|cabeceras, brazos|têtes, bras = 17 | 16 | 16
-== 11 4:19-21 eq
-damage: A small round hole in the parchment covers part of one letter; it can still be read. | Un pequeño agujero redondo del pergamino tapa parte de una letra; aún se lee. | Un petit trou rond dans le parchemin couvre une partie d’une lettre ; on la lit encore.
+== 11 4:19-21
+head: What can still be seen agrees with our Hebrew | Lo que aún se ve concuerda con nuestro hebreo | Ce qui se voit encore s’accorde avec notre hébreu
+minor: So this verse is not read letter for letter: one letter is read with the help of the word it belongs to. | Por eso este versículo no se lee letra por letra: una letra se lee con ayuda de la palabra a la que pertenece. | Ce verset ne se lit donc pas lettre à lettre : une lettre se lit à l’aide du mot auquel elle appartient.
+damage: A hole covers the top of one letter in the word for “the first”; only its two legs show. | Un agujero tapa la parte de arriba de una letra de la palabra «el primero»; solo se ven sus dos trazos verticales. | Un trou couvre le haut d’une lettre du mot « le premier » ; on n’en voit que les deux jambages.
 0 the name of|el nombre de|le nom de = 0-1 | 0-1 | 0-1
 1 the first|el primero|le premier = 2-4 | 2-3 | 2-3
 2 Pishon|Pisón|Pishon = 5-6 | 4-5 | 4-5
@@ -337,9 +339,9 @@ damage: A small round hole in the parchment covers part of one letter; it can st
 == 24 5:19-21
 head: What can still be read matches our Hebrew | Lo que aún se lee coincide con nuestro hebreo | Ce qui se lit encore correspond à notre hébreu
 minor: So this verse is not read letter for letter; every letter that survives is the same as in our text. | Por eso este versículo no se lee letra por letra; todas las letras que quedan son las mismas que en nuestro texto. | Ce verset ne se lit donc pas lettre à lettre ; toutes les lettres qui restent sont les mêmes que dans notre texte.
-damage: A hole in the parchment has taken nearly all of the last letter of the word for “flesh”; only the tip of its downstroke is left below the hole. | Un agujero del pergamino se ha llevado casi toda la última letra de la palabra «carne»; debajo del agujero solo queda la punta de su trazo vertical. | Un trou dans le parchemin a emporté presque toute la dernière lettre du mot « chair » ; sous le trou, il ne reste que la pointe de son trait vertical.
-0 that is|por eso|c’est pourquoi = 0-2 | 0-1 | 0-1
-1 why|por eso|pourquoi = 0-2 | 0-1 | 0-1
+damage: A hole takes the place of the last letter of the word for “flesh”; that letter cannot be read. | Un agujero ocupa el lugar de la última letra de la palabra «carne»; esa letra no se puede leer. | Un trou occupe la place de la dernière lettre du mot « chair » ; cette lettre ne se lit pas.
+0 upon|sobre|sur = 0-2 | 0-1 | 0-1
+1 so, thus|así|ainsi = 0-2 | 0-1 | 0-1
 2 leaves|deja|quitte = 5 | 4 | 4
 3 a man|el hombre|un homme = 3-4 | 2-3 | 2-3
 4 (marks the object)|(marca el objeto)|(marque le complément) = - | - | -
