@@ -6,29 +6,44 @@
 import html, os, re, subprocess, sys, tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOOL = os.path.join(ROOT, "tools", "de_chapter.py")
+def chapter(stem):
+    """(the chapter's source body, [(number, Hebrew/Greek, English with {…} around the words of Jesus)])"""
+    slug = next(s for s, b, n, _ in B.CHAPTERS if B.chapter_filename(b, n)[:-5] == stem)
+    body = re.search(rf'id="chapter-{slug}">(.*?)</div><!-- /chapter-{slug} -->', EN, re.S)[1]
+    found = re.findall(r'<div class="vrs" id="v[\d-]+">.*?<a href="#[\w-]+">(\d+)</a>.*?<div class="(?:grk|heb)">(.*?)</div>\s*<div class="eng">(.*?)</div>', body, re.S)
+    verses = []
+    for n, orig, eng in found:
+        eng = re.sub(r'<a class="notelink".*?</a>', "", eng)
+        eng = re.sub(r"<(?!/?span)[^>]+>", "", eng).replace('<span class="rl">', "{").replace("</span>", "}")
+        verses.append((n, orig.strip(), html.unescape(eng)))
+    assert len(verses) == body.count('class="vrs"'), f"{stem}: markup this script doesn't know"
+    return body, verses
+
+
 def warn(stem, german):
     """Names of tools/de_names.txt missing from their verse, and verses far shorter or longer than the English."""
-    names = dict(l.strip().split("=", 1) for l in open(os.path.join(ROOT, "tools/de_names.txt"), encoding="utf-8") if "=" in l)
-    out = subprocess.run([sys.executable, TOOL, "show", stem], capture_output=True, text=True, check=True).stdout
-    english = [html.unescape(re.sub("[{}]", "", l.strip())) for l in out.splitlines() if l.startswith("  ")]
-    for i, (e, g) in enumerate(zip(english, german), 1):
-        miss = [d for n, d in names.items() if re.search(rf"\b{n}\b", e) and not re.search(rf"\b(?:{d})(?:s|’)?\b", g)]
+    names = dict(l.strip().split("=", 1) for l in open(os.path.join(ROOT, "tools/de_names.txt"), encoding="utf-8") if "=" in l and l[0] != "#")
+    for (n, _, e), g in zip(chapter(stem)[1], german):
+        e = re.sub("[{}]", "", e)
+        miss = [d for en, d in names.items() if re.search(rf"\b{en}\b", e) and not re.search(rf"\b(?:{d})(?:s|’)?\b", g)]
         ratio = len(g) / max(len(e), 1)
         if miss or (len(e) > 30 and not 0.75 < ratio < 1.6):
-            print(f"LOOK {stem} {i}: names {miss} length {ratio:.2f} | {g}")
+            print(f"LOOK {stem} {n}: names {miss} length {ratio:.2f} | {g}")
 
 
+sys.path.insert(0, ROOT)
+import build as B
+EN = open(os.path.join(ROOT, "source/mister_translation.html"), encoding="utf-8").read()
 if sys.argv[1] == "show":
-    sys.path.insert(0, ROOT)
-    import build as B
-    en = open(os.path.join(ROOT, "source/mister_translation.html"), encoding="utf-8").read()
     for stem in sys.argv[2:]:
-        slug = next(s for s, b, n, _ in B.CHAPTERS if B.chapter_filename(b, n)[:-5] == stem)
-        body = re.search(rf'id="chapter-{slug}">(.*?)</div><!-- /chapter-{slug} -->', en, re.S)[1]
-        print("=====", stem, flush=True)
-        subprocess.run([sys.executable, TOOL, "show", stem], check=True)
+        body, verses = chapter(stem)
+        print("=====", stem)
+        for n, orig, eng in verses:
+            print(n, orig, "\n ", eng)
         for nid, note in re.findall(r'<div class="note" id="(n[\d-]+)">(.*?)</div>\s*(?=<div class="note"|<div class="info-block"|$)', body, re.S):
-            leads = [html.unescape(re.sub("<[^>]+>", "", x)) for x in re.findall(r"<strong>(.*?)</strong>", note, re.S)]
+            leads = [" ".join(html.unescape(re.sub("<[^>]+>", "", x)).split()) for x in re.findall(r"<strong>(.*?)</strong>", note, re.S)]
+            if not "".join(leads):
+                leads = [" ".join(html.unescape(re.sub("<[^>]+>", "", note)).split())[:700]]
             print("NOTE", nid, "|", " | ".join(leads))
 else:
     for block in re.split(r"^== ", open(sys.argv[2], encoding="utf-8").read(), flags=re.M)[1:]:
