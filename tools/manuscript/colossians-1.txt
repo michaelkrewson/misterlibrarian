@@ -73,11 +73,11 @@ head: ‘In the Lord Jesus’, or ‘in Christ Jesus’ | «En el Señor Jesús�
 13 all|todos|tous = 15 | 16 | 16
 14 the|los|les = 16 | 17 | 17
 15 holy ones|santos|saints = 17-18 | 18 | 18
-* 5 ΚΩ 8:18 95-200 ?
+* 5 ΚΩ 8:18 95-200
 sg: Lord | Señor | Seigneur
 og: Christ | Cristo | Christ
 why: The first letter of this short sacred name is heavy and has been gone over. It looks like ΚΩ, ‘Lord’; our Greek has Χριστῷ, ‘Christ’, which would be ΧΩ. The photo does not let us be sure. | La primera letra de este nombre sagrado abreviado está muy cargada de tinta y repasada. Parece ΚΩ, «Señor»; nuestro griego tiene Χριστῷ, «Cristo», que sería ΧΩ. La foto no permite asegurarlo. | La première lettre de ce nom sacré abrégé est épaisse et repassée. On dirait ΚΩ, « Seigneur » ; notre grec a Χριστῷ, « Christ », qui serait ΧΩ. La photo ne permet pas d’en être sûr.
-
+?
 == 5 8:21-27
 0 because of|a causa de|à cause de = 0-1 | 0-2 | 0-2
 1 the|la|l’ = - | - | -
