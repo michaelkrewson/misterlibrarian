@@ -598,3 +598,4 @@ Added 2026-12-27 from Romans 12:
 | ✅ done (French matched to EN/ES) | source/fr/genesis-43.html | 43:30 | « sa tendresse » | « sa compassion » (same word as 43:14, as in EN and ES) | EN and ES keep it |
 | open (English note) | source/genesis-48.html | note on 48:1-7 | "Sixty years on he still measures the distance" | Rachel died about forty to fifty years earlier (Jacob was 147 at death; Joseph born when he was about 91) | French note says decades later |
 | open (English note) | source/genesis-49.html | note on 49:28-33 | "carried four hundred miles to lie in it" | Goshen to Hebron is about two hundred miles | French note says hundreds of kilometres |
+| open (English note) | source/mister_translation.html | Exodus 5 note on 5:1-5 | "so that you may KNOW that I am Jehovah" (7:5, 17; 8:26; 14:4) | the phrase is at 8:22, not 8:26 | French note says 8:22 |
