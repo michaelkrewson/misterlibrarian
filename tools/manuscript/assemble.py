@@ -192,6 +192,7 @@ def main():
             words.append(item)
         diffs = []
         for d in v["diffs"]:
+            d["o"] = sorted(d["o"]) if d["o"] else d["o"]          # "ours" reads in our order, not the manuscript's
             ours = [words[i] for i in (d["o"] or [])]
             gl = [" ".join(w["g"][lang] for w in ours) for lang in range(3)]
             if d["kind"] == "+and":
