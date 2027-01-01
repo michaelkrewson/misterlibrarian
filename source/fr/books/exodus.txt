@@ -1,0 +1,49 @@
+@desc
+L'Exode : des esclaves délivrés, la Pâque, la mer, le Sinaï et le tabernacle. Auteur, date, plan, thèmes et débats, avec les chapitres en français.
+@names
+<span class="bi-heb">שְׁמוֹת</span> <span class="bi-tr">Shemot</span> — « Noms » : les livres hébreux tirent leur nom de leurs premiers mots, et l'Exode commence par les NOMS des fils d'Israël venus en Égypte.
+Ἔξοδος (Exodos) — « la sortie » : le titre de la Septante nomme le livre d'après son événement central, la sortie d'Égypte, par laquelle Israël devient un peuple et par laquelle il définira désormais son Dieu.
+@tagline
+La sortie : des esclaves délivrés, les plaies et la Pâque, la mer et les Dix Paroles, et un Dieu qui descend habiter au milieu du peuple qu'il a sauvé.
+@canon
+Le DEUXIÈME livre de la Bible et de la Torah, dans toutes les traditions. Il suit la Genèse (qui s'achevait sur la descente de la famille de Jacob en Égypte et le cercueil de Joseph en attente) et prépare tout le reste de la Torah.
+@genre
+Un RÉCIT et une LOI entrelacés, en trois grands mouvements : la délivrance (l'esclavage, les plaies, la Pâque, la mer, chapitres 1 à 18), l'alliance au Sinaï (les Dix Paroles et la loi, chapitres 19 à 24) et le tabernacle (son modèle, le veau d'or, sa construction, chapitres 25 à 40) : le salut, puis l'alliance, puis la présence de Dieu au milieu des siens.
+@author
+Traditionnellement {moise} : la Torah, ce sont « les cinq livres de Moïse », et l'Exode lui-même montre Moïse qui écrit : « Moïse écrivit toutes les paroles de Jéhovah » (24:4 ; voir 34:27). La critique y voit un assemblage de sources plus anciennes sur des siècles (l'hypothèse documentaire et ses héritières), achevé après l'exil, tout en reconnaissant largement l'ancienneté d'une grande partie de la matière et le souvenir d'une vraie délivrance.
+@date
+Deux chronologies. Selon la date HAUTE que cette traduction met en avant, tirée des « 480 ans » de 1 Rois 6:1 avant le temple de Salomon, l'Exode a lieu en 1446 av. J.-C., sous Amenhotep II, Thoutmosis III étant le pharaon de l'oppression (la lecture défendue par Associates for Biblical Research et Joel Kramer). La date BASSE, majoritaire à l'université, est vers 1250 av. J.-C. sous Ramsès II, et repose surtout sur le nom de la ville-entrepôt « Raamsès » (1:11). La date de rédaction du livre est une autre question, tout aussi débattue.
+@place
+L'ÉGYPTE et le désert du SINAÏ : du delta où Israël était esclave, par la mer Rouge, jusqu'à la montagne (Sinaï ou Horeb) où l'alliance est conclue et le tabernacle dressé.
+@audience
+Israël, un peuple constitué par ce récit. L'Exode est ce qu'Israël raconte pour dire qui il est : une nation d'esclaves que Jéhovah a rachetée, liée à lui par alliance et dotée de sa présence. C'est devenu le modèle de la rédemption pour toute la Bible.
+@structure
+1–2 | L'esclavage : une famille devenue nation, un roi qui n'avait pas connu Joseph ; la naissance, la fuite et l'exil de Moïse.
+3–4 | L'appel : le buisson ardent, le Nom, les signes, et un prophète réticent renvoyé en Égypte.
+5–11 | Le face-à-face : « Laisse partir mon peuple » se heurte à « Qui est Jéhovah ? », et neuf plaies frappent l'Égypte et ses dieux.
+12–15 | La délivrance : la Pâque et la dixième plaie, le départ, la mer et le chant de la mer.
+16–18 | Le désert : la manne, l'eau du rocher, Amalec et le conseil de Jéthro.
+19–24 | Le Sinaï : l'alliance, les Dix Paroles, le Livre de l'alliance, scellés dans le sang.
+25–40 | Le tabernacle : le modèle donné, le veau d'or et l'alliance renouvelée, puis la construction, jusqu'à ce que la gloire de Jéhovah remplisse la demeure.
+@themes
+LA RÉDEMPTION : l'image maîtresse de la Bible. Jéhovah entend le cri des esclaves, descend pour les délivrer et les fait sortir d'une main forte.
+CONNAÎTRE JÉHOVAH : Pharaon dit « Je ne connais pas Jéhovah » (5:2), et les plaies viennent pour qu'on le connaisse. Le livre fait connaître le Nom, à l'Égypte comme à Israël.
+LE NOM, révélé au buisson : « JE SERAI CE QUE JE SERAI » (3:14), le pivot de la théologie du livre : le Dieu qui est présent, qui agit et qui garde l'alliance.
+L'ALLIANCE et la LOI : au Sinaï, un peuple sauvé est lié à son sauveur. La loi suit le salut ; les commandements commencent par nommer le Dieu qui les a fait sortir.
+DIEU AU MILIEU DE SON PEUPLE : le sommet du livre n'est pas la mer mais le tabernacle : « Qu'ils me fassent un sanctuaire, et je demeurerai au milieu d'eux » (25:8). La gloire qui remplit la tente annonce la Parole qui a planté sa tente parmi nous (Jean 1:14).
+@words
+<em>ehyeh</em> · je serai
+<em>shalach</em> · laisser partir
+<em>chazak</em> · endurcir, fortifier
+<em>bekhor</em> · premier-né
+@people
+{moise}
+Aaron
+Le pharaon de l'Exode
+Jéthro
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre). L'Exode est au centre de deux longs débats que ce site signale sans les trancher : la COMPOSITION du Pentateuque, et la DATE de l'Exode avec l'identité des pharaons. Sur ce dernier point, la traduction met en avant la date haute (1446 av. J.-C.) et signale honnêtement la date basse (vers 1250, Ramsès II) là où elle touche un verset.
+@forward
+L'Exode est l'image maîtresse du salut, et le Nouveau Testament y lit partout le Christ. L'AGNEAU PASCAL dont le sang sauve les premiers-nés est « notre Pâque », le Christ immolé (1 Corinthiens 5:7) ; l'Évangile de Jean fait mourir Jésus à l'heure où l'on immole les agneaux, sans qu'aucun de ses os soit brisé. Le passage de la MER est lu comme un baptême (1 Corinthiens 10:1–2) ; la MANNE est le pain de vie et le ROCHER est le Christ (Jean 6 ; 1 Corinthiens 10:4). Le TABERNACLE s'accomplit en celui qui a planté sa tente parmi nous (Jean 1:14). Et le Nom donné au buisson, JE SERAI, résonne dans la parole de Jésus : « avant qu'Abraham fût, moi, je suis » (Jean 8:58).
+@debates
+La DATE de l'Exode (haute, vers 1446, ou basse, vers 1250) et l'identité des pharaons ; la COMPOSITION du Pentateuque ; l'HISTORICITÉ et l'ampleur de l'événement (un départ massif au sens littéral, ou un exode plus modeste grandi dans la mémoire nationale ; l'absence de trace égyptienne directe est attendue dans les deux cas, l'Égypte ne commémorant pas ses défaites) ; le nœud théologique de l'ENDURCISSEMENT du cœur de Pharaon, divin et humain, tenus ensemble sans être résolus ; et le rapport de la loi de l'alliance aux codes du Proche-Orient ancien (Hammurabi et d'autres) et de sa forme aux traités hittites. Ce site imprime le texte, met en avant la date haute selon la préférence déclarée de la traduction, et expose les autres lectures avec leurs titres.

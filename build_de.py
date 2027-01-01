@@ -8,6 +8,7 @@ sitemap. `python3 tools/check_de.py` checks the result. Choices and word list: G
 Chapters are verses only for now. Text is typed as it should appear („…“, ’, –): nothing is respaced."""
 import html, json, os, re, sys
 import build as B
+import book_pages as BP
 import art_i18n
 
 OUT = os.path.dirname(os.path.abspath(__file__))
@@ -42,6 +43,7 @@ def _chapters():
     return chapters, desc
 
 
+INTROS = BP.load("de")   # book introduction pages: source/de/books/
 CHAPTERS, DESC = _chapters()
 
 
@@ -121,10 +123,12 @@ def books_panel():
 
     def chip(name, total):
         n, slug, de = have.get(name, []), B.book_slug(name), DE_BOOK[name]
+        count = f" <b>{len(n)}/{total}</b>" if n and len(n) < total else ""
+        if name in INTROS:
+            return f'<a class="book{" book-active" if n else ""}" href="book-{slug}.de.html">{de}{count}</a>'
         if not n:
             return f'<span class="book">{de}</span>'
         href = B.chapter_filename(name, n[0])[:-5] + ".de.html" if len(n) == 1 else f"toc.de.html#buch-{slug}"
-        count = f" <b>{len(n)}/{total}</b>" if len(n) < total else ""
         return f'<a class="book book-active" href="{href}" title="{total} Kapitel">{de}{count}</a>'
     head = 'class="testament" style="font-size:13.5px;letter-spacing:.05em;margin-bottom:12px"'
     return f"""<div class="panel">
@@ -188,9 +192,24 @@ def home():
 </script>"""
 
 
+def book_link(b):
+    if b not in INTROS:
+        return DE_BOOK[b]
+    return f'<a href="book-{B.book_slug(b)}.de.html">{DE_BOOK[b]}</a>'
+
+
+def book_page(book):
+    """book-<slug>.de.html: (title, description, body, English page)."""
+    slug, ns = B.book_slug(book), ready().get(book, [])
+    one = "Psalm" if book == "Psalms" else DE_BOOK[book]
+    rows = {n: html.escape(BP.row_text(DESC[B.chapter_filename(book, n)[:-5]], one, n), quote=False) for n in ns}
+    body = BP.body("de", book, INTROS[book], DE_BOOK[book], one, ns, rows)
+    return BP.TEXT["de"]["title"].format(DE_BOOK[book]), INTROS[book]["desc"], body, f"book-{slug}.html"
+
+
 def toc():
     chaps = "".join(
-        f'<h3 id="buch-{B.book_slug(b)}">{DE_BOOK[b]}</h3>\n<div class="de-chaps">'
+        f'<h3 id="buch-{B.book_slug(b)}">{book_link(b)}</h3>\n<div class="de-chaps">'
         + "".join(f'<a href="{B.chapter_filename(b, n)[:-5]}.de.html" aria-label="{DE_BOOK[b]} {n}">{n}</a>' for n in ns) + "</div>\n"
         for b, ns in ready().items())
     return f"""<h1 class="pagetitle">\U0001F4DC Inhalt</h1>
@@ -312,7 +331,9 @@ def chapter(name):
     one = "Psalm" if en_book == "Psalms" else DE_BOOK[en_book]
     prev = near(i - 1, f"◄ {one} {ns[i - 1]}") if i else ""
     nxt = near(i + 1, f"{one} {ns[i + 1]} ►") if i + 1 < len(ns) else ""
-    strip = lambda pos: (f'<div class="chnav {pos}"><div class="side left">{prev}</div><div class="mid"><a href="toc.de.html#buch-{B.book_slug(en_book)}">'
+    intro = (f'<a href="book-{B.book_slug(en_book)}.de.html">\U0001F4D6 {DE_BOOK[en_book]}</a> · '
+             if en_book in INTROS else "")
+    strip = lambda pos: (f'<div class="chnav {pos}"><div class="side left">{prev}</div><div class="mid">{intro}<a href="toc.de.html#buch-{B.book_slug(en_book)}">'
                          f'\U0001F4DC Inhalt</a></div><div class="side right">{nxt}</div></div>')
     others = "".join(f'<a href="{name}{x}.html">Dieses Kapitel auf {t}</a>' for x, t in (("", "Englisch"), (".es", "Spanisch"), (".fr", "Französisch"))
                      if os.path.exists(os.path.join(OUT, f"{name}{x}.html")))
@@ -351,6 +372,10 @@ if __name__ == "__main__":
         body = {"de": home, "toc": toc, "search": search}.get(stem, lambda: static(stem))()
         write("de.html" if stem == "de" else stem + ".de.html",
               shell(stem, title if stem == "de" else f"{title} — Die Mister-Übersetzung", desc, body, active, en))
+    for book in INTROS:
+        title, desc, body, en = book_page(book)
+        stem = en[:-5]
+        write(stem + ".de.html", shell(stem, f"{title} — Die Mister-Übersetzung", desc, body, "toc", en))
     # What the search reads: one small file per book, {chapter: [[verse, text], ...]}.
     books = {}
     for name in CHAPTERS:
