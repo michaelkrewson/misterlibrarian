@@ -539,3 +539,4 @@ Added 2026-12-27 from Romans 12:
 | ✅ done (French matched to EN/ES) | source/fr/2-john-1.html | 1:12 | « de vive voix » | « bouche à bouche (stoma pros stoma) » | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/3-john-1.html | 1:8 | « collaborateurs de la vérité » | « collaborateurs avec la vérité (synergoi tē alētheia) » | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/3-john-1.html | 1:14 | « de vive voix » | « bouche à bouche (stoma pros stoma) » | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/revelation-2.html | 2:23 | « je les frapperai de mort » | « je les tuerai par la mort » (apoktenō en thanatō) | EN and ES keep it |
