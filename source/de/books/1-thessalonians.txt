@@ -1,0 +1,51 @@
+@desc
+1. Thessalonicher: wohl die älteste christliche Schrift. Verfasser, Datum, Aufbau, große Themen und offene Fragen.
+@names
+Πρὸς Θεσσαλονικεῖς Α (Pros Thessalonikeis A) — „An die Thessalonicher, 1“, die Gemeinde in Thessalonich, der Hauptstadt Mazedoniens, einer freien Stadt und Hafenstadt an der Via Egnatia, der Straße von der Adria nach Byzanz.
+@tagline
+Wahrscheinlich die älteste erhaltene christliche Schrift, älter als jedes Evangelium: ein Brief der Erleichterung an eine wenige Monate alte Gemeinde, geschrieben von einem, den man nachts aus ihrer Stadt vertrieben hatte und der nicht erfahren konnte, ob sie noch standhielt.
+@genre
+EIN herzlicher BRIEF ohne Polemik: Kein Gegner wird widerlegt, die ersten drei Kapitel sind vor allem Dank und Erinnerung. Die zwei Fragen, um die es geht, das Schicksal der Verstorbenen und das Kommen des Herrn, stehen in Kapitel 4 und 5.
+@canon
+Das DREIZEHNTE Buch des Neuen Testaments und wohl das früheste der siebenundzwanzig. ⚠ Die Paulusbriefe sind nach LÄNGE geordnet, nicht nach Datum.
+@author
+PAULUS, unbestritten: einer der sieben Briefe, die niemand ernsthaft anzweifelt. SILVANUS (der Silas der Apostelgeschichte) und TIMOTHEUS sind Mitabsender, und der Brief sagt viel durchgängiger „wir“ als die späteren.
+@date
+Um 50-51, aus Korinth, nach Timotheus' Rückkehr (3:6). ⚠ Fest verankert durch eine Inschrift aus Delphi, die das Prokonsulat GALLIOS auf 51-52 legt (Apostelgeschichte 18:12-17). Ob der Galaterbrief älter ist, hängt an der offenen „Galatien“-Frage.
+@place
+KORINTH, während der achtzehn Monate von Apostelgeschichte 18.
+@audience
+Eine wenige Monate alte Gemeinde, nach einem durch Aufruhr abgebrochenen Besuch (Apostelgeschichte 17:1-9). Überwiegend Nichtjuden: Sie hatten sich „von den Götzen zu Gott bekehrt“ (1:9) und damit Feste, Zünfte und städtische Opfer verlassen. Der Druck war real, und einige waren vor der Wiederkunft gestorben, daher die berühmteste Stelle.
+@structure
+1:1-10 | Dank: Glaube, Liebe, Hoffnung, eine Gemeinde als Vorbild.
+2:1-16 | Das Verhalten der Missionare: sanft wie eine Amme, Tag und Nacht arbeitend.
+2:17-3:13 | Trennung, Sorge und Timotheus' Auftrag.
+4:1-12 | Heiligung, Bruderliebe, Arbeit mit den Händen.
+4:13-18 | Die Toten in Christus: nicht trauern wie die ohne Hoffnung.
+5:1-11 | Der Tag des Herrn kommt wie ein Dieb in der Nacht.
+5:12-28 | Schlussworte: Freut euch allezeit, betet ohne Unterlass, prüft alles.
+@themes
+DIE WIEDERKUNFT Christi, am Ende jedes Kapitels.
+GLAUBE, LIEBE, HOFFNUNG, erstmals als Dreiklang (1:3), als Rüstung in 5:8.
+NACHAHMUNG: vom Herrn zu den Missionaren, zu den Thessalonichern, nach ganz Mazedonien und Achaia.
+BEDRÄNGNIS, der konkrete Preis für die Abkehr von den Stadtgöttern.
+ARBEIT, Paulus' eigene und die aller.
+TRAUER: nicht verboten, aber anders als ohne Hoffnung (4:13).
+@words
+<em>elpis</em> · Hoffnung
+<em>hypomonē</em> · Ausharren
+<em>thlipsis</em> · Bedrängnis
+<em>typos</em> · Vorbild
+<em>eklogē</em> · Erwählung
+<em>ekklēsia</em> · Gemeinde
+@people
+Paulus
+Silvanus
+Timotheus
+Jesus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Ruhiger Text: In 1:1 enden die ältesten Zeugen bei „Gnade und Friede“; in 1:7 steht „Vorbild“ im Singular. ⚠ Umstritten ist 2:14-16 über „die Juden“ und den über sie gekommenen Zorn, das eine Minderheit für einen Einschub nach 70 hält; die Mehrheit hält es für Paulus.
+@forward
+Christus erscheint hier fast ganz als der KOMMENDE. Man wartet auf „seinen Sohn aus den Himmeln“ (1:10); „der Herr selbst wird mit Befehlsruf vom Himmel herabkommen“ (4:16); sein Tag kommt „wie ein Dieb in der Nacht“ (5:2). ⚠ Das „entrückt“ von 4:17, <em>harpagēsometha</em>, lateinisch <em>rapiemur</em>, ist die Wurzel der „Entrückungs“-Lehren, die meist aus dem 19. Jahrhundert stammen; die Stelle antwortet zuerst auf eine Trauer.
+@debates
+Ist dieser Brief oder der an die Galater die älteste christliche Schrift? Ist 2:14-16 eingeschoben? Was hatten die Thessalonicher missverstanden, und rechnete Paulus damit, die Wiederkunft zu erleben („wir, die Lebenden“, 4:15)? Wie 4:13-18 zu 5:1-11 steht. Die Bibliothek berichtet und stimmt nicht ab.

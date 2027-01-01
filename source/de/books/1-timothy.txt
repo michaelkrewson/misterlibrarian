@@ -1,0 +1,49 @@
+@desc
+1. Timotheus: Ordnung in der Gemeinde und gesunde Lehre. Verfasser, Datum, Aufbau, große Themen und Debatten.
+@names
+Πρὸς Τιμόθεον Α (Pros Timotheon A) — „An Timotheus, 1“, der erste von zwei Briefen an den jungen Mitarbeiter des Paulus, der die Gemeinde in Ephesus leiten sollte.
+@tagline
+Der erste der drei PASTORALBRIEFE: ein Handbuch, eine Gemeinde gegen Irrlehre zusammenzuhalten, und mit den beiden anderen der, dessen Herkunft von Paulus am stärksten bezweifelt wird. Er fasst das Evangelium in einen Satz: „Christus Jesus kam in die Welt, um Sünder zu retten.“
+@genre
+Der Form nach EIN BRIEF, der Sache nach eine GEMEINDEORDNUNG: Irrlehrer stoppen, das öffentliche Gebet, Anforderungen an Aufseher und Diener, Witwen, Älteste, Sklaven, Reiche, unterbrochen von Bekenntnissen und Lobpreis.
+@canon
+Das FÜNFZEHNTE Buch des Neuen Testaments und der erste Pastoralbrief (1.-2. Timotheus, Titus). ⚠ Die Frage nach ihrem gemeinsamen Verfasser ist neuzeitlich.
+@author
+Nennt PAULUS, doch hier liegt der große Verfasserstreit. ⚠ Die Mehrheit der Kritiker hält die Pastoralbriefe für pseudonym: teils anderes Vokabular, formelhafter Stil, eine stärker geordnete Kirche, Reisen, die nicht in die Apostelgeschichte passen. Für Paulus: ein freier Sekretär, neue Themen, ein alternder Mann, schwer erfindbare Einzelheiten und eine Freilassung nach Apostelgeschichte 28. Die Bibliothek nennt beides und stimmt nicht ab.
+@date
+Um 62-66 nach herkömmlicher Sicht, 90-110 nach der kritischen Mehrheit. Das Datum folgt aus der Verfasserfrage.
+@place
+Nach EPHESUS, wo Timotheus geblieben ist (1:3), von einem, der nach MAZEDONIEN reist.
+@audience
+TIMOTHEUS, Sohn einer jüdischen Mutter und eines griechischen Vaters aus Lystra, Paulus' Gefährte, jung genug, dass man sagen muss, niemand solle seine Jugend verachten (4:12). Hinter ihm die Gemeinde, beunruhigt von spekulativer, gesetzeseifriger, asketischer Lehre (4:3).
+@structure
+1:1-20 | Der Auftrag: die Irrlehrer stoppen; Paulus als erster der geretteten Sünder.
+2:1-15 | Gottesdienst: Gebet für alle; „ein Mittler“; Männer und Frauen.
+3:1-16 | Aufseher und Diener und ein Hymnenbruchstück.
+4:1-16 | Gegen den kommenden Abfall; Übung in Frömmigkeit.
+5:1-6:2 | Seelsorge: Witwen, Älteste, Sklaven.
+6:3-21 | Die Geldliebe; „Bewahre das anvertraute Gut“.
+@themes
+GESUNDE LEHRE, das medizinische Bild aller drei Pastoralbriefe.
+KIRCHENORDNUNG: die ersten schriftlichen Anforderungen an Aufseher und Diener.
+GOTT UNSER RETTER, der will, dass alle Menschen gerettet werden (2:4).
+DIE ZUVERLÄSSIGEN WORTE, Formeln nur dieser Briefe.
+FRÖMMIGKEIT (<em>eusebeia</em>), geordnet und sichtbar.
+GELD: „Die Geldliebe ist eine Wurzel aller Übel“ (6:10).
+@words
+<em>sōtēr</em> · Retter
+<em>hygiainō</em> · gesund sein
+<em>heterodidaskaleō</em> · anders lehren
+<em>oikonomia</em> · Verwaltung
+<em>makrothymia</em> · Langmut
+<em>ekklēsia</em> · Gemeinde
+@people
+Paulus
+Timotheus
+Jesus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Zwei Lesarten: in 1:4 „Verwaltung“ (<em>oikonomia</em>) statt „Erbauung“; in 1:17 „dem alleinigen Gott“ ohne „weisen“. ⚠ Die große Frage ist die Verfasserschaft; das umkämpfteste Wort ist <em>arsenokoitēs</em> (1:10), nach Levitikus gebildet, dessen Philologie die Anmerkung darlegt, ohne über die heutige Anwendung zu urteilen.
+@forward
+Christus erscheint vor allem in Bekenntnissen: gekommen, „um Sünder zu retten“ (1:15), „ein Mittler“, der sich als Lösegeld gab (2:5-6), „offenbart im Fleisch, gerechtfertigt im Geist“ (3:16). 6:14-16 stellt sein Erscheinen in den größten Lobpreis des Briefes. Von der Kreuzesauslegung des Römerbriefs ist wenig zu hören: Der Glaube ist ein anvertrautes Gut.
+@debates
+Die VERFASSERSCHAFT der Pastoralbriefe, die folgenreichste Frage des Paulusschrifttums. Die ephesische Irrlehre, nur aus der Antwort bekannt. Der Sinn von <em>arsenokoitēs</em>. Die Weisungen für Frauen (2:11-15) und die Ämter. Die Bibliothek berichtet und stimmt nicht ab.

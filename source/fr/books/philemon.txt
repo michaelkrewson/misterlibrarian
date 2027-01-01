@@ -1,0 +1,49 @@
+@desc
+Philémon : Paul plaide pour l'esclave Onésime. Auteur, date, plan, grands thèmes et débats.
+@names
+Πρὸς Φιλήμονα (Pros Philēmona) — « À Philémon », un chrétien de Colosses propriétaire d'esclaves, seul particulier dont une lettre de Paul sur une affaire personnelle nous soit parvenue.
+@tagline
+La lettre la plus courte de Paul et la seule vraiment privée : une page de tact au sujet d'un esclave en fuite. Onésime, converti auprès de Paul en prison, est renvoyé avec ce mot demandant qu'on le reçoive « non plus comme un esclave, mais […] comme un frère bien-aimé ».
+@genre
+UNE LETTRE PERSONNELLE, un petit chef-d'œuvre de persuasion : chaleureuse, jouant sur le nom de l'esclave, refusant de commander ce qu'elle pourrait commander pour qu'on le choisisse librement. Vingt-cinq versets.
+@canon
+DIX-HUITIÈME livre du Nouveau Testament, dernière des lettres de Paul.
+@author
+PAUL, sans conteste : on ne forge pas un billet d'une page sur l'esclave d'un particulier. TIMOTHÉE est coexpéditeur, et au verset 19 Paul signe une reconnaissance de dette de sa main.
+@date
+Vers 60-62, de la captivité, avec les COLOSSIENS (mêmes compagnons, Onésime porteur). Certains placent la détention à Césarée ou Éphèse.
+@place
+D'une prison (v. 1, 9, 13, 23), à PHILÉMON à Colosses.
+@audience
+PHILÉMON, croyant aisé converti par Paul, dont la maison accueillait une assemblée, avec APPHIA et ARCHIPPE. Le vrai sujet est ONÉSIME, esclave enfui, peut-être après un vol (v. 18).
+@structure
+1–3 | Salutation.
+4–7 | Action de grâces : l'amour de Philémon réconforte les saints.
+8–16 | La requête : recevoir Onésime comme un frère.
+17–20 | « Reçois-le comme moi » ; la dette au compte de Paul.
+21–25 | La confiance, la chambre demandée, les salutations.
+@themes
+L'ESCLAVAGE : la lettre, citée par les deux camps, n'ordonne pas la libération mais mine l'institution avec « frère bien-aimé ».
+PLAIDER sans commander, pour que le bien soit libre.
+L'UTILITÉ : jeu sur Onésime, « utile » (v. 11).
+LA SUBSTITUTION : « mets-le sur mon compte » (v. 18-19).
+LA FRATERNITÉ par-delà les rangs.
+@words
+<em>desmios</em> · prisonnier
+<em>presbytēs</em> · vieillard
+<em>euchrēstos</em> · utile
+<em>splanchna</em> · entrailles, cœur
+<em>koinōnia</em> · partage
+<em>doulos</em> · esclave
+@people
+Paul
+Philémon
+Onésime
+Épaphras
+{jesus}
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. Texte très propre. ⚠ Le poids est éthique et historique : Paul demande-t-il la LIBERTÉ d'Onésime ? Faut-il lire au v. 9 « vieillard » ou « ambassadeur » (à une lettre près) ? Que laisse entendre « plus encore que je ne dis » (v. 21) ?
+@forward
+Le Christ est ici moins un sujet qu'un milieu : tout se fait « en Christ » et « dans le Seigneur ». ⚠ Son contenu christologique le plus profond est en acte : Paul se portant garant d'un débiteur, prenant sa faute à son compte et signant, a été lu depuis les Pères comme une parabole involontaire de la réconciliation.
+@debates
+Ce que Paul demande exactement, et pourquoi il n'exige pas l'affranchissement ; l'usage de la lettre dans le débat sur l'abolition. « Vieillard » ou « ambassadeur ». Le lieu de la détention. La tradition qu'Onésime devint évêque d'Éphèse. La bibliothèque rapporte les positions et ne vote pas.

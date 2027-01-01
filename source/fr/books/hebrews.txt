@@ -1,0 +1,48 @@
+@desc
+Hébreux : Jésus, grand prêtre supérieur, une offrande une fois pour toutes. Auteur, date, plan et débats.
+@names
+Πρὸς Ἑβραίους (Pros Hebraious) — « Aux Hébreux », titre ancien mais absent du texte original, qui ne nomme ni son auteur ni ses lecteurs.
+@tagline
+Un chef-d'œuvre anonyme dans le grec le plus soigné du Nouveau Testament, qui soutient en forme de sermon que {jesus} est MEILLEUR que les prophètes, les anges, Moïse et Aaron, et que son offrande unique a périmé tout l'appareil du temple. Qui l'a écrit est l'énigme la plus célèbre du Nouveau Testament.
+@genre
+Non une lettre, mais un SERMON, « parole d'exhortation » (13:22), sans adresse ni expéditeur, avec seulement une fin épistolaire. Il alterne exposé serré et cinq avertissements.
+@canon
+DIX-NEUVIÈME livre du Nouveau Testament, juste après les lettres de Paul, place qui garde la croyance ancienne, abandonnée, qu'il en est l'auteur. L'Occident latin en douta longtemps.
+@author
+INCONNU. ⚠ L'attribution à PAUL est rejetée par presque toute la recherche moderne : grec plus raffiné, autre style, un auteur de la SECONDE génération (2:3). Origène n'a pas été surpassé : les pensées sont peut-être de Paul, mais qui l'a écrite, Dieu le sait. BARNABAS, APOLLOS, PRISCILLE, Clément, Luc, Silas ne sont que des conjectures.
+@date
+Avant 70, sans doute vers 60-69. ⚠ La lettre parle des sacrifices au PRÉSENT (7:8 ; 8:4 ; 9:6-9 ; 10:1-2) et ne mentionne jamais la destruction du temple, qui aurait couronné son argument. Clément la cite vers 96.
+@place
+Inconnu. « Ceux d'Italie vous saluent » (13:24) : écrite d'Italie ou envoyée là.
+@audience
+Des « HÉBREUX », judéo-chrétiens tentés, sous la pression, de revenir aux sécurités de la synagogue et du temple : dériver (2:1), tomber (6:6), reculer (10:39). L'argument de la supériorité du Christ vise à les retenir.
+@structure
+1:1–4:13 | Le Fils supérieur aux prophètes, aux anges, à Moïse.
+4:14–7:28 | Le grand prêtre « selon l'ordre de Melchisédek ».
+8:1–10:18 | La nouvelle alliance et le sacrifice une fois pour toutes.
+10:19–39 | Tenir ferme : l'avertissement le plus vif.
+11:1–40 | La nuée des témoins de la foi.
+12:1–29 | Courir la course ; « Dieu est un feu dévorant ».
+13:1–25 | Exhortations finales : « Jésus Christ est le même hier et aujourd'hui ».
+@themes
+LA SUPÉRIORITÉ : le mot « meilleur » revient treize fois.
+LE SACERDOCE selon MELCHISÉDEK, sans généalogie ni fin.
+UNE FOIS POUR TOUTES (<em>ephapax</em>), contre la répétition sans fin.
+LA FOI, chapitre 11.
+L'AVERTISSEMENT et LA PERSÉVÉRANCE.
+L'OMBRE et LA RÉALITÉ céleste.
+@words
+<em>apaugasma</em> · rayonnement
+<em>charaktēr</em> · empreinte
+<em>hypostasis</em> · substance, fondement
+<em>leitourgos</em> · ministre du culte
+<em>aiōn</em> · époque
+<em>prōtotokos</em> · premier-né
+@people
+{jesus}
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. Les Hébreux citent l'Ancien Testament presque toujours d'après la Septante, dont dépendent certains arguments, comme « tu m'as préparé un corps » (10:5). ⚠ La difficulté de 1:8, « Ton trône, ô Dieu », vocatif (lecture majoritaire) ou nominatif, est traitée en note.
+@forward
+Les Hébreux offrent une des plus hautes christologies, en langage de PRÊTRISE : « le rayonnement de sa gloire et l'empreinte exacte de sa substance » (1:3), appelé Dieu (1:8) et Seigneur qui fonda la terre (1:10). Le grand prêtre qui offrit lui-même, « une fois pour toutes », est aussi pleinement homme : éprouvé en tout sans péché (4:15), priant avec larmes (5:7), apprenant l'obéissance (5:8). Et « Jésus Christ est le même hier et aujourd'hui » (13:8).
+@debates
+L'AUTEUR, d'abord. Les destinataires. La date, qui dépend du temple. La sévérité des avertissements (6:4-6 ; 10:26-31), grand partage entre lectures calvinistes et arminiennes. Sanctuaire céleste platonicien ou apocalyptique. 1:8. La bibliothèque rapporte les positions et ne vote pas.

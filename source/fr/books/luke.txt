@@ -1,0 +1,46 @@
+@desc
+Luc : l'évangile des exclus et de la joie. Auteur, date, plan, grands thèmes et questions débattues.
+@names
+Κατὰ Λουκᾶν (Kata Loukan) — « selon Luc ». Le livre ne nomme aucun auteur ; l'attribution à LUC, médecin et compagnon de Paul, est ancienne et incontestée. C'est le premier de deux volumes, l'Évangile et les Actes, adressés au même Théophile : la plus longue contribution d'une seule main au Nouveau Testament.
+@tagline
+Le plus long et le plus littéraire des évangiles : le récit ordonné d'un médecin, et l'évangile de l'étranger, des femmes, des pauvres, du Samaritain, du collecteur d'impôts ; un Sauveur dont la venue est chantée par une jeune fille et annoncée d'abord à des bergers.
+@genre
+UN ÉVANGILE, premier volume d'une histoire en deux parties (Luc-Actes), le plus consciemment littéraire des quatre : préface grecque classique, dates par empereurs et gouverneurs, le plus riche vocabulaire du Nouveau Testament et une abondance de matière propre (le bon Samaritain, le fils prodigue, le riche et Lazare, la route d'Emmaüs).
+@canon
+TROISIÈME évangile et livre le plus LONG du Nouveau Testament ; avec les Actes, environ un quart du Nouveau Testament, plus que Paul. L'un des trois synoptiques.
+@author
+Par une tradition ancienne et presque unanime, LUC, « le médecin bien-aimé » (Colossiens 4:14), compagnon non juif de Paul, présent dans les passages en « nous » des Actes (16, 20, 27-28). Pour la majorité, le seul auteur non juif de la Bible ; le vocabulaire médical et l'intérêt pour les voyages de Paul vont avec la tradition.
+@date
+Souvent vers 80-85, quoique certains proposent les années 60-70. Cela tient à l'emploi de Marc et à l'arrêt des Actes, avec Paul vivant et prisonnier à Rome (vers 62).
+@place
+Incertain : Rome, l'Achaïe, Antioche. Écrit pour des lecteurs gréco-romains : Luc aplanit les sémitismes, explique la Palestine et inscrit le récit dans l'empire.
+@audience
+Des chrétiens et des curieux venus des nations : « excellent Théophile » et ses semblables. Luc universalise : la généalogie remonte jusqu'à ADAM, « fils de Dieu » (3:38), et les Actes s'achèvent à Rome.
+@structure
+1:1–4 | La préface : une dédicace à Théophile ; le seul évangile qui s'ouvre comme une histoire grecque.
+1:5–2:52 | L'enfance : deux annonciations, la visite, les naissances, les bergers, Syméon et Anne, l'enfant au temple. Propre à Luc et plein de chants.
+3:1–4:13 | Jean, le baptême, la généalogie jusqu'à Adam, la tentation.
+4:14–9:50 | Le ministère en Galilée : guérisons, paraboles, appel et envoi des Douze.
+9:51–19:27 | Le long voyage vers Jérusalem : le cœur de Luc, avec la plupart de ses paraboles propres.
+19:28–24:53 | Jérusalem : l'entrée, le temple, la Cène, la croix, le tombeau vide et Emmaüs.
+@themes
+L'ÉTRANGER ACCUEILLI : femmes, pauvres, collecteurs, Samaritains, pécheurs. Le {jesus} de Luc mange avec les mauvaises gens et en fait les héros de ses histoires.
+LE GRAND RENVERSEMENT : sonné dans le chant de Marie et accompli dans les béatitudes et les malheurs, Lazare, les derniers premiers.
+L'ESPRIT SAINT et la PRIÈRE : l'Esprit remplit Élisabeth, Marie, Zacharie et Syméon avant tout miracle ; {jesus} prie à chaque charnière.
+LA JOIE et le CHANT : Luc 1-2 est le recueil de l'Église (Magnificat, Benedictus, Gloria, Nunc dimittis) ; l'évangile commence et finit par la louange.
+LE SALUT POUR TOUS : la généalogie jusqu'à Adam, le prochain samaritain, la promesse que « toute chair verra le salut de Dieu » (3:6).
+@words
+<em>charis</em> · grâce
+<em>parthenos</em> · vierge
+<em>makarios</em> · heureux
+<em>euangelion</em> · bonne nouvelle
+@people
+{jesus}
+Jean le Baptiseur
+Nazareth
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. Le grec de Luc est le plus raffiné des évangiles : une période classique en préface (1:1-4), puis un passage voulu à un grec à couleur de Septante pour l'enfance, de sorte qu'on entende reprendre l'Ancien Testament. Les questions de texte les plus vives viennent plus loin (la sueur « comme du sang » à Gethsémané, 22:43-44 ; certaines paroles en croix), signalées à leur place ; le chapitre 1 est calme.
+@forward
+Le {jesus} de Luc est le Sauveur du monde entier, et d'abord de ceux que le monde rejette. Il n'est pas annoncé aux rois mais aux bergers ; sa mère est une inconnue de Nazareth qui chante un bouleversement ; sa généalogie passe Abraham jusqu'à Adam, faisant de lui le second chef de toute la race humaine. Il est « Fils du Très-Haut » et « un Sauveur, qui est le Christ, le Seigneur », dont toute la mission est de « chercher et sauver ce qui était perdu » (19:10).
+@debates
+L'AUTEUR est ancien et rarement contesté, aidé par les passages en « nous ». Les vraies questions : la DATE (les années 80 ou avant 63, liée à la fin abrupte des Actes), les SOURCES (Luc nomme « beaucoup » de devanciers ; l'avis majoritaire : Marc, une source de paroles et une matière propre) et quelques VARIANTES célèbres. L'unité de Luc-Actes est largement admise.

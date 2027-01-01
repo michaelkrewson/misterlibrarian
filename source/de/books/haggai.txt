@@ -1,0 +1,47 @@
+@desc
+Haggai: „Ich bin mit euch“, der Wiederaufbau des Tempels. Titel, Verfasser, Datierung, Aufbau, Themen und Debatten.
+@names
+<span class="bi-heb">חַגַּי</span> <span class="bi-tr">Chaggai</span> — „festlich“, von <em>chag</em>, Wallfahrtsfest; wohl „an einem Festtag geboren“. ⚠ Leise Ironie: Ein Prophet mit Festtagsnamen kommt zu Leuten, die das Haus der Feste seit sechzehn Jahren in Trümmern liegen lassen.
+Ἀγγαῖος (Aggaios) — hebräisch wie griechisch der zehnte der Zwölf. Die Septuaginta verbindet seinen Namen mit mehreren Psalmen, eine späte Tradition, die im Hebräischen fehlt.
+@tagline
+Der Prophet, der die Arbeit VORANBRACHTE. In vier auf den Tag datierten Sprüchen im Herbst 520 beschämt er einen mutlosen Rest, die eigenen Häuser zu decken, während Gottes Haus in Trümmern liegt, und ihm wird, als einzigem Propheten, GEHORCHT: Dreiundzwanzig Tage nach seinem ersten Wort wird gebaut. Der Motor des Buches sind vier Worte: Ich bin mit euch.
+@genre
+PROPHETENSPRUCH in knapper, wiederholender, fast amtlicher Prosa: der schlichteste Stil der Zwölf. Datierte Überschriften, direkte Befehle und ein Kehrvers (Achtet auf eure Wege): der Ton eines Bauleiters.
+@canon
+Das zehnte der ZWÖLF, die als ein Buch zählen. Haggai und Sacharja 1-8 sind die beiden Bücher der WIEDERHERSTELLUNG, und Esra (5:1; 6:14) nennt beide als die Predigt, die den Tempel bauen ließ. Nach Obadja das kürzeste der Zwölf.
+@author
+HAGGAI, der Prophet, von dem nichts Persönliches berichtet wird außer seinem Werk. Dass manche Hörer „dieses Haus in seiner früheren Herrlichkeit“ gesehen hatten (2:3), ließ vermuten, er sei ein alter Mann gewesen, der sich an Salomos Tempel erinnerte. Er wird in seinen zwei Kapiteln neunmal genannt, zweimal bei Esra. Die dichte Datierung und die dritte Person sprechen für einen nahen Herausgeber.
+@date
+Das zweite Jahr DARIUS' I., 520 v. Chr., und, einzigartig, auf den TAG: am ersten des sechsten Monats (1:1), am einundzwanzigsten des siebten (2:1), am vierundzwanzigsten des neunten (2:10, 2:20). Dass nach einem persischen Regierungsjahr und nicht nach einem judäischen König datiert wird, ist selbst Botschaft: Die Zeit der Könige in Jerusalem ist vorbei.
+@place
+JERUSALEM und der zerstörte Tempelberg in der persischen Provinz Jehud: eine kleine, arme, mutlose Gemeinde. Der Blick bleibt auf Tempelplatz und Feldern; die Völker erscheinen nur als Reichtum, den Gott herbeischütteln wird (2:7).
+@audience
+Der heimgekehrte REST und seine zwei Führer, Serubbabel, der davidische Statthalter, und Josua, der Hohepriester, rund achtzehn Jahre nach der ersten Rückkehr, niedergedrückt von Armut, Dürre und feindlichen Nachbarn, die sagen, die Zeit sei noch nicht gekommen.
+@structure
+1 | DER AUFRUF ZUM BAU: Ist es Zeit, in getäfelten Häusern zu wohnen? Der löchrige Beutel; verwüstetes Haus und dürres Land; und das Volk GEHORCHT.
+2:1-9 | DIE HERRLICHKEIT DES SPÄTEREN HAUSES: zu denen, die weinen, es sei nichts neben Salomos: Sei stark, ich bin mit euch; die letzte Herrlichkeit wird größer sein als die erste.
+2:10-19 | VON UNREINHEIT ZUM SEGEN: eine priesterliche Auskunft wird zur Verheißung: Von diesem Tag an will ich segnen.
+2:20-23 | DER SIEGELRING: Serubbabel wird wie ein Siegelring sein; der Fluch über seinen Großvater Jojachin (Jeremia 22:24) wird umgekehrt.
+@themes
+ERST DAS WICHTIGE: Nicht offene Rebellion, sondern verkehrte Rangordnung, und als Symptom eine seltsame Vergeblichkeit: Mühe, die nie reicht.
+„ICH BIN MIT EUCH“: die Verheißung (1:13; 2:4), die das Buch trägt; Haggai treibt nicht mit Furcht, sondern mit GEGENWART.
+GOTT WECKT DEN WILLEN: dasselbe Wort wie bei Kyrus (Esra 1:1): Gott erweckt den Geist Serubbabels, Josuas und des Restes (1:14), und die Hände bauen.
+DIE HEIMKEHRENDE HERRLICHKEIT: Die in Hesekiels Vision gewichene Herrlichkeit kommt in dieses schlichtere Haus zurück (2:9).
+FÜRST UND PRIESTER: die zwei Ämter einer königslosen Zeit; Sacharjas zwei Ölbäume.
+@words
+<em>charev</em> · verwüstet, Dürre
+<em>safun</em> · getäfelt
+<em>pecha</em> · Statthalter
+<em>sche'erit</em> · Rest
+@people
+Haggai
+Serubbabel
+Josua
+Darius I.
+der Zweite Tempel
+@source
+Aus dem punktierten hebräischen masoretischen Text übersetzt (in der Ausgabe von Mechon-Mamre). Haggais Hebräisch ist klar; Schwierigkeiten sind selten: ein <em>ketiv/qere</em> (1:8), die zwei Schreibungen von Serubbabels Vater und das durchgehende Wortspiel mit der Wurzel <em>ch-r-b</em>, „verwüstet“ und „Dürre“ (1:4, 9, 11), das kein einzelnes deutsches Wort wiedergibt.
+@forward
+Haggai erreicht das Neue Testament durch SERUBBABEL und die HERRLICHKEIT DES HAUSES. Serubbabel steht in beiden Stammbäumen Jesu (Matthäus 1:12; Lukas 3:27), und der Siegelring-Spruch (2:23) hebt den Fluch über seinen Großvater auf und hält Davids Linie am Leben. Die größere letzte Herrlichkeit (2:9) liest die christliche Tradition als erfüllt, als der Messias die Höfe des Zweiten Tempels betrat, und 2:6 („noch einmal“) zitiert Hebräer 12:26. „Ich bin mit euch“ führt zu Immanuel und zu „Ich bin bei euch alle Tage“ (Matthäus 28:20).
+@debates
+DIE HERRLICHKEIT VON 2:9: der von Herodes erweiterte Tempel Serubbabels oder die Gegenwart des Messias jenseits jedes Baus? DER SIEGELRING: Hofften Haggai und Sacharja kurz auf eine Krönung Serubbabels, die die Geschichte enttäuschte? Und das Verhältnis zu Esra 4-6, dessen Bericht man nach Haggais Daten rekonstruiert.

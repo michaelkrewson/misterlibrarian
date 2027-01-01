@@ -1,0 +1,50 @@
+@desc
+Kolosserbrief: der Vorrang Christi, in dem die ganze Fülle wohnt. Verfasser, Datum, Aufbau, Themen und Debatten.
+@names
+Πρὸς Κολοσσαεῖς (Pros Kolossaeis) — „An die Kolosser“, die Gemeinde einer kleinen, sinkenden Wollstadt im Lykostal in Phrygien, im Schatten von Laodizea und Hierapolis. Der unbedeutendste Ort, an den ein neutestamentlicher Brief ging, erhielt eines der höchsten Worte über Christus.
+@tagline
+Ein kurzer Brief an eine Stadt, die Paulus nie gesehen hatte, der einer Religion aus Engelrängen, Speiseregeln und Geheimwissen mit einem Hymnus antwortet, wohl älter als der Brief: Die ganze Fülle wohnt in einem Menschen, und in ihm hat alles Bestand.
+@genre
+EIN streitbarer BRIEF, der seine Gegner durch Darlegung statt Angriff behandelt: Paulus zitiert einen HYMNUS (1:15-20) und macht daraus ein Argument. Er ist der Zwilling des EPHESERBRIEFS, von demselben Boten getragen.
+@canon
+Das ZWÖLFTE Buch des Neuen Testaments und einer der Gefangenschaftsbriefe. Kolosser und Philemon gehen an denselben Kreis: Onesimus, der Sklave aus dem Brief an Philemon, wird in 4:9 als Überbringer genannt.
+@author
+PAULUS mit TIMOTHEUS, mit eigener Hand unterschrieben (4:18). ⚠ UMSTRITTEN, weniger scharf als beim Epheserbrief: Man verweist auf Stil und eine entwickeltere Christologie; Verteidiger antworten, der zitierte Hymnus und das vom Gegner übernommene Vokabular erklärten beides. Die Bibliothek nennt beide Positionen.
+@date
+Um 60-62, falls von Paulus, aus Rom. ⚠ Um 60-61 verwüstete ein Erdbeben das Lykostal; war die Stadt schon zerstört, muss der Brief älter sein, was manche für ein frühes Datum oder eine Haft in Ephesus ins Feld führen.
+@place
+Rom nach herkömmlicher Sicht; auch Ephesus und Cäsarea wurden vorgeschlagen.
+@audience
+Eine Gemeinde, die Paulus NIE GESEHEN hatte (2:1), gegründet von EPAPHRAS. Eine Lehre bedrängte sie, die der Brief nicht benennt: Beschneidung, Speisevorschriften, Feste und Sabbate, „Verehrung der Engel“, Visionen, „Fass nicht an, koste nicht“. Wohl eine Mischung aus jüdischer Praxis, Askese und phrygischem Eifer; wir kennen sie nur aus der Antwort.
+@structure
+1:1-14 | Dank für eine Gemeinde, von der er nur gehört hat, und Fürbitte.
+1:15-23 | Der HYMNUS: Bild des unsichtbaren Gottes, Erstgeborener, Versöhnung durch das Blut seines Kreuzes.
+1:24-2:5 | Paulus' Mühe: „Christus in euch, die Hoffnung der Herrlichkeit“.
+2:6-23 | Das Argument: gegen leere Philosophie, der Schuldschein ans Kreuz genagelt, die Mächte entwaffnet, Regeln als „Schatten“.
+3:1-4:6 | Das folgende Leben: sucht, was oben ist; die Haustafel.
+4:7-18 | Grüße, ein Briefaustausch mit LAODIZEA und „Denkt an meine Ketten“.
+@themes
+DER VORRANG Christi vor Schöpfung, Mächten und jedem Mittler.
+DIE FÜLLE (plērōma), ein Wort der Gegner, auf Christus angewandt (2:9).
+CHRISTUS IN EUCH: Was sie suchen, ist schon in ihnen.
+DIE MÄCHTE: nicht geleugnet, aber durch ihn geschaffen und im Triumph mitgeführt.
+SCHATTEN und WIRKLICHKEIT: Feste und Regeln als Schatten (2:17).
+REIFE für JEDEN MENSCHEN, ein Wort der Eingeweihten für alle (1:28).
+@words
+<em>prōtotokos</em> · Erstgeborener
+<em>eikōn</em> · Bild
+<em>plērōma</em> · Fülle
+<em>mystērion</em> · Geheimnis
+<em>apokatallassō</em> · versöhnen
+<em>ekklēsia</em> · Gemeinde
+@people
+Paulus
+Timotheus
+Epaphras
+Jesus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Der Text ist sicher: In 1:2 fehlt in den ältesten Zeugen „und dem Herrn Jesus Christus“; in 1:20 steht ein „durch ihn“ in Klammern. Das Gewicht liegt auf zwei Wörtern, nicht auf zwei Lesarten: prōtotokos (1:15) und plērōma (1:19).
+@forward
+Mit dem Johannesprolog hat der Kolosserbrief die höchste Christologie des Neuen Testaments, als Hymnus: Bild des unsichtbaren Gottes, Erstgeborener aller Schöpfung, in dem, durch den und für den alles geschaffen wurde, Haupt des Leibes, Erstgeborener aus den Toten, in dem die ganze Fülle wohnen wollte. Kapitel 2 spitzt zu: „In ihm wohnt die ganze Fülle der Gottheit leibhaftig“ (2:9). ⚠ Und diese Höhe ist bewusst verankert: Der kosmische Absatz endet bei einer Hinrichtung.
+@debates
+Die VERFASSERSCHAFT und das Verhältnis zum Epheserbrief. Was die „kolossische Irrlehre“ war. Ob prōtotokos (1:15) Christus in die Schöpfung oder über sie stellt, die große Streitfrage des 4. Jahrhunderts und Anlass für das in der Neuen-Welt-Übersetzung eingefügte „andere“ in 1:16-17, das keine Handschrift stützt. Wie weit die Versöhnung aller Dinge reicht. In welchem Sinn an den „Bedrängnissen Christi“ etwas fehlt (1:24). Die Bibliothek berichtet und stimmt nicht ab.

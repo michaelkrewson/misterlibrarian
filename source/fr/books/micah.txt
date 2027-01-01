@@ -1,0 +1,47 @@
+@desc
+Michée : justice pour les pauvres, le chef venu de Bethléem. Titre, auteur, date, plan, grands thèmes et débats.
+@names
+<span class="bi-heb">מִיכָה</span> <span class="bi-tr">Mikhah</span> — « Qui est comme Jéhovah ? », forme abrégée de <em>Mikha-yahou</em>, question qui attend la réponse « personne ». ⚠ Le livre fait du nom de son auteur son dernier mot : « Qui est un Dieu semblable à toi, qui enlève la faute » (7:18). Il est dit « de Morésheth », d'après son village.
+Μιχαίας (Michaias) — la Septante le garde troisième des Douze. ⚠ Son moment le plus lourd pour le lecteur du Nouveau Testament est 5:2 (5:1 en hébreu), l'oracle de Bethléem : quand Hérode demande où doit naître le Messie, les chefs des prêtres répondent par Michée (Matthieu 2:6).
+@tagline
+Le cousin de campagne d'Ésaïe : un prophète du bas pays qui prêche au VIIIe siècle, d'en bas de la société, ce qu'Ésaïe prêchait d'en haut. Il accuse les deux capitales d'écraser les pauvres des champs, pleure sa région ville après ville en jeux de mots intraduisibles, et passe de la phrase la plus sombre des prophètes (« Sion sera labourée comme un champ ») à quelques-unes des plus lumineuses.
+@genre
+ORACLE PROPHÉTIQUE en poésie, alternant brusquement JUGEMENT et ESPÉRANCE : trois cycles, chacun passant de la ruine à la délivrance (« Écoutez » en 1:2, 3:1, 6:1). ⚠ Michée est un virtuose des SONORITÉS hébraïques : la complainte des villes au chapitre 1 est une chaîne de calembours, et le livre abonde en procès, en chants funèbres et en débats de tribunal. Court (sept chapitres), c'est après Amos la colère sociale la plus vive des prophètes.
+@canon
+SIXIÈME des DOUZE dans l'ordre hébreu, après Jonas, avant Nahum. Sept chapitres. ⚠ Décalage aux chapitres 4 et 5 : l'oracle de Bethléem est 5:2 dans la plupart des Bibles et 5:1 en hébreu ; ce site suit la numérotation courante.
+@author
+MICHÉE DE MORÉSHETH, un Judéen de la fin du VIIIe siècle, sous Jotham, Achaz et Ézéchias. ⚠ Il fait paire avec ÉSAÏE, même pays, mêmes années, mais à l'autre pôle social : non un familier de la cour mais un homme d'un village de paysans, dont la fureur vise les propriétaires et les officiels qui « convoitent des champs et s'en emparent » (2:2). Un siècle plus tard, des anciens le citent nommément et mot pour mot pour défendre Jérémie (Jérémie 26:18) : sa prédication était restée.
+@date
+Vers 730-700 av. J.-C., bien ancrée. Le titre nomme trois rois de Juda, et le livre couvre les deux grands coups assyriens : la chute de SAMARIE en 722 (1:6) et l'invasion de SENNACHÉRIB en 701 (la complainte de 1:10-16). Jérémie 26:18 fixe son ministère « aux jours d'Ézéchias ». Certains passages (l'espérance du retour aux chapitres 4 et 7) sont tenus par la critique pour des ajouts d'après l'exil ; le noyau du VIIIe siècle n'est pas mis en doute.
+@place
+JUDA, et précisément la SHEPHÉLA, la ceinture de villages entre la plaine côtière et les monts, pays de Michée et couloir de tous les envahisseurs. SAMARIE et JÉRUSALEM sont les capitales accusées ; la complainte traverse une douzaine de bourgs (Gath, Lakish, Marésha, Adoullam, Morésheth) que l'armée assyrienne écrase.
+@audience
+Les puissants de Juda, vus d'en bas. Michée écrit pour les petits paysans dont on annexe la terre, réclame les dettes et vend les tribunaux, contre les « chefs de Jacob » qui « haïssez le bien », les prophètes qui prêchent pour un salaire et les prêtres qui enseignent à gages (3:11). C'est la voix la plus consciente des classes chez les prophètes.
+@structure
+1-2 | JUGEMENT SUR LES DEUX CAPITALES : la théophanie, le péché nommé comme Samarie et Jérusalem elles-mêmes, la complainte ville par ville, le malheur sur les accapareurs, et un premier éclair d'espoir, le reste rassemblé comme des brebis.
+3-5 | LES CHEFS CORROMPUS, PUIS LE CHEF À VENIR : « Sion sera labourée comme un champ » (3:12) ; puis le grand retournement : la montagne de la maison élevée et les épées forgées en socs (4, commun avec Ésaïe 2), et le chef de BETHLÉEM dont les origines remontent aux temps anciens (5:2).
+6-7 | LE PROCÈS ET LE PARDON : Dieu cite Israël en justice ; la réponse célèbre qu'il ne demande pas des sacrifices mais la justice, la bonté et la marche modeste (6:8) ; et un hymne qui répond au nom du prophète : Dieu jette les péchés au fond de la mer (7:18-19).
+@themes
+LA JUSTICE POUR LES PAUVRES : la signature de Michée. Le péché qu'il nomme n'est pas d'abord l'idolâtrie mais la violence ÉCONOMIQUE : champs saisis, petits propriétaires spoliés, chefs qui mangent la chair du peuple, juges qui prennent des présents. Son vers le plus connu fait de la justice, non du rite, le tout de la religion (6:8).
+LES DEUX CAPITALES ACCUSÉES ENSEMBLE : il condamne d'un souffle Samarie ET Jérusalem, identifiant le péché de chaque royaume à sa ville (1:5).
+JUGEMENT ET ESPÉRANCE TISSÉS : « Sion sera labourée » et « ils forgeront leurs épées en socs » à un chapitre d'écart ; ni la ruine ni la promesse n'annule l'autre.
+LE CHEF DE BETHLÉEM : la petite ville d'où vint David, d'où doit venir encore celui dont les origines sont anciennes. Le Nouveau Testament le lit de {jesus}.
+« QUI EST COMME JÉHOVAH ? » : le sens du nom du prophète et le dernier mouvement du livre : un Dieu qui ne garde pas sa colère et prend plaisir à la bonté.
+@words
+<em>pesha'</em> · révolte
+<em>etnan</em> · salaire de prostituée
+<em>qorchah</em> · calvitie de deuil
+<em>nesher</em> · aigle, vautour
+@people
+Michée
+Morésheth-Gath
+Samarie
+Jérusalem
+Lakish
+Adoullam
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre). ⚠ L'hébreu de Michée est des plus difficiles chez les prophètes, dense, elliptique et par endroits endommagé ; la complainte de 1:10-16 en est fameuse, chaîne de calembours sur des noms de lieux dont le libellé est incertain en plusieurs points. La traduction garde les noms et glose chaque jeu de mots, parce que le jeu est le passage, et dit quand l'hébreu est brisé. La numérotation suit les Bibles courantes.
+@forward
+Michée atteint le Nouveau Testament par une ville et un résumé. ⚠ BETHLÉEM : « Et toi, Bethléem Éphrata, petite pour être parmi les milliers de Juda, de toi sortira pour moi celui qui doit dominer en Israël » (5:2), cité à Hérode comme lieu de naissance du Messie (Matthieu 2:6), et la raison pour laquelle les mages y vont. Et 6:8 est le verset le plus souvent cité comme le résumé que l'Ancien Testament fait lui-même du cœur moral de la religion, presque repris dans « ce qui pèse le plus dans la Loi : le droit, la miséricorde et la fidélité » (Matthieu 23:23). La vision de paix de 4:3 et le Dieu qui pardonne de 7:18-19 nourrissent directement l'espérance du Nouveau Testament.
+@debates
+L'UNITÉ et la DATE : quelle part est du Michée du VIIIe siècle, et quelle part un élargissement d'après l'exil (surtout aux chapitres 4 et 7) ; le noyau de jugement n'est pas contesté. LE TEXTE de la complainte (1:10-16). LE RAPPORT AVEC ÉSAÏE : l'oracle commun des épées et des socs vient-il de l'un, de l'autre ou d'une liturgie plus ancienne ? Et l'identité du chef de Bethléem : un roi davidique, ou davantage, comme le lit le Nouveau Testament ?

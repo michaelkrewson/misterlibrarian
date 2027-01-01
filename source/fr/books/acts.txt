@@ -1,0 +1,53 @@
+@desc
+Les Actes des Apôtres : de Jérusalem à Rome. Titre, auteur, date, plan, grands thèmes et questions débattues.
+@names
+Πράξεις Ἀποστόλων (Praxeis Apostolōn) — « Actes d'apôtres », sans article dans les plus anciens manuscrits. <em>Praxeis</em> était un titre courant pour les exploits d'un héros. Il est inexact et on l'a toujours su : seuls Pierre puis Paul retiennent l'attention, plusieurs disparaissent après le chapitre 1, et l'acteur que le livre met sans cesse en avant est l'Esprit saint. Le titre n'est pas de l'auteur.
+@tagline
+La seule suite dans la Bible, et sa charnière : comment un mouvement d'environ cent vingt personnes apeurées dans une chambre haute de Jérusalem devint, en trente ans, une foi prêchée dans la capitale du monde.
+@genre
+RÉCIT HISTORIQUE à la manière grecque, second volume de l'œuvre qui commence avec Luc : dédicace, synchronismes avec empereurs et gouverneurs, discours aux tournants (environ un tiers du livre), voyages en mer, procès et journal de route. Sans lui, la route du tombeau vide aux lettres de Paul serait presque obscure.
+@canon
+CINQUIÈME livre du Nouveau Testament, entre les évangiles et les lettres, dont il fournit le récit supposé. Dans les manuscrits grecs, il voyage souvent avec les épîtres générales et non avec Luc : les deux moitiés furent tôt séparées.
+@author
+Non nommé ; par une tradition ancienne et incontestée, LUC (la préface renvoie au premier volume et au même Théophile). L'indice le plus curieux : à partir de 16:10 le récit passe à la première personne du pluriel (les passages en « nous »), comme si l'auteur avait rejoint le voyage à Troas : signature de témoin ou convention des récits de mer. Le Luc de la tradition est « le médecin bien-aimé » (Colossiens 4:14).
+@date
+Disputée sur une quarantaine d'années. Tôt (62-64) : le livre s'arrête avec Paul vivant, sans sa mort, ni la chute de Jérusalem, ni la persécution de Néron. Majorité (80-85) : l'emploi de Marc et un évangile qui semble regarder la chute. Tard (110-120) : connaissance possible de Josèphe et des lettres de Paul. Le livre ne donne aucune année.
+@place
+Inconnu (Rome, Antioche, Éphèse, Achaïe). L'horizon est clair : le récit finit à Rome, où il tend depuis 1:8.
+@audience
+Théophile, protecteur réel, chercheur ou nom de tout ami de Dieu, et au-delà un public grec qui avait besoin d'être assuré que la foi repose sur des preuves, et de comprendre comment un mouvement messianique juif s'est rempli de non-Juifs sans cesser d'accomplir les Écritures. On soupçonne aussi les autorités romaines : magistrat après magistrat ne trouve rien de criminel.
+@structure
+1:1–2:47 | Jérusalem, dans l'attente puis remplie : l'ascension, le douzième apôtre, la Pentecôte.
+3:1–7:60 | L'assemblée de Jérusalem : signes, arrestations, première bourse commune, première querelle et premier sang : Étienne.
+8:1–12:25 | Judée et Samarie : la dispersion, Philippe et l'Éthiopien, le chemin de Damas, Corneille, Pierre échappant à Hérode.
+13:1–20:38 | Vers les nations : trois voyages d'Antioche, le concile qui décide que les non-Juifs n'ont pas à devenir Juifs, des assemblées en Asie et en Grèce.
+21:1–28:31 | Arrestation, procès et Rome : l'appel à César, le naufrage à Malte, deux ans d'enseignement « avec une entière assurance et sans entraves », derniers mots du livre.
+@themes
+L'ESPRIT SAINT, vrai protagoniste : répandu, interdisant, envoyant ; les Actes des apôtres se lisent comme les actes de l'Esprit.
+LE TÉMOIGNAGE : toute la prétention apostolique repose sur des hommes qui ont vu ; le mot commence ici sa route vers « martyr ».
+LA PAROLE QUI SE RÉPAND : des bilans ponctuent le récit, et l'intrigue se mesure en géographie.
+LES NATIONS et le prix de leur accueil : la querelle qui faillit déchirer l'Église, réglée au chapitre 15.
+LE DESSEIN DE DIEU et la résistance humaine : le petit mot tenace de Luc, « il faut ».
+LA PRIÈRE et les décisions qu'on y prend : on attend, prie, jeûne et impose les mains avant chaque tournant.
+@words
+<em>tekmērion</em> · preuve
+<em>martys</em> · témoin
+<em>homothymadon</em> · d'un commun accord
+<em>klēros</em> · sort, part
+<em>chronos</em> · temps
+<em>kairos</em> · moment
+<em>episkopē</em> · charge de surveillant
+<em>kardiognōstēs</em> · qui connaît les cœurs
+@people
+Pierre
+Matthias
+Théophile
+Judas Iscariote
+Marie
+{jesus}
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. ⚠ Les Actes sont le livre le plus agité du Nouveau Testament pour le texte : à côté du texte alexandrin se tient le texte dit OCCIDENTAL, surtout le codex de Bèze (Ve siècle), plus long d'environ 8,5 %, ajoutant noms, motifs, itinéraires et détails. Tradition ancienne ou développement ? La question reste ouverte. La traduction suit le texte critique et signale les leçons occidentales notables.
+@forward
+Le {jesus} de ce livre est absent et partout. Il est enlevé au chapitre 1 et agit ensuite presque à chaque page : on le prêche crucifié et relevé, fait « Seigneur et Messie » (2:36) ; il se tient debout à la mort d'Étienne (7:56) ; il arrête Saul et s'identifie à ceux qu'on arrête (« pourquoi me persécutes-tu ? », 9:4) ; son nom guérit. La première phrase pose les termes : l'évangile disait ce que {jesus} a COMMENCÉ de faire et d'enseigner, ce volume continue, et chacun de ses sermons porte sur une résurrection que quelqu'un dit avoir vue.
+@debates
+L'AUTEUR et les passages en « nous ». La DATE, où la fin abrupte est l'argument le plus fort et le plus discuté. La FIABILITÉ HISTORIQUE : les détails locaux (titres de magistrats, ports, vents, l'inscription de Gallion à Delphes) se vérifient souvent, mais le concile de Jérusalem s'accorde mal avec Galates 2. Les DISCOURS : transcription, composition à la manière de Thucydide, ou entre les deux. Et le TEXTE OCCIDENTAL. La bibliothèque rapporte les positions et ne vote pas.

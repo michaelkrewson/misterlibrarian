@@ -1,0 +1,48 @@
+@desc
+Hebräerbrief: Jesus, der größere Hohepriester, ein Opfer ein für alle Mal. Verfasser, Datum, Aufbau und Debatten.
+@names
+Πρὸς Ἑβραίους (Pros Hebraious) — „An die Hebräer“, ein alter Titel, der nicht zum Urtext gehört, der weder Verfasser noch Leser nennt.
+@tagline
+Ein namenloses Meisterwerk im gepflegtesten Griechisch des Neuen Testaments, das in Predigtform zeigt, dass Jesus BESSER ist als Propheten, Engel, Mose und Aaron und dass sein einmaliges Opfer den ganzen Tempeldienst überholt hat. Wer es schrieb, ist das berühmteste Rätsel des Neuen Testaments.
+@genre
+Kein Brief, sondern eine PREDIGT, ein „Wort der Ermahnung“ (13:22), ohne Anrede und Absender, nur mit einem Briefschluss. Dichte Auslegung wechselt mit fünf Warnungen.
+@canon
+Das NEUNZEHNTE Buch des Neuen Testaments, gleich nach den Paulusbriefen, ein Platz, der den alten, aufgegebenen Glauben an Paulus als Verfasser bewahrt. Der lateinische Westen zweifelte lange.
+@author
+UNBEKANNT. ⚠ Die Zuschreibung an PAULUS lehnt fast die ganze neuere Forschung ab: feineres Griechisch, anderer Stil, ein Verfasser der ZWEITEN Generation (2:3). Origenes ist unübertroffen: Die Gedanken mögen von Paulus sein, wer es schrieb, weiß Gott. BARNABAS, APOLLOS, PRISCILLA, Clemens, Lukas, Silas sind Vermutungen.
+@date
+Vor 70, am wahrscheinlichsten um 60-69. ⚠ Der Brief spricht von den Opfern im PRÄSENS (7:8; 8:4; 9:6-9; 10:1-2) und erwähnt die Zerstörung des Tempels nie, die sein Argument gekrönt hätte. Um 96 zitiert ihn Clemens.
+@place
+Unbekannt. „Es grüßen euch die aus Italien“ (13:24): aus Italien oder dorthin.
+@audience
+„HEBRÄER“, Judenchristen, versucht, unter Druck in die Sicherheiten von Synagoge und Tempel zurückzukehren: abtreiben (2:1), abfallen (6:6), zurückweichen (10:39). Das Argument von Christi Überlegenheit soll sie halten.
+@structure
+1:1-4:13 | Der Sohn größer als Propheten, Engel und Mose.
+4:14-7:28 | Der Hohepriester „nach der Ordnung Melchisedeks“.
+8:1-10:18 | Der neue Bund und das Opfer ein für alle Mal.
+10:19-39 | Haltet fest: die schärfste Warnung.
+11:1-40 | Die Wolke der Zeugen des Glaubens.
+12:1-29 | Lauft das Rennen; „unser Gott ist ein verzehrendes Feuer“.
+13:1-25 | Schlussmahnungen: „Jesus Christus ist derselbe gestern, heute und in Ewigkeit.“
+@themes
+ÜBERLEGENHEIT: „besser“ klingt dreizehnmal.
+PRIESTERTUM nach MELCHISEDEK, ohne Stammbaum und Ende.
+EIN FÜR ALLE MAL (<em>ephapax</em>) gegen die endlose Wiederholung.
+GLAUBE, Kapitel 11.
+WARNUNG und AUSHARREN.
+SCHATTEN und himmlische WIRKLICHKEIT.
+@words
+<em>apaugasma</em> · Abglanz
+<em>charaktēr</em> · Abdruck
+<em>hypostasis</em> · Wesen, Grundlage
+<em>leitourgos</em> · Diener am Heiligtum
+<em>aiōn</em> · Weltzeit
+<em>prōtotokos</em> · Erstgeborener
+@people
+Jesus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Der Brief zitiert das Alte Testament fast nur nach der Septuaginta, worauf manche Argumente ruhen, etwa „einen Leib hast du mir bereitet“ (10:5). ⚠ Die Schwierigkeit von 1:8, „Dein Thron, o Gott“, Anrede (Mehrheit) oder Nominativ, behandelt die Anmerkung.
+@forward
+Der Hebräerbrief hat eine der höchsten Christologien, in der Sprache des PRIESTERTUMS: „Abglanz seiner Herrlichkeit und Abdruck seines Wesens“ (1:3), als Gott (1:8) und als Herr angeredet, der die Erde gegründet hat (1:10). Der Hohepriester, der sich selbst „ein für alle Mal“ opferte, ist auch ganz Mensch: in allem versucht ohne Sünde (4:15), unter Tränen betend (5:7), Gehorsam lernend (5:8). „Jesus Christus ist derselbe gestern und heute“ (13:8).
+@debates
+Zuerst die VERFASSERSCHAFT. Die Empfänger. Das Datum, das am Tempel hängt. Die Härte der Warnungen (6:4-6; 10:26-31), Scheide zwischen calvinistischer und arminianischer Lesart. Ist das himmlische Heiligtum platonisch oder apokalyptisch? 1:8. Die Bibliothek berichtet und stimmt nicht ab.
