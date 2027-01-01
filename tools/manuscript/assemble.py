@@ -73,12 +73,13 @@ MADRID_LABEL = {1: ["right column", "columna derecha", "colonne de droite"],
                 2: ["middle column", "columna central", "colonne du milieu"],
                 3: ["left column", "columna izquierda", "colonne de gauche"]}
 # column number on our pictures -> where it is on the leaf
-SIDE = [["front of the leaf", "anverso de la hoja", "recto du feuillet"], ["back of the leaf", "reverso de la hoja", "verso du feuillet"]]
+SIDE = [["front of the leaf", "anverso de la hoja", "recto du feuillet"], ["back of the leaf", "reverso de la hoja", "verso du feuillet"],
+        ["front of the next leaf", "anverso de la hoja siguiente", "recto du feuillet suivant"]]
 WORD = ["column", "columna", "colonne"]
 
 
-def label(c):
-    side, n = (0, c) if c <= 4 else (1, c - 4)
+def label(c, nxt=False):
+    side, n = (2 if nxt else 0, c) if c <= 4 else (1, c - 4)
     return [f"{SIDE[side][l]}, {WORD[l]} {n}" for l in range(3)]
 
 
@@ -218,7 +219,7 @@ def main():
                 continue
             if greek:
                 images[c] = dict({"img": f"img/art/{name}-col{c}.jpg", "file": RECORD, "by": "Universitätsbibliothek Marburg",
-                                  "label": label(col), "scan": scan(name, c)}, **lines[c])
+                                  "label": label(col, column(name, c).get("next")), "scan": scan(name, c)}, **lines[c])
                 continue
             images[c] = dict({"img": f"img/art/isaiah-scroll-col{c}.jpg", "file": GAP.format(json.load(open(os.path.join(HERE, "columns.json")))[c][0] if c in json.load(open(os.path.join(HERE, "columns.json"))) else ""), "by": "Google Art Project"}, **lines[key])
         out[num] = {"w": words, "en": " ".join(pages["e"][num]), "es": " ".join(pages["s"][num]), "fr": " ".join(pages["f"][num]),
@@ -238,6 +239,11 @@ def main():
     print(path, os.path.getsize(path) // 1024, "KB,", len(out), "verses,", sum(len(v["diffs"]) for v in out.values()), "cards")
     if "--crops" in sys.argv:
         crops(out, images, sys.argv[sys.argv.index("--crops") + 1], greek)
+
+
+def column(name, col):
+    with open(os.path.join(HERE, name + ".columns.json"), encoding="utf-8") as f:
+        return json.load(f)["columns"][col]
 
 
 def scan(name, col):
