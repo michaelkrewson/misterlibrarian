@@ -122,3 +122,7 @@ Dalmanutha=Dalmanutha
 Jericho=Jericho
 Bartimaeus=Bartimäus
 Timaeus=Timäus
+Barabbas=Barabbas
+Rufus=Rufus
+Alexander=Alexander
+Salome=Salome
