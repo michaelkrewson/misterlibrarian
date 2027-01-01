@@ -9043,14 +9043,14 @@ def build_sitemap():
             if en in pages and not (en.startswith("ency/") and en[5:-5] in MICWYN_STUBS
                                     or en.startswith("dict/") and en[5:-5] in MICWYN_DICT_STUBS):
                 alts = [("es", loc), ("en", f"{SITE_URL}/{en}")]
-        elif not f.endswith(".fr.html"):
+        elif not f.endswith((".fr.html", ".de.html")):
             es = f[:-5] + ".es.html"
             if es in pages:
                 alts = [("en", loc), ("es", f"{SITE_URL}/{es}")]
-        # The French twin (build_fr.py): each of the three pages names the other two.
-        stem = re.sub(r"(\.(es|fr))?\.html$", "", f)
-        if stem + ".fr.html" in pages:
-            alts = [(c, f"{SITE_URL}/{stem}{x}.html") for c, x in (("en", ""), ("es", ".es"), ("fr", ".fr"))
+        # The French and German twins (build_fr.py, build_de.py): each of a page's editions names the others.
+        stem = re.sub(r"(\.(es|fr|de))?\.html$", "", f)
+        if stem + ".fr.html" in pages or stem + ".de.html" in pages:
+            alts = [(c, f"{SITE_URL}/{stem}{x}.html") for c, x in (("en", ""), ("es", ".es"), ("fr", ".fr"), ("de", ".de"))
                     if f"{stem}{x}.html" in pages]
 
         row = [f"  <url><loc>{loc}</loc>"]
@@ -9461,6 +9461,7 @@ def main():
     n_tidy = tidy_pending_notes()        # after every page is written, before the sitemap
     print(f"pending-chapter notes reworded on {n_tidy} pages")
     subprocess.run([sys.executable, os.path.join(OUT, "build_fr.py")], check=True)   # the French edition, before the sitemap
+    subprocess.run([sys.executable, os.path.join(OUT, "build_de.py")], check=True)   # the German edition, likewise
     n_sitemap = build_sitemap()
     check_canonicals()
     check_built_descriptions()
