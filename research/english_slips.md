@@ -596,3 +596,5 @@ Added 2026-12-27 from Romans 12:
 | psalms-3.html | note on v7 and closing block | « Arise, Jehovah » at Psalm 9:20 | 9:19 in English numbering (9:20 is the Hebrew number) |
 | psalms-5.html | notes on vv4-8, closing blocks | mixes Hebrew numbers into an English-numbered page: « Psalm 5:8 » for the holy temple (5:7), Jonah 2:5 and 2:8 (2:4 and 2:7), workers of iniquity at 6:9, 92:8, 92:10 (6:8, 92:7, 92:9), steadfast love at 69:14 (69:13) | use English numbers |
 | ✅ done (French matched to EN/ES) | source/fr/genesis-43.html | 43:30 | « sa tendresse » | « sa compassion » (same word as 43:14, as in EN and ES) | EN and ES keep it |
+| open (English note) | source/genesis-48.html | note on 48:1-7 | "Sixty years on he still measures the distance" | Rachel died about forty to fifty years earlier (Jacob was 147 at death; Joseph born when he was about 91) | French note says decades later |
+| open (English note) | source/genesis-49.html | note on 49:28-33 | "carried four hundred miles to lie in it" | Goshen to Hebron is about two hundred miles | French note says hundreds of kilometres |
