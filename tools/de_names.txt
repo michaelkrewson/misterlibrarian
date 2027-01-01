@@ -188,3 +188,7 @@ Gehenna=Gehenna
 Pilate=Pilatus
 Galileans=Galiläer
 Siloam=Siloah
+Lazarus=Lazarus
+Samaria=Samaria
+Lot=Lot
+Mammon=Mammon
