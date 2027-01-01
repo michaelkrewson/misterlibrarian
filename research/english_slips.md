@@ -518,3 +518,5 @@ Added 2026-12-27 from Romans 12:
 | ✅ done (French matched to EN/ES, per Central Command) | source/fr/hebrews-11.html | 11:10, 35 | « architecte », « chevalet » | « artisan » (technitēs), « tambour » (tympanon) | EN and ES keep both |
 | ✅ done (French matched to EN/ES, per Central Command) | source/fr/hebrews-12.html | 12:15 | « reste en deçà » | « reste en arrière », the verb of 4:1 (hystereō) | EN and ES keep it |
 | ✅ done (French matched to EN/ES, per Central Command) | source/fr/hebrews-13.html | 13:14 | « ville permanente » | « ville qui demeure », the verb of 13:1 (menō) | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/james-1.html | 1:18 | « il nous a fait naître » | « il nous a engendrés », the verb of 1:15 (apokyeō) | ES keeps it |
+| ✅ done (French matched to EN/ES) | source/fr/james-2.html | 2:13, 20 | « triomphe du jugement », « stérile » | « se glorifie aux dépens » (as Romans 11:18), « creuse » (argē, as Matthew 12:36) | EN and ES keep both |
