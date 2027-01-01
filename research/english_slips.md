@@ -524,3 +524,4 @@ Added 2026-12-27 from Romans 12:
 | ✅ done (French matched to EN/ES) | source/fr/james-5.html | 5:1, 6 | « malheurs », « se dresse contre vous » | « misères » (the noun of 4:9), « s'oppose à vous » (the verb of 4:6) | EN and ES keep both |
 | ✅ done (word list) | source/fr/1-peter-1.html | 1:23 | « vivante et permanente » | « vivante et qui demeure » (menō, as 1:25) | French word list |
 | ✅ done (French matched to EN/ES) | source/fr/1-peter-2.html | 2:8, 15, 18 | « rocher de scandale », « fermiez la bouche à », « domestiques » | « rocher de chute » (as Romans 9:33), « museliez » (as Mark 1:25), « esclaves de maison » (oiketēs; slavery named plainly) | EN and ES keep all three |
+| ✅ done (French matched to EN/ES) | source/fr/1-peter-3.html | 3:6, 20 | « aucune menace », « sauvées à travers l'eau » | « aucun effroi » (as Proverbs 3:25), « amenées saines et sauves » (diasōzō, as Acts 27:44) | EN and ES keep both |
