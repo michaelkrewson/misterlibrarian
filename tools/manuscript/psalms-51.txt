@@ -1,0 +1,179 @@
+# Psalm 51 and the Madrid Hebrew Bible of 1280 (BH MSS 1): lines 7-28 of the left column of one page,
+# LoC image 0501. Format: see assemble.py. Read letter for letter against our Hebrew: no differences in the letters.
+# 51:2 has the written form with the reading noted in the margin; 51:8 ends in darker ink.
+# Vowel points and accents were not compared. Not checked by a Hebrew specialist.
+== 1 3:7-9 eq
+0 for the director|al director|au chef de chœur = 0-2 | 0-1 | 0-3
+1 a psalm|salmo|psaume = 3-4 | 2 | 4
+2 of David|de David|de David = 5-6 | 3-4 | 5-6
+3 when he came|cuando vino|quand il vint = 7,11 | 5,9 | 7,11
+4 to him|a él|vers lui = 12-13 | 10-11 | 12-13
+5 Nathan|Natán|Nathan = 8 | 8 | 8
+6 the prophet|el profeta|le prophète = 9-10 | 6-7 | 9-10
+7 after|después de que|après que = 14 | 12-14 | 14
+8 he had gone in|él hubo llegado|il fut allé = 15-18 | 15-18 | 15-17
+9 to|a|vers = 19 | 19 | 18
+10 Bath|Bet|Bath = - | - | 19
+11 Bathsheba|Betsabé|Bath-Shéba = 20 | 20 | 20
+12 be gracious to me|ten piedad de mí|fais-moi grâce = 21-24 | 21-24 | 21-23
+13 God|Dios|Dieu = 25 | 25-26 | 24-25
+14 in keeping with your loyal love|conforme a tu amor leal|selon ta bonté = 26-31 | 27-31 | 26-28
+15 in the abundance|conforme a la abundancia|selon l’abondance = 32-34 | 32-35 | 29-30
+16 of your compassion|de tu compasión|de ta compassion = 35-37 | 36-38 | 31-33
+17 wipe out|borra|efface = 38-39 | 39 | 34
+18 my rebellions|mis rebeliones|mes rébellions = 40-41 | 40-41 | 35-36
+== 2 3:10 eq
+minor: It writes the longer form in the line; a note in the margin says to read it with one letter less. | En la línea escribe la forma más larga; una nota al margen indica que se lea con una letra menos. | La ligne porte la forme longue ; une note en marge dit de la lire avec une lettre de moins.
+0 thoroughly (written form)|a fondo (forma escrita)|à fond (forme écrite) = 2 | 1-2 | 2-3
+1 thoroughly (as read)|a fondo (forma leída)|à fond (forme lue) = - | - | -
+2 wash me|lávame|lave-moi = 0-1 | 0 | 0-1
+3 from my guilt|de mi culpa|de ma faute = 3-5 | 3-5 | 4-6
+4 and from my sin|y de mi pecado|et de mon péché = 6,9-11 | 6,8-10 | 7,10-12
+5 cleanse me|límpiame|purifie-moi = 7-8 | 7 | 8-9
+== 3 3:10-11 eq
+0 for|porque|car = 0 | 0 | 0
+1 my rebellions|mis rebeliones|mes rébellions = 4-5 | 4-5 | 4-5
+2 I|yo|moi = 1-2 | 1-2 | 1-2
+3 know|conozco|connais = 3 | 3 | 3
+4 and my sin|y mi pecado|et mon péché = 6-9 | 6-9 | 6-9
+5 in front of me|delante de mí|devant moi = 10-13 | 11-13 | 11-12
+6 always|siempre|constamment = 14 | 10 | 10
+== 4 3:11-13 eq
+0 against you|contra ti|contre toi = 0-1 | 0-1 | 0-1
+1 you alone|contra ti solo|toi seul = 2-3 | 2-4 | 2-4
+2 I have sinned|he pecado|j’ai péché = 4-6 | 5-6 | 5-6
+3 and what is evil|y lo malo|et ce qui est mal = 7,9-11 | 7,10-11 | 7,10-13
+4 in your eyes|a tus ojos|à tes yeux = 12-14 | 12-14 | 14-16
+5 I have done|he hecho|j’ai fait = 8 | 8-9 | 8-9
+6 so that|de modo que|de sorte que = 15-16 | 15-17 | 17-19
+7 you are proved right|quedas justificado|tu es reconnu juste = 17-20 | 18-19 | 20-23
+8 when you speak|cuando hablas|quand tu parles = 21-23 | 20-21 | 24-26
+9 and clear|y limpio|et irréprochable = 24-25 | 22-23 | 27-28
+10 when you judge|cuando juzgas|quand tu juges = 26-28 | 24-25 | 29-31
+== 5 3:13-14 eq
+0 look|mira|voici = 0 | 0 | 0
+1 in guilt|en culpa|dans la faute = 1-2 | 1-2 | 1-3
+2 I was brought to birth|fui dado a luz|j’ai été enfanté = 3-7 | 3-6 | 4-6
+3 and in sin|y en pecado|et dans le péché = 8-10 | 7-9 | 7-10
+4 conceived me|me concibió|m’a conçu = 13-14 | 10-11 | 13-14
+5 my mother|mi madre|ma mère = 11-12 | 12-13 | 11-12
+== 6 3:14-15 eq
+0 look|mira|voici = 0 | 0 | 0
+1 truth|la verdad|la vérité = 4 | 4-5 | 5-6
+2 you delight|te complaces|tu prends plaisir = 1-2 | 1-2 | 1-4
+3 in the hidden parts|en lo escondido|au plus profond = 5-8 | 6-8 | 7-9
+4 and in the sealed place|y en lo secreto|au lieu secret = 9-12 | 9-12 | 10-12
+5 wisdom|sabiduría|la sagesse = 16 | 16 | 15-16
+6 you teach me|me haces conocer|tu m’enseignes = 13-15 | 13-15 | 13-14
+== 7 3:15-16 eq
+0 purge the sin out of me|sácame el pecado|ôte de moi le péché = 0-5 | 0-2 | 0-4
+1 with hyssop|con hisopo|avec l’hysope = 6-7 | 3-4 | 5-6
+2 and I will be clean|y quedaré limpio|et je serai pur = 8-12 | 5-7 | 7-10
+3 wash me|lávame|lave-moi = 13-14 | 8 | 11-12
+4 and than snow|que la nieve|que la neige = 20-21 | 13-15 | 18-20
+5 I will be whiter|y quedaré más blanco|et je serai plus blanc = 15-19 | 9-12 | 13-17
+== 8 3:16-17 eq
+minor: The last two letters of ‘let them be glad’ are written in much darker ink than the rest. | Las dos últimas letras de «que se alegren» están escritas con una tinta mucho más oscura que el resto. | Les deux dernières lettres de « que se réjouissent » sont écrites d’une encre bien plus foncée que le reste.
+0 let me hear|hazme oír|fais-moi entendre = 0-2 | 0-1 | 0-2
+1 joy|gozo|l’allégresse = 3 | 2 | 3
+2 and gladness|y alegría|et la joie = 4-5 | 3-4 | 4-6
+3 let them be glad|que se alegren|que se réjouissent = 6,11-12 | 5-7 | 7,14-15
+4 the bones|los huesos|les os = 7-8 | 8-9 | 8-9
+5 you crushed|que trituraste|que tu as broyés = 9-10 | 10-11 | 10-13
+== 9 3:17 eq
+0 hide|esconde|détourne = 0 | 0 | 0
+1 your face|tu rostro|ta face = 1-2 | 1-2 | 1-2
+2 from my sins|de mis pecados|de mes péchés = 3-5 | 3-5 | 3-5
+3 and all|y toda|et toute = 6,9 | 6,8 | 6,8
+4 my guilt|mi culpa|ma faute = 10-11 | 9-10 | 9-10
+5 wipe out|borra|efface = 7-8 | 7 | 7
+== 10 3:18 eq
+0 heart|un corazón|un cœur = 2 | 0-1 | 0-1
+1 clean|limpio|pur = 0-1 | 2 | 2
+2 create|créalo|crée-le = 3-4 | 3 | 3-4
+3 for me|para mí|pour moi = 5-6 | 4-5 | 5-6
+4 God|Dios|Dieu = 7 | 6-7 | 7-8
+5 and a spirit|y un espíritu|et un esprit = 8,12 | 8,10-11 | 9,15-16
+6 steady|firme|ferme = 10-11 | 12 | 17
+7 renew|renueva|renouvelle = 9 | 9 | 10
+8 inside me|dentro de mí|au-dedans de moi = 13-14 | 13-15 | 11-14
+== 11 3:19-20 eq
+0 not|no|ne pas = 0-1 | 0 | 0,3
+1 throw me away|me eches|me rejette = 2-4 | 1-2 | 1-2
+2 from your presence|de tu presencia|loin de ta face = 5-7 | 3-5 | 4-7
+3 and your spirit|y tu espíritu|et ton esprit = 8,14 | 6,11-12 | 8,13-14
+4 holy|santo|saint = 12-13 | 13 | 15
+5 not|no|ne pas = 9-10 | 7 | 9,12
+6 take|quites|retire = 11 | 8 | 10-11
+7 from me|de mí|de moi = 15-16 | 9-10 | -
+== 12 3:20-21 eq
+0 give back|devuélveme|rends = 0,2 | 0 | 0
+1 to me|a mí|moi = 1 | - | 1
+2 the joy|el gozo|la joie = 3-4 | 1-2 | 2-3
+3 of your rescue|de tu salvación|de ta délivrance = 5-7 | 3-5 | 4-6
+4 and a spirit|y un espíritu|et un esprit = 8-10,12 | 6-9 | 7-9
+5 willing|dispuesto|bien disposé = 11 | 10 | 10-11
+6 hold me up|me sostenga|me soutienne = 13-15 | 11-12 | 12-13
+== 13 3:21-22 eq
+0 then I will teach|entonces enseñaré|alors j’enseignerai = 0-3 | 0-1 | 0-1
+1 rebels|a los rebeldes|aux rebelles = 4 | 4-6 | 4-5
+2 your ways|tus caminos|tes chemins = 5-6 | 2-3 | 2-3
+3 and sinners|y los pecadores|et les pécheurs = 7-8 | 7-9 | 6-8
+4 to you|a ti|à toi = 12-13 | 12-13 | 10-11
+5 will turn back|se volverán|reviendront = 9-11 | 10-11 | 9
+== 14 3:22-23 eq
+0 rescue me|líbrame|délivre-moi = 0-1 | 0 | 0-1
+1 from bloodguilt|de sangres derramadas|du sang versé = 2-3 | 1-3 | 2-4
+2 God|Dios|Dieu = 4 | 4-5 | 5-6
+3 God|Dios|Dieu = 5 | 6 | 7
+4 of my rescue|de mi salvación|de ma délivrance = 6-8 | 7-9 | 8-10
+5 will sing out|cantará|chantera = 12-14 | 13 | 14
+6 my tongue|y mi lengua|et ma langue = 9-11 | 10-12 | 11-13
+7 your righteousness|tu justicia|ta justice = 15-16 | 14-15 | 15-16
+== 15 3:23-24 eq
+0 Lord|Señor|Seigneur = 0 | 0 | 0
+1 my lips|mis labios|mes lèvres = 2-3 | 2-3 | 2-3
+2 open|abre|ouvre = 1 | 1 | 1
+3 and my mouth|y mi boca|et ma bouche = 4-6 | 4-6 | 4-6
+4 will tell out|declarará|annoncera = 7-9 | 7 | 7
+5 your praise|tu alabanza|ta louange = 10-11 | 8-9 | 8-9
+== 16 3:24-25 eq
+0 for|porque|car = 0 | 0 | 0
+1 not|no|ne pas = 2-3 | 1 | 2,4
+2 you want|quieres|tu désires = 1,4 | 2 | 1,3
+3 sacrifice|sacrificio|sacrifice = 5 | 3 | 5-6
+4 or I would give it|que yo lo daría|sans quoi je l’offrirais = 6-10 | 4-7 | 7-10
+5 a burnt offering|en el holocausto|à l’holocauste = 16-18 | 11-13 | 16-17
+6 not|no|ne pas = 13 | 8 | 12,14
+7 you take pleasure|te complaces|tu prends plaisir = 11-12,14 | 9-10 | 11,13,15
+== 17 3:25-26 eq
+0 the sacrifices of|los sacrificios de|les sacrifices de = 0-2 | 0-2 | 0-2
+1 God|Dios|Dieu = 3 | 3 | 3
+2 are a spirit|son un espíritu|c’est un esprit = 4-5,7 | 4-6 | 4-6
+3 broken|quebrantado|brisé = 6 | 7 | 7
+4 a heart|un corazón|un cœur = 8-9 | 8-9 | 8-9
+5 broken|quebrantado|brisé = 10 | 10 | 10
+6 and crushed|y triturado|et broyé = 11-12 | 11-12 | 11-12
+7 God|Dios|Dieu = 13 | 13-14 | 13-14
+8 not|no|ne pas = 16 | 15 | 16,19
+9 you will despise|lo despreciarás|tu le mépriseras = 14-15,17 | 16-17 | 15,17-18
+== 18 3:26-27 eq
+0 do good|haz bien|fais du bien = 0-1 | 0-1 | 0-2
+1 in your favour|en tu favor|dans ta faveur = 4-6 | 4-6 | 5-7
+2 to|a|à = 2 | 2 | 3
+3 Zion|Sión|Sion = 3 | 3 | 4
+4 build|edifica|bâtis = 7 | 7 | 8
+5 the walls of|los muros de|les murailles de = 8-10 | 8-10 | 9-11
+6 Jerusalem|Jerusalén|Jérusalem = 11 | 11 | 12
+== 19 3:27-28 eq
+0 then|entonces|alors = 0 | 0 | 0
+1 you will delight|te complacerás|tu prendras plaisir = 1-4 | 1-3 | 1-3
+2 in sacrifices of|en sacrificios de|aux sacrifices de = 5-6 | 4-5 | 4-6
+3 righteousness|justicia|justice = 7 | 6 | 7
+4 in burnt offering|en holocausto|à l’holocauste = 8-10 | 7-8 | 8-9
+5 and whole offering|y ofrenda entera|et à l’offrande entière = 11-13 | 9-11 | 10-13
+6 then|entonces|alors = 14 | 12 | 14
+7 will go up|subirán|monteront = 16-18 | 13 | 17
+8 on|sobre|sur = 19 | 15 | 18
+9 your altar|tu altar|ton autel = 20-21 | 16-17 | 19-20
+10 bulls|novillos|des taureaux = 15 | 14 | 15-16
