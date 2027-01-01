@@ -6286,6 +6286,7 @@ def build_book_intros():
 
         es_link = (f' · <a href="book-{book_slug(book)}.es.html" hreflang="es" title="Edición en español">'
                    f'\U0001F310 Español</a>') if book in BOOK_INTROS_ES else ""
+        es_link += other_twins(book)
         body = f"""{_BOOK_INTRO_CSS}
 <p class="muted" style="margin:0 0 6px"><a href="toc.html">\U0001F4DC Table of Contents</a> ›
 {book}{es_link}</p>
@@ -6312,6 +6313,15 @@ def build_book_intros():
                         f"{book} in the MisterLibrarian translation.",
                    url=f"book-{book_slug(book)}.html")
         open(os.path.join(OUT, f"book-{book_slug(book)}.html"), "w", encoding="utf-8").write(out)
+
+
+def other_twins(book):
+    """Links to a book page's French and German twins, where they exist."""
+    import book_pages
+    return "".join(
+        f' · <a href="book-{book_slug(book)}.{code}.html" hreflang="{code}">\U0001F310 {label}</a>'
+        for code, label in (("fr", "Français"), ("de", "Deutsch"))
+        if os.path.exists(book_pages.path(code, book)))
 
 
 def nav_strip_es(book, num, position, have):
@@ -6445,7 +6455,7 @@ def build_book_intros_es():
 
         body = f"""{_BOOK_INTRO_CSS}
 <p class="muted" style="margin:0 0 6px"><a href="es.html#capitulos">\U0001F4DC Índice</a> ›
-{es_name} · <a href="book-{bslug}.html" hreflang="en" title="Ver en inglés">\U0001F310 English</a></p>
+{es_name} · <a href="book-{bslug}.html" hreflang="en" title="Ver en inglés">\U0001F310 English</a>{other_twins(book)}</p>
 <h1 class="pagetitle bi-head">\U0001F4D6 {es_name}</h1>
 {names_block}
 {tagline_block}

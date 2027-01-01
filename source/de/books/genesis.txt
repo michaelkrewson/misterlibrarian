@@ -1,0 +1,66 @@
+@desc
+Das 1. Buch Mose (Genesis): das Buch der Anfänge. Verfasser, Zeit, Ort, Aufbau, große Themen und offene Fragen.
+@names
+<span class="bi-heb">בְּרֵאשִׁית</span> <span class="bi-tr">Bereschit</span> – „im Anfang“: Die hebräische Bibel benennt jedes Buch nach seinen ersten Worten.
+Γένεσις (Genesis) – „Ursprung, Zeugung“: der griechische Titel, nach der wiederkehrenden Formel des Buches ‚dies ist die Geschlechterfolge (toledot) von …‘.
+@tagline
+Das Buch der Anfänge: der Welt, der Menschheit und der Bundesfamilie, durch die Gott beginnt, alles wieder zurechtzubringen.
+@canon
+Das erste Buch der TORA (des Gesetzes oder Pentateuchs, der fünf Bücher Mose) und das erste Buch des christlichen Alten Testaments.
+@genre
+Erzählung: die Urgeschichte (Kapitel 1–11) und die Vätergeschichten (Kapitel 12–50), gerahmt von Stammbäumen (den toledot-Überschriften), mit einigen Gedichten und Bundesszenen.
+@author
+Nach alter jüdischer wie christlicher Überlieferung ist die Genesis das erste der fünf Bücher MOSE, des Gesetzgebers beim Auszug aus Ägypten (im 15. Jahrhundert v. Chr. nach der Frühdatierung, der diese Übersetzung folgt). Das Buch selbst ist anonym: Es nennt nie seinen Verfasser, und seine wiederkehrenden toledot-Überschriften lesen sich wie ältere Aufzeichnungen, die zu einem Bericht zusammengefügt wurden; ein Verfasser wie Mose hätte sie gesammelt und niedergeschrieben. Seit dem 18. und 19. Jahrhundert liest die historische Kritik den Pentateuch dagegen als Gewebe aus mehreren Strängen, das über Jahrhunderte entstand. Diese Übersetzung stellt die überlieferte Verfasserschaft des Mose voran; siehe unten „Worüber gestritten wird“.
+@date
+Nach der traditionellen Sicht im Wesentlichen von Mose: Mitte des 15. Jahrhunderts v. Chr. (etwa 1446–1406, die Wüstenjahre). Das Buch erzählt Ereignisse von der Schöpfung bis zu den Erzvätern. Die Geschichten der Kapitel 12–50 spielen im frühen 2. Jahrtausend v. Chr. (Abraham um 2000 nach der traditionellen Chronologie); die Urgeschichte der Kapitel 1–11 liegt vor aller datierbaren Geschichte. Die Kritik setzt die Endfassung viel später an, etwa im 6. bis 5. Jahrhundert v. Chr.
+@place
+Nach der Überlieferung von Mose in der Wüste gesammelt und geschrieben, am Sinai und in den Ebenen Moabs, zwischen Ägypten und dem verheißenen Land. Die Ereignisse selbst reichen von Mesopotamien (Ur, Haran) über Kanaan bis hinab nach Ägypten.
+@audience
+Das eben aus Ägypten befreite Israel: ein Volk an der Schwelle Kanaans, das wissen muss, wem diese Welt gehört, woher es selbst kommt und was Gott seinen Vätern geschworen hat. Genau darauf antwortet die Genesis.
+@structure
+1–11 | Urgeschichte: Schöpfung, Eden und der Sündenfall, Kain und Abel, die Flut, die Völkertafel und Babel; die ganze Menschheit in großen Zügen.
+12–25 | Abraham: die Berufung und die dreifache Verheißung, Sodom, Isaaks Geburt und Bindung, der Tod Saras und Abrahams.
+25–28 | Isaak und die Zwillinge: Esau und Jakob, das Erstgeburtsrecht und der erschlichene Segen.
+28–36 | Jakob: Bethel, die Jahre bei Laban und der Ringkampf am Jabbok, der ihn zu Israel macht.
+37–50 | Josef: nach Ägypten verkauft, zur Macht aufgestiegen, die Familie wieder vereint und die Verheißung mit nach Ägypten hinabgetragen: Was böse gemeint war, hat Gott zum Guten gewendet.
+@themes
+Segen und Verheißung: der Auftrag, fruchtbar zu sein und sich zu mehren, und der dreifache Schwur an Abraham, Nachkommen, Land und Segen für alle Völker.
+Die Umkehrung der Erstgeburt: Immer wieder wählt Gott den Jüngeren, Isaak statt Ismael, Jakob statt Esau, Ephraim statt Manasse.
+Bund: Gott bindet sich mit einem Schwur und gibt Zeichen (den Bogen in den Wolken, die Beschneidung).
+Die Sünde und ihre Ausbreitung (Kapitel 3–11), beantwortet durch Gnade und Erwählung (Kapitel 12–50).
+Vorsehung: ein Gott, der durch Hunger, Kinderlosigkeit und Verrat hindurch sein Wort hält.
+@words
+<em>toledot</em> · Geschlechterfolge
+<em>bara</em> · erschaffen
+<em>tehom</em> · die Tiefe
+<em>ruach</em> · Geist, Atem
+<em>tselem</em> · Bild
+<em>berit</em> · Bund
+<em>chesed</em> · treue Güte
+<em>tsachaq</em> · lachen
+<em>hineni</em> · hier bin ich
+<em>aqad</em> · binden
+<em>ger</em> · Fremder, der im Land lebt
+<em>bekhorah</em> · Erstgeburtsrecht
+<em>aqev</em> · Ferse
+<em>JHWH</em> · Jehova
+@people
+Abraham
+Sara
+Hagar
+Ismael
+Isaak
+Rebekka
+Esau
+Jakob
+Noah
+Melchisedek
+Lot
+Ketura
+Eliëser
+@source
+Übersetzt aus dem hebräischen MASORETISCHEN TEXT in der digitalen Ausgabe von Mechon-Mamre (Tradition der Codices von Leningrad und Aleppo): die Konsonanten mit den Vokal- und Betonungszeichen der Masoreten. Die Absätze der Schriftrolle sind beibehalten und so gekennzeichnet, wie sie sie markiert: petucha {פ} (offen) und setuma {ס} (geschlossen).
+@forward
+Für christliche Leser legt die Genesis die Keime, die in der übrigen Bibel aufgehen: den Nachkommen der Frau, der der Schlange den Kopf zertreten wird (3:15), den Segen für alle Völker durch Abraham (12:3), die Beinahe-Opferung des geliebten Sohnes auf dem Berg Morija (Kapitel 22) und das Zepter, das nicht von Juda weichen soll (49:10). Diese Übersetzung weist auf solche Anklänge hin, wo sie auftreten; sie erzwingt sie nicht.
+@debates
+Die beiden offenen Fragen sind VERFASSER und ZEIT, und sie gehören zusammen. Die traditionelle Sicht, jüdisch wie christlich seit über zweitausend Jahren, ist die Verfasserschaft des Mose im 15. bis 13. Jahrhundert v. Chr. Die seit Wellhausen in der Wissenschaft vorherrschende Sicht, die ‚Urkundenhypothese‘ und ihre Nachfolger, liest den Pentateuch als Zusammensetzung von Quellen (üblicherweise J, E, D und P genannt), die um das babylonische Exil (6.–5. Jahrhundert v. Chr.) ihre Endgestalt erhielt; als Nahtstellen gelten ihr die Doppelerzählungen, die zwei Gottesnamen (Jehova / JHWH und Elohim) und scheinbare Anachronismen wie ‚Dan‘ (14:14), ‚Ur der Chaldäer‘, die Philister und zahme Kamele. Konservative antworten, ein Mose des 15. Jahrhunderts habe ältere Aufzeichnungen sammeln und auf den Stand bringen können, die ‚Anachronismen‘ seien später modernisierte Ortsnamen, und die Parallelen aus dem Alten Orient ließen sich in beide Richtungen lesen. Auch hier gilt die Regel dieser Seite: Die Deutungen werden mit ihrer Herkunft dargelegt, ohne Partei zu ergreifen.
