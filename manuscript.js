@@ -64,6 +64,7 @@
       column: function (c, a, b) { return data.images[c].label[0] + ", " + (a === b ? "line " + a : "lines " + a + "–" + b); },
       lines: function (s) { return "This verse: " + s + ". A verse can start or end partway along a line, and a word can break across two lines."; },
       alt: "A column of Codex Sinaiticus holding this verse",
+      facsimile: "Turn the pages of this copy in Micwyn’s library",
       photo: "Codex Sinaiticus (4th century), photographs by Helen and Kirsopp Lake, Oxford, 1911; scan: ",
       about: "The scribe writes some holy names short, with a line above them (ΘΣ for God, ΙΣ for Jesus, ΧΣ for Christ). That is a custom of the copyists, not a difference. Later hands corrected the book; the boxes compare what the first scribe wrote with our Greek, and say where a later hand changed it.",
       trial: "The word matches and the reading of the manuscript are our own; a specialist in Greek manuscripts has not yet checked them. The manuscript’s Greek is typed from the photo."
@@ -75,6 +76,7 @@
       column: function (c, a, b) { return data.images[c].label[1] + ", " + (a === b ? "línea " + a : "líneas " + a + "–" + b); },
       lines: function (s) { return "Este versículo: " + s + ". Un versículo puede empezar o acabar a media línea, y una palabra puede partirse entre dos líneas."; },
       alt: "Columna del Códice Sinaítico con este versículo",
+      facsimile: "Hojear esta copia en la biblioteca de Micwyn",
       photo: "Códice Sinaítico (siglo IV), fotografías de Helen y Kirsopp Lake, Oxford, 1911; escaneo: ",
       about: "El escriba abrevia algunos nombres sagrados, con una raya encima (ΘΣ por Dios, ΙΣ por Jesús, ΧΣ por Cristo). Es una costumbre de los copistas, no una diferencia. Manos posteriores corrigieron el libro; los recuadros comparan lo que escribió el primer escriba con nuestro griego, y dicen dónde lo cambió una mano posterior.",
       trial: "Las correspondencias entre palabras y la lectura del manuscrito son nuestras; todavía no las ha revisado ningún especialista en manuscritos griegos. El griego del manuscrito se ha copiado de la foto."
@@ -86,6 +88,7 @@
       column: function (c, a, b) { return data.images[c].label[2] + ", " + (a === b ? "ligne " + a : "lignes " + a + " à " + b); },
       lines: function (s) { return "Ce verset : " + s + ". Un verset peut commencer ou finir au milieu d’une ligne, et un mot peut être coupé entre deux lignes."; },
       alt: "Colonne du Codex Sinaiticus contenant ce verset",
+      facsimile: "Feuilleter cette copie dans la bibliothèque de Micwyn",
       photo: "Codex Sinaiticus (IVᵉ siècle), photographies de Helen et Kirsopp Lake, Oxford, 1911 ; numérisation : ",
       about: "Le scribe abrège certains noms sacrés, avec un trait au-dessus (ΘΣ pour Dieu, ΙΣ pour Jésus, ΧΣ pour Christ). C’est une habitude des copistes, pas une différence. Des mains plus tardives ont corrigé le livre ; les cadres comparent ce qu’a écrit le premier scribe avec notre grec, et disent où une main plus tardive l’a changé.",
       trial: "Les correspondances entre les mots et la lecture du manuscrit sont les nôtres ; aucun spécialiste des manuscrits grecs ne les a encore vérifiées. Le grec du manuscrit a été recopié d’après la photo."
@@ -386,6 +389,11 @@
       credit.appendChild(document.createTextNode(T.photo));
       credit.appendChild(link(image.file, image.by));
       credit.appendChild(document.createTextNode(". " + T.trial));
+      if (image.scan) {
+        var pages = el("p", "ms-small");
+        pages.appendChild(link("https://micwyn.com/read/200694258?p=" + image.scan, T.facsimile + " →"));
+        panel.appendChild(pages);
+      }
     } else {
       credit.appendChild(document.createTextNode(T.photo(image.by)));
       credit.appendChild(link(image.file, "Wikimedia Commons"));

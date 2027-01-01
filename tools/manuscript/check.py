@@ -25,8 +25,7 @@ def interact(page, name, ch, cls):
     wait = page.wait_for_timeout
     esc = lambda: (page.evaluate("document.querySelector('.ms-x')?.click()"), page.keyboard.press("Escape"), wait(150))
     opened = lambda: page.locator(".ms-panel .ms-word").count()
-    vid = f"v{ch}-1" if ch.isdigit() else "v1"
-    second = f"v{ch}-2" if ch.isdigit() else "v2"
+    vid, second = page.eval_on_selector_all("article.chapter .vrs[id]", "x => x.slice(0, 2).map(e => e.id)")
     orig = ".grk" if greek(ch) else ".heb"
     # where the middle of the n-th word of a verse line is on screen
     at = """([id, cls, n]) => { const e = document.querySelector('#' + id + ' ' + cls); e.scrollIntoView({block: 'center', behavior: 'instant'});
@@ -92,7 +91,7 @@ def interact(page, name, ch, cls):
                 bad.append(f"{name}: the recording did not play")
             if not page.locator(".ms-panel .ms-photo svg").count():
                 bad.append(f"{name}: the panel closed when the recording started")
-            page.evaluate("document.querySelector('.audio-el').pause()")
+            page.evaluate("document.querySelector('.audio-el')?.pause()")
     print(name, "reader tools:", done or "none on this page")
     return bad
 
@@ -125,7 +124,7 @@ def main():
                 page.wait_for_function("window.msMisfits", timeout=20000)
                 page.evaluate("document.fonts.ready.then(() => 1)")   # a late web font moves the words
                 bad += [f"{name}: misfit {m}" for m in page.evaluate("msMisfits()")]
-                pre = f"v{ch}-" if ch.isdigit() else "v"
+                pre = f"v{ch}-" if ch.isdigit() else "v"     # John 3 onward: v3-1
                 ids = page.eval_on_selector_all(f'article.chapter .vrs[id^="{pre}"]', "x => x.map(e => e.id)")
                 cls = {"": ".eng", ".es": ".esp", ".fr": ".fra"}[suffix]
                 for vid in ids:
