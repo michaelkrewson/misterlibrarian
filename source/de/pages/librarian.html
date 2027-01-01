@@ -1,0 +1,65 @@
+<h1 class="pagetitle">Mr. Librarian, und wie man ihm schreibt</h1>
+<p class="lede">Ein Bibliothekar ordnet, belegt und vergleicht; er predigt nicht. In diesem Geist ist die Seite gemacht: Jede Behauptung hat ihre
+Quelle, jede andere Lesart wird gezeigt, und die Meinungen eines einzelnen Lesers sind als solche gekennzeichnet.</p>
+
+<h2>Wer</h2>
+<p>mistertranslation.com wird von einer einzigen Person betrieben, die unter dem Namen Mr. Librarian schreibt. Es gibt keine Mitarbeiter, keine
+Redaktion und keinen Geldgeber. Die Veröffentlichungen sollen nach ihren Quellen und Gründen beurteilt werden, nicht danach, wer schreibt.
+Begonnen hat alles 2026 mit einer Übersetzung der Bibel aus dem Hebräischen und Griechischen. Inzwischen sind es sechs Veröffentlichungen.</p>
+
+<h2>Die sechs Veröffentlichungen</h2>
+<ul class="pubs">
+  <li><a href="de.html">Die Mister-Übersetzung</a>: die Bibel aus den Ursprachen, auf Englisch, Spanisch, Französisch und jetzt auch auf Deutsch,
+  mit dem Urtext Vers für Vers.</li>
+</ul>
+<p>Die anderen fünf sind auf Englisch:</p>
+<ul class="pubs">
+  <li><a href="https://ledger.m8k.io/" hreflang="en">The Librarian's Ledger</a>: Geld, gemessen. Die größten Vermögenswerte der Welt, Bitcoin und
+  was die Zahlen sagen. Nie eine Empfehlung.</li>
+  <li><a href="https://abroad.m8k.io/" hreflang="en">The Librarian Abroad</a>: Notizen von unterwegs und vom Tisch.</li>
+  <li><a href="https://regimen.m8k.io/" hreflang="en">The Librarian's Regimen</a>: Gesundheit, Ernährung und Medizin, eine Frage nach der anderen,
+  anhand der Studien selbst. Keine medizinische Beratung.</li>
+  <li><a href="https://notebook.m8k.io/" hreflang="en">The Librarian's Notebook</a>: Wissenschaft, Technik, Weltgeschehen, Kunst und Kultur.</li>
+  <li><a href="https://west.m8k.io/" hreflang="en">Eight Miles West</a>: eine Familiengeschichte, vier Jahrhunderte in Amerika nach den Dokumenten.</li>
+</ul>
+
+<h2>Wie die Seite entsteht</h2>
+<p>Die Seite besteht aus einfachen statischen Seiten, gehostet bei GitHub Pages. Die Fakten stammen aus öffentlichen Quellen, mit Link, wo es geht.
+Sie können falsch gelesen, überholt oder schlicht falsch sein: Prüfe die Originale, bevor du dich darauf verlässt. Korrekturen sind willkommen.
+Nichts hier und keine Antwort von Mr. Librarian ist eine fachliche Beratung. Wie mit den Daten der Leser umgegangen wird, steht in der
+<a href="privacy.de.html">Datenschutzerklärung</a>.</p>
+
+<h2 id="contact">An Mr. Librarian schreiben</h2>
+<p>Eine Korrektur, eine Frage, ein Kapitel, auf das du wartest, Widerspruch zu einem Wort: Schreib. Auch wenn ein deutscher Satz schief klingt.</p>
+
+<div class="panel" id="sent" hidden>
+  <p><strong>Angekommen.</strong> Deine Nachricht liegt auf dem Schreibtisch des Bibliothekars. Wenn du eine Adresse angegeben hast, bekommst du
+  vielleicht eine Antwort.</p>
+</div>
+
+<div class="panel" id="formpanel">
+  <form action="{form}" method="POST" class="askform">
+    <input type="hidden" name="_subject" value="Die Mister-Übersetzung — eine Nachricht von der Seite (Deutsch)"/>
+    <input type="hidden" name="_template" value="table"/>
+    <input type="hidden" name="_next" value="{site}/librarian.de.html?sent=1#contact"/>
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"/>
+    <label><span>Dein Name <span class="opt">(freiwillig)</span></span>
+      <input type="text" name="name" placeholder="Wie du genannt werden willst, oder leer"/>
+    </label>
+    <label><span>Deine E-Mail-Adresse <span class="opt">(freiwillig, nur für eine Antwort)</span></span>
+      <input type="email" name="email" placeholder="du@beispiel.de"/>
+    </label>
+    <label><span>Deine Nachricht <span class="req">(erforderlich)</span></span>
+      <textarea name="question" required rows="7" placeholder="Eine Korrektur, eine Frage, ein Wunsch…"></textarea>
+    </label>
+    <button class="btn" type="submit">An den Bibliothekar senden</button>
+    <p class="formnote">Beim Senden erscheint ein kurzes Captcha, dann kommst du hierher zurück. Nichts wird veröffentlicht: Die Nachricht landet im
+    privaten Postfach von Mr. Librarian.</p>
+  </form>
+</div>
+<script>
+if (/[?&]sent=1/.test(location.search)) {
+  document.getElementById("sent").hidden = false;
+  document.getElementById("formpanel").hidden = true;
+}
+</script>
