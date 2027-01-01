@@ -32,7 +32,7 @@ sg: completed, without our last letter | cumplido, sin nuestra última letra | a
 why: The last letter of our word (ה) is not there. The sense is the same; the form of the verb no longer matches ‘service’ in the same way. | Falta la última letra de nuestra palabra (ה). El sentido es el mismo; la forma del verbo ya no concuerda igual con «servidumbre». | La dernière lettre de notre mot (ה) manque. Le sens est le même ; la forme du verbe ne s’accorde plus de la même façon avec « corvée ».
 
 == 3 33:2-3
-head: The scroll has ‘and make straight’ | El rollo dice «y enderecen» | Le rouleau dit « et aplanissez »
+head: The scroll has ‘and make level’ | El rollo dice «y enderecen» | Le rouleau dit « et aplanissez »
 0 a voice|voz|une voix = 0-1 | 0 | 0-1
 1 calls|que clama|crie = 2 | 1-2 | 2
 2 in the wilderness|en el desierto|dans le désert = 4-6 | 4-6 | 4-6
@@ -224,8 +224,8 @@ head: The scroll words the second half differently, with ‘man’ added above t
 3 the spirit of|espíritu de|l’esprit de = 3-5 | 3-4 | 3-4
 4 Jehovah|Jehová|Jéhovah = 6 | 5 | 5
 5 or as man of|o|ou = 7 | 6 | 6
-6 his counsel|le aconsejó|comme son conseiller = 11-13 | 8 | 9-11
-7 has instructed him|enseñándole|l’a instruit = 8-10 | 7,9 | 7-8
+6 his counsel|su consejo|son conseil = 11-13 | 8 | 9-11
+7 has instructed him|le instruye|l’a instruit = 8-10 | 7,9 | 7-8
 * 5 איש 33:13 405-502 ^-36
 sg: man (written above the line, without our ‘and’) | hombre (escrito sobre la línea, sin nuestra «y») | homme (écrit au-dessus de la ligne, sans notre « et »)
 og: and a man | y un hombre | et un homme
@@ -309,7 +309,7 @@ head: The scroll has ‘and makes a cast image’ where ours has ‘casts’ | E
 2 a craftsman|el artífice|un artisan = 2-3 | 0-1 | 1-2
 3 and a goldsmith|y el platero|un orfèvre = 6-8 | 5-7 | 5-6
 4 with gold|oro|d’or = 11-12 | 10 | 9
-5 overlays it|le extiende|la plaque = 9-10 | 8-9 | 7-8
+5 overlays it|lo recubre|le plaque = 9-10 | 8-9 | 7-8
 6 and chains of|y cadenas de|des chaînettes = 13,16-18 | 11,14-15 | 10,14-15
 7 silver|plata|d’argent = 15 | 16 | 16
 8 casts|le funde|et fond pour elle = 14 | 12-13 | 11-13
@@ -446,8 +446,8 @@ head: The scroll has ‘his strength’ and an ‘and’ before ‘not one’ | 
 14 might|su fuerza|puissance = 28 | 30-31 | 30
 15 and mighty|y el poder|et la vigueur = 29 | 32-34 | 31-33
 16 power|de su dominio|de sa force = 30-32 | 35-37 | 34-36
-17 not one|ninguna|pas une = 33-34 | 23 | 37-38
-18 -|-|ne = - | - | 39
+17 one|uno|un seul = 33-34 | 23 | 37-38
+18 not|no|ne = - | - | 39
 19 is missing|faltará|manque = 35-36 | 24 | 40
 * 16 כוחו 33:26 88-202
 sg: his strength | su fuerza | sa force
