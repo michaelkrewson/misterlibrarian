@@ -1,0 +1,49 @@
+@desc
+Das 2. Buch Mose (Exodus): Befreiung, Passa, Meer, Sinai und Heiligtum. Verfasser, Zeit, Aufbau, Themen und offene Fragen.
+@names
+<span class="bi-heb">שְׁמוֹת</span> <span class="bi-tr">Schemot</span> – „Namen“: Hebräische Bücher heißen nach ihren ersten Worten, und Exodus beginnt mit den NAMEN der Söhne Israels, die nach Ägypten kamen.
+Ἔξοδος (Exodos) – „Auszug“: Der Titel der Septuaginta benennt das Buch nach seinem zentralen Ereignis, dem Auszug aus Ägypten, durch den Israel zum Volk wird und nach dem es seinen Gott fortan bestimmt.
+@tagline
+Der Auszug: Sklaven werden befreit, die Plagen und das Passa, das Meer und die Zehn Worte, und ein Gott, der herabkommt, um mitten unter dem geretteten Volk zu wohnen.
+@canon
+Das ZWEITE Buch der Bibel und der Tora in jeder Tradition. Es folgt auf die Genesis (die mit dem Zug der Familie Jakobs nach Ägypten und Josefs wartendem Sarg endete) und bereitet den Rest der Tora vor.
+@genre
+ERZÄHLUNG und GESETZ, ineinander verflochten, in drei großen Bewegungen: die Befreiung (Knechtschaft, Plagen, Passa, Meer, Kapitel 1–18), der Bund am Sinai (die Zehn Worte und das Gesetz, Kapitel 19–24) und das Zeltheiligtum (sein Urbild, das goldene Kalb, sein Bau, Kapitel 25–40): erst Rettung, dann Bund, dann Gottes Gegenwart unter seinem Volk.
+@author
+Traditionell MOSE: Die Tora heißt ‚die fünf Bücher Mose‘, und Exodus selbst berichtet, dass Mose schrieb (24:4; vgl. 34:27). Die kritische Forschung sieht im Pentateuch ein über Jahrhunderte aus älteren Quellen gewobenes Werk (Urkundenhypothese und Nachfolger), das nach dem Exil seine Endgestalt erhielt, räumt aber weithin ein, dass viel Stoff alt ist und die Erinnerung an eine wirkliche Befreiung dahintersteht.
+@date
+Zwei Chronologien. Nach der FRÜHDATIERUNG, die diese Übersetzung voranstellt, ausgehend von den ‚480 Jahren‘ in 1. Könige 6:1 vor Salomos Tempel, fällt der Auszug ins Jahr 1446 v. Chr., unter Amenophis II., mit Thutmosis III. als Pharao der Unterdrückung (so vertreten von Associates for Biblical Research und Joel Kramer). Die in der Wissenschaft vorherrschende SPÄTDATIERUNG setzt ihn um 1250 v. Chr. unter Ramses II. an, gestützt vor allem auf den Namen der Vorratsstadt ‚Ramses‘ (1:11). Wann das Buch verfasst wurde, ist eine eigene, ebenso umstrittene Frage.
+@place
+ÄGYPTEN und die Wüste SINAI: vom Delta, wo Israel versklavt war, durch das Rote Meer bis zum Berg (Sinai, Horeb), wo der Bund geschlossen und das Heiligtum aufgerichtet wird.
+@audience
+Israel, ein Volk, das diese Geschichte begründet. Exodus ist, was Israel erzählt, um zu sagen, wer es ist: ein Volk von Sklaven, das Jehova erlöst, durch einen Bund an sich gebunden und mit seiner Gegenwart beschenkt hat. So wurde es zum Urbild der Erlösung in der ganzen Bibel.
+@structure
+1–2 | Knechtschaft: Eine Familie wird zum Volk, ein König, der Josef nicht kannte; Geburt, Flucht und Exil des Mose.
+3–4 | Berufung: der brennende Dornbusch, der Name, die Zeichen und ein zögernder Prophet, der zurückgesandt wird.
+5–11 | Der Kampf: ‚Lass mein Volk ziehen‘ trifft auf ‚Wer ist Jehova?‘, und neun Plagen treffen Ägypten und seine Götter.
+12–15 | Befreiung: das Passa und die zehnte Plage, der Auszug, das Meer und das Lied am Meer.
+16–18 | Die Wüste: Manna, Wasser aus dem Felsen, Amalek und Jitros Rat.
+19–24 | Sinai: der Bund, die Zehn Worte, das Bundesbuch, mit Blut besiegelt.
+25–40 | Das Zeltheiligtum: der Bauplan, das goldene Kalb und die Bundeserneuerung, dann der Bau, bis die Herrlichkeit Jehovas die Wohnung erfüllt.
+@themes
+ERLÖSUNG, das Leitbild der Bibel: Jehova hört das Schreien der Sklaven, kommt herab, um sie zu befreien, und führt sie mit starker Hand hinaus.
+JEHOVA ERKENNEN: Der Pharao sagt, er kenne Jehova nicht (5:2), und die Plagen kommen, damit man ihn erkennt. Das Buch macht den Namen bekannt, Ägypten wie Israel.
+DER NAME, am Dornbusch offenbart (3:14–15), ist der Angelpunkt der Theologie des Buches: der Gott, der da ist, der handelt und den Bund hält.
+BUND und GESETZ: Am Sinai wird ein gerettetes Volk an seinen Retter gebunden. Das Gesetz folgt auf die Rettung; die Gebote beginnen damit, den Gott zu nennen, der herausgeführt hat.
+GOTT WOHNT UNTER SEINEM VOLK: Höhepunkt ist nicht das Meer, sondern das Heiligtum: Gott will mitten unter ihnen wohnen (25:8). Die Herrlichkeit, die das Zelt füllt, weist voraus auf das Wort, das sein Zelt unter uns aufschlug (Johannes 1:14).
+@words
+<em>ehyeh</em> · ich werde sein
+<em>schalach</em> · ziehen lassen
+<em>chasak</em> · verhärten, stark machen
+<em>bechor</em> · Erstgeborener
+@people
+Mose
+Aaron
+Der Pharao des Auszugs
+Jitro
+@source
+Übersetzt aus dem vokalisierten hebräischen masoretischen Text (in der Ausgabe von Mechon-Mamre). Exodus steht im Zentrum zweier langer Debatten, die diese Seite benennt, ohne sie zu entscheiden: die ENTSTEHUNG des Pentateuchs und die DATIERUNG des Auszugs samt der Identität der Pharaonen. Hier stellt die Übersetzung die Frühdatierung (1446 v. Chr.) voran und vermerkt die Spätdatierung (um 1250, Ramses II.) ehrlich, wo sie einen Vers berührt.
+@forward
+Exodus ist das Urbild der Rettung, und das Neue Testament liest darin überall Christus. Das PASSALAMM, dessen Blut die Erstgeborenen rettet, ist unser Passa, der geopferte Christus (1. Korinther 5:7); bei Johannes stirbt Jesus, als die Lämmer geschlachtet werden, und kein Knochen wird ihm zerbrochen. Der Zug durch das MEER gilt als Taufe (1. Korinther 10:1–2); das MANNA ist das Brot des Lebens und der FELS ist Christus (Johannes 6; 1. Korinther 10:4). Das HEILIGTUM erfüllt sich in dem, der sein Zelt unter uns aufschlug (Johannes 1:14). Und der am Dornbusch gegebene Name klingt in Jesu Wort nach, er sei, ehe Abraham wurde (Johannes 8:58).
+@debates
+Die DATIERUNG des Auszugs (früh um 1446 oder spät um 1250) und die Identität der Pharaonen; die ENTSTEHUNG des Pentateuchs; die GESCHICHTLICHKEIT und das Ausmaß des Ereignisses (ein wörtlicher Massenauszug oder ein kleinerer, in der Volkserinnerung gewachsener; dass ägyptische Belege fehlen, ist in beiden Fällen zu erwarten, denn Ägypten hielt keine Niederlagen fest); das theologische Rätsel der VERHÄRTUNG des pharaonischen Herzens, göttlich und menschlich, unaufgelöst nebeneinander; und das Verhältnis des Bundesgesetzes zu den Rechtssammlungen des Alten Orients (Hammurabi und andere) sowie der Bundesform zu hethitischen Verträgen. Diese Seite druckt den Text, stellt gemäß der erklärten Vorliebe der Übersetzung die Frühdatierung voran und legt die anderen Deutungen mit ihrer Herkunft dar.

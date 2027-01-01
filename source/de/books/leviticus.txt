@@ -1,0 +1,53 @@
+@desc
+Das 3. Buch Mose (Levitikus): das Handbuch der Priester und das Buch der Heiligkeit. Verfasser, Zeit, Aufbau, Themen und Fragen.
+@names
+<span class="bi-heb">וַיִּקְרָא</span> <span class="bi-tr">Wajikra</span> – „Und er rief“: das erste Wort des Buches, Jehova ruft Mose aus dem Zelt. In der Rolle ist der letzte Buchstabe dieses Wortes, das Aleph, KLEIN geschrieben, eine Schreibertradition so alt wie unsere ältesten Handschriften.
+Λευιτικόν (Leuitikon) – ‚das levitische (Buch)‘: der griechische Titel, das Buch von den Leviten, dem Priesterstamm, dessen Gottesdienst es regelt. Die jüdische Tradition nennt es auch Torat Kohanim, das Handbuch der Priester.
+@tagline
+Das Handbuch der Priester und das Buch der Heiligkeit: wie sich ein sündiges Volk einem heiligen Gott nahen und in seiner Gegenwart leben kann, ohne verzehrt zu werden.
+@canon
+Das dritte Buch der TORA, genau in der Mitte der fünf, und passend dazu das Buch im Herzen des Gottesdienstes Israels.
+@genre
+Gesetz und priesterliche Weisung (torah), zum großen Teil GOTTESREDE, die Mose aus dem Zelt der Begegnung empfängt, mit einem erzählenden Rückgrat (Aarons Weihe, der Tod Nadabs und Abihus).
+@author
+Nach alter jüdischer wie christlicher Überlieferung das Werk des MOSE: Mehr als jedes andere Buch gibt es sich als unmittelbar empfangene Worte und wiederholt immer wieder, dass Jehova zu Mose redete. Die Ereignisse spielen am Sinai im zweiten Jahr nach dem Auszug (15. Jahrhundert v. Chr. nach der Frühdatierung, der diese Übersetzung folgt). Die Kritik seit Wellhausen weist das meiste einer späten ‚Priesterschrift‘ (P) zu, das Heiligkeitsgesetz der Kapitel 17–26 einer eigenen Hand (H). Diese Übersetzung stellt die überlieferte Verfasserschaft voran; siehe unten.
+@date
+Nach traditioneller Sicht im Wesentlichen mosaisch: am Sinai um 1445 v. Chr. gegeben, in dem etwa einen Monat zwischen der Aufrichtung des Heiligtums (Exodus 40, erster Tag des zweiten Jahres) und dem Aufbruch vom Sinai (Numeri 10:11). Die Kritik datiert den priesterlichen Stoff viel später, um das babylonische Exil (6.–5. Jahrhundert v. Chr.).
+@place
+Der Berg Sinai: Das ganze Buch wird dort gesprochen, am neu errichteten Zelt der Begegnung, ehe die Wanderung weitergeht.
+@audience
+Das eben befreite Israel, in dessen Mitte nun Gottes Wohnung steht und das vor der erschreckenden Frage steht: Wie kann ein heiliger Gott im Lager eines sündigen Volkes wohnen, ohne es zu vernichten? Levitikus ist die Antwort.
+@structure
+1–7 | Die Opfer: Brandopfer, Speisopfer, Friedensopfer, Sünd- und Schuldopfer, von der Seite des Opfernden (1–5) und des Priesters (6–7).
+8–10 | Das Priestertum: Aaron und seine Söhne werden eingesetzt; dann bringen Nadab und Abihu ‚fremdes Feuer‘ und sterben: Heiligkeit lässt sich nicht improvisieren.
+11–15 | Rein und unrein: Speisen, Geburt, Hautkrankheiten, Ausflüsse: die täglichen Grenzen zwischen heilig und gewöhnlich.
+16 | Der Versöhnungstag (Jom Kippur), die Mitte des Buches: die zwei Böcke, einer für Jehova, einer für Asasel, und der jährliche Eintritt ins Allerheiligste.
+17–26 | Das Heiligkeitsgesetz: ‚Ihr sollt heilig sein‘: Regeln zu Sexualität, Zusammenleben und Sabbat, die Feste, das Jubeljahr, Segen und Fluch des Bundes.
+27 | Gelübde und Zehnte: ein Anhang über das Jehova Geweihte und seine Auslösung.
+@themes
+HEILIGKEIT, der Herzschlag des Buches: Heilig sollt ihr sein, denn ich bin heilig (11:44; 19:2; 20:26). Heilig (<em>qadosch</em>) sein heißt ausgesondert sein, Gott gehören.
+SÜHNE und BLUT: Das Leben des Fleisches ist im Blut (17:11); das Opferwesen ist der von Gott gegebene Weg, die Sünde zu bedecken.
+SICH NAHEN: Jede Gabe ist ein <em>Korban</em>, etwas Nahegebrachtes: Gottesdienst ist Annäherung, nicht Besänftigung einer fernen Gottheit.
+Die GEGENWART Gottes im Lager: Das ganze Buch gibt es, weil die Herrlichkeit nun im Zelt wohnt.
+REIN und UNREIN: eine tägliche Grammatik des Heiligen und Gewöhnlichen, die unterscheiden lehrt, wie Gott Licht und Finsternis schied.
+Die Nächstenliebe (19:18): der Vers, den Jesus zusammen mit Deuteronomium 6:5 als Angel des ganzen Gesetzes nannte.
+@words
+<em>korban</em> · Opfergabe
+<em>olah</em> · Brandopfer
+<em>kaphar</em> · Sühne schaffen
+<em>tamim</em> · makellos
+<em>nichoach</em> · beschwichtigender Duft
+<em>samach</em> · die Hand auflegen
+<em>schechitah</em> · rituelles Schlachten
+<em>qadasch</em> · heiligen
+<em>moed</em> · festgesetzte Zeit, Begegnung
+@people
+Mose
+Aaron
+Das Zeltheiligtum
+@source
+Übersetzt aus dem hebräischen MASORETISCHEN TEXT in der digitalen Ausgabe von Mechon-Mamre (Tradition von Leningrad und Aleppo): Konsonanten, Vokal- und Betonungszeichen der Masoreten, mit seinen Schreiberbesonderheiten, darunter das berühmte KLEINE ALEPH im ersten Wort (1:1). Die Absätze der Rolle sind gekennzeichnet: {פ} (offen) und {ס} (geschlossen).
+@forward
+Kein Buch liest das Neue Testament stärker auf Christus hin. Der Hebräerbrief sieht darin einen langen Schatten: Opfer, die wiederholt werden müssen, weil sie die Sünde nicht endgültig wegnehmen können (Hebräer 10:1–4), ein Hoherpriester, der einmal im Jahr mit fremdem Blut ins Allerheiligste geht, alles Hinweis auf ein einziges, letztes Opfer. Das makellose Tier (<em>tamim</em>, 1:3) wird zum Lamm ohne Fehl und Flecken (1. Petrus 1:19); die zwei Böcke des Versöhnungstags, der eine getötet, der andere die Sünden forttragend, gelten als zwei Seiten desselben Kreuzes; und das Vogelopfer (1:14) kehrt in den zwei Vögeln wieder, die Maria und Josef für das Jesuskind bringen (Lukas 2:24). Diese Übersetzung weist auf solche Anklänge hin; sie erzwingt sie nicht.
+@debates
+Offen sind VERFASSER und ZEIT, wie bei der ganzen Tora, und sie gehören zusammen. Die traditionelle Sicht ist die Verfasserschaft des Mose am Sinai im 15. Jahrhundert v. Chr.; der ständige Rahmen, dass Jehova zu Mose redete, macht dieses Buch zum stärksten Anwärter auf unmittelbares Diktat. Die seit Wellhausen vorherrschende Sicht weist es der Priesterschrift (P) zu, um das Exil gestaltet, und trennt die Kapitel 17–26 als ‚Heiligkeitsgesetz‘ (H) ab, mit Hinweis auf Unterschiede in Wortschatz und Gewicht. Konservative antworten, Ritualtexte des Alten Orients aus dem 2. Jahrtausend seien gut vergleichbar, ein auf das Zelt (nicht auf einen Tempel) gerichteter Gottesdienst passe zur Wüste, und unterschiedliche Themen bedeuteten nicht unterschiedliche Verfasser. Auch hier gilt: Die Deutungen werden mit ihrer Herkunft dargelegt, ohne Partei zu ergreifen.

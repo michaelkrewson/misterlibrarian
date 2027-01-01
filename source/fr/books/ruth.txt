@@ -1,0 +1,46 @@
+@desc
+Ruth : un court récit de fidélité au temps des Juges. Auteur, date, lieu, plan, grands thèmes et questions débattues, avec les chapitres en français.
+@names
+<span class="bi-heb">רוּת</span> <span class="bi-tr">Rut</span> — « Ruth » : l'héroïne moabite donne son nom au livre ; le sens en est incertain (on le rapproche souvent de <em>re'ut</em>, « amitié, compagnie »). C'est l'un des cinq <em>Megillot</em> (les rouleaux des fêtes), lu à Chavouot, la fête de la moisson : le choix convient à une histoire qui se joue dans un champ d'orge.
+Ῥούθ (Rhouth) — la Septante sort Ruth des Écrits et le place juste après les Juges, comme un pont vers l'époque de David ; l'Ancien Testament chrétien a hérité de cet ordre.
+@tagline
+Une histoire brève et lumineuse de bonté fidèle (<em>chesed</em>) aux jours sombres des Juges : une famine, le serment d'une veuve moabite et un rachat qui mène jusqu'à David.
+@canon
+Dans la Bible hébraïque, l'un des cinq <em>Megillot</em> parmi les Écrits (<em>Ketuvim</em>), lu à Chavouot (la fête des moissons de l'orge et du blé). Dans l'Ancien Testament chrétien, à la suite de la Septante, il vient après les Juges et avant 1 Samuel : le pont entre le chaos des Juges et l'avènement de David.
+@genre
+Une NOUVELLE HÉBRAÏQUE : un récit autonome d'un art exceptionnel, bâti sur le mot-thème <em>chesed</em> et sur les mécanismes du droit de glanage et du rachat par lévirat. Placée « aux jours où les juges jugeaient », elle est le contre-récit voulu du livre des Juges : là où celui-ci est national, violent et en chute, Ruth est domestique, douce et rédemptrice.
+@author
+Anonyme. La tradition juive (Talmud, Bava Batra 14b) l'attribue à SAMUEL, mais le livre ne nomme aucun auteur, et sa généalogie finale jusqu'à David, comme son besoin d'expliquer une coutume qui avait cours « autrefois » en Israël (4:7), suggère quelqu'un qui regarde en arrière depuis le temps de David ou plus tard.
+@date
+Débattue. La généalogie de David fixe un point de départ au règne de David (vers 1000 av. J.-C.) ; l'hébreu classique, sans aramaïsmes, et l'explication d'une coutume tombée en désuétude (4:7) désignent une main plus tardive. Deux grandes propositions : le début de la monarchie, ou l'époque d'après l'exil (Ve siècle av. J.-C.), auquel cas le livre s'oppose nettement au renvoi des femmes étrangères sous Esdras et Néhémie. Le cadre (les jours des juges) est fixé ; la composition reste la question ouverte.
+@place
+Le pays de Juda : Bethléem, et les champs de Moab de l'autre côté de la mer Morte. Une histoire de la campagne judéenne : des champs d'orge, une aire de battage, la porte de la ville.
+@audience
+Israël, et, si l'on suit la date d'après l'exil, un Israël qui se dispute sur la question de savoir qui en fait partie. La réponse du livre est une femme moabite que sa <em>chesed</em> rend plus vraiment fille de l'alliance que bien des gens nés en son sein.
+@structure
+1 | Le vide : la famine chasse la famille d'Élimélek en Moab ; les hommes meurent ; Noémi revient dépouillée, avec Ruth qui s'attache à elle par le grand serment.
+2 | Le glanage : le hasard conduit Ruth dans le champ de Boaz, un parent ; sa bonté envers une veuve étrangère ; le premier espoir de Noémi : il est l'un de leurs racheteurs.
+3 | L'aire de battage : le plan de Noémi ; à minuit, Ruth demande à Boaz d'étendre son aile sur sa servante ; il s'engage à la racheter.
+4 | Le rachat : Boaz obtient le droit à la porte, épouse Ruth ; un fils naît ; les femmes bénissent Noémi ; la généalogie court jusqu'à David.
+@themes
+La CHESED, la bonté fidèle de l'alliance, est l'épine dorsale du livre : celle de Ruth pour Noémi, celle de Boaz pour Ruth, et sous les deux celle de Dieu. Le mot revient en 1:8, 2:20 et 3:10.
+Le RACHAT (<em>ga'al</em>) : le parent racheteur, qui reprend la terre et relève le nom d'un mort ; Boaz est le <em>go'el</em>, le rôle autour duquel tourne toute l'intrigue.
+L'ÉTRANGÈRE ACCUEILLIE : une Moabite, écartée par la loi, devient l'aïeule du roi ; on appartient par la foi et la fidélité, non par le sang.
+LA PROVIDENCE DANS L'ORDINAIRE : ni miracles ni visions ; Dieu agit par un champ rencontré au hasard, une moisson, la loi du lévirat, une porte pleine de témoins. La phrase « le hasard fit qu'elle tomba sur la portion de champ appartenant à Boaz » (2:3) contient toute la théologie discrète du livre.
+DU VIDE AU PLEIN : le chemin de Noémi, de « Je suis partie comblée, et Jéhovah me ramène les mains vides » (1:21) à l'enfant posé sur son sein (4:16).
+@words
+<em>chesed</em> · bonté fidèle
+<em>go'el</em> · racheteur
+<em>menuchah</em> · repos
+<em>davaq</em> · s'attacher
+@people
+Ruth
+Noémi
+Moab
+Bethléem
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre). L'hébreu de Ruth est classique et limpide, l'une des plus belles proses narratives de la Bible, avec quelques formes archaïques ou dialectales et quelques <em>ketiv/qere</em> (ce qui est écrit et ce qu'on lit) que les traducteurs pèsent, mais qui changent rarement le sens. Le texte est paisible ; ses difficultés sont littéraires et juridiques, sur le glanage et le lévirat, et les notes les traitent là où elles se présentent.
+@forward
+Le livre s'achève sur une généalogie, et c'est là sa portée chrétienne : la lignée va de Boaz à Obed, à Jessé, à DAVID (4:17–22), puis, par David, au premier chapitre de Matthieu, jusqu'à {jesus}, où RUTH la Moabite est nommée parmi les femmes de son ascendance (Matthieu 1:5). Boaz, le racheteur qui relève les démunies et les couvre, a longtemps été lu comme la figure d'un plus grand Rédempteur ; et l'entrée d'une étrangère dans le peuple de l'alliance annonce que l'Évangile débordera Israël. Une histoire de moisson qui finit par un berceau, et le berceau mène à un roi.
+@debates
+Les grandes questions sont la DATE (début de la monarchie ou après l'exil, ce qui décide si le livre est un simple récit ou un plaidoyer contre le renvoi des femmes étrangères sous Esdras et Néhémie) et l'AUTEUR (la tradition de Samuel ou une main anonyme plus tardive). On discute aussi la mécanique juridique : comment s'articulent le glanage, le devoir du <em>go'el</em> et le lévirat, et pourquoi le parent plus proche se dérobe au chapitre 4. Sur le sens du livre, on ne se dispute guère : il parle de <em>chesed</em>, et d'une étrangère devenue parente.
