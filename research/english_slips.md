@@ -605,3 +605,5 @@ Added 2026-12-27 from Romans 12:
 | open (German session) | luke-24 | 24:5-7 | the angels’ quotation is never closed | close it after "rise again" | read on the English page |
 | open (German session) | john-3, john-5 to john-10 | amēn amēn | "Amen, amen" in chapter 3, "Truly, truly" in 5-10 | one rendering | compared across chapters |
 | open (English note) | source/mister_translation.html | Exodus 5 note on 5:1-5 | "so that you may KNOW that I am Jehovah" (7:5, 17; 8:26; 14:4) | the phrase is at 8:22, not 8:26 | French note says 8:22 |
+| open (English note) | source/mister_translation.html | Exodus 16 note on 16:4 (n16-4) | "a root repeated nine times" / "nine times in eleven verses" | the root occurs eight times (v2, v7 x2, v8 x3, v9, v12) | French note says eight |
+| open (English note) | source/mister_translation.html | Exodus 16 note on 16:4 (n16-4) | "Six centuries later ... a crowd" (John 6) | about fourteen centuries after the exodus | French note says many centuries |
