@@ -1,0 +1,48 @@
+@desc
+Die Klagelieder: fünf Gedichte über das zerstörte Jerusalem. Titel, Verfasser, Datierung, Aufbau, große Themen und Debatten.
+@names
+<span class="bi-heb">אֵיכָה</span> <span class="bi-tr">Echa</span> — „Wie …!“, das erste Wort des Buches und der Ruf, mit dem eine hebräische Totenklage beginnt. Dasselbe Wort singt Jesaja über das noch stehende Jerusalem (1:21) und David über Saul und Jonatan. ⚠ Der Talmud nennt das Buch auch <em>Qinot</em>, „Klagegesänge“, nach seinem Versmaß.
+Θρῆνοι (Thrēnoi) — „Totenklagen“, der Titel der Septuaginta, lateinisch <em>Threni</em> und <em>Lamentationes</em>. ⚠ Das Griechische fügt eine im Hebräischen fehlende Überschrift hinzu, die Jeremia nach der Wegführung weinend über Jerusalem sitzen lässt: Daher stammt die traditionelle Zuschreibung, und sie ist eine Bemerkung des Übersetzers, kein Teil des hebräischen Buches.
+@tagline
+Fünf Gedichte über eine verbrannte Stadt, vier davon alphabetisch: die strengste Form der Bibel für das, was sich am wenigsten beherrschen lässt. Das Buch räumt ein, dass das Urteil gerecht war, trauert dennoch weiter und nennt Babylon nie.
+@genre
+TOTENKLAGE (<em>qina</em>), auf eine Stadt statt auf einen Menschen angewandt, in einem hinkenden Versmaß von drei und dann zwei Hebungen, sodass jede Zeile vor ihrem Gleichgewicht abbricht. ⚠ Vier der fünf Gedichte sind AKROSTICHA: Die Kapitel 1, 2 und 4 haben 22 Verse, einen je Buchstabe; Kapitel 3 hat 66, drei je Buchstabe; Kapitel 5 hat 22 ohne Akrostichon, was selbst eine Aussage ist. Eingewoben sind die Formen der Volksklage (der Ruf, angesehen zu werden, das Schuldbekenntnis, die Verwünschung der Zuschauer) und, genau in der Mitte des mittleren Gedichts, Verse der Hoffnung, auf denen der Rest des Buches nicht aufbaut.
+@canon
+Eine der fünf <em>Megillot</em> in den Schriften, gelesen am NEUNTEN AW, dem Fasttag für die Zerstörung beider Tempel. ⚠ Septuaginta und christliche Bibeln nehmen es aus den Schriften und stellen es wegen der griechischen Überschrift hinter Jeremia. In Qumran fanden sich Fragmente (3QLam, 4QLam, 5QLam), und 4QLam bewahrt abweichende Lesarten.
+@author
+Im Hebräischen anonym. Die Zuschreibung an JEREMIA ist alt und allgemein (griechische Überschrift, Targum, Talmud, Bava Batra 15a, christliche Tradition), und 2. Chronik 35:25 berichtet, Jeremia habe Klagelieder verfasst, allerdings auf Josia, nicht auf die Stadt. ⚠ Dagegen: Das hebräische Buch behauptet es nicht; die Gedichte sind Akrosticha, eine Form, die Jeremia nie gebraucht; und manche Haltungen passen schlecht zu seinem Buch: 4:17 schaut noch nach fremder Hilfe aus, die Jeremia verwarf, und 4:20 beklagt den König als „den Hauch unserer Nase“, wärmer, als Jeremia je von Zedekia spricht. Die meisten Forscher sehen heute das Werk eines oder mehrerer Augenzeugen.
+@date
+Sehr nah an den Ereignissen: 586 v. Chr. und die Jahre danach, vor der Rückkehr unter Kyrus 538. Die Einzelheiten sind das Argument: wer hungerte, wo man starb, was man aß, dass Priester und Älteste Nahrung suchen gingen und nicht wiederkamen. Kapitel 5 setzt voraus, dass die Trümmer noch stehen und das Exil andauert.
+@place
+Ganz JERUSALEM: seine Tore, Straßen, sein Heiligtum. Keine Sicht von Babylon aus; geschrieben aus den Trümmern heraus, von jemandem, der blieb.
+@audience
+Das im Land gebliebene und das weggeführte Volk: eine Gemeinschaft, die zugleich Stadt, Tempel, König und Erklärung verloren hatte. Die Gedichte geben ihr Worte, ganz wörtlich: Es sind noch die, die am neunten Aw im Halbdunkel vorgelesen werden.
+@structure
+1 | AKROSTICHON: die Stadt als Witwe, allein, ohne Tröster. Ein Erzähler beschreibt sie; mitten darin fällt sie ihm ins Wort, übernimmt das Gedicht und räumt ein, dass das Urteil gerecht war.
+2 | AKROSTICHON: das wildeste Kapitel: Gott selbst als Feind, der den Bogen gegen sein Volk spannt, Mütter mit sterbenden Kindern in den Straßen. ⚠ Hier sind die Buchstaben <em>Ajin</em> und <em>Pe</em> vertauscht.
+3 | DREIFACHES AKROSTICHON von 66 Versen: eine Einzelstimme, „der Mann, der Elend gesehen hat“. Genau in der Mitte, Verse 22-24: Seine Barmherzigkeit hört nicht auf. Dann kehrt das Gedicht ins Dunkel zurück und geht weiter.
+4 | AKROSTICHON: die Belagerung im Einzelnen: das stumpf gewordene Gold, die am Gaumen klebende Zunge der Kinder und der erschütternde Satz, die vom Schwert Getöteten hätten es besser gehabt als die Verhungerten.
+5 | KEIN AKROSTICHON: ein schlichtes Gebet der Gemeinde, das kürzeste Gedicht, das mit der Bitte um Rückkehr und einem offenen Vorbehalt endet: es sei denn, du hättest uns ganz verworfen.
+@themes
+EINE FORM FÜR DIE TRAUER: Das Alphabet ist die zentrale Tatsache. Trauer hat kein natürliches Gefäß und kein natürliches Ende; das Akrostichon gibt beides, sagt „alles von A bis Z“ und sorgt dafür, dass das Gedicht aufhört.
+KEIN TRÖSTER: der Kehrvers von Kapitel 1, fünfmal in 22 Versen. Nicht dass keine Rettung käme: Niemand sitzt bei ihr. Die Antwort der Bibel ist die erste Zeile von Jesaja 40, und sie steht nicht in diesem Buch.
+GOTT ALS HANDELNDER: Babylon verbrannte Jerusalem und wird nie genannt. Jede Zerstörung hat Gott zum Subjekt. Das ist kein Ausweichen; darum kann die Klage an ihn gerichtet werden.
+DAS URTEIL EINGERÄUMT: Jehova ist gerecht, denn ich habe seinem Wort widerstrebt (1:18). Das Buch beteuert keine Unschuld, und das unterscheidet es von fast aller Katastrophendichtung: Es stimmt zu und trauert trotzdem.
+HOFFNUNG, GESETZT UND NICHT AUFGELÖST: Die berühmten Verse stehen in der rechnerischen Mitte, danach folgen zweieinhalb Kapitel Klage. Der Bau sagt, was die Sätze nicht sagen: Die Hoffnung ist wirklich, zentral und beendet die Trauer nicht.
+EIN OFFENES ENDE: Der letzte Vers bleibt in der Schwebe. Die Synagoge wiederholt Vers 21 nach Vers 22, damit die Lesung nicht dort endet, ein altes und ehrliches Eingeständnis, wie das Buch schließt.
+@words
+<em>echa</em> · wie!
+<em>menachem</em> · Tröster
+<em>qina</em> · Totenklage
+<em>mach'ov</em> · Schmerz
+@people
+Zion
+Jerusalem
+der erste Tempel
+Nebukadnezar
+@source
+Aus dem punktierten hebräischen masoretischen Text übersetzt (in der Ausgabe von Mechon-Mamre). Allein Kapitel 1 hat drei <em>ketiv/qere</em>-Vermerke (Verse 6, 11, 18), alle in der hebräischen Spalte bewahrt, und ein Wort, das sonst nirgends vorkommt (<em>nisqad</em>, Vers 14), dessen Sinn in jeder Übersetzung, auch dieser, eine begründete Vermutung ist. ⚠ Das Akrostichon schützt den Text ungewöhnlich gut (ein fehlender oder verstellter Vers fällt sofort auf) und macht die Vertauschung <em>Ajin/Pe</em> in den Kapiteln 2-4 zu einem echten Rätsel statt zu einem Schreibfehler; dieselbe Reihenfolge steht auf einem in Kuntillet Adschrud gefundenen Abecedarium. Die griechische Überschrift ist hier nicht übersetzt.
+@forward
+Das Neue Testament zitiert die Klagelieder nie. Was es erbt, ist die Haltung: eine Stadt, über die man weint, statt mit ihr zu streiten; das zeigt Lukas 19:41 von Jesus beim Abstieg vom Ölberg, und wieder das Wort vom verödeten Haus. Die christliche Lektüre hört in 1:12 („ob es einen Schmerz gibt wie meinen“) seit Langem einen Karfreitagstext, und Händel hat ihn so vertont; das ist ein Gebrauch des Verses, nicht sein Sinn, und die Bibliothek sagt das offen. Die tiefere Verbindung liegt im Bau: Dieses Buch legt fest, dass der Glaube das Schlimmste laut vor Gott aussprechen kann, ohne die Gerechtigkeit zu leugnen oder so zu tun, als sei es zu ertragen.
+@debates
+VERFASSERSCHAFT: Jeremia, wie Überschrift und Tradition sagen, oder ein namenloser Augenzeuge, dessen Form und Politik nicht zu ihm passen. Ist 3:22-24 die MITTE des Buches oder seine Ausnahme? Die Vertauschung AJIN/PE: eine ältere Buchstabenfolge oder getrennte Entstehung? Wie wörtlich ist Kapitel 2 zu nehmen, dass der Herr wie ein Feind geworden sei? Und das Ende, Gebet oder Befürchtung, das der Lesebrauch der Synagoge still nicht so stehen lässt.

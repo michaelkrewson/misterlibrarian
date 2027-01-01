@@ -1,0 +1,48 @@
+@desc
+Jérémie : le prophète qui pleure et l'alliance nouvelle. Titre, auteur, date, plan, grands thèmes et débats.
+@names
+<span class="bi-heb">יִרְמְיָהוּ</span> <span class="bi-tr">Yirmeyahu</span> — « Jérémie », sans doute « Jéhovah élève », « Jéhovah jette » ou « Jéhovah établit » (la racine est réellement incertaine). Le livre porte le nom du prophète, dont les quarante ans de ministère couvrent les derniers rois de Juda et la ruine de Jérusalem.
+Ἰερεμίας (Ieremias) — dans la Septante, Jérémie est nettement plus COURT (d'environ un huitième) et place ailleurs les oracles contre les nations : l'un des cas les plus importants de l'Ancien Testament de deux éditions réellement différentes d'un même livre (des fragments hébreux de Qumrân concordent avec le grec court).
+@tagline
+Le plus long livre de la Bible par le nombre de mots : le cri de quarante ans du « prophète qui pleure », qui vit tomber Juda, qui arracha et planta, et reçut la promesse d'une alliance nouvelle écrite sur le cœur.
+@genre
+PROPHÉTIE : poésie et prose entrelacées : oracles de jugement et d'espérance, actes symboliques, biographie suivie des souffrances du prophète (les « confessions ») et récit des derniers jours de Jérusalem.
+@canon
+L'un des grands prophètes (avec Ésaïe et Ézéchiel), après Ésaïe ; dans le canon hébreu, parmi les Prophètes postérieurs. Les Lamentations, attribuées par la tradition à Jérémie, le suivent dans l'ordre chrétien.
+@author
+JÉRÉMIE, fils de Hilqiya, un prêtre d'Anatoth, appelé en 627 av. J.-C. (1:2). Le livre dit avoir été écrit sous sa dictée par son scribe BARUCH, fils de Nériya (chapitre 36, où le roi brûle le premier rouleau, réécrit plus long). La forme finale, complexe (poésie, sermons en prose, récit à la troisième personne), renvoie à Baruch et à des mains plus tardives qui ont rassemblé et disposé la matière.
+@date
+Le ministère va d'environ 627 à 586 av. J.-C. et au-delà (Jérémie est emmené en Égypte après la chute). Les deux éditions, la grecque courte et l'hébraïque longue, se sont formées dans les décennies suivantes, probablement pendant l'exil.
+@place
+Juda : Anatoth, Jérusalem, et enfin l'Égypte, où des survivants en fuite emmènent Jérémie après l'assassinat de Guedalia (chapitres 42-44). Il a prophétisé sous Josias, Joachaz, Yehoyaqim, Joïakîn et Sédécias.
+@audience
+Juda à sa dernière génération : rois, prêtres, faux prophètes et peuple, avertis de se soumettre à Babylone comme à l'instrument de Dieu et de revenir, et qui refusent ; puis les exilés, à qui une lettre (chapitre 29) dit de s'établir, de bâtir, de prier pour la ville de leur captivité et d'attendre soixante-dix ans.
+@structure
+1 | L'appel : Jérémie connu avant le sein maternel, la branche d'amandier et la marmite bouillante, la charge d'arracher et de planter.
+2-25 | Oracles contre Juda et Jérusalem : le grand réquisitoire (les citernes crevassées, le sermon du temple, la maison du potier, les actes symboliques), entrelacé des « confessions » angoissées du prophète.
+26-45 | Récits de conflit et de chute : Jérémie face aux rois et aux faux prophètes, le rouleau brûlé, la lettre aux exilés, le siège, la citerne, la destruction et la fuite en Égypte.
+30-33 | Le Livre de la Consolation (inséré dans ce qui précède) : la restauration et l'ALLIANCE NOUVELLE écrite sur le cœur (31:31-34).
+46-51 | Oracles contre les nations : Égypte, Philistie, Moab, Ammon, Édom, Damas, Qédar, Élam et Babylone.
+52 | Appendice historique : la chute de Jérusalem racontée de nouveau (en parallèle avec 2 Rois 25).
+@themes
+L'ALLIANCE TRAHIE : Juda a abandonné la source d'eaux vives pour se creuser des citernes crevassées (2:13) ; l'idolâtrie est adultère, et le jugement est la douleur d'un mariage, non un caprice de Dieu.
+SE SOUMETTRE À BABYLONE : le message scandaleux, d'allure traîtresse : Babylone est l'instrument de Dieu, résister c'est se rebeller contre lui, et il faut accepter l'exil et lui survivre.
+ARRACHER ET PLANTER : les six verbes de 1:10 ; un ministère surtout de démolition qui finit pourtant par bâtir, car le jugement n'est jamais le dernier mot de Dieu.
+L'ALLIANCE NOUVELLE : le sommet du livre (31:31-34), une alliance écrite non sur la pierre mais sur le cœur, les péchés oubliés ; le Nouveau Testament la tient pour accomplie dans le Christ (Hébreux 8).
+LE PRIX DE LA PAROLE : les « confessions » (par exemple 20:7-18), où le prophète accuse Dieu de l'avoir séduit, maudit le jour de sa naissance et ne peut pourtant se taire, la parole étant comme un feu enfermé dans ses os. Aucun prophète n'a sa vie intérieure aussi exposée.
+@words
+<em>yatsar</em> · façonner
+<em>navi</em> · prophète
+<em>qadash</em> · consacrer
+<em>shaqed</em> · amandier, veilleur
+@people
+Jérémie
+Josias
+Sédécias
+Babylone
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre). ⚠️ Jérémie est le grand cas d'un livre qui survit en DEUX éditions : le texte massorétique est plus long d'environ un huitième que la Septante, les deux placent différemment les oracles contre les nations, et un fragment hébreu de Qumrân concorde avec le grec court. La traduction suit l'hébreu massorétique et signale les grands écarts. Le livre est riche en jeux de mots : celui de l'amandier et du veilleur (1:11-12) est le premier de beaucoup.
+@forward
+Le sommet de Jérémie est l'ALLIANCE NOUVELLE (31:31-34) : la loi mise au dedans, écrite sur le cœur, et le péché dont Dieu ne se souvient plus. Le Nouveau Testament y voit l'alliance scellée dans le sang du Christ (Luc 22:20 ; 1 Corinthiens 11:25) et la cite en entier comme accomplie (Hébreux 8:8-12 ; 10:16-17). Le prophète qui pleure, rejeté des siens, souffrant pour la parole et promettant une alliance du cœur, a longtemps été lu comme une figure de celui qui pleura sur la même ville (Luc 19:41) et inaugura l'alliance que Jérémie avait vue.
+@debates
+Les deux ÉDITIONS (le grec court et l'hébreu long, la place des oracles contre les nations) : la plupart des chercheurs voient aujourd'hui dans le grec la traduction d'une édition hébraïque plus ancienne et plus courte, et dans le texte massorétique une édition élargie. La COMPOSITION du livre (comment poésie, sermons et biographie, cette dernière probablement de Baruch, se sont réunis) est très étudiée, comme l'authenticité et la date de chaque oracle, surtout des sermons en prose dont le style rappelle le Deutéronome. Le prophète lui-même, en revanche, est l'une des figures les plus vivantes et les mieux connues de l'Ancien Testament.

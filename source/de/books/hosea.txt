@@ -1,0 +1,51 @@
+@desc
+Hosea: die Ehe als Bild des Bundes und die treue Liebe. Titel, Verfasser, Datierung, Aufbau, große Themen und Debatten.
+@names
+<span class="bi-heb">הוֹשֵׁעַ</span> <span class="bi-tr">Hoschea</span> — „Er rettet“, von <em>jascha'</em>, der Wurzel hinter Josua, Jesaja und Jesus. So heißt auch der LETZTE König Israels (2. Könige 17), unter dem Samaria fiel, und so hieß Josua, ehe Mose ihn umbenannte (4. Mose 13:16). ⚠ Das Buch spielt damit in 1:7, wo der Prophet namens Rettung eine Rettung ankündigt, die weder durch Bogen noch Schwert noch Krieg kommt.
+Ὡσηέ (Hōsēe) — griechisch wie hebräisch das erste der Zwölf, wenn auch die Septuaginta die übrigen anders ordnet. ⚠ Der griechische Hosea ist ungewöhnlich holprig, was meist als Zeichen gilt, dass schon der hebräische Text der Übersetzer schwierig war; Hoseas Hebräisch ist das schwerste der Propheten, vielleicht weil es nördlichen Dialekt bewahrt.
+@tagline
+Ein Prophet soll eine untreue Frau heiraten, seinen drei Kindern das Urteil über sein Land als Namen geben und sie dann zurückkaufen: das Buch, das die Ehe zum Leitbild des Bundes gemacht hat, und das Buch der <em>chesed</em>, der treuen Liebe.
+@genre
+PROPHETENSPRUCH, fast ganz in Versen, gerahmt von zwei Berichten über die Ehe des Propheten (Kapitel 1 und 3). Das herrschende Mittel ist das ausgeführte Bild: Israel als untreue Frau, störrische Kuh, einfältige Taube, halb gebackener Kuchen, Morgennebel, ein Kind, das laufen lernt; die Bilder türmen sich und werden rasch verlassen. ⚠ Die Sprache ist die schwerste der Propheten, knapp, elliptisch, voller seltener Formen; die alten Übersetzungen sind oft uneins, und die Übersetzung sagt, wo sie unsicher ist.
+@canon
+Das erste der ZWÖLF (kleinen Propheten), die der hebräische Kanon als ein Buch zählt, nach Hesekiel. In Qumran fanden sich Fragmente, darunter ein Kommentar (4QpHos). Die erste Stelle verdankt sich wohl eher der Länge als dem Alter; Amos gilt meist als etwas älter.
+@author
+HOSEA, Sohn Beeris, ein Mann aus dem Norden, der einzige Schriftprophet aus dem Nordreich, der zu ihm sprach. Außer seiner Ehe weiß man nichts von ihm, und die weiß man nur, weil sie zur Botschaft wurde. ⚠ Das Buch wurde nach dem Fall des Nordens in JUDA bewahrt, was man an der Bearbeitung sieht: Die Überschrift datiert nach vier judäischen Königen, und einige Stellen (vor allem 1:7) sprechen von Juda wärmer als der Rest. Wie viel davon Hosea und wie viel der rettenden Hand gehört, ist offen.
+@date
+Von den letzten Jahren JEROBEAMS II. (gestorben um 747 v. Chr.) in das folgende Chaos hinein (vier der nächsten sechs Könige wurden ermordet) bis zum Fall SAMARIAS 722 oder kurz davor. Das Buch kennt den syrisch-ephraimitischen Krieg und die hektische Politik zwischen Assyrien und Ägypten; den Fall selbst beschreibt es nicht.
+@place
+DAS NORDREICH: Samaria, Bethel (bei Hosea Bet-Awen, „Haus des Unheils“), Gilgal, Mizpa, Tabor, Sichem, Gilead, die Ebene Jesreel, das Tal Achor. Jerusalem kommt kaum vor: Nirgends sieht man in der Bibel den Norden so von innen.
+@audience
+Eine wohlhabende, fromme und verlorene Gesellschaft: das Nordreich auf der Höhe seiner Wirtschaft, mit Heiligtümern, eifrigen Priestern und, so Hosea, ohne jede Erkenntnis Gottes. Sein Vorwurf ist nicht, man habe aufgehört anzubeten, sondern Gottesdienst und Politik seien zwei Formen derselben Untreue.
+@structure
+1 | EHE UND KINDER: Gomer und drei Namen, die Urteile sind: Jesreel, Lo-Ruhama (Ohne-Erbarmen), Lo-Ammi (Nicht-mein-Volk). ⚠ Hier elf Verse; das Hebräische zählt 1:10-11 als 2:1-2. Diese beiden Verse kehren das Urteil um: Die Verstoßenen heißen Söhne des lebendigen Gottes.
+2 | DER PROZESS GEGEN DIE FRAU: Anklage, Entblößung, Dornenhecke, und dann ohne Übergang: Gott will sie locken, in die Wüste führen und ihr zu Herzen reden; das Tal Achor als Tor der Hoffnung, und alle drei Namen umgekehrt.
+3 | „GEH NOCH EINMAL, LIEBE EINE FRAU“: Der Prophet kauft sie für fünfzehn Silberstücke und Gerste und heißt sie warten; so wird Israel lange ohne König und Opfer warten.
+4-8 | DIE ANKLAGE: keine Treue, keine Güte, keine Gotteserkenntnis im Land (4:1); Priester, die von der Sünde des Volkes leben, ein Volk wie ein ungewendeter Fladen, Könige ohne Gott ein- und abgesetzt.
+9-13 | DAS URTEIL: Ephraims Herrlichkeit fliegt davon wie ein Vogel, das Kalb Samarias wird zerschlagen, Wind säen sie und Sturm werden sie ernten (8:7).
+11 | DIE WENDE IN DER MITTE: Als Israel jung war, liebte ich es; Gott hat es laufen gelehrt und kann es nicht preisgeben. Die schmerzlichste Stelle der Propheten.
+14 | „KEHRE UM“: Das letzte Kapitel ist Einladung und Verheißung: Gott will ihren Abfall heilen und wie Tau für Israel sein.
+@themes
+DIE EHE ALS BUND: Hier beginnt das Bild. Jeremia, Hesekiel 16 und 23, Jesaja 54 und die Brautsprache des Neuen Testaments stammen davon ab, mit seiner Härte wie mit seiner Zärtlichkeit.
+CHESED, die treue Liebe, das Wort, um das sich das Buch dreht: An Güte habe ich Gefallen und nicht an Opfern, an Gotteserkenntnis mehr als an Brandopfern (6:6), von Jesus bei Matthäus zweimal zitiert, beide Male zum Schutz von Menschen, die die Frommen abgeschrieben hatten.
+GOTTESERKENNTNIS: nicht Wissen, sondern Vertrautheit wie unter Eheleuten. Mein Volk geht zugrunde aus Mangel an Erkenntnis (4:6) klagt nicht über Unwissen, sondern über Entfremdung.
+DER STREIT IN GOTT SELBST: Kapitel 11 sagt es offen: Gottes Herz ist umgewendet. Das Buch löst weder Gericht in Erbarmen noch Erbarmen in Gericht auf; beides spricht mit einer Stimme.
+NAMEN, DIE URTEILE SIND: drei Kinder, die jahrelang ein Urteil durchs Dorf tragen, und dann die umgekehrten Urteile.
+POLITIK ALS UNTREUE: Israel hat sich Liebhaber gekauft (8:9), zwischen Assyrien und Ägypten hin- und herlaufend.
+@words
+<em>zenunim</em> · Hurerei
+<em>ammi</em> · mein Volk
+<em>ot u-mofet</em> · Zeichen und Wunder
+<em>chesed</em> · treue Güte
+<em>jascha'</em> · retten
+@people
+Hosea
+Gomer
+Jesreel
+Samaria
+@source
+Aus dem punktierten hebräischen masoretischen Text übersetzt (in der Ausgabe von Mechon-Mamre). ⚠ Hoseas Hebräisch gilt weithin als das schwerste der Bibel, gedrängt und reich an seltenen Wörtern, und die häufigen Abweichungen der Septuaginta zeigen, dass der Text schon in der Antike schwierig war. Kapitel 1 hat in Vers 6 einen wirklich gespaltenen Satz („vergeben“ oder „wegnehmen“) und in Vers 9 einen, wo die Übersetzungen ein Wort („Gott“) ergänzen, das das Hebräische nicht hat. Die Übersetzung druckt, was da ist, und kennzeichnet, was nicht da ist.
+@forward
+Hosea erreicht das Neue Testament auf drei Wegen, die man auseinanderhalten sollte. (1) DIREKT ZITIERT: 6:6 zweimal im Mund Jesu (Matthäus 9:13; 12:7); 11:1, „aus Ägypten rief ich meinen Sohn“, in Matthäus 2:15 auf das Kind Jesus angewandt: Bei Hosea meint der Vers klar den Auszug, und Matthäus liest ihn als Muster, nicht als Vorhersage, was die Bibliothek offen sagt. (2) DIE UMGEKEHRTEN NAMEN aus 1:9 und 2:23, in Römer 9:25-26 zitiert und in 1. Petrus 2:10 aufgenommen, wenden auf Nichtjuden an, was dem Nordreich verheißen war. (3) DAS BILD: Jede neutestamentliche Rede von der Ehe zwischen Gott und seinem Volk geht auf Hosea zurück, auch in ihrer härtesten Spitze: Der Gekränkte geht hin und bezahlt, um den anderen zurückzubekommen.
+@debates
+DIE EHE: wörtlich, rückschauend, visionär oder kultisch, ein Streit so alt wie Rabbinen und Kirchenväter, den nichts im Text entscheidet. Ist die Frau in KAPITEL 3 Gomer oder eine zweite? Das Hebräische schweigt. Wie viel JUDÄISCHE BEARBEITUNG trägt das Buch, und ist 1:7 von Hosea? Wie liest man Matthäus' Gebrauch von 11:1, wo Hosea unmissverständlich vom Auszug spricht? Und der Text: Soll man in einem so verderbt wirkenden Buch verbessern? Die Antwort hier ist fast nie: das Hebräische drucken und sagen, wo es schwer ist.
