@@ -1,7 +1,7 @@
 @desc
 Jean : la Parole faite chair, les signes et le « Je suis ». Auteur, date, plan, grands thèmes et questions débattues.
 @names
-Κατὰ Ἰωάννην (Kata Iōannēn) — « selon Jean », le titre traditionnel. L'évangile ne nomme aucun auteur ; ses derniers versets l'attribuent au « disciple que {jesus} aimait » (21:20-24), jamais nommé.
+Κατὰ Ἰωάννην (Kata Iōannēn) — « selon Jean », le titre traditionnel. L'évangile ne nomme aucun auteur ; ses derniers versets l'attribuent au disciple « que {jesus} aimait » (21:20-24), jamais nommé.
 @tagline
 Le quatrième évangile, à part des autres. Il s'ouvre avant la création, « Au commencement était la Parole », et raconte {jesus} comme la Parole qui « planta sa tente parmi nous », par une chaîne de SIGNES et de longs discours plutôt que par des paraboles. Il dit pourquoi il fut écrit : « pour que vous croyiez que Jésus est le Christ, le Fils de Dieu, et qu'en croyant vous ayez la vie en son nom » (20:31).
 @genre
@@ -9,7 +9,7 @@ UN ÉVANGILE bâti autrement : scènes moins nombreuses et plus longues, signes 
 @canon
 Quatrième évangile, celui qui ne compte PAS parmi les synoptiques : la plupart de sa matière n'a pas de parallèle. Son ministère s'étend sur trois Pâques (2:13 ; 6:4 ; 11:55), et il place la purification du temple au début et non la dernière semaine.
 @author
-Par la tradition, depuis Irénée (vers 180), JEAN FILS DE ZÉBÉDÉE, identifié au « disciple que {jesus} aimait », que les derniers versets disent « témoigner de ces choses et les avoir écrites » (21:24). Le même verset ajoute « nous savons que son témoignage est vrai » : d'autres voix ferment le livre. ⚠ Beaucoup de chercheurs doutent que l'apôtre l'ait écrit et parlent d'un cercle portant la tradition du disciple bien-aimé ; on a proposé pour celui-ci Lazare et un disciple inconnu de Jérusalem. La bibliothèque mène avec l'identification traditionnelle, rapporte les autres et ne tranche pas.
+Par la tradition, depuis Irénée (vers 180), JEAN FILS DE ZÉBÉDÉE, identifié à « celui que {jesus} aimait », le disciple dont les derniers versets disent : « C’est ce disciple qui témoigne de ces choses et qui les a écrites » (21:24). Le même verset ajoute « nous savons que son témoignage est vrai » : d'autres voix ferment le livre. ⚠ Beaucoup de chercheurs doutent que l'apôtre l'ait écrit et parlent d'un cercle portant la tradition du disciple bien-aimé ; on a proposé pour celui-ci Lazare et un disciple inconnu de Jérusalem. La bibliothèque mène avec l'identification traditionnelle, rapporte les autres et ne tranche pas.
 @date
 La plupart vers 90-100, le plus tardif des quatre, ce qui va avec la tradition d'un vieillard écrivant à Éphèse. Une minorité propose avant 70, en partie à cause du présent de 5:2 (« il y a à Jérusalem… un bassin »). Vers 200, les papyrus P66 et P75 en sont déjà d'importantes copies.
 @place
