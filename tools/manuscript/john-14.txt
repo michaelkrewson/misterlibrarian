@@ -1,0 +1,724 @@
+# John 14, Codex Sinaiticus
+
+== 1 3:11-15
+0 not|no|ne = 1 | 0 | 3,6
+1 let … be troubled|se turbe|se trouble = 2,5-6 | 1-2 | 4-5
+2 your|de ustedes|votre = 3 | 5-6 | 1
+3 the|el|le = - | 3 | -
+4 heart|corazón|cœur = 4 | 4 | 2
+5 believe|crean|croyez = 7 | 7 | 7
+6 in|en|en = 8 | 8 | 8
+7 –|–|– = - | - | -
+8 God|Dios|Dieu = 9 | 9 | 9
+9 too|también|aussi = 13 | 11 | 11
+10 in|en|en = 11 | 12 | 12
+11 me|mí|moi = 12 | 13 | 13
+12 believe|crean|croyez = 10 | 10 | 10
+== 2 3:15-21
+head: No ‘would’ particle before ‘I told you’ | Sin la partícula del condicional antes de «dicho» | Sans la particule du conditionnel avant « dit »
+0 in|en|dans = 0 | 0 | 0
+1 the|la|la = - | 1 | 1
+2 house|casa|maison = 3 | 2 | 2
+3 of the|–|– = - | - | -
+4 Father|Padre|Père = 2 | 5 | 5
+5 my|de mi|de mon = 1 | 3-4 | 3-4
+6 places to stay|moradas|demeures = 7-9 | 8 | 11
+7 many|muchas|beaucoup = 6 | 7 | 9-10
+8 there are|hay|il y a = 4-5 | 6 | 6-8
+9 if|si|si = 10 | 10 | 12
+10 and, but|y|– = - | 9 | -
+11 not|no|pas = 11-13 | 11 | 13-16
+12 I told|habría dicho|je dit = 15,17 | 14 | 19-20
+13 would|habría|aurais = 14,16 | 13 | 18
+14 you|les|vous = 18 | 12 | 17
+15 that|que|que = 19 | 15 | 21
+16 I am going|voy|je vais = 20-22 | 16 | 22-23
+17 to prepare|a prepararles|préparer = 23-24 | 17-18 | 25
+18 a place|un lugar|une place = 25-26 | 19-20 | 26-27
+19 for you|les|vous = 27-28 | - | 24
+* 13 - 3:18 405-715
+sg: – (no word) | – (sin palabra) | – (aucun mot)
+og: would | habría | aurais
+why: Our Greek has ἄν, the little word that marks ‘would’. The manuscript goes from εἶπον straight to ὑμῖν. The sentence is still read the same way, since Greek can leave ἄν out. | Nuestro griego tiene ἄν, la palabrita que marca el condicional. El manuscrito pasa de εἶπον directamente a ὑμῖν. La frase se entiende igual, porque el griego puede omitir ἄν. | Notre grec a ἄν, le petit mot qui marque le conditionnel. Le manuscrit passe de εἶπον directement à ὑμῖν. La phrase se comprend de même, car le grec peut omettre ἄν.
+== 3 3:21-29
+0 and|y|et = 0 | 0 | 0
+1 if|si|lorsque = 1 | 1 | 1
+2 I go|voy|je serai allé = 2-3 | 2 | 2-4
+3 and|y|– = 4 | 3 | -
+4 prepare|preparo|préparer = 5 | 5 | 6
+5 a place|un lugar|une place = 6-7 | 6-7 | 7-8
+6 for you|les|vous = 8-9 | 4 | 5
+7 again|otra vez|re- = 13 | 9-10 | -
+8 I am coming|vuelvo|je reviendrai = 10-12 | 8 | 9-10
+9 and|y|et = 14 | 11 | 11
+10 I will take|llevaré|je prendrai = 15-17 | 13 | 12,14
+11 you|los|vous = 18 | 12 | 13
+12 to|con|auprès de = 19-21 | 14 | 15-16
+13 myself|mí|moi = 22 | 14 | 17
+14 so that|para que|afin que = 23-24 | 15-16 | 18-19
+15 where|donde|là où = 25 | 17 | 20-21
+16 I am|estoy|je suis = 27 | 19 | 22-23
+17 I|yo|– = 26 | 18 | -
+18 too|también|aussi = 31 | 22 | 26-27
+19 you|ustedes|vous = 28 | 21 | 24
+20 may be|estén|soyez = 29-30 | 20 | 25
+== 4 3:29-31
+0 and|y|et = 0 | 0 | 0
+1 to where|adonde|là où = 5-6 | 4 | 1-2
+2 I|yo|je = 7 | 5 | 3
+3 am going|voy|vais = 8-9 | 6 | 4
+4 you know|saben|vous savez = 1-2 | 1 | 5-7
+5 the|el|le = 3 | 2 | 8
+6 way|camino|chemin = 4 | 3 | 9
+== 5 3:31-36
+head: ‘And how’, and ‘can we’ comes last | «Y cómo», y «podemos» va al final | « Et comment », et « pouvons-nous » vient à la fin
+0 says|dice|dit = 1 | 2 | 2
+1 to him|le|lui = 2-3 | 1 | 1
+2 Thomas|Tomás|Thomas = 0 | 0 | 0
+3 Lord|Señor|Seigneur = 4 | 3 | 3
+4 not|no|ne … pas = 6-7 | 4 | 5,7
+5 we know|sabemos|nous savons = 5,8 | 5 | 4,6
+6 where|adónde|où = 9 | 6 | 8
+7 you are going|vas|tu vas = 10-12 | 7 | 9-10
+8 how|cómo|comment = 13 | 8 | 11
+9 can we|podemos|pouvons-nous = 14-15 | 9 | 12-13
+10 the|el|le = 17 | 11 | 15
+11 way|camino|chemin = 18 | 12 | 16
+12 to know|saber|savoir = 16 | 10 | 14
+* - ΚΑΙ 3:34 220-385
+sg: and | y | et
+og: – (no word) | – (sin palabra) | – (aucun mot)
+why: Thomas’s question begins ‘And how …?’ Our Greek has no καί here. | La pregunta de Tomás empieza «¿Y cómo…?». Nuestro griego no tiene καί aquí. | La question de Thomas commence par « Et comment… ? ». Notre grec n’a pas de καί ici.
+* 9 ΔΥΝΑΜΕΘΑ 3:35 668-735 ~3:36:95-395
+sg: can we (after ‘know the way’) | podemos (después de «saber el camino») | pouvons-nous (après « savoir le chemin »)
+og: can we (before ‘the way’) | podemos (antes de «el camino») | pouvons-nous (avant « le chemin »)
+why: Only the order differs. The manuscript reads τὴν ὁδὸν εἰδέναι δυνάμεθα; ours has δυνάμεθα first. The sense is the same. | Solo cambia el orden. El manuscrito dice τὴν ὁδὸν εἰδέναι δυνάμεθα; el nuestro pone δυνάμεθα primero. El sentido es el mismo. | Seul l’ordre change. Le manuscrit lit τὴν ὁδὸν εἰδέναι δυνάμεθα ; le nôtre met δυνάμεθα en premier. Le sens est le même.
+== 6 3:36-42
+head: ‘Jesus’ without ‘the’ | «Jesús» sin artículo | « Jésus » sans article
+0 says|dice|dit = 1 | 2 | 2
+1 to him|le|lui = 2-3 | 1 | 1
+2 the|–|– = - | - | -
+3 Jesus|Jesús|Jésus = 0 | 0 | 0
+4 I|yo|moi je = 4 | 3 | 3-4
+5 am|soy|suis = 5 | 4 | 5
+6 the|el|le = 6 | 5 | 6
+7 way|camino|chemin = 7 | 6 | 7
+8 and|y|– = 8 | 7 | -
+9 the|la|la = 9 | 8 | 8
+10 truth|verdad|vérité = 10 | 9 | 9
+11 and|y|et = 11 | 10 | 10
+12 the|la|la = 12 | 11 | 11
+13 life|vida|vie = 13 | 12 | 12
+14 no one|nadie|nul ne = 14-15 | 13 | 13-14
+15 comes|viene|vient = 16 | 14 | 15
+16 to|a|à = 17 | 15 | 16
+17 the|el|le = 18 | 15 | 16
+18 Father|Padre|Père = 19 | 16 | 17
+19 if (except)|sino|que = 20 | 17 | 18
+20 not|no|ne = - | - | -
+21 through|por|par = 21 | 18 | 19
+22 me|mí|moi = 22 | 19 | 20
+* 2 - 3:37 80-305
+sg: – (no word) | – (sin palabra) | – (aucun mot)
+og: the (Jesus) | el (Jesús) | le (Jésus)
+why: The line reads αὐτῷ Ἰησοῦς, in the short form of the name, without ὁ, ‘the’. Greek may put the article before a name or leave it out; the meaning is the same. | La línea dice αὐτῷ Ἰησοῦς, con el nombre abreviado, sin ὁ, «el». El griego puede poner u omitir el artículo ante un nombre; el sentido es el mismo. | La ligne dit αὐτῷ Ἰησοῦς, avec le nom abrégé, sans ὁ, « le ». Le grec peut mettre ou omettre l’article devant un nom ; le sens est le même.
+== 7 3:42-48
+head: ‘If you have come to know me, you will know my Father too’ | «Si me han conocido, también conocerán a mi Padre» | « Si vous m’avez connu, vous connaîtrez aussi mon Père »
+0 if|si|si = 0 | 0 | 0
+1 you had come to know|hubieran conocido|vous aviez connu = 1-5 | 2-3 | 1-3
+2 me|me|m’ = 6 | 1 | -
+3 also|también|aussi = 13-14 | 4 | 6
+4 the|a|– = - | 7 | -
+5 Father|Padre|Père = 12 | 9 | 9
+6 my|mi|mon = 11 | 8 | 8
+7 would|habrían|vous auriez = 7-9 | 5 | 4-5
+8 have known|conocido|connu = 10 | 6 | 7
+9 from|desde|dès = 15 | 10 | 10
+10 now|ahora|maintenant = 16-17 | 11 | 11
+11 you know|conocen|vous connaissez = 18-20 | 13 | 12,14
+12 him|lo|le = 21 | 12 | 13
+13 and|y|et = 22 | 14 | 15
+14 you have seen|han visto|vous l’avez vu = 23-25 | 16-17 | 16-18
+15 him|lo|l’ = 26 | 15 | -
+* 1 ΕΓΝΩΚΑΤΕ 3:42 352-750
+sg: you have come to know | han conocido | vous avez connu
+og: you had come to know | hubieran conocido | vous aviez connu
+why: The manuscript reads ἐγνώκατε, ‘you have known’, not ἐγνώκειτε, ‘you had known’. With the other changes in this verse, Jesus says they have known him and will know the Father, where our Greek says they had not. | El manuscrito dice ἐγνώκατε, «han conocido», no ἐγνώκειτε, «hubieran conocido». Con los demás cambios del versículo, Jesús dice que lo han conocido y que conocerán al Padre, donde nuestro griego dice que no lo habían hecho. | Le manuscrit lit ἐγνώκατε, « vous avez connu », et non ἐγνώκειτε, « vous aviez connu ». Avec les autres changements du verset, Jésus dit qu’ils l’ont connu et qu’ils connaîtront le Père, là où notre grec dit qu’ils ne l’avaient pas fait.
+* 2 ΕΜΕ 3:43 100-280
+sg: me (the fuller form) | a mí (forma plena) | moi (forme pleine)
+og: me | me | me
+why: ἐμέ is the fuller, more stressed form of με. The person is the same. | ἐμέ es la forma plena y más enfática de με. La persona es la misma. | ἐμέ est la forme pleine, plus appuyée, de με. La personne est la même.
+* 7+8 ΓΝΩСΕСΘΑΙ 3:44 370-705 ~3:45:110-265
+sg: you will know | conocerán | vous connaîtrez
+og: would have known | habrían conocido | vous auriez connu
+why: The manuscript reads γνώσεσθε (the ending written -θαι, which sounded the same), ‘you will know’: a promise. Ours reads ἂν ᾔδειτε, ‘you would have known’. | El manuscrito dice γνώσεσθε (con la terminación escrita -θαι, que sonaba igual), «conocerán»: una promesa. El nuestro dice ἂν ᾔδειτε, «habrían conocido». | Le manuscrit lit γνώσεσθε (la terminaison écrite -θαι, qui se prononçait de même), « vous connaîtrez » : une promesse. Le nôtre lit ἂν ᾔδειτε, « vous auriez connu ».
+* - ΚΑΙ 3:45 280-420
+sg: and | y | et
+og: – (no word) | – (sin palabra) | – (aucun mot)
+why: The manuscript reads καὶ ἀπ’ ἄρτι, ‘and from now on’. Our Greek has no καί here. | El manuscrito dice καὶ ἀπ’ ἄρτι, «y desde ahora». Nuestro griego no tiene καί aquí. | Le manuscrit lit καὶ ἀπ’ ἄρτι, « et dès maintenant ». Notre grec n’a pas de καί ici.
+* 11 ΓΝΩСΕСΘΑΙ 3:46 118-505
+sg: you will know | conocerán | vous connaîtrez
+og: you know | conocen | vous connaissez
+why: ‘From now on you will know him’ in the manuscript; ‘you do know him’ in ours. | «Desde ahora lo conocerán» en el manuscrito; «lo conocen» en el nuestro. | « Désormais vous le connaîtrez » dans le manuscrit ; « vous le connaissez » dans le nôtre.
+== 8 3:48 4:1-3
+head: ‘the’ before ‘Philip’ | Artículo ante «Felipe» | Article devant « Philippe »
+0 says|dice|dit = 1 | 2 | 2
+1 to him|le|lui = 2-3 | 1 | 1
+2 Philip|Felipe|Philippe = 0 | 0 | 0
+3 Lord|Señor|Seigneur = 4 | 3 | 3
+4 show|muestra|montre = 5 | 4 | 4
+5 us|nos|nous = 6 | 4 | 5
+6 the|al|le = 7 | 5 | 6
+7 Father|Padre|Père = 8 | 6 | 7
+8 and|y|et = 9 | 7 | 8
+9 that is enough|basta|cela suffit = 10-12 | 9 | 9,11
+10 for us|nos|nous = 13-14 | 8 | 10
+* - Ο 3:48 705-765
+sg: the (Philip) | el (Felipe) | le (Philippe)
+og: – (no word) | – (sin palabra) | – (aucun mot)
+why: A small omicron ends the line, before Philip’s name: ὁ, ‘the’. The meaning is the same. | Una pequeña ómicron cierra la línea, antes del nombre de Felipe: ὁ, «el». El sentido es el mismo. | Un petit omicron termine la ligne, avant le nom de Philippe : ὁ, « le ». Le sens est le même.
+== 9 4:3-12
+head: A ‘that’ written before ‘Show us’, then marked out | Un «que» escrito antes de «Muéstranos», y luego anulado | Un « que » écrit avant « Montre-nous », puis annulé
+minor: Faint small marks stand above both omegas of τῷ χρόνῳ; they cannot be read on this photograph. Any other differences are only spelling or short forms of sacred names. | Hay pequeñas señales tenues sobre las dos omegas de τῷ χρόνῳ; no se pueden leer en esta fotografía. Las demás diferencias son solo de ortografía o abreviaturas de nombres sagrados. | De petits signes pâles se trouvent au-dessus des deux oméga de τῷ χρόνῳ ; ils sont illisibles sur cette photographie. Les autres différences ne sont que d’orthographe ou des abréviations de noms sacrés.
+0 says|dice|dit = 1 | 2 | 2
+1 to him|le|lui = 2-3 | 1 | 1
+2 the|–|– = - | - | -
+3 Jesus|Jesús|Jésus = 0 | 0 | 0
+4 so much|tanto|si long- = 8-9 | 3 | 6
+5 time|tiempo|-temps = 10 | 4 | 7
+6 with|con|avec = 6 | 6 | 11
+7 you|ustedes|vous = 7 | 7 | 12
+8 I am|llevo|je suis = 4-5 | 5 | 9-10
+9 and|y|et = 11 | 8 | 13
+10 not|no|ne … pas = 14 | 9 | 15,17
+11 you have come to know|has conocido|tu m’as connu = 12-13,15-17 | 11-12 | 14,16,18
+12 me|me|m’ = 18 | 10 | -
+13 Philip|Felipe|Philippe = 19 | 13 | 19
+14 the one who|el que|celui qui = 20 | 14-15 | 20-21
+15 has seen|ha visto|a vu = 21-22 | 17-18 | 22-23
+16 me|me|m’ = 23 | 16 | -
+17 has seen|ha visto|a vu = 24-25 | 19-20 | 24-25
+18 the|al|le = 26 | 21 | 26
+19 Father|Padre|Père = 27 | 22 | 27
+20 how|cómo|comment = 28 | 23 | 28
+21 you|tú|tu = 30 | 25 | 30
+22 say|dices|peux dire = 29,31 | 24 | 29,31
+23 show|muestra|montre = 32 | 26 | 32
+24 us|nos|nous = 33 | 26 | 33
+25 the|al|le = 34 | 27 | 34
+26 Father|Padre|Père = 35 | 28 | 35
+* - ΟΤΙ 4:11 190-335
+sg: that (marked out) | que (anulado) | que (annulé)
+og: – (no word) | – (sin palabra) | – (aucun mot)
+why: ὅτι was written here, as we might open a quotation with ‘that’, and dots were set above it to cancel it. With the dots obeyed, the words match ours. | Aquí se escribió ὅτι, como quien abre una cita con «que», y se pusieron puntos encima para anularlo. Respetando los puntos, las palabras coinciden con las nuestras. | ὅτι a été écrit ici, comme on ouvre une citation par « que », puis des points ont été mis au-dessus pour l’annuler. Si l’on suit les points, les mots concordent avec les nôtres.
+== 10 4:12-22
+head: ‘I speak’ to you, and ‘the Father who remains’ | «Les hablo», y «el Padre que permanece» | « Je vous parle », et « le Père qui demeure »
+0 not|no|ne … pas = 2 | 0 | 0,3
+1 you believe|crees|tu crois = 0-1,3 | 1 | 1-2
+2 that|que|que = 4 | 2 | 4
+3 I|yo|je = 5-6 | 3-4 | 5-6
+4 in|en|dans = 7 | 5 | 7
+5 the|el|le = 8 | 6 | 8
+6 Father|Padre|Père = 9 | 7 | 9
+7 and|y|et = 10 | 8 | 10-11
+8 the|el|le = 11 | 9 | 12
+9 Father|Padre|Père = 12 | 10 | 13
+10 in|en|en = 14 | 12 | 15
+11 me|mí|moi = 15 | 13 | 16
+12 is|está|est = 13 | 11 | 14
+13 the|las|les = 16 | 14 | 17
+14 words|palabras|paroles = 17 | 15 | 18
+15 which|que|que = - | 16 | 19
+16 I|yo|je = 18 | 17 | 20
+17 say|digo|dis = 19 | 19 | 22
+18 to you|les|vous = 20-21 | 18 | 21
+19 from|por|de = 26 | 23 | 28
+20 myself|mi cuenta|moi-même = 27-28 | 24-25 | 29-30
+21 not|no|ne … pas = 24 | 20 | 24,27
+22 I speak|hablo|je dis = 22-23,25 | 22 | 23,26
+23 the|el|le = 29 | 26 | 32
+24 but|–|– = - | - | -
+25 Father|Padre|Père = 30 | 27 | 33
+26 in|en|en = 32 | 30 | 35
+27 me|mí|moi = 33 | 31 | 36
+28 remaining|que permanece|demeurant = 31 | 28-29 | 34
+29 does|hace|accomplit = 34-35 | 32 | 37-38
+30 the|sus|– = - | - | -
+31 works|obras|œuvres = 37 | 34 | 40
+32 his|sus|ses = 36 | 33 | 39
+* 17 ΛΑΛΩ 4:18 85-260
+sg: I speak | hablo | je parle
+og: I say | digo | je dis
+why: The manuscript uses λαλῶ, ‘speak’, here too, the same verb as in the next clause. Ours has λέγω, ‘say’. The sense is close. | El manuscrito usa también aquí λαλῶ, «hablo», el mismo verbo de la frase siguiente. El nuestro tiene λέγω, «digo». El sentido es casi igual. | Le manuscrit emploie ici aussi λαλῶ, « je parle », le même verbe que dans la proposition suivante. Le nôtre a λέγω, « je dis ». Le sens est proche.
+* - Ο 4:20 500-565
+sg: the (one in me) | el (que está en mí) | le (qui est en moi)
+og: – (no word) | – (sin palabra) | – (aucun mot)
+why: An extra ὁ makes it ‘the Father who is in me, remaining’, tying ‘in me’ closely to ‘the Father’. | Un ὁ de más da «el Padre que está en mí, permaneciendo», y une «en mí» estrechamente a «el Padre». | Un ὁ de plus donne « le Père qui est en moi, demeurant », et rattache étroitement « en moi » à « le Père ».
+== 11 4:22-27
+head: ‘On account of’ added above the line | «Por» añadido encima de la línea | « À cause de » ajouté au-dessus de la ligne
+0 believe|créanme|croyez = 0 | 0 | 0
+1 me|créanme|moi = 1 | 0 | 1
+2 that|–|– = - | - | -
+3 I|yo|je = 2-3 | 1 | 2
+4 in|en|dans = 4 | 3 | 4
+5 the|el|le = 5 | 4 | 5
+6 Father|Padre|Père = 6 | 5 | 6
+7 and|y|et = 7 | 6 | 7
+8 the|el|le = 8 | 7 | 8
+9 Father|Padre|Père = 9 | 8 | 9
+10 in|en|en = 11 | 10 | 11
+11 me|mí|moi = 12 | 11 | 12
+12 if|si|sinon = 14 | 13 | 13
+13 and, but|y|– = 13 | 12 | -
+14 not|no|sinon = 15 | 14 | 13
+15 on account of|por|à cause de = 17-19 | 16 | 15-16
+16 the|las|des = 20 | 17 | 17
+17 works|obras|œuvres = 21 | 18 | 18
+18 themselves|mismas|elles-mêmes = 22 | 19 | 19-20
+19 believe|crean|croyez = 16 | 15 | 14
+* 15 ΔΙΑ 4:26 385-470 ^-26
+sg: on account of (above the line) | por (encima de la línea) | à cause de (au-dessus de la ligne)
+og: on account of | por | à cause de
+why: The line itself was first written without διά: ‘if not, believe the works themselves’. The word was then added small above it. As corrected, the manuscript agrees with ours. | La línea se escribió primero sin διά: «si no, crean las obras mismas». La palabra se añadió después, en pequeño, encima. Ya corregido, el manuscrito coincide con el nuestro. | La ligne a d’abord été écrite sans διά : « sinon, croyez les œuvres elles-mêmes ». Le mot a ensuite été ajouté en petit au-dessus. Ainsi corrigé, le manuscrit concorde avec le nôtre.
+== 12 4:28-36
+0 amen|de cierto|amen = 0 | 0-1 | 0
+1 amen|de cierto|amen = 1 | 2-3 | 1
+2 I say|digo|je dis = 2-3 | 5 | 2,5
+3 to you|les|vous = 4-5 | 4 | 3
+4 the one who|el que|celui qui = 6 | 6-7 | 6-7
+5 believes|cree|croit = 7 | 8 | 8
+6 in|en|en = 8 | 9 | 9
+7 me|mí|moi = 9 | 10 | 10
+8 the|las|les = 12 | 13 | 14
+9 works|obras|œuvres = 13 | 14 | 15
+10 which|que|que = 14 | 15 | 16
+11 I|yo|je = 15 | 16 | 17
+12 do|hago|fais = 16 | 17 | 18
+13 that one too|también|lui aussi = - | 12 | 12-13
+14 will do|hará|fera = 10-11 | 11 | 11
+15 and|y|et = 17 | 18 | 19
+16 greater|mayores|plus grandes = 20-21 | 20 | 23-25
+17 than these|que estas|– = 22-23 | 21-22 | -
+18 he will do|hará|il en fera = 18-19 | 19 | 20-22
+19 because|porque|parce que = 24 | 23 | 26-27
+20 I|yo|je = 25 | 24 | 28
+21 to|a|vers = 28 | 26 | 30
+22 the|el|le = 29 | 26 | 31
+23 Father|Padre|Père = 30 | 27 | 32
+24 am going|voy|vais = 26-27 | 25 | 29
+== 13 4:36-41
+0 and|y|et = 0 | 0 | 0
+1 whatever|lo|tout ce = 1 | 1 | 1-2
+2 that|que|que = - | 2 | 3
+3 ever|–|– = - | - | -
+4 you ask|pidan|vous demanderez = 2-3 | 3 | 4-5
+5 in|en|en = 4 | 4 | 6
+6 the|–|– = - | - | -
+7 name|nombre|nom = 6 | 6 | 8
+8 my|mi|mon = 5 | 5 | 7
+9 this|eso|le = 10 | 7 | 10
+10 I will do|haré|je ferai = 7-9 | 8 | 9,11
+11 so that|para que|afin que = 11-12 | 9-10 | 12-13
+12 may be glorified|sea glorificado|soit glorifié = 15-17 | 13-14 | 16-17
+13 the|el|le = 13 | 11 | 14
+14 Father|Padre|Père = 14 | 12 | 15
+15 in|en|dans = 18 | 15 | 18
+16 the|el|le = 19 | 16 | 19
+17 Son|Hijo|Fils = 20 | 17 | 20
+== 14 4:41-44
+0 if|si|si = 0 | 0 | 0
+1 anything|algo|quelque chose = 4-5 | 3 | 4-5
+2 you ask|piden|vous demandez = 1-2 | 2 | 1,3
+3 me|me|me = 3 | 1 | 2
+4 in|en|en = 6 | 4 | 6
+5 the|–|– = - | - | -
+6 name|nombre|nom = 8 | 6 | 8
+7 my|mi|mon = 7 | 5 | 7
+8 I|yo|je = 9 | 7 | 9
+9 will do|haré|le ferai = 10-12 | 8-9 | 10-11
+== 15 4:45-47
+head: ‘Me’ added above the line, and another form of ‘keep’ | «Me» añadido encima, y otra forma de «guardar» | « Me » ajouté au-dessus, et une autre forme de « garder »
+0 if|si|si = 0 | 0 | 0
+1 you love|aman|vous aimez = 1-2 | 2 | 1-2
+2 me|me|m’ = 3 | 1 | -
+3 the|–|– = - | - | -
+4 commandments|mandamientos|commandements = 8 | 5 | 6
+5 the|–|– = - | - | -
+6 my|mis|mes = 7 | 4 | 5
+7 you will keep|guardarán|vous garderez = 4-6 | 3 | 3-4
+* 2 ΜΕ 4:45 560-630 ^-30
+sg: me (above the line) | me (encima de la línea) | me (au-dessus de la ligne)
+og: me | me | me
+why: The line was first written without ‘me’: ‘If you love, …’. The word was then added small above it. As corrected, it agrees with ours. | La línea se escribió primero sin «me»: «Si aman, …». La palabra se añadió después, en pequeño, encima. Ya corregida, coincide con la nuestra. | La ligne a d’abord été écrite sans « me » : « Si vous aimez, … ». Le mot a ensuite été ajouté en petit au-dessus. Ainsi corrigée, elle concorde avec la nôtre.
+* 7 ΤΗΡΗСΗΤΕ 4:47 112-390
+sg: keep (subjunctive) | guarden (subjuntivo) | gardiez (subjonctif)
+og: you will keep | guardarán | vous garderez
+why: The manuscript reads τηρήσητε, a subjunctive; ours reads the future τηρήσετε. The subjunctive may carry on the ‘if’ (‘if you love and keep …’) or serve as a call (‘keep …’). One vowel differs, and vowels were often confused in copying, so the sense is left open. | El manuscrito dice τηρήσητε, un subjuntivo; el nuestro, el futuro τηρήσετε. El subjuntivo puede prolongar el «si» («si aman y guardan…») o servir de exhortación («guarden…»). Cambia una vocal, y las vocales se confundían a menudo al copiar, así que el sentido queda abierto. | Le manuscrit lit τηρήσητε, un subjonctif ; le nôtre a le futur τηρήσετε. Le subjonctif peut prolonger le « si » (« si vous aimez et gardez… ») ou servir d’appel (« gardez… »). Une voyelle change, et les voyelles se confondaient souvent à la copie : le sens reste ouvert.
+== 16 4:47-48 5:1-4
+head: Dotted letters in ‘I will ask’, and ‘may be’ comes after ‘with you’ | Letras con puntos en «rogaré», y «esté» va después de «con ustedes» | Des lettres pointées dans « je prierai », et « soit » vient après « avec vous »
+0 and I|y yo|et moi = 0-1 | 0-1 | 0-2
+1 will ask|rogaré|prierai = 2-3 | 2 | 3
+2 the|al|le = 4 | 3 | 4
+3 Father|Padre|Père = 5 | 4 | 5
+4 and|y|et = 6 | 5 | 6
+5 another|otro|un autre = 11 | 8 | 10-11
+6 advocate|Abogado|Défenseur = 12 | 9 | 12
+7 he will give|dará|il donnera = 7-9 | 7 | 7,9
+8 you|les|vous = 10 | 6 | 8
+9 so that|para que|pour qu’ = 13 | 10-11 | 13-14
+10 he may be|esté|il soit = 14 | 12 | 15
+11 with|con|avec = 15 | 13 | 16
+12 you|ustedes|vous = 16 | 14 | 17
+13 to|para|pour = 17 | 15 | 18
+14 the|–|– = - | - | -
+15 age|siempre|toujours = 17 | 16 | 19
+* 1 ΕΡΩΤΗΡΗСΩ 4:47 755-872 ~4:48:112-415
+sg: with ρη dotted out, ‘I will ask’ | tachando ρη con los puntos, «rogaré» | sans les lettres pointées ρη, « je prierai »
+og: will ask | rogaré | prierai
+why: The line ends with a small ερω, and the next begins τηρησω, with dots over ρη. Leaving out the dotted letters gives ἐρωτήσω, ‘I will ask’, as ours has. With them the letters would run ἐρωτηρήσω, which looks like a slip toward ‘keep’ (τηρήσητε), written just before. | La línea termina con un ερω pequeño y la siguiente empieza τηρησω, con puntos sobre ρη. Sin las letras marcadas queda ἐρωτήσω, «rogaré», como el nuestro. Con ellas se leería ἐρωτηρήσω, que parece un desliz hacia «guarden» (τηρήσητε), escrito justo antes. | La ligne finit par un petit ερω et la suivante commence par τηρησω, avec des points sur ρη. Sans les lettres pointées, on a ἐρωτήσω, « je prierai », comme le nôtre. Avec elles on lirait ἐρωτηρήσω, ce qui ressemble à un glissement vers « gardiez » (τηρήσητε), écrit juste avant.
+* 10 Η 5:4 62-112
+sg: may be (after ‘with you’) | esté (después de «con ustedes») | soit (après « avec vous »)
+og: may be (before ‘with you’) | esté (antes de «con ustedes») | soit (avant « avec vous »)
+why: Only the order differs. The manuscript reads ἵνα μεθ’ ὑμῶν ᾖ; ours has ᾖ first. The sense is the same. | Solo cambia el orden. El manuscrito dice ἵνα μεθ’ ὑμῶν ᾖ; el nuestro pone ᾖ primero. El sentido es el mismo. | Seul l’ordre change. Le manuscrit lit ἵνα μεθ’ ὑμῶν ᾖ ; le nôtre met ᾖ en premier. Le sens est le même.
+== 17 5:5-12
+0 the|el|l’ = 0 | 0 | 0
+1 Spirit|Espíritu|Esprit = 1 | 1 | 0
+2 of the|de la|de = 2 | 2-3 | 1
+3 truth|verdad|vérité = 3 | 4 | 2
+4 which|a quien|que = 4 | 5-6 | 3
+5 the|el|le = 5 | 7 | 4
+6 world|mundo|monde = 6 | 8 | 5
+7 not|no|ne … pas = 7 | 9 | 6,8
+8 can|puede|peut = 7 | 10 | 7
+9 receive|recibir|recevoir = 8 | 11 | 9
+10 because|porque|parce qu’ = 9 | 12 | 10-11
+11 not|no|ne … pas = 11 | 13 | 12,15
+12 it sees|ve|voit = 10,12 | 15 | 14
+13 it|lo|le = 13 | 14 | 13
+14 nor|ni|et ne = 14 | 16 | 16-17
+15 it knows|conoce|connaît … pas = 15-16 | 17-18 | 18-20
+16 you|ustedes|vous = 17 | 19 | 21-22
+17 know|conocen|connaissez = 18 | 21 | 24
+18 it|lo|le = 19 | 20 | 23
+19 because|porque|parce qu’ = 20 | 22 | 25-26
+20 beside|junto a|auprès de = 23 | 24-25 | 28-29
+21 you|ustedes|vous = 24 | 26 | 30
+22 it remains|permanece|il demeure = 21-22 | 23 | 27
+23 and|y|et = 25 | 27 | 31
+24 in|en|en = 29 | 29 | 34
+25 you|ustedes|vous = 30 | 30 | 35
+26 it will be|estará|il sera = 26-28 | 28 | 32-33
+== 18 5:13-15
+0 not|no|ne … pas = 2 | 0 | 1,4
+1 I will leave|dejaré|je laisserai = 0-1,3 | 2 | 0,3
+2 you|los|vous = 4 | 1 | 2
+3 orphans|huérfanos|orphelins = 5 | 3 | 5
+4 I am coming|vuelvo|je viens = 6-8 | 4 | 6-7
+5 to|a|à = 9 | 5 | 8
+6 you|ustedes|vous = 10 | 6 | 9
+== 19 5:15-21
+head: ‘You will live’ in another form | «Vivirán» en otra forma | « Vous vivrez » sous une autre forme
+0 yet|todavía|encore = 3 | 0 | 0
+1 a little|un poco|un peu de temps = 0-2 | 1-2 | 1-4
+2 and|y|et = 4 | 3 | 5
+3 the|el|le = 5 | 4 | 6
+4 world|mundo|monde = 6 | 5 | 7
+5 me|me|me = 8 | 8 | 9
+6 no longer|ya no|ne … plus = 9-10 | 6-7 | 8,11
+7 sees|ve|verra = 7 | 9 | 10
+8 you|ustedes|vous = 12 | 11 | 13
+9 but|pero|mais = 11 | 10 | 12
+10 see|ven|voyez = 13 | 13 | 16
+11 me|me|me = 14 | 12 | 15
+12 because|porque|parce que = 15 | 14 | 17-18
+13 I|yo|je = 16 | 15 | 19-20
+14 live|vivo|vis = 17 | 16 | 21
+15 and|también|aussi = 19 | 17 | 23
+16 you|ustedes|vous = 18 | 18 | 22,24
+17 will live|vivirán|vivrez = 20-21 | 19 | 25
+* 17 ΖΗСΕСΘΑΙ 5:20 478-672 ~5:21:75-250
+sg: you will live | vivirán | vous vivrez
+og: will live | vivirán | vivrez
+why: The manuscript has ζήσεσθε (written -θαι, which sounded the same), ours ζήσετε. Both are futures of ‘to live’; the meaning is the same. | El manuscrito tiene ζήσεσθε (escrito -θαι, que sonaba igual), el nuestro ζήσετε. Las dos son futuros de «vivir»; el sentido es el mismo. | Le manuscrit a ζήσεσθε (écrit -θαι, qui se prononçait de même), le nôtre ζήσετε. Les deux sont des futurs de « vivre » ; le sens est le même.
+== 20 5:22-27
+0 on|–|en = 0 | - | 0
+1 that|aquel|ce … là = 1 | 0 | 1,3
+2 the|–|– = - | - | -
+3 day|día|jour = 2 | 1 | 2
+4 you will know|conocerán|vous saurez = 4-5 | 2 | 5
+5 you|ustedes|vous = 3 | 2 | 4
+6 that|que|que = 6 | 3 | 6
+7 I|yo|je = 7-8 | 4-5 | 7-8
+8 in|en|en = 9 | 6 | 9
+9 the|–|– = - | - | -
+10 Father|Padre|Père = 11 | 8 | 11
+11 my|mi|mon = 10 | 7 | 10
+12 and|y|et que = 12 | 9 | 12
+13 you|ustedes|vous êtes = 13 | 10 | 13-14
+14 in|en|en = 14 | 11 | 15
+15 me|mí|moi = 15 | 12 | 16
+16 and I|y yo|et que je suis = 16-17 | 13-14 | 17-20
+17 in|en|en = 18 | 15 | 21
+18 you|ustedes|vous = 19 | 16 | 22
+== 21 5:28-38
+0 the one who|el que|celui qui = 0 | 0-1 | 0-1
+1 has|tiene|a = 1 | 2 | 2
+2 the|–|– = - | - | -
+3 commandments|mandamientos|commandements = 3 | 4 | 4
+4 my|mis|mes = 2 | 3 | 3
+5 and|y|et = 4 | 5 | 5
+6 keeps|guarda|garde = 5 | 7 | 6,8
+7 them|los|les = 6 | 6 | 7
+8 that one|ese|celui-là = 7 | 8 | 10-11
+9 is|es|c’est = 8 | 9 | 9
+10 the one|el que|qui = 9-11 | 10-11 | 12
+11 loving|ama|aime = 12 | 13 | 13
+12 me|me|m’ = 13 | 12 | 13
+13 the one|el que|celui qui = 15-17 | 15-16 | 15-16
+14 and, but|y|et = 14 | 14 | 14
+15 loving|ama|aime = 18 | 18 | 17
+16 me|me|m’ = 19 | 17 | 17
+17 will be loved|será amado|sera aimé = 20-22 | 19-20 | 18-19
+18 by|por|de = 23 | 21 | 20
+19 the|–|– = - | - | -
+20 Father|Padre|Père = 25 | 23 | 22
+21 my|mi|mon = 24 | 22 | 21
+22 and I|y yo|moi aussi je = 26-27 | 24-25 | 23-25
+23 will love|amaré|aimerai = 28-29 | 27 | 26
+24 him|lo|l’ = 30 | 26 | 26
+25 and|y|et = 31 | 28 | 27
+26 will show|manifestaré|je manifesterai = 32-33 | 30 | 28,30
+27 to him|a él|à lui = 35-36 | 31-32 | 31-32
+28 myself|me|me = 34 | 29 | 29
+== 22 5:39-45
+head: ‘Lord, and what has happened?’ | «Señor, ¿y qué ha pasado?» | « Seigneur, et qu’est-il arrivé ? »
+0 says|dice|dit = 3 | 5 | 5
+1 to him|le|lui = 4-5 | 4 | 4
+2 Judas|Judas|Judas = 0 | 0 | 0
+3 not|no|non pas = 1 | 1 | 1-2
+4 the|el|l’ = - | 2 | 3
+5 Iscariot|Iscariote|Iscariote = 2 | 3 | 3
+6 Lord|Señor|Seigneur = 6 | 6 | 6
+7 what|qué|qu’ = 7 | 7 | 7
+8 has happened|ha pasado|est arrivé = 8-9 | 8-9 | 8-9
+9 that|que|pour que = 10 | 10 | 10-11
+10 to us|a nosotros|à nous = 17-18 | 14-15 | 16-17
+11 you are about|vas|tu doives = 11-14 | 11-12 | 12-13
+12 to show|manifestar|manifester = 15 | 13 | 15
+13 yourself|te|te = 16 | 13 | 14
+14 and|y|et = 19 | 16 | 18
+15 not|no|non pas = 20 | 17 | 19-20
+16 to the|al|au = 21-22 | 18 | 21
+17 world|mundo|monde = 23 | 19 | 22
+* - ΚΑΙ 5:41 192-338
+sg: and | y | et
+og: – (no word) | – (sin palabra) | – (aucun mot)
+why: Judas asks ‘Lord, and what has happened …?’ The added καί gives the question a note of surprise. Our Greek does not have it. | Judas pregunta «Señor, ¿y qué ha pasado…?». El καί añadido da a la pregunta un tono de sorpresa. Nuestro griego no lo tiene. | Judas demande « Seigneur, et qu’est-il arrivé… ? ». Le καί ajouté donne à la question un ton de surprise. Notre grec ne l’a pas.
+== 23 5:45-48 6:1-6
+minor: Only the spelling differs: τηρηση for τηρήσει, two endings that sounded alike. | Solo cambia la ortografía: τηρηση por τηρήσει, dos terminaciones que sonaban igual. | Seule l’orthographe change : τηρηση pour τηρήσει, deux terminaisons qui se prononçaient de même.
+0 answered|respondió|répondit = 1 | 1 | 2
+1 Jesus|Jesús|Jésus = 0 | 0 | 0
+2 and|y|– = 2 | 2 | -
+3 said|dijo|– = 3 | 4 | -
+4 to him|le|lui = 4-5 | 3 | 1
+5 if|si|si = 6 | 5 | 3
+6 anyone|alguno|quelqu’un = 7 | 6 | 4
+7 loves|ama|aime = 8 | 8 | 5
+8 me|me|m’ = 9 | 7 | 5
+9 the|–|– = - | - | -
+10 word|palabra|parole = 14 | 11 | 9
+11 my|mi|ma = 13 | 10 | 8
+12 he will keep|guardará|il gardera = 10-12 | 9 | 6-7
+13 and|y|et = 15 | 12 | 10
+14 the|–|– = - | - | -
+15 Father|Padre|Père = 17 | 14 | 12
+16 my|mi|mon = 16 | 13 | 11
+17 will love|amará|aimera = 18-19 | 16 | 13
+18 him|lo|l’ = 20 | 15 | 13
+19 and|y|et = 21 | 17 | 18
+20 to|a|à = 25 | 19 | 16
+21 him|él|lui = 26 | 20 | 17
+22 we will come|vendremos|nous viendrons = 22-24 | 18 | 14-15
+23 and|y|et = 27 | 21 | 18
+24 a dwelling|morada|demeure = 30-32 | 23 | 22
+25 with|junto a|chez = 33 | 24-25 | 23
+26 him|él|lui = 34 | 26 | 24
+27 we will make|haremos|nous ferons = 28-29 | 22 | 19-21
+== 24 6:6-12
+0 the one who|el que|celui qui = 0 | 0-1 | 0-1
+1 not|no|ne … pas = 1-2 | 2 | 2,4
+2 loving|ama|aime = 3 | 4 | 3
+3 me|me|m’ = 4 | 3 | 3
+4 the|–|– = - | - | -
+5 words|palabras|paroles = 9 | 8 | 9
+6 my|mis|mes = 8 | 7 | 8
+7 not|no|ne … pas = 5-6 | 5 | 5,7
+8 keeps|guarda|garde = 7 | 6 | 6
+9 and|y|et = 10 | 9 | 10
+10 the|la|la = 11 | 10 | 11
+11 word|palabra|parole = 12 | 11 | 12
+12 which|que|que = - | 12 | 13
+13 you hear|oyen|vous entendez = 13-15 | 13 | 14-15
+14 not|no|ne … pas = 17 | 14 | 16-17
+15 is|es|est = 16 | 15 | -
+16 mine|mía|la mienne = 18 | 16 | 18-19
+17 but|sino|mais = 19 | 17 | 20
+18 of the|del|celle du = 20 | 18 | 21-22
+19 who sent|que envió|qui a envoyé = 22-23 | 20,22 | 24-26
+20 me|me|m’ = 24 | 21 | -
+21 Father|Padre|Père = 21 | 19 | 23
+== 25 6:12-14
+0 these things|estas cosas|ces choses = 3-4 | 3-4 | 4-5
+1 I have said|he dicho|j’ai dit = 0-2 | 1-2 | 0,2-3
+2 to you|les|vous = 5-6 | 0 | 1
+3 beside|junto a|auprès de = 9 | 7-8 | 10-11
+4 you|ustedes|vous = 10 | 9 | 12
+5 remaining|mientras permanezco|pendant que je demeure = 7-8 | 5-6 | 6-9
+== 26 6:15-23
+head: ‘Will send’ first written early, then moved; ‘whom’ | «Enviará» escrito antes de tiempo y luego movido; «a quien» | « Enverra » d’abord écrit trop tôt, puis déplacé ; « que »
+0 the|el|le = 1 | 1 | 1
+1 but|pero|mais = 0 | 0 | 0
+2 advocate|Abogado|Défenseur = 2 | 2 | 2
+3 the|el|l’ = 3 | 3 | 3
+4 Spirit|Espíritu|Esprit = 5 | 4 | 3
+5 the|–|– = - | - | -
+6 holy|Santo|saint = 4 | 5 | 4
+7 which|a quien|que = 6 | 6 | 5
+8 will send|enviará|enverra = 9-10 | 9 | 8
+9 the|el|le = 7 | 7 | 6
+10 Father|Padre|Père = 8 | 8 | 7
+11 in|en|en = 11 | 10 | 9
+12 the|–|– = - | - | -
+13 name|nombre|nom = 13 | 12 | 11
+14 my|mi|mon = 12 | 11 | 10
+15 that one|él|lui = 14 | 13 | 12-14
+16 you|les|vous = 17 | 14 | 15
+17 will teach|enseñará|enseignera = 15-16 | 15 | 16
+18 all things|todo|toutes choses = 18 | 16 | 17-18
+19 and|y|et = 19 | 17 | 19
+20 will remind|recordará|rappellera = 20-21 | 19 | 21
+21 you|les|vous = 22 | 18 | 20
+22 all things|todo|tout = 23-24 | 20 | 22
+23 which|lo que|ce que = - | 21-22 | 23-24
+24 I said|dije|j’ai dit = 25-26 | 23,25 | 25,27-28
+25 to you|les|vous = 27 | 24 | 26
+* - ΠΕΜΨΕΙ 6:16 90-408
+sg: will send (marked out) | enviará (anulado) | enverra (annulé)
+og: – (no word) | – (sin palabra) | – (aucun mot)
+why: The scribe first wrote πέμψει, ‘will send’, before ‘the Holy Spirit’. Dots above each letter cancel it; the verb belongs after, where it was added above the next line. | El escriba escribió primero πέμψει, «enviará», antes de «el Espíritu Santo». Unos puntos sobre cada letra lo anulan; el verbo va después, donde se añadió sobre la línea siguiente. | Le scribe a d’abord écrit πέμψει, « enverra », avant « l’Esprit saint ». Des points au-dessus de chaque lettre l’annulent ; le verbe vient après, là où il a été ajouté au-dessus de la ligne suivante.
+* 7+8 ΟΝ_ΠΕΜΨ 6:17 315-510 ^-30
+sg: whom … will send (above the line) | a quien … enviará (encima de la línea) | que … enverra (au-dessus de la ligne)
+og: which … will send | a quien … enviará | que … enverra
+why: Written small above the line: ὃν πέμψ…, the end of the verb squeezed in. ὅν means ‘whom’, referring to a person; our Greek has ὅ, ‘which’, agreeing with the neuter word for Spirit. | Escrito en pequeño sobre la línea: ὃν πέμψ…, con el final del verbo apretado. ὅν significa «a quien», referido a una persona; nuestro griego tiene ὅ, en neutro, concordando con la palabra «Espíritu». | Écrit en petit au-dessus de la ligne : ὃν πέμψ…, la fin du verbe serrée. ὅν signifie « que » en parlant d’une personne ; notre grec a ὅ, au neutre, accordé au mot « Esprit ».
+?
+== 27 6:24-32
+head: ‘Gives to you’: a ‘you’ more | «Les da»: un «les» de más | « Vous donne » : un « vous » de plus
+0 peace|paz|paix = 0 | 0 | 4
+1 I leave|dejo|je laisse = 1-3 | 2 | 0,2
+2 to you|les|vous = 4 | 1 | 1
+3 peace|paz|paix = 6 | 4 | 9
+4 the|–|– = - | - | -
+5 my|mi|ma = 5 | 3 | 8
+6 I give|doy|je donne = 7-8 | 6 | 5,7
+7 to you|les|vous = 9 | 5 | 6
+8 not|no|ne … pas = 10 | 7 | 11,15
+9 as|como|comme = 11-12 | 8 | 16
+10 the|el|le = 13 | 9 | 17
+11 world|mundo|monde = 14 | 10 | 18
+12 gives|da|donne = 15 | 11-12 | 19
+13 I|yo|je = 17 | 16 | 10
+14 give|doy|donne = 16,18 | 14-15 | 14
+15 to you|les|vous = 19-20 | 13 | 12
+16 not|no|ne … pas = 22 | 17 | 23,26
+17 let … be troubled|se turbe|se trouble = 21,23,26-27 | 18-19 | 20,24-25
+18 your|de ustedes|votre = 24 | 22-23 | 21
+19 the|el|– = - | 20 | -
+20 heart|corazón|cœur = 25 | 21 | 22
+21 nor|ni|et ne = 28,30 | 24 | 27-28
+22 let it be afraid|se acobarde|s’effraie pas = 29,31-32 | 25-26 | 29-30
+* - ΥΜΙΝ 6:28 432-648
+sg: to you | les | vous
+og: – (no word) | – (sin palabra) | – (aucun mot)
+why: The manuscript says ‘not the way the world gives to you do I give to you’. Ours has ‘to you’ only once. | El manuscrito dice «no como el mundo les da, les doy yo». El nuestro tiene «les» una sola vez en esa frase. | Le manuscrit dit « ce n’est pas comme le monde vous donne que je vous donne ». Le nôtre n’a « vous » qu’une fois dans cette phrase.
+== 28 6:32-40
+head: ‘My Father is greater than I’ | «Mi Padre es mayor que yo» | « Mon Père est plus grand que moi »
+0 you heard|oyeron|vous avez entendu = 0-1 | 0 | 0-2
+1 that|que|que = 2 | 1 | 3
+2 I|yo|je = 3 | 2 | 4
+3 I said|dije|ai dit = 4 | 4 | 6-7
+4 to you|les|vous = 5-6 | 3 | 5
+5 I am going away|me voy|je m’en vais = 7-10 | 5-6 | 8-10
+6 and|y|et = 11 | 7 | 11
+7 I am coming|vuelvo|je viens = 12-14 | 8 | 12-13
+8 to|a|à = 15 | 9 | 14
+9 you|ustedes|vous = 16 | 10 | 15
+10 if|si|si = 17 | 11 | 16
+11 you loved|amaran|vous m’aimiez = 18-19 | 13 | 17-18
+12 me|me|m’ = 20 | 12 | -
+13 you would have rejoiced|se habrían alegrado|vous vous seriez réjouis = 21-24 | 14-16 | 19-22
+14 –|–|– = - | - | -
+15 because|de que|de ce que = 25 | 17-18 | 23-25
+16 I am going|voy|je vais = 26-28 | 19 | 26-27
+17 to|a|vers = 29 | 20 | 28
+18 the|el|le = 30 | 20 | 29
+19 Father|Padre|Père = 31 | 21 | 30
+20 because|porque|car = 32 | 22 | 31
+21 the|el|le = 33 | 23 | 32
+22 Father|Padre|Père = 34 | 24 | 33
+23 greater|mayor|plus grand = 36 | 26 | 35-36
+24 than me|que yo|que moi = 37-38 | 27-28 | 37-38
+25 is|es|est = 35 | 25 | 34
+* - ΜΟΥ 6:39 660-745
+sg: my | mi | mon
+og: – (no word) | – (sin palabra) | – (aucun mot)
+why: The manuscript reads ‘because my Father is greater than I’; ours, ‘because the Father is greater than I’. | El manuscrito dice «porque mi Padre es mayor que yo»; el nuestro, «porque el Padre es mayor que yo». | Le manuscrit dit « car mon Père est plus grand que moi » ; le nôtre, « car le Père est plus grand que moi ».
+== 29 6:41-44
+0 and|y|et = 0 | 0 | 0
+1 now|ahora|maintenant = 5 | 5 | 5
+2 I have said|he dicho|je l’ai dit = 1-3 | 3-4 | 1,3-4
+3 to you|se|vous = 4 | 1 | 2
+4 before|antes de que|avant que = 6 | 6-8 | 6-7
+5 it happens|suceda|la chose arrive = 7-8 | 9 | 8-10
+6 so that|para que|pour que = 9-10 | 10-11 | 11-12
+7 when|cuando|lorsqu’ = 11 | 12 | 13
+8 it happens|suceda|elle arrivera = 12-14 | 13 | 14
+9 you may believe|crean|vous croyiez = 15-17 | 14 | 15-16
+== 30 6:44-48 7:1
+0 no longer|ya no|ne … plus guère = 2,7 | 0-1 | 1,3-4
+1 many things|mucho|– = 6 | 3 | -
+2 I will talk|hablaré|je parlerai = 0-1,3 | 2 | 0,2
+3 with|con|avec = 4 | 4 | 5
+4 you|ustedes|vous = 5 | 5 | 6
+5 is coming|viene|vient = 14-15 | 7 | 13
+6 for|porque|car = 8 | 6 | 7
+7 the|el|le = 9 | 8 | 8
+8 of the|de este|de ce = 11-12 | 10-11 | 10-11
+9 world|mundo|monde = 13 | 12 | 12
+10 ruler|príncipe|chef = 10 | 9 | 9
+11 and|y|– = - | 13 | -
+12 in|en|sur = 20 | 14 | 18
+13 me|mí|moi = 21 | 15 | 19
+14 not|no|n’… aucune = 18 | 16 | 16
+15 has|tiene|a = 16-17 | 17 | 14-15
+16 nothing|nada|prise = 19 | 18 | 17
+== 31 7:1-8
+0 but|pero|mais = 0 | 0 | 0
+1 so that|para que|c’est afin que = 1-2 | 1-2 | 1-3
+2 may know|sepa|sache = 5-6 | 5 | 6
+3 the|el|le = 3 | 3 | 4
+4 world|mundo|monde = 4 | 4 | 5
+5 that|que|que = 7 | 6 | 7
+6 I love|amo|j’aime = 8-9 | 7 | 8
+7 the|al|le = 10 | 8 | 9
+8 Father|Padre|Père = 11 | 9 | 10
+9 and|y|et = 12 | 10 | 11
+10 just as|exactamente como|exactement ce que = 16-17 | 13-14 | 15-17
+11 commanded|mandó|a commandé = 20 | 18 | 20-21
+12 me|me|m’ = 21 | 17 | -
+13 the|el|le = 18 | 15 | 18
+14 Father|Padre|Père = 19 | 16 | 19
+15 so|exactamente|– = 13 | 11 | 12
+16 I do|hago|je fais = 14-15 | 12 | 13-14
+17 get up|levántense|levez-vous = 22-23 | 19 | 22-23
+18 let us go|vámonos|partons = 24-26 | 20 | 24
+19 from here|de aquí|d’ici = 27-28 | 21-22 | 25
