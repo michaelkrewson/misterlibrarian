@@ -40,7 +40,7 @@ damage: The last line of the repeated words is pale. | El último renglón de la
 7 on|sobre|sur = 13 | 9 | 12
 8 the|la|la = 14 | 10 | 13
 9 earth|tierra|terre = 15 | 11 | 14
-* - ΙΝΑ_ΕΥ_ϹΟΙ_ΓΕΝΗΤΑΙ_ΚΑΙ_ΕϹΗ_ΜΑΚΡΟΧΡΟΝΙΟϹ_ΕΠΙ_ΤΗϹ_ΓΗϹ 7:21 405-745 ~7:24:75-535
+* - ΙΝΑ_ΕΥ_ϹΟΙ_ΓΕΝΗΤΑΙ_ΚΑΙ_ΕϹΗ_ΜΑΚΡΟΧΡΟΝΙΟϹ_ΕΠΙ_ΤΗϹ_ΓΗϹ 7:21 378-745 ~7:24:75-535
 sg: the same words a second time | las mismas palabras por segunda vez | les mêmes mots une seconde fois
 why: The copyist wrote the whole promise twice, one copy after the other. Small hooks beside the second copy mark it; we cannot tell who made them. | El copista escribió dos veces la promesa entera, una detrás de otra. Unos pequeños ganchos junto a la segunda copia la señalan; no podemos saber quién los hizo. | Le copiste a écrit deux fois toute la promesse, à la suite. De petits crochets à côté de la seconde copie la signalent ; nous ne pouvons pas dire qui les a faits.
 == 4 7:25-30
@@ -128,7 +128,7 @@ minor: Small marks and letters around ‘whatever’ and ‘receive back’ show
 12 slave|esclavo|esclave = 16 | 15 | 15
 13 or|o sea|ou = 17 | 16-17 | 16
 14 free|libre|libre = 18 | 18 | 17
-* 3+4+2+5 ΕΑΝ_ΠΟΙΗϹΗ_ΕΚΑϹΤΟϹ 7:46 662-712 ~7:47:60-715
+* 3+4+2+5 ΕΑΝ_ΠΟΙΗϹΗ_ΕΚΑϹΤΟϹ 7:46 650-715 ~7:47:60-715
 sg: if each one does | si cada uno hace | si chacun fait
 og: whatever each one does | lo que cada uno haga | ce que chacun fait
 why: The manuscript reads ‘that if each one does good, he will receive this back’. Our Greek reads ‘whatever good each one does’. The sense is close. | El manuscrito dice «que si cada uno hace el bien, recibirá eso de vuelta». Nuestro griego dice «el bien que cada uno haga». El sentido es parecido. | Le manuscrit dit « que si chacun fait le bien, il le recevra en retour ». Notre grec dit « le bien que chacun fait ». Le sens est proche.
@@ -184,7 +184,7 @@ head: ‘My brothers’ is added in the margin | «Hermanos míos» está añadi
 9 of the|de|de = 10 | 12 | 10
 10 strength|fuerza|force = 12 | 14 | 12
 11 his|su|sa = 11 | 13 | 11
-* - ΑΔΕΛΦΟΙ_ΜΟΥ 8:14 75-228
+* - ΑΔΕΛΦΟΙ_ΜΟΥ 8:14 75-228 ^-16 ~8:14:75-228^16
 sg: my brothers | hermanos míos | mes frères
 why: Small writing in the margin adds ‘my brothers’ after ‘finally’. The line itself does not have the words, and neither does our Greek. We cannot tell who added them. | Una letra pequeña en el margen añade «hermanos míos» después de «por lo demás». El renglón no tiene esas palabras, y nuestro griego tampoco. No podemos saber quién las añadió. | Une petite écriture en marge ajoute « mes frères » après « enfin ». La ligne n’a pas ces mots, ni notre grec. Nous ne pouvons pas dire qui les a ajoutés.
 * - ΤΩ 8:15 730-822
@@ -239,7 +239,7 @@ head: ‘Of this age’ is added in the margin | «De este siglo» está añadid
 28 in|en|dans = 29 | 31 | 32
 29 the|los|les = 30 | 32 | 33
 30 heavenly places|lugares celestiales|lieux célestes = 31-32 | 33-34 | 34-35
-* - ΤΟΥ_ΑΙΩΝΟϹ 8:30 35-205 ~8:30:35-205^24
+* - ΤΟΥ_ΑΙΩΝΟϹ 8:30 35-205 ~8:30:35-205^34
 sg: of the age | del siglo | du siècle
 why: Small writing in the margin adds ‘of this age’, making ‘the darkness of this age’. The line itself, like our Greek, has ‘this darkness’. | Una letra pequeña en el margen añade «de este siglo», y queda «las tinieblas de este siglo». El renglón, como nuestro griego, tiene «estas tinieblas». | Une petite écriture en marge ajoute « de ce siècle », ce qui donne « les ténèbres de ce siècle ». La ligne, comme notre grec, a « ces ténèbres ».
 == 13 8:34-41
