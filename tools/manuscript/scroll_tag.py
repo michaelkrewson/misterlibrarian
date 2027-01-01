@@ -35,7 +35,9 @@ def put(url):
         at = page.rindex("\n<script>")                                    # before the theme script
     else:
         at = page.index("</script>", page.index('<script src="agorai-verses.js')) + len("</script>")
-    open(path, "w", encoding="utf-8").write(page[:at] + tag(url) + page[at:])
+    page = page[:at] + tag(url) + page[at:]
+    page = re.sub(r'reading-bar\.js\?v=\w+', "reading-bar.js?v=" + _ver("reading-bar.js"), page)
+    open(path, "w", encoding="utf-8").write(page)
     print("tagged", url)
 
 

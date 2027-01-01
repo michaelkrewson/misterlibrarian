@@ -16,7 +16,7 @@
   var L = LANG === "es" ? 1 : LANG === "fr" ? 2 : 0;     // which of the three texts this page is in
   var K = ["e", "s", "f"], TEXT = ["en", "es", "fr"];
   var T = [{
-    hint: "Tap any word to see what it matches, and where the verse sits in the Great Isaiah Scroll.",
+    hint: "Tap a Hebrew word to see its match.",
     open: "📜 See it in the scroll", close: "Close", ref: "Isaiah " + CH + ":", names: ["English", "Spanish", "French"], heb: "Hebrew",
     nothing: "no word stands for it", added: function (w) { return "No Hebrew word stands behind “" + w + "”: it was added so the sentence reads."; },
     unsure: "This match is a judgement call.",
@@ -29,7 +29,7 @@
     boxes: " Boxes show where the words differ.",
     trial: "The word matches and the reading of the scroll are our own; a Hebrew specialist has not yet checked them. The scroll’s Hebrew is typed from the photo."
   }, {
-    hint: "Toca una palabra para ver a qué corresponde y dónde está el versículo en el Gran Rollo de Isaías.",
+    hint: "Toca una palabra hebrea para ver su equivalente.",
     open: "📜 Ver en el rollo", close: "Cerrar", ref: "Isaías " + CH + ":", names: ["Inglés", "Español", "Francés"], heb: "Hebreo",
     nothing: "ninguna palabra la traduce", added: function (w) { return "Ninguna palabra hebrea está detrás de «" + w + "»: se añadió para que la frase se lea bien."; },
     unsure: "Esta correspondencia es una decisión discutible.",
@@ -42,7 +42,7 @@
     boxes: " Los recuadros señalan dónde cambian las palabras.",
     trial: "Las correspondencias entre palabras y la lectura del rollo son nuestras; todavía no las ha revisado ningún especialista en hebreo. El hebreo del rollo se ha copiado de la foto."
   }, {
-    hint: "Touchez un mot pour voir à quoi il correspond et où se trouve le verset dans le grand rouleau d’Isaïe.",
+    hint: "Touchez un mot hébreu pour voir son équivalent.",
     open: "📜 Voir dans le rouleau", close: "Fermer", ref: "Ésaïe " + CH + ":", names: ["Anglais", "Espagnol", "Français"], heb: "Hébreu",
     nothing: "aucun mot ne le traduit", added: function (w) { return "Aucun mot hébreu ne se trouve derrière « " + w + " » : il a été ajouté pour que la phrase se lise bien."; },
     unsure: "Cette correspondance relève d’un choix discutable.",
@@ -58,7 +58,7 @@
   // A codex is not a scroll, and Greek reads left to right: the words that differ from the above.
   if (GREEK) {
     Object.assign(T, [{
-      hint: "Tap any word to see what it matches, and where the verse sits in Codex Sinaiticus, a copy made about 1,650 years ago.",
+      hint: "Tap a Greek word to see its match.",
       open: "📜 See it in the manuscript", heb: "Greek",
       added: function (w) { return "No Greek word stands behind “" + w + "”: it was added so the sentence reads."; },
       scroll: "Codex Sinaiticus · a parchment book of the 4th century", theirs: "The manuscript",
@@ -70,7 +70,7 @@
       about: "The scribe writes some holy names short, with a line above them (ΘΣ for God, ΙΣ for Jesus, ΧΣ for Christ). That is a custom of the copyists, not a difference. Later hands corrected the book; the boxes compare what the first scribe wrote with our Greek, and say where a later hand changed it.",
       trial: "The word matches and the reading of the manuscript are our own; a specialist in Greek manuscripts has not yet checked them. The manuscript’s Greek is typed from the photo."
     }, {
-      hint: "Toca una palabra para ver a qué corresponde y dónde está el versículo en el Códice Sinaítico, una copia hecha hace unos 1650 años.",
+      hint: "Toca una palabra griega para ver su equivalente.",
       open: "📜 Ver en el manuscrito", heb: "Griego",
       added: function (w) { return "Ninguna palabra griega está detrás de «" + w + "»: se añadió para que la frase se lea bien."; },
       scroll: "Códice Sinaítico · un libro de pergamino del siglo IV", theirs: "El manuscrito",
@@ -82,7 +82,7 @@
       about: "El escriba abrevia algunos nombres sagrados, con una raya encima (ΘΣ por Dios, ΙΣ por Jesús, ΧΣ por Cristo). Es una costumbre de los copistas, no una diferencia. Manos posteriores corrigieron el libro; los recuadros comparan lo que escribió el primer escriba con nuestro griego, y dicen dónde lo cambió una mano posterior.",
       trial: "Las correspondencias entre palabras y la lectura del manuscrito son nuestras; todavía no las ha revisado ningún especialista en manuscritos griegos. El griego del manuscrito se ha copiado de la foto."
     }, {
-      hint: "Touchez un mot pour voir à quoi il correspond et où se trouve le verset dans le Codex Sinaiticus, une copie faite il y a environ 1 650 ans.",
+      hint: "Touchez un mot grec pour voir son équivalent.",
       open: "📜 Voir dans le manuscrit", heb: "Grec",
       added: function (w) { return "Aucun mot grec ne se trouve derrière « " + w + " » : il a été ajouté pour que la phrase se lise bien."; },
       scroll: "Codex Sinaiticus · un livre en parchemin du IVᵉ siècle", theirs: "Le manuscrit",
@@ -97,7 +97,7 @@
   }
   if (BOOK && !GREEK) {                                  // the Madrid Hebrew Bible, BH MSS 1
     Object.assign(T, [{
-      hint: "Tap any word to see what it matches, and where the verse sits in a Hebrew Bible written in Spain in 1280.",
+      hint: "Tap a Hebrew word to see its match.",
       open: "📜 See it in the manuscript", theirs: "The manuscript",
       scroll: "Hebrew Bible, Spain, 1280 (BH MSS 1)",
       column: function (c, a, b) { return "the " + data.images[c].label[0] + ", " + (a === b ? "line " + a : "lines " + a + "–" + b); },
@@ -107,7 +107,7 @@
       credit: "Hebrew Bible, Spain, 1280 (BH MSS 1). Images property of the Complutense University of Madrid", cut: " Cut into columns and marked by us. ",
       trial: "The word matches and the reading of the manuscript are our own; a Hebrew specialist has not yet checked them."
     }, {
-      hint: "Toca una palabra para ver a qué corresponde y dónde está el versículo en una Biblia hebrea escrita en España en 1280.",
+      hint: "Toca una palabra hebrea para ver su equivalente.",
       open: "📜 Ver en el manuscrito", theirs: "El manuscrito",
       scroll: "Biblia hebrea, España, 1280 (BH MSS 1)",
       column: function (c, a, b) { return data.images[c].label[1] + ", " + (a === b ? "línea " + a : "líneas " + a + "–" + b); },
@@ -117,7 +117,7 @@
       credit: "Biblia hebrea, España, 1280 (BH MSS 1). Imágenes propiedad de la Universidad Complutense de Madrid", cut: " Recortadas en columnas y marcadas por nosotros. ",
       trial: "Las correspondencias entre palabras y la lectura del manuscrito son nuestras; todavía no las ha revisado ningún especialista en hebreo."
     }, {
-      hint: "Touchez un mot pour voir à quoi il correspond et où se trouve le verset dans une Bible hébraïque écrite en Espagne en 1280.",
+      hint: "Touchez un mot hébreu pour voir son équivalent.",
       open: "📜 Voir dans le manuscrit", theirs: "Le manuscrit",
       scroll: "Bible hébraïque, Espagne, 1280 (BH MSS 1)",
       column: function (c, a, b) { return data.images[c].label[2] + ", " + (a === b ? "ligne " + a : "lignes " + a + " à " + b); },
@@ -447,7 +447,9 @@
       ".ms-on .vrs .heb,.ms-on .vrs .grk,.ms-on .vrs .eng,.ms-on .vrs .esp{cursor:pointer;-webkit-tap-highlight-color:transparent}" +
       ".ms-hint{margin:2px 4px 10px;font-size:13px;color:var(--muted)}" +
       "body.ms-open .mt-app-bar{display:none}" +        // the app card would cover the manuscript picture
-      ".ms-open-btn{margin-top:7px;font:inherit;font-size:12px;color:var(--muted);background:none;border:1px solid var(--border);border-radius:999px;padding:4px 11px;cursor:pointer}" +
+      ".ms-open-row{display:flex;justify-content:" + (ORIG.dir === "rtl" ? "flex-end" : "flex-start") + ";margin:3px 0 7px;-webkit-user-select:none;user-select:none}" +
+      "body.hide-heb .ms-open-row,body.hide-heb .ms-hint{display:none}" +
+      ".ms-open-btn{min-height:32px;font:inherit;font-size:12px;color:var(--muted);background:none;border:1px solid var(--border);border-radius:999px;padding:4px 11px;cursor:pointer}" +
       ".ms-open-btn:hover,.ms-btn:hover{color:var(--text);border-color:var(--gold)}" +
       ".ms-panel{position:fixed;z-index:55;box-sizing:border-box;overflow-y:auto;overscroll-behavior:contain;background:var(--bg1);color:var(--text);border:1px solid var(--border);padding:0 16px 16px;top:12px;bottom:12px;right:12px;width:420px;border-radius:14px;box-shadow:0 10px 36px rgba(0,0,0,.35)}" +
       ".ms-head{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;background:var(--bg1);padding:8px 0 6px}" +
@@ -503,8 +505,18 @@
       var b = el("button", "ms-open-btn", T.open);
       b.type = "button";
       b.addEventListener("click", function () { show(vrs, [], null, null); });
-      (vrs.querySelector(".vbody") || vrs).appendChild(b);
+      // Directly under the original line, above the translation; outside the line itself, so that
+      // Listen, copy and share (which read only the line) never take its words.
+      var row = el("div", "ms-open-row"), orig = vrs.querySelector("." + ORIG.line);
+      row.dir = "ltr";
+      row.appendChild(b);
+      if (orig) orig.parentNode.insertBefore(row, orig.nextSibling);
+      else (vrs.querySelector(".vbody") || vrs).appendChild(row);
     });
+    // Hiding the original hides the hint and these buttons (the style below) and shuts an open panel.
+    new MutationObserver(function () {
+      if (panel && document.body.classList.contains("hide-heb")) close();
+    }).observe(document.body, { attributes: true, attributeFilter: ["class"] });
     document.addEventListener("click", onClick);
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
     var wait;

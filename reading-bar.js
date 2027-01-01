@@ -31,3 +31,45 @@
   window.addEventListener("load", ask);
   ask();
 })();
+
+// Cross-references collapsed (Michael 2026-12-31): each verse shows one small "Cross-refs (8)" button, closed
+// until tapped. The links stay in the page's HTML (search engines, readers without JavaScript). Where the
+// browser can, the page's own find opens the list it finds a word in (hidden="until-found"); print shows all.
+// Lives here because every chapter page already loads this file. For now only chapters with the scroll view:
+// to switch it on for every chapter, remove the first "return" line below.
+(function () {
+  if (!document.querySelector('script[src^="manuscript.js"]')) return;
+  var lists = document.querySelectorAll("article.chapter .xrefs");
+  if (!lists.length) return;
+  var CLOSED = "onbeforematch" in window ? "until-found" : "";
+  var css = document.createElement("style");
+  css.textContent = ".xrefs.xr-c{display:block}" +
+    ".xr-toggle{font:inherit;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:none;border:0;padding:0 10px 0 0;min-height:32px;cursor:pointer}" +
+    ".xr-toggle::after{content:' ▸'}.xr-toggle[aria-expanded=true]::after{content:' ▾'}.xr-toggle:hover{color:var(--text)}" +
+    ".xr-list{display:flex;flex-wrap:wrap;gap:6px;align-items:center}" +
+    '.xr-list[hidden=""]{display:none}' +
+    "@media print{.xr-list[hidden]{display:flex!important;content-visibility:visible!important}}";
+  document.head.appendChild(css);
+  Array.prototype.forEach.call(lists, function (box, i) {
+    var links = box.querySelectorAll("a.xref"), label = box.querySelector(".xr-label");
+    if (!links.length || !label) return;
+    var list = document.createElement("div"), b = document.createElement("button"), name = label.textContent;
+    list.className = "xr-list";
+    list.id = "xr-" + i;
+    Array.prototype.forEach.call(links, function (a) { list.appendChild(a); });
+    b.type = "button";
+    b.className = "xr-toggle";
+    b.textContent = name.charAt(0).toUpperCase() + name.slice(1) + " (" + links.length + ")";
+    b.setAttribute("aria-controls", list.id);
+    var put = function (open) {
+      b.setAttribute("aria-expanded", open ? "true" : "false");
+      if (open) list.removeAttribute("hidden"); else list.setAttribute("hidden", CLOSED);
+    };
+    b.addEventListener("click", function () { put(b.getAttribute("aria-expanded") !== "true"); });
+    list.addEventListener("beforematch", function () { put(true); });
+    put(false);
+    box.replaceChild(b, label);
+    box.appendChild(list);
+    box.classList.add("xr-c");
+  });
+})();
