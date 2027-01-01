@@ -41,8 +41,8 @@
 4 my spirit|mi espíritu|mon esprit = 3-4 | 3-4 | 3-4
 5 in humankind|en la humanidad|dans l’homme = 8-9 | 7-9 | 9-10
 6 forever|para siempre|pour toujours = 10 | 10-11 | 8
-7 since|puesto que|puisque = 11 | 12-13 | 11
-8 he, they|él, ellos|lui = 12-14 | 14-16 | 12-14
+7 since|puesto que|puisque = 11,13 | 12-14 | 11,13
+8 he, they|él, ellos|lui = 12,14 | 15-16 | 12,14
 9 is flesh|es carne|est chair = 15 | 17 | 15
 10 and shall be|y serán|et seront = 18-19 | 20 | 18
 11 his days|sus días|ses jours = 16-17 | 18-19 | 16-17
@@ -51,6 +51,7 @@
 14 years|años|ans = 20 | 21 | 19-20
 
 == 4 3:3-7 eq
+damage: A brown stain crosses one line, and the ink there is darker; the letters can be read. | Una mancha marrón cruza una línea, y la tinta allí es más oscura; las letras se leen. | Une tache brune traverse une ligne, où l’encre est plus foncée ; les lettres se lisent.
 0 the Nephilim|los nefilim|les Nephilim = 0-1 | 0-1 | 0-1
 1 were|estaban|étaient = 2 | 2 | 2
 2 on the earth|en la tierra|sur la terre = 3-5 | 3-5 | 3-5
@@ -240,6 +241,7 @@
 14 its height|su alto|sa hauteur = 19 | 14-15 | 15-16
 
 == 16 4:4-7 eq
+damage: A small mark in the parchment covers part of one letter; it can still be read. | Una pequeña marca del pergamino tapa parte de una letra; aún se lee. | Une petite marque du parchemin couvre une partie d’une lettre ; on la lit encore.
 0 a skylight|un tragaluz|une ouverture pour le jour = 1-2 | 1-2 | 4-8
 1 you shall make|harás|tu feras = 0 | 0 | 0-1
 2 for the ark|al arca|à l’arche = 3-5 | 3-4 | 2-3
@@ -247,8 +249,8 @@
 4 a cubit|un codo|une coudée = 10-11 | 8-9 | 13-14
 5 you shall finish it|la terminarás|tu l’achèveras = 6-7 | 6 | 10-11
 6 from above|desde arriba|du haut = 9,12-14 | 10-14 | 15-16
-7 and the door of|y la puerta de|et la porte de = 18-19 | 16-19 | 19-22
-8 the ark|el arca|l’arche = 16-17 | - | -
+7 and the door of|y la puerta de|et la porte de = 18-19 | 16-17 | 19-20
+8 the ark|el arca|l’arche = 16-17 | 18-19 | 21-22
 9 in its side|en su costado|sur son côté = 20-22 | 20-22 | 23-25
 10 you shall put|pondrás|tu mettras = 15 | 15 | 17-18
 11 lower|piso bajo|étage inférieur = 27 | 27-28 | 31-33
