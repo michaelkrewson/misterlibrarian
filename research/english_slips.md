@@ -522,6 +522,12 @@ Added 2026-12-27 from Romans 12:
 | revelation-13.html | n13-16 | P115 “only published in 2005” | to check: P.Oxy. LXVI 4499 appeared in 1999 |
 | revelation-21.html | note on 21:7-8, closing list | verses 8 and 25 (and 8 and 24) are twenty verses apart | seventeen (sixteen) |
 | revelation-21.html | note on 21:15-21 | verse 22 is seven verses after verse 16 | six |
+| revelation-22.html | note on 22:12-14 and closing patterns | « wash their robes » is the reading of the Byzantine majority text too, and « do his commandments » only of the Textus Receptus / KJV | WRONG and important: Robinson-Pierpont (Byzantine) reads « poiountes tas entolas autou », « do his commandments », at 22:14 (checked 2027-01-01, byztxt rp2018-2023). The heading « The King James is alone here » goes too |
+| revelation-22.html | note on 22:6-11 | syndoulos is the same noun the chapter uses of the worshippers at verse 3 | verse 3 has douloi (« slaves ») |
+| revelation-22.html | note on 22:16-17 | « I Jesus » arrives eight verses from the end | five verses follow 22:16 |
+| revelation-22.html | note on 22:16-17 | 2:28 is the first promise | 2:7 is the first promise; 2:28 is a later one |
+| revelation-22.html | note on 22:16-17 | dōrean: fourteen occurrences | nine |
+| revelation-22.html | note on 22:15 | Jesus uses the word « dogs » at Matthew 15:26-27 | Matthew 15 has the diminutive kynaria |
 | revelation-21.html | note on 21:5-6 | dōrean: fourteen occurrences in the NT, and outside John 15:25 always the vocabulary of grace | nine occurrences (Matt 10:8 twice, John 15:25, Rom 3:24, 2 Cor 11:7, Gal 2:21, 2 Thess 3:8, Rev 21:6, 22:17); Gal 2:21 means « for nothing, in vain » |
 | revelation-21.html | note on 21:1-2 and closing list | neos turns up twenty-seven times elsewhere | to check: about 23-24, counting the comparative |
 
