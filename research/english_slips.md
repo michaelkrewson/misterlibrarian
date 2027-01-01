@@ -540,3 +540,6 @@ Added 2026-12-27 from Romans 12:
 | ✅ done (French matched to EN/ES) | source/fr/2-john-1.html | 1:12 | « de vive voix » | « bouche à bouche (stoma pros stoma) » | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/3-john-1.html | 1:8 | « collaborateurs de la vérité » | « collaborateurs avec la vérité (synergoi tē alētheia) » | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/3-john-1.html | 1:14 | « de vive voix » | « bouche à bouche (stoma pros stoma) » | EN and ES keep it |
+| mister_translation.html (and check ES), Genesis 30 | note on vv14–24 | Song of Solomon lists mandrakes at 7:14 | 7:13 on these pages (7:14 is the Hebrew number) | song-of-solomon-7 verse ids |
+| mister_translation.html (and check ES), Genesis 20 | note on vv1–2 | « the narrator here needs only three words, achoti hi » | two words | the verse's Hebrew line |
+| source/fr/genesis-31.html (✅ fixed, French) | 31:27 | « m'as-tu trompé » | « m'as-tu volé » (ganav, as EN and ES) | EN and ES verse, Hebrew |
