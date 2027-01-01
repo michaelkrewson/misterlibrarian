@@ -1,8 +1,6 @@
 # Matthew 6, Codex Sinaiticus
 
 == 1 4:18-27
-head: ‘Giving’, written over ‘righteousness’ | «Dar», escrito sobre «justicia» | « Don », écrit par-dessus « justice »
-minor: Any other differences in this verse are only spelling. | Las demás diferencias del versículo son solo de ortografía. | Les autres différences du verset ne sont que d’orthographe.
 0 take care|tengan cuidado|gardez vous = 0-1 | 0-1 | 0-1
 1 but|| = - | - | -
 2 your|su|votre = 5 | 5 | 4
@@ -32,11 +30,15 @@ minor: Any other differences in this verse are only spelling. | Las demás difer
 26 in|en|dans = 25 | 27 | 26
 27 the|los|les = 26 | 28 | 27
 28 heavens|cielos|cieux = 27 | 29 | 28
-* 3 ΔΟСΕΙΝ 4:19 430-715 ?
+head: ‘Giving’ written over ‘righteousness’, and no ‘the’ before ‘heavens’ | «Dar» escrito sobre «justicia», y sin artículo ante «cielos» | « Don » écrit par-dessus « justice », et sans article devant « cieux »
+minor: Any other differences in this verse are only spelling or short forms of sacred names. | Las demás diferencias del versículo son solo de ortografía o abreviaturas de nombres sagrados. | Les autres différences du verset ne sont que d’orthographe ou des abréviations de noms sacrés.
+* 3 ΔΟСΕΙΝ 4:19 430-715
 sg: giving | dar | don
 og: righteousness | justicia | justice
-why: This place has been rewritten. What can be read now is δόσιν, ‘giving’, with faint dots above it. Editors report that the first scribe wrote δικαιοσύνην, ‘righteousness’, as our Greek does, and that a corrector replaced it. This photograph does not show the erased letters. | Este lugar ha sido reescrito. Lo que se lee ahora es δόσιν, «dar», con puntos tenues encima. Los editores informan que el primer escriba puso δικαιοσύνην, «justicia», como nuestro griego, y que un corrector lo sustituyó. Esta foto no muestra las letras borradas. | Cet endroit a été récrit. Ce qu’on lit aujourd’hui est δόσιν, « don », avec de petits points au-dessus. Les éditeurs indiquent que le premier scribe avait écrit δικαιοσύνην, « justice », comme notre grec, et qu’un correcteur l’a remplacé. Cette photo ne montre pas les lettres effacées.
-
+why: This place has been rewritten. What can be read now is δόσιν, ‘giving’, with faint dots above it that cancel it. Editors report that the first scribe wrote δικαιοσύνην, ‘righteousness’, as our Greek does, and that a corrector replaced it. The first word’s ending, -ΝΗΝ, still begins the next line; the rest of it was erased. | Este lugar ha sido reescrito. Lo que se lee ahora es δόσιν, «dar», con puntos tenues encima que lo anulan. Los editores informan que el primer escriba puso δικαιοσύνην, «justicia», como nuestro griego, y que un corrector lo sustituyó. La terminación de la primera palabra, -ΝΗΝ, todavía empieza la línea siguiente; lo demás se borró. | Cet endroit a été récrit. Ce qu’on lit aujourd’hui est δόσιν, « don », avec de petits points au-dessus qui l’annulent. Les éditeurs indiquent que le premier scribe avait écrit δικαιοσύνην, « justice », comme notre grec, et qu’un correcteur l’a remplacé. La fin du premier mot, -ΝΗΝ, commence encore la ligne suivante ; le reste a été effacé.
+* 27 - 4:27 262-400 ^-18
+og: the (heavens) | los (cielos) | les (cieux)
+why: The line reads ‘in heavens’, without τοῖς, ‘the’. The small letters above were added later. The meaning is the same. | La línea dice «en cielos», sin τοῖς, «los». Las letras pequeñas encima se añadieron después. El sentido es el mismo. | La ligne dit « dans cieux », sans τοῖς, « les ». Les petites lettres au-dessus ont été ajoutées après coup. Le sens est le même.
 == 2 4:28-40
 head: ‘Amen, amen’ | «De cierto, de cierto» | « Amen, amen »
 0 so|Así que|donc = 0 | 0-1 | 1
@@ -91,7 +93,6 @@ why: The first scribe wrote ἀμήν twice: ‘Amen, amen, I tell you’. Dots 
 13 of you|tu|ta = - | - | 16
 
 == 4 4:45-48 5:1-3
-head: No ‘the’ before ‘alms’, and ‘may be’ twice | Sin artículo ante «limosna», y «sea» dos veces | Sans article devant « aumône », et « soit » deux fois
 0 so that|para que|pour que = 0-1 | 0-1 | 0-1
 1 may be|sea|reste = 4-5 | 4 | 4
 2 of you|tu|ton = 2 | 2 | 2
@@ -111,15 +112,12 @@ head: No ‘the’ before ‘alms’, and ‘may be’ twice | Sin artículo ant
 16 secret|secreto|secret = 14 | 13 | 15
 17 will repay|pagará|rendra = 15-16 | 15 | 17-18
 18 you|te|te = 17 | 14 | 16
-* 3 - 4:46 200-310 ^-14
-og: the (alms) | la (limosna) | l’(aumône)
-why: The line does not have the article ἡ before ‘alms’. The small Η above it was added later. The meaning is the same. | La línea no tiene el artículo ἡ antes de «limosna». La pequeña Η encima se añadió después. El sentido es el mismo. | La ligne n’a pas l’article ἡ devant « aumône ». Le petit Η au-dessus a été ajouté après coup. Le sens est le même.
-* - Η 4:47 235-300
-sg: may be | sea | soit
-why: The first scribe wrote ᾖ, ‘may be’, a second time after ‘alms’. A dot above cancels it. | El primer escriba escribió ᾖ, «sea», una segunda vez después de «limosna». Un punto encima lo anula. | Le premier scribe a écrit ᾖ, « soit », une seconde fois après « aumône ». Un point au-dessus l’annule.
-
+head: The same words in another order | Las mismas palabras en otro orden | Les mêmes mots dans un autre ordre
+* 1+2+3+4 СΟΥ_ΕΛΕΗΜΟСΥΝΗ_Η 4:46 60-780 ~4:47:60-295
+sg: your alms may be | tu limosna sea | ton aumône reste
+og: your alms may be | tu limosna sea | ton aumône reste
+why: The first scribe wrote Η, then ‘your alms’, then Η again; the first Η ends the line above. The letter can be ἡ, ‘the’, or ᾖ, ‘may be’, so the line can be read with the two in the other order from ours, with the same meaning. A corrector added a small Η above and dotted the second one. | El primer escriba puso Η, luego «tu limosna», y otra vez Η; la primera Η termina la línea anterior. La letra puede ser ἡ, el artículo, o ᾖ, «sea», así que la línea puede leerse con las dos en orden inverso al nuestro, con el mismo sentido. Un corrector añadió una pequeña Η encima y puso un punto sobre la segunda. | Le premier scribe a écrit Η, puis « ton aumône », puis encore Η ; le premier Η termine la ligne précédente. La lettre peut être ἡ, l’article, ou ᾖ, « soit » : la ligne peut donc se lire avec les deux dans l’ordre inverse du nôtre, avec le même sens. Un correcteur a ajouté un petit Η au-dessus et pointé le second.
 == 5 5:4-16
-head: First written in the singular | Escrito primero en singular | D’abord écrit au singulier
 0 and|Y|Et = 0 | 0 | 0
 1 when|cuando|quand = 1 | 1 | 1
 2 you pray|oren|vous priez = 2-3 | 2 | 2-3
@@ -152,11 +150,12 @@ head: First written in the singular | Escrito primero en singular | D’abord é
 29 the|su|leur = - | 38 | 38
 30 reward|recompensa|récompense = 42 | 39 | 39
 31 of them|completa|toute = 41,43-44 | 40 | 37
-* 2+3+4 ΠΡΟСΕΥΧΗ_ΟΥΚ_ΕСΕСΘΕ 5:4 420-780 ~5:5:80-700 ^-14 ?
-sg: when you (one person) pray, you shall not be | cuando ores, no seas | quand tu pries, ne sois pas
-og: when you (all) pray, you shall not be | cuando oren, no serán | quand vous priez, ne soyez pas
-why: The first line ends ΠΡΟСΕΥΧΗ, ‘you (one) pray’; small letters added above make it plural. The word ‘you shall be’ sits over a place that has been rubbed and rewritten. Editors report that the first scribe wrote both in the singular. | La primera escritura termina ΠΡΟСΕΥΧΗ, «ores»; unas letras pequeñas añadidas encima la hacen plural. La palabra «serán» está sobre un lugar raspado y reescrito. Los editores informan que el primer escriba puso las dos en singular. | La première écriture porte ΠΡΟСΕΥΧΗ, « tu pries » ; de petites lettres ajoutées au-dessus en font un pluriel. Le mot « vous serez » est écrit sur un endroit gratté et récrit. Les éditeurs indiquent que le premier scribe avait mis les deux au singulier.
-
+head: ‘You pray’ first written in the singular | «Oran» escrito primero en singular | « Vous priez » d’abord écrit au singulier
+* 2 ΠΡΟСΕΥΧΗ 5:4 420-780 ~5:5:80-222
+sg: you (one person) pray | ores | tu pries
+og: you (all) pray | oren | vous priez
+why: The scribe wrote ΠΡΟСΕΥΧΗ, speaking to one person, across two lines; small letters added above make it plural. The next words, οὐκ ἔσεσθε, ‘you shall not be’, stand where letters have been rubbed and rewritten; editors report that the first scribe wrote those in the singular too. | El escriba puso ΠΡΟСΕΥΧΗ, dirigido a una sola persona, en dos líneas; unas letras pequeñas añadidas encima lo hacen plural. Las palabras siguientes, οὐκ ἔσεσθε, «no serán», están donde se rasparon y reescribieron letras; los editores informan que el primer escriba también las puso en singular. | Le scribe a écrit ΠΡΟСΕΥΧΗ, adressé à une seule personne, sur deux lignes ; de petites lettres ajoutées au-dessus en font un pluriel. Les mots suivants, οὐκ ἔσεσθε, « vous ne serez pas », se trouvent là où des lettres ont été grattées et récrites ; les éditeurs indiquent que le premier scribe les avait aussi mis au singulier.
+?
 == 6 5:16-25
 0 you|tú|toi = 1 | 1 | 1
 1 but|Pero|Mais = 0 | 0 | 0
@@ -285,7 +284,7 @@ minor: Editors record that a corrector added ὁ θεός, ‘God’, before ‘
 10 the|a|à = - | 9 | 12
 11 debtors|deudores|débiteurs = 11 | 11 | 14
 12 our|nuestros|nos = 10 | 10 | 13
-
+minor: Later marks over ἀφήκαμεν, ‘we have forgiven’, appear to change it to ‘we forgive’ (ἀφίεμεν). The first writing has the same words as ours. | Unas señales posteriores sobre ἀφήκαμεν, «hemos perdonado», parecen convertirlo en «perdonamos» (ἀφίεμεν). La primera escritura tiene las mismas palabras que la nuestra. | Des signes ajoutés sur ἀφήκαμεν, « nous avons remis », semblent le changer en « nous remettons » (ἀφίεμεν). La première écriture a les mêmes mots que la nôtre.
 == 13 6:7-11
 0 and|y|et = 0 | 0 | 0
 1 not|no|ne pas = 1-2 | 1 | 1,4
@@ -319,7 +318,6 @@ minor: Editors record that a corrector added ὁ θεός, ‘God’, before ‘
 15 heavenly|celestial|céleste = 8 | 17 | 11
 
 == 15 6:17-21
-head: ‘The Father will forgive you your missteps’ | «El Padre les perdonará sus pasos en falso» | « Le Père vous pardonnera vos faux pas »
 0 if|si|si = 1 | 1 | 1
 1 but|pero|mais = 0 | 0 | 0
 2 not|no|ne pas = 3-4 | 2 | 3,5
@@ -334,11 +332,11 @@ head: ‘The Father will forgive you your missteps’ | «El Padre les perdonar�
 11 the|| = - | - | -
 12 missteps|pasos en falso|faux pas = 13 | 13-15 | 16-17
 13 your|sus|vos = 12 | 12 | 15
+head: ‘Neither will the Father forgive you’ | «Tampoco el Padre les perdonará» | « Le Père ne vous pardonnera pas non plus »
 * 9 ΥΜΙΝ 6:19 225-420
 sg: to you | a ustedes | à vous
 og: your | su | votre
 why: The manuscript has ὑμῖν, ‘to you’, where our Greek has ὑμῶν, ‘your’: it reads ‘neither will the Father forgive you’, not ‘your Father’. | El manuscrito tiene ὑμῖν, «a ustedes», donde nuestro griego tiene ὑμῶν, «su»: dice «tampoco el Padre les perdonará», no «su Padre». | Le manuscrit a ὑμῖν, « à vous », là où notre grec a ὑμῶν, « votre » : il dit « le Père ne vous pardonnera pas non plus », et non « votre Père ».
-
 == 16 6:22-32
 head: ‘Their face’, and other small differences | «Su rostro» y otras pequeñas diferencias | « Leur visage » et d’autres petites différences
 0 when|cuando|quand = 1 | 1 | 0
@@ -373,10 +371,11 @@ why: The first scribe began the sentence with καί, ‘and’. Dots above canc
 * 6 - 6:24 150-235 ^-22
 og: the (hypocrites) | los (hipócritas) | les (hypocrites)
 why: The article οἱ before ‘hypocrites’ is not in the line; the small letters above were added. | El artículo οἱ antes de «hipócritas» no está en la línea; las letras pequeñas encima se añadieron. | L’article οἱ devant « hypocrites » n’est pas dans la ligne ; les petites lettres au-dessus ont été ajoutées.
-* 11+12 ΤΟ_ΠΡΟСΩΠΟΝ 6:26 250-800 ?
-sg: the face | el rostro | le visage
-og: the faces | los rostros | les visages
-why: The first scribe wrote τὸ, ‘the’ in the singular. A small Α above, and a changed ending, make it ‘the faces’, which is our reading. Editors report that the first writing was τὸ πρόσωπον, ‘the face’. | El primer escriba puso τὸ, «el», en singular. Una pequeña Α encima y un final cambiado lo convierten en «los rostros», nuestra lectura. Los editores informan que la primera escritura era τὸ πρόσωπον, «el rostro». | Le premier scribe a écrit τὸ, « le », au singulier. Un petit Α au-dessus et une fin modifiée en font « les visages », notre leçon. Les éditeurs indiquent que la première écriture était τὸ πρόσωπον, « le visage ».
+* 11 ΤΟ 6:26 250-385 ^-16
+sg: the (one) | el | le
+og: the (several) | los | les
+why: The first scribe wrote τὸ, ‘the’ in the singular. A small Α above makes it τὰ, and the end of the next word has been changed, giving ‘the faces’, our reading. Editors report that the first writing was ‘the face’. | El primer escriba puso τὸ, «el», en singular. Una pequeña Α encima lo convierte en τὰ, y el final de la palabra siguiente se cambió: «los rostros», nuestra lectura. Los editores informan que la primera escritura decía «el rostro». | Le premier scribe a écrit τὸ, « le », au singulier. Un petit Α au-dessus en fait τὰ, et la fin du mot suivant a été modifiée : « les visages », notre leçon. Les éditeurs indiquent que la première écriture disait « le visage ».
+?
 * - ΓΑΡ 6:30 335-450
 sg: for | pues | car
 why: The line reads ‘Amen, for I tell you’. Dots above cancel the ‘for’. Our Greek does not have it. | La línea dice «De cierto, pues les digo». Unos puntos encima anulan el «pues». Nuestro griego no lo tiene. | La ligne dit « Amen, car je vous le dis ». Des points au-dessus annulent le « car ». Notre grec ne l’a pas.
@@ -654,7 +653,6 @@ minor: The small τάς, ‘the’, above the line before ‘barns’ was added 
 12 one|un|une seule = 9 | 11 | 10-11
 
 == 28 8:18-25
-minor: Scholars who studied this place under ultraviolet light report that the first scribe wrote ‘they do not card (wool)’, and that it was rubbed out and replaced with ‘they grow’. This photograph does not show the erased writing. What can be read now has the same words as ours. | Los estudiosos que examinaron este lugar con luz ultravioleta informan que el primer escriba puso «no cardan (lana)», y que se borró y se sustituyó por «crecen». Esta foto no muestra lo borrado. Lo que se lee hoy tiene las mismas palabras que lo nuestro. | Des spécialistes qui ont étudié cet endroit sous lumière ultraviolette rapportent que le premier scribe avait écrit « ils ne cardent pas (la laine) », effacé et remplacé par « ils poussent ». Cette photo ne montre pas l’écriture effacée. Ce qu’on lit aujourd’hui a les mêmes mots que le nôtre.
 0 and|Y|Et = 0 | 0 | 0
 1 about|por|pour = 5 | 1 | 4
 2 clothing|ropa|le vêtement = 6 | 2-3 | 5-6
@@ -671,7 +669,8 @@ minor: Scholars who studied this place under ultraviolet light report that the f
 13 toil|se fatigan|ils peinent = 16-17,19 | 16-17 | 14,16
 14 nor|ni|et ne = 20 | 18 | 18-19
 15 spin|hilan|filent pas = 21 | 19 | 20-21
-
+head: A first wording that was rubbed out | Una primera redacción borrada | Une première rédaction effacée
+minor: Scholars who studied this place under ultraviolet light report that the first scribe wrote ‘they do not card (wool)’, and that it was rubbed out and replaced with ‘they grow’. This photograph does not show the erased writing. What can be read now has the same words as ours. | Los estudiosos que examinaron este lugar con luz ultravioleta informan que el primer escriba puso «no cardan (lana)», y que se borró y se sustituyó por «crecen». Esta foto no muestra lo borrado. Lo que se lee hoy tiene las mismas palabras que lo nuestro. | Des spécialistes qui ont étudié cet endroit sous lumière ultraviolette rapportent que le premier scribe avait écrit « ils ne cardent pas (la laine) », effacé et remplacé par « ils poussent ». Cette photo ne montre pas l’écriture effacée. Ce qu’on lit aujourd’hui a les mêmes mots que le nôtre.
 == 29 8:26-30
 0 I say|digo|je dis = 1-2 | 2 | 1,3
 1 but|pero|or = 0 | 0 | 0
