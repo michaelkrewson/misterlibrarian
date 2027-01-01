@@ -9,7 +9,8 @@
   var TAG = document.currentScript, VER = TAG.getAttribute("data-v") || "";
   var BOOK = TAG.getAttribute("data-book") || "";         // a codex page, e.g. "john-1" or "genesis-1"
   var NAMES = { john: ["John", "Juan", "Jean"], genesis: ["Genesis", "Génesis", "Genèse"],
-    matthew: ["Matthew", "Mateo", "Matthieu"], exodus: ["Exodus", "Éxodo", "Exode"] }[BOOK.split("-")[0]];
+    matthew: ["Matthew", "Mateo", "Matthieu"], exodus: ["Exodus", "Éxodo", "Exode"],
+    psalms: ["Psalm", "Salmo", "Psaume"] }[BOOK.split("-")[0]];
   var GREEK = /^(john|matthew)-/.test(BOOK);     // the other codex pages are Hebrew
   var CH = TAG.getAttribute("data-chapter") || ((document.querySelector("article.chapter .vrs[id]") || {}).id || "v53-").slice(1).split("-")[0];
   var LANG = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
@@ -145,8 +146,12 @@
   function words(vrs, k) {
     var line = vrs.querySelector(SEL[k]);
     if (!line) return [];
-    var text = "", at = [], w = document.createTreeWalker(line, NodeFilter.SHOW_TEXT), n, m, out = [];
+    var text = "", at = [], w = document.createTreeWalker(line, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT), n, m, out = [];
     while ((n = w.nextNode())) {
+      if (n.nodeType === 1) {                           // a line break (poetry) parts the words on either side
+        if (n.tagName === "BR") { text += " "; at.push(null); }
+        continue;
+      }
       var skip = n.parentNode.closest(SKIP);
       if (skip && line.contains(skip)) continue;
       for (var i = 0; i < n.data.length; i++) { text += n.data[i]; at.push([n, i]); }

@@ -1,0 +1,69 @@
+# Psalm 23 and the Madrid Hebrew Bible of 1280 (BH MSS 1): lines 22-29 of the right column of one page, laid
+# out as poetry. Format: see assemble.py. Read letter for letter against our Hebrew: no wording differences found.
+# A small hole sits between lines 24 and 25 and takes no letter (noted on 23:3 and 23:4). The vowel points and accents were not compared.
+# Not checked by a Hebrew specialist.
+== 1 1:22-22 eq
+0 a psalm|salmo|psaume = 0-1 | 0 | 0
+1 of David|de David|de David = 2-3 | 1-2 | 1-2
+2 Jehovah|Jehová|Jéhovah = 4 | 3 | 3
+3 (is) my shepherd|(es) mi pastor|(est) mon berger = 5-7 | 4-6 | 4-6
+4 not|no|ne … pas = 10 | 7 | 8,10-11
+5 I lack|me falta|je manque = 8-9 | 8-9 | 7,9
+== 2 1:23-23 eq
+0 in pastures of|en pastos de|dans des pâturages de = 0-2 | 0-2 | 0-2
+1 fresh grass|hierba fresca|herbe tendre = 3-4 | 3-4 | 3-4
+2 he makes me lie down|me hace recostar|il me fait coucher = 5-9 | 5-7 | 5-8
+3 by (upon)|junto a (sobre)|près de (sur) = 10 | 8 | 9
+4 waters of|aguas de|les eaux de = 11-12 | 9-10 | 10-12
+5 rest|reposo|repos = 13 | 11 | 13
+6 he leads me|me conduce|il me conduit = 14-16 | 12-13 | 14-16
+== 3 1:24-24 eq
+damage: A small hole sits just below the word for “for the sake of”; no letter is lost. | Hay un agujero pequeño justo debajo de la palabra «por causa de»; no falta ninguna letra. | Un petit trou se trouve juste sous le mot « à cause de » ; aucune lettre ne manque.
+0 my soul (life)|mi alma (vida)|mon âme (vie) = 2-3 | 3-4 | 3-4
+1 he brings back|hace volver|il ramène = 0-1,4 | 0-2 | 0-2
+2 he guides me|me guía|il me guide = 5-7 | 5-6 | 5-7
+3 in tracks of|por sendas de|sur les pistes de = 8-10 | 7-10 | 8-11
+4 righteousness|justicia|justice = 11 | 11 | 12-13
+5 for the sake of|por causa de|à cause de = 12-15 | 12-14 | 14-16
+6 his name|su nombre|son nom = 16-17 | 15-16 | 17-18
+== 4 1:25-26 eq
+damage: A small hole sits just above the word for “you”; no letter is lost. | Hay un agujero pequeño justo encima de la palabra «tú»; no falta ninguna letra. | Un petit trou se trouve juste au-dessus du mot « toi » ; aucune lettre ne manque.
+0 even|aun|même = 0 | 0 | 0
+1 when (that)|cuando (que)|quand (que) = 1 | - | 1
+2 I walk|ande|je marche = 2-3 | 1 | 2-3
+3 in a valley of|en un valle de|dans un val de = 4-8 | 2-5 | 4-7
+4 death-shadow|sombra de muerte|ombre de mort = 9-11 | 6-8 | 8-11
+5 not|no|ne … pas = 14 | 9 | 13,15
+6 I will fear|temeré|je craindrai = 12-13 | 10 | 12,14
+7 harm|mal|mal = 15 | 11-12 | 16
+8 for|porque|car = 16 | 13 | 17
+9 you|tú|toi = 17 | 14 | 18
+10 (are) with me|(estás) conmigo|(es) avec moi = 18-20 | 15-16 | 19-21
+11 your rod|tu vara|ton bâton = 21-22 | 17-18 | 22-23
+12 and your staff|y tu apoyo|et ton appui = 23-25 | 19-21 | 24-27
+13 they|ellos|eux = 26-28 | 22-25 | 28-31
+14 comfort me|me consuelan|me réconfortent = 29-30 | 26-27 | 32-33
+== 5 1:27-28 eq
+0 you set in order|preparas|tu disposes = 0-1 | 0 | 0-1
+1 before me|delante de mí|devant moi = 4-5 | 1-2 | 2-3
+2 a table|una mesa|une table = 2-3 | 3-4 | 4-5
+3 in front of|frente a|en face de = 6-8 | 5-6 | 6-7
+4 my foes|mis adversarios|mes adversaires = 9-10 | 7-8 | 8-9
+5 you have made rich|has engrasado|tu as engraissé = 11-13,16 | 9-10 | 10-13
+6 with oil|con aceite|avec de l’huile = 17-18 | 11-12 | 10-13
+7 my head|mi cabeza|ma tête = 14-15 | 13-14 | 14-15
+8 my cup|mi copa|ma coupe = 19-20 | 15-16 | 16-17
+9 (is) overflowing|(está) rebosante|(est) débordante = 21 | 17 | 18
+== 6 1:28-29 eq
+0 surely (only)|ciertamente (solo)|oui (seulement) = 0 | 0 | 0
+1 goodness|bien|bien = 1 | 1-2 | 1-2
+2 and loyal love|y amor leal|et amour fidèle = 2-4 | 3-6 | 3-5
+3 will pursue me|me perseguirán|me poursuivront = 5-7 | 7-8 | 6-7
+4 all|todos|tous = 8 | 9 | 8
+5 the days of|los días de|les jours de = 9-11 | 10-12 | 9-11
+6 my life|mi vida|ma vie = 12-13 | 13-14 | 12-13
+7 and I will return|y volveré|et je reviendrai = 14-17 | 15-16 | 14-16
+8 to (in) the house of|a (en) la casa de|à (dans) la maison de = 18-21 | 17-20 | 17-20
+9 Jehovah|Jehová|Jéhovah = 22 | 21 | 21
+10 for length of|por largura de|pour la longueur de = 23-25 | 22-24 | 22-24
+11 days|días|jours = 26 | 25 | 25
