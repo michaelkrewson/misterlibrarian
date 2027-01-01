@@ -604,3 +604,4 @@ Added 2026-12-27 from Romans 12:
 | open (German session) | john-10 | 10:32 | Jesus speaks with no red-letter marks | mark as Jesus speaking | read against 10:25 and 10:34 |
 | open (German session) | luke-24 | 24:5-7 | the angels’ quotation is never closed | close it after "rise again" | read on the English page |
 | open (German session) | john-3, john-5 to john-10 | amēn amēn | "Amen, amen" in chapter 3, "Truly, truly" in 5-10 | one rendering | compared across chapters |
+| open (English note) | source/mister_translation.html | Exodus 5 note on 5:1-5 | "so that you may KNOW that I am Jehovah" (7:5, 17; 8:26; 14:4) | the phrase is at 8:22, not 8:26 | French note says 8:22 |

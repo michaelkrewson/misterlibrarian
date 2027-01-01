@@ -9,9 +9,10 @@
   var TAG = document.currentScript, VER = TAG.getAttribute("data-v") || "";
   var BOOK = TAG.getAttribute("data-book") || "";         // a codex page, e.g. "john-1" or "genesis-1"
   var NAMES = { john: ["John", "Juan", "Jean"], genesis: ["Genesis", "Génesis", "Genèse"],
-    matthew: ["Matthew", "Mateo", "Matthieu"], exodus: ["Exodus", "Éxodo", "Exode"],
+    matthew: ["Matthew", "Mateo", "Matthieu"], romans: ["Romans", "Romanos", "Romains"],
+    exodus: ["Exodus", "Éxodo", "Exode"],
     psalms: ["Psalm", "Salmo", "Psaume"] }[BOOK.split("-")[0]];
-  var GREEK = /^(john|matthew)-/.test(BOOK);     // the other codex pages are Hebrew
+  var GREEK = /^(john|matthew|romans)-/.test(BOOK);     // the other codex pages are Hebrew
   var CH = TAG.getAttribute("data-chapter") || ((document.querySelector("article.chapter .vrs[id]") || {}).id || "v53-").slice(1).split("-")[0];
   var LANG = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
   var L = LANG === "es" ? 1 : LANG === "fr" ? 2 : 0;     // which of the three texts this page is in
@@ -260,7 +261,10 @@
       var side = function (label, heb, gloss, image) {
         var c = el("span", "ms-side");
         c.appendChild(el("span", "ms-lang", label));
-        if (heb) { var h = el("span", "ms-dheb", heb); h.lang = ORIG.lang; h.dir = ORIG.dir; c.appendChild(h); }
+        if (heb) { var h = el("span", "ms-dheb", heb); h.lang = ORIG.lang; h.dir = ORIG.dir;
+          // one very long word is set smaller, so it stays inside its half of the card
+          if (heb.normalize("NFD").replace(/[\u0300-\u036f\u0591-\u05c7]/g, "").split(/\s+/).some(function (w) { return w.length > 11; })) h.style.fontSize = "17px";
+          c.appendChild(h); }
         c.appendChild(el("span", heb ? "ms-dgloss" : "ms-none", gloss));
         if (image) [].concat(image).forEach(function (one) { c.appendChild(one); });
         row.appendChild(c);
@@ -471,7 +475,7 @@
       ".ms-damage{font-size:13px;line-height:1.5;margin:0 0 8px;padding:6px 10px;border-left:3px solid var(--gold)}" +
       ".ms-diff{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;width:100%;margin:0 0 8px;padding:8px 10px;font:inherit;text-align:left;color:var(--text);background:var(--bg2);border:1px solid var(--border);border-radius:10px;cursor:pointer}" +
       ".ms-diff:hover{border-color:var(--gold)}.ms-side{display:flex;flex-direction:column;gap:2px;align-items:flex-start;min-width:0}.ms-side .ms-lang{flex:none;padding:0}" +
-      ".ms-crop{display:block;border-radius:4px}.ms-dheb{font-family:'SBL Hebrew','Ezra SIL','Frank Ruehl','Times New Roman',serif;font-size:23px;line-height:1.35}" +
+      ".ms-crop{display:block;border-radius:4px}.ms-dheb{font-family:'SBL Hebrew','Ezra SIL','Frank Ruehl','Times New Roman',serif;font-size:23px;line-height:1.35;max-width:100%;overflow-wrap:anywhere}" +
       ".ms-dgloss{font-size:14px;line-height:1.35;font-weight:600}.ms-why{grid-column:1/-1;font-size:13px;line-height:1.5}" +
       ".ms-q{font-size:11px;font-weight:700;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:0 7px;margin-right:6px}" +
       ".ms-minor{font-size:13px;line-height:1.5;color:var(--muted);margin:0 0 6px}" +
