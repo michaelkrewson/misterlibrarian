@@ -1,0 +1,509 @@
+# Genesis 1 and the Madrid Hebrew Bible of 1280 (BH MSS 1), one page, three columns. Format: see assemble.py.
+# Columns 1-3 are the right, middle and left columns. Read letter for letter against our Hebrew: no wording
+# differences found. The vowel points and accents were not compared. Not checked by a Hebrew specialist.
+
+== 1 1:1-2 eq
+0 in the beginning|en el principio|au commencement = 0-2 | 0-2 | 0-1
+1 created|creó|créa = 4 | 4 | 3
+2 God|Dios|Dieu = 3 | 3 | 2
+3 (marks what was created)|(señala lo creado)|(marque ce qui est créé) = - | - | -
+4 the heavens|los cielos|les cieux = 5-6 | 5-6 | 4-5
+5 and|y|et = 7 | 7 | 6
+6 the earth|la tierra|la terre = 8-9 | 8-9 | 7-8
+
+== 2 1:2-5 eq
+0 and the earth|y la tierra|et la terre = 0-1 | 0-1 | 0-1
+1 was|estaba|était = 2 | 2 | 2
+2 formless|sin forma|informe = 3 | 3-4 | 3
+3 and empty|y vacía|et vide = 4-5 | 5-6 | 4-5
+4 and darkness|y las tinieblas|et les ténèbres = 6-7 | 7-10 | 6-8
+5 over|sobre|sur = 8 | - | 9
+6 the face of|la faz de|la face de = 9-11 | 11-13 | 10-12
+7 the deep|el abismo|l’abîme = 12-13 | 14 | 13
+8 and the spirit of|y el espíritu de|et l’Esprit de = 14-17 | 15-18 | 14-16
+9 God|Dios|Dieu = 18 | 19 | 17
+10 hovering|aleteaba|planait = 19 | 20 | 18
+11 over|sobre|sur = 20 | 21 | 19
+12 the face of|la faz de|la face de = 21-23 | 22-24 | 20-21
+13 the waters|las aguas|les eaux = 24-25 | 25-26 | 22-23
+
+== 3 1:5-6 eq
+0 and said|y dijo|et dit = 0,2 | 0-1 | 0,2
+1 God|Dios|Dieu = 1 | 2 | 1
+2 let there be|sea|que soit = 3-5 | 3 | 3,6
+3 light|luz|lumière = 6 | 4-5 | 4-5
+4 and there was|y hubo|et fut = 7-9 | 6-7 | 7,10
+5 light|luz|lumière = 10 | 8 | 8-9
+
+== 4 1:6-8 eq
+0 and saw|y vio|et vit = 1 | 0-1 | 1
+1 God|Dios|Dieu = 0 | 2 | 0
+2 (marks what was seen)|(señala lo visto)|(marque ce qui est vu) = - | - | -
+3 the light|la luz|la lumière = 3-4 | 4-5 | 3-4
+4 that|que|que = 2 | 3 | 2
+5 good|buena|bonne = 5-6 | 6-7 | 5-6
+6 and separated|y separó|et sépara = 7,9 | 8-9 | 7,9
+7 God|Dios|Dieu = 8 | 10 | 8
+8 between|entre|entre = - | - | -
+9 the light|la luz|la lumière = 10-11 | 11-12 | 10-11
+10 and between (here: from)|y entre (aquí: de)|et entre (ici : de) = 12 | 13 | -
+11 the darkness|las tinieblas|les ténèbres = 13-14 | 14-15 | 12-13
+
+== 5 1:8-10 eq
+0 and called|y llamó|et nomma = 1 | 0-1 | 1
+1 God|Dios|Dieu = 0 | 2 | 0
+2 the light|la luz|la lumière = 2-3 | 3-5 | 2-3
+3 day|día|jour = 4 | 6 | 4
+4 and the darkness|y las tinieblas|et les ténèbres = 5-7 | 7-10 | 5-7
+5 he called|llamó|il nomma = 8-9 | 11-12 | 8-10
+6 night|noche|nuit = 10 | 13 | 11
+7 and there was|y hubo|et il y eut = 11-13 | 14-15 | 12-15
+8 evening|tarde|soir = 14 | 16 | 16-17
+9 and there was|y hubo|et il y eut = 15-17 | 17-18 | 18-21
+10 morning|mañana|matin = 18 | 19 | 22-23
+11 day|día|jour = 19 | 20 | 24
+12 one|uno|un = 20 | 21 | 25
+
+== 6 1:11-12 eq
+0 and said|y dijo|et dit = 0,2 | 0-1 | 0,2
+1 God|Dios|Dieu = 1 | 2 | 1
+2 let there be|haya|qu’il y ait = 3-5 | 3 | 3-5
+3 a vault, expanse|una bóveda|une voûte = 6-7 | 4-5 | 6-7
+4 in the middle of|en medio de|au milieu de = 8-11 | 6-8 | 8-9
+5 the waters|las aguas|les eaux = 12-13 | 9-10 | 10-11
+6 and let it be|y sea|et qu’elle = - | - | 12-13
+7 separating|para separar|qui sépare = 14-15 | 11-12 | 14
+8 between|entre|entre = 17 | 14 | -
+9 waters|aguas|les eaux = 16 | 13 | 15-16
+10 from the waters|de las aguas|des eaux = 18 | 15 | 17-18
+
+== 7 1:13-15 eq
+0 and made|e hizo|et fit = 0,2 | 0-1 | 1-2
+1 God|Dios|Dieu = 1 | 2 | 0
+2 (marks what was made)|(señala lo hecho)|(marque ce qui est fait) = - | - | -
+3 the vault|la bóveda|la voûte = 3-4 | 3-4 | 3-4
+4 and separated|y separó|et sépara = 5-7 | 5-6 | 5-7
+5 between|entre|entre = - | - | -
+6 the waters|las aguas|les eaux = 8-9 | 7-8 | 8-9
+7 which|que|qui = - | 9-10 | 10-11
+8 from under|debajo|sous = 10 | 11-12 | 12
+9 the vault|de la bóveda|la voûte = 11-12 | 13-14 | 13-14
+10 and between (here: from)|y entre (aquí: de)|et entre (ici : de) = 13 | 15 | -
+11 the waters|las aguas|les eaux = 14-15 | 16-17 | 15-16
+12 which|que|qui = - | 18-19 | 17-18
+13 above|encima|au-dessus = 16 | 20-21 | 19-21
+14 the vault|de la bóveda|de la voûte = 17-18 | 22-23 | 22-23
+15 and it was|y fue|et il fut = 19,21-22 | 24,26 | 24-27
+16 so|así|ainsi = 20 | 25 | 28
+
+== 8 1:16-17 eq
+0 and called|y llamó|et nomma = 1 | 0-1 | 1
+1 God|Dios|Dieu = 0 | 2 | 0
+2 the vault|la bóveda|la voûte = 2-3 | 3-5 | 2-3
+3 sky, heavens|cielo|ciel = 4 | 6 | 4
+4 and there was|y hubo|et il y eut = 5-7 | 7-8 | 5-8
+5 evening|tarde|soir = 8 | 9 | 9-10
+6 and there was|y hubo|et il y eut = 9-11 | 10-11 | 11-14
+7 morning|mañana|matin = 12 | 12 | 15-16
+8 day|día|jour = 15 | 15 | 19
+9 second|segundo|deuxième = 13-14 | 13-14 | 17-18
+
+== 9 1:18-20 eq
+0 and said|y dijo|et dit = 0,2 | 0-1 | 0,2
+1 God|Dios|Dieu = 1 | 2 | 1
+2 let them be gathered|reúnanse|qu’ils se rassemblent = 3,9-10 | 3 | 3,11-12
+3 the waters|las aguas|les eaux = 4-5 | 8-9 | 4-5
+4 from under|debajo|sous = 6 | 10-12 | 6-8
+5 the heavens|del cielo|le ciel = 7-8 | 13-14 | 9-10
+6 to|en|en = 11 | 4 | 13
+7 place|lugar|lieu = 13 | 7 | 16
+8 one|un solo|un seul = 12 | 5-6 | 14-15
+9 and let appear|y aparezca|et qu’apparaisse = 14-15,19 | 15-16 | 17-18,21
+10 the dry ground|lo seco|le sec = 16-18 | 17-18 | 19-20
+11 and it was|y fue|et il fut = 20,22-23 | 19,21 | 22-25
+12 so|así|ainsi = 21 | 20 | 26
+
+== 10 1:20-22 eq
+0 and called|y llamó|et nomma = 1 | 0-1 | 1
+1 God|Dios|Dieu = 0 | 2 | 0
+2 the dry ground|lo seco|le sec = 2-4 | 3-5 | 2-3
+3 earth|tierra|terre = 5 | 6 | 4
+4 and the gathering of|y la reunión de|et le rassemblement de = 6-8 | 7-11 | 5-8
+5 the waters|las aguas|les eaux = 9 | 12-13 | 9
+6 he called|llamó|il nomma = 10-11 | 14-15 | 10-12
+7 seas|mares|mers = 12 | 16 | 13
+8 and saw|y vio|et vit = 13,15 | 17-18 | 14,16
+9 God|Dios|Dieu = 14 | 19 | 15
+10 that|que|que = 16 | 20 | 17
+11 good|bueno|bon = 17-19 | 21-22 | 18-19
+
+== 11 1:22-26 eq
+0 and said|y dijo|et dit = 0,2 | 0-1 | 0,2
+1 God|Dios|Dieu = 1 | 2 | 1
+2 let sprout|produzca|que verdoie = 3,6 | 3 | 3,6
+3 the earth|la tierra|la terre = 4-5 | 4-5 | 4-5
+4 green growth|vegetación|verdure = 7-9 | 6-7 | 7-8
+5 plants|plantas|plantes = 10 | 8 | 9-10
+6 bearing|que den|portant = 11 | 9-10 | 11
+7 seed|semilla|semence = 12 | 11 | 12
+8 trees of|árboles|arbres = 13,15 | 12-13 | 13-15
+9 fruit|frutales|fruitiers = 14 | 14 | 16
+10 making|que den|donnant = 19 | 18-19 | 17
+11 fruit|fruto|du fruit = 20 | 20 | 21-22
+12 after its kind|según su especie|selon leur espèce = 21-25 | 21-25 | 23-25
+13 which|que|qui = - | - | -
+14 its seed (is)|su semilla|leur semence = 26-28 | 26-28 | 26-28
+15 in it|dentro|en eux = 29-30 | 29 | 29-30
+16 on|sobre|sur = 16 | 15 | 18
+17 the earth|la tierra|la terre = 17-18 | 16-17 | 19-20
+18 and it was|y fue|et il fut = 31,33-34 | 30,32 | 31-34
+19 so|así|ainsi = 32 | 31 | 35
+
+== 12 1:26-29 eq
+damage: A small hole goes through the word for ‘and trees’ (וְעֵץ); it can still be read. | Un pequeño agujero atraviesa la palabra «y árboles» (וְעֵץ); aún se puede leer. | Un petit trou traverse le mot « et des arbres » (וְעֵץ) ; il reste lisible.
+0 and brought forth|y produjo|et produisit = 0,3-4 | 0-1 | 2-3
+1 the earth|la tierra|la terre = 1-2 | 2-3 | 0-1
+2 green growth|vegetación|verdure = 5-6 | 4-5 | 4-6
+3 plants|plantas|plantes = 7 | 6 | 7-8
+4 bearing|que dan|portant = 8 | 7-8 | 9
+5 seed|semilla|semence = 9 | 9 | 10
+6 after its kind|según sus especies|selon leur espèce = 10-13 | 10-12 | 11-13
+7 and trees|y árboles|et des arbres = 14-15 | 13-14 | 14-16
+8 making|que dan|donnant = 16 | 15-16 | 17
+9 fruit|fruto|du fruit = 17 | 17 | 18-19
+10 which|con|avec = 18 | 18 | 20
+11 its seed (is)|la semilla|leur semence = 19-20 | 19-20 | 21-22
+12 in it|dentro|en eux = 21-22 | 21 | 23-24
+13 after its kind|según sus especies|selon leur espèce = 23-26 | 22-24 | 25-27
+14 and saw|y vio|et vit = 27,29 | 25-26 | 28,30
+15 God|Dios|Dieu = 28 | 27 | 29
+16 that|que|que = 30 | 28 | 31
+17 good|bueno|bon = 31-33 | 29-30 | 32-33
+
+== 13 1:29-30 eq
+0 and there was|y hubo|et il y eut = 0-2 | 0-1 | 0-3
+1 evening|tarde|soir = 3 | 2 | 4-5
+2 and there was|y hubo|et il y eut = 4-6 | 3-4 | 6-9
+3 morning|mañana|matin = 7 | 5 | 10-11
+4 day|día|jour = 10 | 8 | 14
+5 third|tercer|troisième = 8-9 | 6-7 | 12-13
+
+== 14 1:31-32 2:1-2
+head: The same words as ours where the page can be read; it is torn in one word | Las mismas palabras que el nuestro donde se puede leer; hay una rotura en una palabra | Les mêmes mots que le nôtre là où la page se lit ; elle est déchirée dans un mot
+minor: The letters that can be read agree with ours. The vowel points and accents were not compared one by one. | Las letras que se pueden leer coinciden con las nuestras. Los puntos vocálicos y los acentos no se han comparado uno por uno. | Les lettres lisibles concordent avec les nôtres. Les points-voyelles et les accents n’ont pas été comparés un à un.
+damage: The leaf is torn here, and the end of the word for ‘let there be’ (יְהִי) is lost. | La hoja está rota aquí y se ha perdido el final de la palabra «haya» (יְהִי). | La feuille est déchirée ici, et la fin du mot « qu’il y ait » (יְהִי) est perdue.
+0 and said|y dijo|et dit = 0,2 | 0-1 | 0,2
+1 God|Dios|Dieu = 1 | 2 | 1
+2 let there be|haya|qu’il y ait = 3-5 | 3 | 3-5
+3 lights|lumbreras|luminaires = 6 | 4 | 6-7
+4 in the vault of|en la bóveda de|dans la voûte de = 7-10 | 5-8 | 8-11
+5 the sky|el cielo|le ciel = 11-12 | 9 | 12
+6 to separate|para separar|pour séparer = 13-14 | 10-11 | 13-14
+7 between|entre|entre = - | - | -
+8 the day|el día|le jour = 15-16 | 12-13 | 15-16
+9 and between (here: from)|y entre (aquí: de)|et entre (ici : de) = 17 | 14 | 17
+10 the night|la noche|la nuit = 18-19 | 15-16 | 18-19
+11 and let them be|y sirvan|et qu’ils servent = 20-23 | 17-18 | 20-22
+12 for signs|de señales|de signes = 24 | 19 | 23
+13 and for appointed times|y para los tiempos señalados|et pour les temps fixés = 25-28 | 20-23 | 24-27
+14 and for days|y para los días|et pour les jours = 29-31 | 24-26 | 28-30
+15 and years|y años|et années = 32-35 | 27-30 | 31-34
+
+== 15 2:2-4 eq
+0 and let them be|y sean|et qu’ils soient = 0-3 | 0-1 | 0-2
+1 for lights|lumbreras|des luminaires = 4 | 2 | 3-4
+2 in the vault of|en la bóveda de|dans la voûte de = 5-8 | 3-6 | 5-8
+3 the sky|el cielo|ciel = 9-10 | 7 | 9
+4 to give light|para alumbrar|pour éclairer = 11 | 8-9 | 10-11
+5 on|sobre|sur = 12 | 10 | -
+6 the earth|la tierra|la terre = 13-14 | 11-12 | 12-13
+7 and it was|y fue|et il fut = 15,17-18 | 13,15 | 14-17
+8 so|así|ainsi = 16 | 14 | 18
+
+== 16 2:4-8 eq
+0 and made|e hizo|et fit = 0,2 | 0-1 | 1-2
+1 God|Dios|Dieu = 1 | 2 | 0
+2 (marks what was made)|(señala lo hecho)|(marque ce qui est fait) = - | - | -
+3 the two|las dos|les deux = 3-4 | 3-4 | 3-4
+4 lights|lumbreras|luminaires = 6 | 6 | 6
+5 great|grandes|grands = 5 | 5 | 5
+6 (marks what was made)|(señala lo hecho)|(marque ce qui est fait) = - | - | -
+7 the light|la lumbrera|le (luminaire) = 9 | 7-8 | -
+8 greater|mayor|le plus grand = 7-8 | 9 | 7-9
+9 for the rule of|para gobernar|pour gouverner = 10-11 | 10-11 | 10-11
+10 the day|el día|le jour = 12-13 | 12-13 | 12-13
+11 and|y|et = 14 | 14 | 14
+12 the light|la lumbrera|le (luminaire) = 17 | 15-16 | -
+13 lesser|menor|le plus petit = 15-16 | 17 | 15-17
+14 for the rule of|para gobernar|pour gouverner = 18-19 | 18-19 | 18-19
+15 the night|la noche|la nuit = 20-21 | 20-21 | 20-21
+16 and (also)|y (también)|et (aussi) = 22 | 22 | 22
+17 the stars|las estrellas|les étoiles = 23-24 | 23-24 | 23-24
+
+== 17 2:8-10 eq
+0 and set|y puso|et plaça = 1 | 0,2 | 2
+1 them|las|les = 2 | 1 | 1
+2 God|Dios|Dieu = 0 | 3 | 0
+3 in the vault of|en la bóveda de|dans la voûte de = 3-6 | 4-7 | 3-6
+4 the sky|el cielo|ciel = 7-8 | 8 | 7
+5 to give light|para alumbrar|pour éclairer = 9-10 | 9-10 | 8-9
+6 on|sobre|sur = 11 | 11 | -
+7 the earth|la tierra|la terre = 12-13 | 12-13 | 10-11
+
+== 18 2:10-12 eq
+0 and to rule|y para gobernar|et pour gouverner = 0-1 | 0-1 | 0-1
+1 the day|el día|le jour = 2-3 | 2-3 | 2-3
+2 and the night|y la noche|et la nuit = 4-6 | 4-6 | 4-6
+3 and to separate|y para separar|et pour séparer = 7-9 | 7-9 | 7-9
+4 between|entre|entre = - | - | -
+5 the light|la luz|la lumière = 10-11 | 10-11 | 10-11
+6 and between (here: from)|y entre (aquí: de)|et entre (ici : de) = 12 | 12 | -
+7 the darkness|las tinieblas|les ténèbres = 13-14 | 13-14 | 12-13
+8 and saw|y vio|et vit = 15,17 | 15-16 | 14,16
+9 God|Dios|Dieu = 16 | 17 | 15
+10 that|que|que = 18 | 18 | 17
+11 good|bueno|bon = 19-21 | 19-20 | 18-19
+
+== 19 2:12-13 eq
+0 and there was|y hubo|et il y eut = 0-2 | 0-1 | 0-3
+1 evening|tarde|soir = 3 | 2 | 4-5
+2 and there was|y hubo|et il y eut = 4-6 | 3-4 | 6-9
+3 morning|mañana|matin = 7 | 5 | 10-11
+4 day|día|jour = 10 | 8 | 14
+5 fourth|cuarto|quatrième = 8-9 | 6-7 | 12-13
+
+== 20 2:14-16 eq
+0 and said|y dijo|et dit = 0,2 | 0-1 | 0,2
+1 God|Dios|Dieu = 1 | 2 | 1
+2 let swarm|bullan|que grouillent = 3,6 | 3 | 3,6
+3 the waters|las aguas|les eaux = 4-5 | 4-5 | 4-5
+4 with a swarm of|un bullir de|d’un grouillement de = 7-9 | 6-8 | 7-9
+5 creatures|seres|êtres = 11 | 9 | -
+6 living|vivientes|vivants = 10 | 10 | 10
+7 and flying things|y criaturas voladoras|et des créatures volantes = 12,14-15 | 11,13-14 | 11,13-15
+8 let fly|vuelen|que volent = 13,16 | 12 | 12,16
+9 above|sobre|au-dessus de = 17 | 15 | 17-19
+10 the earth|la tierra|la terre = 18-19 | 16-17 | 20-21
+11 across|por|sur = 20 | 18 | 22
+12 the face of|la faz de|la face de = 21-23 | 19-21 | 23-25
+13 the vault of|la bóveda de|la voûte de = 27 | 22-24 | 26-28
+14 the sky|el cielo|ciel = 24-26 | 25 | 29
+
+== 21 2:17-21
+head: The same words as ours; a hole in the page takes parts of two words | Las mismas palabras que el nuestro; un agujero se lleva parte de dos palabras | Les mêmes mots que le nôtre ; un trou emporte une partie de deux mots
+minor: What can be read agrees with ours. The vowel points and accents were not compared one by one. | Lo que se puede leer coincide con lo nuestro. Los puntos vocálicos y los acentos no se han comparado uno por uno. | Ce qui se lit concorde avec le nôtre. Les points-voyelles et les accents n’ont pas été comparés un à un.
+damage: A small hole takes parts of letters in ‘God’ and ‘that’ (אֱלֹהִים כִּי). | Un pequeño agujero se lleva parte de las letras de «Dios» y «que» (אֱלֹהִים כִּי). | Un petit trou emporte une partie des lettres de « Dieu » et « que » (אֱלֹהִים כִּי).
+0 and created|y creó|et créa = 0,2 | 0-1 | 1-2
+1 God|Dios|Dieu = 1 | 2 | 0
+2 (marks what was created)|(señala lo creado)|(marque ce qui est créé) = - | - | -
+3 the sea creatures|las bestias marinas|les bêtes marines = 5-6 | 5-6 | 5-6
+4 great|grandes|grandes = 3-4 | 3-4 | 3-4
+5 and|y|et = 7 | 7 | 7
+6 every|todo|tous = 8 | 8 | 8
+7 creature|ser|les êtres = 11 | 9 | 9-10
+8 living|viviente|vivants = 9 | 10 | 11
+9 that moves|que se mueve|qui se meuvent = 10 | 11-13 | 12-14
+10 with which|del cual|et dont = 12-13 | 14-15 | 15-16
+11 swarmed|bullen|grouillent = 16 | 16 | 19
+12 the waters|las aguas|les eaux = 14-15 | 17-18 | 17-18
+13 after their kinds|según sus especies|selon leur espèce = 17-19 | 19-21 | 20-22
+14 and|y|et = 20 | 22 | 23
+15 every|toda|toutes = 21 | 23 | 24
+16 flying thing|criatura voladora|les créatures volantes = 23-24 | 24-25 | 25-27
+17 with wings|alada|ailées = 22 | 26 | 28
+18 after its kind|según su especie|selon leur espèce = 25-27 | 27-29 | 29-31
+19 and saw|y vio|et vit = 28,30 | 30-31 | 32,34
+20 God|Dios|Dieu = 29 | 32 | 33
+21 that|que|que = 31 | 33 | 35
+22 good|bueno|bon = 32-34 | 34-35 | 36-37
+
+== 22 2:21-24 eq
+0 and blessed|y bendijo|et bénit = 0,2 | 0,2 | 0,3
+1 them|los|les = 3 | 1 | 2
+2 God|Dios|Dieu = 1 | 3 | 1
+3 saying|diciendo|en disant = - | 4 | -
+4 be fruitful|sean fecundos|soyez féconds = 4-5 | 5-6 | 4-5
+5 and multiply|y multiplíquense|et multipliez-vous = 6-7 | 7-8 | 6-8
+6 and fill|y llenen|et remplissez = 8 | 9 | 9
+7 (marks what is filled)|(señala lo llenado)|(marque ce qui est rempli) = - | - | -
+8 the waters|las aguas|les eaux = 9-10 | 10-11 | 10-11
+9 in the seas|de los mares|des mers = 11-13 | 12-14 | 12-13
+10 and the flying things|y las criaturas voladoras|et les créatures volantes = 14,16-18 | 15,17-19 | 14,16-18
+11 let multiply|multiplíquense|se multiplient = 15,19 | 16 | 15,19-20
+12 on the earth|sobre la tierra|sur la terre = 20-22 | 20-22 | 21-23
+
+== 23 2:24-25 eq
+0 and there was|y hubo|et il y eut = 0-2 | 0-1 | 0-3
+1 evening|tarde|soir = 3 | 2 | 4-5
+2 and there was|y hubo|et il y eut = 4-6 | 3-4 | 6-9
+3 morning|mañana|matin = 7 | 5 | 10-11
+4 day|día|jour = 10 | 8 | 14
+5 fifth|quinto|cinquième = 8-9 | 6-7 | 12-13
+
+== 24 2:26-28 eq
+0 and said|y dijo|et dit = 0,2 | 0-1 | 0,2
+1 God|Dios|Dieu = 1 | 2 | 1
+2 let bring forth|produzca|que produise = 3,6-7 | 3 | 3,6
+3 the earth|la tierra|la terre = 4-5 | 4-5 | 4-5
+4 creatures|seres|êtres = 9 | 6 | 7-8
+5 living|vivientes|vivants = 8 | 7 | 9
+6 after their kind|según sus especies|selon leur espèce = 10-12 | 8-10 | 10-12
+7 livestock|ganado|bétail = 13 | 11 | 13-14
+8 and creeping things|reptiles|des bêtes rampantes = 14-15 | 12 | 15-17
+9 and wild animals of|y animales salvajes de|et des animaux sauvages de = 16-20 | 13-16 | 18-22
+10 the earth|la tierra|la terre = 21-22 | 17-18 | 23-24
+11 after their kind|según sus especies|selon leur espèce = 23-25 | 19-21 | 25-27
+12 and it was|y fue|et il fut = 26,28-29 | 22,24 | 28-31
+13 so|así|ainsi = 27 | 23 | 32
+
+== 25 2:28-32 eq
+0 and made|e hizo|et fit = 0,2 | 0-1 | 1-2
+1 God|Dios|Dieu = 1 | 2 | 0
+2 (marks what was made)|(señala lo hecho)|(marque ce qui est fait) = - | - | -
+3 the wild animals of|los animales salvajes de|les animaux sauvages de = 3-6 | 3-6 | 3-6
+4 the earth|la tierra|la terre = 7-8 | 7-8 | 7-8
+5 after their kind|según sus especies|selon leur espèce = 9-11 | 9-11 | 9-11
+6 and|y|et = - | - | -
+7 the livestock|el ganado|le bétail = 12-13 | 12-13 | 12-13
+8 after their kind|según sus especies|selon son espèce = 14-16 | 14-16 | 14-16
+9 and|y|et = 17 | 17 | 17
+10 every|todo|toutes = 18 | 18 | 18
+11 creeping thing of|reptil del|les bêtes rampantes de = 19-22 | 19-20 | 19-22
+12 the ground|suelo|le sol = 23 | 21 | 23
+13 after its kind|según su especie|selon leur espèce = 24-26 | 22-24 | 24-26
+14 and saw|y vio|et vit = 27,29 | 25-26 | 27,29
+15 God|Dios|Dieu = 28 | 27 | 28
+16 that|que|que = 30 | 28 | 30
+17 good|bueno|bon = 31-33 | 29-30 | 31-32
+
+== 26 2:32 3:1-4 eq
+0 and said|y dijo|et dit = 0,2 | 0-1 | 0,2
+1 God|Dios|Dieu = 1 | 2 | 1
+2 let us make|hagamos|faisons = 3-5 | 3 | 3
+3 humankind|a la humanidad|l’homme = 6 | 4-6 | 4
+4 in our image|a nuestra imagen|à notre image = 7-9 | 7-9 | 5-7
+5 after our likeness|conforme a nuestra semejanza|selon notre ressemblance = 10-13 | 10-13 | 8-10
+6 and let them rule|y que dominen|et qu’ils règnent = 14-17 | 14-16 | 11-13
+7 over the fish of|sobre los peces de|sur les poissons de = 18-20 | 17-20 | 14-17
+8 the sea|el mar|la mer = 21-22 | 21 | 18-19
+9 and over the flying things of|las criaturas voladoras de|et sur les créatures volantes de = 23-26 | 22-25 | 20-24
+10 the sky|el cielo|ciel = 27-28 | 26 | 25
+11 and over the livestock|el ganado|et sur le bétail = 29-30 | 27-28 | 26-28
+12 and over all|y sobre toda|et sur toute = 31-32 | 29 | 29-30
+13 the earth|la tierra|la terre = 33 | 30-31 | 31-32
+14 and over every|y todo|et sur toutes = 34-35 | 32-33 | 33-35
+15 creeping thing|reptil|les bêtes rampantes = 36-37 | 34 | 36-38
+16 that creeps|que se arrastra|qui rampent = 38-39 | 35-37 | 39-40
+17 on|sobre|sur = 40 | 38 | 41
+18 the earth|la tierra|la terre = 41-42 | 39-40 | 42-43
+
+== 27 3:4-7 eq
+0 and created|y creó|et créa = 0,2 | 0-1 | 1-2
+1 God|Dios|Dieu = 1 | 2 | 0
+2 (marks what was created)|(señala lo creado)|(marque ce qui est créé) = - | - | -
+3 the human|al ser humano|l’homme = 3-4 | 3-5 | 3
+4 in his image|a su imagen|à son image = 5-7 | 6-8 | 4-6
+5 in the image of|a imagen de|à l’image de = 8-11 | 9-11 | 7-9
+6 God|Dios|Dieu = 12 | 12 | 10
+7 he created|creó|il créa = 13-14 | 14 | 11,13
+8 him|lo|le = 15 | 13 | 12
+9 male|varón|mâle = 16 | 15 | 14
+10 and female|y hembra|et femelle = 17-18 | 16-17 | 15-16
+11 he created|creó|il créa = 19-20 | 19 | 17,19
+12 them|los|les = 21 | 18 | 18
+
+== 28 3:7-11 eq
+0 and blessed|y bendijo|et bénit = 0,2 | 0,2 | 0,3
+1 them|los|les = 3 | 1 | 2
+2 God|Dios|Dieu = 1 | 3 | 1
+3 and said|y dijo|et dit = 4,6 | 4,6 | 4,7
+4 to them|les|leur = 7-8 | 5 | 6
+5 God|Dios|Dieu = 5 | 7 | 5
+6 be fruitful|sean fecundos|soyez féconds = 9-10 | 8-9 | 8-9
+7 and multiply|y multiplíquense|et multipliez-vous = 11-12 | 10-11 | 10-12
+8 and fill|y llenen|et remplissez = 13 | 12 | 13
+9 (marks what is filled)|(señala lo llenado)|(marque ce qui est rempli) = - | - | -
+10 the earth|la tierra|la terre = 14-15 | 13-14 | 14-15
+11 and subdue it|y sométanla|et soumettez-la = 16-18 | 15-16 | 16-18
+12 and rule|y dominen|et régnez = 19-20 | 17-18 | 19-20
+13 over the fish of|sobre los peces de|sur les poissons de = 21-23 | 19-22 | 21-24
+14 the sea|el mar|la mer = 24-25 | 23 | 25-26
+15 and over the flying things of|las criaturas voladoras de|et sur les créatures volantes de = 26-29 | 24-27 | 27-31
+16 the sky|el cielo|ciel = 30-31 | 28 | 32
+17 and over every|y todo|et sur tout = 32-33 | 29-30 | 33-35
+18 living thing|ser viviente|être vivant = 34-35 | 31-32 | 36-37
+19 that creeps|que se mueve|qui rampe = 36-37 | 33-35 | 38-39
+20 on|sobre|sur = 38 | 36 | 40
+21 the earth|la tierra|la terre = 39-40 | 37-38 | 41-42
+
+== 29 3:11-15 eq
+0 and said|y dijo|et dit = 0,2 | 0-1 | 0,2
+1 God|Dios|Dieu = 1 | 2 | 1
+2 see, look|miren|voici = 3 | 3 | 3
+3 I have given|he dado|j’ai donné = 4-6 | 5-6 | 4,6-7
+4 to you|les|vous = 7 | 4 | 5
+5 (marks what is given)|(señala lo dado)|(marque ce qui est donné) = - | - | -
+6 every|toda|toutes = 8 | 7 | 8
+7 plant|planta|les plantes = 11 | 8 | 9-10
+8 seeding|que da|portant = 10 | 9-10 | 11
+9 seed|semilla|semence = 9 | 11 | 12
+10 which (is)|que (está)|qui (est) = - | - | -
+11 on|sobre|sur = 12 | 12 | 13
+12 the face of|la faz de|la face de = 13-15 | 13-15 | 14-16
+13 all|toda|toute = 16-17 | 16 | 17
+14 the earth|la tierra|la terre = 18 | 17-18 | 18-19
+15 and|y|et = 19 | 19 | 20
+16 every|todo|tous = 20 | 20 | 21
+17 tree|árbol|les arbres = 21 | 21 | 22-23
+18 which|cuyo|dont = - | 22 | 24
+19 in it (has)|lleva|porte = 26-27 | 24 | 27
+20 fruit of|fruto|le fruit = 25 | 23 | 25-26
+21 a tree|(del árbol)|(de l’arbre) = - | - | -
+22 seeding|(que da)|(portant) = 24 | - | -
+23 seed|semilla|semence = 22-23 | 25 | 28
+24 for you|su|vous = 30 | 27 | 30
+25 it shall be|serán|ils serviront = 28-29 | 26 | 29,31
+26 for food|alimento|de nourriture = 31-32 | 28 | 32-33
+
+== 30 3:16-19 eq
+0 and to every|y a todo|et à tous = 0-2 | 0-2 | 0-2
+1 animal of|animal salvaje de|les animaux sauvages de = 3-5 | 3-5 | 3-6
+2 the earth|la tierra|la terre = 6-7 | 6-7 | 7-8
+3 and to every|y a toda|et à toutes = 8 | 8-9 | 9-10
+4 flying thing of|criatura voladora del|les créatures volantes du = 9-11 | 10-12 | 11-14
+5 the sky|cielo|ciel = 12-13 | 13 | 15
+6 and to everything|y a todo lo|et à tout ce = 14-15 | 14-17 | 16-19
+7 that creeps|que se arrastra|qui rampe = 16-17 | 18-20 | 20-21
+8 on|sobre|sur = 18 | 21 | 22
+9 the earth|la tierra|la terre = 19-20 | 22-23 | 23-24
+10 which|(que)|et qui = - | - | 25-26
+11 in it (has)|en sí|a en soi = 23-24 | 26-27 | 27-29
+12 breath, soul|aliento, alma|souffle, âme = - | - | -
+13 living|vida|la vie = 21-22 | 24-25 | 30-31
+14 (marks what is given; ‘I give’ is carried over from verse 29)|(señala lo dado; «les doy» viene del versículo 29)|(marque ce qui est donné ; « je donne » vient du verset 29) = 25-26 | 28-29 | 32-33
+15 every|toda|toute = 27 | 30 | 34
+16 green|verde|verte = 28 | 32 | 36
+17 plant|planta|plante = 29 | 31 | 35
+18 for food|por alimento|pour nourriture = 30-31 | 33-34 | 37-38
+19 and it was|y fue|et il fut = 32,34-35 | 35,37 | 39-42
+20 so|así|ainsi = 33 | 36 | 43
+
+== 31 3:19-22
+head: The same words as ours; an ink blot touches two of them | Las mismas palabras que el nuestro; un borrón de tinta toca dos de ellas | Les mêmes mots que le nôtre ; une tache d’encre en touche deux
+minor: The letters that can be read agree with ours. The vowel points and accents were not compared one by one. | Las letras que se pueden leer coinciden con las nuestras. Los puntos vocálicos y los acentos no se han comparado uno por uno. | Les lettres lisibles concordent avec les nôtres. Les points-voyelles et les accents n’ont pas été comparés un à un.
+damage: A blot of ink covers parts of letters where ‘he had made’ ends and ‘and look’ begins (עָשָׂה וְהִנֵּה). | Un borrón de tinta tapa parte de las letras donde termina «había hecho» y empieza «y he aquí» (עָשָׂה וְהִנֵּה). | Une tache d’encre couvre en partie des lettres là où finit « il avait fait » et commence « et voici » (עָשָׂה וְהִנֵּה).
+0 and saw|y vio|et vit = 0,2 | 0-1 | 0,2
+1 God|Dios|Dieu = 1 | 2 | 1
+2 (marks what was seen)|(señala lo visto)|(marque ce qui est vu) = - | - | -
+3 all|todo|tout = 3 | 3 | 3
+4 that|lo que|ce que = 4 | 4-5 | 4-5
+5 he had made|había hecho|il avait fait = 5-7 | 6-7 | 6-7
+6 and look|y he aquí|et voici = 8-9 | 8-10 | 8-9
+7 good|bueno|bon = 10-11,13 | 11,13 | 10,12
+8 very|muy|très = 12 | 12 | 11
+9 and there was|y hubo|et il y eut = 14-16 | 14-15 | 13-16
+10 evening|tarde|soir = 17 | 16 | 17-18
+11 and there was|y hubo|et il y eut = 18-20 | 17-18 | 19-22
+12 morning|mañana|matin = 21 | 19 | 23-24
+13 day|día|jour = 24 | 22 | 27
+14 the sixth|el sexto|le sixième = 22-23 | 20-21 | 25-26
