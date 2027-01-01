@@ -518,6 +518,7 @@ Added 2026-12-27 from Romans 12:
 | revelation-12.html | n12-13 | 14:12 has the “same double description” as 12:17 | 14:12 has “the faith of Jesus”, not “the testimony” |
 | revelation-13.html | n13-3 | the Lamb's participle again “eight verses from here” (v8) | five verses |
 | revelation-13.html | n13-5 | Theodotion 7:8 has “the identical four words” stoma laloun megala | three words |
+| revelation-18.html | n18-4 | penthos stands in four verses, “three here” | two of the four are in this chapter (18:7, 18:8) |
 | revelation-13.html | n13-16 | P115 “only published in 2005” | to check: P.Oxy. LXVI 4499 appeared in 1999 |
 
 ## French verse wording to decide (French sessions)
@@ -566,3 +567,10 @@ Added 2026-12-27 from Romans 12:
 | ✅ done (French matched to EN/ES) | source/fr/revelation-16.html | 16:6 | « Ils le méritent. » | « Ils en sont dignes. » (“They are worthy” (axioi), echo of 3:4) | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-21.html | 21:6 | « Elles se sont produites. » | « Elles sont arrivées. » (plural of the “It has happened” of 16:17) | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-14.html | 14:18 | « celui qui a autorité sur le feu, appela d'une voix forte » | « celui qui a autorité sur le feu — et il appela d'une voix forte » (the broken sentence of the Greek printed here) | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/revelation-13.html | 13:3 | « émerveillée » | « saisie d’étonnement » (“marveled”, echoed at 17:6-8) | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/revelation-17.html | 17:6 | « je fus saisi d'un grand étonnement » | « je m'étonnai d'un grand étonnement » (the Greek doubled word) | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/revelation-17.html | 17:11 | « est elle-même un huitième roi ; elle est du nombre des sept, et elle s'en va » | « il est lui-même un huitième ; il est du nombre des sept, et il s'en va » (autos, masculine; no “king” in the Greek) | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/revelation-17.html | 17:14 | « choisis » | « élus » (echo of Matthew 22:14) | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/revelation-18.html | 18:17 | « ont été dévastées » | « ont été changées en désolation » (same verb as 17:16) | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/revelation-18.html | 18:19 | « elle a été dévastée » | « elle a été désolée » (same verb as 17:16) | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/revelation-18.html | 18:20 | « Dieu a prononcé votre jugement contre elle » | « Dieu a jugé votre jugement sur elle » (the Greek cognate) | EN and ES keep it |
