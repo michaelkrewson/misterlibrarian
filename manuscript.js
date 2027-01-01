@@ -12,8 +12,9 @@
     matthew: ["Matthew", "Mateo", "Matthieu"], romans: ["Romans", "Romanos", "Romains"],
     exodus: ["Exodus", "Éxodo", "Exode"],
     psalms: ["Psalm", "Salmo", "Psaume"],
-    hebrews: ["Hebrews", "Hebreos", "Hébreux"] }[BOOK.split("-")[0]];
-  var GREEK = /^(john|matthew|romans|hebrews)-/.test(BOOK);     // the other codex pages are Hebrew
+    hebrews: ["Hebrews", "Hebreos", "Hébreux"],
+    "1-corinthians": ["1 Corinthians", "1 Corintios", "1 Corinthiens"] }[BOOK.replace(/-\d+$/, "")];
+  var GREEK = /^(john|matthew|romans|1-corinthians|hebrews)-/.test(BOOK);     // the other codex pages are Hebrew
   var CH = TAG.getAttribute("data-chapter") || ((document.querySelector("article.chapter .vrs[id]") || {}).id || "v53-").slice(1).split("-")[0];
   var LANG = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
   var L = LANG === "es" ? 1 : LANG === "fr" ? 2 : 0;     // which of the three texts this page is in
@@ -131,7 +132,7 @@
       trial: "Les correspondances entre les mots et la lecture du manuscrit sont les nôtres ; aucun spécialiste de l’hébreu ne les a encore vérifiées."
     }][L]);
   }
-  if (BOOK) T.ref = NAMES[L] + " " + BOOK.split("-")[1] + ":";
+  if (BOOK) T.ref = NAMES[L] + " " + BOOK.replace(/^.*-/, "") + ":";
   var ORIG = GREEK ? { lang: "grc", dir: "ltr", line: "grk", letter: /[\u0370-\u03ff\u1f00-\u1fff]/, zoom: 1 }
                   : { lang: "he", dir: "rtl", line: "heb", letter: /[א-ת]/, zoom: BOOK ? 0.4 : 0.5 };
   var VERSES = 'article.chapter .vrs[id^="v' + (BOOK ? "" : CH + "-") + '"]';
