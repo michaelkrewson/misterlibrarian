@@ -51,6 +51,8 @@ book = next(b for b, u in D.USFM.items() if u == code)
 names = [D.DE_BOOK[book]] + TITLES.get(book, [])
 names += [n.replace(". ", " ") for n in names]
 want = {f"{n} {c}": c for n in names for c in chapters}
+if code in ("OBA", "PHM", "2JN", "3JN", "JUD"):  # one-chapter books are titled without a number
+    want.update({n: 1 for n in names})
 for key, rel in EPUBS.items():
     path = os.path.join(DIR, rel)
     if not os.path.exists(path):
