@@ -133,12 +133,13 @@ why: The manuscript reads οὔτε κραυγὴ οὔτε πένθος, ‘nei
 * 22 ΟΤΙ 2:29 604-712
 sg: because | porque | parce que
 og: any more | ya | plus
-why: Where our Greek repeats ἔτι, ‘any more’, before ‘the first things’, the manuscript has ὅτι, ‘because’. | Donde nuestro griego repite ἔτι, «ya», antes de «las primeras cosas», el manuscrito tiene ὅτι, «porque». | Là où notre grec répète ἔτι, « plus », avant « les premières choses », le manuscrit a ὅτι, « parce que ».
+why: Where our Greek repeats ἔτι, ‘any more’, before ‘the first things’, the manuscript seems to have ὅτι, ‘because’. Its first letter is round with a cross-stroke and may be an altered ε, which would give ἔτι, as ours. | Donde nuestro griego repite ἔτι, «ya», antes de «las primeras cosas», el manuscrito parece tener ὅτι, «porque». Su primera letra es redonda, con un trazo cruzado, y puede ser una ε retocada, lo que daría ἔτι, como el nuestro. | Là où notre grec répète ἔτι, « plus », avant « les premières choses », le manuscrit semble avoir ὅτι, « parce que ». Sa première lettre est ronde, barrée d’un trait, et peut être un ε retouché, ce qui donnerait ἔτι, comme chez nous.
+?
 * 24 ΠΡΟΒΑΤΑ 2:30 100-415
 sg: sheep | ovejas | brebis
 og: first things | primeras cosas | premières choses
 why: The first writing says ‘the sheep have gone away’, πρόβατα. An ω written above and dots on the letters correct it to πρῶτα, ‘first things’, which is ours. | La primera escritura dice «las ovejas se fueron», πρόβατα. Una ω escrita encima y unos puntos sobre las letras la corrigen a πρῶτα, «primeras cosas», como la nuestra. | La première écriture dit « les brebis s’en sont allées », πρόβατα. Un ω écrit au-dessus et des points sur les lettres le corrigent en πρῶτα, « premières choses », comme chez nous.
-minor: ‘Death’ has no ‘the’. ‘Tear’ is first written δάκρυ, another form of the word, with the ending of ours added above. | «Muerte» va sin artículo. «Lágrima» está escrita primero δάκρυ, otra forma de la palabra, y encima se añade la terminación de la nuestra. | « Mort » est sans article. « Larme » est d’abord écrit δάκρυ, autre forme du mot, et la finale du nôtre est ajoutée au-dessus.
+minor: ‘Death’ has no ‘the’. In ‘tear’ the ending of our word (ον) is written above the line, and a letter looks rubbed out after the δ. | «Muerte» va sin artículo. En «lágrima» la terminación de nuestra palabra (ον) está escrita sobre el renglón, y parece haber una letra borrada después de la δ. | « Mort » est sans article. Dans « larme », la finale de notre mot (ον) est écrite au-dessus de la ligne, et une lettre semble effacée après le δ.
 
 == 5 2:31-38
 head: ‘He says to me’ | «Me dice» | « Il me dit »
@@ -205,6 +206,7 @@ why: ‘And he says to me’ where ours has the past. | «Y me dice» donde el n
 sg: I have become | he llegado a ser | je suis devenu
 og: they have happened | han sucedido | elles sont arrivées
 why: The manuscript reads γέγονα ἐγώ, ‘I have become’, before ‘the Alpha and the Omega’. Dots stand above these letters, a way of marking them for correction. | El manuscrito dice γέγονα ἐγώ, «he llegado a ser», antes de «el Alfa y la Omega». Sobre estas letras hay puntos, una forma de señalarlas para corregirlas. | Le manuscrit lit γέγονα ἐγώ, « je suis devenu », avant « l’Alpha et l’Oméga ». Des points sont placés au-dessus de ces lettres, une façon de les signaler à corriger.
+damage: The last letter of ‘for nothing’ (δωρεάν) is damaged on the photo. | La última letra de «de balde» (δωρεάν) está dañada en la foto. | La dernière lettre de « gratuitement » (δωρεάν) est abîmée sur la photo.
 
 == 7 2:45-48 3:1
 head: ‘My son’ | «Mi hijo» | « Mon fils »
@@ -299,7 +301,7 @@ damage: After the second word (δὲ) a few letters stand with dots over them, a
 30 wife|mujer|femme = 31 | 29 | 28
 31 of the|del|de = 32-33 | 30 | 29
 32 Lamb|Cordero|Agneau = 34 | 31 | 30
-minor: Small letters above the line change the form of ‘full’ so that it goes with ‘bowls’; the first writing is like ours. | Unas letras pequeñas sobre el renglón cambian la forma de «llenas» para que concuerde con «copas»; la primera escritura es como la nuestra. | De petites lettres au-dessus de la ligne changent la forme de « pleines » pour l’accorder avec « coupes » ; la première écriture est comme la nôtre.
+minor: Small letters above the line change the ending of ‘full’; the first writing is like ours. | Unas letras pequeñas sobre el renglón cambian la terminación de «llenas»; la primera escritura es como la nuestra. | De petites lettres au-dessus de la ligne changent la finale de « pleines » ; la première écriture est comme la nôtre.
 
 == 10 3:25-33
 0 and|y|et = 0 | 0 | 0
@@ -409,7 +411,7 @@ head: The first writing has north twice and no west; it is corrected above the l
 sg: north (a second time) | norte (por segunda vez) | nord (une deuxième fois)
 og: south | sur | sud
 why: The third side is first written βορρᾶ, ‘north’, again. The letters are cancelled and νότου, ‘south’, is written above. | El tercer lado se escribe primero βορρᾶ, «norte», otra vez. Las letras están anuladas y encima se escribe νότου, «sur». | Le troisième côté est d’abord écrit βορρᾶ, « nord », une nouvelle fois. Les lettres sont annulées et νότου, « sud », est écrit au-dessus.
-* 16 ΝΟΤΟΥ 4:5 218-442
+* 16 ΝΟΤΟΥ 4:5 240-478
 sg: south | sur | sud
 og: west | oeste | ouest
 why: The fourth side is first written νότου, ‘south’. It is cancelled and δυσμῶν, ‘west’, is written above. After both corrections the order is ours. | El cuarto lado se escribe primero νότου, «sur». Está anulado y encima se escribe δυσμῶν, «oeste». Con las dos correcciones el orden es el nuestro. | Le quatrième côté est d’abord écrit νότου, « sud ». C’est annulé et δυσμῶν, « ouest », est écrit au-dessus. Après les deux corrections, l’ordre est le nôtre.
@@ -640,7 +642,7 @@ head: The second ‘twelve’ is added above the line | El segundo «doce» est�
 * 4 ΙΒ 5:8 235-345 ^-28
 sg: 12 (added above) | 12 (añadido encima) | 12 (ajouté au-dessus)
 why: The first writing goes from ‘the 12 gates’ straight to ‘pearls’. The second 12, written as letters, is added above the line. | La primera escritura pasa de «las 12 puertas» directamente a «perlas». El segundo 12, escrito con letras, está añadido encima. | La première écriture passe de « les 12 portes » directement à « perles ». Le second 12, écrit en lettres, est ajouté au-dessus.
-damage: Line 16 is worn: one letter in ‘transparent’ cannot be told apart with certainty. | El renglón está gastado: una letra de «transparente» no se distingue con seguridad. | La ligne est usée : une lettre de « transparent » ne se distingue pas avec certitude.
+damage: This line is worn: one letter in ‘transparent’ cannot be told apart with certainty. | El renglón está gastado: una letra de «transparente» no se distingue con seguridad. | La ligne est usée : une lettre de « transparent » ne se distingue pas avec certitude.
 minor: The last two letters of ‘gates’ (ων) are written a second time at the start of the next line, with marks over them. Other differences are only spelling. | Las dos últimas letras de «puertas» (ων) se repiten al principio del renglón siguiente, con marcas encima. Las demás diferencias son de ortografía. | Les deux dernières lettres de « portes » (ων) sont répétées au début de la ligne suivante, avec des signes au-dessus. Les autres différences sont d’orthographe.
 
 == 22 5:16-21
@@ -701,7 +703,8 @@ head: ‘Shine in her’ | «Alumbren en ella» | « Brillent en elle »
 26 Lamb|Cordero|Agneau = 30 | 28 | 24
 * - Ε 5:25 665-752
 sg: in | en | en
-why: A small Ε with a stroke for ν, that is ἐν, stands at the end of the line: ‘to shine in her’. Ours has ‘to shine on her’, without the word. | Una Ε pequeña con un trazo por la ν, es decir ἐν, está al final del renglón: «que alumbren en ella». El nuestro no tiene esa palabra. | Un petit Ε avec un trait pour le ν, soit ἐν, se trouve au bout de la ligne : « pour briller en elle ». Le nôtre n’a pas ce mot.
+why: A small Ε with a stroke for ν, that is ἐν, stands at the end of the line: ‘to shine in her’. Ours has ‘to shine on her’, without the word. It is the size of the scribe’s own small letters at line ends, but whether it was first written or added afterwards I cannot say for certain; without it the line is the same as ours. | Una Ε pequeña con un trazo por la ν, es decir ἐν, está al final del renglón: «que alumbren en ella». El nuestro no tiene esa palabra. Tiene el tamaño de las letras pequeñas que el propio escriba pone al final de renglón, pero no puedo asegurar si se escribió al principio o se añadió después; sin ella, el renglón es igual al nuestro. | Un petit Ε avec un trait pour le ν, soit ἐν, se trouve au bout de la ligne : « pour briller en elle ». Le nôtre n’a pas ce mot. Il a la taille des petites lettres que le scribe lui-même met en fin de ligne, mais je ne peux pas affirmer s’il fut écrit d’emblée ou ajouté ensuite ; sans lui, la ligne est la même que la nôtre.
+?
 
 == 24 5:30-37
 0 and|Y|Les = 0 | 0 | -
@@ -788,7 +791,7 @@ why: The manuscript says οὐρανοῦ, ‘heaven’, in the short sacred-sty
 sg: they may enter | entren | qu’ils entrent
 og: anything may enter | entre | qu’entre
 why: The verb is plural here, εἰσέλθωσιν, though ‘anything common’ is singular. The sense is the same. | El verbo va aquí en plural, εἰσέλθωσιν, aunque «nada común» es singular. El sentido es el mismo. | Le verbe est ici au pluriel, εἰσέλθωσιν, alors que « rien de profane » est au singulier. Le sens est le même.
-* - Ο 5:48 520-575
+* - Ο 5:48 578-630
 sg: the one who | el que | celui qui
 why: An ὁ seems to stand before ‘doing’: ‘and the one who does abomination’. The letter is worn. | Parece haber un ὁ antes de «practique»: «y el que hace abominación». La letra está gastada. | Un ὁ semble précéder « qui pratique » : « et celui qui fait l’abomination ». La lettre est usée.
 ?
