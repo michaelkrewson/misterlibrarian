@@ -431,6 +431,8 @@
       pp.setAttribute("aria-label", audio.paused ? T.resume : T.pause);
       var tabs = $(".mt-tabbar");
       var under = tabs && getComputedStyle(tabs).display !== "none" ? tabs.offsetHeight : 0;
+      var install = $(".mt-app-bar");   // the get-the-app bar, when it is showing: sit above it
+      if (install && install.offsetHeight) under = Math.max(under, window.innerHeight - install.getBoundingClientRect().top);
       pill.style.bottom = "calc(" + (under + 14) + "px + env(safe-area-inset-bottom))";
     }
 
