@@ -5,7 +5,8 @@
 //   1. A pre-generated narration MP3, when one exists for this chapter. The
 //      build stamps the Listen button with data-audio="audio/genesis-N.mp3"
 //      only when that file is actually present, so every reader hears the same
-//      single warm-narrator voice. Generate those files with gen_audio.py.
+//      single warm-narrator voice. Where timings/<lang>/<slug>.json exists, the
+//      word being spoken is lit and the page follows it.
 //
 //   2. Browser speech (the Web Speech API) as a zero-cost fallback that works
 //      on any device with no files to host. It reads each verse in order,
@@ -45,6 +46,7 @@
         "Microsoft Guy Online (Natural)"
       ],
       narrated: "🎙️ Narrated reading",
+      words: "Highlight words", on: "on", off: "off", followAlong: "↓ Follow along",
       play: "▶ Play", pause: "❙❙ Pause", resume: "▶ Resume", stop: "■ Stop",
       voice: "Voice", speed: "Speed",
       voiceAria: "Reading voice", speedAria: "Reading speed",
@@ -66,6 +68,7 @@
         "Google español de Estados Unidos"
       ],
       narrated: "🎙️ Lectura narrada",
+      words: "Resaltar palabras", on: "sí", off: "no", followAlong: "↓ Seguir la voz",
       play: "▶ Reproducir", pause: "❙❙ Pausa", resume: "▶ Reanudar",
       stop: "■ Detener",
       voice: "Voz", speed: "Velocidad",
@@ -238,6 +241,267 @@
     return row;
   }
 
+  // ---- Word-by-word highlight for recordings -------------------------------
+  //
+  // timings/<lang>/<slug>.json (tools/align_audio.py) says when each word of the
+  // page is spoken in the recording. Everything follows audio.currentTime, never
+  // a clock, so pause, seek and any speed need nothing of their own. Words are
+  // painted with the CSS Highlight API: the page's markup is not touched, so
+  // notes, cross-references and the scroll view keep working. A word the aligner
+  // wasn't sure of (a negative time), a verse whose wording has changed since,
+  // or a browser without the API lights the whole verse instead. A recording
+  // whose size or length differs from the file's gets no highlight at all.
+
+  var WORD = /[^\s—–]+/g, REAL = /[0-9A-Za-zÀ-ɏ]/;   // align_audio.py splits the same way
+  var SKIP = "button, .notelink, .xrefs, .vclip, .v-note, .v-editor";   // other scripts add buttons inside the line
+  var FOLLOW_KEY = "mtlib_follow_words";
+
+  function fingerprint(text) {
+    var h = 0x811c9dc5;
+    for (var i = 0; i < text.length; i++) h = Math.imul(h ^ text.charCodeAt(i), 0x01000193);
+    return ("0000000" + (h >>> 0).toString(16)).slice(-8);
+  }
+
+  // [{text, range}] for each spoken word of one verse line.
+  function wordRanges(line) {
+    var walker = document.createTreeWalker(line, NodeFilter.SHOW_TEXT), node, text = "", at = [], out = [], m;
+    while ((node = walker.nextNode())) {
+      var skip = node.parentElement.closest(SKIP);
+      if (skip && line.contains(skip)) continue;
+      at.push([text.length, node]);
+      text += node.nodeValue;
+    }
+    function point(pos, isEnd) {
+      var i = at.length - 1;
+      while (i > 0 && at[i][0] > (isEnd ? pos - 1 : pos)) i--;
+      return [at[i][1], pos - at[i][0]];
+    }
+    WORD.lastIndex = 0;
+    while ((m = WORD.exec(text))) {
+      if (!REAL.test(m[0])) continue;
+      var a = point(m.index, false), b = point(m.index + m[0].length, true), range = document.createRange();
+      range.setStart(a[0], a[1]);
+      range.setEnd(b[0], b[1]);
+      out.push({ text: m[0], range: range });
+    }
+    return out;
+  }
+
+  function addHighlight(bar, audio, src) {
+    var m = /\/narration\/(\w+)\/([\w-]+)\.mp3/.exec(src);
+    if (!m || !window.fetch) return;
+    fetch("timings/" + m[1] + "/" + m[2] + ".json")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (doc) {
+        if (!doc || doc.v !== 1) return;
+        // A chapter recorded again has a different size: better no highlight than a wrong one.
+        return fetch(src, { method: "HEAD" })
+          .then(function (r) { return +r.headers.get("content-length") || 0; }, function () { return 0; })
+          .then(function (bytes) { if (!bytes || bytes === doc.bytes) follow(bar, audio, doc); });
+      })
+      .catch(function () { /* no timings: the recording simply plays */ });
+  }
+
+  function follow(bar, audio, doc) {
+    var times = [];   // every word in order: when it starts, its verse, its place in it
+    Object.keys(doc.verses).forEach(function (id) {
+      var vrs = document.getElementById(id);
+      if (!vrs || !vrs.classList.contains("vrs")) return;
+      doc.verses[id].w.forEach(function (cs, i) {
+        times.push({ t: Math.abs(cs) / 100, sure: cs > 0, vrs: vrs, id: id, i: i });
+      });
+    });
+    if (!times.length) return;
+    times.sort(function (a, b) { return a.t - b.t; });
+
+    var canPaint = !!(window.CSS && CSS.highlights && window.Highlight);
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
+    var css = document.createElement("style");
+    css.textContent =
+      "::highlight(mt-word){background-color:rgba(232,201,104,.38)}" +
+      ':root[data-mt="light"] ::highlight(mt-word){background-color:rgba(255,190,0,.42)}' +
+      ".mt-follow{position:fixed;right:12px;z-index:55;display:flex;gap:8px;align-items:center}" +
+      ".mt-follow[hidden],.mt-follow [hidden]{display:none}" +
+      ".mt-follow .audio-btn{min-height:44px;min-width:44px;box-shadow:0 4px 18px rgba(0,0,0,.35)}" +
+      "@media print{.mt-follow{display:none}}";
+    document.head.appendChild(css);
+
+    function button(parent, cls) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = cls;
+      parent.appendChild(b);
+      return b;
+    }
+    var row = document.createElement("div");
+    row.className = "audio-row";
+    row.style.marginTop = "10px";
+    var toggle = button(row, "audio-btn audio-words");
+    bar.appendChild(row);
+
+    var pill = document.createElement("div");
+    pill.className = "mt-follow";
+    pill.hidden = true;
+    var pp = button(pill, "audio-btn");
+    var again = button(pill, "audio-btn");
+    again.textContent = T.followAlong;
+    document.body.appendChild(pill);
+
+    var on = true, following = true, started = false, frame = 0, now = -1, holdUntil = 0, later = 0;
+    var lit = null, ranges = null, rangesFor = null;
+    try { on = localStorage.getItem(FOLLOW_KEY) !== "off"; } catch (e) { /* private mode */ }
+
+    function clear() {
+      if (canPaint) CSS.highlights.delete("mt-word");
+      if (lit) lit.classList.remove("speaking");
+      lit = null;
+      now = -1;
+    }
+
+    // The verse's word ranges, or null when the page's wording isn't what was timed.
+    function rangesOf(w) {
+      if (rangesFor !== w.vrs || (ranges && !ranges[0].range.startContainer.isConnected)) {
+        rangesFor = w.vrs;
+        var line = $(T.lineSel, w.vrs);
+        var got = line ? wordRanges(line) : [];
+        var same = got.length && fingerprint(got.map(function (g) { return g.text; }).join(" ")) === doc.verses[w.id].h;
+        ranges = same ? got : null;
+      }
+      return ranges;
+    }
+
+    function indexAt(t) {
+      var lo = 0, hi = times.length - 1, found = -1;
+      while (lo <= hi) {
+        var mid = (lo + hi) >> 1;
+        if (times[mid].t <= t) { found = mid; lo = mid + 1; } else hi = mid - 1;
+      }
+      return found;
+    }
+
+    // Move only when the spoken line leaves the middle of the screen, so the
+    // page steps down every few lines instead of creeping with every word.
+    function keepInView(w) {
+      if (!following || audio.paused || Date.now() < holdUntil) return;
+      var r = canPaint && w.sure && rangesOf(w) ? rangesOf(w)[w.i].range.getBoundingClientRect() : null;
+      if (!r) {
+        var v = w.vrs.getBoundingClientRect();
+        // A whole verse is lit: estimate where in it the voice is.
+        var n = doc.verses[w.id].w.length, y = v.top + v.height * w.i / n;
+        r = { top: y, bottom: y + 24, height: 24 };
+      }
+      if (!w.vrs.offsetParent) return;
+      var h = window.innerHeight;
+      if (r.top < h * 0.12 || r.bottom > h * 0.72) {
+        holdUntil = Date.now() + 1200;   // let this move finish before asking for another
+        window.scrollTo({ top: window.pageYOffset + r.top - h * 0.2, behavior: reduce && reduce.matches ? "auto" : "smooth" });
+      }
+    }
+
+    function paint(force) {
+      if (!on || !started || audio.ended) { clear(); return; }
+      var k = indexAt(audio.currentTime + 0.03);
+      if (k < 0) { clear(); return; }
+      var w = times[k];
+      if (k !== now || force) {
+        now = k;
+        var list = w.sure && canPaint ? rangesOf(w) : null;
+        if (canPaint) CSS.highlights.delete("mt-word");
+        if (list) CSS.highlights.set("mt-word", new Highlight(list[w.i].range));
+        var verse = list ? null : w.vrs;
+        if (lit && lit !== verse) lit.classList.remove("speaking");
+        if (verse) verse.classList.add("speaking");
+        lit = verse;
+      }
+      keepInView(w);
+    }
+
+    function loop() {
+      paint();
+      frame = audio.paused ? 0 : requestAnimationFrame(loop);
+    }
+
+    function controls() {
+      var seen = audio.getBoundingClientRect();
+      var away = bar.hidden || seen.bottom < 0 || seen.top > window.innerHeight;
+      pill.hidden = !on || !started || audio.ended || !(away || !following);
+      pp.hidden = !away;
+      again.hidden = following;
+      pp.textContent = audio.paused ? "▶" : "❙❙";
+      pp.setAttribute("aria-label", audio.paused ? T.resume : T.pause);
+      var tabs = $(".mt-tabbar");
+      var under = tabs && getComputedStyle(tabs).display !== "none" ? tabs.offsetHeight : 0;
+      pill.style.bottom = "calc(" + (under + 14) + "px + env(safe-area-inset-bottom))";
+    }
+
+    function label() {
+      toggle.textContent = T.words + ": " + (on ? T.on : T.off);
+      toggle.setAttribute("aria-pressed", on ? "true" : "false");
+    }
+
+    // The reader scrolls, taps or types: leave the page where they put it.
+    function letGo(e) {
+      if (!started || !following || (e.target.closest && e.target.closest(".audiobar, .mt-follow, .togglebar"))) return;
+      following = false;
+      controls();
+    }
+    window.addEventListener("wheel", letGo, { passive: true });
+    window.addEventListener("touchmove", letGo, { passive: true });
+    window.addEventListener("keydown", function (e) {
+      if (/^(ArrowUp|ArrowDown|PageUp|PageDown|Home|End| )$/.test(e.key) && !/^(INPUT|TEXTAREA|SELECT|BUTTON|AUDIO)$/.test(e.target.tagName)) letGo(e);
+    });
+    document.addEventListener("mousedown", function (e) {
+      if (e.clientX >= document.documentElement.clientWidth) letGo(e);   // the scrollbar
+    });
+    document.addEventListener("click", function (e) {
+      if (e.target.closest("article.chapter, a[href^='#']")) letGo(e);     // a note, a verse, a word to look up
+    });
+
+    function start() {
+      started = true;
+      if (!frame) loop();
+      controls();
+    }
+    audio.addEventListener("play", function () {
+      if (audio.currentTime < 0.5) following = true;
+      start();
+    });
+    audio.addEventListener("pause", function () { paint(); controls(); });
+    audio.addEventListener("seeking", function () {
+      // Don't pull the page out from under a finger still dragging the time bar.
+      holdUntil = Date.now() + 700;
+      started = true;
+      paint();
+      clearTimeout(later);
+      later = setTimeout(function () { paint(); controls(); }, 750);
+    });
+    audio.addEventListener("timeupdate", function () { if (!frame) paint(); });
+    audio.addEventListener("ended", function () { clear(); following = true; controls(); });
+    window.addEventListener("scroll", function () { if (started) controls(); }, { passive: true });
+    bar.parentNode.addEventListener("click", function () { setTimeout(controls, 0); });
+
+    pp.addEventListener("click", function () {
+      if (audio.paused) audio.play().catch(function () {}); else audio.pause();
+    });
+    again.addEventListener("click", function () {
+      following = true;
+      holdUntil = 0;
+      paint(true);
+      controls();
+    });
+    toggle.addEventListener("click", function () {
+      on = !on;
+      following = true;
+      try { localStorage.setItem(FOLLOW_KEY, on ? "on" : "off"); } catch (e) { /* private mode */ }
+      label();
+      if (on) { paint(true); } else clear();
+      controls();
+    });
+
+    label();
+    if (!audio.paused) start();   // Listen was already playing when the timings arrived
+  }
+
   function mountMp3(bar, src, onFail) {
     var note = document.createElement("div");
     note.className = "audio-hint";
@@ -253,6 +517,7 @@
     bar.appendChild(note);
     bar.appendChild(audio);
     addSpeedButtons(bar, audio);
+    addHighlight(bar, audio, src);
     audio.addEventListener("error", function () {
       // File missing or undecodable — fall back to browser speech.
       bar.innerHTML = "";

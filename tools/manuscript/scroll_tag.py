@@ -17,7 +17,7 @@ def _ver(name):
 
 
 def tag(url):
-    m = re.fullmatch(r"(?:isaiah-(\d+)|(john-1|john-3|genesis-1|matthew-5))(\.es|\.fr)?\.html", url)
+    m = re.fullmatch(r"(?:isaiah-(\d+)|(john-1|john-3|genesis-1|genesis-6|matthew-5))(\.es|\.fr)?\.html", url)
     if not m:
         return ""
     data = f"manuscript/scroll-{m[1]}.json" if m[1] else f"manuscript/{m[2]}.json"
