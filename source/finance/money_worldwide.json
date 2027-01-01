@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 03:41 UTC",
+ "generated": "2027-01-01 10:11 UTC",
  "fx": {
   "base": "USD",
   "date": "2026-12-31",
@@ -175,9 +175,9 @@
     "flag": "🇳🇴",
     "currency": "NOK",
     "source": "Statistics Norway StatBank — base money M0 + monetary aggregates M1/M2/M3 (NOK millions)",
-    "m0": 139.584,
-    "m0_date": "2026M11",
-    "usd_m0": 13.947799672249092,
+    "m0": null,
+    "m0_date": null,
+    "usd_m0": null,
     "m1": 3173.51,
     "m1_date": "2026M11",
     "usd_m1": 317.10999640273394,
@@ -489,99 +489,99 @@
     "country": "United States",
     "flag": "🇺🇸",
     "tonnes": 8133,
-    "usd": 938432803571.4407
+    "usd": 940472376111.4803
    },
    {
     "country": "Germany",
     "flag": "🇩🇪",
     "tonnes": 3355,
-    "usd": 387119397022.2776
+    "usd": 387960755176.93555
    },
    {
     "country": "Italy",
     "flag": "🇮🇹",
     "tonnes": 2452,
-    "usd": 282926009388.5617
+    "usd": 283540915557.033
    },
    {
     "country": "France",
     "flag": "🇫🇷",
     "tonnes": 2437,
-    "usd": 281195222218.5664
+    "usd": 281806366726.13763
    },
    {
     "country": "China",
     "flag": "🇨🇳",
     "tonnes": 2313,
-    "usd": 266887381613.27216
+    "usd": 267467429724.06912
    },
    {
     "country": "Russia",
     "flag": "🇷🇺",
     "tonnes": 2299,
-    "usd": 265271980254.60983
+    "usd": 265848517481.90005
    },
    {
     "country": "Switzerland",
     "flag": "🇨🇭",
     "tonnes": 1040,
-    "usd": 120001243786.33939
+    "usd": 120262052275.4137
    },
    {
     "country": "India",
     "flag": "🇮🇳",
     "tonnes": 880,
-    "usd": 101539513973.05641
+    "usd": 101760198079.1962
    },
    {
     "country": "Japan",
     "flag": "🇯🇵",
     "tonnes": 846,
-    "usd": 97616396387.73378
+    "usd": 97828554062.49998
    },
    {
     "country": "Turkey",
     "flag": "🇹🇷",
     "tonnes": 635,
-    "usd": 73269990196.46684
+    "usd": 73429233841.23816
    },
    {
     "country": "Netherlands",
     "flag": "🇳🇱",
     "tonnes": 612,
-    "usd": 70616116535.80742
+    "usd": 70769592300.5319
    },
    {
     "country": "Poland",
     "flag": "🇵🇱",
     "tonnes": 582,
-    "usd": 67154542195.81685
+    "usd": 67300494638.74112
    },
    {
     "country": "Taiwan",
     "flag": "🇹🇼",
     "tonnes": 424,
-    "usd": 48923584005.199905
+    "usd": 49029913619.97635
    },
    {
     "country": "Uzbekistan",
     "flag": "🇺🇿",
     "tonnes": 416,
-    "usd": 48000497514.53576
+    "usd": 48104820910.16548
    },
    {
     "country": "Portugal",
     "flag": "🇵🇹",
     "tonnes": 383,
-    "usd": 44192765740.54614
+    "usd": 44288813482.19562
    }
   ],
   "total_tonnes": 26807,
-  "total_usd": 3093147444404.231,
+  "total_usd": 3099870033987.514,
   "world_official_tonnes_estimate": 36600,
-  "price_usd_oz": 3588.89990234375,
-  "price_as_of": "2027-01-01 03:40 UTC",
-  "world_market_value_usd": 24953912487935.277,
+  "price_usd_oz": 3596.699951171875,
+  "price_as_of": "2027-01-01 10:08 UTC",
+  "world_market_value_usd": 25008146860906.098,
   "source_note": "World Gold Council, compiled from IMF International Financial Statistics reporting; most recent WGC compilation as of early 2026 (Q4 2025 / Q1 2026 reporting round, per-country update cadence varies — several countries report only quarterly or annually). Tonnages are official-sector holdings only — they exclude private and unofficial holdings entirely."
  },
  "debt_gdp": {
@@ -1959,12 +1959,12 @@
   "world_debt_usd_b": 129091.15187397561
  },
  "bitcoin": {
-  "price_usd": 49211.53125,
-  "market_cap_usd": 990774066763.8057,
+  "price_usd": 49511.44140625,
+  "market_cap_usd": 996818800976.1719,
   "btc_rank": 15,
-  "volatility_pct": 41.70111507230613,
-  "turnover_usd": 26314170897.509617,
-  "broad_yoy_pct": 0.8163849434914994,
+  "volatility_pct": 41.70333147555495,
+  "turnover_usd": 22657031065.47222,
+  "broad_yoy_pct": 0.8163794944643399,
   "lineup": [
    {
     "label": "Broad money — 13 economies with live data",
@@ -1973,12 +1973,12 @@
    },
    {
     "label": "Gold — all above-ground supply",
-    "usd": 24953912487935.277,
+    "usd": 25008146860906.098,
     "note": "Every ounce ever mined, at today's price — not just central-bank reserves, and deliberately NOT added into the money-supply bar above it."
    },
    {
     "label": "Bitcoin — total market cap",
-    "usd": 990774066763.8057,
+    "usd": 996818800976.1719,
     "note": "21 million coins, fixed by consensus rule — the fixed point this whole lineup is measured against."
    }
   ]
