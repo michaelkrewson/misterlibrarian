@@ -1,0 +1,52 @@
+@desc
+Ésaïe : le Saint d'Israël, le reste, le serviteur. Titre, auteur, date, plan, grands thèmes et questions débattues.
+@names
+<span class="bi-heb">יְשַׁעְיָהוּ</span> <span class="bi-tr">Yesha'yahu</span> — « Jéhovah est salut », de <em>yasha'</em>, sauver, et du nom divin ; les mêmes éléments, inversés, donnent Josué et {jesus}. Nom bien choisi pour un livre où le mot <em>yeshu'ah</em>, « salut », revient plus souvent que dans tout le reste des prophètes.
+Ἠσαΐας (Ēsaias) — l'Ésaïe de la Septante est une traduction assez libre, et plusieurs de ses leçons portent tout un poids dans le Nouveau Testament, avant tout 7:14, où l'hébreu <em>ʿalmah</em> (« jeune femme ») est rendu <em>parthenos</em>, « vierge », la leçon que cite Matthieu 1:23. ⚠ Le Nouveau Testament cite Ésaïe plus qu'aucun livre sauf les Psaumes, et d'ordinaire en grec.
+@tagline
+Soixante-six chapitres qui commencent par un procès contre une ville corrompue et finissent sur de nouveaux cieux et une nouvelle terre : le prophète du Saint d'Israël, du reste, du serviteur et de l'enfant appelé Dieu puissant.
+@genre
+ORACLE PROPHÉTIQUE, en très grande partie en POÉSIE, avec de la prose narrative aux charnières (chapitres 6-8, 20, 36-39). Les formes sont juridiques et liturgiques : le procès d'alliance (chapitre 1), l'oracle de malheur, les oracles contre les nations (13-23), le chant de raillerie, le discours de procès, l'hymne et, chose unique, les quatre Chants du Serviteur (42:1-4 ; 49:1-6 ; 50:4-9 ; 52:13–53:12). C'est la poésie la plus soutenue de la Bible hébraïque ; ses images (la vigne, la grande route, l'eau au désert, le potier, le bras de Jéhovah) nourrissent depuis lors le langage religieux de l'Occident.
+@canon
+Premier des Prophètes postérieurs du canon hébreu, avant Jérémie et Ézéchiel ; premier des « grands prophètes » des Bibles chrétiennes. ⚠ Ésaïe est le livre le mieux attesté par les manuscrits : le GRAND ROULEAU D'ÉSAÏE (1QIsa-a) de la grotte 1 de Qumrân est une copie complète des soixante-six chapitres, vers 125 av. J.-C., mille ans plus ancienne que les plus vieux manuscrits massorétiques complets ; une seconde copie (1QIsa-b) et une vingtaine de fragments ont aussi été trouvés. Le rouleau diffère par l'orthographe et des centaines de petites leçons, et concorde pour l'essentiel : c'est le meilleur contrôle que nous ayons de la transmission de la Bible hébraïque.
+@author
+⚠ La question la plus débattue de l'Ancien Testament. Le livre nomme ÉSAÏE, fils d'Amots (1:1 ; 2:1 ; 13:1), et le Nouveau Testament cite toutes ses parties sous son nom. Depuis Döderlein (1775) et surtout Duhm (1892), la critique le divise le plus souvent en trois : les chapitres 1-39, en substance du prophète du VIIIe siècle ; 40-55 (le « Deutéro-Ésaïe »), d'une voix anonyme à la fin de l'exil ; 56-66 (le « Trito-Ésaïe »), d'après le retour. Les arguments : à partir du chapitre 40 l'exil est passé et non plus menaçant, Babylone a remplacé l'Assyrie, et CYRUS est nommé (44:28 ; 45:1), roi perse né un siècle et demi après Ésaïe. Contre la division : le vocabulaire commun aux deux côtés des coutures (surtout « le Saint d'Israël »), le texte continu du rouleau de Qumrân et l'usage du Nouveau Testament. Honnêtement, la question reste ouverte, porte surtout sur ce qu'est la prophétie, et cette traduction ne prend pas parti : elle imprime le livre.
+@date
+Le livre lui-même date le ministère du prophète d'environ 740 à 700 av. J.-C. (les quatre rois de 1:1, l'année de la mort d'Ozias en 6:1, la crise de 734 au chapitre 7, le siège de Sennachérib en 701 aux chapitres 36-37). La date des derniers chapitres dépend de la question de l'auteur. L'ensemble avait sa forme actuelle, pour l'essentiel, bien avant 125 av. J.-C.
+@place
+JÉRUSALEM, la ville du prophète, son temple, son palais, ses canaux et sa politique ; puis l'horizon s'élargit : l'Assyrie, l'Égypte, Babylone, Moab, Tyr, les îles et enfin « toute chair ».
+@audience
+Un petit royaume qui essaie de survivre entre des empires, dont les chefs cherchent sans cesse le salut dans les alliances, avec l'Assyrie contre la Syrie, avec l'Égypte contre l'Assyrie, avec n'importe qui contre Babylone, et dont le culte est scrupuleux tandis que les tribunaux sont à vendre. La réponse d'Ésaïe ne change pas : le problème n'est pas les empires, et la solution n'est pas un traité.
+@structure
+1-12 | JUDA ET JÉRUSALEM : le procès d'ouverture, le chant de la vigne (5), la vision du trône et l'envoi (6), le signe d'Emmanuel et la crise assyrienne (7-8), l'enfant appelé Conseiller merveilleux, Dieu puissant (9) et le rejeton de la souche de Jessé (11).
+13-23 | ORACLES CONTRE LES NATIONS : Babylone, l'Assyrie, la Philistie, Moab, Damas, Koush, l'Égypte, Édom, l'Arabie, Jérusalem elle-même et Tyr.
+24-27 | L'« APOCALYPSE D'ÉSAÏE » : la terre défaite, le festin sur la montagne, la mort engloutie pour toujours.
+28-35 | MALHEURS contre ceux qui comptent sur l'Égypte, et la grande route des rachetés dans un désert en fleurs.
+36-39 | INTERMÈDE EN PROSE : Sennachérib aux portes, la prière d'Ézéchias et la délivrance, la maladie du roi, les envoyés de Babylone à qui l'on montre le trésor.
+40-48 | « CONSOLEZ, CONSOLEZ MON PEUPLE » : l'incomparabilité de Dieu, la raillerie des idoles, CYRUS nommé berger et oint.
+49-55 | LE SERVITEUR : les chants du serviteur qui apporte le droit et qui est méprisé, blessé « à cause de nos transgressions » (52:13–53:12) ; puis l'invitation à tous ceux qui ont soif.
+56-66 | APRÈS LE RETOUR : étrangers et eunuques accueillis, le jeûne que Dieu choisit, l'année de faveur (61), et à la fin de NOUVEAUX CIEUX ET UNE NOUVELLE TERRE.
+@themes
+LE SAINT D'ISRAËL : le titre propre du livre pour Dieu, quelque vingt-cinq fois, fil qui va du premier chapitre au dernier. La sainteté n'est pas ici une délicatesse morale, mais l'altérité pure, dont l'approche est dangereuse : au chapitre 6, un homme se dit perdu.
+DROIT ET JUSTICE : <em>mishpat</em> et <em>tsedaqah</em>, sans cesse associés, mesure à laquelle la ville est jugée au chapitre 1 et rachetée en 1:27. Le chant de la vigne le dit par un jeu de mots : Dieu attendait le <em>mishpat</em> et trouva le <em>mispach</em> (5:7).
+LA CONFIANCE, ET EN QUOI : la question politique des chapitres 7-39 : l'Assyrie, l'Égypte, les chars, les traités ou Dieu. « Dans le calme et la confiance sera votre force » (30:15).
+LE RESTE : la poignée de survivants de 1:9, devenue une doctrine et le nom d'un enfant au chapitre 7, portée à travers tout le livre : le jugement n'achève pas l'histoire, mais il n'épargne pas la plupart de ceux qui y sont.
+LE SERVITEUR : quatre chants sur une figure qui est Israël et qui est envoyée à Israël, qui apporte le droit aux nations sans élever la voix, qui est « transpercé à cause de nos transgressions ». La lecture chrétienne y voit le centre du livre depuis le Nouveau Testament ; la lecture juive y entend en général Israël lui-même. Les deux sont anciennes et se soutiennent du texte.
+DE NOUVEAUX CIEUX ET UNE NOUVELLE TERRE : le livre finit non sur un royaume restauré mais sur un monde refait, et sur l'adoration de toute chair.
+@words
+<em>qedosh Yisrael</em> · le Saint d'Israël
+<em>sarid</em> · survivant, reste
+<em>mishpat</em> · droit
+<em>tsedaqah</em> · justice
+<em>eikhah</em> · comment !
+@people
+Ésaïe
+Sion
+Jérusalem
+Juda
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre), avec les leçons du Grand Rouleau d'Ésaïe là où elles comptent. ⚠ L'hébreu d'Ésaïe est difficile, dense, allusif, plein de jeux de mots qu'aucune traduction ne garde (<em>mishpat</em>/<em>mispach</em> en 5:7), avec des mots qu'on ne trouve qu'ici. La Septante s'écarte de l'hébreu plus que dans la plupart des livres, et ses choix, surtout <em>parthenos</em> en 7:14, ont leur propre histoire. La traduction suit le texte massorétique et signale les autres leçons.
+@forward
+Aucun livre, sauf les Psaumes, n'est cité plus souvent dans le Nouveau Testament, et aucun n'a plus façonné le langage chrétien sur {jesus}. Matthieu tire Emmanuel de 7:14 et la Galilée des nations de 9:1-2 ; les quatre évangiles présentent Jean le Baptiste avec la voix qui crie dans le désert (40:3) ; {jesus} lit 61:1-2 à la synagogue de Nazareth et dit que c'est accompli ; Philippe trouve l'Éthiopien lisant le chapitre 53 et, partant de ce passage, lui annonce la bonne nouvelle. ⚠ Il faut être exact sur ce que cela règle et ne règle pas. Les Chants du Serviteur ne nomment personne, et le judaïsme y lit Israël depuis l'Antiquité avec de vrais appuis dans le texte (le serviteur est appelé Israël en 49:3). Le Nouveau Testament ne dit pas que l'identification allait de soi, mais qu'elle est désormais visible. Cette bibliothèque imprime l'hébreu, note le grec et laisse les deux au lecteur.
+@debates
+L'UNITÉ du livre : un prophète, deux, trois ou une école, et ce que la réponse suppose sur la prédiction. L'IDENTITÉ DU SERVITEUR : Israël, le prophète, une figure à venir, ou plus d'un à la fois. 7:14 : <em>ʿalmah</em>, « jeune femme » ou « vierge », et le signe valait-il pour Achaz en son siècle, pour un accomplissement plus tardif, ou les deux ? Le sens de 6:9-10, la mission d'épaissir le cœur du peuple, cité dans les quatre évangiles et les Actes. L'« APOCALYPSE » des chapitres 24-27 : ancienne ou très tardive ? Et la question du chapitre 1 : les prophètes rejetaient-ils le sacrifice, ou le sacrifice offert par des mains pleines de sang ?
