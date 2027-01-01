@@ -8,6 +8,7 @@ sitemap. `python3 tools/check_de.py` checks the result. Choices and word list: G
 Chapters are verses only for now. Text is typed as it should appear („…“, ’, –): nothing is respaced."""
 import html, json, os, re, sys
 import build as B
+import art_i18n
 
 OUT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(OUT, "source", "de")
@@ -42,13 +43,6 @@ def _chapters():
 
 
 CHAPTERS, DESC = _chapters()
-ART = {"genesis-1": dict(
-    file="creation-of-light-dore-1866.jpg", title="Die Erschaffung des Lichts",
-    alt="Stich von Gustave Doré: Strahlen brechen durch dunkle Wolken über einem Meer ohne Ufer.",
-    line="Gustave Doré, gestochen von H. Pisan, 1866 · Holzstich für die von Doré illustrierte Bibel",
-    note="Doré zeichnet nur Vers 3: Das Licht erscheint, und eine Sonne gibt es noch nicht; sie kommt erst am vierten Tag. "
-         "Die Finsternis verschwindet nicht; sie wird vom Licht getrennt, wie in Vers 4. Die Wolken sind eine Zutat des Stechers.",
-    src="https://commons.wikimedia.org/wiki/File:001.The_Creation_of_Light.jpg")}
 
 
 def render(src):
@@ -57,16 +51,7 @@ def render(src):
 
 
 def art(name):
-    a = ART.get(name)
-    if not a:
-        return ""
-    return f"""<figure class="chapter-art">
-  <img src="img/art/{a['file']}" alt="{html.escape(a['alt'])}" loading="lazy"/>
-  <figcaption><div class="art-title"><em>{a['title']}</em></div>
-    <div class="art-meta">{a['line']}</div>
-    <p class="art-note">{a['note']}</p>
-    <div class="art-lic">Gemeinfrei · <a href="{a['src']}" rel="noopener">Original ansehen</a></div>
-  </figcaption></figure>"""
+    return art_i18n.figures("de", CHAPTERS[name][2])
 
 
 def theme_js():
@@ -247,7 +232,8 @@ def shell(stem, title, desc, body, active, en):
     nav = "".join(f'<a href="{h}"{" class=on" if k == active else ""}>{t}</a>\n' for k, h, t in MENU)
     theme_head = re.sub(r'<script[^>]*src="[^"]*theme\.js[^"]*"[^>]*></script>', "", B.THEME_HEAD)
     first = next(iter(CHAPTERS))
-    image = f"{B.SITE_URL}/img/" + ("art/" + ART[stem]["file"] if stem in ART else "great-isaiah-scroll.jpg")
+    pic = art_i18n.image("de", CHAPTERS[stem][2]) if stem in CHAPTERS else None
+    image = f"{B.SITE_URL}/img/" + (f"art/{pic}" if pic else "great-isaiah-scroll.jpg")
     og = B._og_tags(title, desc, out, image, "article" if stem in CHAPTERS else "website").replace(
         'content="Mister Translation"', 'content="Die Mister-Übersetzung"')
     og += '\n<meta property="og:locale" content="de_DE"/>'

@@ -2,7 +2,7 @@
 """The script tag for the scroll view (manuscript.js): a chapter's pages carry it when
 manuscript/scroll-NN.json exists. build.py and build_fr.py call tag(); run by hand,
 
-    python3 tools/manuscript/scroll_tag.py 41 53
+    python3 tools/manuscript/scroll_tag.py 41 53 john-1
 
 puts the same tag into the already-built pages without a full build.
 """
@@ -17,11 +17,15 @@ def _ver(name):
 
 
 def tag(url):
-    m = re.fullmatch(r"isaiah-(\d+)(\.es|\.fr)?\.html", url)
-    if not m or not os.path.exists(os.path.join(ROOT, "manuscript", f"scroll-{m[1]}.json")):
+    m = re.fullmatch(r"(?:isaiah-(\d+)|(john-1))(\.es|\.fr)?\.html", url)
+    if not m:
         return ""
-    return (f'\n<script src="manuscript.js?v={_ver("manuscript.js")}" data-chapter="{m[1]}" '
-            f'data-v="{_ver(f"manuscript/scroll-{m[1]}.json")}" defer></script>')
+    data = f"manuscript/scroll-{m[1]}.json" if m[1] else f"manuscript/{m[2]}.json"
+    if not os.path.exists(os.path.join(ROOT, data)):
+        return ""
+    what = f'data-chapter="{m[1]}"' if m[1] else f'data-book="{m[2]}"'
+    return (f'\n<script src="manuscript.js?v={_ver("manuscript.js")}" {what} '
+            f'data-v="{_ver(data)}" defer></script>')
 
 
 def put(url):
@@ -38,4 +42,4 @@ def put(url):
 if __name__ == "__main__":
     for chapter in sys.argv[1:]:
         for suffix in ("", ".es", ".fr"):
-            put(f"isaiah-{chapter}{suffix}.html")
+            put(f"{'isaiah-' if chapter.isdigit() else ''}{chapter}{suffix}.html")

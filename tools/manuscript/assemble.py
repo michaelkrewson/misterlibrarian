@@ -2,6 +2,7 @@
 """Turn a chapter's hand-written matches (isaiah-NN.txt) into manuscript/isaiah-NN.json.
 
     python3 assemble.py 41 [--show] [--crops OUT.png]
+    python3 assemble.py john-1 ...      (a Greek codex: john-1.txt, john-1.lines.json -> manuscript/john-1.json)
 
 The verse words come from the built pages, so the JSON fits them by construction.
 --show prints each match in words, to be read over. --crops draws every word box, to be looked at.
@@ -21,9 +22,12 @@ The source file, verse by verse:
     og: ... | ... | ...                      ours (default: the gloss)
     why: ... | ... | ...                     why it matters or does not
     ?                                        under a card: the reading itself is disputed or unclear
+
+A word broken over two lines has a second box after the first: ~col:line:x0-x1.
+"manuscript" and "Greek" stand where the lines above say "scroll" and "Hebrew".
 """
 import json, os, re, sys
-from common import HERE, ROOT, verses
+from common import HERE, ROOT, page, verses
 
 GAP = "https://commons.wikimedia.org/wiki/File:The_Great_Isaiah_Scroll_MS_A_(1QIsa)_-_Google_Art_Project-x{}-y0.jpg"
 SAME = ["The scroll has the same words as our Hebrew", "El rollo tiene las mismas palabras que nuestro hebreo",
@@ -39,6 +43,30 @@ PLUS = ["Only an added ‘and’; the sense is the same.", "Solo una «y» añad
         "Seulement un « et » de plus ; le sens est le même."]
 MINUS = ["The scroll lacks this ‘and’; the sense is the same.", "El rollo no tiene esta «y»; el sentido es el mismo.",
          "Le rouleau n’a pas ce « et » ; le sens est le même."]
+
+
+# The same lines for a Greek codex.
+CODEX = {
+    "SAME": ["The manuscript has the same words as our Greek", "El manuscrito tiene las mismas palabras que nuestro griego",
+             "Le manuscrit a les mêmes mots que notre grec"],
+    "SPELL": ["No difference beyond spelling or short forms of sacred names.",
+              "Ninguna diferencia aparte de la ortografía o las abreviaturas de los nombres sagrados.",
+              "Aucune différence hormis l’orthographe ou les abréviations des noms sacrés."],
+    "ALSO": ["Any other differences in this verse are only spelling or short forms of sacred names.",
+             "Las demás diferencias del versículo son solo de ortografía o abreviaturas de nombres sagrados.",
+             "Les autres différences du verset ne sont que d’orthographe ou des abréviations de noms sacrés."],
+    "MINUS": ["The manuscript lacks this ‘and’; the sense is the same.", "El manuscrito no tiene esta «y»; el sentido es el mismo.",
+              "Le manuscrit n’a pas ce « et » ; le sens est le même."],
+}
+RECORD = "https://archiv.ub.uni-marburg.de/ubfind/Record/urn:nbn:de:hebis:04-eb2025-0383"
+# column number on our pictures -> where it is on the leaf
+SIDE = [["front of the leaf", "anverso de la hoja", "recto du feuillet"], ["back of the leaf", "reverso de la hoja", "verso du feuillet"]]
+WORD = ["column", "columna", "colonne"]
+
+
+def label(c):
+    side, n = (0, c) if c <= 4 else (1, c - 4)
+    return [f"{SIDE[side][l]}, {WORD[l]} {n}" for l in range(3)]
 
 
 def three(s):
@@ -84,8 +112,14 @@ def parse(path):
                 col, ln = map(int, at.split(":"))
                 x0, x1 = map(int, x.split("-"))
                 box = [col, ln, x0, x1] + [int(r[1:]) for r in rest if r.startswith("^")]
+                more = []
+                for r in rest:
+                    if r.startswith("~"):
+                        c2, l2, span = r[1:].split(":")
+                        a2, b2 = span.split("-")
+                        more = [int(c2), int(l2), int(a2), int(b2)]
                 card = {"o": None if o == "-" else [int(i) for i in o.split("+")], "sh": None if sh == "-" else sh.replace("_", " "),
-                        "box": box, "kind": next((r for r in rest if r in ("+and", "-and")), None), "q": 0}
+                        "box": box, "more": more, "kind": next((r for r in rest if r in ("+and", "-and")), None), "q": 0}
                 v["diffs"].append(card)
             elif line.startswith(("sg:", "og:", "why:")):
                 k, s = line.split(":", 1)
@@ -106,9 +140,14 @@ def parse(path):
 
 def main():
     chapter = sys.argv[1]
-    src = parse(os.path.join(HERE, f"isaiah-{chapter}.txt"))
+    greek = not chapter.isdigit()
+    name = page(chapter)
+    text = dict(SAME=SAME, SPELL=SPELL, EXACT=EXACT, ALSO=ALSO, MINUS=MINUS)
+    if greek:
+        text.update(CODEX)
+    src = parse(os.path.join(HERE, f"{name}.txt"))
     pages = {k: verses(chapter, k) for k in "hesf"}
-    lines = json.load(open(os.path.join(HERE, "lines.json")))
+    lines = json.load(open(os.path.join(HERE, f"{name}.lines.json" if greek else "lines.json")))
     assert set(src) == set(pages["h"]), f"verses differ: {set(src) ^ set(pages['h'])}"
     images, out = {}, {}
     for num in sorted(src, key=int):
@@ -137,10 +176,13 @@ def main():
             elif d["kind"] == "-and":
                 assert all(gl[l].startswith(AND[l] + " ") for l in range(3)), f"v{num}: -and needs glosses starting with and/y/et: {gl}"
                 d.setdefault("sg", [gl[l][len(AND[l]) + 1:] for l in range(3)])
-                d.setdefault("n", MINUS)
+                d.setdefault("n", text["MINUS"])
             assert "n" in d and (d["sh"] is None or "sg" in d), f"v{num}: card needs why (and sg) {d}"
             assert [d["box"][0], d["box"][1]] in v["lines"], f"v{num}: box not on the verse's lines {d['box']}"
             item = {"sh": d["sh"], "box": d["box"], "n": d["n"], "q": d["q"]}
+            if d["more"]:
+                assert d["more"][:2] in v["lines"], f"v{num}: second box not on the verse's lines {d['more']}"
+                item["more"] = d["more"]
             if d["sh"] is not None:
                 item["sg"] = d["sg"]
             if d["o"]:
@@ -148,12 +190,16 @@ def main():
                 item["og"] = d.get("og", gl)
             diffs.append(item)
         assert not diffs or v["head"], f"v{num}: cards but no head"
-        head = v["head"] or SAME
-        minor = v["minor"] or (ALSO if diffs else EXACT if v["eq"] else SPELL)
+        head = v["head"] or text["SAME"]
+        minor = v["minor"] or text["ALSO" if diffs else "EXACT" if v["eq"] else "SPELL"]
         for col, n in v["lines"]:
             c = str(col)
             key = f"{c}@{chapter}" if f"{c}@{chapter}" in lines else c   # a chapter may have its own picture
             assert lines[key]["lines"][n - 1], f"v{num}: {col}:{n} is an empty line"
+            if greek:
+                images[c] = dict({"img": f"img/art/{name}-col{c}.jpg", "file": RECORD, "by": "Universitätsbibliothek Marburg",
+                                  "label": label(col)}, **lines[c])
+                continue
             images[c] = dict({"img": f"img/art/isaiah-scroll-col{c}.jpg", "file": GAP.format(json.load(open(os.path.join(HERE, "columns.json")))[c][0] if c in json.load(open(os.path.join(HERE, "columns.json"))) else ""), "by": "Google Art Project"}, **lines[key])
         out[num] = {"w": words, "en": " ".join(pages["e"][num]), "es": " ".join(pages["s"][num]), "fr": " ".join(pages["f"][num]),
                     "lines": v["lines"], "head": head, "minor": minor, "diffs": diffs}
@@ -166,21 +212,21 @@ def main():
             for k in "esf":
                 free = [x for j, x in enumerate(pages[k][num]) if j not in used[k]]
                 print(f"  no Hebrew ({k}): {' '.join(free)}")
-    path = os.path.join(ROOT, "manuscript", f"scroll-{chapter}.json")
+    path = os.path.join(ROOT, "manuscript", f"{name}.json" if greek else f"scroll-{chapter}.json")
     with open(path, "w", encoding="utf-8") as f:
-        json.dump({"images": images, "verses": out}, f, ensure_ascii=False, separators=(",", ":"))
+        json.dump(dict({"images": images, "verses": out}, **({"kind": "sinaiticus"} if greek else {})), f, ensure_ascii=False, separators=(",", ":"))
     print(path, os.path.getsize(path) // 1024, "KB,", len(out), "verses,", sum(len(v["diffs"]) for v in out.values()), "cards")
     if "--crops" in sys.argv:
-        crops(out, images, sys.argv[sys.argv.index("--crops") + 1])
+        crops(out, images, sys.argv[sys.argv.index("--crops") + 1], greek)
 
 
-def crops(out, images, path):
+def crops(out, images, path, greek=False):
     from PIL import Image, ImageDraw, ImageFont
-    hebrew = ImageFont.truetype("/System/Library/Fonts/ArialHB.ttc", 46)
+    hebrew = ImageFont.truetype("/System/Library/Fonts/Supplemental/Arial Unicode.ttf" if greek else "/System/Library/Fonts/ArialHB.ttc", 40 if greek else 46)
     open_images, tiles = {}, []
     for num, v in out.items():
-        for d in v["diffs"]:
-            col, n, x0, x1, *dy = d["box"]
+        for d, box in [(d, b) for d in v["diffs"] for b in (d["box"], d.get("more")) if b]:
+            col, n, x0, x1, *dy = box
             im = images[str(col)]
             a = open_images.setdefault(col, Image.open(os.path.join(ROOT, im["img"])).convert("RGB"))
             l, half = im["lines"][n - 1], im["half"]
@@ -194,7 +240,7 @@ def crops(out, images, path):
             tile.paste(piece, (0, 76))
             pen = ImageDraw.Draw(tile)
             pen.text((2, 2), f"v{num}  {col}:{n}", fill=(0, 0, 0), font_size=16)
-            pen.text((140, 8), (d["sh"] or "—")[::-1], fill=(0, 0, 160), font=hebrew)
+            pen.text((140, 8), (d["sh"] or "—")[::1 if greek else -1], fill=(0, 0, 160), font=hebrew)
             tiles.append(tile)
     cols = 4
     h = max(t.height for t in tiles) + 4
