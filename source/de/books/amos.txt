@@ -1,0 +1,51 @@
+@desc
+Amos: Recht wie strömendes Wasser. Titel, Verfasser, Datierung, Aufbau, große Themen und offene Fragen.
+@names
+<span class="bi-heb">עָמוֹס</span> <span class="bi-tr">Amos</span> — „getragen“, von <em>amas</em>, aufladen, eine Last tragen. ⚠ Nicht der Name AMOZ (אָמוֹץ), des Vaters Jesajas: andere Konsonanten, andere Männer; die rabbinische Gleichsetzung ist ein Wortspiel.
+Ἀμώς (Amōs) — die Septuaginta rückt ihn an die zweite Stelle der Zwölf. ⚠ Ihre folgenreichste Abweichung steht in 9:11-12: Hebräisch wird das wiederhergestellte Reich „den Rest EDOMS besitzen“, griechisch wird „der Rest der MENSCHEN den Herrn suchen“, ein Unterschied von ein, zwei Konsonanten. Beim Apostelkonzil zitiert Jakobus das GRIECHISCHE (Apostelgeschichte 15:16-17), und Stephanus zitiert ebenso Amos 5:25-27 griechisch (<a href="acts-7.html#v7-42">Apostelgeschichte 7:42-43</a>).
+@tagline
+Ein Viehzüchter aus einem judäischen Dorf geht in das königliche Heiligtum eines fremden Reiches auf der Höhe seines Reichtums und sagt ihm, es sei am Ende. Zuerst verurteilt er alle anderen (Damaskus, Gaza, Tyrus, Edom, Ammon, Moab, dann Juda), sodass seine Hörer noch zustimmen, wenn der achte Spruch Israel nennt.
+@genre
+PROPHETENSPRUCH, meist in Versen, in vier deutlich verschiedenen Formen: der Zyklus der acht Völkersprüche (1-2), die Reden „Hört dieses Wort“ und zwei Weherufe (3-6), fünf Visionen mit einer Prosaszene mittendrin (7:1-9:10) und eine Heilsverheißung. ⚠ Amos bietet den ältesten biblischen Bericht von einem aus dem Heiligtum gewiesenen Propheten samt der Meldung des Priesters an den König (7:10-17). Vers für Vers ist es auch das sozial genaueste Prophetenbuch: Es nennt Möbel, Schulden, Sandalen, Maße und Wein.
+@canon
+Das DRITTE der ZWÖLF in hebräischer Folge, die als ein Buch zählen. Neun Kapitel. ⚠ Ungewöhnlich in dieser Nachbarschaft: Kapitel- und Verszählung stimmen genau mit den üblichen Bibeln überein.
+@author
+AMOS AUS TEKOA, ein Judäer, der erste Prophet, dessen Sprüche unter seinem Namen in einer Rolle gesammelt wurden, darum meist der früheste „Schriftprophet“ genannt. Er betont, kein Berufsprophet zu sein: Er sei Viehhirt und Maulbeerfeigenzüchter, hinter der Herde weggeholt (7:14-15). ⚠ Wie arm er war, ist umstritten: Das seltene <em>noqed</em> (1:1) steht sonst nur von König Mescha von Moab, der hunderttausend Lämmer Tribut zahlte; die Arbeit an Maulbeerfeigen ist saisonaler Lohndienst. Der Text stützt beide Bilder.
+@date
+Um 760 v. Chr., eines der am genauesten datierten Bücher und das einzige, das nach einer Naturkatastrophe datiert: Ussija und Jerobeam II., dann „zwei Jahre vor DEM Erdbeben“, mit Artikel. ⚠ Sacharja 14:5 rechnete noch zweieinhalb Jahrhunderte später damit, und die Archäologie fand Zerstörungsschichten der Mitte des 8. Jahrhunderts in Hazor, Lachisch, Geser und anderswo. Die Gleichsetzung ist üblich und bleibt eine Gleichsetzung. Samaria fiel 722, eine Generation nach Amos.
+@place
+TEKOA am Rand der Wüste Juda, rund fünfzehn Kilometer südlich von Jerusalem, ist seine Heimat; BETHEL, das Reichsheiligtum, sein Predigtort, aus dem man ihn ausweist; SAMARIA mit seinen Elfenbeinhäusern beschreibt er. ⚠ So überschreitet das Buch die Grenze in beide Richtungen: ein Südländer im Norden, eine Stimme, die sich in Zion verortet (1:2), im Tempel eines Rivalen.
+@audience
+Das Nordreich im reichsten Augenblick seiner Geschichte: Jerobeam II. hatte die Grenzen weiter gezogen als je ein König seit Salomo, und die Archäologie zeigt große Häuser, Luxusimporte und die Elfenbeinschnitzereien, die Amos verspottet (3:15; 6:4). Sein Streit gilt nicht den Versagen eines armen Landes, sondern den Einrichtungen eines reichen und denen, die die Paläste besaßen, die Heiligtümer in Betrieb hielten und beides durch Ausquetschen aller anderen bezahlten.
+@structure
+1:1-2:16 | DIE ACHT SPRÜCHE: „wegen drei Verbrechen und wegen vier“: Damaskus, Gaza, Tyrus, Edom, Ammon, Moab, JUDA und endlich ISRAEL, der längste. Eine rhetorische Falle.
+3-6 | DIE ANKLAGE: „Nur euch habe ich erkannt“ (3:2); die Kühe Baschans (4:1); die Totenklage über ein noch lebendes Volk (5:1-2); Recht ströme wie Wasser (5:24); Wehe den Sorglosen auf Zion (6:1).
+7:1-9:10 | FÜNF VISIONEN: Heuschrecken, Feuer, Senkblei, ein Korb reifen Obstes, der Herr am Altar. ⚠ Zweimal bringt Amos Gott zum Einlenken und bittet dann nicht mehr. Mittendrin die Szene von Bethel: Der Priester Amazja zeigt ihn an und schickt ihn heim.
+9:11-15 | DIE ZERFALLENE HÜTTE DAVIDS wird aufgerichtet: die einzige uneingeschränkte Verheißung des Buches und die am meisten auf ihre Echtheit befragte Stelle.
+@themes
+RECHT ALS PROBE DES GOTTESDIENSTES: Die meistzitierten Verse (5:21-24) sagen, Gott HASSE die Feste, die er geboten hat, und verlange, dass das Recht wie Wasser ströme. ⚠ Verwirft Amos das Opfer grundsätzlich oder nur das von Leuten, die den Armen für ein Paar Sandalen verkaufen? Ein Dauerstreit.
+DER TAG JEHOVAS UMGEKEHRT: Amos ist der erste bekannte, der ein Wort, das man auf die Feinde bezog, gegen die Sprecher wendet: Finsternis und nicht Licht (5:18). Jeder spätere Gebrauch folgt daraus.
+ERWÄHLUNG ALS HAFTUNG: Nur euch habe ich von allen Geschlechtern der Erde erkannt; darum werde ich euch heimsuchen (3:2). Die erwartete Folgerung wird umgedreht.
+GOTTES ANDERE AUSZÜGE: 9:7 ist verblüffend: Israel ist wie die Kuschiten, und Gott hat auch die Philister aus Kaftor und die Aramäer aus Kir herausgeführt.
+MENSCHEN ALS WARE: Sie verkaufen den Gerechten für Geld und den Armen für ein Paar Sandalen (2:6; 8:6), gefälschte Waagen, verkleinerte Maße. Die Verbrechen in Kapitel 1 begehen Heere, die in Kapitel 8 Buchhalter.
+@words
+<em>pescha'</em> · Verbrechen, Auflehnung
+<em>armon</em> · Palast
+<em>noqed</em> · Viehzüchter
+<em>scha'ag</em> · brüllen
+<em>teru'a</em> · Kriegsgeschrei
+<em>jom JHWH</em> · Tag Jehovas
+@people
+Amos
+Tekoa
+Ussija
+Jerobeam II.
+Bethel
+Samaria
+Gilead
+@source
+Aus dem punktierten hebräischen masoretischen Text übersetzt (in der Ausgabe von Mechon-Mamre). Amos' Hebräisch ist direkt, anschaulich und meist klar; die Schwierigkeiten liegen im Wortschatz: <em>noqed</em> (1:1), <em>boles</em> (7:14), einige Ausdrücke aus Landbau und Bauwesen und das bezugslose Fürwort in „ich nehme es nicht zurück“. Wo die Fassungen weit auseinandergehen (1:11; in 1:15 „ihr König“ oder der Gott Milkom), stehen beide Lesarten mit Herkunft.
+@forward
+Amos wird im Neuen Testament zweimal direkt zitiert, beide Male nach dem GRIECHISCHEN. ⚠ Beim Apostelkonzil entscheidet Jakobus die Frage der Heidenchristen mit 9:11-12 in der Form „damit der Rest der Menschen den Herrn suche“ (Apostelgeschichte 15:16-17), und Stephanus zitiert in seiner Todesrede 5:25-27 mit dem „Rephan“ der Septuaginta (<a href="acts-7.html#v7-42">Apostelgeschichte 7:42-43</a>). Darüber hinaus führt die Überzeugung, Gottesdienst ohne Recht sei Gott zuwider, geradewegs in Jesu Streit um den Zehnten von Minze und Kümmel und das Wichtigere im Gesetz (Matthäus 23:23). Martin Luther King Jr. zitierte 5:24 am Lincoln Memorial, und der Vers steht auf seinem Denkmal in Washington.
+@debates
+Sind die kurzen Sprüche ursprünglich? Bei Tyrus, Edom und Juda fehlt die Schlussformel: spätere Zusätze oder Wechsel im Tempo? Stammt 9:11-15 von AMOS, die einzige Verheißung in einem Buch ohne Trost, die das Haus DAVIDS nennt? Verwirft Amos das OPFER oder nur das der in den Kapiteln 2-6 Beschriebenen? WER war er: Besitzer oder Lohnarbeiter? Und wie überhaupt wurde ein dem Reichsheiligtum so feindliches Buch bewahrt?

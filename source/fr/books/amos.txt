@@ -1,0 +1,51 @@
+@desc
+Amos : le droit comme l'eau qui coule. Titre, auteur, date, plan, grands thèmes et questions débattues.
+@names
+<span class="bi-heb">עָמוֹס</span> <span class="bi-tr">Amos</span> — « porté », de <em>amas</em>, charger, porter un fardeau. ⚠ Ce n'est pas le nom d'AMOTS (אָמוֹץ), père d'Ésaïe : consonnes différentes, hommes différents ; leur identification par les rabbins est un jeu de mots.
+Ἀμώς (Amōs) — la Septante le place deuxième des Douze. ⚠ Son écart le plus lourd de conséquences est en 9:11-12 : l'hébreu dit que le royaume restauré « possédera le reste d'ÉDOM », le grec que « le reste des HOMMES cherchera le Seigneur », une ou deux consonnes de différence. Au concile de Jérusalem, Jacques cite le GREC (Actes 15:16-17), et Étienne cite de même le grec d'Amos 5:25-27 (<a href="acts-7.html#v7-42">Actes 7:42-43</a>).
+@tagline
+Un éleveur d'un village de Juda entre dans le sanctuaire royal d'un royaume étranger, au sommet de sa richesse, et lui dit qu'il est fini. Il condamne d'abord tous les autres (Damas, Gaza, Tyr, Édom, Ammon, Moab, puis Juda), de sorte que l'auditoire approuve encore quand le huitième oracle nomme Israël.
+@genre
+ORACLE PROPHÉTIQUE, surtout en poésie, en quatre formes distinctes : le cycle des huit oracles contre les nations (1-2), les discours « Écoutez cette parole » et deux malheurs (3-6), cinq visions avec un affrontement en prose au milieu (7:1–9:10) et une promesse de restauration. ⚠ Amos offre le plus ancien récit biblique d'un prophète chassé d'un sanctuaire, avec le rapport du prêtre au roi (7:10-17). C'est aussi, verset par verset, le livre le plus précis socialement : il nomme les meubles, les dettes, les sandales, les mesures et le vin.
+@canon
+TROISIÈME des DOUZE dans l'ordre hébreu, comptés pour un seul livre. Neuf chapitres. ⚠ Chose rare dans ce voisinage, chapitres et versets correspondent exactement à ceux des Bibles courantes.
+@author
+AMOS DE TEQOA, un Judéen, le premier prophète dont les oracles furent réunis en un rouleau sous son nom, d'où le titre de plus ancien des « prophètes écrivains ». Il dit n'être pas un professionnel : « je suis un bouvier, et je cultive des sycomores », pris derrière le troupeau (7:14). ⚠ Sa pauvreté est discutée : le mot rare <em>noqed</em> (1:1) ne désigne ailleurs que Mésha, roi de Moab, qui payait tribut en agneaux par dizaines de milliers ; la culture du sycomore est un travail saisonnier. Le texte soutient les deux portraits.
+@date
+Vers 760 av. J.-C. : l'un des livres les mieux datés de la Bible, et le seul daté par une catastrophe naturelle. Le titre donne deux règnes, Ozias et Jéroboam II, puis « deux ans avant LE tremblement de terre », avec l'article. ⚠ Zacharie 14:5 s'y référait encore deux siècles et demi plus tard, et l'archéologie a trouvé des destructions du milieu du VIIIe siècle à Hatsor, Lakish, Guézer et ailleurs. L'identification est courante et reste une identification. Samarie tomba en 722, une génération après Amos.
+@place
+TEQOA, au bord du désert de Juda, à une quinzaine de kilomètres au sud de Jérusalem, d'où il vient ; BÉTHEL, le sanctuaire royal du nord, où il prêche et d'où on le chasse ; SAMARIE et ses maisons d'ivoire, qu'il décrit. ⚠ Le livre passe la frontière dans les deux sens : un homme du sud parlant dans le nord, une voix qui se dit de Sion (1:2) debout dans le temple d'un royaume rival.
+@audience
+Le royaume du nord au moment le plus riche de son histoire : Jéroboam II avait poussé les frontières plus loin qu'aucun roi depuis Salomon, et l'archéologie montre de grandes maisons, du luxe importé et les ivoires dont Amos se moque (3:15 ; 6:4). Sa querelle n'est pas avec les échecs d'un pays pauvre mais avec les arrangements d'un pays riche, et avec ceux qui possédaient les palais, faisaient vivre les sanctuaires et payaient les deux en pressant tous les autres.
+@structure
+1:1–2:16 | LES HUIT ORACLES : « à cause de trois révoltes, et à cause de quatre » : Damas, Gaza, Tyr, Édom, Ammon, Moab, JUDA et enfin ISRAËL, le plus long. Un piège de rhétorique.
+3-6 | LE RÉQUISITOIRE : « Vous seuls, je vous ai connus » (3:2) ; les vaches du Bashân (4:1) ; la complainte d'une nation pas encore morte (5:1-2) ; « Que le droit roule comme les eaux » (5:24) ; malheur à ceux qui vivent tranquilles à Sion (6:1).
+7:1–9:10 | CINQ VISIONS : sauterelles, feu, fil à plomb, corbeille de fruits mûrs, le Seigneur près de l'autel. ⚠ Deux fois Amos obtient que Dieu renonce, puis ne demande plus. Au milieu, l'affrontement de Béthel : le prêtre Amatsia le dénonce et le renvoie chez lui.
+9:11-15 | LA HUTTE DE DAVID relevée : la seule promesse sans réserve du livre, et le passage dont l'auteur est le plus discuté.
+@themes
+LE DROIT, ÉPREUVE DU CULTE : les versets les plus cités (5:21-24) disent que Dieu HAIT les fêtes qu'il a ordonnées et veut que le droit roule comme les eaux. ⚠ Amos rejette-t-il le sacrifice en principe ou seulement celui de gens qui vendent le pauvre pour des sandales ? C'est une querelle permanente.
+LE JOUR DE JÉHOVAH RETOURNÉ : Amos est le premier connu à prendre une expression que l'on appliquait aux ennemis pour la braquer sur ceux qui l'emploient : il sera ténèbres et non lumière (5:18). Tout usage ultérieur en découle.
+L'ÉLECTION COMME RESPONSABILITÉ : « Vous seuls, je vous ai connus de toutes les familles de la terre ; c'est pourquoi je vous demanderai compte de toutes vos fautes » (3:2). La logique attendue se retourne.
+LES AUTRES EXODES DE DIEU : 9:7 est stupéfiant : Israël est comme les fils des Koushites, et Dieu a aussi fait monter les Philistins de Kaphtor et Aram de Qir.
+DES HOMMES COMME MARCHANDISE : « ils vendent le juste pour de l'argent, et le pauvre pour une paire de sandales » (2:6 ; 8:6), balances faussées, mesure raccourcie. Les crimes du chapitre 1 sont commis par des armées, ceux du chapitre 8 par des comptables.
+@words
+<em>pesha'</em> · révolte
+<em>armon</em> · palais, citadelle
+<em>noqed</em> · éleveur
+<em>sha'ag</em> · rugir
+<em>teru'ah</em> · cri de guerre
+<em>yom YHWH</em> · jour de Jéhovah
+@people
+Amos
+Teqoa
+Ozias
+Jéroboam II
+Béthel
+Samarie
+Galaad
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre). L'hébreu d'Amos est direct, concret et généralement clair ; les difficultés sont de vocabulaire : <em>noqed</em> (1:1), <em>boles</em> (7:14), quelques termes d'agriculture et d'architecture, et le pronom sans antécédent de « je ne reviendrai pas sur cela ». Là où les versions divergent (1:11 ; en 1:15, « leur roi » ou le dieu Milkom), les deux lectures sont données avec leurs origines.
+@forward
+Amos est cité deux fois dans le Nouveau Testament, et les deux fois par le GREC. ⚠ Au concile de Jérusalem, Jacques règle la question des convertis non juifs en citant 9:11-12 sous la forme « que le reste des hommes cherche le Seigneur » (Actes 15:16-17) ; et Étienne, dans le discours qui le fait mourir, cite 5:25-27 avec le « Rephân » de la Septante (<a href="acts-7.html#v7-42">Actes 7:42-43</a>). Au-delà, l'insistance du livre sur le culte sans justice rejoint la querelle des évangiles sur la dîme de la menthe et du cumin et « les choses plus importantes de la loi » (Matthieu 23:23). Martin Luther King Jr. a cité 5:24 au Lincoln Memorial, et le verset est gravé sur son mémorial à Washington.
+@debates
+Les courts oracles sont-ils d'origine ? Ceux contre Tyr, Édom et Juda n'ont pas la formule finale : ajouts ou variation de rythme ? 9:11-15 est-il d'AMOS : la seule promesse, dans un livre sans consolation, et qui nomme la maison de DAVID ? Amos rejette-t-il le SACRIFICE ou celui des gens décrits aux chapitres 2 à 6 ? QUI était-il : propriétaire ou ouvrier ? Et comment un livre aussi hostile au sanctuaire du nord a-t-il été conservé ?

@@ -1,0 +1,48 @@
+@desc
+Jeremia: der weinende Prophet und der neue Bund. Titel, Verfasser, Datierung, Aufbau, große Themen und offene Fragen.
+@names
+<span class="bi-heb">יִרְמְיָהוּ</span> <span class="bi-tr">Jirmejahu</span> — „Jeremia“, wohl „Jehova erhöht“, „Jehova wirft“ oder „Jehova richtet auf“ (die Wurzel ist wirklich unsicher). Das Buch trägt den Namen des Propheten, dessen vierzigjähriges Wirken die letzten Könige Judas und die Zerstörung Jerusalems umspannt.
+Ἰερεμίας (Ieremias) — in der Septuaginta ist Jeremia deutlich KÜRZER (um etwa ein Achtel) und stellt die Völkersprüche an anderen Ort: einer der wichtigsten Fälle im Alten Testament für zwei wirklich verschiedene Ausgaben eines Buches (hebräische Qumranfragmente stimmen mit dem kürzeren griechischen Text überein).
+@tagline
+Das nach Wortzahl längste Buch der Bibel: der vierzig Jahre währende Ruf des „weinenden Propheten“, der Juda fallen sah, der ausriss und pflanzte und die Verheißung eines neuen, ins Herz geschriebenen Bundes erhielt.
+@genre
+PROPHETIE: Dichtung und Prosa verschränkt: Sprüche des Gerichts und der Hoffnung, Zeichenhandlungen, eine fortlaufende Lebensgeschichte der Leiden des Propheten (die „Konfessionen“) und der Bericht von Jerusalems letzten Tagen.
+@canon
+Einer der großen Propheten (mit Jesaja und Hesekiel), nach Jesaja; im hebräischen Kanon unter den späteren Propheten. Die Klagelieder, die die Tradition Jeremia zuschreibt, folgen ihm in der christlichen Ordnung.
+@author
+JEREMIA, Sohn Hilkijas, ein Priester aus Anatot, 627 v. Chr. berufen (1:2). Nach dem Buch hat er seinem Schreiber BARUCH, dem Sohn Nerijas, diktiert (Kapitel 36, wo der König die erste Rolle verbrennt und sie erweitert neu geschrieben wird). Die verwickelte Endgestalt (Dichtung, Prosapredigten, Bericht in der dritten Person) weist auf Baruch und spätere Hände, die den Stoff sammelten und ordneten.
+@date
+Das Wirken reicht von etwa 627 bis 586 v. Chr. und darüber hinaus (nach dem Fall wird Jeremia nach Ägypten verschleppt). Die beiden Ausgaben, die kürzere griechische und die längere hebräische, bildeten sich in den folgenden Jahrzehnten, vermutlich im Exil.
+@place
+Juda: Anatot, Jerusalem und schließlich Ägypten, wohin fliehende Überlebende Jeremia nach der Ermordung Gedaljas mitnehmen (Kapitel 42-44). Er weissagte unter Josia, Joahas, Jojakim, Jojachin und Zedekia.
+@audience
+Juda in seiner letzten Generation: Könige, Priester, falsche Propheten und Volk, ermahnt, sich Babylon als Werkzeug Gottes zu beugen und umzukehren, und sich weigernd; dann die Verbannten, denen ein Brief (Kapitel 29) sagt, sie sollen sich niederlassen, bauen, für die Stadt ihrer Gefangenschaft beten und siebzig Jahre warten.
+@structure
+1 | Die Berufung: vor dem Mutterleib gekannt, der Mandelzweig und der siedende Topf, der Auftrag auszureißen und zu pflanzen.
+2-25 | Sprüche gegen Juda und Jerusalem: die große Anklage (die geborstenen Zisternen, die Tempelrede, das Haus des Töpfers, die Zeichenhandlungen), durchsetzt mit den qualvollen „Konfessionen“.
+26-45 | Berichte von Konflikt und Fall: Jeremia gegen Könige und falsche Propheten, die verbrannte Rolle, der Brief an die Verbannten, Belagerung, Zisterne, Zerstörung und Flucht nach Ägypten.
+30-33 | Das Trostbuch (darin eingefügt): Wiederherstellung und der NEUE BUND, ins Herz geschrieben (31:31-34).
+46-51 | Sprüche gegen die Völker: Ägypten, Philistäa, Moab, Ammon, Edom, Damaskus, Kedar, Elam und Babylon.
+52 | Geschichtlicher Anhang: Jerusalems Fall noch einmal (parallel zu 2. Könige 25).
+@themes
+DER VERRATENE BUND: Juda hat die Quelle lebendigen Wassers verlassen, um sich rissige Zisternen zu graben (2:13); Götzendienst ist Ehebruch, und das Gericht der Schmerz einer Ehe, nicht Gottes Laune.
+BEUGT EUCH BABYLON: die anstößige, wie Verrat klingende Botschaft: Babylon ist Gottes Werkzeug, Widerstand ist Auflehnung gegen ihn, das Exil muss angenommen und überdauert werden.
+AUSREISSEN UND PFLANZEN: die sechs Verben aus 1:10; ein Dienst, der vor allem abreißt und doch im Bauen endet, denn das Gericht ist nie Gottes letztes Wort.
+DER NEUE BUND: der Gipfel des Buches (31:31-34), ein Bund nicht auf Stein, sondern ins Herz geschrieben, die Sünden vergessen; das Neue Testament sieht ihn in Christus erfüllt (Hebräer 8).
+DER PREIS DES WORTES: die „Konfessionen“ (etwa 20:7-18), in denen der Prophet Gott vorwirft, ihn verleitet zu haben, den Tag seiner Geburt verflucht und doch nicht schweigen kann, weil das Wort wie ein eingeschlossenes Feuer in seinen Gebeinen ist. Kein Prophet ist innerlich so offengelegt.
+@words
+<em>jazar</em> · formen
+<em>nabi</em> · Prophet
+<em>qadasch</em> · weihen
+<em>schaqed</em> · Mandel, Wacher
+@people
+Jeremia
+Josia
+Zedekia
+Babylon
+@source
+Aus dem punktierten hebräischen masoretischen Text übersetzt (in der Ausgabe von Mechon-Mamre). ⚠️ Jeremia ist der große Fall eines Buches in ZWEI Ausgaben: Der masoretische Text ist etwa ein Achtel länger als die Septuaginta, beide ordnen die Völkersprüche verschieden ein, und ein hebräisches Fragment aus Qumran stimmt mit dem kürzeren griechischen überein. Die Übersetzung folgt dem masoretischen Hebräisch und vermerkt die großen Unterschiede. Das Buch ist reich an Wortspielen: das vom Mandelzweig und vom Wachen (1:11-12) ist das erste von vielen.
+@forward
+Der Gipfel Jeremias ist der NEUE BUND (31:31-34): das Gesetz ins Innere gelegt, ins Herz geschrieben, und die Sünde, an die Gott nicht mehr denkt. Das Neue Testament sieht darin den Bund, der im Blut Christi besiegelt ist (Lukas 22:20; 1. Korinther 11:25), und zitiert ihn ganz als erfüllt (Hebräer 8:8-12; 10:16-17). Der weinende Prophet, von den Seinen verworfen, für das Wort leidend und einen Bund des Herzens verheißend, wurde seit jeher als Vorbild dessen gelesen, der über dieselbe Stadt weinte (Lukas 19:41) und den Bund stiftete, den Jeremia gesehen hatte.
+@debates
+Die zwei AUSGABEN (kürzeres Griechisch, längeres Hebräisch, die Stellung der Völkersprüche): Die meisten Forscher sehen heute im Griechischen die Übersetzung einer früheren, kürzeren hebräischen Ausgabe und im masoretischen Text eine erweiterte. Die ENTSTEHUNG des Buches (wie Dichtung, Prosapredigten und Lebensbericht, letzterer wohl von Baruch, zusammenkamen) wird viel erforscht, ebenso Echtheit und Datierung einzelner Sprüche, besonders der an das 5. Buch Mose erinnernden Prosapredigten. Der Prophet selbst dagegen ist eine der lebendigsten und persönlich bekanntesten Gestalten des Alten Testaments.

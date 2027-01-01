@@ -1,0 +1,48 @@
+@desc
+Ézéchiel : la gloire de Dieu qui part et revient. Titre, auteur, date, plan, grands thèmes et questions débattues.
+@names
+<span class="bi-heb">יְחֶזְקֵאל</span> <span class="bi-tr">Yechezqel</span> — « Dieu fortifie » ou « que Dieu fortifie ». Le livre porte le nom de son prophète, un prêtre déporté, et c'est le seul livre prophétique situé tout entier HORS du pays d'Israël.
+Ἰεζεκιήλ (Iezekiel) — la Septante est ici sensiblement plus courte que l'hébreu (de quatre à cinq pour cent), et un important papyrus omet un long passage du chapitre 36 : signe, comme pour Jérémie, que le livre a circulé en plus d'une édition avant que le texte se fixe.
+@tagline
+Le livre le plus étrange de l'Ancien Testament : un prêtre sans temple, assis au bord d'un canal d'irrigation en Irak, voit le trône de Dieu sur des roues, puis voit la gloire quitter Jérusalem, et promet qu'elle reviendra.
+@genre
+PROPHÉTIE d'un caractère extrême : immenses VISIONS symboliques (le char, la vallée des ossements, le temple mesuré), ACTES-SIGNES accomplis sur son propre corps (couché lié sur un côté des mois durant, se rasant avec une épée, refusant de pleurer sa femme), longs oracles en prose, ALLÉGORIES (les deux sœurs, la vigne, le grand aigle), complaintes sur les nations, et pour finir un code et le plan d'un temple. C'est la grande carrière de l'apocalyptique : Daniel et l'Apocalypse bâtissent avec ses pierres.
+@canon
+L'un des grands prophètes, après Jérémie et les Lamentations ; dans le canon hébreu, parmi les Prophètes postérieurs. ⚠ Sa place n'allait pas de soi : le Talmud rapporte qu'on faillit le retirer parce que ses lois sur le temple contredisent la Torah, jusqu'à ce que Hanania ben Ézéchias « brûlât trois cents jarres d'huile » à les concilier (Shabbat 13b) ; et la Mishna restreint la vision du char plus sévèrement que tout autre passage (Haguiga 2:1).
+@author
+ÉZÉCHIEL, fils de Bouzi, un prêtre (1:3), déporté en Babylonie en 597 av. J.-C. avec le roi Joïakîn et appelé cinq ans plus tard. Le livre est presque entièrement à la première personne et d'un style remarquablement uni, ce qui, chose rare chez les prophètes, conduit la plupart des chercheurs à le rapporter en grande partie à l'homme qu'il nomme, avec un travail d'édition sur la vision du temple et les oracles contre les nations.
+@date
+Datée avec une précision presque unique : quatorze oracles portent jour, mois et année comptés depuis l'exil de Joïakîn, de 593 av. J.-C. (l'appel, 1:1-2) à 571 (29:17), un ministère d'un peu plus de vingt ans qui enjambe la chute de Jérusalem en 586, placée en son milieu et qui coupe le livre en deux. ⚠ La seule date non expliquée est la première : « la trentième année » (1:1), comptée depuis un point non nommé.
+@place
+La Babylonie : les colonies de déportés judéens le long du « grand canal » près de Nippour, que le livre appelle le fleuve Kebar. Ézéchiel ne retourne jamais à Jérusalem en chair et en os ; il y est transporté en vision (8:3) et la voit tomber à des centaines de kilomètres.
+@audience
+La PREMIÈRE vague d'exilés : la cour, les artisans et les prêtres emmenés en 597, installés dans leurs villages de Mésopotamie et persuadés que le désastre est passager et que Jérusalem tiendra. La moitié de l'œuvre détruit cette confiance ; l'autre, après la chute, reconstruit un avenir pour les mêmes gens. Le tournant est net : en 33:21, un rescapé apporte la nouvelle, et le livre change de direction en un verset.
+@structure
+1-3 | L'appel : la vision du char au bord du Kebar, le rouleau à manger, la charge de guetteur.
+4-24 | Jugement sur Jérusalem : actes-signes, allégories et la grande vision (8-11) où la gloire de Jéhovah quitte le temple ; jusqu'à la nuit du siège et de la mort de sa femme.
+25-32 | Oracles contre les nations : Ammon, Moab, Édom, la Philistie, TYR (le plus long, avec la complainte du grand navire), Sidon et l'Égypte.
+33-39 | Après la chute : le guetteur renouvelé, les bergers accusés, un cœur nouveau et un esprit nouveau, la VALLÉE DES OSSEMENTS, Gog de Magog.
+40-48 | La vision finale : un temple nouveau mesuré coudée par coudée, la gloire revenant par la porte orientale, un fleuve sortant de sous le seuil, le pays partagé de nouveau. Les derniers mots sont le nouveau nom de la ville : « Jéhovah est là ».
+@themes
+LA GLOIRE (<em>kavod</em>) EN MOUVEMENT : l'épine dorsale du livre. La présence de Dieu est vue d'abord en Babylonie (1), vue quittant le temple par étapes (10-11), vue revenant à la fin (43:1-5). Le séisme théologique : Dieu n'est pas enfermé dans un bâtiment, ce qu'un exilé avait besoin d'entendre et qu'un habitant de Jérusalem refusait.
+« ILS SAURONT QUE JE SUIS JÉHOVAH » : la formule de reconnaissance, quelque soixante-dix fois, attachée au jugement comme au salut ; tout arrive pour que l'on sache qui est Dieu.
+« FILS D'HOMME » : la seule manière dont Dieu s'adresse au prophète, quatre-vingt-treize fois : rappel constant de la distance entre celui qui est sur le trône et l'homme à terre.
+LA RESPONSABILITÉ DE CHACUN : le chapitre 18 brise le proverbe des pères qui mangent des raisins verts : l'âme qui pèche mourra, et celui qui revient vivra.
+UN CŒUR NOUVEAU : le mal est au dedans, le remède doit l'être aussi : « Je vous donnerai un cœur nouveau » (36:26), la même intuition que l'alliance nouvelle de Jérémie, mise en scène par les ossements (37).
+LA SAINTETÉ ET LE NOM : Dieu agit, insiste le livre d'une manière gênante, à cause de son saint nom (36:22) et non parce qu'Israël le mérite ; les catégories du prêtre-prophète, pur et impur, saint et profane, courent jusqu'au bout.
+@words
+<em>kavod</em> · gloire
+<em>raqia</em> · voûte
+<em>demut</em> · ressemblance
+<em>chashmal</em> · métal étincelant
+@people
+Ézéchiel
+Kebar
+Joïakîn
+Babylone
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre). ⚠️ L'hébreu d'Ézéchiel est réputé difficile : fortement teinté d'araméen, riche en mots rares ou uniques (<em>chashmal</em>, les termes d'architecture des chapitres 40-48), avec une grammaire qui, dans les visions, devient réellement instable : genres et nombres glissent à l'intérieur d'un même verset, tout au long du chapitre 1. Les traductions régularisent sans le dire ; les notes le signalent. La Septante est plus courte de plusieurs pour cent et parfois nettement meilleure, et les Massorètes ont laissé ici un nombre inhabituel de notes <em>ketiv/qere</em>. La traduction suit l'hébreu massorétique et signale les écarts importants.
+@forward
+Ézéchiel fournit au Nouveau Testament quelques-uns de ses plus grands décors. « FILS D'HOMME », le nom que Dieu donne ici au prophète, est le titre que {jesus} emploie le plus pour lui-même (son poids apocalyptique venant toutefois de Daniel 7). Les quatre êtres vivants reparaissent autour du trône en Apocalypse 4, la canne à mesurer et le fleuve de vie en Apocalypse 21-22, Gog et Magog en Apocalypse 20. L'accusation des BERGERS d'Israël au chapitre 34 et la réponse de Dieu (je chercherai moi-même mes brebis, et j'établirai sur elles un seul berger) se tiennent derrière Jean 10, « Je suis le bon berger ». Et la promesse d'un cœur et d'un esprit nouveaux (36:26), jouée dans la vallée des ossements, est l'énoncé le plus clair de l'Ancien Testament de ce que {jesus} dit à Nicodème devoir arriver à un homme (Jean 3).
+@debates
+L'UNITÉ du livre (quelle part de la vision du temple et des oracles contre les nations est de la main du prophète) et ses deux ÉDITIONS. Puis le prophète lui-même : l'outrance de ses actes et de ses visions a attiré toutes les explications psychologiques, de la transe à la catalepsie et à la schizophrénie, discussion qui en dit autant sur les époques qui l'ont menée que sur lui. On débat aussi d'un ministère en partie en Palestine (avis minoritaire né de la vivacité avec laquelle il décrit Jérusalem de si loin), de l'identité de Gog de Magog et surtout du TEMPLE des chapitres 40-48 : édifice à construire, symbole idéal ou vision du monde à venir ? Il n'a jamais été bâti, et ses lois ne concordent pas avec celles de la Torah, ce qui faillit coûter au livre sa place dans le canon.

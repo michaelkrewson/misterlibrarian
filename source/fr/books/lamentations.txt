@@ -1,0 +1,48 @@
+@desc
+Les Lamentations : cinq poèmes sur Jérusalem détruite. Titre, auteur, date, plan, grands thèmes et débats.
+@names
+<span class="bi-heb">אֵיכָה</span> <span class="bi-tr">Eikhah</span> — « Comment… ! » : le premier mot du livre et le cri qui ouvre un chant funèbre en hébreu. C'est le mot qu'Ésaïe chante sur Jérusalem encore debout (1:21) et David sur Saül et Jonathan. ⚠ Le Talmud appelle aussi le livre <em>Qinot</em>, « Complaintes », d'après son rythme.
+Θρῆνοι (Thrēnoi) — « Chants funèbres », le titre de la Septante, devenu en latin <em>Threni</em> puis <em>Lamentationes</em>, d'où le nom français. ⚠ Le grec ajoute une suscription absente de l'hébreu, qui montre Jérémie assis et pleurant sur Jérusalem après la captivité : c'est de là que vient l'attribution traditionnelle, et c'est une note de traducteur, non une partie du livre hébreu.
+@tagline
+Cinq poèmes sur une ville brûlée, dont quatre alphabétiques : l'écriture la plus maîtrisée de la Bible pour ce qui se maîtrise le moins. Elle concède que le verdict était juste, pleure quand même, et ne nomme jamais Babylone.
+@genre
+COMPLAINTE : le chant funèbre (<em>qinah</em>) appliqué à une ville au lieu d'une personne, dans un mètre boiteux de trois temps puis deux, de sorte que chaque ligne tombe avant son équilibre. ⚠ Quatre des cinq poèmes sont des ACROSTICHES : les chapitres 1, 2 et 4 ont vingt-deux versets, un par lettre ; le chapitre 3 en a soixante-six, trois par lettre ; le chapitre 5 en a vingt-deux sans acrostiche, ce qui est déjà une affirmation. S'y tissent les formes de la plainte collective (l'appel à être regardé, l'aveu de la faute, l'imprécation contre les spectateurs) et, au centre exact du poème central, des versets d'espérance sur lesquels le reste du livre ne bâtit pas.
+@canon
+L'un des cinq <em>Megillot</em> parmi les Écrits, lu le NEUF AV, le jeûne qui pleure la destruction des deux temples. ⚠ La Septante et les Bibles chrétiennes le retirent des Écrits pour le placer après Jérémie, sur la foi de la suscription grecque : c'est pourquoi nos Bibles l'impriment entre Jérémie et Ézéchiel. Des fragments ont été trouvés à Qumrân (3QLam, 4QLam, 5QLam), et 4QLam garde des leçons différentes du texte massorétique.
+@author
+Anonyme en hébreu. L'attribution à JÉRÉMIE est ancienne et générale (la suscription grecque, le Targum, le Talmud, Bava Batra 15a, la tradition chrétienne), et 2 Chroniques 35:25 rapporte que Jérémie composa des complaintes, mais pour Josias, non pour la ville. ⚠ Contre elle : le livre hébreu ne le dit pas ; les poèmes sont des acrostiches, forme que Jérémie n'emploie jamais ; et plusieurs positions s'accordent mal avec son livre : 4:17 regarde encore vers un secours étranger que Jérémie condamnait, et 4:20 pleure le roi comme « le souffle de nos narines », plus chaleureusement que Jérémie ne parle jamais de Sédécias. La plupart des chercheurs y lisent aujourd'hui l'œuvre d'un ou plusieurs témoins oculaires.
+@date
+Très près des faits : 586 av. J.-C. et les années qui suivent, avant le retour sous Cyrus en 538. La précision est l'argument : qui a eu faim, où l'on est mort, ce qu'on a mangé, les prêtres et les anciens sortis chercher de la nourriture et jamais revenus. Le chapitre 5 suppose la ruine encore là et l'exil toujours en cours.
+@place
+JÉRUSALEM, entièrement : ses portes, ses routes, son sanctuaire, ses rues. Il n'y a dans ce livre aucun regard depuis Babylone ; il est écrit du milieu des décombres, par quelqu'un qui est resté.
+@audience
+Le peuple laissé au pays et le peuple arraché : une communauté qui avait perdu en même temps sa ville, son temple, son roi et son explication. Les poèmes lui donnent des mots, au sens propre : ce sont encore ceux qu'on lit à voix haute, dans la pénombre, le neuf Av.
+@structure
+1 | ACROSTICHE : la ville comme une veuve assise seule, sans consolateur. Un narrateur la décrit ; au milieu elle l'interrompt, prend le poème et concède que le verdict était juste.
+2 | ACROSTICHE : le chapitre le plus violent : Dieu lui-même en ennemi, bandant son arc contre son peuple, les mères et leurs enfants mourants dans les rues. ⚠ Les lettres <em>ayin</em> et <em>pe</em> y sont inversées.
+3 | TRIPLE ACROSTICHE de soixante-six versets : une voix seule, « l'homme qui a vu l'affliction ». Au centre exact, les versets 22-24 : « La fidélité de Jéhovah ne cesse jamais ». Puis le poème retourne dans le noir et continue.
+4 | ACROSTICHE : le siège revu en détail : l'or terni, la langue des enfants collée au palais, et la ligne terrible selon laquelle ceux que l'épée a tués ont été plus heureux que les affamés.
+5 | SANS ACROSTICHE : une simple prière collective, le poème le plus court, qui finit sur « Ramène-nous vers toi » suivi d'une hypothèse : « à moins que tu ne nous aies tout à fait rejetés ».
+@themes
+UNE FORME POUR LE CHAGRIN : l'alphabet est le fait central. Le chagrin n'a ni récipient ni terme naturels ; l'acrostiche donne les deux, dit « tout, de A à Z » et garantit que le poème s'arrêtera.
+PAS DE CONSOLATEUR : le refrain du chapitre 1, cinq fois en vingt-deux versets. Non qu'il n'y ait pas de secours : personne n'est assis auprès d'elle. La réponse, quand la Bible la donne, est la première ligne d'Ésaïe 40, et elle n'est pas dans ce livre.
+DIEU COMME AGENT : Babylone a brûlé Jérusalem et n'est jamais nommée. Chaque destruction a Dieu pour sujet. Ce n'est pas une esquive : c'est pourquoi la plainte peut lui être adressée.
+LE VERDICT CONCÉDÉ : « Jéhovah est juste, car je me suis rebellée contre sa bouche » (1:18). Le livre ne proteste pas de son innocence, ce qui le distingue de presque toute la poésie des catastrophes : il acquiesce et pleure quand même.
+UNE ESPÉRANCE POSÉE SANS ÊTRE RÉSOLUE : les versets célèbres sont au centre mathématique du livre et sont suivis de deux chapitres et demi de plainte. La structure dit ce que les phrases ne disent pas : l'espérance est réelle, centrale, et ne met pas fin au deuil.
+UNE FIN SANS RÉPONSE : le dernier verset reste suspendu. La synagogue répète le verset 21 après le 22 pour que la lecture ne s'achève pas là, aveu ancien et honnête de la manière dont le livre se ferme.
+@words
+<em>eikhah</em> · comment !
+<em>menachem</em> · consolateur
+<em>qinah</em> · complainte
+<em>makh'ov</em> · douleur
+@people
+Sion
+Jérusalem
+le premier temple
+Nabuchodonosor
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre). Le chapitre 1 porte à lui seul trois notes <em>ketiv/qere</em> (versets 6, 11 et 18), toutes gardées dans la colonne hébraïque, et un mot qu'on ne trouve nulle part ailleurs (<em>nisqad</em>, verset 14), dont le sens est une conjecture raisonnée dans toutes les versions, y compris celle-ci. ⚠ L'acrostiche protège exceptionnellement le texte (un verset manquant ou déplacé se voit aussitôt) et fait de l'inversion <em>ayin/pe</em> aux chapitres 2-4 une vraie énigme plutôt qu'une faute de copiste ; le même ordre se lit sur un abécédaire trouvé à Kuntillet Ajroud. La suscription ajoutée par la Septante n'est pas traduite ici.
+@forward
+Le Nouveau Testament ne cite jamais les Lamentations. Ce qu'il en hérite est l'attitude : une ville qu'on pleure au lieu de la réfuter, ce que Luc 19:41 montre {jesus} faisant en descendant du mont des Oliviers, et encore dans la parole sur la maison laissée déserte. La lecture chrétienne entend depuis longtemps en 1:12, « Regardez et voyez s'il est une douleur pareille à ma douleur », un texte du Vendredi saint, et Haendel l'a mis ainsi en musique ; c'est un usage du verset, non son sens, et la bibliothèque le dit simplement. Le lien profond est de structure : ce livre établit que la foi peut dire le pire à voix haute, devant Dieu, sans nier la justice de ce qui arrive ni prétendre que ce soit supportable.
+@debates
+L'AUTEUR : Jérémie, comme le disent la suscription grecque et toute la tradition, ou un témoin anonyme dont la forme et la politique ne concordent pas avec les siennes. 3:22-24 est-il le CENTRE du livre ou son exception ? L'inversion AYIN/PE aux chapitres 2-4 : indice d'un ordre alphabétique plus ancien ou d'une composition séparée ? Jusqu'où prendre au mot le chapitre 2, « le Seigneur est devenu comme un ennemi » : hyperbole ou thèse du livre ? Et la fin, prière ou crainte, que l'usage de la synagogue refuse discrètement de laisser telle quelle.

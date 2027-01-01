@@ -1,0 +1,51 @@
+@desc
+Le Cantique des cantiques : la poésie d'amour de la Bible. Titre, auteur, date, plan, grands thèmes et débats.
+@names
+<span class="bi-heb">שִׁיר הַשִּׁירִים</span> <span class="bi-tr">Shir ha-Shirim</span> — « le Cantique des cantiques » : un SUPERLATIF hébreu, comme « le saint des saints » ou « vanité des vanités » ; le titre affirme que c'est le plus beau des chants. « De Salomon » rend la fin du verset 1, <em>asher li-Shlomo</em>, où une seule préposition peut signifier par, pour, au sujet de, appartenant à ou à la manière de Salomon.
+ᾎσμα ᾈσμάτων (Aisma Aismatôn) — la Septante garde le superlatif hébreu, et le latin l'a suivie avec <em>Canticum Canticorum</em>. La traduction grecque est d'une littéralité rare, suivant l'ordre des mots hébreux même quand le grec en souffre, ce qui en fait un témoin utile des consonnes.
+@tagline
+Une poésie d'amour sans gêne et sans explication : deux voix, surtout la sienne à elle, un corps décrit comme un paysage, et pas un mot de Dieu, de la loi, de l'alliance ou d'Israël en huit chapitres (hors une possible exception) : le livre que Rabbi Aqiva appelait le saint des saints des Écritures.
+@genre
+POÉSIE LYRIQUE : une suite de poèmes d'amour, sans récit, sans narrateur, sans dénouement. Les voix ne sont pas nommées (les indications de personnages des Bibles modernes sont des ajouts d'éditeurs) et se reconnaissent au genre des verbes et des pronoms hébreux. Ses plus proches parents ne sont pas ailleurs dans la Bible, mais dans la poésie amoureuse ÉGYPTIENNE du Nouvel Empire (vers 1300-1100 av. J.-C.) : « frère » et « sœur » pour les amants, l'imagerie du jardin, le mal d'amour, la description du corps partie par partie, ce que la poétique arabe appellera un <em>wasf</em>. Un seul poème ou une anthologie d'une trentaine ? On en discute ; les refrains et la constance des personnages plaident pour une composition voulue.
+@canon
+L'un des cinq <em>Megillot</em> parmi les Écrits, lu à la PÂQUE. ⚠ Sa canonicité fut débattue en même temps que celle de l'Ecclésiaste : la Mishna (Yadayim 3:5) rapporte la dispute et conserve la réponse décisive de RABBI AQIVA, que tous les Écrits sont saints mais que le Cantique est le SAINT DES SAINTS, avec son avertissement contre ceux qui le chanteraient dans les banquets comme une chanson ordinaire. Des fragments trouvés à Qumrân (4QCant-a, 4QCant-b, 6QCant) montrent qu'on le copiait comme Écriture bien avant la discussion des rabbins.
+@author
+Anonyme. Le <em>asher li-Shlomo</em> du titre est aussi élastique que « de David » sur un psaume, et SALOMON apparaît dans le livre comme une figure dont on parle à la troisième personne (3:7-11 ; 8:11-12), deux fois, peut-on soutenir, sans faveur : l'homme aux mille femmes est opposé à la femme qui dit que sa vigne à elle est devant elle. ⚠ C'est aussi le seul livre de la Bible où domine une VOIX DE FEMME : elle prononce la plus grande partie des lignes, ouvre et ferme le poème, et s'adresse seule à l'auditoire. Que cela reflète une femme auteur est indémontrable et a été sérieusement proposé.
+@date
+Réellement ouverte, avec des indices dans les deux sens. Vers le TARD : un emprunt au perse (<em>pardes</em>, « parc, verger », 4:13), peut-être un au grec (<em>appiryon</em>, 3:9), et des traits qu'on lit comme de l'hébreu tardif. Vers le TÔT : des parallèles étroits avec la poésie égyptienne et des noms du nord (Tirtsa, Liban, Amana, Senir, Hermon) qui conviennent à une époque d'avant l'exil. Les propositions vont donc du Xe au IIIe siècle. Les copies de Qumrân fixent la limite basse.
+@place
+Nulle part en particulier et partout à la fois : Jérusalem et ses « filles », les tentes de Qédar, les vignes d'Ein-Guédi, le Liban et l'Hermon au nord, Saron, Galaad, Tirtsa, Damas, Heshbôn. La géographie est vraie, large, et sert par ses sonorités et ses associations plus qu'à situer une intrigue.
+@audience
+N'importe qui. Le Cantique n'argumente pas, n'enseigne aucune doctrine et ne demande rien au lecteur. ⚠ C'est justement ce qui en a fait le livre le plus interprété de la Bible : sans but déclaré, les lecteurs lui en ont donné un ; la synagogue y lit Jéhovah et Israël, l'Église le Christ et la congrégation, les mystiques l'âme et Dieu, et la plupart des chercheurs modernes ce qu'il paraît être, l'amour humain dit sans excuse.
+@structure
+1:1 | Le titre : « Le Cantique des cantiques, qui est de Salomon », un superlatif sur une préposition ambiguë.
+1:2-2:7 | Premier échange : baisers, parfums, peau brûlée par le soleil et vignes, la recherche du berger à midi, la jument parmi les chars de Pharaon, un lit de verdure sous les cèdres. Il se ferme sur le premier refrain : ne pas éveiller l'amour avant qu'il le veuille.
+2:8-3:5 | « La voix de mon bien-aimé ! Le voici qui vient, sautant sur les montagnes. » Le printemps, les petits renards, puis la recherche de nuit dans la ville de celui que son âme aime.
+3:6-5:1 | Le cortège royal qui monte du désert, la litière de Salomon, puis le premier grand <em>wasf</em>, la femme décrite de la tête aux pieds, qui s'achève sur un jardin fermé qui s'ouvre : « Je suis entré dans mon jardin, ma sœur, ma fiancée. »
+5:2-6:3 | LA NUIT À LA PORTE : il frappe, elle hésite, il est parti ; elle cherche, les gardes la frappent, et elle le décrit aux filles de Jérusalem. Le seul vrai moment de perte.
+6:4-8:4 | Les retrouvailles et de nouveaux éloges, la danse de la Sulamite, les mandragores qui embaument, et de nouveau le refrain.
+8:5-14 | LE SOMMET : « Mets-moi comme un sceau sur ton cœur […] car l'amour est fort comme la mort » ; la vigne que Salomon a confiée à des gardiens face à « ma vigne, la mienne » ; et un dernier vers qui renvoie le bien-aimé sur les montagnes aux aromates.
+@themes
+L'AMOUR DIT SANS DÉTOUR : le désir, l'attente, le retard, l'absence et les retrouvailles, avec une franchise corporelle sans égale dans la Bible et sans cadre moral, mise en garde ni excuse.
+LA RÉCIPROCITÉ : « Mon bien-aimé est à moi et je suis à lui » (2:16), repris et retourné. Les deux louent, les deux cherchent, les deux s'absentent ; ni possession ni hiérarchie dans le poème, ce qui est l'un de ses traits les plus saisissants.
+LE JARDIN : vigne, verger, aromates, puits, jardin fermé ; la femme est décrite comme un paysage et le paysage comme elle. Beaucoup y entendent Éden, avec la parole de Genèse 3:16 retournée : « son désir se porte vers moi » (7:10).
+L'ABSENCE : deux fois elle le perd et sort la nuit à sa recherche. Les pages les plus vives du livre parlent de l'écart.
+FORT COMME LA MORT (8:6) : la seule affirmation générale du livre, gardée pour la fin : l'amour aussi puissant que le Shéol, ses éclairs « une flamme de Yah », unique mention possible du nom divin dans tout le livre, et encore y voit-on parfois un simple intensif.
+DIEU N'EST PAS NOMMÉ : Esther est le seul autre livre de la Bible dont on puisse le dire. Poésie profane gardée pour sa beauté, ou allégorie dont le sujet est trop évident pour être nommé ? Presque tout le commentaire est né de cette question.
+@words
+<em>dod</em> · bien-aimé
+<em>ra'yah</em> · compagne
+<em>kerem</em> · vigne
+<em>kopher</em> · henné
+<em>nerd</em> · nard
+@people
+Salomon
+Qédar
+Ein-Guédi
+Jérusalem
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre). ⚠ Le Cantique a une proportion exceptionnelle de mots rares, une cinquantaine ne se trouvant qu'ici, et plusieurs noms de plantes, d'aromates et d'architecture sont franchement incertains : de là les grands écarts entre versions dans les passages descriptifs. Le chapitre 1 porte à lui seul un <em>ketiv/qere</em> au verset 17 et une ancienne divergence au verset 7, où la Septante, le syriaque et la Vulgate lisent « comme une errante » contre le massorétique « comme une femme voilée ». La traduction suit le texte massorétique et signale l'autre leçon.
+@forward
+Le Cantique ne contient aucune prophétie, ne nomme aucun messie et n'avance aucune thèse théologique ; toute lecture chrétienne est une lecture qu'on y apporte, et l'Église l'a faite presque sans interruption depuis Origène, qui lui consacra dix livres de commentaire. Cette tradition a produit de très belles pages de spiritualité (Bernard de Clairvaux a prêché quatre-vingt-six sermons sur le Cantique sans dépasser le début du chapitre 3), et aussi des siècles de gêne devant le sens littéral. Le plus honnête est de dire que le Nouveau Testament ne cite jamais le Cantique, que l'image du mariage par laquelle on le lit d'ordinaire (Éphésiens 5, Apocalypse 19) vient de la métaphore d'alliance des PROPHÈTES, et que le sujet du livre est un homme et une femme. Ce qu'il offre à la lecture chrétienne n'est pas une prédiction mais un vocabulaire : l'amour « fort comme la mort ».
+@debates
+Faut-il le lire comme une ALLÉGORIE ? La question la plus ancienne et la plus lourde, qui décide de tout le reste. QUI l'a écrit et QUAND, avec des indices dans les deux sens. A-t-il une INTRIGUE : un drame à deux hommes (l'hypothèse du berger), un cycle de noces, ou une anthologie classée par thèmes ? « Noire ET belle » ou « noire MAIS belle » en 1:5, une conjonction à la longue histoire. Le <em>shalhevetyah</em> de 8:6 contient-il le NOM DIVIN ou n'est-il qu'un superlatif (« une flamme puissante ») ? Et pourquoi a-t-on gardé un livre sans Dieu, sans loi et sans Israël ? À quoi la réponse d'Aqiva, qu'il est le saint des saints, reste la plus influente jamais donnée.
