@@ -1,0 +1,50 @@
+@desc
+Abdias : le plus court livre de l'Ancien Testament, contre Édom. Titre, date, plan, grands thèmes et débats.
+@names
+<span class="bi-heb">עֹבַדְיָה</span> <span class="bi-tr">Ovadyah</span> — « serviteur de Jéhovah » (<em>oved</em> + <em>Yah</em>). ⚠ C'est une fonction plus qu'une biographie : une douzaine d'hommes de la Bible hébraïque portent ce nom, et on ne peut identifier celui-ci à aucun. Le nom est littéralement la seule chose que le livre dise de son auteur.
+Ἀβδιού (Abdiou) — la Septante le place cinquième des Douze. La Vulgate et la Douay-Rheims l'appellent ABDIAS, forme grecque et latine reprise par les Bibles catholiques et par le français.
+@tagline
+Vingt et un versets, un seul chapitre, et tout contre une cible : Édom, la nation issue d'Ésaü, condamnée pour avoir regardé (acclamé et pillé) pendant que Babylone saccageait Jérusalem. Le livre finit en rendant toute la carte disputée à son propriétaire : la royauté appartiendra à Jéhovah.
+@genre
+ORACLE PROPHÉTIQUE contre une nation étrangère, en poésie : l'exemple le plus concentré d'une forme que tous les prophètes emploient. ⚠ Ni récit d'appel, ni biographie, ni date, ni second sujet. Ses neuf premiers versets courent presque mot pour mot avec Jérémie 49:7-22, le plus long parallèle entre deux livres prophétiques.
+@canon
+QUATRIÈME des DOUZE dans l'ordre hébreu, comptés pour un seul livre. Le plus court de la Bible hébraïque, plus court que plusieurs psaumes. N'ayant qu'un chapitre, on le cite par le verset (« Abdias 15 »), et ce site l'imprime d'un seul tenant, comme le rouleau.
+@author
+ABDIAS, dont on ne sait rien que le nom. Son souci est tout entier ÉDOM et la chute de Jérusalem, qu'il semble avoir vue ou apprise de près (les versets 11-14 se lisent comme un témoignage). Prophète du temple, réfugié ou autre chose, le livre ne le dit pas : c'est le plus effacé des livres prophétiques.
+@date
+⚠ DISPUTÉE, mais l'indice interne pèse pour juste après 586 av. J.-C. Les versets 11-14 décrivent Édom à l'écart « le jour » où des étrangers entrèrent par les portes, jetèrent le sort sur la ville et emportèrent ses richesses : la destruction babylonienne et le souvenir amer du <a href='psalms-137.html#v137-7'>psaume 137:7</a> et de Lamentations 4:21-22. Le parallèle de Jérémie 49 entre dans la même fenêtre. Une MINORITÉ date le livre du IXe siècle (révolte d'Édom sous Yoram, 2 Rois 8:20-22 ; 2 Chroniques 21:16-17).
+@place
+ÉDOM, les hauteurs de grès rouge au sud-est de la mer Morte, pays de gorges et de forteresses taillées dans le roc, est la cible ; JÉRUSALEM et la MONTAGNE DE SION sont la partie lésée et, à la fin, le centre restauré. Un fait les lie que le livre ne lâche pas : Édom est Ésaü, Juda est Jacob, c'est un crime de famille.
+@audience
+Juda après la catastrophe, qui venait de voir brûler sa ville et son voisin parent jubiler et piller. Le livre lui donne deux choses : le crime d'Édom nommé, et la promesse que l'acte retombera sur la tête de son auteur et que Sion sera rétablie. C'est entre autres un livre sur ce qu'on fait du souvenir d'une trahison.
+@structure
+1-9 | ÉDOM ABATTU : l'appel aux armes, l'orgueil de l'habitant des rochers, le nid d'aigle parmi les étoiles jeté bas, un pillage plus complet que celui d'aucun voleur, la trahison de ses alliés, la ruine de sa sagesse proverbiale (la section commune avec Jérémie 49).
+10-14 | L'ACCUSATION : « à cause de la violence faite à ton frère Jacob » ; huit interdictions de faire ce qu'Édom a fait « le jour » de la chute ; le mot « jour » bat dix fois.
+15-16 | LE JOUR DE JÉHOVAH, proche pour toutes les nations : comme tu as fait, il te sera fait ; et la coupe qu'elles boiront.
+17-21 | SION RÉTABLIE : des rescapés sur la montagne sainte, la maison de Jacob un feu et celle d'Ésaü du chaume, les exilés revenant aux anciennes frontières, et la royauté à Jéhovah.
+@themes
+LE FRÈRE QUI REGARDAIT : Édom est Ésaü, Juda est Jacob. Son crime n'est pas d'avoir attaqué mais d'avoir REGARDÉ et par là participé (verset 11) : la faute du complice racontée comme celle du meurtrier.
+MESURE POUR MESURE : « comme tu as fait, il te sera fait » (verset 15), la loi du talon comme principe de l'HISTOIRE, non seulement du droit.
+L'ORGUEIL DANS LE ROCHER : une sécurité si complète qu'elle tourne en mépris (« qui me fera descendre ? »), et la plus haute image des prophètes, le nid parmi les étoiles, qui s'écroule.
+LE JOUR DE JÉHOVAH TOURNÉ VERS LES NATIONS : Amos l'avait retourné contre Israël, Joël en fit une doctrine visant Juda, Abdias le braque vers toutes les nations.
+LA ROYAUTÉ EST À JÉHOVAH : les derniers mots, où tend toute l'espérance prophétique ; la note sur laquelle finira l'Apocalypse.
+@words
+<em>zadon</em> · arrogance
+<em>chamas</em> · violence
+<em>gemul</em> · rétribution
+<em>yom YHWH</em> · jour de Jéhovah
+<em>moshia'</em> · libérateur
+@people
+Abdias
+Édom
+Ésaü
+Téman
+Séla
+Sion
+Jérusalem
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre). L'hébreu est généralement clair et vigoureux ; les deux endroits les plus durs sont la proposition brusque qui ferme le verset 7 et les deux noms obscurs du verset 20, Sarepta et surtout SEPHARAD, qu'on ne sait pas situer. Le parallèle avec Jérémie 49:7-22 est montré, non résolu.
+@forward
+Abdias touche le Nouveau Testament par son atmosphère plus que par des citations. ⚠ Sa cible, ÉDOM, a une étrange postérité : chassés de Séir, les Édomites glissèrent au sud de la Judée (l'Idumée) et furent convertis de force par Jean Hyrcan vers 125 av. J.-C. ; après quoi HÉRODE LE GRAND, un Iduméen, régnait sur la terre de Jacob à la naissance de {jesus} (Matthieu 2). Ses images se prolongent : la COUPE des nations à Gethsémané et dans l'Apocalypse ; « comme tu as fait » dans « de la mesure dont vous mesurez » du Sermon sur la montagne ; et « la royauté appartiendra à Jéhovah » en Apocalypse 11:15.
+@debates
+LA DATE : 586 (majorité, d'après la vivacité des versets 11-14) ou un raid du IXe siècle (minorité). LE RAPPORT AVEC JÉRÉMIE 49 : qui a emprunté à qui, ou deux emprunts à un oracle plus ancien perdu (avis majoritaire) ? L'UNITÉ du livre : un oracle contre Édom (1-14) et une section plus large sur le jour de Jéhovah (15-21) ? Et le petit mystère du verset 20 : où est SEPHARAD, et comment une conjecture de traducteur en a-t-elle fait le nom des Juifs d'Espagne ?

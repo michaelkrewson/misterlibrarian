@@ -1,0 +1,53 @@
+@desc
+Les Proverbes : la sagesse d'Israël pour vivre. Titre, auteurs, date, plan, grands thèmes et questions débattues.
+@names
+<span class="bi-heb">מִשְׁלֵי</span> <span class="bi-tr">Mishlei</span> — « Proverbes de », d'après les premiers mots du livre, « Les proverbes de Salomon » (1:1). Un <em>mashal</em> est plus large qu'un proverbe : une sentence, une comparaison, une parabole, voire une raillerie ; la racine est souvent liée à la ressemblance, au fait de mettre une chose à côté d'une autre.
+Παροιμίαι (Paroimiai) — « Proverbes », le titre de la Septante, d'où le latin <em>Proverbia</em> et le français. ⚠ La vieille traduction grecque de ce livre est d'une liberté inhabituelle : elle ajoute des lignes et des versets entiers, en omet d'autres, et dispose autrement plusieurs sections des chapitres 24 à 31. Les notes signalent les écarts, comme en 4:7, verset que le grec n'a pas du tout.
+@tagline
+Un père apprend à son fils à vivre, et le livre dit par où commencer : « La crainte de Jéhovah est le commencement de la connaissance » (1:7). Neuf chapitres d'instruction où la Sagesse elle-même se tient dans la rue et appelle, puis des centaines de sentences de deux lignes sur le travail, les paroles, l'argent, les amis, les rois et les sots, et à la fin une femme de valeur.
+@genre
+LITTÉRATURE DE SAGESSE, la branche israélite d'une tradition d'enseignement partagée dans tout le Proche-Orient ancien, et son plus pur exemple dans la Bible. Deux formes dominent. Les chapitres 1 à 9 sont de l'INSTRUCTION : des discours adressés à « mon fils », avec des poèmes où la Sagesse et la Folie sont deux femmes qui appellent les mêmes passants. Les chapitres 10 à 29 sont la SENTENCE proprement dite, presque toujours un seul verset de deux lignes équilibrées, placées côte à côte avec peu de fil entre elles. Le parallélisme porte le sens : « Une réponse douce détourne la fureur, mais une parole blessante fait monter la colère » (15:1). Le livre se ferme sur des sentences numériques (chapitre 30) et un poème alphabétique (31:10-31).
+@canon
+Dans la Bible hébraïque, l'un des <em>Ketouvim</em>, les Écrits, avec les Psaumes et Job ; dans les Bibles chrétiennes, parmi les livres poétiques et de sagesse, après les Psaumes et avant l'Ecclésiaste. Sa place au canon n'a jamais été sérieusement contestée, même si les rabbins ont relevé et discuté des contradictions apparentes, comme 26:4, « Ne réponds pas au sot selon sa folie », aussitôt suivi de l'ordre contraire.
+@author
+Le livre nomme lui-même plusieurs auteurs. SALOMON figure dans les titres de 1:1, 10:1 et 25:1, et sa réputation de sagesse (trois mille proverbes, 1 Rois 4:32) est la tradition qui porte le livre. Mais d'autres collections portent d'autres noms : « les sages » (22:17 ; 24:23) ; des proverbes de Salomon « que les hommes d'ÉZÉCHIAS, roi de Juda, ont copiés » (25:1), plus de deux siècles après lui ; les paroles d'AGUR, fils de Yaqé (30:1) ; et celles du roi LEMUEL, enseigné par sa MÈRE (31:1). Agur et Lemuel n'apparaissent nulle part ailleurs et ne sont probablement pas israélites. ⚠ Les lecteurs traditionnels tiennent Salomon pour l'auteur du noyau et voient une main d'éditeur pour le reste ; la plupart des chercheurs modernes voient un long travail de collecte, à partir d'un enseignement de cour et de famille, achevé après l'exil. Les titres du livre décrivent déjà une anthologie.
+@date
+Les titres couvrent des siècles : Salomon au Xe siècle av. J.-C., les scribes d'Ézéchias vers 700. La plupart des chercheurs datent la forme finale, et surtout le prologue des chapitres 1 à 9, de l'époque perse ou un peu plus tard ; d'autres font valoir que ces instructions ont des parallèles proches dans des enseignements égyptiens et mésopotamiens beaucoup plus anciens et ne sont pas forcément tardives. Les sentences isolées sont pour la plupart indatables.
+@place
+Jérusalem et la cour royale pour les collections salomonienne et d'Ézéchias, la maison familiale pour l'instruction du père. ⚠ « Les paroles des sages » (22:17-24:22) ont des parallèles étroits avec l'INSTRUCTION D'AMENEMOPÉ, un enseignement égyptien en trente chapitres, surtout en 22:17-23:11 ; le rapport entre les deux est discuté, mais la plupart des chercheurs admettent que la collection israélite connaît le texte égyptien. Agur et Lemuel renvoient eux aussi hors d'Israël.
+@audience
+En apparence, un jeune homme : « Écoute, mon fils, la discipline de ton père, et n'abandonne pas l'enseignement de ta mère » (1:8). Les premiers versets élargissent aussitôt aux « simples » et aux sages déjà formés. Le livre vise la formation des jeunes gens pour la vie publique, à la cour ou à la porte de la ville, mais il est écrit pour quiconque doit gagner sa vie, tenir une maison, gouverner sa langue et choisir ses amis.
+@structure
+1-9 | Le prologue et l'instruction du père : le but du livre, « la crainte de Jéhovah est le commencement de la connaissance », les mises en garde contre la bande et la femme étrangère, et les discours de la Sagesse, avec son récit de sa présence auprès de Dieu avant la création (chapitre 8) et sa maison aux sept colonnes (chapitre 9).
+10:1-22:16 | « Proverbes de Salomon » : la première grande collection de sentences de deux lignes, surtout des contrastes entre le juste et le méchant, le sage et le sot.
+22:17-24:34 | « Les paroles des sages », un maître qui parle de sa propre voix, avec les parallèles avec Amenemopé, puis un court appendice (24:23-34).
+25-29 | Les proverbes de Salomon copiés par les hommes d'Ézéchias, avec davantage de comparaisons tirées de la nature et des champs : la neige en été, le chien qui retourne à son vomi, le fer qui aiguise le fer.
+30 | Les paroles d'Agur : un homme qui dit n'avoir pas appris la sagesse, des questions auxquelles Dieu seul peut répondre, une prière pour n'avoir ni pauvreté ni richesse, et des sentences numériques.
+31 | Les paroles de Lemuel, apprises de sa mère (31:1-9), et le poème alphabétique de la FEMME DE VALEUR (31:10-31), vingt-deux versets d'aleph à tav.
+@themes
+LA CRAINTE DE JÉHOVAH, la devise du livre, à son début (1:7), à la fin du prologue (9:10) et dans l'éloge de la femme de valeur à la fin (31:30). La sagesse des Proverbes est pratique, mais elle ne commence pas par la technique : elle commence par la révérence.
+LES DEUX CHEMINS : le sentier des justes comme l'aube qui grandit, celui des méchants dans l'obscurité. « Il y a un chemin qui est droit aux yeux de l'homme, mais sa fin, ce sont les chemins de la mort » (14:12).
+LA SAGESSE PERSONNIFIÉE : aux chapitres 1 à 9, elle est une femme qui crie dans la rue, qui était auprès de Dieu à la création « comme un maître d'œuvre », « jouant devant lui en tout temps » (8:30), et qui bâtit sa maison et dresse sa table ; la Folie, assise à sa porte, appelle les mêmes passants.
+LES PAROLES : aucun sujet n'a plus de sentences que la langue : la réponse douce, le calomniateur, le mensonge, la parole dite à propos, le sot qui répond avant d'écouter.
+TRAVAIL, RICHESSE ET PAUVRES : le paresseux est envoyé à la fourmi ; la diligence est louée et la dette déconseillée ; les pauvres sont sous la protection de Dieu lui-même.
+LES LIMITES DE LA SAGESSE : « Nombreux sont les projets dans le cœur de l'homme, mais le conseil de Jéhovah — c'est lui qui tiendra » (19:21). Même le sort jeté dépend de lui (16:33).
+@words
+<em>mashal</em> · proverbe, comparaison
+<em>yirat YHWH</em> · crainte de Jéhovah
+<em>musar</em> · discipline
+<em>binah</em> · intelligence
+<em>da'at</em> · connaissance
+<em>kesil, evil, lets</em> · sot, insensé, moqueur
+<em>qanah</em> · acquérir, produire
+<em>chayil</em> · valeur, force
+@people
+Salomon
+Ézéchias
+Lemuel
+Amenemopé
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre). Les sentences sont gardées en deux lignes, pour que le parallélisme se voie. Plusieurs formules célèbres ne sont pas ce que dit l'hébreu, et les notes donnent l'écart au lieu de l'aplanir : 16:18 n'a aucun verbe, 22:1 ne dit pas un « bon » nom, et 22:6 dit seulement « selon la voie qui est la sienne ». ⚠ La vieille traduction grecque diffère souvent de l'hébreu, et ses leçons comptent parce que le Nouveau Testament les cite : la phrase sur Dieu qui résiste aux orgueilleux et fait grâce aux humbles (Jacques 4:6 ; 1 Pierre 5:5) est le grec de 3:34.
+@forward
+Le Nouveau Testament puise dans les Proverbes surtout par le portrait de la Sagesse. Au chapitre 8, elle était avec Dieu au commencement de sa voie, avant les montagnes, à ses côtés quand il traçait les fondations de la terre ; le prologue de Jean, Colossiens 1 et Hébreux 1 décrivent le Christ dans un langage où beaucoup entendent l'écho de ce portrait : celui par qui tout a été fait, en qui sont cachés les trésors de la sagesse (Colossiens 2:3). Paul appelle le Christ « la sagesse de Dieu » (1 Corinthiens 1:24). ⚠ Ce même chapitre est devenu un champ de bataille au IVe siècle, quand le verbe de 8:22, <em>qanah</em>, rendu « m'a créée » en grec, fut débattu comme une affirmation sur le Fils. Cette traduction dit « produite », et la note expose l'étendue du verbe, d'« acquérir » à « faire exister ». {jesus} lui-même enseigne dans les formes des Proverbes, en sentences brèves et en comparaisons, et Matthieu lui fait dire qu'il y a ici plus grand que Salomon.
+@debates
+Les AUTEURS : ce qui revient à Salomon, et comment lire les titres du livre lui-même. AMENEMOPÉ : les Proverbes empruntent-ils à l'Égypte, l'Égypte à une source sémitique plus ancienne, ou les deux à un fonds commun ; et 22:20 parle-t-il de « trente sentences » ? LA SAGESSE DU CHAPITRE 8 : personnification poétique, attribut divin ou figure qui annonce la Parole, et que veut dire <em>qanah</em> en 8:22. LA RÉTRIBUTION : le lien assuré entre justice et bien-être est-il une promesse, une règle générale ou une thèse que Job et l'Ecclésiaste viennent mettre en question ? Et la FEMME DE VALEUR : portrait d'une épouse idéale, de la Sagesse, ou des deux. Cette bibliothèque imprime le texte, expose les lectures avec leurs origines, et ne tranche pas.

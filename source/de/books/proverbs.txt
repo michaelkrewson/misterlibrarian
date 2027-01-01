@@ -1,0 +1,53 @@
+@desc
+Die Sprüche: Israels Lebensweisheit. Titel, Verfasser, Datierung, Aufbau, große Themen und offene Fragen.
+@names
+<span class="bi-heb">מִשְׁלֵי</span> <span class="bi-tr">Mischle</span> — „Sprüche von“, nach den ersten Worten des Buches, „die Sprüche Salomos“ (1:1). Ein <em>maschal</em> ist mehr als ein Sprichwort: Spruch, Vergleich, Gleichnis, auch Spottlied; die Wurzel wird oft mit Ähnlichkeit verbunden, dem Nebeneinanderstellen zweier Dinge.
+Παροιμίαι (Paroimiai) — „Sprichwörter“, der Titel der Septuaginta, davon lateinisch <em>Proverbia</em>. ⚠ Die alte griechische Übersetzung dieses Buches ist ungewöhnlich frei: Sie fügt Zeilen und ganze Verse hinzu, lässt andere weg und ordnet in den Kapiteln 24 bis 31 mehrere Abschnitte anders an. Die Anmerkungen vermerken die Abweichungen, etwa 4:7, einen Vers, den das Griechische gar nicht hat.
+@tagline
+Ein Vater lehrt seinen Sohn zu leben, und das Buch sagt, wo man anfängt: Die Furcht Jehovas ist der Anfang der Erkenntnis (1:7). Neun Kapitel Unterweisung, in denen die Weisheit selbst auf der Straße steht und ruft, dann Hunderte zweizeilige Sprüche über Arbeit, Worte, Geld, Freunde, Könige und Toren, und am Ende eine tüchtige Frau.
+@genre
+WEISHEITSLITERATUR, der israelitische Zweig einer im ganzen alten Orient gepflegten Lehrtradition und ihr reinstes Beispiel in der Bibel. Zwei Formen herrschen vor. Die Kapitel 1 bis 9 sind UNTERWEISUNG: längere Reden an „meinen Sohn“ mit Gedichten, in denen Weisheit und Torheit als zwei Frauen dieselben Vorübergehenden rufen. Die Kapitel 10 bis 29 sind der eigentliche SPRUCH, fast immer ein einziger Vers aus zwei ausgewogenen Zeilen, lose aneinandergereiht. Der Parallelismus trägt den Sinn: Eine sanfte Antwort wendet den Zorn ab, ein kränkendes Wort weckt ihn (15:1). Das Buch schließt mit Zahlensprüchen (Kapitel 30) und einem alphabetischen Gedicht (31:10-31).
+@canon
+In der hebräischen Bibel eines der <em>Ketuvim</em>, der Schriften, bei Psalmen und Hiob; in christlichen Bibeln unter den poetischen und Weisheitsbüchern, nach den Psalmen und vor dem Prediger. Sein Platz im Kanon war nie ernsthaft umstritten, wenn auch die Rabbinen scheinbare Widersprüche bemerkten und erörterten, etwa 26:4 und 26:5: Antworte dem Toren nicht nach seiner Torheit, und gleich darauf das Gegenteil.
+@author
+Das Buch nennt selbst mehrere Verfasser. SALOMO steht in den Überschriften 1:1, 10:1 und 25:1, und sein Ruf der Weisheit (dreitausend Sprüche, 1. Könige 4:32) ist die Tradition hinter dem Buch. Andere Sammlungen tragen andere Namen: „die Weisen“ (22:17; 24:23); Sprüche Salomos, die die Männer HISKIAS, des Königs von Juda, abschrieben (25:1), mehr als zwei Jahrhunderte nach ihm; die Worte AGURS, des Sohnes Jakes (30:1); und die Worte König LEMUELS, die seine MUTTER ihn lehrte (31:1). Agur und Lemuel kommen sonst nirgends vor und waren wohl keine Israeliten. ⚠ Traditionelle Leser halten Salomo für den Verfasser des Kerns und sehen im Rest die Hand eines Herausgebers; die meisten heutigen Forscher sehen einen langen Sammelprozess aus Hof- und Familienunterweisung, abgeschlossen nach dem Exil. Die Überschriften beschreiben schon selbst eine Anthologie.
+@date
+Die Überschriften umspannen Jahrhunderte: Salomo im 10. Jahrhundert v. Chr., Hiskias Schreiber um 700. Die meisten Forscher setzen die Endgestalt, besonders den Prolog der Kapitel 1 bis 9, in die Perserzeit oder wenig später; andere verweisen darauf, dass diese Unterweisungen enge Parallelen in viel älteren ägyptischen und mesopotamischen Lehren haben und nicht spät sein müssen. Die einzelnen Sprüche sind meist nicht datierbar.
+@place
+Jerusalem und der Königshof für die Sammlungen Salomos und Hiskias, das Elternhaus für die Unterweisung des Vaters. ⚠ Die „Worte der Weisen“ in 22:17-24:22 haben enge Parallelen in der ägyptischen LEHRE DES AMENEMOPE, einer Lehre in dreißig Kapiteln, vor allem in 22:17-23:11; über das Verhältnis wird gestritten, doch die meisten Forscher nehmen an, dass die israelitische Sammlung die ägyptische kennt. Auch Agur und Lemuel weisen über Israel hinaus.
+@audience
+Auf den ersten Blick ein junger Mann: Hör, mein Sohn, auf die Zucht deines Vaters (1:8). Gleich die ersten Verse weiten den Kreis auf die „Einfältigen“ und auf die schon Weisen aus. Das Buch hat die Bildung junger Männer für das öffentliche Leben am Hof oder im Stadttor im Blick, ist aber für alle geschrieben, die ihr Brot verdienen, ein Haus führen, die Zunge zügeln und Freunde wählen müssen.
+@structure
+1-9 | Prolog und Unterweisung des Vaters: der Zweck des Buches, die Furcht Jehovas als Anfang der Erkenntnis, Warnungen vor der Bande und der fremden Frau und die Reden der Weisheit, darunter ihr Bericht, bei Gott gewesen zu sein vor der Schöpfung (Kapitel 8), und ihr Haus mit sieben Säulen (Kapitel 9).
+10:1-22:16 | „Die Sprüche Salomos“: die erste große Sammlung zweizeiliger Sprüche, meist Gegensätze zwischen Gerechtem und Gottlosem, Weisem und Tor.
+22:17-24:34 | „Die Worte der Weisen“, ein Lehrer mit eigener Stimme, mit den Parallelen zu Amenemope, dann ein kurzer Anhang (24:23-34).
+25-29 | Sprüche Salomos, die Hiskias Männer abschrieben, mit mehr Vergleichen aus Natur und Landwirtschaft: Schnee im Sommer, der Hund, der zu seinem Erbrochenen zurückkehrt, Eisen, das Eisen schärft.
+30 | Die Worte Agurs: ein Mann, der sagt, er habe die Weisheit nicht gelernt, Fragen, die nur Gott beantworten kann, eine Bitte um weder Armut noch Reichtum und Zahlensprüche.
+31 | Die Worte Lemuels, von seiner Mutter gelehrt (31:1-9), und das alphabetische Gedicht von der TÜCHTIGEN FRAU (31:10-31), zweiundzwanzig Verse von Alef bis Taw.
+@themes
+DIE FURCHT JEHOVAS, das Leitwort des Buches: am Anfang (1:7), am Ende des Prologs (9:10) und im Lob der tüchtigen Frau (31:30). Die Weisheit der Sprüche ist praktisch, beginnt aber nicht mit Technik, sondern mit Ehrfurcht.
+ZWEI WEGE: der Pfad der Gerechten wie die wachsende Morgendämmerung, der der Gottlosen im Dunkeln. Manch ein Weg scheint dem Menschen gerade, doch sein Ende sind Wege des Todes (14:12).
+DIE PERSONIFIZIERTE WEISHEIT: In den Kapiteln 1 bis 9 ist sie eine Frau, die auf der Straße ruft, die bei der Schöpfung bei Gott war und vor ihm spielte (8:30), ein Haus baut und den Tisch deckt; die Torheit sitzt an ihrer Tür und ruft dieselben Vorübergehenden.
+DIE WORTE: Kein Thema hat mehr Sprüche als die Zunge: die sanfte Antwort, der Ohrenbläser, die Lüge, das Wort zur rechten Zeit, der Tor, der antwortet, ehe er hört.
+ARBEIT, REICHTUM UND DIE ARMEN: Der Faule wird zur Ameise geschickt; Fleiß wird gelobt, vor Schulden gewarnt; die Armen stehen unter Gottes eigenem Schutz.
+DIE GRENZEN DER WEISHEIT: Viele Pläne sind im Herzen des Menschen, aber der Rat Jehovas, der wird bestehen (19:21). Selbst das Los entscheidet er (16:33).
+@words
+<em>maschal</em> · Spruch, Vergleich
+<em>jir'at JHWH</em> · Furcht Jehovas
+<em>musar</em> · Zucht
+<em>bina</em> · Verstand
+<em>da'at</em> · Erkenntnis
+<em>kesil, evil, lez</em> · Tor, Narr, Spötter
+<em>qana</em> · erwerben, hervorbringen
+<em>chajil</em> · Tüchtigkeit, Kraft
+@people
+Salomo
+Hiskia
+Lemuel
+Amenemope
+@source
+Aus dem punktierten hebräischen masoretischen Text übersetzt (in der Ausgabe von Mechon-Mamre). Die Sprüche bleiben zweizeilig, damit der Parallelismus sichtbar ist. Mehrere bekannte Wendungen sind nicht das, was das Hebräische sagt, und die Anmerkungen benennen den Unterschied: 16:18 hat gar kein Verb, 22:1 spricht nicht von einem „guten“ Namen, und 22:6 sagt nur „nach seinem Weg“. ⚠ Die alte griechische Übersetzung weicht oft ab, und ihre Lesarten zählen, weil das Neue Testament sie zitiert: der Satz, dass Gott den Hochmütigen widersteht und den Demütigen Gnade gibt (Jakobus 4:6; 1. Petrus 5:5), ist das Griechisch von 3:34.
+@forward
+Das Neue Testament schöpft aus den Sprüchen vor allem durch das Bild der Weisheit. In Kapitel 8 war sie am Anfang seines Weges bei Gott, vor den Bergen, an seiner Seite, als er die Grundfesten der Erde legte; der Johannesprolog, Kolosser 1 und Hebräer 1 beschreiben Christus in einer Sprache, in der viele dieses Porträt nachklingen hören: der, durch den alles wurde und in dem alle Schätze der Weisheit verborgen sind (Kolosser 2:3). Paulus nennt Christus die Weisheit Gottes (1. Korinther 1:24). ⚠ Dasselbe Kapitel wurde im 4. Jahrhundert zum Schlachtfeld, als das Verb in 8:22, <em>qana</em>, griechisch mit „schuf mich“ wiedergegeben, als Aussage über den Sohn umstritten war. Diese Übersetzung sagt „hervorgebracht“, und die Anmerkung legt die Bandbreite des Verbs dar, von „erwerben“ bis „ins Dasein bringen“. Jesus selbst lehrt in den Formen der Sprüche, in kurzen Worten und Vergleichen, und bei Matthäus sagt er, hier sei mehr als Salomo.
+@debates
+Die VERFASSERFRAGE: wie viel Salomo gehört und wie die Überschriften zu lesen sind. AMENEMOPE: Entlehnen die Sprüche aus Ägypten, Ägypten aus einer älteren semitischen Quelle, oder beide aus gemeinsamem Gut, und spricht 22:20 von „dreißig Sprüchen“? DIE WEISHEIT IN KAPITEL 8: dichterische Personifikation, göttliche Eigenschaft oder Vorschattung des Wortes, und was bedeutet <em>qana</em> in 8:22? VERGELTUNG: Ist die zuversichtliche Verbindung von Gerechtigkeit und Wohlergehen eine Verheißung, eine Faustregel oder eine Behauptung, die Hiob und Prediger in Frage stellen sollen? Und die TÜCHTIGE FRAU: das Bild einer idealen Ehefrau, der Weisheit selbst oder beides. Diese Bibliothek druckt den Text, legt die Lesarten mit ihrer Herkunft dar und stimmt nicht ab.

@@ -1,0 +1,48 @@
+@desc
+Joël : les sauterelles, le jour de Jéhovah et l'esprit répandu. Titre, auteur, date, plan, grands thèmes et débats.
+@names
+<span class="bi-heb">יוֹאֵל</span> <span class="bi-tr">Yo'el</span> — « Jéhovah est Dieu » : le nom divin joint à <em>El</em>, porté par plus d'une douzaine d'autres personnes dans la Bible hébraïque. Son père Pethouël est inconnu. ⚠ Le nom est un credo de deux syllabes, et c'est la seule chose que le livre dise de lui.
+Ἰωήλ (Iōēl) — la Septante place Joël quatrième des Douze et non deuxième, et, point important pour le Nouveau Testament, n'a pas la division hébraïque en quatre chapitres. Le discours de Pierre à la Pentecôte cite le grec de ce que l'hébreu numérote 3:1-5, imprimé ici 2:28-32.
+@tagline
+Une invasion de sauterelles si totale que l'offrande quotidienne cesse au temple faute de farine et de vin ; un prophète qui y lit le bord du jour de Jéhovah, convoque le pays au jeûne et reçoit en réponse la promesse de l'esprit répandu sur toute chair.
+@genre
+ORACLE PROPHÉTIQUE en poésie, d'une forme inhabituellement nette : lamentation et convocation (1), alarme et appel au retour avec la réponse divine (2), puis les suites : l'esprit répandu et le jugement des nations dans la vallée de la Décision. ⚠ Joël est le prophète le plus CITATEUR : il reprend Amos, Abdias, Ésaïe, Sophonie, Nahum, Ézéchiel et Malachie, parfois plusieurs en un verset. Signe qu'il est tardif, ou d'un fonds commun : l'un des grands champs de bataille de sa datation.
+@canon
+Deuxième des DOUZE dans l'ordre hébreu, que le canon hébreu compte pour un seul livre. ⚠ L'hébreu a QUATRE chapitres : 2:28-32 y forme le chapitre 3, et notre chapitre 3 le chapitre 4. Ces pages suivent la numérotation des Bibles courantes, de sorte que le passage de la Pentecôte est ici en 2:28-32.
+@author
+JOËL, fils de Pethouël, dont on ne sait rien d'autre : ni la ville, ni le métier, ni le roi. Ses soucis sont Juda, Jérusalem, Sion et surtout le TEMPLE et son offrande quotidienne ; il s'adresse aux prêtres et à « tous les habitants du pays » plutôt qu'à un roi. Qu'il ait été prophète du temple est une conjecture raisonnable, rien de plus.
+@date
+⚠ LA DATE LA PLUS DISPUTÉE DE LA BIBLE, avec des propositions sur cinq siècles. Pour une date ANCIENNE (IXe siècle, sous le jeune roi Joas) : la place entre Osée et Amos, les vieux ennemis (Philistie, Phénicie, Égypte, Édom) plutôt que l'Assyrie ou Babylone, et un roi enfant expliquerait le silence sur le souverain. Pour une date TARDIVE (après l'exil, Ve-IVe siècle, aujourd'hui majoritaire) : ni roi, ni royaume du nord, ni idolâtrie ; le temple debout et son service au centre ; la dispersion de Juda au passé (3:2) ; des Grecs marchands d'esclaves (3:6) ; et des citations nombreuses qui supposent qu'il avait de quoi citer. Les deux thèses se tirent des mêmes silences, d'où l'impasse.
+@place
+JUDA et JÉRUSALEM, le temple au centre ; Sion est nommée sept fois. L'horizon ne s'élargit qu'à la fin, vers les nations voisines et la vallée de Josaphat.
+@audience
+Une population de paysans et les prêtres qui la servent : pour eux une récolte perdue est à la fois une catastrophe économique, une disette et une crise du culte, car le grain et le vin qui les nourrissent sont ceux qu'on offre matin et soir.
+@structure
+1 | LE FLÉAU : quatre vagues de sauterelles, le pays dépouillé, l'offrande interrompue, et l'appel aux anciens, aux ivrognes, aux laboureurs, aux prêtres et jusqu'aux bêtes.
+2:1-17 | L'ALARME : le shofar à Sion, les sauterelles décrites comme une armée escaladant les murs, le jour de Jéhovah grand et redoutable ; puis l'appel à revenir de tout cœur et à déchirer son cœur et non ses vêtements.
+2:18-27 | LA RÉPONSE : Dieu est jaloux pour son pays et a pitié de son peuple ; le grain, le vin et l'huile rendus ; et la promesse dont on se souvient : il rendra les années que les sauterelles ont dévorées.
+2:28-32 | L'ESPRIT RÉPANDU sur toute chair ; fils et filles prophétisent, même les serviteurs et les servantes ; des signes au ciel, et quiconque invoque le nom de Jéhovah sera sauvé. C'est le passage que Pierre cite à la Pentecôte.
+3 | LES NATIONS JUGÉES dans la vallée de Josaphat (« Jéhovah juge »), les socs forgés en épées, et le livre finit avec Jéhovah demeurant à Sion.
+@themes
+LE JOUR DE JÉHOVAH : cinq fois en quatre chapitres, la plus forte densité de la Bible ; c'est chez Joël qu'il devient une doctrine. ⚠ Il vise d'abord JUDA : les sauterelles dans ses champs en sont le bord proche.
+UN DÉSASTRE MESURÉ PAR LE CULTE : la perte se compte à ce qui s'arrête au temple ; quand manquent farine et vin, la conversation du pays avec Dieu se tait. Voilà pourquoi les prêtres, non les paysans, sont appelés au sac.
+REVENIR, ET CE QU'IL EN COÛTE : « déchirez votre cœur et non vos vêtements » (2:13), suivi d'une hésitation saisissante : qui sait s'il reviendra ? Joël ne promet pas l'issue qu'il réclame.
+L'ESPRIT SUR TOUTE CHAIR : fils et filles, vieux et jeunes, esclaves des deux sexes : dans un monde où la prophétie revenait à quelques-uns, la phrase la plus radicale des Douze, texte fondateur pour l'Église du Nouveau Testament.
+LE RENVERSEMENT : les années rendues, le deuil changé en fête, et à la fin la grande image des épées et des socs prise À REBOURS (3:10).
+@words
+<em>gazam</em> · sauterelle (un des quatre noms)
+<em>yom YHWH</em> · jour de Jéhovah
+<em>atsarah</em> · assemblée solennelle
+<em>nesekh</em> · libation
+<em>ta'arog</em> · soupirer après
+@people
+Joël
+Sion
+Jérusalem
+Juda
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre), chapitres numérotés comme dans les Bibles courantes. ⚠ L'hébreu de Joël est clair dans l'ensemble mais très dur par endroits : le chapitre 1 a quatre mots pour la sauterelle dont on ignore la différence, et le verset 17 en réunit trois qu'on ne lit nulle part ailleurs, de sorte que toute traduction est une conjecture. La traduction dit ses incertitudes et signale les jeux de mots perdus (<em>shod</em>/<em>Shaddaï</em> en 1:15).
+@forward
+Joël entre dans le Nouveau Testament surtout par un passage et une phrase. ⚠ À la PENTECÔTE, Pierre déclare que c'est ce qui a été dit par le prophète Joël et cite 2:28-32 en entier (Actes 2:17-21) : l'esprit sur toute chair, et quiconque invoquera le nom de Jéhovah sera sauvé. Paul reprend cette dernière ligne en Romains 10:13, et « le jour de Jéhovah » devient dans les épîtres « le jour du Seigneur ». La bibliothèque n'aplatit pas l'original : chez Joël, la promesse est faite à une communauté paysanne de Juda après une invasion de sauterelles, et les Actes la lisent comme ouverte au dehors, non comme ayant toujours voulu dire cela.
+@debates
+LA DATE, la plus grande question ouverte des Douze, débattue entièrement à partir des silences. Les SAUTERELLES sont-elles littérales : vraie invasion, image d'une armée, ou vrai fléau lu comme signe avant-coureur (avis majoritaire) ? Les QUATRE NOMS : espèces, stades ou synonymes ? Joël CITE-T-IL les autres prophètes ou puise-t-il à un fonds commun ? Et la Pentecôte : accomplissement, inauguration ou modèle ? Les Actes posent la question sans la trancher, car les signes célestes de Joël ne l'accompagnèrent pas.

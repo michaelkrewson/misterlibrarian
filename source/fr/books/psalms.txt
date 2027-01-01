@@ -1,0 +1,47 @@
+@desc
+Les Psaumes : le recueil de chants et de prières d'Israël. Titre, auteurs, date, plan, grands thèmes et questions débattues.
+@names
+<span class="bi-heb">תְּהִלִּים</span> <span class="bi-tr">Tehillim</span> — « Louanges », de <em>halal</em>, louer, se vanter, briller (la racine de <em>hallelu-Yah</em>, « louez Yah »). ⚠ Titre surprenant pour un livre qui contient, en nombre, plus de lamentations que de louanges : comme si tout le recueil était réclamé pour la louange par le but vers lequel il va, non par le lieu où se tient la plupart de ses poèmes. Un poème isolé est un <em>mizmor</em>, « chant accompagné d'un instrument à cordes pincées ».
+Ψαλμοί (Psalmoi) — « Chants sur un instrument à cordes » (de <em>psallo</em>, pincer une corde) : le titre de la Septante, d'où viennent « Psaumes » et « Psautier ». ⚠ La NUMÉROTATION grecque et latine a un rang de retard sur l'hébreu pour la plus grande partie du livre : la Septante réunit les psaumes 9 et 10, de sorte que le psaume du berger est le 23 en hébreu et le 22 en grec et dans la Vulgate, jusqu'au psaume 147, que le grec divise à son tour en deux. Les psaumes 1 à 8 portent partout le même numéro.
+@tagline
+Le livre de chants et de prières d'Israël : cent cinquante poèmes pour tous les temps de l'âme, louange et colère, confiance et terreur, action de grâces et douleur du silence de Dieu. C'est le livre le plus cité dans le Nouveau Testament, le recueil que {jesus} chantait, les mots que l'Église prie chaque jour depuis deux mille ans. Le psaume 1 en est la porte d'entrée : non pas une prière, mais un poème de sagesse sur les deux chemins, qui apprend à LIRE la suite comme « la loi de Jéhovah », dans laquelle on prend plaisir et que l'on médite jour et nuit.
+@genre
+POÉSIE HÉBRAÏQUE : cent cinquante poèmes distincts, non un récit. Le moteur du vers n'est ni la rime ni le mètre, mais le PARALLÉLISME : la seconde ligne répond à la première, la reprenant, s'y opposant (comme dans tout le psaume 1) ou l'achevant. On reconnaît des types : hymnes de louange, LAMENTATIONS individuelles et collectives (le groupe le plus nombreux), actions de grâces, psaumes royaux, psaumes de sagesse, chants de Sion et psaumes d'intronisation. Beaucoup portent un titre qui nomme un auteur, une circonstance ou un air.
+@canon
+Premier livre des <em>Ketouvim</em> (les Écrits), troisième partie de la Bible hébraïque, et le plus long. Il est disposé en CINQ LIVRES (1-41, 42-72, 73-89, 90-106, 107-150), chacun clos par une doxologie : une forme quintuple qu'on lit traditionnellement comme la réponse du Psautier aux cinq livres de {moise}. À Qumrân, les Psaumes étaient le livre biblique le plus copié (certains rouleaux dans un autre ordre, avec des psaumes en plus).
+@author
+La tradition nomme DAVID, et soixante-treize psaumes portent son nom en titre ; mais le livre est une anthologie réunie au fil des siècles. D'autres noms figurent : les fils de CORÉ et ASAPH (les chantres du temple), SALOMON, {moise} (psaume 90), Héman et Éthan ; beaucoup de psaumes sont anonymes. ⚠ L'hébreu <em>le-David</em> peut vouloir dire « de », « pour », « au sujet de » ou « à la manière de » David : même les titres davidiques sont discutés. Le psaume 1 n'a pas de titre ; c'est très probablement une préface tardive écrite pour encadrer le recueil.
+@date
+Les psaumes s'échelonnent sur toute l'histoire d'Israël : des poèmes qui peuvent remonter à David (Xe siècle av. J.-C.), à travers la monarchie, la chute de Jérusalem et l'EXIL (<a href='psalms-137.html#v137-1'>psaume 137</a>, « au bord des fleuves de Babylone »), jusqu'au RETOUR. Le recueil a reçu sa forme en cinq livres après l'exil, sans doute au plus tard au IIIe siècle av. J.-C. ; le psaume 1, porte posée par l'éditeur, appartient à cette dernière mise en forme.
+@place
+Israël et son culte, avant tout le TEMPLE de Jérusalem et le mont Sion, où l'on chantait la plupart de ces chants, avec les chœurs, les instruments et les fêtes de l'année. Mais le vrai « lieu » du Psautier est le cœur humain devant Dieu, dans toutes les circonstances d'une vie.
+@audience
+Tout le monde, dans toute situation. Le génie du Psautier est de donner des MOTS à toute l'étendue de l'expérience devant Dieu ; la synagogue et l'Église en ont fait le texte même de la prière : un psaume pour la joie et un pour le désespoir, pour l'aveu et pour la fureur, pour le lit de mort et pour la fête.
+@structure
+Livre I · 1-41 | Surtout des lamentations et des chants de confiance de David, ouverts par la préface de sagesse du psaume 1 et par le psaume 2, royal et messianique (la double porte). On y trouve les psaumes 8, 19, 22 (« Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ») et 23 (« Jéhovah est mon berger »).
+Livre II · 42-72 | Le recueil des fils de Coré et encore David ; il se ferme sur « les prières de David, fils de Jessé ». On y trouve le psaume 46 et le 51, la grande confession.
+Livre III · 73-89 | Les psaumes d'Asaph, le centre sombre du Psautier : le 73 (« mes pieds avaient presque dévié ») et le plus noir de tous, le 88.
+Livre IV · 90-106 | S'ouvre sur le psaume 90 de {moise} (apprendre à compter ses jours) et les psaumes d'intronisation, « Jéhovah règne ».
+Livre V · 107-150 | Le grand Hallel, les chants des montées (120-134, les chants des pèlerins), l'immense psaume 119 sur la Torah, et le crescendo final : cinq psaumes « Alléluia » (146-150) qui achèvent le livre dans la louange pure, « Que tout ce qui respire loue Yah ».
+@themes
+LES DEUX CHEMINS : le cadre posé par le psaume 1, la route des justes que Jéhovah connaît et celle des méchants qui périra ; la lentille de sagesse par laquelle le livre demande à être lu.
+TOUTE L'ÉTENDUE DE LA PRIÈRE : le grand don du Psautier est la franchise. On y prie la louange, mais aussi la colère, le doute, la vengeance et l'effroi devant le silence de Dieu ; rien d'humain n'y est indicible.
+LE ROI OINT : depuis « Tu es mon fils » (2:7), les psaumes royaux portent l'espérance du Messie de Dieu, le fil que le Nouveau Testament entend accompli en {jesus}.
+DIEU REFUGE ET BERGER : la confiance qui court sous les plaintes les plus sombres : le rocher, la forteresse, le berger, l'abri de ses ailes.
+LA LOUANGE COMME FIN : le recueil s'appelle « Louanges » et se ferme sur une clameur ininterrompue de louange ; quoi que traverse un psaume, l'ensemble penche vers la doxologie.
+@words
+<em>ashrei</em> · heureux
+<em>torah</em> · loi, instruction
+<em>hagah</em> · murmurer, méditer
+<em>derekh</em> · chemin
+@people
+David
+Salomon
+{moise}
+Coré
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre). L'hébreu des Psaumes est une poésie ancienne, dense, elliptique et par endroits réellement incertaine ; les titres portent des termes musicaux et liturgiques (<em>selah</em>, <em>miktam</em>, <em>maskil</em>, « au chef de chœur ») dont le sens est en partie perdu, et la traduction les signale au lieu de deviner. Le psaume 1, lui, est limpide, et son art est conservé : le parallélisme antithétique, la descente en trois pas du verset 1 (marcher, s'arrêter, s'asseoir), l'image de l'arbre contre la bale. ⚠ Noter la divergence de numérotation entre l'hébreu et le grec à partir du psaume 9.
+@forward
+Les Psaumes sont la source la plus profonde du Nouveau Testament. {jesus} les cite sans cesse, prie le psaume 22 et le psaume 31 (« Entre tes mains je remets mon esprit ») sur la croix, et chante le Hallel au dernier repas ; les apôtres lisent les psaumes 2, 16, 22 et 110 comme des prophéties de sa mort, de sa résurrection et de son règne (le 110 est le passage de l'Ancien Testament le plus cité dans le Nouveau). L'apport propre du psaume 1 est le CADRE : son « Heureux est l'homme » (<em>ashrei</em>) est dans la Septante <em>makarios</em>, le mot même qui ouvre les Béatitudes (Matthieu 5:3) ; ses deux chemins deviennent la route étroite et la route large du Sermon sur la montagne ; et l'homme parfaitement fécond qu'il peint est lu par la tradition chrétienne comme ne trouvant son plein accomplissement que dans le Christ.
+@debates
+Le sens de <em>le-David</em> dans les titres et la question des AUTEURS. La DATE et le cadre de chaque psaume, et de la mise en cinq livres. Les psaumes 1 et 2 ont-ils été composés, ou du moins placés, comme une introduction unique ? (Le « Heureux » qui les encadre et leur absence de titre sont les principaux indices.) Les psaumes d'IMPRÉCATION, ces prières pour la perte des ennemis (<a href='psalms-137.html#v137-9'>psaume 137</a>, « Heureux celui qui saisira tes petits enfants et les écrasera contre le rocher »), et la manière dont on peut les prier. Enfin le sens perdu des termes musicaux.

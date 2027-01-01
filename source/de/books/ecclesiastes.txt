@@ -1,0 +1,52 @@
+@desc
+Der Prediger (Kohelet): alles ist Hauch unter der Sonne. Verfasser, Datierung, Aufbau, große Themen und offene Fragen.
+@names
+<span class="bi-heb">קֹהֶלֶת</span> <span class="bi-tr">Qohelet</span> — ein Partizip von <em>qahal</em>, „versammeln“: der eine Versammlung einberuft. Das Wort wird sonst von niemandem in der Bibel gebraucht, ist grammatisch WEIBLICH und hat doch männliche Verbformen, was nie befriedigend erklärt wurde; am wahrscheinlichsten war es zuerst eine Amtsbezeichnung (vergleiche Soferet und Pocheret in Esra 2) und wurde dann zum Namen.
+Ἐκκλησιαστής (Ekklēsiastēs) — die Übersetzung der Septuaginta, gebildet von <em>ekklēsia</em>, „Versammlung“, demselben Wort, das das Neue Testament für die Gemeinde gebraucht. Das Latein übernahm es unverändert; „Prediger“ (seit Luther) ist eine spätere, kirchlichere Lesart desselben Gedankens.
+@tagline
+Der Bericht eines Königs über die Welt, aus ihrem Inneren erstattet: Alles bewegt sich, nichts kommt an, niemand bleibt im Gedächtnis, und die ehrliche Antwort ist, sein Brot zu essen, seine Arbeit zu tun und Gott zu fürchten. Das skeptischste Buch der Bibel, und man hat es behalten.
+@genre
+WEISHEITSLITERATUR, aber von ungewöhnlicher, streitender Art. Wo die Sprüche die Regeln lehren, prüft Kohelet sie an der Erfahrung und berichtet, wo sie versagen. Seine Mittel sind Beobachtung („ich sah“), der Selbstversuch (in Kapitel 2 kauft der König alles und misst das Ergebnis), die als Bilanz gefasste Überlegung (Gewinn, Fehlbetrag, Anteil) und kurze Gedichte von außerordentlicher Güte (1:4-8; 3:1-8; 12:1-7). Es steht einem philosophischen Notizbuch näher als einer Predigt, und seine Anordnung bleibt bewusst ungelöst.
+@canon
+Eine der fünf <em>Megillot</em> (Festrollen) in den Schriften, an Sukkot gelesen. ⚠ Seine Kanonizität war umstritten: Die Mischna (Jadajim 3:5) berichtet, die Schule Schammais habe gemeint, es „verunreinige die Hände“ NICHT (ihr Ausdruck für heiligen Rang), die Schule Hillels das Gegenteil, und Hillels Entscheidung setzte sich durch. Der Talmud (Schabbat 30b) bewahrt den Einwand: Die Weisen wollten es zurückziehen, weil seine Worte einander widersprechen und zur Genusssucht zu ermuntern scheinen. Es blieb, weil es mit Worten der Tora beginnt und endet. In Qumran fanden sich Fragmente (4QQoh-a, Mitte 2. Jahrhundert v. Chr.).
+@author
+Anonym, und die Frage ist wirklich offen. Das Buch gibt sich als Werk „Kohelets, des Sohnes Davids, Königs in Jerusalem“ (traditionell SALOMO), nennt ihn aber nie, und ⚠ er sagt, er WAR König (1:12), eine Vergangenheitsform, die schlecht zu einem passt, der auf dem Thron starb. Die Königsmaske wird in den Kapiteln 1 und 2 kräftig benutzt, für einen Versuch, den sich nur ein König leisten konnte, dann abgelegt; ab Kapitel 3 spricht einer, der Könige von unten ansieht, vor bestechlichen Beamten warnt und Unterdrückung beschreibt, die er nicht abstellen kann. Ein Nachwort spricht von Kohelet in der dritten Person (12:9-14), mindestens eine zweite Hand.
+@date
+Umstritten, meist PERSERZEIT oder frühe HELLENISTISCHE Zeit (4.-3. Jahrhundert v. Chr.), aus ungewöhnlich greifbaren sprachlichen Gründen: spätes Hebräisch, aramäischer Wortschatz (<em>ra'jon</em>, „Gedanke“, 1:17) und zwei persische Lehnwörter (<em>pardes</em>, „Park“, 2:5; <em>pitgam</em>, „Erlass“, 8:11). Die Qumran-Abschrift, nach der Schrift um 175-150 v. Chr. datiert, setzt die späteste Grenze. Eine Minderheit vertritt weiter eine salomonische oder frühe Herkunft. Der Schauplatz, den das Buch angibt, und das Jahrhundert, in dem es entstand, sind zwei verschiedene Fragen.
+@place
+Jerusalem, wo sich der Sprecher verortet (1:1, 12, 16): ein Hof, Bauten, Weinberge, Teiche und Diener in Kapitel 2. Sonst ist das Buch auffällig ortlos: kein Tempeldienst, keine Feste, keine Geschichte Israels, kein verheißenes Land. Sein Horizont ist „unter der Sonne“, also überall, wo ein Mensch arbeitet und stirbt.
+@audience
+Leser, die die überlieferte Weisheit kannten und gemerkt hatten, dass sie nicht immer hält: dass Fleißige nicht zuverlässig belohnt werden, Weise und Toren dasselbe Grab teilen, dass Unterdrückung geschieht und die Unterdrückten keinen Tröster haben (4:1). Das Buch ist für Menschen an dem Punkt geschrieben, wo Frömmigkeit auf die Tatsachen trifft, und es löst die Spannung nicht, indem es eine Seite leugnet.
+@structure
+1:1-11 | Titel, Leitwort („Hauch der Hauche“) und das große Naturgedicht: Geschlechter, Sonne, Wind und Flüsse, alles in Bewegung ohne Ankunft. Nichts Neues unter der Sonne.
+1:12-2:26 | DAS KÖNIGLICHE EXPERIMENT: Weisheit, Genuss, Bauen, Gärten, Reichtum, Musik, alles, was ein König kaufen kann, erprobt und gemessen. Urteil: alles Hauch, der Weise stirbt wie der Tor, und ein anderer erbt.
+3:1-15 | Alles hat seine Zeit: das berühmteste Gedicht des Buches und der nüchterne Schluss, der darauf folgt.
+3:16-6:12 | BEOBACHTUNGEN UNTER DER SONNE: Unrecht vor Gericht, die Tränen der Unterdrückten, die Nichtigkeit des Anhäufens, leichtfertige Gelübde, der Mann, der alles gewinnt und es nicht genießen kann.
+7-8 | Sprüche gesammelt und dann verhört: der Todestag besser als der Geburtstag, der Gerechte, der in seiner Gerechtigkeit umkommt, und das offene Eingeständnis, dass man Gottes Werk nicht ergründen kann.
+9-11 | Dasselbe Geschick für alle; darum iss dein Brot mit Freude, tu deine Arbeit mit Kraft, wirf dein Brot aufs Wasser und freue dich.
+12:1-8 | DAS SCHLUSSGEDICHT: Gedenke deines Schöpfers in der Jugend; dann Alter und Tod als ein verstummendes Haus, und zurück zum Anfang: Hauch der Hauche.
+12:9-14 | DAS NACHWORT in anderer Stimme: Kohelet lehrte das Volk, des Büchermachens ist kein Ende, und: Fürchte Gott und halte seine Gebote.
+@themes
+HEVEL, der Hauch: 38 Vorkommen, und die ganze Argumentation hängt davon ab, wie man es liest. Nicht „wertlos“, nicht „sinnlos“: ein Atemzug, etwas Wirkliches, das man nicht festhalten kann. Das Buch handelt von Vergänglichkeit und Ungreifbarkeit, nicht davon, dass nichts zählt.
+UNTER DER SONNE: die erklärte Grenze der Untersuchung, neunundzwanzigmal. Kohelet berichtet nur, was sich von innerhalb der Welt beobachten lässt. Darum klingt er skeptisch, und darum bleibt seine Skepsis redlich.
+DER TOD ALS GLEICHMACHER: dasselbe Geschick für Weise und Toren, Gerechte und Gottlose, Mensch und Tier (3:19). Darauf kommt er immer zurück und beschönigt es nicht.
+DER ANTEIL: dem Hauch steht der <em>cheleq</em> gegenüber, der „Anteil“: Brot, Wein, Arbeit, ein Gefährte, die Tage, die man hat. Siebenmal unterbricht das Buch seine Argumentation: iss, trink und finde Gutes in deiner Mühe, denn es kommt aus Gottes Hand (2:24). Weder Resignation noch Genusssucht, sondern die einzige Empfehlung, die die Tatsachen tragen.
+DIE GRENZE DER WEISHEIT: Bei viel Weisheit ist viel Verdruss (1:18). Mehr wissen schützt nicht, es lässt nur klarer sehen, was man nicht ändern kann (1:15).
+GOTT, UNERGRÜNDLICH UND GEGENWÄRTIG: vierzigmal genannt, stets als <em>Elohim</em>, nie mit dem Gottesnamen. Er gibt, er richtet, er hat alles schön gemacht zu seiner Zeit, und niemand kann ihn ergründen. Fürchte ihn: Das ist der eine große Befehl des Buches und sein letztes Wort.
+@words
+<em>hevel</em> · Hauch
+<em>jitron</em> · Gewinn
+<em>amal</em> · Mühe
+<em>tachat ha-schemesch</em> · unter der Sonne
+<em>chesron</em> · das Fehlende
+@people
+Kohelet
+Salomo
+David
+Jerusalem
+@source
+Aus dem punktierten hebräischen masoretischen Text übersetzt (in der Ausgabe von Mechon-Mamre). ⚠ Das Hebräisch Kohelets ist anders als das jedes anderen Buches: spät in der Grammatik, stellenweise dem der Mischna nah, voll aramäischer und persischer Wörter und mit Ausdrücken, die sonst nirgends in der Bibel stehen (<em>chesron</em>, 1:15; <em>jitron</em>, zehnmal). Manche Sätze sind wirklich schwer, und schon die alten Übersetzungen sind uneins. Die Septuaginta des Buches ist äußerst wörtlich (oft Aquila oder seiner Schule zugeschrieben): ein guter Zeuge für die Konsonanten, ein schlechter Führer zum Sinn. Die Übersetzung gibt <em>hevel</em> durchweg mit „Hauch“ wieder, damit der Kehrvers hörbar bleibt.
+@forward
+Der Prediger enthält keine Weissagung und keine Messiasgestalt, und man sollte ihm keine zuschreiben. Was er tut, ist, den Boden freizulegen. Er stellt ohne Trost das Problem, das der Tod jedem menschlichen Vorhaben bereitet, und weist jede billige Antwort ab. Darum gebraucht Paulus, wo er sagt, die Schöpfung sei der Nichtigkeit unterworfen (Römer 8:20), das griechische Wort, mit dem die Septuaginta <em>hevel</em> wiedergibt. Im Kanon gelesen, macht Kohelet die Auferstehung zu einer ernsten Frage statt einem Gefühl; für sich gelesen, sagt hier ein Mensch die Wahrheit über das, was unter der Sonne ist, und weigert sich, darüber hinauszusehen.
+@debates
+VERFASSER UND DATUM: Salomo oder ein Späterer in seiner Maske; die Sprache ist das Hauptschlachtfeld. Ist das Buch PESSIMISTISCH: Sind die Aufrufe, zu essen, zu trinken und Gutes in der Mühe zu finden, seine Pointe oder ein bitteres Achselzucken? Das NACHWORT (12:9-14): Schluss derselben Hand oder rechtgläubige Korrektur eines beunruhigten Herausgebers? Wie übersetzt man HEVEL, eine Wahl, die das Leseerlebnis mehr bestimmt als jede andere? Glaubt Kohelet an ein Leben nach dem Tod? 3:21 fragt, wer weiß, ob der Geist des Menschen aufsteigt, und 12:7 sagt, der Geist kehre zu Gott zurück, der ihn gab. Und die alte Frage der WIDERSPRÜCHE, die der Talmud offen nennt und keine Harmonisierung ganz gelöst hat.
