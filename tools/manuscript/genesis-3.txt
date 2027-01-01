@@ -1,7 +1,7 @@
 # Genesis 3 and the Madrid Hebrew Bible of 1280 (BH MSS 1): columns 2-3 are the middle and left columns of one
 # page, column 4 the right column of the next. Format: see assemble.py. Read letter for letter against our Hebrew:
-# no wording differences found. A hole damages one letter in 3:2, so that verse is not marked eq. The vowel points
-# and accents were not compared. Not checked by a Hebrew specialist.
+# no wording differences found. A hole damages one letter in 3:2 and the ink is worn on one in 3:14, so those two
+# verses are not marked eq. The vowel points and accents were not compared. Not checked by a Hebrew specialist.
 == 1 2:23-27 eq
 0 and the serpent|y la serpiente|et le serpent = 0-2 | 0-1 | 0-2
 1 was|era|était = 3 | 2 | 3
@@ -16,9 +16,9 @@
 10 and he said|y dijo|et il dit = 14-15 | 15-16 | 16-17
 11 to|a|à = 16 | 17 | 18
 12 the woman|la mujer|la femme = 17-18 | 18-19 | 19-20
-13 even|incluso|même = 22 | 20-21 | 25
+13 even|incluso|même = 21 | 20-21 | 25
 14 that|que|que = - | - | -
-15 has said|ha dicho|a dit = 19,21 | 22 | 22,26
+15 has said|ha dicho|a dit = 19,22 | 22 | 22,26
 16 God|Dios|Dieu = 20 | 23 | 21
 17 not|no|ne … pas = 25 | 24 | 28
 18 you shall eat|comerán|vous mangerez = 23-24,26 | 25 | 27,29
@@ -193,7 +193,10 @@ damage: A hole takes the right side of the first letter of the word for “tree�
 9 the serpent|la serpiente|le serpent = 16-17 | 17-18 | 13-14
 10 deceived me|me engañó|m’a trompée = 18-19 | 19-20 | 15-16
 11 and I ate|y comí|et j’ai mangé = 20-22 | 21-22 | 17-20
-== 14 3:25-29 eq
+== 14 3:25-29
+head: What can still be seen agrees with our Hebrew | Lo que aún se ve concuerda con nuestro hebreo | Ce qui se voit encore s’accorde avec notre hébreu
+minor: So this verse is not read letter for letter: one letter is read with the help of the word it belongs to. | Por eso este versículo no se lee letra por letra: una letra se lee con ayuda de la palabra a la que pertenece. | Ce verset ne se lit donc pas lettre à lettre : une lettre se lit à l’aide du mot auquel elle appartient.
+damage: The ink is worn on the first letter of the word for “on”: its two tops show, but most of its lower stroke is gone. | La tinta está gastada en la primera letra de la palabra «sobre»: se ven sus dos puntas de arriba, pero casi todo su trazo inferior se ha perdido. | L’encre est usée sur la première lettre du mot « sur » : ses deux pointes du haut se voient, mais son trait du bas a presque disparu.
 0 and said|y dijo|et dit = 0,3 | 0,3 | 0,3
 1 Jehovah|Jehová|Jéhovah = 1 | 1 | 1
 2 God|Dios|Dieu = 2 | 2 | 2
@@ -218,7 +221,7 @@ damage: A hole takes the right side of the first letter of the word for “tree�
 21 the days of|los días de|les jours de = 33-34 | 32-33 | 36-37
 22 your life|tu vida|ta vie = 35-36 | 34-35 | 38-39
 == 15 3:29-32 eq
-damage: A brown stain crosses lines of this verse; every letter can still be read. | Una mancha marrón cruza renglones de este versículo; todas las letras se pueden leer. | Une tache brune traverse des lignes de ce verset ; toutes les lettres se lisent encore.
+damage: A brown stain crosses lines of this verse and has faded some ink; every letter can still be read. | Una mancha marrón cruza renglones de este versículo y ha aclarado parte de la tinta; todas las letras se pueden leer. | Une tache brune traverse des lignes de ce verset et a pâli une partie de l’encre ; toutes les lettres se lisent encore.
 0 and enmity|y enemistad|et inimitié = 0,4 | 0,2 | 3
 1 I will put|pondré|je mettrai = 1-3 | 1 | 0-2
 2 between you|entre tú|entre toi = 5-6 | 3-4 | 4-5
@@ -228,7 +231,7 @@ damage: A brown stain crosses lines of this verse; every letter can still be rea
 6 your seed|tu simiente|ta semence = 12-13 | 10-11 | 10-11
 7 and between|y entre|et entre = 14 | 12 | 12
 8 her seed|su simiente (de ella)|sa semence (à elle) = 15 | 13-15 | 13-14
-9 he (it)|él|lui = 16 | 16 | 15
+9 he (it)|él (ello)|lui (cela) = 16 | 16 | 15
 10 will strike you|te herirá|te frappera = 17-18 | 17-18 | 16
 11 (on the) head|(en la) cabeza|(à la) tête = 19-20 | 19-20 | 17-18
 12 and you|y tú|et toi = 21-22 | 21-22 | 19-21
@@ -267,11 +270,11 @@ damage: A brown stain crosses lines of this verse; every letter can still be rea
 12 not|no|ne … pas = 26 | 19 | 32
 13 you shall eat|comerás|tu mangeras = 24-25,27 | 20 | 29,31
 14 from it|de él|de lui = 28-29 | 21-22 | 30
-15 cursed (is)|maldita (es)|maudite (est) = 30-31 | 23-24 | 35-36
+15 cursed (is)|maldito (es)|maudit (est) = 30-31 | 23-24 | 35-36
 16 the ground|el suelo|le sol = 32-33 | 25-26 | 33-34
 17 because of you|por causa de ti|à cause de toi = 34-36 | 27-30 | 37-40
 18 in painful toil|con penoso trabajo|dans un travail pénible = 42-44 | 31-33 | 41-44
-19 you shall eat of it|comerás de ella|tu en mangeras = 37-41 | 34-36 | 45-50
+19 you shall eat of it|comerás de él|tu en mangeras = 37-41 | 34-36 | 45-50
 20 all|todos|tous = 45-46 | 37-38 | 51-52
 21 the days of|los días de|les jours de = 47-48 | 39-40 | 53-54
 22 your life|tu vida|ta vie = 49-50 | 41-42 | 55-56
@@ -362,7 +365,7 @@ damage: A brown stain crosses lines of this verse; every letter can still be rea
 0 and he drove out|y expulsó|et il chassa = 0-2,5 | 0-2 | 0-2
 1 (marks the object)|(marca el objeto)|(marque le complément) = - | - | -
 2 the man|el hombre|l’homme = 3-4 | 3-4 | 3
-3 and he settled|y colocó|et il posta = 6-7 | 5 | 4-5
+3 and he settled|y asentó|et il installa = 6-7 | 5 | 4-5
 4 to the east of|al oriente de|à l’est de = 10-14 | 6-9 | 6-8
 5 garden of|jardín de|jardin de = 15-17 | 10-11 | 9
 6 Eden|Edén|Éden = 18 | 12 | 10
@@ -371,7 +374,7 @@ damage: A brown stain crosses lines of this verse; every letter can still be rea
 9 and|y|et = 19 | 16 | 13
 10 the flame of|la llama de|la flamme de = 20-21 | 19 | 14-16
 11 the sword|la espada|l’épée = 22 | 17-18 | 17
-12 that turns every way|que gira sin cesar|qui tournoie sans cesse = 23-26 | 20-26 | 18
+12 that turns every way|que gira|qui tournoie = 23-26 | 20-26 | 18
 13 to guard|para guardar|pour garder = 27-28 | 27-28 | 19-20
 14 (marks the object)|(marca el objeto)|(marque le complément) = - | - | -
 15 the way of|el camino de|le chemin de = 29-31 | 29-31 | 21-23
