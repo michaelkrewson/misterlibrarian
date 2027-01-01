@@ -4,8 +4,13 @@ from html.parser import HTMLParser
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
-PAGES = {"h": "isaiah-{}.html", "e": "isaiah-{}.html", "s": "isaiah-{}.es.html", "f": "isaiah-{}.fr.html"}
+SUFFIX = {"h": "", "e": "", "s": ".es", "f": ".fr"}
 CLASSES = {"h": "heb", "e": "eng", "s": "esp", "f": "fra"}
+
+
+def page(chapter):
+    """"41" is Isaiah 41; anything else is the page's own name, "john-1". Those pages are Greek."""
+    return f"isaiah-{chapter}" if str(chapter).isdigit() else str(chapter)
 SKIP = {"notelink", "xrefs", "pe", "v-tools", "v-note", "v-editor"}
 VOID = {"br", "img", "hr", "wbr", "input", "meta", "link", "source"}
 
@@ -22,7 +27,7 @@ class Lines(HTMLParser):
         cls = set((a.get("class") or "").split())
         kind = None
         if "vrs" in cls and a.get("id", "").startswith("v"):
-            self.verse, kind = a["id"].split("-")[-1], "vrs"
+            self.verse, kind = a["id"].split("-")[-1].lstrip("v"), "vrs"
         elif self.want in cls and self.verse and any(k == "vrs" for _, k in self.stack):
             kind = "line"
         elif cls & SKIP:
@@ -41,8 +46,10 @@ class Lines(HTMLParser):
             self.out.setdefault(self.verse, []).append(data)
 
 
-def words(text, k):
+def words(text, k, greek=False):
     """The same words manuscript.js finds: Python's \\p{L}\\p{M} stand-in is 'word characters but not digits or _'."""
+    if k == "h" and greek:
+        return [w for w in re.findall(r"[^\s.,;·:!?()\[\]«»“”\"—\-]+", text) if re.search("[\u0370-\u03ff\u1f00-\u1fff]", w)]
     if k == "h":
         return [w for w in re.findall(r"[^\s\-־]+", text) if re.search("[א-ת]", w)]
     letter = r"(?:[^\W\d_]|[̀-ͯ])"
@@ -50,9 +57,10 @@ def words(text, k):
 
 
 def verses(chapter, k):
-    p = Lines(CLASSES[k])
-    p.feed(open(os.path.join(ROOT, PAGES[k].format(chapter)), encoding="utf-8").read())
-    return {v: words("".join(t), k) for v, t in p.out.items()}
+    greek = not str(chapter).isdigit()
+    p = Lines("grk" if greek and k == "h" else CLASSES[k])
+    p.feed(open(os.path.join(ROOT, page(chapter) + SUFFIX[k] + ".html"), encoding="utf-8").read())
+    return {v: words("".join(t), k, greek) for v, t in p.out.items()}
 
 
 def letters(h):
