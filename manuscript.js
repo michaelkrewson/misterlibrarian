@@ -8,7 +8,8 @@
   // A page saved before data-chapter existed still works: the chapter is in its verse anchors.
   var TAG = document.currentScript, VER = TAG.getAttribute("data-v") || "";
   var BOOK = TAG.getAttribute("data-book") || "";         // a codex page, e.g. "john-1" or "genesis-1"
-  var NAMES = { john: ["John", "Juan", "Jean"], genesis: ["Genesis", "Génesis", "Genèse"] }[BOOK.split("-")[0]];
+  var NAMES = { john: ["John", "Juan", "Jean"], genesis: ["Genesis", "Génesis", "Genèse"],
+    matthew: ["Matthew", "Mateo", "Matthieu"] }[BOOK.split("-")[0]];
   var GREEK = !!BOOK && BOOK !== "genesis-1";
   var CH = TAG.getAttribute("data-chapter") || ((document.querySelector("article.chapter .vrs[id]") || {}).id || "v53-").slice(1).split("-")[0];
   var LANG = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
