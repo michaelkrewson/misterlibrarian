@@ -118,3 +118,4 @@ Herodias=Herodias
 Bethsaida=Bethsaida
 Gennesaret=Gennesaret
 Syrophoenician=Syrophönizierin
+Dalmanutha=Dalmanutha
