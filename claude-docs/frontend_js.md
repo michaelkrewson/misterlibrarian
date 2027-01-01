@@ -114,3 +114,12 @@ Editing any of these `.js` files does **nothing** for a real reader until you re
   Micwyn which edition was being read. The box under the chapter is still English pages only.
 - **The connect box** speaks the page's language (`&in=en|es`), whatever the member's Micwyn language is, and doesn't change that setting.
 - **Checks:** `MICWYN_REPO=<agorai folder> node tools/check_reader_notes.mjs` drives real Chrome over both editions and runs Micwyn's own code.
+
+## Word-by-word highlight with the narration (2026-12-31, trial: English Genesis 1 and John 1)
+
+- `audio-reader.js` lights the spoken word when `timings/<lang>/<slug>.json` exists; no page change is needed to add a chapter.
+- `tools/align_audio.py` makes those files (forced alignment of OUR text; its top lists the setup). Run it under the Mac lock.
+- **A chapter recorded again, or whose verse wording changes, needs its timings made again** (`--force`). Until then the
+  player turns the highlight off (recording size/length differs) or lights whole verses (verse wording differs).
+- Browser tests: mute the media element and set volume 0 (`--mute-audio` alone is not trusted), and block service workers
+  when swapping a timing file.
