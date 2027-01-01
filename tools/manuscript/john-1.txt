@@ -141,6 +141,7 @@ why: The scribe wrote ΗΝ before “name”, which spells out the “was” our
 12 world|mundo|monde = 12 | 10 | 10
 
 == 10 1:38-43
+damage: The ink is faint here in this photograph. | La tinta se ve tenue aquí en esta fotografía. | L’encre est pâle ici sur cette photographie.
 head: The scribe wrote ‘because of him’ where ours says ‘through him’; a later hand changed it | El escriba puso «a causa de él» donde el nuestro dice «por medio de él»; una mano posterior lo cambió | Le scribe a écrit « à cause de lui » là où le nôtre dit « par lui » ; une main plus tardive l’a changé
 0 in|en|dans = 2 | 1 | 2
 1 the|el|le = 3 | 2 | 3
@@ -163,6 +164,7 @@ sg: him (the ending for ‘because of’) | él (con la forma de «a causa de»)
 why: With this ending the phrase reads “because of him”. A later hand changed it to the ending in our text, “through him”. | Con esta terminación la frase dice «a causa de él». Una mano posterior puso la terminación de nuestro texto, «por medio de él». | Avec cette terminaison, la phrase dit « à cause de lui ». Une main plus tardive a mis la terminaison de notre texte, « par lui ».
 
 == 11 1:43-46
+damage: The ink is faint here in this photograph. | La tinta se ve tenue aquí en esta fotografía. | L’encre est pâle ici sur cette photographie.
 0 to|a|chez = 2 | 1 | 2
 1 the|lo|- = - | 2 | -
 2 his own|suyo|lui = 3-4 | 3 | 3
@@ -175,6 +177,7 @@ why: With this ending the phrase reads “because of him”. A later hand change
 9 received|recibieron|reçurent = 8,10 | 9 | 9
 
 == 12 1:47-48 2:1-4
+damage: The ink is faint here in this photograph. | La tinta se ve tenue aquí en esta fotografía. | L’encre est pâle ici sur cette photographie.
 0 as many as|todos los que|tous ceux qui = 2-3 | 2-4 | 2-4
 1 but|pero|mais = 0 | 0 | 0
 2 received|recibieron|reçurent = 4-5 | 5,7 | 6
@@ -305,8 +308,8 @@ head: The scribe wrote ‘through Jesus’; ‘Christ’ was added later | El es
 why: “Christ” (ΧΥ, in its short form) is not in the scribe’s line; a later hand added it above. | «Cristo» (ΧΥ, abreviado) no está en la línea del escriba; una mano posterior lo añadió encima. | « Christ » (ΧΥ, en abrégé) n’est pas dans la ligne du scribe ; une main plus tardive l’a ajouté au-dessus.
 
 == 18 2:35-40
-head: The first scribe lacks ‘who is’; it was added above the line | Al primer escriba le falta «que está»; se añadió sobre la línea | Il manque chez le premier scribe « qui est » ; ajouté au-dessus de la ligne
-minor: Like our text, the manuscript reads ΜΟΝΟΓΕΝΗΣ ΘΣ, “only God”. Many other manuscripts read “only Son” here. | Como nuestro texto, el manuscrito dice ΜΟΝΟΓΕΝΗΣ ΘΣ, «Dios único». Muchos otros manuscritos dicen aquí «Hijo único». | Comme notre texte, le manuscrit lit ΜΟΝΟΓΕΝΗΣ ΘΣ, « Dieu unique ». Beaucoup d’autres manuscrits lisent ici « Fils unique ».
+head: The first scribe lacks ‘who is’; later hands added it, and a ‘the’, above the line | Al primer escriba le falta «que está»; manos posteriores lo añadieron, con un artículo, sobre la línea | Il manque chez le premier scribe « qui est » ; des mains plus tardives l’ont ajouté, avec un article, au-dessus de la ligne
+minor: A later hand also wrote ‘the’ (Ο) above the line before “only”, giving “the only God”; our text has no ‘the’ there. Like our text, the manuscript reads ΜΟΝΟΓΕΝΗΣ ΘΣ, “only God”. Many other manuscripts read “only Son” here. | Una mano posterior escribió además un artículo (Ο) sobre la línea, antes de «único»: «el Dios único»; nuestro texto no lo lleva ahí. Como nuestro texto, el manuscrito dice ΜΟΝΟΓΕΝΗΣ ΘΣ, «Dios único». Muchos otros manuscritos dicen aquí «Hijo único». | Une main plus tardive a aussi écrit un article (Ο) au-dessus de la ligne, avant « unique » : « le Dieu unique » ; notre texte n’en a pas à cet endroit. Comme notre texte, le manuscrit lit ΜΟΝΟΓΕΝΗΣ ΘΣ, « Dieu unique ». Beaucoup d’autres manuscrits lisent ici « Fils unique ».
 0 God|Dios|Dieu = 5 | 4-5 | 4
 1 no one|nadie|personne = 0-1 | 0 | 0
 2 has seen|ha visto|a vu = 2,4 | 1-2 | 1,3
@@ -323,7 +326,7 @@ minor: Like our text, the manuscript reads ΜΟΝΟΓΕΝΗΣ ΘΣ, “only God�
 13 that one|él|lui = 16 | 15 | 14-16
 14 made him known|lo ha dado a conocer|l’a fait connaître = 17-20 | 16-20 | 17-19
 * 6+7 - 2:37 570-740 ^-18
-why: The first scribe’s line runs “only God, into the Father’s bosom”, without “who is” (Ο ΩΝ). Later hands added both words above it. | La línea del primer escriba dice «Dios único, en el seno del Padre», sin «que está» (Ο ΩΝ). Manos posteriores añadieron ambas palabras encima. | La ligne du premier scribe dit « Dieu unique, dans le sein du Père », sans « qui est » (Ο ΩΝ). Des mains plus tardives ont ajouté les deux mots au-dessus.
+why: The first scribe’s line runs “only God, into the Father’s bosom”, without “who is” (Ο ΩΝ). A later hand added both words above it. | La línea del primer escriba dice «Dios único, en el seno del Padre», sin «que está» (Ο ΩΝ). Una mano posterior añadió ambas palabras encima. | La ligne du premier scribe dit « Dieu unique, dans le sein du Père », sans « qui est » (Ο ΩΝ). Une main plus tardive a ajouté les deux mots au-dessus.
 
 == 19 2:40-48
 head: A slightly different word for ‘ask him’ | Una palabra algo distinta para «preguntarle» | Un mot un peu différent pour « lui demander »
@@ -522,7 +525,7 @@ minor: The scribe lacks the first ‘the’ (the one coming after me); a later h
 
 == 28 3:38-42
 head: The manuscript says ‘the Jordan river’ | El manuscrito dice «el río Jordán» | Le manuscrit dit « le fleuve Jourdain »
-minor: The words also stand in a slightly different order. A much later hand changed “Bethany” to “Bethabara”. | Además, el orden de las palabras es algo distinto. Una mano muy posterior cambió «Betania» por «Betábara». | L’ordre des mots est aussi un peu différent. Une main bien plus tardive a changé « Béthanie » en « Béthabara ».
+minor: The words also stand in a slightly different order. A later hand wrote very small letters above “Bethany” to change the name, read as “Bethabara”; they are too faint to make out well in this photograph. | Además, el orden de las palabras es algo distinto. Una mano posterior escribió letras muy pequeñas sobre «Betania» para cambiar el nombre, leído como «Betábara»; apenas se distinguen en esta fotografía. | L’ordre des mots est aussi un peu différent. Une main plus tardive a écrit de très petites lettres au-dessus de « Béthanie » pour changer le nom, lu « Béthabara » ; on les distingue mal sur cette photographie.
 0 these things|esto|cela = 0 | 0 | 0
 1 in|en|à = 2 | 2 | 3
 2 Bethany|Betania|Béthanie = 3 | 3 | 4
@@ -680,6 +683,7 @@ minor: The first scribe wrote Ο ΕΚΛΕΚΤΟΣ, “the chosen one”. A later
 10 God|Dios|Dieu = 14 | 16 | 13
 
 == 35 4:33-36
+damage: The ink is faint here in this photograph. | La tinta se ve tenue aquí en esta fotografía. | L’encre est pâle ici sur cette photographie.
 0 on the|al|le = 0 | 0 | 0
 1 next day|día siguiente|lendemain = 1-2 | 1-2 | 1
 2 again|otra vez|de nouveau = 6 | 5-6 | 5-6
@@ -694,6 +698,7 @@ minor: The first scribe wrote Ο ΕΚΛΕΚΤΟΣ, “the chosen one”. A later
 11 two|dos|deux = 8 | 9 | 9
 
 == 36 4:36-39
+damage: The ink is faint here in this photograph. | La tinta se ve tenue aquí en esta fotografía. | L’encre est pâle ici sur cette photographie.
 0 and|y|et = 0 | 0 | 0
 1 looking at|mirando|posant son regard = 1-2 | 1 | 1-4
 2 the|a|- = - | 2 | -
@@ -707,6 +712,7 @@ minor: The first scribe wrote Ο ΕΚΛΕΚΤΟΣ, “the chosen one”. A later
 10 God|Dios|Dieu = 14 | 11 | 13
 
 == 37 4:40-43
+damage: The ink is faint here in this photograph. | La tinta se ve tenue aquí en esta fotografía. | L’encre est pâle ici sur cette photographie.
 head: The verse begins without ‘and’ | El versículo empieza sin «y» | Le verset commence sans « et »
 0 and|y|et = 7 | 6 | 5
 1 heard|oyeron|entendirent = 3 | 4 | 3
@@ -756,9 +762,10 @@ sg: being translated | que se traduce | traduit
 why: A shorter form of the same verb, without ΜΕΘ- in front; a later hand added it above. | Una forma más corta del mismo verbo, sin ΜΕΘ- delante; una mano posterior lo añadió encima. | Une forme plus courte du même verbe, sans ΜΕΘ- ; une main plus tardive l’a ajouté au-dessus.
 
 == 39 5:3-10
+damage: The ink is faint here in this photograph. | La tinta se ve tenue aquí en esta fotografía. | L’encre est pâle ici sur cette photographie.
 head: ‘Come and see’, where ours says ‘Come, and you will see’ | «Vengan y vean», donde el nuestro dice «vengan y verán» | « Venez et voyez », là où le nôtre dit « venez et vous verrez »
-0 says|dice|dit = 0-1 | 0-1 | 0-2
-1 to them|les|leur = 2-3 | - | -
+0 says|dice|dit = 0-1 | 1 | 0,2
+1 to them|les|leur = 2-3 | 0 | 1
 2 come|vengan|venez = 4 | 2 | 3
 3 and|y|et = 5 | 3 | 4
 4 you will see|verán|vous verrez = 6-8 | 4 | 5-6
@@ -803,7 +810,7 @@ minor: The scribe lacks ‘the’ before “who had heard”; a later hand added
 13 John|Juan|Jean = 13 | 15 | 13
 14 and|y|et = 14 | 16 | 14
 15 followed|habían seguido|suivi = 15 | 18-19 | 15
-16 him|lo|Jésus = 16 | 17 | 16
+16 him|lo|lui = 16 | 17 | 16
 
 == 41 5:18-25
 head: ‘He was the first to find his brother’: a different ending on ‘first’ | «Fue el primero en encontrar a su hermano»: otra terminación en «primero» | « Il fut le premier à trouver son frère » : une autre terminaison à « premier »
@@ -830,8 +837,8 @@ sg: first (said of him) | primero (dicho de él) | premier (dit de lui)
 why: “He, first, finds” (he was the first) rather than “first of all he finds”. A later hand changed it to our form. | «Él, el primero, encuentra», en vez de «primero encuentra». Una mano posterior puso nuestra forma. | « Lui, le premier, trouve », plutôt que « il trouve d’abord ». Une main plus tardive a mis notre forme.
 
 == 42 5:25-32
-0 brought|llevó|amena = 0-1 | 1 | 0
-1 him|lo|l’ = 2 | 0 | 1
+0 brought|llevó|amena = 0-1 | 1 | 0-1
+1 him|lo|l’ = 2 | 0 | -
 2 to|a|à = 3 | 2 | 2
 3 the|-|- = - | - | -
 4 Jesus|Jesús|Jésus = 4 | 3 | 3
@@ -943,6 +950,7 @@ minor: “Anything good” stands in another order, and “Philip” has no “t
 why: The manuscript lacks this ‘and’; the sense is the same. | El manuscrito no tiene esta «y»; el sentido es el mismo. | Le manuscrit n’a pas ce « et » ; le sens est le même.
 
 == 47 6:8-15
+damage: The ink is faint here in this photograph. | La tinta se ve tenue aquí en esta fotografía. | L’encre est pâle ici sur cette photographie.
 head: ‘Seeing Nathanael … he says about Nathanael’ | «Viendo a Natanael… dice de Natanael» | « Voyant Nathanaël… il dit de Nathanaël »
 0 saw|vio|vit = 1 | 1 | 1
 1 the|-|- = - | - | -
@@ -1050,7 +1058,7 @@ why: “Nathanael answered and said”. | «Natanael respondió y dijo». | « N
 3 amen|de cierto|amen = 5 | 3-4 | 4
 4 amen|de cierto|amen = 6 | 5-6 | 5
 5 I say|digo|dis = 7-8 | 8 | 6,9
-6 to you|les|vous = 9 | 7 | 8
+6 to you|les|vous = 9 | 7 | 7
 7 you will see|verán|verrez = 10-12 | 9 | 10-11
 8 the|el|le = - | 10 | 12
 9 heaven|cielo|ciel = 13 | 11 | 13
