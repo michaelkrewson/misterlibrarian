@@ -27,7 +27,7 @@ head: ‘Has spoken’ for ‘spoke’ | «Ha hablado» en vez de «habló» | �
 22 Son|Hijo|Fils = 22-23 | 22-23 | 20-21
 23 may glorify|glorifique|glorifie = 24-25 | 25 | 23
 24 you|te|te = 26 | 24,26-27 | 22
-* 1 λελαληκεν 6:21 285-750
+* 1 ΛΕΛΑΛΗΚΕΝ 6:21 285-750
 sg: has spoken | ha hablado | a dit
 og: spoke | dijo | dit
 why: The manuscript uses the perfect tense. It looks back on what was said as something that still stands. | El manuscrito usa el perfecto. Mira lo dicho como algo que sigue en pie. | Le manuscrit emploie le parfait. Il regarde ce qui a été dit comme restant acquis.
@@ -48,7 +48,7 @@ head: ‘I will give him’, changed above the line to ‘he may give them’ | 
 12 them|–|– = - | - | -
 13 life|vida|la vie = 14 | 11 | 12-13
 14 eternal|eterna|éternelle = 13 | 12 | 14
-* 11+12 δωσω_αυτω 6:33 155-720 ^-12
+* 11+12 ΔΩϹΩ_ΑΥΤΩ 6:33 155-720 ^-12
 sg: I will give to him | le daré | je lui donnerai
 og: he may give to them | les dé | il leur donne
 why: The line first read ‘I will give him’. Small letters above change it to ‘he may give them’, which is what our Greek has. We cannot tell who wrote them. | El renglón decía primero «le daré». Unas letras pequeñas encima lo cambian a «les dé», que es lo que tiene nuestro griego. No podemos saber quién las escribió. | La ligne disait d’abord « je lui donnerai ». De petites lettres au-dessus en font « il leur donne », ce qu’a notre grec. Nous ne pouvons pas dire qui les a écrites.
@@ -87,7 +87,7 @@ head: ‘You have given me’ first read with another form of ‘me’ | «Me ha
 11 me|me|m’ = 13 | 12 | -
 12 to|que|à = 14 | 14 | 14
 13 do|hiciera|faire = 15 | 15 | 15
-* 11 με 6:44 262-378 ^-10
+* 11 ΜΕ 6:44 262-378 ^-10
 sg: me (the object form) | me (forma de objeto directo) | me (forme d’objet direct)
 og: to me | a mí | à moi
 why: The line first had με. Small letters above turn it into μοι, ‘to me’, which our Greek has. The sense meant is ‘you have given me’. We cannot tell who wrote the letters. | El renglón tenía primero με. Unas letras pequeñas encima lo convierten en μοι, «a mí», que es lo que tiene nuestro griego. El sentido es «me has dado». No podemos saber quién las escribió. | La ligne avait d’abord με. De petites lettres au-dessus en font μοι, « à moi », qu’a notre grec. Le sens visé est « tu m’as donnée ». Nous ne pouvons pas dire qui les a écrites.
@@ -113,7 +113,7 @@ damage: In ‘which I had’ the first letter is dark, but the next two are very
 16 existed|que existiera|qu’il existe = 17 | 19,22 | 18,21
 17 alongside|junto a|auprès de = 12 | 14-15 | 14-15
 18 you|ti|toi = 13 | 16 | 16
-* 10 ην 6:48 222-332
+* 10 ΗΝ 6:48 222-332
 sg: which (as a direct object) | que (como objeto directo) | que (objet direct)
 og: which (agreeing with ‘glory’ before it) | que (concertado con «gloria») | que (accordé à « gloire » qui précède)
 why: Our Greek has ᾗ, shaped by the word ‘glory’ before it; with the faint ν the manuscript has ἥν, shaped by ‘I had’. Both are ordinary Greek and mean the same. | Nuestro griego tiene ᾗ, que toma la forma de «gloria»; con la ν débil el manuscrito tiene ἥν, la que pide «tenía». Las dos son griego normal y significan lo mismo. | Notre grec a ᾗ, accordé au mot « gloire » ; avec le ν pâle, le manuscrit a ἥν, que demande « j’avais ». Les deux sont du grec courant et veulent dire la même chose.
@@ -143,7 +143,7 @@ head: ‘They kept’ for ‘they have kept’ | «Guardaron» en vez de «han g
 19 word|palabra|parole = 30 | 24 | 29
 20 your|tu|ta = 29 | 23 | 28
 21 they have kept|han guardado|ils ont gardé = 26-28 | 21-22 | 25-27
-* 21 ετηρησαν 7:10 78-512
+* 21 ΕΤΗΡΗϹΑΝ 7:10 78-512
 sg: they kept | guardaron | ils gardèrent
 og: they have kept | han guardado | ils ont gardé
 why: Another past tense of the same verb. | Otro tiempo pasado del mismo verbo. | Un autre temps du passé du même verbe.
@@ -159,7 +159,7 @@ head: ‘Now I know’ for ‘now they know’ | «Ahora sé» en vez de «ahora
 7 from|de|de = 10 | 10 | 11
 8 you|ti|toi = 11 | 11 | 12
 9 is|viene|vient = 9 | 9 | 10
-* 1 εγνων 7:10 690-728 ~7:11:82-335
+* 1 ΕΓΝΩΝ 7:10 690-728 ~7:11:82-335
 sg: I know | sé | je sais
 og: they know | saben | ils savent
 why: The manuscript has Jesus say that he knows this; our Greek says that the disciples have come to know it. | En el manuscrito Jesús dice que él lo sabe; nuestro griego dice que los discípulos han llegado a saberlo. | Dans le manuscrit, Jésus dit qu’il le sait ; notre grec dit que les disciples en sont venus à le savoir.
@@ -189,14 +189,14 @@ head: ‘And knew’ is added above the line | «Y supieron» está añadido sob
 21 you|tú|c’est toi qui = 27 | 27 | 31-33
 22 me|me|m’ = 29 | 28 | 34
 23 sent|enviaste|as envoyé = 28 | 29 | 35
-* 4 δεδωκας 7:14 632-712 ~7:15:80-380
+* 4 ΔΕΔΩΚΑϹ 7:14 632-712 ~7:15:80-380
 sg: you have given | has dado | tu as données
 og: you gave | diste | tu as données
 why: Another past tense of the same verb. | Otro tiempo pasado del mismo verbo. | Un autre temps du passé du même verbe.
 * 11+12 - 7:17 498-702 ^-22
 og: and they knew | y supieron | et ont reconnu
 why: The line goes straight from ‘they received’ to ‘truly’. ‘And they knew’ stands above it in small letters, so the first writing did not have the words. We cannot tell who added them. | El renglón pasa directamente de «recibieron» a «de verdad». «Y supieron» está encima en letras pequeñas, así que la primera escritura no tenía esas palabras. No podemos saber quién las añadió. | La ligne passe directement de « reçues » à « vraiment ». « Et reconnu » figure au-dessus en petites lettres : la première écriture n’avait pas ces mots. Nous ne pouvons pas dire qui les a ajoutés.
-* 19 επιστευσας 7:20 78-535 ^-8
+* 19 ΕΠΙϹΤΕΥϹΑϹ 7:20 78-535 ^-8
 sg: you believed | creíste | tu as cru
 og: they believed | creyeron | ils ont cru
 why: The last letter has been struck through and another, ν, written above, which gives our reading, ‘they believed’. Our reading of the struck letter is not certain. | La última letra está tachada y encima se ha escrito otra, ν, lo que da nuestra lectura, «creyeron». No es segura nuestra lectura de la letra tachada. | La dernière lettre est barrée et une autre, ν, écrite au-dessus, ce qui donne notre leçon, « ils ont cru ». Notre lecture de la lettre barrée n’est pas certaine.
@@ -235,7 +235,7 @@ head: ‘You gave them to me’ instead of ‘all mine is yours, and yours is mi
 11 I have been glorified|he sido glorificado|j’ai été glorifié = 13-16 | 12-14 | 19-21
 12 in|en|en = 17 | 15 | 22
 13 them|ellos|eux = 18 | 16 | 23
-* 1+2+3+4+5+6+7+8+9 εμοι_αυτους_εδωκας 7:27 368-722 ~7:28:76-408
+* 1+2+3+4+5+6+7+8+9 ΕΜΟΙ_ΑΥΤΟΥϹ_ΕΔΩΚΑϹ 7:27 368-722 ~7:28:76-408
 sg: you gave them to me | me los diste | tu me les as donnés
 og: all that is mine is yours, and yours is mine | todo lo mío es tuyo, y lo tuyo es mío | tout ce qui est à moi est à toi, et ce qui est à toi est à moi
 why: The manuscript has a shorter sentence here: ‘because they are yours, and you gave them to me, and I have been glorified in them’. | El manuscrito tiene aquí una frase más corta: «porque son tuyos, y tú me los diste, y he sido glorificado en ellos». | Le manuscrit a ici une phrase plus courte : « parce qu’ils sont à toi, et tu me les as donnés, et j’ai été glorifié en eux ».
@@ -273,7 +273,7 @@ head: ‘Which you gave me’ for ‘which you have given me’ | «Que me diste
 29 one|uno|un = 37 | 32 | 32
 30 just as|así como|comme = 38-39 | 33-34 | 33
 31 we are|nosotros|nous = 40-41 | 35 | 34
-* 25 εδωκας 7:37 128-496
+* 25 ΕΔΩΚΑϹ 7:37 128-496
 sg: you gave | diste | tu donnas
 og: you have given | has dado | tu as donné
 why: Another past tense of the same verb. | Otro tiempo pasado del mismo verbo. | Un autre temps du passé du même verbe.
@@ -314,7 +314,7 @@ minor: Between ‘name’ and ‘your’ there is an extra letter, struck throug
 * 11+12+13 - 7:42 724-905 ^8
 og: which you have given me | que me has dado | que tu m’as donné
 why: The line does not have ‘which you have given me’ here. Small writing in the margin adds it, as ὃ δέδωκάς μοι as far as we can read it. We cannot tell who wrote it. | El renglón no tiene aquí «que me has dado». Una letra pequeña en el margen lo añade, como ὃ δέδωκάς μοι hasta donde podemos leerla. No podemos saber quién la escribió. | La ligne n’a pas ici « que tu m’as donné ». Une petite écriture en marge l’ajoute, ὃ δέδωκάς μοι pour autant que nous la lisions. Nous ne pouvons pas dire qui l’a écrite.
-* 15 εφυλασσον 7:43 198-695
+* 15 ΕΦΥΛΑϹϹΟΝ 7:43 198-695
 sg: I was guarding | yo protegía | je veillais sur eux
 og: I guarded | protegí | j’ai veillé sur eux
 why: The first writing says ‘I was guarding’. Letters above change it to ἐφύλαξα, ‘I guarded’, which our Greek has. | La primera escritura dice «yo protegía». Unas letras encima lo cambian a ἐφύλαξα, «protegí», que es lo que tiene nuestro griego. | La première écriture dit « je veillais ». Des lettres au-dessus en font ἐφύλαξα, « j’ai veillé », qu’a notre grec.
@@ -341,7 +341,7 @@ minor: In ‘made full’ one letter has been corrected, with μ written above. 
 17 made full|hecho pleno|complète = 23-24 | 17-18 | 22
 18 in|en|en = 25 | 19 | 17
 19 themselves|sí mismos|eux-mêmes = 26 | 20-21 | 18-19
-* 19 αυτοις 8:6 178-488
+* 19 ΑΥΤΟΙϹ 8:6 178-488
 sg: them | ellos | eux
 og: themselves | sí mismos | eux-mêmes
 why: The line has the plain word ‘them’. A small mark shaped like ε stands just before it; if it is a later ε, it makes our ‘themselves’. The sense is nearly the same either way. | El renglón tiene la palabra sencilla «ellos». Justo antes hay un signo pequeño con forma de ε; si es una ε añadida, da nuestro «sí mismos». El sentido es casi el mismo en ambos casos. | La ligne a le simple « eux ». Un petit signe en forme de ε se trouve juste avant ; si c’est un ε ajouté, il donne notre « eux-mêmes ». Le sens est presque le même dans les deux cas.
@@ -416,7 +416,7 @@ head: ‘Your truth’, and ‘your word is truth’ in small, crowded writing |
 8 your|tu|ta = 5 | 6 | 5
 9 truth|verdad|vérité = 8 | 9 | 8
 10 is|es|est = 7 | 8 | 7
-* 4+5+6+7+8+9 αληθια_σου_ο_λογος_ο_σος_αληθια 8:22 562-888 ^-8 ~8:22:730-890^20
+* 4+5+6+7+8+9 ΑΛΗΘΙΑ_ϹΟΥ_Ο_ΛΟΓΟϹ_Ο_ϹΟϹ_ΑΛΗΘΙΑ 8:22 562-888 ^-8 ~8:22:730-890^20
 sg: your truth; your word is truth | tu verdad; tu palabra es verdad | ta vérité ; ta parole est vérité
 og: the truth; your word is truth | la verdad; tu palabra es verdad | la vérité ; ta parole est vérité
 why: The end of the line and the margin are filled with much smaller letters, with ‘your’ (σου) above them. They look like a later change that fits in ‘your word is truth’. We cannot tell who wrote them. | El final del renglón y el margen están llenos de letras mucho más pequeñas, con «tu» (σου) encima. Parecen un cambio posterior que mete «tu palabra es verdad». No podemos saber quién las escribió. | La fin de la ligne et la marge sont remplies de lettres bien plus petites, avec « ta » (σου) au-dessus. Elles ressemblent à un changement ultérieur qui fait entrer « ta parole est vérité ». Nous ne pouvons pas dire qui les a écrites.
@@ -497,10 +497,10 @@ head: The manuscript adds ‘one’: ‘that they may be one in us’ | El manus
 23 you|tú|c’est toi qui = 33 | 28 | 29-30
 24 me|me|m’ = 35 | 29 | 31
 25 sent|enviaste|as envoyé = 34 | 30 | 32
-* - εν 8:41 702-765
+* - ΕΝ 8:41 702-765
 sg: one | uno | un
 why: ‘That they also may be one in us’, where our Greek says ‘that they also may be in us’. | «Que también ellos sean uno en nosotros», donde nuestro griego dice «que también ellos estén en nosotros». | « Qu’eux aussi soient un en nous », là où notre grec dit « qu’eux aussi soient en nous ».
-* 21 πιστευση 8:43 108-492
+* 21 ΠΙϹΤΕΥϹΗ 8:43 108-492
 sg: may come to believe | llegue a creer | en vienne à croire
 og: may believe | crea | croie
 why: There is a small letter σ between υ and η, which makes the verb point to coming to believe. Our Greek speaks of believing as ongoing. Without the small σ the word is the same as ours. | Hay una σ pequeña entre υ y η, que hace que el verbo apunte a llegar a creer. Nuestro griego habla de creer como algo continuo. Sin la σ pequeña la palabra es igual a la nuestra. | Un petit σ se trouve entre υ et η, ce qui fait porter le verbe sur le fait d’en venir à croire. Notre grec parle d’une foi qui dure. Sans le petit σ, le mot est le même que le nôtre.
@@ -521,11 +521,11 @@ head: ‘I gave them’, and ‘we are one’ | «Les di», y «somos uno» | «
 11 just as|así como|comme = 16-17 | 14-15 | 16
 12 we are|nosotros somos|nous sommes = 18-19 | 16-17 | 17-18
 13 one|uno|un = 20 | 18 | 19
-* 6 εδωκα 8:46 548-722 ~8:47:118-202
+* 6 ΕΔΩΚΑ 8:46 548-722 ~8:47:118-202
 sg: I gave | di | je donnai
 og: I have given | he dado | j’ai donné
 why: Another past tense of the same verb. | Otro tiempo pasado del mismo verbo. | Un autre temps du passé du même verbe.
-* - εσμεν 8:48 668-832 ^48
+* - ΕϹΜΕΝ 8:48 668-832 ^48
 sg: are (‘we are one’) | somos | sommes
 why: A small ἐσμέν, ‘we are’, is written below the last line of the column, so the manuscript reads ‘as we are one’ in full. We take the ἕν before it, also written small at the line end, as part of the line. | Una pequeña ἐσμέν, «somos», está escrita bajo el último renglón de la columna, así que el manuscrito dice por entero «como nosotros somos uno». Tomamos el ἕν anterior, también pequeño al final del renglón, como parte del renglón. | Un petit ἐσμέν, « nous sommes », est écrit sous la dernière ligne de la colonne : le manuscrit dit en toutes lettres « comme nous sommes un ». Nous tenons le ἕν qui précède, petit lui aussi en fin de ligne, pour une partie de la ligne.
 ?
@@ -557,7 +557,7 @@ head: ‘And the world may know’ for ‘so that the world may know’ | «Y el
 23 just as|así como|comme = 28-29 | 28-29 | 31
 24 me|mí|m’ = 32 | 30,32-33 | 33
 25 you loved|amaste|tu as aimé = 30-31 | 31 | 32,34
-* 12 και 1:4 292-422
+* 12 ΚΑΙ 1:4 292-422
 sg: and | y | et
 og: so that | para que | afin que
 why: The manuscript joins the two parts with ‘and’. The sense is nearly the same. | El manuscrito une las dos partes con «y». El sentido es casi el mismo. | Le manuscrit relie les deux parties par « et ». Le sens est presque le même.
@@ -632,7 +632,7 @@ head: ‘With which you loved them’ for ‘loved me’ | «Con que los amaste�
 17 and I|y yo|et moi = 27-28 | 24-25 | 23-24
 18 in|en|en = 29 | 26 | 25
 19 them|ellos|eux = 30 | 27 | 26
-* 13 αυτους 1:29 298-662
+* 13 ΑΥΤΟΥϹ 1:29 298-662
 sg: them | los | les
 og: me | me | m’
 why: The manuscript reads ‘the love with which you loved them’, where our Greek says ‘loved me’. | El manuscrito dice «el amor con que los amaste», donde nuestro griego dice «me amaste». | Le manuscrit dit « l’amour dont tu les as aimés », là où notre grec dit « tu m’as aimé ».
