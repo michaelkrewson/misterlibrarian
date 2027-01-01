@@ -113,9 +113,9 @@ why: The first scribe wrote ἀμήν twice: ‘Amen, amen, I tell you’. Dots 
 17 will repay|pagará|rendra = 15-16 | 15 | 17-18
 18 you|te|te = 17 | 14 | 16
 head: The same words in another order | Las mismas palabras en otro orden | Les mêmes mots dans un autre ordre
-* 1+2+3+4 СΟΥ_ΕΛΕΗΜΟСΥΝΗ_Η 4:46 60-780 ~4:47:60-295
+* 2+3+4 СΟΥ_ΕΛΕΗΜΟСΥΝΗ_Η 4:46 60-780 ~4:47:60-295
 sg: your alms may be | tu limosna sea | ton aumône reste
-og: your alms may be | tu limosna sea | ton aumône reste
+og: your alms | tu limosna | ton aumône
 why: The first scribe wrote Η, then ‘your alms’, then Η again; the first Η ends the line above. The letter can be ἡ, ‘the’, or ᾖ, ‘may be’, so the line can be read with the two in the other order from ours, with the same meaning. A corrector added a small Η above and dotted the second one. | El primer escriba puso Η, luego «tu limosna», y otra vez Η; la primera Η termina la línea anterior. La letra puede ser ἡ, el artículo, o ᾖ, «sea», así que la línea puede leerse con las dos en orden inverso al nuestro, con el mismo sentido. Un corrector añadió una pequeña Η encima y puso un punto sobre la segunda. | Le premier scribe a écrit Η, puis « ton aumône », puis encore Η ; le premier Η termine la ligne précédente. La lettre peut être ἡ, l’article, ou ᾖ, « soit » : la ligne peut donc se lire avec les deux dans l’ordre inverse du nôtre, avec le même sens. Un correcteur a ajouté un petit Η au-dessus et pointé le second.
 == 5 5:4-16
 0 and|Y|Et = 0 | 0 | 0
@@ -154,7 +154,7 @@ head: ‘You pray’ first written in the singular | «Oran» escrito primero en
 * 2 ΠΡΟСΕΥΧΗ 5:4 420-780 ~5:5:80-222
 sg: you (one person) pray | ores | tu pries
 og: you (all) pray | oren | vous priez
-why: The scribe wrote ΠΡΟСΕΥΧΗ, speaking to one person, across two lines; small letters added above make it plural. The next words, οὐκ ἔσεσθε, ‘you shall not be’, stand where letters have been rubbed and rewritten; editors report that the first scribe wrote those in the singular too. | El escriba puso ΠΡΟСΕΥΧΗ, dirigido a una sola persona, en dos líneas; unas letras pequeñas añadidas encima lo hacen plural. Las palabras siguientes, οὐκ ἔσεσθε, «no serán», están donde se rasparon y reescribieron letras; los editores informan que el primer escriba también las puso en singular. | Le scribe a écrit ΠΡΟСΕΥΧΗ, adressé à une seule personne, sur deux lignes ; de petites lettres ajoutées au-dessus en font un pluriel. Les mots suivants, οὐκ ἔσεσθε, « vous ne serez pas », se trouvent là où des lettres ont été grattées et récrites ; les éditeurs indiquent que le premier scribe les avait aussi mis au singulier.
+why: The scribe wrote ΠΡΟСΕΥΧΗ, speaking to one person, across two lines; small letters added above make it plural. | El escriba puso ΠΡΟСΕΥΧΗ, dirigido a una sola persona, en dos líneas; unas letras pequeñas añadidas encima lo hacen plural. | Le scribe a écrit ΠΡΟСΕΥΧΗ, adressé à une seule personne, sur deux lignes ; de petites lettres ajoutées au-dessus en font un pluriel.
 ?
 == 6 5:16-25
 0 you|tú|toi = 1 | 1 | 1
@@ -338,7 +338,7 @@ sg: to you | a ustedes | à vous
 og: your | su | votre
 why: The manuscript has ὑμῖν, ‘to you’, where our Greek has ὑμῶν, ‘your’: it reads ‘neither will the Father forgive you’, not ‘your Father’. | El manuscrito tiene ὑμῖν, «a ustedes», donde nuestro griego tiene ὑμῶν, «su»: dice «tampoco el Padre les perdonará», no «su Padre». | Le manuscrit a ὑμῖν, « à vous », là où notre grec a ὑμῶν, « votre » : il dit « le Père ne vous pardonnera pas non plus », et non « votre Père ».
 == 16 6:22-32
-head: ‘Their face’, and other small differences | «Su rostro» y otras pequeñas diferencias | « Leur visage » et d’autres petites différences
+head: ‘The face’ first written, and other small differences | «El rostro» escrito primero, y otras pequeñas diferencias | « Le visage » d’abord écrit, et d’autres petites différences
 0 when|cuando|quand = 1 | 1 | 0
 1 but|Y| = 0 | 0 | -
 2 you fast|ayunen|vous jeûnez = 2-3 | 2 | 1-2
