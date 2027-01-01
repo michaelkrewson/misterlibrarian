@@ -46,6 +46,7 @@ for name, (book, ch, slug, title, _) in D.CHAPTERS.items():
     print(f"{name}: {len(same)} of {len(vs)} verses identical to a German Bible: {'; '.join(same) or 'none'}")
 
 pages = [n + ".de.html" for n in D.CHAPTERS] + [("de" if s == "de" else s + ".de") + ".html" for s in D.PAGES]
+pages += [f"book-{D.B.book_slug(b)}.de.html" for b in D.INTROS]
 for f in pages:
     for h in re.findall(r'(?:href|src|action)="([^"#?]+\.(?:html|js|css|jpg|png))(?:[#?][^"]*)?"', open(os.path.join(ROOT, f), encoding="utf-8").read()):
         if not h.startswith(("http", "data:", "//", "/")) and not os.path.exists(os.path.join(ROOT, h)):

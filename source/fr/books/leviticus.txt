@@ -1,0 +1,53 @@
+@desc
+Le Lévitique : le manuel des prêtres et le livre de la sainteté. Auteur, date, plan, grands thèmes et débats, avec les chapitres en français.
+@names
+<span class="bi-heb">וַיִּקְרָא</span> <span class="bi-tr">Vayiqra</span> — « Et il appela » : le premier mot du livre, Jéhovah appelant Moïse depuis la tente. Dans le rouleau, la dernière lettre de ce mot, l'aleph, est écrite PETITE, une tradition de scribes aussi ancienne que nos plus anciens manuscrits (voir les notes du chapitre 1).
+Λευιτικόν (Leuitikon) — « le (livre) lévitique » : le titre grec, le livre concernant les lévites, la tribu sacerdotale dont il règle le culte ; la Vulgate a donné le nom français. La tradition juive l'appelle aussi Torat Kohanim, « le manuel des prêtres ».
+@tagline
+Le manuel des prêtres et le livre de la sainteté : comment un peuple pécheur peut s'approcher d'un Dieu saint et vivre en sa présence sans être consumé.
+@canon
+Le troisième livre de la TORAH, au centre même des cinq, et, comme il convient, le livre au cœur du culte d'Israël.
+@genre
+Loi et instruction sacerdotale (torah), en grande partie PAROLE DE DIEU, dictée à Moïse depuis la tente de la rencontre, avec une colonne vertébrale de récit (l'ordination d'Aaron, la mort de Nadab et d'Abihou).
+@author
+Selon la tradition ancienne, juive comme chrétienne, le Lévitique est l'œuvre de {moise} : plus qu'aucun autre livre, il se présente comme des paroles reçues directement, répétant sans cesse que Jéhovah parla à Moïse. Les événements se situent au Sinaï la deuxième année après l'Exode (XVe siècle av. J.-C. selon la date haute que suit cette traduction). La critique depuis Wellhausen attribue l'essentiel à une source « sacerdotale » tardive (P), le Code de sainteté (chapitres 17 à 26) formant une main distincte (H). Cette traduction met en avant l'attribution traditionnelle à Moïse ; voir « Les points débattus ».
+@date
+Dans la vision traditionnelle, pour l'essentiel de Moïse : donné au Sinaï vers 1445 av. J.-C., dans le mois environ qui sépare l'érection du tabernacle (Exode 40, le premier jour de la deuxième année) du départ du Sinaï (Nombres 10:11). La critique date la composition de la matière sacerdotale bien plus tard, vers l'exil à Babylone (VIe et Ve siècles av. J.-C.).
+@place
+Le mont Sinaï : tout le livre y est prononcé, à la tente de la rencontre nouvellement dressée, avant la reprise de la marche au désert.
+@audience
+Israël fraîchement racheté, qui a désormais la demeure de Dieu au milieu de lui, et affronte la question redoutable qu'elle pose : comment un Dieu saint peut-il vivre dans le camp d'un peuple pécheur sans le détruire ? Le Lévitique est la réponse.
+@structure
+1–7 | Les offrandes : holocauste, offrande de grain, sacrifice de paix, sacrifice pour le péché et de réparation, vus du côté de celui qui offre (1 à 5) puis du prêtre (6 et 7).
+8–10 | Le sacerdoce : Aaron et ses fils consacrés ; puis Nadab et Abihou présentent un « feu étranger » et meurent : la sainteté ne s'improvise pas.
+11–15 | Le pur et l'impur : aliments, accouchement, maladies de peau, écoulements : les frontières quotidiennes entre le saint et le commun.
+16 | Le jour des Expiations (Yom Kippour), le centre du livre : les deux boucs, l'un pour Jéhovah et l'autre pour Azazel, et l'entrée annuelle dans le Saint des saints.
+17–26 | Le Code de sainteté : « Vous serez saints » : lois sur la sexualité, la vie sociale et le sabbat, les fêtes, le jubilé, les bénédictions et les malédictions de l'alliance.
+27 | Vœux et dîmes : un appendice sur ce qui est consacré à Jéhovah et son rachat.
+@themes
+LA SAINTETÉ, le battement du livre : « Vous serez saints, car moi, Jéhovah votre Dieu, je suis saint » (19:2 ; voir 11:44 et 20:26). Être saint (<em>qadosh</em>), c'est être mis à part, appartenir à Dieu.
+L'EXPIATION et le SANG : « la vie de la chair est dans le sang » (17:11) ; le système sacrificiel est le moyen que Dieu donne pour couvrir le péché.
+S'APPROCHER : toute offrande est un <em>qorban</em>, « ce qu'on approche » : le culte est une approche, non l'apaisement d'une divinité lointaine.
+LA PRÉSENCE de Dieu dans le camp : tout le livre existe parce que la gloire habite désormais la tente.
+LE PUR et L'IMPUR : une grammaire quotidienne du saint et du commun, qui apprend à distinguer, comme Dieu a séparé la lumière des ténèbres.
+« Tu aimeras ton prochain comme toi-même » (19:18) : le verset que Jésus a désigné, avec Deutéronome 6:5, comme la charnière de toute la Loi.
+@words
+<em>qorban</em> · offrande
+<em>olah</em> · holocauste
+<em>kaphar</em> · faire l'expiation
+<em>tamim</em> · sans défaut
+<em>nichoach</em> · odeur agréable
+<em>samakh</em> · poser la main
+<em>shechitah</em> · égorgement rituel
+<em>qadash</em> · sanctifier
+<em>moed</em> · temps fixé, rencontre
+@people
+{moise}
+Aaron
+Le tabernacle
+@source
+Traduit du TEXTE MASSORÉTIQUE hébreu, dans l'édition numérique de Mechon-Mamre (tradition de Leningrad et d'Alep) : consonnes, voyelles et accents des Massorètes, avec ses particularités de scribes, dont le fameux PETIT ALEPH du premier mot (1:1). Les paragraphes du rouleau sont signalés : {פ} (ouvert) et {ס} (fermé). Les notes comparent la traduction aux Bibles françaises.
+@forward
+Aucun livre n'est lu de façon plus christologique par le Nouveau Testament. L'épître aux Hébreux y voit une longue ombre : des sacrifices qu'il faut répéter parce qu'ils ne peuvent ôter définitivement le péché (Hébreux 10:1–4), un grand prêtre qui entre une fois l'an dans le Saint des saints avec un sang qui n'est pas le sien, tout cela désignant une offrande unique et définitive. La victime « sans défaut » (<em>tamim</em>, 1:3) devient l'agneau sans défaut et sans tache (1 Pierre 1:19) ; les deux boucs du jour des Expiations, l'un immolé, l'autre emportant les péchés, sont lus comme les deux faces d'une même croix ; et l'offrande d'oiseaux (1:14) revient dans les deux oiseaux que Marie et Joseph apportent pour l'enfant Jésus (Luc 2:24). Cette traduction signale ces échos ; elle ne les force pas.
+@debates
+Les questions vives sont l'AUTEUR et la DATE, comme pour toute la Torah, et elles vont ensemble. La vision traditionnelle est celle d'une rédaction par Moïse au Sinaï au XVe siècle av. J.-C. ; le cadre constant, Jéhovah parlant à Moïse, fait de ce livre le candidat le plus fort du Pentateuque à la dictée directe. La vision dominante depuis Wellhausen l'attribue à la source sacerdotale (P), mise en forme vers l'exil, et isole les chapitres 17 à 26 comme un « Code de sainteté » (H), en relevant des différences de vocabulaire et d'accent. Les conservateurs répondent que les textes rituels du Proche-Orient au IIe millénaire sont très comparables, qu'un culte centré sur le tabernacle (et non sur un temple) convient au cadre du désert, et que des variations de thème ne prouvent pas des auteurs différents. La règle de ce site tient : exposer les lectures avec leurs titres, sans trancher.
