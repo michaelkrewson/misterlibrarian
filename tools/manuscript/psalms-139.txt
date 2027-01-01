@@ -2,14 +2,14 @@
 # top of the right column of 0529. Format: see assemble.py. Read letter for letter against our Hebrew: one letter
 # difference (139:14) and one spelling difference (139:12). Vowel points and accents were not compared.
 # Not checked by a Hebrew specialist.
-== 1 3:1-2 eq
+== 1 3:21-22 eq
 0 For the director|Al director|Au chef de chœur = 0-2 | 0-1 | 0-3
 1 Of David|De David|De David = 3-4 | 2-3 | 4-5
 2 A psalm|Salmo|Psaume = 5-6 | 4 | 6
 3 Jehovah|Jehová|Jéhovah = 7 | 5 | 7
 4 you have searched me|me has escudriñado|tu m’as sondé = 8-11 | 6-8 | 8-10
 5 and you know|y conoces|et tu sais = 12-14 | 9-10 | 11-13
-== 2 3:2-3 eq
+== 2 3:22-23 eq
 0 You yourself|Tú mismo|C’est toi qui = 0-1 | 0-1 | 0-2
 1 know|conoces|sais = 2 | 2 | 3
 2 my sitting down|mi sentarme|quand je m’assieds = 3-5 | 3-4 | 4-6
@@ -17,14 +17,14 @@
 4 you discern|disciernes|tu discernes = 10-11 | 8 | 12-13
 5 my thought|mi pensamiento|ma pensée = 12-13 | 9-10 | 16-17
 6 from far off|desde lejos|de loin = 14-16 | 11-12 | 14-15
-== 3 3:3-4 eq
+== 3 3:23-24 eq
 0 My path|Mi senda|Ma marche = 0-1 | 0-1 | 0-1
 1 and my lying down|y mi acostarme|et mon coucher = 2-5 | 2-4 | 2-4
 2 you have sifted out|has aventado|tu les as passés au crible = 6-9 | 5-6 | 5-10
 3 and all|y todos|et toutes = 10-11 | 7-8 | 11-12
 4 my ways|mis caminos|mes voies = 12-13 | 9-10 | 13-14
 5 you are familiar with|te son familiares|te sont familières = 14-17 | 11-13 | 15-17
-== 4 3:4-5 eq
+== 4 3:24-25 eq
 0 For|Pues|Car = 0 | 0 | 0
 1 there is not|no hay|il n’y a pas = 1-3 | 1-2 | 1-4
 2 a word|palabra|une parole = 4-5 | 3 | 5-6
@@ -33,31 +33,31 @@
 5 Jehovah|Jehová|Jéhovah = 10 | 8 | 12
 6 you know|conoces|que toi … tu ne … connaisses = 11-12 | 10 | 10-11,13-14,16
 7 all of it|la … toda|la … tout entière = 13-15 | 9,11 | 15,17-18
-== 5 3:5-6 eq
+== 5 3:25-26 eq
 0 Behind|Por detrás|Par derrière = 0 | 0-1 | 0-1
 1 and before|y por delante|et par devant = 1-2 | 2-4 | 2-4
 2 you have hemmed me in|me has cercado|tu m’as entouré = 3-7 | 5-7 | 5-7
 3 and you have laid|y has puesto|et tu as posé = 8-11 | 8-10 | 8-11
 4 upon me|sobre mí|sur moi = 14-15 | 11-12 | 14-15
 5 your palm|tu palma|ta paume = 12-13 | 13-14 | 12-13
-== 6 3:6 eq
-minor: The same letters as ours. The line has פלאיה and the margin says it is read פליאה, just as our text shows both. The vowel points and accents were not compared one by one. | Las mismas letras que el nuestro. El renglón tiene פלאיה y el margen dice que se lee פליאה, tal como nuestro texto muestra los dos. Los puntos vocálicos y los acentos no se han comparado uno por uno. | Les mêmes lettres que le nôtre. La ligne porte פלאיה et la marge indique qu’on lit פליאה, tout comme notre texte montre les deux. Les points-voyelles et les accents n’ont pas été comparés un à un.
+== 6 3:26 eq
+minor: The same letters as ours. The line has פלאיה and the margin has פליאה; our text shows both. The vowel points and accents were not compared one by one. | Las mismas letras que el nuestro. El renglón tiene פלאיה y el margen tiene פליאה; nuestro texto muestra los dos. Los puntos vocálicos y los acentos no se han comparado uno por uno. | Les mêmes lettres que le nôtre. La ligne porte פלאיה et la marge porte פליאה ; notre texte montre les deux. Les points-voyelles et les accents n’ont pas été comparés un à un.
 0 is too wonderful|es demasiado maravilloso|est trop merveilleuse = 2-4 | 2-4 | 3-5
 1 is too wonderful|es demasiado maravilloso|est trop merveilleuse = 2-4 | 2-4 | 3-5
 2 Such knowledge|Tal conocimiento|Une telle connaissance = 0-1 | 0-1 | 0-2
 3 for me|para mí|pour moi = 5-6 | 5-6 | 6-7
 4 it is high|es alto|elle est élevée = 7-9 | 7-8 | 8-10
-5 cannot|no|ne = 11 | 9 | 12
-6 I|puedo|je … peux = 10 | 10 | 11,13
+5 cannot|no puedo|je ne peux = 10-11 | 9-10 | 11-13
+6 cannot|no puedo|je ne peux = 10-11 | 9-10 | 11-13
 7 reach it|alcanzarlo|l’atteindre = 12-13 | 11 | 14
-== 7 3:7 eq
+== 7 3:27 eq
 0 Where|Adónde|Où = 0 | 0 | 0
 1 can I go|iré|irai je = 1-3 | 1 | 1-2
 2 from your spirit|lejos de tu espíritu|loin de ton esprit = 4-6 | 2-5 | 3-6
 3 And where|Y adónde|Et où = 7-8 | 6-7 | 7-8
 4 from your face|de tu rostro|loin de ta face = 12-14 | 9-11 | 11-14
 5 can I flee|huiré|fuirai je = 9-11 | 8 | 9-10
-== 8 3:8 eq
+== 8 3:28 eq
 0 If|Si|Si = 0 | 0 | 0
 1 I climb|subo|je monte = 1-2 | 1 | 1-2
 2 to the heavens|a los cielos|aux cieux = 3-5 | 2-4 | 3-4
@@ -66,21 +66,21 @@ minor: The same letters as ours. The line has פלאיה and the margin says it 
 5 and if I spread my bed|y si tiendo mi lecho|et si je me couche = 9-14 | 8-12 | 8-12
 6 in Sheol|en el Seol|au Shéol = 15-16 | 13-15 | 13-14
 7 there you are|allí estás|t’y voilà = 17-19 | 16-17 | 15-16
-== 9 3:9 eq
+== 9 3:29 eq
 0 If I take up|Si tomo|Si je prends = 0-3 | 0-1 | 0-2
 1 the wings of|las alas|les ailes de = 4-6 | 2-3 | 3-5
 2 the dawn|del alba|l’aurore = 7-8 | 4-5 | 6
 3 if I settle|si me establezco|si je m’établis = 9-11 | 6-8 | 7-9
 4 at the far end of|en el extremo del|à l’extrémité de = 12-16 | 9-12 | 10-12
 5 the sea|mar|la mer = 17-18 | 13 | 13-14
-== 10 3:9-10 eq
+== 10 3:29-30 eq
 0 even|aun|aussi = 0 | 0 | 1
 1 there|allí|là = 1 | 1 | 0
 2 your hand|tu mano|ta main = 2-3 | 4-5 | 2-3
 3 will lead me|me guiará|me conduira = 4-6 | 2-3 | 4-5
 4 and … will take hold of me|y me sujetará|et … me saisira = 7,11-15 | 6-8 | 6,10-11
 5 your right hand|tu diestra|ta main droite = 8-10 | 9-10 | 7-9
-== 11 3:10-11 eq
+== 11 3:30-31 eq
 0 And if I say|Y si digo|Et si je dis = 0-3 | 0-2 | 0-3
 1 Surely|Ciertamente|Sûrement = 4 | 3 | 4
 2 darkness|la oscuridad|les ténèbres = 5 | 4-5 | 5-6
@@ -88,10 +88,10 @@ minor: The same letters as ours. The line has פלאיה and the margin says it 
 4 and … night|y … noche|et … nuit = 9,15 | 8,16 | 8,15
 5 the light|la luz|la lumière = 10-11 | 9-10 | 9-10
 6 around me|en torno a mí|autour de moi = 12-13 | 11-14 | 11-13
-== 12 3:11-12
+== 12 3:31-32
 head: One spelling difference in ‘darkness’ | Una diferencia de ortografía en «oscuridad» | Une différence d’orthographe dans « ténèbres »
 minor: The other words have the same letters as ours. The vowel points and accents were not compared one by one. | Las demás palabras tienen las mismas letras que las nuestras. Los puntos vocálicos y los acentos no se han comparado uno por uno. | Les autres mots ont les mêmes lettres que les nôtres. Les points-voyelles et les accents n’ont pas été comparés un à un.
-* 8 כחשכה 3:12 722-972
+* 8 כחשכה 3:32 722-972
 sg: as the darkness | como la oscuridad | comme les ténèbres
 og: as the darkness | como la oscuridad | comme les ténèbres
 why: The manuscript has one letter less, the yod: כחשכה where ours has כחשיכה. It is the same word; only the spelling differs. | El manuscrito tiene una letra menos, la yod: כחשכה donde el nuestro tiene כחשיכה. Es la misma palabra; solo cambia la ortografía. | Le manuscrit a une lettre de moins, le yod : כחשכה là où le nôtre a כחשיכה. C’est le même mot ; seule l’orthographe change.
@@ -105,7 +105,7 @@ why: The manuscript has one letter less, the yod: כחשכה where ours has כח
 7 shines|resplandece|brille = 10 | 11 | 12
 8 as the darkness|como la oscuridad|les ténèbres sont = 14-16 | 15-17 | 16-18
 9 so the light|así la luz|comme la lumière = 17-19 | 18-20 | 19-21
-== 13 3:12 4:1 eq
+== 13 3:32 4:1 eq
 0 For|Porque|Car = 0 | 0 | 0
 1 you yourself|tú mismo|c’est toi qui = 1-2 | 1-2 | 1-3
 2 produced|produjiste|as formé = 3 | 3 | 4-5
@@ -114,12 +114,13 @@ why: The manuscript has one letter less, the yod: כחשכה where ours has כח
 5 in … belly|en el vientre|dans le ventre = 9,12 | 8-10 | 11-13
 6 my mother’s|de mi madre|de ma mère = 10-11 | 11-13 | 14-16
 == 14 4:1-2
-head: ‘I am wonderful’ where ours has ‘I am set apart’ | «Soy maravilloso» donde el nuestro tiene «estoy puesto aparte» | « Je suis merveilleux » là où le nôtre a « je suis mis à part »
+head: An alef where ours has a yod: it can be read ‘I am wonderful’ | Una álef donde el nuestro tiene una yod: puede leerse «soy maravilloso» | Un aleph là où le nôtre a un yod : on peut lire « je suis merveilleux »
 minor: The other words have the same letters as ours. The vowel points and accents were not compared one by one. | Las demás palabras tienen las mismas letras que las nuestras. Los puntos vocálicos y los acentos no se han comparado uno por uno. | Les autres mots ont les mêmes lettres que les nôtres. Les points-voyelles et les accents n’ont pas été comparés un à un.
 * 4 נפלאתי 4:1 104-288
 sg: I am wonderful | soy maravilloso | je suis merveilleux
 og: I am set apart | estoy puesto aparte | je suis mis à part
-why: The manuscript has an alef where our text has a yod: נפלאתי for נפליתי. With the alef it is spelled like ‘wonderful’, the word that comes next. The two verbs are close in sound and in sense. | El manuscrito tiene una álef donde nuestro texto tiene una yod: נפלאתי en lugar de נפליתי. Con la álef se escribe como «maravillosas», la palabra que viene después. Los dos verbos se parecen en el sonido y en el sentido. | Le manuscrit a un aleph là où notre texte a un yod : נפלאתי au lieu de נפליתי. Avec l’aleph, il s’écrit comme « merveilleuses », le mot qui suit. Les deux verbes sont proches par le son et par le sens.
+why: The manuscript has an alef where our text has a yod: נפלאתי for נפליתי. With the alef it is spelled like ‘wonderful’, the word that comes next. It may also be the same verb as ours, only spelled another way. | El manuscrito tiene una álef donde nuestro texto tiene una yod: נפלאתי en lugar de נפליתי. Con la álef se escribe como «maravillosas», la palabra que viene después. También puede ser el mismo verbo que el nuestro, solo escrito de otra manera. | Le manuscrit a un aleph là où notre texte a un yod : נפלאתי au lieu de נפליתי. Avec l’aleph, il s’écrit comme « merveilleuses », le mot qui suit. Ce peut aussi être le même verbe que le nôtre, seulement écrit autrement.
+?
 0 I thank you|Te doy gracias|Je te rends grâce = 0-2 | 0-2 | 0-3
 1 because|porque|car = 3 | 3 | 4
 2 because|porque|car = 3 | 3 | 4
@@ -172,7 +173,7 @@ minor: The same letters as ours. The line has ולא and the margin says it is r
 3 I awake|Despierto|Je me réveille = 9-10 | 8 | 11-13
 4 and I am still|y aún estoy|et je suis encore = 11-14 | 9-11 | 14-17
 5 with you|contigo|avec toi = 15-16 | 12 | 18-19
-== 19 4:7 eq
+== 19 4:7-8 eq
 0 If only|Ojalá|Si seulement = 0-1 | 0 | 0-1
 1 you would slay|mataras|tu faisais mourir = 2-4 | 1 | 2-4
 2 God|oh Dios|ô Dieu = 7 | 4-5 | 7-8
