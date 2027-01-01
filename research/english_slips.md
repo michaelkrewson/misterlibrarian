@@ -506,6 +506,20 @@ Added 2026-12-27 from Romans 12:
 | ✅ done | mister_translation.html (+ es), 1 Timothy 6 | closing block | "Next in the Pastoral letters: 2 Timothy 2" | the next chapter is 2 Timothy 1; French follows the English | 2-timothy-1.html |
 | ✅ done | mister_translation.html (+ es), Titus 3 | closing block | "Next in the New Testament: Hebrews 2" | the next chapter is Hebrews 1; French follows the English | hebrews-1.html |
 
+## Revelation (French 2, 2027-01-01)
+
+| Page | Where | What the English says | What is so |
+|---|---|---|---|
+| revelation-11.html | n11-19 | the ark's only mention outside the Hebrew Bible's story | Hebrews 9:4 also names the ark of the covenant |
+| revelation-11.html | n11-11 heading | “a Hebraic idiom kept, not smoothed over” | the verse prints “seven thousand people”, which smooths “names of men” |
+| revelation-11.html | n11-14 | the eagle's woes, “six chapters back” (8:13) | three chapters back |
+| revelation-11.html | n11-1 | forty-two months, “first of seven times” | the span is counted five times (11:2, 11:3, 12:6, 12:14, 13:5) |
+| revelation-12.html | closing | “Nine chapters of trumpets and woes” | chapters 6–11 are six |
+| revelation-12.html | n12-13 | 14:12 has the “same double description” as 12:17 | 14:12 has “the faith of Jesus”, not “the testimony” |
+| revelation-13.html | n13-3 | the Lamb's participle again “eight verses from here” (v8) | five verses |
+| revelation-13.html | n13-5 | Theodotion 7:8 has “the identical four words” stoma laloun megala | three words |
+| revelation-13.html | n13-16 | P115 “only published in 2005” | to check: P.Oxy. LXVI 4499 appeared in 1999 |
+
 ## French verse wording to decide (French sessions)
 
 | status | page | where | says | should say | checked with |
@@ -544,3 +558,11 @@ Added 2026-12-27 from Romans 12:
 | mister_translation.html (and check ES), Genesis 20 | note on vv1–2 | « the narrator here needs only three words, achoti hi » | two words | the verse's Hebrew line |
 | source/fr/genesis-31.html (✅ fixed, French) | 31:27 | « m'as-tu trompé » | « m'as-tu volé » (ganav, as EN and ES) | EN and ES verse, Hebrew |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-2.html | 2:23 | « je les frapperai de mort » | « je les tuerai par la mort » (apoktenō en thanatō) | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/revelation-13.html | 13:3 | « comme blessée à mort » | « comme égorgée à mort » (as though slain (esphagmenēn), the Lamb’s verb) | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/revelation-13.html | 13:5 | « de grandes paroles » | « de grandes choses » (“great things” (megala), as in Daniel 7:8) | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/revelation-12.html | 12:12 | « vous qui y demeurez » | « vous qui y habitez » (skēnoō, same verb as 13:6) | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/revelation-14.html | 14:10 | « versé pur » | « mélangé pur » (“mixed unmixed” (kekerasmenou akratou)) | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/revelation-16.html | 16:3 | « tout être vivant mourut » | « toute âme vivante mourut » (“every living soul” (psychē)) | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/revelation-16.html | 16:6 | « Ils le méritent. » | « Ils en sont dignes. » (“They are worthy” (axioi), echo of 3:4) | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/revelation-21.html | 21:6 | « Elles se sont produites. » | « Elles sont arrivées. » (plural of the “It has happened” of 16:17) | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/revelation-14.html | 14:18 | « celui qui a autorité sur le feu, appela d'une voix forte » | « celui qui a autorité sur le feu — et il appela d'une voix forte » (the broken sentence of the Greek printed here) | EN and ES keep it |
