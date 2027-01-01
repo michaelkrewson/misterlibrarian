@@ -2,7 +2,7 @@
 """The script tag for the scroll view (manuscript.js): a chapter's pages carry it when
 manuscript/scroll-NN.json exists. build.py and build_fr.py call tag(); run by hand,
 
-    python3 tools/manuscript/scroll_tag.py 41 53 john-1
+    python3 tools/manuscript/scroll_tag.py 41 53 john-1 john-3
 
 puts the same tag into the already-built pages without a full build.
 """
@@ -17,7 +17,7 @@ def _ver(name):
 
 
 def tag(url):
-    m = re.fullmatch(r"(?:isaiah-(\d+)|(john-1|genesis-1))(\.es|\.fr)?\.html", url)
+    m = re.fullmatch(r"(?:isaiah-(\d+)|(john-1|john-3|genesis-1))(\.es|\.fr)?\.html", url)
     if not m:
         return ""
     data = f"manuscript/scroll-{m[1]}.json" if m[1] else f"manuscript/{m[2]}.json"
