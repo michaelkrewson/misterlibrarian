@@ -140,7 +140,7 @@ head: ‘If you have come to know me, you will know my Father too’ | «Si me h
 13 and|y|et = 22 | 14 | 15
 14 you have seen|han visto|vous l’avez vu = 23-25 | 16-17 | 16-18
 15 him|lo|l’ = 26 | 15 | -
-* 1 ΕΓΝΩΚΑΤΕ 3:42 322-750
+* 1 ΕΓΝΩΚΑΤΕ 3:42 352-750
 sg: you have come to know | han conocido | vous avez connu
 og: you had come to know | hubieran conocido | vous aviez connu
 why: The manuscript reads ἐγνώκατε, ‘you have known’, not ἐγνώκειτε, ‘you had known’. With the other changes in this verse, Jesus says they have known him and will know the Father, where our Greek says they had not. | El manuscrito dice ἐγνώκατε, «han conocido», no ἐγνώκειτε, «hubieran conocido». Con los demás cambios del versículo, Jesús dice que lo han conocido y que conocerán al Padre, donde nuestro griego dice que no lo habían hecho. | Le manuscrit lit ἐγνώκατε, « vous avez connu », et non ἐγνώκειτε, « vous aviez connu ». Avec les autres changements du verset, Jésus dit qu’ils l’ont connu et qu’ils connaîtront le Père, là où notre grec dit qu’ils ne l’avaient pas fait.
@@ -367,7 +367,7 @@ head: A copying slip in ‘I will ask’, corrected with dots | Un desliz al cop
 13 to|para|pour = 17 | 15 | 18
 14 the|–|– = - | - | -
 15 age|siempre|toujours = 17 | 16 | 19
-* 1 ΕΡΩΤΗΡΗСΩ 4:47 722-872 ~4:48:112-415
+* 1 ΕΡΩΤΗΡΗСΩ 4:47 755-872 ~4:48:112-415
 sg: a slip, then corrected to ‘I will ask’ | un desliz, corregido a «rogaré» | une faute, corrigée en « je prierai »
 og: will ask | rogaré | prierai
 why: The scribe ran ‘I will ask’ (ἐρωτήσω) into ‘keep’ (τηρήσητε), written just before, writing ἐρωτηρήσω. Dots over ΡΗ cancel the two extra letters. | El escriba mezcló «rogaré» (ἐρωτήσω) con «guarden» (τηρήσητε), escrito justo antes, y escribió ἐρωτηρήσω. Unos puntos sobre ΡΗ anulan las dos letras de más. | Le scribe a mêlé « je prierai » (ἐρωτήσω) avec « gardiez » (τηρήσητε), écrit juste avant, et a écrit ἐρωτηρήσω. Des points au-dessus de ΡΗ annulent les deux lettres en trop.
