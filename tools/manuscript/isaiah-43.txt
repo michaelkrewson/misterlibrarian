@@ -83,6 +83,10 @@ head: The scroll says ‘the man’ where ours says ‘humankind’ | El rollo d
 * 7 האדם 36:13 612-725 ^-22
 sg: the man | el hombre | l’homme
 why: Only an added ‘the’, written above the line. | Solo un artículo añadido sobre la línea. | Seulement un article ajouté au-dessus de la ligne.
+* 6 אתן 36:13 722-808
+sg: I give | doy | je donne
+og: and I give | y doy | et je donne
+why: The scroll lacks this ‘and’; the sense is the same. | El rollo no tiene esta «y»; el sentido es el mismo. | Le rouleau n’a pas ce « et » ; le sens est le même.
 
 == 5 36:14
 damage: The scroll is stained and torn on part of this verse’s lines, so some letters are hard to see. | El rollo está manchado y roto en parte de las líneas de este versículo, así que algunas letras cuestan de ver. | Le rouleau est taché et déchiré sur une partie des lignes de ce verset : certaines lettres se voient mal.
@@ -141,6 +145,10 @@ head: The scroll says ‘bring out’ to more than one | El rollo dice «saquen�
 * 0 הוציאו 36:16 362-524
 sg: bring out (said to many) | saquen (a varios) | faites sortir (à plusieurs)
 why: The command goes to several instead of one. | La orden va a varios, no a uno. | L’ordre s’adresse à plusieurs, non à un seul.
+* 3 עינים 36:17 1622-1752
+sg: eyes | ojos | des yeux
+og: and eyes | y ojos | et des yeux
+why: The scroll lacks this ‘and’; the sense is the same. | El rollo no tiene esta «y»; el sentido es el mismo. | Le rouleau n’a pas ce « et » ; le sens est le même.
 
 == 9 36:17-19
 head: The scroll changes three verbs: the peoples ‘declare’, ‘proclaim’ and are not asked to tell ‘us’ | El rollo cambia tres verbos: los pueblos «declaran» y «proclaman», y no dice «a nosotros» | Le rouleau change trois verbes : les peuples « annoncent » et « proclament », et « nous » disparaît
@@ -405,6 +413,7 @@ why: The scroll writes ‘with’ out as a letter; the sense is the same. | El r
 sg: you have made me an offering (with ‘not’ before it) | me hiciste ofrenda (con «no» delante) | tu m’as fait une offrande (avec « pas » devant)
 og: I have made you serve with a grain offering | te hice servir con ofrenda de grano | je t’ai asservi avec une offrande de grain
 why: This changes who acts: here the people did not give, where ours says God did not demand. | Cambia quién actúa: aquí el pueblo no dio; en el nuestro, Dios no exigió. | Cela change qui agit : ici le peuple n’a pas donné, chez nous Dieu n’a pas exigé.
+* 8 ולוא 37:3 1608-1698 +and
 
 == 24 37:3-4
 head: The scroll has ‘your iniquity’ where ours has ‘your iniquities’ | El rollo dice «tu iniquidad» donde el nuestro dice «tus iniquidades» | Le rouleau dit « ta faute » là où le nôtre dit « tes fautes »
