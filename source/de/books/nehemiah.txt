@@ -1,0 +1,50 @@
+@desc
+Nehemia: die Mauer Jerusalems in 52 Tagen und die öffentliche Lesung des Gesetzes. Verfasser, Zeit, Aufbau, Themen und Fragen.
+@names
+<span class="bi-heb">נְחֶמְיָה</span> <span class="bi-tr">Nechemja</span> – ‚Jehova hat getröstet‘, von <em>nacham</em>, dem Wort für Trösten und Bereuen. In der hebräischen Bibel sind Esra und Nehemia ein Buch; die Teilung ist christlich.
+Νεεμίας (Neemias) – in der Septuaginta der zweite Teil von ‚Esdras B‘. Das griechische 1. Esdras hängt Kapitel 8, die Gesetzeslesung, an den Esra-Stoff, ein Hinweis auf einen Bearbeiter, der beide Denkschriften verband.
+@tagline
+Ein hoher Beamter hört, dass die Stadt seines Volkes offen daliegt, weint, bittet seinen Großkönig um Urlaub und baut die Mauer in zweiundfünfzig Tagen wieder auf, mit der Kelle in einer Hand und der Waffe in der anderen.
+@canon
+Im hebräischen Kanon ein Buch mit Esra unter den Schriften; im christlichen Alten Testament das letzte der Geschichtsbücher vor Esther. In der hebräischen Reihenfolge steht dieser Stoff fast am Ende der jüdischen Bibel.
+@genre
+Überwiegend eine DENKSCHRIFT: Die langen Ich-Abschnitte (Kapitel 1–7, 12:27–13:31) ähneln altorientalischen Inschriften, in denen ein Mann seine Werke festhält und seinen Gott bittet, ihrer zu gedenken. Ringsum Listen, die Welt der persischen Verwaltung und eine große gottesdienstliche Szene, die öffentliche Gesetzeslesung in Kapitel 8.
+@author
+NEHEMIA selbst für die Denkschrift, so sehen es fast alle: lebhaft, genau, stellenweise selbstgerecht, voller Verwaltungseinzelheiten, die ein Bearbeiter nicht erfindet. Das ganze Buch setzte jemand zusammen, der auch Esras Denkschrift und die Listen hatte.
+@date
+Die Mission beginnt 445 v. Chr., im zwanzigsten Jahr Artaxerxes' I.; die Denkschrift deckt etwa ein Dutzend Jahre mit einer Rückkehr an den Hof und einer zweiten Amtszeit. Ein aramäischer Papyrus der jüdischen Garnison von ELEPHANTINE aus dem Jahr 407 nennt unabhängig davon die Söhne Sanballats in Samaria und den Hohenpriester Johanan in Jerusalem, ein ungewöhnlich fester äußerer Anhaltspunkt.
+@place
+Susa, dann Jerusalem, ein kleiner, halb leerer Mauerort in einer unbedeutenden persischen Provinz, umgeben von Nachbarherren (Samaria, Ammon, Arabien, Aschdod), die allen Grund hatten, es so zu lassen.
+@audience
+Eine Gemeinde mit Tempel, aber ohne Sicherheit, mit Gesetz, aber ohne stete Übung, und mit Vornehmen, die durch Heirat und Schulden an die Nachbarn gebunden waren. Nehemia ist das Buch der glanzlosen zweiten Hälfte einer Wiederherstellung und das einzige, dessen Haupthandlung ein Bauvorhaben ist.
+@structure
+1–2 | Die Nachricht aus Juda, das Gebet, die Bitte an den König, die Reise, der nächtliche Ritt um die Trümmer und der erste Widerstand.
+3 | Die Mauer Abschnitt für Abschnitt mit den Familien, die daran bauten.
+4–6 | BAUEN UNTER DROHUNG: Spott, Angriffsdrohung, halb bewaffnete Arbeiter; die Schuldenkrise, von Nehemia mit ausgeschütteltem Gewandbausch beendet; Ränke, ein gedungener Prophet, und nach zweiundfünfzig Tagen ist die Mauer fertig.
+7 | Das Register der ersten Heimkehrer (aus Esra 2) und die Wiederbesiedlung Jerusalems.
+8–10 | DIE GESETZESLESUNG: Esra liest vom Morgen bis Mittag, Leviten erklären, das Volk weint, das Laubhüttenfest wird gefeiert, dann ein großes Bekenntnis und ein unterzeichneter Bund.
+11–12 | Die Besiedlung Jerusalems durch das Los, die Priesterlisten und die Mauerweihe durch zwei Chöre auf der Mauerkrone.
+13 | Die zweite Amtszeit: eine Tempelkammer an Tobija vermietet, die Leviten unbezahlt, der Sabbat ein Markttag, die Kinder sprechen nicht mehr Judäisch; Nehemia regelt alles, mitunter handgreiflich. Das Buch endet mit der Bitte: Gedenke meiner, mein Gott, zum Guten (13:31).
+@themes
+GEBET UND PLANUNG ZUSAMMEN: Man betet ständig und plant ständig, ohne beides gegeneinander zu stellen; Nehemia betet zwischen der Frage des Königs und seiner Antwort (2:4) und zählt auch Bauholz.
+SCHMACH UND EHRE: Die Schande einer offenen Stadt ist der Beweggrund, den er dem Volk nennt (2:17).
+WIDERSTAND ALS NORMALFALL: Spott, Bündnisse, Unterwanderung, ein gekaufter Prophet; im Frieden geschieht nichts.
+GERECHTIGKEIT IN DEN MAUERN: Kapitel 5 hält den Bau an wegen Zinsen, verpfändeter Felder und versklavter Kinder; Nehemia verzichtet auf das Statthaltergehalt.
+DAS GESETZ VORGELESEN UND ERKLÄRT: Kapitel 8 ist eine der großen Szenen der Religionsgeschichte, Synagoge und Predigt im Keim.
+‚GEDENKE MEINER‘: der Kehrvers der Denkschrift eines Mannes, der Schweres getan hat und den einzigen Leser, den er nicht lenken kann, um ein gutes Urteil bittet.
+@words
+<em>cherpa</em> · Schmach
+<em>maschqe</em> · Mundschenk
+<em>chesed</em> · treue Güte
+<em>alah</em> · hinaufziehen
+@people
+Nehemia
+Susa
+Artaxerxes
+Jerusalem
+@source
+Übersetzt aus dem vokalisierten hebräischen masoretischen Text (Ausgabe von Mechon-Mamre). Das Hebräisch ist spät, mit persischen Wörtern (<em>pardes</em>, ‚Park‘; <em>pecha</em>, ‚Statthalter‘; <em>iggeret</em>, ‚Brief‘) und Vorliebe für Verwaltungssprache. Anders als Esra hat Nehemia keine aramäischen Abschnitte. Die wichtigsten Textfragen: Das Register in Kapitel 7 weicht in vielen Zahlen von Esra 2 ab, und das griechische 1. Esdras stellt Kapitel 8 zum Esra-Stoff.
+@forward
+Nehemia ist kein Buch messianischer Weissagung und gibt sich auch nicht so; sein Erbe ist eine Gestalt. Als letzte Strecke alttestamentlicher Erzählung lässt es das Volk innerhalb einer Mauer zurück, unter unterzeichnetem Bund, mit gelesenem Gesetz, und im letzten Kapitel schon wieder gleitend. Die Kluft zwischen dem Bund von Kapitel 10 und dem Versagen in Kapitel 13 spricht für etwas, das das Gesetz allein nicht gibt. Die erklärende Lesung in Kapitel 8 ist der direkte Vorfahr des Synagogengottesdienstes, in dem Jesus in Nazareth zum Vorlesen aufsteht (Lukas 4:16–20). Und der Mann, der über eine zerstörte Stadt weint und dann auf eigene Kosten handelt, ist neben einen gestellt worden, der über dieselbe Stadt weinte.
+@debates
+DIE REIHENFOLGE von Esra und Nehemia (458 oder 398) und der Artaxerxes jedes Auftrags: die größte, ungelöste Frage. Der Platz von Kapitel 8. Das Register in Kapitel 7 und Esra 2 mit abweichenden Zahlen. Der Umfang der ursprünglichen Denkschrift. Und Nehemias Charakter: Dieselben Kapitel zeigen Mut, persönliche Großzügigkeit und echte Reform und auch einen Mann, der Gegner verflucht, Haare ausreißt und vor Gott Buch führt. Das Buch liefert die Belege für beide Lesarten und will offenbar nicht entscheiden.

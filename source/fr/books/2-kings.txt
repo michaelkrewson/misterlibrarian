@@ -1,0 +1,50 @@
+@desc
+2 Rois : Élisée, la chute de Samarie, puis celle de Jérusalem. Auteur, date, plan, grands thèmes et débats, avec les chapitres en français.
+@names
+<span class="bi-heb">מְלָכִים ב</span> <span class="bi-tr">Melakhim Bet</span> — « 2 Rois ». La Bible hébraïque n'a qu'UN rouleau des Rois ; la division est celle de la Septante, faite pour la longueur, et elle tombe au milieu d'un règne : Achazia, tombé à travers son treillis à la fin de 1 Rois, y est encore au deuxième verset de 2 Rois.
+Βασιλειῶν Δʹ (Basileion D) — « 4 Royaumes » : la Septante compte Samuel et les Rois en quatre livres. Son texte diffère de l'hébreu dans les mots et parfois dans les chiffres de règne, qu'elle paraît avoir réarrangés pour faire tenir la chronologie.
+@tagline
+La fin de deux royaumes : Élie enlevé dans un tourbillon, les miracles d'Élisée, une longue suite de rois qui manquent presque tous la même épreuve, puis l'Assyrie prend le nord et Babylone le sud, et le livre finit sur un prisonnier libéré qui mange à la table d'un roi étranger.
+@canon
+Un seul livre avec 1 Rois dans le canon hébreu, parmi les Premiers Prophètes ; dans l'Ancien Testament chrétien, le quatrième de la suite Samuel-Rois, avant les Chroniques, qui en racontent une bonne part sous un autre angle.
+@genre
+Un RÉCIT HISTORIQUE à thèse, à deux registres : les HISTOIRES DE PROPHÈTES (Élie et Élisée, chapitres 1 à 13), vivantes, avec fer de hache flottant et général guéri ; et les ANNALES des rois des deux royaumes, chacun jugé par la même formule. La seconde moitié est ce que la Bible offre de plus proche d'une histoire politique continue, et c'est là que le récit biblique et les documents assyriens et babyloniens nomment enfin les mêmes gens.
+@author
+Anonyme : le même historien (ou école) deutéronomiste que 1 Rois, travaillant sur des sources nommées, les Chroniques des rois d'Israël et de Juda, perdues. La tradition juive (Bava Batra 15a) nomme Jérémie ; le dernier événement rapporté, la libération de Jojakîn vers 561, donne la date la plus haute possible de l'œuvre achevée.
+@date
+Le récit va d'environ 852 av. J.-C. (la chute d'Achazia) à 561. La plupart supposent une première édition sous JOSIAS, dont la réforme (chapitres 22–23) se lit comme le sommet de toute l'histoire, et une courte mise à jour sombre en exil, quand tout ce qu'il avait fait eut été défait.
+@place
+Samarie et Jérusalem, puis ni l'une ni l'autre. La géographie s'élargit à mesure que ses sujets en perdent la maîtrise : Damas, Ninive, Babylone, enfin l'Égypte et une prison babylonienne.
+@audience
+Des exilés, détenteurs d'une promesse sur une dynastie et un temple qui viennent d'être abattus. Les Rois répondent à la question inévitable : l'alliance n'a pas été rompue par Dieu. Un livre dur pour des gens dans une situation dure, qui offre un compte rendu plus qu'une consolation.
+@structure
+1–2 | La fin d'Élie : la chute d'Achazia et le feu sur la colline ; puis le tourbillon, le char de feu, le manteau passé à Élisée.
+3–8 | LE CYCLE D'ÉLISÉE : l'huile de la veuve, le fils de la Sunamite, le potage empoisonné, Naaman le lépreux syrien, la hache qui flotte, l'armée aveuglée puis nourrie, le siège de Samarie levé par quatre lépreux.
+9–11 | Le coup de JÉHU, les chapitres les plus sanglants : Joram, Achazia, Jézabel à la fenêtre, les soixante-dix fils, les prêtres de Baal ; puis Athalie en Juda et l'enfant roi caché au temple.
+12–16 | Deux royaumes en déclin parallèle, tandis que l'Assyrie approche.
+17 | LA CHUTE DE SAMARIE (722 av. J.-C.), le seul chapitre où le narrateur arrête le récit pour expliquer longuement pourquoi.
+18–20 | ÉZÉCHIAS : le siège de Sennakérib, le discours du grand échanson sous les murs, l'ange dans le camp assyrien, le tunnel et la maladie du roi.
+21–23 | Le long règne de Manassé, puis JOSIAS : un rouleau trouvé pendant les travaux du temple, la réforme la plus complète du livre, et le constat qu'elle ne change rien à ce qui vient.
+24–25 | LA CHUTE DE JÉRUSALEM (586) : siège, famine, temple brûlé, objets emportés ; et un dernier paragraphe où Jojakîn sort de prison et reçoit une place.
+@themes
+LA PAROLE QUI S'ACCOMPLIT : une prophétie est dite, et le narrateur revient, parfois des siècles plus tard, noter qu'elle s'est réalisée.
+LE PROPHÈTE CONTRE LE ROI : Élie et Élisée pèsent plus que tout monarque, et leurs miracles sont surtout petits et domestiques, pour des gens sans pouvoir.
+UNE SEULE ÉPREUVE POUR TOUS : la formule de verdict ne change jamais ; tous les rois d'Israël y échouent, la plupart de ceux de Juda ; deux (Ézéchias et Josias) la passent pleinement, et cela ne suffit pas.
+CE NE FUT PAS IMMÉRITÉ : le chapitre 17 énonce la thèse sans récit, pour qu'aucun lecteur ne conclue que Dieu a simplement perdu.
+ET POURTANT LA PORTE RESTE OUVERTE : le livre ne finit pas dans les cendres : un roi de David est tiré de prison, vêtu et assis à table pour le reste de sa vie.
+@words
+<em>darash</em> · consulter, chercher
+<em>ish ha-elohim</em> · homme de Dieu
+<em>Baal-Zevouv</em> · « seigneur des mouches »
+<em>kisse</em> · trône
+@people
+Élie
+Achazia d'Israël
+Samarie
+Éqrôn
+@source
+Traduit du texte massorétique hébreu vocalisé (édition de Mechon-Mamre). Deux choses à savoir. La CHRONOLOGIE d'abord : les synchronismes des rois ne concordent pas à première lecture ; la solution courante, avec corégences et deux débuts d'année, reflète des usages anciens, mais elle est assez souple pour absorber presque tout écart. Ensuite, c'est en 2 Rois que la Bible et les ANNALES D'AUTRES EMPIRES décrivent enfin les mêmes faits : l'obélisque noir de Salmanasar III montre Jéhu prosterné, le prisme de Sennakérib dit avoir enfermé Ézéchias « comme un oiseau en cage », la chronique babylonienne date la prise de Jérusalem de mars 597, et des tablettes de rations à Babylone nomment Jojakîn. Les notes les signalent là où ils tombent.
+@forward
+Élie est le fil qui sort droit de ce livre vers les Évangiles. Il ne meurt pas ; les derniers mots de Malachie promettent son retour avant le grand jour de Jéhovah ; et le Nouveau Testament s'ouvre sur un homme vêtu exactement comme lui, dont Jésus dit qu'il est Élie qui devait venir (Matthieu 11:14). Élie paraît ensuite en personne près de Moïse à la transfiguration. Élisée offre une autre anticipation : des pains multipliés avec des restes, un enfant relevé, un étranger guéri de la lèpre, les plus proches analogues des miracles évangéliques, et Jésus en cite à Nazareth (Luc 4:25–27) pour montrer que la miséricorde de Dieu allait aux étrangers. Et le dernier paragraphe garde en vie un fils de David en exil : le fil que Matthieu reprend dès sa première phrase.
+@debates
+LA CHRONOLOGIE avant tout. Puis l'historicité et la forme du cycle d'Élisée, qui a dû circuler à part ; le nombre et la date des éditions DEUTÉRONOMISTES ; le rapport avec les CHRONIQUES, qui omettent presque tout le royaume du nord et réhabilitent Manassé ; et des points précis où la Bible et les documents assyriens se recoupent sans tout à fait s'accorder, surtout la campagne de Sennakérib en 701 : la Bible rapporte le siège levé par une catastrophe dans le camp assyrien, Sennakérib un tribut reçu. Ce site expose et ne tranche pas.

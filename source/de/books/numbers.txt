@@ -1,0 +1,54 @@
+@desc
+Das 4. Buch Mose (Numeri): die Wüstenjahre vom Sinai bis in die Ebenen Moabs. Verfasser, Zeit, Aufbau, Themen und offene Fragen.
+@names
+<span class="bi-heb">בְּמִדְבַּר</span> <span class="bi-tr">Bemidbar</span> – „In der Wüste“, nach dem Anfang des ersten Verses: Der hebräische Titel nennt das eigentliche Thema des Buches, die vierzig Wüstenjahre.
+Ἀριθμοί (Arithmoi) – ‚Zahlen‘: der griechische und lateinische Titel (Numeri), nach den zwei großen Volkszählungen, die das Buch rahmen: der ersten Wüstengeneration (Kapitel 1) und der zweiten (Kapitel 26).
+@tagline
+Das Buch der Wüstenjahre: Ein erlöstes Volk wird gezählt und geordnet, verweigert dann an der Grenze das Land und muss in der Wüste sterben, während Gott seine Verheißung an den Kindern erfüllt.
+@canon
+Das vierte Buch der TORA und das vierte Buch des christlichen Alten Testaments.
+@genre
+Erzählung und Gesetz verflochten: ein Marschtagebuch, durchzogen von Volkszählungen, Lagerordnungen, Priester- und Reinheitsgesetzen und eindrucksvollen Szenen von Aufruhr und Erbarmen, mit einigen sehr alten Gedichten (das Ladelied, die Bileamsprüche).
+@author
+Nach alter jüdischer wie christlicher Überlieferung das Werk des MOSE, der in fast jeder Szene im Mittelpunkt steht; das Buch hält fest, dass Mose die Stationen des Weges aufschrieb (33:2). Die Ereignisse reichen vom Sinai im zweiten Jahr nach dem Auszug bis in die Ebenen Moabs im vierzigsten (15. Jahrhundert v. Chr. nach der Frühdatierung). Seit Wellhausen liest die Kritik auch Numeri als Gewebe von Quellen, großenteils einer späten ‚priesterlichen‘ Hand um einen älteren Erzählkern zugewiesen. Diese Übersetzung stellt die Verfasserschaft des Mose voran; siehe unten.
+@date
+Nach traditioneller Sicht während der Wüstenzeit verfasst, etwa 1445–1406 v. Chr. Die Ereignisse reichen vom ersten Tag des zweiten Monats im zweiten Jahr (1:1) bis ins vierzigste Jahr in den Ebenen Moabs, kurz vor Moses Tod. Die Kritik datiert den priesterlichen Stoff um das 6. bis 5. Jahrhundert v. Chr.
+@place
+Die Wüste: vom SINAI (Kapitel 1–10) über die Wanderungen und Kadesch bis in die Ebenen MOABS gegenüber von Jericho (Kapitel 22–36), an die Schwelle des verheißenen Landes.
+@audience
+Die ZWEITE Generation, die Kinder derer, die aus Ägypten zogen, in den Ebenen Moabs neu gemustert und im Begriff, das Land zu betreten, das ihre Eltern verschmäht hatten. Das Buch soll sie ausrichten und warnen: So ordnet sich Gottes Gegenwart im Lager, und das hat der Unglaube die Generation vor euch gekostet.
+@structure
+1–10 | Am Sinai: die Zählung und das Lager rings um das Zelt, die Aussonderung der Leviten, das Passa und die silbernen Trompeten; dann hebt sich die Wolke, und Israel bricht auf.
+11–12 | Der Marsch und das erste Murren: die Gräber der Gier, dann Mirjam und Aaron gegen Mose.
+13–14 | KADESCH: die zwölf Kundschafter, der schlechte Bericht der Mehrheit, die Weigerung und das Urteil: vierzig Jahre Wüste, und diese ganze Generation wird dort sterben.
+15–19 | Gesetze und Aufruhr: Korachs Aufstand, die Plage, durch Räucherwerk gestillt, Aarons blühender Stab, der das Priestertum entscheidet.
+20–25 | Die zweite Generation rückt vor: der Tod Mirjams und Aarons, Mose schlägt den Felsen, die eherne Schlange, Siege im Ostjordanland, Bileams Sprüche und die Sünde bei Peor.
+26–36 | In den Ebenen Moabs: die zweite Zählung, Josuas Einsetzung, die Töchter Zelofhads, der Festkalender, die Grenzen des Landes und die Zufluchtsstädte.
+@themes
+Die ORDNUNG des Lagers um die Gegenwart: Gott in der Mitte, die Stämme in Heerscharen ringsum, die Leviten als Ring dazwischen: Heiligkeit in eine begehbare Form gebracht.
+UNGLAUBE und sein Preis: Kadesch ist die Angel des Buches; die Weigerung, die vierzig Jahre, die Leiber, die in der Wüste fallen (14:29).
+MURREN gegen Gott und seine Geduld: Klage, Gericht, Moses Fürbitte, Erbarmen, in wiederkehrendem Kreis.
+Gottes TREUE durch die Untreue des Volkes hindurch: Eine ganze Generation geht verloren, doch die Verheißung geht unversehrt auf die Kinder über.
+VERSORGUNG in der Wüste: Manna, Wasser aus dem Felsen, die führende Wolke und die silbernen Trompeten.
+FÜRBITTE: Mose tritt immer wieder in die Bresche und fleht für das Volk, das sich eben gegen ihn erhoben hat (14:13–19).
+@words
+<em>paqad</em> · mustern
+<em>edah</em> · Gemeinde
+<em>matteh</em> · Stamm, Stab
+<em>zawa</em> · Heer
+<em>gulgolet</em> · Kopf (bei der Zählung)
+<em>nasi</em> · Fürst
+<em>moed</em> · festgesetzte Zeit
+<em>degel</em> · Banner
+@people
+Mose
+Aaron
+Nachschon
+Juda
+Der Berg Sinai
+@source
+Übersetzt aus dem hebräischen MASORETISCHEN TEXT in der Ausgabe von Mechon-Mamre (Tradition von Leningrad und Aleppo), mit den Absätzen der Rolle, {פ} und {ס}. Numeri trägt eines der auffälligsten Schreiberzeichen der ganzen Tora: die zwei UMGEKEHRTEN NUN, die das kleine Ladelied (10:35–36) einrahmen, ein altes Zeichen, dessen Sinn die Überlieferung noch erörtert.
+@forward
+Das Neue Testament liest die Wüstengeneration als gewolltes Vorbild: Diese Dinge widerfuhren ihnen uns zur Warnung (1. Korinther 10:11). Paulus nennt Manna und Wasser geistliche Speise und geistlichen Trank und sagt von dem Felsen, der ihnen folgte, er sei Christus gewesen (1. Korinther 10:4). Zwei Bilder reichen am weitesten: die EHERNE SCHLANGE an der Stange, auf dass lebe, wer auf sie blickt (21:9), die Jesus auf sein Kreuz bezieht (Johannes 3:14); und Bileams Spruch vom STERN, der aus Jakob hervorgeht (24:17), lange als Verheißung des Messias gelesen. Diese Übersetzung weist auf solche Anklänge hin; sie erzwingt sie nicht.
+@debates
+Gestritten wird über VERFASSER, ZEIT und, in diesem Buch besonders scharf, über die ZAHLEN selbst. Zu den ersten beiden gilt, was für die ganze Tora gilt. Die eigene Frage ist die Größe der Zählung: Wörtlich genommen, ergeben 603 550 wehrfähige Männer ein Volk von etwa zwei Millionen in der Wüste, ein durch das tägliche Manna getragenes Wunder. Weil das hebräische <em>eleph</em> sowohl ‚tausend‘ als auch ‚Sippe, Truppeneinheit‘ heißt, lesen manche Forscher die Summen als ein kleineres Heer; andere halten an den Zahlen fest. Auch der Wüstenweg und die Lage von Kadesch und Sinai sind umstritten. Diese Seite druckt die Zahlen, wie der Text sie gibt, weist auf die Doppeldeutigkeit von <em>eleph</em> hin, ohne sie aufzulösen, und legt die Deutungen mit ihrer Herkunft dar.

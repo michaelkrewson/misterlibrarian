@@ -1,0 +1,50 @@
+@desc
+1. Chronik: Stammbäume von Adam an, dann David und die Vorbereitung des Tempels. Verfasser, Zeit, Aufbau, Themen und Fragen.
+@names
+<span class="bi-heb">דִּבְרֵי הַיָּמִים א</span> <span class="bi-tr">Divre ha-Jamim Alef</span> – ‚die Begebenheiten der Tage‘, also die Annalen. Die hebräische Bibel zählt ein Buch; die Teilung stammt aus der Septuaginta. Im hebräischen Kanon ist die Chronik das LETZTE Buch: Die jüdische Schrift endet mit einem persischen Erlass, der die Verbannten heim zum Bauen ruft.
+Παραλειπομένων (Paraleipomenon) – ‚der ausgelassenen Dinge‘: ein etwas herablassender Titel, der dem Ruf des Buches geschadet hat. Hieronymus schlug einen besseren vor, ‚Chronik der ganzen heiligen Geschichte‘, daher ‚Chronik‘.
+@tagline
+Dieselbe Geschichte noch einmal erzählt, für Menschen, die neu anfangen: neun Kapitel Stammbäume von Adam an, dann David und der Tempel, geschrieben für eine kleine Provinz ohne König, die sich fragte, ob sie noch zählte.
+@canon
+In der hebräischen Bibel das letzte Buch der Schriften und damit der Bibel; im christlichen Alten Testament hinter die Könige gerückt, neben die Geschichte, die es neu erzählt, und geteilt.
+@genre
+Mit Absicht neu geschriebene GESCHICHTE, das deutlichste Beispiel dafür, dass ein biblisches Buch ein anderes DEUTET. Es schöpft aus Samuel und Könige (oft wörtlich), aus Geschlechtsregistern und verlorenen Quellen und wählt, lässt aus, ordnet um und ergänzt frei. Die ersten neun Kapitel sind Stammbäume, die längsten der Schrift.
+@author
+Anonym, ‚der Chronist‘. Die talmudische Tradition nennt ESRA (Bava Batra 15a), was zum priesterlichen und levitischen Interesse, zum Hebräisch der Perserzeit und dazu passt, dass die Chronik mit dem Erlass endet, mit dem Esra beginnt. Ob Chronik und Esra–Nehemia von einer Hand sind, ist viel umstritten.
+@date
+Nach dem Exil, meist ins 4. Jahrhundert v. Chr. gesetzt. Der Stammbaum Davids in 1. Chronik 3 reicht Generationen über Serubbabel hinaus; das Hebräisch ist spät; und die Anliegen sind die der persischen Provinz Jehud: wer dazugehört, welche Familien am Tempel dienen, warum eine Gemeinschaft ohne König Israel bleibt.
+@place
+Jerusalem und ein auf einen kleinen Bezirk geschrumpftes Juda. Der Tempel steht wieder, aber nicht der Salomos; Davids Linie lebt als Familie, nicht als Thron; Priester und Leviten, in Samuel und Könige kaum sichtbar, sind hier überall.
+@audience
+Die heimgekehrte Gemeinde, vor allem alle, die fragten, ob die Geschichte zu Ende sei. Die Chronik antwortet, indem sie von Adam an neu erzählt und mit dem Befehl endet, hinaufzuziehen und zu bauen. Ihre bekannten Auslassungen verbergen nichts vor Lesern, die Samuel vor sich hatten: Sie schreibt vom Thron und vom Tempel, nicht vom Privatleben Davids.
+@structure
+1–9 | STAMMBÄUME von Adam bis zu den Heimgekehrten: die Völker, die zwölf Stämme (vor allem Juda und Levi), Davids Linie und die Wiederbesiedlung Jerusalems.
+10 | Sauls Tod in einem Kapitel, mit Urteil.
+11–12 | David König über ganz Israel, Eroberung Jerusalems, die Helden.
+13–16 | DIE LADE nach Jerusalem: Usa, der misslungene erste Versuch, dann die richtig von den Leviten getragene Prozession mit Davids Psalm.
+17–20 | Die Dynastieverheißung (wie 2. Samuel 7) und die Kriege, gerafft.
+21–27 | Volkszählung und Pest; die Tenne Ornans als Tempelplatz; Davids gewaltige Vorbereitungen für einen Tempel, den er nicht bauen darf, und die Ordnung der Priester, Leviten, Sänger und Torhüter.
+28–29 | Die öffentliche Beauftragung Salomos, die Gaben, Davids Gebet (29:14) und sein Tod.
+@themes
+GANZ ISRAEL: Lange nach dem Ende des Nordreichs hält das Buch an einem Volk fest und führt jeden Stamm auf.
+TEMPEL UND GOTTESDIENST: Davids eigentliches Werk ist hier die VORBEREITUNG: Material, Pläne und Dienstlisten der Leviten.
+DIE VERHEISSUNG AN DAVID: Der Thron ist das Rückgrat, angeboten Lesern, die sahen, dass niemand darauf saß.
+UNMITTELBARE VERGELTUNG: Jede Generation erntet das Ihre, die eigentümlichste und umstrittenste Überzeugung des Chronisten.
+SUCHT, SO WERDET IHR FINDEN (28:9): erhörte Gebete, Demütigung und Umkehr; das Buch ist bewusst hoffnungsvoller als die Könige.
+STAMMBAUM ALS ARGUMENT: Für ein Volk, das gefragt wurde, wer es sei, IST eine Namensliste das Argument.
+@words
+<em>toledot</em> · Geschlechterfolge
+<em>alluf</em> · Stammesfürst
+<em>pilegesch</em> · Nebenfrau
+<em>kisse</em> · Thron
+@people
+Edom
+Esau
+Ismael
+Isaak
+@source
+Übersetzt aus dem vokalisierten hebräischen masoretischen Text (Ausgabe von Mechon-Mamre). Die Chronik ist textlich besonders wertvoll, weil wir über lange Strecken DENSELBEN Text zweimal haben, hier und in Samuel–Könige, und sehen, wie Namen und Zahlen beim Abschreiben wandern. Die Königsliste Edoms in Kapitel 1 zeigt es: Fast jeder Unterschied zu 1. Mose 36 ist eine Verwechslung von <em>d</em> und <em>r</em> oder <em>w</em> und <em>j</em>. Anderswo ist das Hebräisch spät, die Zahlen sind oft größer, und die Qumranrollen haben gezeigt, dass manche ‚Änderung‘ einen anderen, älteren Samueltext spiegelt.
+@forward
+Matthäus beginnt sein Evangelium mit einem Stammbaum, und das ist der Zug der Chronik: sagen, wer jemand ist, indem man die Linie bis zu ihm geht. Die Linie Adam, Abraham, Israel, Juda, David ist die, die die ersten siebzehn Verse des Matthäus nachzeichnen, und 1. Chronik 3 liefert einen Teil davon. Der David des Buches ist auch Liturge: Er bereitet ein Haus, das er nie betritt, und übergibt es seinem Sohn. Das Neue Testament nimmt beides auf: einen Tempel aus Menschen und einen Sohn Davids, der ihn baut.
+@debates
+VERFASSER und Einheit von Chronik und Esra–Nehemia. Die ZAHLEN, oft weit höher als in den Paralleltexten, ohne anerkannte Erklärung. Das Verhältnis zu Samuel–Könige: wie viel theologische Überarbeitung, wie viel anderer hebräischer Text (die Qumranrollen haben das Gewicht zugunsten des Chronisten verschoben). Die unmittelbare Vergeltung. Und die Auslassungen (Batseba, Absalom, das Nordreich), die man besser als Folge des Themas liest denn als Vertuschung. Diese Seite legt dar und ergreift nicht Partei.

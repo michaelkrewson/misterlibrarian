@@ -1,0 +1,50 @@
+@desc
+Néhémie : les murailles de Jérusalem relevées en 52 jours, et la Loi lue au peuple. Auteur, date, plan, thèmes et débats, avec les chapitres.
+@names
+<span class="bi-heb">נְחֶמְיָה</span> <span class="bi-tr">Nechemyah</span> — « Jéhovah a consolé », de <em>nacham</em>, le verbe de la consolation et du regret. Dans la Bible hébraïque, Esdras et Néhémie forment un seul livre ; la coupure est chrétienne.
+Νεεμίας (Neemias) — dans la Septante, la seconde partie d'« Esdras B ». Le 1 Esdras grec rattache le chapitre 8, la lecture de la Loi, à la matière d'Esdras, ce qui plaide pour un éditeur qui a réuni les deux mémoires.
+@tagline
+Un haut fonctionnaire apprend que la ville de son peuple est ouverte à tous, pleure, demande congé à son empereur, et relève la muraille en cinquante-deux jours, la truelle d'une main et l'arme de l'autre.
+@canon
+Un seul livre avec Esdras dans le canon hébreu, parmi les Écrits ; dans l'Ancien Testament chrétien, le dernier des livres historiques avant Esther. Dans l'ordre hébreu, cette matière est presque à la fin de la Bible juive.
+@genre
+Des MÉMOIRES pour l'essentiel : les longs passages à la première personne (chapitres 1 à 7, 12:27 à 13:31) ressemblent aux inscriptions officielles du Proche-Orient où un homme note ses travaux et demande à son dieu de s'en souvenir. Autour, des listes, le monde de l'administration perse et une grande scène de liturgie, la lecture publique de la Loi au chapitre 8.
+@author
+NÉHÉMIE lui-même pour les mémoires, de l'avis presque unanime : passages vifs, précis, parfois intéressés, pleins de détails administratifs qu'un éditeur n'invente pas. Le livre entier a été assemblé par un compilateur qui avait aussi les mémoires d'Esdras et les listes.
+@date
+La mission commence en 445 av. J.-C., vingtième année d'Artaxerxès Ier, et les mémoires couvrent une douzaine d'années, dont un retour à la cour et un second mandat. Un papyrus araméen de la garnison juive d'ÉLÉPHANTINE, daté de 407, nomme indépendamment les fils de Sanballat à Samarie et Yohanân grand prêtre à Jérusalem : un repère extérieur remarquablement solide.
+@place
+Suse, puis Jérusalem, petite ville à moitié vide d'une province perse mineure, entourée d'autorités voisines (Samarie, Ammon, Arabie, Ashdod) qui avaient toutes les raisons de la vouloir ainsi.
+@audience
+Une communauté avec un temple et sans sécurité, une loi sans pratique suivie, et des chefs liés par le mariage et la dette aux voisins. Néhémie est le livre de la seconde moitié, sans gloire, d'une restauration, et le seul dont l'action centrale est un chantier.
+@structure
+1–2 | Les nouvelles de Juda, la prière, la demande au roi, le voyage, la tournée de nuit dans les ruines et la première opposition.
+3 | La muraille, tronçon par tronçon, avec les familles qui l'ont bâtie.
+4–6 | BÂTIR SOUS LA MENACE : moqueries, menaces, ouvriers à demi armés ; la crise des dettes, réglée par Néhémie secouant le pli de son vêtement ; complots, faux prophète, et la muraille finie en cinquante-deux jours.
+7 | Le registre des premiers revenus (repris d'Esdras 2) et le repeuplement de Jérusalem.
+8–10 | LA LECTURE DE LA LOI : Esdras lit du matin à midi, les lévites expliquent, le peuple pleure, la fête des Huttes est célébrée, puis une grande confession et une alliance signée.
+11–12 | Le peuplement de Jérusalem par le sort, les listes sacerdotales et la dédicace de la muraille par deux chœurs marchant sur son sommet.
+13 | Le second mandat : Néhémie trouve une chambre du temple louée à Tobiya, les lévites impayés, le sabbat changé en marché, les enfants ne parlant plus le judéen ; il règle tout, à l'occasion rudement. Le livre finit sur « Souviens-toi de moi, mon Dieu, pour mon bien » (13:31).
+@themes
+PRIÈRE ET INTENDANCE ENSEMBLE : on prie sans cesse et l'on prévoit sans cesse, sans les opposer ; Néhémie prie entre la question du roi et sa réponse (2:4) et compte aussi le bois.
+OPPROBRE ET HONNEUR : la honte d'une ville ouverte est le motif qu'il donne au peuple (2:17).
+L'OPPOSITION, CONDITION NORMALE : moqueries, alliances, infiltration, faux prophète ; rien ne se fait dans la paix.
+LA JUSTICE DANS LES MURS : le chapitre 5 arrête le chantier pour les intérêts, les champs hypothéqués et les enfants asservis ; Néhémie renonce à la solde de gouverneur.
+LA LOI LUE ET EXPLIQUÉE : le chapitre 8 est l'une des grandes scènes de l'histoire religieuse, l'embryon de la synagogue et du sermon.
+« SOUVIENS-TOI DE MOI » : le refrain des mémoires, celui d'un homme qui a fait une tâche difficile et demande au seul lecteur qu'il ne peut manœuvrer de le juger favorablement.
+@words
+<em>cherpah</em> · opprobre
+<em>mashqeh</em> · échanson
+<em>chesed</em> · bonté fidèle
+<em>alah</em> · monter
+@people
+Néhémie
+Suse
+Artaxerxès
+Jérusalem
+@source
+Traduit du texte massorétique hébreu vocalisé (édition de Mechon-Mamre). L'hébreu est tardif, avec des mots perses (<em>pardes</em>, « parc » ; <em>pechah</em>, « gouverneur » ; <em>iggeret</em>, « lettre ») et un goût du vocabulaire administratif. Contrairement à Esdras, Néhémie n'a pas de sections araméennes. Les principales questions de texte : le registre du chapitre 7 diffère d'Esdras 2 par de nombreux chiffres, et le 1 Esdras grec place le chapitre 8 avec la matière d'Esdras.
+@forward
+Néhémie n'est pas un livre de prophétie messianique et ne prétend pas l'être ; il lègue une forme. Dernier pan du récit de l'Ancien Testament, il laisse le peuple dans une enceinte, sous une alliance signée, la Loi lue, et déjà, au dernier chapitre, en train de glisser. L'écart entre l'alliance du chapitre 10 et les manquements du chapitre 13 plaide pour quelque chose que la Loi ne fournit pas à elle seule. La lecture expliquée du chapitre 8 est l'ancêtre direct de l'office de synagogue où Jésus se lève pour lire à Nazareth (Luc 4:16–20). Et l'homme qui pleure sur une ville en ruine puis agit à ses dépens a été rapproché d'un autre qui pleura sur la même ville.
+@debates
+L'ORDRE d'Esdras et de Néhémie (458 ou 398) et l'Artaxerxès de chaque mission : la plus grande question, non résolue. La place du chapitre 8. Le registre du chapitre 7 et Esdras 2, avec leurs chiffres divergents. L'étendue des mémoires d'origine. Et le caractère de Néhémie : les mêmes chapitres montrent courage, générosité et réforme réelle, et aussi un homme qui maudit ses adversaires, arrache les cheveux et tient ses comptes devant Dieu. Le livre donne les preuves des deux lectures et ne semble pas vouloir trancher.
