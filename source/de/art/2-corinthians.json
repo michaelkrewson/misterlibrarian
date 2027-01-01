@@ -1,2 +1,42 @@
-{"2cor1":{"2cor1-bema.jpg":["Das Bema von Korinth","Zde, 2020 · antikes Korinth, Griechenland","Fotografie einer Mauer aus großen behauenen Steinblöcken mit einem kleinen Schild.","Der Brief ist an Korinth gerichtet (Vers 1). Das Bema war die Rednerbühne der Stadt für Ansprachen und Urteile; Apostelgeschichte 18 lässt Paulus an diesem Ort vor dem Statthalter Gallio erscheinen."]},
-"2cor2":{"mantegna-triumph-caesar.jpg":["Cäsar auf seinem Wagen, aus dem „Triumph Cäsars“","Andrea Mantegna, um 1484–1492 · Royal Collection, London","Ein römischer Sieger steht auf einem Wagen, der in einem Zug gezogen wird, umgeben von Trompetern, Standartenträgern und Beute.","Paulus sagt, dass Gott ihn und die Seinen in Christus im Triumphzug mitführt (2,14). Das Wort bezeichnet den Zug eines Feldherrn durch die Stadt nach einem Sieg. Das Gemälde zeigt einen römischen Triumph, die Art von Zug, von der der Satz sein Bild nimmt. Es ist das Bild eines Zuges und kein Porträt der Apostel."]}}
+{
+ "2cor1": {
+  "2cor1-bema.jpg": [
+   "Das Bema von Korinth",
+   "Zde, 2020 · antikes Korinth, Griechenland",
+   "Fotografie einer Mauer aus großen behauenen Steinblöcken mit einem kleinen Schild.",
+   "Der Brief ist an Korinth gerichtet (Vers 1). Das Bema war die Rednerbühne der Stadt für Ansprachen und Urteile; Apostelgeschichte 18 lässt Paulus an diesem Ort vor dem Statthalter Gallio erscheinen."
+  ]
+ },
+ "2cor2": {
+  "mantegna-triumph-caesar.jpg": [
+   "Cäsar auf seinem Wagen, aus dem „Triumph Cäsars“",
+   "Andrea Mantegna, um 1484–1492 · Royal Collection, London",
+   "Ein römischer Sieger steht auf einem Wagen, der in einem Zug gezogen wird, umgeben von Trompetern, Standartenträgern und Beute.",
+   "Paulus sagt, dass Gott ihn und die Seinen in Christus im Triumphzug mitführt (2,14). Das Wort bezeichnet den Zug eines Feldherrn durch die Stadt nach einem Sieg. Das Gemälde zeigt einen römischen Triumph, die Art von Zug, von der der Satz sein Bild nimmt. Es ist das Bild eines Zuges und kein Porträt der Apostel."
+  ]
+ },
+ "2cor11": {
+  "rode-paul-damascus-basket.jpg": [
+   "Paulus wird in Damaskus von seinen Jüngern gerettet",
+   "Bernhard Rode, 1783 · Radierung (1783), fotografiert und digitalisiert auf Wikimedia Commons",
+   "Schwarze Radierung, Nacht unter vollem Mond: zwei junge Männer an einem hohen Fenster lassen ein Seil ab; ein Mann schwebt hinunter.",
+   "⚠ Die Radierung verbindet zwei Berichte. Das Fenster ist eine Einzelheit, die nur Paulus nennt (<a href=\"2-corinthians-11.de.html#v33\">Vers 33</a>, „durch ein Fenster“) und die Lukas nicht gibt; die Nacht und die beiden Helfer stammen aus <a href=\"acts-9.de.html#v9-25\">Apostelgeschichte 9,25</a>, wo die Jünger ihn bei Nacht nehmen und an der Mauer hinablassen. Der Satz des Paulus nennt keinen Helfer: „wurde ich hinabgelassen“. Der Titel auf der Dateiseite bei Commons nennt die Jünger, nach der Apostelgeschichte."
+  ]
+ },
+ "2cor12": {
+  "poussin-rapture-saint-paul.jpg": [
+   "Die Entrückung des heiligen Paulus",
+   "Nicolas Poussin, 1649–1650 · Öl auf Leinwand, Musée du Louvre, Paris (INV 7288)",
+   "Gemälde: drei geflügelte Engel tragen einen bärtigen Mann in rotem Mantel über grünem Gewand mit erhobenen Armen in einen Wolkenhimmel.",
+   "⚠ Das Gemälde entscheidet, was Paulus zweimal nicht zu wissen sagt. In <a href=\"2-corinthians-12.de.html#v2\">Vers 2</a> und wieder in <a href=\"2-corinthians-12.de.html#v3\">Vers 3</a> kann er nicht sagen, ob der Mensch im Leib oder außerhalb des Leibes entrückt wurde; Poussin malt einen Leib, von drei Engeln getragen. Auch die Engel stehen nicht im Text. Das Schwert und das Buch auf der Steinkante sind die herkömmlichen Zeichen des Paulus in der christlichen Kunst, das Buch für seine Briefe und das Schwert für den Tod, den ihm die Überlieferung zuschreibt und den das Neue Testament nicht erzählt."
+  ]
+ },
+ "2cor13": {
+  "valentin-saint-paul-writing-epistles.jpg": [
+   "Der heilige Paulus schreibt seine Briefe",
+   "Valentin de Boulogne zugeschrieben, um 1618–1620 · Öl auf Leinwand, Museum of Fine Arts, Houston (BF.1991.4)",
+   "Gemälde: ein Mann mit hoher Stirn, langem braunrotem Bart, grünem Gewand und rotem Mantel schreibt mit der Feder an einem Tisch.",
+   "⚠ <a href=\"2-corinthians-13.de.html#v10\">Vers 10</a> ist der Daseinsgrund dieses Briefes: „Deshalb schreibe ich dies aus der Ferne, damit ich bei meiner Anwesenheit nicht streng verfahren muss“. Das Gemälde zeigt Paulus eigenhändig schreibend. Die Briefe selbst sind verschieden: Der Römerbrief nennt den Mann, der ihn niederschrieb, Tertius (<a href=\"romans-16.de.html#v16-22\">Römer 16,22</a>), und der 1. Korintherbrief kennzeichnet nur den Gruß als „mit meiner eigenen Hand“ (<a href=\"1-corinthians-16.de.html#v21\">1. Korinther 16,21</a>); der 2. Korintherbrief sagt weder das eine noch das andere: Man weiß also nicht, welche Hand die Feder hielt. Das Schwert ist das herkömmliche Zeichen des Paulus in der christlichen Kunst, für den Tod, den ihm die Überlieferung zuschreibt und den das Neue Testament nicht erzählt. Das Gemälde wird Valentin zugeschrieben; Wikimedia Commons ordnet es auch unter Nicolas Tournier ein, und die Frage wird hier berichtet, nicht entschieden."
+  ]
+ }
+}
