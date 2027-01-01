@@ -1,0 +1,45 @@
+@desc
+1. Samuel: von Samuel zu Saul und zum Aufstieg Davids. Verfasser, Zeit, Aufbau, große Themen und offene Fragen.
+@names
+<span class="bi-heb">שְׁמוּאֵל א</span> <span class="bi-tr">Schemuel Alef</span> – „1. Samuel“. In der hebräischen Bibel ist Samuel EIN Buch, nach dem Propheten benannt (‚Gott hat erhört‘ oder ‚Name Gottes‘); die Teilung stammt aus der Septuaginta und hatte mit der Länge zu tun. Es ist das Buch der großen Wende von den Richtern zum Königtum.
+Βασιλειῶν Αʹ (Basileion A) – ‚1. Königtümer‘: Die Septuaginta fasst Samuel und Könige als vier ‚Bücher der Königtümer‘ zusammen, nach ihrem Gegenstand benannt.
+@tagline
+Die Angel zwischen Richtern und Königen: Samuel, der letzte Richter und erste große Prophet, Saul, der erste König, und sein Sturz, der Aufstieg Davids; und alles beginnt mit dem erhörten Gebet einer kinderlosen Frau.
+@canon
+In der hebräischen Bibel ein einziges Buch unter den Vorderen Propheten; im christlichen Alten Testament 1. und 2. Samuel, nach Ruth und vor den Königen: der zweite Abschnitt des großen Bogens vom letzten Richter bis zum Fall Jerusalems.
+@genre
+GESCHICHTSERZÄHLUNG von großer Kunst: die verschlungenen Geschichten Samuels, Sauls und Davids, mit einer psychologischen Tiefe und sittlichen Zwiespältigkeit, wie sie in alter Literatur selten ist.
+@author
+Anonym. Die jüdische Überlieferung (Talmud, Bava Batra 14b) schreibt die ersten Kapitel Samuel zu, den Rest den Propheten Natan und Gad (vgl. 1. Chronika 29:29), denn Samuel stirbt in Kapitel 25. Die Kritik sieht ältere Quellen (die ‚Ladeerzählung‘, die ‚Aufstiegsgeschichte Davids‘) im deuteronomistischen Geschichtswerk verwoben, fertig im Exil oder danach.
+@date
+Die Ereignisse reichen etwa von 1100 bis 1010 v. Chr., von Samuels Geburt bis zu Sauls Tod am Gilboa. Die Quellen sind alt; die Endgestalt ist umstritten, meist in der Königszeit begonnen und bis ins Exil (6. Jahrhundert v. Chr.) bearbeitet.
+@place
+Das Bergland Israels: Rama, Schilo, Gibea und die Grenzgebiete zu den Philistern, als Israel, von den Philistern bedrängt und von einer verdorbenen Priesterschaft geführt, einen König ‚wie alle Völker‘ verlangte.
+@audience
+Israel unter dem Königtum oder in der Erinnerung daran, ringend mit dieser Einrichtung: War die Bitte um einen König Verwerfung der Herrschaft Gottes oder der Weg, auf dem Gott David und die Verheißung eines ewigen Thrones schenken wollte? Das Buch hält beides fest.
+@structure
+1–7 | Samuel: seine Geburt von Hanna, seine Berufung in Schilo, Verlust und Rückkehr der Lade, sein Richteramt über ein umgekehrtes Israel.
+8–15 | Saul: Israel verlangt einen König; Samuel warnt und salbt Saul; frühe Siege, Ungehorsam und Verwerfung.
+16–31 | Davids Aufstieg und Sauls Fall: die heimliche Salbung, Goliat, David am Hof, Sauls Eifersucht und Verfolgung, David auf der Flucht, Sauls Tod am Gilboa.
+@themes
+DAS KÖNIGTUM und sein Zwiespalt: Israel will einen König, und Gott sagt, damit habe es ihn verworfen (8:7); dennoch gewährt er ihn und wirkt durch ihn.
+GOTT HEBT DIE NIEDRIGEN: Hannas Lied (2:1–10) stimmt es an, Marias Magnificat nimmt es auf (Lukas 1).
+GEHORSAM VOR OPFER: Saul wird verworfen, weil er ungehorsam war und es als Gottesdienst ausgab (15:22).
+DER GESALBTE (<em>maschiach</em>): Saul, dann David, der Gesalbte Jehovas; David, ein Mann nach Gottes Herzen (13:14), wird das Muster des kommenden Königs, denn Jehova sieht ins Herz (16:7).
+DAS PROPHETENWORT: Seit dem nächtlichen Ruf an Samuel leitet und richtet das Wort den König.
+@words
+<em>schaal</em> · erbitten
+<em>zebaot</em> · der Heerscharen
+<em>neder</em> · Gelübde
+<em>nasir</em> · Geweihter
+@people
+Samuel
+Hanna
+Eli
+Schilo
+@source
+Übersetzt aus dem vokalisierten hebräischen masoretischen Text (Ausgabe von Mechon-Mamre). Samuel ist für die SCHWIERIGKEIT seines Textes bekannt: Der masoretische Text hat mehr als andere unter Abschreibfehlern gelitten, und die Septuaginta sowie die Samuelrollen aus Höhle 4 von Qumran weichen oft ab und bewahren manchmal die bessere Lesart. Die Übersetzung folgt dem Hebräischen und vermerkt die wichtigsten Varianten (schon in 1:24, ‚drei Stiere‘ oder ‚ein dreijähriger Stier‘).
+@forward
+Das Gewicht des Buches liegt auf DAVID, dem Gesalbten Jehovas (daher ‚Messias‘), dem Hirtenkönig, der nach dem Herzen und nicht nach der Größe gewählt wird und dessen Thron Gott auf ewig zu festigen verheißt (2. Samuel 7). Das Neue Testament stellt Jesus in seine Linie und nennt ihn Sohn Davids. Und das Buch beginnt mit einem Klang, den die Evangelien aufnehmen: Hannas Lied (2:1–10), Vorbild für Marias Magnificat (Lukas 1:46–55).
+@debates
+Die Hauptfragen sind QUELLEN und ENTSTEHUNG (wie Ladeerzählung, Aufstiegsgeschichte und Hofgeschichte verbunden wurden) und die zwei Haltungen zum KÖNIGTUM, die die Kapitel 8–12 zugleich einzunehmen scheinen. Der TEXT ist ein Dauerproblem: Wo Masoretentext, Septuaginta und Qumran auseinandergehen, welcher hat das Ursprüngliche? Und Einzelfragen (zwei Berichte über Sauls Königwerdung, zwei über Davids Eintritt in seinen Dienst, Goliats Größe im Hebräischen und im Griechischen) werden viel erörtert.

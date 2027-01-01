@@ -1,0 +1,51 @@
+@desc
+Hiob: der schuldlos Geschlagene, der Streit mit den Freunden und die Antwort aus dem Sturm. Verfasser, Zeit, Aufbau, Themen.
+@names
+<span class="bi-heb">אִיּוֹב</span> <span class="bi-tr">Ijjow</span> – ‚Hiob‘: Bedeutung unsicher, vielleicht absichtlich: ‚der Angefeindete‘ oder ‚Feind‘ von einer Wurzel für Feindschaft, oder ein alter semitischer Name, ‚wo ist mein Vater?‘. Als Personenname ist er in Ägypten und der Amarnazeit Jahrhunderte vor dem Buch bezeugt.
+Ἰώβ (Iob) – die Septuaginta des Hiob ist etwa ein SECHSTEL kürzer, vor allem in den Reden, und mildert Hiob deutlich. Ob der Übersetzer einen schweren Text kürzte oder ein kürzeres Hebräisch vorlag, ist offen.
+@tagline
+Das Buch, das nicht trösten will: Ein rechtschaffener Mann wird durch eine Wette zugrunde gerichtet, von der er nie erfährt, streitet neununddreißig Kapitel lang mit Gott und erhält aus dem Sturm eine Antwort, die sein Leid nicht erwähnt.
+@canon
+Unter den SCHRIFTEN der hebräischen Bibel; im christlichen Alten Testament das erste der dichterischen Bücher. Seine Kanonizität war kaum strittig, doch der Talmud bewahrt die auffallende Meinung, Hiob habe nie gelebt und sei ein Gleichnis (Bava Batra 15a), neben Rabbinen, die ihn von Abraham bis zur Heimkehr aus dem Exil datierten.
+@genre
+WEISHEITSLITERATUR und das ehrgeizigste Werk der Bibel: ein PROSARAHMEN (Kapitel 1–2 und 42:7–17) um eine große DICHTUNG (3:1–42:6): drei Redegänge zwischen Hiob und drei Freunden, ein vierter Redner, der unangekündigt auftritt, und Gottes Antwort aus dem Sturm. Das Hebräisch der Dichtung ist das schwerste der Bibel.
+@author
+Unbekannt, und zwar ungewöhnlich gründlich: kein Prophet, kein König, kein Anhaltspunkt in Israels Geschichte. Die talmudische Tradition nennt Mose (Bava Batra 14b), was niemand mehr vertritt; die feine Dichtung, die aramäische Färbung und die internationale Weisheit ließen an Verfasser von Salomos Hof bis nach dem Exil denken. Rahmen und Dichtung unterscheiden sich in Sprache und Hiobbild, doch das Buch bildet in seiner Gestalt einen Entwurf.
+@date
+Wirklich offen, über fast ein Jahrtausend. Der SCHAUPLATZ ist patriarchal (Reichtum an Vieh, der Vater opfert ohne Priester, langes Leben, die Münze <em>Kesita</em>, weder Israel noch Gesetz noch Bund). Die ABFASSUNG ist eine andere Sache: aramäisch gefärbter Wortschatz, die ausgebildete Gestalt des Anklägers und die Frage selbst lassen das Buch meist zwischen dem 7. und 4. Jahrhundert v. Chr. ansetzen, oft nach dem Exil.
+@place
+Das Land Uz, nicht lokalisiert und außerhalb Israels. Hiob ist kein Israelit, seine Freunde auch nicht: das einzige Buch der hebräischen Bibel, dessen Held ganz außerhalb des Bundes steht, weshalb es fragen kann, ohne dass der Bund die Antwort liefert.
+@audience
+Alle, denen gesagt wurde, Leid sei verdient. Gemeint sind nicht Gottlose, sondern Fromme: Die Freunde sagen, was weite Teile des Alten Testaments zu sagen scheinen, beredt und überzeugt, und am Ende hält Gott ihnen vor, nicht recht von ihm geredet zu haben, Hiob aber wohl.
+@structure
+1–2 | PROSA: Hiobs Rechtschaffenheit und Reichtum, zwei Szenen im himmlischen Rat, Verlust von Kindern, Besitz und Gesundheit, seine Frau und drei Freunde, die sieben Tage schweigend bei ihm sitzen.
+3 | Hiob bricht das Schweigen und verflucht den Tag seiner Geburt.
+4–27 | Drei Redegänge von Eliphas, Bildad und Zophar, jeweils von Hiob beantwortet: von milder Frömmigkeit zur Anklage, von der Klage zur Forderung, gehört zu werden.
+28 | Das Lied von der Weisheit, abseits des Streits.
+29–31 | Hiobs letzte Verteidigung und sein Unschuldseid.
+32–37 | ELIHU, ein junger Zuhörer, hält vier Reden ohne Antwort.
+38–41 | JEHOVA ANTWORTET AUS DEM STURM: ein Rundgang durch die Schöpfung, Strauße und Streitross, Behemot und Leviathan; Dutzende Fragen, keine Erklärung.
+42:1–6 | Hiobs Antwort: Bisher kannte er Gott vom Hörensagen, nun hat sein Auge ihn gesehen.
+42:7–17 | PROSA: Gott tadelt die Freunde und stellt Hiob doppelt wieder her.
+@themes
+GIBT ES UNEIGENNÜTZIGE FRÖMMIGKEIT? Fürchtet Hiob Gott umsonst (1:9)? Das ist die Wette des Buches.
+DAS SCHEITERN DES VERGELTUNGSPRINZIPS: Die Freunde halten Leid für den Beweis der Sünde; das Buch zerlegt diese Theologie von innen an einem Fall, den der Leser als unschuldig kennt.
+KEINE ERKLÄRUNG: Der Leser erfährt den Grund in Kapitel 1, Hiob nie; die Antwort aus dem Sturm erwähnt weder Wette noch Leid.
+MIT GOTT REDEN STATT ÜBER IHN: Hiob klagt Gott ins Gesicht an, die Freunde verteidigen ihn hinter seinem Rücken, und Gott gibt Hiob recht.
+DIE SCHÖPFUNG ALS ANTWORT, DIE KEINE IST: Regen fällt, wo niemand wohnt, der Strauß vergisst seine Eier. Die Welt ist nicht nach menschlichem Verdienst geordnet und darum nicht sinnlos.
+EIN ERLÖSER UND EIN GEHÖR: Hiob verlangt einen Zeugen, einen Schiedsmann, einen <em>Go'el</em> (9:33; 16:19; 19:25).
+@words
+<em>chinnam</em> · umsonst
+<em>satan</em> · der Widersacher
+<em>tamim</em> · untadelig
+<em>go'el</em> · Löser, Erlöser
+@people
+Hiob
+Uz
+Edom
+@source
+Übersetzt aus dem vokalisierten hebräischen masoretischen Text (Ausgabe von Mechon-Mamre). Hiobs Hebräisch ist das schwerste der Bibel: dichte, altertümliche Dichtung, viele nur hier belegte Wörter, aus Arabisch, Aramäisch und Zusammenhang erschlossen, und umstrittene Stellen (der dritte Redegang, die Schilderung von Behemot und Leviathan). Die Septuaginta ist ein Sechstel kürzer. Ehrlichkeit heißt hier, die Unsicherheit zu benennen; die Anmerkungen tun es.
+@forward
+Hiobs Schrei nach einem Schiedsmann ist der Faden christlichen Lesens: der fehlende Vermittler, der die Hand auf beide legen könnte (9:33), der Zeuge im Himmel (16:19) und vor allem der lebende Erlöser (19:25), das Wort <em>Go'el</em> von Ruth und Boas. Hiob verlangt jemanden, der auf beiden Seiten zugleich steht. Das Buch gibt dem Neuen Testament auch seine schärfste Absage an den Gedanken, Unglück messe die Sünde, den Jesus beim Blindgeborenen (Johannes 9:2–3) und beim Turm von Siloah (Lukas 13:4) zurückweist; und im gerechtfertigten Unschuldigen, dessen Gebet dann für seine Kränker angenommen wird (42:8–10), eine Gestalt, die Christen nicht ohne Wiedererkennen lesen konnten.
+@debates
+Fast alles. Hiob geschichtlich oder Gleichnis; Prosa und Dichtung aus einer Hand oder ein alter Stoff neu gefasst; die ZEIT; die ELIHU-Reden, ursprünglich oder Einschub (er wird weder eingeführt noch erwähnt); was Behemot und Leviathan sind; die berühmte Stelle 13:15, ‚auch wenn er mich tötet, hoffe ich auf ihn‘ oder ‚ich habe keine Hoffnung‘, wo Geschriebenes und Gelesenes um ein Wort abweichen; und vor allem der Sinn der Antwort Gottes: demütigt der Sturm Hiob, überwältigt er ihn oder nimmt er ihn endlich als Gesprächspartner ernst? Diese Seite legt dar und ergreift nicht Partei.

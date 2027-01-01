@@ -1,0 +1,49 @@
+@desc
+1. Könige: Salomo, der Tempel, die Reichsteilung und Elia. Verfasser, Zeit, Aufbau, große Themen und offene Fragen.
+@names
+<span class="bi-heb">מְלָכִים א</span> <span class="bi-tr">Melachim Alef</span> – „1. Könige“. In der hebräischen Bibel sind die Könige EIN Buch; die Teilung stammt aus der Septuaginta und hat mit der Länge zu tun. Der Schnitt fällt mitten in eine Geschichte: Ahasja stürzt am Ende von 1. Könige durch ein Gitter und liegt zu Beginn von 2. Könige noch da.
+Βασιλειῶν Γʹ (Basileion C) – ‚3. Königtümer‘: Die Septuaginta zählt Samuel und Könige als vier ‚Bücher der Königtümer‘. Ihr griechischer Text ordnet manches anders an und erzählt Jerobeam merklich anders.
+@tagline
+Aufstieg und Teilung eines Reiches: Salomos Tempel, seine Weisheit und sein langsamer Verfall; dann die Spaltung in Israel und Juda und eine Reihe von Königen, an einem einzigen Maßstab gemessen und fast alle daran scheiternd, bis aus dem Nichts ein Prophet auftritt und den Regen anhält.
+@canon
+In der hebräischen Bibel ein Buch unter den Vorderen Propheten; im christlichen Alten Testament 1. und 2. Könige nach Samuel: die letzte Strecke des Bogens von der Landnahme bis zum Fall Jerusalems. 1. und 2. Chronika decken weithin denselben Stoff aus ganz anderem Blickwinkel.
+@genre
+GESCHICHTSERZÄHLUNG mit These: Das ‚deuteronomistische‘ Werk misst jede Herrschaft an einer Frage: Hielt der König den Dienst Jehovas ungeteilt und in Jerusalem? Es nennt ältere Quellen (die Taten Salomos, die Chroniken der Könige Israels und Judas) und verwebt einen Zyklus von Prophetengeschichten über Elia in ganz anderem Ton.
+@author
+Anonym. Die jüdische Überlieferung (Talmud, Bava Batra 15a) nennt JEREMIA: Das Buch endet zu seinen Lebzeiten, seine Prosa klingt oft nach ihm, seine Theologie steht dem Deuteronomium nahe. Die heutige Forschung sieht einen deuteronomistischen Historiker (oder eine Schule), der Quellen zusammenstellte, mit einer ersten Ausgabe unter Josia und einem kurzen Nachtrag im Exil, denn das letzte Ereignis ist Jojachins Freilassung in Babel um 561 v. Chr.
+@date
+Die Erzählung reicht von Davids Tod (um 970 v. Chr.) bis 561. Die Abfassung setzt man meist in die späte Königszeit, abgeschlossen im Exil. Die Synchronismen, die jeden König von Juda nach dem von Israel datieren und umgekehrt, sind das Gerüst der alttestamentlichen Chronologie und bekanntlich schwer in Einklang zu bringen; die gängige Lösung (Edwin Thiele) nimmt Mitregentschaften und zwei Kalender an und ist nicht unumstritten.
+@place
+Jerusalem und Samaria, die zwei Hauptstädte eines Volkes, das in Kapitel 12 zu zwei Völkern wird. Der Horizont weitet sich: Ägypten, Tyrus, Saba, Damaskus, schließlich Assyrer und Babylonier, die beide Reiche beenden.
+@audience
+Ein Volk, das alles, was das Buch beschreibt, verloren hat oder verliert: Tempel, Land, Dynastie. Die Könige sind eine Erklärung für Leser, die wissen müssen, ob ihr Gott versagt hat oder ihre Könige. Die Antwort ist eindeutig und wenig schmeichelhaft und sagt nie, die Verheißung sei erledigt.
+@structure
+1–2 | Die Nachfolge: Davids letzte Tage, Adonijas misslungener Griff nach der Macht, Salomos Salbung und die offenen Rechnungen.
+3–10 | SALOMO auf der Höhe: der Traum von Gibeon und die Bitte um ein hörendes Herz, das Urteil über die zwei Mütter, Bau und Weihe des TEMPELS, der Reichtum, die Königin von Saba.
+11 | Niedergang: fremde Frauen, fremde Götter und der Spruch: Das Reich wird zerrissen, doch nicht zu seinen Lebzeiten und nicht ganz.
+12–16 | DIE TEILUNG: Rehabeams Antwort, Jerobeams goldene Kälber in Bethel und Dan, dann zwei Königsreihen, jede beurteilt, bis zu Omri und Ahab.
+17–19 | ELIA: die Dürre, die Witwe von Sarepta, der Wettstreit am Karmel mit den Baalspropheten und am Horeb die Stimme einer leisen Stille (19:12).
+20–22 | Ahab und Isebel: die Kriege mit Aram, NABOTS WEINBERG, der Prophet Micha vor zwei Königen; Ahab stirbt in Ramot in Gilead.
+@themes
+EIN GOTT, EIN ORT: der Maßstab jeder Herrschaft; die wiederkehrende Sünde sind die ‚Höhen‘ und die Kälber von Bethel und Dan.
+DAS WORT, DAS EINTRIFFT: Ein Wort wird gesprochen, und Kapitel oder Jahrhunderte später vermerkt der Erzähler, dass es geschehen ist.
+DIE VERHEISSUNG AN DAVID UND IHRE BEDINGUNG (2:4): Die bedingungslose und die bedingte Zusage stehen nebeneinander, ohne dass die Spannung gelöst wird, und genau das ist das Problem des Exils.
+WEISHEIT UND IHRE GRENZEN: Salomo erbittet ein hörendes Herz (3:9), erhält mehr und baut am Ende Heiligtümer für die Götter seiner Frauen.
+PROPHET GEGEN KÖNIG: Bei Elia wird der Palast zur Nebenfigur, und ein Mann im Haarmantel trägt die Handlung.
+UND DOCH: Eine Tür bleibt offen: eine Leuchte für David in Jerusalem, siebentausend, die sich vor Baal nicht gebeugt haben, und im letzten Absatz ein König, aus babylonischer Haft geholt.
+@words
+<em>kisse</em> · Thron
+<em>nagid</em> · bestimmter Anführer
+<em>maschiach</em> · Gesalbter
+<em>chajil</em> · Tüchtigkeit, Kraft
+@people
+Salomo
+David
+Adonija
+Der Prophet Natan
+@source
+Übersetzt aus dem vokalisierten hebräischen masoretischen Text (Ausgabe von Mechon-Mamre). Das Erzählhebräisch der Könige ist klassisch und klar; 1. Könige 1–2, der Schluss der in 2. Samuel begonnenen Thronfolgegeschichte, gilt oft als schönste Prosa der Bibel. Die Septuaginta weicht vom Hebräischen in der REIHENFOLGE wie im Wortlaut ab, besonders bei Jerobeam; das Buch hat ungewöhnlich viele <em>Ketiv/Qere</em>-Stellen, drei allein in Kapitel 1; und die Tempelkapitel (6–7) enthalten Bauausdrücke, deren Sinn eher erschlossen als bekannt ist.
+@forward
+Der Thron Davids ist der rote Faden. Die Verheißung eines Hauses und Königtums für immer (2. Samuel 7:16) wird durch die ganzen Könige zitiert und auf die Probe gestellt, und sie überlebt das Ende des Buches: Die Dynastie wird verschleppt, nicht ausgelöscht. Das Neue Testament nimmt den Faden im ersten Satz auf: Jesus Christus, Sohn Davids. Salomo ist Vorbild und Warnung zugleich: Jesus nennt sich mehr als Salomo (Matthäus 12:42), und die Lilien übertreffen Salomo in all seiner Pracht (Matthäus 6:29). Und Elia, der ohne Vorstellung auftritt, ist die Gestalt, nach der das Neue Testament immer wieder greift: der vor dem Tag Jehovas kommen soll, den Jesus mit Johannes dem Täufer gleichsetzt und der bei der Verklärung neben Mose steht.
+@debates
+DIE CHRONOLOGIE: Die Regierungsnotizen gehen beim schlichten Lesen nicht auf; die gängige Lösung ist eine Konstruktion, kein Datum. DIE ENTSTEHUNG: wie viele Ausgaben des deuteronomistischen Werks, die erste unter Josia oder im Exil? Das Verhältnis zur CHRONIK, die vieles mit anderem Gewicht und manchmal anderen Tatsachen erzählt. Die Geschichtlichkeit von SALOMOS Reich, wo das biblische Bild und die Archäologie Jerusalems im 10. Jahrhundert schwer zusammenpassen; die Datierung der großen Tore in Hazor, Megiddo und Geser (1. Könige 9:15) ist heftig umstritten. Und die Frage aus Kapitel 1: Wurde der Eid, auf den Batseba sich beruft, je geschworen? Diese Seite legt dar und ergreift nicht Partei.

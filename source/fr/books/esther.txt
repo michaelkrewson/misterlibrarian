@@ -1,0 +1,50 @@
+@desc
+Esther : le seul livre biblique qui ne nomme jamais Dieu, et la fête de Pourim. Auteur, date, plan, thèmes et débats, avec les chapitres.
+@names
+<span class="bi-heb">אֶסְתֵּר</span> <span class="bi-tr">Ester</span> — « Esther », sans doute du perse <em>stara</em>, « étoile », ou de la déesse Ishtar ; son nom hébreu est HADASSAH, « myrte » (2:7). La tradition juive entend aussi dans <em>Ester</em> la racine <em>satar</em>, « cacher » : « je cacherai assurément ma face » (Deutéronome 31:18), un jeu de mots que le livre a bien mérité.
+Ἐσθήρ (Esther) — l'Esther grecque est un livre sensiblement DIFFÉRENT : six longues additions, avec le rêve de Mardochée, les édits et des prières qui nomment Dieu souvent. Les Bibles catholiques et orthodoxes les gardent ; les protestantes les placent parmi les apocryphes. Elles sont la plus ancienne preuve que le silence du livre hébreu sur Dieu gênait.
+@tagline
+Le seul livre de la Bible qui ne mentionne jamais Dieu : une comédie de fonctionnaires ivres et de décrets irrévocables qui devient à mi-course le récit d'un génocide évité de justesse par une femme à qui l'on avait dit de cacher qui elle était.
+@canon
+L'un des cinq <em>Megillot</em> parmi les Écrits, lu à Pourim. Sa place fut plus discutée que celle d'aucun autre : aucun fragment d'Esther n'a été trouvé à Qumrân, les rabbins débattirent de son statut, Méliton de Sardes l'omet dans sa liste du IIe siècle et Luther aurait voulu qu'il n'existât pas. Il a survécu grâce à la fête qu'il explique.
+@genre
+Une NOUVELLE HÉBRAÏQUE d'un art exceptionnel, proche de Ruth et du récit de Joseph, souvent dite roman historique ou conte de la diaspora. Ses moyens sont littéraires : ironie, renversement, symétries, farce qui tourne à l'horreur, et une délivrance qui vient par coïncidence, insomnie et mauvais timing plutôt que par miracle. C'est aussi le rouleau de fête de Pourim, fait pour être lu à voix haute, et il l'est encore.
+@author
+Anonyme, et visiblement bien informé de la cour perse : vocabulaire administratif correct, détails du palais exacts, procédures (la poste royale, le harem, les annales lues la nuit) conformes à ce qu'on sait par ailleurs.
+@date
+Débattue, souvent placée aux IVe et IIIe siècles av. J.-C. : après l'époque perse qu'il décrit et avant les Maccabées, le livre ne montrant aucune influence grecque. Le récit se situe sous Xerxès Ier (486–465).
+@place
+SUSE LA CITADELLE, entièrement, le palais fortifié où se trouve aussi Néhémie quand il reçoit les nouvelles de Jérusalem. Jérusalem n'est citée qu'une fois, en retour en arrière. Personne ici ne rentre au pays.
+@audience
+Des Juifs installés pour de bon hors du pays, sous un pouvoir auquel on ne pouvait résister et rarement se fier : pour eux, la question n'était pas le culte mais la survie, l'assimilation, quand se cacher et quand parler.
+@structure
+1 | Les banquets de Xerxès, le refus et la chute de Vashti, un décret pour que tout homme soit maître chez lui.
+2 | La recherche d'une reine ; Mardochée et Hadassah, qui ne révèle pas son peuple ; et le complot que Mardochée découvre sans récompense.
+3 | HAMAN élevé ; Mardochée ne se prosterne pas ; un édit scellé ordonne la destruction de tous les Juifs, au jour tiré au sort.
+4 | Le dilemme d'Esther : « si je péris, je péris ».
+5–7 | LE RENVERSEMENT : les deux banquets d'Esther, la nuit sans sommeil et les annales lues, Haman forcé d'honorer celui qu'il voulait pendre, puis Esther dit enfin qui elle est.
+8–9 | Le contre-édit, le premier étant irrévocable ; les combats au jour fixé ; l'institution de POURIM, du <em>pur</em>, le sort jeté par Haman.
+10 | Trois versets sur la grandeur de Mardochée, dans le style des annales : le dernier trait d'humour.
+@themes
+LA MAIN CACHÉE : Dieu n'est ni nommé ni prié, et pourtant le livre est fait de coïncidences si ajustées que la plupart des lecteurs y ont senti la providence. Le livre refuse de le dire et laisse au lecteur la décision.
+LE RENVERSEMENT, principe de construction : potence, édit, honneur, sort : tous les instruments de destruction se retournent.
+L'IDENTITÉ, CACHÉE PUIS DÉCLARÉE : Esther tait son peuple ; tout dépend de Mardochée qui refuse de taire le sien ; la charnière est le moment où elle cesse de cacher le sien.
+« POUR UN TEMPS COMME CELUI-CI » : l'argument de Mardochée (4:14) est le plus proche d'une théologie ; même lui reste prudent : le secours viendra « d'un autre lieu ».
+LA LOI, ARME ET PIÈGE : <em>dat</em>, la loi perse, va d'une règle sur le vin à un instrument d'extermination que même le roi ne peut annuler.
+SURVIVRE SANS PATRIE : ni temple, ni prophète, ni retour, ni miracle ; il faut être habile, bien placé et courageux. C'est le livre le plus pratique de la Bible sur la condition de minorité.
+@words
+<em>dat</em> · loi, décret
+<em>mishteh</em> · banquet
+<em>birah</em> · citadelle
+<em>kelim</em> · ustensiles, vaisselle
+@people
+Xerxès (Assuérus)
+Vashti
+Suse
+Jérusalem
+@source
+Traduit du texte massorétique hébreu vocalisé (édition de Mechon-Mamre). L'hébreu d'Esther est tardif et plein de mots PERSES (<em>dat</em>, « loi » ; <em>pitgam</em>, « décret » ; <em>partemim</em>, « nobles » ; <em>genez</em>, « trésor » ; <em>pur</em>, « sort »). Le vocabulaire luxueux du chapitre 1 contient des mots uniques dont le sens est réellement inconnu (<em>bahat</em>, <em>dar</em>, <em>socharet</em>) ; la traduction le signale. La tradition grecque en a deux versions, plus longues par six additions, non traduites ici.
+@forward
+Esther n'offre ni prophétie ni figure messianique, et toute lecture chrétienne doit partir de la forme du récit. Il fournit un schéma que le Nouveau Testament suppose partout : Dieu agit par des événements qui, vus de l'intérieur, ont l'air de hasards, et le salut peut venir de quelqu'un qui choisit de s'identifier à un peuple menacé au péril de sa vie, quand le silence l'aurait mis à l'abri (4:13). La préservation du peuple est aussi la condition de tout ce qui suit ; et Pourim est la fête juive née entièrement dans la diaspora.
+@debates
+L'HISTORICITÉ, où les avis vont loin : détail perse remarquablement exact, mais la reine de Xerxès chez Hérodote est Amestris, aucune source perse ne connaît Vashti ni Esther, et les nombres et décrets sont à l'échelle du conte. Puis l'ABSENCE DE DIEU : art délibéré, réalisme de la diaspora, ou, comme le sentirent les additions grecques, un manque à réparer. La CANONICITÉ, contestée comme aucune autre. Et le chapitre 9, où les Juifs tuent leurs agresseurs et où les dix fils de Haman sont pendus : défense rapportée sobrement pour les uns, passage troublant pour les autres ; ce site l'imprime sans l'adoucir et ne tranche pas.

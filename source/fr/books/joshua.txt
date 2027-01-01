@@ -1,0 +1,56 @@
+@desc
+Josué : le passage du Jourdain, Jéricho, le partage du pays et l'alliance de Sichem. Auteur, date, plan, thèmes et débats, avec les chapitres en français.
+@names
+<span class="bi-heb">יְהוֹשֻׁעַ</span> <span class="bi-tr">Yehoshua</span> — « Jéhovah est salut » : le nom du héros, d'abord Hoshéa, « il sauve », jusqu'à ce que Moïse y ajoute le nom divin (Nombres 13:16). Par le grec, le même nom devient JÉSUS.
+Ἰησοῦς (Iēsous) — la Septante appelle simplement le livre « Jésus » (souvent « Jésus fils de Navé »), parce qu'Iēsous est la forme grecque ordinaire de Yehoshua. Voilà pourquoi Hébreux 4:8 peut parler de Josué avec le même nom grec que celui du Christ.
+@tagline
+Le livre du passage et du pays : Moïse est mort, le fleuve se dresse en un seul tas, la muraille de Jéricho s'écroule, et la promesse faite à Abraham est arpentée, répartie et consignée tribu par tribu, jusqu'au choix posé à Sichem : « moi et ma maison, nous servirons Jéhovah » (24:15).
+@canon
+Le premier des PREMIERS PROPHÈTES de la Bible hébraïque (Josué, Juges, Samuel, Rois), l'histoire qui va de l'entrée dans le pays à sa perte ; dans l'Ancien Testament chrétien, le premier des livres historiques, juste après la Torah. Tout ce que la Genèse à Deutéronome avait promis au sujet du pays est ici donné, et le livre le dit : « Pas une parole ne manqua de toute la bonne parole que Jéhovah avait dite à la maison d'Israël ; tout s'accomplit » (21:45).
+@genre
+De l'HISTOIRE NARRATIVE en deux moitiés très différentes. Les chapitres 1 à 12 sont un récit de guerre fait de scènes composées (les espions chez Rahab, le passage, les pierres, Jéricho, Akân, Aï, la ruse des Gabaonites, le long jour de Gabaon), clos par une liste de trente et un rois vaincus. Les chapitres 13 à 21 sont un CADASTRE, frontières et listes de villes. Les chapitres 22 à 24 sont des discours et une alliance.
+@author
+Anonyme. La tradition juive (Talmud, Bava Batra 14b–15a) l'attribue à JOSUÉ lui-même, le récit de sa mort étant ajouté par Éléazar et Pinhas, et le livre dit bien que « Josué écrivit ces paroles dans le livre de la loi de Dieu » (24:26). Son « jusqu'à ce jour » répété (4:9 ; 7:26 ; 9:27 et souvent) montre un écrivain qui regarde avec un certain recul. La critique y lit le premier livre d'une « histoire deutéronomiste » (de Josué aux Rois), mise en forme aux VIIe et VIe siècles av. J.-C. autour de matériaux plus anciens, comme les listes de frontières et le poème du livre de Yashar (10:13). Ce site met en avant la vision traditionnelle et signale les autres.
+@date
+Les ÉVÉNEMENTS : selon la chronologie haute que suit cette traduction (un exode en 1446 av. J.-C., d'après 1 Rois 6:1), le passage du Jourdain tombe vers 1406, et Josué meurt quelques décennies plus tard, à cent dix ans (24:29). Selon la chronologie basse, majoritaire, l'installation date de la fin du XIIIe siècle. La date de RÉDACTION dépend de la question de l'auteur.
+@place
+CANAAN à l'ouest du Jourdain : le passage face à Jéricho, le camp de GUILGAL, la campagne du sud sur la route de Béthorôn, celle du nord aux eaux de Mérom, le partage à Guilgal puis à SILO, où l'on dresse la tente de la rencontre (18:1), et l'alliance à SICHEM (24).
+@audience
+Israël, et toute génération qui a dû se demander à quoi servait le pays et à quelles conditions on le tenait. Les derniers chapitres posent la question à leurs lecteurs : le pays a été donné, chaque promesse s'est réalisée, et l'alliance joue dans les deux sens : choisissez aujourd'hui qui vous voulez servir.
+@structure
+1–5 | L'entrée : la charge confiée à Josué, les espions et Rahab, le Jourdain traversé à sec, les douze pierres, la circoncision à Guilgal, la première Pâque dans le pays et le chef de l'armée de Jéhovah.
+6–12 | La conquête : Jéricho, Akân et la défaite devant Aï, Aï prise, l'alliance lue à l'Ébal, le traité avec Gabaon, la coalition du sud et le soleil arrêté, la coalition du nord à Mérom et la liste des rois.
+13–21 | Le partage : « il reste encore une très grande partie du pays », Caleb réclame Hébron, les lots de Juda, de Joseph et des sept tribus à Silo, les villes de refuge et les villes lévitiques.
+22 | L'autel du Jourdain : les tribus de l'est rentrent chez elles, bâtissent un autel, manquent de déclencher une guerre civile et le nomment Témoin.
+23–24 | Les adieux : le dernier avertissement de Josué, l'alliance de Sichem avec son choix, la pierre sous le chêne, et trois sépultures : Josué, les os de Joseph, Éléazar.
+@themes
+LA PROMESSE TENUE : le livre est l'accomplissement de la promesse du pays faite à Abraham, et il le répète (21:43–45 ; 23:14).
+LE COURAGE ET LE ROULEAU : on demande à Josué d'être fort et résolu, et le courage demandé est d'abord celui de garder le livre : « Que ce livre de l'instruction ne s'éloigne pas de ta bouche » (1:8).
+JÉHOVAH COMBAT POUR ISRAËL : le fleuve s'arrête, la muraille tombe, la grêle tue plus que l'épée, et devant Jéricho Josué rencontre le « chef de l'armée de Jéhovah » (5:14).
+L'INTERDIT (<em>cherem</em>) : les villes sont vouées à la destruction. Le livre le rapporte sans adoucir, et c'est ce qu'il y a de plus dur pour un lecteur moderne ; il le complique aussi : Rahab la Cananéenne est épargnée, les Gabaonites reçoivent une alliance, et Akân l'Israélite tombe lui-même sous l'interdit.
+LA TÂCHE INACHEVÉE : « Josué prit donc tout le pays » (11:23) et « il reste encore une très grande partie du pays à posséder » (13:1). Les Juges commencent là.
+LE CHOIX ET L'ALLIANCE : tout se ramène à une décision, écrite et attestée par une pierre.
+@words
+<em>cherem</em> · interdit, vouer
+<em>goral</em> · sort (tiré)
+<em>nachalah</em> · héritage
+<em>tiqvah</em> · cordon, espérance
+<em>chazaq</em> · être fort
+<em>amats</em> · être résolu
+<em>miqlat</em> · refuge
+<em>ed</em> · témoin
+@people
+Josué
+Rahab
+Caleb
+Jéricho
+Gabaon
+Akân
+Éléazar
+Sichem
+@source
+Traduit du TEXTE MASSORÉTIQUE hébreu (édition de Mechon-Mamre). La traduction grecque de Josué diffère de l'hébreu plus que dans la plupart des récits : elle est un peu plus courte, place la lecture de l'alliance à l'Ébal (8:30–35) après l'affaire de Gabaon et conserve des éléments absents de l'hébreu. Au chapitre 21, certains manuscrits, dont les principaux codex massorétiques, n'ont pas les deux versets qui énumèrent les quatre villes lévitiques de Ruben. Les notes comparent la traduction aux Bibles françaises.
+@forward
+Le Nouveau Testament lit Josué surtout par ses personnages et son nom. Josué et Jésus sont un même nom, et Hébreux le fait valoir : si Josué leur avait donné le repos, il ne parlerait pas ensuite d'un autre jour (Hébreux 4:8). Hébreux 11 compte la chute de Jéricho parmi les actes de foi et nomme Rahab « la prostituée » parmi les fidèles ; Jacques la cite comme justifiée par ses œuvres (Jacques 2:25) ; et la généalogie de Matthieu la met dans la lignée de David et de {jesus} (Matthieu 1:5). Son cordon écarlate, dont le mot hébreu <em>tiqvah</em> signifie partout ailleurs « espérance », a été lu depuis l'Église ancienne comme un signe de salut par le sang. Cette traduction signale ces échos ; elle ne les force pas.
+@debates
+L'HISTOIRE ET L'ARCHÉOLOGIE d'abord : une conquête rapide, comme la raconte la première moitié ; une installation plus lente, plus proche du tableau de Juges 1 et des aveux du livre lui-même (13:1 ; 15:63) ; ou un changement largement interne à la société cananéenne. Les fouilles de Jéricho et d'Aï sont discutées depuis un siècle, et leurs dates dépendent de la question de l'Exode. L'AUTEUR : Josué et son entourage, ou un éditeur deutéronomiste des siècles plus tard. Le LONG JOUR de 10:12–14 : miracle, langage poétique cité du livre de Yashar, ou présage tiré du soleil et de la lune. Et l'ÉTHIQUE DE L'INTERDIT : comment lire un livre qui rapporte la destruction de villes entières comme ordonnée par Dieu à côté du Dieu d'Exode 34 et des Évangiles. Ce site expose les lectures avec leurs titres et ne tranche pas.

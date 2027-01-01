@@ -1,0 +1,50 @@
+@desc
+Esther: das einzige biblische Buch, das Gott nie nennt, und das Purimfest. Verfasser, Zeit, Aufbau, Themen und offene Fragen.
+@names
+<span class="bi-heb">אֶסְתֵּר</span> <span class="bi-tr">Ester</span> – ‚Esther‘, wohl vom persischen <em>stara</em>, ‚Stern‘, oder von der Göttin Ischtar; ihr hebräischer Name ist HADASSA, ‚Myrte‘ (2:7). Die jüdische Tradition hört in <em>Ester</em> auch <em>satar</em>, ‚verbergen‘: das Wort vom verborgenen Angesicht (5. Mose 31:18), ein Wortspiel, das das Buch verdient hat.
+Ἐσθήρ (Esther) – die griechische Esther ist ein merklich ANDERES Buch mit sechs langen Zusätzen, darunter Mordechais Traum, die Erlasse und Gebete, die Gott oft nennen. Katholische und orthodoxe Bibeln behalten sie, protestantische stellen sie zu den Apokryphen. Sie sind der älteste Beleg, dass das Schweigen des hebräischen Buches über Gott befremdete.
+@tagline
+Das einzige Buch der Bibel, das Gott nie erwähnt: eine Komödie betrunkener Beamter und unwiderruflicher Erlasse, die zur Hälfte in die Geschichte eines knapp verhinderten Völkermords umschlägt, abgewendet durch eine Frau, der man gesagt hatte, ihre Herkunft zu verschweigen.
+@canon
+Eine der fünf <em>Megillot</em> unter den Schriften, gelesen an Purim. Kein Buch war umstrittener: Von Esther fand sich in Qumran kein Fragment, die Rabbinen stritten über seinen Rang, Melito von Sardes lässt es in seiner Liste aus dem 2. Jahrhundert weg, und Luther wünschte, es gäbe es nicht. Es überlebte durch das Fest, das es erklärt.
+@genre
+Eine HEBRÄISCHE NOVELLE von außerordentlicher Kunst, Ruth und der Josefsgeschichte verwandt, oft historischer Roman oder Diasporaerzählung genannt. Ihre Mittel sind literarisch: Ironie, Umkehr, Symmetrien, Posse, die zu Grauen gerinnt, und eine Rettung durch Zufall, Schlaflosigkeit und schlechtes Timing statt durch ein Wunder. Sie ist auch die Festrolle für Purim, zum Vorlesen geschrieben und noch heute vorgelesen.
+@author
+Anonym und offenbar gut unterrichtet über den persischen Hof: richtiger Verwaltungswortschatz, stimmige Palastdetails, Abläufe (Königspost, Harem, nächtliche Lesung der Chronik), die zu Bekanntem passen.
+@date
+Umstritten, meist ins 4.–3. Jahrhundert v. Chr. gesetzt: nach der beschriebenen Perserzeit und vor den Makkabäern, ohne griechischen Einfluss. Die Handlung spielt unter Xerxes I. (486–465).
+@place
+Allein die BURG SUSA, der befestigte Palast, wo auch Nehemia ist, als er von Jerusalem hört. Jerusalem kommt nur einmal als Rückblick vor. Niemand in diesem Buch kehrt heim.
+@audience
+Juden, die dauerhaft außerhalb des Landes lebten, unter einer Macht, der man nicht widerstehen und selten trauen konnte: Es ging nicht um den Tempeldienst, sondern um Überleben, Anpassung und darum, wann man schweigt und wann man spricht.
+@structure
+1 | Xerxes' Gastmähler, Waschtis Weigerung und Sturz, ein Erlass, dass jeder Mann Herr im Haus sei.
+2 | Die Suche nach einer Königin; Mordechai und Hadassa, die ihr Volk nicht nennt; Mordechais unbelohnte Aufdeckung eines Anschlags.
+3 | HAMAN steigt auf; Mordechai verneigt sich nicht; ein versiegelter Erlass befiehlt die Vernichtung aller Juden an einem durchs Los bestimmten Tag.
+4 | Esthers Dilemma: Wenn ich umkomme, komme ich um.
+5–7 | DIE UMKEHR: Esthers zwei Mähler, die schlaflose Nacht mit der Chronik, Haman muss den ehren, den er hängen wollte, und Esther sagt endlich, wer sie ist.
+8–9 | Der Gegenerlass, denn der erste ist unwiderruflich; die Kämpfe am bestimmten Tag; die Einsetzung von PURIM nach dem <em>pur</em>, dem Los Hamans.
+10 | Drei Verse über Mordechais Größe im Stil der Königsannalen: der letzte Witz des Buches.
+@themes
+DIE VERBORGENE HAND: Gott wird weder genannt noch angerufen, und doch besteht das Buch aus so genau passenden Zufällen, dass die meisten Leser darin die Vorsehung spüren. Das Buch sagt es nicht und überlässt die Entscheidung dem Leser.
+UMKEHR als Bauprinzip: Galgen, Erlass, Ehre, Los: Jedes Werkzeug der Vernichtung richtet sich zurück.
+IDENTITÄT, VERBORGEN UND BEKANNT: Esther verschweigt ihr Volk; alles hängt an Mordechai, der seines nicht verschweigt; die Wende ist der Augenblick, in dem sie aufhört zu schweigen.
+‚FÜR EINE ZEIT WIE DIESE‘: Mordechais Argument (4:14) kommt einer Theologie am nächsten, und auch es bleibt vorsichtig: Hilfe wird ‚von anderswo‘ kommen.
+GESETZ ALS WAFFE UND FALLE: <em>dat</em>, das persische Gesetz, reicht von einer Trinkregel bis zum Vernichtungsinstrument, das selbst der König nicht aufheben kann.
+ÜBERLEBEN OHNE HEIMAT: kein Tempel, kein Prophet, keine Heimkehr, kein Wunder; man muss klug, gut gestellt und mutig sein. Das praktischste Buch der Bibel über das Leben als Minderheit.
+@words
+<em>dat</em> · Gesetz, Erlass
+<em>mischte</em> · Gastmahl
+<em>bira</em> · Burg
+<em>kelim</em> · Gefäße
+@people
+Xerxes (Ahasveros)
+Waschti
+Susa
+Jerusalem
+@source
+Übersetzt aus dem vokalisierten hebräischen masoretischen Text (Ausgabe von Mechon-Mamre). Esthers Hebräisch ist spät und voll PERSISCHER Wörter (<em>dat</em>, ‚Gesetz‘; <em>pitgam</em>, ‚Erlass‘; <em>partemim</em>, ‚Vornehme‘; <em>genes</em>, ‚Schatz‘; <em>pur</em>, ‚Los‘). Die Prunkwörter in Kapitel 1 stehen teils nur hier und sind wirklich unbekannt (<em>bahat</em>, <em>dar</em>, <em>socheret</em>); die Übersetzung sagt es. Die griechische Tradition hat zwei abweichende Fassungen mit sechs Zusätzen, die hier nicht übersetzt sind.
+@forward
+Esther bietet keine Weissagung und keine messianische Gestalt; christliches Lesen muss von der Form der Erzählung ausgehen. Sie liefert ein Muster, das das Neue Testament überall voraussetzt: Gott wirkt durch Ereignisse, die von innen wie Zufälle aussehen, und Rettung kann durch jemanden kommen, der sich unter Lebensgefahr mit einem bedrohten Volk eins macht, obwohl Schweigen sicher gewesen wäre (4:13). Die Erhaltung des Volkes ist zudem die Voraussetzung alles Folgenden; und Purim ist das jüdische Fest, das ganz in der Diaspora entstand.
+@debates
+Die GESCHICHTLICHKEIT, mit weit auseinandergehenden Ansichten: beeindruckend genaue Perserdetails, aber Xerxes' Königin heißt bei Herodot Amestris, keine persische Quelle kennt Waschti oder Esther, und Zahlen und Erlasse haben Erzählmaß. Dann die ABWESENHEIT GOTTES: bewusste Kunst, Diaspora-Realismus oder, wie die griechischen Zusätze empfanden, ein Mangel. Die KANONIZITÄT, umstritten wie keine andere. Und Kapitel 9, wo die Juden ihre Angreifer töten und Hamans zehn Söhne gehängt werden: nüchtern berichtete Selbstverteidigung für die einen, verstörend für die anderen; diese Seite druckt es ungemildert und ergreift nicht Partei.
