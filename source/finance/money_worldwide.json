@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 20:10 UTC",
+ "generated": "2027-01-01 03:41 UTC",
  "fx": {
   "base": "USD",
   "date": "2026-12-31",
@@ -122,7 +122,7 @@
     "m3_date": "2026-11",
     "usd_m3": 1439.0620689655173,
     "broad_usd": 1439.0620689655173,
-    "broad_yoy_pct": 3.3904575664283954,
+    "broad_yoy_pct": null,
     "volatility_pct": 6.856740957693819,
     "turnover_usd": 614400000000.0
    },
@@ -140,11 +140,11 @@
     "m2": 7916.820591,
     "m2_date": "2026-11-01",
     "usd_m2": 1384.6162951886247,
-    "m3": null,
-    "m3_date": null,
-    "usd_m3": null,
-    "broad_usd": 1384.6162951886247,
-    "broad_yoy_pct": 9.72114073736483,
+    "m3": 14258.587167,
+    "m3_date": "2026-11-01",
+    "usd_m3": 2493.762730993232,
+    "broad_usd": 2493.762730993232,
+    "broad_yoy_pct": 8.343122409122783,
     "volatility_pct": 16.169136968766672,
     "turnover_usd": 86400000000.00002
    },
@@ -166,7 +166,7 @@
     "m3_date": "2026-10-31",
     "usd_m3": 4212.309393107655,
     "broad_usd": 4212.309393107655,
-    "broad_yoy_pct": 3.9626252286292685,
+    "broad_yoy_pct": null,
     "volatility_pct": 5.943771923475738,
     "turnover_usd": 979199999999.9999
    },
@@ -420,7 +420,7 @@
     "broad_usd": null
    }
   ],
-  "total_broad_usd_b": 119856.38011833093,
+  "total_broad_usd_b": 120965.52655413553,
   "n_resolved": 13,
   "n_total": 18
  },
@@ -489,389 +489,403 @@
     "country": "United States",
     "flag": "🇺🇸",
     "tonnes": 8133,
-    "usd": 938798916705.4082
+    "usd": 938432803571.4407
    },
    {
     "country": "Germany",
     "flag": "🇩🇪",
     "tonnes": 3355,
-    "usd": 387270424879.70544
+    "usd": 387119397022.2776
    },
    {
     "country": "Italy",
     "flag": "🇮🇹",
     "tonnes": 2452,
-    "usd": 283036388019.3853
+    "usd": 282926009388.5617
    },
    {
     "country": "France",
     "flag": "🇫🇷",
     "tonnes": 2437,
-    "usd": 281304925613.0677
+    "usd": 281195222218.5664
    },
    {
     "country": "China",
     "flag": "🇨🇳",
     "tonnes": 2313,
-    "usd": 266991503054.1755
+    "usd": 266887381613.27216
    },
    {
     "country": "Russia",
     "flag": "🇷🇺",
     "tonnes": 2299,
-    "usd": 265375471474.94568
+    "usd": 265271980254.60983
    },
    {
     "country": "Switzerland",
     "flag": "🇨🇭",
     "tonnes": 1040,
-    "usd": 120048060171.3543
+    "usd": 120001243786.33939
    },
    {
     "country": "India",
     "flag": "🇮🇳",
     "tonnes": 880,
-    "usd": 101579127837.29979
+    "usd": 101539513973.05641
    },
    {
     "country": "Japan",
     "flag": "🇯🇵",
     "tonnes": 846,
-    "usd": 97654479716.3132
+    "usd": 97616396387.73378
    },
    {
     "country": "Turkey",
     "flag": "🇹🇷",
     "tonnes": 635,
-    "usd": 73298575200.77882
+    "usd": 73269990196.46684
    },
    {
     "country": "Netherlands",
     "flag": "🇳🇱",
     "tonnes": 612,
-    "usd": 70643666177.75848
+    "usd": 70616116535.80742
    },
    {
     "country": "Poland",
     "flag": "🇵🇱",
     "tonnes": 582,
-    "usd": 67180741365.12326
+    "usd": 67154542195.81685
    },
    {
     "country": "Taiwan",
     "flag": "🇹🇼",
     "tonnes": 424,
-    "usd": 48942670685.244446
+    "usd": 48923584005.199905
    },
    {
     "country": "Uzbekistan",
     "flag": "🇺🇿",
     "tonnes": 416,
-    "usd": 48019224068.54172
+    "usd": 48000497514.53576
    },
    {
     "country": "Portugal",
     "flag": "🇵🇹",
     "tonnes": 383,
-    "usd": 44210006774.642975
+    "usd": 44192765740.54614
    }
   ],
   "total_tonnes": 26807,
-  "total_usd": 3094354181743.7446,
+  "total_usd": 3093147444404.231,
   "world_official_tonnes_estimate": 36600,
-  "price_usd_oz": 3590.300048828125,
-  "price_as_of": "2026-12-31 20:08 UTC",
-  "world_market_value_usd": 24963647820151.863,
+  "price_usd_oz": 3588.89990234375,
+  "price_as_of": "2027-01-01 03:40 UTC",
+  "world_market_value_usd": 24953912487935.277,
   "source_note": "World Gold Council, compiled from IMF International Financial Statistics reporting; most recent WGC compilation as of early 2026 (Q4 2025 / Q1 2026 reporting round, per-country update cadence varies — several countries report only quarterly or annually). Tonnages are official-sector holdings only — they exclude private and unofficial holdings entirely."
  },
  "debt_gdp": {
   "rows": [
    {
     "area": "USA",
-    "gdp_usd_b": 32642.373,
-    "year": "2026",
-    "debt_pct_gdp": 126.8,
-    "debt_usd_b": 41390.528964
+    "gdp_usd_b": 34441.607,
+    "year": "2027",
+    "debt_pct_gdp": 128.7,
+    "debt_usd_b": 44326.348208999996
    },
    {
     "area": "CHN",
-    "gdp_usd_b": 21546.403,
-    "year": "2026",
-    "debt_pct_gdp": 104.4,
-    "debt_usd_b": 22494.444732
+    "gdp_usd_b": 22939.132,
+    "year": "2027",
+    "debt_pct_gdp": 109.1,
+    "debt_usd_b": 25026.593012
    },
    {
     "area": "DEU",
-    "gdp_usd_b": 5471.299,
-    "year": "2026",
-    "debt_pct_gdp": 64.6,
-    "debt_usd_b": 3534.459153999999
-   },
-   {
-    "area": "JPN",
-    "gdp_usd_b": 4341.986,
-    "year": "2026",
-    "debt_pct_gdp": 199.4,
-    "debt_usd_b": 8657.920084000001
-   },
-   {
-    "area": "GBR",
-    "gdp_usd_b": 4268.446,
-    "year": "2026",
-    "debt_pct_gdp": 102,
-    "debt_usd_b": 4353.81492
+    "gdp_usd_b": 5661.302,
+    "year": "2027",
+    "debt_pct_gdp": 66.9,
+    "debt_usd_b": 3787.4110379999997
    },
    {
     "area": "IND",
-    "gdp_usd_b": 4060.207,
-    "year": "2026",
-    "debt_pct_gdp": 83.1,
-    "debt_usd_b": 3374.0320169999995
+    "gdp_usd_b": 4521.197,
+    "year": "2027",
+    "debt_pct_gdp": 81.3,
+    "debt_usd_b": 3675.733161
+   },
+   {
+    "area": "GBR",
+    "gdp_usd_b": 4488.949,
+    "year": "2027",
+    "debt_pct_gdp": 102.5,
+    "debt_usd_b": 4601.172724999999
+   },
+   {
+    "area": "JPN",
+    "gdp_usd_b": 4467.61,
+    "year": "2027",
+    "debt_pct_gdp": 196.4,
+    "debt_usd_b": 8774.38604
    },
    {
     "area": "FRA",
-    "gdp_usd_b": 3554.155,
-    "year": "2026",
-    "debt_pct_gdp": 118.5,
-    "debt_usd_b": 4211.673675000001
-   },
-   {
-    "area": "RUS",
-    "gdp_usd_b": 2861.156,
-    "year": "2026",
-    "debt_pct_gdp": 19.3,
-    "debt_usd_b": 552.203108
-   },
-   {
-    "area": "ITA",
-    "gdp_usd_b": 2701.737,
-    "year": "2026",
-    "debt_pct_gdp": 137.9,
-    "debt_usd_b": 3725.6953230000004
+    "gdp_usd_b": 3648.999,
+    "year": "2027",
+    "debt_pct_gdp": 120.4,
+    "debt_usd_b": 4393.3947960000005
    },
    {
     "area": "BRA",
-    "gdp_usd_b": 2654.761,
-    "year": "2026",
-    "debt_pct_gdp": 97,
-    "debt_usd_b": 2575.11817
+    "gdp_usd_b": 2796.144,
+    "year": "2027",
+    "debt_pct_gdp": 99.3,
+    "debt_usd_b": 2776.570992
+   },
+   {
+    "area": "ITA",
+    "gdp_usd_b": 2772.406,
+    "year": "2027",
+    "debt_pct_gdp": 137.6,
+    "debt_usd_b": 3814.8306559999996
+   },
+   {
+    "area": "RUS",
+    "gdp_usd_b": 2675.035,
+    "year": "2027",
+    "debt_pct_gdp": 22.2,
+    "debt_usd_b": 593.85777
    },
    {
     "area": "CAN",
-    "gdp_usd_b": 2490.256,
-    "year": "2026",
-    "debt_pct_gdp": 115.6,
-    "debt_usd_b": 2878.7359359999996
+    "gdp_usd_b": 2625.469,
+    "year": "2027",
+    "debt_pct_gdp": 113.4,
+    "debt_usd_b": 2977.2818460000003
    },
    {
     "area": "KOR",
-    "gdp_usd_b": 2245.847,
-    "year": "2026",
-    "debt_pct_gdp": 47.3,
-    "debt_usd_b": 1062.285631
+    "gdp_usd_b": 2539.463,
+    "year": "2027",
+    "debt_pct_gdp": 46.2,
+    "debt_usd_b": 1173.2319060000002
    },
    {
     "area": "MEX",
-    "gdp_usd_b": 2176.236,
-    "year": "2026",
-    "debt_pct_gdp": 62.1,
-    "debt_usd_b": 1351.442556
+    "gdp_usd_b": 2314.518,
+    "year": "2027",
+    "debt_pct_gdp": 62.9,
+    "debt_usd_b": 1455.831822
    },
    {
     "area": "AUS",
-    "gdp_usd_b": 2110.657,
-    "year": "2026",
-    "debt_pct_gdp": 52.6,
-    "debt_usd_b": 1110.205582
+    "gdp_usd_b": 2217.437,
+    "year": "2027",
+    "debt_pct_gdp": 53.2,
+    "debt_usd_b": 1179.676484
    },
    {
     "area": "ESP",
-    "gdp_usd_b": 2085.276,
-    "year": "2026",
-    "debt_pct_gdp": 97.6,
-    "debt_usd_b": 2035.2293759999998
+    "gdp_usd_b": 2193.416,
+    "year": "2027",
+    "debt_pct_gdp": 95.2,
+    "debt_usd_b": 2088.132032
    },
    {
     "area": "TUR",
-    "gdp_usd_b": 1817.987,
-    "year": "2026",
-    "debt_pct_gdp": 22.5,
-    "debt_usd_b": 409.04707500000006
+    "gdp_usd_b": 1950.781,
+    "year": "2027",
+    "debt_pct_gdp": 22.6,
+    "debt_usd_b": 440.876506
    },
    {
     "area": "IDN",
-    "gdp_usd_b": 1479.954,
-    "year": "2026",
-    "debt_pct_gdp": 41.7,
-    "debt_usd_b": 617.140818
+    "gdp_usd_b": 1608.966,
+    "year": "2027",
+    "debt_pct_gdp": 41.6,
+    "debt_usd_b": 669.329856
    },
    {
     "area": "NLD",
-    "gdp_usd_b": 1423.856,
-    "year": "2026",
-    "debt_pct_gdp": 45.4,
-    "debt_usd_b": 646.430624
+    "gdp_usd_b": 1479.886,
+    "year": "2027",
+    "debt_pct_gdp": 45.7,
+    "debt_usd_b": 676.307902
    },
    {
     "area": "SAU",
-    "gdp_usd_b": 1343.346,
-    "year": "2026",
-    "debt_pct_gdp": 35.4,
-    "debt_usd_b": 475.544484
-   },
-   {
-    "area": "CHE",
-    "gdp_usd_b": 1135.739,
-    "year": "2026",
-    "debt_pct_gdp": 38.3,
-    "debt_usd_b": 434.98803699999996
+    "gdp_usd_b": 1427.689,
+    "year": "2027",
+    "debt_pct_gdp": 37.3,
+    "debt_usd_b": 532.5279969999999
    },
    {
     "area": "POL",
-    "gdp_usd_b": 1133.088,
-    "year": "2026",
-    "debt_pct_gdp": 66.6,
-    "debt_usd_b": 754.636608
+    "gdp_usd_b": 1206.515,
+    "year": "2027",
+    "debt_pct_gdp": 70.7,
+    "debt_usd_b": 853.006105
+   },
+   {
+    "area": "CHE",
+    "gdp_usd_b": 1163.357,
+    "year": "2027",
+    "debt_pct_gdp": 37.8,
+    "debt_usd_b": 439.74894599999993
    },
    {
     "area": "TWN",
-    "gdp_usd_b": 1019.596,
-    "year": "2026",
-    "debt_pct_gdp": 21.1,
-    "debt_usd_b": 215.134756
-   },
-   {
-    "area": "BEL",
-    "gdp_usd_b": 772.699,
-    "year": "2026",
-    "debt_pct_gdp": 109.8,
-    "debt_usd_b": 848.4235019999999
-   },
-   {
-    "area": "ARG",
-    "gdp_usd_b": 768.206,
-    "year": "2026",
-    "debt_pct_gdp": 69.3,
-    "debt_usd_b": 532.366758
+    "gdp_usd_b": 1095.185,
+    "year": "2027",
+    "debt_pct_gdp": 20,
+    "debt_usd_b": 219.03699999999998
    },
    {
     "area": "ISR",
-    "gdp_usd_b": 746.982,
-    "year": "2026",
-    "debt_pct_gdp": 68.8,
-    "debt_usd_b": 513.9236159999999
+    "gdp_usd_b": 799.798,
+    "year": "2027",
+    "debt_pct_gdp": 69.5,
+    "debt_usd_b": 555.85961
+   },
+   {
+    "area": "BEL",
+    "gdp_usd_b": 798.323,
+    "year": "2027",
+    "debt_pct_gdp": 111.6,
+    "debt_usd_b": 890.928468
    },
    {
     "area": "SWE",
-    "gdp_usd_b": 745.081,
-    "year": "2026",
-    "debt_pct_gdp": 35.1,
-    "debt_usd_b": 261.523431
+    "gdp_usd_b": 768.414,
+    "year": "2027",
+    "debt_pct_gdp": 35.5,
+    "debt_usd_b": 272.78697
+   },
+   {
+    "area": "ARG",
+    "gdp_usd_b": 762.29,
+    "year": "2027",
+    "debt_pct_gdp": 70.4,
+    "debt_usd_b": 536.65216
    },
    {
     "area": "IRL",
-    "gdp_usd_b": 709.972,
-    "year": "2026",
-    "debt_pct_gdp": 33.5,
-    "debt_usd_b": 237.84061999999997
+    "gdp_usd_b": 749.73,
+    "year": "2027",
+    "debt_pct_gdp": 30.8,
+    "debt_usd_b": 230.91684
    },
    {
     "area": "SGP",
-    "gdp_usd_b": 667.889,
-    "year": "2026",
-    "debt_pct_gdp": 166.4,
-    "debt_usd_b": 1111.3672960000001
+    "gdp_usd_b": 706.656,
+    "year": "2027",
+    "debt_pct_gdp": 167.1,
+    "debt_usd_b": 1180.822176
    },
    {
     "area": "ARE",
-    "gdp_usd_b": 661.018,
-    "year": "2026",
-    "debt_pct_gdp": 32.8,
-    "debt_usd_b": 216.813904
+    "gdp_usd_b": 699.443,
+    "year": "2027",
+    "debt_pct_gdp": 30.8,
+    "debt_usd_b": 215.428444
    },
    {
     "area": "NOR",
-    "gdp_usd_b": 651.712,
-    "year": "2026",
+    "gdp_usd_b": 646.518,
+    "year": "2027",
     "debt_pct_gdp": 40,
-    "debt_usd_b": 260.6848
+    "debt_usd_b": 258.60720000000003
    },
    {
     "area": "AUT",
-    "gdp_usd_b": 616.896,
-    "year": "2026",
-    "debt_pct_gdp": 82.4,
-    "debt_usd_b": 508.32230400000003
-   },
-   {
-    "area": "THA",
-    "gdp_usd_b": 599.115,
-    "year": "2026",
-    "debt_pct_gdp": 67.2,
-    "debt_usd_b": 402.60528000000005
+    "gdp_usd_b": 642.049,
+    "year": "2027",
+    "debt_pct_gdp": 82.3,
+    "debt_usd_b": 528.4063269999999
    },
    {
     "area": "COL",
-    "gdp_usd_b": 572.735,
-    "year": "2026",
-    "debt_pct_gdp": 59.5,
-    "debt_usd_b": 340.77732499999996
+    "gdp_usd_b": 634.699,
+    "year": "2027",
+    "debt_pct_gdp": 62.9,
+    "debt_usd_b": 399.2256709999999
+   },
+   {
+    "area": "THA",
+    "gdp_usd_b": 598.144,
+    "year": "2027",
+    "debt_pct_gdp": 68.5,
+    "debt_usd_b": 409.72864000000004
    },
    {
     "area": "MYS",
-    "gdp_usd_b": 547.1,
-    "year": "2026",
-    "debt_pct_gdp": 69.2,
-    "debt_usd_b": 378.5932
+    "gdp_usd_b": 589.81,
+    "year": "2027",
+    "debt_pct_gdp": 68.8,
+    "debt_usd_b": 405.7892799999999
    },
    {
     "area": "VNM",
-    "gdp_usd_b": 542.13,
-    "year": "2026",
-    "debt_pct_gdp": 28.3,
-    "debt_usd_b": 153.42279
+    "gdp_usd_b": 587.128,
+    "year": "2027",
+    "debt_pct_gdp": 26.2,
+    "debt_usd_b": 153.827536
    },
    {
     "area": "BGD",
-    "gdp_usd_b": 506.357,
-    "year": "2026",
-    "debt_pct_gdp": 40.5,
-    "debt_usd_b": 205.074585
+    "gdp_usd_b": 570.026,
+    "year": "2027",
+    "debt_pct_gdp": 40.4,
+    "debt_usd_b": 230.29050399999997
    },
    {
     "area": "PHL",
-    "gdp_usd_b": 501.692,
-    "year": "2026",
+    "gdp_usd_b": 545.399,
+    "year": "2027",
     "debt_pct_gdp": 60.5,
-    "debt_usd_b": 303.52366
+    "debt_usd_b": 329.966395
    },
    {
     "area": "DNK",
-    "gdp_usd_b": 499.354,
-    "year": "2026",
+    "gdp_usd_b": 520.424,
+    "year": "2027",
     "debt_pct_gdp": 26.4,
-    "debt_usd_b": 131.829456
+    "debt_usd_b": 137.391936
    },
    {
     "area": "ZAF",
-    "gdp_usd_b": 489.083,
-    "year": "2026",
-    "debt_pct_gdp": 78,
-    "debt_usd_b": 381.48474000000004
+    "gdp_usd_b": 517.579,
+    "year": "2027",
+    "debt_pct_gdp": 78.1,
+    "debt_usd_b": 404.22919899999994
    },
    {
     "area": "ROU",
-    "gdp_usd_b": 470.091,
-    "year": "2026",
-    "debt_pct_gdp": 62.6,
-    "debt_usd_b": 294.276966
+    "gdp_usd_b": 500.036,
+    "year": "2027",
+    "debt_pct_gdp": 64.9,
+    "debt_usd_b": 324.523364
+   },
+   {
+    "area": "EGY",
+    "gdp_usd_b": 486.185,
+    "year": "2027",
+    "debt_pct_gdp": 82.9,
+    "debt_usd_b": 403.04736500000007
    },
    {
     "area": "HKG",
-    "gdp_usd_b": 455.156,
-    "year": "2026",
-    "debt_pct_gdp": 14.1,
-    "debt_usd_b": 64.176996
+    "gdp_usd_b": 477.058,
+    "year": "2027",
+    "debt_pct_gdp": 15.6,
+    "debt_usd_b": 74.421048
+   },
+   {
+    "area": "NGA",
+    "gdp_usd_b": 467.9,
+    "year": "2027",
+    "debt_pct_gdp": 32.8,
+    "debt_usd_b": 153.47119999999998
    },
    {
     "area": "PAK",
@@ -881,368 +895,354 @@
     "debt_usd_b": 314.193532
    },
    {
-    "area": "EGY",
-    "gdp_usd_b": 442.886,
-    "year": "2026",
-    "debt_pct_gdp": 84,
-    "debt_usd_b": 372.02423999999996
-   },
-   {
     "area": "CZE",
-    "gdp_usd_b": 427.953,
-    "year": "2026",
-    "debt_pct_gdp": 45.8,
-    "debt_usd_b": 196.00247399999998
-   },
-   {
-    "area": "CHL",
-    "gdp_usd_b": 402.243,
-    "year": "2026",
-    "debt_pct_gdp": 42.8,
-    "debt_usd_b": 172.16000399999996
-   },
-   {
-    "area": "PER",
-    "gdp_usd_b": 399.593,
-    "year": "2026",
-    "debt_pct_gdp": 28.6,
-    "debt_usd_b": 114.283598
+    "gdp_usd_b": 447.589,
+    "year": "2027",
+    "debt_pct_gdp": 47.4,
+    "debt_usd_b": 212.157186
    },
    {
     "area": "KAZ",
-    "gdp_usd_b": 397.921,
-    "year": "2026",
-    "debt_pct_gdp": 23.8,
-    "debt_usd_b": 94.705198
+    "gdp_usd_b": 433.4,
+    "year": "2027",
+    "debt_pct_gdp": 25.1,
+    "debt_usd_b": 108.7834
    },
    {
-    "area": "NGA",
-    "gdp_usd_b": 386.671,
-    "year": "2026",
-    "debt_pct_gdp": 34.6,
-    "debt_usd_b": 133.788166
+    "area": "PER",
+    "gdp_usd_b": 413.597,
+    "year": "2027",
+    "debt_pct_gdp": 29,
+    "debt_usd_b": 119.94313
+   },
+   {
+    "area": "CHL",
+    "gdp_usd_b": 413.443,
+    "year": "2027",
+    "debt_pct_gdp": 44.5,
+    "debt_usd_b": 183.98213499999997
    },
    {
     "area": "PRT",
-    "gdp_usd_b": 375.197,
-    "year": "2026",
-    "debt_pct_gdp": 85.1,
-    "debt_usd_b": 319.292647
+    "gdp_usd_b": 393.624,
+    "year": "2027",
+    "debt_pct_gdp": 81,
+    "debt_usd_b": 318.83544
    },
    {
     "area": "FIN",
-    "gdp_usd_b": 338.564,
-    "year": "2026",
-    "debt_pct_gdp": 90.6,
-    "debt_usd_b": 306.73898399999996
+    "gdp_usd_b": 349.815,
+    "year": "2027",
+    "debt_pct_gdp": 92.1,
+    "debt_usd_b": 322.17961499999996
    },
    {
     "area": "DZA",
-    "gdp_usd_b": 331.894,
-    "year": "2026",
-    "debt_pct_gdp": 51.8,
-    "debt_usd_b": 171.921092
-   },
-   {
-    "area": "IRN",
-    "gdp_usd_b": 311.95,
-    "year": "2026",
-    "debt_pct_gdp": 39.1,
-    "debt_usd_b": 121.97245000000001
+    "gdp_usd_b": 338.923,
+    "year": "2027",
+    "debt_pct_gdp": 59.1,
+    "debt_usd_b": 200.303493
    },
    {
     "area": "GRC",
-    "gdp_usd_b": 304.627,
-    "year": "2026",
-    "debt_pct_gdp": 136,
-    "debt_usd_b": 414.29272000000003
+    "gdp_usd_b": 320.469,
+    "year": "2027",
+    "debt_pct_gdp": 128.7,
+    "debt_usd_b": 412.44360299999994
+   },
+   {
+    "area": "IRN",
+    "gdp_usd_b": 317.424,
+    "year": "2027",
+    "debt_pct_gdp": 40.2,
+    "debt_usd_b": 127.60444799999999
    },
    {
     "area": "NZL",
-    "gdp_usd_b": 273.395,
-    "year": "2026",
-    "debt_pct_gdp": 57.1,
-    "debt_usd_b": 156.108545
+    "gdp_usd_b": 288.973,
+    "year": "2027",
+    "debt_pct_gdp": 58,
+    "debt_usd_b": 167.60434
    },
    {
     "area": "HUN",
-    "gdp_usd_b": 265.911,
-    "year": "2026",
-    "debt_pct_gdp": 78.7,
-    "debt_usd_b": 209.27195700000001
+    "gdp_usd_b": 278.347,
+    "year": "2027",
+    "debt_pct_gdp": 81.4,
+    "debt_usd_b": 226.57445800000002
    },
    {
     "area": "UKR",
-    "gdp_usd_b": 229.406,
-    "year": "2026",
-    "debt_pct_gdp": 111.8,
-    "debt_usd_b": 256.475908
+    "gdp_usd_b": 245.439,
+    "year": "2027",
+    "debt_pct_gdp": 110.3,
+    "debt_usd_b": 270.719217
    },
    {
     "area": "QAT",
-    "gdp_usd_b": 203.044,
-    "year": "2026",
-    "debt_pct_gdp": 46.4,
-    "debt_usd_b": 94.21241599999999
+    "gdp_usd_b": 245.166,
+    "year": "2027",
+    "debt_pct_gdp": 39.5,
+    "debt_usd_b": 96.84057000000001
    },
    {
     "area": "MAR",
-    "gdp_usd_b": 195.632,
-    "year": "2026",
-    "debt_pct_gdp": 66.6,
-    "debt_usd_b": 130.290912
+    "gdp_usd_b": 207.553,
+    "year": "2027",
+    "debt_pct_gdp": 66.2,
+    "debt_usd_b": 137.40008600000002
    },
    {
     "area": "UZB",
-    "gdp_usd_b": 178.167,
-    "year": "2026",
-    "debt_pct_gdp": 27.6,
-    "debt_usd_b": 49.174092
-   },
-   {
-    "area": "SVK",
-    "gdp_usd_b": 167.062,
-    "year": "2026",
-    "debt_pct_gdp": 62.2,
-    "debt_usd_b": 103.91256400000002
-   },
-   {
-    "area": "AGO",
-    "gdp_usd_b": 157.297,
-    "year": "2026",
-    "debt_pct_gdp": 51.5,
-    "debt_usd_b": 81.007955
-   },
-   {
-    "area": "KEN",
-    "gdp_usd_b": 151.151,
-    "year": "2026",
-    "debt_pct_gdp": 72.9,
-    "debt_usd_b": 110.18907900000002
+    "gdp_usd_b": 202.648,
+    "year": "2027",
+    "debt_pct_gdp": 26.4,
+    "debt_usd_b": 53.499072
    },
    {
     "area": "KWT",
-    "gdp_usd_b": 146.911,
-    "year": "2026",
-    "debt_pct_gdp": 26.6,
-    "debt_usd_b": 39.078326000000004
+    "gdp_usd_b": 175.355,
+    "year": "2027",
+    "debt_pct_gdp": 28.5,
+    "debt_usd_b": 49.97617499999999
+   },
+   {
+    "area": "SVK",
+    "gdp_usd_b": 175.15,
+    "year": "2027",
+    "debt_pct_gdp": 64.6,
+    "debt_usd_b": 113.14689999999999
+   },
+   {
+    "area": "AGO",
+    "gdp_usd_b": 170.003,
+    "year": "2027",
+    "debt_pct_gdp": 53.3,
+    "debt_usd_b": 90.61159899999998
+   },
+   {
+    "area": "KEN",
+    "gdp_usd_b": 162.289,
+    "year": "2027",
+    "debt_pct_gdp": 73.8,
+    "debt_usd_b": 119.76928199999999
    },
    {
     "area": "BGR",
-    "gdp_usd_b": 146.507,
-    "year": "2026",
-    "debt_pct_gdp": 32.9,
-    "debt_usd_b": 48.20080299999999
+    "gdp_usd_b": 159.127,
+    "year": "2027",
+    "debt_pct_gdp": 34.6,
+    "debt_usd_b": 55.057942000000004
    },
    {
     "area": "DOM",
-    "gdp_usd_b": 145.362,
-    "year": "2026",
-    "debt_pct_gdp": 57.2,
-    "debt_usd_b": 83.14706400000001
-   },
-   {
-    "area": "ECU",
-    "gdp_usd_b": 138.199,
-    "year": "2026",
-    "debt_pct_gdp": null,
-    "debt_usd_b": null
-   },
-   {
-    "area": "PRI",
-    "gdp_usd_b": 133.222,
-    "year": "2026",
-    "debt_pct_gdp": 18.2,
-    "debt_usd_b": 24.246404000000002
-   },
-   {
-    "area": "GTM",
-    "gdp_usd_b": 132.27,
-    "year": "2026",
-    "debt_pct_gdp": 27.5,
-    "debt_usd_b": 36.37425
-   },
-   {
-    "area": "GHA",
-    "gdp_usd_b": 128.638,
-    "year": "2026",
-    "debt_pct_gdp": 51.7,
-    "debt_usd_b": 66.505846
+    "gdp_usd_b": 158.759,
+    "year": "2027",
+    "debt_pct_gdp": 55.3,
+    "debt_usd_b": 87.79372699999998
    },
    {
     "area": "ETH",
-    "gdp_usd_b": 127.145,
-    "year": "2026",
-    "debt_pct_gdp": 40.7,
-    "debt_usd_b": 51.748015
+    "gdp_usd_b": 145.748,
+    "year": "2027",
+    "debt_pct_gdp": 37,
+    "debt_usd_b": 53.926759999999994
    },
    {
-    "area": "VEN",
-    "gdp_usd_b": 124.184,
-    "year": "2026",
+    "area": "ECU",
+    "gdp_usd_b": 144.133,
+    "year": "2027",
     "debt_pct_gdp": null,
     "debt_usd_b": null
    },
    {
+    "area": "GTM",
+    "gdp_usd_b": 143.041,
+    "year": "2027",
+    "debt_pct_gdp": 28.4,
+    "debt_usd_b": 40.623644
+   },
+   {
+    "area": "PRI",
+    "gdp_usd_b": 139.386,
+    "year": "2027",
+    "debt_pct_gdp": 18.5,
+    "debt_usd_b": 25.78641
+   },
+   {
+    "area": "GHA",
+    "gdp_usd_b": 131.626,
+    "year": "2027",
+    "debt_pct_gdp": 50.8,
+    "debt_usd_b": 66.86600800000001
+   },
+   {
     "area": "COD",
-    "gdp_usd_b": 122.281,
-    "year": "2026",
-    "debt_pct_gdp": 23.7,
-    "debt_usd_b": 28.980597000000003
+    "gdp_usd_b": 130.717,
+    "year": "2027",
+    "debt_pct_gdp": 26.9,
+    "debt_usd_b": 35.162873
+   },
+   {
+    "area": "VEN",
+    "gdp_usd_b": 130.649,
+    "year": "2027",
+    "debt_pct_gdp": null,
+    "debt_usd_b": null
    },
    {
     "area": "OMN",
-    "gdp_usd_b": 121.397,
-    "year": "2026",
-    "debt_pct_gdp": 31.1,
-    "debt_usd_b": 37.754467000000005
-   },
-   {
-    "area": "HRV",
-    "gdp_usd_b": 115.915,
-    "year": "2026",
-    "debt_pct_gdp": 56.3,
-    "debt_usd_b": 65.26014500000001
+    "gdp_usd_b": 125.904,
+    "year": "2027",
+    "debt_pct_gdp": 29.8,
+    "debt_usd_b": 37.519391999999996
    },
    {
     "area": "CRI",
-    "gdp_usd_b": 115.254,
-    "year": "2026",
-    "debt_pct_gdp": 61.8,
-    "debt_usd_b": 71.22697199999999
+    "gdp_usd_b": 124.401,
+    "year": "2027",
+    "debt_pct_gdp": 62.8,
+    "debt_usd_b": 78.12382799999999
+   },
+   {
+    "area": "HRV",
+    "gdp_usd_b": 122.234,
+    "year": "2027",
+    "debt_pct_gdp": 56.5,
+    "debt_usd_b": 69.06221
    },
    {
     "area": "SRB",
-    "gdp_usd_b": 111.204,
-    "year": "2026",
+    "gdp_usd_b": 120.274,
+    "year": "2027",
     "debt_pct_gdp": 42.9,
-    "debt_usd_b": 47.70651599999999
-   },
-   {
-    "area": "LKA",
-    "gdp_usd_b": 110.68,
-    "year": "2026",
-    "debt_pct_gdp": 95.2,
-    "debt_usd_b": 105.36736
+    "debt_usd_b": 51.597546
    },
    {
     "area": "CIV",
-    "gdp_usd_b": 110.446,
-    "year": "2026",
-    "debt_pct_gdp": 57.8,
-    "debt_usd_b": 63.83778799999999
+    "gdp_usd_b": 119.456,
+    "year": "2027",
+    "debt_pct_gdp": 56.9,
+    "debt_usd_b": 67.970464
+   },
+   {
+    "area": "LKA",
+    "gdp_usd_b": 113.14,
+    "year": "2027",
+    "debt_pct_gdp": 91.8,
+    "debt_usd_b": 103.86252
    },
    {
     "area": "LUX",
-    "gdp_usd_b": 108.33,
-    "year": "2026",
-    "debt_pct_gdp": 28.5,
-    "debt_usd_b": 30.874049999999997
-   },
-   {
-    "area": "BLR",
-    "gdp_usd_b": 108.11,
-    "year": "2026",
-    "debt_pct_gdp": 31.1,
-    "debt_usd_b": 33.62221
+    "gdp_usd_b": 112.721,
+    "year": "2027",
+    "debt_pct_gdp": 30,
+    "debt_usd_b": 33.8163
    },
    {
     "area": "LTU",
-    "gdp_usd_b": 104.721,
-    "year": "2026",
-    "debt_pct_gdp": 44.7,
-    "debt_usd_b": 46.81028700000001
+    "gdp_usd_b": 110.416,
+    "year": "2027",
+    "debt_pct_gdp": 48.3,
+    "debt_usd_b": 53.33092799999999
    },
    {
-    "area": "PAN",
-    "gdp_usd_b": 96.471,
-    "year": "2026",
-    "debt_pct_gdp": 56.4,
-    "debt_usd_b": 54.409644
+    "area": "BLR",
+    "gdp_usd_b": 110.042,
+    "year": "2027",
+    "debt_pct_gdp": 30.2,
+    "debt_usd_b": 33.232684
    },
    {
     "area": "TZA",
-    "gdp_usd_b": 96.181,
-    "year": "2026",
-    "debt_pct_gdp": 48.1,
-    "debt_usd_b": 46.263061
+    "gdp_usd_b": 103.978,
+    "year": "2027",
+    "debt_pct_gdp": 46.6,
+    "debt_usd_b": 48.453748
+   },
+   {
+    "area": "PAN",
+    "gdp_usd_b": 102.708,
+    "year": "2027",
+    "debt_pct_gdp": 55.9,
+    "debt_usd_b": 57.413772
    },
    {
     "area": "URY",
-    "gdp_usd_b": 95.155,
-    "year": "2026",
-    "debt_pct_gdp": 67.7,
-    "debt_usd_b": 64.41993500000001
-   },
-   {
-    "area": "AZE",
-    "gdp_usd_b": 89.181,
-    "year": "2026",
-    "debt_pct_gdp": 16.5,
-    "debt_usd_b": 14.714865
+    "gdp_usd_b": 100.531,
+    "year": "2027",
+    "debt_pct_gdp": 68.7,
+    "debt_usd_b": 69.06479700000001
    },
    {
     "area": "SVN",
-    "gdp_usd_b": 88.869,
-    "year": "2026",
-    "debt_pct_gdp": 63.5,
-    "debt_usd_b": 56.431815
+    "gdp_usd_b": 92.935,
+    "year": "2027",
+    "debt_pct_gdp": 64,
+    "debt_usd_b": 59.4784
    },
    {
-    "area": "MMR",
-    "gdp_usd_b": 83.172,
-    "year": "2026",
-    "debt_pct_gdp": 53.3,
-    "debt_usd_b": 44.330676
+    "area": "AZE",
+    "gdp_usd_b": 91.783,
+    "year": "2027",
+    "debt_pct_gdp": 16.4,
+    "debt_usd_b": 15.052411999999999
    },
    {
     "area": "TKM",
-    "gdp_usd_b": 83,
-    "year": "2026",
-    "debt_pct_gdp": 2.9,
-    "debt_usd_b": 2.407
+    "gdp_usd_b": 90.457,
+    "year": "2027",
+    "debt_pct_gdp": 2.8,
+    "debt_usd_b": 2.5327959999999994
+   },
+   {
+    "area": "MMR",
+    "gdp_usd_b": 85.607,
+    "year": "2027",
+    "debt_pct_gdp": 54.6,
+    "debt_usd_b": 46.741422
    },
    {
     "area": "UGA",
-    "gdp_usd_b": 72.242,
-    "year": "2026",
-    "debt_pct_gdp": 55.1,
-    "debt_usd_b": 39.805342
-   },
-   {
-    "area": "ZWE",
-    "gdp_usd_b": 65.916,
-    "year": "2026",
-    "debt_pct_gdp": 33.5,
-    "debt_usd_b": 22.081859999999995
-   },
-   {
-    "area": "JOR",
-    "gdp_usd_b": 64.88,
-    "year": "2026",
-    "debt_pct_gdp": 82.5,
-    "debt_usd_b": 53.525999999999996
-   },
-   {
-    "area": "CMR",
-    "gdp_usd_b": 64.81,
-    "year": "2026",
-    "debt_pct_gdp": 40.1,
-    "debt_usd_b": 25.988810000000004
+    "gdp_usd_b": 80.409,
+    "year": "2027",
+    "debt_pct_gdp": 54.9,
+    "debt_usd_b": 44.144541
    },
    {
     "area": "PRY",
-    "gdp_usd_b": 64.001,
-    "year": "2026",
-    "debt_pct_gdp": 36.6,
-    "debt_usd_b": 23.424366000000006
+    "gdp_usd_b": 69.707,
+    "year": "2027",
+    "debt_pct_gdp": 37.9,
+    "debt_usd_b": 26.418953
+   },
+   {
+    "area": "CMR",
+    "gdp_usd_b": 69.49,
+    "year": "2027",
+    "debt_pct_gdp": 39.1,
+    "debt_usd_b": 27.170589999999997
+   },
+   {
+    "area": "ZWE",
+    "gdp_usd_b": 69.311,
+    "year": "2027",
+    "debt_pct_gdp": 30.6,
+    "debt_usd_b": 21.209166000000003
+   },
+   {
+    "area": "JOR",
+    "gdp_usd_b": 68.501,
+    "year": "2027",
+    "debt_pct_gdp": 81.4,
+    "debt_usd_b": 55.759814000000006
    },
    {
     "area": "TUN",
-    "gdp_usd_b": 62.738,
-    "year": "2026",
-    "debt_pct_gdp": 86.1,
-    "debt_usd_b": 54.017418
+    "gdp_usd_b": 62.854,
+    "year": "2027",
+    "debt_pct_gdp": 89.8,
+    "debt_usd_b": 56.442892
    },
    {
     "area": "SYR",
@@ -1252,25 +1252,39 @@
     "debt_usd_b": 18.0129
    },
    {
-    "area": "LBY",
-    "gdp_usd_b": 56.948,
-    "year": "2026",
-    "debt_pct_gdp": 125.2,
-    "debt_usd_b": 71.298896
-   },
-   {
     "area": "MAC",
-    "gdp_usd_b": 54.656,
-    "year": "2026",
+    "gdp_usd_b": 57.839,
+    "year": "2027",
     "debt_pct_gdp": 0,
     "debt_usd_b": 0.0
    },
    {
     "area": "KHM",
-    "gdp_usd_b": 54.18,
-    "year": "2026",
-    "debt_pct_gdp": 25.1,
-    "debt_usd_b": 13.59918
+    "gdp_usd_b": 57.752,
+    "year": "2027",
+    "debt_pct_gdp": 25.3,
+    "debt_usd_b": 14.611256000000001
+   },
+   {
+    "area": "LVA",
+    "gdp_usd_b": 56.377,
+    "year": "2027",
+    "debt_pct_gdp": 48.6,
+    "debt_usd_b": 27.399221999999998
+   },
+   {
+    "area": "LBY",
+    "gdp_usd_b": 55.749,
+    "year": "2027",
+    "debt_pct_gdp": 132.1,
+    "debt_usd_b": 73.644429
+   },
+   {
+    "area": "EST",
+    "gdp_usd_b": 53.853,
+    "year": "2027",
+    "debt_pct_gdp": 31.1,
+    "debt_usd_b": 16.748283
    },
    {
     "area": "BOL",
@@ -1280,102 +1294,102 @@
     "debt_usd_b": 53.950686000000005
    },
    {
-    "area": "LVA",
-    "gdp_usd_b": 53.162,
-    "year": "2026",
-    "debt_pct_gdp": 47,
-    "debt_usd_b": 24.98614
-   },
-   {
-    "area": "EST",
-    "gdp_usd_b": 51.029,
-    "year": "2026",
-    "debt_pct_gdp": 27.5,
-    "debt_usd_b": 14.032975
-   },
-   {
     "area": "BHR",
-    "gdp_usd_b": 46.018,
-    "year": "2026",
-    "debt_pct_gdp": 162.8,
-    "debt_usd_b": 74.917304
-   },
-   {
-    "area": "NPL",
-    "gdp_usd_b": 45.593,
-    "year": "2026",
-    "debt_pct_gdp": 49.4,
-    "debt_usd_b": 22.522942000000004
+    "gdp_usd_b": 52.535,
+    "year": "2027",
+    "debt_pct_gdp": 150.3,
+    "debt_usd_b": 78.960105
    },
    {
     "area": "GIN",
-    "gdp_usd_b": 45.307,
-    "year": "2026",
-    "debt_pct_gdp": 34.8,
-    "debt_usd_b": 15.766835999999998
-   },
-   {
-    "area": "CYP",
-    "gdp_usd_b": 44.292,
-    "year": "2026",
-    "debt_pct_gdp": 51.4,
-    "debt_usd_b": 22.766088
+    "gdp_usd_b": 49.987,
+    "year": "2027",
+    "debt_pct_gdp": 31.9,
+    "debt_usd_b": 15.945853
    },
    {
     "area": "GEO",
-    "gdp_usd_b": 44.109,
-    "year": "2026",
-    "debt_pct_gdp": 33.1,
-    "debt_usd_b": 14.600079000000001
+    "gdp_usd_b": 49.187,
+    "year": "2027",
+    "debt_pct_gdp": 32.4,
+    "debt_usd_b": 15.936587999999999
    },
    {
-    "area": "ISL",
-    "gdp_usd_b": 42.772,
-    "year": "2026",
-    "debt_pct_gdp": 54.6,
-    "debt_usd_b": 23.353512000000002
+    "area": "CYP",
+    "gdp_usd_b": 46.813,
+    "year": "2027",
+    "debt_pct_gdp": 46.7,
+    "debt_usd_b": 21.861671
    },
    {
-    "area": "ZMB",
-    "gdp_usd_b": 42.384,
-    "year": "2026",
-    "debt_pct_gdp": 82.1,
-    "debt_usd_b": 34.797264
-   },
-   {
-    "area": "HND",
-    "gdp_usd_b": 40.969,
-    "year": "2026",
-    "debt_pct_gdp": 44,
-    "debt_usd_b": 18.02636
-   },
-   {
-    "area": "GUY",
-    "gdp_usd_b": 40.341,
-    "year": "2026",
-    "debt_pct_gdp": 25.3,
-    "debt_usd_b": 10.206273000000001
+    "area": "NPL",
+    "gdp_usd_b": 46.64,
+    "year": "2027",
+    "debt_pct_gdp": 50.6,
+    "debt_usd_b": 23.59984
    },
    {
     "area": "HTI",
-    "gdp_usd_b": 39.389,
-    "year": "2026",
-    "debt_pct_gdp": 10.5,
-    "debt_usd_b": 4.135845000000001
+    "gdp_usd_b": 46.572,
+    "year": "2027",
+    "debt_pct_gdp": 9.4,
+    "debt_usd_b": 4.3777680000000005
+   },
+   {
+    "area": "ZMB",
+    "gdp_usd_b": 45.58,
+    "year": "2027",
+    "debt_pct_gdp": 77,
+    "debt_usd_b": 35.096599999999995
+   },
+   {
+    "area": "ISL",
+    "gdp_usd_b": 45.528,
+    "year": "2027",
+    "debt_pct_gdp": 52.9,
+    "debt_usd_b": 24.084312
+   },
+   {
+    "area": "GUY",
+    "gdp_usd_b": 43.53,
+    "year": "2027",
+    "debt_pct_gdp": 26,
+    "debt_usd_b": 11.3178
+   },
+   {
+    "area": "HND",
+    "gdp_usd_b": 43.522,
+    "year": "2027",
+    "debt_pct_gdp": 42.3,
+    "debt_usd_b": 18.409806
    },
    {
     "area": "SLV",
-    "gdp_usd_b": 39.379,
-    "year": "2026",
-    "debt_pct_gdp": 85,
-    "debt_usd_b": 33.47215
+    "gdp_usd_b": 41.783,
+    "year": "2027",
+    "debt_pct_gdp": 89.2,
+    "debt_usd_b": 37.270436000000004
    },
    {
     "area": "BIH",
-    "gdp_usd_b": 37.264,
-    "year": "2026",
-    "debt_pct_gdp": 31.4,
-    "debt_usd_b": 11.700896
+    "gdp_usd_b": 39.869,
+    "year": "2027",
+    "debt_pct_gdp": 33.7,
+    "debt_usd_b": 13.435853000000002
+   },
+   {
+    "area": "PNG",
+    "gdp_usd_b": 37.766,
+    "year": "2027",
+    "debt_pct_gdp": 42,
+    "debt_usd_b": 15.86172
+   },
+   {
+    "area": "MLI",
+    "gdp_usd_b": 37.762,
+    "year": "2027",
+    "debt_pct_gdp": 39,
+    "debt_usd_b": 14.72718
    },
    {
     "area": "SEN",
@@ -1385,18 +1399,18 @@
     "debt_usd_b": 47.346052
    },
    {
-    "area": "PNG",
-    "gdp_usd_b": 36.296,
-    "year": "2026",
-    "debt_pct_gdp": 46.8,
-    "debt_usd_b": 16.986528
+    "area": "BFA",
+    "gdp_usd_b": 34.704,
+    "year": "2027",
+    "debt_pct_gdp": 50.9,
+    "debt_usd_b": 17.664336000000002
    },
    {
-    "area": "MLI",
-    "gdp_usd_b": 34.909,
-    "year": "2026",
-    "debt_pct_gdp": 39.7,
-    "debt_usd_b": 13.858873
+    "area": "ALB",
+    "gdp_usd_b": 34.692,
+    "year": "2027",
+    "debt_pct_gdp": 48.6,
+    "debt_usd_b": 16.860312
    },
    {
     "area": "LBN",
@@ -1407,143 +1421,143 @@
    },
    {
     "area": "ARM",
-    "gdp_usd_b": 32.974,
-    "year": "2026",
-    "debt_pct_gdp": 48.1,
-    "debt_usd_b": 15.860494
-   },
-   {
-    "area": "ALB",
-    "gdp_usd_b": 32.769,
-    "year": "2026",
-    "debt_pct_gdp": 49.7,
-    "debt_usd_b": 16.286193
-   },
-   {
-    "area": "BFA",
-    "gdp_usd_b": 32.408,
-    "year": "2026",
-    "debt_pct_gdp": 51,
-    "debt_usd_b": 16.52808
+    "gdp_usd_b": 34.057,
+    "year": "2027",
+    "debt_pct_gdp": 48.4,
+    "debt_usd_b": 16.483588
    },
    {
     "area": "MNG",
-    "gdp_usd_b": 31.131,
-    "year": "2026",
-    "debt_pct_gdp": 44.1,
-    "debt_usd_b": 13.728771000000002
-   },
-   {
-    "area": "SDN",
-    "gdp_usd_b": 30.861,
-    "year": "2026",
-    "debt_pct_gdp": 334.4,
-    "debt_usd_b": 103.19918399999999
+    "gdp_usd_b": 33.769,
+    "year": "2027",
+    "debt_pct_gdp": 48.3,
+    "debt_usd_b": 16.310426999999997
    },
    {
     "area": "MLT",
-    "gdp_usd_b": 30.508,
-    "year": "2026",
+    "gdp_usd_b": 32.319,
+    "year": "2027",
     "debt_pct_gdp": 46.4,
-    "debt_usd_b": 14.155712
-   },
-   {
-    "area": "BEN",
-    "gdp_usd_b": 27.41,
-    "year": "2026",
-    "debt_pct_gdp": 58.1,
-    "debt_usd_b": 15.92521
-   },
-   {
-    "area": "TTO",
-    "gdp_usd_b": 26.818,
-    "year": "2026",
-    "debt_pct_gdp": 84.6,
-    "debt_usd_b": 22.688028
+    "debt_usd_b": 14.996016
    },
    {
     "area": "KGZ",
-    "gdp_usd_b": 26.687,
-    "year": "2026",
-    "debt_pct_gdp": 34,
-    "debt_usd_b": 9.07358
+    "gdp_usd_b": 30.016,
+    "year": "2027",
+    "debt_pct_gdp": 32.2,
+    "debt_usd_b": 9.665152
    },
    {
-    "area": "GAB",
-    "gdp_usd_b": 25.993,
-    "year": "2026",
-    "debt_pct_gdp": 83.7,
-    "debt_usd_b": 21.756141
+    "area": "BEN",
+    "gdp_usd_b": 29.824,
+    "year": "2027",
+    "debt_pct_gdp": 56.5,
+    "debt_usd_b": 16.85056
    },
    {
     "area": "NIC",
-    "gdp_usd_b": 25.404,
-    "year": "2026",
-    "debt_pct_gdp": 31.7,
-    "debt_usd_b": 8.053068
+    "gdp_usd_b": 28.933,
+    "year": "2027",
+    "debt_pct_gdp": 28.8,
+    "debt_usd_b": 8.332704
+   },
+   {
+    "area": "TTO",
+    "gdp_usd_b": 27.744,
+    "year": "2027",
+    "debt_pct_gdp": 83.1,
+    "debt_usd_b": 23.055263999999998
+   },
+   {
+    "area": "SDN",
+    "gdp_usd_b": 27.175,
+    "year": "2027",
+    "debt_pct_gdp": 274.1,
+    "debt_usd_b": 74.486675
    },
    {
     "area": "TCD",
-    "gdp_usd_b": 25.237,
-    "year": "2026",
-    "debt_pct_gdp": 31.1,
-    "debt_usd_b": 7.848706999999999
+    "gdp_usd_b": 26.933,
+    "year": "2027",
+    "debt_pct_gdp": 29.6,
+    "debt_usd_b": 7.972168
+   },
+   {
+    "area": "GAB",
+    "gdp_usd_b": 26.345,
+    "year": "2027",
+    "debt_pct_gdp": 92.4,
+    "debt_usd_b": 24.34278
    },
    {
     "area": "MOZ",
-    "gdp_usd_b": 24.769,
-    "year": "2026",
-    "debt_pct_gdp": 91,
-    "debt_usd_b": 22.539789999999996
-   },
-   {
-    "area": "JAM",
-    "gdp_usd_b": 23.906,
-    "year": "2026",
-    "debt_pct_gdp": 64.3,
-    "debt_usd_b": 15.371557999999999
+    "gdp_usd_b": 26.193,
+    "year": "2027",
+    "debt_pct_gdp": 98.6,
+    "debt_usd_b": 25.826298
    },
    {
     "area": "NER",
-    "gdp_usd_b": 23.367,
-    "year": "2026",
-    "debt_pct_gdp": 46.3,
-    "debt_usd_b": 10.818921
+    "gdp_usd_b": 25.355,
+    "year": "2027",
+    "debt_pct_gdp": 45.4,
+    "debt_usd_b": 11.51117
+   },
+   {
+    "area": "JAM",
+    "gdp_usd_b": 24.621,
+    "year": "2027",
+    "debt_pct_gdp": 64,
+    "debt_usd_b": 15.757439999999999
    },
    {
     "area": "MDA",
-    "gdp_usd_b": 22.223,
-    "year": "2026",
-    "debt_pct_gdp": 41.8,
-    "debt_usd_b": 9.289214
+    "gdp_usd_b": 23.894,
+    "year": "2027",
+    "debt_pct_gdp": 43.6,
+    "debt_usd_b": 10.417784
    },
    {
     "area": "BWA",
-    "gdp_usd_b": 22.125,
-    "year": "2026",
-    "debt_pct_gdp": 40.3,
-    "debt_usd_b": 8.916374999999999
-   },
-   {
-    "area": "MKD",
-    "gdp_usd_b": 21.236,
-    "year": "2026",
-    "debt_pct_gdp": 53.8,
-    "debt_usd_b": 11.424968
+    "gdp_usd_b": 23.701,
+    "year": "2027",
+    "debt_pct_gdp": 45.5,
+    "debt_usd_b": 10.783955
    },
    {
     "area": "TJK",
-    "gdp_usd_b": 21.114,
-    "year": "2026",
-    "debt_pct_gdp": 18.3,
-    "debt_usd_b": 3.863862
+    "gdp_usd_b": 23.045,
+    "year": "2027",
+    "debt_pct_gdp": 18.7,
+    "debt_usd_b": 4.309415
+   },
+   {
+    "area": "MKD",
+    "gdp_usd_b": 22.786,
+    "year": "2027",
+    "debt_pct_gdp": 54.6,
+    "debt_usd_b": 12.441156000000001
    },
    {
     "area": "MDG",
-    "gdp_usd_b": 20.975,
-    "year": "2026",
-    "debt_pct_gdp": 49.8,
-    "debt_usd_b": 10.44555
+    "gdp_usd_b": 22.723,
+    "year": "2027",
+    "debt_pct_gdp": 50.6,
+    "debt_usd_b": 11.497838
+   },
+   {
+    "area": "RWA",
+    "gdp_usd_b": 20.166,
+    "year": "2027",
+    "debt_pct_gdp": 63.4,
+    "debt_usd_b": 12.785244
+   },
+   {
+    "area": "MWI",
+    "gdp_usd_b": 19.999,
+    "year": "2027",
+    "debt_pct_gdp": 75,
+    "debt_usd_b": 14.99925
    },
    {
     "area": "AFG",
@@ -1553,53 +1567,46 @@
     "debt_usd_b": 1.498036
    },
    {
-    "area": "COG",
-    "gdp_usd_b": 19.115,
-    "year": "2026",
-    "debt_pct_gdp": 80.5,
-    "debt_usd_b": 15.387575
-   },
-   {
-    "area": "BRN",
-    "gdp_usd_b": 18.873,
-    "year": "2026",
-    "debt_pct_gdp": 1.3,
-    "debt_usd_b": 0.24534900000000004
-   },
-   {
-    "area": "RWA",
-    "gdp_usd_b": 18.673,
-    "year": "2026",
-    "debt_pct_gdp": 63.4,
-    "debt_usd_b": 11.838681999999999
-   },
-   {
     "area": "LAO",
-    "gdp_usd_b": 18.388,
-    "year": "2026",
-    "debt_pct_gdp": 79.8,
-    "debt_usd_b": 14.673624
-   },
-   {
-    "area": "MWI",
-    "gdp_usd_b": 18.309,
-    "year": "2026",
-    "debt_pct_gdp": 78,
-    "debt_usd_b": 14.281020000000002
-   },
-   {
-    "area": "BHS",
-    "gdp_usd_b": 18.279,
-    "year": "2026",
-    "debt_pct_gdp": 70.2,
-    "debt_usd_b": 12.831858
+    "gdp_usd_b": 19.682,
+    "year": "2027",
+    "debt_pct_gdp": 71.9,
+    "debt_usd_b": 14.151358
    },
    {
     "area": "NAM",
-    "gdp_usd_b": 17.938,
-    "year": "2026",
-    "debt_pct_gdp": 67.5,
-    "debt_usd_b": 12.108149999999998
+    "gdp_usd_b": 19.501,
+    "year": "2027",
+    "debt_pct_gdp": 67.8,
+    "debt_usd_b": 13.221677999999999
+   },
+   {
+    "area": "BHS",
+    "gdp_usd_b": 19.141,
+    "year": "2027",
+    "debt_pct_gdp": 65.4,
+    "debt_usd_b": 12.518214
+   },
+   {
+    "area": "COG",
+    "gdp_usd_b": 18.964,
+    "year": "2027",
+    "debt_pct_gdp": 77.6,
+    "debt_usd_b": 14.716064
+   },
+   {
+    "area": "BRN",
+    "gdp_usd_b": 18.249,
+    "year": "2027",
+    "debt_pct_gdp": 1.4,
+    "debt_usd_b": 0.255486
+   },
+   {
+    "area": "MUS",
+    "gdp_usd_b": 18.157,
+    "year": "2027",
+    "debt_pct_gdp": 88.3,
+    "debt_usd_b": 16.032631
    },
    {
     "area": "WBG",
@@ -1609,228 +1616,228 @@
     "debt_usd_b": 9.596353
    },
    {
-    "area": "MUS",
-    "gdp_usd_b": 16.944,
-    "year": "2026",
-    "debt_pct_gdp": 87.6,
-    "debt_usd_b": 14.842943999999997
-   },
-   {
     "area": "SOM",
-    "gdp_usd_b": 14.82,
-    "year": "2026",
+    "gdp_usd_b": 16.017,
+    "year": "2027",
     "debt_pct_gdp": null,
     "debt_usd_b": null
-   },
-   {
-    "area": "MRT",
-    "gdp_usd_b": 14.264,
-    "year": "2026",
-    "debt_pct_gdp": 38.3,
-    "debt_usd_b": 5.463112
    },
    {
     "area": "UVK",
-    "gdp_usd_b": 14.154,
-    "year": "2026",
-    "debt_pct_gdp": 18.1,
-    "debt_usd_b": 2.5618740000000004
+    "gdp_usd_b": 15.517,
+    "year": "2027",
+    "debt_pct_gdp": 18.8,
+    "debt_usd_b": 2.917196
+   },
+   {
+    "area": "MRT",
+    "gdp_usd_b": 14.794,
+    "year": "2027",
+    "debt_pct_gdp": 38.5,
+    "debt_usd_b": 5.695690000000001
    },
    {
     "area": "TGO",
-    "gdp_usd_b": 13.141,
-    "year": "2026",
-    "debt_pct_gdp": 64.7,
-    "debt_usd_b": 8.502227
+    "gdp_usd_b": 14.134,
+    "year": "2027",
+    "debt_pct_gdp": 63,
+    "debt_usd_b": 8.90442
+   },
+   {
+    "area": "MNE",
+    "gdp_usd_b": 10.751,
+    "year": "2027",
+    "debt_pct_gdp": 61.1,
+    "debt_usd_b": 6.568860999999999
    },
    {
     "area": "YEM",
-    "gdp_usd_b": 10.982,
-    "year": "2026",
+    "gdp_usd_b": 10.68,
+    "year": "2027",
     "debt_pct_gdp": null,
     "debt_usd_b": null
    },
    {
-    "area": "MNE",
-    "gdp_usd_b": 10.123,
-    "year": "2026",
-    "debt_pct_gdp": 66.8,
-    "debt_usd_b": 6.762163999999999
-   },
-   {
     "area": "LIE",
-    "gdp_usd_b": 9.592,
-    "year": "2026",
+    "gdp_usd_b": 9.805,
+    "year": "2027",
     "debt_pct_gdp": 0.5,
-    "debt_usd_b": 0.04796
+    "debt_usd_b": 0.049025
    },
    {
     "area": "SLE",
-    "gdp_usd_b": 8.52,
-    "year": "2026",
-    "debt_pct_gdp": 50.1,
-    "debt_usd_b": 4.26852
+    "gdp_usd_b": 8.835,
+    "year": "2027",
+    "debt_pct_gdp": 45.4,
+    "debt_usd_b": 4.01109
    },
    {
     "area": "BRB",
-    "gdp_usd_b": 8.256,
-    "year": "2026",
-    "debt_pct_gdp": 93.8,
-    "debt_usd_b": 7.744128
+    "gdp_usd_b": 8.698,
+    "year": "2027",
+    "debt_pct_gdp": 88.4,
+    "debt_usd_b": 7.689032000000001
    },
    {
     "area": "MDV",
-    "gdp_usd_b": 8.148,
-    "year": "2026",
-    "debt_pct_gdp": 130.7,
-    "debt_usd_b": 10.649435999999998
+    "gdp_usd_b": 8.671,
+    "year": "2027",
+    "debt_pct_gdp": 130.3,
+    "debt_usd_b": 11.298313
    },
    {
     "area": "SSD",
-    "gdp_usd_b": 7.983,
-    "year": "2026",
-    "debt_pct_gdp": 43.2,
-    "debt_usd_b": 3.448656
+    "gdp_usd_b": 8.668,
+    "year": "2027",
+    "debt_pct_gdp": 43,
+    "debt_usd_b": 3.72724
    },
    {
     "area": "BDI",
-    "gdp_usd_b": 7.606,
-    "year": "2026",
-    "debt_pct_gdp": 40.4,
-    "debt_usd_b": 3.0728239999999998
+    "gdp_usd_b": 8.455,
+    "year": "2027",
+    "debt_pct_gdp": 41.1,
+    "debt_usd_b": 3.475005
    },
    {
     "area": "FJI",
-    "gdp_usd_b": 6.568,
-    "year": "2026",
-    "debt_pct_gdp": 78.9,
-    "debt_usd_b": 5.182151999999999
-   },
-   {
-    "area": "SWZ",
-    "gdp_usd_b": 6.054,
-    "year": "2026",
-    "debt_pct_gdp": 52.5,
-    "debt_usd_b": 3.1783500000000005
+    "gdp_usd_b": 6.89,
+    "year": "2027",
+    "debt_pct_gdp": 81.8,
+    "debt_usd_b": 5.636019999999999
    },
    {
     "area": "SUR",
-    "gdp_usd_b": 5.981,
-    "year": "2026",
-    "debt_pct_gdp": 85.1,
-    "debt_usd_b": 5.089831
+    "gdp_usd_b": 6.517,
+    "year": "2027",
+    "debt_pct_gdp": 72.1,
+    "debt_usd_b": 4.698757
+   },
+   {
+    "area": "SWZ",
+    "gdp_usd_b": 6.415,
+    "year": "2027",
+    "debt_pct_gdp": 54.4,
+    "debt_usd_b": 3.48976
    },
    {
     "area": "LBR",
-    "gdp_usd_b": 5.715,
-    "year": "2026",
-    "debt_pct_gdp": 54,
-    "debt_usd_b": 3.0861
+    "gdp_usd_b": 6.123,
+    "year": "2027",
+    "debt_pct_gdp": 55.1,
+    "debt_usd_b": 3.3737730000000004
    },
    {
     "area": "CAF",
-    "gdp_usd_b": 5.079,
-    "year": "2026",
-    "debt_pct_gdp": 43.5,
-    "debt_usd_b": 2.209365
-   },
-   {
-    "area": "AND",
-    "gdp_usd_b": 4.916,
-    "year": "2026",
-    "debt_pct_gdp": 27.8,
-    "debt_usd_b": 1.366648
+    "gdp_usd_b": 5.411,
+    "year": "2027",
+    "debt_pct_gdp": 44.5,
+    "debt_usd_b": 2.407895
    },
    {
     "area": "DJI",
-    "gdp_usd_b": 4.87,
-    "year": "2026",
-    "debt_pct_gdp": 28.7,
-    "debt_usd_b": 1.39769
+    "gdp_usd_b": 5.236,
+    "year": "2027",
+    "debt_pct_gdp": 25.9,
+    "debt_usd_b": 1.3561239999999999
+   },
+   {
+    "area": "AND",
+    "gdp_usd_b": 5.138,
+    "year": "2027",
+    "debt_pct_gdp": 26.6,
+    "debt_usd_b": 1.366708
    },
    {
     "area": "ABW",
-    "gdp_usd_b": 4.679,
-    "year": "2026",
-    "debt_pct_gdp": 59.6,
-    "debt_usd_b": 2.788684
+    "gdp_usd_b": 4.898,
+    "year": "2027",
+    "debt_pct_gdp": 56.1,
+    "debt_usd_b": 2.7477780000000003
    },
    {
     "area": "BTN",
-    "gdp_usd_b": 3.909,
-    "year": "2026",
-    "debt_pct_gdp": 116.2,
-    "debt_usd_b": 4.542258
-   },
-   {
-    "area": "BLZ",
-    "gdp_usd_b": 3.444,
-    "year": "2026",
-    "debt_pct_gdp": 64.6,
-    "debt_usd_b": 2.224824
+    "gdp_usd_b": 4.392,
+    "year": "2027",
+    "debt_pct_gdp": 116.7,
+    "debt_usd_b": 5.125464000000001
    },
    {
     "area": "CPV",
-    "gdp_usd_b": 3.389,
-    "year": "2026",
-    "debt_pct_gdp": 109.9,
-    "debt_usd_b": 3.724511
+    "gdp_usd_b": 3.645,
+    "year": "2027",
+    "debt_pct_gdp": 103.6,
+    "debt_usd_b": 3.7762199999999995
    },
    {
-    "area": "LSO",
-    "gdp_usd_b": 3.102,
-    "year": "2026",
-    "debt_pct_gdp": 47.5,
-    "debt_usd_b": 1.47345
+    "area": "BLZ",
+    "gdp_usd_b": 3.556,
+    "year": "2027",
+    "debt_pct_gdp": 65.8,
+    "debt_usd_b": 2.339848
    },
    {
     "area": "GMB",
-    "gdp_usd_b": 3.018,
-    "year": "2026",
-    "debt_pct_gdp": 67.4,
-    "debt_usd_b": 2.034132
+    "gdp_usd_b": 3.264,
+    "year": "2027",
+    "debt_pct_gdp": 70.4,
+    "debt_usd_b": 2.2978560000000003
+   },
+   {
+    "area": "LSO",
+    "gdp_usd_b": 3.218,
+    "year": "2027",
+    "debt_pct_gdp": 48,
+    "debt_usd_b": 1.54464
    },
    {
     "area": "GNB",
-    "gdp_usd_b": 2.944,
-    "year": "2026",
-    "debt_pct_gdp": 73.9,
-    "debt_usd_b": 2.175616
+    "gdp_usd_b": 3.173,
+    "year": "2027",
+    "debt_pct_gdp": 72,
+    "debt_usd_b": 2.2845600000000004
    },
    {
     "area": "LCA",
-    "gdp_usd_b": 2.757,
-    "year": "2026",
-    "debt_pct_gdp": 78.1,
-    "debt_usd_b": 2.1532169999999997
-   },
-   {
-    "area": "SMR",
-    "gdp_usd_b": 2.434,
-    "year": "2026",
-    "debt_pct_gdp": 56.8,
-    "debt_usd_b": 1.3825120000000002
+    "gdp_usd_b": 2.877,
+    "year": "2027",
+    "debt_pct_gdp": 78.2,
+    "debt_usd_b": 2.2498139999999998
    },
    {
     "area": "ATG",
-    "gdp_usd_b": 2.391,
-    "year": "2026",
-    "debt_pct_gdp": 66.8,
-    "debt_usd_b": 1.5971879999999998
+    "gdp_usd_b": 2.508,
+    "year": "2027",
+    "debt_pct_gdp": 65.8,
+    "debt_usd_b": 1.650264
+   },
+   {
+    "area": "SMR",
+    "gdp_usd_b": 2.506,
+    "year": "2027",
+    "debt_pct_gdp": 54.5,
+    "debt_usd_b": 1.36577
    },
    {
     "area": "SYC",
-    "gdp_usd_b": 2.366,
-    "year": "2026",
-    "debt_pct_gdp": 52.7,
-    "debt_usd_b": 1.246882
+    "gdp_usd_b": 2.489,
+    "year": "2027",
+    "debt_pct_gdp": 52,
+    "debt_usd_b": 1.2942799999999999
    },
    {
     "area": "TLS",
-    "gdp_usd_b": 2.17,
-    "year": "2026",
+    "gdp_usd_b": 2.317,
+    "year": "2027",
     "debt_pct_gdp": 13.9,
-    "debt_usd_b": 0.30163
+    "debt_usd_b": 0.32206300000000004
+   },
+   {
+    "area": "SLB",
+    "gdp_usd_b": 1.998,
+    "year": "2027",
+    "debt_pct_gdp": 34.1,
+    "debt_usd_b": 0.681318
    },
    {
     "area": "ERI",
@@ -1840,145 +1847,138 @@
     "debt_usd_b": 5.161128
    },
    {
-    "area": "SLB",
-    "gdp_usd_b": 1.866,
-    "year": "2026",
-    "debt_pct_gdp": 32.1,
-    "debt_usd_b": 0.5989860000000001
-   },
-   {
     "area": "COM",
-    "gdp_usd_b": 1.728,
-    "year": "2026",
-    "debt_pct_gdp": 34.7,
-    "debt_usd_b": 0.599616
+    "gdp_usd_b": 1.827,
+    "year": "2027",
+    "debt_pct_gdp": 34.1,
+    "debt_usd_b": 0.623007
    },
    {
     "area": "GRD",
-    "gdp_usd_b": 1.554,
-    "year": "2026",
-    "debt_pct_gdp": 66.8,
-    "debt_usd_b": 1.0380719999999999
+    "gdp_usd_b": 1.629,
+    "year": "2027",
+    "debt_pct_gdp": 67.2,
+    "debt_usd_b": 1.094688
    },
    {
     "area": "VUT",
-    "gdp_usd_b": 1.386,
-    "year": "2026",
-    "debt_pct_gdp": 36.6,
-    "debt_usd_b": 0.507276
+    "gdp_usd_b": 1.466,
+    "year": "2027",
+    "debt_pct_gdp": 37.5,
+    "debt_usd_b": 0.54975
    },
    {
     "area": "WSM",
-    "gdp_usd_b": 1.347,
-    "year": "2026",
-    "debt_pct_gdp": 18.6,
-    "debt_usd_b": 0.25054200000000004
+    "gdp_usd_b": 1.427,
+    "year": "2027",
+    "debt_pct_gdp": 19.3,
+    "debt_usd_b": 0.275411
    },
    {
     "area": "VCT",
-    "gdp_usd_b": 1.27,
-    "year": "2026",
-    "debt_pct_gdp": 111.6,
-    "debt_usd_b": 1.41732
-   },
-   {
-    "area": "KNA",
-    "gdp_usd_b": 1.147,
-    "year": "2026",
-    "debt_pct_gdp": 65.1,
-    "debt_usd_b": 0.7466969999999999
+    "gdp_usd_b": 1.334,
+    "year": "2027",
+    "debt_pct_gdp": 117.1,
+    "debt_usd_b": 1.562114
    },
    {
     "area": "STP",
-    "gdp_usd_b": 1.123,
-    "year": "2026",
-    "debt_pct_gdp": 55.9,
-    "debt_usd_b": 0.627757
+    "gdp_usd_b": 1.248,
+    "year": "2027",
+    "debt_pct_gdp": 54.2,
+    "debt_usd_b": 0.676416
+   },
+   {
+    "area": "KNA",
+    "gdp_usd_b": 1.214,
+    "year": "2027",
+    "debt_pct_gdp": 69.2,
+    "debt_usd_b": 0.8400880000000001
    },
    {
     "area": "DMA",
-    "gdp_usd_b": 0.788,
-    "year": "2026",
-    "debt_pct_gdp": 99.7,
-    "debt_usd_b": 0.7856360000000001
+    "gdp_usd_b": 0.82,
+    "year": "2027",
+    "debt_pct_gdp": 97.1,
+    "debt_usd_b": 0.7962199999999998
    },
    {
     "area": "TON",
-    "gdp_usd_b": 0.727,
-    "year": "2026",
-    "debt_pct_gdp": 24,
-    "debt_usd_b": 0.17448
+    "gdp_usd_b": 0.775,
+    "year": "2027",
+    "debt_pct_gdp": 28.4,
+    "debt_usd_b": 0.2201
    },
    {
     "area": "FSM",
-    "gdp_usd_b": 0.531,
-    "year": "2026",
-    "debt_pct_gdp": 7.7,
-    "debt_usd_b": 0.040887
+    "gdp_usd_b": 0.564,
+    "year": "2027",
+    "debt_pct_gdp": 7.4,
+    "debt_usd_b": 0.041735999999999995
    },
    {
     "area": "KIR",
-    "gdp_usd_b": 0.402,
-    "year": "2026",
-    "debt_pct_gdp": 7.7,
-    "debt_usd_b": 0.030954000000000002
+    "gdp_usd_b": 0.42,
+    "year": "2027",
+    "debt_pct_gdp": 15.7,
+    "debt_usd_b": 0.06594
    },
    {
     "area": "PLW",
-    "gdp_usd_b": 0.373,
-    "year": "2026",
-    "debt_pct_gdp": 53.8,
-    "debt_usd_b": 0.200674
+    "gdp_usd_b": 0.397,
+    "year": "2027",
+    "debt_pct_gdp": 55.5,
+    "debt_usd_b": 0.220335
    },
    {
     "area": "MHL",
-    "gdp_usd_b": 0.338,
-    "year": "2026",
-    "debt_pct_gdp": 13.9,
-    "debt_usd_b": 0.04698200000000001
+    "gdp_usd_b": 0.366,
+    "year": "2027",
+    "debt_pct_gdp": 12.6,
+    "debt_usd_b": 0.046116000000000004
    },
    {
     "area": "NRU",
-    "gdp_usd_b": 0.196,
-    "year": "2026",
-    "debt_pct_gdp": 2.6,
-    "debt_usd_b": 0.005096000000000001
+    "gdp_usd_b": 0.215,
+    "year": "2027",
+    "debt_pct_gdp": 1.6,
+    "debt_usd_b": 0.0034400000000000003
    },
    {
     "area": "TUV",
-    "gdp_usd_b": 0.083,
-    "year": "2026",
-    "debt_pct_gdp": 2.5,
-    "debt_usd_b": 0.002075
+    "gdp_usd_b": 0.088,
+    "year": "2027",
+    "debt_pct_gdp": 2.8,
+    "debt_usd_b": 0.0024639999999999996
    }
   ],
   "n_countries_total": 195,
-  "world_gdp_usd_b": 128003.776,
-  "world_gdp_year": "2026",
-  "world_debt_pct_gdp": 94.27016916141783,
-  "world_debt_usd_b": 120669.37616820235
+  "world_gdp_usd_b": 135093.196,
+  "world_gdp_year": "2027",
+  "world_debt_pct_gdp": 95.5571084971412,
+  "world_debt_usd_b": 129091.15187397561
  },
  "bitcoin": {
-  "price_usd": 49214.1484375,
-  "market_cap_usd": 990817992485.6445,
+  "price_usd": 49211.53125,
+  "market_cap_usd": 990774066763.8057,
   "btc_rank": 15,
-  "volatility_pct": 41.72457941283466,
-  "turnover_usd": 33141893543.644062,
-  "broad_yoy_pct": 0.81639216626113,
+  "volatility_pct": 41.70111507230613,
+  "turnover_usd": 26314170897.509617,
+  "broad_yoy_pct": 0.8163849434914994,
   "lineup": [
    {
     "label": "Broad money — 13 economies with live data",
-    "usd": 119856380118330.92,
+    "usd": 120965526554135.53,
     "note": "The 13 economies on the Money Supply page with a real, current figure today — a genuine floor under the true global figure, not the whole world's money supply."
    },
    {
     "label": "Gold — all above-ground supply",
-    "usd": 24963647820151.863,
+    "usd": 24953912487935.277,
     "note": "Every ounce ever mined, at today's price — not just central-bank reserves, and deliberately NOT added into the money-supply bar above it."
    },
    {
     "label": "Bitcoin — total market cap",
-    "usd": 990817992485.6445,
+    "usd": 990774066763.8057,
     "note": "21 million coins, fixed by consensus rule — the fixed point this whole lineup is measured against."
    }
   ]
