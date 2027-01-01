@@ -134,7 +134,7 @@ def main():
                         # the middle of the line's first plain word
                         xy = line.evaluate("""e => { const w = document.createTreeWalker(e, NodeFilter.SHOW_TEXT); let n;
                           while ((n = w.nextNode())) { if (n.parentNode.closest('a, mark, .notelink')) continue;
-                            const m = /[^\\s\\-־.,;:!?«»“”‘’(){}]{2,}/.exec(n.data); if (!m) continue;
+                            const m = /[^\\s\\-־.,;:!?«»“”‘’(){}']{3,}/.exec(n.data); if (!m) continue;
                             const r = document.createRange(); r.setStart(n, m.index); r.setEnd(n, m.index + m[0].length);
                             const b = r.getClientRects()[0]; return [b.x + b.width / 2, b.y + b.height / 2]; } return null; }""")
                         if not xy:
