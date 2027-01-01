@@ -43,7 +43,7 @@ head: The scroll says ‘the mountains’ where ours says ‘the uneven places�
 * 3 והררים 38:8 1270-1457
 sg: and mountains | y montes | et des montagnes
 why: ‘I will level mountains’. The Greek translation also has mountains. Our word is rare, and its sense is less clear. | «Allanaré montes». La traducción griega también dice montes. Nuestra palabra es rara y de sentido menos claro. | « J’aplanirai des montagnes ». La traduction grecque a aussi des montagnes. Notre mot est rare et son sens moins clair.
-* 4 ואושר 38:8 1115-1240
+* 4 ואושר 38:8 1120-1265
 sg: and I will level | y allanaré | et j’aplanirai
 og: I will level | allanaré | j’aplanirai
 why: A small stroke before the word is read as ‘and’. The verb itself matches the written form of ours. | Un trazo pequeño antes de la palabra se lee como «y». El verbo coincide con la forma escrita del nuestro. | Un petit trait avant le mot se lit « et ». Le verbe correspond à la forme écrite du nôtre.
@@ -502,7 +502,11 @@ head: The scroll has ‘not’ where ours has ‘to me’, says ‘one will say�
 9 all|todos|tous = 18 | 16 | 20
 10 who were inflamed|los que se enfurecían|ceux qui étaient enflammés = 19-21 | 17-20 | 21-24
 11 against him|contra él|contre lui = 22-23 | 21-22 | 25-26
-* 3 יאמר 39:4 795-920
+* 2 לא 39:4 948-1035
+sg: not | no | non
+why: The scroll has the two letters that usually mean ‘not’, though it mostly writes that word with one letter more. Ours has ‘to me’. We do not try to say what the scribe meant. | El rollo tiene las dos letras que suelen significar «no», aunque casi siempre escribe esa palabra con una letra más. El nuestro dice «a mí». No intentamos decir qué quiso expresar el escriba. | Le rouleau a les deux lettres qui veulent d’ordinaire dire « non », bien qu’il écrive le plus souvent ce mot avec une lettre de plus. Le nôtre a « à moi ». Nous ne cherchons pas à dire ce que le scribe voulait dire.
+?
+* 3 יאמר 39:4 808-945
 sg: one will say | se dirá | on dira
 og: one says | se dice | dit-on
 why: A different form of the same verb, pointing to the future. | Otra forma del mismo verbo, en futuro. | Une autre forme du même verbe, au futur.
@@ -511,10 +515,6 @@ sg: they will come | vendrán | ils viendront
 og: he will come | vendrá | il viendra
 why: Ours has a singular verb; the scroll’s plural agrees with ‘all who were inflamed’. | El nuestro tiene el verbo en singular; el plural del rollo concuerda con «todos los que se enfurecían». | Le nôtre a un verbe au singulier ; le pluriel du rouleau s’accorde avec « tous ceux qui étaient enflammés ».
 * 8 יבושו 39:4 138-256 -and
-* 2 לא 39:4 945-1030
-sg: not | no | non
-why: The scroll has the two letters that usually mean ‘not’, though it mostly writes that word with one letter more. Ours has ‘to me’. We do not try to say what the scribe meant. | El rollo tiene las dos letras que suelen significar «no», aunque casi siempre escribe esa palabra con una letra más. El nuestro dice «a mí». No intentamos decir qué quiso expresar el escriba. | Le rouleau a les deux lettres qui veulent d’ordinaire dire « non », bien qu’il écrive le plus souvent ce mot avec une lettre de plus. Le nôtre a « à moi ». Nous ne cherchons pas à dire ce que le scribe voulait dire.
-?
 
 == 25 39:5
 0 in Jehovah|en Jehová|en Jéhovah = 0-1 | 0-1 | 0-1
