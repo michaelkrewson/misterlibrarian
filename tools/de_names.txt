@@ -184,3 +184,7 @@ Beelzeboul=Beelzebul
 Nineveh=Ninive
 Abel=Abel
 Samaritan=Samarit
+Gehenna=Gehenna
+Pilate=Pilatus
+Galileans=Galiläer
+Siloam=Siloah
