@@ -1,6 +1,6 @@
 # Psalm 23 and the Madrid Hebrew Bible of 1280 (BH MSS 1): lines 22-29 of the right column of one page, laid
 # out as poetry. Format: see assemble.py. Read letter for letter against our Hebrew: no wording differences found.
-# A small hole sits between lines 24 and 25 and takes no letter. The vowel points and accents were not compared.
+# A small hole sits between lines 24 and 25 and takes no letter (noted on 23:3 and 23:4). The vowel points and accents were not compared.
 # Not checked by a Hebrew specialist.
 == 1 1:22-22 eq
 0 a psalm|salmo|psaume = 0-1 | 0 | 0
@@ -18,6 +18,7 @@
 5 rest|reposo|repos = 13 | 11 | 13
 6 he leads me|me conduce|il me conduit = 14-16 | 12-13 | 14-16
 == 3 1:24-24 eq
+damage: A small hole sits just below the word for “for the sake of”; no letter is lost. | Hay un agujero pequeño justo debajo de la palabra «por causa de»; no falta ninguna letra. | Un petit trou se trouve juste sous le mot « à cause de » ; aucune lettre ne manque.
 0 my soul (life)|mi alma (vida)|mon âme (vie) = 2-3 | 3-4 | 3-4
 1 he brings back|hace volver|il ramène = 0-1,4 | 0-2 | 0-2
 2 he guides me|me guía|il me guide = 5-7 | 5-6 | 5-7
@@ -26,6 +27,7 @@
 5 for the sake of|por causa de|à cause de = 12-15 | 12-14 | 14-16
 6 his name|su nombre|son nom = 16-17 | 15-16 | 17-18
 == 4 1:25-26 eq
+damage: A small hole sits just above the word for “you”; no letter is lost. | Hay un agujero pequeño justo encima de la palabra «tú»; no falta ninguna letra. | Un petit trou se trouve juste au-dessus du mot « toi » ; aucune lettre ne manque.
 0 even|aun|même = 0 | 0 | 0
 1 when (that)|cuando (que)|quand (que) = 1 | - | 1
 2 I walk|ande|je marche = 2-3 | 1 | 2-3
@@ -48,7 +50,7 @@
 3 in front of|frente a|en face de = 6-8 | 5-6 | 6-7
 4 my foes|mis adversarios|mes adversaires = 9-10 | 7-8 | 8-9
 5 you have made rich|has engrasado|tu as engraissé = 11-13,16 | 9-10 | 10-13
-6 with oil|con aceite|avec l’huile = 17-18 | 11-12 | -
+6 with oil|con aceite|avec de l’huile = 17-18 | 11-12 | 10-13
 7 my head|mi cabeza|ma tête = 14-15 | 13-14 | 14-15
 8 my cup|mi copa|ma coupe = 19-20 | 15-16 | 16-17
 9 (is) overflowing|(está) rebosante|(est) débordante = 21 | 17 | 18
