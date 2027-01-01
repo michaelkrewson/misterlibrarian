@@ -370,7 +370,7 @@
     var where = columns(v).map(function (c) {
       var first = data.images[c.col].first || 1;   // a picture may begin partway down its column
       return T.column(c.col, c.lines[0] + first - 1, c.lines[c.lines.length - 1] + first - 1);
-    }).join("; ");
+    }).join(L === "fr" ? "\u00a0; " : "; ");
     panel.appendChild(el("p", "ms-small", T.lines(where) + (v.diffs.length ? T.boxes : "")));
 
     var credit = el("p", "ms-small"), image = data.images[v.lines[0][0]];
