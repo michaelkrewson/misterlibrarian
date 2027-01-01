@@ -24,7 +24,9 @@ def interact(page, name, ch, cls):
     wait = page.wait_for_timeout
     esc = lambda: (page.evaluate("document.querySelector('.ms-x')?.click()"), page.keyboard.press("Escape"), wait(150))
     opened = lambda: page.locator(".ms-panel .ms-word").count()
-    vid = f"v{ch}-1"
+    vid = f"v{ch}-1" if ch.isdigit() else "v1"
+    second = f"v{ch}-2" if ch.isdigit() else "v2"
+    orig = ".heb" if ch.isdigit() else ".grk"
     # where the middle of the n-th word of a verse line is on screen
     at = """([id, cls, n]) => { const e = document.querySelector('#' + id + ' ' + cls); e.scrollIntoView({block: 'center', behavior: 'instant'});
         const w = document.createTreeWalker(e, NodeFilter.SHOW_TEXT); let t, i = 0;
@@ -33,7 +35,7 @@ def interact(page, name, ch, cls):
             const r = document.createRange(); r.setStart(t, m.index); r.setEnd(t, m.index + m[0].length); window.__r = r;
             const b = r.getClientRects()[0]; return [b.x + b.width / 2, b.y + b.height / 2]; } } return null; }"""
     esc()
-    for sel in (".heb", cls):
+    for sel in (orig, cls):
         page.evaluate(at, [vid, sel, 1])
         page.evaluate("() => { const s = getSelection(); s.removeAllRanges(); s.addRange(window.__r); }")
         try:
@@ -65,7 +67,7 @@ def interact(page, name, ch, cls):
         if not page.evaluate("document.documentElement.classList.contains('agv-on')"):
             bad.append(f"{name}: discuss mode did not start")
         else:
-            page.touchscreen.tap(*page.evaluate(at, [f"v{ch}-2", cls, 1]))
+            page.touchscreen.tap(*page.evaluate(at, [second, cls, 1]))
             wait(300)
             if opened():
                 bad.append(f"{name}: in discuss mode a tap opened the scroll panel")
@@ -114,24 +116,25 @@ def main():
             ctx.route("**/*", lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
         for ch in a.chapters:
             for suffix in ("", ".es", ".fr"):
-                name = f"isaiah-{ch}{suffix}.html"
+                name = f"{'isaiah-' if ch.isdigit() else ''}{ch}{suffix}.html"
                 page = ctx.new_page()
                 errors = []
                 page.on("pageerror", lambda e: errors.append(str(e)))
                 page.goto(f"{base}/{name}", wait_until="load")
                 page.wait_for_function("window.msMisfits", timeout=20000)
                 bad += [f"{name}: misfit {m}" for m in page.evaluate("msMisfits()")]
-                ids = page.eval_on_selector_all(f'article.chapter .vrs[id^="v{ch}-"]', "x => x.map(e => e.id)")
+                pre = f"v{ch}-" if ch.isdigit() else "v"
+                ids = page.eval_on_selector_all(f'article.chapter .vrs[id^="{pre}"]', "x => x.map(e => e.id)")
                 cls = {"": ".eng", ".es": ".esp", ".fr": ".fra"}[suffix]
                 for vid in ids:
-                    for sel in (".heb", cls):
+                    for sel in (".heb" if ch.isdigit() else ".grk", cls):
                         page.evaluate("document.querySelector('.ms-x')?.click()")
                         line = page.locator(f"#{vid} {sel}")
                         line.evaluate("e => e.scrollIntoView({block: 'center', behavior: 'instant'})")
                         # the middle of the line's first plain word
                         xy = line.evaluate("""e => { const w = document.createTreeWalker(e, NodeFilter.SHOW_TEXT); let n;
                           while ((n = w.nextNode())) { if (n.parentNode.closest('a, mark, .notelink')) continue;
-                            const m = /[^\\s\\-־.,;:!?«»“”‘’(){}]{2,}/.exec(n.data); if (!m) continue;
+                            const m = /[^\\s\\-־.,;:!?«»“”‘’(){}']{3,}/.exec(n.data); if (!m) continue;
                             const r = document.createRange(); r.setStart(n, m.index); r.setEnd(n, m.index + m[0].length);
                             const b = r.getClientRects()[0]; return [b.x + b.width / 2, b.y + b.height / 2]; } return null; }""")
                         if not xy:

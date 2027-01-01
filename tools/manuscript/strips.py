@@ -10,12 +10,13 @@ from PIL import Image, ImageDraw
 from common import HERE, ROOT
 
 out, specs = sys.argv[1], sys.argv[2:]
-data = json.load(open(os.path.join(HERE, "lines.json")))
+name = specs.pop(0) if "-" in specs[0] and ":" not in specs[0] else None      # a codex: "john-1" before the lines
+data = json.load(open(os.path.join(HERE, f"{name}.lines.json" if name else "lines.json")))
 rows = []
 for spec in specs:
     col, r = spec.split(":")
     a, _, b = r.partition("-")
-    im = Image.open(os.path.join(ROOT, "img", "art", f"isaiah-scroll-col{col}.jpg")).convert("RGB")
+    im = Image.open(os.path.join(ROOT, "img", "art", f"{name or 'isaiah-scroll'}-col{col}.jpg")).convert("RGB")
     for n in range(int(a), int(b or a) + 1):
         line = data[col]["lines"][n - 1]
         if not line:
