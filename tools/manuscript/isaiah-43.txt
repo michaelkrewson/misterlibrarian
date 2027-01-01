@@ -1,0 +1,470 @@
+# Isaiah 43 and the Great Isaiah Scroll (columns 36-37). Format: see assemble.py.
+
+== 1 36:9-10
+0 but now|y ahora|et maintenant = 0-1 | 0-1 | 0-1
+1 thus|así|ainsi = 2 | 2 | 2
+2 says|dice|dit = 3 | 3 | 3
+3 Jehovah|Jehová|Jéhovah = 4 | 4 | 4
+4 who created you|el que te creó|qui t’a créé = 5-8 | 5-8 | 5-8
+5 Jacob|Jacob|Jacob = 9 | 9 | 9
+6 and who formed you|y el que te formó|et qui t’a formé = 10-14 | 10-14 | 10-13
+7 Israel|Israel|Israël = 15 | 15 | 14
+8 not|no|ne pas = 18 | 16 | 16
+9 be afraid|tengas miedo|n’aie pas peur = 16-17,19 | 17-18 | 15,17
+10 for|porque|car = 20 | 19 | 18
+11 I have redeemed you|te he redimido|je t’ai racheté = 21-24 | 20-22 | 19-21
+12 I have called|te he llamado|je t’ai appelé = 25-28 | 23-25 | 22-24
+13 by your name|por tu nombre|par ton nom = 29-31 | 26-28 | 25-27
+14 mine|mío|à moi = 34 | 29 | 30-31
+15 you are|eres tú|tu es = 32-33 | 30-31 | 28-29
+
+== 2 36:10-11
+0 when|cuando|quand = 0 | 0 | 0
+1 you pass|pases|tu passeras = 1-2 | 1 | 1-2
+2 through the waters|por las aguas|par les eaux = 3-5 | 2-4 | 3-5
+3 with you|contigo|avec toi = 8-9 | 7 | 8-9
+4 I am|yo estoy|je serai = 6-7 | 5-6 | 6-7
+5 and through the rivers|y por los ríos|et par les fleuves = 10-13 | 8-11 | 10-13
+6 not|no|ne pas = 16 | 12 | 15,17
+7 they shall sweep over you|te arrollarán|ils t’emporteront = 14-15,17-19 | 13-14 | 14,16
+8 when|cuando|quand = 20 | 15 | 18
+9 you walk|camines|tu marcheras = 21-22 | 16 | 19-20
+10 through|por|dans = 23 | 17-18 | 21-22
+11 fire|el fuego|le feu = 24 | 19 | 23
+12 not|no|ne pas = 27 | 20 | 25,27
+13 be scorched|te chamuscarás|tu seras brûlé = 25-26,28-29 | 21-22 | 24,26,28
+14 and the flame|y la llama|et la flamme = 30-32 | 23-25 | 29-31
+15 not|no|ne pas = 34 | 26 | 32,34
+16 kindle|se encenderá|s’allumera = 33,35 | 27-28 | 33
+17 on you|en ti|sur toi = 36-37 | 29-30 | 35-36
+
+== 3 36:12
+head: The scroll has ‘your Redeemer’, added above the line, where ours has ‘your savior’, and orders the words differently | El rollo pone «tu Redentor», añadido sobre la línea, donde el nuestro dice «tu salvador», y ordena las palabras de otro modo | Le rouleau met « ton Rédempteur », ajouté au-dessus de la ligne, là où le nôtre dit « ton sauveur », et range les mots autrement
+0 for|porque|car = 0 | 0 | 0
+1 I am|yo soy|je suis = 1-2 | 1-2 | 1-2
+2 Jehovah|Jehová|Jéhovah = 3 | 3 | 3
+3 your God|tu Dios|ton Dieu = 4-5 | 4-5 | 4-5
+4 the Holy One|el Santo|le Saint = 6-8 | 6-7 | 6-7
+5 of Israel|de Israel|d’Israël = 9-10 | 8-9 | 8
+6 your savior|tu salvador|ton sauveur = 11-12 | 10-11 | 9-10
+7 I have given|he dado|j’ai donné = 13-15 | 12-13 | 11-12
+8 as your ransom|como tu rescate|comme ta rançon = 17-19 | 16-18 | 14-16
+9 Egypt|a Egipto|l’Égypte = 16 | 14-15 | 13
+10 Cush|a Cus|Koush = 20 | 19-20 | 17
+11 and Seba|y a Seba|et Séba = 21-22 | 21-23 | 18-19
+12 in your place|en tu lugar|à ta place = 23-25 | 24-26 | 20-22
+* 0 - 36:12 1650-1760
+sg: (nothing) | (nada) | (rien)
+og: for | porque | car
+why: The scroll begins the sentence without ‘for’. | El rollo empieza la frase sin «porque». | Le rouleau commence la phrase sans « car ».
+* 6 גואלך 36:12 900-1022 ^-42
+sg: your Redeemer | tu Redentor | ton Rédempteur
+why: A different title, written small above the line. The word is the one verse 14 uses. | Otro título, escrito en pequeño sobre la línea. Es la palabra del versículo 14. | Un autre titre, écrit en petit au-dessus de la ligne. C’est le mot du verset 14.
+* 7 ונתתי 36:12 930-1040 +and
+* 8+9 מצרים_כופרך 36:12 615-930
+sg: Egypt as your ransom | a Egipto como tu rescate | l’Égypte comme ta rançon
+og: as your ransom, Egypt | como tu rescate, a Egipto | comme ta rançon, l’Égypte
+why: Only the order of the words differs. | Solo cambia el orden de las palabras. | Seul l’ordre des mots change.
+
+== 4 36:13-14
+head: The scroll says ‘the man’ where ours says ‘humankind’ | El rollo dice «el hombre» donde el nuestro dice «humanidad» | Le rouleau dit « l’homme » là où le nôtre dit « des humains »
+0 since|porque|parce que = 0 | 0 | 0-1
+1 you have been precious|has sido precioso|tu as été précieux = 1-4 | 1-3 | 2-5
+2 in my eyes|a mis ojos|à mes yeux = 5-7 | 4-6 | 6-8
+3 you have been honored|has sido honrado|tu as été honoré = 8-11 | 7-9 | 9-12
+4 and I|y yo|et je = 12-13 | 10-11 | 13-14
+5 have loved you|te he amado|je t’ai aimé = 14-16 | 12-14 | 15-16
+6 I give|doy|je donne = 17-18 | 15 | 17-18
+7 humankind|humanidad|des humains = 19 | 16 | 19-20
+8 in your place|en tu lugar|à ta place = 20-22 | 17-19 | 21-23
+9 and peoples|y pueblos|et des peuples = 23-24 | 20-21 | 24-26
+10 for|por|pour = 25 | 22 | 27
+11 your soul|tu alma|ton âme = 26-27 | 23-24 | 28-29
+* 7 האדם 36:13 612-725 ^-22
+sg: the man | el hombre | l’homme
+why: Only an added ‘the’, written above the line. | Solo un artículo añadido sobre la línea. | Seulement un article ajouté au-dessus de la ligne.
+
+== 5 36:14
+damage: The scroll is stained and torn on part of this verse’s lines, so some letters are hard to see. | El rollo está manchado y roto en parte de las líneas de este versículo, así que algunas letras cuestan de ver. | Le rouleau est taché et déchiré sur une partie des lignes de ce verset : certaines lettres se voient mal.
+0 not|no|ne pas = 1 | 0 | 1
+1 be afraid|tengas miedo|n’aie pas peur = 0,2-3 | 1-2 | 0,2
+2 for|porque|car = 4 | 3 | 3
+3 with you|contigo|avec toi = 7-8 | 6 | 6-7
+4 I am|yo estoy|je suis = 5-6 | 4-5 | 4-5
+5 from the east|del oriente|de l’orient = 9-11 | 7-8 | 8-9
+6 I will bring|traeré|je ferai venir = 12-14 | 9 | 10-12
+7 your seed|tu descendencia|ta descendance = 15-16 | 10-11 | 13-14
+8 and from the west|y del occidente|et de l’occident = 17-20 | 12-14 | 15-17
+9 I will gather you|te reuniré|je te rassemblerai = 21-24 | 15-16 | 18-20
+
+== 6 36:14-15
+head: The scroll speaks of ‘the ends’ of the earth and says ‘bring’ to more than one | El rollo habla de «los extremos» de la tierra y dice «traigan» a varios | Le rouleau parle des « extrémités » de la terre et dit « faites venir » à plusieurs
+0 I will say|diré|je dirai = 0-2 | 0 | 0-1
+1 to the north|al norte|au nord = 3-5 | 1-2 | 2-3
+2 give up|entrega|donne = 6 | 3 | 4
+3 and to the south|y al sur|et au midi = 7-10 | 4-6 | 5-7
+4 not|no|ne pas = 12 | 7 | 8,10
+5 hold back|retengas|retiens = 11,13-14 | 8 | 9
+6 bring|trae|fais venir = 15 | 9 | 11-12
+7 my sons|a mis hijos|mes fils = 16-17 | 10-12 | 13-14
+8 from far away|de lejos|de loin = 18-19 | 13-14 | 15-16
+9 and my daughters|y a mis hijas|et mes filles = 20-22 | 15-18 | 17-19
+10 from the end|del extremo|de l’extrémité = 23-25 | 19-20 | 20-21
+11 of the earth|de la tierra|de la terre = 26-28 | 21-23 | 22-24
+* 6 הביאו 36:15 975-1120
+sg: bring (said to many) | traigan (a varios) | faites venir (à plusieurs)
+why: Our word speaks to one (the south). The scroll’s speaks to several. | Nuestra palabra habla a uno (el sur). La del rollo, a varios. | Notre mot s’adresse à un seul (le midi). Celui du rouleau, à plusieurs.
+* 10 מקצוי 36:15 418-560
+sg: from the ends of | de los extremos de | des extrémités de
+why: ‘Ends’ rather than ‘end’; the sense is the same. | «Extremos» en vez de «extremo»; el sentido es igual. | « Extrémités » au lieu d’« extrémité » ; même sens.
+
+== 7 36:15-16
+0 everyone|a todo|tous = 0 | 0-1 | 0
+1 who is called|el que es llamado|ceux qui sont appelés = 1-3 | 2-5 | 1-4
+2 by my name|por mi nombre|de mon nom = 4-6 | 6-8 | 5-7
+3 and for my glory|y para mi gloria|et pour ma gloire = 7,11-13 | 9,13-15 | 8,12-14
+4 whom I created|a quien creé|que j’ai créés = 8-10 | 10-12 | 9-11
+5 I formed him|lo formé|je l’ai formé = 14-16 | 16-17 | 15-17
+6 yes|sí|oui = 17 | 18 | 18
+7 I made him|lo hice|je l’ai fait = 18-20 | 19-20 | 19-21
+
+== 8 36:16-17
+head: The scroll says ‘bring out’ to more than one | El rollo dice «saquen», hablando a varios | Le rouleau dit « faites sortir », à plusieurs
+0 bring out|saca|fais sortir = 0-1 | 0 | 0-1
+1 a people|a un pueblo|un peuple = 2-3 | 1-3 | 2-3
+2 blind|ciego|aveugle = 4 | 4 | 4
+3 though … eyes|ojos|des yeux = 8 | 7 | 8-9
+4 there are|aunque hay|bien qu’il ait = 5-7 | 5-6 | 5-7
+5 and the deaf|y a los sordos|et les sourds = 9-11 | 8-11 | 10-12
+6 ears|oídos|des oreilles = 15 | 14 | 16-17
+7 they have|aunque tienen|bien qu’ils aient = 12-14 | 12-13 | 13-15
+* 0 הוציאו 36:16 362-524
+sg: bring out (said to many) | saquen (a varios) | faites sortir (à plusieurs)
+why: The command goes to several instead of one. | La orden va a varios, no a uno. | L’ordre s’adresse à plusieurs, non à un seul.
+
+== 9 36:17-19
+head: The scroll changes three verbs: the peoples ‘declare’, ‘proclaim’ and are not asked to tell ‘us’ | El rollo cambia tres verbos: los pueblos «declaran» y «proclaman», y no dice «a nosotros» | Le rouleau change trois verbes : les peuples « annoncent » et « proclament », et « nous » disparaît
+damage: The scroll is stained and torn on part of this verse’s lines, so some letters are hard to see. | El rollo está manchado y roto en parte de las líneas de este versículo, así que algunas letras cuestan de ver. | Le rouleau est taché et déchiré sur une partie des lignes de ce verset : certaines lettres se voient mal.
+0 all|todas|toutes = 0 | 0 | 0
+1 the nations|las naciones|les nations = 1-2 | 1-2 | 1-2
+2 are gathered|se han reunido|sont rassemblées = 3-4 | 3-5 | 3-4
+3 together|juntas|ensemble = 5 | - | 5
+4 and are assembled|y se han congregado|et sont réunis = 6,9-10 | 6,9-11 | 6,9-10
+5 peoples|los pueblos|les peuples = 7-8 | 7-8 | 7-8
+6 who?|¿quién?|qui ? = 11 | 12 | 11
+7 among them|de entre ellos|parmi eux = 12-13 | 13-15 | 12-13
+8 can declare|puede declarar|peut annoncer = 14-15 | 16-17 | 14-15
+9 this|esto|cela = 16 | 18 | 16
+10 and the former things|y las cosas primeras|et les choses d’autrefois = 17,21-23 | 19,22-24 | 17,21-23
+11 make us hear|hacernos oír|nous faire entendre = 18-20 | 20-21 | 18-20
+12 let them give|que den|qu’ils produisent = 24-26 | 25-26 | 24-25
+13 their witnesses|sus testigos|leurs témoins = 27-28 | 27-28 | 26-27
+14 and be justified|y sean justificados|et soient justifiés = 29-31 | 29-31 | 28-30
+15 and let them hear|y que oigan|et qu’ils entendent = 32-35 | 32-34 | 31-33
+16 and say|y digan|et disent = 36-37 | 35-36 | 34-35
+17 it is truth|es verdad|c’est la vérité = 38-40 | 37-38 | 36-38
+* 8 ויגידו 36:18 1382-1512
+sg: and they declare | y declaran | et ils annoncent
+og: can declare | puede declarar | peut annoncer
+why: Plural with an ‘and’, where ours is singular. | Plural y con «y», donde el nuestro es singular. | Au pluriel et avec « et », là où le nôtre est au singulier.
+* 11 ישמיעו 36:18 888-1050
+sg: they make heard | hacen oír | ils font entendre
+og: make us hear | hacernos oír | nous faire entendre
+why: The scroll has no ‘us’. | El rollo no dice «nos». | Le rouleau n’a pas le « nous ».
+* 15 וישמיעו 36:18 198-378
+sg: and let them proclaim | y que proclamen | et qu’ils proclament
+why: ‘Let them make it heard’ rather than ‘let them hear’: one letter more. | «Que lo hagan oír» en vez de «que oigan»: una letra más. | « Qu’ils le fassent entendre » au lieu de « qu’ils entendent » : une lettre de plus.
+
+== 10 36:19-20
+head: The scroll has ‘my servant’ without ‘and’, and says no god ‘was’ after me | El rollo dice «mi siervo» sin «y», y que no «hubo» dios después de mí | Le rouleau dit « mon serviteur » sans « et », et qu’aucun dieu n’« a été » après moi
+0 you are|ustedes son|vous êtes = 0-1 | 0-1 | 0-1
+1 my witnesses|mis testigos|mes témoins = 2-3 | 2-3 | 2-3
+2 declares|declara|déclare = 4 | 4 | 4
+3 Jehovah|Jehová|Jéhovah = 5 | 5 | 5
+4 and my servant|y mi siervo|et mon serviteur = 6-8 | 6-8 | 6-8
+5 whom|a quien|que = 9 | 9-10 | 9
+6 I have chosen|he escogido|j’ai choisi = 10-12 | 11-12 | 10-11
+7 so that|para que|afin que = 13-14 | 13-14 | 12-13
+8 you may know|sepan|vous sachiez = 15-17 | 15 | 14-15
+9 and believe|y crean|et que vous croyiez = 18-19 | 16,18 | 16-17,19
+10 me|me|me = 20 | 17 | 18
+11 and understand|y entiendan|et que vous compreniez = 21-22 | 19-20 | 20-23
+12 that|que|que = 23 | 21 | 24
+13 I|yo|c’est moi = 24-25 | 22-23 | 25-26
+14 am he|soy él|c’est là = 26 | 24 | -
+15 before me|antes de mí|avant moi = 27-28 | 25-27 | 27-28
+16 no|no|aucun = 29 | 28 | 29
+17 was formed|fue formado|n’a été formé = 31-32 | 29-30 | 31-33
+18 god|dios alguno|dieu = 30 | 31-32 | 30
+19 and after me|ni después de mí|et après moi = 33-35 | 33,36-38 | 34-36
+20 none|no|pas = 39 | - | 41
+21 shall there be|lo habrá|il n’y en aura = 36-38 | 34-35 | 37-40
+22 (paragraph break)|(fin de párrafo)|(fin de paragraphe) = - | - | -
+* 4 עבדי 36:19 842-962 -and
+* 21 היה 36:20 512-610
+sg: was there | hubo | il y a eu
+why: ‘None was’ after me, where ours looks ahead: ‘there shall be none’. | «No hubo» después de mí, donde el nuestro mira al futuro: «no lo habrá». | « Il n’y en a pas eu » après moi, là où le nôtre regarde l’avenir : « il n’y en aura pas ».
+
+== 11 36:21
+0 I|yo|moi = 0 | 0 | 0
+1 I|yo|moi = 1 | 1 | 1
+2 am Jehovah|soy Jehová|je suis Jéhovah = 2-3 | 2-3 | 2-4
+3 and there is no|y no hay|et il n’y a pas de = 4,7-9 | 4,8-9 | 5,8-12
+4 besides me|fuera de mí|hors moi = 5-6 | 5-7 | 6-7
+5 savior|salvador|sauveur = 10 | 10 | 13
+
+== 12 36:21-22
+head: The scroll says ‘I am God’ without the ‘and’ before ‘I’ | El rollo dice «yo soy Dios» sin la «y» delante de «yo» | Le rouleau dit « je suis Dieu » sans le « et » devant « je »
+0 I|yo|c’est moi = 0 | 0 | 0-2
+1 declared|anuncié|qui ai annoncé = 1 | 1 | 3-4
+2 and I saved|y salvé|sauvé = 2-4 | 2-3 | 5
+3 and I made heard|e hice oír|et fait entendre = 5-8 | 4-6 | 6-8
+4 and there was no|y no hubo|et il n’y avait pas = 9-12 | 7-9 | 9-13
+5 among you|entre ustedes|parmi vous = 14-15 | 10-11 | 15-16
+6 stranger|ningún extraño|d’étranger = 13 | 12-13 | 14
+7 and you are|y ustedes son|et vous êtes = 16-18 | 14-16 | 17-19
+8 my witnesses|mis testigos|mes témoins = 19-20 | 17-18 | 20-21
+9 declares|declara|déclare = 21 | 19 | 22
+10 Jehovah|Jehová|Jéhovah = 22 | 20 | 23
+11 and I am|y yo soy|et je suis = 23-25 | 21-23 | 24-26
+12 God|Dios|Dieu = 26 | 24 | 27
+* 11 אני 36:22 942-1022 -and
+
+== 13 36:22-23
+0 also|también|aussi = 0 | 0 | 2
+1 from today|desde hoy|dès aujourd’hui = 1-2 | 1-2 | 0-1
+2 I|yo|c’est moi = 3-4 | 3-4 | 3-4
+3 am he|soy él|(c’est là) = 5 | 5 | -
+4 and no|y no hay|et personne ne = 6-10 | 6-8 | 5-7
+5 from my hand|de mi mano|de ma main = 14-16 | 11-13 | 10-12
+6 can rescue|quien libre|ne peut délivrer = 11-13 | 9-10 | 8-9
+7 I act|yo actúo|j’agis = 17-18 | 14-15 | 13
+8 and who|y quién|et qui = 19-20 | 16-17 | 14-15
+9 can turn it back|lo revocará|pourra le détourner = 21-24 | 18-19 | 16-18
+10 (paragraph break)|(fin de párrafo)|(fin de paragraphe) = - | - | -
+
+== 14 36:23-24
+head: The scroll says he has sent ‘in Babylon’ where ours says ‘to Babylon’ | El rollo dice que ha enviado «en Babilonia» donde el nuestro dice «a Babilonia» | Le rouleau dit qu’il a envoyé « dans Babylone » là où le nôtre dit « à Babylone »
+0 thus|así|ainsi = 0 | 0 | 0
+1 says|dice|dit = 1 | 1 | 1
+2 Jehovah|Jehová|Jéhovah = 2 | 2 | 2
+3 your Redeemer|el Redentor de ustedes|votre Rédempteur = 3-4 | 3-6 | 3-4
+4 the Holy One|el Santo|le Saint = 5-7 | 7-8 | 5-6
+5 of Israel|de Israel|d’Israël = 8-9 | 9-10 | 7
+6 for your sake|por causa de ustedes|à cause de vous = 10-12 | 11-14 | 8-11
+7 I have sent|he enviado|j’ai envoyé = 13-15 | 15-16 | 12-13
+8 to Babylon|a Babilonia|à Babylone = 16-17 | 17-18 | 14-15
+9 and I will bring down|y haré descender|et je les ferai descendre = 18-22 | 19-21 | 16-19,21
+10 as fugitives|como fugitivos|comme des fugitifs = 26-27 | 25-26 | 22-24
+11 all of them|a todos ellos|tous = 23-25 | 22-24 | 20
+12 even the Chaldeans|aun a los caldeos|même les Chaldéens = 28-30 | 27-30 | 25-27
+13 in the ships|en las naves|sur les navires = 31-33 | 31-33 | 28-30
+14 of their shouting|de su griterío|de leurs cris = 34-36 | 34-36 | 31-33
+* 8 בבבל 36:23 472-592
+sg: in Babylon | en Babilonia | dans Babylone
+why: A small change, from ‘to’ to ‘in’. | Un cambio pequeño: de «a» a «en». | Petit changement : « à » devient « dans ».
+
+== 15 36:24-25
+0 I am|yo soy|je suis = 0-1 | 0-1 | 0-1
+1 Jehovah|Jehová|Jéhovah = 2 | 2 | 2
+2 your Holy One|el Santo de ustedes|votre Saint = 3-5 | 3-6 | 3-4
+3 the Creator|el Creador|Créateur = 6-7 | 7-8 | 5
+4 of Israel|de Israel|d’Israël = 8-9 | 9-10 | 6
+5 your King|el Rey de ustedes|votre Roi = 10-11 | 11-14 | 7-8
+6 (paragraph break)|(fin de párrafo)|(fin de paragraphe) = - | - | -
+
+== 16 36:25
+0 thus|así|ainsi = 0 | 0 | 0
+1 says|dice|dit = 1 | 1 | 1
+2 Jehovah|Jehová|Jéhovah = 2 | 2 | 2
+3 who gives|el que da|qui ouvre = 3-4 | 3-5 | 3-4
+4 in the sea|en el mar|dans la mer = 7-9 | 7-9 | 7-9
+5 a way|camino|un chemin = 5-6 | 6 | 5-6
+6 and in the waters|y en aguas|et dans les eaux = 10,13,15 | 10,12-13 | 10,13-15
+7 mighty|poderosas|puissantes = 14 | 14 | 16
+8 a path|senda|un sentier = 11-12 | 11 | 11-12
+
+== 17 36:25-26
+head: The scroll has ‘and army’, adding ‘and’ | El rollo dice «y ejército», con una «y» de más | Le rouleau dit « et armée », avec un « et » en plus
+0 who brings out|el que saca|qui fait sortir = 0-2 | 0-2 | 0-2
+1 chariot|carro|char = 3 | 3 | 3
+2 and horse|y caballo|et cheval = 4-5 | 4-5 | 4-5
+3 army|ejército|armée = 6 | 6 | 6
+4 and might|y poderío|et force = 7-8 | 7-8 | 7-8
+5 together|a una|ensemble = 9 | 9-10 | 9
+6 they lie down|se tienden|ils se couchent = 10-12 | 11-12 | 10-12
+7 cannot|no|ne pas = 15 | 13 | 15,17
+8 rise|se levantarán|ils se relèveront = 13-14,16 | 14-15 | 13-14,16
+9 they are extinguished|se han extinguido|ils sont éteints = 17-19 | 16-18 | 18-20
+10 like a wick|como una mecha|comme une mèche = 21-23 | 22-24 | 22-24
+11 quenched|se han apagado|étouffés = 20 | 19-21 | 21
+* 3 וחיל 36:26 1630-1742 +and
+
+== 18 36:26-27
+head: The scroll has ‘do not remember’ said to one, not many | El rollo dice «no recuerdes», a uno solo | Le rouleau dit « ne te souviens pas », à un seul
+0 not|no|ne pas = 1 | 0 | 1,3
+1 remember|recuerden|vous souvenez = 0,2 | 1 | 0,2
+2 the former things|las cosas primeras|des choses d’autrefois = 3-5 | 2-4 | 4-6
+3 and the things of old|ni las cosas antiguas|et les choses anciennes = 6,10-13 | 5,7-9 | 7,12-14
+4 not|no|ne pas = 8 | - | 8,10
+5 ponder|consideren|méditez = 7,9 | 6 | 9,11
+* 1 תזכור 36:26 415-545
+sg: you (one) remember | recuerdes (a uno) | te souviens (à un seul)
+why: Our verb is plural; the scroll’s is singular. | Nuestro verbo es plural; el del rollo, singular. | Notre verbe est au pluriel ; celui du rouleau, au singulier.
+
+== 19 36:27-28
+head: The scroll has ‘paths’ in the wasteland where ours has ‘rivers’, and adds ‘and’ before ‘now’ | El rollo dice «caminos» en el yermo donde el nuestro dice «ríos», y añade «y» antes de «ahora» | Le rouleau a des « sentiers » dans la solitude là où le nôtre a des « fleuves », et ajoute « et » devant « maintenant »
+0 look|mira|voici = 0-2 | 0-1 | 0-1
+1 I am doing|hago|je fais = 3 | 2 | 2
+2 a new thing|algo nuevo|une chose nouvelle = 4-6 | 3-4 | 3-5
+3 now|ahora|maintenant = 7 | 5 | 6
+4 it springs forth|brota|elle germe = 8-10 | 6 | 7-8
+5 do not|no|ne pas = 13 | 7 | 9,13
+6 you know it|lo conocen|la connaîtrez = 11-12,14-15 | 8-9 | 10-12
+7 even|incluso|même = 18 | 11 | 16
+8 I will put|pondré|je mettrai = 16-17,19 | 10 | 14-15
+9 in the wilderness|en el desierto|dans le désert = 22-24 | 13-15 | 19-21
+10 a way|camino|un chemin = 20-21 | 12 | 17-18
+11 in the wasteland|en el yermo|dans la solitude = 26-28 | 17-19 | 24-26
+12 rivers|ríos|des fleuves = 25 | 16 | 22-23
+* 3 ועתה 36:27 782-892 +and
+* 12 נתיבות 36:28 988-1152
+sg: paths | caminos | des sentiers
+why: A different word: roads through the wasteland, not water. Our rivers return in verse 20. | Otra palabra: caminos por el yermo, no agua. Los ríos vuelven en el versículo 20. | Un autre mot : des routes dans la solitude, et non de l’eau. Les fleuves reviennent au verset 20.
+
+== 20 36:28 37:1
+head: The scroll says ‘for I will give’ water where ours says ‘for I have given’ | El rollo dice «porque daré» agua donde el nuestro dice «porque he dado» | Le rouleau dit « car je donnerai » de l’eau là où le nôtre dit « car j’ai donné »
+0 will honor me|me honrarán|m’honoreront = 5-7 | 0-1 | 4
+1 the beasts|las bestias|les bêtes = 0-2 | 2-3 | 0-1
+2 of the field|del campo|des champs = 3-4 | 4-5 | 2-3
+3 the jackals|los chacales|les chacals = 8-9 | 6-7 | 5-6
+4 and the daughters|y las hijas|et les = 10-12 | 8-10 | 7-8
+5 of the ostrich|del avestruz|autruches = 13-15 | 11-12 | 9
+6 for|porque|car = 16 | 13 | 10
+7 I have given|he dado|j’ai donné = 17-19 | 14-15 | 11-12
+8 in the wilderness|en el desierto|dans le désert = 21-23 | 17-19 | 15-17
+9 water|agua|de l’eau = 20 | 16 | 13-14
+10 rivers|ríos|des fleuves = 24 | 20 | 18-19
+11 in the wasteland|en el yermo|dans la solitude = 25-27 | 21-23 | 20-22
+12 to give drink|para dar de beber|pour abreuver = 28-30 | 24-27 | 23-24
+13 to my people|a mi pueblo|mon peuple = 31-33 | 28-30 | 25-26
+14 my chosen|mi escogido|mon élu = 34-35 | 31-32 | 27-28
+* 7 אתן 37:1 1778-1860
+sg: I will give | daré | je donnerai
+og: I have given | he dado | j’ai donné
+why: The gift is still to come rather than already given. | El don queda por venir, no está ya hecho. | Le don est à venir, et non déjà fait.
+* 14 ובחירי 37:1 738-886 +and
+
+== 21 37:1
+head: The scroll has ‘and my praise they will say’ where ours has ‘that they may recount my praise’ | El rollo dice «y mi alabanza dirán» donde el nuestro dice «para que cuente mi alabanza» | Le rouleau dit « et ma louange, ils la diront » là où le nôtre dit « qu’il raconte ma louange »
+0 the people|el pueblo|le peuple = 0-1 | 0-1 | 0-1
+1 whom|que|que = - | 2 | 2
+2 I formed|formé|je me suis formé = 2-3 | 3 | 3,5-6
+3 for myself|para mí|pour moi = 4-5 | 4-5 | 4
+4 my praise|mi alabanza|ma louange = 10-11 | 9-10 | 10-11
+5 that they may recount|para que cuente|qu’il raconte = 6-9 | 6-8 | 7-9
+6 (paragraph break)|(fin de párrafo)|(fin de paragraphe) = - | - | -
+* 4 ותהלתי 37:1 212-352 +and
+* 5 יואמרו 37:1 70-212
+sg: they will say | dirán | ils diront
+why: Another verb, ‘say’ in place of ‘recount’. | Otro verbo: «decir» en vez de «contar». | Un autre verbe : « dire » au lieu de « raconter ».
+
+== 22 37:2
+0 yet not|pero no|pourtant ne pas = 0,2-3 | 0,2 | 0,2,4
+1 me|me|me = 5-6 | 3 | 3
+2 you called|invocaste|tu as invoqué = 1,4 | 1,4 | 1,5
+3 Jacob|Jacob|Jacob = 7 | 5 | 6
+4 for|porque|car = 8 | 6 | 7
+5 you have become weary|te has cansado|tu t’es lassé = 9-11 | 7-9 | 8-10
+6 of me|de mí|de moi = 12-13 | 10-11 | 11-12
+7 Israel|Israel|Israël = 14 | 12 | 13
+
+== 23 37:2-3
+head: The scroll says ‘you did not make me an offering’ where ours says God did not burden them with one | El rollo dice «no me hiciste ofrenda» donde el nuestro dice que Dios no les impuso ninguna | Le rouleau dit « tu ne m’as pas fait d’offrande » là où le nôtre dit que Dieu ne l’a pas exigée
+0 not|no|ne pas = 2 | 0 | 1,3
+1 you have brought|trajiste|tu as apporté = 0-1,3 | 2 | 0,4
+2 to me|me|me = 4 | 1 | 2
+3 the sheep|las ovejas|les moutons = 5-6 | 3-4 | 5-6
+4 of your burnt offerings|de tus holocaustos|de tes holocaustes = 7-10 | 5-7 | 7-9
+5 and with your sacrifices|ni con tus sacrificios|et par tes sacrifices = 11-14 | 8-11 | 10-13
+6 not|no|ne pas = 17 | - | 15,17
+7 you have honored me|me honraste|tu m’as honoré = 15-16,18-19 | 12-13 | 14,16,18
+8 not|no|ne pas = 22 | 14 | 20,22
+9 I have made you serve|te hice servir|je t’ai asservi = 20-21,23-25 | 15-17 | 19,21,23
+10 with a grain offering|con ofrenda de grano|avec une offrande de grain = 26-29 | 18-21 | 24-28
+11 nor|ni|ni = 30 | 22 | 29
+12 wearied you|te cansé|fatigué = 31-32 | 23-24 | 30
+13 with frankincense|con incienso|avec de l’encens = 33-34 | 25-26 | 31-33
+* 4 לעולה 37:2 235-372
+sg: for a burnt offering | para holocausto | pour l’holocauste
+why: One sheep for a burnt offering, not the sheep of your burnt offerings. | Una oveja para holocausto, no las ovejas de tus holocaustos. | Un mouton pour l’holocauste, et non les moutons de tes holocaustes.
+* 5 ובזבחיכה 37:2 25-232
+sg: and with your sacrifices | y con tus sacrificios | et avec tes sacrifices
+why: The scroll writes ‘with’ out as a letter; the sense is the same. | El rollo escribe el «con» con una letra; el sentido es igual. | Le rouleau écrit « avec » par une lettre ; même sens.
+* 9+10 עשיתה_ליא_מנחה 37:3 1242-1592
+sg: you have made me an offering (with ‘not’ before it) | me hiciste ofrenda (con «no» delante) | tu m’as fait une offrande (avec « pas » devant)
+og: I have made you serve with a grain offering | te hice servir con ofrenda de grano | je t’ai asservi avec une offrande de grain
+why: This changes who acts: here the people did not give, where ours says God did not demand. | Cambia quién actúa: aquí el pueblo no dio; en el nuestro, Dios no exigió. | Cela change qui agit : ici le peuple n’a pas donné, chez nous Dieu n’a pas exigé.
+
+== 24 37:3-4
+head: The scroll has ‘your iniquity’ where ours has ‘your iniquities’ | El rollo dice «tu iniquidad» donde el nuestro dice «tus iniquidades» | Le rouleau dit « ta faute » là où le nôtre dit « tes fautes »
+0 not|no|ne pas = 2 | 0 | 1,3
+1 you have bought|compraste|tu as acheté = 0-1,3 | 2 | 0,2,4
+2 for me|me|me = 4 | 1 | -
+3 with the money|con plata|à prix d’argent = 6-7 | 5-6 | 8-10
+4 sweet cane|caña aromática|de canne aromatique = 5 | 3-4 | 5-7
+5 or with the fat|ni con la grasa|et de la graisse = 8-11 | 7-10 | 11-14
+6 of your sacrifices|de tus sacrificios|de tes sacrifices = 12-14 | 11-13 | 15-17
+7 not|no|ne pas = 17 | - | 19,21
+8 you have satisfied me|me saciaste|tu m’as rassasié = 15-16,18-19 | 14-15 | 18,20,22
+9 but|antes|mais = 20 | 16 | 23
+10 you have made me serve|me hiciste servir|tu m’as asservi = 21-25 | 17-19 | 24-26
+11 with your sins|con tus pecados|par tes péchés = 26-28 | 20-22 | 27-29
+12 you have wearied me|me cansaste|tu m’as fatigué = 29-32 | 23-24 | 30-32
+13 with your iniquities|con tus iniquidades|par tes fautes = 33-35 | 25-27 | 33-35
+* 13 בעונכה 37:4 418-568
+sg: with your iniquity | con tu iniquidad | par ta faute
+why: Singular for plural; no real change. | Singular por plural; sin cambio real. | Singulier pour pluriel ; aucun vrai changement.
+
+== 25 37:4-5
+head: The scroll adds ‘any more’: ‘I will not remember your sins any more’ | El rollo añade «más»: «no me acordaré más de tus pecados» | Le rouleau ajoute « plus » : « je ne me souviendrai plus de tes péchés »
+0 I|yo|moi = 0 | 0 | 0
+1 I|yo|moi = 1 | 1 | 1
+2 am he|soy él|je suis = 2-3 | 2-3 | 2-4
+3 who blots out|que borra|qui efface = 4-6 | 4-5 | 5-6
+4 your transgressions|tus transgresiones|tes transgressions = 7-8 | 6-7 | 7-8
+5 for my own sake|por amor de mí mismo|à cause de moi-même = 9-12 | 8-12 | 9-13
+6 and your sins|y de tus pecados|et de tes péchés = 13-15 | 13-16 | 14-17
+7 not|no|ne pas = 18 | 17 | 19,22
+8 I will remember|me acordaré|je me souviendrai = 16-17,19 | 18-19 | 18,20-21
+* - עוד 37:5 915-998
+sg: any more | más | plus
+why: An added word. It makes the promise stronger. | Una palabra añadida. Refuerza la promesa. | Un mot en plus. Il renforce la promesse.
+
+== 26 37:5-6
+0 put me in remembrance|hazme recordar|rappelle-le-moi = 0-1 | 0-1 | 0-1
+1 let us be judged|seamos juzgados|entrons en jugement = 2-5 | 2-3 | 2,4-5
+2 together|juntos|ensemble = 6 | 4 | 3
+3 recount it|cuéntalo|raconte = 7-8 | 5 | 6
+4 yourself|tú|toi-même = 9 | 6 | 7-8
+5 so that|para que|pour que = 10-11 | 7-8 | 9-10
+6 you may be justified|seas justificado|tu sois justifié = 12-15 | 9-10 | 11-13
+
+== 27 37:6
+0 your father|tu padre|ton père = 0,2 | 0,2 | 0,2
+1 first|primer|premier = 1 | 1 | 1
+2 sinned|pecó|a péché = 3 | 3 | 3-4
+3 and your interpreters|y tus intérpretes|et tes interprètes = 4-6 | 4-6 | 5-7
+4 transgressed|se rebelaron|se sont révoltés = 7 | 7-8 | 8-10
+5 against me|contra mí|contre moi = 8-9 | 9-10 | 11-12
+
+== 28 37:6-7
+0 so I profaned|y profané|c’est pourquoi j’ai profané = 0-2 | 0-1 | 0-3
+1 the princes|a los príncipes|les princes = 5 | 2-4 | 4-5
+2 holy|santos|saints = 3-4 | 5 | 6
+3 and I gave|y entregué|et j’ai livré = 6-8 | 6-7 | 7-9
+4 to the ban|al anatema|à la destruction = 10-12 | 10-11 | 11-13
+5 Jacob|a Jacob|Jacob = 9 | 8-9 | 10
+6 and Israel|y a Israel|et Israël = 13-14 | 12-14 | 14-15
+7 to reviling|a los denuestos|aux outrages = 15-16 | 15-17 | 16-17
+8 (paragraph break)|(fin de párrafo)|(fin de paragraphe) = - | - | -
