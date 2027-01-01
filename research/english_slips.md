@@ -566,3 +566,10 @@ Added 2026-12-27 from Romans 12:
 | ✅ done (French matched to EN/ES) | source/fr/revelation-16.html | 16:6 | « Ils le méritent. » | « Ils en sont dignes. » (“They are worthy” (axioi), echo of 3:4) | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-21.html | 21:6 | « Elles se sont produites. » | « Elles sont arrivées. » (plural of the “It has happened” of 16:17) | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-14.html | 14:18 | « celui qui a autorité sur le feu, appela d'une voix forte » | « celui qui a autorité sur le feu — et il appela d'une voix forte » (the broken sentence of the Greek printed here) | EN and ES keep it |
+
+## Psalms (French 2)
+
+| Page | Where | What the English says | What is so |
+|---|---|---|---|
+| psalms-1.html | note on v4 | « NWT adds an intensifier the Septuagint and Vulgate also felt » | it is the Septuagint and Vulgate that double « not so » and add « from the face of the earth » |
+| psalms-3.html | note on v7 and closing block | « Arise, Jehovah » at Psalm 9:20 | 9:19 in English numbering (9:20 is the Hebrew number) |
