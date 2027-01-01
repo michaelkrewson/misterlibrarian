@@ -621,3 +621,5 @@ Added 2026-12-27 from Romans 12:
 | open (English note) | source/mister_translation.html | Leviticus 10 notes (v4) | Mishael and Elzaphan are "first cousins" of the dead | they are Aaron's first cousins, so Nadab and Abihu's first cousins once removed | French note says so |
 | open (English note) | source/mister_translation.html | Leviticus 10 notes (v16) | Aaron's "good in the eyes of Jehovah" echoes a phrase Moses "had just used" | Moses had not used it; he takes it up in v20 | French note omits the claim |
 | open (English note) | source/mister_translation.html | Leviticus 10 notes (v16) | "No paragraph break separates this exchange from the next chapter" | the same chapter's notes count a break after v20 | French note omits it |
+| fixed (French verse) | source/fr/leviticus-12.html | Leviticus 12:2 | "conçoit et met au monde" dropped the seed | English "conceives seed", Spanish "concibe simiente" | now "conçoit une semence" |
+| fixed (French verse) | source/fr/leviticus-12.html | Leviticus 12:7 | "flux de son sang" | English "fountain of her blood", Spanish "fuente de su sangre" | now "la source de son sang" |
