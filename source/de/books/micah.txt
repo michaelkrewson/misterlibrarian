@@ -1,0 +1,47 @@
+@desc
+Micha: Recht für die Armen und der Herrscher aus Bethlehem. Titel, Verfasser, Datierung, Aufbau, Themen und Debatten.
+@names
+<span class="bi-heb">מִיכָה</span> <span class="bi-tr">Micha</span> — „Wer ist wie Jehova?“, Kurzform von <em>Michajahu</em>, eine Frage, die „niemand“ erwartet. ⚠ Das Buch macht den Namen seines Verfassers zu seinem letzten Wort: Wer ist ein Gott wie du, der Schuld wegnimmt (7:18)? Er heißt „der Moreschetiter“ nach seinem Dorf.
+Μιχαίας (Michaias) — die Septuaginta stellt ihn an die dritte Stelle der Zwölf. ⚠ Für Leser des Neuen Testaments zählt vor allem 5:2 (hebräisch 5:1), der Bethlehem-Spruch: Als Herodes fragt, wo der Messias geboren werden soll, antworten die Oberpriester mit Micha (Matthäus 2:6).
+@tagline
+Der Vetter Jesajas vom Land: ein Prophet aus dem Hügelland, der im 8. Jahrhundert von unten sagt, was Jesaja von oben sagte. Er klagt beide Hauptstädte an, die armen Bauern zu zermalmen, betrauert seine Gegend Ort für Ort in unübersetzbaren Wortspielen und springt vom düstersten Satz der Propheten (Zion wird wie ein Feld gepflügt) zu einigen der hellsten.
+@genre
+PROPHETENSPRUCH in Versen, scharf zwischen GERICHT und HOFFNUNG wechselnd: drei Runden, jede vom Untergang zur Rettung („Hört!“ in 1:2, 3:1, 6:1). ⚠ Micha ist ein Virtuose des KLANGS: Die Städteklage in Kapitel 1 ist eine Kette von Ortsnamen-Wortspielen, dazu Rechtsstreit, Totenklage und Gerichtsdisput. Kurz (sieben Kapitel), nach Amos der schärfste soziale Zorn der Propheten.
+@canon
+Das SECHSTE der ZWÖLF in hebräischer Folge. Sieben Kapitel. ⚠ Verszählung an der Naht 4/5: Der Bethlehem-Spruch ist in den meisten Bibeln 5:2, hebräisch 5:1; diese Seite folgt der üblichen Zählung.
+@author
+MICHA VON MORESCHET, ein Judäer des späten 8. Jahrhunderts unter Jotam, Ahas und Hiskia. ⚠ Das Gegenstück zu JESAJA, gleiches Land, gleiche Jahre, aber vom anderen gesellschaftlichen Pol: nicht ein Mann des Hofes, sondern aus einem Bauerndorf, dessen Zorn den Grundherren und Beamten gilt, die Felder begehren und rauben (2:2). Ein Jahrhundert später zitieren Älteste ihn namentlich und wörtlich zu Jeremias Verteidigung (Jeremia 26:18).
+@date
+Um 730-700 v. Chr., gut verankert. Die Überschrift nennt drei Könige Judas; das Buch umfasst die beiden großen assyrischen Schläge: den Fall SAMARIAS 722 (1:6) und SANHERIBS Einfall 701 (die Klage 1:10-16). Jeremia 26:18 setzt sein Wirken in die Tage Hiskias. Manches (die Heimkehrhoffnung in 4 und 7) gilt Kritikern als nachexilische Erweiterung; der Kern des 8. Jahrhunderts ist unbestritten.
+@place
+JUDA, genauer die SCHEFELA, das Hügelland mit Bauernstädten zwischen Küstenebene und Bergland, Michas Heimat und Einfallstor aller Heere. SAMARIA und JERUSALEM sind die angeklagten Hauptstädte; die Klage geht durch ein Dutzend Dörfer (Gat, Lachisch, Marescha, Adullam, Moreschet), die das Assyrerheer überrollt.
+@audience
+Die Mächtigen Judas, von unten gesehen. Micha schreibt für die Kleinbauern, deren Land eingezogen, deren Schulden eingetrieben, deren Gerichte verkauft werden, gegen die „Häupter Jakobs“, die das Gute hassen, Propheten, die für Lohn weissagen, und Priester, die gegen Bezahlung lehren (3:11).
+@structure
+1-2 | GERICHT ÜBER BEIDE HAUPTSTÄDTE: die Theophanie, die Sünde als Samaria und Jerusalem selbst benannt, die Klage Ort für Ort, Wehe über die Landräuber und ein erster Lichtblick: der Rest wie Schafe gesammelt.
+3-5 | DIE VERDORBENEN FÜHRER, DANN DER KOMMENDE HERRSCHER: Zion wird wie ein Feld gepflügt (3:12); dann die Wende: der Berg des Hauses erhöht, Schwerter zu Pflugscharen (4, wie Jesaja 2), der Herrscher aus BETHLEHEM (5:2).
+6-7 | RECHTSSTREIT UND VERGEBUNG: Gott zieht Israel vor Gericht; die berühmte Antwort, er fordere nicht Opfer, sondern Recht, Güte und demütigen Wandel (6:8); ein Schlusshymnus, der auf den Namen des Propheten antwortet (7:18-19).
+@themes
+RECHT FÜR DIE ARMEN: Michas Kennzeichen. Die Sünde, die er nennt, ist nicht zuerst Götzendienst, sondern WIRTSCHAFTLICHE Gewalt: Felder geraubt, Kleinbauern betrogen, Richter bestochen. Sein bekanntester Vers macht Recht, nicht Kult, zum Ganzen der Religion (6:8).
+BEIDE HAUPTSTÄDTE ZUGLEICH: Samaria UND Jerusalem in einem Atemzug, die Sünde jedes Reiches mit seiner Stadt gleichgesetzt (1:5).
+GERICHT UND HOFFNUNG VERFLOCHTEN: Pflügen Zions und Schwerter zu Pflugscharen ein Kapitel auseinander; keines hebt das andere auf.
+DER HERRSCHER AUS BETHLEHEM: aus der kleinen Sippe, aus der David kam, soll einer kommen, dessen Ursprünge aus der Vorzeit sind; das Neue Testament liest ihn auf Jesus.
+„WER IST WIE JEHOVA?“: der Sinn des Prophetennamens und die letzte Bewegung: ein Gott, der nicht ewig zürnt und Gefallen an Güte hat.
+@words
+<em>pescha'</em> · Auflehnung
+<em>etnan</em> · Dirnenlohn
+<em>qorcha</em> · Trauerglatze
+<em>nescher</em> · Adler, Geier
+@people
+Micha
+Moreschet-Gat
+Samaria
+Jerusalem
+Lachisch
+Adullam
+@source
+Aus dem punktierten hebräischen masoretischen Text übersetzt (in der Ausgabe von Mechon-Mamre). ⚠ Michas Hebräisch gehört zum schwersten der Propheten, dicht, elliptisch, stellenweise beschädigt; berühmt dafür ist die Städteklage 1:10-16, eine Kette von Wortspielen mit an mehreren Stellen unsicherem Wortlaut. Die Übersetzung behält die Ortsnamen und erklärt jedes Wortspiel, weil es die Stelle selbst ist, und sagt, wo das Hebräisch gebrochen ist. Die Zählung folgt den üblichen Bibeln.
+@forward
+Micha erreicht das Neue Testament durch eine Stadt und eine Zusammenfassung. ⚠ BETHLEHEM: 5:2 wird Herodes als Geburtsort des Messias zitiert (Matthäus 2:6), darum gehen die Sterndeuter dorthin. Und 6:8 gilt meist als die alttestamentliche Zusammenfassung des sittlichen Kerns der Religion, fast wiederholt in Jesu Wort vom Wichtigeren im Gesetz: Recht, Barmherzigkeit und Treue (Matthäus 23:23). Die Friedensvision in 4:3 und der vergebende Gott in 7:18-19 nähren unmittelbar die Hoffnung des Neuen Testaments.
+@debates
+EINHEIT und DATIERUNG: wie viel vom Micha des 8. Jahrhunderts und wie viel spätere Erweiterung (besonders 4 und 7); der Gerichtskern ist unbestritten. Der TEXT der Städteklage. Das VERHÄLTNIS ZU JESAJA: Stammt der gemeinsame Spruch von den Pflugscharen von einem, vom anderen oder aus älterer Liturgie? Und die Gestalt aus Bethlehem: ein Davidkönig oder, wie das Neue Testament liest, mehr?

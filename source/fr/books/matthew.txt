@@ -1,0 +1,52 @@
+@desc
+Matthieu : Jésus, Messie d'Israël, « Dieu avec nous ». Auteur, date, plan, grands thèmes et questions débattues.
+@names
+Κατὰ Μαθθαῖον (Kata Maththaion) — « selon Matthieu », le titre traditionnel ; le livre lui-même ne nomme aucun auteur. L'attribution à Matthieu le collecteur d'impôts (appelé aussi Lévi) est ancienne et extérieure, attestée d'abord par Papias vers 130.
+@tagline
+L'évangile que l'Église ancienne a mis en PREMIER : le pont de l'Ancien Testament au Nouveau, écrit pour montrer à des lecteurs juifs que {jesus} est le Messie promis, fils de David et fils d'Abraham, en qui toute l'histoire d'Israël trouve son point. Bâti autour de cinq grands blocs d'enseignement (le Sermon sur la montagne est le premier) et encadré par une promesse : « Dieu avec nous ».
+@genre
+UN ÉVANGILE, la forme de récit théologique que Marc venait d'inaugurer, ici élargie de grands recueils d'enseignement. Matthieu est le plus CONSTRUIT des quatre : généalogie et enfance, puis le ministère organisé autour de cinq discours (chacun clos par « quand Jésus eut achevé ces paroles »), puis la passion et la résurrection. Il se lit comme un manuel de catéchèse et fut l'évangile le plus employé des premiers siècles.
+@canon
+PREMIER livre du Nouveau Testament dans toutes les listes : place qui dit son rôle de pont, non sa date. L'un des quatre évangiles et l'un des trois SYNOPTIQUES (avec Marc et Luc), qui partagent tant de matière qu'on peut les lire en colonnes parallèles.
+@author
+Par une tradition forte et ancienne, MATTHIEU (Lévi), le collecteur d'impôts appelé de son bureau (9:9), l'un des Douze. ⚠ La plupart des critiques doutent d'un auteur apostolique direct : l'évangile semble se servir de Marc (étrange dépendance d'un témoin envers un non-témoin), son grec est soigné et non traduit, et la phrase de Papias sur des paroles « en dialecte hébreu » ne décrit pas clairement ce livre grec. Soit l'apôtre, soit un auteur ou une école judéo-chrétienne plus tardive, dans sa tradition et sous son autorité. La bibliothèque expose et ne tranche pas.
+@date
+La plupart le placent vers 80-90, après Marc et sans doute après la chute de Jérusalem en 70, que certains voient dans 22:7 (« brûla leur ville »). Une minorité, tenant l'auteur apostolique et un Marc précoce, propose les années 60.
+@place
+Incertain ; ANTIOCHE de Syrie est l'hypothèse la plus courante : grande Église mêlée de Juifs et de non-Juifs, où les croyants furent d'abord appelés « chrétiens » (Actes 11:26), et la première à citer cet évangile (Ignace, vers 110). On a aussi proposé la Palestine et la Phénicie.
+@audience
+Une communauté JUDÉO-CHRÉTIENNE à l'heure d'une séparation douloureuse d'avec la synagogue. Elle connaît les Écritures et les usages juifs (que Matthieu explique rarement), on y argumente sans cesse à partir des prophètes (« pour que s'accomplisse ») et l'on se heurte vivement aux pharisiens. Et pourtant le livre finit en envoyant le message à « toutes les nations ».
+@structure
+1:1–2:23 | Généalogie et enfance : le fils de David et d'Abraham, la naissance virginale, les mages, la fuite en Égypte, « Dieu avec nous ».
+3:1–7:29 | Le royaume annoncé : Jean, le baptême, la tentation et le SERMON SUR LA MONTAGNE (premier discours).
+8:1–10:42 | Autorité et mission : neuf miracles, l'appel des Douze, le discours missionnaire (deuxième).
+11:1–13:58 | L'opposition grandit : questions et conflits, les paraboles du royaume (troisième discours).
+14:1–18:35 | L'assemblée prend forme : la confession de Pierre, la transfiguration, le discours sur la communauté et le pardon (quatrième).
+19:1–25:46 | Vers Jérusalem : l'entrée, les controverses au temple, les malheurs sur les pharisiens et le discours sur la fin (cinquième).
+26:1–28:20 | Passion et résurrection : le dernier repas, Gethsémané, la croix, le tombeau vide et la grande mission : « je suis avec vous tous les jours ».
+@themes
+L'ACCOMPLISSEMENT : la signature de Matthieu : une douzaine de fois « cela arriva pour que s'accomplisse », lisant la vie de {jesus} comme l'achèvement voulu des Écritures d'Israël.
+{jesus}, NOUVEAU {moise} et fils de David : un enfant menacé par un roi et appelé d'Égypte, donnant la loi d'une montagne, disposant son enseignement en cinq livres comme la Torah ; et le Messie royal.
+LE ROYAUME DES CIEUX : la formule révérente de Matthieu, le règne annoncé que le Sermon décrit, que les paraboles illustrent et que l'assemblée doit incarner.
+L'ASSEMBLÉE (<em>ekklēsia</em>) : le seul évangile à employer le mot (16:18 ; 18:17), le plus soucieux de la vie de la communauté : discipline, pardon, présence du Christ « là où deux ou trois sont réunis ».
+UNE JUSTICE QUI DÉPASSE celle des pharisiens (5:20) : une obéissance plus profonde du cœur, contre une religion de façade.
+DIEU AVEC NOUS : le cadre du livre : il s'ouvre sur Emmanuel (1:23) et se ferme sur « je suis avec vous tous les jours » (28:20).
+@words
+<em>genesis</em> · origine, généalogie
+<em>Emmanouēl</em> · Dieu avec nous
+<em>Iēsous</em> · Jésus
+<em>christos</em> · Messie
+<em>metoikesia</em> · déportation
+<em>parthenos</em> · vierge
+@people
+{jesus}
+Joseph de Nazareth
+Marie
+David
+Abraham
+@source
+Traduit du grec du Nouveau Testament grec de la SBL (SBLGNT), édité par Michael W. Holmes. Le grec de Matthieu est net et ordonné, plus soigné que celui de Marc, profondément formé par l'Ancien Testament grec qu'il cite sans cesse (d'ordinaire d'après la Septante, comme <em>parthenos</em> en 1:23). ⚠ Le chapitre 1 a deux points de texte à signaler : « Asaph » et « Amos » dans la généalogie, où les plus anciens manuscrits lisent ces noms au lieu d'Asa et d'Amon, imprimés ici comme le texte critique ; et la fin de 1:25, qu'une large tradition élargit en « son fils premier-né » (d'après Luc 2:7).
+@forward
+Le Christ de Matthieu est le MESSIE d'Israël et le fils de David, dont la première page établit la lignée royale, et dès cette page plus qu'un roi : « Dieu avec nous ». Il est le nouveau {moise} qui donne la loi d'une montagne, l'accomplissement vers lequel penche tout l'Ancien Testament, le maître qui enseigne « comme quelqu'un qui a autorité », et le Seigneur ressuscité à qui « toute autorité » est donnée. ⚠ Et il est présent : l'évangile qui s'ouvre sur « Dieu avec nous » et se ferme sur « je suis avec vous » place tout entre ces deux bornes.
+@debates
+L'AUTEUR et la DATE, liés : l'apôtre ou un auteur judéo-chrétien plus tardif dans sa tradition ; et avec eux le PROBLÈME SYNOPTIQUE, le rapport littéraire entre Matthieu, Marc et Luc (l'avis majoritaire : Matthieu se sert de Marc et d'une source de paroles, « Q »). Le rapport des deux récits d'ENFANCE, indépendants et difficiles à harmoniser. Et le langage vif de l'évangile envers « les pharisiens » et « les Juifs » (chapitre 23 ; 27:25), dont la bibliothèque nomme clairement l'histoire des abus tout en replaçant les paroles dans leur cadre juif du Ier siècle. Pas de vote.

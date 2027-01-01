@@ -1,0 +1,48 @@
+@desc
+Jacques : la foi et les œuvres, la sagesse et la langue. Auteur, date, plan, grands thèmes et débats.
+@names
+Ἰακώβου Ἐπιστολή (Iakōbou Epistolē) — « Lettre de Jacques » : <em>Iakōbos</em> est le grec de JACOB, devenu « Jacques » par le latin ; les destinataires sont « les douze tribus dans la Dispersion ».
+@tagline
+Le livre le plus juif et le plus pratique du Nouveau Testament : une sagesse en clé chrétienne, peut-être du frère du Seigneur. Célèbre par une phrase que Luther ne supportait pas (« la foi sans les œuvres est morte ») et une autre sur la religion pure, envers les orphelins et les veuves.
+@genre
+SAGESSE et exhortation morale, plus proche des Proverbes et des paroles de {jesus} que d'un raisonnement de Paul : des consignes enchaînées sur les épreuves, la richesse, la langue, la prière et les œuvres.
+@canon
+VINGTIÈME livre du Nouveau Testament et première des sept épîtres « catholiques ». ⚠ Son entrée au canon fut lente : Eusèbe la compte parmi les livres discutés, et Luther la jugeait inférieure.
+@author
+Traditionnellement JACQUES « le Juste », frère de {jesus} et chef de l'assemblée de Jérusalem (Actes 15 ; Galates 2:9). ⚠ Contre : un grec trop soigné pour un Galiléen, et l'idée d'une réplique à un Paul mal compris. Pour : un secrétaire, et un slogan déformé plutôt que Paul. La bibliothèque rapporte les options et ne vote pas.
+@date
+Très disputée : tôt (45-49), avant le concile de Jérusalem, ou après 70, peut-être pseudonyme. La chronologie retient la date haute en le disant.
+@place
+JÉRUSALEM, si l'auteur est Jacques le Juste.
+@audience
+« Les douze tribus dans la Dispersion » : surtout des judéo-chrétiens dispersés, où riches et pauvres se côtoient mal, avec des querelles, des langues acérées, des ouvriers privés de salaire et une foi orthodoxe mais pauvre en actes.
+@structure
+1:1–27 | Les épreuves, la sagesse, la richesse et la parole à mettre en pratique.
+2:1–13 | Contre le favoritisme.
+2:14–26 | La foi et les œuvres : Abraham et Rahab.
+3:1–18 | La langue et la sagesse d'en haut.
+4:1–17 | Les querelles et l'amitié du monde.
+5:1–20 | Aux riches ; la patience ; la prière et l'onction des malades.
+@themes
+LA FOI ET LES ŒUVRES (2:14-26), thème le plus fameux et le plus discuté.
+LA LANGUE, petit gouvernail de toute la vie.
+RICHES et PAUVRES, le traitement le plus direct de la richesse.
+LA SAGESSE d'en haut, connue à ses fruits.
+LES ÉPREUVES et L'ENDURANCE, avec Job et les prophètes.
+LA PRIÈRE qui demande et qui guérit.
+@words
+<em>peirasmos</em> · épreuve
+<em>teleios</em> · complet
+<em>dipsychos</em> · à l'âme double
+<em>thrēskeia</em> · religion
+<em>sophia</em> · sagesse
+<em>hypomonē</em> · endurance
+@people
+Jacques, frère du Seigneur
+{jesus}
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. Son grec est étonnamment bon, riche en mots rares. ⚠ Les échos de l'Ancien Testament et des paroles de {jesus} sont allusifs : la lettre ne cite aucun évangile mais est saturée du Sermon sur la montagne. Texte bien conservé ; la seule difficulté notable du chapitre 1 est 1:17.
+@forward
+Jacques ne nomme {jesus} que deux fois (1:1 ; 2:1) et ne raconte ni mort ni résurrection. ⚠ Mais la lettre est imprégnée de son ENSEIGNEMENT : le Christ y est moins une doctrine qu'une voix. Ce qu'elle affirme est haut : le Seigneur Jésus Christ placé à côté de Dieu (1:1), « notre Seigneur Jésus Christ de gloire » (2:1), et le juge qui vient (5:7-9).
+@debates
+Son rapport à PAUL sur la foi et les œuvres (2:24 face à Romains 3:28), racine du mépris de Luther, « une épître de paille ». L'AUTEUR et la DATE, liés. Le sens de l'onction des malades (5:14-16). La bibliothèque rapporte les positions et ne vote pas.

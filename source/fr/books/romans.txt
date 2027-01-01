@@ -1,0 +1,52 @@
+@desc
+Romains : la lettre de Paul sur la justice de Dieu et la foi. Auteur, date, plan, grands thèmes et questions débattues.
+@names
+Πρὸς Ῥωμαίους (Pros Rhōmaious) — « Aux Romains ». Ce n'est pas un titre de l'auteur : les manuscrits désignent les lettres par leurs destinataires. Mais il est ici très parlant, car l'adresse est tout le problème : Paul écrit à une assemblée de la capitale qu'il n'a pas fondée, qu'il n'a jamais visitée et dont il a besoin.
+@tagline
+La lettre la plus lourde de conséquences jamais écrite : derrière la conversion d'Augustin, la Réforme de Luther, le cœur réchauffé de Wesley et le commentaire de Barth ; et, lue simplement, la lettre de présentation soignée d'un missionnaire à des inconnus dont il souhaite l'appui pour aller en Espagne.
+@genre
+UNE LETTRE, et l'argumentation la plus soutenue du Nouveau Testament, mais une vraie lettre : dictée à un secrétaire qui signe de son nom à la fin (« moi, Tertius, qui ai écrit cette lettre », 16:22), portée par une femme nommée, terminée par de nombreuses salutations. Elle use de la DIATRIBE, le style d'école où l'on discute avec un contradicteur imaginaire (« Que dirons-nous donc ? »). La lire comme un traité, c'est perdre les voix.
+@canon
+PREMIÈRE des lettres de Paul dans les Bibles, non parce qu'elle fut écrite la première, mais parce que le recueil est classé par LONGUEUR, comme les collections de lettres antiques. Elle ouvre la seconde moitié du Nouveau Testament, juste après les Actes qui disent qui est Paul.
+@author
+PAUL, sans conteste : l'une des sept lettres que presque toute la recherche lui reconnaît. Il l'a dictée : Tertius, le scribe, intervient en 16:22 pour saluer lui-même, rappel que ces textes furent dits avant d'être lus.
+@date
+Vers 56-57, datable avec une assurance rare. Paul va porter la collecte à Jérusalem (15:25), a achevé son œuvre en Méditerranée orientale et projette l'Espagne en passant par Rome (15:24). Tout convient à Corinthe, l'hiver du troisième voyage : Gaïus son hôte et Éraste le trésorier de la ville (16:23) en sont, et un pavé corinthien du Ier siècle nomme un édile Éraste.
+@place
+Presque certainement CORINTHE, ou son port de Cenchrées : Phœbé, porteuse de la lettre, est servante de l'assemblée de Cenchrées (16:1).
+@audience
+Les assemblées de ROME, plusieurs groupes de maison, mêlées. L'empereur Claude avait expulsé les Juifs de Rome vers 49 (Suétone parle de troubles « à l'instigation de Chrestus »), laissant des assemblées non juives ; à sa mort en 54, les exilés revinrent dans des assemblées qui avaient appris à vivre sans eux. Les chapitres 14-15, sur les forts et les faibles, visent exactement cette situation.
+@structure
+1:1–17 | Salutation, action de grâces et thèse : la bonne nouvelle est puissance de Dieu pour le salut, et la justice de Dieu s'y révèle.
+1:18–3:20 | L'accusation : les nations, puis les religieux, puis tous : « il n'y a pas de juste, pas même un seul ».
+3:21–5:21 | La réponse : la justice par la foi, Abraham en preuve, la paix avec Dieu, les deux Adam.
+6:1–8:39 | La vie nouvelle : morts au péché, libérés de la loi, conduits par l'Esprit ; la création qui gémit, et rien qui puisse nous séparer.
+9:1–11:36 | Israël : la section la plus douloureuse, raison pour laquelle il fallait dire « du Juif d'abord ».
+12:1–15:13 | La vie qui en découle : les corps en sacrifice vivant, le corps et ses dons, les autorités, les forts portant les faibles.
+15:14–16:27 | Les projets de voyage et un chapitre de salutations, vrai recensement de l'Église primitive.
+@themes
+LA JUSTICE DE DIEU : l'expression clé, dont la grammaire se discute depuis cinq siècles : la fidélité de Dieu à son alliance, une justice qu'il donne, ou les deux.
+LA FOI et ce qu'elle fait, annoncée à partir d'Habacuc 2:4 et jamais abandonnée.
+JUIFS ET NON-JUIFS en un seul peuple : non un appendice, mais le moteur de l'argument.
+LE PÉCHÉ comme puissance « sous » laquelle on se trouve : la réponse est une délivrance, non un perfectionnement.
+L'ESPRIT et l'humanité nouvelle : le chapitre 8, sommet de la lettre.
+LA FIDÉLITÉ DE DIEU à ses promesses, qui fait de l'incrédulité d'Israël une urgence.
+@words
+<em>dikaiosynē</em> · justice
+<em>doulos</em> · esclave
+<em>hagios</em> · saint
+<em>orgē</em> · colère
+<em>paradidōmi</em> · livrer
+<em>dynamis</em> · puissance
+<em>sōtēria</em> · salut
+<em>adokimos</em> · réprouvé
+@people
+Paul
+David
+{jesus}
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. Le texte est bien attesté (P46, vers 200), avec une curiosité célèbre : la FIN. La doxologie finale (16:25-27) se déplace d'un manuscrit à l'autre, après le chapitre 14, 15 ou 16, et quelques témoins omettent « à Rome » en 1:7 et 1:15. On explique d'ordinaire qu'une édition abrégée, sans lieu, a circulé tôt.
+@forward
+Les Romains disent peu de la vie de {jesus} et beaucoup de ce que sa mort et sa résurrection ont accompli. Présenté dès la première phrase par une formule peut-être plus ancienne que la lettre (descendant de David selon la chair, établi Fils de Dieu par la résurrection), il est ensuite le lieu où se montre la justice de Dieu (3:21-26), le second Adam qui défait l'œuvre du premier (5:12-21), celui dans la mort duquel le croyant est baptisé, et celui à la droite de Dieu de l'amour duquel rien ne peut séparer (8:34-39).
+@debates
+Le SENS de la « justice de Dieu » (la sienne ou un statut qu'il confère), pivot de la Réforme et de la « nouvelle perspective ». Foi EN Christ ou fidélité DU Christ en 3:22. Ce que concluent les chapitres 9-11 sur Israël. Le « je » du chapitre 7 : Paul, Adam, Israël ou figure de style. Le chapitre 16 faisait-il d'abord partie de la lettre ? La bibliothèque rapporte les positions et ne vote pas.

@@ -1,0 +1,57 @@
+@desc
+Apocalypse : le dévoilement de Jésus Christ, l'Agneau et la ville nouvelle. Auteur, date, plan et débats.
+@names
+Ἀποκάλυψις Ἰωάννου (Apokalypsis Iōannou) — « Révélation de Jean », titre des manuscrits ; le livre se nomme d'après ses premiers mots, « Révélation de Jésus Christ ». <em>Apokalypsis</em> veut dire DÉVOILEMENT ; le sens de catastrophe est venu plus tard.
+@tagline
+Le dernier livre de la Bible, qui la termine là où elle a commencé : un arbre de vie, un fleuve, Dieu habitant avec les siens. Entre les deux, un prisonnier sur une île voit la salle du trône, un Agneau immolé digne d'ouvrir le rouleau de l'histoire, et la chute de la ville qui règne sur le monde.
+@genre
+Trois genres à la fois : une APOCALYPSE (1:1), dans la ligne de Daniel et Zacharie ; une PROPHÉTIE (1:3), à entendre et garder ; et une LETTRE (1:4) à sept assemblées réelles. Des centaines d'allusions à la Bible hébraïque et aucune citation formelle.
+@canon
+Le DERNIER livre du canon et l'un des derniers fixés. Reçu tôt en Occident (Justin, Irénée), longtemps douté en Orient grec, absent de la Peshitta.
+@author
+L'auteur se dit « Jean » (1:9). La tradition du IIe siècle y voit l'APÔTRE JEAN. ⚠ Dès le IIIe siècle, Denys d'Alexandrie jugeait, au style, qu'une autre main avait écrit l'évangile, et proposa un second Jean, « de Patmos ». Beaucoup de modernes le suivent. La bibliothèque part de la tradition, signale l'autre vue et ne vote pas.
+@date
+Vers 95, fin du règne de DOMITIEN (Irénée), vue majoritaire ; une minorité propose 68-70, sous Néron.
+@place
+PATMOS, petite île rocheuse, « à cause de la parole de Dieu » (1:9), sans doute un exil. Les sept assemblées sont sur le continent : Éphèse, Smyrne, Pergame, Thyatire, Sardes, Philadelphie, Laodicée.
+@audience
+Sept assemblées réelles et, à travers elles, toutes : un premier amour perdu, la prison, le « trône de Satan », une « Jézabel », un nom de vivant chez un mort, la tiédeur de Laodicée. Derrière, le culte impérial et les corporations.
+@structure
+1 | Prologue et vision : le fils d'homme parmi sept chandeliers.
+2–3 | Les sept lettres.
+4–5 | Le trône et le rouleau scellé que seul l'Agneau peut ouvrir.
+6–11 | Les sept sceaux et les sept trompettes ; les deux témoins.
+12–14 | La femme et le dragon, les deux bêtes, le 666, l'Agneau sur le mont Sion.
+15–16 | Les sept coupes et Harmaguédon.
+17–18 | La chute de Babylone.
+19–20 | Les alléluias, le cavalier blanc, les mille ans, le grand trône blanc.
+21–22 | Le ciel nouveau, la ville sainte, le fleuve et l'arbre de vie, « viens, Seigneur Jésus ».
+@themes
+QUI RÈGNE VRAIMENT : le trône revient plus ici que dans tout le reste du Nouveau Testament.
+L'AGNEAU IMMOLÉ : on annonce un Lion, Jean voit un Agneau ; il vainc en mourant.
+TÉMOIGNAGE et ENDURANCE : « sois fidèle jusqu'à la mort » (2:10).
+AU VAINQUEUR : sept promesses, tenues aux deux derniers chapitres.
+BABYLONE, portrait de l'empire : « Sortez du milieu d'elle ».
+TOUTES CHOSES NOUVELLES (21:5), un monde refait.
+@words
+<em>apokalypsis</em> · dévoilement
+<em>arnion</em> · agneau
+<em>nikaō</em> · vaincre
+<em>martys</em> · témoin
+<em>kainos</em> · nouveau
+<em>thērion</em> · bête
+<em>harmagedōn</em> · Harmaguédon
+<em>hallēlouia</em> · alléluia
+@people
+Jean de Patmos
+Patmos
+Satan
+Michel
+Babylone
+la nouvelle Jérusalem
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes, comparé en note à d'autres éditions. ⚠ Son grec est le plus rude du Nouveau Testament, parfois à dessein (1:4). Érasme, n'ayant qu'un manuscrit incomplet, retraduisit les derniers versets du latin : d'où « livre de vie » en 22:19 dans la KJV, quand les témoins grecs ont « arbre de vie ». Les notes signalent aussi l'aigle de 8:13, « ceux qui lavent leurs robes » (22:14) et la variante 616 en 13:18.
+@forward
+Le livre est « la révélation de Jésus Christ » : témoin fidèle, Lion de Juda, Parole de Dieu, Roi des rois, étoile du matin. Il reçoit les titres de Dieu : « Je suis l'Alpha et l'Oméga » (1:8) revient dans la bouche de celui qui vient (22:13) ; l'Agneau partage le trône et est, avec Dieu, le sanctuaire de la ville (21:22). La fin est la plus ancienne prière chrétienne : « viens, Seigneur Jésus ».
+@debates
+L'AUTEUR et la DATE. Surtout COMMENT LIRE : lecture prétériste, historiciste, futuriste ou idéaliste, souvent combinées. Les MILLE ANS (20:1-6). Le premier cavalier, les deux témoins, la bête et Babylone. Et le TEXTE. La bibliothèque expose les lectures et ne vote pas.

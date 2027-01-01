@@ -1,0 +1,51 @@
+@desc
+2 Thessaloniciens : le jour du Seigneur et « l'homme de l'iniquité ». Auteur, date, plan, thèmes et débats.
+@names
+Πρὸς Θεσσαλονικεῖς Β (Pros Thessalonikeis B) — « Aux Thessaloniciens, 2 », seconde lettre à la même assemblée de Macédoine, quelques mois après la première selon la lecture traditionnelle.
+@tagline
+Une suite brève et pressante : raffermir une assemblée persécutée et couper court à la rumeur que le jour du Seigneur était déjà là. Elle contient le portrait le plus complet de « l'homme de l'iniquité » et c'est la plus disputée des lettres de Paul hors les pastorales.
+@genre
+UNE LETTRE plus froide et plus solennelle que la première, bâtie autour d'un problème central (le jour est-il arrivé ?), entre une action de grâces qui passe vite au jugement et des consignes finales, dont une très vive.
+@canon
+QUATORZIÈME livre du Nouveau Testament, placé après 1 Thessaloniciens par appariement plutôt que par la longueur.
+@author
+Attribuée à PAUL, avec SILVAIN et TIMOTHÉE, mais réellement CONTESTÉE. ⚠ Contre : une eschatologie qui semble tirer à l'opposé (là, le jour vient comme un voleur ; ici, il ne peut venir avant « l'apostasie »), un ton plus froid, une reprise très étroite de la première. Pour : ce recouvrement convient à une seconde lettre écrite peu après, la soudaineté et les signes ne se contredisent pas, et 3:17 revendique l'authenticité. La majorité la tient pour paulinienne. La bibliothèque rapporte les deux.
+@date
+Vers 50-51, de Corinthe, dans la lecture traditionnelle. ⚠ Si elle n'est pas de Paul, elle est plus tardive, peut-être de plusieurs décennies.
+@place
+CORINTHE, selon la lecture traditionnelle.
+@audience
+La même assemblée, sous une persécution qui s'aggrave (1:4). On prétendait, « soit par un esprit, soit par une parole, soit par une lettre » attribuée à Paul, que le jour du Seigneur était arrivé. Certains avaient cessé de travailler et vivaient aux dépens des autres (3:11).
+@structure
+1:1–2 | Salutation.
+1:3–12 | Action de grâces et jugement : repos pour les persécutés à la révélation du Seigneur Jésus.
+2:1–12 | Le cœur : le jour n'est pas arrivé ; d'abord l'apostasie et l'homme de l'iniquité ; ce qui le retient.
+2:13–17 | Tenez ferme les traditions.
+3:1–5 | Demande de prière.
+3:6–15 | Contre le désordre : « si quelqu'un ne veut pas travailler, qu'il ne mange pas non plus ».
+3:16–18 | Bénédiction et signature de la main de Paul.
+@themes
+LE JUGEMENT à la venue du Seigneur « dans un feu flamboyant », note dominante.
+LE JOUR DU SEIGNEUR, pas encore arrivé, précédé de signes.
+L'HOMME DE L'INIQUITÉ, figure que les siècles ont lue comme Néron, la papauté et tous les tyrans.
+CE QUI LE RETIENT (2:6-7), véritable énigme : l'ordre romain, la prédication, un ange, ou autre chose de perdu.
+LE TRAVAIL, contrepoids quotidien à l'apocalypse.
+TENIR FERME : la stabilité plutôt que la spéculation.
+@words
+<em>apokalypsis</em> · révélation
+<em>olethros</em> · ruine
+<em>ekdikēsis</em> · vengeance, justice
+<em>endeigma</em> · preuve
+<em>thlipsis</em> · tribulation
+<em>hypomonē</em> · endurance
+@people
+Paul
+Silvain
+Timothée
+{jesus}
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. Les variantes sont mineures (« Dieu le Père » ou « notre Père » en 1:2, l'ordre des mots du « feu » en 1:8). ⚠ Le poids critique est littéraire : Paul l'a-t-il écrite ? 3:17 est lu comme une authentification par les uns et comme l'insistance d'un faussaire par les autres.
+@forward
+Le Christ est ici surtout le JUGE et le RÉVÉLÉ : il se révèle du ciel avec les anges de sa puissance, vient « pour être glorifié dans ses saints », et tue l'inique « par le souffle de sa bouche » (2:8). ⚠ Deux lignes portent discrètement une haute christologie : « la grâce de notre Dieu et du Seigneur Jésus Christ » (1:12), qu'on peut lire comme un seul titre, et 2:16, où « notre Seigneur Jésus Christ lui-même, et Dieu notre Père » commandent des verbes au singulier.
+@debates
+L'AUTEUR, d'abord. Comment son eschatologie s'accorde avec celle de la première lettre. Qui sont l'homme de l'iniquité et ce qui le retient. La « lettre qui viendrait de nous » (2:2) vise-t-elle 1 Thessaloniciens ? Et jusqu'où presser 3:10. La bibliothèque rapporte les positions et ne vote pas.

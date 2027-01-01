@@ -1,0 +1,43 @@
+@desc
+2 Jean : la vérité, l'amour et qui recevoir chez soi. Auteur, date, plan, grands thèmes et débats.
+@names
+Ἰωάννου Βʹ (Iōannou B) — « De Jean, 2 ». La lettre ne nomme personne : elle s'ouvre sur <em>ho presbyteros</em>, « l'ancien ».
+@tagline
+Une feuille de papyrus, treize versets, d'un homme qui signe « l'ancien » à une femme que nul n'a identifiée avec certitude : la vérité, l'amour, et qui l'on peut laisser entrer.
+@genre
+Une lettre ordinaire par la forme : expéditeur, destinataire, salutation, corps, projets de visite, saluts. Elle tient sur une feuille.
+@canon
+Épître « catholique », parmi les quatre courtes lettres que l'Église ancienne tarda à recevoir (Eusèbe range 2 et 3 Jean parmi les discutées).
+@author
+« L'ancien ». Le style est si proche de 1 Jean et de l'évangile que l'auteur commun est presque unanimement admis. QUI est-ce : l'apôtre, ou « JEAN L'ANCIEN » que Papias (vers 130) semble distinguer dans une phrase très discutée ?
+@date
+Vers 85-95 selon la tradition.
+@place
+ÉPHÈSE selon la tradition, assez près pour une visite (v. 12).
+@audience
+« Une dame élue et ses enfants » : une femme et sa famille, une ASSEMBLÉE personnifiée, ou une femme nommée Kyria ou Eklektè ? Le débat est ancien et ouvert.
+@structure
+1–3 | Salutation, le mot « vérité » répété.
+4–6 | La joie et le commandement ancien : l'amour.
+7–9 | Les trompeurs : « Jésus Christ venant en chair ».
+10–11 | Pas d'accueil à qui n'apporte pas cet enseignement.
+12–13 | Le papier ne suffit pas : il veut venir.
+@themes
+LA VÉRITÉ et L'AMOUR inséparables.
+DEMEURER plutôt que courir en avant.
+Confesser Jésus Christ EN CHAIR.
+L'HOSPITALITÉ comme soutien : recevoir un prédicateur, c'était le financer.
+L'insuffisance de l'écrit.
+@words
+<em>agapē</em> · amour
+<em>alētheia</em> · vérité
+<em>menō</em> · demeurer
+<em>entolē</em> · commandement
+@people
+{jesus}
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. La lettre est si courte que chaque question textuelle se voit : au v. 8, « ce que NOUS avons » ou « VOUS avez » accompli ; au v. 12, « notre » ou « votre » joie (une lettre de différence). La note signale l'autre leçon.
+@forward
+L'épreuve est christologique : « Jésus Christ venant en chair », contre ceux qui nient l'incarnation (la tendance qu'on appellera docétisme). Demeurer dans l'enseignement, c'est avoir le Père et le Fils ; en sortir, c'est n'avoir ni l'un ni l'autre.
+@debates
+Qui a écrit ; qui est la dame ; et ce qu'exigent les v. 10-11. Le cadre est clairement celui des prédicateurs itinérants ; on a pourtant invoqué la lettre pour rejeter des proches et refuser la simple politesse, usages que son contexte n'appuie pas. La bibliothèque expose et ne vote pas.

@@ -1,0 +1,50 @@
+@desc
+2 Corinthiens : la force dans la faiblesse et la réconciliation. Auteur, date, plan, grands thèmes et questions débattues.
+@names
+Πρὸς Κορινθίους Β (Pros Korinthious B) — « Aux Corinthiens, 2 ». Comme le « 1 », ce numéro de classement cache une correspondance enchevêtrée : c'est au moins la quatrième lettre de Paul à Corinthe, et elle réunit peut-être deux lettres ou davantage.
+@tagline
+Le texte le plus personnel, le moins ordonné, le plus à vif de Paul : la défense de son ministère contre des rivaux qui lui ont pris l'affection des Corinthiens, passant en un paragraphe du désespoir au triomphe, avec sa parole la plus profonde sur la force : la puissance s'accomplit dans la faiblesse.
+@genre
+UNE LETTRE, la plus autobiographique du Nouveau Testament, plus proche d'un homme acculé qui parle que d'un exposé. Elle est pleine de mots du sentiment (tribulation, consolation, larmes, fierté, folie), et les chapitres 10-13 virent si brusquement que beaucoup y voient une autre lettre, plus irritée, cousue ensuite.
+@canon
+HUITIÈME livre du Nouveau Testament. On y puise moins la doctrine que l'homme : l'écharde dans la chair, le troisième ciel, la collecte pour Jérusalem (chapitres 8-9, l'enseignement le plus complet sur le don) et la « lettre de Christ » écrite non avec de l'encre mais par l'Esprit.
+@author
+PAUL, sans conteste, avec TIMOTHÉE, choix significatif : c'est l'envoyé que Paul avait dépêché à Corinthe (1 Corinthiens 4:17) et que les Corinthiens semblent avoir mal reçu.
+@date
+Vers 55-56, environ un an après 1 Corinthiens. Elle est écrite de MACÉDOINE (2:13 ; 7:5) : Paul y retrouve Tite avec la nouvelle que la brouille est réparée, soulagement d'où naît la lettre.
+@place
+La MACÉDOINE, probablement Philippes ou Thessalonique.
+@audience
+L'assemblée de Corinthe « avec tous les saints qui sont dans toute l'Achaïe » (1:1). Une visite pénible avait mal tourné, quelqu'un avait insulté Paul, une « lettre des larmes » avait porté, et des missionnaires rivaux, les « apôtres par excellence », étaient arrivés avec titres, éloquence et visions. La lettre est en grande partie la reconquête de l'assemblée.
+@structure
+1:1–2:13 | La réconciliation : le Dieu de toute consolation, la détresse en Asie, le changement de projets, l'appel à pardonner.
+2:14–7:4 | La nature du ministère : la nouvelle alliance de l'Esprit, le trésor dans des vases d'argile, la réconciliation.
+7:5–16 | La rencontre avec Tite et la joie d'un repentir selon Dieu.
+8:1–9:15 | La collecte pour les pauvres de Jérusalem : l'exemple des Macédoniens et la théologie de la générosité.
+10:1–13:10 | Le « discours du fou » : Paul surpasse les faux apôtres dans la seule monnaie qu'il possède, coups, naufrages, écharde.
+13:11–13 | Les adieux et la bénédiction trinitaire la plus complète du Nouveau Testament.
+@themes
+CONSOLATION et TRIBULATION, mots jumeaux qui ouvrent et traversent la lettre : un réconfort qui se transmet.
+LA FORCE DANS LA FAIBLESSE : l'épine dorsale de la lettre, la puissance portée dans des vases d'argile.
+LA NOUVELLE ALLIANCE, non de la lettre mais de l'Esprit.
+LA RÉCONCILIATION, personnelle avec Corinthe et fondée en Dieu.
+LA FIERTÉ retournée : Paul ne se glorifie que de ses faiblesses.
+LA GÉNÉROSITÉ : donner par grâce et non comme un impôt.
+@words
+<em>paraklēsis</em> · consolation
+<em>arrabōn</em> · arrhes
+<em>sphragis</em> · sceau
+<em>ekklēsia</em> · assemblée
+<em>hagios</em> · saint
+<em>koinōnia</em> · communion
+@people
+Paul
+Timothée
+Silvain
+{jesus}
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. Le texte est sûr, mais la lettre pose une célèbre question de DÉCOUPAGE : les chapitres 10-13 changent tant de ton qu'on y voit souvent la « lettre des larmes » (ou une plus tardive) ajoutée par un éditeur, et 6:14-7:1 ressemble à un fragment mal placé. Ce sont des questions de composition, non de texte (P46). Au verset 12, les manuscrits hésitent d'une lettre entre « sainteté » et « simplicité ».
+@forward
+La lettre dit peu de la vie terrestre de {jesus} et beaucoup de ce que l'union avec lui signifie pour un apôtre meurtri. Les souffrances du Christ débordent sur nous, et toutes les promesses de Dieu sont « oui » en lui. Puis vient « Dieu était en Christ, réconciliant le monde avec lui » (5:19), l'étonnant « il l'a fait péché pour nous » (5:21), et l'échange de 8:9 : riche, il s'est fait pauvre à cause de vous.
+@debates
+Combien de lettres contient « 2 Corinthiens », et si 10-13 est la « lettre des larmes ». Si 6:14-7:1 est une digression de Paul. Qui étaient les « apôtres par excellence » et le coupable de 2:5-11. Ce qu'était l'« écharde dans la chair » (12:7), sur quoi les hypothèses abondent sans certitude. La détresse en Asie (1:8). La bibliothèque rapporte les positions et ne vote pas.
