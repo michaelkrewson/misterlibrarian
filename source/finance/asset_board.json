@@ -1,11 +1,11 @@
 {
- "generated": "2027-01-01 04:08 UTC",
+ "generated": "2027-01-01 05:08 UTC",
  "assets": [
   {
    "chg_1y": -17.33,
    "ath": 5318.3999,
    "ath_date": "2026-01-29",
-   "ath_off": -32.52,
+   "ath_off": -32.37,
    "daily_at": "2027-01-01",
    "name": "Gold",
    "symbol": "GOLD",
@@ -13,9 +13,9 @@
    "country": "🌐",
    "emoji": "🥇",
    "domain": null,
-   "market_cap": 24953912487935.277,
-   "price": 3588.89990234375,
-   "change_pct": 1.56,
+   "market_cap": 25008146860906.098,
+   "price": 3596.699951171875,
+   "change_pct": 1.79,
    "spark": [
     3741.8999,
     3685.5,
@@ -46,7 +46,7 @@
     3603.1001,
     3564.2,
     3533.6001,
-    3588.8999
+    3596.7
    ],
    "rank": 1
   },
@@ -314,7 +314,7 @@
    "chg_1y": -39.34,
    "ath": 115.08,
    "ath_date": "2026-01-26",
-   "ath_off": -63.03,
+   "ath_off": -63.12,
    "daily_at": "2027-01-01",
    "name": "Silver",
    "symbol": "SILVER",
@@ -322,9 +322,9 @@
    "country": "🌐",
    "emoji": "🥈",
    "domain": null,
-   "market_cap": 2393462382148.053,
-   "price": 42.540000915527344,
-   "change_pct": 5.63,
+   "market_cap": 2387948553144.645,
+   "price": 42.44200134277344,
+   "change_pct": 5.38,
    "spark": [
     44.999,
     44.318,
@@ -355,7 +355,7 @@
     41.553,
     41.133,
     40.274,
-    42.54
+    42.442
    ],
    "rank": 7
   },
@@ -727,7 +727,7 @@
    "chg_1y": -44.37,
    "ath": 124752.5312,
    "ath_date": "2025-10-06",
-   "ath_off": -60.61,
+   "ath_off": -60.65,
    "daily_at": "2027-01-01",
    "name": "Bitcoin",
    "symbol": "BTC",
@@ -735,9 +735,9 @@
    "country": "🌐",
    "emoji": "₿",
    "domain": null,
-   "market_cap": 989349405138.6475,
-   "price": 49140.73046875,
-   "change_pct": -0.35,
+   "market_cap": 988251579640.9707,
+   "price": 49086.1484375,
+   "change_pct": -0.47,
    "spark": [
     58867.9922,
     52760.8906,
@@ -768,7 +768,7 @@
     48965.0312,
     48033.0781,
     49938.2031,
-    49140.7305
+    49086.1484
    ],
    "rank": 15
   },
@@ -934,7 +934,7 @@
  "constants": {
   "gold_tonnes": 216265,
   "silver_tonnes": 1750000,
-  "btc_circulating": 20132981.25,
-  "btc_block_height": 982569
+  "btc_circulating": 20133003.12,
+  "btc_block_height": 982576
  }
 }
