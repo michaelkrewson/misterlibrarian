@@ -16,6 +16,17 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 UI = {"fr": ("Domaine public", "Voir l'original"), "de": ("Gemeinfrei", "Original ansehen")}
 _cache = {}
 
+# Pictures written straight into an English page, so not in CHAPTER_ART.
+EXTRA = {"rev9": [{
+    "file": "girona-beatus-angel-abyss-locusts.jpg",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Girona_Beatus,_folio_156v_-_angel_of_the_abyss_and_the_infernal_locusts.jpg",
+}]}
+
+
+def _records(slug):
+    return (CHAPTER_ART.get(slug) or []) + EXTRA.get(slug, [])
+
 
 def _load(lang):
     if lang not in _cache:
@@ -34,7 +45,7 @@ def _load(lang):
 def items(lang, slug):
     """[(English art record, [title, line, alt, note])] for the pictures that have words."""
     words = _load(lang)[0].get(slug, {})
-    return [(a, words[a["file"]]) for a in CHAPTER_ART.get(slug) or [] if a["file"] in words]
+    return [(a, words[a["file"]]) for a in _records(slug) if a["file"] in words]
 
 
 def image(lang, slug):
@@ -68,13 +79,13 @@ def check(lang):
     missing, bad, want = [], [], 0
     for name, c in chapters.items():
         slug = c[2]
-        for a in CHAPTER_ART.get(slug) or []:
+        for a in _records(slug):
             want += 1
             w = words.get(slug, {}).get(a["file"])
             if not w:
                 missing.append(f"{slug} {a['file']}")
                 continue
-            if len(w) != 4 or not all(w[:3]) or bool(a.get("note")) != bool(w[3]):
+            if len(w) != 4 or not all(w[:3]) or (a["file"] not in {x["file"] for x in EXTRA.get(slug, [])} and bool(a.get("note")) != bool(w[3])):
                 bad.append(f"{slug}: needs [title, line, alt, note]")
                 continue
             for tag in ("em", "strong", "a"):
@@ -84,7 +95,7 @@ def check(lang):
                 bad.append(f"{slug}: note still in English")
             if not a["license"].startswith("Public domain") and a["license"] not in table and not a["license"].startswith("CC0"):
                 bad.append(f"licence not translated: {a['license']}")
-    known = {(s, a["file"]) for s, v in CHAPTER_ART.items() for a in v}
+    known = {(s, a["file"]) for s in [*CHAPTER_ART, *EXTRA] for a in _records(s)}
     bad += [f"{s}: no such picture {f}" for s, v in words.items() for f in v if (s, f) not in known]
     return want, missing, sorted(set(bad))
 
