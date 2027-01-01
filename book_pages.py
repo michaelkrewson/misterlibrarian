@@ -57,6 +57,8 @@ def load(lang):
 def row_text(desc, one, n):
     """A chapter's own line: its search description without the opening every one of them shares."""
     m = re.match(r".*? ?: ", desc) if re.match(r".*?(traduit|übersetzt)", desc.split(":")[0]) else None
+    if not m and re.search(r"verset par verset", desc):
+        return ""
     text = desc[m.end():] if m else desc
     text = re.sub(rf"^{re.escape(one)} {n} ?: ", "", text).rstrip(". ")
     if text.startswith("texte français et méthode"):
