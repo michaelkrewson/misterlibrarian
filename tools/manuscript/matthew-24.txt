@@ -146,7 +146,7 @@ head: ‘Earthquakes and famines’, in that order | «Terremotos y hambres», e
 13 earthquakes|terremotos|tremblements de terre = 16 | 14 | 22-24
 14 in|en|en = - | - | 15
 15 places|lugares|lieux = 17-20 | 15-18 | 16-17
-* 11+12+13 СΕΙСΜΟΙ_ΚΑΙ_ΛΙΜΟΙ 6:1 520-735 ~6:2:85-400
+* 11+12+13 СΙСΜΟΙ_ΚΑΙ_ΛΙΜΟΙ 6:1 520-735 ~6:2:85-400
 sg: earthquakes and famines | terremotos y hambres | tremblements de terre et famines
 og: famines and earthquakes | hambres y terremotos | famines et tremblements de terre
 why: The manuscript names the two in the opposite order: earthquakes first, then famines. | El manuscrito nombra las dos cosas en orden inverso: primero los terremotos y después las hambres. | Le manuscrit les nomme dans l’ordre inverse : d’abord les tremblements de terre, puis les famines.
@@ -626,7 +626,7 @@ head: ‘He will gather’, and no ‘the’ before the last ‘ends’ | «Reun
 21 the|los|les = - | - | -
 22 ends|extremos|extrémités = 30 | 25 | 22
 23 of them|de ellos|d’eux = 29 | - | -
-* 9 ΕΠΙСΥΝΑΞΕΙ 8:27 340-825 ^-30
+* 9 ΕΠΙСΥΝΑΞΙ 8:27 340-825 ^-30
 sg: he will gather | reunirá | il rassemblera
 og: they will gather | reunirán | ils rassembleront
 why: The first scribe wrote the singular, so it is the Son of Man who gathers. The ending that makes it ‘they will gather’, the angels, was written beside the line later. | El primer escriba puso el singular: quien reúne es el Hijo del Hombre. La terminación que da «reunirán», los ángeles, se escribió después junto a la línea. | Le premier scribe a mis le singulier : c’est le Fils de l’homme qui rassemble. La terminaison qui donne « ils rassembleront », les anges, a été écrite plus tard à côté de la ligne.
