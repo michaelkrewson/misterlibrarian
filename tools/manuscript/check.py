@@ -6,12 +6,23 @@
 Without --base it serves this checkout on a private local port. For every page it asks the viewer which
 verse lines no longer match the data, taps a Hebrew and a translated word in every verse, opens every
 verse's panel and waits for its pictures. It fails on any mismatch, dead tap or script error.
+
+It never makes a sound: this Mac is in use. Playing and speaking are switched off in the page before any
+of its scripts run, audio files are blocked, and a recording is only checked to answer 200. Keep it so
+in any new script that opens these pages (--mute-audio alone was not trusted).
 """
-import argparse, functools, http.server, os, sys, threading
+import argparse, functools, http.server, os, re, sys, threading
 from playwright.sync_api import sync_playwright
 from common import greek, page as page_name
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+
+# Run in every page before its own scripts: nothing can play or speak.
+SILENCE = """
+HTMLMediaElement.prototype.play = function () { this.muted = true; this.volume = 0; return Promise.resolve(); };
+if (window.speechSynthesis) { SpeechSynthesis.prototype.speak = function () {}; SpeechSynthesis.prototype.resume = function () {}; }
+"""
 
 
 class Quiet(http.server.SimpleHTTPRequestHandler):
@@ -84,14 +95,16 @@ def interact(page, name, ch, cls):
         except Exception:
             bad.append(f"{name}: Listen started nothing with the panel open")
         if page.locator(".audio-el").count():
-            try:
-                page.wait_for_function("(() => { const a = document.querySelector('.audio-el'); return !a.paused && a.currentTime > 0.5; })()", timeout=15000)
-                done.append("recording plays")
-            except Exception:
-                bad.append(f"{name}: the recording did not play")
+            el = page.evaluate("(() => { const a = document.querySelector('.audio-el'); return {src: a.src, paused: a.paused}; })()")
+            status = page.context.request.head(el["src"]).status     # not routed, so not blocked
+            if status == 200:
+                done.append("recording answers 200")
+            else:
+                bad.append(f"{name}: the recording answered {status}")
+            if not el["paused"]:
+                bad.append(f"{name}: the checker's silencing failed, a recording is playing")
             if not page.locator(".ms-panel .ms-photo svg").count():
-                bad.append(f"{name}: the panel closed when the recording started")
-            page.evaluate("document.querySelector('.audio-el')?.pause()")
+                bad.append(f"{name}: the panel closed when Listen started")
     print(name, "reader tools:", done or "none on this page")
     return bad
 
@@ -110,10 +123,12 @@ def main():
     bad = []
     with sync_playwright() as p:
         exe = os.environ.get("CHROME")     # when Playwright's own browser download is out of step
-        browser = p.chromium.launch(executable_path=exe or None, args=["--autoplay-policy=no-user-gesture-required", "--mute-audio"])
+        browser = p.chromium.launch(executable_path=exe or None, args=["--mute-audio"])
         ctx = browser.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True)
         if server:   # local run: nothing leaves this machine
             ctx.route("**/*", lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
+        ctx.add_init_script(SILENCE)
+        ctx.route(re.compile(r"\.(mp3|m4a|ogg|wav)(\?|$)"), lambda r: r.abort())
         for ch in a.chapters:
             for suffix in ("", ".es", ".fr"):
                 name = f"{page_name(ch)}{suffix}.html"
