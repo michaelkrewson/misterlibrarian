@@ -1,11 +1,13 @@
 // Tap a word to see its match across Hebrew and the English, Spanish and French translations, with the
-// Great Isaiah Scroll beside it. Only on the chapters that have data in manuscript/ (built by
+// Great Isaiah Scroll beside it. On John 1 the original is Greek and the picture is Codex Sinaiticus
+// (the script tag says so with data-book). Only on the chapters that have data in manuscript/ (built by
 // tools/manuscript/). The verse lines are never rewritten: words are found where the reader taps and
 // tinted with the CSS Highlight API, so highlights, notes and audio are unaffected.
 (function () {
   "use strict";
   // A page saved before data-chapter existed still works: the chapter is in its verse anchors.
   var TAG = document.currentScript, VER = TAG.getAttribute("data-v") || "";
+  var BOOK = TAG.getAttribute("data-book") || "";         // a Greek codex page, e.g. "john-1"
   var CH = TAG.getAttribute("data-chapter") || ((document.querySelector("article.chapter .vrs[id]") || {}).id || "v53-").slice(1).split("-")[0];
   var LANG = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
   var L = LANG === "es" ? 1 : LANG === "fr" ? 2 : 0;     // which of the three texts this page is in
@@ -50,10 +52,51 @@
     boxes: " Les cadres indiquent où les mots diffèrent.",
     trial: "Les correspondances entre les mots et la lecture du rouleau sont les nôtres ; aucun spécialiste de l’hébreu ne les a encore vérifiées. L’hébreu du rouleau a été recopié d’après la photo."
   }][L];
-  var SEL = { h: ".heb", e: ".eng:not(.fra)", s: ".esp", f: ".fra" };
+  // A codex is not a scroll, and its Greek reads left to right: the words that differ from the above.
+  if (BOOK) {
+    Object.assign(T, [{
+      hint: "Tap any word to see what it matches, and where the verse sits in Codex Sinaiticus, a copy made about 1,650 years ago.",
+      open: "📜 See it in the manuscript", ref: "John 1:", heb: "Greek",
+      added: function (w) { return "No Greek word stands behind “" + w + "”: it was added so the sentence reads."; },
+      scroll: "Codex Sinaiticus · a parchment book of the 4th century", theirs: "The manuscript",
+      column: function (c, a, b) { return data.images[c].label[0] + ", " + (a === b ? "line " + a : "lines " + a + "–" + b); },
+      lines: function (s) { return "This verse: " + s + ". A verse can start or end partway along a line, and a word can break across two lines."; },
+      alt: "A column of Codex Sinaiticus holding this verse",
+      photo: "Codex Sinaiticus (4th century), photographs by Helen and Kirsopp Lake, Oxford, 1911; scan: ",
+      about: "The scribe writes some holy names short, with a line above them (ΘΣ for God, ΙΣ for Jesus, ΧΣ for Christ). That is a custom of the copyists, not a difference. Later hands corrected the book; the boxes compare what the first scribe wrote with our Greek, and say where a later hand changed it.",
+      trial: "The word matches and the reading of the manuscript are our own; a specialist in Greek manuscripts has not yet checked them. The manuscript’s Greek is typed from the photo."
+    }, {
+      hint: "Toca una palabra para ver a qué corresponde y dónde está el versículo en el Códice Sinaítico, una copia hecha hace unos 1650 años.",
+      open: "📜 Ver en el manuscrito", ref: "Juan 1:", heb: "Griego",
+      added: function (w) { return "Ninguna palabra griega está detrás de «" + w + "»: se añadió para que la frase se lea bien."; },
+      scroll: "Códice Sinaítico · un libro de pergamino del siglo IV", theirs: "El manuscrito",
+      column: function (c, a, b) { return data.images[c].label[1] + ", " + (a === b ? "línea " + a : "líneas " + a + "–" + b); },
+      lines: function (s) { return "Este versículo: " + s + ". Un versículo puede empezar o acabar a media línea, y una palabra puede partirse entre dos líneas."; },
+      alt: "Columna del Códice Sinaítico con este versículo",
+      photo: "Códice Sinaítico (siglo IV), fotografías de Helen y Kirsopp Lake, Oxford, 1911; escaneo: ",
+      about: "El escriba abrevia algunos nombres sagrados, con una raya encima (ΘΣ por Dios, ΙΣ por Jesús, ΧΣ por Cristo). Es una costumbre de los copistas, no una diferencia. Manos posteriores corrigieron el libro; los recuadros comparan lo que escribió el primer escriba con nuestro griego, y dicen dónde lo cambió una mano posterior.",
+      trial: "Las correspondencias entre palabras y la lectura del manuscrito son nuestras; todavía no las ha revisado ningún especialista en manuscritos griegos. El griego del manuscrito se ha copiado de la foto."
+    }, {
+      hint: "Touchez un mot pour voir à quoi il correspond et où se trouve le verset dans le Codex Sinaiticus, une copie faite il y a environ 1 650 ans.",
+      open: "📜 Voir dans le manuscrit", ref: "Jean 1:", heb: "Grec",
+      added: function (w) { return "Aucun mot grec ne se trouve derrière « " + w + " » : il a été ajouté pour que la phrase se lise bien."; },
+      scroll: "Codex Sinaiticus · un livre en parchemin du IVᵉ siècle", theirs: "Le manuscrit",
+      column: function (c, a, b) { return data.images[c].label[2] + ", " + (a === b ? "ligne " + a : "lignes " + a + " à " + b); },
+      lines: function (s) { return "Ce verset : " + s + ". Un verset peut commencer ou finir au milieu d’une ligne, et un mot peut être coupé entre deux lignes."; },
+      alt: "Colonne du Codex Sinaiticus contenant ce verset",
+      photo: "Codex Sinaiticus (IVᵉ siècle), photographies de Helen et Kirsopp Lake, Oxford, 1911 ; numérisation : ",
+      about: "Le scribe abrège certains noms sacrés, avec un trait au-dessus (ΘΣ pour Dieu, ΙΣ pour Jésus, ΧΣ pour Christ). C’est une habitude des copistes, pas une différence. Des mains plus tardives ont corrigé le livre ; les cadres comparent ce qu’a écrit le premier scribe avec notre grec, et disent où une main plus tardive l’a changé.",
+      trial: "Les correspondances entre les mots et la lecture du manuscrit sont les nôtres ; aucun spécialiste des manuscrits grecs ne les a encore vérifiées. Le grec du manuscrit a été recopié d’après la photo."
+    }][L]);
+  }
+  var ORIG = BOOK ? { lang: "grc", dir: "ltr", line: "grk", letter: /[\u0370-\u03ff\u1f00-\u1fff]/, zoom: 1 }
+                  : { lang: "he", dir: "rtl", line: "heb", letter: /[א-ת]/, zoom: 0.5 };
+  var VERSES = 'article.chapter .vrs[id^="v' + (BOOK ? "" : CH + "-") + '"]';
+  function num(vrs) { return vrs.id.split("-").pop().replace(/^v/, ""); }
+  var SEL = { h: "." + ORIG.line, e: ".eng:not(.fra)", s: ".esp", f: ".fra" };
   var SKIP = ".notelink, .xrefs, .pe, .v-tools, .v-note, .v-editor";
   var LETTERS = /[\p{L}\p{M}]+(?:’\p{L}+)?/gu;
-  var PATTERN = { h: /[^\s\-־]+/g, e: LETTERS, s: LETTERS, f: LETTERS };
+  var PATTERN = { h: BOOK ? /[^\s.,;·:!?()\[\]«»“”"—\-]+/g : /[^\s\-־]+/g, e: LETTERS, s: LETTERS, f: LETTERS };
   var CAN_TINT = !!(window.CSS && CSS.highlights && window.Highlight);
   var NS = "http://www.w3.org/2000/svg";
   var data = null, panel = null, state = null;
@@ -70,14 +113,14 @@
     }
     var re = new RegExp(PATTERN[k].source, PATTERN[k].flags);
     while ((m = re.exec(text))) {
-      if (k === "h" && !/[א-ת]/.test(m[0])) continue;
+      if (k === "h" && !ORIG.letter.test(m[0])) continue;
       var a = at[m.index], b = at[m.index + m[0].length - 1], range = document.createRange();
       range.setStart(a[0], a[1]); range.setEnd(b[0], b[1] + 1);
       out.push({ text: m[0], range: range });
     }
     return out;
   }
-  function verseData(vrs) { return data.verses[vrs.id.split("-")[1]]; }
+  function verseData(vrs) { return data.verses[num(vrs)]; }
   // False when the page's text is no longer the text the matches were made from: then nothing lights.
   function fits(vrs, k, list) {
     var v = verseData(vrs);
@@ -119,7 +162,7 @@
     if (!hebrew.length) { box.appendChild(el("p", "ms-added", T.added(word))); return box; }
     hebrew.forEach(function (i) {
       var w = v.w[i], item = el("div", "ms-item"), h = el("div", "ms-heb", bare(w.h));
-      h.lang = "he"; h.dir = "rtl";
+      h.lang = ORIG.lang; h.dir = ORIG.dir;
       item.appendChild(h);
       item.appendChild(el("div", "ms-gloss", w.g[L]));
       [L, 0, 1, 2].forEach(function (n, at) {      // this page's language first
@@ -154,7 +197,7 @@
   }
   function crop(box) {
     var o = outline(box), w = o.x1 - o.x0 + 16, h = o.bot - o.top;
-    var svg = document.createElementNS(NS, "svg"), scale = Math.min(0.5, 140 / w);
+    var svg = document.createElementNS(NS, "svg"), scale = Math.min(ORIG.zoom, 140 / w);
     svg.setAttribute("viewBox", [o.x0 - 8, o.top, w, h].join(" "));
     svg.setAttribute("width", Math.round(w * scale)); svg.setAttribute("height", Math.round(h * scale));
     svg.setAttribute("class", "ms-crop"); svg.setAttribute("aria-hidden", "true");
@@ -172,13 +215,13 @@
       var side = function (label, heb, gloss, image) {
         var c = el("span", "ms-side");
         c.appendChild(el("span", "ms-lang", label));
-        if (heb) { var h = el("span", "ms-dheb", heb); h.lang = "he"; h.dir = "rtl"; c.appendChild(h); }
+        if (heb) { var h = el("span", "ms-dheb", heb); h.lang = ORIG.lang; h.dir = ORIG.dir; c.appendChild(h); }
         c.appendChild(el("span", heb ? "ms-dgloss" : "ms-none", gloss));
-        if (image) c.appendChild(image);
+        if (image) [].concat(image).forEach(function (one) { c.appendChild(one); });
         row.appendChild(c);
       };
       if (d.sh == null) side(T.theirs, "", T.absent);   // no picture: the word at that spot is a different one
-      else side(T.theirs, d.sh, d.sg[L], crop(d.box));
+      else side(T.theirs, d.sh, d.sg[L], d.more ? [crop(d.box), crop(d.more)] : crop(d.box));   // a word broken over two lines
       if (!d.o) side(T.ours, "", T.absent);
       else side(T.ours, d.o.map(function (i) { return bare(v.w[i].h); }).join(" "), d.og[L]);
       var why = el("span", "ms-why", d.n[L]);
@@ -222,15 +265,17 @@
       svg.appendChild(p);
     });
     v.diffs.forEach(function (d) {
-      if (d.box[0] !== c.col) return;
-      var p = document.createElementNS(NS, "polygon");
-      p.setAttribute("points", outline(d.box).points);
-      p.setAttribute("class", d === focus ? "ms-mark ms-focus" : "ms-mark");
-      svg.appendChild(p);
+      [d.box, d.more].forEach(function (box) {
+        if (!box || box[0] !== c.col) return;
+        var p = document.createElementNS(NS, "polygon");
+        p.setAttribute("points", outline(box).points);
+        p.setAttribute("class", d === focus ? "ms-mark ms-focus" : "ms-mark");
+        svg.appendChild(p);
+      });
     });
     holder.appendChild(svg);
     // Centre the word being shown; with none, start at the right, where Hebrew starts.
-    holder.scrollLeft = focus && focus.box[0] === c.col ? (focus.box[2] + focus.box[3]) / 2 * scale - room / 2 : holder.scrollWidth;
+    holder.scrollLeft = focus && focus.box[0] === c.col ? (focus.box[2] + focus.box[3]) / 2 * scale - room / 2 : ORIG.dir === "rtl" ? holder.scrollWidth : 0;
   }
   // Returns the holder of the focused word, to scroll to.
   function drawPhotos(area, v, whole, focus) {
@@ -253,9 +298,9 @@
   }
 
   function show(vrs, hebrew, tapped, word) {
-    var num = vrs.id.split("-")[1], v = verseData(vrs);
+    var v = verseData(vrs);
     if (!panel) {
-      panel = el("aside", "ms-panel");
+      panel = el("aside", "ms-panel" + (ORIG.dir === "ltr" ? " ms-ltr" : ""));
       panel.setAttribute("aria-label", T.scroll);
       document.body.appendChild(panel);
       document.body.classList.add("ms-open");
@@ -263,7 +308,7 @@
     state = { vrs: vrs, whole: false, focus: v.diffs[0], area: el("div") };
     panel.textContent = "";
     var head = el("div", "ms-head");
-    head.appendChild(el("strong", null, T.ref + num));
+    head.appendChild(el("strong", null, T.ref + num(vrs)));
     var x = el("button", "ms-x", "×");
     x.type = "button"; x.setAttribute("aria-label", T.close); x.addEventListener("click", close);
     head.appendChild(x);
@@ -294,13 +339,20 @@
 
     var credit = el("p", "ms-small"), image = data.images[v.lines[0][0]];
     var link = function (href, text) { var a = el("a", null, text); a.href = href; a.target = "_blank"; a.rel = "noopener"; return a; };
-    credit.appendChild(document.createTextNode(T.photo(image.by)));
-    credit.appendChild(link(image.file, "Wikimedia Commons"));
-    credit.appendChild(document.createTextNode(". " + T.words + "MACULA Hebrew Linguistic Datasets, "));
-    credit.appendChild(link("https://github.com/Clear-Bible/macula-hebrew/", "github.com/Clear-Bible/macula-hebrew"));
-    credit.appendChild(document.createTextNode(" ("));
-    credit.appendChild(link("https://creativecommons.org/licenses/by/4.0/", "CC BY 4.0"));
-    credit.appendChild(document.createTextNode("). " + T.trial));
+    if (BOOK) {
+      panel.appendChild(el("p", "ms-small", T.about));
+      credit.appendChild(document.createTextNode(T.photo));
+      credit.appendChild(link(image.file, image.by));
+      credit.appendChild(document.createTextNode(". " + T.trial));
+    } else {
+      credit.appendChild(document.createTextNode(T.photo(image.by)));
+      credit.appendChild(link(image.file, "Wikimedia Commons"));
+      credit.appendChild(document.createTextNode(". " + T.words + "MACULA Hebrew Linguistic Datasets, "));
+      credit.appendChild(link("https://github.com/Clear-Bible/macula-hebrew/", "github.com/Clear-Bible/macula-hebrew"));
+      credit.appendChild(document.createTextNode(" ("));
+      credit.appendChild(link("https://creativecommons.org/licenses/by/4.0/", "CC BY 4.0"));
+      credit.appendChild(document.createTextNode("). " + T.trial));
+    }
     panel.appendChild(credit);
 
     drawPhotos(area, v, false, state.focus);
@@ -326,9 +378,9 @@
     var s = window.getSelection();
     if (e.defaultPrevented || (s && !s.isCollapsed) || document.documentElement.classList.contains("agv-on")) return;
     if (e.target.closest("a, button, input, textarea, mark.v-w, .v-pop, .v-menu, .ms-panel") || document.querySelector(".v-pop, .v-menu:not([hidden])")) return;
-    var line = e.target.closest(".heb, .eng, .esp"), vrs = line && line.closest(".vrs[id]");
+    var line = e.target.closest(SEL.h + ", .eng, .esp"), vrs = line && line.closest(".vrs[id]");
     if (!vrs || !verseData(vrs)) return;
-    var k = line.classList.contains("heb") ? "h" : line.classList.contains("fra") ? "f" : line.classList.contains("eng") ? "e" : "s";
+    var k = line.classList.contains(ORIG.line) ? "h" : line.classList.contains("fra") ? "f" : line.classList.contains("eng") ? "e" : "s";
     var list = words(vrs, k), j = under(list, e.clientX, e.clientY);
     if (j < 0 || !fits(vrs, k, list)) return;
     var v = verseData(vrs), hebrew = [];
@@ -341,7 +393,7 @@
     css.textContent =
       "::highlight(ms-hit){background-color:rgba(232,201,104,.34)}::highlight(ms-tap){background-color:rgba(232,201,104,.62)}" +
       // iOS only sends a tap's click for plain text when it looks tappable
-      ".ms-on .vrs .heb,.ms-on .vrs .eng,.ms-on .vrs .esp{cursor:pointer;-webkit-tap-highlight-color:transparent}" +
+      ".ms-on .vrs .heb,.ms-on .vrs .grk,.ms-on .vrs .eng,.ms-on .vrs .esp{cursor:pointer;-webkit-tap-highlight-color:transparent}" +
       ".ms-hint{margin:2px 4px 10px;font-size:13px;color:var(--muted)}" +
       ".ms-open-btn{margin-top:7px;font:inherit;font-size:12px;color:var(--muted);background:none;border:1px solid var(--border);border-radius:999px;padding:4px 11px;cursor:pointer}" +
       ".ms-open-btn:hover,.ms-btn:hover{color:var(--text);border-color:var(--gold)}" +
@@ -371,13 +423,14 @@
       "@media (max-width:999px){.ms-panel{left:0;right:0;top:auto;bottom:0;width:auto;max-height:62vh;border-radius:16px 16px 0 0;padding-bottom:calc(16px + env(safe-area-inset-bottom))}body.ms-open{padding-bottom:62vh}}" +
       "@media (max-width:700px){.ms-panel{bottom:calc(62px + env(safe-area-inset-bottom));max-height:58vh;padding:0 12px 16px}" +
       ".ms-head{padding:2px 0}.ms-item{margin-bottom:4px}.ms-heb{float:right;font-size:26px;margin-left:12px}.ms-gloss{padding-top:6px;margin-bottom:2px}" +
-      ".ms-row{font-size:14px;line-height:1.45}.ms-word{display:flow-root;margin-bottom:8px}.ms-title{font-size:12px;margin-bottom:2px}.ms-headline{font-size:15.5px;margin-bottom:6px}}";
+      ".ms-row{font-size:14px;line-height:1.45}.ms-word{display:flow-root;margin-bottom:8px}.ms-title{font-size:12px;margin-bottom:2px}.ms-headline{font-size:15.5px;margin-bottom:6px}}" +
+      ".ms-ltr .ms-heb{text-align:left}@media (max-width:700px){.ms-ltr .ms-heb{float:left;margin:0 12px 0 0}}";
     document.head.appendChild(css);
   }
 
   function start(d) {
     data = d;
-    var verses = document.querySelectorAll('article.chapter .vrs[id^="v' + CH + '-"]');
+    var verses = document.querySelectorAll(VERSES);
     if (!verses.length) return;
     styles();
     verses[0].closest("article.chapter").classList.add("ms-on");
@@ -411,7 +464,7 @@
     });
   }
 
-  fetch("manuscript/scroll-" + CH + ".json?v=" + VER)
+  fetch("manuscript/" + (BOOK || "scroll-" + CH) + ".json?v=" + VER)
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(start)
     .catch(function () {});   // no data, nothing added: the page reads as before
