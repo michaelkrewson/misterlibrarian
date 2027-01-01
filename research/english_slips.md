@@ -520,6 +520,10 @@ Added 2026-12-27 from Romans 12:
 | revelation-13.html | n13-5 | Theodotion 7:8 has “the identical four words” stoma laloun megala | three words |
 | revelation-18.html | n18-4 | penthos stands in four verses, “three here” | two of the four are in this chapter (18:7, 18:8) |
 | revelation-13.html | n13-16 | P115 “only published in 2005” | to check: P.Oxy. LXVI 4499 appeared in 1999 |
+| revelation-21.html | note on 21:7-8, closing list | verses 8 and 25 (and 8 and 24) are twenty verses apart | seventeen (sixteen) |
+| revelation-21.html | note on 21:15-21 | verse 22 is seven verses after verse 16 | six |
+| revelation-21.html | note on 21:5-6 | dōrean: fourteen occurrences in the NT, and outside John 15:25 always the vocabulary of grace | nine occurrences (Matt 10:8 twice, John 15:25, Rom 3:24, 2 Cor 11:7, Gal 2:21, 2 Thess 3:8, Rev 21:6, 22:17); Gal 2:21 means « for nothing, in vain » |
+| revelation-21.html | note on 21:1-2 and closing list | neos turns up twenty-seven times elsewhere | to check: about 23-24, counting the comparative |
 
 ## French verse wording to decide (French sessions)
 
@@ -574,3 +578,4 @@ Added 2026-12-27 from Romans 12:
 | ✅ done (French matched to EN/ES) | source/fr/revelation-18.html | 18:17 | « ont été dévastées » | « ont été changées en désolation » (same verb as 17:16) | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-18.html | 18:19 | « elle a été dévastée » | « elle a été désolée » (same verb as 17:16) | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-18.html | 18:20 | « Dieu a prononcé votre jugement contre elle » | « Dieu a jugé votre jugement sur elle » (the Greek cognate) | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/revelation-21.html | 21:27 | « rien d'impur » | « rien de profane » (koinos, « common » ; ours already says « profane » at Acts 10:14) | EN and ES keep it |
