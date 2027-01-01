@@ -1,0 +1,49 @@
+@desc
+Jonas : le prophète en fuite et la miséricorde pour Ninive. Titre, auteur, date, plan, grands thèmes et débats.
+@names
+<span class="bi-heb">יוֹנָה</span> <span class="bi-tr">Yonah</span> — « colombe » ; le prophète est « Jonas, fils d'Amittaï », nom bâti sur <em>emet</em>, « vérité, fidélité ». Le fuyard s'appelle donc, sans sourciller, « Colombe, fils de Fidélité ». ⚠ La colombe est aussi l'oiseau que Noé lâcha sur les eaux et l'emblème d'Israël : à propos, pour un livre tout en mer, sur le seul Israélite qui n'a pas voulu voler où on l'envoyait.
+Ἰωνᾶς (Iōnas) — la Septante le place sixième des Douze. ⚠ Le nom passe dans les évangiles avec « le signe de Jonas » : trois jours et trois nuits dans le poisson, lus comme l'ensevelissement et le relèvement de {jesus}, et la repentance de Ninive en reproche (Matthieu 12:39-41 ; Luc 11:29-32).
+@tagline
+L'exception parmi les Douze : non un recueil d'oracles mais une HISTOIRE, et le seul livre prophétique dont le prophète désobéit. Envoyé à l'est avertir Ninive, la grande ville ennemie, Jonas fuit à l'ouest ; des marins païens prient mieux que lui, un grand poisson l'avale, une ville entière se repent mieux que lui, et il finit furieux que Dieu ait fait miséricorde. Quatre chapitres contre l'idée que la compassion de Dieu s'arrête à la frontière d'Israël.
+@genre
+RÉCIT EN PROSE, la grande exception des Douze. Jonas contient une seule ligne de prédication (cinq mots hébreux, 3:4) ; le reste est pure histoire : fuite, tempête, poisson, ville, plante. ⚠ Le genre est le plus grand débat. Beaucoup y lisent une SATIRE ou une PARABOLE voulue (tout est démesuré et un peu absurde : une ville à traverser en trois jours, un roi qui fait jeûner même le bétail, un prophète furieux de réussir), dont la pointe vise le lecteur. La lecture traditionnelle le tient pour HISTOIRE. La bibliothèque donne les deux sans voter, et note que dans les deux cas le livre ENSEIGNE la même leçon.
+@canon
+CINQUIÈME des DOUZE dans l'ordre hébreu, comptés pour un seul livre. Quatre courts chapitres. ⚠ Le verset du grand poisson est 1:17 dans beaucoup de Bibles, mais 2:1 en hébreu ; ce site suit la première numérotation. À la synagogue, Jonas est lu en entier l'après-midi de Yom Kippour : le livre des secondes chances lu le jour qui en dépend.
+@author
+Inconnu, et presque certainement PAS le prophète dont il parle. Le livre parle de Jonas à la troisième personne, comme d'une figure du passé ; le Jonas historique (2 Rois 14:25) est un prophète du nord au VIIIe siècle, tandis que l'hébreu du livre, sa perspective et sa Ninive de légende désignent pour la plupart des chercheurs un auteur d'APRÈS L'EXIL écrivant sous le nom ancien. La tradition l'attribue à Jonas lui-même. Dans les deux cas, un maître du récit ramassé et ironique.
+@date
+⚠ DEUX dates qui ne se contredisent pas. LE PROPHÈTE est du VIIIe siècle (vers 780 av. J.-C., sous Jéroboam II). LE LIVRE est le plus souvent daté des siècles après, après l'exil : son souci n'est plus l'Assyrie mais un nationalisme étroit dont la communauté revenue devait se défaire, et Ninive (tombée en 612) y est une « grande ville » presque fabuleuse. Une minorité le date du VIIIe siècle.
+@place
+La MER et la route de l'est. Jonas est appelé à NINIVE, la capitale assyrienne sur le Tigre ; il fuit vers TARSIS, le port lointain d'Occident, et embarque à JOPPÉ. Il était de GATH-HÉPHER en Galilée. Le vrai décor est l'écart entre où Dieu l'envoie et où il veut aller.
+@audience
+Israël, et précisément celui qui tenait la miséricorde de Dieu pour son bien propre. Le livre vise des lecteurs qui applaudiraient la ruine de Ninive : il les met du côté de Jonas, puis leur fait découvrir au dernier chapitre que ce côté est indéfendable. La question finale reste suspendue.
+@structure
+1 | LA FUITE ET LA TEMPÊTE : Jonas fuit par mer ; Dieu lance une tempête ; des marins païens prient, jettent les sorts et enfin le jettent à la mer, qui se calme ; ils adorent le Dieu que Jonas fuyait.
+2 | LA PRIÈRE DU POISSON : un psaume d'action de grâces du fond de l'abîme ; le poisson le vomit sur la terre ferme.
+3 | NINIVE SE REPENT : renvoyé, Jonas prêche une ligne, « Encore quarante jours, et Ninive sera renversée », et toute la ville, roi et bétail compris, se revêt de sacs ; Dieu renonce au malheur.
+4 | LA DISPUTE SUR LA COLLINE : Jonas, furieux de la miséricorde, demande à mourir ; une plante, un ver et un vent l'instruisent ; le livre finit sur la question sans réponse de Dieu : n'aurait-il pas pitié de cette grande ville et de ses bêtes ?
+@themes
+LA MISÉRICORDE ATTEINT L'ENNEMI : le scandale sur lequel tout est bâti. Ninive est l'Assyrie, futur destructeur d'Israël, et Dieu l'épargne ; les marins se convertissent avant qu'on leur prêche.
+LE PROPHÈTE RÉTIF ET AMER : Ésaïe dit « envoie-moi », Jérémie est vaincu, Jonas s'enfuit ; les autres pleurent qu'on ne les écoute pas, Jonas enrage qu'on l'écoute. Miroir d'une religion qui préfère voir ses ennemis détruits que sauvés.
+« QUI SAIT ? » : le mince espoir court en refrain, chez le capitaine (1:6) et le roi (3:9). Le Dieu du livre est celui qu'ils espèrent, compatissant et lent à la colère (4:2), ce que Jonas cite comme un REPROCHE.
+DESCENDRE ET REMONTER : à Joppé, dans le navire, dans la cale, dans la mer, jusqu'au pied des montagnes ; seul le poisson renverse le mouvement. Descendre est la fuite, remonter le retour.
+LA QUESTION SANS RÉPONSE : le livre finit sur une question de Dieu et ne répond pas ; le lecteur la garde.
+@words
+<em>gadol</em> · grand
+<em>yarad</em> · descendre
+<em>hetil</em> · lancer
+<em>yare</em> · craindre
+<em>ra'ah</em> · mal, malheur
+<em>dag gadol</em> · grand poisson
+@people
+Jonas
+Ninive
+Tarsis
+Joppé
+Gath-Hépher
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre), avec la numérotation courante (le grand poisson en 1:17, 2:1 en hébreu). L'hébreu est clair, vif et plein de répétitions voulues (« grand », « descendre », « lancer », « mal », « craindre », « préparer »), que la traduction garde, car la répétition est l'art. Les difficultés sont littéraires, non lexicales. Le psaume du chapitre 2 est une poésie plus ancienne et plus dense enchâssée dans la prose.
+@forward
+Jonas est le livre de l'Ancien Testament que {jesus} se rapporte le plus nettement. ⚠ « Le SIGNE DE JONAS » est sa réponse à ceux qui réclament un miracle : comme Jonas fut trois jours et trois nuits dans le ventre du poisson, ainsi le Fils de l'homme dans le cœur de la terre (Matthieu 12:40). Il y joint un reproche : les hommes de Ninive se lèveront au jugement contre cette génération, car ils se sont repentis, et il y a ici plus que Jonas (Matthieu 12:41). Et c'est de Joppé, le port de Jonas, que part la vision qui envoie enfin Pierre aux non-Juifs (Actes 10).
+@debates
+LE GENRE : histoire, parabole, satire ou nouvelle didactique (les chercheurs penchent de plus en plus pour la satire ou la parabole ; la lecture historique persiste). LA DATE : VIIIe siècle ou après l'exil. LE POISSON : événement, symbole de l'exil et du retour, ou motif de conte ; et son curieux changement de genre grammatical entre 1:17 et 2:1. « Lancez-moi à la mer » (1:12) : repentance, sacrifice ou désir de mort ? Et la fin ouverte : Jonas répond-il jamais, et le lecteur ?

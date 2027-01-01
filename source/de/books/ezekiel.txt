@@ -1,0 +1,48 @@
+@desc
+Hesekiel: die Herrlichkeit Gottes, die geht und wiederkehrt. Titel, Verfasser, Datierung, Aufbau, große Themen und Debatten.
+@names
+<span class="bi-heb">יְחֶזְקֵאל</span> <span class="bi-tr">Jechesqel</span> — „Gott stärkt“ oder „Gott möge stärken“. Das Buch trägt den Namen seines Propheten, eines verschleppten Priesters, und ist das einzige Prophetenbuch, das ganz AUSSERHALB des Landes Israel spielt.
+Ἰεζεκιήλ (Iezekiel) — die Septuaginta ist hier merklich kürzer als das Hebräische (um vier bis fünf Prozent), und ein wichtiger Papyrus lässt ein langes Stück von Kapitel 36 aus: wie bei Jeremia ein Zeichen, dass das Buch in mehr als einer Fassung umlief.
+@tagline
+Das seltsamste Buch des Alten Testaments: Ein Priester ohne Tempel sitzt an einem Bewässerungskanal im Irak, sieht Gottes Thron auf Rädern, sieht dann die Herrlichkeit Jerusalem verlassen und verheißt ihre Rückkehr.
+@genre
+PROPHETIE außergewöhnlich extremer Art: gewaltige symbolische VISIONEN (der Thronwagen, das Tal der Gebeine, der vermessene Tempel), ZEICHENHANDLUNGEN am eigenen Leib (monatelang gebunden auf einer Seite liegen, sich mit dem Schwert scheren, um die Frau nicht trauern), lange Prosasprüche, ALLEGORIEN (die zwei Schwestern, der Weinstock, der große Adler), Klagen über die Völker und schließlich eine Ordnung und ein Tempelplan. Es ist der große Steinbruch der Apokalyptik: Daniel und die Offenbarung bauen mit seinen Steinen.
+@canon
+Einer der großen Propheten, nach Jeremia und den Klageliedern; im hebräischen Kanon unter den späteren Propheten. ⚠ Sein Platz war nicht selbstverständlich: Der Talmud berichtet, man habe es beinahe zurückgezogen, weil seine Tempelgesetze der Tora widersprechen, bis Hananja ben Hiskia „dreihundert Krüge Öl verbrannte“, um sie auszugleichen (Schabbat 13b); und die Mischna beschränkt die Auslegung der Wagenvision strenger als jede andere Stelle (Chagiga 2:1).
+@author
+HESEKIEL, Sohn Busis, ein Priester (1:3), 597 v. Chr. mit König Jojachin nach Babylonien verschleppt und fünf Jahre später berufen. Das Buch steht fast ganz in der ersten Person und ist im Stil bemerkenswert einheitlich, sodass die meisten Forscher es, selten bei den Propheten, weitgehend dem genannten Mann zuschreiben, mit Bearbeitung bei Tempelvision und Völkersprüchen.
+@date
+Fast einzigartig genau datiert: Vierzehn Sprüche tragen Tag, Monat und Jahr seit Jojachins Wegführung, von 593 v. Chr. (Berufung, 1:1-2) bis 571 (29:17), gut zwanzig Jahre, mit dem Fall Jerusalems 586 in der Mitte, der das Buch zweiteilt. ⚠ Unerklärt bleibt nur das erste Datum, das „dreißigste Jahr“ (1:1), gezählt von etwas Ungenanntem.
+@place
+Babylonien: die Siedlungen der Verschleppten am „großen Kanal“ bei Nippur, den das Buch den Fluss Kebar nennt. Hesekiel kehrt nie leibhaftig nach Jerusalem zurück; er wird in Visionen dorthin getragen (8:3) und sieht aus Hunderten Kilometern Entfernung, wie es fällt.
+@audience
+Die ERSTE Welle der Verbannten: Hof, Handwerker und Priester von 597, in eigenen Dörfern Mesopotamiens, überzeugt, das Unheil gehe vorüber und Jerusalem halte stand. Die eine Hälfte des Werkes zerstört diese Zuversicht; die andere baut nach dem Fall eine Zukunft für dieselben Menschen. Die Wende ist genau: In 33:21 bringt ein Entronnener die Nachricht, und das Buch ändert in einem Vers die Richtung.
+@structure
+1-3 | Berufung: die Wagenvision am Kebar, die Schriftrolle zum Essen, die Einsetzung als Wächter.
+4-24 | Gericht über Jerusalem: Zeichenhandlungen, Allegorien und die große Vision (8-11), in der die Herrlichkeit Jehovas den Tempel verlässt; bis zur Nacht der Belagerung und dem Tod seiner Frau.
+25-32 | Sprüche gegen die Völker: Ammon, Moab, Edom, Philistäa, TYRUS (am längsten, mit der Klage um das große Schiff), Sidon und Ägypten.
+33-39 | Nach dem Fall: der erneuerte Wächter, die Anklage der Hirten, neues Herz und neuer Geist, das TAL DER TOTENGEBEINE, Gog von Magog.
+40-48 | Die Schlussvision: ein neuer Tempel, Elle für Elle vermessen, die Rückkehr der Herrlichkeit durch das Osttor, ein Fluss unter der Schwelle, die Neuverteilung des Landes. Die letzten Worte sind der neue Name der Stadt: „Jehova ist dort“.
+@themes
+DIE WANDERNDE HERRLICHKEIT (<em>kavod</em>): das Rückgrat des Buches. Gottes Gegenwart wird zuerst in Babylonien gesehen (1), verlässt stufenweise den Tempel (10-11) und kehrt am Ende zurück (43:1-5). Das theologische Beben: Gott ist nicht an ein Gebäude gebunden, was ein Verbannter hören musste und ein Jerusalemer nicht hören wollte.
+„SIE SOLLEN ERKENNEN, DASS ICH JEHOVA BIN“: die Erkenntnisformel, rund siebzigmal, an Gericht wie Rettung geknüpft.
+„MENSCHENSOHN“: die einzige Anrede Gottes an den Propheten, 93-mal: die stete Erinnerung an den Abstand zwischen dem auf dem Thron und dem am Boden.
+EIGENE VERANTWORTUNG: Kapitel 18 zerbricht das Sprichwort von den sauren Trauben der Väter: Die Seele, die sündigt, soll sterben, und wer umkehrt, lebt.
+EIN NEUES HERZ: Das Übel sitzt innen, also muss es auch die Heilung: ein neues Herz und ein neuer Geist statt des Herzens aus Stein (36:26), derselbe Gedanke wie Jeremias neuer Bund, den die Totengebeine dann vorführen (37).
+HEILIGKEIT UND NAME: Gott handelt, betont das Buch unbequem oft, um seines heiligen Namens willen (36:22), nicht weil Israel es verdient; die Kategorien des Priesterpropheten, rein und unrein, heilig und profan, reichen bis zum Schluss.
+@words
+<em>kavod</em> · Herrlichkeit
+<em>raqia</em> · Himmelsgewölbe
+<em>demut</em> · Gestalt, Ähnlichkeit
+<em>chaschmal</em> · glänzendes Metall
+@people
+Hesekiel
+Kebar
+Jojachin
+Babylon
+@source
+Aus dem punktierten hebräischen masoretischen Text übersetzt (in der Ausgabe von Mechon-Mamre). ⚠️ Hesekiels Hebräisch gilt als schwer: stark aramäisch gefärbt, reich an seltenen und einmaligen Wörtern (<em>chaschmal</em>, die Baubegriffe der Kapitel 40-48), und in den Visionen wird die Grammatik wirklich unstet: Geschlecht und Zahl wechseln innerhalb eines Verses, durchgehend in Kapitel 1. Übersetzungen glätten das stillschweigend; die Anmerkungen vermerken es. Die Septuaginta ist einige Prozent kürzer und stellenweise klar besser, und die Masoreten haben hier ungewöhnlich viele <em>ketiv/qere</em>-Vermerke hinterlassen. Die Übersetzung folgt dem masoretischen Hebräisch und berichtet die wichtigen Abweichungen.
+@forward
+Hesekiel liefert dem Neuen Testament einige seiner größten Bilder. „MENSCHENSOHN“, hier Gottes Anrede an den Propheten, ist der Titel, den Jesus am häufigsten für sich gebraucht (sein apokalyptisches Gewicht kommt allerdings aus Daniel 7). Die vier lebenden Wesen erscheinen in Offenbarung 4 wieder, Messrohr und Lebensstrom in Offenbarung 21-22, Gog und Magog in Offenbarung 20. Die Anklage der HIRTEN Israels in Kapitel 34 und Gottes Antwort (ich selbst will nach meinen Schafen suchen und einen Hirten über sie setzen) stehen hinter Johannes 10: „Ich bin der gute Hirte.“ Und die Verheißung eines neuen Herzens und Geistes (36:26), im Tal der Gebeine vorgeführt, ist die klarste alttestamentliche Aussage dessen, was Jesus Nikodemus als notwendig nennt (Johannes 3).
+@debates
+Die EINHEIT des Buches (wie viel von Tempelvision und Völkersprüchen vom Propheten stammt) und seine zwei FASSUNGEN. Dann der Prophet selbst: Die Heftigkeit seiner Handlungen und Visionen hat jede Art psychologischer Erklärung angezogen, von Ekstase über Katalepsie bis Schizophrenie, eine Debatte, die mindestens so viel über ihre eigenen Zeiten sagt. Umstritten sind auch ein Wirken teils in Palästina (eine Minderheitsmeinung, veranlasst durch die Anschaulichkeit seiner Beschreibung Jerusalems), die Identität Gogs von Magog und vor allem der TEMPEL der Kapitel 40-48: ein zu errichtender Bau, ein Idealbild oder eine Schau der kommenden Welt? Er wurde nie gebaut, und seine Gesetze decken sich nicht mit denen der Tora, was das Buch beinahe seinen Platz im Kanon gekostet hätte.

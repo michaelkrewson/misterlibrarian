@@ -1,0 +1,52 @@
+@desc
+L'Ecclésiaste (Qohélet) : tout est vapeur sous le soleil. Auteur, date, plan, grands thèmes et questions débattues.
+@names
+<span class="bi-heb">קֹהֶלֶת</span> <span class="bi-tr">Qohelet</span> — un participe de <em>qahal</em>, « rassembler » : celui qui convoque l'assemblée. Le mot ne désigne personne d'autre dans la Bible, et il est grammaticalement FÉMININ tout en prenant des verbes au masculin, ce qui n'a jamais été expliqué de façon satisfaisante ; le plus probable est que c'était d'abord un titre de fonction (comparer Sophéreth et Pokéreth en Esdras 2) devenu un nom.
+Ἐκκλησιαστής (Ekklēsiastēs) — la Septante traduit Qohélet à partir d'<em>ekklēsia</em>, « assemblée », le même mot que le Nouveau Testament emploie pour l'Église. Le latin l'a repris tel quel, et le français en a fait « l'Ecclésiaste ». « Le Prédicateur » de nombreuses Bibles est une lecture plus tardive, plus ecclésiale, de la même idée.
+@tagline
+Le rapport d'un roi sur le monde, rédigé de l'intérieur : tout bouge, rien n'arrive, personne n'est rappelé au souvenir, et la réponse honnête est de manger son pain, de faire son travail et de craindre Dieu. Le livre le plus sceptique de la Bible, et on l'a gardé.
+@genre
+LITTÉRATURE DE SAGESSE, mais d'un genre inhabituel et qui argumente. Là où les Proverbes enseignent les règles, l'Ecclésiaste les éprouve à l'expérience et dit où elles échouent. Ses moyens sont l'observation (« j'ai vu »), l'expérience à la première personne (au chapitre 2, le roi achète tout et mesure le résultat), la réflexion menée comme un bilan (gain, déficit, part) et de courts poèmes d'une qualité extraordinaire (1:4-8 ; 3:1-8 ; 12:1-7). Il est plus proche d'un carnet de philosophe que d'un sermon, et sa disposition reste volontairement sans résolution.
+@canon
+L'un des cinq <em>Megillot</em> parmi les Écrits, lu à Soukkot. ⚠ Sa canonicité a été disputée : la Mishna (Yadayim 3:5) rapporte que l'école de Shammaï disait qu'il ne « souille pas les mains » (leur façon de dire le statut sacré), tandis que l'école de Hillel disait le contraire, et l'avis de Hillel l'a emporté. Le Talmud (Shabbat 30b) garde l'objection : les sages voulurent le retirer parce que ses paroles se contredisent et semblent encourager la jouissance. Il fut gardé parce qu'il commence et finit par des paroles de Torah. Des fragments ont été trouvés à Qumrân (4QQoh-a, milieu du IIe siècle av. J.-C.).
+@author
+Anonyme, et la question reste ouverte. Le livre se présente comme l'œuvre de « Qohélet, fils de David, roi à Jérusalem » (la tradition dit SALOMON), mais ne le nomme jamais, et ⚠ il dit « J'ai été roi » (1:12), un passé qui va mal à un homme mort sur le trône. Le masque royal sert à fond aux chapitres 1 et 2, pour une expérience que seul un roi pouvait payer, puis disparaît ; à partir du chapitre 3, celui qui parle s'adresse aux rois d'en bas, met en garde contre les fonctionnaires corrompus et décrit une oppression qu'il ne peut pas réparer. Enfin un épilogue parle de Qohélet à la troisième personne (12:9-14), au moins une seconde main.
+@date
+Discutée, le plus souvent PERSE ou du début de l'époque HELLÉNISTIQUE (IVe-IIIe siècle av. J.-C.), sur des indices linguistiques très concrets : un hébreu tardif, du vocabulaire araméen (<em>ra'yon</em>, « pensée », en 1:17) et deux emprunts au perse (<em>pardes</em>, « parc », en 2:5 ; <em>pitgam</em>, « décret », en 8:11). La copie de Qumrân, datée par l'écriture d'environ 175-150 av. J.-C., fixe la limite basse. Une minorité défend encore une origine salomonienne ou monarchique ancienne. Le cadre que le livre se donne et le siècle où il fut écrit sont deux questions différentes.
+@place
+Jérusalem, où se situe celui qui parle (1:1, 12, 16) : une cour, des constructions, des vignes, des bassins et des serviteurs au chapitre 2. Pour le reste, le livre est étonnamment sans lieu : ni culte du temple, ni fêtes, ni histoire d'Israël, ni terre promise. Son horizon est « sous le soleil », c'est-à-dire partout où quelqu'un travaille et meurt.
+@audience
+Des lecteurs qui connaissaient la sagesse reçue et avaient remarqué qu'elle ne tient pas toujours : les diligents ne sont pas sûrement récompensés, le sage et le sot ont la même tombe, l'oppression existe et les opprimés « n'ont pas de consolateur » (4:1). Le livre est écrit pour ceux qui sont là où la piété rencontre les faits, et il ne résout pas la tension en niant l'un des deux côtés.
+@structure
+1:1-11 | Le titre, la devise (« vapeur des vapeurs ») et le grand poème de la nature : générations, soleil, vent et fleuves en mouvement, sans arriver nulle part. Rien de neuf sous le soleil.
+1:12-2:26 | L'EXPÉRIENCE ROYALE : sagesse, plaisir, constructions, jardins, richesse, musique, tout ce qu'un roi peut acheter, essayé et mesuré. Verdict : tout est vapeur, le sage meurt comme le sot, et un autre hérite.
+3:1-15 | « Pour tout, il y a une saison » : le poème le plus célèbre du livre, et la conclusion sobre qui le suit.
+3:16-6:12 | OBSERVATIONS SOUS LE SOLEIL : l'injustice au tribunal, les larmes des opprimés, la vanité d'amasser, les vœux faits à la légère, l'homme qui obtient tout et ne peut en jouir.
+7-8 | Des proverbes rassemblés puis interrogés : le jour de la mort mieux que celui de la naissance, le juste qui périt dans sa justice, et l'aveu que l'œuvre de Dieu ne peut être découverte.
+9-11 | Le même sort pour tous ; donc mange ton pain avec joie, fais ton travail avec force, jette ton pain sur les eaux et réjouis-toi.
+12:1-8 | LE POÈME FINAL : souviens-toi de ton Créateur aux jours de ta jeunesse ; puis la vieillesse et la mort dessinées comme une maison qui se tait, et le retour au début : vapeur des vapeurs.
+12:9-14 | L'ÉPILOGUE, d'une autre voix : Qohélet a enseigné le peuple, faire des livres n'a pas de fin, et « crains Dieu et garde ses commandements ».
+@themes
+HEVEL, la vapeur : trente-huit occurrences, et tout l'argument tient à la manière de le lire. Ni « sans valeur » ni « absurde » : un souffle, quelque chose de réel qu'on ne peut ni retenir ni garder. Le livre parle de ce qui passe et ne se saisit pas, non de l'idée que rien n'importe.
+SOUS LE SOLEIL : la limite déclarée de l'enquête, vingt-neuf fois. Qohélet ne rapporte que ce qu'on peut observer de l'intérieur du monde. C'est ce qui le fait paraître sceptique, et ce qui garde son scepticisme honnête.
+LA MORT QUI ÉGALISE : le même sort pour le sage et le sot, le juste et le méchant, l'homme et la bête (3:19). Il y revient sans cesse et refuse de l'adoucir.
+LA PART : face à la vapeur se tient le <em>cheleq</em>, la « part » : le pain, le vin, le travail, un compagnon, les jours qu'on a. Sept fois le livre interrompt son raisonnement pour dire de manger, de boire et de trouver du bon dans son labeur, car cela « vient de la main de Dieu » (2:24). Ni résignation ni hédonisme : la seule recommandation que les faits soutiennent.
+LES LIMITES DE LA SAGESSE : « avec beaucoup de sagesse il y a beaucoup de dépit » (1:18). En savoir plus ne met pas à l'abri ; cela fait voir plus clairement ce qu'on ne peut réparer (1:15).
+DIEU, INSONDABLE MAIS PRÉSENT : nommé quarante fois, toujours comme <em>Élohim</em>, jamais par le nom divin. Il donne, il juge, il a fait toute chose belle en son temps, et on ne peut le sonder. Crains-le : c'est le grand impératif du livre, et son dernier mot.
+@words
+<em>hevel</em> · vapeur
+<em>yitron</em> · profit
+<em>amal</em> · labeur
+<em>tachat ha-shemesh</em> · sous le soleil
+<em>chesron</em> · ce qui manque
+@people
+Qohélet
+Salomon
+David
+Jérusalem
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre). ⚠ L'hébreu de l'Ecclésiaste ne ressemble à celui d'aucun autre livre : tardif dans sa grammaire, proche par endroits de celui de la Mishna, chargé de vocabulaire araméen et perse, avec des mots qu'on ne trouve nulle part ailleurs dans la Bible (<em>chesron</em>, 1:15 ; <em>yitron</em>, dix fois). Plusieurs phrases sont réellement difficiles, et les versions anciennes sont déjà en désaccord. La Septante de ce livre est extrêmement littérale, presque mot à mot (on l'attribue souvent à Aquila ou à son école) : bon témoin des consonnes, mauvais guide du sens. La traduction garde partout « vapeur » pour <em>hevel</em>, afin que le refrain s'entende.
+@forward
+L'Ecclésiaste ne contient ni prophétie ni figure messianique, et il ne faut pas lui en prêter. Ce qu'il fait, c'est déblayer le terrain. Il pose sans consolation le problème que la mort fait à toute entreprise humaine et refuse toute réponse facile : c'est pourquoi, lorsque Paul dit que la création a été soumise à la futilité (Romains 8:20), il emploie le mot grec par lequel la Septante rend <em>hevel</em>. Lu dans le canon, l'Ecclésiaste est le livre qui fait de la résurrection une question sérieuse et non un sentiment ; lu pour lui-même, c'est un homme qui dit la vérité sur ce qu'il voit sous le soleil et refuse de regarder au-delà.
+@debates
+L'AUTEUR et la DATE : Salomon, ou un écrivain plus tardif sous son masque ; la langue est le principal champ de bataille. Le livre est-il PESSIMISTE : les appels à manger, boire et trouver du bon dans son labeur en sont-ils le point, ou un haussement d'épaules amer ? L'ÉPILOGUE (12:9-14) : conclusion de la même main ou correctif orthodoxe d'un éditeur inquiet ? Comment traduire HEVEL, choix qui pèse plus que tout autre sur la lecture. Qohélet croit-il à une survie ? 3:21 demande qui sait si le souffle humain monte, et 12:7 dit que le souffle retourne à Dieu qui l'a donné. Enfin la vieille question des CONTRADICTIONS, que le Talmud nomme ouvertement et qu'aucune harmonisation n'a jamais tout à fait réglée.

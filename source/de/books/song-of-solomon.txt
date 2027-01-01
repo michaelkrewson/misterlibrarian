@@ -1,0 +1,51 @@
+@desc
+Das Hohelied: die Liebesdichtung der Bibel. Titel, Verfasser, Datierung, Aufbau, große Themen und offene Fragen.
+@names
+<span class="bi-heb">שִׁיר הַשִּׁירִים</span> <span class="bi-tr">Schir ha-Schirim</span> — „das Lied der Lieder“: ein hebräischer SUPERLATIV wie „das Allerheiligste“ oder „Eitelkeit der Eitelkeiten“; der Titel behauptet, dies sei das schönste aller Lieder. „Von Salomo“ gibt die zweite Vershälfte wieder, <em>ascher li-Schlomo</em>, wo eine einzige Präposition von, für, über, zu Salomo gehörig oder in seiner Art heißen kann.
+ᾎσμα ᾈσμάτων (Aisma Aismatôn) — die Septuaginta bewahrt den hebräischen Superlativ, und das Latein folgte mit <em>Canticum Canticorum</em>. Die griechische Übersetzung ist ungewöhnlich wörtlich und folgt der hebräischen Wortstellung, auch wo das Griechische darunter leidet; darum ist sie ein nützlicher Zeuge für den Konsonantentext.
+@tagline
+Liebesdichtung, unbefangen und unerklärt: zwei Stimmen, vor allem ihre, ein Körper als Landschaft beschrieben, und (bis auf eine mögliche Ausnahme) kein Wort von Gott, Gesetz, Bund oder Israel in acht Kapiteln: das Buch, das Rabbi Akiba das Allerheiligste der Schriften nannte.
+@genre
+LYRIK: eine Folge von Liebesgedichten ohne Erzählung, Erzähler oder Auflösung. Die Stimmen sind nicht benannt (die Sprecherangaben moderner Bibeln stammen von Herausgebern) und lassen sich am Geschlecht der hebräischen Verben und Pronomen erkennen. Seine nächsten Verwandten stehen nicht sonst in der Bibel, sondern in der ÄGYPTISCHEN Liebeslyrik des Neuen Reiches (um 1300-1100 v. Chr.): „Bruder“ und „Schwester“ für die Liebenden, Gartenbilder, Liebeskrankheit, die Beschreibung des Körpers Stück für Stück, die die arabische Dichtungslehre später <em>wasf</em> nennt. Ein Gedicht oder eine Sammlung von etwa dreißig? Darüber wird gestritten; Kehrverse und gleichbleibende Gestalten sprechen für bewusste Gestaltung.
+@canon
+Eine der fünf <em>Megillot</em> in den Schriften, an PESSACH gelesen. ⚠ Seine Kanonizität wurde in denselben Erörterungen besprochen wie die des Predigers: Die Mischna (Jadajim 3:5) berichtet vom Streit und bewahrt RABBI AKIBAS entscheidende Antwort, alle Schriften seien heilig, das Hohelied aber das ALLERHEILIGSTE, samt seiner Warnung vor jedem, der es bei Gastmählern als gewöhnliches Lied trällert. Fragmente aus Qumran (4QCant-a, 4QCant-b, 6QCant) zeigen, dass es lange vor den rabbinischen Erörterungen als Schrift kopiert wurde.
+@author
+Anonym. Das <em>ascher li-Schlomo</em> der Überschrift ist so dehnbar wie „von David“ über einem Psalm, und SALOMO erscheint im Buch als Gestalt, über die man in der dritten Person spricht (3:7-11; 8:11-12), zweimal, so lässt sich argumentieren, nicht günstig: Dem Mann mit tausend Frauen steht die Frau gegenüber, die sagt, ihr eigener Weinberg sei vor ihr. ⚠ Es ist auch das einzige Buch der Bibel, in dem eine FRAUENSTIMME vorherrscht: Sie spricht den größten Teil der Zeilen, eröffnet und schließt es und redet als Einzige das Publikum an. Ob darin eine Verfasserin steckt, ist nicht zu erweisen und wurde ernsthaft vorgeschlagen.
+@date
+Wirklich offen, mit Anzeichen in beide Richtungen. Für SPÄT: ein persisches Lehnwort (<em>pardes</em>, „Park, Obstgarten“, 4:13), vielleicht ein griechisches (<em>appirjon</em>, 3:9) und Züge, die man als spätes Hebräisch liest. Für FRÜH: enge Parallelen zur ägyptischen Liebeslyrik und nördliche Ortsnamen (Tirza, Libanon, Amana, Senir, Hermon), die in die vorexilische Zeit passen. Die Vorschläge reichen vom 10. bis zum 3. Jahrhundert. Die Qumran-Abschriften setzen die späteste Grenze.
+@place
+Nirgends Bestimmtes und überall zugleich: Jerusalem und seine „Töchter“, die Zelte Kedars, die Weinberge von En-Gedi, Libanon und Hermon im Norden, Scharon, Gilead, Tirza, Damaskus, Heschbon. Die Geographie ist wirklich und weit und dient eher ihrem Klang und ihren Anklängen als der Verortung einer Handlung.
+@audience
+Jedermann. Das Hohelied argumentiert nicht, lehrt nichts und verlangt nichts vom Leser. ⚠ Gerade das hat es zum meistausgelegten Buch der Bibel gemacht: Ohne erklärten Zweck haben die Leser ihm einen gegeben, die Synagoge Jehova und Israel, die Kirche Christus und die Gemeinde, die Mystiker Seele und Gott und die meisten heutigen Forscher das, was es zu sein scheint: menschliche Liebe, ohne Entschuldigung ausgesprochen.
+@structure
+1:1 | Der Titel: „das Lied der Lieder, das von Salomo ist“, ein Superlativ über einer mehrdeutigen Präposition.
+1:2-2:7 | Erster Wechselgesang: Küsse, Duft, sonnenverbrannte Haut und Weinberge, die Suche nach dem Hirten am Mittag, die Stute unter den Wagen des Pharao, ein Lager im Grünen unter Zedern. Schließt mit dem ersten Kehrvers: Weckt die Liebe nicht, ehe es ihr gefällt.
+2:8-3:5 | Die Stimme des Geliebten, der über die Berge springt: Frühling, die kleinen Füchse, dann die nächtliche Suche in der Stadt nach dem, den ihre Seele liebt.
+3:6-5:1 | Der königliche Zug aus der Wüste, Salomos Sänfte, dann das erste große <em>wasf</em>, die Frau von Kopf bis Fuß, endend in einem verschlossenen Garten, der sich öffnet: „Ich bin in meinen Garten gekommen, meine Schwester, meine Braut.“
+5:2-6:3 | DIE NACHT AN DER TÜR: Er klopft, sie zögert, er ist fort; sie sucht, die Wächter schlagen sie, und sie beschreibt ihn den Töchtern Jerusalems. Der eine wirkliche Verlust des Liedes.
+6:4-8:4 | Wiederfinden und neues Lob, der Tanz der Schulammit, der Duft der Liebesäpfel, und wieder der Kehrvers.
+8:5-14 | DER HÖHEPUNKT: Lege mich wie ein Siegel auf dein Herz, denn die Liebe ist stark wie der Tod; der an Hüter verpachtete Weinberg Salomos gegen „meinen eigenen“; und eine letzte Zeile, die den Geliebten auf die Balsamberge schickt.
+@themes
+LIEBE, OFFEN AUSGESPROCHEN: Begehren, Sehnsucht, Verzögerung, Abwesenheit und Wiederfinden, mit einer leiblichen Direktheit, die in der Bibel nicht ihresgleichen hat, ohne moralischen Rahmen, Warnung oder Entschuldigung.
+GEGENSEITIGKEIT: Mein Geliebter ist mein, und ich bin sein (2:16), wiederholt und umgekehrt. Beide loben, beide suchen, beide sind fern; es gibt in dem Gedicht weder Besitz noch Rangordnung, und das ist eines seiner erstaunlichsten Merkmale.
+DER GARTEN: Weinberg, Obstgarten, Gewürze, Brunnen, verschlossener Garten; die Frau wird als Landschaft beschrieben und die Landschaft als sie. Viele hören Eden dahinter, mit dem Wort aus Genesis 3:16 umgekehrt: Sein Verlangen ist nach mir (7:10).
+ABWESENHEIT: Zweimal verliert sie ihn und geht nachts suchen. Die lebendigsten Stellen handeln von der Lücke.
+STARK WIE DER TOD (8:6): der eine allgemeine Satz des Buches, für den Schluss aufgespart: die Liebe so gewaltig wie die Scheol, ihre Flammen eine Flamme Jahs, das einzige mögliche Vorkommen des Gottesnamens im ganzen Buch, und selbst das wird als bloße Steigerung bestritten.
+GOTT WIRD NICHT GENANNT: Nur von Esther lässt sich sonst dasselbe sagen. Weltliche Dichtung, wegen ihrer Schönheit bewahrt, oder eine Allegorie, deren Gegenstand zu offenkundig ist, um genannt zu werden? Aus dieser Frage ist fast die ganze Auslegung entstanden.
+@words
+<em>dod</em> · Geliebter
+<em>raja</em> · Gefährtin
+<em>kerem</em> · Weinberg
+<em>kofer</em> · Henna
+<em>nerd</em> · Narde
+@people
+Salomo
+Kedar
+En-Gedi
+Jerusalem
+@source
+Aus dem punktierten hebräischen masoretischen Text übersetzt (in der Ausgabe von Mechon-Mamre). ⚠ Das Hohelied hat ungewöhnlich viele seltene Wörter, etwa fünfzig kommen nur hier vor, und manche Pflanzen-, Gewürz- und Bauausdrücke sind schlicht unsicher, darum gehen die Übersetzungen in den beschreibenden Partien so weit auseinander. Allein Kapitel 1 hat in Vers 17 ein <em>ketiv/qere</em> und in Vers 7 eine alte Textspaltung, wo Septuaginta, Syrer und Vulgata „wie eine Umherirrende“ lesen statt masoretisch „wie eine Verschleierte“. Die Übersetzung folgt dem masoretischen Text und vermerkt die andere Lesart.
+@forward
+Das Hohelied enthält keine Weissagung, nennt keinen Messias und erhebt keinen theologischen Anspruch; jede christliche Lesart wird in das Buch hineingelesen, und die Kirche hat das seit Origenes, der zehn Bücher darüber schrieb, fast ununterbrochen getan. Diese Tradition hat einige der schönsten Andachtstexte hervorgebracht (Bernhard von Clairvaux hielt 86 Predigten über das Hohelied und kam nur bis zum Anfang des dritten Kapitels), aber auch Jahrhunderte der Verlegenheit vor dem schlichten Sinn. Ehrlich ist zu sagen, dass das Neue Testament das Hohelied nie zitiert, dass das Ehebild, durch das man es gewöhnlich liest (Epheser 5, Offenbarung 19), aus der Bundesmetapher der PROPHETEN stammt und nicht von hier, und dass sein eigener Gegenstand ein Mann und eine Frau sind. Was es der christlichen Lektüre bietet, ist keine Vorhersage, sondern eine Sprache: Liebe, stark wie der Tod.
+@debates
+Soll man es ALLEGORISCH lesen? Die älteste und größte Frage, die alles Übrige entscheidet. WER schrieb es und WANN, bei Anzeichen in beide Richtungen. Hat es eine HANDLUNG: ein Drama mit zwei Männern (die Hirtenhypothese), ein Hochzeitszyklus oder eine thematisch geordnete Gedichtsammlung? „Schwarz UND schön“ oder „schwarz, ABER schön“ in 1:5, ein einziges Bindewort mit langer Wirkungsgeschichte. Enthält <em>schalhevetja</em> in 8:6 den GOTTESNAMEN oder ist es nur eine Steigerung („eine gewaltige Flamme“)? Und warum hat man ein Buch ohne Gott, ohne Gesetz und ohne Israel überhaupt bewahrt? Akibas Antwort, es sei das Allerheiligste, bleibt die einflussreichste, die je gegeben wurde.

@@ -1,0 +1,47 @@
+@desc
+Die Psalmen: Israels Lieder- und Gebetbuch. Titel, Verfasser, Datierung, Aufbau, große Themen und offene Fragen.
+@names
+<span class="bi-heb">תְּהִלִּים</span> <span class="bi-tr">Tehillim</span> — „Lobgesänge“, von <em>halal</em>, loben, rühmen, leuchten (die Wurzel von <em>Halleluja</em>, „lobt Jah“). ⚠ Ein überraschender Titel für ein Buch, das der Zahl nach mehr Klagen als Lob enthält: als würde die ganze Sammlung für das Lob beansprucht, weil sie dorthin GEHT, nicht weil die meisten Gedichte dort stehen. Das einzelne Lied heißt <em>mizmor</em>, ein zum Saitenspiel gesungenes Lied.
+Ψαλμοί (Psalmoi) — „Lieder zum Saitenspiel“ (von <em>psallo</em>, eine Saite zupfen), der Titel der Septuaginta, von dem „Psalmen“ und „Psalter“ kommen. ⚠ Die griechische und lateinische ZÄHLUNG liegt im größten Teil des Buches um eins zurück: Die Septuaginta fasst die hebräischen Psalmen 9 und 10 zusammen, sodass der Hirtenpsalm hebräisch der 23., griechisch und in der Vulgata der 22. ist, bis Psalm 147, den das Griechische wieder in zwei teilt. Die Psalmen 1 bis 8 haben überall dieselbe Nummer.
+@tagline
+Israels Gesang- und Gebetbuch: 150 Gedichte für jede Wetterlage der Seele, Lob und Zorn, Vertrauen und Schrecken, Dank und der Schmerz über Gottes Schweigen. Es ist das im Neuen Testament meistzitierte Buch, das Liederbuch, aus dem Jesus sang, und die Worte, die die Kirche seit zweitausend Jahren täglich betet. Psalm 1 ist die Eingangstür: kein Gebet, sondern ein Weisheitsgedicht über die zwei Wege, das lehrt, alles Folgende als „Gesetz Jehovas“ zu LESEN, an dem man Freude hat und über dem man Tag und Nacht sinnt.
+@genre
+HEBRÄISCHE DICHTUNG: 150 einzelne Gedichte, keine Erzählung. Der Motor des Verses ist weder Reim noch Versmaß, sondern der PARALLELISMUS: Die zweite Zeile antwortet auf die erste, indem sie sie aufnimmt, ihr widerspricht (wie im ganzen Psalm 1) oder sie vollendet. Man erkennt Gattungen: Hymnen, Klagelieder des Einzelnen und des Volkes (die größte Gruppe), Danklieder, Königspsalmen, Weisheitspsalmen, Zionslieder und Thronbesteigungspsalmen. Viele tragen eine Überschrift mit Verfasser, Anlass oder Melodie.
+@canon
+Das erste Buch der <em>Ketuvim</em> (Schriften), des dritten Teils der hebräischen Bibel, und ihr längstes. Es ist in FÜNF BÜCHER gegliedert (1-41, 42-72, 73-89, 90-106, 107-150), jedes mit einem Lobspruch abgeschlossen: eine Fünfzahl, die man traditionell als Antwort des Psalters auf die fünf Bücher Mose liest. In Qumran waren die Psalmen das am häufigsten abgeschriebene biblische Buch (manche Rollen in anderer Reihenfolge und mit zusätzlichen Psalmen).
+@author
+Die Tradition nennt DAVID, und 73 Psalmen tragen seinen Namen in der Überschrift; doch das Buch ist eine über Jahrhunderte gewachsene Sammlung. Genannt werden auch die Söhne KORACHS und ASAF (die Tempelsänger), SALOMO, MOSE (Psalm 90), Heman und Etan; viele Psalmen sind namenlos. ⚠ Das hebräische <em>le-David</em> kann „von“, „für“, „über“ oder „in der Art“ Davids heißen, sodass selbst die davidischen Überschriften umstritten sind. Psalm 1 hat keine Überschrift; er ist höchstwahrscheinlich ein spätes Vorwort, das die Sammlung rahmen soll.
+@date
+Die einzelnen Psalmen reichen durch die ganze Geschichte Israels: von Liedern, die aus Davids Zeit (10. Jahrhundert v. Chr.) stammen können, über die Königszeit, den Fall Jerusalems und das EXIL (<a href='psalms-137.html#v137-1'>Psalm 137</a>, „an den Strömen Babels“) bis zur RÜCKKEHR. Seine fünfteilige Endgestalt erhielt das Buch nach dem Exil, wohl spätestens im 3. Jahrhundert v. Chr.; Psalm 1 als Tür des Herausgebers gehört zu dieser letzten Gestaltung.
+@place
+Israel und sein Gottesdienst, vor allem der TEMPEL in Jerusalem und der Berg Zion, wo die meisten dieser Lieder gesungen wurden, mit Chören, Instrumenten und den Festen des Jahres. Der eigentliche „Ort“ des Psalters aber ist das menschliche Herz vor Gott, in jeder Lage eines Lebens.
+@audience
+Alle, in jeder Lage. Das Geniale des Psalters ist, dass er der ganzen Breite menschlicher Erfahrung vor Gott WORTE gibt. Synagoge und Kirche haben ihn darum als Textbuch des Gebets gebraucht: einen Psalm für die Freude und einen für die Verzweiflung, für das Bekenntnis und für den Zorn, für das Sterbebett und das Fest.
+@structure
+Buch I · 1-41 | Vor allem davidische Klagen und Vertrauenslieder, eröffnet durch das Weisheitsvorwort Psalm 1 und den königlich-messianischen Psalm 2 (das Doppeltor). Darin Psalm 8, 19, 22 („Mein Gott, warum hast du mich verlassen?“) und 23 („Jehova ist mein Hirte“).
+Buch II · 42-72 | Die Sammlung der Korachiter und weitere Davidpsalmen; es schließt mit dem Vermerk, dass die Gebete Davids, des Sohnes Isais, zu Ende sind. Darin Psalm 46 und 51, das große Schuldbekenntnis.
+Buch III · 73-89 | Die Asafpsalmen, die dunkle Mitte des Psalters: Psalm 73 und der finsterste von allen, Psalm 88.
+Buch IV · 90-106 | Eröffnet mit Moses Psalm 90 (unsere Tage zählen lernen) und den Thronbesteigungspsalmen, „Jehova ist König“.
+Buch V · 107-150 | Das große Hallel, die Wallfahrtslieder (120-134), der riesige Torapsalm 119 und das Finale: fünf Halleluja-Psalmen (146-150), die das Buch in reinem Lob beschließen.
+@themes
+DIE ZWEI WEGE: der Rahmen aus Psalm 1, der Weg der Gerechten, den Jehova kennt, und der Weg der Gottlosen, der vergeht; die Weisheitsbrille, durch die das Buch gelesen werden will.
+DIE GANZE BREITE DES GEBETS: Die große Gabe des Psalters ist die Ehrlichkeit. Er betet nicht nur Lob, sondern auch Zorn, Zweifel, Rache und das Entsetzen über Gottes Schweigen; nichts Menschliches ist hier unsagbar.
+DER GESALBTE KÖNIG: Seit Psalm 2 („Du bist mein Sohn“) halten die Königspsalmen die Hoffnung auf Gottes Messias fest, den Faden, den das Neue Testament in Jesus erfüllt hört.
+GOTT ALS ZUFLUCHT UND HIRTE: das Vertrauen, das auch unter den dunkelsten Klagen fließt: Fels, Burg, Hirte, Schatten seiner Flügel.
+DAS LOB ALS ZIEL: Die Sammlung heißt „Lobgesänge“ und endet in ununterbrochenem Jubel; was immer ein Psalm durchmacht, das Ganze neigt sich zum Lob.
+@words
+<em>aschre</em> · glücklich
+<em>tora</em> · Gesetz, Weisung
+<em>haga</em> · murmeln, sinnen
+<em>derech</em> · Weg
+@people
+David
+Salomo
+Mose
+Korach
+@source
+Aus dem punktierten hebräischen masoretischen Text übersetzt (in der Ausgabe von Mechon-Mamre). Das Hebräisch der Psalmen ist alte Dichtung, dicht, knapp und stellenweise wirklich unsicher; die Überschriften enthalten musikalische und liturgische Begriffe (<em>sela</em>, <em>miktam</em>, <em>maskil</em>, „dem Chorleiter“), deren Sinn teils verloren ist, und die Übersetzung kennzeichnet sie, statt zu raten. ⚠ Zu beachten ist die abweichende hebräische und griechische Zählung ab Psalm 9.
+@forward
+Die Psalmen sind die tiefste Quelle des Neuen Testaments. Jesus zitiert sie ständig, betet am Kreuz Psalm 22 und Psalm 31 („In deine Hände befehle ich meinen Geist“) und singt beim letzten Mahl das Hallel; die Apostel lesen die Psalmen 2, 16, 22 und 110 als Weissagungen auf seinen Tod, seine Auferstehung und Herrschaft (Psalm 110 ist die im Neuen Testament meistzitierte Stelle des Alten). Der eigene Beitrag von Psalm 1 ist der RAHMEN: Sein „Glücklich ist der Mann“ (<em>aschre</em>) heißt in der Septuaginta <em>makarios</em>, dasselbe Wort, mit dem die Seligpreisungen beginnen (Matthäus 5:3); seine zwei Wege werden in der Bergpredigt zum schmalen und zum breiten Weg; und den vollkommen fruchtbaren Menschen, den er malt, liest die christliche Tradition als erst in Christus ganz erfüllt.
+@debates
+Der Sinn des <em>le-David</em> in den Überschriften und die VERFASSERFRAGE. DATUM und Anlass der einzelnen Psalmen und der fünfteiligen Redaktion. Wurden die Psalmen 1 und 2 als eine Einleitung verfasst oder wenigstens so zusammengestellt? (Der Rahmen aus dem „Glücklich“ und das Fehlen einer Überschrift sprechen am stärksten dafür.) Die FLUCHPSALMEN, die Gebete um den Untergang der Feinde (<a href='psalms-137.html#v137-9'>Psalm 137</a> mit seinem Wort über die an den Felsen geschmetterten Kinder), und wie man sie beten kann. Und der verlorene Sinn der Musikbegriffe.

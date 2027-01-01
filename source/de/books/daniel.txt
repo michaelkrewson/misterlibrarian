@@ -1,0 +1,50 @@
+@desc
+Daniel: Treue unter Weltreichen und das Königreich Gottes. Titel, Verfasser, Datierung, Aufbau, große Themen und Debatten.
+@names
+<span class="bi-heb">דָּנִיֵּאל</span> <span class="bi-tr">Danijel</span> — „Gott ist mein Richter“ (oder „Gott hat gerichtet“). Das Buch heißt nach seinem Helden, einem jungen Verbannten aus Juda am babylonischen und persischen Hof; es ist im Alten Testament einzigartig in ZWEI Sprachen geschrieben, Hebräisch (1:1-2:4a; 8-12) und Aramäisch (2:4b-7:28).
+Δανιήλ (Daniel) — die griechischen Fassungen haben DREI Stücke, die im hebräisch-aramäischen Text fehlen (das Gebet Asarjas mit dem Gesang der drei Männer in Kapitel 3, Susanna, Bel und der Drache), die katholische und orthodoxe Bibeln enthalten und Protestanten zu den Apokryphen zählen. Zudem gab es zwei recht verschiedene griechische Übersetzungen (die alte Septuaginta und Theodotion).
+@tagline
+Ein junger Verbannter an einem heidnischen Hof und der Gott, der Könige absetzt und einsetzt: Hofgeschichten vom Glauben unter der Herrschaft fremder Reiche (1-6) und Visionen, in denen die Weltreiche dem Königreich Gottes weichen (7-12).
+@genre
+Zwei Gattungen in einem Buch. Die Kapitel 1-6 sind HOFERZÄHLUNGEN: Daniel und seine Freunde bleiben unter babylonischen und persischen Königen treu (das Traumstandbild, der Feuerofen, die Schrift an der Wand, die Löwengrube). Die Kapitel 7-12 sind APOKALYPTIK: symbolische Visionen von Tieren, Hörnern und dem Ende, das vollste alttestamentliche Beispiel der Gattung, die in der Offenbarung aufblüht.
+@canon
+Im christlichen Alten Testament bei den großen Propheten, nach Hesekiel. Im HEBRÄISCHEN Kanon steht Daniel auffälligerweise nicht unter den Propheten, sondern unter den SCHRIFTEN (<em>Ketuvim</em>): viel erörtert, oft mit Datierung und apokalyptischem Charakter verbunden.
+@author
+Die Tradition nennt DANIEL selbst, einen vornehmen Judäer, bei der ersten Wegführung (605 v. Chr.) nach Babylon gebracht und bis in die Perserzeit im Dienst. Das Buch mischt Bericht in der dritten Person (1-6) mit Visionen in der ersten (7-12, „ich, Daniel“). Die kritische Forschung meint überwiegend, es habe seine Endgestalt im 2. Jahrhundert v. Chr. erhalten (siehe Debatten).
+@date
+Der große Prüfstein des Buches. Die TRADITIONELLE Datierung ist das 6. Jahrhundert (die Zeit der Ereignisse, 605-536 v. Chr.), wonach die Kapitel 7-12 echte Weissagung auf lange Sicht sind. Der KRITISCHE Konsens datiert das fertige Buch auf etwa 165 v. Chr., während der Verfolgung unter Antiochus IV. Epiphanes, und liest die „Weissagungen“, besonders die genaue Geschichte in Kapitel 11, als Rückschau bis in die Zeit des Verfassers (eine anerkannte antike Form). Es hängt an der Genauigkeit von Kapitel 11, den persischen und griechischen Lehnwörtern, dem Platz im hebräischen Kanon und dem Verständnis von Weissagung. Die Positionen werden mit ihrer Herkunft dargelegt, ohne Abstimmung.
+@place
+Babylon und der persische Hof: das Exil und seine Folgen, von Nebukadnezar über Belsazar bis Darius den Meder und Kyrus von Persien.
+@audience
+Gottes Volk unter einem feindlichen Reich: ob Verbannte des 6. Jahrhunderts in Babylon oder Juden des 2. unter Antiochus, die Botschaft ist dieselbe: Die heidnischen Mächte sind wirklich und schrecklich, aber ihre Tage sind gezählt, Gott herrscht über jeden Thron, und Treue unter Druck wird gerechtfertigt.
+@structure
+1 | Die Ausbildung am Hof: Daniel und seine drei Freunde verzichten auf die Königsspeise und erweisen sich zehnmal weiser.
+2 | Nebukadnezars Traum vom Standbild aus vier Metallen und dem Stein: vier Reiche und ein fünftes, ewiges.
+3 | Das goldene Bild und der Feuerofen: Schadrach, Meschach und Abednego, und ein vierter wie ein Göttersohn.
+4 | Nebukadnezars Wahnsinn und Wiederherstellung: der König, der lernt, dass der Himmel herrscht.
+5 | Belsazars Gastmahl und die Schrift an der Wand: gewogen und zu leicht befunden; Babylon fällt in derselben Nacht.
+6 | Daniel in der Löwengrube unter Darius.
+7 | Die Vision von den vier Tieren und dem „wie ein Menschensohn“, dem ewige Herrschaft gegeben wird.
+8-12 | Weitere Visionen: Widder und Ziegenbock, die siebzig Wochen, die Könige des Nordens und Südens (11), Auferstehung und Ende (12).
+@themes
+GOTT HERRSCHT ÜBER DIE REICHE: Er setzt Könige ab und setzt Könige ein (2:21); die Lektion jedes stolzen Königs: Der Höchste herrscht über das Königtum der Menschen (4:17).
+TREUE UNTER DRUCK: Speise, Bild, Gebet, Löwen: Gottes Volk bleibt ohne Macht treu und wird gerechtfertigt (wobei die Märtyrer in Kapitel 11 zeigen, dass Rechtfertigung nicht immer Rettung ist).
+DAS KÖNIGREICH GOTTES: der Stein, der zum Berg wird (2), die ewige Herrschaft für den Menschensohn (7): Die Weltreiche weichen einem Reich ohne Ende.
+OFFENBARUNG DER GEHEIMNISSE: Gott enthüllt das Tiefe und Verborgene (2:22); der <em>ras</em> (Geheimnis), das versiegelte Buch, der deutende Engel: die Überzeugung, dass Gott den Gang der Geschichte kennt und ihn mitteilen kann.
+AUFERSTEHUNG UND GERICHT: Daniel 12:2 ist das klarste Wort des Alten Testaments von einem Erwachen zu ewigem Leben oder zu ewiger Schande, der Horizont, auf den das ganze Buch zugeht.
+@words
+<em>ras</em> · Geheimnis
+<em>malchu</em> · Königsherrschaft
+<em>acharit ha-jamim</em> · Ende der Tage
+<em>pescher</em> · Deutung
+@people
+Daniel
+Nebukadnezar
+Babylon
+Schadrach, Meschach und Abednego
+@source
+Aus dem punktierten masoretischen Text übersetzt (in der Ausgabe von Mechon-Mamre). ⚠️ Daniel ist das ZWEISPRACHIGE Buch des Alten Testaments: Es beginnt hebräisch (1:1-2:4a), wechselt von 2:4b bis 7:28 ins ARAMÄISCHE, die internationale Sprache der Reiche, und kehrt für die Kapitel 8-12 zum Hebräischen zurück. Die aramäischen Kapitel handeln von den heidnischen Weltmächten, und die Naht liegt in 2:4 mitten im Satz. Die griechische Überlieferung fügt Stücke hinzu und liegt in zwei abweichenden Übersetzungen vor; diese Übersetzung folgt dem masoretischen hebräisch-aramäischen Text und vermerkt die großen Fragen.
+@forward
+Zwei Bilder Daniels sind für die Rede des Neuen Testaments über Christus zentral geworden. Der STEIN, der ohne Menschenhand losbricht, die Reiche zerschlägt und die Erde füllt (2), klingt nach in Jesu Wort vom verworfenen Stein und vom Königreich, das klein beginnt und wächst (Matthäus 21:42-44; 13:31-33). Und der „wie ein MENSCHENSOHN“, der mit den Wolken kommt und ewige Herrschaft empfängt (7:13-14), gibt Jesus den Titel, den er am häufigsten für sich wählt und den er vor Gericht zitiert (Markus 14:62). Auch die siebzig Wochen aus Kapitel 9 und die Auferstehung aus Kapitel 12 prägen die Erwartung des Neuen Testaments tief.
+@debates
+Die DATIERUNG ist die Hauptfrage (Weissagung des 6. Jahrhunderts oder Rückschau des 2. in prophetischer Form), und fast alles hängt daran: die Identität der vier Reiche (das vierte Rom oder Griechenland), „Darius der Meder“ (in anderen Quellen unbekannt), der Sinn der „siebzig Wochen“ (9:24-27) und der „verwüstende Gräuel“ (Antiochus IV., ein künftiger Antichrist oder beides). Die Lehnwörter, der Platz in den Schriften und die außerordentliche Genauigkeit von Kapitel 11 bis etwa 165 v. Chr. sind die Hauptdaten. Diese Bibliothek druckt den Text, legt die Lesarten dar und stimmt nicht ab.

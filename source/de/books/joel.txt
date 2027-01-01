@@ -1,0 +1,48 @@
+@desc
+Joel: die Heuschrecken, der Tag Jehovas und der ausgegossene Geist. Titel, Verfasser, Datierung, Aufbau, Themen und Debatten.
+@names
+<span class="bi-heb">יוֹאֵל</span> <span class="bi-tr">Jo'el</span> — „Jehova ist Gott“: der Gottesname mit <em>El</em> verbunden, in der hebräischen Bibel von mehr als einem Dutzend Menschen getragen. Sein Vater Petuel ist sonst unbekannt. ⚠ Der Name ist ein Bekenntnis in zwei Silben und das Einzige, was das Buch über ihn sagt.
+Ἰωήλ (Iōēl) — die Septuaginta stellt Joel an die vierte statt zweite Stelle der Zwölf, und, wichtig für das Neue Testament, sie hat die hebräische Vierkapitelteilung nicht. Petrus zitiert zu Pfingsten griechisch, was hebräisch 3:1-5 heißt und hier als 2:28-32 gedruckt ist.
+@tagline
+Eine Heuschreckenplage, so gründlich, dass am Tempel aus Mangel an Mehl und Wein das tägliche Opfer aufhört; ein Prophet, der darin den Rand des Tages Jehovas sieht, das Land zum Fasten ruft und als Antwort die Verheißung des Geistes über alles Fleisch erhält.
+@genre
+PROPHETENSPRUCH in Versen, ungewöhnlich klar gebaut: Klage und Aufruf (1), Alarm und Ruf zur Umkehr mit Gottes Antwort (2), dann die Folgen: der ausgegossene Geist und das Völkergericht im Tal der Entscheidung. ⚠ Joel ist der ZITIERFREUDIGSTE Prophet: Er nimmt Amos, Obadja, Jesaja, Zefanja, Nahum, Hesekiel und Maleachi auf, manchmal mehrere in einem Vers. Ob das sein spätes Datum belegt oder ein gemeinsames prophetisches Gut, ist eines der Hauptschlachtfelder.
+@canon
+Das zweite der ZWÖLF in hebräischer Folge, die als ein Buch zählen. ⚠ Im Hebräischen hat es VIER Kapitel: 2:28-32 ist dort Kapitel 3, unser Kapitel 3 dort Kapitel 4. Diese Seiten folgen der üblichen Zählung, sodass die Pfingststelle hier 2:28-32 ist.
+@author
+JOEL, Sohn Petuels, von dem man sonst nichts weiß: weder Ort noch Beruf noch König. Sein Anliegen sind Juda, Jerusalem, Zion und vor allem der TEMPEL mit dem täglichen Opfer; er redet zu Priestern und „allen Bewohnern des Landes“, nicht zu einem Herrscher. Dass er selbst Tempelprophet war, ist eine vernünftige Vermutung, mehr nicht.
+@date
+⚠ DIE UMSTRITTENSTE DATIERUNG DER BIBEL, mit Vorschlägen über fünf Jahrhunderte. Für FRÜH (9. Jahrhundert, unter dem Kinderkönig Joasch): die Stellung zwischen Hosea und Amos, die alten Feinde (Philistäa, Phönizien, Ägypten, Edom) statt Assyrien oder Babylon, und ein Kind auf dem Thron erklärte das Schweigen über den König. Für SPÄT (nach dem Exil, 5.-4. Jahrhundert, heute die Mehrheit): kein König, kein Nordreich, kein Götzendienst; der Tempel steht, sein Dienst ist die Mitte; die Zerstreuung Judas liegt zurück (3:2); Griechen handeln mit Sklaven (3:6); und die vielen Zitate setzen voraus, dass es etwas zu zitieren gab. Beide Seiten argumentieren mit demselben Schweigen, darum siegt keine.
+@place
+JUDA und JERUSALEM mit dem Tempel in der Mitte; Zion wird siebenmal genannt. Erst am Ende weitet sich der Blick auf die Nachbarvölker und das Tal Joschafat.
+@audience
+Ein Bauernvolk und die Priester, die ihm dienen: Für sie war eine verlorene Ernte zugleich Wirtschaftskatastrophe, Hungersnot und Kultkrise, denn das Korn und der Wein, die sie nährten, waren auch die des Morgen- und Abendopfers.
+@structure
+1 | DIE PLAGE: vier Wellen Heuschrecken, das Land kahl, das Opfer eingestellt, der Aufruf an Älteste, Trinker, Bauern, Priester und sogar die Tiere.
+2:1-17 | DER ALARM: das Schofar auf Zion, die Heuschrecken als Heer, das Mauern ersteigt, der Tag Jehovas groß und furchtbar; dann der Ruf, von ganzem Herzen umzukehren und das Herz statt der Kleider zu zerreißen.
+2:18-27 | DIE ANTWORT: Gott eifert für sein Land und hat Mitleid mit seinem Volk; Korn, Wein und Öl kehren zurück, und die berühmte Verheißung: Er will die Jahre erstatten, die die Heuschrecke gefressen hat.
+2:28-32 | DER GEIST AUSGEGOSSEN über alles Fleisch; Söhne und Töchter weissagen, selbst Knechte und Mägde; Zeichen am Himmel, und wer den Namen Jehovas anruft, wird entrinnen. Diese Stelle zitiert Petrus zu Pfingsten.
+3 | DAS VÖLKERGERICHT im Tal Joschafat („Jehova richtet“), Pflugscharen zu Schwertern geschmiedet, und am Ende wohnt Jehova in Zion.
+@themes
+DER TAG JEHOVAS: fünfmal in vier Kapiteln, die dichteste Häufung der Bibel; bei Joel wird er zur Lehre. ⚠ Er trifft zuerst JUDA: Die Heuschrecken auf den eigenen Feldern sind sein naher Rand.
+EIN UNHEIL, AM GOTTESDIENST GEMESSEN: Gezählt wird, was am Tempel aufhört. Fehlen Mehl und Wein, verstummt das Gespräch des Landes mit Gott; darum sollen die Priester, nicht die Bauern, im Sacktuch liegen.
+UMKEHR UND IHR PREIS: „Zerreißt euer Herz und nicht eure Kleider“ (2:13), gefolgt von einem erstaunlichen Zögern: Wer weiß, ob er umkehrt? Joel verspricht nicht, was er erbittet.
+DER GEIST AUF ALLEM FLEISCH: Söhne und Töchter, Alte und Junge, Sklaven beider Geschlechter: In einer Welt, in der Prophetie wenigen gehörte, der radikalste Satz der Zwölf und Gründungstext der neutestamentlichen Gemeinde.
+UMKEHRUNG: die Jahre erstattet, Trauer zu Festen, und am Ende das große Bild von Schwertern und Pflugscharen RÜCKWÄRTS (3:10).
+@words
+<em>gasam</em> · Heuschrecke (eins von vier Wörtern)
+<em>jom JHWH</em> · Tag Jehovas
+<em>azara</em> · Festversammlung
+<em>nesech</em> · Trankopfer
+<em>ta'arog</em> · lechzen
+@people
+Joel
+Zion
+Jerusalem
+Juda
+@source
+Aus dem punktierten hebräischen masoretischen Text übersetzt (in der Ausgabe von Mechon-Mamre), mit der üblichen Kapitelzählung. ⚠ Joels Hebräisch ist meist klar, stellenweise aber sehr schwer: Kapitel 1 hat vier Wörter für Heuschrecken, deren Unterschied unbekannt ist, und Vers 17 drei Wörter, die sonst nirgends vorkommen, sodass jede Übersetzung eine Vermutung ist. Die Übersetzung sagt, wo sie unsicher ist, und vermerkt verlorene Wortspiele (<em>schod</em>/<em>Schaddai</em> in 1:15).
+@forward
+Joel erreicht das Neue Testament vor allem durch eine Stelle und eine Zeile. ⚠ Zu PFINGSTEN sagt Petrus, dies sei, was durch den Propheten Joel geredet wurde, und zitiert 2:28-32 ganz (Apostelgeschichte 2:17-21): der Geist auf allem Fleisch, und wer den Namen Jehovas anruft, wird gerettet. Paulus zitiert diese letzte Zeile in Römer 10:13, und „der Tag Jehovas“ wird in den Briefen zum „Tag des Herrn“. Die Bibliothek ebnet das Original nicht ein: Bei Joel gilt die Verheißung einer Bauerngemeinde in Juda nach einer Plage, und die Apostelgeschichte liest sie als nach außen geöffnet, nicht als schon immer so gemeint.
+@debates
+Die DATIERUNG, die größte offene Frage der Zwölf, ganz aus dem Schweigen erörtert. Sind die HEUSCHRECKEN wörtlich: eine Plage, ein Bild für ein Heer oder eine wirkliche Plage als Vorzeichen (die Mehrheit)? Die VIER NAMEN: Arten, Stadien oder Synonyme? ZITIERT Joel die anderen Propheten oder schöpft er mit ihnen aus gemeinsamem Gut? Und Pfingsten: Erfüllung, Beginn oder Muster? Die Apostelgeschichte stellt die Frage, ohne sie zu entscheiden, denn Joels Himmelszeichen begleiteten es nicht.

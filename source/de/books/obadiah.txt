@@ -1,0 +1,50 @@
+@desc
+Obadja: das kürzeste Buch des Alten Testaments, gegen Edom. Titel, Datierung, Aufbau, große Themen und Debatten.
+@names
+<span class="bi-heb">עֹבַדְיָה</span> <span class="bi-tr">Ovadja</span> — „Diener Jehovas“ (<em>oved</em> + <em>Jah</em>). ⚠ Eher eine Berufsbezeichnung als eine Biographie: Etwa ein Dutzend Männer der hebräischen Bibel tragen den Namen, und keinem lässt sich dieser sicher zuordnen. Der Name ist buchstäblich das Einzige, was das Buch über seinen Verfasser sagt.
+Ἀβδιού (Abdiou) — die Septuaginta stellt Obadja an die fünfte Stelle der Zwölf. Vulgata und katholische Bibeln nennen ihn ABDIAS, die griechisch-lateinische Form.
+@tagline
+Einundzwanzig Verse, ein Kapitel, und alles gegen ein Ziel: Edom, das Volk Esaus, verurteilt, weil es zusah (jubelte und plünderte), als Babylon Jerusalem verwüstete. Am Ende geht die ganze umstrittene Landkarte an ihren Eigentümer zurück: Das Königtum wird Jehovas sein.
+@genre
+PROPHETENSPRUCH gegen ein fremdes Volk in Versen, das dichteste Beispiel einer Form, die alle Propheten gebrauchen. ⚠ Weder Berufungsbericht noch Lebensgeschichte noch Datum noch zweites Thema. Seine ersten neun Verse laufen fast wörtlich parallel zu Jeremia 49:7-22, die größte durchgehende Parallele zwischen zwei Prophetenbüchern.
+@canon
+Das VIERTE der ZWÖLF in hebräischer Folge, die als ein Buch zählen. Mit 21 Versen das kürzeste Buch der hebräischen Bibel. Als Einkapitelbuch wird es nur nach Versen zitiert („Obadja 15“), und diese Seite druckt es als eine Einheit, wie die Rolle.
+@author
+OBADJA, von dem nichts bekannt ist als der Name. Sein Anliegen sind allein EDOM und Jerusalems Fall, den er wohl aus nächster Nähe kannte (die Verse 11-14 lesen sich wie ein Augenzeugenbericht). Tempelprophet, Flüchtling oder etwas anderes: Das Buch sagt es nicht. Kein Prophetenbuch tritt so zurück.
+@date
+⚠ UMSTRITTEN, doch die inneren Gründe sprechen für die Zeit gleich nach 586 v. Chr. Die Verse 11-14 schildern Edom abseits „an dem Tag“, als Fremde durch die Tore kamen, das Los über die Stadt warfen und ihre Schätze wegtrugen: die babylonische Zerstörung und die bittere Erinnerung in <a href='psalms-137.html#v137-7'>Psalm 137:7</a> und Klagelieder 4:21-22. Die Parallele in Jeremia 49 passt in dasselbe Fenster. Eine MINDERHEIT setzt das Buch ins 9. Jahrhundert (Edoms Abfall unter Joram, 2. Könige 8:20-22; 2. Chronik 21:16-17).
+@place
+EDOM, das rote Sandsteinbergland südöstlich des Toten Meeres mit Schluchten und Felsenburgen, ist durchweg das Ziel; JERUSALEM und der ZIONSBERG sind die Geschädigten und am Ende die wiederhergestellte Mitte. Beide verbindet eine Tatsache, die das Buch nie loslässt: Edom ist Esau, Juda ist Jakob; es ist ein Familienverbrechen.
+@audience
+Juda nach der Katastrophe, das eben die Stadt brennen und den verwandten Nachbarn höhnen und plündern sah. Ihm gibt das Buch zweierlei: die Benennung der Schuld Edoms und die Verheißung, dass die Tat auf den Täter zurückfällt und Zion wiederhergestellt wird. Auch ein Buch darüber, was man mit der Erinnerung an einen Verrat macht.
+@structure
+1-9 | EDOM WIRD GESTÜRZT: der Kriegsruf, der Hochmut des Felsenbewohners, das Adlernest zwischen den Sternen heruntergeholt, gründlicher geplündert als von jedem Dieb, Verrat durch die Verbündeten, das Ende seiner sprichwörtlichen Weisheit (der mit Jeremia 49 gemeinsame Teil).
+10-14 | DIE ANKLAGE: „wegen der Gewalttat an deinem Bruder Jakob“; acht Verbote, zu tun, was Edom „am Tag“ des Falls tat; das Wort „Tag“ schlägt zehnmal.
+15-16 | DER TAG JEHOVAS, nahe über alle Völker: Wie du getan hast, wird dir getan; und der Becher, den sie trinken.
+17-21 | ZION WIEDERHERGESTELLT: Entronnene auf dem heiligen Berg, das Haus Jakob ein Feuer, das Haus Esau Stoppeln, die Rückkehr zu den alten Grenzen, und das Königtum gehört Jehova.
+@themes
+DER BRUDER, DER DABEISTAND: Edom ist Esau, Juda Jakob. Sein Verbrechen ist nicht, angegriffen, sondern ZUGESEHEN und damit mitgemacht zu haben (Vers 11): die Schuld des Gehilfen, erzählt wie die des Mörders.
+MASS FÜR MASS: „Wie du getan hast, wird dir getan“ (Vers 15), Vergeltung als Gesetz der GESCHICHTE, nicht nur des Rechts.
+STOLZ IM FELSEN: eine so vollkommene Sicherheit, dass sie in Verachtung umschlägt („wer holt mich herunter?“), und das höchste Bild der Propheten, das Nest zwischen den Sternen, stürzt ein.
+DER TAG JEHOVAS GEGEN DIE VÖLKER: Amos wandte ihn gegen Israel, Joel machte ihn zur Lehre gegen Juda, Obadja richtet ihn auf alle Völker.
+DAS KÖNIGTUM IST JEHOVAS: die letzten Worte, auf die alle prophetische Hoffnung zielt; der Ton, auf dem die Offenbarung endet.
+@words
+<em>zadon</em> · Übermut
+<em>chamas</em> · Gewalttat
+<em>gemul</em> · Vergeltung
+<em>jom JHWH</em> · Tag Jehovas
+<em>moschia'</em> · Retter
+@people
+Obadja
+Edom
+Esau
+Teman
+Sela
+Zion
+Jerusalem
+@source
+Aus dem punktierten hebräischen masoretischen Text übersetzt (in der Ausgabe von Mechon-Mamre). Das Hebräisch ist meist klar und kraftvoll; die schwersten Stellen sind der jähe Schlusssatz von Vers 7 und die dunklen Ortsnamen in Vers 20, Zarpat und vor allem SEFARAD, den niemand sicher lokalisieren kann. Die Parallele mit Jeremia 49:7-22 wird gezeigt, nicht aufgelöst.
+@forward
+Obadja berührt das Neue Testament eher durch seine Stimmung als durch Zitate. ⚠ Sein Ziel EDOM hat ein seltsames Nachleben: Aus Seir verdrängt, zogen die Edomiter ins südliche Juda (Idumäa) und wurden um 125 v. Chr. von Johannes Hyrkan zwangsweise zum Judentum bekehrt; danach regierte bei der Geburt Jesu der Idumäer HERODES DER GROSSE über Jakobs Land (Matthäus 2). Seine Bilder wirken fort: der BECHER der Völker in Gethsemane und der Offenbarung; „wie du getan hast“ im Wort der Bergpredigt vom Maß, mit dem man misst; und „das Königtum wird Jehovas sein“ in Offenbarung 11:15.
+@debates
+DIE DATIERUNG: 586 (Mehrheit, wegen der Anschaulichkeit der Verse 11-14) oder ein Überfall im 9. Jahrhundert (Minderheit). DAS VERHÄLTNIS ZU JEREMIA 49: Wer entlehnte, oder schöpften beide aus einem verlorenen älteren Spruch (heute die Mehrheit)? DIE EINHEIT: ein Spruch gegen Edom (1-14) und ein späterer, weiterer Abschnitt (15-21)? Und das kleine Rätsel von Vers 20: Wo liegt SEFARAD, und wie wurde eine Vermutung eines Übersetzers zum Namen der spanischen Judenheit?
