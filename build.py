@@ -2717,6 +2717,7 @@ def header(active="", lang="en"):
         <a href="{HOME_URL}">English</a>
         <a href="es.html" class="cur">Español</a>
         <a href="fr.html">Français</a>
+        <a href="de.html">Deutsch</a>
       </div>
     </details>
   </div>
@@ -2743,6 +2744,7 @@ def header(active="", lang="en"):
       <a href="{HOME_URL}">English</a>
       <a href="es.html" class="cur">Español</a>
       <a href="fr.html">Français</a>
+      <a href="de.html">Deutsch</a>
       <div class="mobmenu-sep"></div>
       <span class="share-widget"></span>
     </div>
@@ -2780,6 +2782,7 @@ def header(active="", lang="en"):
         <a href="{HOME_URL}" class="cur">English</a>
         <a href="es.html">Español</a>
         <a href="fr.html">Français</a>
+        <a href="de.html">Deutsch</a>
       </div>
     </details>
   </div>
@@ -2807,6 +2810,7 @@ def header(active="", lang="en"):
       <a href="{HOME_URL}" class="cur">English</a>
       <a href="es.html">Español</a>
       <a href="fr.html">Français</a>
+      <a href="de.html">Deutsch</a>
       <div class="mobmenu-sep"></div>
       <span class="share-widget"></span>
     </div>
