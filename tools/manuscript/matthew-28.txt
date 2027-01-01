@@ -47,6 +47,7 @@
 
 == 3 1:33-36
 head: The first scribe does not have ‘his appearance was’; a later hand added it in the margin | El primer escriba no tiene «su aspecto era»; una mano posterior lo añadió al margen | Le premier scribe n’a pas « son aspect était » ; une main postérieure l’a ajouté en marge
+minor: Two tiny strokes added above ‘as’ before ‘snow’ are too small for us to read. Any other differences are only spelling. | Dos trazos diminutos añadidos sobre «como», antes de «nieve», son demasiado pequeños para que los leamos. Las demás diferencias son solo de ortografía. | Deux traits minuscules ajoutés au-dessus de « comme », devant « neige », sont trop petits pour que nous les lisions. Les autres différences ne sont que d’orthographe.
 0 was|era|était = 3 | 3 | 2
 1 now|y|- = 0 | 0 | -
 2 -|-|- = - | - | -
@@ -61,7 +62,7 @@ head: The first scribe does not have ‘his appearance was’; a later hand adde
 11 white|blanca|blanc = 9 | 10 | 8
 12 as|como|comme = 10 | 11 | 9
 13 snow|la nieve|la neige = 11 | 12-13 | 10-11
-* 0+1+2+3+4 - 1:33 520-850
+* 0+1+2+3+4 - 1:33 590-920
 og: and his appearance was | y su aspecto era | et son aspect était
 why: Without these words the sentence runs on: the angel sat on the stone, ‘like lightning, and his clothing white as snow’. The small writing in the margin beside the line supplies them. | Sin estas palabras la frase sigue de corrido: el ángel se sentó sobre la piedra, «como un relámpago, y su vestidura blanca como la nieve». La letra pequeña al margen, junto a la línea, las añade. | Sans ces mots la phrase s’enchaîne : l’ange s’assit sur la pierre, « comme l’éclair, et son vêtement blanc comme la neige ». La petite écriture en marge, à côté de la ligne, les ajoute.
 
@@ -81,7 +82,7 @@ damage: The ink is faded on these lines. | La tinta está desvaída en estas lí
 11 dead men|muertos|morts = 13-14 | 13 | 12
 
 == 5 1:42-47
-minor: For ‘do not be afraid’ the first scribe used another form of the same verb; a later hand changed it to ours. The word for ‘women’ is squeezed in at the end of a line in smaller letters. Any other differences are only spelling or short forms of sacred names. | Para «no teman» el primer escriba usó otra forma del mismo verbo; una mano posterior la cambió por la nuestra. La palabra «mujeres» está apretada al final de una línea en letra más pequeña. Las demás diferencias son solo de ortografía o abreviaturas de nombres sagrados. | Pour « n’ayez pas peur », le premier scribe a employé une autre forme du même verbe ; une main postérieure l’a changée pour la nôtre. Le mot « femmes » est serré à la fin d’une ligne en plus petites lettres. Les autres différences ne sont que d’orthographe ou des abréviations de noms sacrés.
+head: The first scribe’s lines do not have ‘to the women’, and use another form of ‘be afraid’ | Las líneas del primer escriba no tienen «a las mujeres» y usan otra forma de «teman» | Les lignes du premier scribe n’ont pas « aux femmes » et emploient une autre forme de « ayez peur »
 damage: The ink is faded on these lines. | La tinta está desvaída en estas líneas. | L’encre est effacée sur ces lignes.
 0 answering|respondió|prit la parole = 3 | 3 | 2-4
 1 but|pero|mais = 0 | 0 | 0
@@ -100,6 +101,13 @@ damage: The ink is faded on these lines. | La tinta está desvaída en estas lí
 14 who|el|qui = 23 | 18 | 19
 15 was crucified|crucificado|a été crucifié = 24-25 | 19 | 20-22
 16 you are looking for|buscan|vous cherchez = 18-21 | 15 | 16-17
+* 5+6 - 1:43 630-925
+og: to the women | a las mujeres | aux femmes
+why: The line ends ‘said’ and the next begins ‘Do not’. The words ‘to the women’ (ταῖς γυναιξίν) stand only in small letters in the margins, part at the end of one line and part before the next. | La línea termina en «dijo» y la siguiente empieza con «No». Las palabras «a las mujeres» (ταῖς γυναιξίν) están solo en letra pequeña en los márgenes, una parte al final de una línea y otra antes de la siguiente. | La ligne finit sur « dit » et la suivante commence par « N’ayez pas ». Les mots « aux femmes » (ταῖς γυναιξίν) ne se lisent qu’en petites lettres dans les marges, en partie au bout d’une ligne, en partie avant la suivante.
+* 8 ΦΟΒΗΘΗΤΑΙ 1:44 180-800
+sg: become afraid | se asusten | prenez peur
+og: be afraid | teman | ayez peur
+why: The first scribe wrote another form of the same verb; the meaning is nearly the same. A later hand changed it to our form with dots and small letters above. | El primer escriba escribió otra forma del mismo verbo; el sentido es casi el mismo. Una mano posterior la cambió por la nuestra con puntos y letras pequeñas encima. | Le premier scribe a écrit une autre forme du même verbe ; le sens est presque le même. Une main postérieure l’a changée pour la nôtre avec des points et de petites lettres au-dessus.
 
 == 6 1:48 2:1-4
 damage: The ink is faded on the first of these lines. | La tinta está desvaída en la primera de estas líneas. | L’encre est effacée sur la première de ces lignes.
@@ -266,7 +274,7 @@ head: The words ‘say’ and ‘that’ are the other way round | Las palabras 
 5 his|sus|ses = 3 | 3 | 4
 6 by night|de noche|de nuit = 6-7 | 6-7 | 8-9
 7 came|vinieron|sont venus = 5 | 5 | 6-7
-8 and stole|y lo robaron|et l’ont volé = 8-9 | 8,10 | 10,12
+8 and stole|y robaron|et volé = 8-9 | 8,10 | 10,12
 9 him|lo|l’ = 10 | 9 | 11
 10 while we|mientras nosotros|pendant que nous = 11-12 | 11-12 | 13-15
 11 were sleeping|dormíamos|dormions = 13-14 | 13 | 16
@@ -293,11 +301,11 @@ head: The manuscript has ‘we will persuade’ without ‘him’ | El manuscrit
 13 we will make|libraremos|nous éviterons = 13 | 13 | 11,13
 * 9 - 3:10 95-725
 og: him | lo | l’ (lui)
-why: Our Greek says ‘we will persuade him’. The manuscript has ‘we will persuade’, with no word for ‘him’; the sense is still clear. | Nuestro griego dice «lo persuadiremos». El manuscrito dice «persuadiremos», sin la palabra «lo»; el sentido sigue claro. | Notre grec dit « nous le persuaderons ». Le manuscrit dit « nous persuaderons », sans le mot « le » ; le sens reste clair.
+why: Our Greek says ‘we will persuade him’. The manuscript has ‘we will persuade’, with no word for ‘him’; the sense is still clear. | Nuestro griego dice «lo persuadiremos». El manuscrito dice «persuadiremos», sin la palabra «lo»; el sentido sigue claro. | Notre grec dit « nous l’apaiserons ». Le manuscrit dit « nous apaiserons », sans le mot « le » ; le sens reste clair.
 
 == 15 3:12-19
 head: The first scribe has a plainer verb for ‘spread’, and no word for ‘day’ | El primer escriba usa un verbo más simple para «divulgado» y no tiene la palabra «día» | Le premier scribe a un verbe plus simple pour « répandu » et n’a pas le mot « jour »
-minor: The first scribe also wrote ‘silver’ without ‘the’, and another word for ‘until’; a later hand changed both to ours. Any other differences are only spelling. | El primer escriba además escribió «plata» sin artículo y otra palabra para «hasta»; una mano posterior cambió ambas cosas. Las demás diferencias son solo de ortografía. | Le premier scribe a aussi écrit « argent » sans article et un autre mot pour « jusqu’à » ; une main postérieure a changé les deux. Les autres différences ne sont que d’orthographe.
+minor: The first scribe also wrote ‘silver’ without ‘the’; a later hand added it. Small letters at a line end and in the margin (ΚΑ, Θ) seem to turn ‘as they were taught’ into ‘just as they were taught’. Any other differences are only spelling. | El primer escriba además escribió «plata» sin artículo; una mano posterior lo añadió. Unas letras pequeñas al final de una línea y en el margen (ΚΑ, Θ) parecen convertir «como se les enseñó» en «tal como se les enseñó». Las demás diferencias son solo de ortografía. | Le premier scribe a aussi écrit « argent » sans article ; une main postérieure l’a ajouté. De petites lettres au bout d’une ligne et dans la marge (ΚΑ, Θ) semblent changer « comme on le leur avait appris » en « tout comme on le leur avait appris ». Les autres différences ne sont que d’orthographe.
 0 they|ellos|ils = 4 | 1 | 0
 1 and|y|- = 0 | 0 | -
 2 taking|tomando|prirent = 1 | 2 | 1
@@ -308,9 +316,9 @@ minor: The first scribe also wrote ‘silver’ without ‘the’, and another w
 7 they were taught|se les había enseñado|on le leur avait appris = 7-9 | 7-10 | 6-10
 8 and|y|et = 10 | 11 | 11
 9 has been spread abroad|se ha divulgado|s’est répandu = 13-16 | 14-16 | 14-15
-10 this|este|ce = 11 | 12 | 12
+10 -|-|- = - | - | -
 11 account|relato|récit = 12 | 13 | 13
-12 -|-|- = - | - | -
+12 this|este|ce = 11 | 12 | 12
 13 among|entre|parmi = 17 | 17 | 16
 14 the Jews|los judíos|les Juifs = 18-19 | 18-19 | 17-18
 15 to|hasta|jusqu’à = 20 | 20 | 19
@@ -321,13 +329,17 @@ minor: The first scribe also wrote ‘silver’ without ‘the’, and another w
 sg: was talked of | se comentó | on en parla
 og: was spread abroad | se divulgó | s’est répandu
 why: Our verb has a prefix that pictures the story spreading through; the manuscript has the verb without it. | Nuestro verbo tiene un prefijo que presenta el relato extendiéndose; el manuscrito tiene el verbo sin él. | Notre verbe a un préfixe qui montre le récit se répandant ; le manuscrit a le verbe sans lui.
+* 15 ΕΩΣ 3:18 590-750
+sg: until | hasta | jusqu’à
+og: until (another word) | hasta (otra palabra) | jusqu’à (un autre mot)
+why: The first scribe used another common Greek word for ‘until’. Ours (μέχρι) is written in small letters above it, added later. The meaning is the same. | El primer escriba usó otra palabra griega común para «hasta». La nuestra (μέχρι) está escrita en letra pequeña encima, añadida después. El sentido es el mismo. | Le premier scribe a employé un autre mot grec courant pour « jusqu’à ». Le nôtre (μέχρι) est écrit en petites lettres au-dessus, ajouté plus tard. Le sens est le même.
 * 18 - 3:19 100-670
 og: day | día | jour
 why: The manuscript says ‘until today’ without a separate word for ‘day’. The meaning is the same. | El manuscrito dice «hasta hoy» sin una palabra aparte para «día». El sentido es el mismo. | Le manuscrit dit « jusqu’à aujourd’hui » sans mot distinct pour « jour ». Le sens est le même.
 
 == 16 3:20-24
-0 but|pero|- = 0 | 0 | -
-1 -|-|- = - | - | -
+0 the|los|les = 1 | 1 | 0
+1 but|pero|- = 0 | 0 | -
 2 eleven|once|onze = 2 | 2 | 1
 3 disciples|discípulos|disciples = 3 | 3 | 2
 4 went|fueron|allèrent = 4 | 4 | 3
@@ -405,8 +417,8 @@ why: Our Greek says ‘Go then’, tying the command to the words before it. The
 == 20 3:40-48 4:1
 head: The words of ‘I am with you’ are in another order | Las palabras de «estoy con ustedes» van en otro orden | Les mots de « je suis avec vous » sont dans un autre ordre
 0 teaching|enseñándoles|enseignant = 0 | 0 | 0,2
-1 them|a|leur = 1 | 1 | 1
-2 to keep|guardar|à observer = 2-3 | 2 | 3-4
+1 them|les|leur = 1 | 0 | 1
+2 to keep|a guardar|à observer = 2-3 | 1-2 | 3-4
 3 everything|todo|tout = 4 | 3 | 5
 4 that|lo que|ce que = - | 4-5 | 6-7
 5 I commanded|he mandado|j’ai commandé = 5-6 | 7-8 | 8,10-11
