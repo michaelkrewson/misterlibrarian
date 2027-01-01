@@ -517,3 +517,4 @@ Added 2026-12-27 from Romans 12:
 | ✅ done (French matched to EN/ES, per Central Command) | source/fr/hebrews-10.html | 10:35 | « récompense » | « rétribution », the word of 2:2 (misthapodosia) | EN and ES keep it |
 | ✅ done (French matched to EN/ES, per Central Command) | source/fr/hebrews-11.html | 11:10, 35 | « architecte », « chevalet » | « artisan » (technitēs), « tambour » (tympanon) | EN and ES keep both |
 | ✅ done (French matched to EN/ES, per Central Command) | source/fr/hebrews-12.html | 12:15 | « reste en deçà » | « reste en arrière », the verb of 4:1 (hystereō) | EN and ES keep it |
+| ✅ done (French matched to EN/ES, per Central Command) | source/fr/hebrews-13.html | 13:14 | « ville permanente » | « ville qui demeure », the verb of 13:1 (menō) | EN and ES keep it |
