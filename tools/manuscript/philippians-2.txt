@@ -39,7 +39,7 @@ head: ‘Thinking the same thing’ | «Pensando lo mismo» | « Pensant la mêm
 13 the|lo|la = - | - | -
 14 one|una sola|seule = 19 | 16-17 | 16
 15 thinking|atentos|tendant = 16 | 14 | 13
-* 13+14 ΤΟ_ΑΥΤΟ 6:37 90-330 ^-30
+* 13+14 ΤΟ_ΑΥΤΟ 6:37 90-380 ^-10
 sg: the same thing | lo mismo | la même chose
 og: the one thing | una sola cosa | une seule chose
 why: The first scribe wrote τὸ αὐτό, ‘the same thing’, where our Greek has τὸ ἕν, ‘the one thing’. A later hand put dots over letters and wrote ΕΝ above them. | El primer escriba escribió τὸ αὐτό, «lo mismo», donde nuestro griego tiene τὸ ἕν, «una sola cosa». Una mano posterior puso puntos sobre letras y escribió ΕΝ encima. | Le premier scribe a écrit τὸ αὐτό, « la même chose », là où notre grec a τὸ ἕν, « une seule chose ». Une main postérieure a mis des points sur des lettres et écrit ΕΝ au-dessus.
@@ -499,7 +499,7 @@ head: ‘To welcome’, a different verb form | «Recibir»: otra forma del verb
 10 such people|que son así|de tels hommes = 11-12 | 12-16 | 12-14
 11 in honour|en honra|à l’honneur = 13-14 | 10-11 | -
 12 hold|tengan|honorez = 10 | 9 | 11
-* 0 ΠΡΟСΔΕΞΑСΘΑΙ 1:32 25-560
+* 0 ΠΡΟСΔΕΞΑСΘΑΙ 1:32 25-590
 sg: to welcome | recibir | recevoir
 og: welcome | recíbanlo | recevez
 why: The manuscript writes προσδέξασθαι, another tense form of the verb than our προσδέχεσθε. As written it reads as an infinitive, but this may be spelling, since its scribes often wrote -αι for -ε. | El manuscrito escribe προσδέξασθαι, otra forma temporal del verbo distinta de nuestra προσδέχεσθε. Tal como está escrita se lee como infinitivo, pero puede ser ortografía, pues sus escribas a menudo escribían -αι por -ε. | Le manuscrit écrit προσδέξασθαι, un autre temps du verbe que notre προσδέχεσθε. Tel quel, cela se lit comme un infinitif, mais il peut s’agir d’orthographe, car ses scribes écrivaient souvent -αι pour -ε.
