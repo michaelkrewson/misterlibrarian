@@ -10,7 +10,7 @@
   var BOOK = TAG.getAttribute("data-book") || "";         // a codex page, e.g. "john-1" or "genesis-1"
   var NAMES = { john: ["John", "Juan", "Jean"], genesis: ["Genesis", "Génesis", "Genèse"],
     matthew: ["Matthew", "Mateo", "Matthieu"] }[BOOK.split("-")[0]];
-  var GREEK = !!BOOK && BOOK !== "genesis-1";
+  var GREEK = /^(john|matthew)-/.test(BOOK);     // the other codex pages are Hebrew
   var CH = TAG.getAttribute("data-chapter") || ((document.querySelector("article.chapter .vrs[id]") || {}).id || "v53-").slice(1).split("-")[0];
   var LANG = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
   var L = LANG === "es" ? 1 : LANG === "fr" ? 2 : 0;     // which of the three texts this page is in
