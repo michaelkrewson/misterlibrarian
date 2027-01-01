@@ -11,8 +11,9 @@
   var NAMES = { john: ["John", "Juan", "Jean"], genesis: ["Genesis", "Génesis", "Genèse"],
     matthew: ["Matthew", "Mateo", "Matthieu"], romans: ["Romans", "Romanos", "Romains"],
     exodus: ["Exodus", "Éxodo", "Exode"],
-    psalms: ["Psalm", "Salmo", "Psaume"] }[BOOK.split("-")[0]];
-  var GREEK = /^(john|matthew|romans)-/.test(BOOK);     // the other codex pages are Hebrew
+    psalms: ["Psalm", "Salmo", "Psaume"],
+    hebrews: ["Hebrews", "Hebreos", "Hébreux"] }[BOOK.split("-")[0]];
+  var GREEK = /^(john|matthew|romans|hebrews)-/.test(BOOK);     // the other codex pages are Hebrew
   var CH = TAG.getAttribute("data-chapter") || ((document.querySelector("article.chapter .vrs[id]") || {}).id || "v53-").slice(1).split("-")[0];
   var LANG = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
   var L = LANG === "es" ? 1 : LANG === "fr" ? 2 : 0;     // which of the three texts this page is in
@@ -263,7 +264,7 @@
         c.appendChild(el("span", "ms-lang", label));
         if (heb) { var h = el("span", "ms-dheb", heb); h.lang = ORIG.lang; h.dir = ORIG.dir;
           // one very long word is set smaller, so it stays inside its half of the card
-          if (heb.normalize("NFD").replace(/[\u0300-\u036f\u0591-\u05c7]/g, "").split(/\s+/).some(function (w) { return w.length > 11; })) h.style.fontSize = "17px";
+          if (heb.normalize("NFD").replace(/[\u0300-\u036f\u0591-\u05c7]/g, "").split(/\s+/).some(function (w) { return w.length > 10; })) h.style.fontSize = "17px";
           c.appendChild(h); }
         c.appendChild(el("span", heb ? "ms-dgloss" : "ms-none", gloss));
         if (image) [].concat(image).forEach(function (one) { c.appendChild(one); });
