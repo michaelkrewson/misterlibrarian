@@ -195,9 +195,9 @@
     img.setAttribute("href", image.img); img.setAttribute("width", image.w); img.setAttribute("height", image.h);
     return img;
   }
-  function crop(box, share) {
+  function crop(box) {
     var o = outline(box), w = o.x1 - o.x0 + 16, h = o.bot - o.top;
-    var svg = document.createElementNS(NS, "svg"), scale = Math.min(ORIG.zoom, (share || 140) / w);
+    var svg = document.createElementNS(NS, "svg"), scale = Math.min(ORIG.zoom, 140 / w);
     svg.setAttribute("viewBox", [o.x0 - 8, o.top, w, h].join(" "));
     svg.setAttribute("width", Math.round(w * scale)); svg.setAttribute("height", Math.round(h * scale));
     svg.setAttribute("class", "ms-crop"); svg.setAttribute("aria-hidden", "true");
@@ -221,7 +221,7 @@
         row.appendChild(c);
       };
       if (d.sh == null) side(T.theirs, "", T.absent);   // no picture: the word at that spot is a different one
-      else side(T.theirs, d.sh, d.sg[L], d.more ? [crop(d.box, 100), crop(d.more, 100)] : crop(d.box));   // a word broken over two lines
+      else side(T.theirs, d.sh, d.sg[L], d.more ? [crop(d.box), crop(d.more)] : crop(d.box));   // a word broken over two lines
       if (!d.o) side(T.ours, "", T.absent);
       else side(T.ours, d.o.map(function (i) { return bare(v.w[i].h); }).join(" "), d.og[L]);
       var why = el("span", "ms-why", d.n[L]);
