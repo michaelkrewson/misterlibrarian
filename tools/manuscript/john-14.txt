@@ -144,7 +144,7 @@ head: ‘If you have come to know me, you will know my Father too’ | «Si me h
 sg: you have come to know | han conocido | vous avez connu
 og: you had come to know | hubieran conocido | vous aviez connu
 why: The manuscript reads ἐγνώκατε, ‘you have known’, not ἐγνώκειτε, ‘you had known’. With the other changes in this verse, Jesus says they have known him and will know the Father, where our Greek says they had not. | El manuscrito dice ἐγνώκατε, «han conocido», no ἐγνώκειτε, «hubieran conocido». Con los demás cambios del versículo, Jesús dice que lo han conocido y que conocerán al Padre, donde nuestro griego dice que no lo habían hecho. | Le manuscrit lit ἐγνώκατε, « vous avez connu », et non ἐγνώκειτε, « vous aviez connu ». Avec les autres changements du verset, Jésus dit qu’ils l’ont connu et qu’ils connaîtront le Père, là où notre grec dit qu’ils ne l’avaient pas fait.
-* 2 ΕΜΕ 3:43 100-240
+* 2 ΕΜΕ 3:43 100-280
 sg: me (the fuller form) | a mí (forma plena) | moi (forme pleine)
 og: me | me | me
 why: ἐμέ is the fuller, more stressed form of με. The person is the same. | ἐμέ es la forma plena y más enfática de με. La persona es la misma. | ἐμέ est la forme pleine, plus appuyée, de με. La personne est la même.
@@ -152,6 +152,10 @@ why: ἐμέ is the fuller, more stressed form of με. The person is the same. 
 sg: you will know | conocerán | vous connaîtrez
 og: would have known | habrían conocido | vous auriez connu
 why: The manuscript reads γνώσεσθε (the ending written -θαι, which sounded the same), ‘you will know’: a promise. Ours reads ἂν ᾔδειτε, ‘you would have known’. | El manuscrito dice γνώσεσθε (con la terminación escrita -θαι, que sonaba igual), «conocerán»: una promesa. El nuestro dice ἂν ᾔδειτε, «habrían conocido». | Le manuscrit lit γνώσεσθε (la terminaison écrite -θαι, qui se prononçait de même), « vous connaîtrez » : une promesse. Le nôtre lit ἂν ᾔδειτε, « vous auriez connu ».
+* - ΚΑΙ 3:45 280-420
+sg: and | y | et
+og: – (no word) | – (sin palabra) | – (aucun mot)
+why: The manuscript reads καὶ ἀπ’ ἄρτι, ‘and from now on’. Our Greek has no καί here. | El manuscrito dice καὶ ἀπ’ ἄρτι, «y desde ahora». Nuestro griego no tiene καί aquí. | Le manuscrit lit καὶ ἀπ’ ἄρτι, « et dès maintenant ». Notre grec n’a pas de καί ici.
 * 11 ΓΝΩСΕСΘΑΙ 3:46 118-505
 sg: you will know | conocerán | vous connaîtrez
 og: you know | conocen | vous connaissez
@@ -175,6 +179,7 @@ og: – (no word) | – (sin palabra) | – (aucun mot)
 why: A small omicron ends the line, before Philip’s name: ὁ, ‘the’. The meaning is the same. | Una pequeña ómicron cierra la línea, antes del nombre de Felipe: ὁ, «el». El sentido es el mismo. | Un petit omicron termine la ligne, avant le nom de Philippe : ὁ, « le ». Le sens est le même.
 == 9 4:3-12
 head: A ‘that’ written before ‘Show us’, then marked out | Un «que» escrito antes de «Muéstranos», y luego anulado | Un « que » écrit avant « Montre-nous », puis annulé
+minor: Faint small marks stand above both omegas of τῷ χρόνῳ; they cannot be read on this photograph. Any other differences are only spelling or short forms of sacred names. | Hay pequeñas señales tenues sobre las dos omegas de τῷ χρόνῳ; no se pueden leer en esta fotografía. Las demás diferencias son solo de ortografía o abreviaturas de nombres sagrados. | De petits signes pâles se trouvent au-dessus des deux oméga de τῷ χρόνῳ ; ils sont illisibles sur cette photographie. Les autres différences ne sont que d’orthographe ou des abréviations de noms sacrés.
 0 says|dice|dit = 1 | 2 | 2
 1 to him|le|lui = 2-3 | 1 | 1
 2 the|–|– = - | - | -
@@ -332,7 +337,7 @@ why: The line itself was first written without διά: ‘if not, believe the wo
 8 I|yo|je = 9 | 7 | 9
 9 will do|haré|le ferai = 10-12 | 8-9 | 10-11
 == 15 4:45-47
-head: ‘Me’ added above the line, and ‘keep’ as a call rather than a forecast | «Me» añadido encima, y «guarden» en vez de «guardarán» | « Me » ajouté au-dessus, et « gardiez » au lieu de « garderez »
+head: ‘Me’ added above the line, and another form of ‘keep’ | «Me» añadido encima, y otra forma de «guardar» | « Me » ajouté au-dessus, et une autre forme de « garder »
 0 if|si|si = 0 | 0 | 0
 1 you love|aman|vous aimez = 1-2 | 2 | 1-2
 2 me|me|m’ = 3 | 1 | -
@@ -346,11 +351,11 @@ sg: me (above the line) | me (encima de la línea) | me (au-dessus de la ligne)
 og: me | me | me
 why: The line was first written without ‘me’: ‘If you love, …’. The word was then added small above it. As corrected, it agrees with ours. | La línea se escribió primero sin «me»: «Si aman, …». La palabra se añadió después, en pequeño, encima. Ya corregida, coincide con la nuestra. | La ligne a d’abord été écrite sans « me » : « Si vous aimez, … ». Le mot a ensuite été ajouté en petit au-dessus. Ainsi corrigée, elle concorde avec la nôtre.
 * 7 ΤΗΡΗСΗΤΕ 4:47 112-390
-sg: keep | guarden | gardiez
+sg: keep (subjunctive) | guarden (subjuntivo) | gardiez (subjonctif)
 og: you will keep | guardarán | vous garderez
-why: The manuscript reads τηρήσητε, a form that expresses a wish or call (‘may you keep’); ours reads τηρήσετε, ‘you will keep’. One vowel differs, and vowels were often confused in copying, so how much to make of it is open. | El manuscrito dice τηρήσητε, una forma de deseo o exhortación («que guarden»); el nuestro dice τηρήσετε, «guardarán». Cambia una vocal, y las vocales se confundían a menudo al copiar, así que su peso queda abierto. | Le manuscrit lit τηρήσητε, une forme de souhait ou d’appel (« que vous gardiez ») ; le nôtre lit τηρήσετε, « vous garderez ». Une voyelle change, et les voyelles se confondaient souvent à la copie : l’importance à lui donner reste ouverte.
+why: The manuscript reads τηρήσητε, a subjunctive; ours reads the future τηρήσετε. The subjunctive may carry on the ‘if’ (‘if you love and keep …’) or serve as a call (‘keep …’). One vowel differs, and vowels were often confused in copying, so the sense is left open. | El manuscrito dice τηρήσητε, un subjuntivo; el nuestro, el futuro τηρήσετε. El subjuntivo puede prolongar el «si» («si aman y guardan…») o servir de exhortación («guarden…»). Cambia una vocal, y las vocales se confundían a menudo al copiar, así que el sentido queda abierto. | Le manuscrit lit τηρήσητε, un subjonctif ; le nôtre a le futur τηρήσετε. Le subjonctif peut prolonger le « si » (« si vous aimez et gardez… ») ou servir d’appel (« gardez… »). Une voyelle change, et les voyelles se confondaient souvent à la copie : le sens reste ouvert.
 == 16 4:47-48 5:1-4
-head: A copying slip in ‘I will ask’, corrected with dots | Un desliz al copiar «rogaré», corregido con puntos | Une faute de copie dans « je prierai », corrigée par des points
+head: Dotted letters in ‘I will ask’, and ‘may be’ comes after ‘with you’ | Letras con puntos en «rogaré», y «esté» va después de «con ustedes» | Des lettres pointées dans « je prierai », et « soit » vient après « avec vous »
 0 and I|y yo|et moi = 0-1 | 0-1 | 0-2
 1 will ask|rogaré|prierai = 2-3 | 2 | 3
 2 the|al|le = 4 | 3 | 4
@@ -368,9 +373,13 @@ head: A copying slip in ‘I will ask’, corrected with dots | Un desliz al cop
 14 the|–|– = - | - | -
 15 age|siempre|toujours = 17 | 16 | 19
 * 1 ΕΡΩΤΗΡΗСΩ 4:47 755-872 ~4:48:112-415
-sg: a slip, then corrected to ‘I will ask’ | un desliz, corregido a «rogaré» | une faute, corrigée en « je prierai »
+sg: with ρη dotted out, ‘I will ask’ | tachando ρη con los puntos, «rogaré» | sans les lettres pointées ρη, « je prierai »
 og: will ask | rogaré | prierai
-why: The scribe ran ‘I will ask’ (ἐρωτήσω) into ‘keep’ (τηρήσητε), written just before, writing ἐρωτηρήσω. Dots over ΡΗ cancel the two extra letters. | El escriba mezcló «rogaré» (ἐρωτήσω) con «guarden» (τηρήσητε), escrito justo antes, y escribió ἐρωτηρήσω. Unos puntos sobre ΡΗ anulan las dos letras de más. | Le scribe a mêlé « je prierai » (ἐρωτήσω) avec « gardiez » (τηρήσητε), écrit juste avant, et a écrit ἐρωτηρήσω. Des points au-dessus de ΡΗ annulent les deux lettres en trop.
+why: The line ends with a small ερω, and the next begins τηρησω, with dots over ρη. Leaving out the dotted letters gives ἐρωτήσω, ‘I will ask’, as ours has. With them the letters would run ἐρωτηρήσω, which looks like a slip toward ‘keep’ (τηρήσητε), written just before. | La línea termina con un ερω pequeño y la siguiente empieza τηρησω, con puntos sobre ρη. Sin las letras marcadas queda ἐρωτήσω, «rogaré», como el nuestro. Con ellas se leería ἐρωτηρήσω, que parece un desliz hacia «guarden» (τηρήσητε), escrito justo antes. | La ligne finit par un petit ερω et la suivante commence par τηρησω, avec des points sur ρη. Sans les lettres pointées, on a ἐρωτήσω, « je prierai », comme le nôtre. Avec elles on lirait ἐρωτηρήσω, ce qui ressemble à un glissement vers « gardiez » (τηρήσητε), écrit juste avant.
+* 10 Η 5:4 62-112
+sg: may be (after ‘with you’) | esté (después de «con ustedes») | soit (après « avec vous »)
+og: may be (before ‘with you’) | esté (antes de «con ustedes») | soit (avant « avec vous »)
+why: Only the order differs. The manuscript reads ἵνα μεθ’ ὑμῶν ᾖ; ours has ᾖ first. The sense is the same. | Solo cambia el orden. El manuscrito dice ἵνα μεθ’ ὑμῶν ᾖ; el nuestro pone ᾖ primero. El sentido es el mismo. | Seul l’ordre change. Le manuscrit lit ἵνα μεθ’ ὑμῶν ᾖ ; le nôtre met ᾖ en premier. Le sens est le même.
 == 17 5:5-12
 0 the|el|l’ = 0 | 0 | 0
 1 Spirit|Espíritu|Esprit = 1 | 1 | 0
@@ -506,6 +515,7 @@ sg: and | y | et
 og: – (no word) | – (sin palabra) | – (aucun mot)
 why: Judas asks ‘Lord, and what has happened …?’ The added καί gives the question a note of surprise. Our Greek does not have it. | Judas pregunta «Señor, ¿y qué ha pasado…?». El καί añadido da a la pregunta un tono de sorpresa. Nuestro griego no lo tiene. | Judas demande « Seigneur, et qu’est-il arrivé… ? ». Le καί ajouté donne à la question un ton de surprise. Notre grec ne l’a pas.
 == 23 5:45-48 6:1-6
+minor: Only the spelling differs: τηρηση for τηρήσει, two endings that sounded alike. | Solo cambia la ortografía: τηρηση por τηρήσει, dos terminaciones que sonaban igual. | Seule l’orthographe change : τηρηση pour τηρήσει, deux terminaisons qui se prononçaient de même.
 0 answered|respondió|répondit = 1 | 1 | 2
 1 Jesus|Jesús|Jésus = 0 | 0 | 0
 2 and|y|– = 2 | 2 | -
