@@ -218,7 +218,7 @@ def main():
                 continue
             if greek:
                 images[c] = dict({"img": f"img/art/{name}-col{c}.jpg", "file": RECORD, "by": "Universitätsbibliothek Marburg",
-                                  "label": label(col)}, **lines[c])
+                                  "label": label(col), "scan": scan(name, c)}, **lines[c])
                 continue
             images[c] = dict({"img": f"img/art/isaiah-scroll-col{c}.jpg", "file": GAP.format(json.load(open(os.path.join(HERE, "columns.json")))[c][0] if c in json.load(open(os.path.join(HERE, "columns.json"))) else ""), "by": "Google Art Project"}, **lines[key])
         out[num] = {"w": words, "en": " ".join(pages["e"][num]), "es": " ".join(pages["s"][num]), "fr": " ".join(pages["f"][num]),
@@ -238,6 +238,12 @@ def main():
     print(path, os.path.getsize(path) // 1024, "KB,", len(out), "verses,", sum(len(v["diffs"]) for v in out.values()), "cards")
     if "--crops" in sys.argv:
         crops(out, images, sys.argv[sys.argv.index("--crops") + 1], greek)
+
+
+def scan(name, col):
+    """The number of the Marburg scan a column was cut from; Micwyn's facsimile pages use the same number."""
+    with open(os.path.join(HERE, name + ".columns.json"), encoding="utf-8") as f:
+        return int(json.load(f)["columns"][col]["photo"].split(".")[0])
 
 
 def crops(out, images, path, greek=False):
