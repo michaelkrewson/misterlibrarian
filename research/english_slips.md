@@ -543,3 +543,4 @@ Added 2026-12-27 from Romans 12:
 | mister_translation.html (and check ES), Genesis 30 | note on vv14–24 | Song of Solomon lists mandrakes at 7:14 | 7:13 on these pages (7:14 is the Hebrew number) | song-of-solomon-7 verse ids |
 | mister_translation.html (and check ES), Genesis 20 | note on vv1–2 | « the narrator here needs only three words, achoti hi » | two words | the verse's Hebrew line |
 | source/fr/genesis-31.html (✅ fixed, French) | 31:27 | « m'as-tu trompé » | « m'as-tu volé » (ganav, as EN and ES) | EN and ES verse, Hebrew |
+| ✅ done (French matched to EN/ES) | source/fr/revelation-2.html | 2:23 | « je les frapperai de mort » | « je les tuerai par la mort » (apoktenō en thanatō) | EN and ES keep it |
