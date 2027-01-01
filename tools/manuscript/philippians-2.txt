@@ -1,0 +1,532 @@
+# Philippians 2, Codex Sinaiticus
+
+== 1 6:26-31
+0 if|si|si = 0 | 0 | 0
+1 any|alguno|quelqu’un = 4 | 3 | 5
+2 therefore|pues|donc = 1 | 2 | 1
+3 encouragement|aliento|encouragement = 5 | 4 | 6
+4 in|en|en = 6 | 5 | 7
+5 Christ|Cristo|Christ = 7 | 6 | 8
+6 if|si|si = 8 | 7 | -
+7 any|alguno|quelque = 9 | 8 | 9
+8 consolation|consuelo|consolation = 10 | 9 | 10
+9 of love|de amor|d’amour = 11-12 | 10-11 | 11
+10 if|si|si = 13 | 12 | -
+11 any|alguna|quelque = 14 | 13 | 12
+12 partnership|comunión|communion = 15 | 14 | 13
+13 of spirit|del Espíritu|de l’Esprit = 16-18 | 15-17 | 14-15
+14 if|si|si = 19 | 18 | -
+15 any|algún|quelque = 20 | 19 | 16
+16 affection|afecto entrañable|affection profonde = 21-22 | 20-21 | 17-18
+17 and|y|et = 23 | 22 | 19
+18 compassions|compasiones|compassions = 24 | 23 | 20-21
+
+== 2 6:32-38
+head: ‘Thinking the same thing’ | «Pensando lo mismo» | « Pensant la même chose »
+0 make complete|completen|rendez complète = 0,3 | 0 | 0,3
+1 my|mi|ma = 1 | 1 | 1
+2 the|el|le = - | - | -
+3 joy|gozo|joie = 2 | 2 | 2
+4 that|que|que = - | - | -
+5 the|el|le = - | - | -
+6 same|mismo|même = 7 | 5 | 6
+7 you may think|tengan el sentir|ayez une pensée = 4-5,8 | 3-4,6 | 4,7
+8 the|el|le = 10 | 8 | 8
+9 same|mismo|même = 11 | 9 | 9
+10 love|amor|amour = 12 | 10 | 10
+11 having|teniendo|ayant = 9 | 7 | -
+12 united in soul|unidos en alma|unis d’âme = 13-15 | 11-13 | 11-12
+13 the|lo|la = - | - | -
+14 one|una sola|seule = 19 | 16-17 | 16
+15 thinking|atentos|tendant = 16 | 14 | 13
+* 13+14 ΤΟ_ΑΥΤΟ 6:37 90-330 ^-30
+sg: the same thing | lo mismo | la même chose
+og: the one thing | una sola cosa | une seule chose
+why: The first scribe wrote τὸ αὐτό, ‘the same thing’, where our Greek has τὸ ἕν, ‘the one thing’. A later hand put dots over letters and wrote ΕΝ above them. | El primer escriba escribió τὸ αὐτό, «lo mismo», donde nuestro griego tiene τὸ ἕν, «una sola cosa». Una mano posterior puso puntos sobre letras y escribió ΕΝ encima. | Le premier scribe a écrit τὸ αὐτό, « la même chose », là où notre grec a τὸ ἕν, « une seule chose ». Une main postérieure a mis des points sur des lettres et écrit ΕΝ au-dessus.
+
+== 3 6:38-44
+0 nothing|nada|rien = 1 | 2 | 2
+1 according to|por|par = 2-3 | 3 | 3
+2 rivalry|ambición egoísta|ambition personnelle = 4-5 | 4-5 | 4-5
+3 nor|ni|ni = 6 | 6 | 6
+4 according to|por|par = 7-8 | 7 | 7
+5 empty glory|gloria vacía|vaine gloire = 9-10 | 8-9 | 8-10
+6 but|sino|mais = 11 | 10 | 11
+7 in the|con|dans = - | 11 | 12
+8 humility|humildad|humilité = 12-13 | 12 | 13
+9 one another|los demás|les autres = 15-16 | 15-16 | 15-16
+10 counting|considerando|estimant = 14 | 13 | 14
+11 surpassing|que los superan|comme supérieurs = 17-18 | 14,17-18 | 17-18
+12 yourselves|a ustedes|à vous-mêmes = 19 | 19-20 | 19-21
+
+== 4 6:45-48 7:1
+head: The first ‘each’ is singular | El primer «cada uno» está en singular | Le premier « chacun » est au singulier
+0 not|no|ne = 4 | 0 | 2
+1 the|lo|les = - | - | -
+2 of themselves|suyo|ses propres = 6-7 | 5-6 | 4-5
+3 each|cada uno|chacun = 0-2 | 2-3 | 0
+4 looking|fijándose|regardant = 3,8 | 1 | 1,6
+5 but|sino|mais = 9 | 7 | 7
+6 also|también|aussi = 13 | 10 | 9
+7 the|lo|les = 15 | 12 | -
+8 of others|de los otros|ceux des autres = 16-18 | 13-15 | 11-13
+9 each|cada uno|chacun = 10-12 | 8-9 | 8
+* 3 ΕΚΑСΤΟС 6:46 95-385 ~6:45:640-690
+sg: each one | cada uno | chacun
+og: each | cada uno | chacun
+why: The manuscript writes ἕκαστος, in the singular, where our Greek has the plural ἕκαστοι. The meaning in translation is the same. At the end of the verse the manuscript has the plural, like our Greek. | El manuscrito escribe ἕκαστος, en singular, donde nuestro griego tiene el plural ἕκαστοι. La traducción no cambia. Al final del versículo el manuscrito tiene el plural, como nuestro griego. | Le manuscrit écrit ἕκαστος, au singulier, là où notre grec a le pluriel ἕκαστοι. La traduction ne change pas. À la fin du verset, le manuscrit a le pluriel, comme notre grec.
+
+== 5 7:1-3
+minor: A later hand added γάρ, ‘for’, in small letters above the line. The first scribe wrote the same words as our Greek. | Una mano posterior añadió γάρ, «porque», en letra pequeña sobre la línea. El primer escriba escribió las mismas palabras que nuestro griego. | Une main postérieure a ajouté γάρ, « car », en petites lettres au-dessus de la ligne. Le premier scribe a écrit les mêmes mots que notre grec.
+0 this|este|ces = 1 | 3 | 3
+1 think|tengan el sentir|ayez les sentiments = 0,2 | 0,4 | 0,4
+2 in|entre|entre = 3 | 1 | 1
+3 you|ustedes|vous = 4 | 2 | 2
+4 which|que|qui = 5 | 5 | 5
+5 also|también|aussi = 7 | 6 | 7
+6 in|en|en = 8 | 8 | 8
+7 Christ|Cristo|Christ = 9 | 9 | 9
+8 Jesus|Jesús|Jésus = 10 | 10 | 10
+
+== 6 7:3-7
+0 who|el cual|qui = 0 | 0-1 | 0
+1 in|en|en = 2 | 3 | 2
+2 form|forma|forme = 4 | 4 | 3
+3 of God|de Dios|de Dieu = 5-6 | 5-6 | 4-5
+4 existing|existiendo|existant = 1 | 2 | 1
+5 not|no|ne pas = 7-8 | 7 | 6-7
+6 a thing to be grasped|cosa que asir|une chose à saisir = 14-18 | 15-17 | 13-16
+7 counted|consideró|a regardé = 9 | 8 | 8
+8 the|el|le = - | 9 | -
+9 to be|ser|être = 10 | 10 | -
+10 equal|igual|égalité = 11 | 11 | 9
+11 with God|a Dios|avec Dieu = 12-13 | 12-13 | 10-11
+
+== 7 7:7-13
+0 but|sino|mais = 0 | 0 | 0
+1 himself|a sí mismo|lui-même = 2 | 4-6 | 3-4
+2 emptied|vació|s’est vidé = 1 | 3 | 1-2
+3 form|forma|forme = 5 | 8 | 7
+4 of a slave|de esclavo|d’un esclave = 6-8 | 9-10 | 8-9
+5 taking|tomando|prenant = 3 | 7 | 5
+6 in|en|en = - | 14 | -
+7 likeness|semejanza|semblable = 14 | 15 | 11
+8 of men|de hombres|aux hommes = 15-17 | 16-17 | 12-13
+9 becoming|llegando a ser|devenant = 9-11 | 11-13 | 10
+10 and|y|et = 18 | 18 | 14
+11 in outward form|en su forma exterior|dans son aspect extérieur = 21-23 | 20-23 | 16-19
+12 found|hallado|trouvé = 19-20 | 19 | 15
+13 as|como|comme = 24 | 24 | 20
+14 a man|hombre|un homme = 25-27 | 25 | 21-22
+
+== 8 7:14-18
+0 he humbled|se humilló|s’est abaissé = 1 | 0-1 | 0-2
+1 himself|a sí mismo|lui-même = 2 | 2-4 | 3-4
+2 becoming|haciéndose|devenant = 3 | 5 | 5
+3 obedient|obediente|obéissant = 4 | 6 | 6
+4 unto|hasta|jusqu’à = 5-7 | 7-9 | 7
+5 death|la muerte|la mort = 9 | 10-11 | 8-9
+6 of death|de morir|la mort = 11 | 13-14 | 11-12
+7 and|y|et = 10 | 12 | 10
+8 a cross|en una cruz|sur une croix = 12-14 | 15-17 | 13-15
+
+== 9 7:19-23
+0 therefore|por eso|c’est pourquoi = 0 | 0-1 | 0-1
+1 also|también|aussi = 2 | 2 | 2
+2 the|el|le = - | - | -
+3 God|Dios|Dieu = 1 | 3 | 3
+4 him|lo|l’ = 4 | 4 | 4
+5 highly exalted|exaltó por encima de todo|élevé au-dessus de tout = 3,5-6 | 5-9 | 5-9
+6 and|y|et = 7 | 10 | 10
+7 graciously gave|concedió como favor|a donné par grâce = 8-9 | 12-14 | 12-15
+8 to him|le|lui = 10 | 11 | 11
+9 the|el|le = 11 | 15 | 16
+10 name|nombre|nom = 12 | 16 | 17
+11 the|que|qui = 13-14 | 17-18 | 18-19
+12 above|sobre|au-dessus de = 15 | 19 | 20-22
+13 every|todo|tout = 16 | 20 | 23
+14 name|nombre|nom = 17 | 21 | 24
+
+== 10 7:23-28
+head: ‘In the name of Jesus Christ’ | «En el nombre de Jesucristo» | « Au nom de Jésus Christ »
+0 that|para que|afin que = 0-1 | 0-1 | 0-1
+1 in|en|au = 2 | 2 | -
+2 the|el|le = 3 | 3 | -
+3 name|nombre|nom = 4 | 4 | 2
+4 of Jesus|de Jesús|de Jésus = 5-6 | 5-6 | 3-4
+5 every|toda|tout = 7 | 9 | 5
+6 knee|rodilla|genou = 8 | 10 | 6
+7 should bow|se doble|fléchisse = 9-10 | 7-8 | 7
+8 of those in heaven|de los del cielo|ceux des cieux = 11-14 | 11-14 | 8-10
+9 and|y|et = 15 | 20 | 15
+10 of those on earth|de los de la tierra|ceux de la terre = 16-18 | 15-19 | 11-14
+11 and|y|et = 19 | - | -
+12 of those under the earth|de los de debajo de la tierra|ceux de sous la terre = 20-23 | 21-27 | 16-20
+* - ΧΥ 7:25 148-245
+sg: Christ | Cristo | Christ
+why: The first scribe wrote ‘Jesus Christ’, in short sacred forms. A later hand struck through ‘Christ’, leaving the reading of our Greek. | El primer escriba escribió «Jesucristo», en formas sagradas abreviadas. Una mano posterior tachó «Cristo», dejando la lectura de nuestro griego. | Le premier scribe a écrit « Jésus Christ », en formes sacrées abrégées. Une main postérieure a barré « Christ », ce qui donne la leçon de notre grec.
+
+== 11 7:29-32
+0 and|y|et = 0 | 0 | 0
+1 every|toda|toute = 1 | 1 | 2
+2 tongue|lengua|langue = 2 | 2 | 3
+3 should confess|confiese|confesse = 3-4 | 3 | 4
+4 that|que|que = 5 | 4 | 5
+5 Lord|Señor|Seigneur = 9 | 7 | 9
+6 Jesus|Jesús|Jésus = 6 | 5 | 6
+7 Christ|Cristo|Christ = 7 | 5 | 7
+8 to|para|à = 10 | 8 | 10
+9 glory|gloria|la gloire = 11-12 | 9 | 11-12
+10 of God|de Dios|de Dieu = 13-14 | 10-11 | 13-14
+11 the Father|Padre|le Père = 15-16 | 12 | 15-16
+
+== 12 7:33-43
+0 so then|así que|ainsi = 0-1 | 0-1 | 0
+1 beloved|amados|bien aimés = 3 | 2 | 2-3
+2 my|míos|mes = 2 | 3 | 1
+3 just as|tal como|comme = 4-5 | 4-5 | 4
+4 always|siempre|toujours = 8 | 6 | 7
+5 you obeyed|han obedecido|vous avez obéi = 6-7,9 | 7-8 | 5-6,8
+6 not|no|non = 10 | 9 | 9
+7 as|como|comme = 12 | 11 | 11
+8 in|en|en = 13 | 12 | 12
+9 the|la|la = - | - | -
+10 presence|presencia|présence = 15 | 14 | 14
+11 of me|mi|ma = 14 | 13 | 13
+12 only|solo|seulement = 11 | 10 | 10
+13 but|sino|mais = 16 | 15 | 15
+14 now|ahora|maintenant = 17 | 16 | 19
+15 by much|mucho|bien = 18 | 17 | 16
+16 more|más|plus encore = 19 | 18 | 17-18
+17 in|en|en = 20 | 19 | 20
+18 the|la|la = - | - | -
+19 absence|ausencia|absence = 22 | 21 | 22
+20 of me|mi|mon = 21 | 20 | 21
+21 with|con|avec = 28 | 26 | 28
+22 fear|temor|crainte = 29 | 27 | 29
+23 and|y|et = 30 | 28 | 30
+24 trembling|temblor|tremblement = 31 | 29 | 31
+25 the|la|le = - | - | -
+26 your own|su propia|votre propre = 25-26 | 23-24 | 25-26
+27 salvation|salvación|salut = 27 | 25 | 27
+28 work out|obren|travaillez à = 23-24 | 22 | 23-24
+
+== 13 7:43-48
+0 God|Dios|Dieu = 3 | 1 | 2
+1 for|porque|car = 0 | 0 | 0
+2 is|es|est = 2 | 2 | 1
+3 the one|el que|qui = 4 | 3-4 | 3
+4 at work|obra|opère = 5-7 | 5 | 4
+5 in|en|en = 8 | 6 | 5
+6 you|ustedes|vous = 9 | 7 | 6
+7 both|tanto|et = 10 | 8 | -
+8 the|el|le = - | 9 | 7
+9 to will|querer|vouloir = 11-12 | 10 | 8
+10 and|como|et = 13 | 11 | 9
+11 the|el|le = - | 12 | 10
+12 to work|obrar|faire = 14-15 | 13 | 11
+13 for|a favor de|selon = 16-18 | 14-16 | 12
+14 the|la|la = - | 17 | 13
+15 good will|buena voluntad|bonne volonté = 19-21 | 18-19 | 14-15
+
+== 14 8:1-3
+0 all things|todo|tout = 1 | 1 | 1
+1 do|háganlo|faites = 0 | 0 | 0
+2 without|sin|sans = 2 | 2 | 2
+3 grumblings|murmuraciones|murmures = 3 | 3 | 3
+4 and|ni|ni = 4 | 4 | 4
+5 arguments|discusiones|discussions = 5 | 5 | 5
+
+== 15 8:4-11
+0 that|para que|afin que = 0-1 | 0-1 | 0-1
+1 you may be|sean|vous soyez = 2-4 | 2 | 2-3
+2 blameless|irreprochables|irréprochables = 5 | 3 | 4
+3 and|e|et = 6 | 4 | 5
+4 innocent|inocentes|purs = 7 | 5 | 6
+5 children|hijos|enfants = 8 | 6 | 7-8
+6 of God|de Dios|de Dieu = 9-10 | 7-8 | 9-10
+7 without blemish|sin mancha|sans tache = 11-12 | 9-10 | 11-12
+8 in the midst|en medio|au milieu = 13-15 | 11-12 | 13-14
+9 of a generation|de una generación|d’une génération = 16-17,21 | 13-15 | 15-16
+10 crooked|torcida|tortueuse = 18 | 16 | 17
+11 and|y|et = 19 | 17 | 18
+12 twisted|perversa|pervertie = 20 | 18 | 19
+13 among|entre|parmi = 22 | 19 | 20
+14 whom|la cual|laquelle = 23 | 20-21 | 21
+15 you shine|brillan|vous brillez = 24-25 | 22 | 22-23
+16 as|como|comme = 26 | 23 | 24
+17 lights|lumbreras|lumières = 27 | 24 | 25-26
+18 in|en|dans = 28 | 25 | 27
+19 the world|el mundo|le monde = 29-30 | 26-27 | 28-29
+
+== 16 8:11-17
+0 word|palabra|parole = 2-3 | 2-3 | 2-3
+1 of life|de vida|de vie = 4-5 | 4-5 | 4-5
+2 holding fast|aferrados|tenant fermement = 0-1 | 0-1 | 0-1
+3 for|para|pour = 6-7 | 6-7 | 6-7
+4 a boast|de qué gloriarme|me glorifier = 11-12 | 10-12 | 10-11
+5 to me|yo tenga|je puisse = 8-10 | 8-9 | 8-9
+6 on|en|au = 13 | 13 | 12
+7 the day|el día|jour = 14-15 | 14-15 | 13
+8 of Christ|de Cristo|du Christ = 16-17 | 16-17 | 14-15
+9 that|de que|de = 18 | 18-19 | 16
+10 not|no|pas = 21 | 20 | 18
+11 in|en|en = 23 | 22 | 20
+12 vain|vano|vain = 24 | 23 | 21
+13 I ran|corrí|n’avoir couru = 19-20,22 | 21 | 17,19
+14 nor|ni|ni = 25 | 24 | 22
+15 in|en|en = 27 | 26 | 24
+16 vain|vano|vain = 28 | 27 | 25
+17 I laboured|trabajé|travaillé = 26 | 25 | 23
+
+== 17 8:18-22
+head: ‘I am glad with all of you’: ‘and rejoice’ is not in the first writing | Falta «y me alegro con» en la primera escritura | « Et me réjouis avec » manque dans la première écriture
+0 but|pero|et = 0 | 0 | 0
+1 if|aunque|si = 2-3 | 1 | 2
+2 even|incluso|même = 1 | - | 1
+3 I am poured out|yo sea derramado|je suis répandu = 4-6 | 2-4 | 3-5
+4 on|sobre|sur = 11 | 7 | 9
+5 the|el|le = 12 | 8 | 10
+6 sacrifice|sacrificio|sacrifice = 13 | 9 | 11
+7 and|y|et = 14 | 10 | 12
+8 service|servicio|service = 15 | 11-12 | 13-14
+9 of the|de la|de = - | 13-14 | -
+10 faith|fe|foi = 18 | 15 | 17
+11 of you|de ustedes|votre = 16-17 | 16-17 | 15-16
+12 I rejoice|me alegro|je me réjouis = 19-20 | 18-19 | 18-20
+13 and|y|et = 21 | 20 | 21
+14 rejoice with|me alegro con|je me réjouis avec = 22-24 | 21-23 | 22-25
+15 all|todos|tous = 25-26 | 24 | 27
+16 you|ustedes|vous = 27 | 25 | 26
+* 13+14 - 8:21 660-830 ~8:22:20-215
+og: and rejoice with | y me alegro con | et me réjouis avec
+why: The first scribe’s line goes from χαίρω straight to πᾶσιν and does not have καὶ συγχαίρω. Small faint letters in the margins supply the missing words. | La línea del primer escriba pasa de χαίρω a πᾶσιν y no tiene καὶ συγχαίρω. Unas letras pequeñas y tenues en los márgenes suplen las palabras que faltan. | La ligne du premier scribe passe de χαίρω à πᾶσιν et n’a pas καὶ συγχαίρω. De petites lettres pâles dans les marges fournissent les mots manquants.
+
+== 18 8:22-25
+0 the|lo|le = - | - | -
+1 and|y|et = 0 | 0 | -
+2 same|la misma manera|même = 2-4 | 1-4 | 0-1
+3 also|también|aussi = 6 | 5 | 3
+4 you|ustedes|vous = 5 | 6 | 2
+5 rejoice|alégrense|réjouissez vous = 7 | 7 | 4-5
+6 and|y|et = 8 | 8 | 6
+7 rejoice with|alégrense|réjouissez vous = 9-10 | 9 | 7-9
+8 me|conmigo|moi = 11 | 10 | 10
+
+== 19 8:26-30
+0 I hope|espero|j’espère = 1-2 | 0 | 0
+1 but|pero|mais = 0 | - | -
+2 in|en|dans = 3 | 1 | 1
+3 Lord|Señor|Seigneur = 4-5 | 2-3 | 2-3
+4 Jesus|Jesús|Jésus = 6 | 4 | 4
+5 Timothy|a Timoteo|Timothée = 9 | 7-8 | 8
+6 soon|pronto|bientôt = 12 | 6 | 7
+7 to send|enviarles|envoyer = 7-8 | 5 | 6
+8 to you|a ustedes|vous = 10-11 | - | 5
+9 that|para que|afin que = 13-14 | 9-10 | 9
+10 I too|también yo|moi aussi = 15-16 | 11-12 | 11-12
+11 may be in good heart|quede animado|être réconforté = 17-21 | 13-14 | 10,13
+12 knowing|al saber|en apprenant = 22-24 | 15-16 | 14-15
+13 the|el|le = - | - | -
+14 about|cómo les va|ce qui vous concerne = 25-27 | 17-19 | 16-17,19
+15 you|ustedes|vous = 28-29 | - | 18
+
+== 20 8:31-34
+0 no one|a nadie|personne = 3-4 | 3-4 | 3
+1 for|porque|car = 0 | 0 | 0
+2 I have|tengo|je n’ai = 1-2 | 1-2 | 1-2
+3 of like soul|de alma igual|qui partage mes sentiments = 5-7 | 5-7 | 4-9
+4 who|que|qui = 8 | 8 | 11
+5 genuinely|de verdad|sincèrement = 11 | 11-12 | 14
+6 the|lo|ce = - | - | -
+7 about|acerca de|concerne = 13 | - | 19
+8 you|ustedes|de vous = 14 | 16 | 15,18
+9 will care|se inquiete|se préoccupe = 9-10,12 | 9-10 | 12-13
+
+
+== 21 8:34-37
+0 the|el|le = - | - | -
+1 all|todos|tous = 2 | 1 | 0
+2 for|porque|en effet = 0 | 0 | 1-2
+3 the|lo|les = - | - | -
+4 of themselves|suyo|leurs propres intérêts = 4-6 | 3-4 | 4-6
+5 seek|buscan|cherchent = 3 | 2 | 3
+6 not|no|non = 7 | 5 | 7
+7 the|lo|ceux = 8-9 | 6 | 8
+8 of Jesus|de Jesús|de Jésus = 10-11 | 7 | 9-10
+9 Christ|Cristo|Christ = 12 | 8 | 11
+
+== 22 8:38-43
+0 the|la|la = - | - | -
+1 but|pero|mais = 0 | 0 | 0
+2 proven character|carácter probado|preuves = 4-5 | 4-5 | 4
+3 of him|su|ses = 3 | 3 | 3
+4 you know|ustedes conocen|vous connaissez = 1-2 | 1-2 | 1-2
+5 that|que|que = 6 | 6 | -
+6 as|como|comme = 7 | 7 | 5
+7 to a father|con su padre|auprès de son père = 10-12 | 10-12 | 8-11
+8 a child|hijo|un enfant = 8-9 | 8-9 | 6-7
+9 with|conmigo|avec = 18 | 16 | 15
+10 me|mí|moi = 19 | - | 16
+11 served as a slave|sirvió como esclavo|il a servi en esclave = 13-17 | 13-15 | 12-14,17-18
+12 for|en favor de|en = 20 | 17-18 | -
+13 the|el|la = - | 19 | 19
+14 good news|evangelio|bonne nouvelle = 21-22 | 20 | 20-21
+
+== 23 8:44-47
+0 this one|a este|lui = 0 | 0-1 | 1
+1 on one hand|por un lado|d’une part = - | - | -
+2 therefore|pues|donc = 1 | 2 | 2
+3 I hope|espero|j’espère = 2-3 | 3 | 4
+4 to send|enviarlo|envoyer = 4-5 | 4 | 5
+5 as|en cuanto|dès que = 6,8 | 5-6 | 6-7
+6 (particle)|(partícula)|(particule) = - | - | -
+7 I see|vea|je verrai = 9-10 | 7 | 8-9
+8 the|la|la = - | - | -
+9 about|cómo van|la tournure de = 11-13 | 8-9 | 10-12
+10 me|mis cosas|mes affaires = 14-15 | 10-11 | 13-14
+11 at once|enseguida|aussitôt = 7 | - | -
+
+== 24 8:47-48 1:1-2
+head: ‘I will soon come to you’ | «Pronto iré a ustedes» | « Je viendrai bientôt chez vous »
+minor: Dots above the added words are a later hand’s cancellation. There are also very small faint letters above the line, which we could not read. | Los puntos sobre las palabras añadidas son una anulación de una mano posterior. Hay además letras muy pequeñas y tenues sobre la línea, que no pudimos leer. | Les points au-dessus des mots ajoutés sont une annulation d’une main postérieure. Il y a aussi de très petites lettres pâles au-dessus de la ligne, que nous n’avons pas pu lire.
+0 I am confident|confío|j’ai confiance = 1-3 | 1 | 1-2
+1 and|y|et = 0 | 0 | 0
+2 in|en|dans = 4 | 2 | 3
+3 Lord|el Señor|le Seigneur = 5-6 | 3-4 | 4-5
+4 that|en que|que = 7 | 5-6 | 6
+5 also|también|aussi = 10 | 9 | 8
+6 myself|yo mismo|moi = 8-9 | 7-8 | 7
+7 soon|pronto|bientôt = 13 | 11 | 11
+8 will come|iré|je viendrai = 11-12 | 10 | 9-10
+* - ΠΡΟС_ΥΜΑС 1:2 375-710
+sg: to you | a ustedes | chez vous
+why: The first scribe adds πρὸς ὑμᾶς, ‘to you’, after ‘I will come’. Our Greek does not have it. | El primer escriba añade πρὸς ὑμᾶς, «a ustedes», después de «iré». Nuestro griego no lo tiene. | Le premier scribe ajoute πρὸς ὑμᾶς, « chez vous », après « je viendrai ». Notre grec ne l’a pas.
+
+== 25 1:3-12
+0 necessary|necesario|nécessaire = 5 | 3 | 2
+1 but|pero|mais = - | - | -
+2 I thought|he creído|j’ai jugé = 1-4 | 1-2 | 0-1
+3 Epaphroditus|a Epafrodito|Épaphrodite = 10 | 5-6 | 6
+4 the|el|le = - | - | -
+5 brother|hermano|frère = 12 | 8 | 8
+6 and|y|et = 13 | 9 | -
+7 fellow worker|colaborador|collaborateur = 14-15 | 10 | 10
+8 and|y|et = 16 | 11 | 11
+9 fellow soldier|compañero de milicia|compagnon d’armes = 17-18 | 12-14 | 13-14
+10 of me|mi|mon = 11 | 7 | 7
+11 of you|de ustedes|votre = 20 | 17-18 | 15
+12 and|y|et = - | - | -
+13 messenger|mensajero|envoyé = 21 | 16 | 16
+14 and|y|et = 22 | 19 | 17
+15 minister|servidor|serviteur = 23 | 20 | 18-19
+16 of the|de|chargé de = - | - | 20-21
+17 need|necesidad|besoins = 26 | 23 | 25
+18 of me|mi|mes = 25 | 22 | 24
+19 to send|enviarles|envoyer = 6-7 | 4 | 5
+20 to|a|de = 8 | - | 3
+21 you|ustedes|vous = 9 | - | 4
+
+== 26 1:12-17
+head: ‘Longing to see you all’ | «Añoraba verlos a todos» | « Désireux de vous voir tous »
+0 since|puesto que|car = 0 | 0-1 | 0
+1 longing|añoraba|avait un grand désir = 3-4 | 3 | 2-5
+2 he was|él|il = 1-2 | - | 1
+3 all|a todos|tous = 5-6 | 4-5 | 9
+4 of you|ustedes|de vous = 7 | 6 | 6-7
+5 and|y|et = 8 | 7 | 10
+6 being distressed|estaba angustiado|il était angoissé = 9-10 | 8-9 | 11-13
+7 because|porque|parce que = 11 | 10 | 14-15
+8 you heard|oyeron|vous aviez appris = 12-13 | 11 | 16-18
+9 that|que|qu’il = 14-15 | 12 | 19
+10 he had been sick|había estado enfermo|était malade = 16-18 | 13-15 | 20-21
+* - ΙΔΕΙΝ 1:14 450-655
+sg: to see | ver | voir
+why: The first scribe adds ἰδεῖν, ‘to see’, after ‘you all’. Dots above it are a later hand’s cancellation. Our Greek does not have the word. | El primer escriba añade ἰδεῖν, «ver», después de «a todos ustedes». Los puntos encima son una anulación de una mano posterior. Nuestro griego no tiene la palabra. | Le premier scribe ajoute ἰδεῖν, « voir », après « vous tous ». Les points au-dessus sont une annulation d’une main postérieure. Notre grec n’a pas ce mot ; le « voir » de notre français exprime le désir.
+
+== 27 1:17-25
+minor: A later hand wrote small letters above θανάτῳ, changing its ending. The first scribe wrote the same words as our Greek. | Una mano posterior escribió letras pequeñas sobre θανάτῳ, cambiando su terminación. El primer escriba escribió las mismas palabras que nuestro griego. | Une main postérieure a écrit de petites lettres au-dessus de θανάτῳ, changeant sa terminaison. Le premier scribe a écrit les mêmes mots que notre grec.
+0 and|y|et = 0 | 0 | 0
+1 for|en verdad|de fait = 1 | 1-2 | 1-2
+2 he was sick|estuvo enfermo|il a été malade = 2-4 | 3-4 | 3-6
+3 close|cerca|près = 5 | 5 | 7
+4 to death|de la muerte|de mourir = 6-7 | 6-8 | 8-9
+5 but|pero|mais = 8 | 9 | 10
+6 the|el|le = - | - | -
+7 God|Dios|Dieu = 9 | 10 | 11
+8 had mercy|tuvo misericordia|a eu pitié = 10-11 | 11-12 | 12-14
+9 on him|de él|de lui = 12-13 | 13-14 | 15-16
+10 not|no|non = 15 | 16 | 18
+11 on him|de él|de lui = 16-17 | 18-19 | 20-21
+12 and|y|et = - | - | -
+13 only|solo|seulement = 18 | 17 | 19
+14 but|sino|mais = 19 | 20 | 22
+15 also|también|aussi = 20 | 21 | 23
+16 on me|de mí|de moi = 21-22 | 22-23 | 24-25
+17 so that|para que|pour que = 23-24 | 24-25 | 26-27
+18 not|no|ne pas = 27 | 27 | 30
+19 sorrow|tristeza|tristesse = 29 | 29 | 31
+20 upon|sobre|sur = 30 | 30 | 32
+21 sorrow|tristeza|tristesse = 31 | 31 | 33
+22 I should have|yo tuviera|je n’aie = 25-26,28 | 26,28 | 28-29
+
+== 28 1:26-31
+0 more eagerly|con más empeño|avec d’autant plus d’empressement = 6-8 | 3-5 | 4-7
+1 therefore|pues|donc = 4 | 2 | 3
+2 I send|envío|j’envoie = 0-2 | 1 | 0,2
+3 him|lo|l’ = 3 | 0 | -
+4 that|para que|afin que = 9-10 | 6-7 | 8-9
+5 seeing|al verlo|en le revoyant = 11-13 | 8-9 | 11
+6 him|lo|le = 14 | - | 10
+7 again|de nuevo|de nouveau = 15 | 10-11 | -
+8 you may rejoice|se alegren|vous vous réjouissiez = 16-18 | 12-13 | 12-14
+9 and I|y yo|et que moi = 19-20 | 14-15 | 15-17
+10 less sorrowful|menos triste|moins triste = 23-25 | 17-18 | 20-21
+11 may be|esté|je sois = 21-22 | 16 | 18-19
+
+== 29 1:32-36
+head: ‘To welcome’, a different verb form | «Recibir»: otra forma del verbo | « Recevoir » : une autre forme du verbe
+0 welcome|recíbanlo|recevez = 0 | 0 | 0
+1 therefore|pues|donc = 2 | 1 | 2
+2 him|lo|le = 1 | - | 1
+3 in|en|dans = 3 | 2 | 3
+4 Lord|el Señor|le Seigneur = 4-5 | 3-4 | 4-5
+5 with|con|avec = 6 | 5 | 6
+6 all|toda|entière = 7 | 6 | 9
+7 joy|alegría|joie = 8 | 7 | 7-8
+8 and|y|et = 9 | 8 | 10
+9 the|a los|les = - | - | -
+10 such people|que son así|de tels hommes = 11-12 | 12-16 | 12-14
+11 in honour|en honra|à l’honneur = 13-14 | 10-11 | -
+12 hold|tengan|honorez = 10 | 9 | 11
+* 0 ΠΡΟСΔΕΞΑСΘΑΙ 1:32 25-560
+sg: to welcome | recibir | recevoir
+og: welcome | recíbanlo | recevez
+why: The manuscript writes προσδέξασθαι, another tense form of the verb than our προσδέχεσθε. As written it reads as an infinitive, but this may be spelling, since its scribes often wrote -αι for -ε. | El manuscrito escribe προσδέξασθαι, otra forma temporal del verbo distinta de nuestra προσδέχεσθε. Tal como está escrita se lee como infinitivo, pero puede ser ortografía, pues sus escribas a menudo escribían -αι por -ε. | Le manuscrit écrit προσδέξασθαι, un autre temps du verbe que notre προσδέχεσθε. Tel quel, cela se lit comme un infinitif, mais il peut s’agir d’orthographe, car ses scribes écrivaient souvent -αι pour -ε.
+
+== 30 1:36-44
+head: ‘The work of the Lord’ | «La obra del Señor» | « L’œuvre du Seigneur »
+0 because|porque|car = 0 | 0 | 0-1
+1 for|por|pour = 1 | 1 | 2
+2 the|la|l’ = - | - | -
+3 work|obra|œuvre = 2-3 | 2-3 | 3
+4 of Christ|de Cristo|du Christ = 4-5 | 4-5 | 4-5
+5 to|de|de = 9 | 8 | 10
+6 death|la muerte|la mort = 10 | 9-10 | 11-12
+7 he came near|llegó cerca|qu’il a été près = 6-8 | 6-7 | 6-9
+8 risking|jugándose|ayant joué = 11 | 11 | 13-14
+9 the|la|sa = - | 12 | 15
+10 life|vida|vie = 13-14 | 13 | 16
+11 that|para|pour = 15 | 14 | 17
+12 he might fill up|suplir|compléter = 16-17 | 15 | 18
+13 the|lo|ce = 18 | 16 | 19
+14 of you|de ustedes|votre = 22 | 22-23 | 23
+15 lack|que faltaba|qui manquait = 19-20 | 17-18 | 20-21
+16 of the|en el|à = 21 | 19-20 | 22
+17 toward|hacia|envers = - | 24 | 25
+18 me|mí|moi = 25 | 25 | 26
+19 service|servicio|service = 23 | 21 | 24
+* 4 ΚΥ 1:37 545-645
+sg: of the Lord | del Señor | du Seigneur
+og: of Christ | de Cristo | du Christ
+why: The manuscript has κυρίου, ‘of the Lord’, in its short sacred form, where our Greek has Χριστοῦ, ‘of Christ’. | El manuscrito tiene κυρίου, «del Señor», en su forma sagrada abreviada, donde nuestro griego tiene Χριστοῦ, «de Cristo». | Le manuscrit a κυρίου, « du Seigneur », sous sa forme sacrée abrégée, là où notre grec a Χριστοῦ, « du Christ ».
