@@ -11,7 +11,7 @@
   var NAMES = { john: ["John", "Juan", "Jean"], genesis: ["Genesis", "Génesis", "Genèse"],
     matthew: ["Matthew", "Mateo", "Matthieu"], romans: ["Romans", "Romanos", "Romains"],
     exodus: ["Exodus", "Éxodo", "Exode"],
-    psalms: ["Psalm", "Salmo", "Psaume"],
+    psalms: ["Psalm", "Salmo", "Psaume"], proverbs: ["Proverbs", "Proverbios", "Proverbes"],
     hebrews: ["Hebrews", "Hebreos", "Hébreux"],
     "1-corinthians": ["1 Corinthians", "1 Corintios", "1 Corinthiens"],
     colossians: ["Colossians","Colosenses","Colossiens"], philippians: ["Philippians", "Filipenses", "Philippiens"] }[BOOK.replace(/-\d+$/, "")];
