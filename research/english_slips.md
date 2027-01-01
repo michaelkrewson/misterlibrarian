@@ -592,3 +592,4 @@ Added 2026-12-27 from Romans 12:
 |---|---|---|---|
 | psalms-1.html | note on v4 | « NWT adds an intensifier the Septuagint and Vulgate also felt » | it is the Septuagint and Vulgate that double « not so » and add « from the face of the earth » |
 | psalms-3.html | note on v7 and closing block | « Arise, Jehovah » at Psalm 9:20 | 9:19 in English numbering (9:20 is the Hebrew number) |
+| psalms-5.html | notes on vv4-8, closing blocks | mixes Hebrew numbers into an English-numbered page: « Psalm 5:8 » for the holy temple (5:7), Jonah 2:5 and 2:8 (2:4 and 2:7), workers of iniquity at 6:9, 92:8, 92:10 (6:8, 92:7, 92:9), steadfast love at 69:14 (69:13) | use English numbers |
