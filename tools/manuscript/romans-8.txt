@@ -1,0 +1,780 @@
+# Romans 8 and Codex Sinaiticus (4th century): the last column of the back of one leaf (here numbered 8),
+# the whole front of the next (columns 1-4) and its back, column 1 (here numbered 5), Lake photographs.
+# Cards compare the first scribe's text with our Greek. Format: see assemble.py.
+
+== 1 8:21-23
+head: The same words as ours; a later hand added more at the top of the page | Las mismas palabras que las nuestras; una mano posterior añadió más en lo alto de la página | Les mêmes mots que les nôtres ; une main postérieure en a ajouté en haut de la page
+minor: A later hand added at the top of the page, with a sign pointing here, ‘who do not walk according to flesh but according to Spirit’. The first scribe’s verse ends at ‘Christ Jesus’, as ours does. Any other differences are only spelling or short forms of sacred names. | Una mano posterior añadió en lo alto de la página, con un signo que remite aquí, «que no andan conforme a la carne sino conforme al espíritu». El versículo del primer escriba termina en «Cristo Jesús», como el nuestro. Las demás diferencias son solo de ortografía o abreviaturas de nombres sagrados. | Une main postérieure a ajouté en haut de la page, avec un signe renvoyant ici, « qui ne marchent pas selon la chair mais selon l’Esprit ». Le verset du premier scribe s’arrête à « Christ Jésus », comme le nôtre. Les autres différences ne sont que d’orthographe ou des abréviations de noms sacrés.
+0 no|ninguna|aucune = 4 | 5 | 5
+1 therefore|pues|donc = 2 | 0-1 | 3
+2 now|ahora|maintenant = 3 | 2 | 4
+3 condemnation|condenación|condamnation = 5 | 6 | 6
+4 those|los que|ceux qui = 7 | 8-9 | 8-9
+5 in|en|en = 8 | 11 | 11
+6 Christ|Cristo|Christ = 9 | 12 | 12
+7 Jesus|Jesús|Jésus = 10 | 13 | 13
+
+== 2 8:24-29
+0 the|la|la = 1 | 1 | 1
+1 for|porque|car = 0 | 0 | 0
+2 law|ley|loi = 2 | 2 | 2
+3 of|de|de = 3 | 3 | 3
+4 Spirit|espíritu|Esprit = 5 | 4 | 4
+5 of the|de|de = 6 | 5 | 5
+6 life|vida|vie = 7 | 6 | 6
+7 in|en|en = 8 | 7 | 7
+8 Christ|Cristo|Christ = 9 | 8 | 8
+9 Jesus|Jesús|Jésus = 10 | 9 | 9
+10 set free|liberó|a libéré = 11,13 | 11 | 11
+11 you|te|te = 12 | 10 | 10
+12 from|de|de = 14 | 12 | 12
+13 the|la|la = 15 | 13 | 13
+14 law|ley|loi = 16 | 14 | 14
+15 of|del|du = 17 | 15 | 15
+16 sin|pecado|péché = 18 | 16 | 16
+17 and|y|et = 19 | 17 | 17
+18 of|de la|de la = 20 | 18-19 | 18-19
+19 death|muerte|mort = 21 | 20 | 20
+
+== 3 8:30-39
+0 the|lo|ce = 2 | 1 | 1
+1 for|porque|car = 0 | 0 | 0
+2 what was impossible|lo que no podía|ce qui ne pouvait = 1,4-6 | 2,5-7 | 2,5-7
+3 of the|de la|de la = - | - | -
+4 law|ley|loi = 3 | 3-4 | 3-4
+5 in|en|en = - | - | -
+6 which|lo cual|quoi = - | - | -
+7 was weak|estaba debilitada|était affaiblie = 7-8 | 8,10 | 8-9
+8 through|por|par = 9 | 11 | 10
+9 the|la|la = 10 | 12 | 11
+10 flesh|carne|chair = 11 | 13 | 12
+11 the|-|- = - | - | -
+12 God|Dios|Dieu = 12 | 14 | 13
+13 the|al|le = - | - | -
+14 own|propio|propre = 15-16 | 19-20 | 17-18
+15 Son|Hijo|Fils = 17 | 21 | 19
+16 sending|enviando|envoyant = 14 | 17 | 16
+17 in|en|dans = 18 | 22 | 20
+18 likeness|semejanza|ressemblance = 20 | 23 | 22
+19 of flesh|de carne|de chair = 23 | 25 | 24
+20 of sin|pecadora|de péché = 22 | 26 | 25-26
+21 and|y|et = 24 | 27 | 27
+22 concerning|en cuanto a|à cause de = 25 | 28-30 | 28-30
+23 sin|pecado|péché = 26 | 31 | 31
+24 condemned|condenó|a condamné = 27-28 | 32 | 32-34
+25 the|al|le = - | 33 | 35
+26 sin|pecado|péché = 29 | 34 | 36
+27 in|en|dans = 30 | 35 | 37
+28 the|la|la = 31 | 36 | 38
+29 flesh|carne|chair = 32 | 37 | 39
+
+== 4 8:39-44
+0 so that|para que|afin que = 0-1 | 0-1 | 0-1
+1 the|el|ce = 2 | 2 | -
+2 requirement|requisito|exigence = 3 | 3 | 2-3,6
+3 of the|de la|de la = 4-5 | 4-5 | 4
+4 law|ley|loi = 6 | 6 | 5
+5 be fulfilled|se cumpliera|soit accompli = 7-9 | 7-8 | 7-8
+6 in|en|en = 10 | 9 | 9
+7 us|nosotros|nous = 11 | 10 | 10
+8 who|que|qui = 12 | 11 | 11
+9 not|no|non = 14 | 12 | 13
+10 according to|conforme a|selon = 15-16 | 14-15 | 14
+11 flesh|carne|chair = 17 | 17 | 16
+12 walk|andamos|marchons = 13 | 13 | 12
+13 but|sino|mais = 18 | 18 | 17
+14 according to|conforme a|selon = 19-20 | 19-20 | 18
+15 Spirit|espíritu|Esprit = 21 | 21 | 19
+
+== 5 8:45-48 1:1
+0 those|los|ceux = 1 | 1 | 1
+1 for|porque|car = 0 | 0 | 0
+2 according to|conforme a|selon = 4-5 | 4-5 | 4
+3 flesh|carne|chair = 6 | 7 | 6
+4 who are|que son|qui sont = 2-3 | 2-3 | 2-3
+5 the things|las cosas|les choses = 11-12 | 12-13 | 8-9
+6 of the|de la|de la = 13-14 | 14-15 | 10-11
+7 flesh|carne|chair = 15 | 16 | 12
+8 set their minds on|ponen la mente en|pensent à = 7-10 | 8-11 | 7
+9 those|los|ceux = 17 | 18 | 14
+10 but|y|et = 16 | 17 | 13
+11 according to|conforme al|selon = 18-19 | 21-22 | 17
+12 Spirit|espíritu|Esprit = 20 | 23 | 18
+13 the things|las cosas|les choses = 22-23 | 25 | 19-20
+14 of the|del|de = 24-25 | 26 | 21
+15 Spirit|espíritu|Esprit = 26 | 27 | 22
+
+== 6 1:2-6
+0 the|la|la = 1 | 1 | 1
+1 for|porque|car = 0 | 0 | 0
+2 mind|mentalidad|pensée = 2 | 2 | 2
+3 of the|de la|de la = 3-4 | 3-4 | 3-4
+4 flesh|carne|chair = 5 | 5 | 5
+5 death|muerte|mort = 7 | 7 | 8
+6 the|la|la = 9 | 9 | 11
+7 but|pero|tandis que = 8 | 8 | 9-10
+8 mind|mentalidad|pensée = 10 | 10 | 12
+9 of the|del|de = 11-12 | 11 | 13
+10 Spirit|espíritu|Esprit = 13 | 12 | 14
+11 life|vida|vie = 15 | 14 | 17
+12 and|y|et = 16 | 15 | 18
+13 peace|paz|paix = 17 | 16 | 20
+
+== 7 1:7-12
+0 because|porque|parce que = 0 | 0 | 0-1
+1 the|la|la = 1 | 1 | 2
+2 mind|mentalidad|pensée = 2 | 2 | 3
+3 of the|de la|de la = 3-4 | 3-4 | 4-5
+4 flesh|carne|chair = 5 | 5 | 6
+5 hostility|hostilidad|hostilité = 7 | 7 | 8
+6 toward|hacia|envers = 8 | 8 | 9
+7 God|Dios|Dieu = 9 | 9 | 10
+8 to the|a la|à la = 15 | 15-16 | 17-18
+9 for|ya que|car = 10 | 10-11 | 11
+10 law|ley|loi = 17 | 17 | 19
+11 of|de|de = - | 18 | 20
+12 God|Dios|Dieu = 16 | 19 | 21
+13 not|no|ne pas = 13 | 12 | 13,16
+14 is subjected|se sujeta|se soumet = 12,14 | 13-14 | 14-15
+15 nor|ni|ni même = 18 | 20 | 27
+16 for|-|- = - | - | -
+17 can|puede|peut = 19 | 21 | 26
+
+== 8 1:12-14
+0 those|los|ceux = 1 | 1 | 1
+1 and|y|et = 0 | 0 | 0
+2 in|en|dans = 4 | 4 | 4
+3 flesh|carne|chair = 5 | 6 | 6
+4 who are|que están|qui sont = 2-3 | 2-3 | 2-3
+5 God|a Dios|à Dieu = 8 | 10-11 | 10-11
+6 please|agradar|plaire = 7 | 9 | 9
+7 not|no|ne pas = - | 7 | 7
+8 can|pueden|peuvent = 6 | 8 | 8
+
+== 9 1:15-21
+0 you|ustedes|vous = 1 | 1 | 1-2
+1 but|pero|mais = 0 | 0 | 0
+2 not|no|ne pas = 3 | 2 | 4
+3 are|están|êtes = 2 | 3 | 3
+4 in|en|dans = 4 | 4 | 5
+5 flesh|carne|chair = 5 | 6 | 7
+6 but|sino|mais = 6 | 7 | 8
+7 in|en|dans = 7 | 8 | 9
+8 Spirit|espíritu|Esprit = 8 | 10 | 10
+9 if indeed|si de veras|si du moins = 9-10 | 11-13 | 11-13
+10 Spirit|espíritu|Esprit = 12 | 15 | 14
+11 of God|de Dios|de Dieu = 11 | 16-17 | 15-16
+12 dwells|habita|habite = 13 | 18 | 17
+13 in|en|en = 14 | 19 | 18
+14 you|ustedes|vous = 15 | 20 | 19
+15 if|si|si = 17 | 22 | 21
+16 and|y|et = 16 | 21 | 20
+17 anyone|alguien|quelqu’un = 18 | 23 | 22
+18 Spirit|espíritu|Esprit = 23 | 27 | 25
+19 of Christ|de Cristo|de Christ = 22 | 28-29 | 26-27
+20 not|no|ne pas = 20 | 24 | 24
+21 has|tiene|a = 19,21 | 25 | 23
+22 this one|ese|celui-là = 24-25 | 30 | 28-29
+23 not|no|ne pas = 27 | 31 | 30,33
+24 is|es|est = 26 | 32 | 32
+25 his|suyo|à lui = 28 | 33 | 31
+
+== 10 1:22-26
+damage: The ink is faded on these lines. | La tinta está desvaída en estas líneas. | L’encre est effacée sur ces lignes.
+0 if|si|si = 1 | 1 | 1
+1 but|pero|mais = 0 | 0 | 0
+2 Christ|Cristo|Christ = 2 | 2 | 2
+3 in|en|en = 4 | 4 | 4
+4 you|ustedes|vous = 5 | 5 | 5
+5 the|el|le = 6 | 6 | 6
+6 -|-|- = - | - | -
+7 body|cuerpo|corps = 7 | 7 | 7
+8 dead|muerto|mort = 9 | 9 | 9
+9 because of|por causa de|à cause de = 10-11 | 10-12 | 10-12
+10 sin|pecado|péché = 12 | 13 | 13
+11 the|el|le = 14 | 15 | -
+12 but|pero|mais = 13 | 14 | 14
+13 Spirit|espíritu|Esprit = 15 | 16 | 15
+14 life|vida|vie = 17 | 18 | 17
+15 because of|por causa de|à cause de = 18-19 | 19-21 | 18-20
+16 righteousness|justicia|justice = 20 | 23 | 22
+
+== 11 1:27-35
+head: The manuscript says ‘through’ his indwelling Spirit | El manuscrito dice «mediante» su espíritu que habita | Le manuscrit dit « par » son Esprit qui habite
+minor: A later hand added a few small letters in the margin beside one line. Any other differences are only spelling or short forms of sacred names. | Una mano posterior añadió unas pocas letras pequeñas en el margen, junto a una línea. Las demás diferencias son solo de ortografía o abreviaturas de nombres sagrados. | Une main postérieure a ajouté quelques petites lettres dans la marge, près d’une ligne. Les autres différences ne sont que d’orthographe ou des abréviations de noms sacrés.
+damage: The ink is faded on these lines. | La tinta está desvaída en estas líneas. | L’encre est effacée sur ces lignes.
+0 if|si|si = 1 | 1 | 1
+1 and|y|et = 0 | 0 | 0
+2 the|el|le = 2 | 2 | -
+3 Spirit|espíritu|Esprit = 3 | 3 | 2
+4 of the one|del que|de celui = 4-6 | 4 | 3-4
+5 who raised|que levantó|qui a relevé = 7-8 | 5-6 | 5-7
+6 -|a|- = - | 7 | -
+7 Jesus|Jesús|Jésus = 9 | 8 | 8
+8 from|de entre|d’entre = 10 | 9-10 | 9
+9 the dead|los muertos|les morts = 11-12 | 11-12 | 10-11
+10 dwells|habita|habite = 13 | 13 | 12
+11 in|en|en = 14 | 14 | 13
+12 you|ustedes|vous = 15 | 15 | 14
+13 the one|el|celui = 16-17 | 16 | 15
+14 who raised|que levantó|qui a relevé = 18-19 | 17-18 | 16-18
+15 from|de entre|d’entre = 21 | 21-22 | 20
+16 the dead|los muertos|les morts = 22-23 | 23-24 | 21-22
+17 Christ|Cristo|Christ = 20 | 20 | 19
+18 Jesus|-|- = - | - | -
+19 will make alive|dará vida|fera vivre = 24,26,30 | 26-27 | 23,25
+20 also|también|aussi = 25 | 25 | 24
+21 the|los|les = - | - | -
+22 mortal|mortales|mortels = 28 | 31 | 28
+23 bodies|cuerpos|corps = 29 | 30 | 27
+24 your|sus|vos = 27 | 29 | 26
+25 through / because of|mediante / por causa de|par / à cause de = 31 | 32 | 29
+26 the|-|- = - | - | -
+27 dwelling|que habita|qui habite = 34 | 35-36 | 32-33
+28 of him|su|son = 32 | 33 | 30
+29 Spirit|espíritu|Esprit = 33 | 34 | 31
+30 in|en|en = 35 | 37 | 34
+31 you|ustedes|vous = 36 | 38 | 35
+* 20 - 1:32 90-560
+why: The first scribe’s lines go straight from ‘will make alive’ to ‘your mortal bodies’, without the small word ‘also’. | Las líneas del primer escriba pasan directamente de «dará vida» a «sus cuerpos mortales», sin la palabrita «también». | Les lignes du premier scribe passent directement de « fera vivre » à « vos corps mortels », sans le petit mot « aussi ».
+* 26+27+28+29 ΤΟΥ_ΕΝΟΙΚΟΥΝΤΟΣ_ΑΥΤΟΥ_ΠΝΕΥΜΑΤΟΣ 1:34 118-762 ~1:35:95-505
+sg: through his indwelling Spirit | mediante su espíritu que habita | par son Esprit qui habite
+og: because of his indwelling Spirit | por causa de su espíritu que habita | à cause de son Esprit qui habite
+why: After ‘through’ (διά) the manuscript has the form that means ‘through, by means of’; our Greek has the form that means ‘because of’. Our English sentence says ‘through’. The scribe wrote ‘Spirit’ short (ΠΝΣ). | Tras διά el manuscrito tiene la forma que significa «mediante»; nuestro griego tiene la que significa «por causa de». Nuestra frase en español dice «mediante». El escriba abrevió «espíritu» (ΠΝΣ). | Après διά, le manuscrit a la forme qui veut dire « par le moyen de » ; notre grec a celle qui veut dire « à cause de ». Notre phrase française dit « par ». Le scribe a abrégé « Esprit » (ΠΝΣ).
+
+== 12 1:36-39
+damage: The ink is faded on these lines. | La tinta está desvaída en estas líneas. | L’encre est effacée sur ces lignes.
+0 so|así|ainsi = 0 | 0 | 0
+1 then|pues|donc = 1 | 1 | 1
+2 brothers|hermanos|frères = 2 | 2 | 2
+3 debtors|deudores|endettés = 5 | 4 | 5-6
+4 we are|somos|nous avons = 3-4 | 3 | 3-4
+5 not|no|non = 6 | 5 | 8
+6 to the|a la|envers la = 7-8 | 6-7 | 9-10
+7 flesh|carne|chair = 9 | 8 | 11
+8 -|para|pour = - | 9 | 12
+9 according to|conforme a|selon = 12-13 | 11-12 | 14-15
+10 flesh|carne|chair = 14 | 14 | 16
+11 to live|vivir|vivre = 10-11 | 10 | 13
+
+== 13 1:39-45
+damage: The ink is faded on these lines. | La tinta está desvaída en estas líneas. | L’encre est effacée sur ces lignes.
+0 if|si|si = 1 | 1 | 1
+1 for|porque|car = 0 | 0 | 0
+2 according to|conforme a|selon = 4-5 | 3-4 | 4
+3 flesh|carne|chair = 6 | 6 | 6
+4 you live|viven|vous vivez = 2-3 | 2 | 2-3
+5 you are going|van|vous allez = 7-10 | 7-8 | 7-8
+6 to die|a morir|mourir = 11 | 9 | 9
+7 if|si|si = 13 | 11 | 11
+8 but|pero|mais = 12 | 10 | 10
+9 by Spirit|por el espíritu|par l’Esprit = 14-15 | 12-14 | 12-13
+10 the|las|les = 20 | 17 | 17
+11 practices|prácticas|pratiques = 21 | 18 | 18
+12 of the|del|du = 22-23 | 19 | 19
+13 body|cuerpo|corps = 24 | 20 | 20
+14 you put to death|hacen morir|vous faites mourir = 16-19 | 15-16 | 14-16
+15 you will live|vivirán|vous vivrez = 25-27 | 21 | 21-22
+
+== 14 1:46-48
+head: The same words, with ‘of God are’ in the other order | Las mismas palabras, con «de Dios son» en otro orden | Les mêmes mots, « de Dieu sont » dans l’autre ordre
+damage: The ink is faded on these lines. | La tinta está desvaída en estas líneas. | L’encre est effacée sur ces lignes.
+0 as many as|todos los que|tous ceux qui = 1-3 | 1-3 | 1-3
+1 for|porque|car = 0 | 0 | 0
+2 by Spirit|por el espíritu|par l’Esprit = 6,8 | 6-8 | 6-7
+3 of God|de Dios|de Dieu = 7 | 9-10 | 8-9
+4 are led|son llevados|sont conduits = 4-5 | 4-5 | 4-5
+5 these|esos|ceux-là = 9 | 11 | 10-11
+6 sons|hijos|fils = 12 | 13 | 13
+7 are|son|sont = 10 | 12 | 12
+8 of God|de Dios|de Dieu = 11 | 14-15 | 14-15
+* 7+8 ΘΕΟΥ_ΕΙΣΙΝ 1:47 632-768 ~1:48:122-335
+sg: of God are | de Dios son | de Dieu sont
+og: are of God | son de Dios | sont de Dieu
+why: The first scribe wrote ‘these are sons of God’ with ‘of God’ before ‘are’; the sense is the same. ‘God’ is written short (ΘΥ). | El primer escriba puso «de Dios» antes de «son»; el sentido es el mismo. «Dios» está abreviado (ΘΥ). | Le premier scribe a mis « de Dieu » avant « sont » ; le sens est le même. « Dieu » est abrégé (ΘΥ).
+
+== 15 1:48 2:1-5
+0 not|no|ne pas = 3 | 1 | 3
+1 for|porque|car = 0 | 0 | 0
+2 you received|recibieron|vous avez reçu = 2,4 | 2 | 1-2,4
+3 spirit|espíritu|esprit = 6 | 4 | 6
+4 of slavery|de esclavitud|d’esclavage = 7-8 | 5-6 | 7
+5 again|de vuelta|retomber = 9 | 7-8 | 9
+6 into|al|dans = 10 | 9 | 10
+7 fear|temor|crainte = 11 | 10 | 12
+8 but|sino|mais = 12 | 11 | 13
+9 you received|recibieron|vous avez reçu = 13-14 | 13 | 14-16
+10 spirit|espíritu|esprit = 16 | 15 | 18
+11 of adoption|de adopción|d’adoption = 17-18 | 16-17 | 19
+12 in|en|par = 19 | 18 | 20
+13 which|el cual|lequel = 20 | 19-20 | 21
+14 we cry|clamamos|nous crions = 21-23 | 21 | 22-23
+15 Abba|Abba|Abba = 24 | 22 | 24
+16 the|-|- = - | - | -
+17 Father|Padre|Père = 25 | 23 | 25
+
+== 16 2:6-8
+0 himself|mismo|lui-même = 2 | 2 | 1-2
+1 the|el|le = 0 | 0 | -
+2 Spirit|espíritu|Esprit = 1 | 1 | 0
+3 testifies with|da testimonio junto|rend témoignage avec = 3-5 | 3-6 | 3-5
+4 the|-|- = - | - | -
+5 spirit|espíritu|esprit = 7 | 8 | 7
+6 our|nuestro|notre = 6 | 7 | 6
+7 that|que|que = 8 | 9-10 | 8
+8 we are|somos|nous sommes = 9-10 | 11 | 9-10
+9 children|hijos|enfants = 12 | 12 | 11
+10 of God|de Dios|de Dieu = 11 | 13-14 | 12-13
+
+== 17 2:9-15
+0 if|si|si = 1 | 1 | 1
+1 and|y|et = 0 | 0 | 0
+2 children|hijos|enfants = 2 | 2 | 4
+3 also|también|aussi = 5 | 3 | 7
+4 heirs|herederos|héritiers = 4 | 4 | 8
+5 heirs|herederos|héritiers = 6 | 5 | 9
+6 -|-|- = - | - | -
+7 of God|de Dios|de Dieu = 7-8 | 6-7 | 10-11
+8 joint heirs|coherederos|cohéritiers = 10-11 | 9 | 13
+9 and|y|et = 9 | 8 | 12
+10 of Christ|con Cristo|de Christ = 12-13 | 10-11 | 14-15
+11 if indeed|si de veras|si du moins = 14-15 | 12-14 | 16-18
+12 we suffer with him|padecemos con él|nous souffrons avec lui = 16-19 | 15-17 | 19-22
+13 so that|para que|afin = 20-21 | 18-19 | 23
+14 also|también|aussi = 24 | 20 | 25
+15 we may be glorified with him|seamos glorificados con él|d’être glorifiés avec lui = 22-23,25-29 | 21-25 | 24,26-28
+
+== 18 2:16-21
+0 I reckon|cuento|j’estime = 1-2 | 1 | 1
+1 for|porque|car = 0 | 0 | 0
+2 that|que|que = 3 | 2 | 2
+3 not|no|ne pas = 11 | 8 | 8,10
+4 worth|comparables|dignes = 10,12-14 | 9-11 | 9,11-16
+5 the|los|les = 4 | 3 | 3
+6 sufferings|padecimientos|souffrances = 5 | 4 | 4
+7 of the|del|du = 6-7 | 5 | 5
+8 present|presente|présent = 8 | 7 | 7
+9 season|tiempo|temps = 9 | 6 | 6
+10 with|con|avec = - | - | -
+11 the|la|la = 15 | 12 | 17
+12 coming|que va a|qui va = 17-18 | 14-16 | 19-20
+13 glory|gloria|gloire = 16 | 13 | 18
+14 to be revealed|revelárse|être révélée = 19-20 | 17 | 21-22
+15 to|-|pour = 21 | - | 23
+16 us|nos|nous = 22 | - | 24
+
+== 19 2:22-26
+0 the|-|- = - | - | -
+1 for|porque|car = 0 | 0 | 0
+2 craning expectation|cuello estirado|tête tendue = 4-7 | 4-7 | 4-6
+3 of the|de la|de la = 1 | 1 | 1
+4 creation|creación|création = 2 | 2 | 2
+5 the|el|la = 9 | 8 | 7
+6 unveiling|desvelamiento|révélation = 10 | 9 | 8
+7 of the|de los|des = 11-12 | 10-11 | 9
+8 sons|hijos|fils = 13 | 12 | 10
+9 of|de|de = 14 | 13 | 11
+10 God|Dios|Dieu = 15 | 14 | 12
+11 waits for|espera|attend = 3,8 | 3 | 3
+
+== 20 2:27-31
+0 to the|a la|à la = 5 | 5-6 | 6-7
+1 for|porque|car = 0 | 0 | 0
+2 futility|futilidad|futilité = 6 | 7 | 8
+3 the|la|la = 1 | 1 | 1
+4 creation|creación|création = 2 | 2 | 2
+5 was subjected|fue sujetada|a été soumise = 3-4 | 3-4 | 3-5
+6 not|no|non = 7 | 8 | 9
+7 willingly|por su voluntad|de son plein gré = 8 | 9-11 | 10-13
+8 but|sino|mais = 9 | 12 | 14
+9 because of|por causa de|à cause de = 10-11 | 13-14 | 15-17
+10 the one|el que|celui = 12-14 | 15-16 | 18-19
+11 who subjected|la sujetó|qui l’a soumise = 15-16 | 17-18 | 20-21
+12 in|en|avec = 17 | 19 | 22
+13 hope|esperanza|espérance = 18 | 20 | 23
+
+== 21 2:31-38
+head: The manuscript has another word where ours begins ‘because’ | El manuscrito tiene otra palabra donde la nuestra empieza «porque» | Le manuscrit a un autre mot là où le nôtre commence « que »
+0 that / because|porque|que = 0 | 0 | 0
+1 also|también|aussi = 5 | 4 | 6
+2 itself|misma|elle-même = 3 | 3 | 3-4
+3 the|la|la = 1 | 1 | 1
+4 creation|creación|création = 2 | 2 | 2
+5 will be set free|será liberada|sera libérée = 4,6-8 | 5-6 | 5,7
+6 from|de|de = 9 | 7 | 8
+7 the|la|la = 10 | 8 | -
+8 slavery|esclavitud|esclavage = 11 | 9 | 9
+9 of|de la|de la = 12 | 10-11 | 10-11
+10 decay|corrupción|corruption = 13 | 12 | 12
+11 into|a|pour accéder à = 14 | 13 | 13-15
+12 the|la|la = 15 | 14 | 16
+13 freedom|libertad|liberté = 16 | 15 | 17
+14 of the|de la|de la = 17-18 | 16-17 | 18-19
+15 glory|gloria|gloire = 19 | 18 | 20
+16 of the|de los|des = 20 | 19-20 | 21
+17 children|hijos|enfants = 22 | 21 | 22
+18 of|de|de = - | 22 | 23
+19 God|Dios|Dieu = 21 | 23 | 24
+* 0 ΔΙΟΤΙ 2:31 540-790
+sg: because | porque | parce que
+og: that, because | porque | que
+why: Our Greek begins this verse with the short word ὅτι (‘that’ or ‘because’); the manuscript has the longer διότι (‘because’). It can tie the verse to ‘hope’ in a slightly different way. | Nuestro griego empieza este versículo con la palabra corta ὅτι («que» o «porque»); el manuscrito tiene διότι («porque»), más larga. Puede unir el versículo con «esperanza» de un modo algo distinto. | Notre grec commence ce verset par le mot court ὅτι (« que » ou « parce que ») ; le manuscrit a διότι (« parce que »), plus long. Le lien avec « espérance » peut s’en trouver un peu différent.
+
+== 22 2:39-42
+0 we know|sabemos|nous savons = 1-2 | 1 | 0-1
+1 for|porque|en effet = 0 | 0 | 2-3
+2 that|que|que = 3 | 2 | 4
+3 whole|toda|toute = 5 | 3 | 5
+4 the|la|la = 4 | 4 | 6
+5 creation|creación|création = 6 | 5 | 7
+6 groans together|gime juntamente|gémit ensemble = 7-8 | 6-7 | 8-9
+7 and|y|et = 9 | 8 | 10
+8 travails together|está de parto juntamente|souffre les douleurs = 10-11 | 9-12 | 11-16
+9 until|hasta|jusqu’à = 12 | 13 | 17
+10 the|-|- = - | - | -
+11 now|ahora|maintenant = 13 | 14 | 18
+
+== 23 2:43-48 3:1-4
+0 not|no|non = 1 | 1 | 1
+1 only|sólo|seulement = 2-3 | 2-3 | 2-3
+2 and|y|et = 0 | 0 | 0
+3 but|sino|mais = 4 | 4 | 4
+4 also|también|aussi = 7 | 5 | 6
+5 ourselves|mismos|nous-mêmes = 5-6 | 6-7 | 5
+6 the|las|les = 9 | 10 | 9
+7 firstfruits|primicias|prémices = 10 | 11 | 10
+8 of the|del|de = 11-12 | 12 | 11
+9 Spirit|espíritu|Esprit = 13 | 13 | 12
+10 having|tenemos|avons = 8 | 8-9 | 7-8
+11 we|nosotros|nous = 14 | 14 | 13
+12 also|-|- = - | - | -
+13 ourselves|mismos|mêmes = 15 | 15 | 17
+14 within|por dentro de|en = 17 | 17-18 | 15
+15 ourselves|-|nous = 18 | - | 16
+16 we groan|gemimos|nous gémissons = 16 | 16 | 14
+17 adoption|adopción|adoption = 20-21 | 20-21 | 19
+18 waiting for|esperando|attendant = 19 | 19 | 18
+19 the|el|la = 22 | 22 | 20
+20 redemption|rescate|rédemption = 23 | 23 | 21
+21 of the|de|de = 24 | 24 | 22
+22 body|cuerpo|corps = 26 | 26 | 24
+23 our|nuestro|notre = 25 | 25 | 23
+
+== 24 3:5-10
+head: The first scribe wrote ‘endures for’ where ours has ‘hopes for’ | El primer escriba escribió «aguanta» donde el nuestro tiene «espera» | Le premier scribe a écrit « endure » là où le nôtre a « espère »
+0 by|por|par = 4 | 3 | 2
+1 for|porque|car = 0 | 0 | 0
+2 hope|esperanza|espérance = 5 | 4 | 3
+3 we were saved|fuimos salvados|nous avons été sauvés = 1-3 | 1-2 | 5-8
+4 hope|esperanza|espérance = 7 | 7 | 11
+5 but|pero|or = 6 | 5 | 9
+6 being seen|que se ve|qu’on voit = 8-10 | 8-10 | 12-13
+7 not|no|ne pas = 12 | 11 | 14-15
+8 is|es|est = 11 | 12 | -
+9 hope|esperanza|espérance = 13 | 13 | 17
+10 what|lo que|ce que = 17-18 | 17-18 | 21-22
+11 for|pues|car = 14 | 14 | 18
+12 sees|ve|voit = 19-20 | 19 | 23
+13 who|quién|qui = 15 | 15 | 19
+14 hopes for|espera|espère = 16 | 16 | 20
+* 14 ΥΠΟΜΕΝΕΙ 3:10 66-470 ~3:9:620-858
+sg: endures, waits for | aguanta, aguarda | endure, attend
+why: The first scribe wrote ΥΠΟΜΕΝΕΙ, ‘endures’ or ‘waits for’. A later hand put dots over it, which cancel it, and wrote ‘also hopes’ at the end of the line above. | El primer escriba escribió ΥΠΟΜΕΝΕΙ, «aguanta» o «aguarda». Una mano posterior le puso puntos encima, que lo anulan, y escribió «también espera» al final de la línea de arriba. | Le premier scribe a écrit ΥΠΟΜΕΝΕΙ, « endure » ou « attend ». Une main postérieure a mis des points au-dessus, qui l’annulent, et a écrit « aussi espère » au bout de la ligne précédente.
+
+== 25 3:11-14
+0 if|si|si = 1 | 1 | 1
+1 but|pero|mais = 0 | 0 | 0
+2 what|lo que|ce que = 5 | 3-4 | 4-5
+3 not|no|ne pas = 7-8 | 5 | 7,9
+4 we see|vemos|nous voyons = 6,9 | 6 | 6,8
+5 we hope for|esperamos|nous espérons = 2-4 | 2 | 2-3
+6 with|con|avec = 14 | 9 | 12
+7 endurance|aguante|endurance = 15 | 10 | 13
+8 we wait for|aguardamos|nous attendons = 10-13 | 7-8 | 10-11
+
+== 26 3:15-24
+head: The same words; a later hand added ‘for us’ in the margin | Las mismas palabras; una mano posterior añadió «por nosotros» al margen | Les mêmes mots ; une main postérieure a ajouté « pour nous » en marge
+minor: A later hand added ‘for us’ (ὑπὲρ ἡμῶν) in the margin, with a sign. The first scribe’s verse has no such words, like our Greek; our English sentence has ‘for us’. Any other differences are only spelling or short forms of sacred names. | Una mano posterior añadió «por nosotros» (ὑπὲρ ἡμῶν) al margen, con un signo. El versículo del primer escriba no tiene esas palabras, igual que nuestro griego; nuestra frase en español dice «por nosotros». Las demás diferencias son solo de ortografía o abreviaturas de nombres sagrados. | Une main postérieure a ajouté « pour nous » (ὑπὲρ ἡμῶν) en marge, avec un signe. Le verset du premier scribe n’a pas ces mots, comme notre grec ; notre phrase française a « pour nous ». Les autres différences ne sont que d’orthographe ou des abréviations de noms sacrés.
+0 in the same way|de igual manera|de la même manière = 1-4 | 1-3 | 0-3
+1 and|y|et = 0 | 0 | -
+2 also|también|aussi = 7 | 6 | 5
+3 the|el|le = 5 | 4 | -
+4 Spirit|espíritu|Esprit = 6 | 5 | 4
+5 takes hold together with|toma la carga junto con|prend en charge avec = 8-11 | 7-11 | 6-7,9-10
+6 the|la|la = - | - | -
+7 weakness|debilidad|faiblesse = 15 | 15 | 12
+8 our|nuestra|notre = 14 | 14 | 11
+9 the|-|- = - | - | -
+10 for|porque|car = 16 | 16 | 13
+11 what|qué|ce que = 21 | 19 | 18-19
+12 we should pray|debemos pedir|nous devrions demander = 22-24 | 20-21 | 20-22
+13 as|como|comme = 25 | 22 | 23
+14 we ought|conviene|il faut = 26-27 | 23 | 24-25
+15 not|no|ne pas = 19 | 17 | 15,17
+16 we know|sabemos|nous savons = 17-18,20 | 18 | 14,16
+17 but|pero|mais = 28 | 24 | 26
+18 himself|mismo|lui-même = 31 | 27 | 28-29
+19 the|el|le = 29 | 25 | -
+20 Spirit|espíritu|Esprit = 30 | 26 | 27
+21 pleads|intercede|intercède = 32 | 28 | 30
+22 with groanings|con gemidos|par des gémissements = 35-36 | 31-32 | 33-35
+23 unspeakable|indecibles|inexprimables = 37 | 33 | 36
+
+== 27 3:25-29
+damage: The ink is thin in places on these lines. | La tinta está tenue en algunos puntos de estas líneas. | L’encre est pâle par endroits sur ces lignes.
+0 the one|el que|celui = 1-2 | 1 | 1
+1 and|y|et = 0 | 0 | 0
+2 who searches|escruta|qui sonde = 3-4 | 2-3 | 2-3
+3 the|los|les = - | 4 | 4
+4 hearts|corazones|cœurs = 5 | 5 | 5
+5 knows|sabe|sait = 6 | 6 | 6
+6 what|cuál|quelle = 7 | 7-8 | 7-8
+7 the|la|la = 8 | 9 | 9
+8 mind|mente|pensée = 9 | 10 | 10
+9 of the|del|de = 10-11 | 11 | 11
+10 Spirit|espíritu|Esprit = 12 | 12 | 12
+11 because|porque|parce que = 13-14 | 13 | 13-14
+12 according to|conforme a|selon = 20-21 | 18-19 | 16
+13 God|Dios|Dieu = 22 | 20 | 17
+14 he pleads|intercede|il intercède = 15-16 | 14 | 18-19
+15 for|por|pour = 17 | 15 | 20
+16 holy ones|santos|saints = 18-19 | 16-17 | 21-22
+
+== 28 3:30-35
+0 we know|sabemos|nous savons = 1-2 | 1 | 1-2
+1 and|y|et = 0 | 0 | 0
+2 that|que|que = 3 | 2 | 3
+3 for those|a los|pour ceux = 4-5 | 3-4 | 4-5
+4 who love|que aman|qui aiment = 6-7 | 5-6 | 6-7
+5 the|a|- = - | 7 | -
+6 God|Dios|Dieu = 8 | 8 | 8
+7 all things|todas las cosas|toutes choses = 9-10 | 9-11 | 9-10
+8 work together|obran juntamente|coopèrent = 11-12 | 12-13 | 11
+9 for|para|au = 13 | 14 | 12
+10 good|bien|bien = 14 | 15 | 13
+11 for those|a los|pour ceux = 15-16 | 16-17 | 14-15
+12 according to|conforme a|selon = 20-21 | 21-22 | 19
+13 purpose|propósito|dessein = 22 | 23-24 | 20-21
+14 called|llamados|appelés = 19 | 20 | 18
+15 who are|que son|qui sont = 17-18 | 18-19 | 16-17
+
+== 29 3:36-42
+0 because|porque|car = 0 | 0 | 0
+1 those whom|a los que|ceux qu’ = 1 | 1-3 | 1-2
+2 he knew beforehand|conoció de antemano|il a connus d’avance = 2-4 | 4-6 | 3-5
+3 also|también|aussi = 6 | 7 | 9
+4 he marked out beforehand|demarcó de antemano|destinés d’avance = 5,7-9 | 8-11 | 6-8,10-11
+5 formed with|formados con|partager la forme = 10-13 | 12-15 | 12-15
+6 the|la|l’ = 14 | 16 | 16
+7 image|imagen|image = 15 | 17 | 17
+8 of the|de|de = 16 | 18 | 18
+9 Son|Hijo|Fils = 18 | 20 | 20
+10 his|su|son = 17 | 19 | 19
+11 so that|a fin de que|afin que = 19-20 | 21-24 | 21-22
+12 -|-|- = - | - | -
+13 might be|fuera|soit = 22-23 | 26 | 25
+14 he|él|celui-ci = 21 | 25 | 23-24
+15 firstborn|primogénito|premier-né = 24 | 27 | 26-28
+16 among|entre|parmi = 25 | 28 | 29
+17 many|muchos|un grand nombre = 26 | 29 | 30-32
+18 brothers|hermanos|frères = 27 | 30 | 33-34
+
+== 30 3:43-48 4:1-3
+0 those whom|a los que|ceux qu’ = 1 | 1-3 | 1-2
+1 and|y|et = 0 | 0 | 0
+2 he marked out beforehand|demarcó de antemano|il a destinés d’avance = 2-5 | 4-6 | 3-5
+3 these|a esos|il les = 6 | 7-8 | 6-7
+4 also|también|aussi = 8 | 9 | 9
+5 he called|llamó|il a appelés = 7,9 | 10 | 8,10
+6 and|y|et = 10 | 11 | 11
+7 those whom|a los que|ceux qu’ = 11 | 12-14 | 12-13
+8 he called|llamó|il a appelés = 12-13 | 15 | 14-15
+9 these|a esos|il les = 14 | 16-17 | 16-17
+10 also|también|aussi = 16 | 18 | 19
+11 he justified|justificó|il a justifiés = 15,17 | 19 | 18,20
+12 those whom|a los que|ceux qu’ = 19 | 21-23 | 22-23
+13 and|y|et = 18 | 20 | 21
+14 he justified|justificó|il a justifiés = 20-21 | 24 | 24-25
+15 these|a esos|il les = 22 | 25-26 | 26-27
+16 also|también|aussi = 24 | 27 | 29
+17 he glorified|glorificó|il a glorifiés = 23,25 | 28 | 28,30
+
+== 31 4:4-6
+0 what|qué|que = 0 | 0 | 0
+1 then|pues|donc = 1 | 2 | 3
+2 shall we say|diremos|dirons-nous = 2-4 | 1 | 1-2
+3 to|a|à = 5 | 3 | 4
+4 these things|esto|ce sujet = 6-7 | 4 | 5-6
+5 if|si|si = 8 | 5 | 7
+6 the|-|- = - | - | -
+7 God|Dios|Dieu = 9 | 6 | 8
+8 for|por|pour = 11 | 8 | 10
+9 us|nosotros|nous = 12 | 9 | 11
+10 who|quién|qui = 13 | 10 | 12
+11 against|contra|contre = 15 | 11 | 14
+12 us|nosotros|nous = 16 | 12 | 15
+
+== 32 4:7-13
+0 who|el que|lui qui = 0-1 | 0-1 | 0-1
+1 indeed|-|- = - | - | -
+2 the|-|- = - | - | -
+3 own|propio|propre = 6 | 6 | 6
+4 Son|Hijo|Fils = 7 | 7 | 7
+5 not|no|ne pas = 3 | 2 | 2-3
+6 spared|escatimó|a épargné = 2,4 | 3 | 4
+7 but|sino|mais = 8 | 8-9 | 8
+8 for|por|pour = 12 | 12 | 11
+9 us|nosotros|nous = 13 | 14 | 12
+10 all|todos|tous = 14 | 13 | 13
+11 handed over|entregó|a livré = 9,11 | 11 | 9-10
+12 him|lo|l’ = 10 | 10 | -
+13 how|cómo|comment = 15 | 15 | 14
+14 not|no|ne pas = 18 | 16 | 15,20
+15 also|también|aussi = 19 | 19 | 21
+16 with|junto con|avec = 20 | 20-21 | 22
+17 him|él|lui = 21 | 22 | 23
+18 -|-|- = - | - | -
+19 all things|todas las cosas|toutes choses = 25-26 | 23-25 | 24-25
+20 us|nos|nous = 24 | 17 | 16
+21 will freely give|dará|donnera gracieusement = 16-17,22-23 | 18 | 17,26
+
+== 33 4:14-16
+0 who|quién|qui = 0 | 0 | 0
+1 will bring a charge|presentará cargos|accusera = 1-4 | 1-2 | 1
+2 against|contra|- = 5 | 3 | -
+3 the chosen|los escogidos|les élus = 7 | 4-5 | 2-3
+4 of God|de Dios|de Dieu = 6 | 6-7 | 4-5
+5 God|Dios|Dieu = 8 | 8 | 6
+6 the one who|el que|celui qui = 10-12 | 10-11 | 8-9
+7 justifies|justifica|justifie = 13 | 12 | 10
+
+== 34 4:16-23
+head: The manuscript has ‘Christ Jesus’ and ‘raised from the dead’ | El manuscrito dice «Cristo Jesús» y «levantado de entre los muertos» | Le manuscrit dit « Christ Jésus » et « relevé d’entre les morts »
+damage: The ink is faded on several of these lines. | La tinta está desvaída en varias de estas líneas. | L’encre est effacée sur plusieurs de ces lignes.
+0 who|quién|qui = 0 | 0 | 0
+1 the one|el|celui = 2-4 | 2-3 | 2-3
+2 who condemns|que condena|qui condamne = 5 | 4 | 4
+3 Christ|Cristo|Christ = 6 | 5 | 5
+4 the one|el|celui = 8-10 | 7-8 | 7-8
+5 who died|que murió|qui est mort = 11 | 9 | 9-10
+6 rather|más|plus = 12 | 10 | 12
+7 and|bien|bien = - | 11 | 11
+8 raised|levantado|relevé = 13-15 | 12-15 | 13-16
+9 who|el que|qui = 16 | 16-17 | 17
+10 also|también|aussi = 18 | 18 | 18
+11 is|está|est = 17 | 19 | 19
+12 at|a|à = 19 | 20 | 20
+13 right hand|derecha|droite = 21-22 | 21-22 | 21-22
+14 of|de|de = - | 23 | 23
+15 God|Dios|Dieu = 20 | 24 | 24
+16 who|el que|qui = 23 | 25-26 | 25
+17 also|también|aussi = 24 | 27 | 26
+18 pleads|intercede|intercède = 25 | 28 | 27
+19 for|por|pour = 26 | 29 | 28
+20 us|nosotros|nous = 27 | 30 | 29
+* - ΙΗΣΟΥΣ 4:17 455-640
+sg: Jesus | Jesús | Jésus
+why: The first scribe wrote ‘Christ Jesus’, both names short (ΧΣ ΙΣ). Our text has ‘Christ’ alone. | El primer escriba escribió «Cristo Jesús», ambos nombres abreviados (ΧΣ ΙΣ). Nuestro texto tiene solo «Cristo». | Le premier scribe a écrit « Christ Jésus », les deux noms abrégés (ΧΣ ΙΣ). Notre texte a « Christ » seul.
+* - ΕΚ_ΝΕΚΡΩΝ 4:19 624-700 ~4:20:76-372
+sg: from the dead | de entre los muertos | d’entre les morts
+why: After ‘raised’ the manuscript goes on ‘from the dead’. | Después de «levantado», el manuscrito sigue con «de entre los muertos». | Après « relevé », le manuscrit ajoute « d’entre les morts ».
+* 10 - 4:20 376-760
+why: The first scribe’s line reads ‘who is at the right hand’, without the small word ‘also’ after ‘who’. The ‘also’ before ‘pleads’ is there. | La línea del primer escriba dice «el que está a la derecha», sin la palabrita «también» después de «el que». El «también» antes de «intercede» sí está. | La ligne du premier scribe dit « qui est à la droite », sans le petit mot « aussi » après « qui ». Le « aussi » avant « intercède » est bien là.
+
+== 35 4:24-33
+head: The manuscript says ‘the love of God’ | El manuscrito dice «el amor de Dios» | Le manuscrit dit « l’amour de Dieu »
+damage: The ink is faded on several of these lines. | La tinta está desvaída en varias de estas líneas. | L’encre est effacée sur plusieurs de ces lignes.
+0 who|quién|qui = 0 | 0 | 0
+1 us|nos|nous = 3 | 1 | 1
+2 will separate|separará|séparera = 1-2 | 2 | 2
+3 from|de|de = 4 | 3 | 3
+4 the|-|- = - | - | -
+5 love|amor|amour = 6 | 4 | 4
+6 of|de|du = 7 | 5 | 5
+7 Christ|Cristo|Christ = 8 | 6 | 6
+8 tribulation|tribulación|tribulation = 9 | 7 | 7-8
+9 or|o|ou = 10 | 8 | 9
+10 hardship|estrechez|détresse = 11 | 9 | 10-11
+11 or|o|ou = 12 | 10 | 12
+12 persecution|persecución|persécution = 13 | 11 | 13-14
+13 or|o|ou = 14 | 12 | 15
+14 famine|hambre|famine = 15 | 13 | 16-17
+15 or|o|ou = 16 | 14 | 18
+16 nakedness|desnudez|dénuement = 17 | 15 | 19-20
+17 or|o|ou = 18 | 16 | 21
+18 danger|peligro|danger = 19 | 17 | 22-23
+19 or|o|ou = 20 | 18 | 24
+20 sword|espada|épée = 21 | 19 | 25
+* 7 ΘΕΟΥ 4:26 74-205
+sg: God | Dios | Dieu
+why: Where our text has ‘the love of Christ’, the manuscript has ‘the love of God’, with ‘God’ written short (ΘΥ). | Donde nuestro texto dice «el amor de Cristo», el manuscrito dice «el amor de Dios», con «Dios» abreviado (ΘΥ). | Là où notre texte dit « l’amour du Christ », le manuscrit dit « l’amour de Dieu », « Dieu » étant abrégé (ΘΥ).
+
+== 36 4:34-39
+0 as|como|comme = 0 | 0 | 0
+1 it is written|está escrito|il est écrit = 1-3 | 1-2 | 1-3
+2 -|-|- = - | - | -
+3 for the sake of|por causa|à cause = 4,6 | 3,5 | 4-5
+4 your|tu|de toi = 5 | 4 | 6-7
+5 we are being put to death|se nos da muerte|nous sommes mis à mort = 7-12 | 6-9 | 8-12
+6 all|todo|tout = 13,15 | 10 | 13
+7 the|el|le = - | 11 | 14
+8 day|día|jour = 14 | 12 | 15
+9 we were reckoned|fuimos contados|on nous a comptés = 16-18 | 13-14 | 16-19
+10 as|como|comme = 19 | 15 | 20
+11 sheep|ovejas|brebis = 20 | 16 | 21-22
+12 for slaughter|para el matadero|destinées à la boucherie = 21-22 | 17-19 | 23-26
+
+== 37 4:40-43
+0 but|pero|mais = 0 | 0 | 0
+1 in|en|en = 1 | 1 | 1
+2 these|esto|ces = 3-4 | 3 | 3-4
+3 all|todo|toutes = 2 | 2 | 2
+4 we conquer overwhelmingly|vencemos arrolladoramente|nous sommes plus que vainqueurs = 5-7 | 4-5 | 5-9
+5 through|por medio de|par = 8 | 6-7 | 10
+6 the one who|el que|celui qui = 9-11 | 8-9 | 11-12
+7 loved|amó|a aimés = 12 | 11 | 14-15
+8 us|nos|nous = 13 | 10 | 13
+
+== 38 4:44-48 5:1-3
+0 I am persuaded|estoy persuadido|je suis persuadé = 1-3 | 1-2 | 1-3
+1 for|porque|car = 0 | 0 | 0
+2 that|que|que = 4 | 3-4 | 4
+3 neither|ni|ni = 5 | 5 | 5
+4 death|muerte|mort = 6 | 6 | 6
+5 nor|ni|ni = 7 | 7 | 7
+6 life|vida|vie = 8 | 8 | 8
+7 nor|ni|ni = 9 | 9 | 9
+8 angels|ángeles|anges = 10 | 10 | 10
+9 nor|ni|ni = 11 | 11 | 11
+10 rulers|gobernantes|autorités = 12 | 12 | 12
+11 nor|ni|ni = 13 | 13 | 13
+12 things present|lo presente|choses présentes = 14-15 | 14-15 | 14-15
+13 nor|ni|ni = 16 | 16 | 16
+14 things to come|lo por venir|choses à venir = 17-19 | 17-19 | 17-19
+15 nor|ni|ni = 20 | 20 | 20
+16 powers|poderes|puissances = 21 | 21 | 21
+
+== 39 5:4-10
+0 nor|ni|ni = 0 | 0 | 0
+1 height|altura|hauteur = 1 | 1 | 1
+2 nor|ni|ni = 2 | 2 | 2
+3 depth|profundidad|profondeur = 3 | 3 | 3
+4 nor|ni|ni = 4 | 4 | 4
+5 any|ninguna|aucune = 5 | 5 | 5
+6 created thing|cosa creada|créature = 7-8 | 7-8 | 7
+7 other|otra|autre = 6 | 6 | 6
+8 will be able|podrá|pourra = 9-12 | 9 | 8-9
+9 us|nos|nous = 14 | - | 10
+10 to separate|separarnos|séparer = 13 | 10 | 11
+11 from|de|de = 15 | 11 | 12
+12 the|el|l’ = 16 | - | -
+13 love|amor|amour = 17 | 12 | 13
+14 of|de|de = 18 | 13 | 14
+15 God|Dios|Dieu = 19 | 14 | 15
+16 that is|que está|qui est = 20-21 | 15-16 | 16-17
+17 in|en|en = 22 | 17 | 18
+18 Christ|Cristo|Christ = 23 | 18 | 19
+19 Jesus|Jesús|Jésus = 24 | 19 | 20
+20 the|-|- = - | - | -
+21 Lord|Señor|Seigneur = 26 | 21 | 22
+22 our|nuestro|notre = 25 | 20 | 21

@@ -77,12 +77,13 @@ MADRID_LABEL.update({c + 3: [f"{a} {b}" for a, b in zip(MADRID_LABEL[c], ["of th
                      for c in (1, 2, 3)})
 # column number on our pictures -> where it is on the leaf
 SIDE = [["front of the leaf", "anverso de la hoja", "recto du feuillet"], ["back of the leaf", "reverso de la hoja", "verso du feuillet"],
-        ["front of the next leaf", "anverso de la hoja siguiente", "recto du feuillet suivant"]]
+        ["front of the next leaf", "anverso de la hoja siguiente", "recto du feuillet suivant"],
+        ["back of the leaf before", "reverso de la hoja anterior", "verso du feuillet précédent"]]
 WORD = ["column", "columna", "colonne"]
 
 
-def label(c, nxt=False):
-    side, n = (2 if nxt else 0, c) if c <= 4 else (1, c - 4)
+def label(c, nxt=False, prev=False):
+    side, n = (2 if nxt else 0, c) if c <= 4 else (3 if prev else 1, c - 4)
     return [f"{SIDE[side][l]}, {WORD[l]} {n}" for l in range(3)]
 
 
@@ -222,7 +223,7 @@ def main():
                 continue
             if greek:
                 images[c] = dict({"img": f"img/art/{name}-col{c}.jpg", "file": RECORD, "by": "Universitätsbibliothek Marburg",
-                                  "label": label(col, column(name, c).get("next")), "scan": scan(name, c)}, **lines[c])
+                                  "label": label(col, column(name, c).get("next"), column(name, c).get("prev")), "scan": scan(name, c)}, **lines[c])
                 continue
             images[c] = dict({"img": f"img/art/isaiah-scroll-col{c}.jpg", "file": GAP.format(json.load(open(os.path.join(HERE, "columns.json")))[c][0] if c in json.load(open(os.path.join(HERE, "columns.json"))) else ""), "by": "Google Art Project"}, **lines[key])
         out[num] = {"w": words, "en": " ".join(pages["e"][num]), "es": " ".join(pages["s"][num]), "fr": " ".join(pages["f"][num]),
