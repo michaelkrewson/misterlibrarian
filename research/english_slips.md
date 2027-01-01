@@ -585,3 +585,10 @@ Added 2026-12-27 from Romans 12:
 | ✅ done (French matched to EN/ES) | source/fr/revelation-18.html | 18:19 | « elle a été dévastée » | « elle a été désolée » (same verb as 17:16) | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-18.html | 18:20 | « Dieu a prononcé votre jugement contre elle » | « Dieu a jugé votre jugement sur elle » (the Greek cognate) | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-21.html | 21:27 | « rien d'impur » | « rien de profane » (koinos, « common » ; ours already says « profane » at Acts 10:14) | EN and ES keep it |
+
+## Psalms (French 2)
+
+| Page | Where | What the English says | What is so |
+|---|---|---|---|
+| psalms-1.html | note on v4 | « NWT adds an intensifier the Septuagint and Vulgate also felt » | it is the Septuagint and Vulgate that double « not so » and add « from the face of the earth » |
+| psalms-3.html | note on v7 and closing block | « Arise, Jehovah » at Psalm 9:20 | 9:19 in English numbering (9:20 is the Hebrew number) |
