@@ -12,7 +12,7 @@ head: One more small word: ‘what’ | Una palabrita más: «lo que» | Un peti
 7 teaching|enseñanza|doctrine = 9 | 9 | 11
 * - Α 4:6 240-285
 sg: one more ‘what’ | un «lo que» más | un « ce que » de plus
-why: The first writing has the small word ἃ, ‘what’, before ‘speak’ as well as after it. Our Greek has it once, after ‘speak’. It may be a slip of the copyist. | La primera escritura tiene la palabrita ἃ, «lo que», antes de «habla» y también después. Nuestro griego la tiene una sola vez, después de «habla». Puede ser un descuido del copista. | La première écriture a le petit mot ἃ, « ce que », avant « dis » et aussi après. Notre grec ne l’a qu’une fois, après « dis ». Il peut s’agir d’une inadvertance du copiste.
+why: The manuscript has the small word ἃ, ‘what’, before ‘speak’ as well as after it. Our Greek has it once, after ‘speak’. It may be a slip of the copyist. | El manuscrito tiene la palabrita ἃ, «lo que», antes de «habla» y también después. Nuestro griego la tiene una sola vez, después de «habla». Puede ser un descuido del copista. | Le manuscrit a le petit mot ἃ, « ce que », avant « dis » et aussi après. Notre grec ne l’a qu’une fois, après « dis ». Il peut s’agir d’une inadvertance du copiste.
 == 2 4:9-14
 0 Older men|los ancianos|les hommes âgés = 0-1 | 1-2 | 1-3
 1 temperate|sobrios|sobres = 5 | 4 | 5
@@ -92,12 +92,12 @@ damage: The ink is pale in places here; some letters are faint. | La tinta está
 9 teaching|enseñanza|enseignement = 12 | 10 | 13
 10 integrity|integridad|fais preuve d’intégrité = 13 | 11 | 14-16
 11 dignity|dignidad|de dignité = 14 | 12 | 17-18
-* 3+4 ΤΥΠΟΝ_ΠΑΡΕΧΟΜΕΝΟϹ 4:35 112-790 ~4:36:115-265
+* 3+4 ΤΥΠΟΝ_ΠΑΡΕΧΟΜΕΝΟϹ 4:35 100-790 ~4:36:115-265
 sg: an example showing | ejemplo mostrándote | un modèle montrant
 og: showing an example | mostrándote como ejemplo | montrant un modèle
 why: The manuscript has the two words the other way round. Slanting strokes mark a later change to our order; we cannot tell who made it. The sense is the same. | El manuscrito tiene las dos palabras en el orden contrario. Unos trazos inclinados señalan un cambio posterior a nuestro orden; no podemos saber quién lo hizo. El sentido es el mismo. | Le manuscrit a les deux mots dans l’ordre inverse. Des traits obliques signalent un changement ultérieur vers notre ordre ; nous ne pouvons pas dire qui l’a fait. Le sens est le même.
 == 8 4:39-44
-minor: ‘Having’ was first written without its last letter; a mark above adds it. | «Teniendo» se escribió primero sin su última letra; un signo encima la añade. | « Ayant » fut d’abord écrit sans sa dernière lettre ; un signe au-dessus l’ajoute.
+head: ‘Having’ first written as ‘I have’ | «Teniendo» se escribió primero como «tengo» | « Ayant » d’abord écrit « j’ai »
 0 speech|palabra|d’une parole = 1 | 0 | 0-1
 1 sound|sana|saine = 0 | 1 | 2
 2 that cannot be condemned|e irreprochable|et irrépréhensible = 2-5 | 2-3 | 3-4
@@ -112,6 +112,10 @@ minor: ‘Having’ was first written without its last letter; a mark above adds
 11 about|de|de = 24 | 21 | 17
 12 us|nosotros|nous = 25 | 22 | 18
 13 bad|malo|mal = 21 | 18 | 14
+* 9 ΕΧΩ 4:42 530-722 ^-16
+sg: I have | tengo | j’ai
+og: having | teniendo | n’ayant
+why: The first writing has ἔχω, ‘I have’, without the last letter of our ἔχων, ‘having’. A small ν written above adds it; we cannot tell who wrote it. It is likely a slip of the copyist. | La primera escritura tiene ἔχω, «tengo», sin la última letra de nuestro ἔχων, «teniendo». Una ν pequeña escrita encima la añade; no podemos saber quién la escribió. Probablemente fue un descuido del copista. | La première écriture a ἔχω, « j’ai », sans la dernière lettre de notre ἔχων, « ayant ». Un petit ν écrit au-dessus l’ajoute ; nous ne pouvons pas dire qui l’a écrit. C’est sans doute une inadvertance du copiste.
 == 9 4:45-48 5:1
 0 Slaves|los esclavos|les esclaves = 0 | 1-2 | 1-2
 1 their own|sus propios|leurs propres = 5-6 | 6-7 | 6-7
