@@ -86,3 +86,5 @@ sentences where the literal German leaves little choice. None matches the Neue-W
 | amēn legō | „Amen, ich sage …“ where our English says „Amen“, „Wahrlich“ where it says „Truly“ |
 | ekklēsia | die Versammlung |
 | skandalizō / skandalon | zu Fall bringen, Anstoß nehmen / Stolperstein |
+| paradidōmi | ausliefern (keep the chain; the notes depend on it) |
+| exousia | Vollmacht (dynamis: Macht) |
