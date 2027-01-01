@@ -1,0 +1,481 @@
+# Ephesians 6, Codex Sinaiticus
+
+== 1 7:10-14
+0 the|los|– = - | - | -
+1 children|hijos|enfants = 0 | 0 | 0
+2 obey|obedezcan|obéissez = 1 | 1 | 1
+3 the|a|à = - | 2 | 2
+4 parents|padres|parents = 3 | 4 | 4
+5 your|sus|vos = 2 | 3 | 3
+6 in|en|dans = 4 | 5 | 5
+7 the Lord|el Señor|le Seigneur = 5-6 | 6-7 | 6-7
+8 this|esto|cela = 8 | 9 | 9
+9 for|porque|car = 7 | 8 | 8
+10 is|es|est = 9 | 10 | 10
+11 right|justo|juste = 10 | 11 | 11
+== 2 7:14-18
+0 honor|honra|honore = 0 | 0 | 0
+1 the|a|– = - | 1 | -
+2 father|padre|père = 2 | 3 | 2
+3 your|tu|ton = 1 | 2 | 1
+4 and|y|et = 3 | 4 | 3
+5 the|a|– = - | 5 | -
+6 mother|madre|mère = 4 | 6-7 | 4-5
+7 which|que|c’ = 5 | 8 | 6
+8 is|es|est = 6 | 9 | 6
+9 commandment|mandamiento|commandement = 9 | 12 | 9
+10 first|primer|premier = 7-8 | 10-11 | 7-8
+11 with|con|accompagné de = 10 | 13 | 10-11
+12 a promise|promesa|promesse = 11-12 | 14 | 12
+== 3 7:18-24
+head: ‘That it may go well with you … on the earth’ is written twice | «Para que te vaya bien … sobre la tierra» está escrito dos veces | « Afin que tout aille bien pour toi … sur la terre » est écrit deux fois
+damage: The last line of the repeated words is pale. | El último renglón de las palabras repetidas se ve pálido. | La dernière ligne des mots répétés est pâle.
+0 so that|para que|afin que = 0-1 | 0-1 | 0-1
+1 well|bien|bien = 5 | 4 | 4
+2 with you|te|pour toi = 6-7 | 2 | 5-6
+3 it may go|vaya|tout aille = 2-4 | 3 | 2-3
+4 and|y|et = 8 | 5 | 7
+5 you may be|tengas|tu vives = 9-11 | 6 | 8-10
+6 long-lived|larga vida|longtemps = 12 | 7-8 | 11
+7 on|sobre|sur = 13 | 9 | 12
+8 the|la|la = 14 | 10 | 13
+9 earth|tierra|terre = 15 | 11 | 14
+* - ΙΝΑ_ΕΥ_ϹΟΙ_ΓΕΝΗΤΑΙ_ΚΑΙ_ΕϹΗ_ΜΑΚΡΟΧΡΟΝΙΟϹ_ΕΠΙ_ΤΗϹ_ΓΗϹ 7:21 405-745 ~7:24:75-535
+sg: the same words a second time | las mismas palabras por segunda vez | les mêmes mots une seconde fois
+why: The copyist wrote the whole promise twice, one copy after the other. Small hooks beside the second copy mark it; we cannot tell who made them. | El copista escribió dos veces la promesa entera, una detrás de otra. Unos pequeños ganchos junto a la segunda copia la señalan; no podemos saber quién los hizo. | Le copiste a écrit deux fois toute la promesse, à la suite. De petits crochets à côté de la seconde copie la signalent ; nous ne pouvons pas dire qui les a faits.
+== 4 7:25-30
+0 and|y|et = 0 | 0 | 0
+1 the|los|– = - | - | -
+2 fathers|padres|pères = 1 | 2 | 2
+3 not|no|ne … pas = 3 | 3 | 3,5
+4 provoke to anger|provoquen a ira|provoquez à la colère = 4,7-8 | 4-6 | 4,8-10
+5 the|a|– = - | 7 | -
+6 children|hijos|enfants = 6 | 9 | 7
+7 your|sus|vos = 5 | 8 | 6
+8 but|sino|mais = 9 | 10 | 11
+9 bring up|críen|élevez = 10,12 | 11 | 12
+10 them|los|les = 11 | 11 | 13
+11 in|en|dans = 13 | 12 | 14
+12 discipline|disciplina|discipline = 14-15 | 13-14 | 15-16
+13 and|y|et = 16 | 15 | 17
+14 admonition|amonestación|avertissement = 17 | 16-17 | 18
+15 of the Lord|del Señor|du Seigneur = 18-20 | 18-19 | 19-20
+== 5 7:31-36 7:37
+head: No ‘the’ before ‘heart’ | Sin «el» delante de «corazón» | Sans « le » devant « cœur »
+0 the|–|– = - | - | -
+1 slaves|esclavos|esclaves = 0 | 0 | 0
+2 obey|obedezcan|obéissez = 1 | 1 | 1
+3 the|a|à = - | 2 | 2
+4 according to|según|selon = 4-5 | 5 | 5
+5 flesh|carne|chair = 6-7 | 6-7 | 6-7
+6 masters|amos|maîtres = 2-3 | 3-4 | 3-4
+7 with|con|avec = 8 | 8 | 8
+8 fear|temor|crainte = 9 | 9 | 9
+9 and|y|et = 10 | 10 | 10
+10 trembling|temblor|tremblement = 11 | 11 | 11
+11 in|en|dans = 12 | 12 | 12
+12 simplicity|sencillez|simplicité = 13-14 | 13-14 | 13-14
+13 of the|de|de = 15 | 15 | 15
+14 heart|corazón|cœur = 17 | 17 | 17
+15 your|su|votre = 16 | 16 | 16
+16 as|como|comme = 18 | 18 | 18
+17 to|a|à = 19 | 19 | 19
+18 Christ|Cristo|Christ = 20 | 20 | 20
+* 13 - 7:35 430-715
+why: The manuscript says ‘in simplicity of your heart’ without the small word τῆς, ‘the’. The sense is the same. | El manuscrito dice «en la sencillez de su corazón» sin la palabrita τῆς, «el». El sentido es el mismo. | Le manuscrit dit « dans la simplicité de votre cœur » sans le petit mot τῆς, « le ». Le sens est le même.
+== 6 7:37-42
+0 not|no|non = 0 | 0 | 0
+1 by way of|al|sous = 1-3 | 2 | 1-3
+2 eye-service|ojo|yeux = 4-5 | 1,3 | 4-5
+3 as|como|comme = 6 | 4 | 6
+4 people-pleasers|quienes buscan agradar a los hombres|des gens qui cherchent à plaire aux hommes = 7-8 | 5-10 | 7-14
+5 but|sino|mais = 9 | 11 | 15
+6 as|como|comme = 10 | 12 | 16
+7 slaves|esclavos|esclaves = 11 | 13 | 17-18
+8 of Christ|de Cristo|de Christ = 12-13 | 14-15 | 19-20
+9 doing|haciendo|faisant = 14 | 16 | 21
+10 the|la|la = 15 | 20 | 26
+11 will|voluntad|volonté = 16 | 21 | 27
+12 of|de|de = 17 | 22 | 28
+13 God|Dios|Dieu = 18 | 23 | 29
+14 from|desde|de = 19 | 17 | 22
+15 the soul|el alma|toute votre âme = 20-21 | 18-19 | 23-25
+== 7 7:43-46
+0 with|con|avec = 1 | 1 | 1
+1 goodwill|buena voluntad|bonne volonté = 2 | 2-3 | 2-3
+2 serving|sirviendo|servant = 0 | 0 | 0
+3 as|como|comme = 3 | 4 | 4
+4 to the|al|pour le = 4-5 | 5 | 5-6
+5 Lord|Señor|Seigneur = 6 | 6 | 7
+6 and|y|et = 7 | 7 | 8
+7 not|no|non = 8 | 8 | 9
+8 to people|a los hombres|pour les hommes = 9-10 | 9-11 | 10-12
+== 8 7:46-48 8:1-3
+head: ‘If each one does’ instead of ‘whatever each one does’ | «Si cada uno hace» en vez de «lo que cada uno haga» | « Si chacun fait » au lieu de « ce que chacun fait »
+minor: Small marks and letters around ‘whatever’ and ‘receive back’ show later changes. We have not tried to say who made them. | Unos signos y letras pequeñas junto a «lo que» y «recibirá de vuelta» muestran cambios posteriores. No intentamos decir quién los hizo. | De petits signes et lettres près de « ce que » et « recevra » montrent des changements ultérieurs. Nous ne cherchons pas à dire qui les a faits.
+0 knowing|sabiendo|sachant = 0 | 0 | 0
+1 that|que|que = 1 | 1 | 1
+2 each one|cada uno|chacun = 4-5 | 5-6 | 2
+3 whatever|el que|qu’il = 2 | 2,4 | 10
+4 may|–|– = - | - | -
+5 does|haga|fait = 6 | 7 | 11-12
+6 good|bien|bien = 3 | 3 | 9
+7 this|eso|la = 7 | 8 | 6
+8 will receive back|recibirá de vuelta|recevra = 8-11 | 9-11 | 3
+9 from|de|du = 12 | 12 | 4
+10 the Lord|el Señor|Seigneur = 13-14 | 13 | 5
+11 whether|sea|qu’il soit = 15 | 14 | 13-14
+12 slave|esclavo|esclave = 16 | 15 | 15
+13 or|o sea|ou = 17 | 16-17 | 16
+14 free|libre|libre = 18 | 18 | 17
+* 3+4+2+5 ΕΑΝ_ΠΟΙΗϹΗ_ΕΚΑϹΤΟϹ 7:46 662-712 ~7:47:60-715
+sg: if each one does | si cada uno hace | si chacun fait
+og: whatever each one does | lo que cada uno haga | ce que chacun fait
+why: The manuscript reads ‘that if each one does good, he will receive this back’. Our Greek reads ‘whatever good each one does’. The sense is close. | El manuscrito dice «que si cada uno hace el bien, recibirá eso de vuelta». Nuestro griego dice «el bien que cada uno haga». El sentido es parecido. | Le manuscrit dit « que si chacun fait le bien, il le recevra en retour ». Notre grec dit « le bien que chacun fait ». Le sens est proche.
+== 9 8:4-13
+head: ‘Their own and yours’, and ‘heaven’ in the singular | «De ellos mismos y de ustedes», y «el cielo» en singular | « Le leur même et le vôtre », et « le ciel » au singulier
+0 and|y|et = 0 | 0 | 0
+1 the|–|– = - | - | -
+2 masters|amos|maîtres = 1 | 2 | 2
+3 the|lo|de = 3 | 4 | 4
+4 same things|mismo|même = 4-5 | 5 | 5
+5 do|hagan|agissez = 2 | 3 | 3
+6 to|con|envers = 6 | 6 | 6
+7 them|ellos|eux = 7 | 7 | 7
+8 giving up|dejando|en renonçant = 8-9 | 8 | 8-9
+9 the|las|aux = - | 9 | 10
+10 threatening|amenazas|menaces = 10 | 10 | 11
+11 knowing|sabiendo|sachant = 11 | 11 | 12
+12 that|que|que = 12 | 12 | 13
+13 both|–|– = 13 | - | -
+14 their|de ellos|leur = 14 | 15-16 | 14
+15 and|y|et = 16 | 17 | 16
+16 yours|de ustedes|le vôtre = 17 | 18-19 | 17-18
+17 the|el|– = - | 13 | -
+18 Master|Amo|Maître = 15 | 14 | 15
+19 is|está|est = 18 | 20 | 19
+20 in|en|dans = 19-20 | 21 | 20
+21 heavens|cielos|cieux = 21 | 22-23 | 21-22
+22 and|y|et = 22 | 24 | 23
+23 partiality|acepción de personas|favoritisme = 26 | 30-32 | 30-31
+24 no|no|n’ … pas = 25 | 28 | 25,27
+25 there is|hay|y a = 23-24 | 29 | 26
+26 with|con|en = 27 | 26 | 28
+27 him|él|lui = 28 | 27 | 29
+* 14 ΕΑΥΤΩΝ 8:8 440-770
+sg: their own | de ellos mismos | le leur même
+og: their | de ellos | leur
+why: The manuscript has the reflexive form. Slanting strokes by these words mark a later change of their order; we cannot tell who made it. | El manuscrito tiene la forma reflexiva. Unos trazos inclinados junto a estas palabras señalan un cambio posterior de su orden; no podemos saber quién lo hizo. | Le manuscrit a la forme réfléchie. Des traits obliques près de ces mots signalent un changement ultérieur de leur ordre ; nous ne pouvons pas dire qui l’a fait.
+* 21 ΟΥΡΑΝΩ 8:10 330-715
+sg: heaven | el cielo | le ciel
+og: the heavens | los cielos | les cieux
+why: The manuscript has the singular; our Greek has the plural. The sense is the same. | El manuscrito tiene el singular; nuestro griego, el plural. El sentido es el mismo. | Le manuscrit a le singulier ; notre grec, le pluriel. Le sens est le même.
+== 10 8:14-17
+head: ‘My brothers’ is added in the margin | «Hermanos míos» está añadido en el margen | « Mes frères » est ajouté en marge
+0 the|–|– = - | - | -
+1 finally|por lo demás|enfin = 0 | 0-2 | 0
+2 be empowered|cobren poder|soyez fortifiés = 1-2 | 3-4 | 1-2
+3 in|en|dans = 3 | 5 | 3
+4 the Lord|el Señor|le Seigneur = 4-5 | 6-7 | 4-5
+5 and|y|et = 6 | 8 | 6
+6 in|en|par = 7 | 9 | 7
+7 the|el|la = 8 | 10 | 8
+8 might|vigor|vigueur = 9 | 11 | 9
+9 of the|de|de = 10 | 12 | 10
+10 strength|fuerza|force = 12 | 14 | 12
+11 his|su|sa = 11 | 13 | 11
+* - ΑΔΕΛΦΟΙ_ΜΟΥ 8:14 75-228
+sg: my brothers | hermanos míos | mes frères
+why: Small writing in the margin adds ‘my brothers’ after ‘finally’. The line itself does not have the words, and neither does our Greek. We cannot tell who added them. | Una letra pequeña en el margen añade «hermanos míos» después de «por lo demás». El renglón no tiene esas palabras, y nuestro griego tampoco. No podemos saber quién las añadió. | Une petite écriture en marge ajoute « mes frères » après « enfin ». La ligne n’a pas ces mots, ni notre grec. Nous ne pouvons pas dire qui les a ajoutés.
+* - ΤΩ 8:15 730-822
+sg: ‘the’ before ‘Lord’ | el artículo delante de «Señor» | l’article devant « Seigneur »
+why: The manuscript reads ἐν τῷ κυρίῳ where our Greek has ἐν κυρίῳ. The sense is the same. | El manuscrito dice ἐν τῷ κυρίῳ donde nuestro griego tiene ἐν κυρίῳ. El sentido es el mismo. | Le manuscrit a ἐν τῷ κυρίῳ là où notre grec a ἐν κυρίῳ. Le sens est le même.
+== 11 8:17-23
+0 put on|vístanse|revêtez = 0-1 | 0 | 0
+1 the|la|– = 2 | 3 | -
+2 full armor|toda armadura|armure complète = 3-4 | 2,4 | 1-2
+3 of|de|de = 5 | 5 | 3
+4 God|Dios|Dieu = 6 | 6 | 4
+5 so that|para que|afin de = 7-8 | 7-8 | 5-6
+6 –|–|– = - | - | -
+7 may be able|puedan|pouvoir = 10-12 | 9 | 7
+8 you|ustedes|– = 9 | - | -
+9 to stand|estar firmes|tenir ferme = 13-14 | 10-11 | 8-9
+10 against|contra|contre = 15 | 12 | 10
+11 the|las|les = 16 | 13 | 11
+12 schemes|artimañas|manœuvres = 17 | 14 | 12
+13 of the|del|du = 18-19 | 15 | 13
+14 devil|diablo|diable = 20 | 16 | 14
+== 12 8:23-33
+head: ‘Of this age’ is added in the margin | «De este siglo» está añadido en el margen | « De ce siècle » est ajouté en marge
+0 because|porque|car = 0 | 0 | 0
+1 not|no|n’ … pas = 4 | 3 | 3-4
+2 is|es|– = 3 | 4 | -
+3 our|nuestra|notre = 1 | 1 | 1
+4 the|–|– = - | - | -
+5 wrestling|lucha|lutte = 2 | 2 | 2
+6 against|contra|contre = 5 | 5 | 5
+7 blood|sangre|sang = 6 | 6 | 6-7
+8 and|y|et = 7 | 7 | 8
+9 flesh|carne|chair = 8 | 8 | 9-10
+10 but|sino|mais = 9 | 9 | 11
+11 against|contra|contre = 10 | 10 | 12
+12 the|los|les = 11 | 11 | 13
+13 rulers|principados|dominations = 12 | 12 | 14
+14 against|contra|contre = 13 | 13 | 15
+15 the|las|les = 14 | 14 | 16
+16 authorities|autoridades|autorités = 15 | 15 | 17
+17 against|contra|contre = 16 | 16 | 18
+18 the|los|les = 17 | 17 | 19
+19 world rulers|dominadores del mundo|maîtres du monde = 18-19 | 18-20 | 20-22
+20 of the|de|de = 20 | 21 | 23
+21 darkness|tinieblas|ténèbres = 22 | 23 | 25
+22 this|estas|ces = 21 | 22 | 24
+23 against|contra|contre = 23 | 24 | 26
+24 the|las|les = 24 | 25 | 27
+25 spiritual forces|fuerzas espirituales|puissances spirituelles = 25-26 | 26-27 | 28-29
+26 of|de la|de = 27 | 28-29 | 30
+27 wickedness|maldad|méchanceté = 28 | 30 | 31
+28 in|en|dans = 29 | 31 | 32
+29 the|los|les = 30 | 32 | 33
+30 heavenly places|lugares celestiales|lieux célestes = 31-32 | 33-34 | 34-35
+* - ΤΟΥ_ΑΙΩΝΟϹ 8:30 35-205 ~8:30:35-205^24
+sg: of the age | del siglo | du siècle
+why: Small writing in the margin adds ‘of this age’, making ‘the darkness of this age’. The line itself, like our Greek, has ‘this darkness’. | Una letra pequeña en el margen añade «de este siglo», y queda «las tinieblas de este siglo». El renglón, como nuestro griego, tiene «estas tinieblas». | Une petite écriture en marge ajoute « de ce siècle », ce qui donne « les ténèbres de ce siècle ». La ligne, comme notre grec, a « ces ténèbres ».
+== 13 8:34-41
+0 for|por|c’est pourquoi = 0 | 0 | 0-1
+1 this|eso|– = - | 1 | -
+2 take up|tomen|prenez = 1-2 | 2 | 2
+3 the|la|– = 3 | 4 | -
+4 full armor|toda armadura|armure complète = 4-5 | 3,5 | 3-4
+5 of|de|de = 6 | 6 | 5
+6 God|Dios|Dieu = 7 | 7 | 6
+7 so that|para que|afin de = 8-9 | 8-9 | 7-8
+8 you may be able|puedan|pouvoir = 10-13 | 10 | 9
+9 to resist|resistir|résister = 14-15 | 11 | 10
+10 on|en|au = 16 | 12 | 11
+11 the|el|– = 17 | 13 | -
+12 day|día|jour = 19 | 14 | 12
+13 the|–|– = - | - | -
+14 evil|malo|mauvais = 18 | 15 | 13
+15 and|y|et = 20 | 16 | 14
+16 everything|todo|tout = 23 | 19 | 17
+17 having done|habiéndolo hecho|après avoir accompli = 21-22 | 17-18 | 15-16,18
+18 to stand|estar firmes|rester debout = 24-25 | 20-21 | 19-20
+== 14 8:41-48
+0 stand|estén firmes|tenez ferme = 0 | 0,2 | 0,2
+1 then|pues|donc = 1 | 1 | 1
+2 having girded|ceñida|ayant pour ceinture = 2-3 | 3 | 3,6-7
+3 the|–|– = - | - | -
+4 waist|cintura|reins = 5 | 5 | 11
+5 your|su|vos = 4 | 4 | 10
+6 with|con|– = 6 | 6 | -
+7 truth|verdad|vérité = 7 | 7-8 | 4-5
+8 and|y|– = 8 | 9 | -
+9 having put on|vestidos con|ayant revêtu = 9-11 | 10-11 | 12-13
+10 the|la|la = 12 | 12 | 14
+11 breastplate|coraza|cuirasse = 13 | 13 | 15
+12 of|de la|de la = 14 | 14-15 | 16-17
+13 righteousness|justicia|justice = 15 | 16 | 18
+== 15 8:48 1:1-3
+0 and|y|– = 0 | 0 | -
+1 having shod|calzados|ayant chaussé = 1-2 | 1 | 0-1
+2 the|los|– = - | 2 | -
+3 feet|pies|pieds = 4 | 3 | 3
+4 with|con|avec = 5 | 4 | 4
+5 readiness|prontitud|empressement = 6-7 | 5-6 | 5
+6 of the|del|que donne = 8-9 | 7 | 6-7
+7 gospel|evangelio|bonne nouvelle = 10 | 8 | 8-10
+8 of|de la|de la = 11 | 9-10 | 11-12
+9 peace|paz|paix = 12 | 11 | 13
+== 16 1:4-9
+head: ‘The flaming ones’: one more ‘the’ | «Las encendidas»: un artículo más | « Ceux qui sont enflammés » : un article de plus
+0 in|en|en = 0 | 1 | 1
+1 all things|todo|toutes choses = 1-2 | 2 | 2-3
+2 taking up|tomando|prenant = 3-4 | 0 | 0
+3 the|el|le = 5 | 3 | 4
+4 shield|escudo|bouclier = 6 | 4 | 5
+5 of the|de|de = 7 | 5 | 6
+6 faith|la fe|la foi = 8 | 6-7 | 7-8
+7 with|con|avec = 9 | 8 | 9
+8 which|el cual|lequel = 10 | 9-10 | 10
+9 you will be able|podrán|vous pourrez = 11-14 | 11 | 11-12
+10 all|todas|tous = 17 | 13 | 14
+11 the|las|les = 18 | 14 | 15
+12 arrows|flechas|traits = 20 | 15 | 16
+13 of the|del|du = 21-22 | 17 | 18
+14 evil one|maligno|malin = 23-24 | 18 | 19
+15 flaming|encendidas|enflammés = 19 | 16 | 17
+16 to quench|apagar|éteindre = 15-16 | 12 | 13
+* - ΤΑ 1:8 702-775
+sg: the (‘the flaming ones’) | las (encendidas) | les (enflammés)
+why: The manuscript reads τὰ πεπυρωμένα, ‘the arrows of the evil one, the flaming ones’. The sense is the same. | El manuscrito dice τὰ πεπυρωμένα, «las flechas del maligno, las encendidas». El sentido es el mismo. | Le manuscrit a τὰ πεπυρωμένα, « les traits du malin, ceux qui sont enflammés ». Le sens est le même.
+== 17 1:10-14
+0 and|y|et = 0 | 0 | 0
+1 the|el|le = 2 | 2 | 2
+2 helmet|casco|casque = 3 | 3 | 3
+3 of|de|du = 4 | 4 | 4
+4 salvation|la salvación|salut = 5 | 5-6 | 5
+5 receive|reciban|recevez = 1 | 1 | 1
+6 and|y|et = 6 | 7 | 6
+7 the|la|– = 7 | 8 | -
+8 sword|espada|épée = 8 | 9 | 7
+9 of the|del|de = 9-10 | 10 | 8
+10 Spirit|Espíritu|Esprit = 11 | 11 | 9
+11 which|que|qui = 12 | 12 | 10
+12 is|es|est = 13 | 13 | 11
+13 word|la palabra|la parole = 14-15 | 14-15 | 12-13
+14 of God|de Dios|de Dieu = 16-17 | 16-17 | 14-15
+== 18 1:14-23
+0 with|con|par = 7 | 7 | 6
+1 every|toda|toute = 8 | 8 | 7
+2 prayer|oración|sorte de prières = 9 | 9 | 8-10
+3 and|y|et de = 10 | 10 | 11-12
+4 petition|súplica|supplications = 11 | 11 | 13
+5 praying|orando|priant = 0 | 0 | 0
+6 at|en|en = 1 | 1 | 1
+7 every|todo|tout = 2 | 2 | 2
+8 time|tiempo|temps = 3 | 3 | 3
+9 in|en|dans = 4 | 4 | 4
+10 the Spirit|el Espíritu|l’Esprit = 5-6 | 5-6 | 5
+11 and|y|et = 12 | 12 | 14
+12 to|para|pour = 13 | 15 | 16
+13 this end|ello|cela = 14-15 | 16 | 17
+14 staying awake|manteniéndose despiertos|veillant = 16-17 | 13-14 | 15
+15 with|con|en = 18 | 17 | 18
+16 all|toda|toute = 19 | 18 | 19
+17 perseverance|perseverancia|persévérance = 20 | 19 | 20
+18 and|y|avec = 21 | 20 | 21
+19 petition|súplica|supplication = 22 | 21 | 22
+20 for|por|pour = 23 | 22 | 23
+21 all|todos|tous = 24 | 23 | 24
+22 the|los|les = 25 | 24 | 25
+23 holy ones|santos|saints = 26-27 | 25 | 26
+== 19 1:23-29
+head: ‘Given to me’ in another word order | «Me sea dada» con otro orden de palabras | « Me soit donnée » dans un autre ordre
+0 and|y|et = 0 | 0 | 0
+1 for|por|pour = 1 | 1 | 1
+2 me|mí|moi = 2 | 2 | 2
+3 that|para que|afin qu’ = 3 | 3-4 | 3-4
+4 to me|me|me = 9-10 | 9 | 5
+5 may be given|sea dada|soit donné = 6-8 | 10-11 | 6-7
+6 word|palabra|parole = 4-5 | 12 | 12-13
+7 in|al|quand = 11 | 5 | 8
+8 opening|abrir|j’ouvre = 12-13 | 6 | 9
+9 of the|–|– = - | - | -
+10 mouth|boca|bouche = 15 | 8 | 10-11
+11 my|mi|– = 14 | 7 | -
+12 with|con|avec = 19 | 17 | 17
+13 boldness|franqueza|hardiesse = 20 | 18 | 18
+14 to make known|dar a conocer|faire connaître = 16-18 | 13-16 | 14-16
+15 the|el|le = 21 | 19 | 19
+16 mystery|misterio|mystère = 22 | 20 | 20
+17 of the|del|de la = 23-24 | 21 | 21-22
+18 gospel|evangelio|bonne nouvelle = 25 | 22 | 23-24
+* 4+5 ΔΟΘΗ_ΜΟΙ 1:24 485-778
+sg: may be given to me | me sea dada | me soit donnée
+og: to me may be given | me sea dada | me soit donnée
+why: The two words stand the other way round. Slanting strokes by the line mark a later change of order; the sense is the same. | Las dos palabras están en orden inverso. Unos trazos inclinados junto al renglón señalan un cambio posterior de orden; el sentido es el mismo. | Les deux mots sont dans l’ordre inverse. Des traits obliques près de la ligne signalent un changement ultérieur d’ordre ; le sens est le même.
+== 20 1:29-33
+head: ‘That I may speak boldly in it’ in another word order | «Que hable con franqueza en él» con otro orden de palabras | « Que j’en parle avec hardiesse » dans un autre ordre
+0 for|por|pour = 0 | 0 | 0
+1 which|el cual|lequel = 1 | 1-2 | 1
+2 I am an ambassador|soy embajador|je suis ambassadeur = 2-5 | 3-4 | 2-4
+3 in|en|d’ = 6-7 | 5-6 | 5-6
+4 a chain|cadena|chaîne = 8 | 7 | 7
+5 that|para que|afin que = 9-10 | 8-9 | 8-9
+6 in|en|– = 11 | 10 | -
+7 it|él|j’en = 12 | 11 | 10
+8 I may speak boldly|hable con franqueza|parle avec hardiesse = 13-16 | 12-14 | 11-13
+9 as|como|comme = 17 | 15 | 14
+10 ought|debo|dois = 19 | 16 | 16
+11 I|–|je = 18 | - | 15
+12 to speak|hablar|en parler = 20-21 | 17 | 17-18
+* 8+6+7 ΠΑΡΡΗϹΙΑϹΩΜΑΙ_ΕΝ_ΑΥΤΩ 1:31 445-735 ~1:32:82-735
+sg: I may speak boldly in it | hable con franqueza en él | j’en parle avec hardiesse
+og: in it I may speak boldly | en él hable con franqueza | j’en parle avec hardiesse
+why: The same words in another order; the sense is the same. | Las mismas palabras en otro orden; el sentido es el mismo. | Les mêmes mots dans un autre ordre ; le sens est le même.
+== 21 1:34-39
+head: ‘Servant’ is added in the margin, and ‘you also may know’ is in another order | «Servidor» está añadido en el margen, y «ustedes también sepan» va en otro orden | « Serviteur » est ajouté en marge, et « vous aussi sachiez » est dans un autre ordre
+minor: A stray υ stands before ‘will make known’, with small corrections by it. | Hay una υ suelta delante de «hará saber», con pequeñas correcciones. | Un υ isolé précède « fera connaître », avec de petites corrections.
+0 so that|para que|afin que = 0-1 | 1-2 | 0-1
+1 now|y|– = - | 0 | -
+2 may know|sepan|sachiez = 4-5 | 5 | 4
+3 also|también|aussi = 3 | 3 | 3
+4 you|ustedes|vous = 2 | 4 | 2
+5 the|–|ce qui = - | - | 5-6
+6 about|–|concerne = - | - | 8
+7 me|mis asuntos|me = 6-7 | 6-7 | 7
+8 what|cómo|ce que = 8 | 8 | 9-10
+9 I am doing|me va|je fais = 9-11 | 9-10 | 11-12
+10 everything|todo|tout = 24 | 11 | 26
+11 will make known|se lo hará saber|fera connaître = 22-23,25 | 12-15 | 25,27
+12 to you|–|vous = 26-27 | - | 24
+13 Tychicus|Tíquico|Tychique = 12 | 16 | 13
+14 the|el|le = 13 | 17 | 14
+15 beloved|amado|bien aimé = 14 | 19 | 16-17
+16 brother|hermano|frère = 15 | 18 | 15
+17 and|y|et = 16 | 20 | 18
+18 faithful|fiel|fidèle = 17 | 21 | 20
+19 servant|servidor|serviteur = 18 | 22 | 19
+20 in|en|dans = 19 | 23 | 21
+21 the Lord|el Señor|le Seigneur = 20-21 | 24-25 | 22-23
+* 3+4+2 ΚΑΙ_ΥΜΕΙϹ_ΙΔΗΤΕ 1:34 245-748 ~1:35:80-185
+sg: you also may know | ustedes también sepan | vous aussi sachiez
+og: may know, also you | sepan también ustedes | sachiez, vous aussi
+why: The same words in another order; the manuscript spells ‘know’ more shortly. The sense is the same. | Las mismas palabras en otro orden; el manuscrito escribe «sepan» de forma más breve. El sentido es el mismo. | Les mêmes mots dans un autre ordre ; le manuscrit écrit « sachiez » plus brièvement. Le sens est le même.
+* 19 - 1:38 640-828 ^18
+why: The line goes from ‘faithful’ to ‘in the Lord’. ‘Servant’ (διάκονος) is written small at the side, so the first writing did not have it. We cannot tell who added it. | El renglón pasa de «fiel» a «en el Señor». «Servidor» (διάκονος) está escrito en pequeño a un lado, así que la primera escritura no lo tenía. No podemos saber quién lo añadió. | La ligne passe de « fidèle » à « dans le Seigneur ». « Serviteur » (διάκονος) est écrit en petit sur le côté : la première écriture ne l’avait pas. Nous ne pouvons pas dire qui l’a ajouté.
+== 22 1:40-45
+damage: The lines of this verse are pale in this photo. | Los renglones de este versículo se ven pálidos en esta foto. | Les lignes de ce verset sont pâles sur cette photo.
+0 whom|a quien|– = 0 | 0-1 | -
+1 I have sent|he enviado|je l’envoie = 1-3 | 2-3 | 0,2
+2 to|a|– = 4 | 4 | -
+3 you|ustedes|vous = 5 | 5 | 1
+4 for|para|pour = 6 | 6 | 4
+5 very|mismo|précisément = 8 | 8 | 3
+6 this|esto|cela = 7 | 7 | 5
+7 so that|para que|afin que = 10-11 | 9-10 | 6-7
+8 you may know|sepan|vous sachiez = 12-14 | 11 | 8-9
+9 the things|cómo|comment = 15 | 12 | 10
+10 about|–|– = - | - | -
+11 us|estamos|nous allons = 16-17 | 13 | 11-12
+12 and|y|et = 18 | 14 | 13
+13 he may encourage|para que anime|qu’il encourage = 19-22 | 15-17 | 14-15
+14 the|–|– = - | - | -
+15 hearts|corazones|cœurs = 24 | 19 | 17
+16 your|sus|vos = 23 | 18 | 16
+== 23 1:45-48 2:1
+damage: The lines of this verse are pale in this photo. | Los renglones de este versículo se ven pálidos en esta foto. | Les lignes de ce verset sont pâles sur cette photo.
+0 peace|paz|paix = 0 | 0 | 0
+1 to the|a los|aux = 1-2 | 1-2 | 1
+2 brothers|hermanos|frères = 3 | 3 | 2
+3 and|y|et = 4 | 4 | 3
+4 love|amor|amour = 5 | 5 | 4
+5 with|con|avec = 6 | 6 | 5
+6 faith|fe|foi = 7 | 7 | 6-7
+7 from|de|de la part de = 8 | 8 | 8-11
+8 God|Dios|Dieu = 9 | 9 | 12
+9 the Father|Padre|le Père = 10-11 | 10 | 13-14
+10 and|y|et = 12 | 11 | 15
+11 Lord|Señor|Seigneur = 13-14 | 12-13 | 16-17
+12 Jesus|Jesucristo|Jésus = 15 | 14 | 18
+13 Christ|Jesucristo|Christ = 16 | 14 | 19
+== 24 2:2-5
+head: ‘Amen’ is written at the end | «Amén» está escrito al final | « Amen » est écrit à la fin
+0 the|la|la = - | 0 | 1
+1 grace|gracia|grâce = 0 | 1 | 2
+2 with|con|avec = 2 | 3 | 4
+3 all|todos|tous = 3 | 4 | 5
+4 those who|los que|ceux qui = 4 | 5-6 | 6-7
+5 love|aman|aiment = 5 | 7 | 8
+6 the|a|– = - | 8 | -
+7 Lord|Señor|Seigneur = 7 | 10 | 10
+8 our|nuestro|notre = 6 | 9 | 9
+9 Jesus|Jesucristo|Jésus = 8 | 11 | 11
+10 Christ|Jesucristo|Christ = 9 | 11 | 12
+11 in|en|d’ = 10 | 12 | 13
+12 incorruption|incorrupción|amour incorruptible = 11 | 13 | 14-15
+* - ΑΜΗΝ 2:5 688-838 ^-10
+sg: amen | amén | amen
+why: The letter ends with ‘amen’, written small and high at the end of the last line. Our Greek does not have it. It looks added; we cannot tell by whom. | La carta termina con «amén», escrito en pequeño y en alto al final del último renglón. Nuestro griego no lo tiene. Parece añadido; no podemos saber por quién. | La lettre se termine par « amen », écrit petit et haut au bout de la dernière ligne. Notre grec ne l’a pas. Il semble ajouté ; nous ne pouvons pas dire par qui.
