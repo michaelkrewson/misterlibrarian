@@ -1,0 +1,49 @@
+@desc
+Philemon: Paulus bittet für den Sklaven Onesimus. Verfasser, Datum, Aufbau, große Themen und offene Fragen.
+@names
+Πρὸς Φιλήμονα (Pros Philēmona) — „An Philemon“, einen christlichen Sklavenbesitzer in Kolossä, die einzige Privatperson, von der ein Paulusbrief in persönlicher Sache erhalten ist.
+@tagline
+Der kürzeste Paulusbrief und sein einzig wirklich privater: eine Seite voll Takt über einen entlaufenen Sklaven. Onesimus, bei Paulus im Gefängnis gläubig geworden, wird mit diesem Schreiben zurückgeschickt, er solle „nicht mehr als Sklave, sondern als geliebter Bruder“ aufgenommen werden.
+@genre
+EIN PERSÖNLICHER BRIEF, ein kleines Meisterstück der Überredung: warm, mit dem Namen des Sklaven spielend, und er befiehlt nicht, was er befehlen könnte, damit es freiwillig geschieht. Fünfundzwanzig Verse.
+@canon
+Das ACHTZEHNTE Buch des Neuen Testaments, der letzte Paulusbrief.
+@author
+PAULUS, unbestritten: Niemand fälscht ein Blatt über den Haussklaven eines Einzelnen. TIMOTHEUS ist Mitabsender, und in Vers 19 unterschreibt Paulus eigenhändig einen Schuldschein.
+@date
+Um 60-62, aus der Haft, zusammen mit dem KOLOSSERBRIEF (dieselben Gefährten, Onesimus als Bote). Manche setzen die Haft nach Cäsarea oder Ephesus.
+@place
+Aus dem Gefängnis (V. 1, 9, 13, 23) an PHILEMON in Kolossä.
+@audience
+PHILEMON, ein wohlhabender, durch Paulus bekehrter Gläubiger mit Hausgemeinde, daneben APPHIA und ARCHIPPUS. Gegenstand ist ONESIMUS, der entlaufene Sklave, vielleicht nach einem Diebstahl (V. 18).
+@structure
+1-3 | Gruß.
+4-7 | Dank: Philemons Liebe erquickt die Heiligen.
+8-16 | Die Bitte: Onesimus als Bruder aufzunehmen.
+17-20 | „Nimm ihn auf wie mich“; die Schuld auf Paulus' Rechnung.
+21-25 | Zuversicht, Bitte um ein Gastzimmer, Grüße.
+@themes
+SKLAVEREI: Beide Seiten der Abschaffungsdebatte beriefen sich auf den Brief; er befiehlt keine Freilassung, untergräbt aber mit „geliebter Bruder“ die Einrichtung.
+BITTEN statt befehlen, damit das Gute frei geschieht.
+NÜTZLICHKEIT: das Wortspiel mit Onesimus (V. 11).
+STELLVERTRETUNG: „rechne es mir an“ (V. 18-19).
+BRÜDERLICHKEIT über die Stände hinweg.
+@words
+<em>desmios</em> · Gefangener
+<em>presbytēs</em> · alter Mann
+<em>euchrēstos</em> · nützlich
+<em>splanchna</em> · Herz
+<em>koinōnia</em> · Teilhabe
+<em>doulos</em> · Sklave
+@people
+Paulus
+Philemon
+Onesimus
+Epaphras
+Jesus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Sehr reiner Text. ⚠ Das Gewicht ist ethisch und historisch: Bittet Paulus um die FREIHEIT des Onesimus? Heißt es in V. 9 „alter Mann“ oder „Gesandter“ (ein Buchstabe)? Was deutet „mehr als ich sage“ an (V. 21)?
+@forward
+Christus ist hier weniger Thema als Raum: Alles geschieht „in Christus“ und „im Herrn“. ⚠ Sein tiefster christologischer Gehalt ist gelebt: Paulus bürgt für einen Schuldner, nimmt fremdes Unrecht auf seine Rechnung und unterschreibt, seit den Kirchenvätern als ungeplantes Gleichnis der Versöhnung gelesen.
+@debates
+Was genau Paulus erbittet und warum er die Freilassung nicht verlangt; die Rolle in der Abolitionsdebatte. „Alter Mann“ oder „Gesandter“. Der Haftort. Die Überlieferung, Onesimus sei Bischof von Ephesus geworden. Die Bibliothek berichtet und stimmt nicht ab.

@@ -1,0 +1,51 @@
+@desc
+1 Thessaloniciens : sans doute le plus ancien écrit chrétien. Auteur, date, plan, grands thèmes et débats.
+@names
+Πρὸς Θεσσαλονικεῖς Α (Pros Thessalonikeis A) — « Aux Thessaloniciens, 1 », assemblée de Thessalonique, capitale de la Macédoine, ville libre et port actif sur la Via Egnatia, la route de l'Adriatique à Byzance.
+@tagline
+Probablement le plus ancien écrit chrétien conservé, antérieur à tout évangile : une lettre de soulagement à une assemblée de quelques mois, écrite par un homme chassé de nuit de leur ville et resté sans savoir s'ils tenaient encore.
+@genre
+UNE LETTRE chaleureuse et sans polémique : aucun adversaire réfuté, et les trois premiers chapitres sont surtout action de grâces et souvenirs. Les deux questions qui la motivent, le sort des croyants morts et le moment de la venue du Seigneur, occupent les chapitres 4 et 5.
+@canon
+TREIZIÈME livre du Nouveau Testament et probablement le premier écrit des vingt-sept. ⚠ L'ordre des lettres de Paul suit la LONGUEUR, non la date.
+@author
+PAUL, sans conteste : l'une des sept lettres que personne ne discute sérieusement. SILVAIN (le Silas des Actes) et TIMOTHÉE sont coexpéditeurs, et la lettre dit « nous » bien plus constamment que les suivantes.
+@date
+Vers 50-51, de Corinthe, après le retour de Timothée (3:6). ⚠ La date s'appuie sur une inscription de Delphes qui fixe à 51-52 le proconsulat de GALLION (Actes 18:12-17). La priorité sur les Galates dépend de la question non tranchée de la « Galatie ».
+@place
+CORINTHE, pendant le séjour de dix-huit mois d'Actes 18.
+@audience
+Une assemblée de quelques mois, née d'une visite interrompue par une émeute (Actes 17:1-9). Surtout non juive : ils se sont « tournés vers Dieu en quittant les idoles » (1:9), ce qui les coupait des fêtes, des corporations et des sacrifices civiques. La pression était réelle, et certains étaient morts avant le retour du Seigneur, d'où le passage le plus célèbre.
+@structure
+1:1–10 | Action de grâces : foi, amour, espérance, et une assemblée devenue modèle.
+2:1–16 | La conduite des missionnaires : doux comme une nourrice, travaillant nuit et jour.
+2:17–3:13 | La séparation, l'angoisse et la mission de Timothée.
+4:1–12 | La sainteté, l'amour fraternel, travailler de ses mains.
+4:13–18 | Les morts en Christ : ne pas s'affliger comme ceux qui n'ont pas d'espérance.
+5:1–11 | Le jour du Seigneur vient comme un voleur dans la nuit.
+5:12–28 | Dernières consignes : réjouissez-vous toujours, priez sans cesse, éprouvez tout.
+@themes
+LE RETOUR du Christ, évoqué à la fin de chaque chapitre.
+LA FOI, L'AMOUR et L'ESPÉRANCE, première apparition de la triade (1:3), reprise en armure en 5:8.
+L'IMITATION : du Seigneur aux missionnaires, aux Thessaloniciens, à toute la Macédoine et l'Achaïe.
+LA TRIBULATION, coût concret de l'abandon des dieux de la cité.
+LE TRAVAIL, celui de Paul et celui demandé à tous.
+LE DEUIL : non interdit, mais différent de celui des gens sans espérance (4:13).
+@words
+<em>elpis</em> · espérance
+<em>hypomonē</em> · endurance
+<em>thlipsis</em> · tribulation
+<em>typos</em> · modèle
+<em>eklogē</em> · choix, élection
+<em>ekklēsia</em> · assemblée
+@people
+Paul
+Silvain
+Timothée
+{jesus}
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. Le texte est paisible : en 1:1 les plus anciens témoins s'arrêtent à « grâce et paix » ; en 1:7 ils ont « modèle » au singulier. ⚠ Le passage discuté est 2:14-16, sur « les Juifs » et la colère venue sur eux, qu'une minorité tient pour une interpolation postérieure à 70 ; la majorité l'attribue à Paul.
+@forward
+Le Christ apparaît ici presque entièrement comme celui qui VIENT. On attend « des cieux son Fils, qu'il a relevé d'entre les morts » (1:10) ; « le Seigneur lui-même, avec un cri de commandement, […] descendra du ciel » (4:16) ; son jour vient « comme un voleur dans la nuit » (5:2). ⚠ Le « enlevés » de 4:17, <em>harpagēsometha</em>, rendu en latin <em>rapiemur</em>, est à l'origine de l'idée d'« enlèvement de l'Église », construite surtout au XIXe siècle ; le passage répond d'abord à un deuil.
+@debates
+Cette lettre ou les Galates est-elle le plus ancien écrit chrétien ? 2:14-16 est-il interpolé ? Qu'avaient mal compris les Thessaloniciens, et Paul s'attendait-il à être vivant lors de la venue (« nous les vivants », 4:15) ? Le lien entre 4:13-18 et 5:1-11. La bibliothèque rapporte les positions et ne vote pas.

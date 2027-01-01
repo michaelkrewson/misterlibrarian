@@ -1,0 +1,47 @@
+@desc
+Zacharie : huit visions de nuit et le roi humble. Titre, auteur, date, plan, grands thèmes et questions débattues.
+@names
+<span class="bi-heb">זְכַרְיָה</span> <span class="bi-tr">Zekharyah</span> — « Jéhovah se souvient », de <em>zakhar</em>. Nom-programme pour un livre de restauration : au plus bas, Dieu n'a PAS oublié. ⚠ C'est aussi l'un des noms les plus répandus de l'Ancien Testament (une trentaine d'hommes), d'où l'embrouillement de Matthieu 23:35.
+Ζαχαρίας (Zacharias) — onzième des Douze. ⚠ La forme grecque est aussi celle du père de Jean le Baptiste (Luc 1) et du Zacharie que {jesus} dit tué « entre le sanctuaire et l'autel » (Matthieu 23:35), verset débattu depuis deux mille ans, le martyr de 2 Chroniques 24 étant un AUTRE Zacharie, fils de Yehoyada.
+@tagline
+Le prophète qui ouvre l'âge de l'apocalyptique. Contemporain exact d'Aggée dans les décombres de 520, Zacharie répond au même découragement par HUIT VISIONS DE NUIT, décodées par « l'ange qui parlait avec moi ». La seconde moitié du livre fournit ensuite aux récits de la Passion plus d'images que tout prophète sauf Ésaïe : le roi sur un âne, les trente pièces d'argent, le transpercé, le berger frappé.
+@genre
+PROPHÉTIE et APOCALYPTIQUE : la première apocalypse soutenue de l'Ancien Testament. Les chapitres 1-6 sont les huit visions ; 7-8, des oracles en prose sur le jeûne et la restauration ; 9-14 (souvent nommés « Deutéro-Zacharie »), de longues « charges » poétiques sur un roi à venir, un berger frappé et un dernier combat pour Jérusalem. L'ange interprète, les chevaux colorés, la cour céleste, le « jusqu'à quand ? » sont le modèle sur lequel bâtissent Daniel et l'Apocalypse.
+@canon
+Onzième des DOUZE, et de loin le plus long et le plus complexe (quatorze chapitres). Avec Aggée, l'un des deux livres de la restauration du temple (Esdras 5:1 ; 6:14). Les chapitres 9-14 sont le texte prophétique le plus cité dans les récits de la Passion après Ésaïe.
+@author
+ZACHARIE, fils de Bérékia, fils d'Iddo, prêtre autant que prophète (Néhémie 12:4, 16). ⚠ L'auteur des chapitres 9-14 est la question critique classique : style différent, absence de dates, préoccupations nouvelles en ont fait attribuer la rédaction à une ou des mains plus tardives, d'autres y voyant le développement d'un seul prophète. Les visions de 1-8 sont datées par le livre de 520-518 av. J.-C.
+@date
+Les visions datées tombent en 520-518, deuxième à quatrième année de Darius Ier, entrelacées avec les oracles d'Aggée. Les charges non datées de 9-14 sont placées par la plupart bien après, parfois à l'époque grecque.
+@place
+JÉRUSALEM et la province de Yehoud, pendant qu'on bâtit le second temple. Dans les visions l'horizon s'étend à toute la terre, parcourue par des cavaliers célestes et pesée dans une cour d'en haut.
+@audience
+Le reste revenu, pauvre et peu nombreux, entouré d'empires tranquilles tandis que Sion est en ruine, à qui vision après vision dit que le ciel ne l'a pas oublié, que Dieu est jaloux pour Sion et que le temple est le pivot d'une restauration cosmique.
+@structure
+1 | L'APPEL ET LA PREMIÈRE VISION : « Revenez à moi [...] et je reviendrai à vous » (1:3) ; les cavaliers parmi les myrtes, la terre en repos, le « jusqu'à quand ? » de l'ange et la jalousie de Dieu pour Sion.
+2-6 | LA SUITE DES HUIT VISIONS : le cordeau à mesurer ; le grand prêtre Josué revêtu et le « Germe » ; le chandelier d'or et les deux oliviers (« Ni par la puissance, ni par la force, mais par mon esprit ») ; le rouleau volant ; la femme dans l'épha emportée à Babylone ; les quatre chars ; le couronnement du Germe.
+7-8 | JEÛNE ET RESTAURATION : faut-il pleurer encore la chute du temple ? La question devient oracle sur la justice et vision d'une Jérusalem si bénie que dix hommes de toutes langues saisiront le pan du vêtement d'un Juif.
+9-11 | LE ROI QUI VIENT ET LES BERGERS : « ton roi vient à toi », humble et monté sur un âne (9:9) ; le berger inutile ; les trente pièces d'argent (11:12-13).
+12-14 | LA DERNIÈRE CHARGE : « ils regarderont vers moi, vers celui qu'ils ont transpercé » (12:10) ; « Frappe le berger, et le troupeau sera dispersé » (13:7) ; une source ouverte pour le péché ; et le combat du dernier jour, après lequel « Jéhovah sera roi sur toute la terre » (14:9).
+@themes
+« REVENEZ À MOI » : le retour réciproque qui est le cœur de la repentance, que Dieu lui-même suscite.
+LE GOUVERNEMENT INVISIBLE : derrière la petite politique d'une province perse se tient une cour céleste ; l'histoire est menée d'une salle qu'on montre un instant au voyant.
+JALOUX POUR SION : le zèle de Dieu, si souvent feu du jugement, devient protecteur (1:14).
+« NI PAR LA PUISSANCE, NI PAR LA FORCE » : le temple et la restauration s'achèveront par l'esprit de Dieu (4:6) : le centre théologique des visions.
+LE GERME ET LE ROI TRANSPERCÉ : le fil messianique va de Zorobabel au Germe, au roi humble (9:9), au berger vendu (11) et au transpercé (12:10).
+@words
+<em>shuv</em> · revenir
+<em>hadas</em> · myrte
+<em>nicham</em> · consoler
+<em>qav</em> · cordeau
+@people
+Zacharie
+Darius Ier
+Zorobabel
+Josué
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre). L'hébreu est généralement clair dans les visions (1-8) et nettement plus dur dans les charges (9-14), où le texte est parfois obscur et les versions anciennes divergent. Le chapitre 1 a deux paires <em>ketiv/qere</em>, et la vision des quatre cornes est 2:1-4 en hébreu mais 1:18-21 dans les Bibles courantes, suivies ici. La traduction garde le fil de <em>shuv</em>, les myrtes, l'ange interprète, et distingue <em>qin'ah</em> (zèle jaloux) de <em>qinah</em> (complainte).
+@forward
+Aucun prophète sauf Ésaïe ne nourrit davantage la Passion. Les évangiles tirent de Zacharie l'ENTRÉE à Jérusalem (9:9, Matthieu 21:5), les TRENTE PIÈCES D'ARGENT (11:12-13, Matthieu 27:9), « ils regarderont vers celui qu'ils ont TRANSPERCÉ » (12:10, Jean 19:37) et « Frappe le BERGER » (13:7, Matthieu 26:31, à Gethsémané). L'ange interprète et le « jusqu'à quand ? » deviennent le mobilier de l'Apocalypse, et 1:3 est l'appel à la repentance en miniature. Le Germe couronné en prêtre-roi lie le Zorobabel d'Aggée au Messie que proclame le Nouveau Testament.
+@debates
+L'UNITÉ : les chapitres 9-14 sont-ils l'œuvre tardive de Zacharie ou un « Deutéro-Zacharie » ? LA CROIX DE MATTHIEU 23:35 : « Zacharie fils de Barachie » tué au temple, quand le martyr de 2 Chroniques 24 est fils de Yehoyada : confusion, tradition perdue ou accident de texte ? Les COULEURS des chevaux et l'identité de l'homme parmi les myrtes. Et le sens des oracles du berger et du transpercé, lus comme messianiques dans la tradition chrétienne et autrement dans la juive.

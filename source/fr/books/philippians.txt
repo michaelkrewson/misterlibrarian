@@ -1,0 +1,51 @@
+@desc
+Philippiens : la joie dans les chaînes et l'hymne au Christ. Auteur, date, plan, grands thèmes et débats.
+@names
+Πρὸς Φιλιππησίους (Pros Philippēsious) — « Aux Philippiens », assemblée d'une COLONIE romaine de Macédoine, nommée d'après Philippe II et repeuplée de vétérans après la bataille de 42 avant notre ère. Leur fierté civique explique que Paul leur demande, à eux seuls, de vivre en CITOYENS dignes de la bonne nouvelle.
+@tagline
+Un billet de remerciement pour de l'argent, écrit dans les chaînes, qui fait sonner la JOIE seize fois et contient l'un des plus anciens hymnes chrétiens : ce que Paul a écrit de plus chaleureux, à la seule assemblée qui ne lui ait pas causé de peine.
+@genre
+UNE LETTRE, la plus proche d'une véritable lettre d'AMITIÉ selon les manuels antiques : remerciements, nouvelles, réconfort, langage du désir de se revoir. C'est aussi un REÇU : les Philippiens avaient envoyé de l'argent plus d'une fois, et le chapitre 4 en accuse enfin réception.
+@canon
+ONZIÈME livre du Nouveau Testament et l'une des lettres de la captivité. On y cite surtout l'hymne de 2:6-11, très probablement un poème chrétien antérieur, donc l'une des plus anciennes confessions de foi sur le Christ, avant tout évangile.
+@author
+PAUL, sans conteste, avec TIMOTHÉE, et SANS titre d'apôtre : « Paul et Timothée, esclaves du Christ Jésus ». Rien ici n'avait à être défendu.
+@date
+Vers 60-62 selon la lecture traditionnelle, de la captivité romaine (« tout le prétoire », 1:13 ; « la maison de César », 4:22). ⚠ Le prétoire pouvant désigner la résidence de tout gouverneur, on a proposé Éphèse ou Césarée, ce qui avancerait la lettre au milieu des années 50.
+@place
+Rome, selon l'opinion traditionnelle.
+@audience
+L'assemblée de PHILIPPES, la première fondée par Paul en Europe (Actes 16), après une vision nocturne : Lydie la marchande de pourpre, un exorcisme, des coups, une prison, un tremblement de terre, des magistrats venus s'excuser. La relation resta chaleureuse dix ans : ils envoyèrent Épaphrodite avec de l'argent, et il faillit en mourir.
+@structure
+1:1–11 | Action de grâces et prière : joie, partenariat et un amour qui grandisse en DISCERNEMENT.
+1:12–26 | La situation de Paul : des chaînes qui servent la bonne nouvelle, des rivaux, et un homme partagé entre vivre et mourir.
+1:27–2:18 | Vivre en citoyens dignes ; l'humilité ; l'HYMNE.
+2:19–30 | Timothée et Épaphrodite.
+3:1–4:1 | Contre la confiance dans la chair : tout compté pour perte, et « notre cité est dans les cieux ».
+4:2–23 | Évodie et Syntyche ; « réjouissez-vous » ; le contentement ; enfin le reçu.
+@themes
+LA JOIE, plus dense qu'ailleurs chez Paul, et écrite d'une prison en attente d'un verdict capital.
+LE PARTENARIAT (koinōnia), avec de l'argent derrière le mot.
+L'HUMILITÉ et les sentiments du Christ, donnés pour régler les querelles.
+LA CITOYENNETÉ : la vraie patrie est dans les cieux.
+LE CONTENTEMENT, « soit par la vie, soit par la mort ».
+LA SOUFFRANCE comme don (1:29).
+@words
+<em>chara</em> · joie
+<em>koinōnia</em> · partenariat
+<em>doulos</em> · esclave
+<em>episkopos</em> · surveillant
+<em>diakonos</em> · serviteur
+<em>apokaradokia</em> · vive attente
+<em>politeuomai</em> · vivre en citoyen
+<em>splanchna</em> · entrailles, tendresse
+@people
+Paul
+Timothée
+{jesus}
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. Le texte est sûr ; seul l'ordre des versets 16-17 diffère dans la tradition byzantine. Les vraies questions sont littéraires : 2:6-11 est-il un hymne cité (on l'admet largement), et la rupture de 3:1 marque-t-elle la jointure de deux ou trois billets ?
+@forward
+Les Philippiens portent la christologie la plus haute de Paul, en poème. Le Christ, « existant en forme de Dieu », n'a pas regardé l'égalité avec Dieu comme une chose à saisir, s'est vidé lui-même en prenant la forme d'esclave, obéissant jusqu'à la mort de la croix, puis élevé et doté du nom devant lequel tout genou fléchit, ce qu'Ésaïe 45:23 dit de Jéhovah. Le chapitre 1 en donne le versant personnel : vivre, c'est Christ, et mourir est un gain.
+@debates
+D'OÙ la lettre fut écrite, et donc quand. Est-elle UNE lettre ou plusieurs (3:1) ? 2:6-11 est-il un hymne, et le mot de 2:6 signifie-t-il ne pas SAISIR une égalité qu'il n'avait pas, ou ne pas s'AGRIPPER à celle qu'il avait, l'un des mots les plus lourds de conséquences du Nouveau Testament ? L'objet de la querelle d'Évodie et Syntyche, et le « compagnon de joug » de 4:3. La bibliothèque rapporte les positions et ne vote pas.

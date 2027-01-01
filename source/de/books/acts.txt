@@ -1,0 +1,53 @@
+@desc
+Apostelgeschichte: von Jerusalem nach Rom. Titel, Verfasser, Datierung, Aufbau, große Themen und offene Fragen.
+@names
+Πράξεις Ἀποστόλων (Praxeis Apostolōn) — „Taten von Aposteln“, in den ältesten Handschriften ohne Artikel. <em>Praxeis</em> war ein gewöhnlicher Buchtitel für die Taten eines Helden. Er ist ungenau, und das wusste man immer: Nur Petrus und dann Paulus bekommen Raum, mehrere verschwinden nach Kapitel 1, und der Handelnde, den das Buch immer nennt, ist der heilige Geist. Der Titel stammt nicht vom Verfasser.
+@tagline
+Die einzige Fortsetzung der Bibel und ihre Angel: wie aus etwa hundertzwanzig verängstigten Leuten in einem Obergemach Jerusalems in dreißig Jahren ein Glaube wurde, der in der Hauptstadt der Welt gepredigt wird.
+@genre
+GESCHICHTSERZÄHLUNG in griechischer Art, Band zwei des mit Lukas beginnenden Werks: Widmung, Synchronismen mit Kaisern und Statthaltern, Reden an den Wendepunkten (rund ein Drittel), Seefahrten, Prozesse und Reisetagebuch. Ohne es wäre der Weg vom leeren Grab zu den Paulusbriefen fast dunkel.
+@canon
+Das FÜNFTE Buch des Neuen Testaments zwischen Evangelien und Briefen, deren vorausgesetzte Geschichte es liefert. In griechischen Handschriften reist es oft nicht mit Lukas, sondern mit den katholischen Briefen: Die zwei Hälften wurden früh getrennt.
+@author
+Ungenannt; nach früher, unangefochtener Überlieferung LUKAS (das Vorwort verweist auf den ersten Band und denselben Theophilus). Das eigentümlichste Indiz: Ab 16:10 wechselt die Erzählung ohne Erklärung in die erste Person Plural (die „Wir“-Stücke), als wäre der Schreiber in Troas dazugestoßen: Augenzeugensignatur oder Konvention der Seefahrtserzählung. Lukas ist „der geliebte Arzt“ (Kolosser 4:14).
+@date
+Umstritten über rund vierzig Jahre. Früh (62-64): Das Buch endet mit dem lebenden Paulus, ohne seinen Tod, den Fall Jerusalems oder Neros Verfolgung. Mehrheit (80-85): Benutzung des Markus und ein Evangelium, das auf den Fall zurückzuschauen scheint. Spät (110-120): mögliche Kenntnis von Josephus und Paulusbriefen. Das Buch nennt kein Jahr.
+@place
+Unbekannt (Rom, Antiochia, Ephesus, Achaja). Klar ist der Horizont: Die Geschichte endet in Rom, worauf sie seit 1:8 zielt.
+@audience
+Theophilus, ein Gönner, ein Suchender oder ein Name für jeden Gottliebenden, und darüber hinaus griechische Leser, die Gewissheit brauchten, dass der Glaube auf Belegen ruht, und wie eine jüdische Messiasbewegung voller Nichtjuden wurde, ohne aufzuhören, die Schriften Israels zu erfüllen. Oft vermutet man auch römische Behörden: Beamter um Beamter findet nichts Strafbares.
+@structure
+1:1-2:47 | Jerusalem, wartend und dann erfüllt: Himmelfahrt, der zwölfte Apostel, Pfingsten.
+3:1-7:60 | Die Jerusalemer Gemeinde: Zeichen, Verhaftungen, erste Gütergemeinschaft, erster Streit, erstes Blut: Stephanus.
+8:1-12:25 | Judäa und Samaria: die Zerstreuung, Philippus und der Äthiopier, Damaskus, Kornelius, Petrus entkommt Herodes.
+13:1-20:38 | Zu den Völkern: drei Reisen von Antiochia, das Konzil, dass Nichtjuden nicht Juden werden müssen, Gemeinden in Asien und Griechenland.
+21:1-28:31 | Verhaftung, Prozesse, Rom: Berufung an den Kaiser, Schiffbruch vor Malta, zwei Jahre Lehre „mit allem Freimut, ungehindert“, das letzte Wort.
+@themes
+DER HEILIGE GEIST als eigentliche Hauptperson: ausgegossen, wehrend, sendend; die Taten der Apostel lesen sich als Taten des Geistes.
+ZEUGNIS: Der ganze apostolische Anspruch ruht auf Männern, die gesehen haben; das Wort beginnt hier seinen Weg zum „Märtyrer“.
+DAS WORT BREITET SICH AUS: Zwischenbilanzen gliedern das Buch; die Handlung misst sich in Geographie.
+DIE NATIONEN und der Preis ihrer Aufnahme: der Streit, der die Gemeinde fast zerriss, in Kapitel 15 entschieden.
+GOTTES PLAN und menschlicher Widerstand: Lukas' kleines beharrliches „es muss“.
+GEBET und die darin getroffenen Entscheidungen: Man wartet, betet, fastet und legt die Hände auf vor jeder Wende.
+@words
+<em>tekmērion</em> · Beweis
+<em>martys</em> · Zeuge
+<em>homothymadon</em> · einmütig
+<em>klēros</em> · Los, Anteil
+<em>chronos</em> · Zeit
+<em>kairos</em> · Zeitpunkt
+<em>episkopē</em> · Aufseheramt
+<em>kardiognōstēs</em> · Herzenskenner
+@people
+Petrus
+Matthias
+Theophilus
+Judas Iskariot
+Maria
+Jesus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. ⚠ Die Apostelgeschichte ist textlich das unruhigste Buch des Neuen Testaments: Neben dem alexandrinischen Text steht der sogenannte WESTLICHE, vor allem der Codex Bezae (5. Jahrhundert), rund 8,5 % LÄNGER, mit zusätzlichen Namen, Motiven, Reisewegen und Einzelheiten. Alte Überlieferung oder späterer Ausbau? Offen. Die Übersetzung folgt dem kritischen Text und vermerkt die wichtigen westlichen Lesarten.
+@forward
+Der Jesus dieses Buches ist abwesend und überall. Er wird in Kapitel 1 aufgenommen und handelt dann fast auf jeder Seite: Man verkündet ihn als den Gekreuzigten, den Gott zu „Herrn und Christus“ gemacht hat (2:36); er steht beim Tod des Stephanus (7:56); er hält Saulus auf und macht sich mit den Verfolgten eins („warum verfolgst du mich?“, 9:4); sein Name heilt. Der erste Satz setzt den Rahmen: Das Evangelium war, was Jesus BEGANN zu tun und zu lehren, dieser Band setzt fort, und jede seiner Predigten handelt von einer Auferstehung, die jemand gesehen zu haben behauptet.
+@debates
+Die VERFASSERSCHAFT und die „Wir“-Stücke. Das DATUM, wo das abrupte Ende das stärkste und meistumstrittene Argument ist. Die HISTORISCHE ZUVERLÄSSIGKEIT: Lokale Einzelheiten (Amtstitel, Häfen, Winde, die Gallio-Inschrift in Delphi) bestätigen sich oft, das Apostelkonzil aber lässt sich schwer mit Galater 2 vereinbaren. Die REDEN: Wortlaut, Komposition wie bei Thukydides oder dazwischen. Und der WESTLICHE TEXT. Die Bibliothek berichtet und stimmt nicht ab.

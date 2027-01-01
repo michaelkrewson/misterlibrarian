@@ -1,0 +1,42 @@
+@desc
+Habacuc : le prophète qui discute avec Dieu ; « le juste vivra par sa fidélité ». Auteur, date, plan, thèmes et débats.
+@names
+<span class="bi-heb">חֲבַקּוּק</span> <span class="bi-tr">Chavaqquq</span> — « étreinte » ou, plus fort, « lutte », très probablement de <em>chabaq</em>, embrasser, saisir à bras-le-corps. ⚠ Le nom va au livre à merveille : Habacuc saisit Dieu et ne lâche pas avant d'avoir une réponse.
+Ἀμβακούμ (Ambakoum) — la Septante le garde huitième des Douze. ⚠ Sous ce nom grec, Habacuc figure dans le récit de « Bel et le Dragon », porté par les cheveux par un ange pour nourrir Daniel dans la fosse aux lions : légende, mais signe du lien que la tradition établissait avec l'âge des Chaldéens.
+@tagline
+Le prophète qui réplique. Seul des Douze, son livre n'est pas un message de Dieu au peuple mais un DIALOGUE avec Dieu sur la plus vieille des questions : si Dieu est juste, pourquoi l'injustice l'emporte-t-elle, et pourquoi le Dieu saint se sert-il d'une nation pire encore (Babylone) pour punir Juda ? Il finit non sur une solution mais sur la décision de se fier dans le noir, et donne au Nouveau Testament sa phrase la plus citée : « le juste vivra par sa fidélité » (2:4).
+@genre
+UNE DISPUTE suivie d'un PSAUME. Les chapitres 1 et 2 sont une argumentation (plainte, réponse, plainte, réponse) qui passe à cinq malheurs contre le tyran ; le chapitre 3 est un poème liturgique autonome, une théophanie avec suscription musicale (« sur Shigionoth »), trois <em>Sélah</em> et une note « au chef de chœur », signe qu'on le chantait au temple. ⚠ Habacuc est moitié procès, moitié hymne. Une partie de son hébreu est archaïque et des plus difficiles de la Bible.
+@canon
+HUITIÈME des DOUZE dans l'ordre hébreu. Trois chapitres, sans décalage de numérotation. ⚠ Le chapitre 3 a l'allure d'une composition séparée, et il est ABSENT du commentaire d'Habacuc trouvé à Qumrân (1QpHab), qui s'arrête à la fin du chapitre 2 : l'un des indices du débat.
+@author
+HABACUC « LE PROPHÈTE », dont on ne sait rien d'autre : ni père ni ville. Les notes cultuelles du chapitre 3 font penser à certains qu'il était chantre lévite attaché au sanctuaire. Il écrit quand Babylone se lève, contemporain de Jérémie et du jeune Daniel.
+@date
+Vers 605 av. J.-C., serrée par la crise sur laquelle tourne le livre. Il parle des CHALDÉENS comme d'une puissance montante que Dieu va lâcher (1:6) : les années après la victoire de Nabuchodonosor à Karkémish. Une minorité date la première plainte un peu plus tôt (la violence intérieure sous Yehoyaqim).
+@place
+JUDA dans ses dernières années libres, société pourrie par la violence, loi paralysée et justice tordue. La menace à l'horizon est BABYLONE, balayant l'étendue de la terre. Aucune ville n'est nommée : le drame est entre un prophète, son Dieu et un empire.
+@audience
+Quiconque a vu triompher les méchants et demandé où est Dieu. Habacuc ne gronde pas le peuple : il PARLE POUR lui et porte ses questions à Dieu. Son livre est écrit pour le croyant en temps sombre.
+@structure
+1:1–2:1 | LE DIALOGUE : première plainte (jusqu'à quand la violence en Juda ?) ; réponse (je vais susciter les Chaldéens) ; seconde plainte, plus dure (comment des yeux purs se servent-ils d'une nation pire ?) ; et le prophète monte à son poste de garde.
+2:2-20 | LA RÉPONSE ET LES CINQ MALHEURS : « Écris la vision [...] le juste vivra par sa fidélité » ; puis cinq « Malheur » sur le tyran chaldéen, et la vision de la terre remplie de la connaissance de la gloire de Jéhovah.
+3 | LE PSAUME : Dieu marche depuis le sud dans la tempête pour sauver son peuple ; et le plus haut accent de foi de la Bible : même si le figuier ne fleurit pas, le prophète exultera en Jéhovah.
+@themes
+LA THÉODICÉE : le problème du mal posé plus nûment qu'ailleurs chez les prophètes : « Tes yeux sont trop purs pour regarder le mal » (1:13) ; pourquoi alors ? Habacuc ne résout pas, il tient ensemble la sainteté de Dieu et son apparente inaction.
+LA FOI DANS LE NOIR : la réponse n'est pas une explication mais une posture : « le juste vivra par sa fidélité » (2:4). Ce que le chapitre 3 met en acte.
+LE PROPHÈTE QUI ARGUMENTE : il légitime la plainte franche. Il n'est pas puni d'interroger Dieu : il reçoit réponse. Avec Job et les psaumes de lamentation, c'est la permission de porter à Dieu les questions les plus dures.
+LA SOUVERAINETÉ DE DIEU SUR L'EMPIRE : « je vais susciter les Chaldéens » : le Dieu d'une petite nation est aussi celui des grands prédateurs, et il tient Babylone coupable de son orgueil.
+L'ADORATEUR DE SES ARMES : Babylone sacrifie à son filet (1:16), sa force est son dieu (1:11) : la divinisation de la violence, que démontent les malheurs du chapitre 2.
+@words
+<em>massa</em> · charge, oracle
+<em>chamas</em> · violence
+<em>tsur</em> · rocher
+@people
+Habacuc
+Chaldéens
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre). ⚠ L'hébreu d'Habacuc va du clair (le dialogue) au plus difficile de la Bible (la poésie du chapitre 3 et le fameux verset 1:11). La traduction suit le texte massorétique là où il est dur, sans corriger vers un sens plus lisse, et signale l'incertitude. En 2:4, le choix entre « foi » et « fidélité » (le même mot, <em>emunah</em>) est la question d'interprétation elle-même ; on lit ici « fidélité ».
+@forward
+Habacuc donne au Nouveau Testament sa clé de voûte. ⚠ « Le juste vivra par sa fidélité » (2:4) est cité TROIS fois, sous la forme grecque « par la foi » : Romains 1:17 (thèse de toute la lettre), Galates 3:11 et Hébreux 10:38, et sa redécouverte par Luther alluma la Réforme. Paul cite aussi 1:5 à Antioche (Actes 13:41) en avertissement. Et le mouvement du livre, du cri « jusqu'à quand ? » à « j'exulterai en Jéhovah », trace la forme de la foi que le Nouveau Testament demande : la confiance en un salut certain et pas encore vu.
+@debates
+L'UNITÉ : le psaume du chapitre 3 est-il d'Habacuc ou un ajout liturgique (titre séparé, langue archaïque, absence du commentaire de Qumrân) ? LA DATE et l'ordre des plaintes : la première vise-t-elle les Chaldéens, et « méchant » et « juste » sont-ils des nations ou des groupes en Juda ? LE SENS DE 2:4 : foi ou fidélité, et la foi de qui ? Et la croix de 1:11.

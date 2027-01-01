@@ -1,0 +1,47 @@
+@desc
+Sacharja: acht Nachtgesichte und der demütige König. Titel, Verfasser, Datierung, Aufbau, große Themen und Debatten.
+@names
+<span class="bi-heb">זְכַרְיָה</span> <span class="bi-tr">Secharja</span> — „Jehova gedenkt“, von <em>sachar</em>. Ein Programm für ein Buch der Wiederherstellung: Gott hat NICHT vergessen. ⚠ Zugleich einer der häufigsten Namen des Alten Testaments (rund dreißig Männer), was Matthäus 23:35 so verwickelt macht.
+Ζαχαρίας (Zacharias) — der elfte der Zwölf. ⚠ So heißt im Neuen Testament auch der Vater Johannes des Täufers (Lukas 1) und der Sacharja, den Jesus zwischen Tempel und Altar ermordet nennt (Matthäus 23:35), seit zweitausend Jahren erörtert, denn der Märtyrer in 2. Chronik 24 ist ein ANDERER, Sohn Jojadas.
+@tagline
+Der Prophet, der das Zeitalter der Apokalyptik eröffnet. Haggais genauer Zeitgenosse in den Trümmern von 520, antwortet er auf dieselbe Mutlosigkeit mit ACHT NACHTGESICHTEN, gedeutet vom „Engel, der mit mir redete“. Die zweite Buchhälfte liefert dann den Passionsberichten mehr Bilder als jeder Prophet außer Jesaja: den König auf dem Esel, die dreißig Silberlinge, den Durchbohrten, den geschlagenen Hirten.
+@genre
+PROPHETIE und APOKALYPTIK: die erste durchgehaltene Apokalypse des Alten Testaments. Kapitel 1-6 die acht Gesichte; 7-8 Prosasprüche über Fasten und Wiederherstellung; 9-14 (oft „Deuterosacharja“) lange dichterische „Lasten“ über einen kommenden König, einen geschlagenen Hirten und die letzte Schlacht um Jerusalem. Deuteengel, farbige Pferde, himmlischer Hof und „Wie lange?“ sind das Muster für Daniel und die Offenbarung.
+@canon
+Das elfte der ZWÖLF und bei Weitem das längste und vielschichtigste (vierzehn Kapitel). Mit Haggai eines der zwei Bücher der Tempelwiederherstellung (Esra 5:1; 6:14). Die Kapitel 9-14 sind nach Jesaja der meistzitierte Prophetentext in der Passion.
+@author
+SACHARJA, Sohn Berechjas, Sohn Iddos, Priester und Prophet (Nehemia 12:4, 16). ⚠ Die Verfasserschaft von 9-14 ist die klassische kritische Frage: anderer Stil, fehlende Datierung, verschobene Anliegen ließen viele eine oder mehrere spätere Hände annehmen, andere die Entwicklung eines Propheten. Die Gesichte in 1-8 datiert das Buch selbst auf 520-518 v. Chr.
+@date
+Die datierten Gesichte fallen in 520-518, zweites bis viertes Jahr Darius' I., zwischen Haggais Sprüche eingeschoben. Die undatierten Lasten in 9-14 setzen die meisten deutlich später an, manche in griechische Zeit.
+@place
+JERUSALEM und die Provinz Jehud, während der Zweite Tempel wächst. In den Gesichten weitet sich der Blick auf die ganze Erde, von himmlischen Reitern durchstreift und vor einem himmlischen Hof gewogen.
+@audience
+Der heimgekehrte Rest, arm und klein, umgeben von sorglosen Reichen, während Zion in Trümmern liegt, dem Gesicht um Gesicht sagt, der Himmel habe ihn nicht vergessen, Gott eifere für Zion, und der Tempel sei der Angelpunkt einer kosmischen Wiederherstellung.
+@structure
+1 | AUFRUF UND ERSTES GESICHT: Kehrt um zu mir, und ich kehre zu euch um (1:3); die Reiter unter den Myrten, die ruhende Erde, das „Wie lange?“ des Engels und Gottes Eifer für Zion.
+2-6 | DIE ÜBRIGEN GESICHTE: die Messschnur; der Hohepriester Josua neu gekleidet und der „Spross“; der goldene Leuchter und die zwei Ölbäume (Nicht durch Macht und nicht durch Kraft, sondern durch meinen Geist); die fliegende Buchrolle; die Frau im Scheffel nach Babylon; die vier Wagen; die Krönung des Sprosses.
+7-8 | FASTEN UND WIEDERHERSTELLUNG: Soll man den Tempelfall weiter betrauern? Die Frage wird zum Spruch über wahres Recht und zur Schau eines so gesegneten Jerusalem, dass zehn Männer aller Sprachen den Rockzipfel eines Juden fassen.
+9-11 | DER KOMMENDE KÖNIG UND DIE HIRTEN: Dein König kommt zu dir, demütig und auf einem Esel (9:9); der nichtige Hirte; die dreißig Silberstücke (11:12-13).
+12-14 | DIE LETZTE LAST: Sie werden auf den blicken, den sie durchbohrt haben (12:10); Schlage den Hirten, dann zerstreut sich die Herde (13:7); eine Quelle gegen Sünde; und die Schlacht des letzten Tages, nach der Jehova König über die ganze Erde ist (14:9).
+@themes
+„KEHRT UM ZU MIR“: die gegenseitige Umkehr als Herz der Buße, von Gott selbst angestoßen.
+DIE UNSICHTBARE REGIERUNG: Hinter der kleinen Politik einer persischen Provinz steht ein himmlischer Hof.
+EIFER FÜR ZION: Gottes Eifer, so oft Gerichtsfeuer, wird schützend (1:14).
+„NICHT DURCH MACHT“: Tempel und Wiederherstellung vollendet Gottes Geist (4:6): die theologische Mitte der Gesichte.
+SPROSS UND DURCHBOHRTER KÖNIG: der messianische Faden von Serubbabel zum Spross, zum demütigen König, zum verkauften Hirten und zum Durchbohrten.
+@words
+<em>schuv</em> · umkehren
+<em>hadas</em> · Myrte
+<em>nicham</em> · trösten
+<em>qav</em> · Messschnur
+@people
+Sacharja
+Darius I.
+Serubbabel
+Josua
+@source
+Aus dem punktierten hebräischen masoretischen Text übersetzt (in der Ausgabe von Mechon-Mamre). In den Gesichten (1-8) ist das Hebräisch meist klar, in den Lasten (9-14) deutlich schwerer, stellenweise dunkel, mit abweichenden alten Übersetzungen. Kapitel 1 hat zwei <em>ketiv/qere</em>-Paare, und das Gesicht von den vier Hörnern ist hebräisch 2:1-4, in den üblichen Bibeln 1:18-21, denen hier gefolgt wird. Die Übersetzung hält den Faden von <em>schuv</em>, die Myrten und den Deuteengel fest und unterscheidet <em>qin'a</em> (Eifer) von <em>qina</em> (Klage).
+@forward
+Kein Prophet außer Jesaja speist die Passion mehr. Aus Sacharja stammen der EINZUG (9:9; Matthäus 21:5), die DREISSIG SILBERSTÜCKE (11:12-13; Matthäus 27:9), „sie werden auf den sehen, den sie DURCHBOHRT haben“ (12:10; Johannes 19:37) und „Schlagt den HIRTEN“ (13:7; Matthäus 26:31, in Gethsemane). Deuteengel und „Wie lange?“ werden Mobiliar der Offenbarung, und 1:3 ist der Bußruf im Kleinen. Der als Priesterkönig gekrönte Spross verbindet Haggais Serubbabel mit dem Messias des Neuen Testaments.
+@debates
+DIE EINHEIT: Sind 9-14 Sacharjas späteres Werk oder ein „Deuterosacharja“? DIE CRUX MATTHÄUS 23:35: „Sacharja, Sohn Berechjas“, im Tempel ermordet, wo der Märtyrer aus 2. Chronik 24 Sohn Jojadas war: Verwechslung, verlorene Tradition oder Textversehen? DIE PFERDEFARBEN und der Mann unter den Myrten. Und die Deutung der Hirten- und Durchbohrten-Sprüche, christlich messianisch, jüdisch anders gelesen.

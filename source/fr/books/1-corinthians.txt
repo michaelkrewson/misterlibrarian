@@ -1,0 +1,54 @@
+@desc
+1 Corinthiens : divisions, scandales, amour et résurrection. Auteur, date, plan, grands thèmes et questions débattues.
+@names
+Πρὸς Κορινθίους Α (Pros Korinthious A) — « Aux Corinthiens, 1 ». La numérotation, commode et tardive, trompe un peu : Paul mentionne en 5:9 une lettre antérieure perdue. Ce que la Bible appelle 1 Corinthiens est donc au moins la deuxième, et la correspondance compta sans doute quatre lettres et plusieurs visites.
+@tagline
+Le livre le plus pratique du Nouveau Testament : un pasteur qui répond au désordre réel d'une assemblée (clans, procès, scandale, viandes, sexe, argent, culte) et, au milieu du ménage, le chapitre de l'amour et le plus ancien récit écrit du dernier repas.
+@genre
+UNE LETTRE, très visiblement : elle répond à un rapport oral (des gens de Chloé, 1:11) et à des questions écrites, d'où les « pour ce qui est de » qui ouvrent les sections (7:1, 8:1, 12:1, 16:1). C'est entendre un seul côté d'une conversation : il faut reconstituer les questions d'après les réponses.
+@canon
+SEPTIÈME livre du Nouveau Testament, deuxième lettre de Paul par la longueur. Son influence dépasse ses affaires de ménage : le chapitre 13 se lit aux mariages, le 11 conserve le plus ancien récit du repas du Seigneur, le 15 la plus ancienne formule sur la résurrection, que Paul dit avoir « reçue », donc antérieure à la lettre.
+@author
+PAUL, sans conteste, avec SOSTHÈNE nommé à la première ligne, peut-être le chef de synagogue battu à Corinthe (Actes 18:17). En 16:21, Paul prend la plume pour la salutation : le reste fut dicté.
+@date
+Vers 54-55, d'Éphèse (« je resterai à Éphèse jusqu'à la Pentecôte », 16:8). ⚠ Elle s'appuie sur la date la plus ferme du Nouveau Testament : une inscription de Delphes fixe à 51-52 le proconsulat de GALLION, devant qui Paul fut traîné à Corinthe (Actes 18:12-17).
+@place
+ÉPHÈSE.
+@audience
+L'assemblée fondée par Paul vers 50 dans une colonie romaine d'à peine un siècle, peuplée largement d'affranchis, enrichie par le trafic de deux ports. Un chef de synagogue et un trésorier de la ville y côtoyaient des esclaves et des journaliers, dans une maison dont la salle à manger recevait peut-être douze personnes, les autres restant dans la cour. Plusieurs problèmes de la lettre tiennent à ce plan de maison.
+@structure
+1:1–4:21 | Les clans (« Moi, je suis de Paul ») : Paul démonte la sagesse et le prestige que les partis se disputent.
+5:1–6:20 | Les scandales rapportés : un inceste toléré avec fierté, des procès entre croyants, le recours aux prostituées.
+7:1–11:1 | Les questions écrites : mariage et célibat ; les viandes offertes aux idoles et les droits que Paul n'exerce pas.
+11:2–14:40 | Le culte : la coiffure des femmes, le repas du Seigneur, les dons spirituels, L'AMOUR et la parole ordonnée.
+15:1–58 | La résurrection : le plus ancien credo conservé et le corps spirituel.
+16:1–24 | La collecte, les projets, les salutations et une signature de la main de Paul.
+@themes
+LA CROIX contre le prestige : le solvant que Paul applique ensuite à tous les problèmes.
+LE CORPS, métaphore maîtresse : l'assemblée, le pain, le corps du croyant, la résurrection.
+LA LIBERTÉ bornée par l'amour : tout est permis, mais tout n'édifie pas.
+L'AMOUR, mesure de tout, placé au milieu d'une dispute sur les dons spirituels.
+LA RÉSURRECTION du corps, contre une assemblée qui semble se croire déjà arrivée.
+L'ORDRE : « Dieu n'est pas un Dieu de désordre ».
+@words
+<em>ekklēsia</em> · assemblée
+<em>schisma</em> · division
+<em>sophia</em> · sagesse
+<em>mōria</em> · folie
+<em>skandalon</em> · pierre d'achoppement
+<em>stauros</em> · croix
+<em>charisma</em> · don
+<em>koinōnia</em> · communion
+<em>kauchaomai</em> · se glorifier
+@people
+Paul
+Apollos
+Pierre
+Sosthène
+Chloé
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. La lettre est bien attestée (P46, vers 200). Au verset 2, le plus ancien texte place « sanctifiés en Christ Jésus » avant « qui est à Corinthe », ordre maladroit que des copistes ont rectifié et que cette traduction conserve. ⚠ Les deux problèmes célèbres viennent plus loin : 14:34-35, sur le silence des femmes, change de place dans les manuscrits occidentaux, ce que certains tiennent pour la marque d'une interpolation ; et 15:51 varie selon les témoins.
+@forward
+La lettre a le moins de récit et parmi les plus anciennes traditions. Le chapitre 1 pose les termes : nous prêchons Christ crucifié, scandale et folie, et ce crucifié est « puissance de Dieu et sagesse de Dieu ». Le chapitre 11 transmet les paroles sur le pain et la coupe. Le 15 cite une formule plus ancienne que tout évangile : Christ est mort pour nos péchés, a été enseveli, relevé le troisième jour, et il est apparu à Céphas, aux douze, puis à plus de cinq cents à la fois, dont la plupart vivent encore : invitation à aller leur demander.
+@debates
+« Moi, je suis de Christ » (1:12) : quatrième clan ou réplique de Paul ? Qui étaient les « sages » adversaires. 14:34-35 est-il de Paul, et comment l'accorder avec 11:5, où les femmes prient et prophétisent ? Le baptême « pour les morts » (15:29), sur lequel on compte plus de trente explications sans accord. Combien de lettres et de visites. La bibliothèque rapporte les positions et ne vote pas.

@@ -1,0 +1,49 @@
+@desc
+Galates : la justification par la foi et la liberté. Auteur, date, plan, grands thèmes et questions débattues.
+@names
+Πρὸς Γαλάτας (Pros Galatas) — « Aux Galates ». ⚠ Le nom est une vraie énigme, car « Galatie » désignait à la fois la région du centre de l'Asie Mineure peuplée de GAULOIS, tribus celtes venues au IIIe siècle avant notre ère, et la PROVINCE romaine du même nom, qui descendait jusqu'aux villes du premier voyage de Paul. Le choix décide de la date, et la question n'a jamais été tranchée.
+@tagline
+La lettre la plus courroucée du Nouveau Testament, celle qui a décidé ce que serait le christianisme : une défense brève et ardente de l'idée que les non-Juifs sont justifiés par la foi sans devenir d'abord Juifs. Luther l'appelait son épouse.
+@genre
+UNE LETTRE, la plus polémique de Paul et la seule SANS action de grâces : elle passe de « grâce à vous » à l'étonnement. Elle suit la forme d'une plaidoirie : accusation, autobiographie comme preuve, argument scripturaire, conséquences pratiques.
+@canon
+NEUVIÈME livre du Nouveau Testament. Son influence dépasse de loin ses six chapitres : le plus bref exposé complet de la justification par la foi, la semence des Romains, le texte du commentaire de Luther, la source du « fruit de l'Esprit » et de « il n'y a plus ni Juif ni Grec » (3:28).
+@author
+PAUL, sans conteste et très personnel : il prend lui-même la plume à la fin et commente son écriture (« Voyez avec quelles grandes lettres », 6:11), mauvaise vue, insistance, ou les deux.
+@date
+⚠ Soit vers 48, soit au milieu des années 50 : la question de date la plus aiguë chez Paul. Dans l'hypothèse « sud » (la province), c'est peut-être sa PREMIÈRE lettre conservée, juste avant le concile d'Actes 15, dont elle ne cite jamais la décision. Dans l'hypothèse « nord » (les hauts plateaux celtes), elle voisine avec les Romains, dont elle annonce l'argument en plus rude.
+@place
+Inconnu : Antioche, Éphèse, Corinthe ou la Macédoine, selon la date.
+@audience
+Des assemblées fondées par Paul, où des missionnaires judéo-chrétiens rivaux, le « parti de la circoncision » (les JUDAÏSANTS), enseignaient qu'il fallait être circoncis et garder la loi de Moïse pour appartenir pleinement au peuple de Dieu. Ils tenaient, semble-t-il, l'autorité de Paul pour seconde, d'où son démenti répété dès la première phrase.
+@structure
+1:1–10 | Pas d'action de grâces : un autre évangile qui n'en est pas un, le double anathème.
+1:11–2:21 | L'autobiographie comme preuve : la révélation, l'Arabie, la visite à Céphas, l'accord de Jérusalem, l'affrontement d'Antioche.
+3:1–4:31 | L'argument de l'Écriture : Abraham a cru ; la loi gardienne jusqu'à la foi ; fils et non esclaves ; Agar et Sara.
+5:1–6:10 | La liberté et son but : les œuvres de la chair et le fruit de l'Esprit ; porter les fardeaux les uns des autres.
+6:11–18 | Le post-scriptum en grandes lettres : la croix, la création nouvelle, les marques de {jesus}.
+@themes
+LA JUSTIFICATION PAR LA FOI, dite pour la première fois dans le feu d'un combat (2:16).
+LA LIBERTÉ : « c'est pour la liberté que Christ nous a libérés » (5:1).
+LA SEULE BONNE NOUVELLE, à laquelle toute autre se mesure, même venant d'un ange.
+LES NATIONS admises sans conversion au judaïsme : la question pratique que la lettre doit régler.
+L'ESPRIT contre LA CHAIR : la réponse à ceux qui craignent que la liberté mène au désordre.
+UN EN CHRIST : ni Juif ni Grec, ni esclave ni libre, ni homme ni femme.
+@words
+<em>euangelion</em> · bonne nouvelle
+<em>anathema</em> · anathème
+<em>aiōn</em> · époque
+<em>ioudaismos</em> · judaïsme
+<em>apokalypsis</em> · révélation
+<em>doulos</em> · esclave
+<em>charis</em> · grâce
+@people
+Paul
+Pierre
+Jacques, frère du Seigneur
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. La lettre est bien attestée (P46). Son grec est le plus rude de Paul : phrases rompues, et 2:14-21 glisse d'un reproche cité à un raisonnement sans marquer la fin de la citation ; la traduction, comme la plupart, laisse la couture visible.
+@forward
+Le Christ des Galates se définit par ce qu'il a ACCOMPLI. Il « s'est donné lui-même pour nos péchés, afin de nous arracher à la présente époque mauvaise » (1:4). C'est en lui que Paul a été crucifié : « ce n'est plus moi qui vis, mais c'est Christ qui vit en moi » (2:20) ; il est devenu malédiction pour nous ; il est la descendance promise à Abraham, le Fils envoyé quand vint la plénitude du temps. Si la justice venait par la loi, « Christ est donc mort pour rien » (2:21).
+@debates
+QUELLE GALATIE, et donc quelle DATE. Comment Galates 2:1-10 se rapporte au concile d'Actes 15. Foi EN Christ ou fidélité DU Christ (2:16). Où s'arrête le reproche adressé à Pierre. Et ce que désignent les « œuvres de loi » : l'effort moral en général, ou les marques de frontière (circoncision, aliments, sabbat), lecture de la « nouvelle perspective ». La bibliothèque rapporte les positions et ne vote pas.

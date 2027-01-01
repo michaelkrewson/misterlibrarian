@@ -1,0 +1,47 @@
+@desc
+Markus: das kürzeste und wohl älteste Evangelium. Verfasser, Datierung, Aufbau, große Themen und offene Fragen.
+@names
+Κατὰ Μᾶρκον (Kata Markon) — „nach Markus“, der überlieferte Titel. Das Buch nennt keinen Verfasser; die Zuschreibung ist alt und von außen. Sein eigenes Anfangswort <em>euangelion</em> („gute Botschaft“) gab sehr wahrscheinlich der Gattung den Namen.
+@tagline
+Das kürzeste, schnellste und wohl älteste der vier Evangelien: ein atemloser Bericht von Jesus in Aktion, fast ohne Lehrreden und mit einem unermüdlichen Wort: „sogleich“.
+@genre
+EIN EVANGELIUM, eine neue Form, die Markus vielleicht erfunden hat: keine antike Biographie, keine Chronik, sondern eine theologische Erzählung von Leben, Tod und Auferstehung Jesu, geschrieben, um zu verkünden. Das handlungsreichste der vier: viele Wunder und Bewegung, wenig Rede.
+@canon
+In der überlieferten Reihenfolge das zweite Evangelium, nach der Mehrheit der Forschung aber das ZUERST geschriebene und eine Hauptquelle von Matthäus und Lukas.
+@author
+Nach starker früher Überlieferung JOHANNES MARKUS, Begleiter des Petrus und früher des Paulus und Barnabas (Apostelgeschichte 12:12, 25; 13:13; 1. Petrus 5:13). Papias, um 130, der eine ältere Quelle zitiert („den Ältesten“), sagt, Markus sei der DOLMETSCHER des Petrus gewesen und habe „genau aufgeschrieben, woran er sich erinnerte“, „wenn auch nicht in Ordnung“. Im Grunde also die Erinnerungen des PETRUS, von seinem Gehilfen aufgeschrieben, was zu den lebendigen Einzelheiten und dem wenig schmeichelhaften Petrusbild passt.
+@date
+Meist um 65-70, nahe am Tod von Petrus und Paulus in Rom und am jüdischen Krieg, der 70 den Tempel zerstörte. Wenige plädieren für die 50er Jahre. In jedem Fall früh.
+@place
+Nach der Überlieferung ROM, für Nichtjuden. Dazu passt: Markus erklärt jüdische Bräuche (7:3), übersetzt aramäische Wörter und gebraucht auffallend viele lateinische Lehnwörter (Legion, Denar, Zenturio).
+@audience
+Heidenchristen, wohl unter Druck: eine Gemeinde, die die Geschichte eines leidenden Messias brauchte. Der Jesus des Markus wird ständig missverstanden, die Jünger versagen ständig: Das spricht zu Leuten, die lernen, dass Nachfolge des Gekreuzigten schwer ist.
+@structure
+1:1-13 | Der Anfang: keine Geburt, gleich Johannes der Täufer, Taufe und Versuchung in dreizehn Versen.
+1:14-8:26 | Wirken in Galiläa: ein Wirbel von Heilungen, Austreibungen, Gleichnissen und Menschenmengen und die wachsende Frage: Wer ist dieser?
+8:27-10:52 | Die Wende: Petrus bekennt „du bist der Christus“, Jesus richtet den Weg nach Jerusalem, kündigt dreimal seinen Tod an und bestimmt Größe als Dienst.
+11:1-16:8 | Jerusalem: Einzug, Tempel, letztes Mahl, Gethsemane, Prozess, Kreuz, leeres Grab. Das bisherige Lauftempo wird langsam.
+16:9-20 | Der längere Schluss: fehlt in den zwei ältesten vollständigen griechischen Bibeln, Ende des 2. Jahrhunderts bekannt, im kritischen Text in doppelten Klammern. Ein kürzerer Schluss, ebenfalls geklammert, steht zwischen 16:8 und 16:9.
+@themes
+DRINGLICHKEIT: das unablässige „sogleich“, ein Reich, das ohne Pause hereinbricht. Das Tempo ist Botschaft.
+DER LEIDENDE MESSIAS: Markus verweigert einen triumphierenden Christus. Fast die Hälfte des Buches ist der Kreuzweg, und der Höhepunkt ist nicht eine Erscheinung, sondern ein Hauptmann vor einem Toten: „Wahrhaftig, dieser Mensch war Gottes Sohn.“
+DAS MESSIASGEHEIMNIS: Jesus bringt immer wieder zum Schweigen, die ihn ausrufen wollen; seine Identität ist erst am Kreuz ganz sagbar.
+DIE VERSAGENDEN JÜNGER: Nirgends kommen die Zwölf schlechter weg: Sie verstehen nicht, schlafen, fliehen, Petrus verleugnet.
+VOLLMACHT über Krankheit, Dämonen, Sabbat, Sünde und Meer. Markus zeigt mehr, als er argumentiert.
+DIENST: Der Menschensohn ist nicht gekommen, um bedient zu werden, sondern um zu dienen und sein Leben als Lösegeld für viele zu geben (10:45).
+@words
+<em>euangelion</em> · gute Botschaft
+<em>euthys</em> · sogleich
+<em>basileia</em> · Königsherrschaft
+<em>exousia</em> · Vollmacht
+@people
+Jesus
+Johannes der Täufer
+Simon Petrus
+Kapernaum
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. ⚠️ Markus hat zwei der folgenreichsten Textfragen des Neuen Testaments: Stand in 1:1 „Sohn Gottes“ im ersten Satz? Und war Jesus in 1:41 „von ERBARMEN“ oder „von ZORN“ bewegt? Die Übersetzung entscheidet für die schwerere Lesart und erklärt sie in der Anmerkung. Sein SCHLUSS ist das größte Textproblem der Evangelien: Die ältesten Handschriften brechen bei 16:8 ab, die Frauen fliehen vom Grab, „denn sie fürchteten sich“; der längere Schluss (16:9-20) ist ein Zusatz, in den doppelten Klammern des kritischen Textes gedruckt, der kürzere daneben, mit den Zeugen für beide.
+@forward
+Markus IST ein Buch darüber, wer Jesus ist, und hält die Antwort absichtlich zurück. Die Dämonen wissen sie von der ersten Seite an, der Leser erfährt sie in Vers 1, die Menschen der Erzählung sehen sie erst am Ende: Das Bekenntnis, auf das alles zuläuft, kommt nicht von einem Jünger, sondern von einem römischen Henker vor einem Toten (15:39). Der Christus des Markus ist der Gekreuzigte: Die Herrlichkeit versteht man erst, wenn man das Kreuz gesehen hat.
+@debates
+Die VERFASSERSCHAFT ist nach antiken Maßstäben recht sicher, wenn auch die Kritik „Markus“ als Kürzel für eine Gemeinde versteht. Die lebendigen Fragen: der SCHLUSS (16:9-20 gilt fast allgemein als Zusatz; wollte Markus so abrupt enden, oder ging das Ende verloren?), die zwei großen VARIANTEN in 1:1 und 1:41 und die MARKUSPRIORITÄT (Mehrheit gegen die ältere Tradition eines ersten Matthäus). Die Bibliothek druckt den kritischen Text und legt die Lesarten dar, ohne abzustimmen.

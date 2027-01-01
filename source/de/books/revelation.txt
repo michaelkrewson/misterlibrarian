@@ -1,0 +1,57 @@
+@desc
+Offenbarung: die Enthüllung Jesu Christi, das Lamm und die neue Stadt. Verfasser, Datum, Aufbau und Debatten.
+@names
+Ἀποκάλυψις Ἰωάννου (Apokalypsis Iōannou) — „Offenbarung des Johannes“ nach den Handschriften; das Buch benennt sich nach seinen ersten Worten, „Offenbarung Jesu Christi“. <em>Apokalypsis</em> heißt ENTHÜLLUNG; „Katastrophe“ bedeutete das Wort erst später.
+@tagline
+Das letzte Buch der Bibel, das sie dort beendet, wo sie begann: Baum des Lebens, Strom und Gott bei seinem Volk. Dazwischen sieht ein Gefangener auf einer Insel den Thronsaal, ein geschlachtetes Lamm, würdig, die Buchrolle der Geschichte zu öffnen, und den Fall der Stadt, die die Welt beherrscht.
+@genre
+Drei Gattungen zugleich: eine APOKALYPSE (1:1) in der Linie Daniels und Sacharjas, eine PROPHETIE (1:3) zum Hören und Bewahren und ein BRIEF (1:4) an sieben wirkliche Gemeinden. Hunderte Anspielungen auf die hebräische Bibel und kein förmliches Zitat.
+@canon
+Das LETZTE Buch des Kanons und eines der zuletzt festgelegten. Im Westen früh anerkannt (Justin, Irenäus), im griechischen Osten lange bezweifelt, in der Peschitta nicht enthalten.
+@author
+Der Verfasser nennt sich „Johannes“ (1:9). Die Überlieferung seit dem 2. Jahrhundert sieht den APOSTEL. ⚠ Schon im 3. Jahrhundert schloss Dionysius von Alexandria aus dem Stil, das Evangelium stamme von anderer Hand, und schlug einen zweiten Johannes „von Patmos“ vor. Viele folgen ihm. Die Bibliothek geht von der Tradition aus, nennt die Alternative und stimmt nicht ab.
+@date
+Um 95, Ende der Regierung DOMITIANS (Irenäus), Mehrheit; eine Minderheit denkt an 68-70 unter Nero.
+@place
+PATMOS, eine kleine Felseninsel, „um des Wortes Gottes willen“ (1:9), wohl Verbannung. Die sieben Gemeinden liegen auf dem Festland: Ephesus, Smyrna, Pergamon, Thyatira, Sardes, Philadelphia, Laodizea.
+@audience
+Sieben wirkliche Gemeinden und durch sie alle: verlorene erste Liebe, Gefängnis, „Satans Thron“, eine „Isebel“, der Name, dass man lebe, und doch tot, Laodizeas Lauheit. Dahinter Kaiserkult und Zünfte.
+@structure
+1 | Vorwort und Vision: der Menschensohn unter sieben Leuchtern.
+2-3 | Die sieben Sendschreiben.
+4-5 | Der Thron und die versiegelte Rolle, die nur das Lamm öffnen kann.
+6-11 | Sieben Siegel und Posaunen; die zwei Zeugen.
+12-14 | Frau und Drache, die zwei Tiere, 666, das Lamm auf dem Berg Zion.
+15-16 | Die sieben Schalen und Harmagedon.
+17-18 | Der Fall Babylons.
+19-20 | Die Hallelujas, der Reiter auf dem weißen Pferd, die tausend Jahre, der große weiße Thron.
+21-22 | Neuer Himmel, heilige Stadt, Strom und Baum des Lebens, „Komm, Herr Jesus“.
+@themes
+WER WIRKLICH HERRSCHT: Der Thron kommt hier häufiger vor als im übrigen Neuen Testament.
+DAS GESCHLACHTETE LAMM: Angekündigt wird ein Löwe, Johannes sieht ein Lamm; es siegt durch Sterben.
+ZEUGNIS und AUSHARREN: „Sei treu bis zum Tod“ (2:10).
+DEM SIEGER: sieben Verheißungen, erfüllt in den letzten Kapiteln.
+BABYLON, Bild des Imperiums: „Geht aus ihr hinaus“.
+ALLES NEU (21:5), eine neu geschaffene Welt.
+@words
+<em>apokalypsis</em> · Enthüllung
+<em>arnion</em> · Lamm
+<em>nikaō</em> · siegen
+<em>martys</em> · Zeuge
+<em>kainos</em> · neu
+<em>thērion</em> · Tier
+<em>harmagedōn</em> · Harmagedon
+<em>hallēlouia</em> · Halleluja
+@people
+Johannes von Patmos
+Patmos
+Satan
+Michael
+Babylon
+das neue Jerusalem
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt, in den Anmerkungen mit anderen Ausgaben verglichen. ⚠ Das rauste Griechisch des Neuen Testaments, teils absichtlich (1:4). Erasmus hatte nur eine unvollständige Handschrift und übersetzte die letzten Verse aus dem Latein zurück: Daher „Buch des Lebens“ in 22:19 in der King James, wo die griechischen Zeugen „Baum des Lebens“ haben. Die Anmerkungen nennen auch den Adler in 8:13, „die ihre Gewänder waschen“ (22:14) und die Variante 616 in 13:18.
+@forward
+Das Buch ist „Offenbarung Jesu Christi“: treuer Zeuge, Löwe aus Juda, Wort Gottes, König der Könige, Morgenstern. Er erhält Gottes Titel: „Ich bin das Alpha und das Omega“ (1:8) kehrt im Mund des Kommenden wieder (22:13); das Lamm teilt den Thron und ist mit Gott der Tempel der Stadt (21:22). Am Ende steht das älteste christliche Gebet: „Komm, Herr Jesus.“
+@debates
+VERFASSER und DATUM. Vor allem: WIE LESEN, präteristisch, kirchengeschichtlich, futuristisch oder idealistisch, oft gemischt. Die TAUSEND JAHRE (20:1-6). Der erste Reiter, die zwei Zeugen, das Tier und Babylon. Und der TEXT. Die Bibliothek legt die Lesarten dar und stimmt nicht ab.
