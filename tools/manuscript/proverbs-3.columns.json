@@ -1,0 +1,15 @@
+{
+ "source": {
+  "record": "https://patrimoniodigital.ucm.es/s/patrimonio/item/22",
+  "photos": {
+   "x549.jpg": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:84:1:wdl_17841:img_0549/full/pct:100/0/default.jpg",
+   "x550.jpg": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:84:1:wdl_17841:img_0550/full/pct:100/0/default.jpg"
+  },
+  "what": "Hebrew Bible, Spain, 1280 (BH MSS 1). Images property of the Complutense University of Madrid, CC BY 4.0."
+ },
+ "half": 52,
+ "columns": {
+  "3": {"photo": "x549.jpg", "crop": [760, 2380, 2470, 4300], "ruling": [350, 1670, 115, 100, 1780, 1782], "count": 16},
+  "4": {"photo": "x550.jpg", "crop": [2080, 680, 3700, 2950], "ruling": [27, 1320, 75, 78, 2200, 2198], "count": 20, "fix": {"3": [27, 262, 1320, 268]}}
+ }
+}

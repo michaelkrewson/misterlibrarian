@@ -1,0 +1,320 @@
+# Proverbs 3 and the Madrid Hebrew Bible of 1280 (BH MSS 1): the left column of LoC image 0549 (3:1-16) and the
+# right column of image 0550 (3:17-35). Read against our Hebrew by eye: two shorter spellings (3:3, 3:17); the five
+# ketiv words stand in the line with their qere in the margin. Vowel points and accents were not compared.
+# Not checked by a Hebrew specialist.
+== 1 3:1 eq
+0 my son|hijo mío|mon fils = 0-1 | 0-1 | 0-1
+1 my teaching|mi enseñanza|mon enseignement = 5-6 | 4-5 | 4-5
+2 do not|no|ne … pas = 2-3 | 2 | 3
+3 forget|olvides|oublie = 4 | 3 | 2
+4 and my commandments|y mis mandamientos|et mes commandements = 7,12-13 | 6,10-11 | 6,11-12
+5 let it keep|guarde|qu’il garde = 8,11 | 7 | 7,10
+6 your heart|tu corazón|ton cœur = 9-10 | 8-9 | 8-9
+== 2 3:2 eq
+0 for|porque|car = 0 | 0 | 0
+1 length|largura|longueur = 1 | 1 | 3
+2 of days|de días|de jours = 2-3 | 2-3 | 4-5
+3 and years|y años|et des années = 4-5 | 4-5 | 6
+4 of life|de vida|de vie = 6-7 | 6-7 | 7-8
+5 and peace|y paz|et la paix = 8-9 | 8-9 | 9-10
+6 they will add|añadirán|ils ajouteront = 10-12 | 11 | 1-2
+7 to you|a ti|à toi = 13-14 | 10 | -
+== 3 3:3-4
+head: ‘Your neck’ is written with one letter fewer | «Tu cuello» se escribe con una letra menos | « Ton cou » est écrit avec une lettre de moins
+minor: The other words have the same letters as ours. The vowel points and accents were not compared one by one. | Las demás palabras tienen las mismas letras que las nuestras. Los puntos vocálicos y los acentos no se han comparado uno por uno. | Les autres mots ont les mêmes lettres que les nôtres. Les points-voyelles et les accents n’ont pas été comparés un à un.
+0 kindness|bondad|la bonté = 2 | 0-1 | 1-2
+1 and faithfulness|y la verdad|et la fidélité = 3-4 | 2-4 | 3-5
+2 let not|no|ne … pas = 0-1 | 5 | 0,6,8
+3 forsake you|te abandonen|t’abandonnent = 5-6 | 6-7 | 7
+4 bind them|átalas|attache-les = 7-8 | 8 | 9-10
+5 around|a|à = 9 | 9 | 11
+6 your neck|tu cuello|ton cou = 10-11 | 10-11 | 12-13
+7 write them|escríbelas|écris-les = 12-13 | 12 | 14-15
+8 on|en|sur = 14 | 13 | 16
+9 the tablet|la tabla|la tablette = 15-16 | 14-15 | 17-18
+10 of your heart|de tu corazón|de ton cœur = 17-19 | 16-18 | 19-21
+* 6 גרגרתיך 3:3 578-802
+sg: your neck | tu cuello | ton cou
+og: your neck | tu cuello | ton cou
+why: The manuscript leaves out a vav that our text has: גרגרתיך where we have גרגרותיך. It is the same word; only the spelling differs. | El manuscrito omite una vav que nuestro texto tiene: גרגרתיך donde nosotros tenemos גרגרותיך. Es la misma palabra; solo cambia la ortografía. | Le manuscrit omet une vav que notre texte a : גרגרתיך là où nous avons גרגרותיך. C’est le même mot ; seule l’orthographe change.
+== 4 3:4 eq
+0 and find|y halla|et tu trouveras = 0-1 | 0-1 | 0-2
+1 favor|favor|faveur = 2 | 2 | 3
+2 and insight|y perspicacia|et sens = 3,5 | 3,5 | 4,6
+3 good|buena|bon = 4 | 4 | 5
+4 in the eyes|a los ojos|aux yeux = 6-8 | 6-8 | 7-8
+5 of God|de Dios|de Dieu = 9-10 | 9-10 | 9-10
+6 and humankind|y del ser humano|et des hommes = 11-12 | 11-14 | 11-13
+== 5 3:5 eq
+0 trust|confía|confie-toi = 0 | 0 | 0-1
+1 in|en|en = 1 | 1 | 2
+2 Jehovah|Jehová|Jéhovah = 2 | 2 | 3
+3 with all|con todo|de tout = 3-4 | 3-4 | 4-5
+4 your heart|tu corazón|ton cœur = 5-6 | 5-6 | 6-7
+5 and on|y en|et sur = 7,11 | 7,11 | 8,12
+6 your understanding|tu entendimiento|ton intelligence = 12-14 | 12-14 | 13-15
+7 do not|no|ne … pas = 8-9 | 8 | 9,11
+8 lean|te apoyes|appuie-toi = 10 | 9-10 | 10
+== 6 3:6 eq
+0 in all|en todos|dans toutes = 0-1 | 0-1 | 0-1
+1 your ways|tus caminos|tes voies = 2-3 | 2-3 | 2-3
+2 know him|conócelo|connais-le = 4-5 | 4 | 4-5
+3 and he|y él|et il = 6-7 | 5-6 | 6-7
+4 will make straight|enderezará|rendra droits = 8-9,12 | 7 | 8-9
+5 your paths|tus sendas|tes sentiers = 10-11 | 8-9 | 10-11
+== 7 3:7 eq
+0 do not|no|ne … pas = 0-1 | 0 | 0,2
+1 be|seas|sois = 2 | 1 | 1
+2 wise|sabio|sage = 3 | 2 | 3
+3 in your own eyes|a tus propios ojos|à tes propres yeux = 4-7 | 3-6 | 4-7
+4 fear|teme|crains = 8 | 7 | 8
+5 (marks the object)|(marca el objeto)|(marque l’objet) = - | 8 | -
+6 Jehovah|Jehová|Jéhovah = 9 | 9 | 9
+7 and turn away|y apártate|et détourne-toi = 10-12 | 10-11 | 10-12
+8 from evil|del mal|du mal = 13-14 | 12-13 | 13-14
+== 8 3:8 eq
+damage: A thin stray stroke crosses the end of the line; every letter can still be read. | Un trazo fino accidental cruza el final del renglón; todas las letras se leen. | Un mince trait accidentel traverse la fin de la ligne ; toutes les lettres se lisent.
+0 healing|curación|une guérison = 3 | 1 | 2-3
+1 it will be|será|ce sera = 0-2 | 0 | 0-1
+2 to your navel|para tu ombligo|pour ton nombril = 4-6 | 2-4 | 4-6
+3 and refreshment|y refrigerio|et un rafraîchissement = 7-8 | 5-6 | 7-9
+4 to your bones|para tus huesos|pour tes os = 9-11 | 7-9 | 10-12
+== 9 3:9 eq
+0 honor|honra|honore = 0 | 0 | 0
+1 (marks the object)|(marca el objeto)|(marque l’objet) = - | 1 | -
+2 Jehovah|Jehová|Jéhovah = 1 | 2 | 1
+3 from your wealth|de tus bienes|avec tes biens = 2-4 | 3-5 | 2-4
+4 and from the first|y de lo primero|et avec les prémices = 5-8 | 6-9 | 5-8
+5 of all|de todos|de tous = 9-10 | 10-11 | 9-10
+6 your produce|tus productos|tes revenus = 11-12 | 12-13 | 11-12
+== 10 3:10 eq
+0 and will be filled|y se llenarán|et seront remplis = 0,3-5 | 0,3-4 | 0,3-4
+1 your barns|tus graneros|tes greniers = 1-2 | 1-2 | 1-2
+2 with plenty|con abundancia|à satiété = 6-7 | 5-6 | 5-6
+3 and new wine|y de mosto|et de vin nouveau = 8,14-15 | 7,11-12 | 7,11-13
+4 your vats|tus lagares|tes cuves = 9-10 | 8-9 | 8-9
+5 will burst|reventarán|déborderont = 11-13 | 10 | 10
+== 11 3:11 eq
+0 the discipline|la disciplina|la discipline = 5-6 | 4-5 | 5-6
+1 of Jehovah|de Jehová|de Jéhovah = 7-8 | 6-7 | 7-8
+2 my son|hijo mío|mon fils = 0-1 | 0-1 | 0-1
+3 do not|no|ne … pas = 2-3 | 2 | 2,4
+4 reject|rechaces|rejette = 4 | 3 | 3
+5 and do not|ni|et ne … pas = 9-11 | 8 | 9-10,12
+6 loathe|aborrezcas|prends en dégoût = 12 | 9 | 11,13-14
+7 his reproof|su reprensión|sa réprimande = 13-14 | 10-11 | 15-16
+== 12 3:12 eq
+0 for|porque|car = 0 | 0 | 0
+1 (marks the object)|(marca el objeto)|(marque l’objet) = - | - | -
+2 whom|al que|celui que = 1 | 3-4 | 3-4
+3 loves|ama|aime = 3 | 5 | 5
+4 Jehovah|Jehová|Jéhovah = 2 | 1 | 1
+5 reproves|reprende|réprimande = 4-5 | 2 | 2
+6 and as a father|y como un padre|et comme un père = 6-9 | 6-9 | 6-8
+7 (marks the object)|(marca el objeto)|(marque l’objet) = - | - | -
+8 the son|al hijo|le fils = 10-11 | 10-11 | 9-10
+9 he delights in|se complace|prend plaisir = 12-15 | 12-15 | 11-15
+== 13 3:13 eq
+0 happy is|feliz|heureux = 0-1 | 0 | 0
+1 the human|el ser humano|l’homme = 2-3 | 1-3 | 1
+2 who finds|que halla|qui trouve = 4-5 | 4-5 | 2-3
+3 wisdom|la sabiduría|la sagesse = 6 | 6-7 | 4-5
+4 and the human|y el ser humano|et l’homme = 7-9 | 8-11 | 6-7
+5 who draws out|que obtiene|qui puise = 10-12 | 12-13 | 8-9
+6 discernment|discernimiento|le discernement = 13 | 14 | 10-11
+== 14 3:14 eq
+0 for|porque|car = 0 | 0 | 0
+1 better|mejor|mieux = 3-4 | 3-4 | 3-4
+2 her profit|su ganancia|son profit = 1-2 | 1-2 | 1-2
+3 than the profit|que la ganancia|que le profit = 5-7 | 5-7 | 5-7
+4 of silver|de la plata|de l’argent = 8-9 | 8-10 | 8-9
+5 and than fine gold|y que el oro fino|et que l’or fin = 10,13-15 | 11,14-18 | 10,13-16
+6 her yield|su fruto|son rapport = 11-12 | 12-13 | 11-12
+== 15 3:15 eq
+minor: The line has מפניים and the margin beside it gives מפנינים, ‘corals’, marked ק, ‘read’. Our page shows the same two forms. The vowel points and accents were not compared one by one. | En el renglón se escribe מפניים y en el margen se da מפנינים, «corales», con la señal ק, «léase». Nuestra página muestra las mismas dos formas. Los puntos vocálicos y los acentos no se han comparado uno por uno. | La ligne porte מפניים et la marge donne מפנינים, « coraux », avec le signe ק, « à lire ». Notre page montre les mêmes deux formes. Les points-voyelles et les accents n’ont pas été comparés un à un.
+0 precious|preciosa|précieuse = 2-3 | 1-2 | 2-3
+1 she is|es|elle est = 0-1 | 0 | 0-1
+2 than corals (as written)|que los corales (como se escribe)|que les coraux (comme c’est écrit) = 4-5 | 3-5 | 4-6
+3 than corals (as read)|que los corales (como se lee)|que les coraux (comme on le lit) = 4-5 | 3-5 | 4-6
+4 and all|y todos|et tout = 6-7 | 6-7 | 7-8
+5 your delights|tus deleites|ce que tu désires = 8-9 | 8-9 | 9-12
+6 not|no|ne = 10 | 10 | 13
+7 can equal|igualan|peut égaler = 11 | 12 | 14-15
+8 her|la|la = 12 | 11 | -
+== 16 3:16 eq
+0 length|largura|la longueur = 0 | 0 | 0-1
+1 of days|de días|des jours = 1-2 | 1-2 | 2-3
+2 in her right hand|en su mano derecha|dans sa main droite = 3-7 | 3-7 | 4-8
+3 in her left|en su izquierda|dans sa gauche = 8-10 | 8-10 | 9-11
+4 riches|riquezas|la richesse = 11 | 11 | 12-13
+5 and honor|y honra|et l’honneur = 12-13 | 12-13 | 14-15
+== 17 4:1
+head: ‘Her paths’ is written with one letter fewer | «Sus sendas» se escribe con una letra menos | « Ses sentiers » est écrit avec une lettre de moins
+minor: The other words have the same letters as ours. The vowel points and accents were not compared one by one. | Las demás palabras tienen las mismas letras que las nuestras. Los puntos vocálicos y los acentos no se han comparado uno por uno. | Les autres mots ont les mêmes lettres que les nôtres. Les points-voyelles et les accents n’ont pas été comparés un à un.
+0 her ways|sus caminos|ses chemins = 0-1 | 0-1 | 0-1
+1 are ways of|son caminos de|sont des chemins = 2-4 | 2-4 | 2-4
+2 pleasantness|agrado|agréables = 5 | 5 | 5
+3 and all|y todas|et tous = 6-7 | 6-7 | 6-7
+4 her paths|sus sendas|ses sentiers = 8-9 | 8-9 | 8-9
+5 are peace|son paz|sont paix = 10-11 | 10-11 | 10-11
+* 4 נתיבתיה 4:1 252-492
+sg: her paths | sus sendas | ses sentiers
+og: her paths | sus sendas | ses sentiers
+why: The manuscript leaves out a vav that our text has: נתיבתיה where we have נתיבותיה. It is the same word; only the spelling differs. | El manuscrito omite una vav que nuestro texto tiene: נתיבתיה donde nosotros tenemos נתיבותיה. Es la misma palabra; solo cambia la ortografía. | Le manuscrit omet une vav que notre texte a : נתיבתיה là où nous avons נתיבותיה. C’est le même mot ; seule l’orthographe change.
+== 18 4:2 eq
+0 a tree|árbol|un arbre = 2-3 | 1 | 2-3
+1 of life|de vida|de vie = 4-5 | 2-3 | 4-5
+2 she is|es|elle est = 0-1 | 0 | 0-1
+3 to those who take hold|para los que se asen|pour ceux qui saisissent = 6-10 | 4-8 | 6-8,10
+4 of her|de ella|la = 11-12 | 9-10 | 9
+5 and those who hold her fast|y los que la retienen|et ceux qui la tiennent ferme = 13-18 | 11-15 | 11-16
+6 are made happy|son felices|sont rendus heureux = 19-21 | 16-17 | 17-19
+== 19 4:4 eq
+0 Jehovah|Jehová|Jéhovah = 0 | 0 | 0
+1 by wisdom|con sabiduría|par la sagesse = 1-2 | 1-2 | 1-3
+2 founded|fundó|a fondé = 3 | 3 | 4-5
+3 the earth|la tierra|la terre = 4-5 | 4-5 | 6-7
+4 he established|afirmó|il a établi = 6-7 | 6 | 8-10
+5 the heavens|los cielos|les cieux = 8-9 | 7-8 | 11-12
+6 by discernment|con discernimiento|par le discernement = 10-11 | 9-10 | 13-15
+== 20 4:5 eq
+0 by his knowledge|por su conocimiento|par sa connaissance = 0-2 | 0-2 | 0-2
+1 the deeps|los abismos|les abîmes = 3-4 | 5-6 | 3-4
+2 burst open|se abrieron|ont jailli = 5-6 | 3-4 | 5-6
+3 and the clouds|y las nubes|et les nuages = 7-9 | 7-9 | 7-9
+4 drip|destilan|distillent = 10-11 | 10 | 10
+5 dew|rocío|la rosée = 12 | 11 | 11-12
+== 21 4:6 eq
+0 my son|hijo mío|mon fils = 0-1 | 0-1 | 0-1
+1 let not|no|ne … pas = 2,4 | 2 | 3,5
+2 slip|se aparten|qu’ils s’écartent = 3,5 | 3-4 | 2,4
+3 from your eyes|de tus ojos|de tes yeux = 6-8 | 5-7 | 6-8
+4 guard|guarda|garde = 9 | 8 | 9
+5 practical wisdom|la sabiduría práctica|la sagesse pratique = 10-11 | 9-11 | 10-12
+6 and discretion|y la discreción|et la clairvoyance = 12-13 | 12-14 | 13-15
+== 22 4:7 eq
+0 and they will be|y serán|et elles seront = 0-3 | 0-1 | 0-2
+1 life|vida|la vie = 4 | 2 | 3-4
+2 to your soul|para tu alma|pour ton âme = 5-7 | 3-5 | 5-7
+3 and grace|y gracia|et une grâce = 8-9 | 6-7 | 8-10
+4 to your neck|para tu cuello|pour ton cou = 10-12 | 8-10 | 11-13
+== 23 4:8 eq
+0 then|entonces|alors = 0 | 0 | 0
+1 you will walk|andarás|tu marcheras = 1-3 | 1 | 1-2
+2 securely|con seguridad|en sécurité = 6 | 4-5 | 3-4
+3 your way|tu camino|sur ton chemin = 4-5 | 2-3 | 5-7
+4 and your foot|y tu pie|et ton pied = 7,12-13 | 6,9-10 | 8-10
+5 not|no|ne … pas = 10 | 7 | 11,13
+6 will strike|golpearás|heurtera = 8-9,11 | 8 | 12
+== 24 4:9 eq
+0 if|si|si = 0 | 0 | 0
+1 you lie down|te acuestas|tu te couches = 1-3 | 1-2 | 1-3
+2 no|no|aucun = 7 | 3 | 6
+3 you will feel dread|sentirás pavor|tu n’éprouveras d’effroi = 4-6,8 | 4-5 | 4-5,7
+4 and you will lie down|te acostarás|tu te coucheras = 9-12 | 6-7 | 8-10
+5 and will be sweet|y será dulce|et sera doux = 13,16-18 | 8,11-12 | 11,14-15
+6 your sleep|tu sueño|ton sommeil = 14-15 | 9-10 | 12-13
+== 25 4:10 eq
+0 do not|no|ne … pas = 0-1 | 0 | 0,2
+1 be afraid|temas|crains = 2-3 | 1 | 1
+2 of dread|el pavor|l’effroi = 4,6 | 2-3 | 3
+3 sudden|repentino|soudain = 5 | 4 | 4
+4 or of the ruin|ni la ruina|ni la ruine = 7-10 | 5-7 | 5-7
+5 of the wicked|de los malvados|des méchants = 11-13 | 8-10 | 8-9
+6 when|cuando|quand = 14 | 11 | 10
+7 it comes|venga|elle viendra = 15-16 | 12 | 11-12
+== 26 4:11 eq
+0 for|porque|car = 0 | 0 | 0
+1 Jehovah|Jehová|Jéhovah = 1 | 1 | 1
+2 will be|será|sera = 2-3 | 2 | 2
+3 your confidence|tu confianza|ton assurance = 4-5 | 3-4 | 3-4
+4 and will keep|y guardará|et il préservera = 6-8 | 5-6 | 5-7
+5 your foot|tu pie|ton pied = 9-10 | 7-8 | 8-9
+6 from capture|de ser atrapado|du piège = 11-12 | 9-11 | 10-11
+== 27 4:12 eq
+minor: The line has ידיך; the margin says there is a yod too many (יתיר יוד), so it is read ידך. Our page shows both forms. The vowel points and accents were not compared one by one. | En el renglón se escribe ידיך; el margen dice que sobra una yod (יתיר יוד), así que se lee ידך. Nuestra página muestra las dos formas. Los puntos vocálicos y los acentos no se han comparado uno por uno. | La ligne porte ידיך ; la marge dit qu’il y a un yod de trop (יתיר יוד), on lit donc ידך. Notre page montre les deux formes. Les points-voyelles et les accents n’ont pas été comparés un à un.
+0 do not|no|ne … pas = 0-1 | 0 | 0,2
+1 withhold|niegues|refuse = 2 | 1 | 1
+2 good|el bien|le bien = 3 | 2-3 | 3-4
+3 from its owners|a sus dueños|à ceux à qui il appartient = 4-6 | 4-6 | 5-10
+4 when it is|cuando esté|quand il est = 7-9 | 7-8 | 11-13
+5 in the power|en el poder|au pouvoir = 10-13 | 9-12 | 14-16
+6 your hand (as written)|tu mano (como se escribe)|ta main (comme c’est écrit) = 14-15 | 13-14 | 17-18
+7 your hand (as read)|tu mano (como se lee)|ta main (comme on le lit) = 14-15 | 13-14 | 17-18
+8 to do it|hacerlo|de le faire = 16-18 | 15 | 19-21
+== 28 4:13 eq
+minor: The line has לרעיך; the margin says there is a yod too many (יתיר יוד), so it is read לרעך. Our page shows both forms. The vowel points and accents were not compared one by one. | En el renglón se escribe לרעיך; el margen dice que sobra una yod (יתיר יוד), así que se lee לרעך. Nuestra página muestra las dos formas. Los puntos vocálicos y los acentos no se han comparado uno por uno. | La ligne porte לרעיך ; la marge dit qu’il y a un yod de trop (יתיר יוד), on lit donc לרעך. Notre page montre les deux formes. Les points-voyelles et les accents n’ont pas été comparés un à un.
+0 do not|no|ne … pas = 0-1 | 0 | 0,2
+1 say|digas|dis = 2 | 1 | 1
+2 to your neighbor (as written)|a tu prójimo (como se escribe)|à ton prochain (comme c’est écrit) = 3-5 | 2-4 | 3-5
+3 to your neighbor (as read)|a tu prójimo (como se lee)|à ton prochain (comme on le lit) = 3-5 | 2-4 | 3-5
+4 go|anda|va = 6 | 5 | 6
+5 and come back|y vuelve|et reviens = 7-9 | 6-7 | 7-8
+6 and tomorrow|y mañana|et demain = 10-11 | 8-9 | 9
+7 I will give|daré|je donnerai = 12-14 | 10-11 | 10-11
+8 when you have it|cuando lo tienes|quand tu as la chose = 15-18 | 12-14 | 12-16
+9 with you|contigo|chez toi = 19-20 | 15 | 17-18
+== 29 4:14 eq
+0 do not|no|ne … pas = 0-1 | 0 | 0,2
+1 devise|trames|trame = 2 | 1 | 1
+2 against|contra|contre = 4 | 3 | 5
+3 your neighbor|tu prójimo|ton prochain = 5-6 | 4-5 | 6-7
+4 evil|mal|le mal = 3 | 2 | 3-4
+5 while he|mientras él|alors qu’il = 7-8 | 6-7 | 8-9
+6 dwells|habita|demeure = 9 | 8 | 10
+7 securely|seguro|en sécurité = 10 | 9 | 11-12
+8 beside you|junto a ti|auprès de toi = 11-12 | 10-12 | 13-15
+== 30 4:15 eq
+minor: The line has תרוב and the margin gives תריב, marked ק, ‘read’. Our page shows the same two forms. The vowel points and accents were not compared one by one. | En el renglón se escribe תרוב y en el margen se da תריב, con la señal ק, «léase». Nuestra página muestra las mismas dos formas. Los puntos vocálicos y los acentos no se han comparado uno por uno. | La ligne porte תרוב et la marge donne תריב, avec le signe ק, « à lire ». Notre page montre les mêmes deux formes. Les points-voyelles et les accents n’ont pas été comparés un à un.
+0 do not|no|ne … pas = 0-1 | 0 | 0,3
+1 quarrel (as written)|pleitees (como se escribe)|querelle-toi (comme c’est écrit) = 2 | 1 | 1-2
+2 quarrel (as read)|pleitees (como se lee)|querelle-toi (comme on le lit) = 2 | 1 | 1-2
+3 with|con|avec = 3 | 2 | 6
+4 a man|un hombre|un homme = 4-5 | 3-4 | 7-8
+5 without cause|sin causa|sans motif = 6-7 | 5-6 | 4-5
+6 if|si|si = 8 | 7 | 9
+7 not|no|ne … aucun = 13 | 8,12 | 10,13
+8 he has done you|te ha hecho|il t’a fait = 9-12 | 9-11 | 11-12
+9 harm|mal|tort = 14 | 13 | 14
+== 31 4:16 eq
+0 do not|no|ne … pas = 0-1 | 0 | 1
+1 envy|envidies|envie = 2 | 1 | 0
+2 a man|al hombre|l’homme = 3-4 | 2-3 | 2
+3 of violence|de violencia|violent = 5-6 | 4-5 | 3
+4 and do not|ni|et ne = 7-9 | 6 | 4-5
+5 choose|escojas|choisis = 10 | 7 | 6
+6 any of|ninguno de|aucune de = 11-12 | 8-9 | 7-8
+7 his ways|sus caminos|ses voies = 13-14 | 10-11 | 9-10
+== 32 4:17 eq
+0 for|porque|car = 0 | 0 | 0
+1 an abomination|abominación|une abomination = 4-5 | 4 | 4-5
+2 to Jehovah|para Jehová|pour Jéhovah = 6-7 | 5-6 | 6-7
+3 the devious|el torcido|l’homme retors = 1-3 | 1-3 | 1-3
+4 but with|pero con|mais avec = 8,13 | 7,12 | 8,12
+5 the upright|los rectos|les hommes droits = 14-15 | 13-14 | 13-15
+6 his close counsel|su consejo íntimo|son intimité = 9-12 | 8-11 | 9-11
+== 33 4:18 eq
+0 the curse|la maldición|la malédiction = 0-1 | 0-1 | 0-1
+1 of Jehovah|de Jehová|de Jéhovah = 2-3 | 2-3 | 2-3
+2 is in the house|está en la casa|est dans la maison = 4-7 | 4-7 | 4-7
+3 of the wicked|del malvado|du méchant = 8-10 | 8-9 | 8-9
+4 but the dwelling|pero la morada|mais la demeure = 11-13 | 10,13-14 | 10,13-14
+5 of the righteous|de los justos|des justes = 14-16 | 15-17 | 15-16
+6 he blesses|él bendice|il bénit = 17-18 | 11-12 | 11-12
+== 34 4:19 eq
+minor: The line has ולעניים and the margin gives ולענוים, the form to be read. Our page shows the same two forms. The vowel points and accents were not compared one by one. | En el renglón se escribe ולעניים y en el margen se da ולענוים, la forma que se lee. Nuestra página muestra las mismas dos formas. Los puntos vocálicos y los acentos no se han comparado uno por uno. | La ligne porte ולעניים et la marge donne ולענוים, la forme à lire. Notre page montre les mêmes deux formes. Les points-voyelles et les accents n’ont pas été comparés un à un.
+0 surely|ciertamente|certes = - | - | -
+1 the scoffers|de los burladores|des moqueurs = 0-1 | 0-2 | 0-1
+2 he|él|lui = 2 | 3 | 2-3
+3 scoffs at|se burla|se moque = 3-4 | 4-5 | 4-5
+4 but to the humble (as written)|pero a los humildes (como se escribe)|mais aux humbles (comme c’est écrit) = 5-8 | 6-9 | 6-8
+5 but to the humble (as read)|pero a los humildes (como se lee)|mais aux humbles (comme on le lit) = 5-8 | 6-9 | 6-8
+6 he gives|da|il donne = 9-10 | 10 | 9-10
+7 grace|gracia|la grâce = 11 | 11 | 11-12
+== 35 4:20 eq
+0 honor|honra|l’honneur = 4 | 3 | 3
+1 the wise|los sabios|les sages = 0-1 | 0-1 | 0-1
+2 will inherit|heredarán|hériteront = 2-3 | 2 | 2
+3 but fools|pero los necios|mais les sots = 5-6 | 4-6 | 4-6
+4 carry off|se llevan|emportent = 7-8 | 7-8 | 7
+5 disgrace|la deshonra|la honte = 9 | 9-10 | 8-9
