@@ -326,6 +326,8 @@ def shell(stem, title, desc, body, active, en):
     out = "fr.html" if stem == "fr" else f"{stem}.fr.html"
     es = "es.html" if stem == "fr" else f"{stem}.es.html"
     langs = f'<a href="{en}">English</a>\n<a href="{es}">Español</a>\n<a href="{out}" class="cur">Français</a>'
+    de = f"{stem}.de.html" if stem != "fr" and os.path.exists(os.path.join(OUT, f"{stem}.de.html")) else "de.html"
+    langs += f'\n<a href="{de}">Deutsch</a>'
     nav = "".join(f'<a href="{h}"{" class=on" if k == active else ""}>{t}</a>\n' for k, h, t in MENU)
     theme_head = re.sub(r'<script[^>]*src="[^"]*theme\.js[^"]*"[^>]*></script>', "", B.THEME_HEAD)
     first = next(iter(CHAPTERS))
