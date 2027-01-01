@@ -27,7 +27,7 @@ sg: doors | puertas | des portes
 why: Ours uses the form for a pair, the two leaves of a city gate; the scroll uses the ordinary plural. The picture is the same. | El nuestro usa la forma dual, las dos hojas de una puerta de ciudad; el rollo usa el plural corriente. La imagen es la misma. | Le nôtre emploie la forme du duel, les deux battants d’une porte de ville ; le rouleau emploie le pluriel ordinaire. L’image est la même.
 
 == 2 38:7-8
-head: The scroll says ‘the mountains’ where ours says ‘the uneven places’, and has ‘and’ before ‘I will level’ | El rollo dice «los montes» donde el nuestro dice «los lugares escabrosos», y pone «y» antes de «allanaré» | Le rouleau dit « les montagnes » là où le nôtre dit « les terrains accidentés », et met « et » avant « j’aplanirai »
+head: The scroll says ‘the mountains’ where ours says ‘the uneven places’ | El rollo dice «los montes» donde el nuestro dice «los lugares escabrosos» | Le rouleau dit « les montagnes » là où le nôtre dit « les terrains accidentés »
 0 I|yo|moi = 0-1 | 0-1 | 0-1
 1 before you|delante de ti|devant toi = 4-5 | 3-5 | 4-5
 2 will go|iré|je marcherai = 2-3 | 2 | 2-3
@@ -43,10 +43,11 @@ head: The scroll says ‘the mountains’ where ours says ‘the uneven places�
 * 3 והררים 38:8 1270-1457
 sg: and mountains | y montes | et des montagnes
 why: ‘I will level mountains’. The Greek translation also has mountains. Our word is rare, and its sense is less clear. | «Allanaré montes». La traducción griega también dice montes. Nuestra palabra es rara y de sentido menos claro. | « J’aplanirai des montagnes ». La traduction grecque a aussi des montagnes. Notre mot est rare et son sens moins clair.
-* 4 ואושר 38:8 1120-1265
-sg: and I will level | y allanaré | et j’aplanirai
+* 4 יאושר 38:8 1120-1265
+sg: I will level (one letter more) | allanaré (una letra más) | j’aplanirai (une lettre de plus)
 og: I will level | allanaré | j’aplanirai
-why: A small stroke before the word is read as ‘and’. The verb itself matches the written form of ours. | Un trazo pequeño antes de la palabra se lee como «y». El verbo coincide con la forma escrita del nuestro. | Un petit trait avant le mot se lit « et ». Le verbe correspond à la forme écrite du nôtre.
+why: The scroll has one more small letter at the front. Two letters look almost alike in this hand, and we leave open what it does. | El rollo tiene una letra pequeña más al principio. Dos letras se parecen mucho en esta mano, y no decimos qué función tiene. | Le rouleau a une petite lettre de plus au début. Deux lettres se ressemblent beaucoup dans cette main, et nous ne disons pas son rôle.
+?
 
 == 3 38:8-10
 0 and I will give|y daré|et je donnerai = 0-3 | 0,2 | 0-1,3
@@ -168,10 +169,11 @@ og: let the earth open and bear fruit | ábrase la tierra y dé fruto | que la t
 why: In the scroll God gives the order in words: ‘who says to the earth’. Ours has the earth opening. | En el rollo Dios da la orden hablando: «el que dice a la tierra». En el nuestro la tierra se abre. | Dans le rouleau Dieu donne l’ordre par la parole : « qui dit à la terre ». Chez nous la terre s’ouvre.
 * 12+13+14+15 - 38:14 30-215
 why: The scroll ends the verse at ‘sprout’. The closing words are not on the line, and the next line begins verse 9. | El rollo termina el versículo en «brotar». Las palabras finales no están en la línea, y la siguiente empieza el versículo 9. | Le rouleau arrête le verset à « germer ». Les derniers mots ne sont pas sur la ligne, et la suivante commence le verset 9.
-* 4 ויזל 38:14 975-1075
-sg: and let it pour down | y derrame | et que cela répande
+* 4 ייזל 38:14 975-1075
+sg: let it pour down | que derrame | qu’il répande
 og: pour down | derramen | répandent
-why: The scroll adds ‘and’ and uses a singular verb; ours has a plural one. | El rollo añade «y» y usa el verbo en singular; el nuestro lo tiene en plural. | Le rouleau ajoute « et » et met le verbe au singulier ; le nôtre l’a au pluriel.
+why: The scroll’s verb is singular; ours is plural. The small letters at its start are hard to tell apart. | El verbo del rollo está en singular; el nuestro, en plural. Las letras pequeñas del comienzo son difíciles de distinguir. | Le verbe du rouleau est au singulier ; le nôtre au pluriel. Les petites lettres du début sont difficiles à distinguer.
+?
 
 == 9 38:15-16
 head: The scroll says ‘woe, who says’ to his maker, has no ‘clay’, and adds ‘no man’ | El rollo dice «¡ay!, el que dice», no tiene «el barro» y añade «ningún hombre» | Le rouleau dit « malheur, qui dit », n’a pas « l’argile » et ajoute « aucun homme »
@@ -280,6 +282,7 @@ damage: The parchment is torn at the start of the line with ‘my city’: the s
 
 == 14 38:21-23
 head: The scroll has ‘Sabeans’ without ‘and’, and adds ‘and’ before ‘to you they shall pray’ | El rollo dice «sabeos» sin «y», y añade «y» antes de «a ti suplicarán» | Le rouleau dit « Sabéens » sans « et », et ajoute « et » avant « ils te prieront »
+minor: It writes ‘bow down’ with one more letter at the end. Other differences are spelling. | Escribe «se postrarán» con una letra más al final. Lo demás es ortografía. | Il écrit « ils se prosterneront » avec une lettre de plus à la fin. Le reste est orthographe.
 damage: The parchment is torn at the start of three lines here: the first words of each are partly or wholly lost. | El pergamino está roto al comienzo de tres líneas: las primeras palabras de cada una se han perdido en parte o del todo. | Le parchemin est déchiré au début de trois lignes : les premiers mots de chacune sont perdus en partie ou en entier.
 0 thus|así|ainsi = 0 | 0 | 0
 1 says|dice|dit = 1 | 1 | 1
@@ -489,7 +492,7 @@ head: The scroll says ‘and every tongue will swear’, with ‘and’ | El rol
 * 13 ותשבע 39:4 1385-1565 +and
 
 == 24 39:4-5
-head: The scroll has ‘not’ where ours has ‘to me’, says ‘one will say’ and ‘they will come’, and has ‘be ashamed’ without ‘and’ | El rollo dice «no» donde el nuestro dice «a mí», pone «se dirá» y «vendrán», y «serán avergonzados» sin «y» | Le rouleau a « non » là où le nôtre a « à moi », dit « on dira » et « ils viendront », et « auront honte » sans « et »
+head: The scroll says ‘one will say’, ‘they will come’, and ‘be ashamed’ without ‘and’ | El rollo dice «se dirá», «vendrán» en plural y «serán avergonzados» sin «y» | Le rouleau dit « on dira », « ils viendront » et « auront honte » sans « et »
 0 only|solo|seul = 0 | 0 | 0,3
 1 in Jehovah|en Jehová|en Jéhovah = 1-2 | 1-2 | 1-2
 2 to me|me|me = 5-6 | 4 | 4
@@ -502,10 +505,6 @@ head: The scroll has ‘not’ where ours has ‘to me’, says ‘one will say�
 9 all|todos|tous = 18 | 16 | 20
 10 who were inflamed|los que se enfurecían|ceux qui étaient enflammés = 19-21 | 17-20 | 21-24
 11 against him|contra él|contre lui = 22-23 | 21-22 | 25-26
-* 2 לא 39:4 948-1035
-sg: not | no | non
-why: The scroll has the two letters that usually mean ‘not’, though it mostly writes that word with one letter more. Ours has ‘to me’. We do not try to say what the scribe meant. | El rollo tiene las dos letras que suelen significar «no», aunque casi siempre escribe esa palabra con una letra más. El nuestro dice «a mí». No intentamos decir qué quiso expresar el escriba. | Le rouleau a les deux lettres qui veulent d’ordinaire dire « non », bien qu’il écrive le plus souvent ce mot avec une lettre de plus. Le nôtre a « à moi ». Nous ne cherchons pas à dire ce que le scribe voulait dire.
-?
 * 3 יאמר 39:4 808-945
 sg: one will say | se dirá | on dira
 og: one says | se dice | dit-on
