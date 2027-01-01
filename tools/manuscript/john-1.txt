@@ -1,0 +1,1070 @@
+# John 1 and Codex Sinaiticus (4th century): front and back of one leaf. Format: see assemble.py.
+# Columns 1-4 are the front, 5-6 the back. Cards compare the first scribe's text with ours.
+
+== 1 1:1-4
+minor: Same words in the same order. “God” is written short, as ΘΝ and ΘΣ. As in our text, the first has “the” before it (τὸν) and the second does not. | Las mismas palabras en el mismo orden. «Dios» va abreviado, ΘΝ y ΘΣ. Como en nuestro texto, el primero lleva «el» delante (τὸν) y el segundo no. | Les mêmes mots dans le même ordre. « Dieu » est abrégé, ΘΝ et ΘΣ. Comme dans notre texte, le premier est précédé de « le » (τὸν), pas le second.
+0 in|en|dans = 0 | 0 | 0
+1 beginning|principio|commencement = 1-2 | 1-2 | 1
+2 was|era|était = 3 | 3 | 2
+3 the|la|la = 4 | 4 | 3
+4 Word|Palabra|Parole = 5 | 5 | 4
+5 and|y|et = 6 | 6 | 5
+6 the|la|la = 7 | 7 | 6
+7 Word|Palabra|Parole = 8 | 8 | 7
+8 was|estaba|était = 9 | 9 | 8
+9 with, toward|con, hacia|avec, vers = 10 | 10 | 9
+10 the|el|le = - | - | -
+11 God|Dios|Dieu = 11 | 11 | 10
+12 and|y|et = 12 | 12 | 11
+13 god; divine (no “the” before it)|dios; divino (sin «el» delante)|dieu ; divin (sans « le » devant) = 16 | 16 | 15
+14 was|era|était = 15 | 15 | 14
+15 the|la|la = 13 | 13 | 12
+16 Word|Palabra|Parole = 14 | 14 | 13
+
+== 2 1:4-6
+0 this one|este|celui-ci = 0 | 0 | 0
+1 was|estaba|était = 1 | 1 | 1
+2 in|en|dans = 2 | 2 | 2
+3 beginning|principio|commencement = 3-4 | 3-4 | 3
+4 with, toward|con, hacia|avec, vers = 5 | 5 | 4
+5 the|el|le = - | - | -
+6 God|Dios|Dieu = 6 | 6 | 5
+
+== 3 1:6-10
+head: The scribe wrote ‘nothing came to be’; a later hand changed it to ‘not one thing’ | El escriba puso «nada llegó a ser»; una mano posterior lo cambió a «ni una sola cosa» | Le scribe a écrit « rien ne vint à l’existence » ; une main plus tardive a changé en « pas une seule chose »
+0 all things|todas las cosas|toutes choses = 2-3 | 4-6 | 2-3
+1 through|por medio de|par = 0 | 0-2 | 0
+2 him, it|él|lui, elle = 1 | 3 | 1
+3 came to be|llegaron a ser|vinrent à l’existence = 4-6 | 7-9 | 4-6
+4 and|y|et = 7 | 10 | 7
+5 apart from|sin|sans = 8-9 | 11 | 8
+6 him|él|lui = 10 | 12 | 9
+7 came to be|llegó a ser|vint à l’existence = 14-16 | 14-16 | 15-17
+8 not even|ni|pas même = 11 | 13,17 | 10,14
+9 one thing|una sola cosa|une seule chose = 12-13 | 18-20 | 11-13
+10 which|lo que|ce qui = 17 | 22-23 | 19-20
+11 has come to be|ha llegado a ser|est venu à l’existence = 18-21 | 24-27 | 21-24
+* 8+9 ουδεν 1:9 540-745
+sg: nothing | nada | rien
+why: The scribe wrote one word, ΟΥΔΕΝ, “nothing”. A later hand added an Є above the line to make ΟΥΔΕ ΕΝ, “not even one”, which is our text. The meaning is close. | El escriba puso una sola palabra, ΟΥΔΕΝ, «nada». Una mano posterior añadió una Є sobre la línea para leer ΟΥΔΕ ΕΝ, «ni una», que es nuestro texto. El sentido es parecido. | Le scribe a écrit un seul mot, ΟΥΔΕΝ, « rien ». Une main plus tardive a ajouté un Є au-dessus de la ligne pour lire ΟΥΔΕ ΕΝ, « pas même une », qui est notre texte. Le sens est proche.
+
+== 4 1:10-14
+head: ‘In him is life’, where ours says ‘was’ | «En él está la vida», donde el nuestro dice «estaba» | « En lui est la vie », là où le nôtre dit « était »
+0 in|en|en = 0 | 0 | 0
+1 him, it|él|lui, elle = 1 | 1 | 1
+2 life|vida|vie = 3 | 3-4 | 3-4
+3 was|estaba|était = 2 | 2 | 2
+4 and|y|et = 4 | 5 | 5
+5 the|la|la = 5 | 6 | 6
+6 life|vida|vie = 6 | 7 | 7
+7 was|era|était = 7 | 8 | 8
+8 the|la|la = 8 | 9 | 9
+9 light|luz|lumière = 9 | 10 | 10
+10 of the|de los|des = 10 | 11-12 | 11
+11 people|hombres|hommes = 11 | 13 | 12
+* 3 εϲτιν 1:11 490-725
+sg: is | está, es | est
+og: was | estaba | était
+why: Present instead of past: “in him is life”. The next “was” is the same as ours. | Presente en vez de pasado: «en él está la vida». El «era» siguiente es igual al nuestro. | Le présent au lieu du passé : « en lui est la vie ». Le « était » suivant est le même que le nôtre.
+
+== 5 1:14-18
+0 and|y|et = - | - | -
+1 the|la|la = 0 | 0 | 0
+2 light|luz|lumière = 1 | 1 | 1
+3 in|en|dans = 3 | 3 | 3
+4 the|la|les = 4 | 4 | 4
+5 darkness|oscuridad|ténèbres = 5 | 5 | 5
+6 shines|brilla|brille = 2 | 2 | 2
+7 and|y|et = 6 | 6 | 6
+8 the|la|les = 7 | 7 | 7
+9 darkness|oscuridad|ténèbres = 8 | 8 | 8
+10 it|la|la = 12 | 10 | 10
+11 not|no|ne pas = 10 | 9 | 9,11
+12 overcame, grasped|venció, captó|saisit = 9,11 | 11-12 | 12
+
+== 6 1:19-23
+head: The scribe first added ‘was’: ‘his name was John’ | El escriba añadió un «era»: «su nombre era Juan» | Le scribe avait ajouté un « était » : « son nom était Jean »
+0 came to be, there came|llegó|vint = 0-1 | 0 | 2
+1 man|hombre|homme = 2-3 | 1-2 | 0-1
+2 sent|enviado|envoyé = 4 | 3 | 3
+3 from|de parte de|de = 5 | 4-6 | 4
+4 God|Dios|Dieu = 6 | 7 | 5
+5 name|nombre|nom = 8 | 9 | 7
+6 to him|su|son = 7 | 8 | 6
+7 John|Juan|Jean = 10 | 11 | 9
+* - ην 1:21 612-695
+sg: was | era | était
+why: The scribe wrote ΗΝ before “name”, which spells out the “was” our translation supplies. It has since been marked with dots for deletion. | El escriba puso ΗΝ antes de «nombre», lo que hace explícito el «era» que nuestra traducción suple. Después se marcó con puntos para borrarlo. | Le scribe a écrit ΗΝ avant « nom », ce qui exprime le « était » que notre traduction ajoute. Le mot a ensuite été marqué de points pour le supprimer.
+
+== 7 1:23-29
+0 this one|este|celui-ci = 0 | 0 | 0
+1 came|vino|vint = 1 | 1 | 1
+2 for, as|como|en = 2-3 | 2 | 2
+3 witness|testimonio|témoignage = 4 | 3 | 3
+4 so that|para|pour = 5 | 4 | 4
+5 he might testify|dar testimonio|témoigner = 6 | 5-6 | 5
+6 about|acerca de|au sujet de = 7 | 7-8 | 6-8
+7 the|la|la = 8 | 9 | 9
+8 light|luz|lumière = 9 | 10 | 10
+9 so that|a fin de que|afin que = 10-11 | 11-14 | 11-12
+10 all|todos|tous = 14 | 15 | 13
+11 might believe|creyeran|croient = 15-16 | 16 | 14
+12 through|por medio de|par = 12 | 17-19 | 15
+13 him|él|lui = 13 | 20 | 16
+
+== 8 1:29-32
+0 not|no|ne pas = 3 | 1 | 3
+1 was|era|était = 2 | 2 | 2
+2 that one|él|lui = 0-1 | 0 | 0-1
+3 the|la|la = 4 | 3 | 4
+4 light|luz|lumière = 5 | 4 | 5
+5 but|sino|mais = 6 | 5 | 6
+6 so that|para que|pour que = 7-8 | 6-8 | 7-9
+7 he might testify|dar testimonio|témoigner = 9 | 9-10 | 10
+8 about|acerca de|au sujet de = 10 | 11-12 | 11-13
+9 the|la|la = 11 | 13 | 14
+10 light|luz|lumière = 12 | 14 | 15
+
+== 9 1:33-38
+0 was|era|était = - | - | -
+1 the|la|la = 0 | 0 | 0
+2 light|luz|lumière = 2 | 1 | 2
+3 the|-|- = - | - | -
+4 true|verdadera|vraie = 1 | 2 | 1
+5 which|que|qui = 3 | 3 | 3
+6 gives light to|alumbra|éclaire = 4-6 | 4-5 | 4
+7 every|todo|tout = 7 | 6 | 5
+8 man, person|hombre|homme = - | 7 | 6
+9 coming|venía|venait = 8-9 | 8 | 7
+10 into|a|dans = 10 | 9 | 8
+11 the|el|le = 11 | - | 9
+12 world|mundo|monde = 12 | 10 | 10
+
+== 10 1:38-43
+head: The scribe wrote ‘because of him’ where ours says ‘through him’; a later hand changed it | El escriba puso «a causa de él» donde el nuestro dice «por medio de él»; una mano posterior lo cambió | Le scribe a écrit « à cause de lui » là où le nôtre dit « par lui » ; une main plus tardive l’a changé
+0 in|en|dans = 2 | 1 | 2
+1 the|el|le = 3 | 2 | 3
+2 world|mundo|monde = 4 | 3 | 4
+3 he was|estaba|était = 0-1 | 0 | 0-1
+4 and|y|et = 5 | 4 | 5
+5 the|el|le = 6 | 5 | 6
+6 world|mundo|monde = 7 | 6 | 7
+7 through|por medio de|par = 11 | 10-12 | 11
+8 him|él|lui = 12 | 13 | 12
+9 came to be|llegó a ser|vint à l’existence = 8-10 | 7-9 | 8-10
+10 and, yet|y, pero|et = 13 | 14 | 13
+11 the|el|le = 14 | 15 | 14
+12 world|mundo|monde = 15 | 16 | 15
+13 him|lo|le = 19 | 18 | 17
+14 not|no|ne pas = 17 | 17 | 16,19
+15 knew|conoció|connut = 16,18 | 19 | 18
+* 8 αυτον 1:40 690-790 ~1:41:155-300
+sg: him (the ending for ‘because of’) | él (con la forma de «a causa de») | lui (à la forme de « à cause de »)
+why: With this ending the phrase reads “because of him”. A later hand changed it to the ending in our text, “through him”. | Con esta terminación la frase dice «a causa de él». Una mano posterior puso la terminación de nuestro texto, «por medio de él». | Avec cette terminaison, la phrase dit « à cause de lui ». Une main plus tardive a mis la terminaison de notre texte, « par lui ».
+
+== 11 1:43-46
+0 to|a|chez = 2 | 1 | 2
+1 the|lo|- = - | 2 | -
+2 his own|suyo|lui = 3-4 | 3 | 3
+3 he came|vino|vint = 0-1 | 0 | 0-1
+4 and|y|et = 5 | 4 | 4
+5 the|los|les = - | 5 | 5
+6 own people|suyos|siens = 6-7 | 6 | 6
+7 him|lo|le = 11 | 8 | 8
+8 not|no|ne pas = 9 | 7 | 7,10
+9 received|recibieron|reçurent = 8,10 | 9 | 9
+
+== 12 1:47-48 2:1-4
+0 as many as|todos los que|tous ceux qui = 2-3 | 2-4 | 2-4
+1 but|pero|mais = 0 | 0 | 0
+2 received|recibieron|reçurent = 4-5 | 5,7 | 6
+3 him|lo|le = 6 | 6 | 5
+4 he gave|dio|donna = 14-15 | 16 | 14-15
+5 to them|les|à ceux = 7-8 | 15 | 7-8
+6 right|derecho|droit = 16-17 | 17-18 | 16-17
+7 children|hijos|enfants = 20 | 23 | 20
+8 of God|de Dios|de Dieu = 21-22 | 24-25 | 21-22
+9 to become|llegar a ser|devenir = 18-19 | 19-22 | 18-19
+10 to those who|a los que|qui = 9 | 9-10 | 9
+11 believe|creen|croient = 10 | 11 | 10
+12 in|en|en = 11 | 12 | 11
+13 the|-|- = - | - | -
+14 name|nombre|nom = 13 | 14 | 13
+15 his|su|son = 12 | 13 | 12
+
+== 13 2:5-10
+head: The third ‘of’ was added by a later hand | El tercer «de» lo añadió una mano posterior | Le troisième « de » a été ajouté par une main plus tardive
+0 who|los que|qui = 0 | 0 | 0-1
+1 not|no|non = 2 | 2 | 3
+2 of|de|de = 3 | 3 | 4
+3 blood|sangre|sang = 4 | 4 | 5
+4 nor|ni|ni = 5 | 5 | 6
+5 of|de|de = 6 | 6 | 7
+6 will|voluntad|volonté = 7-8 | 7-8 | 8-9
+7 of flesh|de la carne|de la chair = 9-11 | 9-11 | 10-12
+8 nor|ni|ni = 12 | 12 | 13
+9 of|de|de = 13 | 13 | 14
+10 will|voluntad|volonté = 14-15 | 14-15 | 15-16
+11 of a husband|de un marido|d’un mari = 16-18 | 16-18 | 17-18
+12 but|sino|mais = 19 | 19 | 19
+13 of|de|de = 20 | 20 | 20
+14 God|Dios|Dieu = 21 | 21 | 21
+15 were born|nacidos|nés = 1 | 1 | 2
+* 9 - 2:7 560-790
+why: The scribe left out this “of” (ἐκ); a later hand wrote it in at the end of the line. The sense is the same. | El escriba omitió este «de» (ἐκ); una mano posterior lo escribió al final de la línea. El sentido es el mismo. | Le scribe a omis ce « de » (ἐκ) ; une main plus tardive l’a écrit au bout de la ligne. Le sens est le même.
+
+== 14 2:10-18
+0 and|y|et = 0 | 0 | 0
+1 the|la|la = 1 | 1 | 1
+2 Word|Palabra|Parole = 2 | 2 | 2
+3 flesh|carne|chair = 4 | 6 | 4
+4 became|llegó a ser|devint = 3 | 3-5 | 3
+5 and|y|et = 5 | 7 | 5
+6 pitched a tent|plantó su tienda|planta sa tente = 6-8 | 8-10 | 6-8
+7 among|entre|parmi = 9 | 11 | 9
+8 us|nosotros|nous = 10 | 12 | 10
+9 and|y|et = 11 | 13 | 11
+10 we saw|vimos|avons vu = 12-13 | 14 | 12-14
+11 the|-|- = - | - | -
+12 glory|gloria|gloire = 15 | 16 | 16
+13 his|su|sa = 14 | 15 | 15
+14 glory|gloria|gloire = 16 | 17 | 17-18
+15 as|como|comme = 17 | 18 | 19-20
+16 of an only one|del Hijo único|du Fils unique = 18-21 | 19-21 | 21-23
+17 from beside the Father|del Padre|du Père = 22-24 | 24-25 | 25-26
+18 Father|Padre|Père = - | - | -
+19 full|lleno|pleine = 25 | 26 | 27
+20 of grace|de gracia|de grâce = 26-27 | 27-28 | 28-29
+21 and|y|et = 28 | 29 | 30
+22 truth|verdad|vérité = 29 | 30-31 | 31-32
+
+== 15 2:19-26
+head: The scribe lacks ‘the one I meant when I said’; later hands wrote it in | Al escriba le falta «aquel de quien yo dije»; manos posteriores lo escribieron | Il manque chez le scribe « celui dont j’ai dit » ; des mains plus tardives l’ont ajouté
+0 John|Juan|Jean = 0 | 0 | 0
+1 testifies|da testimonio|témoigne = 1 | 1-2 | 1
+2 about|acerca de|à son sujet = 2 | 3-4 | 2-4
+3 him|él|lui = 3 | 5 | -
+4 and|y|et = - | - | -
+5 has cried out|clamó|s’est écrié = 4-6 | 6 | 5-7
+6 saying|diciendo|disant = - | - | -
+7 this|este|celui-ci = 7 | 7 | -
+8 was|era|était = 8 | 8 | 8
+9 of whom|de quien|dont = 9-10 | 9-11 | 9-11
+10 I said|dije|j’ai dit = 11-15 | 12-13 | 12-13
+11 the one who|el que|celui qui = 16-17 | 14-15 | 14-15
+12 after|después de|après = 19 | 17-18 | 17
+13 me|mí|moi = 20 | 19 | 18
+14 coming|viene|vient = 18 | 16 | 16
+15 ahead of|delante de|devant = 22-23 | 24-26 | 20
+16 me|mí|moi = 24 | 27 | 21
+17 has come to be, ranks|ha llegado a estar|passe = 21 | 20-23 | 19
+18 because|porque|parce que = 25 | 28 | 22-23
+19 before|antes que|avant = 28 | 30-31 | 25
+20 me|yo|moi = 29 | 32 | 26
+21 he was|existía|était = 26-27 | 29 | 24
+* 6 - 2:21 370-520 ^-26
+why: “Saying” is missing from the scribe’s line and has been written above it. | «Diciendo» falta en la línea del escriba y está escrito encima. | « Disant » manque dans la ligne du scribe et a été écrit au-dessus.
+* 9+10 - 2:22 25-125
+why: The first scribe wrote “This was the one coming after me”. Later hands added “of whom I said” in the margin, which gives our text. | El primer escriba puso «Este era el que viene después de mí». Manos posteriores añadieron «de quien dije» en el margen, y así queda nuestro texto. | Le premier scribe a écrit « C’était celui qui vient après moi ». Des mains plus tardives ont ajouté « dont j’ai dit » en marge, ce qui donne notre texte.
+* - οϲ 2:23 535-625
+sg: who | que | qui
+why: An extra “who”: “the one coming after me, who has come to be ahead of me”. It is marked with dots for deletion. | Un «que» de más: «el que viene después de mí, que ha llegado a estar delante de mí». Está marcado con puntos para borrarlo. | Un « qui » en plus : « celui qui vient après moi, qui passe devant moi ». Il est marqué de points pour être supprimé.
+
+== 16 2:26-30
+0 for|porque|car = 0 | 0 | 0
+1 from|de|de = 1 | 1 | 1
+2 the|-|- = - | - | -
+3 fullness|plenitud|plénitude = 3 | 3 | 3
+4 his|su|sa = 2 | 2 | 2
+5 we|nosotros|nous = 4 | 5 | 4
+6 all|todos|tous = 6 | 4 | 6
+7 received|hemos recibido|avons reçu = 5,7 | 6-7 | 5,7
+8 and|y|et = - | - | -
+9 grace|gracia|grâce = 8 | 8 | 8
+10 upon|sobre|sur = 9 | 9 | 9
+11 grace|gracia|grâce = 10 | 10 | 10
+
+== 17 2:31-34
+head: The scribe wrote ‘through Jesus’; ‘Christ’ was added later | El escriba puso «por medio de Jesús»; «Cristo» se añadió después | Le scribe a écrit « par Jésus » ; « Christ » a été ajouté ensuite
+0 for|porque|car = 0 | 0 | 0
+1 the|la|la = 1 | 1 | 1
+2 law|ley|loi = 2 | 2 | 2
+3 through|por medio de|par = 5 | 5-7 | 5
+4 Moses|Moisés|Moïse = 6 | 8 | 6
+5 was given|fue dada|fut donnée = 3-4 | 3-4 | 3-4
+6 the|la|la = - | 9 | 7
+7 grace|gracia|grâce = 7 | 10 | 8
+8 and|y|et = 8 | 11 | 9
+9 the|la|la = - | 12 | 10
+10 truth|verdad|vérité = 9 | 13 | 11
+11 through|por medio de|par = 11 | 15-17 | 13
+12 Jesus|Jesu-|Jésus = 12 | 18 | 14
+13 Christ|-cristo|Christ = 13 | - | 15
+14 came|llegaron|vinrent = 10 | 14 | 12
+* 13 - 2:34 340-440 ^-14
+why: “Christ” (ΧΥ, in its short form) is not in the scribe’s line; a later hand added it above. | «Cristo» (ΧΥ, abreviado) no está en la línea del escriba; una mano posterior lo añadió encima. | « Christ » (ΧΥ, en abrégé) n’est pas dans la ligne du scribe ; une main plus tardive l’a ajouté au-dessus.
+
+== 18 2:35-40
+head: The first scribe lacks ‘who is’; it was added above the line | Al primer escriba le falta «que está»; se añadió sobre la línea | Il manque chez le premier scribe « qui est » ; ajouté au-dessus de la ligne
+minor: Like our text, the manuscript reads ΜΟΝΟΓΕΝΗΣ ΘΣ, “only God”. Many other manuscripts read “only Son” here. | Como nuestro texto, el manuscrito dice ΜΟΝΟΓΕΝΗΣ ΘΣ, «Dios único». Muchos otros manuscritos dicen aquí «Hijo único». | Comme notre texte, le manuscrit lit ΜΟΝΟΓΕΝΗΣ ΘΣ, « Dieu unique ». Beaucoup d’autres manuscrits lisent ici « Fils unique ».
+0 God|Dios|Dieu = 5 | 4-5 | 4
+1 no one|nadie|personne = 0-1 | 0 | 0
+2 has seen|ha visto|a vu = 2,4 | 1-2 | 1,3
+3 ever|jamás|jamais = 3 | 3 | 2
+4 only, one and only|único|unique = 7 | 8 | 7
+5 God|Dios|Dieu = 8 | 7 | 6
+6 the one|el|celui = - | - | -
+7 who is|que está|qui est = 9-10 | 9-10 | 8-9
+8 in, into|en|dans = 11 | 11 | 10
+9 the|el|le = 12 | - | -
+10 bosom, side|lado|côté = 14-15 | 12 | 11
+11 of the|del|du = - | 13 | 12
+12 Father|Padre|Père = 13 | 14 | 13
+13 that one|él|lui = 16 | 15 | 14-16
+14 made him known|lo ha dado a conocer|l’a fait connaître = 17-20 | 16-20 | 17-19
+* 6+7 - 2:37 570-740 ^-18
+why: The first scribe’s line runs “only God, into the Father’s bosom”, without “who is” (Ο ΩΝ). Later hands added both words above it. | La línea del primer escriba dice «Dios único, en el seno del Padre», sin «que está» (Ο ΩΝ). Manos posteriores añadieron ambas palabras encima. | La ligne du premier scribe dit « Dieu unique, dans le sein du Père », sans « qui est » (Ο ΩΝ). Des mains plus tardives ont ajouté les deux mots au-dessus.
+
+== 19 2:40-48
+head: A slightly different word for ‘ask him’ | Una palabra algo distinta para «preguntarle» | Un mot un peu différent pour « lui demander »
+0 and|y|et = 0 | 0 | 0
+1 this|este|tel = 1 | 1 | 1
+2 is|es|est = 2 | 2 | 2
+3 the|el|le = - | 3 | 3
+4 testimony|testimonio|témoignage = 5 | 4 | 4
+5 of|de|de = - | 5 | 5
+6 John|Juan|Jean = 3-4 | 6 | 6
+7 when|cuando|quand = 6 | 7 | 7
+8 sent|enviaron|envoyèrent = 10 | 11 | 11
+9 the|los|les = 7 | 8 | 8
+10 Jewish leaders|dirigentes judíos|autorités juives = 8-9 | 9-10 | 9-10
+11 from|desde|de = 14 | 12 | 12
+12 Jerusalem|Jerusalén|Jérusalem = 15 | 13 | 13
+13 priests|sacerdotes|prêtres = 11 | 14 | 14-15
+14 and|y|et = 12 | 15 | 16
+15 Levites|levitas|lévites = 13 | 16 | 17-18
+16 so that|a|pour = 16 | 17 | 19
+17 ask|preguntar|demander = 17 | 18 | 21
+18 him|le|lui = 18 | - | 20
+19 you|tú|toi = 21 | 19 | 22
+20 who|quién|qui = 19 | 20 | 23
+21 are|eres|es = 20 | 21 | 24-25
+* 17 επερωτηϲωϲιν 2:46 560-775 ~2:47:110-390
+sg: they might question | preguntar, interrogar | interroger
+why: The same verb with ΕΠ- in front: “question him” rather than “ask him”. | El mismo verbo con ΕΠ- delante: «interrogarle» más que «preguntarle». | Le même verbe précédé de ΕΠ- : « l’interroger » plutôt que « lui demander ».
+
+== 20 2:48-48 3:1-3
+head: The manuscript says ‘he confessed’ only once | El manuscrito dice «confesó» una sola vez | Le manuscrit ne dit « il confessa » qu’une fois
+0 and|y|et = - | - | -
+1 he confessed|confesó|confessa = 0-1 | 0-1 | 0-1
+2 and|y|et = - | 2 | -
+3 not|no|ne pas = 4 | 3 | 3,5
+4 deny|negó|nia = 2-3,5 | 4 | 2,4
+5 and|y|mais = 6 | - | 6
+6 he confessed|confesó|confessa = 7 | 5 | 7
+7 that|que|- = - | - | -
+8 I|yo|moi = 8 | 6 | 8-9
+9 not|no|ne pas = 10 | 7 | 10,12
+10 am|soy|suis = 9 | 8 | 11
+11 the|el|le = 11 | 9 | 13
+12 Messiah|Mesías|Messie = 12 | 10 | 14
+* 5+6 - 3:2 75-320
+why: Our text says it twice, “he confessed and did not deny, and confessed”. The manuscript has only the first. | Nuestro texto lo dice dos veces, «confesó y no negó, y confesó». El manuscrito solo tiene la primera. | Notre texte le dit deux fois, « il confessa et ne nia pas, et il confessa ». Le manuscrit n’a que la première.
+
+== 21 3:3-7
+head: The questions are worded a little differently: they ask ‘again’, and about ‘a prophet’ | Las preguntas están redactadas algo distinto: preguntan «de nuevo», y por «un profeta» | Les questions sont un peu différentes : ils demandent « de nouveau », et parlent d’« un prophète »
+0 and|y|et = 0 | 0 | -
+1 they asked|preguntaron|demandèrent = 1-2 | 2 | 2
+2 him|le|lui = 3 | 1 | 1
+3 what|qué|quoi = 4 | 3 | 4
+4 then|pues|alors = 5 | 4 | 3,5
+5 you|tú|tu = 7 | 6 | 7
+6 Elijah|Elías|Élie = 8 | 7 | 8
+7 are|eres|es = 6 | 5 | 6
+8 and|y|et = - | - | -
+9 he says|dice|dit = 9-10 | 8-9 | 9-10
+10 not|no|ne pas = 13 | 10 | 12,15
+11 I am|soy|suis = 11-12 | 12 | 11,14
+12 the|el|le = 16 | 15 | 18
+13 prophet|Profeta|Prophète = 17 | 16 | 19
+14 are|eres|es = 14 | 13 | 16
+15 you|tú|tu = 15 | 14 | 17
+16 and|y|et = - | - | -
+17 he answered|respondió|répondit = 18-19 | 17 | 20-21
+18 no|no|non = 20 | 18 | 22
+* 1 επηρωτηϲαν 3:3 505-720 ~3:4:65-290
+sg: they questioned | interrogaron | interrogèrent
+why: The same verb with ΕΠ- in front. Later hands removed it. | El mismo verbo con ΕΠ- delante. Manos posteriores lo quitaron. | Le même verbe précédé de ΕΠ-. Des mains plus tardives l’ont ôté.
+* 2 - 3:4 300-450 ^-28
+why: “Him” is not in the scribe’s line; a later hand wrote it above. | «Le» (a él) no está en la línea del escriba; una mano posterior lo escribió encima. | « Lui » n’est pas dans la ligne du scribe ; une main plus tardive l’a écrit au-dessus.
+* - παλιν 3:4 330-575
+sg: again | de nuevo | de nouveau
+why: “They questioned again”. | «Volvieron a preguntar». | « Ils l’interrogèrent de nouveau ».
+* 5 - 3:4 620-715
+why: The first question is “What then? Are you Elijah?” without a separate “you”; the verb already says it. | La primera pregunta no lleva el «tú» aparte; el verbo ya lo dice. | La première question n’a pas de « tu » séparé ; le verbe le dit déjà.
+* 8 - 3:5 300-420
+why: “He says” follows without an “and”. | «Dice» sigue sin «y». | « Il dit » suit sans « et ».
+* 12 - 3:6 270-380 ^-22
+sg: - | - | -
+why: The scribe wrote “Are you a prophet?” without “the”; a later hand added it above the line, giving “the Prophet”. | El escriba puso «¿Eres un profeta?», sin «el»; una mano posterior lo añadió sobre la línea: «el Profeta». | Le scribe a écrit « Es-tu un prophète ? », sans « le » ; une main plus tardive l’a ajouté au-dessus de la ligne : « le Prophète ».
+
+== 22 3:8-13
+0 they said|dijeron|dirent = 1-2 | 2 | 2
+1 then|entonces|alors = 0 | 0 | 3
+2 to him|le|lui = 3-4 | 1 | 1
+3 who|quién|qui = 5 | 3 | 4
+4 are you|eres|es-tu = 6-7 | 4 | 5-6
+5 so that|para que|que = 8 | 5-6 | 7
+6 an answer|una respuesta|une réponse = 12-13 | 8-9 | 11-12
+7 we may give|demos|puissions donner = 9-11 | 7 | 8-10
+8 to those who|a los que|à ceux qui = 14-16 | 10-12 | 13-15
+9 sent|enviaron|ont envoyés = 17 | 14 | 17-18
+10 us|nos|nous = 18 | 13 | 16
+11 what|qué|que = 19 | 15 | 19
+12 do you say|dices|dis-tu = 20-22 | 16 | 20-21
+13 about|de|de = 23 | 17 | 22
+14 yourself|ti mismo|toi-même = 24 | 18-19 | 23-24
+
+== 23 3:13-18
+0 he said|dijo|dit = 0-1 | 0-1 | 0-1
+1 I|yo|je = 2-3 | 2-3 | 2-3
+2 voice|voz|voix = 4-5 | 4-5 | 4-5
+3 of one crying|de uno que clama|de quelqu’un qui crie = 6-9 | 6-9 | 6-10
+4 in|en|dans = 10 | 10 | 11
+5 the|el|le = 11 | 11 | 12
+6 wilderness|desierto|désert = 12 | 12 | 13
+7 make straight|enderecen|rendez droit = 13-14 | 13 | 14-15
+8 the|el|le = 15 | 14 | 16
+9 way|camino|chemin = 16 | 15 | 17
+10 of the Lord (Jehovah)|de Jehová|de Jéhovah = 17-18 | 16-17 | 18-19
+11 just as|como|comme = 19 | 18 | 20
+12 said|dijo|l’a dit = 23 | 19 | 21-22
+13 Isaiah|Isaías|Ésaïe = 20 | 22 | 25
+14 the|el|le = 21 | 20 | 23
+15 prophet|profeta|prophète = 22 | 21 | 24
+
+== 24 3:19-21
+0 and|y|or = 0 | 0 | 0
+1 those sent|enviados|envoyés = 4 | 3 | 1-2
+2 were|habían sido|venaient = 1-3 | 1-2 | 3
+3 from|de parte de|de chez = 5 | 4-6 | 4-5
+4 the|los|les = 6 | 7 | 6
+5 Pharisees|fariseos|pharisiens = 7 | 8 | 7
+
+== 25 3:21-26
+head: ‘And they said to him’, without ‘they asked him’ | «Y le dijeron», sin «le preguntaron» | « Et ils lui dirent », sans « ils lui demandèrent »
+0 and|y|et = 0 | 0 | -
+1 they asked|preguntaron|demandèrent = 1-2 | 2 | 0,2
+2 him|le|lui = 3 | 1 | 1
+3 and|y|et = - | 3 | -
+4 said|dijeron|dirent = - | 5 | -
+5 to him|le|lui = - | 4 | -
+6 what, why|por qué|pourquoi = 4 | 6-7 | 3
+7 then|pues|donc = 5 | 8 | 4
+8 do you baptize|bautizas|baptises-tu = 6-8 | 9 | 5-6
+9 if|si|si = 9 | 10 | 7
+10 you|tú|tu = 10 | 11 | 8
+11 not|no|ne = 12 | 12 | -
+12 are|eres|es = 11 | 13 | 9
+13 the|el|le = 13 | 14 | 11
+14 Messiah|Mesías|Messie = 14 | 15 | 12
+15 nor|ni|ni = 15 | 16 | 10,13
+16 Elijah|Elías|Élie = 16 | 17 | 14
+17 nor|ni|ni = 17 | 18 | 15
+18 the|el|le = 18 | 19 | 16
+19 prophet|Profeta|Prophète = 19 | 20 | 17
+* 1+2+3 - 3:21 590-745
+why: The manuscript goes straight from “Pharisees” to “and said to him”, without “they asked him”. The sense is the same. | El manuscrito pasa de «fariseos» a «y le dijeron», sin «le preguntaron». El sentido es el mismo. | Le manuscrit passe de « pharisiens » à « et ils lui dirent », sans « ils lui demandèrent ». Le sens est le même.
+
+== 26 3:27-32
+minor: The scribe also wrote ‘the’ before “water”, which a later hand removed. Any other differences are only spelling. | El escriba puso además un artículo antes de «agua», que una mano posterior quitó. Lo demás son diferencias de ortografía. | Le scribe a aussi mis un article devant « eau », qu’une main plus tardive a ôté. Le reste n’est que différences d’orthographe.
+head: ‘One stands’ in a different form of the verb | «Está» en otra forma del verbo | « Se tient » à une autre forme du verbe
+0 answered|respondió|répondit = 1 | 2 | 2
+1 them|les|leur = 2 | 1 | 1
+2 -|-|- = - | - | -
+3 John|Juan|Jean = 0 | 0 | 0
+4 saying|diciendo|disant = - | - | -
+5 I|yo|moi = 3 | 3 | 3-4
+6 baptize|bautizo|baptise = 4 | 4 | 5
+7 with, in|con|dans = 5 | 5 | 6
+8 water|agua|eau = 6 | 6 | 7
+9 in the midst|en medio|au milieu = 7 | 7-8 | 8-9
+10 of you|de ustedes|de vous = 8 | 9-10 | 10-11
+11 stands|está|se tient = 9 | 11 | 12-13
+12 one whom|uno a quien|quelqu’un que = 10 | 12-14 | 14-15
+13 you|ustedes|vous = 11 | 15 | 16
+14 not|no|ne pas = 13 | 16 | 17,19
+15 know|conocen|connaissez = 12,14 | 17 | 18
+* 11 εϲτηκει 3:31 390-710
+sg: stood | estaba | se tenait
+og: stands | está | se tient
+why: Probably a past form, “there stood among you one”; it may also be only a spelling. | Probablemente una forma de pasado, «estaba entre ustedes uno»; también puede ser solo ortografía. | Sans doute une forme au passé, « il se tenait parmi vous quelqu’un » ; ce peut aussi n’être qu’une orthographe.
+?
+
+== 27 3:33-37
+head: The same words, apart from one ‘the’ | Las mismas palabras, salvo un artículo | Les mêmes mots, à un article près
+minor: The scribe lacks the first ‘the’ (the one coming after me); a later hand added it. | Al escriba le falta el primer artículo («el que viene después de mí»); una mano posterior lo añadió. | Il manque chez le scribe le premier article (« celui qui vient après moi ») ; une main plus tardive l’a ajouté.
+0 the|el|celui = 0 | 0 | 0
+1 after|después de|après = 3 | 3-4 | 3
+2 me|mí|moi = 4 | 5 | 4
+3 coming|viene|vient = 1-2 | 1-2 | 1-2
+4 whose|a quien|dont = 5 | 6-7 | 6
+5 not|no|ne pas = 10 | 9 | 8,10
+6 am|soy|suis = 8-9 | 8,10 | 7,9
+7 worthy|digno|digne = 11 | 11 | 11
+8 that, to|de|de = 12 | 12 | 12
+9 untie|desatar|délier = 13 | 13 | 13
+10 of him|-|- = - | - | -
+11 the|la|la = - | 14 | 14
+12 strap|correa|lanière = 7 | 15 | 15
+13 of the|de la|de la = - | 16-17 | 16-17
+14 sandal|sandalia|sandale = 6 | 18 | 18
+
+== 28 3:38-42
+head: The manuscript says ‘the Jordan river’ | El manuscrito dice «el río Jordán» | Le manuscrit dit « le fleuve Jourdain »
+minor: The words also stand in a slightly different order. A much later hand changed “Bethany” to “Bethabara”. | Además, el orden de las palabras es algo distinto. Una mano muy posterior cambió «Betania» por «Betábara». | L’ordre des mots est aussi un peu différent. Une main bien plus tardive a changé « Béthanie » en « Béthabara ».
+0 these things|esto|cela = 0 | 0 | 0
+1 in|en|à = 2 | 2 | 3
+2 Bethany|Betania|Béthanie = 3 | 3 | 4
+3 happened|sucedió|eut lieu = 1 | 1 | 1-2
+4 beyond|al otro lado|au-delà = 4 | 4-6 | 5-6
+5 of the|del|du = 5 | 7 | 7
+6 Jordan|Jordán|Jourdain = 6 | 8 | 8
+7 where|donde|où = 7 | 9 | 9
+8 was|estaba|- = 9 | 11 | -
+9 the|-|- = - | - | -
+10 John|Juan|Jean = 8 | 10 | 10
+11 baptizing|bautizando|baptisait = 10 | 12 | 11
+* - ποταμου 3:40 530-805
+sg: river | río | fleuve
+why: “Beyond the Jordan river”. | «Al otro lado del río Jordán». | « Au-delà du fleuve Jourdain ».
+
+== 29 3:43-48
+head: ‘Lamb of God, taking away the sin’, without ‘who’ | «Cordero de Dios, que quita el pecado», sin el artículo | « Agneau de Dieu, enlevant le péché », sans l’article
+minor: The missing ‘the’ before “taking away” was added by a later hand. “Taking away” is spelled ΕΡΩΝ for ΑΙΡΩΝ. | Una mano posterior añadió el artículo que faltaba antes de «que quita», escrito ΕΡΩΝ por ΑΙΡΩΝ. | Une main plus tardive a ajouté l’article qui manquait devant « qui enlève », écrit ΕΡΩΝ pour ΑΙΡΩΝ.
+0 the|al|le = 0 | 0 | 0
+1 next day|día siguiente|lendemain = 1-2 | 1-2 | 1
+2 sees|ve|voit = 3-4 | 3 | 2-3
+3 the|a|- = - | 4 | -
+4 Jesus|Jesús|Jésus = 5 | 5 | 4
+5 coming|que viene|venir = 6 | 6-7 | 5
+6 toward|hacia|vers = 7 | 8 | 6
+7 him|él|lui = 8 | 9 | 7
+8 and|y|et = 9 | 10 | 8
+9 says|dice|dit = 10-11 | 11 | 9-10
+10 look|miren|voici = 12 | 12 | 11
+11 the|el|le = 13 | 13 | -
+12 Lamb|Cordero|Agneau = 14 | 14 | 12
+13 of|de|de = 15 | 15 | 13
+14 God|Dios|Dieu = 16 | 16 | 14
+15 the one|que|qui = 17 | 17 | 15
+16 taking away|quita|enlève = 18-19 | 18 | 16
+17 the|el|le = 20 | 19 | 17
+18 sin|pecado|péché = 21 | 20 | 18
+19 of the|del|du = 22-23 | 21 | 19
+20 world|mundo|monde = 24 | 22 | 20
+
+== 30 4:1-6
+0 this|este|c’ = 0 | 0 | 0
+1 is|es|est = 1 | 1 | -
+2 about, on behalf of|de|de = - | 3 | -
+3 whom|quien|dont = 2-3 | 2,4 | 1-2
+4 I|yo|je = 4 | 5 | 3
+5 said|dije|ai dit = 5-8 | 6 | 4
+6 after|después de|après = 9 | 7-8 | 5
+7 me|mí|moi = 10 | 9 | 6
+8 comes|viene|vient = 11 | 10 | 7
+9 man|varón|homme = 12-13 | 11-12 | 8-9
+10 who|que|qui = 14 | 13 | 10
+11 ahead of|delante de|devant = 16-17 | 18-20 | 12
+12 me|mí|moi = 18 | 21 | 13
+13 ranks|ha llegado a estar|passe = 15 | 14-17 | 11
+14 because|porque|parce qu’ = 19 | 22 | 14-15
+15 before|antes que|avant = 22 | 24-25 | 17
+16 me|yo|moi = 23 | 26 | 18
+17 he was|existía|était = 20-21 | 23 | 16
+
+== 31 4:6-11
+0 and I|y yo|et moi = 0-1 | 0-1 | 0-1
+1 not|no|ne pas = 3 | 2 | 3,6
+2 knew|conocía|connaissais = 2,4 | 4 | 5
+3 him|lo|le = 5 | 3 | 4
+4 but|pero|mais = 6 | 5 | 7
+5 so that|para que|pour que = 12-13 | 10-11 | 15-17
+6 he might be revealed|fuera revelado|soit manifesté = 15-17 | 13-14 | 18-19
+7 to|a|à = 18 | 15 | 20
+8 Israel|Israel|Israël = 19 | 16 | 21
+9 through, for|-|- = - | - | -
+10 this|-|- = - | - | -
+11 came|vine|suis venu = 7-8 | 6 | 10-11
+12 I|-|je = - | - | 9
+13 with, in|con|dans = 10 | 8 | 13
+14 water|agua|eau = 11 | 9 | 14
+15 baptizing|bautizando|baptiser = 9 | 7 | 12
+
+== 32 4:11-18
+head: ‘Descending’ and ‘remaining’: a different form of the second verb | «Descender» y «permaneciendo»: otra forma del segundo verbo | « Descendre » et « demeurant » : une autre forme du second verbe
+minor: The word order differs a little, and the manuscript says “out of the heaven”. | El orden de las palabras varía un poco, y el manuscrito dice «del cielo» con artículo. | L’ordre des mots varie un peu, et le manuscrit dit « du ciel » avec l’article.
+0 and|y|et = 0 | 0 | 0
+1 testified|dio testimonio|témoigna = 2 | 2-3 | 2
+2 John|Juan|Jean = 1 | 1 | 1
+3 saying|diciendo|disant = - | - | -
+4 that|que|- = - | - | -
+5 I have seen|he visto|ai vu = 3-5 | 4-5 | 3-4
+6 the|al|l’ = 6 | 6 | -
+7 Spirit|Espíritu|Esprit = 7 | 7 | 5
+8 descending|descender|descendre = 8 | 8 | 6
+9 like|como|comme = 9 | 11 | 9
+10 dove|paloma|colombe = 10-11 | 12-13 | 10-11
+11 out of|del|du = 12-13 | 9 | 7
+12 heaven|cielo|ciel = 14 | 10 | 8
+13 and|y|et = 15 | 14 | 12
+14 remained|permaneció|est demeuré = 16-17 | 15 | 13-15
+15 on|sobre|sur = 18 | 16 | 16
+16 him|él|lui = 19 | 17 | 17
+* 3 - 4:13 400-545 ^-22
+why: “Saying” was added above the line by a later hand. | Una mano posterior añadió «diciendo» sobre la línea. | Une main plus tardive a ajouté « disant » au-dessus de la ligne.
+* 14 μενον 4:17 560-775
+sg: remaining | permaneciendo | demeurant
+why: “Descending … and remaining on him”, where ours says “and it remained”. | «Descender… y permaneciendo sobre él», donde el nuestro dice «y permaneció». | « Descendre… et demeurant sur lui », là où le nôtre dit « et il est demeuré ».
+
+== 33 4:18-28
+head: The same words, apart from one ‘the’ | Las mismas palabras, salvo un artículo | Les mêmes mots, à un article près
+minor: The manuscript says “in the water”, with ‘the’, and writes “and I” as two words. | El manuscrito dice «con el agua», con artículo, y escribe «y yo» en dos palabras. | Le manuscrit dit « dans l’eau » avec l’article, et écrit « et moi » en deux mots.
+0 and I|y yo|et moi = 0-1 | 0-1 | 0-1
+1 not|no|ne pas = 3 | 2 | 3,6
+2 knew|conocía|connaissais = 2,4 | 4 | 5
+3 him|lo|le = 5 | 3 | 4
+4 but|pero|mais = 6 | 5 | 7
+5 the one who|el que|celui qui = 7-9 | 6-7 | 8-9
+6 sent|envió|a envoyé = 10 | 9 | 10-11
+7 me|me|m’ = 11 | 8 | -
+8 to baptize|a bautizar|baptiser = 12-13 | 10-11 | 12
+9 with, in|con|dans = 14 | 12 | 13
+10 water|agua|eau = 15 | 13 | 14
+11 that one|él|celui-là = 16 | 14 | 15-16
+12 to me|me|m’ = 18 | 15 | -
+13 told|dijo|a dit = 17 | 16 | 17-18
+14 on|sobre|sur = 21 | 18 | 20
+15 whom|quien|qui = 22 | 19 | 21
+16 -ever|-|- = - | - | -
+17 you see|veas|verras = 23-24 | 20 | 22-23
+18 the|el|l’ = 25 | 22 | -
+19 Spirit|Espíritu|Esprit = 26 | 23 | 24
+20 descending|desciende|descendre = 27 | 24 | 25
+21 and|y|et = 28 | 25 | 26
+22 remaining|permanece|demeurer = 29 | 26 | 27
+23 on|sobre|sur = - | - | -
+24 him|-|- = - | - | -
+25 this one|ese|lui = 30 | 27 | 29
+26 is|es|est = 31 | 28 | 28
+27 the one|el|- = 32-33 | 29 | -
+28 who baptizes|que bautiza|qui baptise = 34-35 | 30-31 | 30-31
+29 with, in|con|dans = 36 | 32 | 32
+30 Spirit|Espíritu|Esprit = 39 | 34 | 33
+31 holy|Santo|saint = 37-38 | 33,35 | 34
+
+== 34 4:28-32
+head: Same words as ours, ‘the chosen one’; a later hand changed it to ‘the Son’ | Las mismas palabras que el nuestro, «el Escogido»; una mano posterior lo cambió a «el Hijo» | Les mêmes mots que le nôtre, « l’Élu » ; une main plus tardive a changé en « le Fils »
+minor: The first scribe wrote Ο ΕΚΛΕΚΤΟΣ, “the chosen one”. A later corrector replaced it with ΥΣ, the short form of “Son”, which is what most manuscripts read. | El primer escriba puso Ο ΕΚΛΕΚΤΟΣ, «el escogido». Un corrector posterior lo sustituyó por ΥΣ, «Hijo» abreviado, que es lo que leen la mayoría de los manuscritos. | Le premier scribe a écrit Ο ΕΚΛΕΚΤΟΣ, « l’élu ». Un correcteur plus tardif l’a remplacé par ΥΣ, « Fils » en abrégé, ce que lisent la plupart des manuscrits.
+0 and I|y yo|et moi = 0-1 | 0-1 | 0-1
+1 have seen|he visto|ai vu = 2-3 | 3-4 | 2-3
+2 and|y|et = 4 | 5 | 4
+3 have testified|he dado testimonio|ai témoigné = 5-6 | 6-8 | 5-6
+4 that|que|que = 7 | 9-10 | 7
+5 this one|este|celui-ci = 8 | 11 | 8-9
+6 is|es|est = 9 | 12 | 10
+7 the|el|l’ = 10 | 13 | -
+8 chosen one|Escogido|Élu = 11-12 | 14 | 11
+9 of|de|de = 13 | 15 | 12
+10 God|Dios|Dieu = 14 | 16 | 13
+
+== 35 4:33-36
+0 on the|al|le = 0 | 0 | 0
+1 next day|día siguiente|lendemain = 1-2 | 1-2 | 1
+2 again|otra vez|de nouveau = 6 | 5-6 | 5-6
+3 was standing|estaba|se tenait = 4-5 | 4,7 | 3-4,7
+4 the|-|- = - | - | -
+5 John|Juan|Jean = 3 | 3 | 2
+6 and|y|et = 7 | 8 | 8
+7 of|de|de = 9 | 10 | 10
+8 the|-|- = - | - | -
+9 disciples|discípulos|disciples = 11 | 12 | 12
+10 his|sus|ses = 10 | 11 | 11
+11 two|dos|deux = 8 | 9 | 9
+
+== 36 4:36-39
+0 and|y|et = 0 | 0 | 0
+1 looking at|mirando|posant son regard = 1-2 | 1 | 1-4
+2 the|a|- = - | 2 | -
+3 Jesus|Jesús|Jésus = 3 | 3 | 5
+4 walking|que pasaba|qui marchait = 4-7 | 4-5 | 6-7
+5 says|dice|dit = 8-9 | 6 | 8-9
+6 look|miren|voici = 10 | 7 | 10
+7 the|el|le = 11 | 8 | -
+8 Lamb|Cordero|Agneau = 12 | 9 | 11
+9 of|de|de = 13 | 10 | 12
+10 God|Dios|Dieu = 14 | 11 | 13
+
+== 37 4:40-43
+head: The verse begins without ‘and’ | El versículo empieza sin «y» | Le verset commence sans « et »
+0 and|y|et = 7 | 6 | 5
+1 heard|oyeron|entendirent = 3 | 4 | 3
+2 the|los|les = 0 | 0 | 0
+3 two|dos|deux = 1 | 1 | 1
+4 disciples|discípulos|disciples = 2 | 2 | 2
+5 him|lo|l’ = 4,6 | 3 | -
+6 speaking|decirlo|parler = 5 | 5 | 4
+7 and|y|et = - | - | -
+8 followed|siguieron|suivirent = 8-9 | 7 | 6-7
+9 -|a|- = - | 8 | -
+10 Jesus|Jesús|Jésus = 10 | 9 | 8
+* 0 - 4:40 95-200
+why: The manuscript lacks this ‘and’; the sense is the same. | El manuscrito no tiene esta «y»; el sentido es el mismo. | Le manuscrit n’a pas ce « et » ; le sens est le même.
+
+== 38 4:44-48 5:1-3
+head: The scribe lacks ‘but’ and ‘to them’; later hands added both | Al escriba le faltan «pero» y «les»; manos posteriores los añadieron | Il manque chez le scribe « mais » et « leur » ; des mains plus tardives les ont ajoutés
+0 turning|volviéndose|se retournant = 1 | 2 | 2
+1 but, and|y|et = 2 | 3 | 3
+2 the|-|- = - | - | -
+3 Jesus|Jesús|Jésus = 0 | 0 | 0
+4 and|y|- = - | - | -
+5 seeing|viendo|voyant = 3 | 4 | 5
+6 them|lo|les = 4 | 6 | 4
+7 following|seguían|suivaient = 5 | 7 | 6-8
+8 says|dice|dit = 6-7 | 9 | 9,11
+9 to them|les|leur = 8-9 | 8 | 10
+10 what|qué|que = 10 | 10 | 12
+11 do you seek|buscan|cherchez = 11-14 | 11 | 13-14
+12 they|ellos|ils = 15 | 12 | 15
+13 and, but|-|- = - | - | -
+14 said|dijeron|dirent = 16 | 14 | 17
+15 to him|le|lui = 17-18 | 13 | 16
+16 Rabbi|Rabí|Rabbi = 19 | 15 | 18
+17 which|que|ce qui = 20 | 16 | 19-20
+18 is said|-|se = - | - | -
+19 being translated|significa|veut dire = 21 | 17 | 21-22
+20 Teacher|Maestro|Maître = 22 | 18 | 23
+21 where|dónde|où = 23 | 19 | 24
+22 are you staying|te hospedas|demeures-tu = 24-26 | 20-21 | 25-26
+* 1 - 4:44 440-545 ^-24
+why: “But” was added above the line by a later hand. | Una mano posterior añadió «pero» sobre la línea. | Une main plus tardive a ajouté « mais » au-dessus de la ligne.
+* 9 - 4:47 260-400 ^-26
+why: “He says, ‘What are you looking for?’”, without “to them”; a later hand wrote it above. | «Dice: “¿Qué buscan?”», sin «les»; una mano posterior lo escribió encima. | « Il dit : “Que cherchez-vous ?” », sans « leur » ; une main plus tardive l’a écrit au-dessus.
+* 19 ερμηνευομενον 5:1 470-795 ~5:2:130-420
+sg: being translated | que se traduce | traduit
+why: A shorter form of the same verb, without ΜΕΘ- in front; a later hand added it above. | Una forma más corta del mismo verbo, sin ΜΕΘ- delante; una mano posterior lo añadió encima. | Une forme plus courte du même verbe, sans ΜΕΘ- ; une main plus tardive l’a ajouté au-dessus.
+
+== 39 5:3-10
+head: ‘Come and see’, where ours says ‘Come, and you will see’ | «Vengan y vean», donde el nuestro dice «vengan y verán» | « Venez et voyez », là où le nôtre dit « venez et vous verrez »
+0 says|dice|dit = 0-1 | 0-1 | 0-2
+1 to them|les|leur = 2-3 | - | -
+2 come|vengan|venez = 4 | 2 | 3
+3 and|y|et = 5 | 3 | 4
+4 you will see|verán|vous verrez = 6-8 | 4 | 5-6
+5 they came|fueron|vinrent = 10-11 | 6 | 7-8
+6 so|entonces|donc = 9 | 5 | 9
+7 and|y|et = 12 | 7 | 10
+8 saw|vieron|virent = 13 | 8 | 11
+9 where|dónde|où = 14 | 9 | 12
+10 he stays|se hospedaba|demeurait = 15-17 | 10-11 | 13-14
+11 and|y|et = 18 | 12 | 15
+12 with|con|auprès de = 21 | 15 | 18-19
+13 him|él|lui = 22 | 16 | 20
+14 they stayed|se quedaron|demeurèrent = 19-20 | 13-14 | 16-17
+15 the|-|- = - | - | -
+16 day|día|jour = 24 | 18 | 22
+17 that|aquel|ce là = 23 | 17 | 21,23
+18 hour|hora|heure = 30 | 22 | 28
+19 it was|era|c’était = 25-26 | 19 | 24
+20 about|como|environ = 27 | 20 | 25
+21 tenth|décima|dixième = 28-29 | 21,23 | 26-27
+* 4 ϊδετε 5:5 265-485
+sg: see | vean | voyez
+og: you will see | verán | vous verrez
+why: A command, “see”, instead of a promise, “you will see”. | Una orden, «vean», en vez de una promesa, «verán». | Un ordre, « voyez », au lieu d’une promesse, « vous verrez ».
+
+== 40 5:11-17
+head: The same words, apart from one ‘the’ | Las mismas palabras, salvo un artículo | Les mêmes mots, à un article près
+minor: The scribe lacks ‘the’ before “who had heard”; a later hand added it above. | Al escriba le falta el artículo antes de «que habían oído»; una mano posterior lo añadió encima. | Il manque chez le scribe l’article devant « qui avaient écouté » ; une main plus tardive l’a ajouté au-dessus.
+0 was|era|était = 5 | 6 | 6
+1 Andrew|Andrés|André = 0 | 0 | 0
+2 the|el|le = - | 1 | 1
+3 brother|hermano|frère = 4 | 2 | 2
+4 of Simon|de Simón|de Simon = 1 | 3-4 | 3-4
+5 Peter|Pedro|Pierre = 2-3 | 5 | 5
+6 one|uno|l’un = 6 | 7 | 7
+7 of|de|des = 7 | 8 | 8
+8 the|los|- = 8 | 9 | -
+9 two|dos|deux = 9 | 10 | 9
+10 who|que|qui = 10 | 11 | 10
+11 had heard|habían oído|avaient écouté = 11-12 | 12-13 | 11-12
+12 from|a|- = - | 14 | -
+13 John|Juan|Jean = 13 | 15 | 13
+14 and|y|et = 14 | 16 | 14
+15 followed|habían seguido|suivi = 15 | 18-19 | 15
+16 him|lo|Jésus = 16 | 17 | 16
+
+== 41 5:18-25
+head: ‘He was the first to find his brother’: a different ending on ‘first’ | «Fue el primero en encontrar a su hermano»: otra terminación en «primero» | « Il fut le premier à trouver son frère » : une autre terminaison à « premier »
+0 finds|encuentra|trouve = 2 | 1 | 1
+1 this one|este|il = 0 | 0 | 0
+2 first|primero|d’abord = 1 | 2 | 2
+3 the|a|- = - | 3 | -
+4 brother|hermano|frère = 5 | 6 | 5
+5 the|-|- = - | - | -
+6 own|propio|propre = 3-4 | 4-5 | 3-4
+7 Simon|Simón|Simon = 6 | 7 | 6
+8 and|y|et = 7 | 8 | 7
+9 says|dice|dit = 8 | 10 | 9
+10 to him|le|lui = 9-10 | 9 | 8
+11 we have found|hemos encontrado|avons trouvé = 11-13 | 11-12 | 10-12
+12 the|al|le = 14 | 13 | 13
+13 Messiah|Mesías|Messie = 15 | 14 | 14
+14 which|que|ce qui = 16 | 15 | 15-16
+15 is|-|se = - | - | 17
+16 translated|significa|traduit = 17 | 16 | 18
+17 Christ|Cristo|Christ = 18 | 17 | 19
+* 2 πρωτοϲ 5:18 690-815 ~5:19:120-245
+sg: first (said of him) | primero (dicho de él) | premier (dit de lui)
+why: “He, first, finds” (he was the first) rather than “first of all he finds”. A later hand changed it to our form. | «Él, el primero, encuentra», en vez de «primero encuentra». Una mano posterior puso nuestra forma. | « Lui, le premier, trouve », plutôt que « il trouve d’abord ». Une main plus tardive a mis notre forme.
+
+== 42 5:25-32
+0 brought|llevó|amena = 0-1 | 1 | 0
+1 him|lo|l’ = 2 | 0 | 1
+2 to|a|à = 3 | 2 | 2
+3 the|-|- = - | - | -
+4 Jesus|Jesús|Jésus = 4 | 3 | 3
+5 looking at|miró|regarda = 6-7 | 6 | 6
+6 him|lo|le = 8 | 5 | 5
+7 the|-|- = - | - | -
+8 Jesus|Jesús|Jésus = 5 | 4 | 4
+9 said|dijo|dit = 9-10 | 7-8 | 7-8
+10 you|tú|tu = 11 | 9 | 9
+11 are|eres|es = 12 | 10 | 10
+12 Simon|Simón|Simon = 13 | 11 | 11
+13 the|-|- = - | - | -
+14 son|hijo|fils = 14 | 12 | 12
+15 of John|de Juan|de Jean = 15-16 | 13-14 | 13-14
+16 you|tú|tu = 17 | 15 | 15
+17 will be called|te llamarás|seras appelé = 18-20 | 16-17 | 16-17
+18 Cephas|Cefas|Céphas = 21 | 18 | 18
+19 which|que|ce qui = 22 | 19 | 19-20
+20 is translated|se traduce|se traduit = 23-24 | 20-21 | 21-22
+21 Peter|Pedro|Pierre = 25 | 22 | 23
+
+== 43 5:33-38
+head: The same words, apart from one ‘the’ | Las mismas palabras, salvo un artículo | Les mêmes mots, à un article près
+minor: The scribe lacks ‘the’ before “Jesus”; a later hand added it. Greek often puts ‘the’ before a name. | Al escriba le falta el artículo antes de «Jesús»; una mano posterior lo añadió. El griego suele poner artículo ante un nombre. | Il manque chez le scribe l’article devant « Jésus » ; une main plus tardive l’a ajouté. Le grec met souvent un article devant un nom.
+0 on the|al|le = 0 | 0 | 0
+1 next day|día siguiente|lendemain = 1-2 | 1-2 | 1
+2 he wanted|quiso|voulut = 3-4 | 3 | 2-3
+3 to go out|salir|partir = 5-7 | 4 | 4
+4 to, into|hacia|pour = 8 | 5 | 5
+5 the|-|la = - | - | 6
+6 Galilee|Galilea|Galilée = 9 | 6 | 7
+7 and|-|- = - | - | -
+8 finds|encuentra|trouve = 10-11 | 7 | 8-9
+9 Philip|Felipe|Philippe = 12 | 8-9 | 10
+10 and|y|et = 13 | 10 | 11
+11 says|dice|dit = 15 | 13 | 14
+12 to him|le|lui = 16-17 | 12 | 13
+13 the|-|- = - | - | -
+14 Jesus|Jesús|Jésus = 14 | 11 | 12
+15 follow|sígueme|suis = 18 | 14 | 15
+16 me|-|moi = 19 | - | 16
+
+== 44 5:38-42
+head: The scribe’s sentence lacks ‘now the’ and ‘from’ | A la frase del escriba le faltan «y el» y «de» | Il manque à la phrase du scribe « or le » et « de »
+0 was|era|était = 2 | 1 | 2
+1 now, and|y|or = 0 | - | 0
+2 the|-|- = - | - | -
+3 Philip|Felipe|Philippe = 1 | 0 | 1
+4 from|de|de = 3 | 2 | 3
+5 Bethsaida|Betsaida|Bethsaïda = 4 | 3 | 4
+6 out of|-|- = - | - | -
+7 the|la|la = 5 | 4 | 5
+8 town|ciudad|ville = 6 | 5 | 6
+9 of Andrew|de Andrés|d’André = 7-8 | 6-7 | 7
+10 and|y|et = 9 | 8 | 8
+11 Peter|Pedro|Pierre = 10 | 9-10 | 9-10
+* 1+2 - 5:38 690-820
+why: “Philip was from Bethsaida”, without the opening “now”; a later hand added the words at the line’s end. | «Felipe era de Betsaida», sin el «y» inicial; una mano posterior añadió las palabras al final de la línea. | « Philippe était de Bethsaïda », sans le « or » du début ; une main plus tardive a ajouté les mots au bout de la ligne.
+* 6 - 5:40 370-465 ^-24
+why: “From Bethsaida, the town of Andrew”, without a second “from”. One corrector added it above the line and another took it out again. | «De Betsaida, la ciudad de Andrés», sin un segundo «de». Un corrector lo añadió sobre la línea y otro lo volvió a quitar. | « De Bethsaïda, la ville d’André », sans second « de ». Un correcteur l’a ajouté au-dessus de la ligne, un autre l’a retiré.
+
+== 45 5:42-48 6:1-2
+0 finds|encuentra|trouve = 1 | 1 | 1
+1 Philip|Felipe|Philippe = 0 | 0 | 0
+2 the|a|- = - | 2 | -
+3 Nathanael|Natanael|Nathanaël = 2 | 3 | 2
+4 and|y|et = 3 | 4 | 3
+5 says|dice|dit = 4 | 6 | 5
+6 to him|le|lui = 5-6 | 5 | 4
+7 the one whom|aquel de quien|celui dont = 10-11,14 | 10-12 | 6-7
+8 wrote|escribió|a écrit = 13 | 13 | 9-10
+9 Moses|Moisés|Moïse = 12 | 14 | 8
+10 in|en|dans = 15 | 15 | 11
+11 the|la|la = 16 | 16 | 12
+12 Law|Ley|Loi = 17 | 17 | 13
+13 and|y|et = 18 | 18 | 14
+14 the|los|les = 19 | 20 | 15
+15 prophets|profetas|prophètes = 20-21 | 19,21 | 16-17
+16 we have found|hemos encontrado|l’avons trouvé = 7-9 | 7-9 | 18-20
+17 Jesus|Jesús|Jésus = 22 | 22 | 22
+18 son|hijo|fils = 23 | 23 | 23
+19 of|de|de = 24 | 24 | 24
+20 Joseph|José|Joseph = 25 | 25 | 25
+21 the one|-|- = - | - | -
+22 from|de|de = 26 | 26 | 26
+23 Nazareth|Nazaret|Nazareth = 27 | 27 | 27
+
+== 46 6:2-7
+head: ‘Nathanael said to him’, without the opening ‘and’ | «Natanael le dijo», sin la «y» inicial | « Nathanaël lui dit », sans le « et » du début
+minor: “Anything good” stands in another order, and “Philip” has no “the” before it. | «Algo bueno» va en otro orden, y «Felipe» no lleva artículo. | « Quelque chose de bon » est dans un autre ordre, et « Philippe » n’a pas d’article.
+0 and|y|et = 0 | 0 | -
+1 said|dijo|dit = 2 | 3 | 2
+2 to him|le|lui = 3-4 | 2 | 1
+3 Nathanael|Natanael|Nathanaël = 1 | 1 | 0
+4 out of|de|de = 9-10 | 4 | 3
+5 Nazareth|Nazaret|Nazareth = 11 | 5 | 4
+6 can|puede|peut = 5 | 6 | 5
+7 anything|algo|quelque chose = 6 | 8 | 8-9
+8 good|bueno|de bon = 7 | 9 | 10-11
+9 be, come|salir|sortir = 8 | 7 | 7
+10 says|dice|dit = 13 | 12 | 14
+11 to him|le|lui = 14-15 | 11 | 13
+12 the|-|- = - | - | -
+13 Philip|Felipe|Philippe = 12 | 10 | 12
+14 come|ven|viens = 16 | 13 | 15
+15 and|y|et = 17 | 14 | 16
+16 see|ve|vois = 18 | 15 | 17
+* 0 - 6:2 470-560
+why: The manuscript lacks this ‘and’; the sense is the same. | El manuscrito no tiene esta «y»; el sentido es el mismo. | Le manuscrit n’a pas ce « et » ; le sens est le même.
+
+== 47 6:8-15
+head: ‘Seeing Nathanael … he says about Nathanael’ | «Viendo a Natanael… dice de Natanael» | « Voyant Nathanaël… il dit de Nathanaël »
+0 saw|vio|vit = 1 | 1 | 1
+1 the|-|- = - | - | -
+2 Jesus|Jesús|Jésus = 0 | 0 | 0
+3 the|a|- = - | 2 | -
+4 Nathanael|Natanael|Nathanaël = 2 | 3 | 2
+5 coming|que venía|venir = 3 | 4-5 | 3
+6 toward|hacia|vers = 4 | 6 | 4
+7 him|él|lui = 5 | 7 | 5
+8 and|y|et = 6 | 8 | 6
+9 says|dice|dit = 7 | 9 | 7-8
+10 about|de|de = 8 | 10 | 9
+11 him|él|lui = 9 | 11 | 10
+12 look|miren|voici = 10 | 12 | 11
+13 truly|de veras|vraiment = 11 | 13-14 | 12
+14 Israelite|israelita|Israélite = 12-13 | 15-16 | 13-14
+15 in|en|en = 14 | 17 | 15
+16 whom|quien|qui = 15 | 18 | 16
+17 deceit|engaño|ruse = 19 | 21 | 22
+18 not|no|ne pas = 18 | 19 | 18,20-21
+19 is|hay|il y a = 16-17 | 20 | 17,19
+* 0 ϊδων 6:8 115-335
+sg: seeing | viendo | voyant
+why: “Jesus, seeing Nathanael coming, says”, one sentence where ours has “saw … and says”. Later hands changed it. | «Jesús, viendo venir a Natanael, dice», una sola frase donde la nuestra dice «vio… y dice». Manos posteriores lo cambiaron. | « Jésus, voyant venir Nathanaël, dit », une seule phrase là où la nôtre dit « vit… et dit ». Des mains plus tardives l’ont changé.
+* 8 - 6:10 750-815
+why: The manuscript lacks this ‘and’; the sense is the same. | El manuscrito no tiene esta «y»; el sentido es el mismo. | Le manuscrit n’a pas ce « et » ; le sens est le même.
+* 11 του_ναθαναηλ 6:11 530-755 ~6:12:115-430
+sg: Nathanael | Natanael | Nathanaël
+why: The name is repeated where ours says “him”. A later hand dotted it out and wrote “him” above. | Se repite el nombre donde el nuestro dice «él». Una mano posterior lo marcó para borrarlo y escribió «él» encima. | Le nom est répété là où le nôtre dit « lui ». Une main plus tardive l’a pointé pour le supprimer et a écrit « lui » au-dessus.
+
+== 48 6:15-23
+head: The same words, apart from one ‘the’ | Las mismas palabras, salvo un artículo | Les mêmes mots, à un article près
+minor: The manuscript has ‘the’ before “Jesus”. Greek often puts ‘the’ before a name. | El manuscrito pone artículo antes de «Jesús». El griego suele ponerlo ante un nombre. | Le manuscrit met un article devant « Jésus ». Le grec en met souvent devant un nom.
+0 says|dice|dit = 1 | 2 | 2
+1 to him|le|lui = 2-3 | 1 | 1
+2 Nathanael|Natanael|Nathanaël = 0 | 0 | 0
+3 from where, how|de dónde|d’où = 4 | 3-4 | 3
+4 me|me|me = 8 | 5 | 4
+5 do you know|conoces|connais-tu = 5-7 | 6 | 5-6
+6 answered|respondió|répondit = 10 | 9 | 9
+7 Jesus|Jesús|Jésus = 9 | 7 | 7
+8 and|-|- = - | - | -
+9 said|-|- = - | - | -
+10 to him|le|lui = 11 | 8 | 8
+11 before|antes de|avant = 12 | 10-11 | 10-11
+12 -|que|- = - | 12 | -
+13 you|te|t’ = 15 | 14 | -
+14 Philip|Felipe|Philippe = 13 | 13 | 12
+15 called|llamara|appelle = 14 | 15 | 13
+16 while you were|cuando estabas|quand tu étais = 16-18 | 16-17 | 14-16
+17 under|debajo de|sous = 19 | 18-19 | 17
+18 the|la|le = 20 | 20 | 18
+19 fig tree|higuera|figuier = 21-22 | 21 | 19
+20 I saw|vi|ai vu = 23-24 | 23 | 20,22
+21 you|te|t’ = 25 | 22 | 21
+
+== 49 6:24-28
+head: ‘Nathanael answered and said’, without ‘him’ | «Natanael respondió y dijo», sin el «le» | « Nathanaël répondit et dit », sans « lui »
+minor: The words of the confession also stand in a slightly different order. | Las palabras de la confesión van además en un orden algo distinto. | Les mots de la confession sont aussi dans un ordre un peu différent.
+0 answered|respondió|répondit = 1 | 2 | 2
+1 him|le|lui = 2 | 1 | 1
+2 Nathanael|Natanael|Nathanaël = 0 | 0 | 0
+3 Rabbi|Rabí|Rabbi = 3 | 3 | 3
+4 you|tú|tu = 4 | 4 | 4
+5 are|eres|es = 5 | 5 | 5
+6 the|el|le = 6 | 6 | 6
+7 Son|Hijo|Fils = 7 | 7 | 7
+8 of|de|de = 8 | 8 | 8
+9 God|Dios|Dieu = 9 | 9 | 9
+10 you|tú|tu = 10 | 10 | 10
+11 King|Rey|roi = 12-13 | 12-13 | 12-13
+12 are|eres|es = 11 | 11 | 11
+13 of|de|d’ = 14 | 14 | -
+14 Israel|Israel|Israël = 15 | 15 | 14
+* 1 - 6:24 420-530
+why: The manuscript does not say “him” here. | El manuscrito no dice «le» aquí. | Le manuscrit ne dit pas « lui » ici.
+* - και_ειπεν 6:25 335-740
+sg: and said | y dijo | et dit
+why: “Nathanael answered and said”. | «Natanael respondió y dijo». | « Nathanaël répondit et dit ».
+
+== 50 6:29-34
+0 answered|respondió|répondit = 1 | 2 | 2
+1 Jesus|Jesús|Jésus = 0 | 0 | 0
+2 and|-|- = - | - | -
+3 said|-|- = - | - | -
+4 to him|le|lui = 2 | 1 | 1
+5 because|porque|parce que = 3 | 3 | 3-4
+6 I said|dije|ai dit = 4-5 | 5 | 5,7
+7 to you|te|t’ = 6 | 4 | 6
+8 that|que|que = - | 6 | 8
+9 I saw|vi|ai vu = 7-8 | 8 | 9,11
+10 you|te|t’ = 9 | 7 | 10
+11 under|debajo de|sous = 10 | 9-10 | 12
+12 the|la|le = 11 | 11 | 13
+13 fig tree|higuera|figuier = 12-13 | 12 | 14
+14 do you believe|crees|crois-tu = 14-15 | 13 | 15-16
+15 greater|mayores|plus grandes = 19-20 | 15-16 | 19-22
+16 than these|que estas|que celles-là = 21-22 | 17-18 | 23-25
+17 you will see|verás|verras = 16-18 | 14 | 17-18
+
+== 51 6:35-44
+0 and|y|et = 0 | 0 | 0
+1 says|dice|dit = 1-2 | 2 | 1,3
+2 to him|le|lui = 3-4 | 1 | 2
+3 amen|de cierto|amen = 5 | 3-4 | 4
+4 amen|de cierto|amen = 6 | 5-6 | 5
+5 I say|digo|dis = 7-8 | 8 | 6,9
+6 to you|les|vous = 9 | 7 | 8
+7 you will see|verán|verrez = 10-12 | 9 | 10-11
+8 the|el|le = - | 10 | 12
+9 heaven|cielo|ciel = 13 | 11 | 13
+10 opened|abierto|ouvert = 14 | 12 | 14
+11 and|y|et = 15 | 13 | 15
+12 the|a los|les = 16 | 14-15 | 16
+13 angels|ángeles|anges = 17 | 16 | 17
+14 of|de|de = 18 | 17 | 18
+15 God|Dios|Dieu = 19 | 18 | 19
+16 ascending|subiendo|monter = 20 | 19 | 20
+17 and|y|et = 21 | 20 | 21
+18 descending|bajando|descendre = 22 | 21 | 22
+19 on|sobre|sur = 23 | 22 | 23
+20 the|el|le = 24 | 23 | 24
+21 Son|Hijo|Fils = 25 | 24 | 25
+22 of|del|de = 26 | 25 | 26
+23 Man|Hombre|homme = 27 | 26 | 27
