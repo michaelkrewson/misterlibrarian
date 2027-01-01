@@ -23,7 +23,7 @@ The source file, verse by verse:
     why: ... | ... | ...                     why it matters or does not
     ?                                        under a card: the reading itself is disputed or unclear
 
-A word broken over two lines has a second box after the first: ~col:line:x0-x1.
+A word broken over two lines has a second box after the first: ~col:line:x0-x1 (^22 lowers it).
 A verse the manuscript does not have: "== 1 1:11-12 absent", the lines where its text passes over it.
 "manuscript" and "Greek" stand where the lines above say "scroll" and "Hebrew".
 """
@@ -136,8 +136,9 @@ def parse(path):
                 for r in rest:
                     if r.startswith("~"):
                         c2, l2, span = r[1:].split(":")
+                        span, _, dy2 = span.partition("^")
                         a2, b2 = span.split("-")
-                        more = [int(c2), int(l2), int(a2), int(b2)]
+                        more = [int(c2), int(l2), int(a2), int(b2)] + ([int(dy2)] if dy2 else [])
                 card = {"o": None if o == "-" else [int(i) for i in o.split("+")], "sh": None if sh == "-" else sh.replace("_", " "),
                         "box": box, "more": more, "kind": next((r for r in rest if r in ("+and", "-and")), None), "q": 0}
                 v["diffs"].append(card)

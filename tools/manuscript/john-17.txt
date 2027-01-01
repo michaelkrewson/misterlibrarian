@@ -2,7 +2,6 @@
 
 == 1 6:21-29
 head: ‘Has spoken’ for ‘spoke’ | «Ha hablado» en vez de «habló» | « A dit » au lieu de « dit »
-minor: At the end of the line with ‘his eyes’ we see the word for ‘the’ (τοὺς) without its last letter. The rest is short forms of sacred names. | Al final del renglón de «los ojos» vemos el artículo (τοὺς) sin su última letra. Lo demás son abreviaturas de nombres sagrados. | À la fin de la ligne des « yeux », nous voyons l’article (τοὺς) sans sa dernière lettre. Le reste n’est qu’abréviations de noms sacrés.
 0 these things|estas cosas|ainsi = 2-3 | 2-3 | 2
 1 spoke|dijo|parla = 1 | 1 | 1
 2 Jesus|Jesús|Jésus = 0 | 0 | 0
@@ -94,7 +93,7 @@ og: to me | a mí | à moi
 why: The line first had με. Small letters above turn it into μοι, ‘to me’, which our Greek has. The sense meant is ‘you have given me’. We cannot tell who wrote the letters. | El renglón tenía primero με. Unas letras pequeñas encima lo convierten en μοι, «a mí», que es lo que tiene nuestro griego. El sentido es «me has dado». No podemos saber quién las escribió. | La ligne avait d’abord με. De petites lettres au-dessus en font μοι, « à moi », qu’a notre grec. Le sens visé est « tu m’as donnée ». Nous ne pouvons pas dire qui les a écrites.
 == 5 6:45-48 7:1-2
 head: ‘The glory’ is followed by a different form of ‘which’ | Tras «gloria» hay otra forma de «que» | Après « gloire », une autre forme de « que »
-damage: The letters of ‘which’ are very faint in this photo. | Las letras de «que» se ven muy débiles en esta foto. | Les lettres de « que » sont très pâles sur cette photo.
+damage: In ‘which I had’ the first letter is dark, but the next two are very faint in this photo. Without the faint ν the line would read as ours does. | En «que tenía» la primera letra se ve oscura, pero las dos siguientes son muy débiles en esta foto. Sin la ν débil el renglón diría lo mismo que el nuestro. | Dans « que j’avais », la première lettre est foncée, mais les deux suivantes sont très pâles sur cette photo. Sans le ν pâle, la ligne se lirait comme la nôtre.
 0 so|y|et = 0 | 0 | 0
 1 now|ahora|maintenant = 1 | 1 | 1
 2 glorify|glorifica|glorifie = 3 | 3 | 4
@@ -117,7 +116,8 @@ damage: The letters of ‘which’ are very faint in this photo. | Las letras de
 * 10 ην 6:48 222-332
 sg: which (as a direct object) | que (como objeto directo) | que (objet direct)
 og: which (agreeing with ‘glory’ before it) | que (concertado con «gloria») | que (accordé à « gloire » qui précède)
-why: Our Greek has ᾗ, shaped by the word ‘glory’ before it; the manuscript has ἥν, shaped by ‘I had’. Both are ordinary Greek and mean the same. | Nuestro griego tiene ᾗ, que toma la forma de «gloria»; el manuscrito tiene ἥν, la que pide «tenía». Las dos son griego normal y significan lo mismo. | Notre grec a ᾗ, accordé au mot « gloire » ; le manuscrit a ἥν, que demande « j’avais ». Les deux sont du grec courant et veulent dire la même chose.
+why: Our Greek has ᾗ, shaped by the word ‘glory’ before it; with the faint ν the manuscript has ἥν, shaped by ‘I had’. Both are ordinary Greek and mean the same. | Nuestro griego tiene ᾗ, que toma la forma de «gloria»; con la ν débil el manuscrito tiene ἥν, la que pide «tenía». Las dos son griego normal y significan lo mismo. | Notre grec a ᾗ, accordé au mot « gloire » ; avec le ν pâle, le manuscrit a ἥν, que demande « j’avais ». Les deux sont du grec courant et veulent dire la même chose.
+?
 == 6 7:2-10
 minor: ‘And to me’ is written as two words (καὶ ἐμοί) where ours has one (κἀμοί). ‘They have kept’ has another form, shown below. | «Y a mí» está escrito en dos palabras (καὶ ἐμοί) donde el nuestro tiene una (κἀμοί). «Han guardado» tiene otra forma, que se muestra abajo. | « Et à moi » est écrit en deux mots (καὶ ἐμοί) là où le nôtre n’en a qu’un (κἀμοί). « Ils ont gardé » a une autre forme, montrée ci-dessous.
 head: ‘They kept’ for ‘they have kept’ | «Guardaron» en vez de «han guardado» | « Ils gardèrent » au lieu de « ils ont gardé »
@@ -143,7 +143,7 @@ head: ‘They kept’ for ‘they have kept’ | «Guardaron» en vez de «han g
 19 word|palabra|parole = 30 | 24 | 29
 20 your|tu|ta = 29 | 23 | 28
 21 they have kept|han guardado|ils ont gardé = 26-28 | 21-22 | 25-27
-* 21 ετηρησαν 7:10 78-485
+* 21 ετηρησαν 7:10 78-512
 sg: they kept | guardaron | ils gardèrent
 og: they have kept | han guardado | ils ont gardé
 why: Another past tense of the same verb. | Otro tiempo pasado del mismo verbo. | Un autre temps du passé du même verbe.
@@ -189,11 +189,12 @@ head: ‘And knew’ is added above the line | «Y supieron» está añadido sob
 21 you|tú|c’est toi qui = 27 | 27 | 31-33
 22 me|me|m’ = 29 | 28 | 34
 23 sent|enviaste|as envoyé = 28 | 29 | 35
-* 4 δεδωκας 7:14 578-712 ~7:15:80-402
+* 4 δεδωκας 7:14 632-712 ~7:15:80-380
 sg: you have given | has dado | tu as données
 og: you gave | diste | tu as données
 why: Another past tense of the same verb. | Otro tiempo pasado del mismo verbo. | Un autre temps du passé du même verbe.
 * 11+12 - 7:17 498-702 ^-22
+og: and they knew | y supieron | et ont reconnu
 why: The line goes straight from ‘they received’ to ‘truly’. ‘And they knew’ stands above it in small letters, so the first writing did not have the words. We cannot tell who added them. | El renglón pasa directamente de «recibieron» a «de verdad». «Y supieron» está encima en letras pequeñas, así que la primera escritura no tenía esas palabras. No podemos saber quién las añadió. | La ligne passe directement de « reçues » à « vraiment ». « Et reconnu » figure au-dessus en petites lettres : la première écriture n’avait pas ces mots. Nous ne pouvons pas dire qui les a ajoutés.
 * 19 επιστευσας 7:20 78-535 ^-8
 sg: you believed | creíste | tu as cru
@@ -220,7 +221,7 @@ why: The last letter has been struck through and another, ν, written above, whi
 16 they are|son|ils sont = 20-21 | 22 | 26
 == 10 7:27-29
 head: ‘You gave them to me’ instead of ‘all mine is yours, and yours is mine’ | «Me los diste» en lugar de «todo lo mío es tuyo, y lo tuyo es mío» | « Tu me les as donnés » à la place de « tout ce qui est à moi est à toi, et ce qui est à toi est à moi »
-0 and|y|et = - | 0 | 18
+0 and|y|et = - | 0 | -
 1 the|lo|ce = - | 2 | 1
 2 mine|mío|à moi = 3 | 3 | 4-5
 3 all|todo|tout = 0 | 1 | 0
@@ -234,7 +235,7 @@ head: ‘You gave them to me’ instead of ‘all mine is yours, and yours is mi
 11 I have been glorified|he sido glorificado|j’ai été glorifié = 13-16 | 12-14 | 19-21
 12 in|en|en = 17 | 15 | 22
 13 them|ellos|eux = 18 | 16 | 23
-* 1+2+3+4+5+6+7+8+9 εμοι_αυτους_εδωκας 7:27 368-722 ~7:28:76-402
+* 1+2+3+4+5+6+7+8+9 εμοι_αυτους_εδωκας 7:27 368-722 ~7:28:76-408
 sg: you gave them to me | me los diste | tu me les as donnés
 og: all that is mine is yours, and yours is mine | todo lo mío es tuyo, y lo tuyo es mío | tout ce qui est à moi est à toi, et ce qui est à toi est à moi
 why: The manuscript has a shorter sentence here: ‘because they are yours, and you gave them to me, and I have been glorified in them’. | El manuscrito tiene aquí una frase más corta: «porque son tuyos, y tú me los diste, y he sido glorificado en ellos». | Le manuscrit a ici une phrase plus courte : « parce qu’ils sont à toi, et tu me les as donnés, et j’ai été glorifié en eux ».
@@ -272,12 +273,13 @@ head: ‘Which you gave me’ for ‘which you have given me’ | «Que me diste
 29 one|uno|un = 37 | 32 | 32
 30 just as|así como|comme = 38-39 | 33-34 | 33
 31 we are|nosotros|nous = 40-41 | 35 | 34
-* 25 εδωκας 7:37 128-492
+* 25 εδωκας 7:37 128-496
 sg: you gave | diste | tu donnas
 og: you have given | has dado | tu as donné
 why: Another past tense of the same verb. | Otro tiempo pasado del mismo verbo. | Un autre temps du passé du même verbe.
 == 12 7:39-47
 head: ‘Which you have given me’ is in the margin; ‘I guarded’ was changed | «Que me has dado» está en el margen; «protegí» fue cambiado | « Que tu m’as donné » est en marge ; « j’ai veillé » a été changé
+minor: Between ‘name’ and ‘your’ there is an extra letter, struck through. The rest is spelling. | Entre «nombre» y «tu» hay una letra de más, tachada. Lo demás es ortografía. | Entre « nom » et « ton » se trouve une lettre en trop, barrée. Le reste est affaire d’orthographe.
 0 while|mientras|lorsque = 0 | 0 | 0
 1 I was|estaba|j’étais = 1-2 | 1 | 1
 2 with|con|avec = 3 | 2 | 2
@@ -310,6 +312,7 @@ head: ‘Which you have given me’ is in the margin; ‘I guarded’ was change
 29 Scripture|Escritura|Écriture = 35 | 35 | 32
 30 would be fulfilled|se cumpliera|s’accomplisse = 36-38 | 32-33 | 33
 * 11+12+13 - 7:42 724-905 ^8
+og: which you have given me | que me has dado | que tu m’as donné
 why: The line does not have ‘which you have given me’ here. Small writing in the margin adds it, as ὃ δέδωκάς μοι as far as we can read it. We cannot tell who wrote it. | El renglón no tiene aquí «que me has dado». Una letra pequeña en el margen lo añade, como ὃ δέδωκάς μοι hasta donde podemos leerla. No podemos saber quién la escribió. | La ligne n’a pas ici « que tu m’as donné ». Une petite écriture en marge l’ajoute, ὃ δέδωκάς μοι pour autant que nous la lisions. Nous ne pouvons pas dire qui l’a écrite.
 * 15 εφυλασσον 7:43 198-695
 sg: I was guarding | yo protegía | je veillais sur eux
@@ -341,7 +344,8 @@ minor: In ‘made full’ one letter has been corrected, with μ written above. 
 * 19 αυτοις 8:6 178-488
 sg: them | ellos | eux
 og: themselves | sí mismos | eux-mêmes
-why: The manuscript uses the plain word ‘them’. The sense is nearly the same. | El manuscrito usa la palabra sencilla «ellos». El sentido es casi el mismo. | Le manuscrit emploie le simple « eux ». Le sens est presque le même.
+why: The line has the plain word ‘them’. A small mark shaped like ε stands just before it; if it is a later ε, it makes our ‘themselves’. The sense is nearly the same either way. | El renglón tiene la palabra sencilla «ellos». Justo antes hay un signo pequeño con forma de ε; si es una ε añadida, da nuestro «sí mismos». El sentido es casi el mismo en ambos casos. | La ligne a le simple « eux ». Un petit signe en forme de ε se trouve juste avant ; si c’est un ε ajouté, il donne notre « eux-mêmes ». Le sens est presque le même dans les deux cas.
+?
 == 14 8:6-13
 head: ‘I’ in ‘as I am not’ is added above | El «yo» de «como yo no soy» está añadido encima | Le « moi » de « comme moi je ne suis pas » est ajouté au-dessus
 0 I|yo|je = 0 | 0 | 0
@@ -412,7 +416,7 @@ head: ‘Your truth’, and ‘your word is truth’ in small, crowded writing |
 8 your|tu|ta = 5 | 6 | 5
 9 truth|verdad|vérité = 8 | 9 | 8
 10 is|es|est = 7 | 8 | 7
-* 4+5+6+7+8+9 αληθια_σου_ο_λογος_ο_σος_αληθια 8:22 562-888 ^-8
+* 4+5+6+7+8+9 αληθια_σου_ο_λογος_ο_σος_αληθια 8:22 562-888 ^-8 ~8:22:730-890^20
 sg: your truth; your word is truth | tu verdad; tu palabra es verdad | ta vérité ; ta parole est vérité
 og: the truth; your word is truth | la verdad; tu palabra es verdad | la vérité ; ta parole est vérité
 why: The end of the line and the margin are filled with much smaller letters, with ‘your’ (σου) above them. They look like a later change that fits in ‘your word is truth’. We cannot tell who wrote them. | El final del renglón y el margen están llenos de letras mucho más pequeñas, con «tu» (σου) encima. Parecen un cambio posterior que mete «tu palabra es verdad». No podemos saber quién las escribió. | La fin de la ligne et la marge sont remplies de lettres bien plus petites, avec « ta » (σου) au-dessus. Elles ressemblent à un changement ultérieur qui fait entrer « ta parole est vérité ». Nous ne pouvons pas dire qui les a écrites.
@@ -499,7 +503,7 @@ why: ‘That they also may be one in us’, where our Greek says ‘that they al
 * 21 πιστευση 8:43 108-492
 sg: may come to believe | llegue a creer | en vienne à croire
 og: may believe | crea | croie
-why: There is a small letter σ between υ and η, which makes the verb point to coming to believe. Our Greek speaks of believing as ongoing. | Hay una σ pequeña entre υ y η, que hace que el verbo apunte a llegar a creer. Nuestro griego habla de creer como algo continuo. | Un petit σ se trouve entre υ et η, ce qui fait porter le verbe sur le fait d’en venir à croire. Notre grec parle d’une foi qui dure.
+why: There is a small letter σ between υ and η, which makes the verb point to coming to believe. Our Greek speaks of believing as ongoing. Without the small σ the word is the same as ours. | Hay una σ pequeña entre υ y η, que hace que el verbo apunte a llegar a creer. Nuestro griego habla de creer como algo continuo. Sin la σ pequeña la palabra es igual a la nuestra. | Un petit σ se trouve entre υ et η, ce qui fait porter le verbe sur le fait d’en venir à croire. Notre grec parle d’une foi qui dure. Sans le petit σ, le mot est le même que le nôtre.
 ?
 == 22 8:44-48
 head: ‘I gave them’, and ‘we are one’ | «Les di», y «somos uno» | « Je leur donnai », et « nous sommes un »
@@ -517,13 +521,14 @@ head: ‘I gave them’, and ‘we are one’ | «Les di», y «somos uno» | «
 11 just as|así como|comme = 16-17 | 14-15 | 16
 12 we are|nosotros somos|nous sommes = 18-19 | 16-17 | 17-18
 13 one|uno|un = 20 | 18 | 19
-* 6 εδωκα 8:46 508-722 ~8:47:118-232
+* 6 εδωκα 8:46 548-722 ~8:47:118-202
 sg: I gave | di | je donnai
 og: I have given | he dado | j’ai donné
 why: Another past tense of the same verb. | Otro tiempo pasado del mismo verbo. | Un autre temps du passé du même verbe.
 * - εσμεν 8:48 668-832 ^48
 sg: are (‘we are one’) | somos | sommes
-why: A small ἐσμέν, ‘we are’, is written below the last line of the column, so the manuscript reads ‘as we are one’ in full. | Una pequeña ἐσμέν, «somos», está escrita bajo el último renglón de la columna, así que el manuscrito dice por entero «como nosotros somos uno». | Un petit ἐσμέν, « nous sommes », est écrit sous la dernière ligne de la colonne : le manuscrit dit en toutes lettres « comme nous sommes un ».
+why: A small ἐσμέν, ‘we are’, is written below the last line of the column, so the manuscript reads ‘as we are one’ in full. We take the ἕν before it, also written small at the line end, as part of the line. | Una pequeña ἐσμέν, «somos», está escrita bajo el último renglón de la columna, así que el manuscrito dice por entero «como nosotros somos uno». Tomamos el ἕν anterior, también pequeño al final del renglón, como parte del renglón. | Un petit ἐσμέν, « nous sommes », est écrit sous la dernière ligne de la colonne : le manuscrit dit en toutes lettres « comme nous sommes un ». Nous tenons le ἕν qui précède, petit lui aussi en fin de ligne, pour une partie de la ligne.
+?
 == 23 1:1-9
 head: ‘And the world may know’ for ‘so that the world may know’ | «Y el mundo sepa» en vez de «para que el mundo sepa» | « Et que le monde sache » au lieu de « afin que le monde sache »
 0 I|yo|moi = 0 | 0 | 0
@@ -588,14 +593,14 @@ why: The manuscript joins the two parts with ‘and’. The sense is nearly the 
 == 25 1:19-24
 0 Father|Padre|Père = 1 | 0 | 0
 1 righteous|justo|juste = 0 | 1 | 1
-2 even though|aunque|mais = 2-3 | 2 | 8
+2 even though|aunque|– = 2-3 | 2 | -
 3 the|el|le = 4 | 3 | 2
 4 world|mundo|monde = 5 | 4 | 3
 5 you|te|t’ = 9 | 6 | -
 6 not|no|ne … pas = 7 | 5 | 4,6
 7 has known|ha conocido|a connu = 6,8 | 7-8 | 5,7
 8 I|yo|moi = 10 | 9 | 9-10
-9 but|–|– = - | - | -
+9 but|–|mais = - | - | 8
 10 you|te|t’ = 13 | 10 | -
 11 have known|he conocido|ai connu = 11-12 | 11-12 | 11-12
 12 and|y|et = 14 | 13 | 13
