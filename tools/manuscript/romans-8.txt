@@ -69,6 +69,8 @@ minor: A later hand added at the top of the page, with a sign pointing here, ‘
 29 flesh|carne|chair = 32 | 37 | 39
 
 == 4 8:39-44
+minor: The first letter of ‘in’ (Ε) is squeezed in small; we cannot tell whether the first scribe or a later hand wrote it. Any other differences are only spelling. | La primera letra de «en» (Ε) está metida en pequeño; no podemos saber si la escribió el primer escriba o una mano posterior. Las demás diferencias son solo de ortografía. | La première lettre de « en » (Ε) est serrée en petit ; nous ne pouvons pas savoir si elle est du premier scribe ou d’une main postérieure. Les autres différences ne sont que d’orthographe.
+head: The manuscript has the same words as our Greek | El manuscrito tiene las mismas palabras que nuestro griego | Le manuscrit a les mêmes mots que notre grec
 0 so that|para que|afin que = 0-1 | 0-1 | 0-1
 1 the|el|ce = 2 | 2 | -
 2 requirement|requisito|exigence = 3 | 3 | 2-3,6
@@ -201,7 +203,7 @@ damage: The ink is faded on these lines. | La tinta está desvaída en estas lí
 
 == 11 1:27-35
 head: The manuscript says ‘through’ his indwelling Spirit | El manuscrito dice «mediante» su espíritu que habita | Le manuscrit dit « par » son Esprit qui habite
-minor: A later hand added a few small letters in the margin beside one line. Any other differences are only spelling or short forms of sacred names. | Una mano posterior añadió unas pocas letras pequeñas en el margen, junto a una línea. Las demás diferencias son solo de ortografía o abreviaturas de nombres sagrados. | Une main postérieure a ajouté quelques petites lettres dans la marge, près d’une ligne. Les autres différences ne sont que d’orthographe ou des abréviations de noms sacrés.
+minor: A few small, faint letters with a wavy sign stand in the margin beside these lines, added by another hand; we cannot read them for certain. Any other differences are only spelling or short forms of sacred names. | En el margen, junto a estas líneas, hay unas letras pequeñas y tenues con un signo ondulado, añadidas por otra mano; no podemos leerlas con certeza. Las demás diferencias son solo de ortografía o abreviaturas de nombres sagrados. | Dans la marge, près de ces lignes, se trouvent quelques petites lettres pâles avec un signe ondulé, ajoutées par une autre main ; nous ne pouvons pas les lire avec certitude. Les autres différences ne sont que d’orthographe ou des abréviations de noms sacrés.
 damage: The ink is faded on these lines. | La tinta está desvaída en estas líneas. | L’encre est effacée sur ces lignes.
 0 if|si|si = 1 | 1 | 1
 1 and|y|et = 0 | 0 | 0
@@ -237,7 +239,7 @@ damage: The ink is faded on these lines. | La tinta está desvaída en estas lí
 31 you|ustedes|vous = 36 | 38 | 35
 * 20 - 1:32 90-560
 why: The first scribe’s lines go straight from ‘will make alive’ to ‘your mortal bodies’, without the small word ‘also’. | Las líneas del primer escriba pasan directamente de «dará vida» a «sus cuerpos mortales», sin la palabrita «también». | Les lignes du premier scribe passent directement de « fera vivre » à « vos corps mortels », sans le petit mot « aussi ».
-* 26+27+28+29 ΤΟΥ_ΕΝΟΙΚΟΥΝΤΟΣ_ΑΥΤΟΥ_ΠΝΕΥΜΑΤΟΣ 1:34 118-762 ~1:35:95-505
+* 26+27+28+29 ΤΟΥ_ΕΝΟΙΚΟΥΝΤΟΣ_ΑΥΤΟΥ_ΠΝΣ 1:34 118-762 ~1:35:95-505
 sg: through his indwelling Spirit | mediante su espíritu que habita | par son Esprit qui habite
 og: because of his indwelling Spirit | por causa de su espíritu que habita | à cause de son Esprit qui habite
 why: After ‘through’ (διά) the manuscript has the form that means ‘through, by means of’; our Greek has the form that means ‘because of’. Our English sentence says ‘through’. The scribe wrote ‘Spirit’ short (ΠΝΣ). | Tras διά el manuscrito tiene la forma que significa «mediante»; nuestro griego tiene la que significa «por causa de». Nuestra frase en español dice «mediante». El escriba abrevió «espíritu» (ΠΝΣ). | Après διά, le manuscrit a la forme qui veut dire « par le moyen de » ; notre grec a celle qui veut dire « à cause de ». Notre phrase française dit « par ». Le scribe a abrégé « Esprit » (ΠΝΣ).
@@ -288,7 +290,7 @@ damage: The ink is faded on these lines. | La tinta está desvaída en estas lí
 6 sons|hijos|fils = 12 | 13 | 13
 7 are|son|sont = 10 | 12 | 12
 8 of God|de Dios|de Dieu = 11 | 14-15 | 14-15
-* 7+8 ΘΕΟΥ_ΕΙΣΙΝ 1:47 632-768 ~1:48:122-335
+* 7+8 ΘΥ_ΕΙΣΙΝ 1:47 632-768 ~1:48:122-266
 sg: of God are | de Dios son | de Dieu sont
 og: are of God | son de Dios | sont de Dieu
 why: The first scribe wrote ‘these are sons of God’ with ‘of God’ before ‘are’; the sense is the same. ‘God’ is written short (ΘΥ). | El primer escriba puso «de Dios» antes de «son»; el sentido es el mismo. «Dios» está abreviado (ΘΥ). | Le premier scribe a mis « de Dieu » avant « sont » ; le sens est le même. « Dieu » est abrégé (ΘΥ).
@@ -477,9 +479,9 @@ head: The first scribe wrote ‘endures for’ where ours has ‘hopes for’ | 
 12 sees|ve|voit = 19-20 | 19 | 23
 13 who|quién|qui = 15 | 15 | 19
 14 hopes for|espera|espère = 16 | 16 | 20
-* 14 ΥΠΟΜΕΝΕΙ 3:10 66-470 ~3:9:620-858
+* 14 ΥΠΟΜΕΝΕΙ 3:10 126-530
 sg: endures, waits for | aguanta, aguarda | endure, attend
-why: The first scribe wrote ΥΠΟΜΕΝΕΙ, ‘endures’ or ‘waits for’. A later hand put dots over it, which cancel it, and wrote ‘also hopes’ at the end of the line above. | El primer escriba escribió ΥΠΟΜΕΝΕΙ, «aguanta» o «aguarda». Una mano posterior le puso puntos encima, que lo anulan, y escribió «también espera» al final de la línea de arriba. | Le premier scribe a écrit ΥΠΟΜΕΝΕΙ, « endure » ou « attend ». Une main postérieure a mis des points au-dessus, qui l’annulent, et a écrit « aussi espère » au bout de la ligne précédente.
+why: The first scribe wrote ΥΠΟΜΕΝΕΙ, ‘endures’ or ‘waits for’. A later hand put dots over it, which cancel it, and small letters at the end of the line above give ‘hopes’, with ‘also’ and ‘why’ beside it. We cannot tell for certain whether that ‘also’ (ΚΑΙ) is the first scribe’s. | El primer escriba escribió ΥΠΟΜΕΝΕΙ, «aguanta» o «aguarda». Una mano posterior le puso puntos encima, que lo anulan, y unas letras pequeñas al final de la línea de arriba dan «espera», con «también» y «por qué» al lado. No podemos saber con certeza si ese «también» (ΚΑΙ) es del primer escriba. | Le premier scribe a écrit ΥΠΟΜΕΝΕΙ, « endure » ou « attend ». Une main postérieure a mis des points au-dessus, qui l’annulent, et de petites lettres au bout de la ligne précédente donnent « espère », avec « aussi » et « pourquoi » à côté. Nous ne pouvons pas savoir avec certitude si ce « aussi » (ΚΑΙ) est du premier scribe.
 
 == 25 3:11-14
 0 if|si|si = 1 | 1 | 1
@@ -672,13 +674,13 @@ damage: The ink is faded on several of these lines. | La tinta está desvaída e
 18 pleads|intercede|intercède = 25 | 28 | 27
 19 for|por|pour = 26 | 29 | 28
 20 us|nosotros|nous = 27 | 30 | 29
-* - ΙΗΣΟΥΣ 4:17 455-640
+* - ΙΣ 4:17 607-685
 sg: Jesus | Jesús | Jésus
 why: The first scribe wrote ‘Christ Jesus’, both names short (ΧΣ ΙΣ). Our text has ‘Christ’ alone. | El primer escriba escribió «Cristo Jesús», ambos nombres abreviados (ΧΣ ΙΣ). Nuestro texto tiene solo «Cristo». | Le premier scribe a écrit « Christ Jésus », les deux noms abrégés (ΧΣ ΙΣ). Notre texte a « Christ » seul.
-* - ΕΚ_ΝΕΚΡΩΝ 4:19 624-700 ~4:20:76-372
+* - ΕΚ_ΝΕΚΡΩΝ 4:19 669-745 ~4:20:121-417
 sg: from the dead | de entre los muertos | d’entre les morts
 why: After ‘raised’ the manuscript goes on ‘from the dead’. | Después de «levantado», el manuscrito sigue con «de entre los muertos». | Après « relevé », le manuscrit ajoute « d’entre les morts ».
-* 10 - 4:20 376-760
+* 10 - 4:20 421-805
 why: The first scribe’s line reads ‘who is at the right hand’, without the small word ‘also’ after ‘who’. The ‘also’ before ‘pleads’ is there. | La línea del primer escriba dice «el que está a la derecha», sin la palabrita «también» después de «el que». El «también» antes de «intercede» sí está. | La ligne du premier scribe dit « qui est à la droite », sans le petit mot « aussi » après « qui ». Le « aussi » avant « intercède » est bien là.
 
 == 35 4:24-33
@@ -705,7 +707,7 @@ damage: The ink is faded on several of these lines. | La tinta está desvaída e
 18 danger|peligro|danger = 19 | 17 | 22-23
 19 or|o|ou = 20 | 18 | 24
 20 sword|espada|épée = 21 | 19 | 25
-* 7 ΘΕΟΥ 4:26 74-205
+* 7 ΘΥ 4:26 119-250
 sg: God | Dios | Dieu
 why: Where our text has ‘the love of Christ’, the manuscript has ‘the love of God’, with ‘God’ written short (ΘΥ). | Donde nuestro texto dice «el amor de Cristo», el manuscrito dice «el amor de Dios», con «Dios» abreviado (ΘΥ). | Là où notre texte dit « l’amour du Christ », le manuscrit dit « l’amour de Dieu », « Dieu » étant abrégé (ΘΥ).
 
