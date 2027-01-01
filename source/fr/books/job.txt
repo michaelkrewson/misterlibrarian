@@ -1,0 +1,51 @@
+@desc
+Job : l'innocent frappé, la dispute avec les amis et la réponse de la tempête. Auteur, date, plan, grands thèmes et débats, avec les chapitres.
+@names
+<span class="bi-heb">אִיּוֹב</span> <span class="bi-tr">Iyyov</span> — « Job » : sens incertain, peut-être voulu : « l'attaqué » ou « l'ennemi » d'après une racine « être hostile », ou un vieux nom sémitique, « où est mon père ? ». Le nom est attesté comme nom de personne en Égypte et à l'époque d'Amarna, des siècles avant le livre.
+Ἰώβ (Iob) — la Septante de Job est plus courte d'environ un SIXIÈME, surtout dans les discours, et adoucit beaucoup Job. Traducteur qui abrège un texte difficile, ou hébreu plus court ? La question reste ouverte.
+@tagline
+Le livre qui refuse de vous consoler : un homme intègre est ruiné à la suite d'un pari qu'il n'apprendra jamais, dispute avec Dieu pendant trente-neuf chapitres et reçoit depuis la tempête une réponse qui ne parle pas de sa souffrance.
+@canon
+Parmi les ÉCRITS de la Bible hébraïque ; en tête des livres poétiques dans l'Ancien Testament chrétien. Sa canonicité n'a guère été mise en doute, mais le Talmud garde l'avis frappant que « Job n'a jamais existé, c'est une parabole » (Bava Batra 15a), à côté de rabbins qui le dataient d'Abraham au retour d'exil.
+@genre
+Littérature de SAGESSE, et l'écrit le plus ambitieux de la Bible : un cadre en PROSE (chapitres 1–2 et 42:7–17) autour d'un vaste POÈME (3:1–42:6) : trois cycles de discours entre Job et trois amis, un quatrième orateur qui surgit sans être annoncé, et la réponse de Dieu depuis la tempête. L'hébreu du poème est le plus difficile de la Bible.
+@author
+Inconnu, et rarement à ce point : ni prophète, ni roi, ni moment d'Israël. La tradition talmudique nomme Moïse (Bava Batra 14b), ce que personne ne défend plus ; la poésie raffinée, la couleur araméenne et la sagesse internationale ont fait proposer des auteurs de la cour de Salomon à l'après-exil. Le cadre et le poème diffèrent par la langue et le portrait de Job, mais le livre tel qu'il est forme un seul dessein.
+@date
+Réellement ouverte, sur près de mille ans. Le CADRE est patriarcal (richesse en troupeaux, père qui sacrifie sans prêtre, longue vie, la monnaie <em>qesitah</em>, ni Israël, ni loi, ni alliance). La COMPOSITION est autre chose : le vocabulaire aramaïsant, la figure développée de l'Accusateur et la question elle-même font placer le livre entre le VIIe et le IVe siècle av. J.-C., souvent après l'exil.
+@place
+Le pays d'Outs, non localisé et hors d'Israël. Job n'est pas israélite, ses amis non plus : c'est le seul livre de la Bible hébraïque dont le héros est entièrement hors de l'alliance, ce qui lui permet de poser la question sans que l'alliance la résolve.
+@audience
+Quiconque a entendu dire que la souffrance est méritée. La cible n'est pas l'athée mais le dévot : les amis disent ce que semble dire une grande partie de l'Ancien Testament, avec éloquence et conviction, et Dieu leur répond à la fin qu'ils n'ont pas parlé de lui comme il faut, alors que Job l'a fait.
+@structure
+1–2 | PROSE : la droiture et la richesse de Job, deux scènes au conseil divin, la perte des enfants, des biens et de la santé, sa femme, et trois amis assis sept jours en silence.
+3 | Job rompt le silence en maudissant le jour de sa naissance.
+4–27 | Trois cycles de discours, d'Éliphaz, Bildad et Tsophar, chacun suivi d'une réponse : de la piété douce à l'accusation, du deuil à la demande d'être entendu.
+28 | Le poème sur la sagesse, à part dans la dispute.
+29–31 | La dernière défense de Job et son serment d'innocence.
+32–37 | ÉLIHOU, un jeune homme qui écoutait, prononce quatre discours sans réponse.
+38–41 | JÉHOVAH RÉPOND DE LA TEMPÊTE : tour de la création, autruches et cheval de guerre, Behémoth et Léviathan ; il pose des dizaines de questions et n'en résout aucune.
+42:1–6 | La réponse de Job : « Mon oreille avait entendu parler de toi ; mais maintenant mon œil t'a vu. »
+42:7–17 | PROSE : Dieu reprend les amis et rétablit Job au double.
+@themes
+LA PIÉTÉ DÉSINTÉRESSÉE EST-ELLE POSSIBLE ? « Est-ce pour rien que Job craint Dieu ? » (1:9) : tel est le pari du livre.
+L'ÉCHEC DE LA RÉTRIBUTION : les amis tiennent que la souffrance prouve le péché ; le livre démolit cette théologie de l'intérieur, sur un cas que le lecteur sait innocent.
+L'ABSENCE D'EXPLICATION : le lecteur sait pourquoi dès le chapitre 1, Job jamais ; la réponse de la tempête ne parle ni du pari ni de sa souffrance.
+PARLER À DIEU PLUTÔT QUE DE LUI : Job accuse Dieu en face, les amis le défendent dans son dos, et Dieu donne raison à Job.
+LA CRÉATION, RÉPONSE QUI N'EN EST PAS UNE : la pluie tombe où personne ne vit, l'autruche oublie ses œufs. Le monde n'est pas réglé sur le mérite humain, et n'est pas pour autant sans sens.
+UN RÉDEMPTEUR ET UNE AUDIENCE : Job réclame un témoin, un arbitre, un <em>go'el</em> (9:33 ; 16:19 ; 19:25).
+@words
+<em>chinnam</em> · pour rien
+<em>satan</em> · l'adversaire
+<em>tamim</em> · intègre
+<em>go'el</em> · rédempteur
+@people
+Job
+Outs
+Édom
+@source
+Traduit du texte massorétique hébreu vocalisé (édition de Mechon-Mamre). L'hébreu de Job est le plus difficile de la Bible : poème dense et archaïque, beaucoup de mots uniques reconstitués par l'arabe, l'araméen et le contexte, et des passages disputés (le troisième cycle, la description de Behémoth et de Léviathan). La Septante est plus courte d'un sixième. L'honnêteté du traducteur consiste ici à signaler l'incertitude ; les notes le font.
+@forward
+Le cri de Job pour un arbitre est le fil que suit la lecture chrétienne : « Il n'y a pas entre nous d'arbitre, qui poserait sa main sur nous deux » (9:33), « mon témoin est dans les cieux » (16:19), et surtout « je sais que mon rédempteur est vivant » (19:25), le mot <em>go'el</em> de Ruth et Boaz. Job demande quelqu'un qui se tienne des deux côtés à la fois. Le livre donne aussi au Nouveau Testament son refus le plus net de l'idée que le malheur mesure le péché, que Jésus rejette à propos de l'aveugle-né (Jean 9:2–3) et de la tour de Siloé (Luc 13:4) ; et dans l'innocent justifié dont la prière est ensuite agréée pour ceux qui lui ont fait tort (42:8–10), une forme que les chrétiens n'ont pas pu lire sans la reconnaître.
+@debates
+Presque tout. Job historique ou parabole ; prose et poème d'une seule main ou un vieux conte repris ; la DATE ; les discours d'ÉLIHOU, originaux ou ajoutés (il n'est ni annoncé ni repris) ; ce que sont Behémoth et Léviathan ; le célèbre 13:15, « il me tuera ; je l'attendrai » ou « je n'ai pas d'espoir », où la forme écrite et la forme lue diffèrent d'un mot ; et surtout le sens de la réponse divine : la tempête humilie-t-elle Job, l'écrase-t-elle, ou le traite-t-elle enfin en égal digne qu'on lui parle ? Ce site expose et ne tranche pas.

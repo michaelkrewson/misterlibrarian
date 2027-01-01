@@ -1,0 +1,53 @@
+@desc
+Das 5. Buch Mose (Deuteronomium): Moses letzte Reden in den Ebenen Moabs. Verfasser, Zeit, Aufbau, große Themen und offene Fragen.
+@names
+<span class="bi-heb">דְּבָרִים</span> <span class="bi-tr">Devarim</span> – „Worte“: nach der ersten Zeile, den Worten, die Mose sprach. Der hebräische Titel benennt das Buch nach dem, was es ist: Rede. Mose tut darin fast nichts als reden.
+Δευτερονόμιον (Deuteronomion) – ‚zweites Gesetz‘: der griechische und lateinische Titel, etwas irreführend. Er stammt aus der Wiedergabe einer Wendung in 17:18, die hebräisch ‚eine Abschrift dieser Weisung‘ für den König meint. Das Buch ist kein zweites Gesetz, sondern das erste, gepredigt.
+@tagline
+Die letzten Worte Moses: drei Reden und ein Lied in den Ebenen Moabs, vor einer Generation, die Ägypten nicht gesehen hat, von einem Mann, der nicht mit ihr über den Fluss gehen wird.
+@canon
+Das fünfte und letzte Buch der TORA. Es ist die Angel des Kanons: das letzte Buch vor dem Einzug ins Land und eines der meistzitierten. Jesus beantwortet alle drei Versuchungen aus ihm.
+@genre
+Gepredigtes Gesetz: eine Folge von REDEN statt Erzählung oder Gesetzbuch, ein Bundesdokument in der Form eines alten Vertrags (geschichtlicher Vorspruch, Bestimmungen, Segen und Fluch, Zeugen, Niederschrift), mit einigen der herzlichsten Prosastücke der hebräischen Bibel.
+@author
+Nach alter jüdischer wie christlicher Überlieferung stammen die Reden von MOSE: Das Buch stellt sie durchweg so dar, in der ersten Person, und sagt, er habe sie aufgeschrieben (31:9, 24). Den Bericht über seinen Tod (Kapitel 34) schreibt die Tradition Josua oder einer späteren Hand zu; schon der Talmud erörtert die Frage. Seit dem 19. Jahrhundert setzt die Kritik das Deuteronomium (oder seinen Kern) weithin mit dem ‚Gesetzbuch‘ gleich, das unter Josia 622 v. Chr. im Tempel gefunden wurde (2. Könige 22). Siehe unten.
+@date
+Nach traditioneller Sicht um 1406 v. Chr., im elften Monat des vierzigsten Jahres nach dem Auszug (1:3), in den letzten Wochen Moses, kurz vor dem Übergang. Nach der Josia-These das 7. Jahrhundert v. Chr., mit älterem Stoff dahinter.
+@place
+Die Ebenen MOABS östlich des Jordan gegenüber Jericho. Israel bewegt sich im ganzen Buch nicht: Es steht still an einer Grenze.
+@audience
+Die ZWEITE Generation, die Kinder derer, die aus Ägypten kamen. Mose sagt es geradeheraus: Der Bund wurde nicht nur mit den Vätern geschlossen, sondern mit uns, die wir heute hier sind und leben (5:3). Ein Buch darüber, wie man den Glauben an Menschen weitergibt, die nicht dabei waren.
+@structure
+1–4 | Erste Rede: was geschehen ist und was daraus folgt; die Wüste, neu erzählt für eine Generation, die sie nicht erlebt hat, bis zum Aufruf, an den Horeb zu denken.
+5–11 | Zweite Rede, Teil eins: die Zehn Worte wiederholt, das SCHEMA, das große Gebot, Gott mit allem zu lieben, und die Warnung, dass Wohlstand die größere Gefahr ist als Not.
+12–26 | Zweite Rede, Teil zwei: die Satzungen: ein Ort des Gottesdienstes, Könige, Propheten, Gerichte, Krieg, Land, Schulden, Nachlese, Löhne, Gewichte; das Gesetz mit menschlichem Gesicht.
+27–28 | Segen und Fluch auf Ebal und Garizim, die Flüche viermal so lang wie die Segnungen.
+29–30 | Dritte Rede: die Bundeserneuerung, Leben und Gutes, Tod und Böses: Wähle also das Leben.
+31–34 | Die Übergabe: Josuas Einsetzung, Moses Lied, der Segen über die Stämme, Moses Tod auf dem Nebo, von Gott begraben an einem Ort, den niemand kennt.
+@themes
+GEDENKEN, das zentrale Verb: Eine Generation, die den Auszug nicht gesehen hat, soll ihn als eigene Geschichte festhalten; ‚denke daran‘ und ‚vergiss nicht‘ schlagen wie eine Trommel.
+LIEBE als Gebot und Grund: Israel soll Gott mit allem lieben (6:5), und Gottes Wahl Israels erklärt sich allein aus seiner Liebe (7:7–8), nicht aus Größe oder Verdienst.
+Die Gefahr des ERFOLGS: Die Warnungen gelten weniger dem Leiden als dem Behagen: Wer satt ist und schön wohnt, hüte sich zu vergessen (8:11–14).
+Der FREMDE, die Waise und die Witwe, immer wieder geschützt, mit demselben Grund: Ihr seid in Ägypten Sklaven gewesen.
+EIN Ort, ein Gott: die Zentralisierung des Gottesdienstes und das SCHEMA: Jehova ist einer (6:4).
+DIE WAHL: Das Buch endet damit, dem Volk Leben und Tod vorzulegen und es wählen zu heißen. Es setzt voraus, dass es das kann.
+@words
+<em>devarim</em> · Worte
+<em>tora</em> · Weisung
+<em>chesed</em> · treue Güte
+<em>ahav</em> · lieben
+<em>sachar</em> · gedenken
+<em>ger</em> · Fremder im Land
+<em>mischpat</em> · Recht
+@people
+Mose
+Der Horeb
+Der Berg Sinai
+Ägypten
+Edom
+@source
+Übersetzt aus dem hebräischen MASORETISCHEN TEXT (Ausgabe von Mechon-Mamre), mit den Absätzen der Rolle, {פ} und {ס}. Das Deuteronomium ist auch eines der am besten bezeugten Bücher in Qumran: Viele Abschriften fanden sich unter den Schriftrollen vom Toten Meer, dazu die ältesten bekannten Texte des Schema in Tefillin und Mesusot.
+@forward
+Es ist das Buch, das Jesus in den entscheidenden Augenblicken am häufigsten anführt. Alle drei Antworten in der Wüste stammen daraus: Der Mensch lebt nicht vom Brot allein (8:3), man stellt Gott nicht auf die Probe (6:16), ihm dient man (6:13). Nach dem größten Gebot gefragt, antwortet er mit dem SCHEMA und seinem Liebesgebot (6:4–5). Und Moses Verheißung eines Propheten wie er selbst (18:15) wird in Apostelgeschichte 3:22 und 7:37 auf Jesus bezogen. Diese Übersetzung weist auf solche Anklänge hin; sie erzwingt sie nicht.
+@debates
+Die Hauptfrage ist die ZEIT, schärfer als bei jedem anderen Buch der Tora. Das Buch gibt sich als Reden Moses im vierzigsten Jahr, und die traditionelle Lesart nimmt es so. Seit W. M. L. de Wette 1805 verbindet es aber ein großer Teil der Forschung mit der 622 im Tempel gefundenen Rolle (2. Könige 22–23), deren Verlesung Josias Reform auslöste, eine Reform, die dem Programm dieses Buches auffallend gleicht, vor allem in der Abschaffung der örtlichen Heiligtümer. Die Argumente gehen in beide Richtungen: Die Vertragsform ähnelt hethitischen Verträgen des 2. Jahrtausends mehr als assyrischen des 1. Jahrtausends, was für ein hohes Alter spricht; Sprache und Anliegen passen zum spätköniglichen Juda, was für eine späte Entstehung spricht. Kleinere Fragen betreffen den Bericht von Moses Tod (Kapitel 34), die Wendung ‚jenseits des Jordan‘, als spräche man von Westen, und Bemerkungen wie ‚bis auf diesen Tag‘. Diese Seite legt die Deutungen mit ihrer Herkunft dar, ohne Partei zu ergreifen.

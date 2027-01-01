@@ -1,0 +1,832 @@
+# John 3 and Codex Sinaiticus (4th century): page 49 of the Lake photographs (columns 2-4) and its back (columns 1-2,
+# here numbered 5-6). Cards compare the first scribe's text with ours. Format: see assemble.py.
+
+== 1 2:3-7
+head: The first scribe wrote ‘Nicodemus by name’; a later hand changed it to ‘his name Nicodemus’ | El primer escriba puso «Nicodemo de nombre»; una mano posterior lo cambió | Le premier scribe a écrit « Nicodème de nom » ; une main plus tardive l’a changé
+0 was|había|il y avait = 1-2 | 0 | 0-2
+1 now|(ahora)|or = 0 | - | -
+2 a man|un hombre|un homme = 3-4 | 1-2 | 6-7
+3 from|de|de = 5-6 | 3-4 | 3
+4 the|los|les = 7 | 5 | 4
+5 Pharisees|fariseos|pharisiens = 8 | 6 | 5
+6 Nicodemus|Nicodemo|Nicodème = 9 | 7 | 9
+7 name|nombre|nom = 11 | 8-9 | 8
+8 to him (his)|para él (su)|à lui (son) = 10 | - | -
+9 a ruler|un principal|un chef = 12-13 | 10-11 | 10-11
+10 of the|de los|des = 14-15 | 12-13 | 12
+11 Jews|judíos|Juifs = 16 | 14 | 13
+* 7+8 ονοματι 2:6 80-300 ~2:5:620-750
+sg: by name | de nombre | de nom
+why: The scribe wrote ΟΝΟΜΑΤΙ, “by name”. A corrector added small letters above to make ΟΝΟΜΑ ΑΥΤΩ, “his name”, which is our text. The sense is the same. | El escriba puso ΟΝΟΜΑΤΙ, «de nombre». Un corrector añadió letras pequeñas encima para formar ΟΝΟΜΑ ΑΥΤΩ, «su nombre», que es nuestro texto. El sentido es el mismo. | Le scribe a écrit ΟΝΟΜΑΤΙ, « de nom ». Un correcteur a ajouté de petites lettres au-dessus pour obtenir ΟΝΟΜΑ ΑΥΤΩ, « son nom », qui est notre texte. Le sens est le même.
+
+== 2 2:7-17
+head: The scribe has ‘and no one can’ where ours says ‘for no one can’ | El escriba dice «y nadie puede», donde el nuestro dice «porque nadie puede» | Le scribe dit « et personne ne peut », là où le nôtre dit « car personne ne peut »
+damage: A tear in the leaf takes parts of letters in ‘teacher’ and ‘is able’ (διδάσκαλος, δύναται); both can still be read. | Una rotura de la hoja se lleva parte de algunas letras en «maestro» y «puede» (διδάσκαλος, δύναται); ambas palabras aún se leen. | Une déchirure du feuillet emporte une partie de certaines lettres dans « maître » et « peut » (διδάσκαλος, δύναται) ; les deux mots restent lisibles.
+minor: “By night” also comes before “to him” in the manuscript. | Además, «de noche» va antes de «a él» en el manuscrito. | De plus, « de nuit » vient avant « vers lui » dans le manuscrit.
+0 this man|este|celui-ci = 0-1 | 0 | 0-1
+1 came|vino|vint = 2 | 1 | 2
+2 to|a|vers = 3 | 2 | 5
+3 him|él|lui = 4 | 3 | 6
+4 by night|de noche|de nuit = 5-6 | 4-5 | 3-4
+5 and|y|et = 7 | 6 | 7
+6 said|dijo|dit = 8 | 8 | 9
+7 to him|le|lui = 9-10 | 7 | 8
+8 Rabbi|Rabí|Rabbi = 11 | 9 | 10
+9 we know|sabemos|nous savons = 12-13 | 10 | 11-12
+10 that|que|que = 14 | 11 | 13
+11 from|de|de = 18 | 14 | 19
+12 God|Dios|Dieu = 19 | 15 | 20
+13 you have come|has venido|tu es venu = 15-17 | 12-13 | 14-15,18
+14 as a teacher|como maestro|un maître = 20-22 | 16-17 | 16-17
+15 no one|nadie|personne = 24-25 | 19 | 22-23
+16 for|porque|car = 23 | 18 | 21
+17 is able|puede|peut = 26 | 20 | 24
+18 these|estas|ces = 28 | 22 | -
+19 the|las|les = - | - | 26
+20 signs|señales|signes = 29 | 23 | 27
+21 to do|hacer|faire = 27 | 21 | 25
+22 which|que|que = 30 | 24 | 28
+23 you|tú|tu = 31 | 25 | 29
+24 do|haces|fais = 32 | 26 | 30
+25 unless|si|si = 33 | 27 | 31
+26 not|no|ne pas = - | 29 | 33-34
+27 be|está|est = 35 | 30 | -
+28 the|el|le = - | - | -
+29 God|Dios|Dieu = 34 | 28 | 32
+30 with|con|avec = 36 | 31 | 35
+31 him|él|lui = 37 | 32 | 36
+* 16 και 2:13 495-615
+sg: and | y | et
+why: The scribe wrote ΚΑΙ ΟΥΔΙϹ, “and no one”, where our text reads “for no one”. | El escriba puso ΚΑΙ ΟΥΔΙϹ, «y nadie», donde nuestro texto dice «porque nadie». | Le scribe a écrit ΚΑΙ ΟΥΔΙϹ, « et personne », là où notre texte lit « car personne ».
+
+== 3 2:17-23
+head: The first scribe left out ‘and said to him’; it was added in the margin | El primer escriba omitió «y le dijo»; se añadió al margen | Le premier scribe a omis « et lui dit » ; cela a été ajouté en marge
+0 answered|respondió|répondit = 1 | 0 | 2
+1 Jesus|Jesús|Jésus = 0 | 1 | 0
+2 and|y|et = 2 | 2 | -
+3 said|dijo|dit = 3 | 4 | -
+4 to him|le|lui = 4-5 | 3 | 1
+5 Amen|De cierto|Amen = 6 | 5-6 | 3
+6 amen|de cierto|amen = 7 | 7-8 | 4
+7 I say|digo|je dis = 8-9 | 10 | 5,8
+8 to you|te|te = 10-11 | 9 | 6-7
+9 unless|si|à moins = 12 | 11 | 9-10
+10 not|no|ne = - | 13 | -
+11 someone|alguien|quelqu’un = 13 | 12 | -
+12 be born|nace|naître = 14-15 | 14 | 11-12
+13 from above, again|de arriba|d’en haut = 16-17 | 15-16 | 13-14
+14 not|no|ne = - | 17 | 16
+15 is able|puede|peut = 18-19 | 18 | 15,17
+16 to see|ver|voir = 20 | 19 | 18
+17 the|el|le = 21 | 20 | 19
+18 kingdom|reino|royaume = 22 | 21 | 20
+19 of|de|de = 23 | 22 | 21
+20 God|Dios|Dieu = 24 | 23 | 22
+* 1 ο_ιϲ 2:18 470-620
+sg: Jesus, with ‘the’ | Jesús, con artículo | Jésus, avec l’article
+why: The manuscript has “the” before “Jesus” here. Greek often does this before a name. | El manuscrito pone artículo ante «Jesús». El griego suele hacerlo ante un nombre. | Le manuscrit met l’article devant « Jésus ». Le grec le fait souvent devant un nom.
+* 2+3+4 - 2:17 600-830
+why: The scribe went straight from “answered Jesus” to “Amen, amen”. A corrector wrote “and said to him” in the margin, which gives our text. | El escriba pasó de «respondió Jesús» a «de cierto, de cierto». Un corrector escribió «y le dijo» al margen, y así queda nuestro texto. | Le scribe est passé de « Jésus répondit » à « amen, amen ». Un correcteur a écrit « et lui dit » en marge, ce qui donne notre texte.
+
+== 4 2:24-33
+head: No ‘the’ before ‘Nicodemus’ here | Aquí «Nicodemo» no lleva artículo | « Nicodème » n’a pas d’article ici
+0 says|dice|dit = 1 | 1 | 2
+1 to|(a)|à = 2 | - | -
+2 him|le|lui = 3 | 0 | 1
+3 the|el|le = - | - | -
+4 Nicodemus|Nicodemo|Nicodème = 0 | 2 | 0
+5 how|cómo|comment = 4 | 3 | 3
+6 is able|puede|peut = 5 | 4 | 6
+7 a man|un hombre|un homme = 6-7 | 5-6 | 4-5
+8 to be born|nacer|naître = 8-9 | 7 | 7-8
+9 old|viejo|vieux = 13 | 9 | 12
+10 being|siendo|étant = 10-12 | 8 | 9-11
+11 (expects ‘no’)|acaso|(attend « non ») = - | 10 | -
+12 he is able|puede|peut-il = 14-15 | 11 | 13-14
+13 into|en|dans = - | 16 | 19
+14 the|el|le = - | 17 | 20
+15 womb|vientre|ventre = 19 | 18 | 21
+16 of the|de|de = - | 19 | 22
+17 mother|madre|mère = 18 | 21 | 24
+18 his|su|sa = 17 | 20 | 23
+19 a second time|por segunda vez|une seconde fois = 20-22 | 13-15 | 16-18
+20 to enter|entrar|entrer = 16 | 12 | 15
+21 and|y|et = 23 | 22 | 25
+22 to be born|nacer|naître = 24-27 | 23 | 26
+* 3 - 2:25 90-400
+why: The manuscript lacks “the” before “Nicodemus”. The sense is the same. | El manuscrito no pone artículo ante «Nicodemo». El sentido es el mismo. | Le manuscrit ne met pas d’article devant « Nicodème ». Le sens est le même.
+
+== 5 2:33-40
+head: The first scribe wrote ‘see the kingdom of heaven’, where ours says ‘enter the kingdom of God’ | El primer escriba puso «ver el reino de los cielos», donde el nuestro dice «entrar en el reino de Dios» | Le premier scribe a écrit « voir le royaume des cieux », là où le nôtre dit « entrer dans le royaume de Dieu »
+minor: The order also differs: “unless someone of water and spirit is born”. | El orden también cambia: «si alguien de agua y espíritu no nace». | L’ordre diffère aussi : « à moins que quelqu’un d’eau et d’esprit ne naisse ».
+0 answered|respondió|répondit = 1 | 0 | 1
+1 Jesus|Jesús|Jésus = 0 | 1 | 0
+2 Amen|De cierto|Amen = 2 | 2-3 | 2
+3 amen|de cierto|amen = 3 | 4-5 | 3
+4 I say|digo|je dis = 4-5 | 7 | 4,7
+5 to you|te|te = 6-7 | 6 | 5-6
+6 unless|si|à moins = 8 | 8 | 8-9
+7 not|no|ne = - | 10 | -
+8 someone|alguien|quelqu’un = 9 | 9 | -
+9 be born|nace|naître = 10-11 | 11 | 10-11
+10 of, out of|de|de = 12 | 12 | -
+11 water|agua|eau = 13 | 13 | 12
+12 and|y|et = 14 | 14 | 13
+13 spirit|de espíritu|d’esprit = 15 | 15-16 | 14
+14 not|no|ne = - | 17 | 16
+15 is able|puede|peut = 16-17 | 18 | 15,17
+16 to enter|entrar|entrer = 18 | 19 | 18
+17 into|en|dans = - | 20 | 19
+18 the|el|le = 19 | 21 | 20
+19 kingdom|reino|royaume = 20 | 22 | 21
+20 of|de|de = 21 | 23 | 22
+21 God|Dios|Dieu = 22 | 24 | 23
+* 16 ιδειν 2:38 150-420
+sg: to see | ver | voir
+why: The scribe wrote “see”, the same verb as in verse 3. A corrector changed it to “enter” by reshaping two letters and writing three more above the line, which gives our text. | El escriba puso «ver», el mismo verbo del versículo 3. Un corrector lo cambió por «entrar» retocando dos letras y escribiendo otras tres encima, y así queda nuestro texto. | Le scribe a écrit « voir », le même verbe qu’au verset 3. Un correcteur l’a changé en « entrer » en retouchant deux lettres et en en écrivant trois autres au-dessus, ce qui donne notre texte.
+* 20+21 των_ουρανων 2:39 280-720 ~2:40:80-190
+sg: of the heavens | de los cielos | des cieux
+why: The scribe wrote “the kingdom of the heavens”. A corrector marked the words with dots and wrote ‘of God’ above, which is our text. | El escriba puso «el reino de los cielos». Un corrector marcó las palabras con puntos y escribió encima «de Dios», que es nuestro texto. | Le scribe a écrit « le royaume des cieux ». Un correcteur a marqué les mots de points et écrit « de Dieu » au-dessus, qui est notre texte.
+
+== 6 2:40-44
+0 that which|lo que|ce qui = 0 | 0-1 | 0-1
+1 has been born|ha nacido|est né = 1-3 | 2-3 | 2-3
+2 of|de|de = 4 | 4 | 4
+3 the|la|la = 5 | 5 | 5
+4 flesh|carne|chair = 6 | 6 | 6
+5 flesh|carne|chair = 8 | 7 | 8
+6 is|es|est = 7 | 8 | 7
+7 and|y|et = 9 | 9 | 9
+8 that which|lo que|ce qui = 10 | 10-11 | 10-11
+9 has been born|ha nacido|est né = 11-13 | 12-13 | 12-13
+10 of|de|de = 14 | - | 14
+11 the|el|le = 15 | 14 | -
+12 Spirit|Espíritu|Esprit = 16 | 15 | 15
+13 spirit|espíritu|esprit = 18 | 16 | 17
+14 is|es|est = 17 | 17 | 16
+
+== 7 2:45-48
+0 not|no|ne pas = 1 | 0 | 0,2
+1 be amazed|te asombres|t’étonne = 0,2-3 | 1-2 | 1
+2 that|de que|que = 4 | 3-4 | 3
+3 I said|haya dicho|j’aie dit = 5-6 | 6-7 | 4,6
+4 to you|te|te = 7-8 | 5 | 5
+5 it is necessary|tienen que|il faut = 10 | 8-9 | 7,9
+6 you (plural)|ustedes|vous = 9 | - | 8
+7 to be born|nacer|naître = 11-12 | 10 | 10
+8 from above, again|de arriba|d’en haut = 13-14 | 11-12 | 11-12
+
+== 8 2:48 3:1-9
+head: The manuscript adds ‘water’: ‘born of the water and the spirit’ | El manuscrito añade «agua»: «nacido del agua y del espíritu» | Le manuscrit ajoute « eau » : « né de l’eau et de l’esprit »
+minor: A line has been drawn under the start of the added words, perhaps by a later reader. | Hay una raya bajo el comienzo de las palabras añadidas, quizá de un lector posterior. | Un trait est tiré sous le début des mots ajoutés, peut-être par un lecteur plus tardif.
+0 the|el|le = 0 | 0 | 0
+1 wind, spirit|viento, espíritu|vent, esprit = 1 | 1 | 1
+2 where|donde|où = 3 | 3 | 3
+3 it wishes|quiere|il veut = 4-5 | 4 | 4-5
+4 blows|sopla|souffle = 2 | 2 | 2
+5 and|y|et = 6 | 5 | -
+6 the|el|le = - | - | -
+7 sound|sonido|voix = 10 | 8 | 9
+8 its|su|sa = 9 | 7 | 8
+9 you hear|oyes|tu entends = 7-8 | 6 | 6-7
+10 but|pero|mais = 11 | 9 | 10
+11 not|no|ne = 14 | 10 | 12
+12 you know|sabes|tu sais = 12-13,15 | 11 | 11,13
+13 from where|de dónde|d’où = 16,19 | 12-13 | 14-15
+14 it comes|viene|il vient = 17-18 | 14 | 16-17
+15 and|y|et = 20 | 15 | 18
+16 where|adónde|où = 21 | 16 | 19
+17 it goes|va|il va = 22-24 | 17 | 20-21
+18 so|así|ainsi = 25 | 18 | 25
+19 is|es|est = 26-27 | 19 | 22-24
+20 everyone|todo|quiconque = 28-29 | 20 | 26-27
+21 who|el que|qui = 30 | 21-22 | -
+22 has been born|ha nacido|est né = 31-33 | 23-24 | 28-29
+23 of|de|de = 34 | - | 30
+24 the|el|le = 35 | 25 | -
+25 Spirit|Espíritu|Esprit = 36 | 26 | 31
+* - του_υδατοϲ_και 3:8 200-740
+sg: of the water and | del agua y | de l’eau et
+why: The manuscript reads “born of the water and the spirit”, echoing verse 5. Our text says “born of the Spirit”. | El manuscrito dice «nacido del agua y del espíritu», como el versículo 5. Nuestro texto dice «nacido del Espíritu». | Le manuscrit dit « né de l’eau et de l’esprit », comme au verset 5. Notre texte dit « né de l’Esprit ».
+
+== 9 3:9-13
+0 answered|respondió|répondit = 1 | 0 | 2
+1 Nicodemus|Nicodemo|Nicodème = 0 | 1 | 0
+2 and|y|et = 2 | 2 | -
+3 said|dijo|dit = 3 | 4 | -
+4 to him|le|lui = 4-5 | 3 | 1
+5 how|cómo|comment = 6 | 5 | 3
+6 is able|pueden|peut = 7 | 6 | 5
+7 these things|estas cosas|cela = 8-9 | 8-9 | 4
+8 to happen|suceder|se faire = 10-11 | 7 | 6-8
+
+== 10 3:13-18
+head: ‘The’ before ‘Jesus’, which our text does not have | «Jesús» lleva artículo, que nuestro texto no tiene | « Jésus » a un article que notre texte n’a pas
+0 answered|respondió|répondit = 1 | 0 | 2
+1 Jesus|Jesús|Jésus = 0 | 1 | 0
+2 and|y|et = 2 | 2 | -
+3 said|dijo|dit = 3 | 4 | -
+4 to him|le|lui = 4-5 | 3 | 1
+5 you|tú|tu = 6 | 5 | 3
+6 are|eres|es = 7 | 6 | 4
+7 the|el|le = 8 | 7 | 5
+8 teacher|maestro|maître = 9 | 8 | 6
+9 of|de|de = 10 | 9 | -
+10 Israel|Israel|Israël = 11 | 10 | 7
+11 and|y|et = 12 | 11 | 8
+12 these things|esto|cela = 17-18 | 14 | 13
+13 not|no|ne pas = 14-15 | 12 | 10,12
+14 you know|sabes|tu sais = 13,16 | 13 | 9,11
+* 1 ο_ιϲ 3:14 300-540
+sg: Jesus, with ‘the’ | Jesús, con artículo | Jésus, avec l’article
+why: Greek often puts “the” before a name. The sense is the same. | El griego suele poner artículo ante un nombre. El sentido es el mismo. | Le grec met souvent l’article devant un nom. Le sens est le même.
+
+== 11 3:18-25
+0 amen|de cierto|amen = 0 | 0-1 | 0
+1 amen|de cierto|amen = 1 | 2-3 | 1
+2 I say|digo|je dis = 2-3 | 5 | 2,5
+3 to you|te|te = 4-5 | 4 | 3-4
+4 that|que|que = - | - | -
+5 what|lo que|ce que = 8 | 7-8 | 8-9
+6 we know|sabemos|nous savons = 9-10 | 9 | 10-11
+7 we speak|hablamos|nous disons = 6-7 | 6 | 6-7
+8 and|y|et = 11 | 10 | 12
+9 what|lo que|ce que = 15 | 14-15 | 16-17
+10 we have seen|hemos visto|nous avons vu = 16-18 | 16-17 | 18-20
+11 we testify|damos testimonio|nous témoignons = 12-14 | 11-13 | 13-15
+12 and|y|et = 19 | 18 | 21
+13 the|el|le = - | - | -
+14 testimony|testimonio|témoignage = 26 | 23 | 27
+15 our|nuestro|notre = 25 | 22 | 26
+16 not|no|ne pas = 23 | 20 | 23,25
+17 you (plural) receive|ustedes reciben|vous recevez = 20-22,24 | 19,21 | 22,24
+
+== 12 3:25-29
+0 if|si|si = 0 | 0 | 0
+1 the|las|les = - | - | 5
+2 earthly things|cosas terrenas|choses de la terre = 4-5 | 4-5 | 6-9
+3 I told|he dicho|j’ai dit = 1-2 | 2-3 | 1,3-4
+4 you|les|vous = 3 | 1 | 2
+5 and|y|et = 6 | 6 | 10-11
+6 not|no|ne pas = 9 | 7 | 13,15
+7 you believe|creen|vous croyez = 7-8,10 | 8 | 12,14
+8 how|cómo|comment = 11 | 9 | 16
+9 if|si|si = 15 | 11 | 19
+10 I tell|digo|je dis = 16-17 | 13 | 20,22
+11 you|les|vous = 18 | 12 | 21
+12 the|las|les = - | - | 23
+13 heavenly things|cosas celestiales|choses du ciel = 19-20 | 14-15 | 24-26
+14 will you believe|creerán|vous croirez = 12-14 | 10 | 17-18
+
+== 13 3:29-34
+minor: Many later manuscripts add “who is in heaven” at the end of this verse. This one, like our text, does not. | Muchos manuscritos posteriores añaden «que está en el cielo» al final. Este, como nuestro texto, no lo añade. | Beaucoup de manuscrits plus récents ajoutent « qui est dans le ciel » à la fin. Celui-ci, comme notre texte, ne l’ajoute pas.
+0 and|y|et = 0 | 0 | -
+1 no one|nadie|personne = 1-2 | 1 | 0
+2 has gone up|ha subido|est monté = 3-5 | 2-3 | 1-2
+3 into|a|à = 6 | 4 | 3
+4 the|el|le = - | - | -
+5 heaven|cielo|ciel = 7 | 5 | 4
+6 if|si|si = 8 | 6 | 5
+7 not (except)|no (sino)|non (sinon) = - | - | -
+8 the one|el|celui = 9-10 | 7 | 6
+9 out of|de|de = 14-15 | 10 | 10
+10 the|el|le = - | - | -
+11 heaven|cielo|ciel = 16 | 11 | 11
+12 who came down|que bajó|qui est descendu = 11-13 | 8-9 | 7-9
+13 the|el|le = 17 | 12 | 12
+14 Son|Hijo|Fils = 18 | 13 | 13
+15 of|de|de = 19 | 14 | 14
+16 Man|Hombre|l’homme = 20 | 15 | 15
+
+== 14 3:35-39
+0 and|y|et = 0 | 0 | 0
+1 just as|así como|comme = 1-2 | 1-2 | 1
+2 Moses|Moisés|Moïse = 3 | 3 | 2
+3 lifted up|levantó|éleva = 4-5 | 4 | 3
+4 the|la|le = 6 | 5 | 4
+5 serpent|serpiente|serpent = 7 | 6 | 5
+6 in|en|dans = 8 | 7 | 6
+7 the|el|le = 9 | 8 | 7
+8 wilderness|desierto|désert = 10 | 9 | 8
+9 so|así|de même = 11 | 10 | 11-12
+10 to be lifted up|ser levantado|soit élevé = 17-19 | 13-14 | 18-19
+11 it is necessary|tiene que|il faut = 12 | 11-12 | 9-10,13
+12 the|el|le = 13 | 15 | 14
+13 Son|Hijo|Fils = 14 | 16 | 15
+14 of|de|de = 15 | 17 | 16
+15 Man|Hombre|l’homme = 16 | 18 | 17
+
+== 15 3:40-42
+head: ‘Believes into him’, where ours says ‘in him’ | «Crea en él», con otra preposición que la nuestra | « Croit en lui », avec une autre préposition que la nôtre
+0 so that|para que|afin que = 0-1 | 0-1 | 0-1
+1 everyone|todo|quiconque = 2 | 2 | 2
+2 who|el que|(qui) = 3 | 3-4 | -
+3 believes|cree|croit = 4 | 5 | 3
+4 in|en|en = 5 | 6 | 4
+5 him|él|lui = 6 | 7 | 5
+6 may have|tenga|ait = 7-8 | 8 | 6
+7 life|vida|vie = 10 | 9 | 7-8
+8 eternal|eterna|éternelle = 9 | 10 | 9
+* 4+5 ειϲ_αυτον 3:41 100-580
+sg: into him | en él (εἰς) | en lui (εἰς)
+og: in him | en él (ἐν) | en lui (ἐν)
+why: The manuscript uses εἰς, the usual preposition after “believe” in John, and so reads “believes in him”. Our text’s ἐν αὐτῷ can also be taken as “in him may have life”. | El manuscrito usa εἰς, la preposición habitual con «creer» en Juan: «crea en él». El ἐν αὐτῷ de nuestro texto también puede entenderse «tenga vida en él». | Le manuscrit emploie εἰς, la préposition habituelle après « croire » chez Jean : « croit en lui ». Le ἐν αὐτῷ de notre texte peut aussi se comprendre « ait en lui la vie ».
+
+== 16 3:43-48 4:1-2
+head: A later hand added ‘his’: ‘his only Son’ | Una mano posterior añadió «su»: «su Hijo único» | Une main plus tardive a ajouté « son » : « son Fils unique »
+0 thus|así|ainsi = 1-3 | 1 | 1-2
+1 for|porque|car = 0 | 0 | 0
+2 loved|amó|a aimé = 5 | 2 | 4-5
+3 the|(el)|(le) = - | - | -
+4 God|Dios|Dieu = 4 | 3 | 3
+5 the|el|le = 6 | 4 | 6
+6 world|mundo|monde = 7 | 5 | 7
+7 so that|que|que = - | - | -
+8 the|al|le = 10 | 7 | 11
+9 Son|Hijo|Fils = 12 | 8 | 12
+10 the|el|le = - | - | -
+11 only|único|unique = 11 | 9 | 13
+12 he gave|dio|il a donné = 8-9 | 6 | 8-10
+13 so that|para que|afin que = 13-14 | 10-11 | 14-15
+14 everyone|todo|quiconque = 15 | 12 | 16
+15 who|el que|(qui) = 16 | 13-14 | -
+16 believes|cree|croit = 17 | 15 | 17
+17 in|en|en = 18 | 16 | 18
+18 him|él|lui = 19 | 17 | 19
+19 not|no|ne pas = 21 | 18 | 20,22
+20 perish|perezca|périsse = 20,22 | 19 | 21
+21 but|sino|mais = 23 | 20-21 | 23
+22 may have|tenga|ait = 24 | 22 | 24
+23 life|vida|vie = 26 | 23 | 25-26
+24 eternal|eterna|éternelle = 25 | 24 | 27
+* - αυτου 3:45 480-660 ^-25
+sg: his | su | son
+why: The first scribe wrote “the only Son”, as our text does. A corrector added ΑΥΤΟΥ, “his”, above the line. | El primer escriba puso «el Hijo único», como nuestro texto. Un corrector añadió ΑΥΤΟΥ, «su», sobre la línea. | Le premier scribe a écrit « le Fils unique », comme notre texte. Un correcteur a ajouté ΑΥΤΟΥ, « son », au-dessus de la ligne.
+
+== 17 4:2-8
+0 not|no|ne pas = 3 | 2 | 2,4
+1 for|porque|en effet = 0 | 0 | 1
+2 sent|envió|a envoyé = 2,4 | 3 | 3,5
+3 the|(el)|(le) = - | - | -
+4 God|Dios|Dieu = 1 | 1 | 0
+5 the|al|le = 5 | 4 | 6
+6 Son|Hijo|Fils = 6 | 5 | 7
+7 into|a|dans = 7 | 6 | 8
+8 the|el|le = 8 | - | 9
+9 world|mundo|monde = 9 | 7 | 10
+10 so that|para que|pour que = 10 | 8 | 11
+11 he judge|juzgar|juger = 11 | 9 | 12
+12 the|al|le = 12 | 10 | 13
+13 world|mundo|monde = 13 | 11 | 14
+14 but|sino|mais = 14 | 12 | 15
+15 so that|para que|pour que = 15-16 | 13-14 | 16-17
+16 might be saved|sea salvado|soit sauvé = 19-21 | 17-18 | 20-21
+17 the|el|le = 17 | 15 | 18
+18 world|mundo|monde = 18 | 16 | 19
+19 through|por medio de|par = 22 | 19-21 | 22
+20 him|él|lui = 23 | 22 | 23
+
+== 18 4:8-15
+head: The manuscript lacks ‘but’: ‘is not judged; whoever does not believe…’ | Al manuscrito le falta «pero» | Il manque « mais » dans le manuscrit
+0 the one|el|celui = 0 | 0-1 | 0-1
+1 believing|que cree|qui croit = 1 | 2 | 2
+2 in|en|en = 2 | 3 | 3
+3 him|él|lui = 3 | 4 | 4
+4 not|no|ne pas = 5 | 5 | 5-6
+5 is judged|es juzgado|est jugé = 4,6 | 6-7 | 7
+6 the one|el|celui = 7 | 8-9 | 8-9
+7 but|pero|mais = - | - | -
+8 not|no|ne pas = 9 | 10 | 10,12
+9 believing|cree|croit = 8,10 | 11 | 11
+10 already|ya|déjà = 14 | 12 | 14
+11 has been judged|ha sido juzgado|est jugé = 11-13 | 13-15 | 13,15
+12 because|porque|parce qu’ = 15 | 16 | 16-17
+13 not|no|ne pas = 18 | 17 | 19
+14 he has believed|ha creído|il a cru = 16-17,19 | 18-19 | 18,20
+15 in|en|au = 20 | 20 | 21
+16 the|el|le = 21 | 21 | -
+17 name|nombre|nom = 22 | 22 | 22
+18 of the|del|du = 23-24 | 23 | 23
+19 only|único|unique = 25 | 25 | 25
+20 Son|Hijo|Fils = 26 | 24 | 24
+21 of|de|de = 27 | 26 | 26
+22 God|Dios|Dieu = 28 | 27 | 27
+* 7 - 4:10 540-730
+why: The manuscript has no “but” before “whoever does not believe”. The sense hardly changes. | El manuscrito no pone «pero» antes de «el que no cree». El sentido apenas cambia. | Le manuscrit n’a pas de « mais » avant « celui qui ne croit pas ». Le sens change à peine.
+
+== 19 4:16-24
+0 this|este|voici = 1 | 1 | 1
+1 and|y|et = 0 | 0 | 0
+2 is|es|est = 2 | 2 | -
+3 the|el|le = 3 | 3 | 2
+4 judgment|juicio|jugement = 4 | 4 | 3
+5 that|que|que = 5 | 5 | -
+6 the|la|la = 6 | 6 | 4
+7 light|luz|lumière = 7 | 7 | 5
+8 has come|ha venido|est venue = 8-9 | 8-9 | 6-7
+9 into|a|dans = 10 | 10 | 8
+10 the|el|le = 11 | - | 9
+11 world|mundo|monde = 12 | 11 | 10
+12 and|y|et = 13 | 12 | 11
+13 loved|amaron|ont aimé = 15 | 15 | 14-15
+14 the|los|les = - | 13 | 12
+15 people|hombres|hommes = 14 | 14 | 13
+16 more|más|plus = 18 | 16 | 18
+17 the|las|les = 16 | 17 | 16
+18 darkness|tinieblas|ténèbres = 17 | 18 | 17
+19 than|que|que = 19 | 19 | 19
+20 the|la|la = 20 | 20 | 20
+21 light|luz|lumière = 21 | 21 | 21
+22 were|eran|étaient = 25 | 25 | 26
+23 for|porque|parce que = 22 | 22 | 22-23
+24 their|sus|leurs = 23 | 23 | 24
+25 evil|malas|mauvaises = 26 | 26 | 27
+26 the|(las)|(les) = - | - | -
+27 works|obras|œuvres = 24 | 24 | 25
+
+== 20 4:24-27
+head: The first scribe skipped ‘and does not come to the light’; it was added in the margin | El primer escriba saltó «y no viene a la luz»; se añadió al margen | Le premier scribe a sauté « et ne vient pas à la lumière » ; cela a été ajouté en marge
+0 everyone|todo|quiconque = 1 | 1 | 1
+1 for|porque|car = 0 | 0 | 0
+2 who|el que|(qui) = 2 | 2-3 | -
+3 worthless things|cosas viles|des choses sans valeur = 4-5 | 5-6 | 3-6
+4 does|hace|fait = 3 | 4 | 2
+5 hates|aborrece|hait = 6 | 7 | 7
+6 the|la|la = 7 | 8 | 8
+7 light|luz|lumière = 8 | 9 | 9
+8 and|y|et = 9 | 10 | 10
+9 not|no|ne pas = 11 | 11 | 11,13
+10 comes|viene|vient = 10,12 | 12 | 12
+11 to|a|à = 13 | 13 | 14
+12 the|la|la = 14 | 14 | 15
+13 light|luz|lumière = 15 | 15 | 16
+14 so that|para que|de peur que = 16-17 | 16-17 | 17-19
+15 not|no|ne = 21 | 20 | 22
+16 be exposed|queden al descubierto|soient dévoilées = 20,22-23 | 21-23 | 23-24
+17 the|(las)|(les) = - | - | -
+18 works|obras|œuvres = 19 | 19 | 21
+19 his|sus|ses = 18 | 18 | 20
+* 8+9+10+11+12+13 - 4:26 80-420 ~4:26:780-1390
+why: The scribe’s eye jumped from one “the light” to the next and skipped these words. A corrector wrote them in the margin, which gives our text. | El escriba saltó de un «la luz» al siguiente y omitió estas palabras. Un corrector las escribió al margen, y así queda nuestro texto. | L’œil du scribe a sauté d’un « la lumière » au suivant et il a omis ces mots. Un correcteur les a écrits en marge, ce qui donne notre texte.
+
+== 21 4:27-29
+head: The first scribe skipped most of this verse; it was added in the margin | El primer escriba saltó casi todo el versículo; se añadió al margen | Le premier scribe a sauté presque tout le verset ; cela a été ajouté en marge
+minor: The last word, “worked”, ends in a slightly different form, which was also corrected. | La última palabra, «hechas», termina de otra forma, que también se corrigió. | Le dernier mot, « accomplies », a une terminaison un peu différente, elle aussi corrigée.
+0 the one|el|celui = 1-2 | 1 | 1
+1 but|pero|mais = 0 | 0 | 0
+2 doing|que hace|qui fait = 3-4 | 2-3 | 2-3
+3 the|la|la = 5 | 4 | 4
+4 truth|verdad|vérité = 6 | 5 | 5
+5 comes|viene|vient = 7 | 6 | 6
+6 to|a|à = 8 | 7 | 7
+7 the|la|la = 9 | 8 | 8
+8 light|luz|lumière = 10 | 9 | 9
+9 so that|para que|afin que = 11-12 | 10-11 | 10-11
+10 may be revealed|se manifieste|soit manifeste = 15-17 | 12-13 | 12-13
+11 his|sus|ses = 13 | 15 | 15
+12 the|(las)|(les) = - | - | -
+13 works|obras|œuvres = 14 | 16 | 16
+14 that|que|que = 18 | 14 | 14
+15 in|en|en = 22 | 20 | 20
+16 God|Dios|Dieu = 23 | 21 | 21
+17 are|han sido|ont été = 19-20 | 17-18 | 17-18
+18 worked|hechas|accomplies = 21 | 19 | 19
+* 0+1+2+3+4+5+6+7+8+9+10+11+12+13 - 4:27 560-740 ~4:27:760-1390
+why: After “his works” at the end of verse 20, the scribe’s eye jumped to the next place and skipped down to “that in God”. A corrector wrote the missing sentence in the margin, which gives our text. | Tras «sus obras» al final del versículo 20, el escriba saltó hasta «que en Dios». Un corrector escribió la frase que faltaba al margen, y así queda nuestro texto. | Après « ses œuvres » à la fin du verset 20, le scribe a sauté jusqu’à « qu’en Dieu ». Un correcteur a écrit la phrase manquante en marge, ce qui donne notre texte.
+
+== 22 4:30-35
+head: The same words, in another order: ‘Jesus came into the Judean countryside, and his disciples’ | Las mismas palabras en otro orden: «vino Jesús a la tierra de Judea, y sus discípulos» | Les mêmes mots dans un autre ordre : « Jésus vint dans la campagne de Judée, et ses disciples »
+minor: “And there” is run together into one word, ΚΑΚΕΙ. | «Y allí» va unido en una sola palabra, ΚΑΚΕΙ. | « Et là » est réuni en un seul mot, ΚΑΚΕΙ.
+0 after|después de|après = 0 | 0-1 | 0
+1 these things|esto|cela = 1-2 | 2 | 1
+2 came|fue|alla = 7 | 3 | 6
+3 the|(el)|(le) = - | - | -
+4 Jesus|Jesús|Jésus = 3 | 4 | 2
+5 and|y|et = 4 | 5 | 3
+6 the|los|les = - | - | -
+7 disciples|discípulos|disciples = 6 | 7 | 5
+8 his|sus|ses = 5 | 6 | 4
+9 into|a|dans = 8 | 8 | 7
+10 the|la|la = 9 | 9 | 8
+11 Judean|de Judea|de Judée = 10 | 11-12 | 10-11
+12 countryside|tierra|campagne = 11 | 10 | 9
+13 and|y|et = 12 | 13,19 | 17
+14 there|allí|là = 13 | 14 | 13
+15 stayed|se quedaba|séjourna = 14-16 | 15-16 | 12,14
+16 with|con|avec = 17 | 17 | 15
+17 them|ellos|eux = 18 | 18 | 16
+18 and|y|et = 19 | - | -
+19 was baptizing|bautizaba|baptisait = 20-21 | 20 | 18-19
+
+== 23 4:35-42
+head: No ‘the’ before ‘John’ | «Juan» no lleva artículo | « Jean » n’a pas d’article
+0 was|(estaba)|était = 3 | - | -
+1 and|(y)|et = 0 | - | -
+2 also|también|aussi = 2 | 0 | 1
+3 the|el|le = - | - | -
+4 John|Juan|Jean = 1 | 1 | 0
+5 baptizing|bautizaba|baptisait = 4 | 2 | 2
+6 at|en|à = 5 | 3 | 3
+7 Aenon|Enón|Énon = 6 | 4 | 4
+8 near|cerca|près = 7 | 5 | 5
+9 of|de|de = - | 6 | 6
+10 Salim|Salim|Salim = 8 | 7 | 7
+11 because|porque|parce que = 9 | 8 | 8-9
+12 water|agua|eau = 13 | 12 | 14
+13 much|mucha|beaucoup = 12 | 11 | 13
+14 was|había|il y avait = 10-11 | 10 | 10-11
+15 there|allí|là = 14 | 9 | 12
+16 and|y|et = 15 | 13 | 15
+17 they were coming|venían|l’on venait = 16-18 | 14 | 16-17
+18 and|y|et = 19 | 15 | -
+19 being baptized|eran bautizados|se faire baptiser = 20-21 | 16-17 | 18-20
+* 3 - 4:36 75-420
+why: The manuscript has no “the” before “John”. The sense is the same. | El manuscrito no pone artículo ante «Juan». El sentido es el mismo. | Le manuscrit ne met pas d’article devant « Jean ». Le sens est le même.
+
+== 24 4:42-44
+0 not yet|todavía no|pas encore = 3-4 | 2-3 | 3-4
+1 for|pues|car = 0 | 0 | 0
+2 had|había|avait = 2 | 4 | 2
+3 been thrown|sido metido|été jeté = 5-6 | 5-6 | 5-6
+4 into|en|en = 7 | 7 | 7
+5 the|la|la = - | 8 | -
+6 prison|cárcel|prison = 8 | 9 | 8
+7 the|(el)|(le) = - | - | -
+8 John|Juan|Jean = 1 | 1 | 1
+
+== 25 4:45-48 5:1
+head: Three differences: ‘and’ for ‘so’, a ‘dispute’, and ‘Jews’ in the plural | Tres diferencias: «y» por «entonces», una «disputa» y «judíos» en plural | Trois différences : « et » pour « alors », une « dispute » et « Juifs » au pluriel
+0 arose|surgió|s’éleva = 3 | 0 | 0-1
+1 so|entonces|alors = 0 | 1 | 2
+2 a dispute, question|una discusión|une discussion = 1-2 | 2-3 | 9-10
+3 from|de parte de|du côté = 4-6 | 4-5 | 3-4
+4 the|los|les = - | 6-7 | 5
+5 disciples|discípulos|disciples = 9 | 8 | 6
+6 of John|de Juan|de Jean = 7-8 | 9-10 | 7-8
+7 with|con|avec = 10 | 11 | 11
+8 a Jew|un judío|un Juif = 11-12 | 12-13 | 12-13
+9 about|acerca de|au sujet de = 13 | 14-15 | 14-16
+10 purification|purificación|purification = 14 | 16-17 | 17-18
+* 1 δε 4:45 390-482
+sg: and, but | y, pero | or
+why: The first scribe wrote ΔΕ, a light “and”. A corrector wrote ΟΥΝ, “so”, above it, which is our text. | El primer escriba puso ΔΕ, «y». Un corrector escribió encima ΟΥΝ, «entonces», que es nuestro texto. | Le premier scribe a écrit ΔΕ, « et ». Un correcteur a écrit au-dessus ΟΥΝ, « alors », qui est notre texte.
+* 2 ϲυνζητηϲιϲ 4:45 485-730 ~4:46:70-300
+sg: a dispute, debate | una disputa | une dispute
+why: The manuscript has ϹΥΝΖΗΤΗϹΙϹ, a stronger word for an argument; ours is ΖΗΤΗΣΙΣ, a question or dispute. | El manuscrito dice ϹΥΝΖΗΤΗϹΙϹ, palabra más fuerte para una discusión; el nuestro dice ΖΗΤΗΣΙΣ, cuestión o disputa. | Le manuscrit a ϹΥΝΖΗΤΗϹΙϹ, mot plus fort pour une discussion ; le nôtre a ΖΗΤΗΣΙΣ, question ou débat.
+* 8 ιουδαιων 4:48 250-620
+sg: Jews | judíos | des Juifs
+why: The first scribe wrote the plural, “with Jews”. It was corrected to the singular, “with a Jew”, which is our text. | El primer escriba puso el plural, «con unos judíos». Se corrigió al singular, «con un judío», que es nuestro texto. | Le premier scribe a écrit le pluriel, « avec des Juifs ». Cela a été corrigé au singulier, « avec un Juif », qui est notre texte.
+
+== 26 5:2-10
+0 and|y|et = 0 | 0 | -
+1 they came|vinieron|ils vinrent = 1-2 | 1 | 0-2
+2 to|a|(vers) = 3 | 2 | -
+3 the|(el)|(le) = - | - | -
+4 John|Juan|Jean = 4 | 3 | 3
+5 and|y|et = 5 | 4 | 4
+6 said|dijeron|dirent = 6 | 6 | 6
+7 to him|le|lui = 7-8 | 5 | 5
+8 Rabbi|Rabí|Rabbi = 9 | 7 | 7
+9 who|aquel que|celui qui = 10-12 | 8-9 | 8-9
+10 was|estaba|était = 13 | 10 | 10
+11 with|con|avec = 14 | 11 | 11
+12 you|(contigo)|toi = 15 | - | 12
+13 across|al otro lado|au-delà = 16 | 12-14 | 13-14
+14 the|del|du = 17 | 15 | 15
+15 Jordan|Jordán|Jourdain = 18 | 16 | 16
+16 to whom|de quien|à qui = 19-20 | 17-18 | 17-19
+17 you|tú|tu = 21 | 19 | 20
+18 have testified|has dado testimonio|as rendu témoignage = 22-23 | 20-22 | 21-23
+19 look|mira|voilà = 24 | 23 | 24-25
+20 this one|este|ce = 25-26 | 24 | -
+21 is baptizing|bautiza|baptise = 27-28 | 25 | 26-27
+22 and|y|et = 29 | 26 | 28
+23 everyone|todos|tous = 30 | 27 | 29
+24 are coming|vienen|vont = 31-32 | 28 | 30
+25 to|a|à = 33 | 29 | 31
+26 him|él|lui = 34 | 30 | 32
+
+== 27 5:11-16
+head: The scribe wrote ‘nothing’ as one word, where ours has ‘not one thing’ | El escriba puso «nada» en una palabra, donde el nuestro dice «ni una sola cosa» | Le scribe a écrit « rien » en un mot, là où le nôtre dit « pas une seule chose »
+0 answered|respondió|répondit = 1 | 0 | 1
+1 John|Juan|Jean = 0 | 1 | 0
+2 and|y|et = 2 | 2 | -
+3 said|dijo|dit = 3 | 3 | -
+4 not|no|ne = - | 6 | 4
+5 is able|puede|peut = 6 | 7 | 5
+6 a man|un hombre|un homme = 4-5 | 4-5 | 2-3
+7 to receive|recibir|recevoir = 7 | 8 | 7
+8 not even|ni|pas même = 8 | 9 | 6
+9 one thing|una sola cosa|une seule chose = 9-10 | 10-12 | -
+10 unless|si|si = 11 | 13 | 8
+11 not|no|ne = - | 14 | 10
+12 it be|haya|a = 12-13 | 16 | 9,12
+13 been given|sido dada|été donné = 14-15 | 17-18 | 13-14
+14 to him|le|lui = 16 | 15 | 11
+15 from|de|de = 17 | - | -
+16 the|el|le = - | 19 | 15
+17 heaven|cielo|ciel = 18 | 20 | 16
+* 8+9 ουδεν 5:14 480-700
+sg: nothing | nada | rien
+why: The manuscript writes ΟΥΔΕΝ, “nothing”, in one word; our text has ΟΥΔΕ ΕΝ, “not even one”. The meaning is close. | El manuscrito escribe ΟΥΔΕΝ, «nada», en una palabra; nuestro texto tiene ΟΥΔΕ ΕΝ, «ni una». El sentido es parecido. | Le manuscrit écrit ΟΥΔΕΝ, « rien », en un mot ; notre texte a ΟΥΔΕ ΕΝ, « pas même une ». Le sens est proche.
+
+== 28 5:16-22
+head: The manuscript lacks ‘for me’: ‘you yourselves testify that I said…’ | Al manuscrito le falta «me»: «ustedes mismos son testigos de que dije…» | Il manque « me » dans le manuscrit
+0 yourselves|mismos|mêmes = 1 | 1 | 1
+1 you|ustedes|vous = 0 | 0 | 0
+2 for me|me|me = 3-4 | 2 | 2-3
+3 testify|son testigos|êtes témoins = 2 | 3-4 | 4
+4 that|de que|que = 5 | 5-6 | 5
+5 I said|dije|j’ai dit = 6-7 | 7 | 6-7
+6 not|no|ne pas = 10 | 9 | 10,12
+7 am|soy|suis = 9 | 10 | 11
+8 I|yo|moi = 8 | 8 | 8-9
+9 the|el|le = 11 | 11 | 13
+10 Christ|Cristo|Messie = 12 | 12 | 14
+11 but|sino|mais = 13 | 13 | 15
+12 that|que|que = 14 | 14 | -
+13 sent|enviado|envoyé = 16-18 | 15-17 | 17-18
+14 I am|he (sido)|j’ai = 15 | - | 16
+15 ahead of|delante de|devant = 19-20 | 18-19 | 19
+16 that one|aquel|lui = 21-22 | 20 | 20
+* 2 - 5:17 480-1100
+why: The manuscript lacks “for me”, which our text has. The sense is the same. | El manuscrito no tiene «me», que sí está en nuestro texto. El sentido es el mismo. | Le manuscrit n’a pas « me », que notre texte contient. Le sens est le même.
+
+== 29 5:22-31
+0 the one|el|celui = 0-1 | 0 | 0
+1 who has|que tiene|qui a = 2-3 | 1-2 | 1-2
+2 the|la|la = 4 | 3 | 3
+3 bride|novia|mariée = 5 | 4 | 4
+4 bridegroom|novio|marié = 7-8 | 6-7 | 6-7
+5 is|es|est = 6 | 5 | 5
+6 the|el|le = 10 | 9 | -
+7 but|pero|mais = 9 | 8 | 8
+8 friend|amigo|ami = 11 | 10 | 9
+9 of the|del|du = 12-13 | 11 | 10
+10 bridegroom|novio|marié = 14 | 12 | 11
+11 who|que|qui = 15 | 13 | 12
+12 stands|está de pie|se tient = 16 | 14-16 | 13-15
+13 and|y|et = 17 | 17 | 16-17
+14 hears|oye|écoute = 18 | 19 | 18
+15 him|le|le = 19 | 18 | -
+16 with joy|(de alegría)|de joie = 21-22 | 22 | 21-22
+17 rejoices|se alegra|est rempli = 20 | 20-21 | 19-20
+18 because of|por|à = 23-24 | 23 | 23
+19 the|la|la = - | 24 | 24
+20 voice|voz|voix = 27 | 25 | 25
+21 of the|del|du = 25 | 26 | 26
+22 bridegroom|novio|marié = 26 | 27 | 27
+23 this|este|cette = 29 | 30 | 28
+24 so|pues|donc = 28 | 28-29 | 35
+25 the|(el)|la = - | - | 32
+26 joy|gozo|joie = 30 | 31 | 29
+27 the|(el)|(la) = - | - | -
+28 my|mío|mienne = 31-32 | 32 | 30,33
+29 has been made full|se ha cumplido|est à son comble = 33-36 | 33-35 | 31,34,36-38
+
+== 30 5:32-34
+0 that one|aquel|il = 0-1 | 0 | 0
+1 it is necessary|debe|il faut = 2 | 1 | 1-2
+2 to increase|crecer|qu’il croisse = 3 | 2 | 3
+3 me|yo|moi = 5 | 4 | 6-7
+4 but|y|et = 4 | 3 | 4-5
+5 to decrease|menguar|diminue = 6-7 | 5 | 8
+
+== 31 5:35-42
+head: The first scribe lacks the second ‘is above all’; it was added in the margin | Al primer escriba le falta el segundo «está por encima de todos»; se añadió al margen | Il manque chez le premier scribe le second « est au-dessus de tous » ; il a été ajouté en marge
+0 the one|el|celui = 0-1 | 0 | 0
+1 from above|de arriba|d’en haut = 3-4 | 3-4 | 3-4
+2 coming|que viene|qui vient = 2 | 1-2 | 1-2
+3 above|por encima|au-dessus = 6 | 6-7 | 6-7
+4 all|todos|tous = 7 | 8-9 | 8-9
+5 is|está|est = 5 | 5 | 5
+6 the one|el|celui = 8-9 | 10 | 10
+7 being|que es|qui est = 10-11 | 11-12 | 11-12
+8 from|de|de = 12 | 13 | 13
+9 the|la|la = 13 | 14 | 14
+10 earth|tierra|terre = 14 | 15 | 15
+11 from|de|de = 16 | 16 | 17
+12 the|la|la = 17 | 17 | 18
+13 earth|tierra|terre = 18 | 18 | 19
+14 is|es|est = 15 | 19 | 16
+15 and|y|et = 19 | 20 | 20
+16 from|de|de = 20 | 21 | 23
+17 the|la|la = 21 | 22 | 24
+18 earth|tierra|terre = 22 | 23 | 25
+19 speaks|habla|il parle = 23-24 | 24 | 21-22
+20 the one|el|celui = 25-26 | 25 | 26
+21 from|de|de = 28-29 | 28 | 29
+22 the|el|le = - | - | -
+23 heaven|cielo|ciel = 30 | 29 | 30
+24 coming|que viene|qui vient = 27 | 26-27 | 27-28
+25 above|por encima|au-dessus = 32 | 31-32 | 32-33
+26 all|todos|tous = 33 | 33-34 | 34-35
+27 is|está|est = 31 | 30 | 31
+* - δε 5:37 950-1130
+sg: and, but | y, pero | or
+why: The scribe put ΔΕ after “the one”; dots above it show that it was cancelled. | El escriba puso ΔΕ después de «el»; unos puntos encima indican que se anuló. | Le scribe a mis ΔΕ après « celui » ; des points au-dessus montrent qu’il a été annulé.
+* 8 επι 5:38 490-600
+sg: on | sobre | sur
+why: The first scribe wrote “being on the earth”. It was corrected to “of the earth”, which is our text. | El primer escriba puso «que está sobre la tierra». Se corrigió a «de la tierra», que es nuestro texto. | Le premier scribe a écrit « qui est sur la terre ». Cela a été corrigé en « de la terre », qui est notre texte.
+* 25+26+27 - 5:41 1060-1180 ~5:42:20-330
+why: The scribe ends the verse at “the one coming from heaven”. A corrector added “is above all” in the margin, which gives our text. | El escriba termina el versículo en «el que viene del cielo». Un corrector añadió al margen «está por encima de todos», y así queda nuestro texto. | Le scribe arrête le verset à « celui qui vient du ciel ». Un correcteur a ajouté en marge « est au-dessus de tous », ce qui donne notre texte.
+
+== 32 5:42-45
+head: The manuscript lacks ‘this’: ‘what he has seen and heard, he testifies’ | Al manuscrito le falta «de eso» | Il manque « en » (« de cela ») dans le manuscrit
+0 what|lo que|ce qu’ = 0 | 0-1 | 0-1
+1 he has seen|ha visto|il a vu = 1-3 | 2-4 | 2-3
+2 and|y|et = 4 | 5 | 4
+3 heard|oído|entendu = 5 | 6 | 5
+4 this|de eso|en = 6-7 | 7-8 | 7
+5 he testifies|da testimonio|il témoigne = 8-9 | 9-10 | 6,8
+6 and|y|et = 10 | 11 | 9
+7 the|el|le = - | - | -
+8 testimony|testimonio|témoignage = 15 | 15 | 14
+9 his|su|son = 14 | 14 | 13
+10 no one|nadie|personne = 11-12 | 12 | 10-11
+11 receives|recibe|reçoit = 13 | 13 | 12
+* 0 ον 5:42 490-580
+sg: whom | a quien | celui que
+why: The scribe seems to have written ΟΝ, “whom”; a dot over the Ν cancels it, leaving Ο, “what”, as in our text. | El escriba parece haber puesto ΟΝ, «a quien»; un punto sobre la Ν la anula y queda Ο, «lo que», como en nuestro texto. | Le scribe semble avoir écrit ΟΝ, « celui que » ; un point sur le Ν l’annule et laisse Ο, « ce que », comme dans notre texte.
+?
+* 4 - 5:43 490-1010
+why: The manuscript lacks the word “this”. The sense is the same. | El manuscrito no tiene la palabra «eso». El sentido es el mismo. | Le manuscrit n’a pas le mot « cela ». Le sens est le même.
+
+== 33 5:46-48 6:1-2
+0 the one|el|celui = 0 | 0-1 | 0
+1 who has received|que ha recibido|qui a reçu = 1-2 | 2-3 | 1-3
+2 his|su|son = 3 | 4 | 4
+3 the|el|le = - | - | -
+4 testimony|testimonio|témoignage = 4 | 5 | 5
+5 has set his seal|ha puesto su sello|a certifié de son sceau = 5-8 | 6-9 | 6-10
+6 that|que|que = 9-11 | 10-12 | 11
+7 the|(el)|(le) = - | - | -
+8 God|Dios|Dieu = 12 | 13 | 12
+9 true|veraz|vrai = 14 | 15 | 14
+10 is|es|est = 13 | 14 | 13
+
+== 34 6:2-6
+0 whom|a quien|que = 1-3 | 1-3 | 1-2
+1 for|porque|car = 0 | 0 | 0
+2 sent|envió|a envoyé = 5 | 5 | 4-5
+3 the|(el)|(le) = - | - | -
+4 God|Dios|Dieu = 4 | 4 | 3
+5 the|las|les = 7 | 7 | 7
+6 words|palabras|paroles = 8 | 8 | 8
+7 of|de|de = 9 | 9 | 9
+8 God|Dios|Dieu = 10 | 10 | 10
+9 speaks|habla|prononce = 6 | 6 | 6
+10 not|no|ne pas = 14 | 13 | 12,14
+11 for|pues|puisqu’ = 11 | 11 | 11
+12 by|por|avec = 18 | 17 | 16
+13 measure|medida|mesure = 19 | 18 | 17
+14 he gives|él da|il donne = 12-13,15 | 12,14 | 13
+15 the|el|le = 16 | 15 | -
+16 Spirit|Espíritu|Esprit = 17 | 16 | 15
+
+== 35 6:7-10
+0 the|el|le = 0 | 0 | 0
+1 Father|Padre|Père = 1 | 1 | 1
+2 loves|ama|aime = 2 | 2 | 2
+3 the|al|le = 3 | 3 | 3
+4 Son|Hijo|Fils = 4 | 4 | 4
+5 and|y|et = 5 | 5 | 5
+6 all things|todas las cosas|tout = 8-9 | 8-10 | 8
+7 has given|ha puesto|a remis = 6-7 | 6-7 | 6-7,9
+8 in, into|en|dans = 10 | 11 | 10
+9 the|(la)|(la) = - | - | -
+10 hand|mano|main = 12 | 13 | 12
+11 his|su|sa = 11 | 12 | 11
+
+== 36 6:10-16
+head: The first scribe wrote ‘does not have life’, where ours says ‘will not see life’ | El primer escriba puso «no tiene vida», donde el nuestro dice «no verá la vida» | Le premier scribe a écrit « n’a pas la vie », là où le nôtre dit « ne verra pas la vie »
+minor: The last words also stand in another order. | Las últimas palabras van además en otro orden. | Les derniers mots sont aussi dans un autre ordre.
+0 the one|el|celui = 0 | 0-1 | 0
+1 believing|que cree|qui croit = 1 | 2 | 1-2
+2 in|en|en = 2 | 3 | 3
+3 the|el|le = 3 | 4 | -
+4 Son|Hijo|Fils = 4 | 5 | 4
+5 has|tiene|a = 5 | 6 | 5
+6 life|vida|vie = 7 | 7 | 6-7
+7 eternal|eterna|éternelle = 6 | 8 | 8
+8 the one|el|celui = 9 | 10-11 | 9-10
+9 but|pero|mais = 8 | 9 | -
+10 disobeying|que desobedece|qui désobéit = 10 | 12 | 11
+11 the|al|au = 11 | 13 | 12
+12 Son|Hijo|Fils = 12 | 14 | 13
+13 not|no|ne pas = 14 | 15 | 14,16
+14 will see|verá|verra = 13,15 | 16 | 15
+15 life|vida|vie = 16 | 17-18 | 17-18
+16 but|más bien|mais = 17 | 19-20 | 19
+17 the|la|la = 18 | 21 | 20
+18 wrath|ira|colère = 19 | 22 | 21
+19 of|de|de = 20 | 23 | 22
+20 God|Dios|Dieu = 21 | 24 | 23
+21 remains|permanece|demeure = 22 | 25 | 24
+22 on|sobre|sur = 23 | 26 | 25
+23 him|él|lui = 24 | 27 | 26
+* 9 - 6:13 30-150
+why: The first scribe began “whoever disobeys” without “but”. A corrector added it above the line, as in our text. | El primer escriba empezó «el que desobedece» sin «pero». Un corrector lo añadió sobre la línea, como en nuestro texto. | Le premier scribe a commencé « celui qui désobéit » sans « mais ». Un correcteur l’a ajouté au-dessus de la ligne, comme dans notre texte.
+* 14 εχει 6:14 120-380
+sg: has | tiene | a
+why: The first scribe wrote “does not have life”. A corrector wrote ΟΨΕΤΑΙ, “will see”, above the line, which gives our text. | El primer escriba puso «no tiene vida». Un corrector escribió ΟΨΕΤΑΙ, «verá», sobre la línea, y así queda nuestro texto. | Le premier scribe a écrit « n’a pas la vie ». Un correcteur a écrit ΟΨΕΤΑΙ, « verra », au-dessus de la ligne, ce qui donne notre texte.

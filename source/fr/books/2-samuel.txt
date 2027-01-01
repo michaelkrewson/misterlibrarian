@@ -1,0 +1,47 @@
+@desc
+2 Samuel : le règne de David, la promesse d'une dynastie et la faute qui brise sa maison. Auteur, date, plan, thèmes et débats, avec les chapitres.
+@names
+<span class="bi-heb">שְׁמוּאֵל ב</span> <span class="bi-tr">Shemuel Bet</span> — « 2 Samuel ». La Bible hébraïque ne connaît qu'UN rouleau de Samuel ; la division vient de la Septante, qui avait besoin de plus de place : la coupure tient à la papeterie, pas au sujet. Elle tombe pourtant bien : à la mort de Saül, avec un messager arrivant d'une bataille perdue.
+Βασιλειῶν Βʹ (Basileion B) — « 2 Royaumes » : la Septante nomme ces livres d'après l'institution ; l'hébreu, d'après le prophète.
+@tagline
+Le règne de David : un trône uni, la promesse d'une dynastie éternelle, puis l'adultère et le meurtre qui brisent sa propre maison. Une épopée nationale qui raconte en détail le pire crime de son héros et laisse un prophète dire au roi en face : tu es cet homme-là.
+@canon
+Dans la Bible hébraïque, la seconde moitié de Samuel parmi les Premiers Prophètes ; dans l'Ancien Testament chrétien, 2 Samuel, avant les Rois. 1 Chroniques raconte à nouveau une grande partie du règne et omet l'affaire de Bethsabée et la révolte d'Absalom : les deux récits montrent à quoi sert chaque auteur.
+@genre
+RÉCIT HISTORIQUE. Les chapitres 9 à 20 (avec 1 Rois 1–2), souvent appelés le « récit de la cour » ou de succession, comptent parmi la meilleure prose de la Bible hébraïque. Le livre porte aussi une POÉSIE très ancienne : la complainte du chapitre 1, le psaume du chapitre 22 (jumeau du Psaume 18) et les « dernières paroles » du chapitre 23.
+@author
+Anonyme. La tradition juive (Talmud, Bava Batra 14b) attribue la suite aux prophètes NATHAN et GAD, d'après 1 Chroniques 29:29, puisque Samuel est mort depuis 1 Samuel 25. La connaissance intime de la cour fait penser à un auteur proche du palais.
+@date
+Les événements vont d'environ 1010 à 970 av. J.-C., de la mort de Saül à la vieillesse de David. Les sources sont anciennes (la poésie surtout, et le chapitre 1 cite le livre perdu de Yashar) ; la mise en forme finale est débattue, souvent placée sous la monarchie, avec des retouches.
+@place
+Juda et la montagne, puis JÉRUSALEM, place forte jébusite que David prend pour en faire une capitale qui n'appartenait à aucune tribu, un geste d'unification autant que militaire. L'horizon s'élargit jusqu'à la côte philistine, Moab, Ammon, Édom et Aram : une confédération tribale devient un petit empire.
+@audience
+Israël vivant sous la dynastie que le livre explique : pourquoi CETTE famille, et à quelles conditions ? La réponse est une alliance (chapitre 7) qui ne dépend pas de la bonté du roi, heureusement, puisque le même livre montre longuement jusqu'où il a pu être mauvais.
+@structure
+1–4 | La fin de la maison de Saül : David pleure Saül et Jonathan, devient roi de Juda à Hébron ; une longue guerre civile s'achève par les meurtres d'Abner et d'Ish-Bosheth.
+5–10 | L'ascension : roi de tout Israël, Jérusalem prise, l'arche montée, l'alliance du chapitre 7, des victoires de tous côtés, et la bonté envers le fils infirme de Jonathan.
+11–12 | La charnière : Bethsabée, Urie tué par une lettre, la parabole de Nathan : « Tu es cet homme-là ! »
+13–20 | Les conséquences dans la famille : Amnon et Tamar, la vengeance et la révolte d'Absalom, David fuyant pieds nus, la mort d'Absalom et le cri de David, la rébellion de Shéba.
+21–24 | Un appendice en anneau : famine et braves, deux grands poèmes au centre, le recensement et la peste qui finit sur l'aire qui deviendra l'emplacement du temple.
+@themes
+ALLIANCE ET DYNASTIE : le chapitre 7 est le centre théologique et l'une des charnières de toute la Bible. David veut bâtir une maison à Dieu ; Dieu lui en bâtira une. La promesse d'un trône éternel devient la racine de l'espérance messianique.
+L'HONNÊTETÉ DU RÉCIT : la littérature royale antique flatte ; ce livre raconte l'adultère du roi, la mort qu'il arrange pour un soldat loyal et ses échecs de père, et laisse le verdict du prophète.
+LES CONSÉQUENCES : l'épée ne quittera pas la maison de David. Le pardon est accordé (12:13), les suites courent quand même.
+LA RETENUE DEVANT L'OINT : David ne prend pas le trône par la force ; il refuse de tuer Saül, le pleure, fait exécuter les meurtriers d'Ish-Bosheth et celui qui se vantait d'avoir achevé le roi. La couronne se reçoit.
+LE DEUIL : des complaintes parmi les plus belles, sur Saül et Jonathan, sur Abner, et le cri sur Absalom : « mon fils, mon fils ».
+@words
+<em>mashiach</em> · oint
+<em>qinah</em> · complainte
+<em>tsvi</em> · gazelle, splendeur
+<em>sefer ha-yashar</em> · livre de Yashar
+@people
+David
+Saül
+Jonathan
+Le mont Guilboa
+@source
+Traduit du texte massorétique hébreu vocalisé (édition de Mechon-Mamre). Samuel a le texte le plus difficile de l'Ancien Testament : les manuscrits massorétiques ont plusieurs passages abîmés ou obscurs, et la Septante diffère souvent, parfois appuyée par les rouleaux de Samuel de Qumrân. La traduction suit le texte massorétique et NOTE les variantes importantes ; où un mot reste incertain, la note le dit.
+@forward
+L'alliance du chapitre 7, « ton trône sera affermi pour toujours » (7:16), est citée et reprise dans toute l'Écriture (Psaume 89 ; Ésaïe 9 ; Luc 1:32–33) ; c'est pourquoi les Évangiles rattachent Jésus à David et que « fils de David » est un titre messianique. Le lien passe par le mot sur lequel tourne le livre : MASHIACH, « oint », qui devient Messie et, en grec, Christ. Ici il désigne encore un homme à la tête ointe, et le livre montre avec soin cet homme pécher gravement : l'espérance attachée à la promesse finit par le dépasser.
+@debates
+LES SOURCES ET LA COMPOSITION : comment l'ascension de David et le récit de la cour ont été joints. L'HISTORICITÉ : jusqu'où la monarchie unie se laisse retrouver ; la « maison de David » sur la stèle de TEL DAN (IXe siècle) est largement tenue pour une attestation de la dynastie hors de la Bible, mais l'étendue de l'empire est disputée. LE TEXTE : les divergences signalées plus haut. Et la question littéraire de toujours : avec quelle sympathie le livre veut-il qu'on lise David, dont le portrait admire et accuse à la fois ?
