@@ -1,0 +1,66 @@
+@desc
+La Genèse : le livre des commencements. Auteur, date, lieu, plan, grands thèmes et questions débattues, avec les chapitres en français.
+@names
+<span class="bi-heb">בְּרֵאשִׁית</span> <span class="bi-tr">Bereshit</span> — « au commencement » : la Bible hébraïque nomme chaque livre d'après ses premiers mots.
+Γένεσις (Genesis) — « origine, engendrement » : le titre grec, tiré de la formule que le livre répète, « voici les engendrements (toledot) de… ».
+@tagline
+Le livre des commencements : celui du monde, de l'humanité et de la famille de l'alliance, par laquelle Dieu entreprend de tout remettre en ordre.
+@canon
+Le premier livre de la TORAH (la Loi, ou Pentateuque : les cinq livres de Moïse), et le premier de l'Ancien Testament chrétien.
+@genre
+Un récit : l'histoire des origines (chapitres 1 à 11) puis la saga des patriarches (chapitres 12 à 50), encadrées par des généalogies (les titres en toledot), avec quelques poèmes et des scènes d'alliance.
+@author
+Selon la tradition ancienne, juive comme chrétienne, la Genèse est le premier des cinq livres de {moise}, le législateur de l'Exode (au XVe siècle av. J.-C. selon la date haute que suit cette traduction). Le livre lui-même est anonyme : il ne nomme jamais son auteur, et ses titres répétés, « voici les engendrements de… », ressemblent à des documents plus anciens cousus en un seul récit, qu'un auteur comme Moïse aurait rassemblés et consignés. Depuis les XVIIIe et XIXe siècles, une lecture critique voit au contraire dans le Pentateuque un assemblage de plusieurs fils tressés au long des siècles. Cette traduction met en avant l'attribution traditionnelle à Moïse ; voir « Les points débattus » plus bas.
+@date
+Dans la vision traditionnelle, le livre est pour l'essentiel de Moïse : le milieu du XVe siècle av. J.-C. (vers 1446 à 1406, les années du désert). Il raconte des événements qui vont de la création aux patriarches. Les récits des chapitres 12 à 50 se situent au début du IIe millénaire av. J.-C. (Abraham vers 2000 dans la chronologie traditionnelle) ; l'histoire des chapitres 1 à 11 précède toute histoire datable. La critique, elle, place la rédaction finale bien plus tard, vers les VIe et Ve siècles av. J.-C.
+@place
+Selon la tradition, rassemblé et écrit par Moïse au désert, au Sinaï et dans les plaines de Moab, entre l'Égypte et la terre promise. Les événements vont de la Mésopotamie (Ur, Charan) à l'Égypte, en passant par Canaan.
+@audience
+Israël tout juste délivré d'Égypte : un peuple au seuil de Canaan, qui a besoin de savoir à qui appartient ce monde, d'où il vient lui-même et ce que Dieu a juré à ses pères. La Genèse répond exactement à ces questions.
+@structure
+1–11 | L'histoire des origines : la création, l'Éden et la chute, Caïn et Abel, le déluge, la table des nations et Babel ; toute l'humanité à grands traits.
+12–25 | Abraham : l'appel et la triple promesse, Sodome, la naissance et la ligature d'Isaac, la mort de Sara et celle d'Abraham.
+25–28 | Isaac et les jumeaux : Ésaü et Jacob, le droit d'aînesse et la bénédiction dérobée.
+28–36 | Jacob : Béthel, les années chez Laban, et la lutte au Yabboq qui fait de lui Israël.
+37–50 | Joseph : vendu en Égypte, élevé au pouvoir, la famille réunie et la promesse descendue en Égypte : le mal qu'on voulait lui faire, Dieu l'a tourné en bien.
+@themes
+La bénédiction et la promesse : « Soyez féconds et multipliez-vous », et le triple serment fait à Abraham, une descendance, une terre et une bénédiction pour toutes les nations.
+Le renversement de l'aînesse : Dieu choisit sans cesse le cadet, Isaac plutôt qu'Ismaël, Jacob plutôt qu'Ésaü, Éphraïm plutôt que Manassé.
+L'alliance : Dieu se lie par serment et donne des signes (l'arc dans la nuée, la circoncision).
+Le péché et sa propagation (chapitres 3 à 11), auxquels répondent la grâce et l'élection (chapitres 12 à 50).
+La providence : un Dieu qui tient parole à travers la famine, la stérilité et la trahison.
+@words
+<em>toledot</em> · engendrements
+<em>bara</em> · créer
+<em>tehom</em> · l'abîme
+<em>ruach</em> · esprit, souffle
+<em>tselem</em> · image
+<em>berit</em> · alliance
+<em>chesed</em> · bonté fidèle
+<em>tsachaq</em> · rire
+<em>hineni</em> · me voici
+<em>aqad</em> · lier
+<em>ger</em> · étranger résident
+<em>bekhorah</em> · droit d'aînesse
+<em>aqev</em> · talon
+<em>YHWH</em> · Jéhovah
+@people
+Abraham
+Sara
+Agar
+Ismaël
+Isaac
+Rébecca
+Ésaü
+Jacob
+Noé
+Melchisédek
+Loth
+Qetoura
+Éliézer
+@source
+Traduit du TEXTE MASSORÉTIQUE hébreu, dans l'édition numérique de Mechon-Mamre (la tradition des codex de Leningrad et d'Alep) : les consonnes, avec les voyelles et les accents des Massorètes. Les paragraphes du rouleau sont conservés et signalés comme il les marque : petuchah {פ} (ouverte) et setumah {ס} (fermée). Les notes comparent la traduction aux Bibles françaises.
+@forward
+Pour le lecteur chrétien, la Genèse sème ce que le reste de la Bible fait pousser : la « lignage » de la femme qui écrasera la tête du serpent (3:15), la bénédiction de toutes les nations par Abraham (12:3), le fils bien-aimé presque sacrifié sur le mont Moriya (chapitre 22), et « Le sceptre ne s'écartera pas de Juda » (49:10). Cette traduction signale ces échos quand ils se présentent ; elle ne les force pas.
+@debates
+Les deux questions vives sont celles de l'AUTEUR et de la DATE, et elles vont ensemble. La vision traditionnelle, juive et chrétienne depuis plus de deux mille ans, est celle d'une rédaction par Moïse, entre le XVe et le XIIIe siècle av. J.-C. La vision dominante à l'université depuis Wellhausen, l'« hypothèse documentaire » et ses héritières, lit le Pentateuque comme un assemblage de sources (notées par convention J, E, D et P), mis en forme finale vers l'exil à Babylone (VIe et Ve siècles av. J.-C.) ; elle relève comme des coutures les récits doublés, les deux noms divins (Jéhovah / YHWH et Élohim) et des anachronismes apparents : « Dan » (14:14), « Ur des Chaldéens », les Philistins, les chameaux domestiqués. Les conservateurs répondent qu'un Moïse du XVe siècle pouvait rassembler et mettre à jour des documents plus anciens, que ces « anachronismes » sont des noms de lieux modernisés par des éditeurs, et que les parallèles du Proche-Orient ancien jouent dans les deux sens. La règle de ce site tient ici aussi : exposer les lectures avec leurs titres, sans trancher.

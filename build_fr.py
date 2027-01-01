@@ -13,6 +13,7 @@ Markup used only in source/fr/:
 Text is typed with plain spaces and straight apostrophes; typo() sets the French ones."""
 import html, json, os, re, sys
 import build as B
+import book_pages as BP
 
 OUT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(OUT, "source", "fr")
@@ -47,6 +48,7 @@ def _chapters():
 
 
 CHAPTERS, DESC = _chapters()
+INTROS = BP.load("fr")   # book introduction pages: source/fr/books/
 # version: (label, full name, colour class already in style.css and themes.css)
 SHELF = {"LSG": ("LSG", "Louis Segond, 1910", "t-kjv"), "DBY": ("DBY", "Darby, révision de 2024", "t-asv"),
          "OST": ("OST", "Ostervald", "t-gnv"), "MAR": ("MAR", "Martin, 1744", "t-drb"),
@@ -214,10 +216,12 @@ def books_panel():
 
     def chip(name, total):
         n, slug, fr = have.get(name, []), B.book_slug(name), FR_BOOK[name]
+        count = f" <b>{len(n)}/{total}</b>" if n and len(n) < total else ""
+        if name in INTROS:
+            return f'<a class="book{" book-active" if n else ""}" href="book-{slug}.fr.html">{fr}{count}</a>'
         if not n:
             return f'<span class="book">{fr}</span>'
         href = B.chapter_filename(name, n[0])[:-5] + ".fr.html" if len(n) == 1 else f"toc.fr.html#livre-{slug}"
-        count = f" <b>{len(n)}/{total}</b>" if len(n) < total else ""
         return f'<a class="book book-active" href="{href}" title="{total} chapitre{"s" if total > 1 else ""}">{fr}{count}</a>'
     head = 'class="testament" style="font-size:13.5px;letter-spacing:.05em;margin-bottom:12px"'
     a = 'style="color:inherit;text-decoration:none"'
@@ -288,9 +292,26 @@ def home():
 </script>"""
 
 
+def book_link(b):
+    if b not in INTROS:
+        return FR_BOOK[b]
+    return f'<a href="book-{B.book_slug(b)}.fr.html">{FR_BOOK[b]}</a>'
+
+
+def book_page(book):
+    """book-<slug>.fr.html: (title, description, body, English page)."""
+    slug, ns = B.book_slug(book), ready().get(book, [])
+    one = "Psaume" if book == "Psalms" else FR_BOOK[book]
+    rows = {n: html.escape(BP.row_text(DESC[B.chapter_filename(book, n)[:-5]], one, n), quote=False) for n in ns}
+    body = BP.body("fr", book, INTROS[book], FR_BOOK[book], one, ns, rows)
+    for k, (name, path) in ENTRY.items():     # {moise}, {jesus}: first mention, linked to Micwyn
+        body = body.replace("{" + k + "}", f'<a href="https://micwyn.com/t/{path}?lang=fr">{name}</a>')
+    return BP.TEXT["fr"]["title"].format(FR_BOOK[book]), INTROS[book]["desc"], body, f"book-{slug}.html"
+
+
 def toc():
     chaps = "".join(
-        f'<h3 id="livre-{B.book_slug(b)}">{FR_BOOK[b]}</h3>\n<div class="fr-chaps">'
+        f'<h3 id="livre-{B.book_slug(b)}">{book_link(b)}</h3>\n<div class="fr-chaps">'
         + "".join(f'<a href="{B.chapter_filename(b, n)[:-5]}.fr.html" aria-label="{FR_BOOK[b]} {n}">{n}</a>' for n in ns) + "</div>\n"
         for b, ns in ready().items())
     return f"""<h1 class="pagetitle">\U0001F4DC Index</h1>
@@ -326,7 +347,7 @@ def shell(stem, title, desc, body, active, en):
     out = "fr.html" if stem == "fr" else f"{stem}.fr.html"
     es = "es.html" if stem == "fr" else f"{stem}.es.html"
     langs = f'<a href="{en}">English</a>\n<a href="{es}">Español</a>\n<a href="{out}" class="cur">Français</a>'
-    de = f"{stem}.de.html" if stem != "fr" and os.path.exists(os.path.join(OUT, f"{stem}.de.html")) else "de.html"
+    de = f"{stem}.de.html" if stem != "fr" and (os.path.exists(os.path.join(OUT, f"{stem}.de.html")) or any(stem == "book-" + B.book_slug(b) for b in BP.load("de"))) else "de.html"
     langs += f'\n<a href="{de}">Deutsch</a>'
     nav = "".join(f'<a href="{h}"{" class=on" if k == active else ""}>{t}</a>\n' for k, h, t in MENU)
     theme_head = re.sub(r'<script[^>]*src="[^"]*theme\.js[^"]*"[^>]*></script>', "", B.THEME_HEAD)
@@ -410,7 +431,9 @@ def chapter(name):
     one = "Psaume" if en_book == "Psalms" else FR_BOOK[en_book]
     prev = near(i - 1, f"◄ {one} {ns[i - 1]}") if i else ""
     nxt = near(i + 1, f"{one} {ns[i + 1]} ►") if i + 1 < len(ns) else ""
-    strip = lambda pos: (f'<div class="chnav {pos}"><div class="side left">{prev}</div><div class="mid"><a href="toc.fr.html#livre-{B.book_slug(en_book)}">'
+    intro = (f'<a href="book-{B.book_slug(en_book)}.fr.html">\U0001F4D6 {FR_BOOK[en_book]}</a> · '
+             if en_book in INTROS else "")
+    strip = lambda pos: (f'<div class="chnav {pos}"><div class="side left">{prev}</div><div class="mid">{intro}<a href="toc.fr.html#livre-{B.book_slug(en_book)}">'
                          f'\U0001F4DC Index</a></div><div class="side right">{nxt}</div></div>')
     en, es = f"{name}.html", f"{name}.es.html"
     page = f"""<div class="togglebar"><div class="tgl-group"><button class="tgl" id="hebtgl">Masquer {'l’' if tongue == 'hébreu' else 'le '}{tongue}</button></div></div>
@@ -447,6 +470,10 @@ if __name__ == "__main__":
         body = {"fr": home, "toc": toc, "search": search}.get(stem, lambda: static(stem))()
         write("fr.html" if stem == "fr" else stem + ".fr.html",
               shell(stem, title if stem == "fr" else f"{title} — La Traduction Mister", desc, body, active, en))
+    for book in INTROS:
+        title, desc, body, en = book_page(book)
+        stem = en[:-5]
+        write(stem + ".fr.html", shell(stem, f"{title} — La Traduction Mister", desc, body, "toc", en))
     # What the search reads: one small file per book, {chapter: [[verse, text], ...]}.
     books = {}
     for name in CHAPTERS:
