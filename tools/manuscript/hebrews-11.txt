@@ -1,0 +1,764 @@
+# Hebrews 11 and Codex Sinaiticus (4th century): the end of one leaf (columns 3-4), the back of it (columns 5-8)
+# and the front of the next (column 1), Lake photographs. Cards compare the first scribe with our Greek; where a
+# later hand changed the line, the note says so. Format: see assemble.py.
+
+== 1 3:42-46
+0 is|es|est = 2 | 3 | 3
+1 now|ahora bien|or = 0 | 0 | 0
+2 faith|fe|foi = 1 | 1-2 | 1-2
+3 of things hoped for|de lo que se espera|des choses qu’on espère = 5-8 | 6-10 | 6-9
+4 the ground|el fundamento|le fondement = 3-4 | 4-5 | 4-5
+5 of matters|de asuntos|des réalités = 11-12 | 13-14 | 12-13
+6 the proof|la prueba|la preuve = 9-10 | 11-12 | 10-11
+7 not|no|ne pas = 13 | 16 | 15,17
+8 seen|que se ven|qu’on voit = 14 | 15,17-18 | 14,16
+
+== 2 3:46-48 4:1
+0 by|por|par = 1 | 1 | 1
+1 this|ella|elle = 2 | 2 | 2
+2 for|porque|en effet = 0 | 0 | 3-4
+3 were attested|recibieron testimonio|ont reçu témoignage = 7-8 | 3-5 | 5-11
+4 the|los|les = 3 | 7 | -
+5 people of old|antiguos|anciens = 4-6 | 8 | 12
+
+== 3 4:2-7
+0 by faith|por la fe|par la foi = 0-1 | 0-1 | 0-2
+1 we understand|entendemos|nous comprenons = 2-3 | 2 | 3-4
+2 to have been set in order|haber sido puestos en orden|avoir été mis en ordre = 7-10 | 6-9 | 8-12
+3 the|los|les = 5 | 4 | 6
+4 worlds|mundos|mondes = 6 | 5 | 7
+5 by word|por la palabra|par la parole = 11,13 | 10-12 | 13-15
+6 of God|de Dios|de Dieu = 12 | 13-14 | 16-17
+7 so that|de modo que|de sorte que = 14-15 | 15-17 | 18-20
+8 -|-|- = - | - | -
+9 not|no|ne pas = 20 | 22 | 24-25
+10 out of|de|de = 22 | 24 | 27
+11 things visible|lo visible|des choses visibles = 23-24 | 25-26 | 28-31
+12 the|lo|ce = 16 | 18 | 21
+13 seen|que se ve|qu’on voit = 17-18 | 19-21 | 22-23
+14 to have come|haber venido|être issu = 19,21 | 23 | 26
+
+== 4 4:8-17
+head: The first scribe wrote ‘to God’ where we have ‘God’ testifying | El primer escriba puso «a Dios» donde tenemos a Dios dando testimonio | Le premier scribe a écrit « à Dieu » là où nous avons Dieu rendant témoignage
+0 by faith|por la fe|par la foi = 0-1 | 0-1 | 0-2
+1 a better|mejor|meilleur = 5-6 | 6 | 9
+2 sacrifice|sacrificio|un sacrifice = 7 | 7 | 7-8
+3 Abel|Abel|Abel = 2 | 2 | 3
+4 than|que|que = 8 | 8 | 10
+5 Cain|Caín|Caïn = 9 | 9 | 11-13
+6 offered|ofreció|offrit = 3 | 3 | 4
+7 -|-|- = - | - | -
+8 God|a Dios|à Dieu = 4 | 4-5 | 5-6
+9 through|por|par = 12 | 11 | 15
+10 which|él|elle = 13 | 12 | 16
+11 he was attested|quedó acreditado|il reçut le témoignage = 14-16 | 13-14 | 17-21
+12 to be|como|qu’il était = 17 | 15 | 22
+13 righteous|justo|juste = 18 | 16 | 23
+14 testifying|dando testimonio|rendant témoignage = 21 | 17,20 | 27-28
+15 about|sobre|au sujet de = 22 | 21 | 29-31
+16 the|-|- = - | - | -
+17 gifts|ofrendas|dons = 24 | 23 | 33
+18 his|sus|ses = 23 | 22 | 32
+19 -|-|- = - | - | -
+20 God|Dios mismo|Dieu lui-même = 19-20 | 18-19 | 24-26
+21 and|y|et = 25 | 24 | 34
+22 through|por|par = 26 | 25 | 35
+23 it|él|elle = 27 | 26 | 36
+24 though he died|aunque murió|bien qu’il soit mort = 28-30 | 27-28 | 37-40
+25 still|sigue|encore = 33 | 29 | 43
+26 he speaks|hablando|il parle = 31-32,34 | 30 | 41-42
+* 19+20 ΤΩ_ΘΩ 4:15 105-340
+sg: to God | a Dios | à Dieu
+og: God (the one testifying) | Dios (el que da testimonio) | Dieu (celui qui rend témoignage)
+why: Our Greek has God as the one testifying about the gifts. The first scribe wrote both words in the form used for ‘to God’, which ties them to the sentence differently. Small letters written above both words later turn them into our form. | Nuestro griego presenta a Dios como el que da testimonio de las ofrendas. El primer escriba puso las dos palabras en la forma que significa «a Dios», lo que las enlaza de otro modo en la frase. Unas letras pequeñas escritas después encima de ambas las convierten en nuestra forma. | Notre grec présente Dieu comme celui qui rend témoignage au sujet des dons. Le premier scribe a écrit les deux mots à la forme qui signifie « à Dieu », ce qui les rattache autrement à la phrase. De petites lettres ajoutées plus tard au-dessus des deux mots les ramènent à notre forme.
+
+== 5 4:18-26
+minor: ‘Had taken’ has extra letters that are cancelled with dots; what remains is our word. Any other differences are only spelling or short forms of sacred names. | «Había llevado» tiene letras de más, anuladas con puntos; lo que queda es nuestra palabra. Las demás diferencias son solo de ortografía o abreviaturas de nombres sagrados. | « Avait pris » porte des lettres en trop, annulées par des points ; ce qui reste est notre mot. Les autres différences ne sont que d’orthographe ou des abréviations de noms sacrés.
+0 by faith|por la fe|par la foi = 0-1 | 0-1 | 0-2
+1 Enoch|Enoc|Hénoch = 2 | 2 | 3
+2 was taken up|fue llevado|fut enlevé = 3-5 | 3-4 | 4-5
+3 so as|de modo que|de sorte qu’il = 6-8 | 5-7 | 6-8
+4 not|no|ne pas = 9-10 | 8 | 9,11
+5 to see|ver|voir = 11 | 9 | 10
+6 death|muerte|la mort = 12 | 10-11 | 12-13
+7 and|y|et = 13 | 12 | 14
+8 not|no|ne plus = 16 | 13 | 16,19
+9 he was found|fue hallado|on le trouva = 14-15,17 | 14-15 | 15,17-18
+10 because|porque|parce que = 18 | 16 | 20-21
+11 had taken|había llevado|avait pris = 20-21 | 20-21 | 23-24
+12 him|lo|l’ = 22 | 19 | -
+13 -|-|- = - | - | -
+14 God|Dios|Dieu = 19 | 17 | 22
+15 before|antes de|avant = 24 | 23-24 | 26
+16 for|pues|car = 23 | 22 | 25
+17 the|-|- = - | - | -
+18 being taken up|ser llevado|d’être pris = 25-27 | 25-26 | 27-28
+19 he has been attested|se le había acreditado|il avait reçu le témoignage = 28-31 | 27-30 | 29-33
+20 to have pleased|haber agradado|qu’il avait plu = 32-34 | 31-32 | 34-36
+21 -|-|- = - | - | -
+22 God|a Dios|à Dieu = 35 | 33-34 | 37-38
+
+== 6 4:27-35
+minor: The first scribe does not have ‘the’ before ‘God’; a later hand added it above. The sense is the same. Any other differences are only spelling or short forms of sacred names. | El primer escriba no tiene el artículo antes de «Dios»; una mano posterior lo añadió encima. El sentido es el mismo. Las demás diferencias son solo de ortografía o abreviaturas de nombres sagrados. | Le premier scribe n’a pas l’article devant « Dieu » ; une main postérieure l’a ajouté au-dessus. Le sens est le même. Les autres différences ne sont que d’orthographe ou des abréviations de noms sacrés.
+0 without|sin|sans = 1 | 1 | 1
+1 and|y|et = 0 | 0 | 0
+2 faith|fe|foi = 2 | 2 | 2-3
+3 it is impossible|es imposible|il est impossible = 3-5 | 3-4 | 4-6
+4 to please|agradarle|de lui plaire = 6-8 | 5 | 7-9
+5 to believe|creer|croire = 15 | 15 | 17
+6 for|porque|car = 9 | 6 | 10
+7 it is necessary|tiene que|doit = 14 | 13-14 | 16
+8 the one|el que|celui qui = 10 | 7-8 | 11-12
+9 coming|se acerca|s’approche = 11-12 | 9-11 | 13-14
+10 -|-|- = - | - | -
+11 to God|a Dios|de Dieu = 13 | 12 | 15
+12 that|que|que = 16-17 | 16 | 18
+13 he is|existe|il existe = 18 | 17 | 19
+14 and|y|et = 19 | 18 | 20
+15 to those|a los que|ceux qui = 23-24 | 21-23 | 23-24
+16 seeking out|buscan|recherchent = 25,27 | 25 | 26
+17 him|lo|le = 26 | 24 | 25
+18 a rewarder|recompensa|récompense = 22 | 20 | 22
+19 he becomes|llega a ser|devient = 20-21 | 19 | 21
+
+== 7 4:36-47
+0 by faith|por la fe|par la foi = 0-1 | 0-1 | 0-2
+1 warned|advertido|averti = 3 | 3 | 4
+2 Noah|Noé|Noé = 2 | 2 | 3
+3 about|de|de = 4 | 4 | 5
+4 the things|lo que|ce qu’ = 5 | 5-6 | 6-7
+5 not yet|aún no|pas encore = 7-8 | 7-8 | 8,10-11
+6 seen|se podía ver|on pouvait voir = 6,9-10 | 9-11 | 9,12
+7 taking the warning seriously|tomó en serio el aviso|prit l’avertissement au sérieux = 11-14 | 12-16 | 13-16
+8 built|construyó|construisit = 16 | 18 | 18
+9 an ark|un arca|une arche = 17-18 | 19-20 | 19-20
+10 for|para|pour = 19 | 21 | 21
+11 saving|salvar|sauver = 20 | 22-23 | 22
+12 of the|-|- = - | - | -
+13 household|casa|maison = 22 | 25 | 24
+14 his|su|sa = 21 | 24 | 23
+15 through|con|par = 24 | 27 | 25
+16 which|ella|elle = 25 | 28 | 26
+17 he condemned|condenó|il condamna = 26-27 | 29 | 27-28
+18 the|al|le = 28 | 30 | 29
+19 world|mundo|monde = 29 | 31 | 30
+20 and|y|et = 30 | 32 | 31
+21 of the|de la|de la = 33-34 | 37-38 | 34-35
+22 according to|por|par = 38 | 42 | 39
+23 faith|fe|foi = 39 | 43-44 | 40-41
+24 righteousness|justicia|justice = 35 | 39 | 36
+25 became|llegó a ser|devint = 31 | 33-35 | 32
+26 heir|heredero|héritier = 32 | 36 | 33
+
+== 8 4:48 5:1-7
+head: The words are in another order and ‘as’ is missing: ‘to receive an inheritance’ | Las palabras van en otro orden y falta «en»: «recibir una herencia» | L’ordre des mots change et le mot « en » manque : « recevoir un héritage »
+minor: A later hand also added ‘the’ above, before ‘place’. Any other differences are only spelling or short forms of sacred names. | Una mano posterior añadió además el artículo encima, antes de «lugar». Las demás diferencias son solo de ortografía o abreviaturas de nombres sagrados. | Une main postérieure a aussi ajouté l’article au-dessus, devant « lieu ». Les autres différences ne sont que d’orthographe ou des abréviations de noms sacrés.
+0 by faith|por la fe|par la foi = 0-1 | 0-1 | 0-2
+1 being called|cuando fue llamado|lorsqu’il fut appelé = 4-7 | 4-6 | 5-7
+2 Abraham|Abrahán|Abraham = 2 | 2 | 3
+3 obeyed|obedeció|obéit = 3 | 3 | 4
+4 to go out|a salir|à partir = 8-10 | 7-8 | 8-9
+5 to|hacia|pour = 11 | 9 | 10
+6 a place|un lugar|un lieu = 12-13 | 10-11 | 11-12
+7 which|que|qu’ = - | 12 | -
+8 he was going|iba a|qu’il devait = 14-15 | 13-14 | 13-14
+9 to receive|recibir|recevoir = 16-17 | 15 | 15
+10 as|en|en = 18 | 16 | 16
+11 an inheritance|herencia|héritage = 19-20 | 17 | 17
+12 and|y|et = 21 | 18 | 18
+13 went out|salió|il partit = 22-24 | 19 | 19-20
+14 not|sin|sans = 25 | 20 | 21
+15 knowing|saber|savoir = 26 | 21 | 22
+16 where|adónde|où = 27 | 22 | 23
+17 he was going|iba|il allait = 28-30 | 23 | 24-25
+* 9+10+11 ΚΛΗΡΟΝΟΜΙΑΝ_ΛΑΜΒΑΝΙΝ 5:3 620-750 ~5:4:110-775
+sg: an inheritance to receive | recibir una herencia | recevoir un héritage
+og: to receive as an inheritance | recibir en herencia | recevoir en héritage
+why: Our Greek says ‘to receive as an inheritance’. The first scribe put ‘inheritance’ first and does not have the Greek word for ‘as’ (εἰς). A later hand has left small, faint marks by this place, apparently adding that word and giving our order; we do not claim to read them with certainty. | Nuestro griego dice «recibir en herencia». El primer escriba puso «herencia» primero y no tiene la palabra griega para «en» (εἰς). Una mano posterior dejó junto a este lugar unas marcas pequeñas y tenues, al parecer para añadir esa palabra y dar nuestro orden; no pretendemos leerlas con seguridad. | Notre grec dit « recevoir en héritage ». Le premier scribe a placé « héritage » en premier et n’a pas le mot grec pour « en » (εἰς). Une main postérieure a laissé à cet endroit de petites marques pâles, apparemment pour ajouter ce mot et donner notre ordre ; nous ne prétendons pas les lire avec certitude.
+
+== 9 5:8-16
+0 by faith|por la fe|par la foi = 0-1 | 0-1 | 0-2
+1 he lived as a stranger|vivió como extranjero|il vécut en étranger = 2-6 | 2-4 | 3-6
+2 in|en|dans = 7 | 5 | 7
+3 land|tierra|pays = 8-9 | 7 | 9
+4 of the|de la|de la = 10-11 | 8-9 | 10-11
+5 promise|promesa|promesse = 12 | 10 | 12
+6 as|como|comme = 13 | 11 | 13
+7 a country not his own|país ajeno|un pays qui n’était pas le sien = 16-19 | 13-14 | 15-21
+8 in|en|sous = 20 | 15 | 22
+9 tents|tiendas|des tentes = 21 | 16 | 23-24
+10 having made his home|-|- = - | - | -
+11 with|con|avec = 22 | 17 | 25
+12 Isaac|Isaac|Isaac = 23 | 18 | 26
+13 and|y|et = 24 | 19 | 27
+14 Jacob|Jacob|Jacob = 25 | 20 | 28
+15 the|-|- = - | - | -
+16 fellow heirs|herederos con él|héritiers avec lui = 26-28 | 21-23 | 29-31
+17 of the|de la|de la = 29-30 | 24-25 | 32-33
+18 promise|promesa|promesse = 32 | 27 | 35
+19 -|-|- = - | - | -
+20 same|misma|même = 31 | 26 | 34
+
+== 10 5:16-21
+0 he was waiting for|esperaba|il attendait = 1-4 | 1 | 1-2
+1 for|porque|car = 0 | 0 | 0
+2 the|la|la = 5 | 2 | 3
+3 the|los|les = 9 | 6 | 7
+4 foundations|fundamentos|fondations = 10 | 7 | 8
+5 that has|que tiene|qui a = 7-8 | 4-5 | 5-6
+6 city|ciudad|ville = 6 | 3 | 4
+7 whose|cuyo|dont = 11 | 8 | 9
+8 craftsman|artesano|artisan = 12 | 9 | 12
+9 and|y|et = 13 | 10 | 13
+10 maker|hacedor|bâtisseur = 14 | 11 | 15
+11 -|-|- = - | - | -
+12 is God|es Dios|Dieu est = 15-16 | 12-13 | 10-11
+
+== 11 5:22-29
+damage: The ink is faded on these lines. | La tinta está desvaída en estas líneas. | L’encre est effacée sur ces lignes.
+0 by faith|por la fe|par la foi = 0-1 | 0-1 | 0-2
+1 together|junto|- = 2 | 2 | -
+2 herself|misma|elle-même = 5 | 5 | 5-6
+3 Sarah|con la Sara|avec Sara = 3-4 | 3-4,6 | 3-4
+4 power|poder|le pouvoir = 8 | 8 | 9-10
+5 to|para|de = 9 | 9 | -
+6 father|engendrar|d’engendrer = 10 | 10 | 11
+7 a child|un hijo|un enfant = 11-12 | 11-12 | 12-13
+8 he received|recibió|il reçut = 6-7 | 7 | 7-8
+9 and|y|et = 13 | 13 | -
+10 past|pasado|passé = 18 | 20 | 18
+11 season|-|- = - | - | -
+12 of age|la edad|l’âge = 20 | 21-22 | 19
+13 since|porque|parce qu’ = 23 | 23 | 20-21
+14 faithful|fiel|fidèle = 32-33 | 26 | 23
+15 he judged|tuvo por|il jugea = 24-25 | 24-25 | 22
+16 the one|al|celui = 26-27 | 27 | 24
+17 who had promised|que había prometido|qui avait promis = 28-30 | 28-30 | 25-27
+
+== 12 5:30-38
+damage: The ink is faded on these lines. | La tinta está desvaída en estas líneas. | L’encre est effacée sur ces lignes.
+0 and so|así|c’est ainsi que = 1 | 1 | 0-2
+1 also|y|- = 0 | 0 | -
+2 from|de|d’ = 2 | 2 | -
+3 one|uno solo|un seul homme = 3-4 | 3-4 | 3-5
+4 were born|salieron descendientes|sont issus des descendants = 11-13 | 10-11 | 13-16
+5 and|y|et = 5 | 5 | 6
+6 that|ese como|d’un homme pour ainsi dire = 6 | 6-7 | 7-11
+7 as good as dead|ya muerto|mort = 7-10 | 8-9 | 12
+8 as|tan numerosos como|aussi nombreux que = 14-16 | 12-14 | 17-19
+9 the|las|les = 17 | 15 | 20
+10 stars|estrellas|étoiles = 18 | 16 | 21
+11 of the|del|du = 19 | 17 | 22
+12 heaven|cielo|ciel = 20 | 18 | 23
+13 in the|-|- = - | - | -
+14 multitude|-|- = - | - | -
+15 and|e|et = 21 | 19 | 24
+16 as|incontables como|aussi innombrables que = 22,24 | 20-21 | 25-27
+17 the|la|le = 25 | 22 | 28
+18 sand|arena|sable = 26 | 23 | 29
+19 the|-|- = - | - | -
+20 along|de la|au = 27 | 24-25 | 30
+21 the|-|- = 28 | - | -
+22 shore|orilla|bord = 29 | 26 | 31
+23 of the|del|de la = - | 27 | 32-33
+24 sea|mar|mer = - | 28 | 34
+25 the|-|- = - | - | -
+26 countless|-|- = 23 | - | -
+
+== 13 5:39-48
+head: The manuscript has another verb for ‘received’ | El manuscrito usa otro verbo para «recibido» | Le manuscrit emploie un autre verbe pour « reçu »
+damage: The first letter of the different verb is very faint. | La primera letra del otro verbo está muy tenue. | La première lettre de l’autre verbe est très pâle.
+0 according to|en|dans = 3 | 3 | 5
+1 faith|fe|la foi = 4 | 4 | 6-7
+2 died|murieron|sont morts = 2 | 2 | 3-4
+3 these|estos|ceux-là = 1 | 1 | 1-2
+4 all|todos|tous = 0 | 0 | 0
+5 not|sin|sans = 5 | 5 | 8
+6 having received|haber recibido|avoir reçu = 6-7 | 6-7 | 9-10
+7 the|lo|ce = 8 | 8 | 11
+8 promises|prometido|promis = 9-10 | 9 | 12-14
+9 but|pero|mais = 11 | 10 | 15
+10 from afar|de lejos|de loin = 15-17 | 13-14 | 21-22
+11 them|lo|l’ = 14 | 11 | 17
+12 having seen|habiéndolo visto|ils ont vu = 12-13 | 12 | 16,18
+13 and|y|et = 18 | 15 | 19
+14 greeted|saludado|salué = 19-20 | 16 | 20
+15 and|y|et = 21 | 17 | 23
+16 having acknowledged|habiendo reconocido|ils ont reconnu = 22-23 | 18-19 | 24-26
+17 that|que|qu’ = 24 | 20 | 27
+18 strangers|extranjeros|des étrangers = 27 | 22 | 29-30
+19 and|y|et = 28 | 23 | 31
+20 resident aliens|residentes foráneos|des résidents de passage = 29-30 | 24-25 | 32-35
+21 they are|eran|étaient = 25-26 | 21 | 28
+22 on|en|sur = 31 | 26 | 36
+23 the|la|la = 32 | 27 | 37
+24 earth|tierra|terre = 33 | 28 | 38
+* 5+6 ΜΗ_ΚΟΜΙΣΑΜΕΝΟΙ 5:41 165-800
+sg: not obtaining | sin obtener | sans obtenir
+og: not receiving | sin recibir | sans recevoir
+why: The first scribe used another verb, one for carrying off or obtaining. The sense is close and our translation would read the same. | El primer escriba usó otro verbo, que significa llevarse u obtener. El sentido es cercano y nuestra traducción se leería igual. | Le premier scribe a employé un autre verbe, qui signifie emporter ou obtenir. Le sens est proche et notre traduction se lirait de même.
+
+== 14 6:1-4
+0 those|los que|ceux qui = 1-2 | 1-2 | 1-2
+1 for|porque|car = 0 | 0 | 0
+2 such things|así|ainsi = 4-5 | 4 | 4
+3 saying|hablan|parlent = 3 | 3 | 3
+4 make plain|dejan claro|montrent clairement = 6-8 | 5-6 | 5-6
+5 that|que|qu’ = 9 | 7 | 7
+6 a homeland|una patria|une patrie = 14-15 | 9-10 | 9-10
+7 they are looking for|buscan|ils cherchent = 10-13 | 8 | 8
+
+== 15 6:4-9
+minor: The first scribe has our wording. A later hand changed ‘they are thinking’ to ‘they were thinking’, and dotted ‘they came out’, writing another verb for ‘went out’ in the margin. Any other differences are only spelling. | El primer escriba tiene nuestro texto. Una mano posterior cambió «piensan» por «pensaban», y puso puntos sobre «salieron», escribiendo al margen otro verbo para «salir». Las demás diferencias son solo de ortografía. | Le premier scribe a notre texte. Une main postérieure a changé « ils pensent » en « ils pensaient », et a pointé « ils sont sortis » en écrivant dans la marge un autre verbe pour « sortir ». Les autres différences ne sont que d’orthographe.
+0 and|y|et = 0 | 0 | 0
+1 if|si|s’ = 1 | 1 | 1
+2 indeed|-|- = - | - | -
+3 of that|en el|au = 6-8 | 5-7 | 4-5
+4 they are thinking|hubieran estado pensando|ils avaient pensé = 2-5 | 2-4 | 2-3
+5 from|del|d’ = 11 | 8 | 6
+6 which|que|où = - | 9 | 6
+7 they came out|salieron|ils étaient venus = 9-10 | 10 | 7-9
+8 they would have had|habrían tenido|ils auraient eu = 12-15 | 11-12 | 10-12
+9 -|-|- = - | - | -
+10 chance|ocasión|l’occasion = 16-17 | 13 | 13
+11 to go back|de volver|d’y retourner = 18-20 | 14-15 | 14-15
+
+== 16 6:9-16
+0 now|de hecho|en réalité = 1-2 | 1-2 | 1-2
+1 but|pero|mais = 0 | 0 | 0
+2 a better one|uno mejor|un pays meilleur = 7-9 | 4-5 | 6-8
+3 they were reaching for|anhelaban|ils aspiraient à = 3-6 | 3 | 3-5
+4 that|es|c’est = 10 | 6 | 9
+5 is|decir|à dire = 11 | 7 | 10-11
+6 a heavenly one|celestial|céleste = 12-14 | 8 | 12
+7 so|por eso|c’est pourquoi = 15 | 9-10 | 13-14
+8 not|no|n’ pas = 18 | 12 | 16-17
+9 is ashamed|se avergüenza|a honte = 17,19 | 13-14 | 18
+10 of them|de ellos|d’eux = 20-21 | 15-16 | 19
+11 -|-|- = - | - | -
+12 God|Dios|Dieu = 16 | 11 | 15
+13 God|Dios|Dieu = 27 | 22 | 24
+14 to be called|de ser llamado|d’être appelé = 23-25 | 18-20 | 21-22
+15 their|su|leur = 26 | 21 | 23
+16 he has prepared|ha preparado|il a préparé = 29-31 | 25-26 | 26,28-29
+17 for|porque|car = 28 | 23 | 25
+18 for them|les|leur = 34-35 | 24 | 27
+19 a city|una ciudad|une ville = 32-33 | 27-28 | 30-31
+
+== 17 6:17-23
+0 by faith|por la fe|par la foi = 0-1 | 0-1 | 0-2
+1 has offered up|ha ofrecido|a offert = 7-9 | 6-7 | 7-8
+2 Abraham|Abrahán|Abraham = 2 | 2 | 3
+3 -|-|- = - | - | -
+4 Isaac|a Isaac|Isaac = 10 | 8-9 | 9
+5 being tested|al ser probado|mis à l’épreuve = 3-6 | 3-5 | 4-6
+6 and|-|- = - | - | -
+7 the|su|son = 21 | 18 | 17
+8 only son|único hijo|fils unique = 22-23 | 19-20 | 18-19
+9 was offering up|ofrecía|offrait = 18-20 | 16-17 | 16
+10 the one who|el que|l’homme qui = 11-13 | 10-11 | 10-11
+11 the|las|les = 16 | 14 | 14
+12 promises|promesas|promesses = 17 | 15 | 15
+13 had received|había recibido|avait reçu = 14-15 | 12-13 | 12-13
+
+== 18 6:23-26
+0 of|de|dont = 2 | 1 | 2
+1 whom|quien|- = 3 | 2 | -
+2 it had been said|se había dicho|il avait été dit = 4-7 | 3-5 | 3-6
+3 that|-|- = - | - | -
+4 through|por|c’est par = 8 | 6 | 7-8
+5 Isaac|Isaac|Isaac = 9 | 7 | 9
+6 will be named|será nombrada|sera nommée = 12-14 | 8-9 | 13-14
+7 your|tu|ta = 10 | 10 | 11
+8 offspring|descendencia|descendance = 11 | 11 | 12
+
+== 19 6:26-31
+0 reckoning|contando|estimant = 0 | 0 | 0
+1 that|que|que = 1 | 1 | 1
+2 even|incluso|même = 7 | 5 | 5
+3 from among|de entre|d’entre = 8 | 6-7 | 6
+4 the dead|los muertos|les morts = 9-10 | 8-9 | 7-8
+5 to raise|levantar|relever = 5-6 | 4 | 4
+6 able|podía|pouvait = 3-4 | 3 | 3
+7 -|-|- = - | - | -
+8 God|Dios|Dieu = 2 | 2 | 2
+9 from where|de ahí|de là = - | - | 14-15
+10 him|lo|le = 17 | 14 | 17
+11 also|-|bien = - | - | 13
+12 in|en|en = - | 11 | 10
+13 a figure|sentido figurado|figure = 12-13 | 12-13 | 11
+14 he did get back|recobró|qu’il retrouva = 14-16,18 | 15 | 16,18
+
+== 20 6:32-35
+head: The manuscript lacks the word for ‘also’ before ‘things to come’ | El manuscrito no tiene la palabra «también» antes de «lo que había de venir» | Le manuscrit n’a pas le mot « aussi » devant « les choses à venir »
+damage: The ink is faded on these lines. | La tinta está desvaída en estas líneas. | L’encre est effacée sur ces lignes.
+0 by faith|por la fe|par la foi = 0-1 | 0-1 | 0-2
+1 even|aun|même = - | - | -
+2 concerning|respecto de|au sujet de = 7 | 9-10 | 8-10
+3 things to come|lo que aún estaba por venir|ce qui était encore à venir = 8-12 | 11-16 | 11-16
+4 blessed|bendijo|bénit = 3 | 3 | 4
+5 Isaac|Isaac|Isaac = 2 | 2 | 3
+6 -|a|- = - | 4 | -
+7 Jacob|Jacob|Jacob = 4 | 5 | 5
+8 and|y a|et = 5 | 6-7 | 6
+9 -|-|- = - | - | -
+10 Esau|Esaú|Ésaü = 6 | 8 | 7
+* 1 - 6:32 95-530
+og: also, even | también, aun | aussi, même
+why: Our Greek has καὶ (‘also’ or ‘even’) before ‘concerning things to come’. The manuscript lacks it. Our translation does not express it, so the English reads the same. | Nuestro griego tiene καὶ («también» o «aun») antes de «respecto de lo que había de venir». El manuscrito no lo tiene. Nuestra traducción no lo expresa, así que el texto español se lee igual. | Notre grec a καὶ (« aussi » ou « même ») devant « au sujet des choses à venir ». Le manuscrit ne l’a pas. Notre traduction ne l’exprime pas, si bien que le texte français se lit de même.
+
+== 21 6:36-42
+damage: The ink is faded on these lines. | La tinta está desvaída en estas líneas. | L’encre est effacée sur ces lignes.
+0 by faith|por la fe|par la foi = 0-1 | 0-1 | 0-2
+1 Jacob|Jacob|Jacob = 2 | 2 | 3
+2 as he was dying|cuando se estaba muriendo|mourant = 3-6 | 3-6 | 4
+3 each|a cada uno|chacun = 8 | 8-10 | 6
+4 of the|de los|des = 9 | 11-12 | 7
+5 sons|hijos|fils = 11 | 13 | 8
+6 of Joseph|de José|de Joseph = 10 | 14-15 | 9-10
+7 blessed|bendijo|bénit = 7 | 7 | 5
+8 and|y|et = 12 | 16 | 11
+9 worshipped|adoró|il adora = 13 | 17 | 12-13
+10 on|en|sur = 14-15 | 18-19 | 14-15
+11 the|el|l’ = 16 | 20 | -
+12 top|extremo|extrémité = 17 | 21 | 16
+13 of the|de|de = 18 | 22 | 17
+14 staff|bastón|bâton = 20 | 24 | 19
+15 his|su|son = 19 | 23 | 18
+
+== 22 6:43-48 7:1
+0 by faith|por la fe|par la foi = 0-1 | 0-1 | 0-2
+1 Joseph|José|Joseph = 2 | 2 | 3
+2 at the end of his life|al final de su vida|à la fin de sa vie = 3-8 | 3-7 | 4-9
+3 concerning|de|de = 10 | 9 | 11
+4 the|la|la = 11 | - | 12
+5 exodus|éxodo|sortie = 12 | 10 | 13
+6 of the|de los|des = 13-14 | 11-12 | 14
+7 sons|hijos|fils = 15 | 13 | 15
+8 of Israel|de Israel|d’Israël = 16-17 | 14-15 | 16
+9 spoke|habló|parla = 9 | 8 | 10
+10 and|y|et = 18 | 16 | 17
+11 concerning|sobre|au sujet de = 21 | 19 | 21-23
+12 the|-|- = - | - | -
+13 bones|huesos|ossements = 23 | 21 | 25
+14 his|sus|ses = 22 | 20 | 24
+15 gave instructions|dio instrucciones|donna des ordres = 19-20 | 17-18 | 18-20
+
+== 23 7:2-10
+0 by faith|por la fe|par la foi = 0-1 | 0-1 | 0-2
+1 Moses|Moisés|Moïse = 2 | 2 | 3
+2 when he was born|recién nacido|à sa naissance = 3-6 | 3-4 | 4-6
+3 was hidden|fue escondido|fut caché = 7-8 | 5-6 | 7-8
+4 three months|tres meses|trois mois = 9-10 | 7-8 | 9-10
+5 by|por|par = 11 | 9 | 11
+6 the|-|- = - | - | -
+7 parents|padres|parents = 13 | 11 | 13
+8 his|sus|ses = 12 | 10 | 12
+9 because|porque|parce qu’ = 14 | 12 | 14
+10 they saw|vieron|ils voyaient = 15-16 | 13 | 15-16
+11 well formed|bien formado|beau = 20-21 | 18-19 | 20
+12 the|el|l’ = 17 | 15 | -
+13 child|niño|enfant = 18 | 16 | 18
+14 and|y|et = 22 | 20 | 21
+15 not|no|ne pas = 25 | 21 | 23,25
+16 were they afraid|temieron|ils craignirent = 23-24,26 | 22 | 22,24
+17 -|el|le = - | 23 | 26
+18 decree|decreto|décret = 30 | 24 | 27
+19 of the|del|du = 27-28 | 25 | 28
+20 king|rey|roi = 29 | 26 | 29
+
+== 24 7:11-14
+0 by faith|por la fe|par la foi = 0-1 | 0-1 | 0-2
+1 Moses|Moisés|Moïse = 2 | 2 | 3
+2 grown up|crecido|grand = 6 | 4 | 5
+3 having become|ya|devenu = 3-5 | 3 | 4
+4 refused|se negó|refusa = 7 | 5-6 | 6
+5 to be called|a ser llamado|d’être appelé = 8-10 | 7-9 | 7-8
+6 son|hijo|fils = 11-12 | 10 | 9
+7 of the daughter|de la hija|de la fille = 13,15 | 11-13 | 10-12
+8 of Pharaoh|de Faraón|de Pharaon = 14 | 14-15 | 13-14
+
+== 25 7:15-20
+0 rather|antes|plutôt = 11 | 9 | 8
+1 choosing|escogiendo|choisissant = 0 | 0 | 0
+2 to be ill-treated along with|ser maltratado junto con|d’être maltraité avec = 1-6 | 1-4 | 1-3
+3 the|el|le = 7 | 5 | 4
+4 people|pueblo|peuple = 8 | 6 | 5
+5 of the|de|de = 9 | 7 | 6
+6 God|Dios|Dieu = 10 | 8 | 7
+7 than|que|que = 12 | 10 | 9
+8 for a season|por una temporada|pour un temps = 16-18 | 14-16 | 14-16
+9 to have|disfrutar|de jouir = 13-14 | 11 | 10-11
+10 of sin|del pecado|du péché = 15 | 12-13 | 12-13
+11 enjoyment|-|- = - | - | -
+
+== 26 7:20-26
+0 greater|mayor|plus grande = 8 | 5 | 8-9
+1 wealth|riqueza|une richesse = 9 | 6 | 6-7
+2 reckoning|considerando|estimant = 0 | 0 | 0
+3 than the|que los|que les = 10-11 | 7-8 | 10-11
+4 of Egypt|de Egipto|de l’Égypte = 13-14 | 10-11 | 13-14
+5 treasures|tesoros|trésors = 12 | 9 | 12
+6 the|el|- = 1 | 1 | -
+7 reproach|oprobio|l’opprobre = 2 | 2 | 2
+8 of the|del|de = 3-4 | 3 | 3
+9 Anointed|Ungido|l’Oint = 5 | 4 | 4
+10 he was looking ahead|tenía la mirada puesta|il avait les yeux fixés = 16-19 | 13-16 | 16-20
+11 for|porque|car = 15 | 12 | 15
+12 to|en|sur = 20 | 17 | 21
+13 the|la|la = 21 | 18 | 22
+14 reward|recompensa|récompense = 22 | 19 | 23
+
+== 27 7:27-32
+0 by faith|por la fe|par la foi = 0-1 | 0-1 | 0-2
+1 he left|dejó|il quitta = 2-3 | 2 | 3-4
+2 Egypt|Egipto|l’Égypte = 4 | 3 | 5
+3 not|sin|sans = 5 | 4 | 6
+4 fearing|temer|craindre = 6 | 5 | 7
+5 the|la|la = - | 6 | 8
+6 anger|ira|colère = 9 | 7 | 9
+7 of the|del|du = 7 | 8 | 10
+8 king|rey|roi = 8 | 9 | 11
+9 the one|al que|celui qui = 19-22 | 16-17 | 19-20
+10 for|porque|car = 10 | 10 | 12
+11 invisible|invisible|invisible = 23 | 19 | 22
+12 as|como|comme = 14-15 | 13 | 16
+13 seeing|si viera|s’il voyait = 16-18 | 14-15 | 17-18
+14 he kept on|siguió adelante|il tint ferme = 11-13 | 11-12 | 13-15
+
+== 28 7:33-38
+0 by faith|por la fe|par la foi = 0-1 | 0-1 | 0-2
+1 he has kept|ha celebrado|il a célébré = 2-4 | 2-3 | 3-5
+2 the|la|la = 5 | 4 | 6
+3 Passover|Pascua|Pâque = 6 | 5 | 7
+4 and|y|et = 7 | 6 | 8
+5 the|la|l’ = 8 | 7 | -
+6 sprinkling|aspersión|l’aspersion = 9 | 8 | 10
+7 of the|de la|du = 10-11 | 9-10 | 11
+8 blood|sangre|sang = 12 | 11 | 12
+9 so that|para que|afin que = 13-14 | 12-13 | 13-14
+10 not|no|ne pas = 21 | 19 | 20,23
+11 the|el|le = 15 | 14 | 15
+12 destroyer|destructor|destructeur = 16 | 15 | 16
+13 the|los|des = 17-18 | 16-17 | 17
+14 firstborn|primogénitos|premiers-nés = 19 | 18 | 18-19
+15 might touch|tocara|touche = 20,22 | 21 | 22
+16 them|los|les = 23 | 20 | 21
+
+== 29 7:39-44
+0 by faith|por la fe|par la foi = 0-1 | 0-1 | 0-2
+1 they crossed|cruzaron|ils traversèrent = 2-3 | 2 | 3-4
+2 the|el|la = 4 | 3 | 5
+3 Red|Rojo|Rouge = 5 | 5 | 7
+4 Sea|mar|mer = 6 | 4 | 6
+5 as|como|comme = 7 | 6 | 8
+6 through|si fuera|- = 8-10 | 7-8 | -
+7 dry|seca|sèche = 11 | 10 | 11
+8 land|tierra|terre = 12 | 9 | 9-10
+9 which|lo|l’ = 18 | 15 | -
+10 trial|intentaron|essayèrent = 17 | 16 | 17
+11 taking|-|- = - | - | -
+12 the|los|les = 15 | 13 | 14
+13 Egyptians|egipcios|Égyptiens = 16 | 14 | 15
+14 were swallowed up|fueron tragados|furent engloutis = 19-22 | 17-18 | 18-19
+
+== 30 7:45-48
+0 by faith|por la fe|par la foi = 0-1 | 0-1 | 0-2
+1 the|los|les = 2 | 3 | 3
+2 walls|muros|murailles = 3 | 4 | 4
+3 of Jericho|de Jericó|de Jéricho = 4-5 | 5-6 | 5-6
+4 fell|cayeron|tombèrent = 6 | 2 | 7
+5 after being encircled|después de ser rodeados|après qu’on en eut fait le tour = 7-9 | 7-10 | 8-14
+6 for|durante|pendant = 10 | 11 | 15
+7 seven|siete|sept = 11 | 12 | 16
+8 days|días|jours = 12 | 13 | 17
+
+== 31 8:1-6
+head: The manuscript adds ‘called’: ‘Rahab, the one called the prostitute’ | El manuscrito añade «llamada»: «Rahab, la llamada prostituta» | Le manuscrit ajoute « appelée » : « Rahab, celle qu’on appelait la prostituée »
+0 by faith|por la fe|par la foi = 0-1 | 0-1 | 0-2
+1 Rahab|Rahab|Rahab = 2 | 2 | 3
+2 the|la|la = 3 | 3 | 4
+3 prostitute|prostituta|prostituée = 4 | 4 | 5
+4 not|no|ne pas = 6 | 5 | 6,8
+5 did die along|murió junto|périt avec = 5,7-8 | 6-7 | 7,9
+6 with those|con los|ceux = 9-10 | 8-9 | 10
+7 who refused to believe|que se negaron a creer|qui avaient refusé de croire = 11-14 | 10-14 | 11-15
+8 having welcomed|había recibido|elle avait accueilli = 15-18 | 15-17 | 16-19
+9 the|a los|les = 19 | 20-21 | 20
+10 spies|espías|espions = 20 | 22 | 21
+11 in|en|dans = 21 | 18 | 22
+12 peace|paz|la paix = 22 | 19 | 23-24
+* - ΕΠΙΛΕΓΟΜΕΝΗ 8:1 522-760 ~8:2:140-385
+sg: the one called | la llamada | celle qu’on appelait
+why: The first scribe wrote one word more. A later hand has cancelled it with small marks above the letters, bringing the line to our wording. | El primer escriba puso una palabra más. Una mano posterior la anuló con pequeñas marcas sobre las letras, de modo que queda como nuestro texto. | Le premier scribe a écrit un mot de plus. Une main postérieure l’a annulé par de petites marques au-dessus des lettres, ce qui ramène la ligne à notre texte.
+
+== 32 8:7-14
+0 and|y|et = 0 | 0 | 0
+1 what|qué|que = 1 | 1 | 1
+2 more|más|encore = 2 | 2 | 4
+3 shall I say|diré|dirai-je = 3-5 | 3 | 2-3
+4 will fail|faltará|manquera = 7-8 | 5 | 8
+5 me|me|me = 9 | 4 | 7
+6 for|-|- = - | - | -
+7 telling|si hablo|si je parle = 10-12 | 8-9 | 9-11
+8 the|el|le = - | 6 | 5
+9 time|tiempo|temps = 6 | 7 | 6
+10 of|de|de = 13 | 10 | 12
+11 Gideon|Gedeón|Gédéon = 14 | 11 | 13
+12 Barak|Barac|de Barak = 15 | 12 | 14-15
+13 Samson|Sansón|de Samson = 16 | 13 | 16-17
+14 Jephthah|Jefté|de Jephté = 18 | 15 | 19-20
+15 of David|de David|de David = 19-20 | 16-17 | 21-22
+16 and|y|- = - | - | -
+17 and|y|et = 21 | 18 | -
+18 Samuel|de Samuel|de Samuel = 22 | 19-20 | 23-24
+19 and|y|et = 23 | 21 | 25
+20 of the|de los|des = 24 | 22-23 | 26
+21 prophets|profetas|prophètes = 25 | 24 | 27
+
+== 33 8:15-21
+0 who|que|qui = 0 | 0 | 0
+1 through|por|par = 1 | 1 | 1-2
+2 faith|fe|foi = 2 | 2 | 3
+3 conquered|conquistaron|ont conquis = 3 | 3 | 4-5
+4 kingdoms|reinos|des royaumes = 4 | 4 | 6-7
+5 did|hicieron|pratiqué = 5-7 | 5 | 8
+6 righteousness|lo justo|la justice = 8 | 6-7 | 9-10
+7 obtained|obtuvieron|obtenu = 9 | 8 | 11
+8 promises|promesas|des promesses = 10 | 9 | 12-13
+9 shut|cerraron|fermé = 11 | 10 | 14
+10 mouths|bocas|la gueule = 12-13 | 11 | 15-16
+11 of lions|de leones|des lions = 14-15 | 12-13 | 17-18
+
+== 34 8:21-30
+minor: Small letters written above ‘were made strong’ give that verb a slightly different form with the same meaning; the first scribe has our reading. Any other differences are only spelling. | Unas letras pequeñas escritas sobre «fueron hechos fuertes» dan al verbo una forma algo distinta con el mismo sentido; el primer escriba tiene nuestra lectura. Las demás diferencias son solo de ortografía. | De petites lettres écrites au-dessus de « ont été rendus forts » donnent au verbe une forme un peu différente de même sens ; le premier scribe a notre leçon. Les autres différences ne sont que d’orthographe.
+damage: The ink is faded around ‘were made strong’. | La tinta está desvaída alrededor de «fueron hechos fuertes». | L’encre est effacée autour de « ont été rendus forts ».
+0 quenched|apagaron|éteint = 0 | 0 | 0
+1 power|fuerza|la puissance = 1-2 | 1-2 | 1-2
+2 of fire|del fuego|du feu = 3-4 | 3-4 | 3-4
+3 escaped|escaparon|échappé = 5 | 5 | 5
+4 edge|filo|tranchant = 6-7 | 6-7 | 6-7
+5 of the sword|de la espada|de l’épée = 8-10 | 8-10 | 8-9
+6 were made strong out|fueron hechos fuertes|repris des forces = 11-14 | 11-13 | 10-12
+7 of|desde|après = 15 | 14 | 13
+8 weakness|la debilidad|la faiblesse = 16 | 15-16 | 14-15
+9 became|se hicieron|sont devenus = 17 | 17-18 | 16-17
+10 mighty|poderosos|vaillants = 18 | 19 | 18
+11 in|en|à = 19 | 20 | 19
+12 war|la guerra|la guerre = 20 | 21-22 | 20-21
+13 armies|ejércitos|des armées = 23 | 27 | 27-28
+14 put to flight|pusieron en fuga|ont mis en fuite = 21,24-25 | 23-26 | 23-26
+15 foreign|extranjeros|étrangères = 22 | 28 | 29
+
+== 35 8:30-39
+head: The first scribe wrote ‘women’ in another grammatical form | El primer escriba escribió «mujeres» en otra forma gramatical | Le premier scribe a écrit « femmes » sous une autre forme grammaticale
+0 received back|recibieron otra vez|ont retrouvé = 1,4 | 3-5 | 2-3
+1 women|mujeres|des femmes = 0 | 1 | 0-1
+2 by|por|par = 5 | 9 | 6
+3 resurrection|resurrección|une résurrection = 6 | 10 | 7-8
+4 the|-|- = - | - | -
+5 dead|muertos|morts = 3 | 8 | 5
+6 their|sus|leurs = 2 | 7 | 4
+7 others|otros|d’autres = 8 | 12 | 9
+8 and|y|- = 7 | 11 | -
+9 were stretched on the drum|fueron estirados en el tambor|ont été tendus sur le tambour = 9-13 | 13-17 | 10-15
+10 not|-|- = - | - | -
+11 accepting|negándose|refusant = 14 | 18 | 16
+12 -|a ser|la = - | 19-20 | 17
+13 release|liberados|délivrance = 15 | 21 | 18
+14 so that|para|afin = 16-17 | 22 | 19
+15 a better|una mejor|une meilleure = 21-22 | 24,26 | 21,23
+16 resurrection|resurrección|résurrection = 23 | 25 | 22
+17 they might obtain|obtener|d’obtenir = 18-20 | 23 | 20
+* 1 ΓΥΝΑΙΚΑΣ 8:30 730-810 ~8:31:175-465
+sg: women (the object form) | mujeres (forma de complemento) | femmes (forme de complément)
+og: women (the subject form) | mujeres (forma de sujeto) | femmes (forme de sujet)
+why: Only the ending differs. A small letter written above corrects it to our form. | Solo cambia la terminación. Una letra pequeña escrita encima la corrige a nuestra forma. | Seule la terminaison change. Une petite lettre écrite au-dessus la corrige en notre forme.
+
+== 36 8:40-44
+damage: The ink is faded on these lines. | La tinta está desvaída en estas líneas. | L’encre est effacée sur ces lignes.
+0 others|otros|d’autres = 1 | 1 | 0
+1 and|y|- = 0 | 0 | -
+2 mocking|burlas|les moqueries = 3 | 3 | 3-4
+3 and|y|et = 4 | 4 | 5
+4 flogging|azotes|le fouet = 5 | 5 | 6-7
+5 trial|sufrieron|ont subi = 2 | 2 | 1-2
+6 suffered|-|- = - | - | -
+7 even|hasta|même = 7 | 7 | 9
+8 and|y|et = 6 | 6 | 8
+9 chains|cadenas|les chaînes = 8 | 8 | 10-11
+10 and|y|et = 9 | 9 | 12
+11 prison|cárcel|la prison = 10 | 10 | 13-14
+
+== 37 8:44-48 1:1-5
+head: The manuscript adds ‘they were tempted’ | El manuscrito añade «fueron tentados» | Le manuscrit ajoute « ils furent tentés »
+damage: The ink is faded on these lines. | La tinta está desvaída en estas líneas. | L’encre est effacée sur ces lignes.
+0 they were stoned|fueron apedreados|ils ont été lapidés = 0-2 | 0-1 | 0-3
+1 they were sawn in two|fueron aserrados en dos|sciés en deux = 3-7 | 2-5 | 4-6
+2 by|a|par = 11 | 8 | 8
+3 killing|fueron muertos|tués = 8-10 | 6-7 | 7
+4 of the sword|espada|l’épée = 12-13 | 9 | 9
+5 they died|-|- = - | - | -
+6 they went about|anduvieron|ils ont erré = 14-16 | 10 | 10-12
+7 in|cubiertos de|vêtus de = 17 | 11-12 | 13-14
+8 sheepskins|pieles de oveja|peaux de brebis = 18 | 13-15 | 15-17
+9 in|-|- = - | - | -
+10 goat|de cabra|de chèvres = 20 | 17-18 | 19-20
+11 skins|y|et = 20 | 17-18 | 19-20
+12 being destitute|indigentes|dénués de tout = 21 | 19 | 21-23
+13 oppressed|oprimidos|opprimés = 22 | 20 | 24
+14 ill-treated|maltratados|maltraités = 23-24 | 21 | 25
+* - ΕΠΙΡΑΣΘΗΣΑΝ 8:45 175-700
+sg: they were tempted (or tested) | fueron tentados (o probados) | ils furent tentés (ou éprouvés)
+why: The manuscript has one item more in the list, between ‘stoned’ and ‘sawn in two’. We report it and do not settle which wording is older. | El manuscrito tiene un elemento más en la lista, entre «apedreados» y «aserrados». Lo señalamos sin decidir qué texto es más antiguo. | Le manuscrit compte un élément de plus dans la liste, entre « lapidés » et « sciés ». Nous le signalons sans trancher quel texte est le plus ancien.
+
+== 38 1:6-11
+0 of whom|de ellos|d’eux = 5-6 | 5-6 | 5
+1 not|no|ne pas = 3 | 2 | 3
+2 was|era|n’était = 2 | 3 | 2
+3 worthy|digno|digne = 4 | 4 | 4
+4 the|el|le = 0 | 0 | 0
+5 world|mundo|monde = 1 | 1 | 1
+6 in|por|dans = 8 | 8 | 7
+7 deserts|desiertos|les déserts = 9 | 9 | 8-9
+8 wandering|errando|errant = 7 | 7 | 6
+9 and|y|- = 10 | 10 | -
+10 mountains|montes|les montagnes = 11 | 11 | 10-11
+11 and|y|- = 12 | 12 | -
+12 caves|cuevas|les grottes = 13 | 13 | 12-13
+13 and|y|et = 14 | 14 | 14
+14 the|-|les = - | - | 15
+15 holes|agujeros|trous = 15 | 15 | 16
+16 of the|de la|de la = 16-17 | 16-17 | 17-18
+17 ground|tierra|terre = 18 | 18 | 19
+
+== 39 1:12-16
+head: The manuscript says ‘and all these’ | El manuscrito dice «y todos estos» | Le manuscrit dit « et tous ceux-là »
+0 and|y|et = 0 | 0 | 0
+1 all|todos estos|tous ceux-là = 1-2 | 1-2 | 1-3
+2 being attested|acreditados|qui a valu un bon témoignage = 3 | 3 | 4-5,8-12
+3 through|por|à = 4 | 4 | -
+4 the|su|leur = 5 | 5 | 6
+5 faith|fe|foi = 6 | 6 | 7
+6 not|no|n’ pas = 8 | 7 | 13-14
+7 did receive|recibieron|ont reçu = 7,9 | 8 | 15
+8 the|lo|ce = 10 | 9 | 16
+9 promise|prometido|qui était promis = 11-12 | 10 | 17-19
+* 0+1 ΚΑΙ_ΟΥΤΟΙ_ΠΑΝΤΕΣ 1:12 92-800
+sg: and all these | y todos estos | et tous ceux-là
+og: and all | y todos | et tous
+why: The manuscript has the word for ‘these’. Our Greek does not, though our translation already says ‘all these’, so the English reads the same. | El manuscrito tiene la palabra «estos». Nuestro griego no, aunque nuestra traducción ya dice «todos estos», así que el texto español se lee igual. | Le manuscrit contient le mot « ceux-là ». Notre grec ne l’a pas, mais notre traduction dit déjà « tous ceux-là », si bien que le texte français se lit de même.
+
+== 40 1:17-21
+0 -|-|- = - | - | -
+1 since God|pues Dios|car Dieu = 0-1 | 0-1 | 0-1
+2 for|para|pour = 6 | 6 | 4
+3 us|nosotros|nous = 7 | 7 | 5
+4 something better|algo mejor|quelque chose de meilleur = 4-5 | 4-5 | 6-9
+5 -|-|- = - | - | -
+6 had foreseen|había previsto|avait prévu = 2-3 | 2-3 | 2-3
+7 so that|para que|afin qu’ = 8-9 | 8-9 | 10-11
+8 not|no|ne pas = 12 | 10 | 12,14
+9 apart from|aparte de|sans = 16-17 | 14-15 | 17
+10 us|nosotros|nous = 18 | 16 | 18
+11 they would be made complete|fueran hechos completos|soient rendus complets = 10-11,13-15 | 11-13 | 13,15-16
