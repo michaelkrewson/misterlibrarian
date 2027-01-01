@@ -11,8 +11,9 @@
   var NAMES = { john: ["John", "Juan", "Jean"], genesis: ["Genesis", "Génesis", "Genèse"],
     matthew: ["Matthew", "Mateo", "Matthieu"], romans: ["Romans", "Romanos", "Romains"],
     exodus: ["Exodus", "Éxodo", "Exode"],
-    psalms: ["Psalm", "Salmo", "Psaume"] }[BOOK.split("-")[0]];
-  var GREEK = /^(john|matthew|romans)-/.test(BOOK);     // the other codex pages are Hebrew
+    psalms: ["Psalm", "Salmo", "Psaume"],
+    hebrews: ["Hebrews", "Hebreos", "Hébreux"] }[BOOK.split("-")[0]];
+  var GREEK = /^(john|matthew|romans|hebrews)-/.test(BOOK);     // the other codex pages are Hebrew
   var CH = TAG.getAttribute("data-chapter") || ((document.querySelector("article.chapter .vrs[id]") || {}).id || "v53-").slice(1).split("-")[0];
   var LANG = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
   var L = LANG === "es" ? 1 : LANG === "fr" ? 2 : 0;     // which of the three texts this page is in
