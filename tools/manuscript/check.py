@@ -9,6 +9,7 @@ verse's panel and waits for its pictures. It fails on any mismatch, dead tap or 
 """
 import argparse, functools, http.server, os, sys, threading
 from playwright.sync_api import sync_playwright
+from common import greek, page as page_name
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -26,7 +27,7 @@ def interact(page, name, ch, cls):
     opened = lambda: page.locator(".ms-panel .ms-word").count()
     vid = f"v{ch}-1" if ch.isdigit() else "v1"
     second = f"v{ch}-2" if ch.isdigit() else "v2"
-    orig = ".heb" if ch.isdigit() else ".grk"
+    orig = ".grk" if greek(ch) else ".heb"
     # where the middle of the n-th word of a verse line is on screen
     at = """([id, cls, n]) => { const e = document.querySelector('#' + id + ' ' + cls); e.scrollIntoView({block: 'center', behavior: 'instant'});
         const w = document.createTreeWalker(e, NodeFilter.SHOW_TEXT); let t, i = 0;
@@ -116,18 +117,19 @@ def main():
             ctx.route("**/*", lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
         for ch in a.chapters:
             for suffix in ("", ".es", ".fr"):
-                name = f"{'isaiah-' if ch.isdigit() else ''}{ch}{suffix}.html"
+                name = f"{page_name(ch)}{suffix}.html"
                 page = ctx.new_page()
                 errors = []
                 page.on("pageerror", lambda e: errors.append(str(e)))
                 page.goto(f"{base}/{name}", wait_until="load")
                 page.wait_for_function("window.msMisfits", timeout=20000)
+                page.evaluate("document.fonts.ready.then(() => 1)")   # a late web font moves the words
                 bad += [f"{name}: misfit {m}" for m in page.evaluate("msMisfits()")]
                 pre = f"v{ch}-" if ch.isdigit() else "v"
                 ids = page.eval_on_selector_all(f'article.chapter .vrs[id^="{pre}"]', "x => x.map(e => e.id)")
                 cls = {"": ".eng", ".es": ".esp", ".fr": ".fra"}[suffix]
                 for vid in ids:
-                    for sel in (".heb" if ch.isdigit() else ".grk", cls):
+                    for sel in (".grk" if greek(ch) else ".heb", cls):
                         page.evaluate("document.querySelector('.ms-x')?.click()")
                         line = page.locator(f"#{vid} {sel}")
                         line.evaluate("e => e.scrollIntoView({block: 'center', behavior: 'instant'})")
