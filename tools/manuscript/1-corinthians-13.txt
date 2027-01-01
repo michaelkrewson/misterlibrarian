@@ -1,9 +1,9 @@
 # 1 Corinthians 13 and Codex Sinaiticus (4th century): columns 3 and 4 of the front of one leaf
-# (Lake photograph). The first scribe skipped from verse 1 into verse 2; the words are at the top of the page.
+# (Lake photograph). The first scribe's column lacks the words from 13:1 into 13:2; they are at the top of the page.
 # Cards compare the first scribe's text with our Greek. Format: see assemble.py.
 
 == 1 3:1-5
-head: The first scribe skipped the end of this verse; it was added at the top of the page | El primer escriba se saltó el final de este versículo; se añadió en lo alto de la página | Le premier scribe a sauté la fin de ce verset ; elle a été ajoutée en haut de la page
+head: The first scribe’s column does not have the end of this verse; it stands at the top of the page | La columna del primer escriba no tiene el final de este versículo; está en lo alto de la página | La colonne du premier scribe n’a pas la fin de ce verset ; elle se lit en haut de la page
 0 if|si|quand = 0 | 0 | 0
 1 the|las|les = 4 | 2 | 3
 2 tongues|lenguas|langues = 5 | 3 | 4
@@ -24,10 +24,11 @@ head: The first scribe skipped the end of this verse; it was added at the top of
 17 cymbal|címbalo|cymbale = 22,24 | 23 | 23-24
 18 wailing|que plañe|qui gémit = 23 | 24-25 | 25-26
 * 13+14+15+16+17+18 - 3:5 540-800
-why: The box shows the spot. The first scribe’s lines go from ‘do not have love’ straight on to ‘I am nothing’, which is the end of verse 2. The words from ‘I have become’ to verse 2’s ‘do not have love’ were added at the top of the page in small, faint letters, with an arrow; the photo in the full manuscript shows them. Both verses have ‘but do not have love’, so the copyist’s eye probably jumped from the first to the second. | El recuadro marca el lugar. Las líneas del primer escriba pasan de «no tengo amor» directamente a «nada soy», que es el final del versículo 2. Las palabras desde «he llegado a ser» hasta el «no tengo amor» del versículo 2 se añadieron en lo alto de la página en letra pequeña y tenue, con una flecha; la foto del manuscrito completo las muestra. Los dos versículos tienen «pero no tengo amor», así que probablemente la vista del copista saltó del primero al segundo. | Le cadre montre l’endroit. Les lignes du premier scribe passent de « je n’ai pas l’amour » directement à « je ne suis rien », la fin du verset 2. Les mots depuis « je suis devenu » jusqu’au « je n’ai pas l’amour » du verset 2 ont été ajoutés en haut de la page en petites lettres pâles, avec une flèche ; la photo du manuscrit complet les montre. Les deux versets ont « si je n’ai pas l’amour » : l’œil du copiste a sans doute sauté du premier au second.
+og: I have become echoing bronze or a wailing cymbal | he llegado a ser bronce que resuena o címbalo que plañe | je suis devenu un airain qui résonne ou une cymbale qui gémit
+why: The box shows the spot. The first scribe’s lines go from ‘do not have love’ straight on to ‘I am nothing’, which is the end of verse 2. The words from ‘I have become’ to verse 2’s ‘do not have love’ were added at the top of the page in small, faint letters, with an arrow; the photo in the full manuscript shows them. Both verses have the words ‘but do not have love’. | El recuadro marca el lugar. Las líneas del primer escriba pasan de «no tengo amor» directamente a «nada soy», que es el final del versículo 2. Las palabras desde «he llegado a ser» hasta el «no tengo amor» del versículo 2 se añadieron en lo alto de la página en letra pequeña y tenue, con una flecha; la foto del manuscrito completo las muestra. Los dos versículos tienen las palabras «pero no tengo amor». | Le cadre montre l’endroit. Les lignes du premier scribe passent de « je n’ai pas l’amour » directement à « je ne suis rien », la fin du verset 2. Les mots depuis « je suis devenu » jusqu’au « je n’ai pas l’amour » du verset 2 ont été ajoutés en haut de la page en petites lettres pâles, avec une flèche ; la photo du manuscrit complet les montre. Les deux versets ont les mots « si je n’ai pas l’amour ».
 
 == 2 3:5-6
-head: The first scribe skipped nearly the whole verse; it was added at the top of the page | El primer escriba se saltó casi todo el versículo; se añadió en lo alto de la página | Le premier scribe a sauté presque tout le verset ; il a été ajouté en haut de la page
+head: The first scribe’s column has only the last two words of this verse; the rest stands at the top of the page | La columna del primer escriba solo tiene las dos últimas palabras de este versículo; el resto está en lo alto de la página | La colonne du premier scribe n’a que la fin de ce verset ; le reste se lit en haut de la page
 0 and|y|et = 0 | 0 | 0
 1 if|si|quand = 1 | 1 | 1
 2 I have|tengo|j’aurais = 2-3 | 2 | 2
@@ -57,6 +58,7 @@ head: The first scribe skipped nearly the whole verse; it was added at the top o
 26 nothing|nada|rien = 33 | 27 | 35,37
 27 I am|soy|je suis = 31-32 | 28 | 34,36
 * 0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25 - 3:5 540-800
+og: And if I have prophecy, and know all the mysteries and all the knowledge, and if I have all the faith so as to move mountains — but do not have love | Y si tengo profecía, y conozco todos los misterios y todo el conocimiento, y si tengo toda la fe como para trasladar montes — pero no tengo amor | Et quand j’aurais le don de prophétie, que je connaîtrais tous les mystères et toute la connaissance, et que j’aurais toute la foi, au point de déplacer des montagnes — si je n’ai pas l’amour
 why: The first scribe’s column has only the last two words of this verse, ‘I am nothing’, straight after verse 1’s ‘do not have love’. Everything before them is in the small, faint writing at the top of the page, under an arrow. | La columna del primer escriba solo tiene las dos últimas palabras de este versículo, «nada soy», justo después del «no tengo amor» del versículo 1. Todo lo anterior está en la letra pequeña y tenue de lo alto de la página, bajo una flecha. | La colonne du premier scribe n’a que la fin de ce verset, « je ne suis rien », juste après le « je n’ai pas l’amour » du verset 1. Tout ce qui précède se lit dans la petite écriture pâle en haut de la page, sous une flèche.
 
 == 3 3:7-14
@@ -139,7 +141,7 @@ why: Our Greek says the body is handed over ‘so that I may be burned’ (κα�
 7 endures|soporta|endure = 9 | 11 | 9-10
 
 == 8 3:34-40
-head: The manuscript has ‘knowledge’ in the plural, like the prophecies and tongues | El manuscrito pone «conocimiento» en plural, como las profecías y las lenguas | Le manuscrit met « connaissance » au pluriel, comme les prophéties et les langues
+head: The manuscript has ‘will be abolished’ in the plural after ‘knowledge’ | El manuscrito pone «será abolido» en plural después de «conocimiento» | Le manuscrit met « sera abolie » au pluriel après « connaissance »
 minor: Small letters above the line, added later, make ‘falls’ into ‘falls away’ (ἐκπίπτει); the first scribe wrote ‘falls’, as ours does. Any other differences are only spelling or short forms of sacred names. | Unas letras pequeñas sobre la línea, añadidas después, convierten «cae» en «decae» (ἐκπίπτει); el primer escriba puso «cae», como el nuestro. Las demás diferencias son solo de ortografía o abreviaturas de nombres sagrados. | De petites lettres au-dessus de la ligne, ajoutées ensuite, changent « tombe » en « déchoit » (ἐκπίπτει) ; le premier scribe a écrit « tombe », comme le nôtre. Les autres différences ne sont que d’orthographe ou des abréviations de noms sacrés.
 0 the|el|l’ = - | 0 | -
 1 love|amor|amour = 0 | 1 | 0
@@ -155,10 +157,10 @@ minor: Small letters above the line, added later, make ‘falls’ into ‘falls
 11 whether|sea|- = 15 | 12 | -
 12 knowledge|conocimiento|connaissance = 16 | 13 | 13-14
 13 will be abolished|será abolido|sera abolie = 17-20 | 14-15 | 15-17
-* 12+13 ΓΝΩΣΙΣ_ΚΑΤΑΡΓΗΘΗΣΟΝΤΑΙ 3:39 578-780 ~3:40:105-800
-sg: kinds of knowledge will be abolished | los conocimientos serán abolidos | les connaissances seront abolies
-og: knowledge will be abolished | el conocimiento será abolido | la connaissance sera abolie
-why: The manuscript has the verb in the plural (‘they will be abolished’). The noun before it, squeezed into small letters at the end of the line, reads with it as a plural, like the prophecies and tongues. The sense changes little. | El manuscrito pone el verbo en plural («serán abolidos»). El sustantivo anterior, apretado en letras pequeñas al final de la línea, se lee con él como plural, como las profecías y las lenguas. El sentido cambia poco. | Le manuscrit met le verbe au pluriel (« seront abolies »). Le nom qui le précède, serré en petites lettres au bout de la ligne, se lit avec lui comme un pluriel, comme les prophéties et les langues. Le sens change peu.
+* 13 ΚΑΤΑΡΓΗΘΗΣΟΝΤΑΙ 3:40 105-800
+sg: they will be abolished | serán abolidos | elles seront abolies
+og: it will be abolished | será abolido | elle sera abolie
+why: Our Greek has ‘knowledge’ with a singular verb, ‘it will be abolished’. The manuscript’s verb is plural, ‘they will be abolished’. The noun before it, squeezed into small letters, reads ΓΝΩΣΙΣ; this scribe often writes Ι for ΕΙ (as in ΠΡΟΦΗΤΙΑΙ just above), so it may well be the plural γνώσεις, like the prophecies and tongues. The sense changes little. | Nuestro griego tiene «conocimiento» con un verbo en singular, «será abolido». El verbo del manuscrito está en plural, «serán abolidos». El sustantivo anterior, apretado en letras pequeñas, se lee ΓΝΩΣΙΣ; este escriba escribe a menudo Ι por ΕΙ (como en ΠΡΟΦΗΤΙΑΙ, más arriba), así que bien puede ser el plural γνώσεις, como las profecías y las lenguas. El sentido cambia poco. | Notre grec a « connaissance » avec un verbe au singulier, « elle sera abolie ». Le verbe du manuscrit est au pluriel, « elles seront abolies ». Le nom qui le précède, serré en petites lettres, se lit ΓΝΩΣΙΣ ; ce scribe écrit souvent Ι pour ΕΙ (comme dans ΠΡΟΦΗΤΙΑΙ, plus haut), il peut donc bien s’agir du pluriel γνώσεις, comme les prophéties et les langues. Le sens change peu.
 
 == 9 3:41-44
 0 in|en|en = 3 | 1 | 2
@@ -204,7 +206,7 @@ minor: A small δέ (‘but’) was added later above the line before ‘I have 
 18 infant|infante|l’enfant = 34 | 25 | 31
 
 == 12 4:8-16
-head: The first scribe wrote a slip for ‘then’, and it was corrected above the line | El primer escriba cometió un desliz en «entonces», corregido sobre la línea | Le premier scribe a fait un lapsus pour « alors », corrigé au-dessus de la ligne
+head: Where ours has ‘then’, the first scribe wrote ΤΟ, and small letters above make it ‘then’ | Donde el nuestro dice «entonces», el primer escriba puso ΤΟ, y unas letras pequeñas encima lo convierten en «entonces» | Là où le nôtre a « alors », le premier scribe a écrit ΤΟ, et de petites lettres au-dessus en font « alors »
 0 we see|vemos|nous voyons = 2-3 | 2 | 2-3
 1 for|porque|car = 0 | 0 | 0
 2 now|ahora|maintenant = 1 | 1 | 1
@@ -230,7 +232,7 @@ head: The first scribe wrote a slip for ‘then’, and it was corrected above t
 * 16 ΤΟ 4:14 280-385
 sg: the | el, lo | le
 og: then | entonces | alors
-why: The first scribe wrote ΤΟ ΔΕ (‘but the’), which does not fit here. Small letters above add ΤΕ, giving ‘but then’, as ours reads. It looks like a slip that was put right. | El primer escriba puso ΤΟ ΔΕ («pero el»), que aquí no encaja. Unas letras pequeñas encima añaden ΤΕ y dan «pero entonces», como el nuestro. Parece un desliz corregido. | Le premier scribe a écrit ΤΟ ΔΕ (« mais le »), qui ne convient pas ici. De petites lettres au-dessus ajoutent ΤΕ, ce qui donne « mais alors », comme le nôtre. Il s’agit sans doute d’un lapsus corrigé.
+why: The first scribe wrote ΤΟ ΔΕ (‘but the’), which does not fit here. Small letters above add ΤΕ, giving ‘but then’, as ours reads. ΤΟ and ΤΟΤΕ differ by two letters. | El primer escriba puso ΤΟ ΔΕ («pero el»), que aquí no encaja. Unas letras pequeñas encima añaden ΤΕ y dan «pero entonces», como el nuestro. ΤΟ y ΤΟΤΕ solo se distinguen en esas dos letras. | Le premier scribe a écrit ΤΟ ΔΕ (« mais le »), qui ne convient pas ici. De petites lettres au-dessus ajoutent ΤΕ, ce qui donne « mais alors », comme le nôtre. ΤΟ et ΤΟΤΕ ne diffèrent que par ces deux lettres.
 
 == 13 4:17-21
 0 now|ahora|maintenant = 1 | 1 | 0
