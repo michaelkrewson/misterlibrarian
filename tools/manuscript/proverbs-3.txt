@@ -1,8 +1,9 @@
 # Proverbs 3 and the Madrid Hebrew Bible of 1280 (BH MSS 1): the left column of LoC image 0549 (3:1-16) and the
-# right column of image 0550 (3:17-35). Read against our Hebrew by eye: two shorter spellings (3:3, 3:17); the five
+# right column of image 0550 (3:17-35). Read against our Hebrew by eye: two shorter spellings (3:3, 3:17), one longer (3:21); the five
 # ketiv words stand in the line with their qere in the margin. Vowel points and accents were not compared.
 # Not checked by a Hebrew specialist.
 == 1 3:1 eq
+damage: The ink on the left side of these lines has faded to grey; every letter can still be read. | La tinta del lado izquierdo de estos renglones se ha desvaído a gris; todas las letras se leen. | L’encre du côté gauche de ces lignes a pâli et grisé ; toutes les lettres se lisent.
 0 my son|hijo mío|mon fils = 0-1 | 0-1 | 0-1
 1 my teaching|mi enseñanza|mon enseignement = 5-6 | 4-5 | 4-5
 2 do not|no|ne … pas = 2-3 | 2 | 3
@@ -11,6 +12,7 @@
 5 let it keep|guarde|qu’il garde = 8,11 | 7 | 7,10
 6 your heart|tu corazón|ton cœur = 9-10 | 8-9 | 8-9
 == 2 3:2 eq
+damage: The ink on the left side of these lines has faded to grey; every letter can still be read. | La tinta del lado izquierdo de estos renglones se ha desvaído a gris; todas las letras se leen. | L’encre du côté gauche de ces lignes a pâli et grisé ; toutes les lettres se lisent.
 0 for|porque|car = 0 | 0 | 0
 1 length|largura|longueur = 1 | 1 | 3
 2 of days|de días|de jours = 2-3 | 2-3 | 4-5
@@ -20,6 +22,7 @@
 6 they will add|añadirán|ils ajouteront = 10-12 | 11 | 1-2
 7 to you|a ti|à toi = 13-14 | 10 | -
 == 3 3:3-4
+damage: The ink on the left side of these lines has faded to grey; every letter can still be read. | La tinta del lado izquierdo de estos renglones se ha desvaído a gris; todas las letras se leen. | L’encre du côté gauche de ces lignes a pâli et grisé ; toutes les lettres se lisent.
 head: ‘Your neck’ is written with one letter fewer | «Tu cuello» se escribe con una letra menos | « Ton cou » est écrit avec une lettre de moins
 minor: The other words have the same letters as ours. The vowel points and accents were not compared one by one. | Las demás palabras tienen las mismas letras que las nuestras. Los puntos vocálicos y los acentos no se han comparado uno por uno. | Les autres mots ont les mêmes lettres que les nôtres. Les points-voyelles et les accents n’ont pas été comparés un à un.
 0 kindness|bondad|la bonté = 2 | 0-1 | 1-2
@@ -38,6 +41,7 @@ sg: your neck | tu cuello | ton cou
 og: your neck | tu cuello | ton cou
 why: The manuscript leaves out a vav that our text has: גרגרתיך where we have גרגרותיך. It is the same word; only the spelling differs. | El manuscrito omite una vav que nuestro texto tiene: גרגרתיך donde nosotros tenemos גרגרותיך. Es la misma palabra; solo cambia la ortografía. | Le manuscrit omet une vav que notre texte a : גרגרתיך là où nous avons גרגרותיך. C’est le même mot ; seule l’orthographe change.
 == 4 3:4 eq
+damage: The ink on the left side of these lines has faded to grey; every letter can still be read. | La tinta del lado izquierdo de estos renglones se ha desvaído a gris; todas las letras se leen. | L’encre du côté gauche de ces lignes a pâli et grisé ; toutes les lettres se lisent.
 0 and find|y halla|et tu trouveras = 0-1 | 0-1 | 0-2
 1 favor|favor|faveur = 2 | 2 | 3
 2 and insight|y perspicacia|et sens = 3,5 | 3,5 | 4,6
@@ -184,7 +188,10 @@ why: The manuscript leaves out a vav that our text has: נתיבתיה where we 
 3 and the clouds|y las nubes|et les nuages = 7-9 | 7-9 | 7-9
 4 drip|destilan|distillent = 10-11 | 10 | 10
 5 dew|rocío|la rosée = 12 | 11 | 11-12
-== 21 4:6 eq
+== 21 4:6
+head: ‘Practical wisdom’ is written with one letter more | «La sabiduría práctica» se escribe con una letra más | « La sagesse pratique » est écrit avec une lettre de plus
+minor: The other words have the same letters as ours. The vowel points and accents were not compared one by one. | Las demás palabras tienen las mismas letras que las nuestras. Los puntos vocálicos y los acentos no se han comparado uno por uno. | Les autres mots ont les mêmes lettres que les nôtres. Les points-voyelles et les accents n’ont pas été comparés un à un.
+damage: Faint grey marks show through the skin around the letters; no word of the verse is missing. | Se transparentan unas marcas grises tenues alrededor de las letras; no falta ninguna palabra del versículo. | De pâles marques grises transparaissent autour des lettres ; aucun mot du verset ne manque.
 0 my son|hijo mío|mon fils = 0-1 | 0-1 | 0-1
 1 let not|no|ne … pas = 2,4 | 2 | 3,5
 2 slip|se aparten|qu’ils s’écartent = 3,5 | 3-4 | 2,4
@@ -192,7 +199,12 @@ why: The manuscript leaves out a vav that our text has: נתיבתיה where we 
 4 guard|guarda|garde = 9 | 8 | 9
 5 practical wisdom|la sabiduría práctica|la sagesse pratique = 10-11 | 9-11 | 10-12
 6 and discretion|y la discreción|et la clairvoyance = 12-13 | 12-14 | 13-15
+* 5 תושיה 4:6 236-420
+sg: practical wisdom | la sabiduría práctica | la sagesse pratique
+og: practical wisdom | la sabiduría práctica | la sagesse pratique
+why: The manuscript has one letter more than our text, a vav for the ‘u’ sound: תושיה where we have תשיה. It is the same word; only the spelling differs. | El manuscrito tiene una letra más que nuestro texto, una vav para el sonido «u»: תושיה donde nosotros tenemos תשיה. Es la misma palabra; solo cambia la ortografía. | Le manuscrit a une lettre de plus que notre texte, une vav pour le son « ou » : תושיה là où nous avons תשיה. C’est le même mot ; seule l’orthographe change.
 == 22 4:7 eq
+damage: Faint grey marks show through the skin around the letters; no word of the verse is missing. | Se transparentan unas marcas grises tenues alrededor de las letras; no falta ninguna palabra del versículo. | De pâles marques grises transparaissent autour des lettres ; aucun mot du verset ne manque.
 0 and they will be|y serán|et elles seront = 0-3 | 0-1 | 0-2
 1 life|vida|la vie = 4 | 2 | 3-4
 2 to your soul|para tu alma|pour ton âme = 5-7 | 3-5 | 5-7
@@ -265,6 +277,7 @@ minor: The line has לרעיך; the margin says there is a yod too many (יתי�
 7 securely|seguro|en sécurité = 10 | 9 | 11-12
 8 beside you|junto a ti|auprès de toi = 11-12 | 10-12 | 13-15
 == 30 4:15 eq
+damage: Faint grey marks show through the skin around the letters; no word of the verse is missing. | Se transparentan unas marcas grises tenues alrededor de las letras; no falta ninguna palabra del versículo. | De pâles marques grises transparaissent autour des lettres ; aucun mot du verset ne manque.
 minor: The line has תרוב and the margin gives תריב, marked ק, ‘read’. Our page shows the same two forms. The vowel points and accents were not compared one by one. | En el renglón se escribe תרוב y en el margen se da תריב, con la señal ק, «léase». Nuestra página muestra las mismas dos formas. Los puntos vocálicos y los acentos no se han comparado uno por uno. | La ligne porte תרוב et la marge donne תריב, avec le signe ק, « à lire ». Notre page montre les mêmes deux formes. Les points-voyelles et les accents n’ont pas été comparés un à un.
 0 do not|no|ne … pas = 0-1 | 0 | 0,3
 1 quarrel (as written)|pleitees (como se escribe)|querelle-toi (comme c’est écrit) = 2 | 1 | 1-2
