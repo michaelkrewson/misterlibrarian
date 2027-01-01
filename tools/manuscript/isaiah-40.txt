@@ -252,6 +252,7 @@ why: The last letter differs. With it the ending points to ‘it’ or ‘her’
 11 showed him|le mostró|qu’on lui montre = 20-22 | 19-20 | 24-26
 
 == 15 33:15
+head: The scroll has ‘and’ before ‘he lifts up’ | El rollo tiene «y» antes de «hace desaparecer» | Le rouleau a « et » avant « il soulève »
 0 look|he aquí que|voici = 0 | 0-2 | 0
 1 nations|las naciones|les nations = 1-2 | 3-4 | 1-2
 2 like a drop|como una gota de agua|comme une goutte = 4-6 | 7-13 | 4-7
@@ -263,6 +264,7 @@ why: The last letter differs. With it the ending points to ‘it’ or ‘her’
 8 the islands|las islas|les îles = 22-23 | 29-30 | 21-22
 9 like fine dust|como polvo fino|comme une fine poussière = 24-26 | 31-33 | 23-26
 10 he lifts up|hace desaparecer|il soulève = 19-21 | 27-28 | 19-20
+* 10 ויטול 33:15 268-428 +and
 
 == 16 33:15-16
 0 and Lebanon|ni el Líbano|et le Liban = 0-1 | 0-2 | 0-2
@@ -492,6 +494,10 @@ head: The scroll’s ‘his understanding’ has one more letter, as if plural |
 sg: to his understanding(s) | a su(s) entendimiento(s) | à son (ses) intelligence(s)
 why: The extra letter reads like a plural; the sense stays the same. | La letra de más se lee como plural; el sentido no cambia. | La lettre en plus se lit comme un pluriel ; le sens reste le même.
 ?
+* 15 ואין 34:1 1300-1395
+sg: and there is no | y no hay | et il n’y a pas
+og: there is no | no hay | il n’y a pas
+why: Only an added ‘and’; the sense is the same. | Solo una «y» añadida; el sentido es el mismo. | Seulement un « et » de plus ; le sens est le même.
 
 == 29 34:1-2
 head: The scroll has ‘the one who gives’ | El rollo dice «el que da» | Le rouleau dit « celui qui donne »
