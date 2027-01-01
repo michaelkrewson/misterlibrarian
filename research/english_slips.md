@@ -533,3 +533,10 @@ Added 2026-12-27 from Romans 12:
 | ✅ done (French matched to EN/ES) | source/fr/2-peter-3.html | 3:16, 17 | « sans fermeté », « assise » | « instables » (as 2:14), « fermeté » (stērigmos, the root of « affermis » 1:12) | EN and ES keep both |
 | ✅ done (French matched to EN/ES) | source/fr/1-john-1.html | 1:5 | « aucune obscurité » | « absolument pas de ténèbres » (skotia, as 1:6; the double negative kept) | EN and ES keep the repeated word |
 | ✅ done (French matched to EN/ES) | source/fr/1-john-3.html | 3:5 | « ôter les péchés » | « enlever les péchés » (airō, as John 1:29) | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/1-john-5.html | 5:4-5 | « triomphe / a triomphé du monde » | « vainc / a vaincu le monde (nikaō, as in 4:4 and 2:13) » | EN and ES keep both |
+| ✅ done (French matched to EN/ES) | source/fr/1-john-5.html | 5:15 | « les choses que nous lui avons demandées » | « les demandes que nous lui avons faites (aitēma) » | EN and ES keep both |
+| ✅ done (French matched to EN/ES) | source/fr/1-john-5.html | 5:16 | « il priera … je dis de faire une demande » | « il demandera … je dis de prier (aiteō then erōtaō) » | EN and ES keep both |
+| ✅ done (French matched to EN/ES) | source/fr/2-john-1.html | 1:9 | « va trop loin » | « va de l’avant (proagōn, runs ahead) » | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/2-john-1.html | 1:12 | « de vive voix » | « bouche à bouche (stoma pros stoma) » | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/3-john-1.html | 1:8 | « collaborateurs de la vérité » | « collaborateurs avec la vérité (synergoi tē alētheia) » | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/3-john-1.html | 1:14 | « de vive voix » | « bouche à bouche (stoma pros stoma) » | EN and ES keep it |
