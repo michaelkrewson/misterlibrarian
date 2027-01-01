@@ -577,6 +577,7 @@ Added 2026-12-27 from Romans 12:
 | ✅ done (French matched to EN/ES) | source/fr/revelation-16.html | 16:6 | « Ils le méritent. » | « Ils en sont dignes. » (“They are worthy” (axioi), echo of 3:4) | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-21.html | 21:6 | « Elles se sont produites. » | « Elles sont arrivées. » (plural of the “It has happened” of 16:17) | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-14.html | 14:18 | « celui qui a autorité sur le feu, appela d'une voix forte » | « celui qui a autorité sur le feu — et il appela d'une voix forte » (the broken sentence of the Greek printed here) | EN and ES keep it |
+| open (English note) | source/genesis-37.html | note on 37:1-4 | "in eleven verses their father will send Joseph out" | "in ten verses" (verse 4 to verse 14) | French note says ten |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-13.html | 13:3 | « émerveillée » | « saisie d’étonnement » (“marveled”, echoed at 17:6-8) | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-17.html | 17:6 | « je fus saisi d'un grand étonnement » | « je m'étonnai d'un grand étonnement » (the Greek doubled word) | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-17.html | 17:11 | « est elle-même un huitième roi ; elle est du nombre des sept, et elle s'en va » | « il est lui-même un huitième ; il est du nombre des sept, et il s'en va » (autos, masculine; no “king” in the Greek) | EN and ES keep it |
