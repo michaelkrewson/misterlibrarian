@@ -6,7 +6,8 @@
 Reads <name>.columns.json: source (the photos and where they come from) and, per column, the photo, the
 crop box, and the centre of the first and last line at the left and right edge of the writing, in the
 crop's own pixels. The lines between are expected evenly spaced; the spacing drifts a little, so each is
-then moved onto the row with the most ink nearby, separately for the left and right half. Writes
+then moved onto the row with the most ink nearby, separately for the left and right half. A column's "extra" lists further lines
+outside the ruling, numbered after the last one. Writes
 img/art/<name>-col<N>.jpg and <name>.lines.json.
 """
 import json, os, sys
@@ -62,6 +63,7 @@ def main(name, photos, check):
         lines = snap(im, x0, x1, ta, tb, ba, bb, n)
         for k, v in col.get("fix", {}).items():
             lines[int(k) - 1] = v
+        lines += col.get("extra", [])                    # writing off the ruling, such as an addition at the foot
         out[c] = {"w": im.width, "h": im.height, "half": spec["half"], "lines": lines}
         if check:
             d = ImageDraw.Draw(im)
