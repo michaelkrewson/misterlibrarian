@@ -1,13 +1,15 @@
 // Tap a word to see its match across Hebrew and the English, Spanish and French translations, with the
-// Great Isaiah Scroll beside it. On John 1 the original is Greek and the picture is Codex Sinaiticus
-// (the script tag says so with data-book). Only on the chapters that have data in manuscript/ (built by
+// Great Isaiah Scroll beside it. A script tag with data-book names another manuscript: Codex Sinaiticus
+// (Greek) on New Testament pages, a Hebrew Bible of 1280 on the rest of the Old Testament. Only on the chapters that have data in manuscript/ (built by
 // tools/manuscript/). The verse lines are never rewritten: words are found where the reader taps and
 // tinted with the CSS Highlight API, so highlights, notes and audio are unaffected.
 (function () {
   "use strict";
   // A page saved before data-chapter existed still works: the chapter is in its verse anchors.
   var TAG = document.currentScript, VER = TAG.getAttribute("data-v") || "";
-  var BOOK = TAG.getAttribute("data-book") || "";         // a Greek codex page, e.g. "john-1"
+  var BOOK = TAG.getAttribute("data-book") || "";         // a codex page, e.g. "john-1" or "genesis-1"
+  var NAMES = { john: ["John", "Juan", "Jean"], genesis: ["Genesis", "Génesis", "Genèse"] }[BOOK.split("-")[0]];
+  var GREEK = !!BOOK && BOOK !== "genesis-1";
   var CH = TAG.getAttribute("data-chapter") || ((document.querySelector("article.chapter .vrs[id]") || {}).id || "v53-").slice(1).split("-")[0];
   var LANG = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
   var L = LANG === "es" ? 1 : LANG === "fr" ? 2 : 0;     // which of the three texts this page is in
@@ -52,11 +54,11 @@
     boxes: " Les cadres indiquent où les mots diffèrent.",
     trial: "Les correspondances entre les mots et la lecture du rouleau sont les nôtres ; aucun spécialiste de l’hébreu ne les a encore vérifiées. L’hébreu du rouleau a été recopié d’après la photo."
   }][L];
-  // A codex is not a scroll, and its Greek reads left to right: the words that differ from the above.
-  if (BOOK) {
+  // A codex is not a scroll, and Greek reads left to right: the words that differ from the above.
+  if (GREEK) {
     Object.assign(T, [{
       hint: "Tap any word to see what it matches, and where the verse sits in Codex Sinaiticus, a copy made about 1,650 years ago.",
-      open: "📜 See it in the manuscript", ref: "John 1:", heb: "Greek",
+      open: "📜 See it in the manuscript", heb: "Greek",
       added: function (w) { return "No Greek word stands behind “" + w + "”: it was added so the sentence reads."; },
       scroll: "Codex Sinaiticus · a parchment book of the 4th century", theirs: "The manuscript",
       column: function (c, a, b) { return data.images[c].label[0] + ", " + (a === b ? "line " + a : "lines " + a + "–" + b); },
@@ -67,7 +69,7 @@
       trial: "The word matches and the reading of the manuscript are our own; a specialist in Greek manuscripts has not yet checked them. The manuscript’s Greek is typed from the photo."
     }, {
       hint: "Toca una palabra para ver a qué corresponde y dónde está el versículo en el Códice Sinaítico, una copia hecha hace unos 1650 años.",
-      open: "📜 Ver en el manuscrito", ref: "Juan 1:", heb: "Griego",
+      open: "📜 Ver en el manuscrito", heb: "Griego",
       added: function (w) { return "Ninguna palabra griega está detrás de «" + w + "»: se añadió para que la frase se lea bien."; },
       scroll: "Códice Sinaítico · un libro de pergamino del siglo IV", theirs: "El manuscrito",
       column: function (c, a, b) { return data.images[c].label[1] + ", " + (a === b ? "línea " + a : "líneas " + a + "–" + b); },
@@ -78,7 +80,7 @@
       trial: "Las correspondencias entre palabras y la lectura del manuscrito son nuestras; todavía no las ha revisado ningún especialista en manuscritos griegos. El griego del manuscrito se ha copiado de la foto."
     }, {
       hint: "Touchez un mot pour voir à quoi il correspond et où se trouve le verset dans le Codex Sinaiticus, une copie faite il y a environ 1 650 ans.",
-      open: "📜 Voir dans le manuscrit", ref: "Jean 1:", heb: "Grec",
+      open: "📜 Voir dans le manuscrit", heb: "Grec",
       added: function (w) { return "Aucun mot grec ne se trouve derrière « " + w + " » : il a été ajouté pour que la phrase se lise bien."; },
       scroll: "Codex Sinaiticus · un livre en parchemin du IVᵉ siècle", theirs: "Le manuscrit",
       column: function (c, a, b) { return data.images[c].label[2] + ", " + (a === b ? "ligne " + a : "lignes " + a + " à " + b); },
@@ -89,14 +91,48 @@
       trial: "Les correspondances entre les mots et la lecture du manuscrit sont les nôtres ; aucun spécialiste des manuscrits grecs ne les a encore vérifiées. Le grec du manuscrit a été recopié d’après la photo."
     }][L]);
   }
-  var ORIG = BOOK ? { lang: "grc", dir: "ltr", line: "grk", letter: /[\u0370-\u03ff\u1f00-\u1fff]/, zoom: 1 }
-                  : { lang: "he", dir: "rtl", line: "heb", letter: /[א-ת]/, zoom: 0.5 };
+  if (BOOK && !GREEK) {                                  // the Madrid Hebrew Bible, BH MSS 1
+    Object.assign(T, [{
+      hint: "Tap any word to see what it matches, and where the verse sits in a Hebrew Bible written in Spain in 1280.",
+      open: "📜 See it in the manuscript", theirs: "The manuscript",
+      scroll: "Hebrew Bible, Spain, 1280 (BH MSS 1)",
+      column: function (c, a, b) { return "the " + data.images[c].label[0] + ", " + (a === b ? "line " + a : "lines " + a + "–" + b); },
+      lines: function (s) { return "This verse: " + s + ". Hebrew reads right to left, and so do the columns. A verse can start or end partway along a line. Swipe the picture sideways to follow the lines."; },
+      alt: "A column of the Hebrew Bible of 1280 holding this verse",
+      about: "Written in 1280, some 1,400 years after the Great Isaiah Scroll: a medieval copy, not an ancient one. It has vowel points and accents. We compared its letters with ours; we did not compare the vowel points and accents one by one. Some lines end with a lone or unfinished letter: the scribe used it to fill out the line, and the word is written in full on the next one.",
+      credit: "Hebrew Bible, Spain, 1280 (BH MSS 1). Images property of the Complutense University of Madrid", cut: " Cut into columns and marked by us. ",
+      trial: "The word matches and the reading of the manuscript are our own; a Hebrew specialist has not yet checked them."
+    }, {
+      hint: "Toca una palabra para ver a qué corresponde y dónde está el versículo en una Biblia hebrea escrita en España en 1280.",
+      open: "📜 Ver en el manuscrito", theirs: "El manuscrito",
+      scroll: "Biblia hebrea, España, 1280 (BH MSS 1)",
+      column: function (c, a, b) { return data.images[c].label[1] + ", " + (a === b ? "línea " + a : "líneas " + a + "–" + b); },
+      lines: function (s) { return "Este versículo: " + s + ". El hebreo se lee de derecha a izquierda, y las columnas también. Un versículo puede empezar o acabar a media línea. Desliza la imagen hacia los lados para seguir las líneas."; },
+      alt: "Columna de la Biblia hebrea de 1280 con este versículo",
+      about: "Se escribió en 1280, unos 1400 años después del Gran Rollo de Isaías: es una copia medieval, no antigua. Tiene puntos vocálicos y acentos. Hemos comparado sus letras con las nuestras; los puntos vocálicos y los acentos no se han comparado uno por uno. Algunas líneas terminan con una letra suelta o a medio hacer: el escriba la usó para rellenar la línea, y la palabra está escrita entera en la siguiente.",
+      credit: "Biblia hebrea, España, 1280 (BH MSS 1). Imágenes propiedad de la Universidad Complutense de Madrid", cut: " Recortadas en columnas y marcadas por nosotros. ",
+      trial: "Las correspondencias entre palabras y la lectura del manuscrito son nuestras; todavía no las ha revisado ningún especialista en hebreo."
+    }, {
+      hint: "Touchez un mot pour voir à quoi il correspond et où se trouve le verset dans une Bible hébraïque écrite en Espagne en 1280.",
+      open: "📜 Voir dans le manuscrit", theirs: "Le manuscrit",
+      scroll: "Bible hébraïque, Espagne, 1280 (BH MSS 1)",
+      column: function (c, a, b) { return data.images[c].label[2] + ", " + (a === b ? "ligne " + a : "lignes " + a + " à " + b); },
+      lines: function (s) { return "Ce verset : " + s + ". L’hébreu se lit de droite à gauche, et les colonnes aussi. Un verset peut commencer ou finir au milieu d’une ligne. Faites glisser l’image sur les côtés pour suivre les lignes."; },
+      alt: "Colonne de la Bible hébraïque de 1280 contenant ce verset",
+      about: "Elle a été écrite en 1280, quelque 1 400 ans après le grand rouleau d’Isaïe : c’est une copie médiévale, pas antique. Elle porte les points-voyelles et les accents. Nous avons comparé ses lettres avec les nôtres ; nous n’avons pas comparé les points-voyelles et les accents un à un. Certaines lignes se terminent par une lettre isolée ou inachevée : le scribe s’en est servi pour remplir la ligne, et le mot est écrit en entier à la ligne suivante.",
+      credit: "Bible hébraïque, Espagne, 1280 (BH MSS 1). Images propriété de l’université Complutense de Madrid", cut: " Découpées en colonnes et annotées par nous. ",
+      trial: "Les correspondances entre les mots et la lecture du manuscrit sont les nôtres ; aucun spécialiste de l’hébreu ne les a encore vérifiées."
+    }][L]);
+  }
+  if (BOOK) T.ref = NAMES[L] + " " + BOOK.split("-")[1] + ":";
+  var ORIG = GREEK ? { lang: "grc", dir: "ltr", line: "grk", letter: /[\u0370-\u03ff\u1f00-\u1fff]/, zoom: 1 }
+                  : { lang: "he", dir: "rtl", line: "heb", letter: /[א-ת]/, zoom: BOOK ? 0.4 : 0.5 };
   var VERSES = 'article.chapter .vrs[id^="v' + (BOOK ? "" : CH + "-") + '"]';
   function num(vrs) { return vrs.id.split("-").pop().replace(/^v/, ""); }
   var SEL = { h: "." + ORIG.line, e: ".eng:not(.fra)", s: ".esp", f: ".fra" };
   var SKIP = ".notelink, .xrefs, .pe, .v-tools, .v-note, .v-editor";
   var LETTERS = /[\p{L}\p{M}]+(?:’\p{L}+)?/gu;
-  var PATTERN = { h: BOOK ? /[^\s.,;·:!?()\[\]«»“”"—\-]+/g : /[^\s\-־]+/g, e: LETTERS, s: LETTERS, f: LETTERS };
+  var PATTERN = { h: GREEK ? /[^\s.,;·:!?()\[\]«»“”"—\-]+/g : /[^\s\-־]+/g, e: LETTERS, s: LETTERS, f: LETTERS };
   var CAN_TINT = !!(window.CSS && CSS.highlights && window.Highlight);
   var NS = "http://www.w3.org/2000/svg";
   var data = null, panel = null, state = null;
@@ -334,12 +370,18 @@
     var where = columns(v).map(function (c) {
       var first = data.images[c.col].first || 1;   // a picture may begin partway down its column
       return T.column(c.col, c.lines[0] + first - 1, c.lines[c.lines.length - 1] + first - 1);
-    }).join("; ");
+    }).join(L === "fr" ? "\u00a0; " : "; ");
     panel.appendChild(el("p", "ms-small", T.lines(where) + (v.diffs.length ? T.boxes : "")));
 
     var credit = el("p", "ms-small"), image = data.images[v.lines[0][0]];
     var link = function (href, text) { var a = el("a", null, text); a.href = href; a.target = "_blank"; a.rel = "noopener"; return a; };
-    if (BOOK) {
+    if (BOOK && !GREEK) {
+      panel.appendChild(el("p", "ms-small", T.about));
+      credit.appendChild(link(image.file, T.credit));
+      credit.appendChild(document.createTextNode(", "));
+      credit.appendChild(link("https://creativecommons.org/licenses/by/4.0/", "CC BY 4.0"));
+      credit.appendChild(document.createTextNode("." + T.cut + T.trial));
+    } else if (BOOK) {
       panel.appendChild(el("p", "ms-small", T.about));
       credit.appendChild(document.createTextNode(T.photo));
       credit.appendChild(link(image.file, image.by));
