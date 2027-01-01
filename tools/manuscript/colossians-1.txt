@@ -457,7 +457,7 @@ head: ‘He has reconciled’, and ‘his death’ | «Ha reconciliado» y «su 
 18 unimpeachable|irreprensibles|sans reproche = 21 | 19 | 19-20
 19 before|delante de|devant = 22 | 20-21 | 21
 20 him|él|lui = 23 | 22 | 22
-* 2 ΑΠΟΚΑΤΗΛΛΑΞΕΝ 2:39 85-620 ~2:38:585-745
+* 2 ΑΠΟΚΑΤΗΛΛΑΞΕΝ 2:38 585-745 ~2:39:85-620
 sg: he has reconciled | ha reconciliado | il a réconcilié
 og: you have been reconciled | han sido reconciliados | vous avez été réconciliés
 why: The manuscript has ἀποκατήλλαξεν, ‘he has reconciled’, where our Greek has ἀποκατηλλάγητε, ‘you have been reconciled’. | El manuscrito tiene ἀποκατήλλαξεν, «ha reconciliado», donde nuestro griego tiene ἀποκατηλλάγητε, «han sido reconciliados». | Le manuscrit a ἀποκατήλλαξεν, « il a réconcilié », là où notre grec a ἀποκατηλλάγητε, « vous avez été réconciliés ».
@@ -500,7 +500,7 @@ minor: A later hand also added τῇ, ‘the’, above the word ‘creation’. 
 29 I|yo|moi = 32 | 33 | 37
 30 Paul|Pablo|Paul = 33 | 34 | 38
 31 servant|servidor|serviteur = 35-36 | 38 | 42-43
-* 31 ΚΗΡΥΞ_ΚΑΙ_ΑΠΟСΤΟΛΟС 3:13 75-520 ~3:12:375-690
+* 31 ΚΗΡΥΞ_ΚΑΙ_ΑΠΟСΤΟΛΟС 3:12 375-690 ~3:13:75-520
 sg: herald and apostle | heraldo y apóstol | héraut et apôtre
 og: servant | servidor | serviteur
 why: The first scribe wrote that Paul became a ‘herald and apostle’. A later hand put dots over those words to cancel them and added διάκονος, ‘servant’, in smaller letters running into the margin, which is our reading. | El primer escriba escribió que Pablo llegó a ser «heraldo y apóstol». Una mano posterior puso puntos sobre esas palabras para anularlas y añadió διάκονος, «servidor», en letra más pequeña que se sale al margen: es nuestra lectura. | Le premier scribe a écrit que Paul est devenu « héraut et apôtre ». Une main postérieure a mis des points sur ces mots pour les annuler et ajouté διάκονος, « serviteur », en lettres plus petites qui débordent dans la marge : c’est notre leçon.
