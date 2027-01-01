@@ -623,3 +623,4 @@ Added 2026-12-27 from Romans 12:
 | open (English note) | source/mister_translation.html | Leviticus 10 notes (v16) | "No paragraph break separates this exchange from the next chapter" | the same chapter's notes count a break after v20 | French note omits it |
 | fixed (French verse) | source/fr/leviticus-12.html | Leviticus 12:2 | "conçoit et met au monde" dropped the seed | English "conceives seed", Spanish "concibe simiente" | now "conçoit une semence" |
 | fixed (French verse) | source/fr/leviticus-12.html | Leviticus 12:7 | "flux de son sang" | English "fountain of her blood", Spanish "fuente de su sangre" | now "la source de son sang" |
+| open (English note) | source/mister_translation.html | Leviticus 14 notes (v21) | "such as his means suffice for" repeated "four times in twelve verses" | five times (vv. 21, 22, 30, 31, 32) | French note says five |
