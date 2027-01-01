@@ -1,0 +1,48 @@
+@desc
+Esra: die Rückkehr aus dem Exil, der neue Tempel und der Schreiber mit der Rolle. Verfasser, Zeit, Aufbau, Themen und Fragen.
+@names
+<span class="bi-heb">עֶזְרָא</span> <span class="bi-tr">Esra</span> – ‚Hilfe‘, Kurzform von Asarja, ‚Jehova hat geholfen‘. In der hebräischen Bibel sind Esra und Nehemia EIN Buch; die Teilung ist christlich und folgt der griechischen und lateinischen Tradition.
+Ἔσδρας (Esdras) – die griechische Überlieferung ist ein Dickicht: ‚Esdras A‘ (1. Esdras) ist ein anderes Buch, ‚Esdras B‘ das Griechische von Esra–Nehemia; die Zählung der Esra-Bücher schwankt zwischen Griechisch, Latein und Englisch.
+@tagline
+Das Exil endet, und nichts ist leicht: ein Erlass, eine Karawane, ein Altar auf Trümmern, ein Grundstein unter Jubel und Weinen, zwanzig Jahre Behinderung, dann ein Schreiber mit einer Rolle und einem Auftrag.
+@canon
+Im hebräischen Kanon ein Buch mit Nehemia unter den Schriften, unmittelbar VOR der Chronik; im christlichen Alten Testament folgt es auf die Chronik, und der Erlass des Kyrus bildet die Fuge.
+@genre
+GESCHICHTSERZÄHLUNG mit Urkunden, im Alten Testament ungewöhnlich, weil sie Quellen ausführlich zitiert (königliche Erlasse, amtliche Briefe) und dafür die Sprache wechselt: 4:8–6:18 und 7:12–26 sind ARAMÄISCH, die Amtssprache des Perserreichs. Dazu ein Register (Kapitel 2) und lange Ich-Berichte, die ‚Esra-Denkschrift‘.
+@author
+Als Ganzes anonym. Größere Teile stammen von ESRA selbst (Kapitel 7–9), einem Priester und im Gesetz Moses kundigen Schreiber (7:6), der im siebten Jahr des Artaxerxes nach Jerusalem kam. Der Bearbeiter schöpfte aus den Denkschriften Esras und Nehemias, dem aramäischen Dossier und Listen; ob er der Chronist ist, bleibt umstritten.
+@date
+Die Ereignisse reichen von 538 v. Chr. (Erlass des Kyrus) bis in die Mitte des 5. Jahrhunderts. Die Chronologie ist nicht einfach: Kapitel 4 sammelt Beschwerdebriefe aus mehreren Regierungen außer der Reihe, und die Reihenfolge der Missionen Esras und Nehemias, abhängig vom gemeinten Artaxerxes, ist seit über einem Jahrhundert umstritten (458 oder 398 für Esras Ankunft). Die Zusammenstellung wird meist ins 4. Jahrhundert gesetzt.
+@place
+Die zwei Enden eines Weges: Babylonien, wo die meisten Judäer blieben und es zu Wohlstand brachten, und Jerusalem, eine kleine Trümmerstadt in einer kleinen persischen Provinz, wohin eine Minderheit zog, um wiederaufzubauen.
+@audience
+Die Gemeinschaft, die diese Wahl traf und damit leben musste: Papierkram, Geld, Einsprüche der Nachbarn, die Enttäuschung der Alten, die den ersten Tempel gesehen hatten, und die harte Frage, wer nun zu Israel gehört.
+@structure
+1 | Der Erlass des Kyrus, die gezählten und zurückgegebenen Tempelgeräte, der erste Aufbruch.
+2 | Das Register der Heimkehrer, darunter Priester, die ihre Abstammung nicht belegen konnten.
+3 | Zuerst der Altar, vor jedem Fundament, das Laubhüttenfest, dann der Grundstein unter einem Lärm, in dem man Jubel und Weinen nicht unterscheiden konnte.
+4–6 | WIDERSTAND und Erlaubnis: die abgewiesenen Nachbarn, Briefe an den Hof (auf Aramäisch), der Bau gestoppt und unter Haggai und Sacharja fortgesetzt, die Archive von Ekbatana und 516 die Vollendung des Tempels.
+7–8 | ESRA kommt: Priester und Schreiber mit königlichem Auftrag, eine Karawane, ein Fasten am Fluss Ahawa, viel Silber ohne Geleit.
+9–10 | Die Krise der Mischehen: Esras Bußgebet, die Versammlung im Regen und die schmerzlichen Trennungen, mit denen das Buch endet.
+@themes
+GOTT WIRKT DURCH REICHE: Am Anfang weckt Jehova den Geist eines persischen Königs; die Vorsehung sieht hier wie Verwaltung aus.
+DAS HAUS: Der Tempel beherrscht die ersten sechs Kapitel; die Mauern warten auf Nehemia.
+TORA UND SCHREIBER: ein Mann, dessen Autorität ein BUCH ist und der sein Herz darauf richtete, das Gesetz Jehovas zu erforschen, zu tun und zu lehren (7:10). Vieles im späteren Judentum beginnt hier.
+WER IST ISRAEL: Stammbäume, Register, die Mischehenfrage. Die Antwort ist ausschließend, und die Bibel enthält den Widerspruch: Die Moabiterin Ruth ist Davids Urgroßmutter.
+DIE LÜCKE ZWISCHEN VERHEISSUNG UND ERFÜLLUNG: Die Propheten malten eine herrliche Wiederherstellung; es kommen ein bescheidener Bau, ein Statthalter und viel Schriftverkehr.
+@words
+<em>alah</em> · hinaufziehen
+<em>kelim</em> · Geräte
+<em>nedawa</em> · freiwillige Gabe
+<em>darasch</em> · suchen
+@people
+Kyrus
+Scheschbazar
+Jerusalem
+Babel
+@source
+Übersetzt aus dem vokalisierten hebräischen masoretischen Text (Ausgabe von Mechon-Mamre). Esra ist neben Daniel eines der wenigen Bücher, die zum Teil ARAMÄISCH geschrieben sind. Das Hebräisch ist spät, mit persischen Wörtern (Satrap, Schatzhaus, Erlass). Das Geräteverzeichnis in Kapitel 1 ist eine bekannte Schwierigkeit: Die Einzelzahlen ergeben 2 499, die genannte Summe 5 400. Die Übersetzung druckt die masoretischen Zahlen und vermerkt die Abweichung, statt sie zu flicken.
+@forward
+Esras Beitrag ist weniger eine Reihe von Weissagungen als eine Gestalt. Der zweite Tempel, den dieses Buch baut, ist der der Evangelien, kleiner als Salomos, bei der Grundlegung beweint, in dem Jesus lehrte, den er reinigte und dessen Zerstörung er ankündigte. Die Figur des SCHRIFTGELEHRTEN, der das Gesetz studiert, tut und lehrt, beginnt hier. Und das schwerste Thema, wer dazugehört, öffnet das Neue Testament von der anderen Seite, wenn der Bund genau den Fremden aufgetan wird, von denen Esra 9–10 sich trennte. Esra zusammen mit Ruth zu lesen ist die älteste Art zu spüren, wie lebendig der Streit schon im Alten Testament war.
+@debates
+Vor allem DIE CHRONOLOGIE: Esra vor Nehemia (458) oder nach ihm (398), je nach dem Artaxerxes in Kapitel 7, und die nicht zeitliche Anordnung von Kapitel 4. Die Echtheit der aramäischen URKUNDEN, die die meisten Forscher heute im Kern für echt halten. Das Verhältnis zur Chronik. Der Wert von 1. Esdras. Und die Ethik der Kapitel 9–10, über die die Bibel nicht mit einer Stimme spricht, was diese Seite als Befund nimmt, nicht als Problem, das zu lösen wäre.
