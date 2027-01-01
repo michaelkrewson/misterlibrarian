@@ -1,0 +1,52 @@
+@desc
+Jesaja: der Heilige Israels, der Rest, der Knecht. Titel, Verfasser, Datierung, Aufbau, große Themen und offene Fragen.
+@names
+<span class="bi-heb">יְשַׁעְיָהוּ</span> <span class="bi-tr">Jescha'jahu</span> — „Jehova ist Rettung“, von <em>jascha'</em>, retten, und dem Gottesnamen; dieselben Bestandteile, umgestellt, ergeben Josua und Jesus. Ein passender Name für ein Buch, in dem das Wort <em>jeschu'a</em>, „Rettung“, öfter vorkommt als in allen anderen Propheten zusammen.
+Ἠσαΐας (Ēsaias) — der griechische Jesaja ist eine verhältnismäßig freie Übersetzung, und mehrere seiner Lesarten tragen im Neuen Testament viel Gewicht, vor allem 7:14, wo das hebräische <em>alma</em> („junge Frau“) mit <em>parthenos</em>, „Jungfrau“, wiedergegeben ist, die Lesart, die Matthäus 1:23 zitiert. ⚠ Das Neue Testament zitiert Jesaja häufiger als jedes Buch außer den Psalmen, meist griechisch.
+@tagline
+66 Kapitel, die mit einem Rechtsstreit gegen eine verdorbene Stadt beginnen und mit neuen Himmeln und einer neuen Erde enden: der Prophet des Heiligen Israels, des Restes, des Knechtes und des Kindes, das starker Gott genannt wird.
+@genre
+PROPHETENSPRUCH, ganz überwiegend in DICHTUNG, mit Prosaerzählung an den Gelenkstellen (Kapitel 6-8, 20, 36-39). Die Formen sind die des Rechts und des Gottesdienstes: der Bundesprozess (Kapitel 1), der Weheruf, Fremdvölkersprüche (13-23), Spottlied, Gerichtsrede, Hymnus und, einzigartig, die vier Gottesknechtlieder (42:1-4; 49:1-6; 50:4-9; 52:13-53:12). Es ist die am längsten durchgehaltene Dichtung der hebräischen Bibel; ihre Bilder (Weinberg, Straße, Wasser in der Wüste, Töpfer, der Arm Jehovas) nähren seither die religiöse Sprache des Abendlandes.
+@canon
+Das erste der späteren Propheten im hebräischen Kanon, vor Jeremia und Hesekiel; in christlichen Bibeln der erste der großen Propheten. ⚠ Kein Buch ist handschriftlich so gut bezeugt: Die GROSSE JESAJAROLLE (1QIsa-a) aus Höhle 1 von Qumran ist eine vollständige Abschrift aller 66 Kapitel von etwa 125 v. Chr., tausend Jahre älter als die ältesten vollständigen masoretischen Handschriften; eine zweite (1QIsa-b) und rund zwanzig Fragmente wurden ebenfalls gefunden. Die Rolle weicht in der Schreibung und in Hunderten kleiner Lesarten ab und stimmt in der Sache durchweg überein: die wichtigste Kontrolle, die wir für die Überlieferung der hebräischen Bibel haben.
+@author
+⚠ Die meistumstrittene Frage der alttestamentlichen Forschung. Das Buch nennt JESAJA, den Sohn des Amoz (1:1; 2:1; 13:1), und das Neue Testament zitiert alle seine Teile unter seinem Namen. Seit Döderlein (1775) und vor allem Duhm (1892) teilt die kritische Forschung es meist in drei: Kapitel 1-39 im Wesentlichen vom Propheten des 8. Jahrhunderts; 40-55 („Deuterojesaja“) von einer namenlosen Stimme am Ende des Exils; 56-66 („Tritojesaja“) aus der Zeit nach der Rückkehr. Dafür: Ab Kapitel 40 ist das Exil nicht mehr angedroht, sondern vorbei, Babylon hat Assyrien abgelöst, und KYRUS wird genannt (44:28; 45:1), ein Perserkönig, der anderthalb Jahrhunderte nach Jesaja geboren wurde. Dagegen: der gemeinsame Wortschatz über die Nähte hinweg (vor allem „der Heilige Israels“), der durchlaufende Text der Qumranrolle und der Gebrauch im Neuen Testament. Ehrlich gesagt ist die Frage offen, es geht meist darum, was Prophetie ist, und diese Übersetzung bezieht nicht Partei: Sie druckt das Buch.
+@date
+Das Buch selbst datiert das Wirken des Propheten auf etwa 740-700 v. Chr. (die vier Könige in 1:1, Ussijas Todesjahr in 6:1, die Krise von 734 in Kapitel 7, Sanheribs Belagerung 701 in den Kapiteln 36-37). Wann die späteren Kapitel entstanden, hängt von der Verfasserfrage ab. Im Wesentlichen lag das Ganze lange vor 125 v. Chr. in seiner heutigen Gestalt vor.
+@place
+JERUSALEM, die Stadt des Propheten, ihr Tempel, ihr Palast, ihre Wasserleitungen und ihre Politik; von dort weitet sich der Horizont: Assyrien, Ägypten, Babylon, Moab, Tyrus, die Küstenländer und schließlich „alles Fleisch“.
+@audience
+Ein kleines Königreich, das zwischen Großmächten überleben will, dessen Führer ihre Rettung in Bündnissen suchen (mit Assyrien gegen Syrien, mit Ägypten gegen Assyrien, mit jedem gegen Babylon), dessen Gottesdienst peinlich genau und dessen Gerichte käuflich sind. Jesajas Antwort bleibt gleich: Das Problem sind nicht die Reiche, und die Lösung ist kein Vertrag.
+@structure
+1-12 | JUDA UND JERUSALEM: der eröffnende Rechtsstreit, das Weinberglied (5), Thronvision und Auftrag (6), das Immanuel-Zeichen und die Assyrerkrise (7-8), das Kind, das Wunderbarer Ratgeber, starker Gott heißt (9), und der Spross aus dem Stumpf Isais (11).
+13-23 | SPRÜCHE GEGEN DIE VÖLKER: Babylon, Assyrien, Philistäa, Moab, Damaskus, Kusch, Ägypten, Edom, Arabien, Jerusalem selbst und Tyrus.
+24-27 | Die „JESAJA-APOKALYPSE“: die zerrüttete Erde, das Mahl auf dem Berg, der für immer verschlungene Tod.
+28-35 | WEHERUFE gegen die, die auf Ägypten bauen, und die Straße der Erlösten durch eine blühende Wüste.
+36-39 | PROSA: Sanherib vor den Toren, Hiskias Gebet und die Rettung, seine Krankheit, die Gesandten aus Babylon, denen er die Schatzkammer zeigt.
+40-48 | „TRÖSTET, TRÖSTET MEIN VOLK“: die Unvergleichlichkeit Gottes, der Spott über die Götzen, KYRUS als Hirte und Gesalbter.
+49-55 | DER KNECHT: die Lieder vom Knecht, der Recht bringt, verachtet und „um unserer Vergehen willen“ verwundet wird (52:13-53:12); dann die Einladung an alle Durstigen.
+56-66 | NACH DER RÜCKKEHR: Fremde und Verschnittene aufgenommen, das Fasten, das Gott wählt, das Gnadenjahr (61) und am Ende NEUE HIMMEL UND EINE NEUE ERDE.
+@themes
+DER HEILIGE ISRAELS: der eigene Gottestitel des Buches, rund 25-mal, ein Faden vom ersten bis zum letzten Kapitel. Heiligkeit ist hier nicht sittliche Empfindlichkeit, sondern schieres Anderssein, dessen Nähe gefährlich ist: In Kapitel 6 sagt ein Mensch, er sei verloren.
+RECHT UND GERECHTIGKEIT: <em>mischpat</em> und <em>zedaka</em>, immer wieder verbunden, das Maß, an dem die Stadt in Kapitel 1 gerichtet und in 1:27 erlöst wird. Das Weinberglied sagt es im Wortspiel: Gott wartete auf <em>mischpat</em> und fand <em>mispach</em>, Blutvergießen (5:7).
+VERTRAUEN, UND WORAUF: die politische Frage der Kapitel 7-39: Assyrien, Ägypten, Wagen, Verträge oder Gott. In Ruhe und Vertrauen liegt eure Stärke (30:15).
+DER REST: die wenigen Übriggebliebenen von 1:9, in Kapitel 7 zur Lehre und zum Namen eines Kindes geworden und durch das ganze Buch getragen: Das Gericht beendet die Geschichte nicht, verschont aber die meisten darin nicht.
+DER KNECHT: vier Lieder über eine Gestalt, die Israel ist und zu Israel gesandt wird, die den Völkern Recht bringt, ohne die Stimme zu erheben, und „um unserer Vergehen willen durchbohrt“ ist. Die christliche Lesart sieht darin seit dem Neuen Testament die Mitte des Buches, die jüdische versteht den Knecht meist als Israel selbst. Beide sind alt, beide argumentieren vom Text her.
+NEUE HIMMEL UND EINE NEUE ERDE: Das Buch endet nicht mit einem wiederhergestellten Reich, sondern mit einer neu geschaffenen Welt und der Anbetung allen Fleisches.
+@words
+<em>qedosch Jisrael</em> · der Heilige Israels
+<em>sarid</em> · Entronnener, Rest
+<em>mischpat</em> · Recht
+<em>zedaka</em> · Gerechtigkeit
+<em>echa</em> · wie!
+@people
+Jesaja
+Zion
+Jerusalem
+Juda
+@source
+Aus dem punktierten hebräischen masoretischen Text übersetzt (in der Ausgabe von Mechon-Mamre), mit den Lesarten der großen Jesajarolle, wo sie ins Gewicht fallen. ⚠ Jesajas Hebräisch ist schwer, dicht, anspielungsreich, voller Wortspiele, die keine Übersetzung überstehen (<em>mischpat</em>/<em>mispach</em> in 5:7), und mit Wörtern, die nur hier vorkommen. Die Septuaginta weicht hier stärker ab als in den meisten Büchern, und ihre Entscheidungen, vor allem <em>parthenos</em> in 7:14, haben ihre eigene Geschichte. Die Übersetzung folgt dem masoretischen Text und vermerkt die Alternativen.
+@forward
+Kein Buch außer den Psalmen wird im Neuen Testament öfter zitiert, und keines hat die christliche Sprache über Jesus stärker geprägt. Matthäus nimmt Immanuel aus 7:14 und das Galiläa der Völker aus 9:1-2; alle vier Evangelien führen Johannes den Täufer mit der rufenden Stimme in der Wüste (40:3) ein; Jesus liest in der Synagoge von Nazareth 61:1-2 und sagt, es sei erfüllt; Philippus trifft den Äthiopier beim Lesen von Kapitel 53 und verkündet ihm, von dieser Stelle ausgehend, Jesus. ⚠ Man muss genau sagen, was das entscheidet und was nicht. Die Gottesknechtlieder nennen niemanden beim Namen, und das Judentum liest den Knecht seit der Antike mit gutem Textgrund als Israel (der Knecht heißt in 49:3 ausdrücklich Israel). Das Neue Testament behauptet nicht, die Gleichsetzung liege auf der Hand, sondern sie sei jetzt sichtbar. Diese Bibliothek druckt das Hebräische, vermerkt das Griechische und überlässt dem Leser beides.
+@debates
+Die EINHEIT des Buches: ein Prophet, zwei, drei oder eine Schule, und was die Antwort über Weissagung voraussetzt. Die IDENTITÄT DES KNECHTES: Israel, der Prophet, eine künftige Gestalt oder mehreres zugleich. 7:14: <em>alma</em>, „junge Frau“ oder „Jungfrau“, und galt das Zeichen Ahas in seinem Jahrhundert, einer späteren Erfüllung oder beidem? Der Sinn von 6:9-10, dem Auftrag, das Herz des Volkes zu verfetten, in allen vier Evangelien und der Apostelgeschichte zitiert. Die „APOKALYPSE“ (24-27): früh oder sehr spät? Und die Frage aus Kapitel 1: Verwarfen die Propheten das Opfer oder das Opfer aus blutbefleckten Händen?

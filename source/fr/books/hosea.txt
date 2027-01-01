@@ -1,0 +1,51 @@
+@desc
+Osée : le mariage comme image de l'alliance et l'amour fidèle. Titre, auteur, date, plan, grands thèmes et débats.
+@names
+<span class="bi-heb">הוֹשֵׁעַ</span> <span class="bi-tr">Hoshea</span> — « Il sauve », de <em>yasha'</em>, la racine de Josué, d'Ésaïe et de {jesus}. C'est aussi le nom du DERNIER roi d'Israël (2 Rois 17), sous qui Samarie tomba, et celui que {moise} changea en Josué (Nombres 13:16). ⚠ Le livre en joue en 1:7, où le prophète nommé Salut annonce un salut qui ne viendra ni par l'arc, ni par l'épée, ni par la guerre.
+Ὡσηέ (Hōsēe) — le premier des Douze en grec comme en hébreu, bien que la Septante range les autres autrement. ⚠ Le grec d'Osée est d'une rudesse inhabituelle, signe, croit-on, que le texte hébreu des traducteurs était déjà difficile ; l'hébreu d'Osée est le plus dur des prophètes, peut-être parce qu'il garde un dialecte du nord.
+@tagline
+Un prophète sommé d'épouser une femme volage, de donner à ses trois enfants pour noms la sentence prononcée sur son pays, puis de racheter son épouse : le livre qui a fait du mariage l'image centrale de l'alliance, et le livre de la <em>chesed</em>, l'amour fidèle.
+@genre
+ORACLE PROPHÉTIQUE, presque entièrement en poésie, encadré par deux récits du mariage du prophète (chapitres 1 et 3). Son procédé dominant est la métaphore filée : Israël est une épouse infidèle, une génisse rétive, une colombe sans cervelle, une galette à moitié cuite, la brume du matin, un enfant à qui l'on apprend à marcher ; les images s'empilent et s'abandonnent l'une après l'autre. ⚠ La langue est la plus difficile des prophètes, ramassée, elliptique, pleine de formes rares ; les versions anciennes sont souvent en désaccord, et la traduction dit ses incertitudes.
+@canon
+Premier des DOUZE (les petits prophètes), que le canon hébreu compte pour un seul livre, après Ézéchiel. On en a trouvé des fragments à Qumrân, dont un commentaire (4QpHos). Sa première place tient sans doute plus à la longueur qu'à la date ; on tient généralement Amos pour un peu plus ancien.
+@author
+OSÉE, fils de Beéri, un homme du nord : le seul prophète écrivain qui fût lui-même du royaume du nord et qui lui ait parlé. On ne sait rien de lui hors de son mariage, et on ne le sait que parce qu'il est devenu le message. ⚠ Le livre fut conservé en JUDA après la chute du nord, ce que montre son édition : le titre le date par quatre rois de Juda, et quelques passages (1:7 surtout) parlent de Juda avec une chaleur que le reste n'a pas. La part d'Osée et celle de la main qui l'a sauvé reste une question ouverte.
+@date
+Des dernières années de JÉROBOAM II (mort vers 747 av. J.-C.) jusqu'au chaos qui suivit (quatre des six rois suivants furent assassinés) et jusqu'à la chute de SAMARIE en 722, ou tout près. Le livre connaît la guerre syro-éphraïmite et la diplomatie fébrile entre l'Assyrie et l'Égypte ; il ne décrit pas la chute.
+@place
+LE ROYAUME DU NORD : Samarie, Béthel (qu'Osée appelle Beth-Aven, « maison de malheur »), Guilgal, Mitspa, le Thabor, Sichem, Galaad, la vallée de Jizréel, la plaine d'Akor. Jérusalem y est à peine présente : c'est le tableau le plus complet que la Bible donne du nord vu de l'intérieur.
+@audience
+Une société prospère, religieuse et condamnée : le royaume du nord à son apogée économique, avec ses sanctuaires, ses prêtres actifs et, dit Osée, aucune connaissance de Dieu. Son grief n'est pas qu'on ait cessé d'adorer, mais que le culte et la politique soient deux formes de la même infidélité.
+@structure
+1 | LE MARIAGE ET LES ENFANTS : Gomer, et trois noms qui sont des sentences : Jizréel, Lo-Rouhama (Non-graciée), Lo-Ammi (Pas-mon-peuple). ⚠ Onze versets ici ; l'hébreu compte 1:10-11 comme 2:1-2. Ces deux versets retournent la sentence : les reniés sont appelés fils d'un Dieu vivant.
+2 | LE PROCÈS CONTRE L'ÉPOUSE : l'accusation, la mise à nu, la haie d'épines, puis, sans transition, Dieu qui va la séduire, la mener au désert et parler à son cœur, la vallée d'Akor comme porte d'espérance, et les trois noms renversés.
+3 | « VA ENCORE, AIME UNE FEMME » : le prophète l'achète pour quinze pièces d'argent et de l'orge et lui dit d'attendre ; ainsi Israël attendra longtemps sans roi ni sacrifice.
+4-8 | LE RÉQUISITOIRE : « ni vérité, ni bonté, ni connaissance de Dieu dans le pays » (4:1) ; des prêtres qui vivent du péché du peuple, une nation comme une galette non retournée, des rois faits et défaits sans Dieu.
+9-13 | LA SENTENCE : la gloire d'Éphraïm s'envole comme un oiseau, le veau de Samarie est brisé, « ils sèment le vent, et ils moissonneront la tempête » (8:7).
+11 | LE TOURNANT AU CENTRE : « Quand Israël était un jeune garçon, je l'aimais » ; Dieu lui a appris à marcher, et ne peut se résoudre à le livrer. Le passage le plus déchirant des prophètes.
+14 | « REVIENS » : le dernier chapitre est une invitation et une promesse : Dieu guérira leur infidélité et sera comme la rosée pour Israël.
+@themes
+LE MARIAGE COMME ALLIANCE : l'image commence ici. Jérémie, Ézéchiel 16 et 23, Ésaïe 54 et le langage nuptial du Nouveau Testament en descendent, avec sa férocité comme avec sa tendresse.
+CHESED, l'amour fidèle, le mot sur lequel tourne le livre : « Car c'est la bonté que je désire, et non le sacrifice ; et la connaissance de Dieu plutôt que les holocaustes » (6:6), cité deux fois par {jesus} dans Matthieu pour défendre des gens que les dévots avaient écartés.
+LA CONNAISSANCE DE DIEU : non une information mais une intimité, celle d'un époux. « Mon peuple est retranché faute de connaissance » (4:6) ne se plaint pas d'ignorance mais d'éloignement.
+LE CONFLIT EN DIEU MÊME : le chapitre 11 le dit tout net : le cœur de Dieu est bouleversé. Le livre ne résout ni le jugement en miséricorde ni la miséricorde en jugement ; il laisse les deux dans la même voix.
+DES NOMS QUI SONT DES SENTENCES : trois enfants portant un verdict à travers un village pendant des années, puis les verdicts renversés.
+LA POLITIQUE COMME INFIDÉLITÉ : Israël « a payé des amants » (8:9), courant entre l'Assyrie et l'Égypte.
+@words
+<em>zenunim</em> · prostitution
+<em>ammi</em> · mon peuple
+<em>ot u-mofet</em> · signe et prodige
+<em>chesed</em> · bonté fidèle
+<em>yasha'</em> · sauver
+@people
+Osée
+Gomer
+Jizréel
+Samarie
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre). ⚠ L'hébreu d'Osée passe pour le plus difficile de la Bible, ramassé et riche en mots rares, et les écarts fréquents de la Septante montrent que le texte était déjà dur dans l'Antiquité. Le chapitre 1 a au verset 6 une proposition réellement partagée (« pardonner » ou « emporter ») et au verset 9 une autre où les versions suppléent un mot (« Dieu ») que l'hébreu n'a pas. La traduction imprime ce qui est là et signale ce qui n'y est pas.
+@forward
+Osée atteint le Nouveau Testament de trois façons qu'il vaut la peine de distinguer. (1) CITÉ DIRECTEMENT : 6:6 deux fois sur les lèvres de {jesus} (Matthieu 9:13 ; 12:7) ; 11:1, « d'Égypte j'ai appelé mon fils », appliqué à l'enfant {jesus} en Matthieu 2:15 : verset qui chez Osée désigne clairement l'exode et que Matthieu lit comme un modèle, non une prédiction, ce que la bibliothèque dit sans l'aplanir. (2) LES NOMS RENVERSÉS de 1:9 et 2:23, cités en Romains 9:25-26 et repris en 1 Pierre 2:10, appliquent aux non-Juifs une promesse faite au royaume du nord. (3) L'IMAGE : tout usage du mariage pour la relation entre Dieu et son peuple dans le Nouveau Testament remonte à Osée, jusqu'à son trait le plus dur : c'est l'offensé qui va payer pour ravoir l'autre.
+@debates
+LE MARIAGE : littéral, rétrospectif, visionnaire ou cultuel, débat aussi vieux que les rabbins et les Pères, que rien dans le texte ne tranche. La femme du CHAPITRE 3 est-elle Gomer ou une autre ? L'hébreu se tait. Quelle part d'ÉDITION JUDÉENNE, et 1:7 est-il d'Osée ? Comment lire l'usage de 11:1 par Matthieu, Osée parlant sans équivoque de l'exode ? Enfin le texte : dans un livre d'apparence si abîmée, faut-il corriger ? La réponse ici est presque jamais : imprimer l'hébreu et dire quand il est difficile.

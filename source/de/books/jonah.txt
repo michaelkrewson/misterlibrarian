@@ -1,0 +1,49 @@
+@desc
+Jona: der fliehende Prophet und das Erbarmen über Ninive. Titel, Verfasser, Datierung, Aufbau, Themen und Debatten.
+@names
+<span class="bi-heb">יוֹנָה</span> <span class="bi-tr">Jona</span> — „Taube“; der Prophet ist „Jona, Sohn Amittais“, ein Name von <em>emet</em>, „Wahrheit, Treue“. Der Ausreißer heißt also ganz ernsthaft „Taube, Sohn der Treue“. ⚠ Die Taube ist auch der Vogel, den Noah über die Flut sandte, und ein Sinnbild Israels: passend für ein Buch voller Meer über den einen Israeliten, der nicht fliegen wollte, wohin man ihn schickte.
+Ἰωνᾶς (Iōnas) — die Septuaginta stellt ihn an die sechste Stelle der Zwölf. ⚠ In den Evangelien erscheint der Name im „Zeichen Jonas“: drei Tage und Nächte im Fisch, gelesen als Grablegung und Auferweckung Jesu, und Ninives Buße als Beschämung (Matthäus 12:39-41; Lukas 11:29-32).
+@tagline
+Der Außenseiter der Zwölf: kein Spruchbuch, sondern eine GESCHICHTE, und das einzige Prophetenbuch, dessen Prophet nicht gehorcht. Nach Osten gesandt, um Ninive, die große Feindesstadt, zu warnen, flieht Jona nach Westen; heidnische Seeleute beten besser als er, ein großer Fisch verschlingt ihn, eine ganze Stadt büßt besser als er, und am Ende zürnt er, dass Gott barmherzig war. Vier Kapitel gegen den Gedanken, Gottes Mitleid ende an Israels Grenze.
+@genre
+PROSAERZÄHLUNG, die große Ausnahme unter den Zwölf. Das Buch enthält eine einzige Predigtzeile (fünf hebräische Wörter, 3:4), sonst reine Handlung: Flucht, Sturm, Fisch, Stadt, Staude. ⚠ Die Gattung ist die größte Streitfrage. Viele lesen eine bewusste SATIRE oder PARABEL (alles überlebensgroß und leicht absurd: eine Stadt von drei Tagereisen, ein König, der selbst das Vieh fasten lässt, ein über seinen Erfolg wütender Prophet), deren Spitze den Leser trifft. Die traditionelle Lesart nimmt es als GESCHICHTE. Die Bibliothek nennt beides, ohne abzustimmen, und merkt an, dass das Buch in jedem Fall dasselbe LEHRT.
+@canon
+Das FÜNFTE der ZWÖLF in hebräischer Folge, die als ein Buch zählen. Vier kurze Kapitel. ⚠ Der Vers vom großen Fisch ist in vielen Bibeln 1:17, im Hebräischen 2:1; diese Seite folgt der ersten Zählung. In der Synagoge wird Jona am Nachmittag von Jom Kippur ganz gelesen: das Buch der zweiten Chance am Tag, an dem es darum geht.
+@author
+Unbekannt und fast sicher NICHT der Prophet, von dem es handelt. Das Buch spricht von Jona in der dritten Person als Gestalt der Vergangenheit; der historische Jona (2. Könige 14:25) ist ein nördlicher Prophet des 8. Jahrhunderts, während Sprache, Blickwinkel und das sagenhafte Ninive die meisten Forscher auf einen NACHEXILISCHEN Verfasser führen, der unter dem alten Namen schreibt. Die Tradition schreibt es Jona selbst zu. So oder so ein Meister knappen, ironischen Erzählens.
+@date
+⚠ ZWEI Daten, die sich nicht widersprechen. DER PROPHET lebte im 8. Jahrhundert (um 780 v. Chr., unter Jerobeam II.). DAS BUCH wird meist Jahrhunderte später, nach dem Exil, angesetzt: Sein Anliegen ist nicht mehr Assyrien, sondern ein enger Nationalismus, den die zurückgekehrte Gemeinde verlernen musste, und Ninive (612 gefallen) ist eine fast märchenhafte „große Stadt“. Eine Minderheit datiert ins 8. Jahrhundert.
+@place
+Das MEER und der Weg nach Osten. Jona soll nach NINIVE am Tigris; er flieht nach TARSCHISCH, dem fernen Hafen im Westen, und geht in JOPPE an Bord. Er stammte aus GAT-HEFER in Galiläa. Der eigentliche Schauplatz ist die Kluft zwischen Gottes Auftrag und Jonas Weg.
+@audience
+Israel, und zwar das, das Gottes Erbarmen für seinen Besitz hielt. Das Buch ist für Leser, die Ninives Untergang bejubeln würden: Es bringt sie auf Jonas Seite und lässt sie im letzten Kapitel entdecken, dass diese Seite unhaltbar ist. Die Schlussfrage bleibt offen.
+@structure
+1 | FLUCHT UND STURM: Jona flieht zur See; Gott wirft einen Sturm; heidnische Seeleute beten, losen und werfen ihn schließlich über Bord, das Meer wird still; sie verehren den Gott, vor dem Jona floh.
+2 | DAS GEBET IM FISCH: ein Dankpsalm aus der Tiefe; der Fisch speit ihn ans Land.
+3 | NINIVE KEHRT UM: Neu gesandt, predigt Jona eine Zeile, „Noch vierzig Tage, und Ninive wird zerstört“, und die ganze Stadt, König und Vieh, hüllt sich in Sacktuch; Gott lässt das Unheil reuen.
+4 | DER STREIT AUF DEM HÜGEL: Jona, wütend über die Gnade, will sterben; Staude, Wurm und Wind belehren ihn; das Buch endet mit Gottes unbeantworteter Frage, ob er sich dieser großen Stadt und ihres Viehs nicht erbarmen solle.
+@themes
+DAS ERBARMEN ERREICHT DEN FEIND: der Skandal, auf dem alles ruht. Ninive ist Assyrien, Israels künftiger Zerstörer, und Gott verschont es; die Seeleute bekehren sich, ehe man ihnen predigt.
+DER WIDERWILLIGE, GEKRÄNKTE PROPHET: Jesaja sagt „sende mich“, Jeremia wird überwältigt, Jona läuft davon; andere klagen, dass niemand hört, Jona tobt, dass alle hören. Ein Spiegel für eine Frömmigkeit, die ihre Feinde lieber vernichtet als gerettet sähe.
+„WER WEISS?“: die schmale Hoffnung läuft als Kehrreim, beim Kapitän (1:6) und beim König (3:9). Der Gott des Buches ist der, den sie erhoffen, gnädig und langsam zum Zorn (4:2), was Jona als VORWURF zitiert.
+HINAB UND HINAUF: nach Joppe, ins Schiff, in den Laderaum, ins Meer, bis zu den Wurzeln der Berge; erst der Fisch kehrt es um. Hinab ist die Flucht, hinauf die Rückkehr.
+DIE OFFENE FRAGE: Das Buch endet mit einer Frage Gottes ohne Antwort; der Leser behält sie.
+@words
+<em>gadol</em> · groß
+<em>jarad</em> · hinabsteigen
+<em>hetil</em> · werfen
+<em>jare</em> · fürchten
+<em>ra'a</em> · Böses, Unheil
+<em>dag gadol</em> · großer Fisch
+@people
+Jona
+Ninive
+Tarschisch
+Joppe
+Gat-Hefer
+@source
+Aus dem punktierten hebräischen masoretischen Text übersetzt (in der Ausgabe von Mechon-Mamre), mit der üblichen Zählung (der große Fisch in 1:17, hebräisch 2:1). Das Hebräisch ist klar, flott und voll bewusster Wiederholungen („groß“, „hinab“, „werfen“, „Böses“, „fürchten“, „bestellen“), die die Übersetzung bewahrt, weil die Wiederholung die Kunst ist. Die Schwierigkeiten sind literarisch, nicht sprachlich. Der Psalm in Kapitel 2 ist ältere, dichtere Poesie in der Prosa.
+@forward
+Jona ist das alttestamentliche Buch, auf das Jesus sich am deutlichsten bezieht. ⚠ Das „ZEICHEN JONAS“ ist seine Antwort an die Wunderforderer: Wie Jona drei Tage und drei Nächte im Bauch des Fisches war, so der Menschensohn im Herzen der Erde (Matthäus 12:40). Dazu die Rüge: Die Männer von Ninive werden im Gericht gegen dieses Geschlecht auftreten, denn sie kehrten um, und hier ist mehr als Jona (Matthäus 12:41). Und aus Joppe, Jonas Hafen, kommt die Vision, die Petrus zu den Nichtjuden schickt (Apostelgeschichte 10).
+@debates
+DIE GATTUNG: Geschichte, Parabel, Satire oder Lehrnovelle (die Forschung neigt zunehmend zu Satire oder Parabel; die historische Lesart besteht fort). DIE DATIERUNG: 8. Jahrhundert oder nachexilisch. DER FISCH: Ereignis, Sinnbild von Exil und Heimkehr oder Märchenmotiv; und sein merkwürdiger Geschlechtswechsel zwischen 1:17 und 2:1. „Werft mich ins Meer“: Buße, Opfer oder Todeswunsch? Und das offene Ende: Antwortet Jona je, und der Leser?
