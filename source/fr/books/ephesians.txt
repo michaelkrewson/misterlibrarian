@@ -1,0 +1,49 @@
+@desc
+Éphésiens : une humanité nouvelle en Christ et l'armure de Dieu. Auteur, date, plan, grands thèmes et débats.
+@names
+Πρὸς Ἐφεσίους (Pros Ephesious) — « Aux Éphésiens », ⚠ et le titre est peut-être faux. Les mots « à Éphèse » en 1:1 MANQUENT dans les plus anciens manuscrits (P46, première main du Vaticanus et du Sinaiticus) ; Marcion, au IIe siècle, connaissait cette lettre comme adressée à LAODICÉE. Le plus probable est une lettre circulaire, l'adresse laissée au porteur.
+@tagline
+Ni crise, ni adversaires, ni salutation personnelle : une lettre qui commence avant la fondation du monde et finit par l'armure d'un soldat, et dont le sujet est l'humanité unique et nouvelle que Dieu fait de deux.
+@genre
+UNE LETTRE par la forme, plutôt une MÉDITATION ou une homélie circulaire. Son grec est liturgique : longues phrases (1:3-14 n'en forme qu'une, la plus longue du Nouveau Testament), synonymes entassés, cadences de prière.
+@canon
+DIXIÈME livre du Nouveau Testament et l'une des quatre « lettres de la captivité » (avec Philippiens, Colossiens et Philémon). Influence immense et discrète : « c'est par grâce que vous êtes sauvés » (2:8), « un seul Seigneur, une seule foi, un seul baptême » (4:5), les devoirs domestiques, l'armure de Dieu.
+@author
+⚠ DISPUTÉ, la question d'auteur la plus vive parmi les lettres de Paul. La lettre le nomme deux fois (1:1 ; 3:1) et l'Église ancienne n'en doutait pas. Mais une grande partie de la recherche relève un style différent, un parallélisme étroit avec les COLOSSIENS avec des sens déplacés, « l'assemblée » au sens universel et des apôtres vus comme un fondement déjà posé (2:20). D'autres répondent qu'une circulaire écrite à loisir en prison diffère d'une lettre de crise. La bibliothèque rapporte les deux et ne vote pas.
+@date
+Vers 60-62 si Paul l'écrivit, de la captivité à Rome (« ambassadeur, chargé d'une chaîne », 6:20), portée avec Colossiens et Philémon par Tychique. Si elle vient d'un disciple, dans les années 80 ou 90.
+@place
+Rome, selon l'opinion traditionnelle ; certains préfèrent une détention à Césarée ou Éphèse.
+@audience
+⚠ Incertain, à dessein dans l'hypothèse circulaire : des assemblées de la province d'Asie. La lettre dit deux fois que l'auteur a seulement ENTENDU parler de leur foi (1:15 ; 3:2) et ne salue personne, extraordinaire pour une ville où Paul passa trois ans.
+@structure
+1:1–2:22 | Ce que Dieu a fait : la grande bénédiction, la prière pour le VOIR, les morts rendus à la vie, le mur abattu.
+3:1–21 | Le mystère dévoilé : les nations cohéritières du même corps, et la prière pour connaître l'amour qui surpasse la connaissance.
+4:1–5:20 | Marchez dignement : un seul corps, les dons, le vieil homme dépouillé, imitez Dieu.
+5:21–6:9 | Les devoirs domestiques : femmes et maris (image du Christ et de l'assemblée), enfants, esclaves et maîtres.
+6:10–24 | L'armure de Dieu et une conclusion qui ne nomme que Tychique.
+@themes
+LE PLAN COSMIQUE : « réunir toutes choses sous un seul chef en Christ » (1:10).
+UNE HUMANITÉ NOUVELLE faite de deux, le mur de séparation abattu : cœur pratique de la lettre.
+L'ASSEMBLÉE, CORPS du Christ et sa plénitude, prise comme un tout.
+LA GRÂCE, qui interdit de se vanter.
+LES LIEUX CÉLESTES, expression propre à cette lettre : là sont les bénédictions, le trône du Christ et les puissances à combattre.
+MARCHER : la seconde moitié montre comment le plan cosmique change un mardi ordinaire.
+@words
+<em>proorizō</em> · destiner d'avance
+<em>mystērion</em> · mystère
+<em>anakephalaioō</em> · réunir sous un chef
+<em>plērōma</em> · plénitude
+<em>arrabōn</em> · arrhes
+<em>sphragis</em> · sceau
+<em>apolytrōsis</em> · rédemption
+<em>ekklēsia</em> · assemblée
+@people
+Paul
+{jesus}
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. ⚠ La question textuelle majeure est au premier verset : « à Éphèse » manque dans P46 et dans la première main du Vaticanus et du Sinaiticus ; la traduction l'imprime entre CROCHETS. Le chapitre 1 porte aussi la plus longue phrase du Nouveau Testament (v. 3-14), que toutes les versions découpent, celle-ci comprise.
+@forward
+Les Éphésiens ont du Christ la vue la plus haute et la plus large. En lui nous avons été choisis « avant la fondation du monde » (1:4) ; en lui Dieu veut tout réunir (1:10) ; relevé, assis « bien au-dessus de toute domination » (1:21), tête du corps ; il est notre paix, qui des deux n'a fait qu'un (2:14) ; l'époux dont l'amour pour l'assemblée est le modèle du mariage (5:25).
+@debates
+L'AUTEUR, et le rapport aux COLOSSIENS. L'ADRESSE : Éphèse, Laodicée ou un blanc. Si « destinés d'avance » vise des individus ou un dessein collectif. Le sens de la « plénitude » (1:23). Et les DEVOIRS DOMESTIQUES (5:21-6:9), « les femmes à leur propre mari » lu avec « vous soumettant les uns aux autres », et l'absence de condamnation de l'esclavage : questions que la bibliothèque dit sans les lisser.

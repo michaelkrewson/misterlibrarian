@@ -1,0 +1,45 @@
+@desc
+Judasbrief: für den überlieferten Glauben kämpfen, und zwei Bücher außerhalb der Bibel. Verfasser und Debatten.
+@names
+Ἰούδα (Iouda) — „Von Judas“: <em>Ioudas</em>, derselbe Name wie Juda und Judas. Der Verfasser nennt sich „Bruder des Jakobus“ und nur Sklave des Herrn.
+@tagline
+Der heftigste kurze Brief des Neuen Testaments: ein Kapitel zum „Kampf für den Glauben“, berühmt, weil er zwei Bücher zitiert, die nicht in der Bibel stehen.
+@genre
+Ein allgemeiner WARNBRIEF: fünfundzwanzig Verse Polemik, eine Kette von Gerichtsbeispielen und einer der größten Lobpreise der Schrift.
+@canon
+Einer der sieben „katholischen“ Briefe vor der Offenbarung. Sein Platz war umstritten, auch wegen der außerkanonischen Quellen.
+@author
+JUDAS, „Sklave Jesu Christi und Bruder des Jakobus“ (V. 1): Der Hinweis auf Jakobus den Gerechten weist ihn als weiteren Bruder des Herrn aus (Markus 6:3). Eine Minderheit denkt an einen unbekannten Judas.
+@date
+Umstritten, oft um 65-80.
+@place
+Unbekannt. Die jüdischen Beispiele (Auszug, gefallene Engel, Henoch, Mose, Korach) deuten auf einen Judenchristen im östlichen Mittelmeerraum.
+@audience
+Gemeinden, von innen bedroht: „Gewisse Menschen haben sich eingeschlichen“, machen Gnade zur Ausschweifung und verleugnen den Herrn (V. 4).
+@structure
+1-4 | Gruß und Anlass: „für den ein für alle Mal überlieferten Glauben kämpfen“.
+5-16 | Die Anklage: Wüste, Engel, Sodom; Kain, Bileam, Korach; Henochs Weissagung.
+17-23 | Die Mahnung: gedenken, beten, Schwankende retten.
+24-25 | Der Lobpreis.
+@themes
+KAMPF FÜR DEN GLAUBEN, ein für alle Mal (<em>hapax</em>) übergeben.
+GERICHT über die Gottlosen.
+GNADE zur Ausschweifung verkehrt.
+BARMHERZIGKEIT mitten in der Warnung.
+JÜDISCHE ÜBERLIEFERUNG (Himmelfahrt Moses, 1. Henoch).
+@words
+<em>hapax</em> · ein für alle Mal
+<em>despotēs</em> · Gebieter
+<em>aselgeia</em> · Ausschweifung
+<em>agapē</em> · Liebe
+@people
+Henoch
+der Erzengel Michael
+Bileam
+Sodom
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Kraftvolles Griechisch voller Dreiergruppen. Zwei Textfragen: „JESUS“ (statt „der Herr“) rettet das Volk aus Ägypten (V. 5), nach den ältesten Zeugen übernommen; und V. 22-23, wo die Handschriften nicht zu vereinbaren sind.
+@forward
+Christus rahmt den Brief: Die Leser sind „für Jesus Christus bewahrt“, erwarten seine Barmherzigkeit, und alles endet „durch Jesus Christus, unseren Herrn“. Die bekämpfte Lehre verleugnet „unseren einzigen Gebieter und Herrn“ (V. 4).
+@debates
+Die AUSSERKANONISCHEN QUELLEN: die Himmelfahrt Moses (V. 9) und 1. Henoch als Weissagung zitiert (V. 14-15), was manche frühe Kirchen irritierte. Das Verhältnis zu 2. PETRUS 2. Daran hängen Verfasser und Datum.

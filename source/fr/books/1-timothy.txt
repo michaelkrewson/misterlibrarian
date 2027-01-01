@@ -1,0 +1,49 @@
+@desc
+1 Timothée : l'ordre dans l'assemblée et la saine doctrine. Auteur, date, plan, grands thèmes et débats.
+@names
+Πρὸς Τιμόθεον Α (Pros Timotheon A) — « À Timothée, 1 », première de deux lettres au jeune lieutenant de Paul, laissé à la tête de l'assemblée d'Éphèse.
+@tagline
+La première des trois lettres PASTORALES : un manuel pour tenir une assemblée contre un faux enseignement, et, avec les deux autres, celle dont l'attribution à Paul est la plus discutée. Elle porte l'évangile en une phrase, « Christ Jésus est venu dans le monde pour sauver des pécheurs ».
+@genre
+UNE LETTRE par la forme, un manuel de DISCIPLINE d'Église par la substance : faire taire les faux docteurs, la prière publique, les qualités d'un surveillant et d'un serviteur, les veuves, les anciens, les esclaves, les riches, avec des éclats soudains de confession de foi.
+@canon
+QUINZIÈME livre du Nouveau Testament et première des pastorales (1-2 Timothée, Tite). ⚠ La question de leur auteur commun est moderne.
+@author
+Nommé PAUL, mais c'est le grand débat d'attribution. ⚠ La majorité des critiques tient les pastorales pour pseudonymes : vocabulaire en partie absent ailleurs, style plus formulaire, une Église plus organisée, des voyages impossibles à caser dans les Actes. Pour Paul : un secrétaire libre, un sujet nouveau, un homme âgé, des détails difficiles à inventer, et une libération après Actes 28. La bibliothèque rapporte les deux et ne vote pas.
+@date
+Vers 62-66 dans la lecture traditionnelle ; 90-110 selon la majorité critique. La date découle de l'auteur.
+@place
+Adressée à ÉPHÈSE, où Timothée est resté (1:3), par un auteur en route pour la MACÉDOINE.
+@audience
+TIMOTHÉE, de mère juive et de père grec, de Lystre, compagnon de Paul, assez jeune pour qu'on doive dire de ne pas mépriser sa jeunesse (4:12). Derrière lui, l'assemblée, troublée par un enseignement spéculatif, féru de loi et ascétique (4:3).
+@structure
+1:1–20 | La charge : arrêter les faux docteurs ; Paul, le premier des pécheurs sauvés.
+2:1–15 | Le culte : prier pour tous ; « un seul médiateur » ; hommes et femmes.
+3:1–16 | Surveillants et serviteurs, et un fragment d'hymne.
+4:1–16 | Contre l'apostasie à venir ; s'exercer à la piété.
+5:1–6:2 | Soins pastoraux : veuves, anciens, esclaves.
+6:3–21 | L'amour de l'argent, « garde le dépôt ».
+@themes
+LA SAINE DOCTRINE, métaphore médicale qui traverse les trois pastorales.
+L'ORDRE DE L'ÉGLISE : premières qualités écrites pour les surveillants et les serviteurs.
+DIEU NOTRE SAUVEUR, qui veut que tous les hommes soient sauvés (2:4).
+LES PAROLES DIGNES DE FOI, formules propres à ces lettres.
+LA PIÉTÉ (<em>eusebeia</em>), religion ordonnée et visible.
+L'ARGENT : « l'amour de l'argent est une racine de tous les maux » (6:10).
+@words
+<em>sōtēr</em> · sauveur
+<em>hygiainō</em> · être sain
+<em>heterodidaskaleō</em> · enseigner autrement
+<em>oikonomia</em> · intendance
+<em>makrothymia</em> · longue patience
+<em>ekklēsia</em> · assemblée
+@people
+Paul
+Timothée
+{jesus}
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. Deux leçons notables : en 1:4, « intendance » (<em>oikonomia</em>) et non « édification » ; en 1:17, « seul Dieu » sans « sage ». ⚠ La grande question est celle de l'auteur ; le mot le plus disputé est <em>arsenokoitēs</em> (1:10), forgé d'après le Lévitique, dont la note expose la philologie sans trancher l'application moderne.
+@forward
+Le Christ paraît surtout en confessions : venu « pour sauver des pécheurs » (1:15), « un seul médiateur » qui s'est donné en rançon (2:5-6), « manifesté dans la chair, justifié dans l'esprit » (3:16). Et 6:14-16 place sa manifestation dans la plus grande doxologie de la lettre. On y trouve peu de l'exposé de la croix des Romains : la foi est un « dépôt » à garder.
+@debates
+L'AUTEUR des pastorales, question la plus lourde du corpus paulinien. Le faux enseignement d'Éphèse, connu par la seule réplique. Le sens d'<em>arsenokoitēs</em>. Les consignes sur les femmes (2:11-15) et l'organisation des charges. La bibliothèque rapporte les positions et ne vote pas.

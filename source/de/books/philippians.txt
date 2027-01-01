@@ -1,0 +1,51 @@
+@desc
+Philipperbrief: Freude in Ketten und der Christushymnus. Verfasser, Datum, Aufbau, große Themen und offene Fragen.
+@names
+Πρὸς Φιλιππησίους (Pros Philippēsious) — „An die Philipper“, die Gemeinde einer römischen KOLONIE in Mazedonien, nach Philipp II. benannt und nach der Schlacht von 42 v. Chr. mit Veteranen neu besiedelt. Ihr Bürgerstolz erklärt, warum Paulus nur sie auffordert, als BÜRGER würdig der guten Botschaft zu leben.
+@tagline
+Ein Dankbrief für Geld, in Ketten geschrieben, der sechzehnmal von FREUDE spricht und einen der ältesten christlichen Hymnen enthält: das Herzlichste, was Paulus schrieb, an die eine Gemeinde, die ihm nie Kummer machte.
+@genre
+EIN BRIEF, am nächsten einem echten FREUNDSCHAFTSBRIEF nach antiken Regeln: Dank, Nachrichten, Beruhigung, Sehnsucht. Zugleich eine QUITTUNG: Die Philipper hatten mehrmals Geld geschickt, und Kapitel 4 bestätigt endlich den Empfang.
+@canon
+Das ELFTE Buch des Neuen Testaments und einer der Gefangenschaftsbriefe. Vor allem zitiert man den Hymnus 2:6-11, sehr wahrscheinlich ein älteres christliches Gedicht, also eines der ältesten Christusbekenntnisse, älter als jedes Evangelium.
+@author
+PAULUS, unbestritten, mit TIMOTHEUS, und OHNE Aposteltitel: „Paulus und Timotheus, Sklaven Christi Jesu.“ Hier gab es nichts zu verteidigen.
+@date
+Um 60-62 nach herkömmlicher Lesart, aus der römischen Haft („im ganzen Prätorium“, 1:13; „aus dem Haus des Kaisers“, 4:22). ⚠ Da Prätorium jeden Statthaltersitz meinen kann, wurden auch Ephesus und Cäsarea vorgeschlagen, was den Brief in die Mitte der 50er Jahre rückte.
+@place
+Rom nach herkömmlicher Sicht.
+@audience
+Die Gemeinde in PHILIPPI, die erste, die Paulus in Europa gründete (Apostelgeschichte 16), nach einem nächtlichen Gesicht: Lydia, die Purpurhändlerin, ein Exorzismus, Schläge, Gefängnis, Erdbeben, sich entschuldigende Beamte. Zehn Jahre blieb das Verhältnis herzlich: Sie schickten Epaphroditus mit Geld, und er wäre dabei beinahe gestorben.
+@structure
+1:1-11 | Dank und Gebet: Freude, Teilhabe und eine Liebe, die an URTEILSKRAFT wachse.
+1:12-26 | Paulus' Lage: Ketten, die dem Evangelium nützen, Rivalen, und ein Mann zwischen Leben und Sterben.
+1:27-2:18 | Würdig als Bürger leben; Demut; der HYMNUS.
+2:19-30 | Timotheus und Epaphroditus.
+3:1-4:1 | Gegen das Vertrauen auf das Fleisch: alles für Verlust gehalten, und „unser Bürgerrecht ist im Himmel“.
+4:2-23 | Evodia und Syntyche; „Freut euch“; die Genügsamkeit; endlich die Quittung.
+@themes
+FREUDE, dichter als sonst bei Paulus, aus einem Gefängnis in Erwartung eines Todesurteils.
+TEILHABE (koinōnia), mit Geld hinter dem Wort.
+DEMUT und die Gesinnung Christi als Weg aus Streit.
+BÜRGERRECHT: Die wahre Heimat ist im Himmel.
+GENÜGSAMKEIT, „sei es durch Leben, sei es durch Tod“.
+LEIDEN als Geschenk (1:29).
+@words
+<em>chara</em> · Freude
+<em>koinōnia</em> · Teilhabe
+<em>doulos</em> · Sklave
+<em>episkopos</em> · Aufseher
+<em>diakonos</em> · Diener
+<em>apokaradokia</em> · sehnliche Erwartung
+<em>politeuomai</em> · als Bürger leben
+<em>splanchna</em> · herzliches Erbarmen
+@people
+Paulus
+Timotheus
+Jesus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Der Text ist sicher; nur die Reihenfolge der Verse 16-17 weicht in der byzantinischen Überlieferung ab. Die eigentlichen Fragen sind literarisch: Ist 2:6-11 ein zitierter Hymnus (weithin angenommen), und zeigt der Bruch in 3:1 die Naht zweier oder dreier Schreiben?
+@forward
+Der Philipperbrief hat die höchste Christologie des Paulus, als Gedicht. Christus, „in Gottes Gestalt“, betrachtete die Gleichheit mit Gott nicht als Beute, entäußerte sich, nahm Sklavengestalt an, war gehorsam bis zum Tod am Kreuz, wurde dann erhöht und bekam den Namen, vor dem sich jedes Knie beugt, was Jesaja 45:23 von Jehova sagt. Kapitel 1 gibt die persönliche Seite: „Leben ist Christus und Sterben Gewinn.“
+@debates
+VON WO der Brief kam und also wann. Ist er EIN Brief oder mehrere (3:1)? Ist 2:6-11 ein Hymnus, und heißt das Wort in 2:6, dass er eine Gleichheit nicht RAUBTE, die er nicht hatte, oder an der, die er hatte, nicht FESTHIELT, eines der folgenreichsten Wörter des Neuen Testaments? Worüber Evodia und Syntyche stritten und wer der „treue Gefährte“ von 4:3 ist. Die Bibliothek berichtet und stimmt nicht ab.

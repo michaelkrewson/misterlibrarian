@@ -1,0 +1,43 @@
+@desc
+3 Jean : Gaïus, Diotrèphe et l'hospitalité. Auteur, date, plan, grands thèmes et débats.
+@names
+Ἰωάννου Γʹ (Iōannou G) — « De Jean, 3 ». Aucun nom d'auteur : seulement « l'ancien ».
+@tagline
+Un billet privé de « l'ancien » à un certain Gaïus : l'éloge d'un hôte, la mise en garde contre un homme qui aime être le premier, et un voyageur recommandé, dans le plus petit nombre de mots grecs de toute la Bible.
+@genre
+Une lettre personnelle, le document le plus privé de l'Écriture : un seul destinataire, une situation locale précise.
+@canon
+Épître « catholique », avec 2 Jean parmi les livres reçus le plus lentement.
+@author
+« L'ancien », comme en 2 Jean : l'apôtre ou « Jean l'Ancien ». Les deux lettres sont si semblables qu'on les tient pour une paire de la même main.
+@date
+Vers 85-95 selon la tradition.
+@place
+ÉPHÈSE selon la tradition, assez près pour que l'ancien vienne bientôt (v. 14).
+@audience
+GAÏUS, « le bien-aimé », croyant qui héberge les prédicateurs itinérants. Nom très courant, qu'on ne peut rattacher sûrement à un autre Gaïus.
+@structure
+1–4 | Salutation et joie : Gaïus « tu marches dans la vérité ».
+5–8 | Éloge de son hospitalité.
+9–10 | Diotrèphe, « qui aime être le premier ».
+11–12 | Imiter le bien ; Démétrius recommandé.
+13–15 | Ne pas écrire « avec de l'encre et un roseau » ; les amis.
+@themes
+L'HOSPITALITÉ comme partenariat : « collaborateurs avec la vérité ».
+LA VÉRITÉ vécue.
+L'AMBITION dans l'Église, danger plus insidieux que l'hérésie.
+L'AUTORITÉ retenue : l'ancien veut parler face à face.
+Les voyageurs ne prennent rien des non-croyants.
+@words
+<em>propempō</em> · pourvoir au voyage
+<em>xenos</em> · étranger, hôte
+<em>alētheia</em> · vérité
+<em>ekklēsia</em> · assemblée
+@people
+{jesus}
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. Texte paisible, sans variante qui engage la doctrine. C'est, en mots grecs, le plus court livre de la Bible (2 Jean a moins de versets).
+@forward
+La lettre ne dit presque rien directement du Christ. Elle en montre l'éthique en petit : les voyageurs partent « pour LE NOM », et le cercle se nomme « LES AMIS », le mot de {jesus} pour ses disciples (Jean 15:15). L'évangile en conduite ordinaire : une porte ouverte, un voyageur recommandé.
+@debates
+Le même débat d'auteur que 2 Jean. QUI est Gaïus. Et ce qu'était la faute de Diotrèphe : querelle doctrinale, tension entre autorité itinérante et locale, ou simple ambition, la seule chose que la lettre lui reproche. La bibliothèque expose et ne vote pas.

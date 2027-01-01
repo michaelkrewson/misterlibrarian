@@ -1,0 +1,60 @@
+@desc
+Jean : la Parole faite chair, les signes et le « Je suis ». Auteur, date, plan, grands thèmes et questions débattues.
+@names
+Κατὰ Ἰωάννην (Kata Iōannēn) — « selon Jean », le titre traditionnel. L'évangile ne nomme aucun auteur ; ses derniers versets l'attribuent au disciple « que {jesus} aimait » (21:20-24), jamais nommé.
+@tagline
+Le quatrième évangile, à part des autres. Il s'ouvre avant la création, « Au commencement était la Parole », et raconte {jesus} comme la Parole qui « planta sa tente parmi nous », par une chaîne de SIGNES et de longs discours plutôt que par des paraboles. Il dit pourquoi il fut écrit : « pour que vous croyiez que Jésus est le Christ, le Fils de Dieu, et qu'en croyant vous ayez la vie en son nom » (20:31).
+@genre
+UN ÉVANGILE bâti autrement : scènes moins nombreuses et plus longues, signes suivis de dialogues et de discours, sept « Je suis » avec attribut (le pain de la vie, la lumière du monde, la porte, le bon berger, la résurrection et la vie, le chemin, la vérité et la vie, la vraie vigne) et un vocabulaire de contrastes : lumière et ténèbres, vérité et mensonge, vie et mort. Son grec est simple, sa pensée ne l'est pas.
+@canon
+Quatrième évangile, celui qui ne compte PAS parmi les synoptiques : la plupart de sa matière n'a pas de parallèle. Son ministère s'étend sur trois Pâques (2:13 ; 6:4 ; 11:55), et il place la purification du temple au début et non la dernière semaine.
+@author
+Par la tradition, depuis Irénée (vers 180), JEAN FILS DE ZÉBÉDÉE, identifié à « celui que {jesus} aimait », le disciple dont les derniers versets disent : « C’est ce disciple qui témoigne de ces choses et qui les a écrites » (21:24). Le même verset ajoute « nous savons que son témoignage est vrai » : d'autres voix ferment le livre. ⚠ Beaucoup de chercheurs doutent que l'apôtre l'ait écrit et parlent d'un cercle portant la tradition du disciple bien-aimé ; on a proposé pour celui-ci Lazare et un disciple inconnu de Jérusalem. La bibliothèque mène avec l'identification traditionnelle, rapporte les autres et ne tranche pas.
+@date
+La plupart vers 90-100, le plus tardif des quatre, ce qui va avec la tradition d'un vieillard écrivant à Éphèse. Une minorité propose avant 70, en partie à cause du présent de 5:2 (« il y a à Jérusalem… un bassin »). Vers 200, les papyrus P66 et P75 en sont déjà d'importantes copies.
+@place
+ÉPHÈSE, dans la province d'Asie, selon la tradition (Irénée) ; on a aussi proposé Alexandrie et Antioche. Les événements vont de la Galilée à JÉRUSALEM, où Jean place bien plus du ministère, autour des fêtes.
+@audience
+Des lecteurs à qui il faut expliquer les mots juifs (« Rabbi, ce qui veut dire Maître », 1:38 ; « Messie », 1:41) : probablement une assemblée mêlée du monde grec. La phrase de but (20:31) peut se lire comme visant à amener à la foi ou à la garder ; les manuscrits diffèrent d'une seule lettre sur le verbe (voir la note de Jean 20).
+@structure
+1:1–18 | Le prologue : la Parole auprès de Dieu, la lumière que les ténèbres n'ont pas vaincue, le témoignage de Jean et la Parole faite chair.
+1:19–12:50 | Les signes : de l'eau changée en vin à Cana, « le commencement des signes » (2:11), aux guérisons, aux cinq mille nourris, à l'aveugle-né et à Lazare ; Nicodème, la Samaritaine, et le conflit aux fêtes.
+13:1–17:26 | Les adieux : le lavement des pieds, la trahison annoncée, le « commandement nouveau », les discours sur le Père, le Paraclet et la vigne, la prière pour les siens.
+18:1–20:31 | L'heure : l'arrestation, les audiences devant Anne, Caïphe et Pilate, la croix, le tombeau vide, les apparitions à Marie de Magdala et à Thomas (« Mon Seigneur et mon Dieu ! ») et la phrase de but.
+21:1–25 | L'épilogue : la pêche au lac de Tibériade, le triple rétablissement de Pierre et le disciple bien-aimé témoin.
+@themes
+LES SIGNES ET LA FOI : Jean appelle les miracles des <em>sēmeia</em>, des actes qui montrent au-delà d'eux-mêmes, et le but est la foi (20:30-31). Le verbe « croire » court partout ; le nom « foi » n'apparaît jamais.
+LA PAROLE FAITE CHAIR : le <em>Logos</em> auprès de Dieu (1:1) « planta sa tente parmi nous » (1:14), comme Dieu habita au tabernacle, pour que sa gloire soit vue.
+« JE SUIS » : sept paroles à attribut, et l'absolu « avant qu'Abraham fût, moi, je suis » (8:58), où beaucoup entendent l'écho du nom que Dieu se donne chez Ésaïe.
+LUMIÈRE, VIE et VÉRITÉ contre ténèbres, mort et mensonge, dans le « monde » que Dieu aime (3:16) et qui « ne le connut pas » (1:10).
+AIMER ET DEMEURER : « aimez-vous les uns les autres » (13:34), demeurer en lui comme les sarments, et le PARACLET promis.
+L'HEURE : « mon heure n'est pas encore venue » (2:4) jusqu'à « l'heure est venue » (12:23 ; 17:1) : la croix vue comme gloire, quand le Fils de l'homme est « élevé » (3:14 ; 12:32).
+@words
+<em>logos</em> · parole
+<em>monogenēs</em> · unique
+<em>skēnoō</em> · planter sa tente
+<em>sēmeion</em> · signe
+<em>egō eimi</em> · je suis
+<em>doxa</em> · gloire
+<em>alētheia</em> · vérité
+<em>menō</em> · demeurer
+<em>paraklētos</em> · Paraclet
+<em>kosmos</em> · monde
+<em>hōra</em> · heure
+<em>hypsoō</em> · élever
+@people
+Jean le Baptiseur
+le disciple bien-aimé
+Simon Pierre
+Nicodème
+Lazare
+Marthe
+Marie de Magdala
+Thomas
+Pilate
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. Le grec de Jean est simple de vocabulaire et de grammaire et travaille durement un petit nombre de mots : croire, connaître, demeurer, monde, vérité, lumière, vie. ⚠ Ses questions de texte sont parmi les plus connues, rapportées dans les notes avec leurs témoins : en 1:18 les plus anciens papyrus lisent « le Dieu unique » contre « le Fils unique » ; en 1:34 le texte de la SBL porte « l'Élu de Dieu » ; 5:4, l'ange remuant l'eau, manque aux plus anciens manuscrits et n'est pas imprimé ; et la femme adultère (7:53–8:11), absente des plus anciens, est imprimée au début de Jean 8, clairement signalée.
+@forward
+Le portrait du Christ chez Jean est le plus explicite des quatre. Il est la Parole au commencement avec Dieu, « le Dieu unique, qui est au côté du Père » (1:18), « l'Agneau de Dieu, qui enlève le péché du monde » (1:29), et celui à qui Thomas dit enfin « Mon Seigneur et mon Dieu ! » (20:28). ⚠ Le premier verset est aussi le plus discuté : cette traduction imprime « la Parole était divine », et la note de Jean 1 expose les trois lectures du grec (définie, qualitative, indéfinie) avec leurs origines.
+@debates
+L'AUTEUR (Jean fils de Zébédée, un autre disciple, ou un cercle) et la DATE. Le rapport aux SYNOPTIQUES : Jean a-t-il connu Marc ou écrit d'une tradition indépendante, et comment peser sa chronologie (trois Pâques, le temple au début, la mort le jour de la Préparation, 19:14) ? Comment lire la fin de 1:1. Le langage sur « les Juifs » (souvent les autorités de Jérusalem) et sa longue histoire d'abus, que la bibliothèque nomme clairement. Et les deux grandes questions de texte, 5:4 et 7:53–8:11. Pas de vote.

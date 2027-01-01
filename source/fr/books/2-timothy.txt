@@ -1,0 +1,52 @@
+@desc
+2 Timothée : le testament de Paul et toute Écriture inspirée. Auteur, date, plan, grands thèmes et débats.
+@names
+Πρὸς Τιμόθεον Β (Pros Timotheon B) — « À Timothée, 2 », seconde et dernière lettre, la dernière de Paul selon la lecture traditionnelle.
+@tagline
+Le testament de Paul, écrit d'une seconde captivité, dans le froid et l'abandon, en vue de l'exécution : « J'ai combattu le bon combat, j'ai achevé la course, j'ai gardé la foi. » Sa consigne : garder le dépôt et le transmettre.
+@genre
+UNE LETTRE, à peine un manuel : une charge d'adieu, personnelle, pleine de souvenirs et de solitude, avec les noms de ceux qui sont partis et restés, un manteau et des livres demandés.
+@canon
+SEIZIÈME livre du Nouveau Testament, deuxième des pastorales, quoique par son propre témoignage la dernière lettre de Paul.
+@author
+Nommé PAUL, pris dans le débat des pastorales (voir 1 Timothée). ⚠ Mais c'est le cas particulier : si personnelle que bien des critiques des pastorales admettent qu'elle conserve d'AUTHENTIQUES fragments de Paul. La bibliothèque rapporte les deux thèses.
+@date
+Vers 66-67, avant l'exécution sous Néron ; 90-110 selon la majorité critique.
+@place
+Écrite d'une prison à ROME (1:16-17 ; 2:9), à Timothée à Éphèse.
+@audience
+TIMOTHÉE, « enfant bien-aimé », pressé de venir vite avec Marc, le manteau et les livres. Derrière lui, des lecteurs appelés à garder le modèle des saines paroles et à le confier à des hommes fidèles (2:2).
+@structure
+1:1–18 | Action de grâces et charge : la foi de Loïs et d'Eunice ; ne pas avoir honte ; Onésiphore.
+2:1–13 | Le soldat, l'athlète, le cultivateur.
+2:14–26 | Manier la parole contre les querelleurs ; un serviteur doux.
+3:1–9 | Les temps difficiles.
+3:10–17 | « Toute Écriture est inspirée de Dieu ».
+4:1–8 | La dernière charge et la couronne de justice.
+4:9–22 | Derniers mots, départs et salutations.
+@themes
+L'ENDURANCE dans la souffrance.
+LE DÉPÔT, l'évangile confié et transmis intact.
+NE PAS AVOIR HONTE du témoignage ni des chaînes.
+L'ÉCRITURE, « inspirée de Dieu » (3:16).
+L'ADIEU : « le moment de mon départ est venu » (4:6).
+FIDÉLITÉ et DÉSERTION, des noms à l'appui.
+@words
+<em>parathēkē</em> · dépôt
+<em>epiphaneia</em> · manifestation
+<em>deilia</em> · lâcheté
+<em>hypotypōsis</em> · modèle
+<em>eusebeia</em> · piété
+<em>sōtēr</em> · sauveur
+@people
+Paul
+Timothée
+Eunice
+Onésiphore
+{jesus}
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. Variantes mineures. ⚠ Le verset le plus influent, 3:16, dépend de la place du verbe sous-entendu : « toute Écriture est inspirée de Dieu et utile » (la plupart des versions) ou « toute Écriture inspirée de Dieu est aussi utile » (lecture minoritaire, grammaticalement possible).
+@forward
+Le Christ est celui qui « a aboli la mort et mis en lumière la vie et l'immortalité » (1:10), à sa manifestation ; « relevé d'entre les morts, issu de la semence de David » (2:8), et le juge « des vivants et des morts » (4:1). La parole digne de foi de 2:11-13 fonde l'endurance sur sa constance : « lui demeure fidèle ».
+@debates
+L'AUTEUR, avec la thèse des fragments authentiques. La lecture de 3:16. La prière de 1:18 pour Onésiphore est-elle faite pour un mort ? La seconde captivité que les Actes ne racontent pas. La bibliothèque rapporte les positions et ne vote pas.

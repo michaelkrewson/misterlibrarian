@@ -1,0 +1,50 @@
+@desc
+Tite : organiser les assemblées de Crète et se montrer par les bonnes œuvres. Auteur, date, plan et débats.
+@names
+Πρὸς Τίτον (Pros Titon) — « À Tite », délégué non juif de Paul, laissé en Crète pour organiser les assemblées.
+@tagline
+La plus courte des trois lettres PASTORALES et la plus pratique : organiser de jeunes assemblées sur une île difficile, établir des anciens, faire taire les profiteurs et montrer une saine foi par les œuvres.
+@genre
+UNE LETTRE administrative, un carnet de mission : l'ordre de l'Église (ch. 1), la conduite de chaque groupe (ch. 2), l'attitude envers le monde (ch. 3), chacun ancré dans un éclat de doctrine.
+@canon
+DIX-SEPTIÈME livre du Nouveau Testament, troisième des pastorales.
+@author
+Nommé PAUL, pris dans le même débat que 1 et 2 Timothée. ⚠ La majorité critique tient les pastorales pour pseudonymes ; la défense invoque un secrétaire libre, le sujet nouveau et des commissions difficiles à inventer (3:12-13). La bibliothèque rapporte les deux et ne vote pas.
+@date
+Vers 63-66 ; 90-110 selon la majorité critique.
+@place
+Adressée à TITE en CRÈTE (1:5) ; l'auteur compte hiverner à Nicopolis (3:12).
+@audience
+TITE, Grec non circoncis qu'on refusa de faire circoncire (Galates 2:3), chargé des assemblées crétoises, troublées par des docteurs « de la circoncision » qui enseignaient fables juives et commandements d'hommes pour un gain honteux.
+@structure
+1:1–4 | Longue salutation : « Dieu qui ne ment pas ».
+1:5–9 | Établir des anciens dans chaque ville.
+1:10–16 | Les faux docteurs et le vers sur les Crétois.
+2:1–10 | La conduite de chaque groupe.
+2:11–15 | Le centre : « la grâce de Dieu s'est manifestée ».
+3:1–8 | L'attitude envers le monde : « il nous a sauvés ».
+3:9–15 | Éviter les vaines controverses ; dernières commissions.
+@themes
+LES BONNES ŒUVRES, refrain de la lettre.
+LA SAINE DOCTRINE, comme santé.
+L'ORDRE : anciens ville par ville, ancien et surveillant une seule charge (1:5-7).
+DIEU NOTRE SAUVEUR, titre donné au Père et au Fils.
+LA GRÂCE QUI FORME (2:11-14).
+LA PIÉTÉ et la maîtrise de soi.
+@words
+<em>eusebeia</em> · piété
+<em>sōtēr</em> · sauveur
+<em>hygiainō</em> · être sain
+<em>presbyteros</em> · ancien
+<em>apseudēs</em> · qui ne ment pas
+<em>oikonomia</em> · intendance
+@people
+Paul
+Tite
+{jesus}
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. Variantes mineures. ⚠ La phrase la plus citée, « les Crétois sont toujours menteurs » (1:12), n'est pas de Paul : c'est un hexamètre du devin crétois ÉPIMÉNIDE qu'il cite et approuve.
+@forward
+Le Christ est « notre Sauveur » (1:4 ; 3:6). ⚠ Tite 2:13 est l'un des textes les plus forts sur sa divinité : « la manifestation de la gloire de notre grand Dieu et Sauveur, Jésus Christ », qu'une lecture naturelle du grec (un seul article pour les deux noms) applique à Jésus seul. Et 3:4-7 fait du salut entier l'œuvre de la bonté de Dieu, non de nos œuvres.
+@debates
+L'AUTEUR. « Mari d'une seule femme » (1:6) : un seul mariage, la monogamie ou la fidélité. Ancien et surveillant étaient-ils une seule charge ? Paul citant un « prophète » païen. La lecture de 2:13. La bibliothèque rapporte les positions et ne vote pas.

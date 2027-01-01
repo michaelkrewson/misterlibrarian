@@ -577,6 +577,7 @@ Added 2026-12-27 from Romans 12:
 | ✅ done (French matched to EN/ES) | source/fr/revelation-16.html | 16:6 | « Ils le méritent. » | « Ils en sont dignes. » (“They are worthy” (axioi), echo of 3:4) | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-21.html | 21:6 | « Elles se sont produites. » | « Elles sont arrivées. » (plural of the “It has happened” of 16:17) | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-14.html | 14:18 | « celui qui a autorité sur le feu, appela d'une voix forte » | « celui qui a autorité sur le feu — et il appela d'une voix forte » (the broken sentence of the Greek printed here) | EN and ES keep it |
+| open (English note) | source/genesis-37.html | note on 37:1-4 | "in eleven verses their father will send Joseph out" | "in ten verses" (verse 4 to verse 14) | French note says ten |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-13.html | 13:3 | « émerveillée » | « saisie d’étonnement » (“marveled”, echoed at 17:6-8) | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-17.html | 17:6 | « je fus saisi d'un grand étonnement » | « je m'étonnai d'un grand étonnement » (the Greek doubled word) | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-17.html | 17:11 | « est elle-même un huitième roi ; elle est du nombre des sept, et elle s'en va » | « il est lui-même un huitième ; il est du nombre des sept, et il s'en va » (autos, masculine; no “king” in the Greek) | EN and ES keep it |
@@ -585,3 +586,12 @@ Added 2026-12-27 from Romans 12:
 | ✅ done (French matched to EN/ES) | source/fr/revelation-18.html | 18:19 | « elle a été dévastée » | « elle a été désolée » (same verb as 17:16) | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-18.html | 18:20 | « Dieu a prononcé votre jugement contre elle » | « Dieu a jugé votre jugement sur elle » (the Greek cognate) | EN and ES keep it |
 | ✅ done (French matched to EN/ES) | source/fr/revelation-21.html | 21:27 | « rien d'impur » | « rien de profane » (koinos, « common » ; ours already says « profane » at Acts 10:14) | EN and ES keep it |
+| ✅ done (French matched to EN/ES) | source/fr/psalms-6.html | 6:9 | « Jéhovah accueillera ma prière » | « Jéhovah prendra ma prière » (laqach) | EN and ES keep it |
+
+## Psalms (French 2)
+
+| Page | Where | What the English says | What is so |
+|---|---|---|---|
+| psalms-1.html | note on v4 | « NWT adds an intensifier the Septuagint and Vulgate also felt » | it is the Septuagint and Vulgate that double « not so » and add « from the face of the earth » |
+| psalms-3.html | note on v7 and closing block | « Arise, Jehovah » at Psalm 9:20 | 9:19 in English numbering (9:20 is the Hebrew number) |
+| psalms-5.html | notes on vv4-8, closing blocks | mixes Hebrew numbers into an English-numbered page: « Psalm 5:8 » for the holy temple (5:7), Jonah 2:5 and 2:8 (2:4 and 2:7), workers of iniquity at 6:9, 92:8, 92:10 (6:8, 92:7, 92:9), steadfast love at 69:14 (69:13) | use English numbers |

@@ -1,0 +1,49 @@
+@desc
+Epheserbrief: eine neue Menschheit in Christus und die Waffenrüstung Gottes. Verfasser, Datum, Aufbau und Themen.
+@names
+Πρὸς Ἐφεσίους (Pros Ephesious) — „An die Epheser“, ⚠ und vielleicht ist der Titel falsch. Die Worte „in Ephesus“ in 1:1 FEHLEN in den ältesten Handschriften (P46, erste Hand von Vaticanus und Sinaiticus); Marcion kannte den Brief im 2. Jahrhundert als Brief an die LAODIZEER. Am wahrscheinlichsten ist ein Rundschreiben, dessen Adresse der Bote einsetzte.
+@tagline
+Keine Krise, keine Gegner, kein persönlicher Gruß: ein Brief, der vor Grundlegung der Welt beginnt und mit der Rüstung eines Soldaten endet und dessen Thema die eine neue Menschheit ist, die Gott aus zweien macht.
+@genre
+Der Form nach EIN BRIEF, eher eine MEDITATION oder Rundpredigt. Das Griechisch ist liturgisch: lange Sätze (1:3-14 ist ein einziger, der längste des Neuen Testaments), gehäufte Synonyme, Gebetsrhythmus.
+@canon
+Das ZEHNTE Buch des Neuen Testaments und einer der vier „Gefangenschaftsbriefe“ (mit Philipper, Kolosser und Philemon). Große, stille Wirkung: „aus Gnade seid ihr gerettet“ (2:8), „ein Herr, ein Glaube, eine Taufe“ (4:5), die Haustafel, die Waffenrüstung Gottes.
+@author
+⚠ UMSTRITTEN, die schärfste Verfasserfrage unter den Paulusbriefen. Der Brief nennt Paulus zweimal (1:1; 3:1), und die alte Kirche zweifelte nicht. Viele Forscher verweisen aber auf den anderen Stil, die enge Parallele zum KOLOSSERBRIEF mit verschobenen Bedeutungen, „Gemeinde“ im weltweiten Sinn und die Apostel als schon gelegtes Fundament (2:20). Andere antworten, ein in Muße verfasstes Rundschreiben klinge anders als ein Krisenbrief. Die Bibliothek nennt beides und stimmt nicht ab.
+@date
+Um 60-62, falls von Paulus, aus der römischen Haft („ein Gesandter in Ketten“, 6:20), mit Kolosser und Philemon durch Tychikus gebracht. Stammt er von einem Schüler, aus den 80er oder 90er Jahren.
+@place
+Rom nach herkömmlicher Sicht; manche denken an eine Haft in Cäsarea oder Ephesus.
+@audience
+⚠ Ungewiss, in der Rundbriefthese absichtlich: Gemeinden der Provinz Asia. Zweimal sagt der Verfasser, er habe von ihrem Glauben nur GEHÖRT (1:15; 3:2), und er grüßt niemanden, auffällig bei einer Stadt, in der Paulus drei Jahre lebte.
+@structure
+1:1-2:22 | Was Gott getan hat: der große Lobpreis, die Bitte, es zu SEHEN, die Toten lebendig gemacht, die Trennmauer niedergerissen.
+3:1-21 | Das enthüllte Geheimnis: Die Völker sind Miterben, und die Bitte, die Liebe zu erkennen, die alle Erkenntnis übersteigt.
+4:1-5:20 | Lebt würdig: ein Leib, die Gaben, den alten Menschen ablegen, ahmt Gott nach.
+5:21-6:9 | Die Haustafel: Frauen und Männer (Bild für Christus und Gemeinde), Kinder, Sklaven und Herren.
+6:10-24 | Die Waffenrüstung Gottes und ein Schluss, der nur Tychikus nennt.
+@themes
+DER PLAN FÜR DAS ALL: „alles unter einem Haupt in Christus zusammenzufassen“ (1:10).
+EINE NEUE MENSCHHEIT aus zweien, die Trennmauer gefallen: das praktische Herz.
+DIE GEMEINDE als LEIB Christi und seine Fülle, als Ganzes gedacht.
+GNADE, die jedes Rühmen ausschließt.
+DIE HIMMLISCHEN BEREICHE, eine Wendung nur dieses Briefes: dort sind die Segnungen, der Thron Christi und die feindlichen Mächte.
+WANDELN: Die zweite Hälfte zeigt, wie der große Plan einen gewöhnlichen Dienstag verändert.
+@words
+<em>proorizō</em> · vorherbestimmen
+<em>mystērion</em> · Geheimnis
+<em>anakephalaioō</em> · unter ein Haupt fassen
+<em>plērōma</em> · Fülle
+<em>arrabōn</em> · Anzahlung
+<em>sphragis</em> · Siegel
+<em>apolytrōsis</em> · Erlösung
+<em>ekklēsia</em> · Gemeinde
+@people
+Paulus
+Jesus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. ⚠ Die wichtigste Textfrage steht im ersten Vers: „in Ephesus“ fehlt in P46 und in der ersten Hand von Vaticanus und Sinaiticus; die Übersetzung setzt es in KLAMMERN. Kapitel 1 hat auch den längsten Satz des Neuen Testaments (V. 3-14), den alle Übersetzungen teilen, auch diese.
+@forward
+Der Epheserbrief hat das höchste und weiteste Christusbild. In ihm wurden wir „vor Grundlegung der Welt“ erwählt (1:4); in ihm will Gott alles zusammenfassen (1:10); auferweckt, „hoch über jede Herrschaft“ erhöht (1:21), Haupt des Leibes; er ist unser Friede, der aus zweien eins gemacht hat (2:14); der Mann, dessen Liebe zur Gemeinde das Vorbild der Ehe ist (5:25).
+@debates
+Die VERFASSERSCHAFT und das Verhältnis zum KOLOSSERBRIEF. Die ANSCHRIFT: Ephesus, Laodizea oder eine Lücke. Ob „vorherbestimmt“ Einzelne oder eine gemeinsame Absicht meint. Der Sinn der „Fülle“ (1:23). Und die HAUSTAFEL (5:21-6:9), „Frauen, ordnet euch unter“ neben „ordnet euch einander unter“, und das fehlende Verbot der Sklaverei: Fragen, die die Bibliothek offen benennt.
