@@ -30,6 +30,8 @@ class Lines(HTMLParser):
         self.want, self.stack, self.out, self.verse = want, [], {}, None
 
     def handle_starttag(self, tag, attrs):
+        if tag == "br" and any(k == "line" for _, k in self.stack):
+            self.out.setdefault(self.verse, []).append(" ")    # a line break parts the words on either side
         if tag in VOID:
             return
         a = dict(attrs)
@@ -44,6 +46,8 @@ class Lines(HTMLParser):
         self.stack.append((tag, kind))
 
     def handle_endtag(self, tag):
+        if tag in VOID:         # <br/> arrives as a start and an end; it opened nothing, so it closes nothing
+            return
         while self.stack:
             t, _ = self.stack.pop()
             if t == tag:
