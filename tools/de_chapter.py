@@ -23,15 +23,28 @@ total = body.count('class="vrs"')
 if len(verses) != total or not total:
     raise SystemExit(f"{stem}: read {len(verses)} of {total} verses; this chapter has markup the script doesn't know")
 
+# a verse the Greek text does not have keeps its number and a notice: one "! <German sentences>" line in <verses.txt>
+GAP = r'<div id="(v[\d-]+)" class="panel"'
+gaps = {len(re.findall(r'class="vrs"', body[:m.start()])): m[1] for m in re.finditer(GAP, body)}
+
 if cmd == "show":
     for _, n, _, orig, eng in verses:
         eng = re.sub(r'<a class="notelink".*?</a>', "", eng)
         eng = re.sub(r"<(?!/?span)[^>]+>", "", eng).replace('<span class="rl">', "{").replace("</span>", "}")
         print(n, orig, "\n ", eng)
+    for i, vid in gaps.items():
+        print(f'NOTICE after verse line {i}: {vid} has no verse; add a line "! <why, in German>" there')
     raise SystemExit
 
 txt, desc = sys.argv[3:5]
-de = [l.strip() for l in open(txt, encoding="utf-8") if l.strip()]
+de, notices = [], {}
+for line in (l.strip() for l in open(txt, encoding="utf-8")):
+    if line.startswith("!"):
+        notices[len(de)] = line[1:].strip()
+    elif line:
+        de.append(line)
+if set(notices) != set(gaps):
+    raise SystemExit(f"notices after verse lines {sorted(notices)}; the English has them after {sorted(gaps)}")
 if len(de) != len(verses):
     raise SystemExit(f"{len(de)} German verses for {len(verses)} English ones")
 ot = book in {n for n, _ in B.BOOKS_OT}
@@ -45,6 +58,11 @@ for (vid, n, cls, orig, eng), t in zip(verses, de):
       <div class="{cls}">{orig}</div>
       <div class="deu">{t}</div>
     </div></div>''')
+for i in sorted(notices, reverse=True):
+    vid = gaps[i]
+    rows.insert(i, f'''    <div id="{vid}" class="panel" style="padding:8px 12px;margin:6px 0;border-left:3px solid rgba(255,255,255,.14)">
+      <div class="ch-note" style="font-size:12px">&#9888; <strong>Hier gibt es keinen Vers {vid.split("-")[-1]}, und das ist Absicht.</strong> {notices[i]}</div>
+    </div>''')
 full = f"{name} {num} neu aus dem {'Hebräischen' if ot else 'Griechischen'} ins Deutsche übersetzt: {desc}."
 if len(full) > 160:
     raise SystemExit(f"page description is {len(full)} characters; the limit is 160: shorten <desc>")
@@ -63,4 +81,4 @@ path = os.path.join(ROOT, "source/de", stem + ".html")
 if os.path.exists(path):
     raise SystemExit(f"{path} exists; edit it directly")
 open(path, "w", encoding="utf-8").write(out)
-print(path, len(rows), "verses")
+print(path, len(de), "verses")

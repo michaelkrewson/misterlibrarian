@@ -40,6 +40,8 @@ if sys.argv[1] == "show":
         print("=====", stem)
         for n, orig, eng in verses:
             print(n, orig, "\n ", eng)
+        for m in re.finditer(r'<div id="(v[\d-]+)" class="panel"', body):
+            print("NOTICE", m[1], "has no verse: add a line \"! <why, in German>\" in its place")
         for nid, note in re.findall(r'<div class="note" id="(n[\d-]+)">(.*?)</div>\s*(?=<div class="note"|<div class="info-block"|$)', body, re.S):
             leads = [" ".join(html.unescape(re.sub("<[^>]+>", "", x)).split()) for x in re.findall(r"<strong>(.*?)</strong>", note, re.S)]
             if not "".join(leads):
@@ -52,5 +54,5 @@ else:
         with tempfile.NamedTemporaryFile("w", encoding="utf-8", suffix=".txt") as f:
             f.write(verses)
             f.flush()
-            warn(stem, [v.strip() for v in verses.splitlines() if v.strip()])
+            warn(stem, [v.strip() for v in verses.splitlines() if v.strip() and not v.startswith("!")])
             subprocess.run([sys.executable, TOOL, "make", stem, f.name, desc], check=True)

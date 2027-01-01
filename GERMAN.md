@@ -83,3 +83,6 @@ sentences where the literal German leaves little choice. None matches the Neue-W
 | hoi Ioudaioi (authorities) | die führenden Juden |
 | pneuma hagion without the article | heiliger Geist (lower-case adjective) |
 | amēn amēn | Amen, amen |
+| amēn legō | „Amen, ich sage …“ where our English says „Amen“, „Wahrlich“ where it says „Truly“ |
+| ekklēsia | die Versammlung |
+| skandalizō / skandalon | zu Fall bringen, Anstoß nehmen / Stolperstein |
