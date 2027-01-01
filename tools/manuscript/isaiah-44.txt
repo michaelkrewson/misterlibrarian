@@ -1,0 +1,566 @@
+# Isaiah 44 and the Great Isaiah Scroll (columns 37-38). Format: see assemble.py.
+
+== 1 37:7
+0 but now|pero ahora|et maintenant = 0-1 | 0-1 | 0-1
+1 hear|oye|écoute = 2 | 2 | 2
+2 Jacob|Jacob|Jacob = 3 | 3 | 3
+3 my servant|siervo mío|mon serviteur = 4-5 | 4-5 | 4-5
+4 and Israel|e Israel|et Israël = 6-7 | 6-7 | 6-7
+5 I have chosen|he escogido|j’ai choisi = 9-11 | 10-11 | 9-10
+6 whom|a quien|que = 8 | 8-9 | 8
+
+== 2 37:8
+head: The scroll says ‘and your helper’ where ours says ‘who helps you’ | El rollo dice «y el que te ayuda», con una «y» | Le rouleau dit « et qui t’aide », avec un « et »
+0 thus|así|ainsi = 0 | 0 | 0
+1 says|dice|dit = 1 | 1 | 1
+2 Jehovah|Jehová|Jéhovah = 2 | 2 | 2
+3 who made you|el que te hizo|qui t’a fait = 3-5 | 3-6 | 3-5
+4 and formed you|y te formó|et qui t’a formé = 6-8 | 7-9 | 6-8
+5 from the womb|desde el vientre|dès le sein maternel = 9-11 | 10-12 | 9-12
+6 who helps you|el que te ayuda|qui t’aide = 12-14 | 13-16 | 13-14
+7 not|no|ne pas = 16 | 17 | 16
+8 be afraid|tengas miedo|n’aie pas peur = 15,17-18 | 18-19 | 15,17
+9 my servant|siervo mío|mon serviteur = 20-21 | 21-22 | 19-20
+10 Jacob|Jacob|Jacob = 19 | 20 | 18
+11 and Jeshurun|ni tú Jesurún|et Yeshouroun = 22-23 | 23-25 | 21-22
+12 I have chosen|he escogido|j’ai choisi = 25-27 | 28-29 | 24-25
+13 whom|a quien|que = 24 | 26-27 | 23
+* 6 ועוזרכה 37:8 998-1158
+sg: and your helper | y el que te ayuda | et celui qui t’aide
+why: The scroll adds ‘and’ and uses a noun form, ‘your helper’; the sense is close to ours. | El rollo añade «y» y usa un sustantivo, «tu ayudador»; el sentido es muy parecido. | Le rouleau ajoute « et » et emploie un nom, « ton aide » ; le sens est proche du nôtre.
+
+== 3 37:9
+head: The scroll adds a small ‘so’ above the line, before ‘I will pour out my spirit’ | El rollo añade sobre la línea un «así» antes de «derramaré mi espíritu» | Le rouleau ajoute au-dessus de la ligne un « ainsi » avant « je verserai mon esprit »
+0 for|porque|car = 0 | 0 | 0
+1 I will pour|derramaré|je verserai = 1-3 | 1 | 1-2
+2 water|agua|de l’eau = 4 | 2 | 3-4
+3 on|sobre|sur = 5 | 3 | 5
+4 the thirsty|el sediento|celui qui a soif = 6-7 | 4-5 | 6-9
+5 and streams|y arroyos|et des ruisseaux = 8-9 | 6-7 | 10-12
+6 on|sobre|sur = 10 | 8 | 13
+7 the dry ground|la tierra seca|la terre sèche = 11-13 | 9-11 | 14-16
+8 I will pour|derramaré|je verserai = 14-16 | 12 | 17-18
+9 my spirit|mi espíritu|mon esprit = 17-18 | 13-14 | 19-20
+10 on|sobre|sur = 19 | 15 | 21
+11 your seed|tu descendencia|ta descendance = 20-21 | 16-17 | 22-23
+12 and my blessing|y mi bendición|et ma bénédiction = 22-24 | 18-20 | 24-26
+13 on|sobre|sur = 25 | 21 | 27
+14 your offspring|tus vástagos|tes rejetons = 26-27 | 22-23 | 28-29
+* - כן 37:9 1122-1172 ^-42
+sg: so, thus | así | ainsi
+why: A small word written above the line, before ‘I will pour out’. The sense is the same. | Una palabra pequeña escrita sobre la línea, antes de «derramaré». El sentido es el mismo. | Un petit mot écrit au-dessus de la ligne, avant « je verserai ». Le sens est le même.
+
+== 4 37:9-10
+head: The scroll says ‘they will spring up’ without ‘and’, and seems to say ‘like’ where ours says ‘among’ | El rollo dice «brotarán» sin «y», y parece decir «como» donde el nuestro dice «entre» | Le rouleau dit « ils germeront » sans « et », et semble dire « comme » là où le nôtre dit « parmi »
+0 and they will spring up|y brotarán|et ils germeront = 0-4 | 0-1 | 0-2
+1 among|entre|parmi = 5 | 2 | 3
+2 grass|la hierba|l’herbe = 6-7 | 3-4 | 4
+3 like willows|como sauces|comme des saules = 8-9 | 5-6 | 5-7
+4 by|junto a|près de = 10 | 7-8 | 8
+5 streams|corrientes|des cours = 11 | 9 | 9-10
+6 of water|de agua|d’eau = 12-13 | 10-11 | 11
+* 0+1 יצמחו_כבין 37:9 78-315
+sg: they will spring up like (in) | brotarán como (en) | ils germeront comme (dans)
+og: and they will spring up among | y brotarán entre | et ils germeront parmi
+why: The two letters that tell ‘like’ from ‘in’ look much alike here, so the second word is not certain. The first clearly has no ‘and’. | Las letras que distinguen «como» de «en» se parecen mucho aquí, así que la segunda palabra no es segura. La primera claramente no lleva «y». | Les lettres qui distinguent « comme » de « dans » se ressemblent ici, le second mot n’est donc pas sûr. Le premier n’a clairement pas de « et ».
+?
+
+== 5 37:10-11
+0 this one|este|celui-ci = 0-1 | 0 | 0-1
+1 will say|dirá|dira = 2-3 | 1 | 2
+2 Jehovah’s|de Jehová|à Jéhovah = 6 | 4-5 | 5-6
+3 I am|yo soy|je suis = 4-5 | 2-3 | 3-4
+4 and that one|y aquel|celui-là = 7-9 | 6-7 | 7-8
+5 will call himself|se llamará|se réclamera = 10-12 | 8-9 | 9-10
+6 by the name|con el nombre|du nom = 13-15 | 10-12 | 11-12
+7 of Jacob|de Jacob|de Jacob = 16-17 | 13-14 | 13-14
+8 and another|y otro|un autre = 18-19 | 15-16 | 15-16
+9 will write|escribirá|écrira = 20-21 | 17 | 17
+10 on his hand|en su mano|sur sa main = 22-24 | 18-20 | 18-20
+11 Jehovah’s|De Jehová|À Jéhovah = 25 | 21-22 | 21-22
+12 and with the name|y el nombre|et le nom = 26,29-30 | 23,25-26 | 23,25-26
+13 of Israel|de Israel|d’Israël = 31 | 27-28 | 27
+14 will take as a title|tomará como título|prendra comme titre = 27-28,32-34 | 24,29-30 | 24,28-29
+
+== 6 37:12
+head: The scroll adds ‘his name’ after ‘Jehovah of armies’ | El rollo añade «su nombre» tras «Jehová de los ejércitos» | Le rouleau ajoute « son nom » après « Jéhovah des armées »
+0 thus|así|ainsi = 0 | 0 | 0
+1 says|dice|dit = 1 | 1 | 1
+2 Jehovah|Jehová|Jéhovah = 2 | 2 | 2
+3 King|el Rey|le Roi = 3-4 | 3-4 | 3-4
+4 of Israel|de Israel|d’Israël = 5-6 | 5-6 | 5
+5 and his redeemer|y su redentor|et son rédempteur = 7-9 | 7-9 | 6-8
+6 Jehovah|Jehová|Jéhovah = 10 | 10 | 9
+7 of armies|de los ejércitos|des armées = 11-12 | 11-13 | 10-11
+8 I am|yo soy|je suis = 13-14 | 14-15 | 12-13
+9 the first|el primero|le premier = 15-16 | 16-17 | 14-15
+10 and I am|y yo soy|et je suis = 17-19 | 18-20 | 16-18
+11 the last|el último|le dernier = 20-21 | 21-22 | 19-20
+12 and besides me|y fuera de mí|et hors moi = 22-24 | 23-26 | 21-23
+13 there is no|no hay|il n’y a pas = 25-27 | 27-28 | 24-27
+14 God|Dios|de Dieu = 28 | 29 | 28-29
+* 5 וגואליו 37:12 1325-1445
+sg: and his redeemer (written like a plural) | y su redentor (escrito como un plural) | et son rédempteur (écrit comme un pluriel)
+why: The ending is the one normally used for ‘his redeemers’. The sense is probably the same. | La terminación es la que suele significar «sus redentores». El sentido es probablemente el mismo. | La terminaison est celle qui signifie d’ordinaire « ses rédempteurs ». Le sens est probablement le même.
+?
+* - שמו 37:12 920-995
+sg: his name | su nombre | son nom
+why: The scroll reads ‘Jehovah of armies is his name’, a phrase found elsewhere in Isaiah. | El rollo dice «Jehová de los ejércitos es su nombre», una frase que aparece en otros lugares de Isaías. | Le rouleau dit « Jéhovah des armées est son nom », une formule que l’on trouve ailleurs dans Ésaïe.
+
+== 7 37:13-14
+head: The scroll adds ‘let him say’, and words ‘since I established’ differently | El rollo añade «que diga» y dice de otro modo «desde que establecí» | Le rouleau ajoute « qu’il dise » et dit autrement « depuis que j’ai établi »
+0 and who|y quién|et qui = 0-1 | 0-1 | 0-1
+1 is like me|es como yo|est comme moi = 2-4 | 2-4 | 2-4
+2 let him call out|que llame|qu’il le crie = 5-8 | 5-6 | 5-7
+3 and declare it|y lo declare|qu’il l’annonce = 9-11 | 7-9 | 8-9
+4 and set it in order|y lo ponga en orden|et l’expose = 12-16 | 10-14 | 10-11
+5 before me|ante mí|devant moi = 17-18 | 15-16 | 12-13
+6 since I established|desde que establecí|depuis le temps où j’ai établi = 19-23 | 17-19 | 14-19
+7 people|al pueblo|le peuple = 26 | 20-21 | 20-21
+8 ancient|antiguo|ancien = 24-25 | 22 | 22
+9 and the things coming|y las cosas que vienen|et les choses qui arrivent = 27-32 | 23-27 | 23-27
+10 and what|y lo que|et ce qui = 33-34 | 28-30 | 28-30
+11 will come|ha de venir|viendra = 35-36 | 31-33 | 31
+12 let them declare|que se las declaren|qu’ils annoncent = 37-39 | 34-37 | 32,35
+13 to them|-|leur = 40-41 | - | 33-34
+* 5+6 לוא_משימו 37:13 956-1200
+sg: (to him), since he set | (a él), desde que él puso | (à lui), depuis qu’il a établi
+og: before me, since I established | ante mí, desde que establecí | devant moi, depuis que j’ai établi
+why: The endings point to ‘he’ and not ‘I’, and the first word can be read two ways. The sense here is disputed. | Las terminaciones apuntan a «él» y no a «yo», y la primera palabra admite dos lecturas. El sentido se discute. | Les terminaisons renvoient à « il » et non à « je », et le premier mot peut se lire de deux façons. Le sens est discuté.
+?
+* - יואמר 37:13 460-590
+sg: let him say | que diga | qu’il dise
+why: An extra verb before ‘what will come’. | Un verbo de más antes de «lo que ha de venir». | Un verbe de plus avant « ce qui viendra ».
+* 10 אשר 37:13 348-446 -and
+
+== 8 37:14-15
+head: The scroll uses the common word for ‘be afraid’ | El rollo usa la palabra corriente para «tener miedo» | Le rouleau emploie le mot courant pour « avoir peur »
+0 not|no|ne pas = 1 | 0 | 2
+1 tremble|se espanten|soyez dans l’effroi = 0,2-4 | 1-2 | 0-1,3-4
+2 and not|ni|et ne pas = 5-7 | 3 | 5,7
+3 be afraid|tengan miedo|n’ayez pas peur = 8-9 | 4-5 | 6,8
+4 have not|no|ne pas = 12 | 6 | 9,13
+5 from of old|desde antiguo|depuis longtemps = 17-19 | 11-12 | 16-17
+6 I made you hear|te lo hice oír|je te l’ai fait entendre = 10-11,13-16 | 7-10 | 10-12,14-15
+7 and declared it|y lo declaré|et annoncé = 20-22 | 13-15 | 18-19
+8 and you are|y ustedes son|et vous êtes = 23-25 | 16-18 | 20-22
+9 my witnesses|mis testigos|mes témoins = 26-27 | 19-20 | 23-24
+10 is there|hay|y a-t-il = 28-29 | 21 | 25-28
+11 a God|Dios|un Dieu = 30-31 | 22 | 29-30
+12 besides me|fuera de mí|hors moi = 32-33 | 23-25 | 31-32
+13 there is no|no hay|il n’y a pas = 34-36 | 26-27 | 33-36
+14 Rock|Roca|de Rocher = 37 | 28 | 37-38
+15 none|ninguna|aucun = 40 | 31 | 42
+16 I know|no conozco|je n’en connais = 38-39 | 29-30 | 39-41
+* 3 תיראו 37:14 1515-1628
+sg: be afraid, fear | tengan miedo, teman | ayez peur, craignez
+why: Our word is a rare one. The scroll has the usual verb ‘to fear’; the sense is the same. | Nuestra palabra es poco común. El rollo tiene el verbo habitual «temer»; el sentido es el mismo. | Notre mot est rare. Le rouleau a le verbe habituel « craindre » ; le sens est le même.
+
+== 9 37:15-16
+head: The scroll speaks of one maker of idols, where ours speaks of many | El rollo habla de uno que forma ídolos, donde el nuestro habla de muchos | Le rouleau parle d’un seul fabricant d’idoles, là où le nôtre parle de plusieurs
+damage: The scroll is stained and torn on part of this verse’s lines, so some letters are hard to see. | El rollo está manchado y roto en parte de las líneas de este versículo, así que algunas letras cuestan de ver. | Le rouleau est taché et déchiré sur une partie des lignes de ce verset : certaines lettres se voient mal.
+0 those who form|los que forman|ceux qui façonnent = 0-2 | 0-2 | 0-2
+1 carved images|imágenes talladas|des images sculptées = 3-4 | 3-4 | 3-5
+2 all of them|todos ellos|tous = 5-8 | 5-7 | 6-9
+3 emptiness|vacío|vide = 9 | 8 | 10
+4 and what they treasure|y lo que aprecian|et les choses qu’ils chérissent = 10-14 | 9-12 | 11-15
+5 do not|no|ne pas = 15-16 | 13 | 16,19
+6 profit|aprovecha|servent = 17 | 14 | 17-18
+7 and their witnesses|y sus propios testigos|et leurs propres témoins = 18-21 | 15-18 | 20-23
+8 they|-|- = - | - | -
+9 do not|no|ne pas = 23 | 19 | 24,26
+10 see|ven|voient = 22,24 | 20 | 25
+11 and not|y no|et ne pas = 25-27 | 21 | 27-28,30
+12 know|saben|savent = 28 | 22 | 29
+13 so that|para que|pour qu’ils = 29-31 | 23-24 | 31-32
+14 they are ashamed|sean avergonzados|aient honte = 32-34 | 25-26 | 33-34
+* 0 ויוצר 37:15 1492-1595
+sg: and one who forms | y el que forma | et celui qui façonne
+why: The scroll has the singular, with ‘and’. | El rollo lo pone en singular y con «y». | Le rouleau met le singulier, avec « et ».
+* 11 בל 37:15 248-298 -and
+
+== 10 37:16
+0 who|quién|qui = 0 | 0 | 0
+1 forms|forma|façonne = 1 | 1 | 1
+2 a god|un dios|un dieu = 2-3 | 2-3 | 2-3
+3 or an image|o una imagen|ou une image = 4,6-7 | 4,6-7 | 4,6-7
+4 casts|funde|coule = 5 | 5 | 5
+5 to no|sin|pour n’en = 8-9 | 8 | 8-9
+6 profit|provecho alguno|tirer aucun profit = 10 | 9-10 | 10-12
+
+== 11 37:16-17
+head: The scroll links two of the verbs with ‘and’: ‘and stand and be terrified’ | El rollo une dos verbos con «y»: «y se pongan de pie y se aterren» | Le rouleau relie deux verbes par « et » : « et se tiennent là et soient terrifiés »
+0 look|miren|voici = 0 | 0 | 0
+1 all|todos|tous = 1 | 1 | 1
+2 his companions|sus compañeros|ses compagnons = 2-3 | 2-3 | 2-3
+3 will be ashamed|serán avergonzados|auront honte = 4-6 | 4-5 | 4-5
+4 and the craftsmen|y los artífices|et les artisans = 7-9 | 6-8 | 6-8
+5 they are|-|sont = 10 | 10 | 10
+6 only human|no más que humanos|que des humains = 11-12 | 9,11-13 | 9,11-13
+7 let them gather|que se reúnan|qu’ils se rassemblent = 13-14,16 | 14-16 | 14-16
+8 all of them|todos|tous = 15 | 17 | 17
+9 let them stand up|que se pongan de pie|qu’ils se tiennent là = 17-20 | 18-22 | 18-21
+10 they will be terrified|se aterrarán|ils seront terrifiés = 21-24 | 23-24 | 22-24
+11 they will be ashamed|serán avergonzados|ils auront honte = 25-28 | 25-26 | 25-27
+12 together|juntos|ensemble = 29 | 27 | 28
+* 9+10 ועמודו_ופחדו 37:17 1575-1845
+sg: and stand and be terrified | y que se pongan de pie y se aterren | et qu’ils se tiennent là et soient terrifiés
+og: let them stand up, they will be terrified | que se pongan de pie, se aterrarán | qu’ils se tiennent là, ils seront terrifiés
+why: The scroll ties both verbs to what comes before with ‘and’; the sense is close. | El rollo une ambos verbos a lo anterior con «y»; el sentido es muy parecido. | Le rouleau relie les deux verbes à ce qui précède par « et » ; le sens est proche.
+
+== 12 37:17-18
+head: The scroll has ‘and shapes it’, with the ‘and’ added above the line | El rollo dice «y le da forma», con la «y» añadida sobre la línea | Le rouleau dit « et la façonne », le « et » ajouté au-dessus de la ligne
+damage: The scroll is stained and torn on part of this verse’s lines, so some letters are hard to see. | El rollo está manchado y roto en parte de las líneas de este versículo, así que algunas letras cuestan de ver. | Le rouleau est taché et déchiré sur une partie des lignes de ce verset : certaines lettres se voient mal.
+minor: The word for ‘works’ is written in an unusual way, perhaps with a correction; we do not read it as a different word. Other differences are spelling. | La palabra «trabaja» está escrita de forma rara, quizá con una corrección; no la leemos como otra palabra. Lo demás es ortografía. | Le mot « travaille » est écrit de façon inhabituelle, peut-être corrigé ; nous n’y lisons pas un autre mot. Le reste est orthographe.
+0 the ironsmith|el herrero|le forgeron = 0-1 | 0-1 | 0-1
+1 iron|-|- = - | - | -
+2 an adze|una azuela|une herminette = 3-4 | 3-4 | 3-4
+3 and works|y trabaja|travaille = 5-6 | 5-6 | 5
+4 in the coals|entre las brasas|dans les braises = 7-9 | 7-9 | 6-8
+5 and with hammers|con martillos|à coups de marteau = 13-14 | 14-15 | 12-15
+6 shapes it|le da forma|la façonne = 10-12 | 10-13 | 9-11
+7 and works it|la trabaja|il la travaille = 15-17 | 16-17 | 16-18
+8 with arm|con su brazo|de son bras = 18-19,21 | 18-20 | 19-21
+9 his strong|fuerte|vigoureux = 20 | 21 | 22
+10 yes|sí|oui = 22 | 22 | 23
+11 he is hungry|tiene hambre|il a faim = 23-25 | 23-24 | 24-26
+12 and has no|y no tiene|et il n’a plus = 26-28 | 25-27 | 27-30
+13 strength|fuerza|de force = 29 | 28 | 31-32
+14 no|no|ne pas = 33 | 29 | 35
+15 he has drunk|ha bebido|il n’a pas bu = 30-32 | 30-31 | 33-34,36
+16 water|agua|d’eau = 34 | 32 | 37
+17 and is faint|y está desfallecido|et il défaille = 35-38 | 33-35 | 38-40
+* 6 ויצורהו 37:17 215-375 +and
+
+== 13 37:18-19
+head: The scroll says ‘and shapes it’, adding ‘and’, and adds ‘it’ to ‘stretches out’ | El rollo dice «y lo labra», con «y», y parece añadir «lo» a «extiende» | Le rouleau dit « et il le façonne », avec « et », et semble ajouter « le » à « tend »
+damage: The scroll is stained and torn on part of this verse’s lines, so some letters are hard to see. | El rollo está manchado y roto en parte de las líneas de este versículo, así que algunas letras cuestan de ver. | Le rouleau est taché et déchiré sur une partie des lignes de ce verset : certaines lettres se voient mal.
+0 the woodworker|el carpintero|le menuisier = 0-1 | 0-1 | 0-1
+1 wood|-|- = - | - | -
+2 stretches out|extiende|tend = 2-3 | 2 | 2
+3 a line|el cordel|le cordeau = 4-5 | 3-4 | 3-4
+4 he marks it|lo marca|il trace le contour = 6-8 | 5-6 | 5-8
+5 with a stylus|con un estilete|avec un poinçon = 9-11 | 7-9 | 9-11
+6 he shapes it|lo labra|il le façonne = 12-14 | 10-11 | 12-14
+7 with planes|con cepillos|avec des rabots = 15-16 | 12-13 | 15-17
+8 and with a compass|con un compás|au compas = 20-22 | 17-19 | 20-21
+9 and marks it|y lo traza|le marque = 17-19 | 14-16 | 18-19
+10 and makes it|y lo hace|et il le fait = 23-26 | 20-22 | 22-25
+11 in the likeness|a semejanza|à l’image = 27-30 | 23-25 | 26-27
+12 of a man|de un hombre|d’un homme = 31-32 | 26-27 | 28-29
+13 like the beauty|como la belleza|d’après la beauté = 33-35 | 28-30 | 30-32
+14 of a human being|de un ser humano|d’un être humain = 36-39 | 31-34 | 33-35
+15 to dwell|para habitar|pour habiter = 40-41 | 35-36 | 36-37
+16 in a house|en una casa|dans une maison = 42-44 | 37-39 | 38-40
+* 2 נטהו 37:18 466-576
+sg: stretches it out | lo extiende | le tend
+why: An extra ending meaning ‘it’; it may also be only a way of writing. | Una terminación de más que significa «lo»; también puede ser solo una forma de escribir. | Une terminaison de plus signifiant « le » ; ce peut aussi n’être qu’une façon d’écrire.
+?
+* 6 ועשהו 37:19 1845-1955 +and
+
+== 14 37:19-20
+damage: The scroll is stained and torn on part of this verse’s lines, so some letters are hard to see. | El rollo está manchado y roto en parte de las líneas de este versículo, así que algunas letras cuestan de ver. | Le rouleau est taché et déchiré sur une partie des lignes de ce verset : certaines lettres se voient mal.
+minor: The photo is damaged before ‘oak’, so we cannot say whether the ‘and’ is there. Other differences are spelling. | La foto está dañada delante de «roble», así que no podemos decir si está la «y». Lo demás es ortografía. | La photo est abîmée devant « chêne » : on ne peut pas dire si le « et » y est. Le reste est orthographe.
+0 he cuts down|corta|il se coupe = 0-2 | 0 | 0-2
+1 for himself|para sí|- = 4-5 | 2-3 | -
+2 cedars|cedros|des cèdres = 3 | 1 | 3-4
+3 and takes|y toma|prend = 6-7 | 4-5 | 5
+4 a cypress|un ciprés|un cyprès = 8-9 | 6-7 | 6-7
+5 and an oak|y un roble|et un chêne = 10-12 | 8-10 | 8-10
+6 and lets grow strong|y deja que se haga fuerte|et en laisse un se fortifier = 13-17 | 11-17 | 11-16
+7 for himself|-|- = 18-19 | - | -
+8 among the trees|entre los árboles|parmi les arbres = 20-22 | 18-20 | 17-19
+9 of the forest|del bosque|de la forêt = 23-25 | 21-22 | 20-22
+10 he plants|planta|il plante = 26-27 | 23 | 23-24
+11 a laurel|un laurel|un laurier = 28-29 | 24-25 | 25-26
+12 and the rain|y la lluvia|et la pluie = 30-32 | 26-28 | 27-29
+13 makes it grow|lo hace crecer|le fait grandir = 33-35 | 29-31 | 30-32
+
+== 15 37:20-21
+head: The scroll says he makes a god ‘or’ … where ours has ‘yes’ (also) | El rollo dice «o hace un dios» donde el nuestro dice «sí, hace un dios» | Le rouleau dit « ou il en fait un dieu » là où le nôtre dit « oui »
+damage: The scroll is stained and torn on part of this verse’s lines, so some letters are hard to see. | El rollo está manchado y roto en parte de las líneas de este versículo, así que algunas letras cuestan de ver. | Le rouleau est taché et déchiré sur une partie des lignes de ce verset : certaines lettres se voient mal.
+minor: The first word, ‘then it becomes’, looks unusually formed and may be a copyist’s slip. Other differences are spelling. | La primera palabra, «luego sirve», parece escrita de forma rara y puede ser un descuido del copista. Lo demás es ortografía. | Le premier mot, « puis cela sert », paraît mal formé : peut-être une distraction du copiste. Le reste est orthographe.
+0 then it becomes|luego sirve|puis cela sert = 0-2 | 0-1 | 0-2
+1 for a man|al hombre|à l’homme = 4-6 | 4-5 | 3-4
+2 fuel|de leña|de combustible = 3 | 2-3 | 5-6
+3 and he takes|toma|il en prend = 7-8 | 6 | 7-9
+4 some of it|parte de ella|- = 9-11 | 7-9 | -
+5 and warms himself|y se calienta|et se chauffe = 12-14 | 10-12 | 10-12
+6 yes|sí|oui = 15 | 13 | 13
+7 he kindles|la enciende|il l’allume = 16-18 | 14-15 | 14-15
+8 and bakes|y cuece|et cuit = 19-20 | 16-17 | 16-17
+9 bread|pan|du pain = 21 | 18 | 18-19
+10 yes|sí|oui = 22 | 19 | 20
+11 he makes|hace|il en fait = 23-24 | 20 | 21-23
+12 a god|un dios|un dieu = 25-26 | 21-22 | 24-25
+13 and bows down|y se postra|et se prosterne = 27-29 | 23-25 | 26-28
+14 he makes it|hace de ello|il en fait = 30-32 | 26-28 | 29-31
+15 a carved image|una imagen tallada|une image sculptée = 33-35 | 29-31 | 32-34
+16 and prostrates himself|y se prosterna|et s’incline = 36-38 | 32-34 | 35-36
+17 to it|ante ella|devant elle = 39-40 | 35-36 | 37-38
+* 10 או 37:21 1158-1212
+sg: or | o | ou
+why: ‘Or he makes a god’ instead of ‘yes, he makes a god’. | «O hace un dios» en vez de «sí, hace un dios». | « Ou il en fait un dieu » au lieu de « oui, il en fait un dieu ».
+
+== 16 37:21-22
+head: The scroll words much of this verse differently: he eats, sits on the coals and warms himself ‘in front of the fire’ | El rollo dice de otro modo buena parte del versículo: come, se sienta sobre las brasas y se calienta «frente al fuego» | Le rouleau formule autrement une bonne partie du verset : il mange, s’assied sur les braises et se chauffe « devant le feu »
+damage: The scroll is stained and torn on part of this verse’s lines, so some letters are hard to see. | El rollo está manchado y roto en parte de las líneas de este versículo, así que algunas letras cuestan de ver. | Le rouleau est taché et déchiré sur une partie des lignes de ce verset : certaines lettres se voient mal.
+0 half of it|la mitad|la moitié = 0-2 | 0-1 | 3-4
+1 he burns|la quema|il en brûle = 3-4 | 2-3 | 0-2
+2 in|en|à = 5 | 4 | 5
+3 the fire|el fuego|le feu = 6-7 | 5-6 | 6
+4 over|sobre|sur = 8 | 7 | 7
+5 half of it|la mitad|cette moitié = 9-11 | 8-9 | 8-9
+6 meat|carne|de la viande = 14 | 11 | 12-14
+7 he eats|come|il mange = 12-13 | 10 | 10-11
+8 he roasts|asa|il fait rôtir = 15-16 | 12 | 15-17
+9 a roast|un asado|un rôti = 17-18 | 13-14 | 18-19
+10 and is satisfied|y se sacia|et se rassasie = 19-21 | 15-17 | 20-22
+11 yes|sí|oui = 22 | 18 | 23
+12 he warms himself|se calienta|il se chauffe = 23-25 | 19-20 | 24-26
+13 and says|y dice|et dit = 26-27 | 21-22 | 27-28
+14 aha|Ajá|Ah = 28 | 23 | 29
+15 I am warm|me he calentado|j’ai chaud = 29-31 | 24-26 | 30-31
+16 I have seen|he visto|j’ai vu = 32-34 | 27-28 | 32-33
+17 the fire|el fuego|le feu = 35-36 | 29-30 | 34-35
+* 4+5 ועל_וחציו 37:22 1770-1905 ^-20
+sg: and over, and half of it | y sobre, y la mitad | et sur, et la moitié
+og: over half of it | sobre la mitad | sur cette moitié
+why: Two added ‘and’s; the first ‘over’ is written above the line. | Dos «y» añadidas; «sobre» está escrito encima de la línea. | Deux « et » de plus ; « sur » est écrit au-dessus de la ligne.
+* 7 ויאכל 37:22 1530-1625 +and
+* 8+9+10+11 ועל_גחליו_ישב 37:22 1200-1485
+sg: and on its coals he sits | y sobre sus brasas se sienta | et sur ses braises il s’assied
+og: he roasts a roast and is satisfied; yes | asa un asado y se sacia; sí | il fait rôtir un rôti et se rassasie ; oui
+why: A different sentence: sitting on the coals takes the place of roasting and being satisfied. | Una frase distinta: en vez de asar y saciarse, se sienta sobre las brasas. | Une phrase différente : s’asseoir sur les braises remplace rôtir et se rassasier.
+* 12 ויחם 37:22 1085-1188 +and
+* 16+17 נגד_אור 37:22 458-682
+sg: in front of the fire | frente al fuego | devant le feu
+og: I have seen the fire | he visto el fuego | j’ai vu le feu
+why: ‘I am warm, in front of the fire’ instead of ‘I am warm, I have seen the fire’. | «Me he calentado frente al fuego» en vez de «me he calentado, he visto el fuego». | « J’ai chaud devant le feu » au lieu de « j’ai chaud, j’ai vu le feu ».
+
+== 17 37:22-23
+head: The scroll says he bows to ‘a block of wood’ where ours says ‘his idol’ | El rollo dice que se postra ante «un tronco de madera» donde el nuestro dice «su imagen» | Le rouleau dit qu’il se prosterne devant « un morceau de bois » là où le nôtre dit « son image »
+0 and the rest of it|y del resto|et du reste = 0-4 | 0-2 | 0-2
+1 into a god|un dios|un dieu = 7-9 | 4-5 | 5-6
+2 he makes|hace|il fait = 5-6 | 3 | 3-4
+3 his carved image|su imagen tallada|son image sculptée = 10-12 | 6-8 | 7-9
+4 he prostrates himself|se prosterna|il s’incline = 13-15 | 9-10 | 10-11
+5 bows down|-|- = - | - | -
+6 to it|ante ella|devant elle = 16-17 | 11-12 | 12-13
+7 and bows down|y se postra|se prosterne = 18-20 | 13-15 | 14-15
+8 and prays|y le ruega|la prie = 21-22 | 16-18 | 16-17
+9 to it|-|- = 23-24 | - | -
+10 and says|y dice|et dit = 25-26 | 19-20 | 18-19
+11 deliver me|líbrame|délivre-moi = 27-28 | 21 | 20-21
+12 for|porque|car = 29 | 22 | 22
+13 my god|mi dios|mon dieu = 32-33 | 25-26 | 25-26
+14 you are|tú eres|tu es = 30-31 | 23-24 | 23-24
+* 2 יעשה 37:22 78-198
+sg: he will make | hará | il fera
+why: A different tense of the same verb. | Otro tiempo del mismo verbo. | Un autre temps du même verbe.
+* 3 לבלוי_עץ 37:23 1760-1955
+sg: a block of wood | un tronco de madera | un morceau de bois
+og: his carved image | su imagen tallada | son image sculptée
+why: The scroll uses here the same words as the end of verse 19. | El rollo usa aquí las mismas palabras que al final del versículo 19. | Le rouleau emploie ici les mêmes mots qu’à la fin du verset 19.
+
+== 18 37:23-24
+0 not|no|ne pas = 1 | 0 | 1,3
+1 they know|saben|ils savent = 0,2-3 | 1 | 0,2
+2 and not|ni|et ne pas = 4-7 | 2 | 4-5,7
+3 understand|entienden|comprennent = 8 | 3 | 6
+4 for|porque|car = 9 | 4 | 8
+5 is smeared over|untados|enduits = 12-14 | 8 | 11-12
+6 so as not to see|para no ver|de sorte qu’ils ne peuvent voir = 15-19 | 9-11 | 13-18
+7 their eyes|los ojos|leurs yeux = 10-11 | 5-7 | 9-10
+8 so as not to understand|para no comprender|de sorte qu’ils ne peuvent comprendre = 23-27 | 15-17 | 22-27
+9 their hearts|y los corazones|et leurs cœurs = 20-22 | 12-14 | 19-21
+
+== 19 37:24-26
+head: The scroll writes ‘to say’ twice, and has ‘abominations’, in the plural | El rollo escribe «decir» dos veces y pone «abominaciones», en plural | Le rouleau écrit « dire » deux fois et met « abominations » au pluriel
+0 and no|y no|et ne pas = 0-3 | 0-1 | 0-1,3
+1 brings back|lo vuelve|il rentre = 4-6 | 2-3 | 2
+2 to|a|en = 7 | 4 | 4
+3 his heart|su corazón|lui-même = 8-9 | 5-6 | 5-6
+4 and no|y no hay|il n’y a pas = 10-12 | 7-8 | 7-10
+5 knowledge|conocimiento|connaissance = 13 | 9 | 11-12
+6 and no|ni|ni = 14 | 10 | 13
+7 understanding|entendimiento|intelligence = 15 | 11 | 14
+8 to say|para decir|pour dire = 16-17 | 12-13 | 15-16
+9 half of it|la mitad|la moitié = 18-20 | 14-15 | 20-21
+10 I burned|la quemé|j’en ai brûlé = 21-22 | 16-17 | 17-19
+11 in|en|à = 23 | 18 | 22
+12 the fire|el fuego|le feu = 24-25 | 19-20 | 23
+13 and also|y también|et aussi = 26,28 | 21-22 | 24,26
+14 I baked|cocí|j’ai cuit = 27,29 | 23 | 25,27
+15 on|sobre|sur = 31 | 25 | 30
+16 its coals|sus brasas|ses braises = 32-33 | 26-27 | 31-32
+17 bread|pan|du pain = 30 | 24 | 28-29
+18 I roasted|asé|j’ai rôti = 34-35 | 28 | 33-34
+19 meat|carne|de la viande = 36 | 29 | 35-37
+20 and ate|y comí|et j’ai mangé = 37-38 | 30-31 | 38-40
+21 and the rest of it|y del resto|et du reste = 39-43 | 32-34 | 41-43
+22 an abomination|una abominación|une abomination = 47-49 | 36-37 | 46-47
+23 shall I make|haré|je ferais = 44-46 | 35 | 44-45
+24 to a block|ante un tronco|devant un morceau = 54-56 | 40-42 | 51-53
+25 of wood|de madera|de bois = 57-58 | 43-44 | 54-55
+26 shall I bow down|me postraré|je me prosternerais = 50-53 | 38-39 | 48-50
+* 8 לאמור_לאמור 37:24 75-405
+sg: to say, to say | para decir, para decir | pour dire, pour dire
+why: The same word stands twice, apparently a slip of the copyist. | La misma palabra aparece dos veces, al parecer un descuido del copista. | Le même mot figure deux fois, sans doute une distraction du copiste.
+* 18 ואצלה 37:25 890-1005 +and
+* 22 לתועבות 37:25 264-452
+sg: into abominations | en abominaciones | en abominations
+why: Plural where ours is singular. | Plural donde el nuestro es singular. | Au pluriel là où le nôtre est au singulier.
+
+== 20 37:26
+head: The scroll has no ‘Is there not’ before ‘a lie in my right hand’ | El rollo no tiene el «¿No es…?» antes de «mentira en mi derecha» | Le rouleau n’a pas le « N’est-ce pas » devant « un mensonge dans ma main droite »
+minor: It also lacks a small word that only marks the object before ‘his soul’, and the verb ‘deliver’ is written differently; how to read it is not certain. Other differences are spelling. | Tampoco tiene una partícula que solo marca el objeto antes de «su alma», y el verbo «librar» está escrito de otro modo, de lectura no segura. Lo demás es ortografía. | Il n’a pas non plus la petite particule qui marque le complément devant « son âme », et le verbe « délivrer » est écrit autrement, de lecture incertaine. Le reste est orthographe.
+0 he feeds on|se alimenta de|il se repaît de = 0-2 | 0-2 | 0-3
+1 ashes|ceniza|cendres = 3 | 3 | 4
+2 a heart|un corazón|un cœur = 4,6 | 4-5 | 5-6
+3 deceived|engañado|abusé = 5 | 6 | 7
+4 has turned him aside|lo ha desviado|l’a égaré = 7-10 | 7-9 | 8-9
+5 and not|y no|et ne pas = 11-14 | 10-11 | 10-12,14
+6 he delivers|libra|il délivre = 15 | 12 | 13
+7 -|-|- = - | - | -
+8 his soul|su alma|son âme = 16-17 | 13-14 | 15-16
+9 and not|ni|et ne pas = 18-20 | 15 | 17-18,20
+10 he says|dice|dit = 21 | 16 | 19
+11 is there not|no es|n’est-ce pas = 22-24 | 17-18 | 21-23
+12 a lie|mentira|un mensonge = 25-26 | 19 | 24-25
+13 in my right hand|lo que tengo en mi derecha|que j’ai dans la main droite = 27-30 | 20-25 | 26-31
+* 11 - 37:26 500-650
+why: Without it the words are ‘he does not say, A lie is in my right hand’: the same point, put as a statement. | Sin ella queda «no dice: Mentira hay en mi derecha»: la misma idea, dicha como afirmación. | Sans lui on lit « il ne dit pas : Un mensonge est dans ma main droite » : la même idée, en affirmation.
+
+== 21 37:27
+head: The scroll has ‘Jacob, Israel’ without ‘and’, and writes ‘forget me’ in another way | El rollo dice «Jacob, Israel» sin «e», y escribe de otro modo «no serás olvidado» | Le rouleau dit « Jacob, Israël » sans « et », et écrit autrement « je ne t’oublierai pas »
+0 remember|acuérdate|souviens-toi = 0 | 0 | 0-1
+1 these things|de estas cosas|de ces choses = 1-2 | 1-3 | 2-4
+2 Jacob|Jacob|Jacob = 3 | 4 | 5
+3 and Israel|e Israel|et Israël = 4-5 | 5-6 | 6-7
+4 for|porque|car = 6 | 7 | 8
+5 my servant|mi siervo|mon serviteur = 9-10 | 9-10 | 11-12
+6 you are|eres|tu es = 7-8 | 8 | 9-10
+7 I formed you|yo te formé|je t’ai formé = 11-13 | 11-13 | 13-15
+8 servant|siervo|serviteur = 17 | 14 | 19
+9 my|mío|mon = 16 | 15 | 18
+10 you are|eres|tu es = 14-15 | 16 | 16-17
+11 Israel|Israel|Israël = 18 | 17 | 20
+12 not|no|ne pas = 21 | 18 | 22,24
+13 you will be forgotten by me|serás olvidado por mí|je ne t’oublierai pas = 19-20,22-25 | 19-22 | 21,23
+* 3 ישראל 37:27 1478-1585
+sg: Israel | Israel | Israël
+why: The scroll lacks this ‘and’; the sense is the same. | El rollo no tiene esta «e»; el sentido es el mismo. | Le rouleau n’a pas ce « et » ; le sens est le même.
+* 13 תשאני 37:27 288-405
+sg: a different verb form, of uncertain meaning | una forma verbal distinta, de sentido incierto | une forme verbale différente, de sens incertain
+why: It lacks one letter of our word and has another. Some take it as ‘forget’ and others differently. | Le falta una letra de nuestra palabra y tiene otra. Unos la entienden como «olvidar» y otros de otro modo. | Il lui manque une lettre de notre mot et il en a une autre. Les uns y lisent « oublier », les autres autre chose.
+?
+
+== 22 37:27-28
+0 I have wiped out|he borrado|j’ai effacé = 0-3 | 0-1 | 0-1
+1 like a thick cloud|como una nube espesa|comme un épais nuage = 6-9 | 2-5 | 4-7
+2 your transgressions|tus transgresiones|tes transgressions = 4-5 | 6-7 | 2-3
+3 and like a cloud|y como una nube|comme une nuée = 13-15 | 8-11 | 11-13
+4 your sins|tus pecados|tes péchés = 10-12 | 12-13 | 8-10
+5 return|vuelve|reviens = 16 | 14 | 14
+6 to me|a mí|vers moi = 17-18 | 15-16 | 15-16
+7 for|porque|car = 19 | 17 | 17
+8 I have redeemed you|te he redimido|je t’ai racheté = 20-23 | 18-20 | 18-20
+
+== 23 37:29 38:1
+head: The scroll says ‘the earth’, adding ‘the’ | El rollo dice «la tierra» con artículo | Le rouleau dit « la terre » avec l’article
+0 ring out|griten de júbilo|poussez des cris de joie = 0-1 | 0-2 | 0-4
+1 heavens|cielos|cieux = 2 | 3 | 5
+2 for|porque|car = 3 | 4 | 6
+3 has done it|lo ha hecho|l’a fait = 5-7 | 6-8 | 8-9
+4 Jehovah|Jehová|Jéhovah = 4 | 5 | 7
+5 shout|clamen|acclamez = 8 | 9 | 10
+6 lowest parts|profundidades|profondeurs = 9-12 | 10-11 | 11-12
+7 of the earth|de la tierra|de la terre = 13 | 12-13 | 13-14
+8 break out|rompan|éclatez = 14-15 | 14 | 15
+9 mountains|montes|montagnes = 16 | 19 | 16
+10 into singing|en cantos de júbilo|en cris de joie = 17-20 | 15-18 | 17-20
+11 forest|bosque|toi forêt = 21 | 20 | 21-22
+12 and every|y todo|et tous = 22-23 | 21-22 | 23-24
+13 tree|árbol|tes arbres = 24 | 23 | 25-26
+14 in it|que hay en él|- = 25-26 | 24-27 | -
+15 for|porque|car = 27 | 28 | 27
+16 has redeemed|ha redimido|a racheté = 29-30 | 30-31 | 29-30
+17 Jehovah|Jehová|Jéhovah = 28 | 29 | 28
+18 Jacob|a Jacob|Jacob = 31 | 32-33 | 31
+19 and in Israel|y en Israel|et en Israël = 32-34 | 34-36 | 32-34
+20 he glorifies himself|se glorifica|il se glorifie = 35-37 | 37-38 | 35-37
+* 7 הארץ 37:29 945-1045
+sg: the earth | la tierra | la terre
+why: Only an added ‘the’. | Solo un artículo añadido. | Seulement un article de plus.
+
+== 24 38:1-2
+head: The scroll says ‘and who spreads out’ the earth, with ‘and’ | El rollo dice «y el que despliega» la tierra, con «y» | Le rouleau dit « et qui déploie » la terre, avec « et »
+0 thus|así|ainsi = 0 | 0 | 0
+1 says|dice|dit = 1 | 1 | 1
+2 Jehovah|Jehová|Jéhovah = 2 | 2 | 2
+3 your redeemer|tu redentor|ton rédempteur = 3-4 | 3-4 | 3-4
+4 and who formed you|el que te formó|qui t’a formé = 5-7 | 5-8 | 5-7
+5 from the womb|desde el vientre|dès le sein maternel = 8-10 | 9-11 | 8-11
+6 I am|yo soy|je suis = 11-12 | 12-13 | 12-13
+7 Jehovah|Jehová|Jéhovah = 13 | 14 | 14
+8 who makes|el que hace|qui fais = 14-15 | 15-17 | 15-16
+9 all things|todas las cosas|toutes choses = 16-17 | 18-20 | 17-18
+10 who stretches out|el que extiende|qui étends = 18-20 | 21-23 | 19,21
+11 the heavens|los cielos|le ciel = 21-22 | 24-25 | 22-23
+12 alone|solo|seul = 23 | 26 | 20
+13 who spreads out|el que despliega|qui déploie = 24-26 | 27-29 | 24-25
+14 the earth|la tierra|la terre = 27-28 | 30-31 | 26-27
+15 who|quién|qui = 29 | 32 | 28
+16 was with me|estaba conmigo|était avec moi = 30-32 | 33-34 | 29-31
+17 -|-|- = - | - | -
+* 13 ורוקע 38:2 778-892 +and
+
+== 25 38:2-3
+minor: The words ‘empty talkers’ and ‘wise men’ are partly written above the line. Any differences are only spelling. | Las palabras «charlatanes» y «sabios» están en parte escritas sobre la línea. Las diferencias son solo de ortografía. | Les mots « bavards » et « sages » sont en partie écrits au-dessus de la ligne. Les différences ne sont que d’orthographe.
+0 who frustrates|el que frustra|qui déjoue = 0-1 | 0-2 | 0-1
+1 the signs|las señales|les signes = 2-3 | 3-4 | 2-3
+2 of the empty talkers|de los charlatanes|des bavards = 4-7 | 5-7 | 4-5
+3 and diviners|los adivinos|les devins = 10 | 11-12 | 9-10
+4 makes mad|y enloquece|et rend fous = 8-9,11 | 8-10 | 6-8
+5 who turns back|el que hace volver atrás|qui fait reculer = 12-13,16 | 13-17 | 11-13
+6 the wise|a los sabios|les sages = 14-15 | 18-20 | 14-15
+7 backward|-|- = - | - | -
+8 and their knowledge|su saber|leur savoir = 17,19-20 | 23-25 | 18-19
+9 makes foolish|y vuelve necio|et rend insensé = 18,21 | 21-22 | 16-17,20
+
+== 26 38:3-4
+0 who confirms|el que confirma|qui confirme = 0-1 | 0-2 | 0-1
+1 the word|la palabra|la parole = 2-3 | 3-4 | 2-3
+2 of his servant|de su siervo|de son serviteur = 4-6 | 5-7 | 4-6
+3 and the counsel|el consejo|le dessein = 9-10 | 10-11 | 9-10
+4 of his messengers|de sus mensajeros|de ses messagers = 11-13 | 12-14 | 11-13
+5 completes|y cumple|et accomplit = 7-8 | 8-9 | 7-8
+6 who says|el que dice|qui dit = 14-15 | 15-17 | 14-15
+7 of Jerusalem|de Jerusalén|de Jérusalem = 16-17 | 18-19 | 16-17
+8 she will be inhabited|será habitada|elle sera habitée = 18-21 | 20-21 | 18-20
+9 and of the cities|y de las ciudades|et des villes = 22-25 | 22-25 | 21-23
+10 of Judah|de Judá|de Juda = 26-27 | 26-27 | 24-25
+11 they will be built|serán edificadas|elles seront rebâties = 28-31 | 28-29 | 26-28
+12 and her ruins|sus ruinas|ses ruines = 37-38 | 32-33 | 32-33
+13 I will raise up|y levantaré|et je relèverai = 32-36 | 30-31 | 29-31
+
+== 27 38:4-5
+0 who says|el que dice|qui dit = 0-1 | 0-2 | 0-1
+1 to the deep|a la profundidad|à l’abîme = 2-4 | 3-5 | 2-3
+2 be dry|sécate|sois à sec = 5-6 | 6 | 4-6
+3 and your rivers|tus ríos|tes fleuves = 12-13 | 9-10 | 10-11
+4 I will dry up|y secaré|et je dessécherai = 7-11 | 7-8 | 7-9
+
+== 28 38:5-6
+0 who says|el que dice|qui dit = 0-1 | 0-2 | 0-1
+1 of Cyrus|de Ciro|de Cyrus = 2-3 | 3-4 | 2-3
+2 my shepherd|es mi pastor|c’est mon berger = 4-7 | 5-7 | 4-6
+3 and all|todo|tout = 12 | 10 | 10
+4 my desire|lo que deseo|ce que je désire = 13-15 | 11-13 | 11-14
+5 he will complete|y cumplirá|et il accomplira = 8-11 | 8-9 | 7-9
+6 and says|y dice|et qui dit = 16-17 | 14-15 | 15-17
+7 of Jerusalem|de Jerusalén|de Jérusalem = 18-19 | 16-17 | 18-19
+8 she will be built|será edificada|elle sera rebâtie = 20-23 | 18-19 | 20-22
+9 and of the temple|y del templo|et du temple = 24-27 | 20-22 | 23-25
+10 your foundation will be laid|tus cimientos serán puestos|tes fondations seront posées = 28-32 | 23-26 | 26-29
