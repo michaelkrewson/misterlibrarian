@@ -14,8 +14,8 @@
     psalms: ["Psalm", "Salmo", "Psaume"], proverbs: ["Proverbs", "Proverbios", "Proverbes"],
     hebrews: ["Hebrews", "Hebreos", "Hébreux"],
     "1-corinthians": ["1 Corinthians", "1 Corintios", "1 Corinthiens"],
-    colossians: ["Colossians","Colosenses","Colossiens"], philippians: ["Philippians", "Filipenses", "Philippiens"] }[BOOK.replace(/-\d+$/, "")];
-  var GREEK = /^(john|matthew|romans|1-corinthians|hebrews|philippians|colossians)-/.test(BOOK);     // the other codex pages are Hebrew
+    colossians: ["Colossians","Colosenses","Colossiens"], revelation: ["Revelation","Apocalipsis","Apocalypse"], philippians: ["Philippians", "Filipenses", "Philippiens"] }[BOOK.replace(/-\d+$/, "")];
+  var GREEK = /^(john|matthew|romans|1-corinthians|hebrews|philippians|colossians|revelation)-/.test(BOOK);     // the other codex pages are Hebrew
   var CH = TAG.getAttribute("data-chapter") || ((document.querySelector("article.chapter .vrs[id]") || {}).id || "v53-").slice(1).split("-")[0];
   var LANG = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
   var L = LANG === "es" ? 1 : LANG === "fr" ? 2 : 0;     // which of the three texts this page is in

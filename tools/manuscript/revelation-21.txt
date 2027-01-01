@@ -1,0 +1,795 @@
+# Revelation 21, Codex Sinaiticus
+
+== 1 1:48 2:1-7
+0 and|y|puis = 0 | 0 | 0
+1 I saw|vi|je vis = 1-2 | 1 | 1-2
+2 heaven|cielo|ciel = 5 | 3 | 4
+3 new|nuevo|nouveau = 3-4 | 2,4 | 3,5
+4 and|y|et = 6 | 5 | 6
+5 earth|tierra|terre = 9 | 7 | 8
+6 new|nueva|nouvelle = 7-8 | 6,8 | 7,9
+7 the|el|le = 11 | 10 | 11
+8 for|porque|car = 10 | 9 | 10
+9 first|primer|premier = 12 | 11 | 12
+10 heaven|cielo|ciel = 13 | 12 | 13
+11 and|y|et = 14 | 13 | 14
+12 the|la|la = 15 | 14 | 15
+13 first|primera|première = 16 | 15 | 16
+14 earth|tierra|terre = 17 | 16 | 17
+15 went away|se fueron|s’en allèrent = 18-20 | 17-18 | 18-20
+16 and|y|et = 21 | 19 | 21
+17 the|el|la = 22 | 20 | 22
+18 sea|mar|mer = 23 | 21 | 23
+19 no|no|ne pas = 25 | 23 | 24
+20 is|existe|est = 24 | 24 | 24
+21 any more|ya|plus = 26 | 22 | 25
+
+== 2 2:7-14
+0 and|y|et = 0 | 0 | 0
+1 the|la|la = 3 | 2 | 3
+2 city|ciudad|ville = 5 | 3 | 4
+3 the|la|la = 3 | 5 | 6
+4 holy|santa|sainte = 4 | 4 | 5
+5 Jerusalem|Jerusalén|Jérusalem = 7 | 7 | 8
+6 new|nueva|nouvelle = 6 | 6 | 7
+7 I saw|vi|je vis = 1-2 | 1 | 1-2
+8 coming down|que bajaba|qui descendait = 8-9 | 8-9 | 9-10
+9 out of|de|de = 10-11 | 10 | 11
+10 the|el|le = - | 10 | 11
+11 heaven|cielo|ciel = 12 | 11 | 12
+12 from|de parte de|d’auprès de = 13 | 12-14 | 13-14
+13 the|-|- = - | - | -
+14 God|Dios|Dieu = 14 | 15 | 15
+15 prepared|preparada|préparée = 15 | 16 | 16
+16 like|como|comme = 16 | 17 | 17
+17 a bride|una novia|une épouse = 17-18 | 18-19 | 18-19
+18 adorned|ataviada|parée = 19 | 20 | 20
+19 for the|para|pour = 20 | 21 | 21
+20 husband|marido|mari = 22 | 23 | 23
+21 her|su|son = 21 | 22 | 22
+
+== 3 2:14-23
+head: ‘I heard’ is added small, and ‘he pitched’ is changed to ‘he will pitch’ | «Oí» está añadido en letra pequeña y «plantó» se cambia a «plantará» | « J’entendis » est ajouté en petit, et « il a dressé » est changé en « il dressera »
+0 and|y|et = 0 | 0 | 0
+1 I heard|oí|j’entendis = 1-2 | 1 | 1
+2 a voice|una voz|une voix = 3,5 | 2,4 | 2,4
+3 great|gran|grande = 4 | 3 | 3
+4 from|desde|venant = 6 | 5 | 5
+5 the|el|le = 7 | 6 | 6
+6 throne|trono|trône = 8 | 7 | 7
+7 saying|que decía|qui disait = 9 | 8-9 | 8-9
+8 Look|Mira|Voici = 10 | 10 | 10
+9 the|la|la = 11 | 11 | 11
+10 tent|tienda|tente = 12 | 12 | 12
+11 of the|de|de = 13 | 13 | 13
+12 God|Dios|Dieu = 14 | 14 | 14
+13 with|con|avec = 16 | 16 | 15
+14 the|los|les = - | 17 | 16
+15 humanity|hombres|hommes = 17 | 18 | 17
+16 and|y|et = 18 | 19 | 18
+17 he will pitch his tent|plantará su tienda|il dressera sa tente = 19-23 | 20-23 | 19-22
+18 with|con|avec = 24 | 24 | 23
+19 them|ellos|eux = 25 | 25 | 24
+20 and|y|et = 26 | 26 | 25
+21 they|ellos|ils = 27 | 27 | 26
+22 peoples|pueblos|peuples = 31 | 30 | 29
+23 his|sus|ses = 30 | 29 | 28
+24 will be|serán|seront = 28-29 | 28 | 27
+25 and|y|et = 32 | 31 | 30
+26 himself|mismo|lui-même = 34 | 33 | 32-33
+27 the|-|- = - | - | -
+28 God|Dios|Dieu = 33 | 32 | 31
+29 with|con|avec = 37 | 35 | 35
+30 them|ellos|eux = 38 | 36 | 36
+31 will be|estará|sera = 35-36 | 34 | 34
+* 1 ΗΚΟΥϹΑ 2:14 720-878
+sg: I heard (added in small letters) | oí (añadido en letra pequeña) | j’entendis (ajouté en petites lettres)
+why: ἤκουσα is written small at the end of the line, as an addition. Without it the first writing reads ‘and a great voice from the throne, saying’. | ἤκουσα está escrito en pequeño al final del renglón, como añadido. Sin él, la primera escritura dice «y una gran voz desde el trono, que decía». | ἤκουσα est écrit en petit au bout de la ligne, comme un ajout. Sans lui, la première écriture dit « et une grande voix venant du trône, qui disait ».
+* 2+3 ΦΩΝΗ_ΜΕΓΑΛΗ 2:15 60-655
+sg: a great voice (as the one speaking) | una gran voz (como sujeto) | une grande voix (comme sujet)
+og: a great voice (as what is heard) | una gran voz (como lo oído) | une grande voix (comme ce qu’on entend)
+why: The first writing has the subject form, φωνὴ μεγάλη. Small letters above the line turn it into ours, the object of ‘I heard’; the same is done to λέγουσα, ‘saying’, just after. | La primera escritura usa la forma de sujeto, φωνὴ μεγάλη. Unas letras pequeñas sobre el renglón la convierten en la nuestra, complemento de «oí»; lo mismo se hace con λέγουσα, «que decía», poco después. | La première écriture a la forme du sujet, φωνὴ μεγάλη. De petites lettres au-dessus de la ligne la changent en la nôtre, complément de « j’entendis » ; il en va de même pour λέγουσα, « qui disait », juste après.
+* 17 ΕϹΚΗΝΩϹΕΝ 2:19 253-735
+sg: he pitched his tent | plantó su tienda | il a dressé sa tente
+og: he will pitch his tent | plantará su tienda | il dressera sa tente
+why: The first writing puts it in the past. Marks on the letters change it to the future, σκηνώσει, which is ours. | La primera escritura lo pone en pasado. Unas marcas sobre las letras lo cambian al futuro, σκηνώσει, que es el nuestro. | La première écriture le met au passé. Des signes sur les lettres le changent en futur, σκηνώσει, qui est le nôtre.
+* 25 - 2:22 70-330
+sg: no ‘and’ | sin «y» | pas de « et »
+og: and | y | et
+why: The manuscript has no καί before ‘God himself’, and puts ἔσται, ‘will be’, before ‘with them’. The sense is the same. | El manuscrito no tiene καί antes de «Dios mismo» y pone ἔσται, «estará», antes de «con ellos». El sentido es el mismo. | Le manuscrit n’a pas de καί avant « Dieu lui-même » et place ἔσται, « sera », avant « avec eux ». Le sens est le même.
+
+== 4 2:23-31
+head: ‘The sheep have gone away’, corrected to ‘the first things’; ‘pain’ is not there | «Las ovejas se fueron», corregido a «las primeras cosas»; falta «dolor» | « Les brebis s’en sont allées », corrigé en « les premières choses » ; « douleur » manque
+0 and|y|et = 0 | 0 | 0
+1 he will wipe away|borrará|essuiera = 1-4 | 1 | 1
+2 every|toda|toute = 5 | 2 | 2
+3 tear|lágrima|larme = 6 | 3 | 3
+4 from|de|de = 7 | 4 | 4
+5 the|-|- = - | - | -
+6 eyes|ojos|yeux = 9 | 6 | 6
+7 their|sus|leurs = 8 | 5 | 5
+8 and|y|et = 10 | 7 | 7
+9 the|la|la = - | 8 | 8
+10 death|muerte|mort = 11 | 9 | 9
+11 not|ya no|ne plus = 14-15 | 10-11 | 10,12
+12 will be|existirá|sera = 12-13 | 12 | 11
+13 any more|ya no|ne plus = 14-15 | 10-11 | 10,12
+14 neither|ni|ni = 16 | 13 | 17
+15 mourning|luto|deuil = 20 | 16 | 18
+16 nor|ni|ni = 21 | 17 | 19
+17 crying|clamor|cri = 22 | 18 | 20
+18 nor|ni|ni = 23 | 19 | 21
+19 pain|dolor|douleur = 24 | 20 | 22
+20 not|-|n’ = - | - | 14
+21 will there be|habrá|il y aura = 17-19 | 14 | 13,15
+22 any more|ya|plus = 25-26 | 15 | 16
+23 the|Las|Les = 27 | 21 | 23
+24 first things|primeras cosas|premières choses = 28-29 | 22-23 | 24-25
+25 have gone away|se fueron|s’en sont allées = 30-32 | 24-25 | 26-28
+* 19 - 2:28 64-737
+sg: no ‘pain’ | sin «dolor» | pas de « douleur »
+og: pain | dolor | douleur
+why: The manuscript reads οὔτε κραυγὴ οὔτε πένθος, ‘neither crying nor mourning’: the two are in the other order, and πόνος, ‘pain’, is not there. | El manuscrito dice οὔτε κραυγὴ οὔτε πένθος, «ni clamor ni luto»: los dos van en el otro orden y no está πόνος, «dolor». | Le manuscrit lit οὔτε κραυγὴ οὔτε πένθος, « ni cri ni deuil » : les deux sont dans l’ordre inverse, et πόνος, « douleur », n’y est pas.
+* 22 ΟΤΙ 2:29 604-712
+sg: because | porque | parce que
+og: any more | ya | plus
+why: Where our Greek repeats ἔτι, ‘any more’, before ‘the first things’, the manuscript has ὅτι, ‘because’. | Donde nuestro griego repite ἔτι, «ya», antes de «las primeras cosas», el manuscrito tiene ὅτι, «porque». | Là où notre grec répète ἔτι, « plus », avant « les premières choses », le manuscrit a ὅτι, « parce que ».
+* 24 ΠΡΟΒΑΤΑ 2:30 100-415
+sg: sheep | ovejas | brebis
+og: first things | primeras cosas | premières choses
+why: The first writing says ‘the sheep have gone away’, πρόβατα. An ω written above and dots on the letters correct it to πρῶτα, ‘first things’, which is ours. | La primera escritura dice «las ovejas se fueron», πρόβατα. Una ω escrita encima y unos puntos sobre las letras la corrigen a πρῶτα, «primeras cosas», como la nuestra. | La première écriture dit « les brebis s’en sont allées », πρόβατα. Un ω écrit au-dessus et des points sur les lettres le corrigent en πρῶτα, « premières choses », comme chez nous.
+minor: ‘Death’ has no ‘the’. ‘Tear’ is first written δάκρυ, another form of the word, with the ending of ours added above. | «Muerte» va sin artículo. «Lágrima» está escrita primero δάκρυ, otra forma de la palabra, y encima se añade la terminación de la nuestra. | « Mort » est sans article. « Larme » est d’abord écrit δάκρυ, autre forme du mot, et la finale du nôtre est ajoutée au-dessus.
+
+== 5 2:31-38
+head: ‘He says to me’ | «Me dice» | « Il me dit »
+0 and|y|et = 0 | 0 | 0
+1 said|dijo|dit = 7 | 8 | 8
+2 the one|el que|celui qui = 1-2 | 1-2 | 1-2
+3 seated|estaba sentado|était assis = 3 | 3-4 | 3-4
+4 on|en|sur = 4 | 5 | 5
+5 the|el|le = 5 | 6 | 6
+6 throne|trono|trône = 6 | 7 | 7
+7 Look|Mira|Voici = 8 | 9 | 9
+8 new|nuevas|nouvelles = 14 | 11 | 14
+9 I am making|hago|je fais = 9-11 | 10 | 10-11
+10 all things|todas las cosas|toutes choses = 12-13 | 12-14 | 12-13
+11 and|Y|Et = 15 | 15 | 15
+12 he says|dice|il dit = 16-17 | 16 | 16-17
+13 Write|Escribe|Écris = 18 | 17 | 18
+14 because|porque|car = 19 | 18 | 19
+15 these|estas|ces = 20 | 19 | 20
+16 the|-|- = - | - | -
+17 words|palabras|paroles = 21 | 20 | 21
+18 faithful|fieles|fidèles = 23 | 22 | 23
+19 and|y|et = 24 | 23 | 24
+20 true|verdaderas|véritables = 25 | 24 | 25
+21 are|son|sont = 22 | 21 | 22
+* - ΜΟΙ 2:35 273-405
+sg: to me | me | me
+why: The manuscript adds μοι: ‘and he says to me, Write’. The sense is the same. | El manuscrito añade μοι: «y me dice: Escribe». El sentido es el mismo. | Le manuscrit ajoute μοι : « et il me dit : Écris ». Le sens est le même.
+
+== 6 2:38-45
+head: ‘I have become’, with dots above it, and ‘he says to me’ | «He llegado a ser», con puntos encima, y «me dice» | « Je suis devenu », avec des points au-dessus, et « il me dit »
+0 and|y|et = 0 | 0 | 0
+1 he said|dijo|il dit = 1-2 | 2 | 1,3
+2 to me|me|me = 3-4 | 1 | 2
+3 They have happened|Han sucedido|Elles sont arrivées = 5-7 | 3-4 | 4-6
+4 I|Yo|Je = 8 | 5 | 7
+5 the|el|- = 10 | 7 | -
+6 Alpha|Alfa|Alpha = 11 | 8 | 9
+7 and|y|et = 12 | 9 | 10
+8 the|la|- = 13 | 10 | -
+9 Omega|Omega|Oméga = 14 | 11 | 11
+10 the|el|le = 15 | 12 | 12
+11 beginning|principio|commencement = 16 | 13 | 13
+12 and|y|et = 17 | 14 | 14
+13 the|el|la = 18 | 15 | 15
+14 end|fin|fin = 19 | 16 | 16
+15 I|-|- = 25 | - | 22
+16 to the one|Al que|À celui qui = 20-23 | 17-18 | 17-19
+17 who thirsts|tiene sed|a soif = 24 | 19-20 | 20-21
+18 will give|daré|donnerai = 26-27 | 21-22 | 23
+19 from|de|de = 28 | 23 | 25
+20 the|la|la = 29 | 24 | 26
+21 spring|fuente|source = 30 | 25 | 27
+22 of the|del|de = 31-32 | 26 | 28
+23 water|agua|eau = 33 | 27 | 29
+24 of the|de la|de la = 34 | 28-29 | 30-31
+25 life|vida|vie = 35 | 30 | 32
+26 for nothing|de balde|gratuitement = 36-37 | 31-32 | 24
+* 1 ΛΕΓΕΙ 2:38 598-705 ~2:39:75-170
+sg: he says | dice | il dit
+og: he said | dijo | il dit (au passé)
+why: ‘And he says to me’ where ours has the past. | «Y me dice» donde el nuestro tiene el pasado. | « Et il me dit », au présent, là où le nôtre a le passé.
+* 3 ΓΕΓΟΝΑ_ΕΓΩ 2:39 365-755
+sg: I have become | he llegado a ser | je suis devenu
+og: they have happened | han sucedido | elles sont arrivées
+why: The manuscript reads γέγονα ἐγώ, ‘I have become’, before ‘the Alpha and the Omega’. Dots stand above these letters, a way of marking them for correction. | El manuscrito dice γέγονα ἐγώ, «he llegado a ser», antes de «el Alfa y la Omega». Sobre estas letras hay puntos, una forma de señalarlas para corregirlas. | Le manuscrit lit γέγονα ἐγώ, « je suis devenu », avant « l’Alpha et l’Oméga ». Des points sont placés au-dessus de ces lettres, une façon de les signaler à corriger.
+
+== 7 2:45-48 3:1
+head: ‘My son’ | «Mi hijo» | « Mon fils »
+0 the|El|Le = 0 | 0 | 0
+1 one who overcomes|que venza|vainqueur = 1-3 | 1-2 | 1
+2 will inherit|heredará|héritera = 4-5 | 3 | 2
+3 these things|estas cosas|ces choses = 6-7 | 4-5 | 3-5
+4 and|y|et = 8 | 6 | 6
+5 I will be|seré|serai = 9-11 | 7-8 | 7-8
+6 to him|para él|pour lui = 13-14 | 10-11 | 10-11
+7 God|Dios|Dieu = 12 | 9 | 9
+8 and|y|et = 15 | 12 | 12
+9 he|él|lui = 16 | 13 | 13
+10 will be|será|sera = 17-18 | 14 | 14
+11 to me|para mí|pour moi = 21-22 | 16-17 | 17-18
+12 son|hijo|fils = 19-20 | 15 | 15-16
+* 11 ΜΟΥ 3:1 100-250
+sg: my | mi | mon
+og: to me | para mí | pour moi
+why: The manuscript has ‘he will be my son’, μου υἱός, with ‘son’ written in short form. Ours is ‘a son to me’. | El manuscrito dice «será mi hijo», μου υἱός, con «hijo» abreviado. El nuestro dice «hijo para mí». | Le manuscrit dit « il sera mon fils », μου υἱός, avec « fils » en abrégé. Le nôtre dit « un fils pour moi ».
+
+== 8 3:1-13
+0 the|los|les = 3 | 4 | -
+1 But|Pero|Mais = 0-2 | 0-3 | 0-2
+2 cowardly|cobardes|lâches = 4 | 5 | 3
+3 and|y|- = 5 | 6 | -
+4 unbelieving|incrédulos|incrédules = 6 | 8 | 5
+5 and|y|- = 7 | 9 | -
+6 detestable|detestables|abominables = 8 | 11 | 7
+7 and|y|- = 9 | 12 | -
+8 murderers|homicidas|meurtriers = 10 | 14 | 9
+9 and|y|- = 11 | 15 | -
+10 sexually immoral|los que cometen inmoralidad sexual|ceux qui se livrent à l’inconduite sexuelle = 13-14 | 16-20 | 11-17
+11 and|y|- = 15 | 21 | -
+12 drug workers|traficantes de drogas|préparateurs de drogues = 16-17 | 23-25 | 19-21
+13 and|y|- = 18 | 26 | -
+14 idolaters|idólatras|idolâtres = 19 | 28 | 23
+15 and|y|et = 20 | 29 | 24
+16 all|todos|tous = 21 | 30 | 26
+17 the|los|les = 22 | 31 | 27
+18 liars|mentirosos|menteurs = 23 | 32 | 28
+19 the|-|- = - | - | -
+20 share|parte|part = 25 | 34 | 30
+21 their|su|leur = 24 | 33 | 29
+22 is in|está en|est dans = 26-27 | 35-36 | 31-32
+23 the|el|le = 28 | 37 | 33
+24 lake|lago|lac = 29 | 38 | 34
+25 that|que|qui = 30 | 39 | 35
+26 burns|arde|brûle = 31 | 40 | 36
+27 with fire|con fuego|de feu = 32-33 | 41-42 | 37-38
+28 and|y|et = 34 | 43 | 39
+29 sulphur|azufre|de soufre = 35 | 44 | 40-41
+30 which|que|ce qui = 36 | 45 | 42-43
+31 is|es|est = 37 | 46 | 44
+32 the|la|la = 38 | 47 | 45
+33 death|muerte|mort = 40 | 48 | 47
+34 the|-|- = - | - | -
+35 second|segunda|seconde = 39 | 49 | 46
+damage: After the second word (δὲ) a few letters stand with dots over them, and at least one is written over; they cannot all be read on the photo. | Después de la segunda palabra (δὲ) hay unas letras con puntos encima, y al menos una está retocada; no todas se leen en la foto. | Après le deuxième mot (δὲ), quelques lettres portent des points, et au moins une est retouchée ; elles ne se lisent pas toutes sur la photo.
+
+== 9 3:13-25
+0 and|Y|Alors = 0 | 0 | 0
+1 came|vino|vint = 17 | 1 | 1
+2 one|uno|l’un = 1 | 2 | 2
+3 of|de|des = 2 | 3 | 3
+4 the|los|- = 3 | 4 | -
+5 seven|siete|sept = 4 | 5 | 4
+6 angels|ángeles|anges = 5 | 6 | 5
+7 who|que|qui = 6 | 7 | 6
+8 had|tenían|avaient = 7 | 8 | 7
+9 the|las|les = 8 | 9 | 8
+10 seven|siete|sept = 9 | 10 | 9
+11 bowls|copas|coupes = 10 | 11 | 10
+12 the|-|- = - | - | -
+13 full|llenas|pleines = 11 | 12 | 11
+14 of the|de las|des = 12-13 | 13-14 | 12
+15 seven|siete|sept = 14 | 15 | 13
+16 plagues|plagas|fléaux = 16 | 16 | 15
+17 the|-|- = - | - | -
+18 last|últimas|derniers = 15 | 17 | 14
+19 and|y|et = 18 | 18 | 16
+20 spoke|habló|parla = 19 | 19 | 19
+21 with|con|à = 20 | 20 | -
+22 me|conmigo|me = 21 | 20 | 18
+23 saying|diciendo|en disant = 22 | 21 | 20-21
+24 Come|Ven|Viens = 23 | 22 | 22
+25 I will show|mostraré|montrerai = 24-26 | 24 | 25
+26 you|te|te = 27 | 23 | 24
+27 the|la|- = 28 | 26 | -
+28 bride|novia|épouse = 29 | 27 | 26
+29 the|la|la = 30 | 28 | 27
+30 wife|mujer|femme = 31 | 29 | 28
+31 of the|del|de = 32-33 | 30 | 29
+32 Lamb|Cordero|Agneau = 34 | 31 | 30
+minor: Small letters above the line change the form of ‘full’ so that it goes with ‘bowls’; the first writing is like ours. | Unas letras pequeñas sobre el renglón cambian la forma de «llenas» para que concuerde con «copas»; la primera escritura es como la nuestra. | De petites lettres au-dessus de la ligne changent la forme de « pleines » pour l’accorder avec « coupes » ; la première écriture est comme la nôtre.
+
+== 10 3:25-33
+0 and|y|et = 0 | 0 | 0
+1 he carried away|llevó|transporta = 1-2,4 | 2 | 3
+2 me|me|me = 3 | 1 | 2
+3 in|en|en = 5 | 3 | 4
+4 Spirit|Espíritu|esprit = 6-7 | 4-5 | 5
+5 onto|a|sur = 8 | 6 | 6
+6 mountain|monte|montagne = 13 | 8 | 11
+7 great|grande|grande = 9-10 | 7,9 | 7-8
+8 and|y|et = 11 | 10 | 9
+9 high|alto|haute = 12 | 11 | 10
+10 and|y|et = 14 | 12 | 12
+11 showed|mostró|montra = 15 | 14 | 14
+12 me|me|me = 16 | 13 | 13
+13 the|la|la = 17 | 15 | 15
+14 city|ciudad|ville = 19 | 16 | 16
+15 the|-|- = - | - | -
+16 holy|santa|sainte = 18 | 17 | 17
+17 Jerusalem|Jerusalén|Jérusalem = 20 | 18 | 18
+18 coming down|que bajaba|qui descendait = 21-22 | 19-20 | 19-20
+19 out of|de|- = 23-24 | 21 | -
+20 the|el|le = - | 21 | 21
+21 heaven|cielo|ciel = 25 | 22 | 22
+22 from|de parte de|d’auprès de = 26 | 23-25 | 23-24
+23 the|-|- = - | - | -
+24 God|Dios|Dieu = 27 | 26 | 25
+
+== 11 3:33-39
+head: ‘The glory from God’ | «La gloria que viene de Dios» | « La gloire venant de Dieu »
+0 having|tenía|ayant = 0 | 0-1 | 0
+1 the|la|la = 1 | 2 | 1
+2 glory|gloria|gloire = 2 | 3 | 2
+3 of|de|de = 3 | 4 | 3
+4 God|Dios|Dieu = 4 | 5 | 4
+5 the|Su|Son = 5 | 6 | 5
+6 radiance|resplandor|éclat = 6 | 7 | 6
+7 her|Su|Son = 5 | 6 | 5
+8 like|como|semblable à = 8 | 9 | 8-9
+9 stone|piedra|pierre = 12 | 13 | 12
+10 most precious|preciosa|très précieuse = 9-11 | 14 | 13-14
+11 like|como|comme = 13 | 15 | 15
+12 stone|piedra|pierre = 16 | 17 | 17
+13 jasper|jaspe|jaspe = 14-15 | 19 | 19
+14 clear as crystal|diáfana como el cristal|limpide comme du cristal = 17-19 | 20-23 | 20-23
+* - ΑΠΟ 3:34 372-535
+sg: from | de parte de | venant de
+why: The manuscript has ‘having the glory from God’, ἀπὸ τοῦ θεοῦ. Ours is ‘the glory of God’. | El manuscrito dice «teniendo la gloria que viene de Dios», ἀπὸ τοῦ θεοῦ. El nuestro dice «la gloria de Dios». | Le manuscrit dit « ayant la gloire venant de Dieu », ἀπὸ τοῦ θεοῦ. Le nôtre dit « la gloire de Dieu ».
+
+== 12 3:39-47
+head: The wall goes with the stone, and the names are ‘their names’ | El muro se une a la piedra, y los nombres son «sus nombres» | La muraille se rattache à la pierre, et les noms sont « leurs noms »
+0 having|tenía|avait = 0-1 | 0 | 0-1
+1 wall|muro|muraille = 6 | 2 | 6
+2 great|grande|grande = 2-3 | 1,3 | 2-3
+3 and|y|et = 4 | 4 | 4
+4 high|alto|haute = 5 | 5 | 5
+5 having|con|avec = 7 | 6 | 7
+6 gates|puertas|portes = 9 | 8 | 9
+7 twelve|doce|douze = 8 | 7 | 8
+8 and|y|et = 10 | 9 | 10
+9 at|en|à = 11 | 10 | 11
+10 the|las|- = 12 | 11 | -
+11 gates|puertas|portes = 13 | 12 | 12
+12 angels|ángeles|anges = 15 | 14 | 14
+13 twelve|doce|douze = 14 | 13 | 13
+14 and|y|et = 16 | 15 | 15
+15 names|nombres|noms = 17 | 16 | 17
+16 inscribed|inscritos|inscrits = 18 | 17 | 18
+17 which|que|- = 19 | 18 | -
+18 are|son|ceux = 20 | 19 | 19
+19 of the|de las|des = 22-23 | 21-22 | 20
+20 twelve|doce|douze = 24 | 23 | 21
+21 tribes|tribus|tribus = 25 | 24 | 22
+22 of the sons|de los hijos|des fils = 26-28 | 25-27 | 23-24
+23 of Israel|de Israel|d’Israël = 29-30 | 28-29 | 25
+* 0 ΕΧΟΝΤΙ 3:39 298-645
+sg: having (a form that goes with the stone) | que tiene (forma que concuerda con la piedra) | ayant (forme accordée avec la pierre)
+og: having (said of the city) | que tiene (dicho de la ciudad) | ayant (dit de la ville)
+why: The form ἔχοντι ties ‘a great and high wall’ to the stone of verse 11, where our ἔχουσα goes back to the city. | La forma ἔχοντι une «un muro grande y alto» a la piedra del versículo 11, mientras que nuestro ἔχουσα remite a la ciudad. | La forme ἔχοντι rattache « une grande et haute muraille » à la pierre du verset 11, alors que notre ἔχουσα renvoie à la ville.
+* - ΑΥΤΩΝ 3:45 268-520
+sg: their | sus | leurs
+why: The manuscript reads ὀνόματα αὐτῶν γεγραμμένα, ‘their names written’, where ours has ‘names inscribed’. | El manuscrito dice ὀνόματα αὐτῶν γεγραμμένα, «sus nombres escritos», donde el nuestro dice «nombres inscritos». | Le manuscrit lit ὀνόματα αὐτῶν γεγραμμένα, « leurs noms écrits », là où le nôtre dit « des noms inscrits ».
+minor: ‘At the gates’ is in another case with the same sense, and the second ‘having’ has a different ending, changed again by small letters above. | «En las puertas» va en otro caso con el mismo sentido, y el segundo «con» (ἔχουσα) tiene otra terminación, cambiada de nuevo por letras pequeñas encima. | « Aux portes » est à un autre cas avec le même sens, et le second « ayant » a une autre finale, changée à nouveau par de petites lettres au-dessus.
+
+== 13 3:48 4:1-6
+head: The first writing has north twice and no west; it is corrected above the line | La primera escritura pone dos veces el norte y omite el oeste; está corregida encima | La première écriture met deux fois le nord et omet l’ouest ; c’est corrigé au-dessus
+0 On|Al|À = 0 | 0 | 0
+1 east|este|est = 1-2 | 1 | 1
+2 gates|puertas|portes = 4 | 3 | 3
+3 three|tres|trois = 3 | 2 | 2
+4 and|y|- = 5 | - | -
+5 on|al|au = 6-7 | 4 | 4
+6 north|norte|nord = 8 | 5 | 5
+7 gates|puertas|portes = 10 | 7 | 7
+8 three|tres|trois = 9 | 6 | 6
+9 and|y|- = 11 | - | -
+10 on|al|au = 12-13 | 8 | 8
+11 south|sur|sud = 14 | 9 | 9
+12 gates|puertas|portes = 16 | 11 | 11
+13 three|tres|trois = 15 | 10 | 10
+14 and|y|et = 17 | 12 | 12
+15 on|al|à = 18-19 | 13 | 13
+16 west|oeste|ouest = 20 | 14 | 14
+17 gates|puertas|portes = 22 | 16 | 16
+18 three|tres|trois = 21 | 15 | 15
+* 11 ΒΟΡΡΑ 4:3 542-718 ~4:4:75-150
+sg: north (a second time) | norte (por segunda vez) | nord (une deuxième fois)
+og: south | sur | sud
+why: The third side is first written βορρᾶ, ‘north’, again. The letters are cancelled and νότου, ‘south’, is written above. | El tercer lado se escribe primero βορρᾶ, «norte», otra vez. Las letras están anuladas y encima se escribe νότου, «sur». | Le troisième côté est d’abord écrit βορρᾶ, « nord », une nouvelle fois. Les lettres sont annulées et νότου, « sud », est écrit au-dessus.
+* 16 ΝΟΤΟΥ 4:5 218-442
+sg: south | sur | sud
+og: west | oeste | ouest
+why: The fourth side is first written νότου, ‘south’. It is cancelled and δυσμῶν, ‘west’, is written above. After both corrections the order is ours. | El cuarto lado se escribe primero νότου, «sur». Está anulado y encima se escribe δυσμῶν, «oeste». Con las dos correcciones el orden es el nuestro. | Le quatrième côté est d’abord écrit νότου, « sud ». C’est annulé et δυσμῶν, « ouest », est écrit au-dessus. Après les deux corrections, l’ordre est le nôtre.
+
+== 14 4:6-12
+head: ‘Had’ is added small at the end of the line | «Tenía» está añadido en letra pequeña al final del renglón | « Avait » est ajouté en petit au bout de la ligne
+0 and|y|et = 0 | 0 | -
+1 the|el|La = 1 | 1 | 0
+2 wall|muro|muraille = 2 | 2 | 1
+3 of the|de la|de la = 3-4 | 3-4 | 2-3
+4 city|ciudad|ville = 5 | 5 | 4
+5 had|tenía|avait = 6 | 6 | 5
+6 foundations|cimientos|fondations = 8 | 8 | 7
+7 twelve|doce|douze = 7 | 7 | 6
+8 and|y|et = 9 | 9 | 8
+9 on|sobre|sur = 10 | 10 | 9
+10 them|ellos|elles = 11 | 11 | 10
+11 twelve|doce|douze = 12 | 12 | 12
+12 names|nombres|noms = 13 | 13 | 13
+13 of the|de los|des = 14-15 | 14-15 | 14
+14 twelve|doce|douze = 16 | 16 | 15
+15 apostles|apóstoles|apôtres = 17 | 17 | 16
+16 of the|del|de = 18-19 | 18 | 17
+17 Lamb|Cordero|Agneau = 20 | 19 | 18
+* 5 ΕΧΟΝ 4:7 695-818
+sg: had (added in small letters) | tenía (añadido en letra pequeña) | avait (ajouté en petites lettres)
+why: ἔχον is written small after the line, as an addition. Without it the first writing has no verb here. The word also ends -ον where ours ends -ων, with the same sense. | ἔχον está escrito en pequeño al margen del renglón, como añadido. Sin él, la primera escritura no tiene verbo aquí. Además termina en -ον donde el nuestro termina en -ων, con el mismo sentido. | ἔχον est écrit en petit au bout de la ligne, comme un ajout. Sans lui, la première écriture n’a pas de verbe ici. Il finit aussi en -ον là où le nôtre finit en -ων, avec le même sens.
+
+== 15 4:12-19
+head: ‘A measure of a golden reed’ | «Una medida de caña de oro» | « Une mesure d’un roseau d’or »
+0 And|Y|Et = 0 | 0 | 0
+1 the one|el que|celui qui = 1-2 | 1-2 | 1-2
+2 speaking|hablaba|parlait = 3 | 3 | 4
+3 with|con|- = 4 | 4 | -
+4 me|conmigo|me = 5 | 4 | 3
+5 had|tenía|avait = 6 | 5 | 5
+6 measure|medida|mesure = 8 | 7 | 7
+7 reed|caña|roseau = 11 | 9 | 9
+8 golden|de oro|d’or = 10 | 10-11 | 10
+9 so that|para|pour = 12-13 | 12 | 11
+10 he might measure|medir|mesurer = 14-16 | 13 | 12
+11 the|la|la = 17 | 14 | 13
+12 city|ciudad|ville = 18 | 15 | 14
+13 and|y|et = 19 | 18 | 17
+14 the|-|- = - | - | -
+15 gates|puertas|portes = 21 | 17 | 16
+16 her|sus|ses = 20 | 16 | 15
+17 and|y|et = 22 | 18 | 17
+18 the|-|- = - | - | -
+19 wall|muro|muraille = 24 | 20 | 19
+20 her|su|sa = 23 | 19 | 18
+* 7 ΚΑΛΑΜΟΥ 4:14 410-732
+sg: of a reed | de caña | d’un roseau
+og: a reed | una caña | un roseau
+why: The manuscript has καλάμου: ‘a measure of a reed’, where ours sets ‘a reed’ beside ‘measure’. ‘Golden’ keeps the same form as in our Greek. | El manuscrito tiene καλάμου: «una medida de caña», donde el nuestro pone «una caña» junto a «medida». «De oro» conserva la misma forma que en nuestro griego. | Le manuscrit a καλάμου : « une mesure d’un roseau », là où le nôtre met « un roseau » à côté de « mesure ». « D’or » garde la même forme que dans notre grec.
+
+== 16 4:19-29
+head: ‘Her city’ | «Su ciudad» | « Sa ville »
+0 and|y|et = 0 | 0 | -
+1 the|la|La = 1 | 1 | 0
+2 city|ciudad|ville = 2 | 2 | 1
+3 four square|en cuadro|carrée = 4-5 | 5-6 | 3
+4 lies|se asienta|est = 3 | 3-4 | 2
+5 and|y|et = 6 | 7 | 4
+6 the|su|sa = - | 8 | 5
+7 length|largo|longueur = 8 | 9 | 6
+8 her|su|sa = 7 | 8 | 5
+9 as much as|tanto como|égale à = 10-12 | 11-12 | 8-9
+10 the|su|sa = 13 | 13 | 10
+11 breadth|ancho|largeur = 14 | 14 | 11
+12 And|Y|Il = 15 | 15 | 12
+13 he measured|midió|mesura = 16-17 | 16 | 13
+14 the|la|la = 18 | 17 | 14
+15 city|ciudad|ville = 19 | 18 | 15
+16 with the|con la|avec le = 20-21 | 19-20 | 16-17
+17 reed|caña|roseau = 22 | 21 | 18
+18 at|-|- = 23 | - | -
+19 stadia|estadios|stades = 26 | 24 | 21
+20 twelve|doce|douze = 24 | 22 | 19
+21 thousand|mil|mille = 25 | 23 | 20
+22 the|su|sa = - | 25 | 22
+23 length|largo|longueur = 28 | 26 | 23
+24 and|y|et = 29 | - | -
+25 the|su|sa = - | 27 | 24
+26 breadth|ancho|largeur = 30 | 28 | 25
+27 and|y|et = 31 | 29 | 26
+28 the|su|sa = - | 30 | 27
+29 height|alto|hauteur = 32 | 31 | 28
+30 her|su|sa = 27 | 25 | 22
+31 equal|iguales|égales = 34 | 33 | 30
+32 are|son|sont = 33 | 32 | 29
+* - ΑΥΤΗϹ 4:20 188-410
+sg: her | su | sa
+why: The manuscript adds αὐτῆς after ‘city’, right after ‘her wall’: ‘and her city lies four square’. It then has no ‘her’ after ‘length’. | El manuscrito añade αὐτῆς después de «ciudad», justo tras «su muro»: «y su ciudad se asienta en cuadro». Luego no tiene «su» después de «largo». | Le manuscrit ajoute αὐτῆς après « ville », juste après « sa muraille » : « et sa ville est carrée ». Il n’a ensuite pas de « sa » après « longueur ».
+minor: ‘Stadia’ is first written with another ending; small letters above give ours. | «Estadios» se escribe primero con otra terminación; unas letras pequeñas encima dan la nuestra. | « Stades » est d’abord écrit avec une autre finale ; de petites lettres au-dessus donnent la nôtre.
+
+== 17 4:29-34
+head: The letters read χιλος where ours has ‘wall’ | Las letras dicen χιλος donde el nuestro dice «muro» | Les lettres donnent χιλος là où le nôtre a « muraille »
+0 and|y|et = 0 | 0 | -
+1 he measured|midió|mesura = 1-2 | 1 | 1
+2 the|-|- = - | - | -
+3 wall|muro|muraille = 4 | 3 | 4
+4 her|su|sa = 3 | 2 | 3
+5 a hundred|ciento|cent = 5-6 | 4 | 5
+6 forty|cuarenta|quarante = 8 | 5 | 6
+7 four|cuatro|quatre = 9 | 7 | 7
+8 cubits|codos|coudées = 10 | 8 | 8
+9 measure|medida|mesure = 14 | 10 | 11
+10 human|de hombre|d’homme = 13 | 11-12 | 12
+11 which|que|qui = 15 | 13 | 13
+12 is|es|est = 16 | 14 | 14
+13 angel’s|de ángel|d’un ange = 17-18 | 15-16 | 16-17
+* 3 ΧΙΛΟϹ 4:30 635-722 ~4:31:75-215
+sg: perhaps ‘edge’ | quizá «borde» | peut-être « bord »
+og: wall | muro | muraille
+why: The page reads χιλος where our Greek has τεῖχος, ‘wall’. It may be χεῖλος, ‘lip, edge’, spelled with one letter for two, or a slip for ‘wall’; the photo cannot settle which was meant. | La página dice χιλος donde nuestro griego tiene τεῖχος, «muro». Puede ser χεῖλος, «labio, borde», escrito con una letra en lugar de dos, o un error por «muro»; la foto no permite saber cuál se quiso escribir. | La page porte χιλος là où notre grec a τεῖχος, « muraille ». Ce peut être χεῖλος, « lèvre, bord », écrit avec une lettre au lieu de deux, ou une erreur pour « muraille » ; la photo ne permet pas de trancher.
+?
+
+== 18 4:34-39
+0 and|Y|- = 0 | 0 | -
+1 the|la|La = 1 | 1 | 0
+2 fabric|fábrica|matière = 2 | 2 | 1
+3 of the|de|de = 3 | 3 | 2
+4 wall|muro|muraille = 5 | 5 | 4
+5 her|su|sa = 4 | 4 | 3
+6 jasper|jaspe|jaspe = 7 | 7-8 | 6-7
+7 and|y|et = 8 | 9 | 8
+8 the|la|la = 9 | 10 | 9
+9 city|ciudad|ville = 10 | 11 | 10
+10 gold|oro|d’or = 13 | 13-14 | 12
+11 pure|puro|pur = 12 | 15 | 13
+12 like|semejante|semblable = 14 | 16-17 | 14-15
+13 glass|vidrio|verre = 16 | 18 | 17
+14 pure|puro|pur = 15 | 19 | 18
+minor: The first writing has ‘was’ and another form of ‘fabric’; marks and small letters above give ours. After ‘pure glass’ there is an ‘and’ with dots over it, the usual sign for deleting. | La primera escritura tiene «era» y otra forma de «fábrica»; unas marcas y letras pequeñas encima dan la nuestra. Después de «vidrio puro» hay una «y» con puntos encima, la señal habitual para borrar. | La première écriture a « était » et une autre forme de « matière » ; des signes et de petites lettres au-dessus donnent la nôtre. Après « verre pur », un « et » porte des points, le signe habituel de suppression.
+
+== 19 4:39-48
+head: ‘One’ for ‘first’, and two more ‘and’s | «Uno» por «primero» y dos «y» más | « Un » pour « première », et deux « et » de plus
+0 the|Los|Les = 0 | 0 | 0
+1 foundations|cimientos|fondations = 1 | 1 | 1
+2 of the|del|de = 2-3 | 2 | 2
+3 wall|muro|muraille = 5 | 3 | 4
+4 of the|de la|de la = 2-3 | 4-5 | 5-6
+5 city|ciudad|ville = 4 | 6 | 7
+6 every|toda|toutes sortes = 9 | 10 | 11-12
+7 stone|piedra|pierres = 11 | 11 | 14
+8 precious|preciosa|précieuses = 10 | 12 | 15
+9 were adorned|estaban adornados|étaient ornées = 6-8 | 7-9 | 8-10
+10 the|El|La = 12 | 13 | 16
+11 foundation|cimiento|fondation = 14 | 15 | 18
+12 the|-|- = - | - | -
+13 first|primer|première = 13 | 14 | 17
+14 jasper|jaspe|jaspe = 15 | 16 | 21
+15 the|el|la = 16 | 17 | 22
+16 second|segundo|deuxième = 17 | 18 | 23
+17 sapphire|zafiro|saphir = 18 | 19 | 25
+18 the|el|la = 19 | 20 | 26
+19 third|tercero|troisième = 20 | 21 | 27
+20 chalcedony|calcedonia|calcédoine = 21 | 22 | 29
+21 the|el|la = 22 | 23 | 30
+22 fourth|cuarto|quatrième = 23 | 24 | 31
+23 emerald|esmeralda|émeraude = 24 | 25 | 32
+* 13 ΕΙϹ 4:44 550-642
+sg: one | uno | un
+og: first | primero | première
+why: The manuscript counts ‘the one foundation, jasper’, εἷς, where ours has ‘first’, as it still has ‘second’ and ‘third’. The ink is worn on this line. | El manuscrito dice «el cimiento uno, jaspe», εἷς, donde el nuestro dice «primero»; conserva «segundo» y «tercero». La tinta está gastada en este renglón. | Le manuscrit compte « la fondation une, de jaspe », εἷς, là où le nôtre a « première » ; il garde « deuxième » et « troisième ». L’encre est usée sur cette ligne.
+damage: The ink is faded and worn from here to the end of the verse. | La tinta está desvaída y gastada desde aquí hasta el final del versículo. | L’encre est pâlie et usée d’ici à la fin du verset.
+minor: An ‘and’ stands before ‘the second’ and before ‘the third’. | Hay una «y» delante de «el segundo» y de «el tercero». | Un « et » précède « la deuxième » et « la troisième ».
+
+== 20 4:48 5:1-6
+head: The last stone is first written ‘amethyst-coloured’ | La última piedra se escribe primero «color amatista» | La dernière pierre est d’abord écrite « couleur d’améthyste »
+0 the|el|la = 0 | 0 | 0
+1 fifth|quinto|cinquième = 1 | 1 | 1
+2 sardonyx|sardónice|sardonyx = 2 | 2 | 3
+3 the|el|la = 3 | 3 | 4
+4 sixth|sexto|sixième = 4 | 4 | 5
+5 carnelian|cornalina|cornaline = 5 | 5 | 7
+6 the|el|la = 6 | 6 | 8
+7 seventh|séptimo|septième = 7 | 7 | 9
+8 chrysolite|crisólito|chrysolithe = 8 | 8 | 11
+9 the|el|la = 9 | 9 | 12
+10 eighth|octavo|huitième = 10 | 10 | 13
+11 beryl|berilo|béryl = 11 | 11 | 15
+12 the|el|la = 12 | 12 | 16
+13 ninth|noveno|neuvième = 13 | 13 | 17
+14 topaz|topacio|topaze = 14 | 14 | 19
+15 the|el|la = 15 | 15 | 20
+16 tenth|décimo|dixième = 16 | 16 | 21
+17 chrysoprase|crisópraso|chrysoprase = 17 | 17 | 23
+18 the|el|la = 18 | 18 | 24
+19 eleventh|undécimo|onzième = 19 | 19 | 25
+20 jacinth|jacinto|hyacinthe = 20 | 20 | 26
+21 the|el|la = 21 | 21 | 27
+22 twelfth|duodécimo|douzième = 22 | 22 | 28
+23 amethyst|amatista|améthyste = 23 | 23 | 29
+* 23 ΑΜΕΘΥϹΤΙΝΟϹ 5:6 218-765
+sg: amethyst-coloured | color amatista | couleur d’améthyste
+og: amethyst | amatista | améthyste
+why: The first writing is ἀμεθύστινος, the adjective. Dots over letters of the ending remove them, which leaves our ἀμέθυστος. The numbers of the stones are written as Greek letters. | La primera escritura es ἀμεθύστινος, el adjetivo. Unos puntos sobre letras de la terminación las eliminan, y queda nuestro ἀμέθυστος. Los números de las piedras están escritos con letras griegas. | La première écriture est ἀμεθύστινος, l’adjectif. Des points sur des lettres de la finale les suppriment, ce qui laisse notre ἀμέθυστος. Les numéros des pierres sont écrits en lettres grecques.
+
+== 21 5:7-16
+head: The second ‘twelve’ is added above the line | El segundo «doce» está añadido sobre el renglón | Le second « douze » est ajouté au-dessus de la ligne
+0 and|Y|Et = 0 | 0 | 14
+1 the|las|Les = 1 | 1 | 0
+2 twelve|doce|douze = 2 | 2 | 1
+3 gates|puertas|portes = 3 | 3 | 2
+4 twelve|doce|douze = 5 | 5 | 4
+5 pearls|perlas|perles = 6 | 6 | 5
+6 each|cada|chacune = 7 | 7 | 6
+7 one|una|- = 8 | 8 | -
+8 every|-|- = - | - | -
+9 of the|de las|des = 9-10 | 9-10 | 7
+10 gates|puertas|portes = 11 | 11 | 8
+11 was|estaba|était = 12-13 | 12-13 | 9-10
+12 of|de|de = 14 | 14 | 11
+13 one|una sola|seule = 15-16 | 15-16 | 12
+14 pearl|perla|perle = 17 | 17 | 13
+15 And|Y|Et = 18 | 18 | 14
+16 the|la|la = 19 | 19 | 15
+17 street|calle|rue = 21 | 20 | 16
+18 of the|de la|de la = 20 | 21-22 | 17-18
+19 city|ciudad|ville = 20 | 23 | 19
+20 gold|oro|d’or = 24 | 26 | 21
+21 pure|puro|pur = 23 | 27 | 22
+22 like|como|comme = 25 | 28 | 23
+23 glass|vidrio|verre = 27 | 29 | 25
+24 transparent|transparente|transparent = 26 | 30 | 26
+* 4 ΙΒ 5:8 235-345 ^-28
+sg: 12 (added above) | 12 (añadido encima) | 12 (ajouté au-dessus)
+why: The first writing goes from ‘the 12 gates’ straight to ‘pearls’. The second 12, written as letters, is added above the line. | La primera escritura pasa de «las 12 puertas» directamente a «perlas». El segundo 12, escrito con letras, está añadido encima. | La première écriture passe de « les 12 portes » directement à « perles ». Le second 12, écrit en lettres, est ajouté au-dessus.
+damage: Line 16 is worn: one letter in ‘transparent’ cannot be told apart with certainty. | El renglón está gastado: una letra de «transparente» no se distingue con seguridad. | La ligne est usée : une lettre de « transparent » ne se distingue pas avec certitude.
+minor: The last two letters of ‘gates’ (ων) are written a second time at the start of the next line, with marks over them. Other differences are only spelling. | Las dos últimas letras de «puertas» (ων) se repiten al principio del renglón siguiente, con marcas encima. Las demás diferencias son de ortografía. | Les deux dernières lettres de « portes » (ων) sont répétées au début de la ligne suivante, avec des signes au-dessus. Les autres différences sont d’orthographe.
+
+== 22 5:16-21
+head: ‘Because’ for ‘for’ | «Porque» en lugar de «pues» | « Parce que » au lieu de « car »
+0 and|Y|- = 0 | 0 | -
+1 sanctuary|santuario|sanctuaire = 4 | 3 | 5
+2 not|no|pas = 3 | 1 | 1,3
+3 I saw|vi|je vis = 1-2 | 2 | 0,2
+4 in|en|- = 5 | 4 | -
+5 her|ella|- = 6 | 5 | -
+6 the|-|- = - | - | -
+7 for|porque|car = 7 | 6 | 6
+8 Jehovah|Jehová|Jéhovah = 8 | 7 | 7
+9 the|-|- = - | - | -
+10 God|Dios|Dieu = 9 | 8 | 8
+11 the|-|le = 10 | - | 9
+12 Almighty|Todopoderoso|Tout Puissant = 11 | 9 | 10-11
+13 sanctuary|santuario|sanctuaire = 14 | 12 | 14
+14 her|su|son = 13 | 11 | 13
+15 is|es|est = 12 | 10 | 12
+16 and|y|ainsi que = 15 | 13 | 15-16
+17 the|el|- = 16 | 14 | -
+18 Lamb|Cordero|Agneau = 17 | 15 | 17
+* 7 ΟΤΙ 5:18 215-335
+sg: because | porque | parce que
+og: for | porque (γάρ) | car
+why: The manuscript seems to have ὅτι ὁ κύριος, ‘because the Lord’, where ours has ὁ γὰρ κύριος. The sense is the same, and the ink is very worn here. | El manuscrito parece tener ὅτι ὁ κύριος, «porque el Señor», donde el nuestro tiene ὁ γὰρ κύριος. El sentido es el mismo, y la tinta está muy gastada aquí. | Le manuscrit semble avoir ὅτι ὁ κύριος, « parce que le Seigneur », là où le nôtre a ὁ γὰρ κύριος. Le sens est le même, et l’encre est très usée ici.
+?
+
+== 23 5:21-30
+head: ‘Shine in her’ | «Alumbren en ella» | « Brillent en elle »
+0 and|Y|Et = 0 | 0 | 0
+1 the|la|la = 1 | 1 | 1
+2 city|ciudad|ville = 2 | 2 | 2
+3 no|no|n’ pas = 4 | 3 | 3-4
+4 need|necesidad|besoin = 5 | 5 | 5
+5 has|tiene|a = 3 | 4 | 3-4
+6 of the|del|de = 6-7 | 6 | 6-7
+7 sun|sol|soleil = 8 | 7 | 8
+8 nor|ni|ni = 9 | 8 | 9
+9 of the|de la|la = 10-11 | 9-10 | 10
+10 moon|luna|lune = 12 | 11 | 11
+11 that|para que|- = 13 | 12-13 | -
+12 they shine|alumbren|l’éclairent = 14-15 | 15 | 12
+13 on her|la|l’ = 16 | 14 | 12
+14 the|la|la = 18 | 17 | 14
+15 for|porque|car = 17 | 16 | 13
+16 glory|gloria|gloire = 19 | 18 | 15
+17 of|de|de = 20 | 19 | 16
+18 God|Dios|Dieu = 21 | 20 | 17
+19 lit up|iluminó|a illuminée = 22,24 | 22 | 18-19
+20 her|la|l’ = 23 | 21 | 18-19
+21 and|y|et = 25 | 23 | 20
+22 the|-|- = - | - | -
+23 lamp|lámpara|lampe = 27 | 25 | 22
+24 her|su|sa = 26 | 24 | 21
+25 the|el|l’ = 29 | 27 | 24
+26 Lamb|Cordero|Agneau = 30 | 28 | 24
+* - Ε 5:25 665-752
+sg: in | en | en
+why: A small Ε with a stroke for ν, that is ἐν, stands at the end of the line: ‘to shine in her’. Ours has ‘to shine on her’, without the word. | Una Ε pequeña con un trazo por la ν, es decir ἐν, está al final del renglón: «que alumbren en ella». El nuestro no tiene esa palabra. | Un petit Ε avec un trait pour le ν, soit ἐν, se trouve au bout de la ligne : « pour briller en elle ». Le nôtre n’a pas ce mot.
+
+== 24 5:30-37
+0 and|Y|Les = 0 | 0 | -
+1 they will walk|andarán|marcheront = 3-4 | 3 | 2
+2 the|las|Les = 1 | 1 | 0
+3 nations|naciones|nations = 2 | 2 | 1
+4 by|por|à = 5 | 4 | 3
+5 the|-|- = - | - | -
+6 light|luz|lumière = 7 | 6 | 5
+7 her|su|sa = 6 | 5 | 4
+8 and|y|et = 8 | 7 | 6
+9 the|los|les = 9 | 8 | 7
+10 kings|reyes|rois = 10 | 9 | 8
+11 of the|de la|de la = 11-12 | 10-11 | 9-10
+12 earth|tierra|terre = 13 | 12 | 11
+13 bring|traen|apportent = 14 | 13 | 13
+14 the|-|- = - | - | -
+15 glory|gloria|gloire = 16 | 15 | 15
+16 their|su|leur = 15 | 14 | 14
+17 into|a|- = 17 | 16 | 12
+18 her|ella|y = 18 | 17 | 12
+minor: A small letter with dots over it, probably cancelled, stands before ‘the nations’. Otherwise only spelling. | Antes de «las naciones» hay una letra pequeña con puntos encima, probablemente anulada. Por lo demás, solo ortografía. | Une petite lettre surmontée de points, sans doute annulée, précède « les nations ». Sinon, seule l’orthographe change.
+
+== 25 5:37-41
+0 and|Y|- = 0 | 0 | -
+1 the|-|- = - | - | -
+2 gates|puertas|portes = 2 | 2 | 1
+3 her|sus|Ses = 1 | 1 | 0
+4 not|nunca|ne = 4 | 3 | 2
+5 ever|-|jamais = 4 | 3 | 4
+6 be shut|se cerrarán|seront fermées = 5-6 | 4-5 | 3,5
+7 by day|de día|pendant le jour = 7-8 | 6-7 | 6-8
+8 night|noche|nuit = 14 | 12 | 16
+9 for|porque|car = 9 | 8 | 9
+10 no|no|n’ pas = 13 | 10 | 12,14
+11 will be|habrá|aura = 11-12 | 11 | 13
+12 there|allí|là = 10 | 9 | 10
+minor: The ς of ‘day’ is added above the line. Otherwise only spelling. | La ς de «día» está añadida sobre el renglón. Por lo demás, solo ortografía. | Le ς de « jour » est ajouté au-dessus de la ligne. Sinon, seule l’orthographe change.
+
+== 26 5:42-45
+0 and|Y|- = 0 | 0 | -
+1 they will bring|traerán|apportera = 1-3 | 1 | 2
+2 the|la|la = 4 | 4 | 3
+3 glory|gloria|gloire = 5 | 5 | 4
+4 and|y|et = 6 | 6 | 5
+5 the|la|l’ = 7 | 7 | 6
+6 honour|honra|honneur = 8 | 8 | 6
+7 of the|de las|des = 9-10 | 9-10 | 7
+8 nations|naciones|nations = 11 | 11 | 8
+9 into|a|y = 12 | 2 | 1
+10 her|ella|y = 13 | 3 | 1
+
+== 27 5:45-48 6:1-5
+head: ‘The book of life of heaven’ | «El libro de la vida del cielo» | « Le livre de vie du ciel »
+0 and|Y|Et = 0 | 0 | 0
+1 not|nunca|ne = 3 | 1 | 4
+2 ever|-|jamais = 3 | 1 | 6
+3 will enter|entrará|entrera = 4-5 | 2 | 5
+4 into|en|- = - | 3 | -
+5 her|ella|- = 6 | 4 | -
+6 anything|nada|rien = 1 | 5 | 1
+7 common|común|profane = 2 | 6 | 2-3
+8 and|ni|ni = 7 | 7 | 7
+9 anyone practising|quien practique|personne qui pratique = 8-9 | 8-9 | 8-10
+10 abomination|abominación|abomination = 10 | 10 | 11
+11 and|y|et = 11 | 11 | 12
+12 falsehood|mentira|mensonge = 12 | 12 | 14
+13 if|sino|mais = 13 | 13 | 15
+14 not|sólo|seulement = 14 | 14 | 16
+15 those|los que|ceux qui = 15 | 15-16 | 17-18
+16 written|están escritos|sont écrits = 16 | 17-18 | 19-20
+17 in|en|dans = 17 | 19 | 21
+18 the|el|le = 18 | 20 | 22
+19 book|libro|livre = 20 | 21 | 23
+20 of the|de la|de = 21 | 22-23 | 24
+21 life|vida|vie = 22 | 24 | 25
+22 of the|del|de = - | 25 | 26
+23 Lamb|Cordero|Agneau = 19 | 26 | 27
+* 23 ΟΥΝΟΥ 6:5 490-740
+sg: of heaven | del cielo | du ciel
+og: of the Lamb | del Cordero | de l’Agneau
+why: The manuscript says οὐρανοῦ, ‘heaven’, in the short sacred-style form, where ours says ἀρνίου, ‘the Lamb’. | El manuscrito dice οὐρανοῦ, «cielo», en forma abreviada, donde el nuestro dice ἀρνίου, «el Cordero». | Le manuscrit dit οὐρανοῦ, « ciel », en abrégé, là où le nôtre dit ἀρνίου, « l’Agneau ».
+* 3 ΕΙϹΕΛΘΩϹΙΝ 5:46 250-695
+sg: they may enter | entren | qu’ils entrent
+og: anything may enter | entre | qu’entre
+why: The verb is plural here, εἰσέλθωσιν, though ‘anything common’ is singular. The sense is the same. | El verbo va aquí en plural, εἰσέλθωσιν, aunque «nada común» es singular. El sentido es el mismo. | Le verbe est ici au pluriel, εἰσέλθωσιν, alors que « rien de profane » est au singulier. Le sens est le même.
+* - Ο 5:48 520-575
+sg: the one who | el que | celui qui
+why: An ὁ seems to stand before ‘doing’: ‘and the one who does abomination’. The letter is worn. | Parece haber un ὁ antes de «practique»: «y el que hace abominación». La letra está gastada. | Un ὁ semble précéder « qui pratique » : « et celui qui fait l’abomination ». La lettre est usée.
+?
+minor: After that a few letters are cancelled with dots over them. | Después hay unas letras anuladas con puntos encima. | Ensuite, quelques lettres sont annulées par des points.
