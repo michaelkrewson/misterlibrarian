@@ -52,7 +52,7 @@ damage: The page is worn here and the ink is faint and blotted; the words can st
 3 because|porque|car = 4 | 4 | 7
 4 they|ellos|eux = 5 | 5 | 8
 5 will be comforted|serán consolados|seront consolés = 6-8 | 6-7 | 9-10
-* - νῦν 6:25 420-520
+* - νῦν 6:25 420-520 ^-30
 sg: now | ahora | maintenant
 why: A later corrector wrote ΝΥΝ, “now”, in small letters above the line. The first scribe’s wording is the same as ours. | Un corrector posterior escribió ΝΥΝ, «ahora», en letras pequeñas sobre la línea. El texto del primer escriba es igual al nuestro. | Un correcteur plus tardif a écrit ΝΥΝ, « maintenant », en petites lettres au-dessus de la ligne. Le texte du premier scribe est le même que le nôtre.
 
@@ -641,7 +641,7 @@ head: The first scribe wrote ‘than your whole body’, where a corrector wrote
 31 go off|vaya|s’en aille = 33-34 | 30 | 35-36
 * 23+24 ἤ 2:12 580-670
 sg: than | que | que
-why: The first scribe wrote Η, “than”, so the line reads “it is better that one part be lost than your whole body go into Gehenna”. A corrector wrote ΚΑΙ ΜΗ, “and not”, above it, which is our text. | El primer escriba puso Η, «que»: «más vale perder un miembro que ir todo tu cuerpo a la Gehena». Un corrector escribió encima ΚΑΙ ΜΗ, «y no», que es nuestro texto. | Le premier scribe a écrit Η, « que » : « mieux vaut perdre un membre que de voir tout ton corps aller à la Géhenne ». Un correcteur a écrit au-dessus ΚΑΙ ΜΗ, « et non », qui est notre texte.
+why: The first scribe wrote Η, “than”, so the line reads “it is better that one part be lost than your whole body go into Gehenna”. A corrector wrote “and not” (καὶ μή, in very small shortened letters) above it, which is our text. | El primer escriba puso Η, «que»: «más vale perder un miembro que ir todo tu cuerpo a la Gehena». Un corrector escribió encima «y no» (καὶ μή, en letras muy pequeñas y abreviadas), que es nuestro texto. | Le premier scribe a écrit Η, « que » : « mieux vaut perdre un membre que de voir tout ton corps aller à la Géhenne ». Un correcteur a écrit au-dessus « et non » (καὶ μή, en toutes petites lettres abrégées), qui est notre texte.
 
 == 31 2:15-18
 head: The first scribe lacks ‘and’; it was added above the line | Al primer escriba le falta «también»; se añadió sobre la línea | Il manque « aussi » chez le premier scribe ; ajouté au-dessus de la ligne
@@ -656,7 +656,7 @@ head: The first scribe lacks ‘and’; it was added above the line | Al primer 
 8 let him give|que le dé|qu’il donne = 8-10 | 10,12 | 10,12
 9 her|le|lui = 11 | 11 | 11
 10 certificate of divorce|certificado de divorcio|certificat de divorce = 12-15 | 13-16 | 13-16
-* 1 - 2:15 320-440
+* 1 - 2:15 320-440 ^-30
 why: The first scribe began “It was said” without the little word “and”. A corrector added ΔΕ above the line, as in our text. | El primer escriba empezó «Se dijo» sin «también». Un corrector añadió ΔΕ sobre la línea, como en nuestro texto. | Le premier scribe a commencé « Il a été dit » sans « aussi ». Un correcteur a ajouté ΔΕ au-dessus de la ligne, comme dans notre texte.
 
 == 32 2:18-27
@@ -941,7 +941,7 @@ head: The first scribe lacks ‘not’ in ‘do not even the tax collectors do t
 13 the|lo|- = 20 | 13 | -
 14 same|mismo|autant = 21 | 14 | 22
 15 do|hacen|font = 13,19 | 12 | 19-20
-* 9 - 4:5 510-640
+* 9 - 4:5 510-640 ^-30
 why: The first scribe wrote “What reward do you have? The tax collectors also do the same.” A corrector added ΟΥΧΙ, “not”, above the line, which makes it our question. | El primer escriba puso «¿Qué recompensa tienen? También los recaudadores hacen lo mismo». Un corrector añadió ΟΥΧΙ, «no», sobre la línea, y queda nuestra pregunta. | Le premier scribe a écrit « Quelle récompense avez-vous ? Les collecteurs d’impôts en font autant. » Un correcteur a ajouté ΟΥΧΙ, « ne… pas », au-dessus de la ligne, ce qui donne notre question.
 
 == 47 4:8-14
