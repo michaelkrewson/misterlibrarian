@@ -73,7 +73,8 @@ sentences where the literal German leaves little choice. None matches the Neue-W
 | martyria, martyreō | Zeugnis ablegen, Zeuge |
 | skēnoō | das Zelt aufschlagen |
 | christos | follow our English word: „Christ“ → Christus (der Christus), „Messiah“ → Messias |
-| proskyneō | sich niederbeugen vor |
+| proskyneō | sich niederbeugen vor (toward people and in the Gospel stories, also „vor ihm niederfallen“); „anbeten“ where God is worshipped, as in John 4 |
+| thalassa / limnē | Meer for „sea“, See for „lake“, following our English |
 | hē basileia tōn ouranōn | das Königreich der Himmel |
 | euangelion | die gute Botschaft |
 | metanoeō / metanoia | umkehren / Umkehr |
