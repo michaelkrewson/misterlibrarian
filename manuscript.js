@@ -68,6 +68,7 @@
       scroll: "Codex Sinaiticus · a parchment book of the 4th century", theirs: "The manuscript",
       column: function (c, a, b) { return data.images[c].label[0] + ", " + (a === b ? "line " + a : "lines " + a + "–" + b); },
       lines: function (s) { return "This verse: " + s + ". A verse can start or end partway along a line, and a word can break across two lines."; },
+      gone: function (s) { return "This verse is not in the manuscript. The picture shows the lines where its text goes straight on without it: " + s + "."; },
       alt: "A column of Codex Sinaiticus holding this verse",
       facsimile: "Turn the pages of this copy in Micwyn’s library",
       photo: "Codex Sinaiticus (4th century), photographs by Helen and Kirsopp Lake, Oxford, 1911; scan: ",
@@ -80,6 +81,7 @@
       scroll: "Códice Sinaítico · un libro de pergamino del siglo IV", theirs: "El manuscrito",
       column: function (c, a, b) { return data.images[c].label[1] + ", " + (a === b ? "línea " + a : "líneas " + a + "–" + b); },
       lines: function (s) { return "Este versículo: " + s + ". Un versículo puede empezar o acabar a media línea, y una palabra puede partirse entre dos líneas."; },
+      gone: function (s) { return "Este versículo no está en el manuscrito. La imagen muestra las líneas donde el texto sigue directamente sin él: " + s + "."; },
       alt: "Columna del Códice Sinaítico con este versículo",
       facsimile: "Hojear esta copia en la biblioteca de Micwyn",
       photo: "Códice Sinaítico (siglo IV), fotografías de Helen y Kirsopp Lake, Oxford, 1911; escaneo: ",
@@ -92,6 +94,7 @@
       scroll: "Codex Sinaiticus · un livre en parchemin du IVᵉ siècle", theirs: "Le manuscrit",
       column: function (c, a, b) { return data.images[c].label[2] + ", " + (a === b ? "ligne " + a : "lignes " + a + " à " + b); },
       lines: function (s) { return "Ce verset : " + s + ". Un verset peut commencer ou finir au milieu d’une ligne, et un mot peut être coupé entre deux lignes."; },
+      gone: function (s) { return "Ce verset n’est pas dans le manuscrit. L’image montre les lignes où le texte continue directement sans lui : " + s + "."; },
       alt: "Colonne du Codex Sinaiticus contenant ce verset",
       facsimile: "Feuilleter cette copie dans la bibliothèque de Micwyn",
       photo: "Codex Sinaiticus (IVᵉ siècle), photographies de Helen et Kirsopp Lake, Oxford, 1911 ; numérisation : ",
@@ -386,7 +389,7 @@
       var first = data.images[c.col].first || 1;   // a picture may begin partway down its column
       return T.column(c.col, c.lines[0] + first - 1, c.lines[c.lines.length - 1] + first - 1);
     }).join(L === "fr" ? "\u00a0; " : "; ");
-    panel.appendChild(el("p", "ms-small", T.lines(where) + (v.diffs.length ? T.boxes : "")));
+    panel.appendChild(el("p", "ms-small", v.absent ? T.gone(where) : T.lines(where) + (v.diffs.length ? T.boxes : "")));
 
     var credit = el("p", "ms-small"), image = data.images[v.lines[0][0]];
     var link = function (href, text) { var a = el("a", null, text); a.href = href; a.target = "_blank"; a.rel = "noopener"; return a; };

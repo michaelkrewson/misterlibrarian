@@ -24,6 +24,7 @@ The source file, verse by verse:
     ?                                        under a card: the reading itself is disputed or unclear
 
 A word broken over two lines has a second box after the first: ~col:line:x0-x1.
+A verse the manuscript does not have: "== 1 1:11-12 absent", the lines where its text passes over it.
 "manuscript" and "Greek" stand where the lines above say "scroll" and "Hebrew".
 """
 import json, os, re, sys
@@ -114,13 +115,14 @@ def parse(path):
             if line.startswith("=="):
                 _, num, *spans = line.split()
                 exact = "eq" in spans
+                absent = "absent" in spans   # the manuscript does not have the verse: its lines show the gap
                 lines = []
                 for s in spans:
-                    if s != "eq":
+                    if s not in ("eq", "absent"):
                         col, r = s.split(":")
                         a, _, b = r.partition("-")
                         lines += [[int(col), i] for i in range(int(a), int(b or a) + 1)]
-                v = got[num] = {"lines": lines, "w": {}, "diffs": [], "head": None, "minor": None, "eq": exact}
+                v = got[num] = {"lines": lines, "w": {}, "diffs": [], "head": None, "minor": None, "eq": exact, "absent": absent}
                 card = None
             elif line.startswith(("head:", "minor:", "damage:")):
                 k, s = line.split(":", 1)
@@ -228,6 +230,9 @@ def main():
             images[c] = dict({"img": f"img/art/isaiah-scroll-col{c}.jpg", "file": GAP.format(json.load(open(os.path.join(HERE, "columns.json")))[c][0] if c in json.load(open(os.path.join(HERE, "columns.json"))) else ""), "by": "Google Art Project"}, **lines[key])
         out[num] = {"w": words, "en": " ".join(pages["e"][num]), "es": " ".join(pages["s"][num]), "fr": " ".join(pages["f"][num]),
                     "lines": v["lines"], "head": head, "minor": minor, "diffs": diffs}
+        if v["absent"]:
+            assert v["head"] and v["minor"] and not diffs, f"v{num}: an absent verse has its own head and minor, and no cards"
+            out[num]["absent"] = 1
         if v.get("damage"):
             out[num]["damage"] = v["damage"]
         if "--show" in sys.argv:
