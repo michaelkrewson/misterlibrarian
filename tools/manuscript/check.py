@@ -110,7 +110,7 @@ def main():
     bad = []
     with sync_playwright() as p:
         exe = os.environ.get("CHROME")     # when Playwright's own browser download is out of step
-        browser = p.chromium.launch(executable_path=exe or None, args=["--autoplay-policy=no-user-gesture-required"])
+        browser = p.chromium.launch(executable_path=exe or None, args=["--autoplay-policy=no-user-gesture-required", "--mute-audio"])
         ctx = browser.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True)
         if server:   # local run: nothing leaves this machine
             ctx.route("**/*", lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())

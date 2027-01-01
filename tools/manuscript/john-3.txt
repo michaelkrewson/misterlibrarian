@@ -15,12 +15,13 @@ head: The first scribe wrote ‘Nicodemus by name’; a later hand changed it to
 9 a ruler|un principal|un chef = 12-13 | 10-11 | 10-11
 10 of the|de los|des = 14-15 | 12-13 | 12
 11 Jews|judíos|Juifs = 16 | 14 | 13
-* 7+8 ονοματι 2:6 80-300
+* 7+8 ονοματι 2:6 80-300 ~2:5:620-750
 sg: by name | de nombre | de nom
 why: The scribe wrote ΟΝΟΜΑΤΙ, “by name”. A corrector added small letters above to make ΟΝΟΜΑ ΑΥΤΩ, “his name”, which is our text. The sense is the same. | El escriba puso ΟΝΟΜΑΤΙ, «de nombre». Un corrector añadió letras pequeñas encima para formar ΟΝΟΜΑ ΑΥΤΩ, «su nombre», que es nuestro texto. El sentido es el mismo. | Le scribe a écrit ΟΝΟΜΑΤΙ, « de nom ». Un correcteur a ajouté de petites lettres au-dessus pour obtenir ΟΝΟΜΑ ΑΥΤΩ, « son nom », qui est notre texte. Le sens est le même.
 
 == 2 2:7-17
 head: The scribe has ‘and no one can’ where ours says ‘for no one can’ | El escriba dice «y nadie puede», donde el nuestro dice «porque nadie puede» | Le scribe dit « et personne ne peut », là où le nôtre dit « car personne ne peut »
+damage: A tear in the leaf takes parts of letters in ‘teacher’ and ‘is able’ (διδάσκαλος, δύναται); both can still be read. | Una rotura de la hoja se lleva parte de algunas letras en «maestro» y «puede» (διδάσκαλος, δύναται); ambas palabras aún se leen. | Une déchirure du feuillet emporte une partie de certaines lettres dans « maître » et « peut » (διδάσκαλος, δύναται) ; les deux mots restent lisibles.
 minor: “By night” also comes before “to him” in the manuscript. | Además, «de noche» va antes de «a él» en el manuscrito. | De plus, « de nuit » vient avant « vers lui » dans le manuscrit.
 0 this man|este|celui-ci = 0-1 | 0 | 0-1
 1 came|vino|vint = 2 | 1 | 2
@@ -204,7 +205,7 @@ minor: A line has been drawn under the start of the added words, perhaps by a la
 23 of|de|de = 34 | - | 30
 24 the|el|le = 35 | 25 | -
 25 Spirit|Espíritu|Esprit = 36 | 26 | 31
-* - του_υδατοσ_και 3:8 200-740
+* - του_υδατοϲ_και 3:8 200-740
 sg: of the water and | del agua y | de l’eau et
 why: The manuscript reads “born of the water and the spirit”, echoing verse 5. Our text says “born of the Spirit”. | El manuscrito dice «nacido del agua y del espíritu», como el versículo 5. Nuestro texto dice «nacido del Espíritu». | Le manuscrit dit « né de l’eau et de l’esprit », comme au verset 5. Notre texte dit « né de l’Esprit ».
 
@@ -491,7 +492,7 @@ minor: The last word, “worked”, ends in a slightly different form, which was
 17 are|han sido|ont été = 19-20 | 17-18 | 17-18
 18 worked|hechas|accomplies = 21 | 19 | 19
 * 0+1+2+3+4+5+6+7+8+9+10+11+12+13 - 4:27 560-740 ~4:27:760-1390
-why: After “his works” at the end of verse 20, the scribe’s eye jumped to the next place and skipped down to “that in God”. A corrector wrote the missing sentence in the margin, which gives our text. | Tras «sus obras» al final del versículo 20, el escriba saltó hasta «que en Dios». Un corrector escribió la frase que faltaba al margen, y así queda nuestro texto. | Après « ses œuvres » à la fin du verset 20, le scribe a sauté jusqu’à « que en Dieu ». Un correcteur a écrit la phrase manquante en marge, ce qui donne notre texte.
+why: After “his works” at the end of verse 20, the scribe’s eye jumped to the next place and skipped down to “that in God”. A corrector wrote the missing sentence in the margin, which gives our text. | Tras «sus obras» al final del versículo 20, el escriba saltó hasta «que en Dios». Un corrector escribió la frase que faltaba al margen, y así queda nuestro texto. | Après « ses œuvres » à la fin du verset 20, le scribe a sauté jusqu’à « qu’en Dieu ». Un correcteur a écrit la phrase manquante en marge, ce qui donne notre texte.
 
 == 22 4:30-35
 head: The same words, in another order: ‘Jesus came into the Judean countryside, and his disciples’ | Las mismas palabras en otro orden: «vino Jesús a la tierra de Judea, y sus discípulos» | Les mêmes mots dans un autre ordre : « Jésus vint dans la campagne de Judée, et ses disciples »
@@ -539,6 +540,8 @@ head: No ‘the’ before ‘John’ | «Juan» no lleva artículo | « Jean » 
 17 they were coming|venían|l’on venait = 16-18 | 14 | 16-17
 18 and|y|et = 19 | 15 | -
 19 being baptized|eran bautizados|se faire baptiser = 20-21 | 16-17 | 18-20
+* 3 - 4:36 75-420
+why: The manuscript has no “the” before “John”. The sense is the same. | El manuscrito no pone artículo ante «Juan». El sentido es el mismo. | Le manuscrit ne met pas d’article devant « Jean ». Le sens est le même.
 
 == 24 4:42-44
 0 not yet|todavía no|pas encore = 3-4 | 2-3 | 3-4
@@ -796,7 +799,7 @@ why: The manuscript lacks the word “this”. The sense is the same. | El manus
 11 his|su|sa = 11 | 12 | 11
 
 == 36 6:10-16
-head: ‘Does not have life’ where ours says ‘will not see life’, as the first scribe wrote it | El primer escriba puso «no tiene vida», donde el nuestro dice «no verá la vida» | Le premier scribe a écrit « n’a pas la vie », là où le nôtre dit « ne verra pas la vie »
+head: The first scribe wrote ‘does not have life’, where ours says ‘will not see life’ | El primer escriba puso «no tiene vida», donde el nuestro dice «no verá la vida» | Le premier scribe a écrit « n’a pas la vie », là où le nôtre dit « ne verra pas la vie »
 minor: The last words also stand in another order. | Las últimas palabras van además en otro orden. | Les derniers mots sont aussi dans un autre ordre.
 0 the one|el|celui = 0 | 0-1 | 0
 1 believing|que cree|qui croit = 1 | 2 | 1-2
