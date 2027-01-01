@@ -109,3 +109,7 @@ Idumea=Idumäa
 Boanerges=Boanerges
 Cananaean=Kananäer
 Nazarene=Nazarener
+Jairus=Ja[ïi]rus
+Gerasenes=Gerasener
+Decapolis=Dekapolis
+Legion=Legion
