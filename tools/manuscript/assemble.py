@@ -72,6 +72,9 @@ MADRID_RECORD = "https://patrimoniodigital.ucm.es/s/patrimonio/item/22"
 MADRID_LABEL = {1: ["right column", "columna derecha", "colonne de droite"],
                 2: ["middle column", "columna central", "colonne du milieu"],
                 3: ["left column", "columna izquierda", "colonne de gauche"]}
+# Columns 4-6 are the same three places on the following page (a chapter that runs over).
+MADRID_LABEL.update({c + 3: [f"{a} {b}" for a, b in zip(MADRID_LABEL[c], ["of the next page", "de la página siguiente", "de la page suivante"])]
+                     for c in (1, 2, 3)})
 # column number on our pictures -> where it is on the leaf
 SIDE = [["front of the leaf", "anverso de la hoja", "recto du feuillet"], ["back of the leaf", "reverso de la hoja", "verso du feuillet"],
         ["front of the next leaf", "anverso de la hoja siguiente", "recto du feuillet suivant"]]

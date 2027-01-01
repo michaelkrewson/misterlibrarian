@@ -10,7 +10,7 @@
   var BOOK = TAG.getAttribute("data-book") || "";         // a codex page, e.g. "john-1" or "genesis-1"
   var NAMES = { john: ["John", "Juan", "Jean"], genesis: ["Genesis", "Génesis", "Genèse"],
     matthew: ["Matthew", "Mateo", "Matthieu"] }[BOOK.split("-")[0]];
-  var GREEK = !!BOOK && BOOK !== "genesis-1";
+  var GREEK = /^(john|matthew)-/.test(BOOK);     // the other codex pages are Hebrew
   var CH = TAG.getAttribute("data-chapter") || ((document.querySelector("article.chapter .vrs[id]") || {}).id || "v53-").slice(1).split("-")[0];
   var LANG = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
   var L = LANG === "es" ? 1 : LANG === "fr" ? 2 : 0;     // which of the three texts this page is in
@@ -446,6 +446,7 @@
       // iOS only sends a tap's click for plain text when it looks tappable
       ".ms-on .vrs .heb,.ms-on .vrs .grk,.ms-on .vrs .eng,.ms-on .vrs .esp{cursor:pointer;-webkit-tap-highlight-color:transparent}" +
       ".ms-hint{margin:2px 4px 10px;font-size:13px;color:var(--muted)}" +
+      "body.ms-open .mt-app-bar{display:none}" +        // the app card would cover the manuscript picture
       ".ms-open-btn{margin-top:7px;font:inherit;font-size:12px;color:var(--muted);background:none;border:1px solid var(--border);border-radius:999px;padding:4px 11px;cursor:pointer}" +
       ".ms-open-btn:hover,.ms-btn:hover{color:var(--text);border-color:var(--gold)}" +
       ".ms-panel{position:fixed;z-index:55;box-sizing:border-box;overflow-y:auto;overscroll-behavior:contain;background:var(--bg1);color:var(--text);border:1px solid var(--border);padding:0 16px 16px;top:12px;bottom:12px;right:12px;width:420px;border-radius:14px;box-shadow:0 10px 36px rgba(0,0,0,.35)}" +
