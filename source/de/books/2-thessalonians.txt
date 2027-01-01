@@ -1,0 +1,51 @@
+@desc
+2. Thessalonicher: der Tag des Herrn und „der Mensch der Gesetzlosigkeit“. Verfasser, Datum, Aufbau und Debatten.
+@names
+Πρὸς Θεσσαλονικεῖς Β (Pros Thessalonikeis B) — „An die Thessalonicher, 2“, der zweite Brief an dieselbe Gemeinde, nach herkömmlicher Lesart wenige Monate später.
+@tagline
+Eine kurze, dringliche Fortsetzung: eine verfolgte Gemeinde stärken und dem Gerücht entgegentreten, der Tag des Herrn sei schon da. Sie enthält das ausführlichste Bild des „Menschen der Gesetzlosigkeit“ und ist der umstrittenste Paulusbrief außerhalb der Pastoralbriefe.
+@genre
+EIN BRIEF, kühler und förmlicher als der erste, um ein Problem in der Mitte gebaut (Ist der Tag schon da?), zwischen einem Dank, der rasch zum Gericht übergeht, und Schlussweisungen, eine davon scharf.
+@canon
+Das VIERZEHNTE Buch des Neuen Testaments, dem 1. Thessalonicher zugeordnet, nicht nach Länge.
+@author
+PAULUS zugeschrieben, mit SILVANUS und TIMOTHEUS, aber ernsthaft UMSTRITTEN. ⚠ Dagegen: eine Endzeitsicht, die in die Gegenrichtung zu ziehen scheint (dort kommt der Tag wie ein Dieb; hier kann er nicht vor dem „Abfall“ kommen), ein kühlerer Ton, enge Anlehnung an den ersten. Dafür: Das passt zu einem zweiten Brief kurz darauf, Plötzlichkeit und Vorzeichen widersprechen sich nicht, und 3:17 beansprucht Echtheit. Die Mehrheit hält ihn für paulinisch. Die Bibliothek nennt beides.
+@date
+Um 50-51, aus Korinth, nach herkömmlicher Lesart. ⚠ Ist er nicht von Paulus, dann später, vielleicht um Jahrzehnte.
+@place
+KORINTH nach herkömmlicher Lesart.
+@audience
+Dieselbe Gemeinde unter wachsender Verfolgung (1:4). Man behauptete, „durch Geist, Wort oder Brief“ angeblich von Paulus, der Tag des Herrn sei schon da. Manche hatten aufgehört zu arbeiten und lebten auf Kosten anderer (3:11).
+@structure
+1:1-2 | Gruß.
+1:3-12 | Dank und Gericht: Ruhe für die Bedrängten bei der Offenbarung des Herrn Jesus.
+2:1-12 | Der Kern: Der Tag ist nicht da; zuerst Abfall und der Mensch der Gesetzlosigkeit; was ihn aufhält.
+2:13-17 | Steht fest bei den Überlieferungen.
+3:1-5 | Bitte um Fürbitte.
+3:6-15 | Gegen Unordnung: „Wer nicht arbeiten will, soll auch nicht essen.“
+3:16-18 | Segen und eigenhändiger Gruß.
+@themes
+DAS GERICHT beim Kommen des Herrn „in loderndem Feuer“, der Grundton.
+DER TAG DES HERRN, noch nicht da, mit Vorzeichen.
+DER MENSCH DER GESETZLOSIGKEIT, den die Jahrhunderte als Nero, Papsttum und jeden Tyrannen lasen.
+DAS AUFHALTENDE (2:6-7), ein echtes Rätsel: römische Ordnung, Predigt, ein Engel oder etwas Verlorenes.
+ARBEIT als Gegengewicht zur Endzeiterregung.
+STANDHALTEN statt spekulieren.
+@words
+<em>apokalypsis</em> · Offenbarung
+<em>olethros</em> · Verderben
+<em>ekdikēsis</em> · Vergeltung
+<em>endeigma</em> · Anzeichen
+<em>thlipsis</em> · Bedrängnis
+<em>hypomonē</em> · Ausharren
+@people
+Paulus
+Silvanus
+Timotheus
+Jesus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Kleine Varianten („Gott dem Vater“ oder „unserem Vater“ in 1:2, Wortstellung beim Feuer in 1:8). ⚠ Das kritische Gewicht ist literarisch: Hat Paulus ihn geschrieben? 3:17 gilt den einen als Echtheitszeichen, den anderen als Überbetonung eines Fälschers.
+@forward
+Christus ist hier vor allem der RICHTER und der OFFENBARTE: Er offenbart sich vom Himmel mit den Engeln seiner Macht, kommt, „um in seinen Heiligen verherrlicht zu werden“, und tötet den Gesetzlosen „mit dem Hauch seines Mundes“ (2:8). ⚠ Leise hoch ist die Christologie in 1:12 („Gnade unseres Gottes und des Herrn Jesus Christus“, als ein Titel lesbar) und 2:16, wo Christus und Gott mit Verben im Singular stehen.
+@debates
+Zuerst die VERFASSERFRAGE. Wie sich die Endzeitsicht zum ersten Brief verhält. Wer der Gesetzlose und das Aufhaltende sind. Ob der „Brief wie von uns“ (2:2) den ersten meint. Wie streng 3:10 zu nehmen ist. Die Bibliothek berichtet und stimmt nicht ab.

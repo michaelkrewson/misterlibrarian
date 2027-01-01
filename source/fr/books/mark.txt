@@ -1,0 +1,47 @@
+@desc
+Marc : le plus court et sans doute le plus ancien des évangiles. Auteur, date, plan, grands thèmes et débats.
+@names
+Κατὰ Μᾶρκον (Kata Markon) — « selon Marc », le titre traditionnel. Le livre ne nomme aucun auteur ; l'attribution est ancienne et extérieure. Son propre mot d'ouverture, <em>euangelion</em> (« bonne nouvelle »), est très probablement ce qui a donné son nom au genre.
+@tagline
+Le plus court, le plus rapide et sans doute le plus ancien des quatre évangiles : un récit haletant de {jesus} en action, presque sans enseignement, avec un adverbe sans relâche : « aussitôt ».
+@genre
+UN ÉVANGILE, forme nouvelle que Marc a peut-être inventée : ni biographie antique ni chronique, mais récit théologique de la vie, de la mort et de la résurrection de {jesus}, écrit pour proclamer. Le plus tourné vers l'action : beaucoup de miracles et de mouvement, peu de discours.
+@canon
+Deuxième évangile dans l'ordre traditionnel, mais pour la majorité des chercheurs le PREMIER écrit, et une source principale de Matthieu et de Luc.
+@author
+Par une tradition forte et ancienne, JEAN-MARC, compagnon de Pierre et auparavant de Paul et de Barnabas (Actes 12:12, 25 ; 13:13 ; 1 Pierre 5:13). Papias, vers 130, citant une source plus ancienne (« l'Ancien »), dit que Marc fut l'INTERPRÈTE de Pierre et « écrivit exactement tout ce qu'il se rappelait », « quoique non dans l'ordre ». C'est en somme les souvenirs de PIERRE mis par écrit par son aide, ce qui va avec le détail vivant et le portrait peu flatteur de Pierre.
+@date
+La plupart vers 65-70, près de la mort de Pierre et de Paul à Rome et de la guerre juive qui détruisit le temple en 70. Quelques-uns proposent les années 50. Dans tous les cas, c'est tôt.
+@place
+Par la tradition, ROME, pour des non-Juifs. Les indices concordent : Marc explique des usages juifs (7:3), traduit les mots araméens et emploie beaucoup de mots latins (légion, denier, centurion).
+@audience
+Des croyants venus des nations, probablement sous la pression : une Église qui avait besoin du récit d'un Messie souffrant. Le {jesus} de Marc est sans cesse mal compris, les disciples échouent sans cesse : cela parle à qui apprend que suivre le crucifié est dur.
+@structure
+1:1–13 | Le commencement : pas de naissance, droit à Jean le Baptiseur, au baptême et à la tentation, en treize versets.
+1:14–8:26 | Le ministère en Galilée : un tourbillon de guérisons, d'exorcismes, de paraboles et de foules, et une question qui monte : qui est-il ?
+8:27–10:52 | Le tournant : Pierre confesse « tu es le Christ », et {jesus} prend la route de Jérusalem, annonçant trois fois sa mort et redéfinissant la grandeur comme service.
+11:1–16:8 | Jérusalem : l'entrée, le temple, le dernier repas, Gethsémané, le procès, la croix, le tombeau vide. Le récit jusque-là au pas de course ralentit.
+16:9–20 | La finale longue : absente des deux plus anciennes Bibles grecques complètes, connue dès la fin du IIe siècle, imprimée entre doubles crochets. Une finale courte, aussi entre crochets, se place entre 16:8 et 16:9.
+@themes
+L'URGENCE : le « aussitôt » incessant, un royaume qui fait irruption sans pause. Le rythme est lui-même un message.
+LE MESSIE SOUFFRANT : Marc refuse un Christ triomphant. Près de la moitié du livre est la route de la croix, et le sommet n'est pas une apparition mais un centurion devant un mort : « Vraiment, cet homme était fils de Dieu. »
+LE SECRET MESSIANIQUE : {jesus} fait taire sans cesse ceux qui l'annonceraient ; son identité ne se dit pleinement qu'à la croix.
+LES DISCIPLES QUI ÉCHOUENT : nulle part les Douze ne sont moins flattés ; ils ne comprennent pas, dorment, fuient, Pierre renie.
+L'AUTORITÉ : sur la maladie, les démons, le sabbat, le péché, la mer. Marc montre plus qu'il n'argumente.
+LE SERVICE : « le Fils de l'homme lui-même n'est pas venu pour être servi, mais pour servir et donner sa vie en rançon à la place de beaucoup » (10:45).
+@words
+<em>euangelion</em> · bonne nouvelle
+<em>euthys</em> · aussitôt
+<em>basileia</em> · royaume, règne
+<em>exousia</em> · autorité
+@people
+{jesus}
+Jean le Baptiseur
+Simon Pierre
+Capharnaüm
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. ⚠️ Marc porte deux des questions de texte les plus lourdes du Nouveau Testament : en 1:1, « Fils de Dieu » figurait-il dans la première phrase ? et en 1:41, {jesus} fut-il « ému de COMPASSION » ou « pris de COLÈRE » devant le lépreux ? La traduction retient la lecture difficile, expliquée en note. Et sa FIN est le plus grand problème textuel des évangiles : les plus anciens manuscrits s'arrêtent net en 16:8, les femmes fuyant le tombeau « car elles avaient peur » ; la finale longue (16:9-20) est un ajout, imprimé entre les doubles crochets du texte critique, la finale courte à côté, avec les témoins de chacune.
+@forward
+Marc EST un livre sur l'identité de {jesus} et retient la réponse à dessein. Les démons la savent dès la première page, le lecteur l'apprend au verset 1, mais les personnages humains ne la voient qu'à la fin : la confession vers laquelle tend tout l'évangile ne vient pas d'un disciple mais d'un bourreau romain devant un mort (15:39). Le Christ de Marc est le crucifié : on ne comprend pas la gloire avant d'avoir vu la croix.
+@debates
+L'AUTEUR est relativement assuré selon les critères antiques, bien que la critique prenne « Marc » pour le nom d'une communauté. Les vraies questions : la FIN (presque tous tiennent 16:9-20 pour un ajout ; Marc VOULAIT-IL finir si abruptement, ou la fin est-elle perdue ?), les deux grandes VARIANTES de 1:1 et 1:41, et la PRIORITÉ DE MARC (avis majoritaire contre la tradition d'un Matthieu premier). La bibliothèque imprime le texte critique et expose les lectures sans voter.

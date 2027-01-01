@@ -1,0 +1,45 @@
+@desc
+Jude : combattre pour la foi transmise, et deux livres hors de la Bible. Auteur, date, plan et débats.
+@names
+Ἰούδα (Iouda) — « De Jude » : <em>Ioudas</em>, le même nom que Juda et Judas. L'auteur se dit « frère de Jacques » et seulement esclave du Seigneur.
+@tagline
+La courte lettre la plus véhémente du Nouveau Testament : un seul chapitre pour « combattre pour la foi », célèbre pour citer deux livres qui ne sont pas dans la Bible.
+@genre
+Une ÉPÎTRE circulaire d'avertissement : vingt-cinq versets de polémique, des exemples de jugement en chaîne, et une des plus grandes doxologies de l'Écriture.
+@canon
+L'une des sept épîtres « catholiques », juste avant l'Apocalypse. Sa place fut débattue, en partie pour ses sources non canoniques.
+@author
+JUDE, « esclave de Jésus Christ et frère de Jacques » (v. 1) : nommer Jacques le Juste le désigne comme un autre frère du Seigneur (Marc 6:3). Une minorité y voit un autre Jude, inconnu.
+@date
+Disputée, souvent vers 65-80.
+@place
+Inconnu. Les exemples très juifs (Exode, anges déchus, Hénoch, Moïse, Coré) désignent un auteur judéo-chrétien de Méditerranée orientale.
+@audience
+Des assemblées menacées de l'intérieur : « certains hommes se sont glissés », changeant la grâce en licence et reniant le Maître (v. 4).
+@structure
+1–4 | Salutation et occasion : « combattre pour la foi qui a été transmise aux saints une fois pour toutes ».
+5–16 | L'accusation : le désert, les anges, Sodome ; Caïn, Balaam, Coré ; la prophétie d'Hénoch.
+17–23 | L'exhortation : se souvenir, prier, sauver ceux qui chancellent.
+24–25 | La doxologie.
+@themes
+COMBATTRE POUR LA FOI, transmise une fois pour toutes (<em>hapax</em>).
+LE JUGEMENT des impies.
+LA GRÂCE changée en débauche.
+LA MISÉRICORDE dans l'avertissement.
+LA TRADITION JUIVE (Assomption de Moïse, 1 Hénoch).
+@words
+<em>hapax</em> · une fois pour toutes
+<em>despotēs</em> · maître
+<em>aselgeia</em> · débauche
+<em>agapē</em> · amour
+@people
+Hénoch
+l'archange Michel
+Balaam
+Sodome
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. Grec vigoureux, riche en triades. Deux questions textuelles : « JÉSUS » (plutôt que « le Seigneur ») sauvant le peuple d'Égypte (v. 5), retenu sur la foi des plus anciens témoins ; et les v. 22-23, où les manuscrits ne se concilient pas.
+@forward
+Le Christ encadre la lettre : ses lecteurs sont « gardés pour Jésus Christ », attendent sa miséricorde, et tout s'achève « par Jésus Christ notre Seigneur ». L'hérésie combattue est de renier « notre seul Maître et Seigneur » (v. 4).
+@debates
+Les SOURCES NON CANONIQUES : l'Assomption de Moïse (v. 9) et 1 Hénoch cité comme prophétie (v. 14-15), ce qui troubla des Églises anciennes. Le rapport à 2 PIERRE 2, qui a puisé chez l'autre. L'auteur et la date en découlent.

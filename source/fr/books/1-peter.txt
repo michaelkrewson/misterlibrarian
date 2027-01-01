@@ -1,0 +1,46 @@
+@desc
+1 Pierre : l'espérance vivante dans la souffrance. Auteur, date, plan, grands thèmes et questions débattues.
+@names
+Πέτρου Α (Petrou A) — « De Pierre, 1 », première des deux lettres au nom de l'apôtre, adressée aux élus « en exilés dans la Dispersion » en Asie Mineure.
+@tagline
+La grande lettre de l'ESPÉRANCE dans l'épreuve : à des chrétiens dispersés et malmenés, des exilés nés de nouveau pour une espérance vivante. Tendre, dense d'Ancien Testament et de liturgie, elle apprend à souffrir sans amertume.
+@genre
+UNE LETTRE vraiment pastorale, tissée de citations, d'échos de {jesus} et de fragments d'hymnes (3:18-22) et de catéchèse baptismale. Certains y voient un sermon de baptême mis en lettre.
+@canon
+VINGT ET UNIÈME livre du Nouveau Testament, et, à la différence de 2 Pierre, l'un des mieux attestés, cité par Polycarpe dès le début du IIe siècle.
+@author
+Nommé PIERRE. ⚠ L'attribution, peu discutée dans l'Église ancienne, est contestée aujourd'hui à cause d'un grec très soigné, de la dépendance à la Septante et d'une persécution peut-être plus tardive. La défense invoque SILVAIN, « par qui » la lettre fut écrite (5:12), et une hostilité locale. La bibliothèque rapporte les deux et ne vote pas.
+@date
+Vers 62-64 dans la lecture traditionnelle, avant la mort de Pierre sous Néron ; 80-95 selon l'hypothèse pseudonyme.
+@place
+ROME, sous le nom codé de « Babylone » (5:13), compris ainsi dès l'Église ancienne.
+@audience
+Les « élus » exilés de cinq provinces : Pont, Galatie, Cappadoce, Asie, Bithynie. Surtout des non-Juifs (1:14, 18 ; 4:3), coupés de leur ancien monde et en butte aux calomnies. La lettre leur donne une identité, « une race choisie, un sacerdoce royal » (2:9), et une manière de souffrir en faisant le bien.
+@structure
+1:1–2:10 | La nouvelle naissance et le peuple nouveau : espérance vivante, « pierres vivantes ».
+2:11–3:12 | Vivre en exilés : soumission, esclaves, époux, l'exemple du Christ.
+3:13–4:19 | Souffrir pour le bien : la victoire du Christ et les « esprits en prison ».
+5:1–14 | Aux anciens et au troupeau ; le diable « comme un lion » ; salutations de « Babylone ».
+@themes
+L'ESPÉRANCE dans la souffrance, un « peu de temps » et un feu qui épure.
+L'EXIL et L'IDENTITÉ : sans place dans le monde, dotés des titres d'Israël.
+L'EXEMPLE DU CHRIST, qui insulté ne rendait pas l'insulte.
+LA NOUVELLE NAISSANCE et LA SAINTETÉ.
+LA SOUFFRANCE puis LA GLOIRE.
+LA BONNE CONDUITE (<em>anastrophē</em>), la meilleure apologie.
+@words
+<em>parepidēmos</em> · étranger de passage
+<em>anagennaō</em> · faire naître de nouveau
+<em>lytroō</em> · racheter
+<em>philadelphia</em> · fraternité
+<em>elpis</em> · espérance
+<em>hagios</em> · saint
+@people
+Pierre
+{jesus}
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. Son grec est parmi les plus polis du Nouveau Testament, nourri de la Septante (Ésaïe, Psaumes, Proverbes, Lévitique). ⚠ Cette qualité est au cœur du débat d'auteur. Texte bien conservé, sans variante majeure au chapitre 1.
+@forward
+Le Christ est surtout le SOUFFRANT et le GLORIFIÉ : « connu d'avance avant la fondation du monde » (1:20), « agneau sans défaut » (1:19), modèle sous l'injustice (2:21-23), qui « a lui-même porté nos péchés dans son corps sur le bois » (2:24). ⚠ 3:18-20 et 4:6, la proclamation « aux esprits en prison » et la bonne nouvelle « annoncée aussi aux morts », occupent les interprètes depuis des siècles. Et il est le « chef des bergers » qui vient (5:4).
+@debates
+L'AUTEUR et la DATE. La nature de la souffrance. Les « esprits en prison » et les « morts » : descente du Christ, proclamation aux anges déchus de Genèse 6, ou autre chose. La lettre reprend-elle une liturgie baptismale ? La bibliothèque rapporte les positions et ne vote pas.

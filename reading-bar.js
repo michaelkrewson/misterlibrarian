@@ -35,10 +35,8 @@
 // Cross-references collapsed (Michael 2026-12-31): each verse shows one small "Cross-refs (8)" button, closed
 // until tapped. The links stay in the page's HTML (search engines, readers without JavaScript). Where the
 // browser can, the page's own find opens the list it finds a word in (hidden="until-found"); print shows all.
-// Lives here because every chapter page already loads this file. For now only chapters with the scroll view:
-// to switch it on for every chapter, remove the first "return" line below.
+// Lives here because every chapter page already loads this file (on for every chapter since 2026-12-31).
 (function () {
-  if (!document.querySelector('script[src^="manuscript.js"]')) return;
   var lists = document.querySelectorAll("article.chapter .xrefs");
   if (!lists.length) return;
   var CLOSED = "onbeforematch" in window ? "until-found" : "";

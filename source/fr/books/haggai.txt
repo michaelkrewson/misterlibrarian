@@ -1,0 +1,47 @@
+@desc
+Aggée : « Je suis avec vous », rebâtir le temple. Titre, auteur, date, plan, grands thèmes et questions débattues.
+@names
+<span class="bi-heb">חַגַּי</span> <span class="bi-tr">Chaggai</span> — « festif », de <em>chag</em>, fête de pèlerinage ; sans doute « né un jour de fête ». ⚠ Ironie discrète : un prophète au nom de fête arrive chez un peuple qui laisse en ruine depuis seize ans la maison où se tiennent les fêtes.
+Ἀγγαῖος (Aggaios) — dixième des Douze en hébreu comme en grec. La Septante attache son nom à plusieurs psaumes, tradition tardive absente de l'hébreu. La Vulgate l'appelle Aggeus.
+@tagline
+Le prophète qui a FAIT AVANCER le travail. En quatre oracles datés au jour près, à l'automne 520, Aggée fait honte à un reste découragé de couvrir ses maisons quand celle de Dieu est en ruine, et, seul des prophètes, est OBÉI : le chantier ouvre vingt-trois jours après sa première parole. Le moteur du livre tient en quatre mots : « Je suis avec vous. »
+@genre
+ORACLE PROPHÉTIQUE en prose dépouillée, répétitive, presque administrative : le style le plus simple des Douze. Des titres datés, des ordres directs et un refrain (« Mettez votre cœur à considérer vos voies ») : le ton d'un homme qui dirige un chantier.
+@canon
+Dixième des DOUZE, comptés pour un seul livre. Aggée et Zacharie 1-8 sont les deux livres de la RESTAURATION, et Esdras (5:1 ; 6:14) les nomme ensemble comme la prédication qui a fait bâtir le temple. Le plus court des Douze après Abdias.
+@author
+AGGÉE le prophète, dont rien de personnel n'est rapporté hors son œuvre. La remarque sur ceux qui ont vu « cette maison dans sa gloire d'autrefois » (2:3) a fait penser qu'il était un vieillard se souvenant du temple de Salomon. Il est nommé neuf fois dans ses deux chapitres, et deux fois par Esdras. Les dates serrées et la troisième personne suggèrent un éditeur proche, peut-être d'après les archives du temple.
+@date
+La deuxième année de DARIUS Ier, 520 av. J.-C., et, chose unique, au JOUR près : le premier du sixième mois (1:1), le vingt et unième du septième (2:1), le vingt-quatrième du neuvième (2:10, 2:20), d'août à décembre. La datation par une année perse et non par un roi de Juda est elle-même le message : le temps des rois à Jérusalem est fini.
+@place
+JÉRUSALEM et son mont du temple en ruine, dans la province perse de Yehoud : une petite communauté pauvre et découragée. L'horizon ne quitte pas l'esplanade et les champs ; les nations n'apparaissent que comme la richesse que Dieu fera affluer (2:7).
+@audience
+Le RESTE revenu et ses deux chefs, Zorobabel le gouverneur davidique et Josué le grand prêtre, quelque dix-huit ans après le premier retour, abattus par la pauvreté, la sécheresse et des voisins hostiles, et se disant que le moment n'est pas venu.
+@structure
+1 | L'APPEL À REBÂTIR : « Est-ce le moment pour vous, vous-mêmes, d'habiter dans vos maisons lambrissées ? » ; la malédiction de la bourse percée ; la maison en ruine et la terre desséchée ; et le peuple OBÉIT.
+2:1-9 | LA GLOIRE DE LA SECONDE MAISON : à ceux qui pleurent qu'elle ne soit rien à côté de celle de Salomon : « sois fort [...] je suis avec vous » ; la dernière gloire sera plus grande que la première.
+2:10-19 | DE L'IMPURETÉ À LA BÉNÉDICTION : une consultation sacerdotale tournée en promesse : dès ce jour, je bénirai.
+2:20-23 | LE CACHET : Zorobabel sera comme un cachet, renversant la malédiction sur son grand-père Joïakîn (Jérémie 22:24).
+@themes
+D'ABORD L'ESSENTIEL : le diagnostic : non la révolte mais des priorités inversées, et pour symptôme une étrange stérilité : des efforts qui ne font jamais le compte.
+« JE SUIS AVEC VOUS » : la promesse (1:13 ; 2:4) qui porte le livre ; Aggée ne motive pas par la peur mais par la PRÉSENCE.
+DIEU RÉVEILLE LA VOLONTÉ : le même verbe que pour Cyrus (Esdras 1:1) : Dieu réveille l'esprit de Zorobabel, de Josué et du reste (1:14), et les mains bâtissent.
+LE RETOUR DE LA GLOIRE : la gloire qui a quitté le temple dans la vision d'Ézéchiel reviendra à cette maison plus modeste (2:9).
+LE PRINCE ET LE PRÊTRE : Zorobabel et Josué, les deux offices d'un âge sans roi ; les deux oliviers de Zacharie.
+@words
+<em>charev</em> · ruine, sécheresse
+<em>safun</em> · lambrissé
+<em>pechah</em> · gouverneur
+<em>she'erit</em> · reste
+@people
+Aggée
+Zorobabel
+Josué
+Darius Ier
+le second temple
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre). L'hébreu d'Aggée est clair ; les difficultés sont rares : un <em>ketiv/qere</em> (1:8), les deux graphies du père de Zorobabel, et le jeu soutenu sur la racine <em>ch-r-b</em>, « ruine » et « sécheresse » (1:4, 9, 11), qu'aucune traduction ne rend d'un seul mot.
+@forward
+Aggée atteint le Nouveau Testament par ZOROBABEL et la GLOIRE DE LA MAISON. Zorobabel figure dans les deux généalogies de {jesus} (Matthieu 1:12 ; Luc 3:27), et l'oracle du cachet (2:23) renverse la malédiction sur son grand-père, gardant vivante la lignée de David. La promesse d'une dernière gloire plus grande (2:9) est lue par la tradition chrétienne comme accomplie quand le Messie entra dans les parvis du second temple, et 2:6 (« Encore une fois ») est cité en Hébreux 12:26. « Je suis avec vous » court jusqu'à Emmanuel et à « je suis avec vous tous les jours » (Matthieu 28:20).
+@debates
+LA GLOIRE DE 2:9 : le temple de Zorobabel agrandi par Hérode, ou la présence du Messie au-delà de tout édifice ? L'ORACLE DU CACHET : Aggée et Zacharie ont-ils un moment espéré voir Zorobabel couronné, espoir que l'histoire a déçu ? Et le rapport avec Esdras 4-6, dont on reconstruit le retard et la reprise à partir des dates d'Aggée.

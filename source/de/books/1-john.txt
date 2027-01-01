@@ -1,0 +1,46 @@
+@desc
+1. Johannes: Gott ist Licht, Gott ist Liebe. Verfasser, Datum, Aufbau, große Themen und offene Fragen.
+@names
+Ἰωάννου Αʹ (Iōannou A) — „Von Johannes, 1“, der überlieferte Titel. Das Buch hat weder Namen noch Gruß noch Anschrift: Es beginnt mit „Was von Anfang an war“.
+@tagline
+Der herzlichste und eindringlichste Brief, kaum ein Brief: An eine Gemeinde, zerrissen durch den Weggang derer, die leugneten, Christus sei im Fleisch gekommen, antwortet er mit einem Zeugnis, das das Wort des Lebens GESEHEN und BERÜHRT hat, und mit zwei der größten Sätze der Schrift.
+@genre
+Ohne jeden Briefrahmen: eine schriftliche Predigt oder ein Rundschreiben, spiralförmig um wenige Themen (Licht, Liebe, Wahrheit, der Sohn). Das Griechisch ist im Wortschatz das einfachste des Neuen Testaments.
+@canon
+Ein „katholischer“ Brief und anders als die beiden folgenden bestens bezeugt: von Polykarp benutzt, von Eusebius zu den unbestrittenen gezählt.
+@author
+Anonym, aber dem JOHANNESEVANGELIUM so nah, dass fast alle denselben Verfasser annehmen. WER? Der Apostel Johannes nach starker Überlieferung; oder „Johannes der Presbyter“ oder eine „johanneische Schule“. Die Bibliothek nennt die Positionen und stimmt nicht ab.
+@date
+Um 85-95 nach der Überlieferung, erschlossen aus dem Verhältnis zum Evangelium und der laufenden Spaltung (2:19).
+@place
+EPHESUS, nach starker alter Überlieferung.
+@audience
+Johanneische Gemeinden, erschüttert von einer SPALTUNG: Manche „sind von uns ausgegangen“ (2:19), leugneten, dass Jesus der im Fleisch gekommene Christus ist, und behaupteten wohl, ohne Sünde zu sein. Der Brief vergewissert die Gebliebenen: „damit ihr wisst, dass ihr ewiges Leben habt“ (5:13).
+@structure
+1:1-4 | Vorwort: das Wort des Lebens, gehört, gesehen, berührt.
+1:5-2:17 | Im Licht wandeln; der Beistand; die Gebote.
+2:18-3:24 | Die Antichristen und die Kinder Gottes.
+4:1-5:12 | Die Geister prüfen; „Gott ist Liebe“.
+5:13-21 | Schluss und Gewissheit; „hütet euch vor den Götzen“.
+@themes
+GOTT IST LICHT, GOTT IST LIEBE.
+GEMEINSCHAFT und BLEIBEN in ihm.
+PRÜFSTEINE: rechter Glaube, Wandel, Bruderliebe.
+DIE wirkliche MENSCHWERDUNG.
+SÜNDE und Reinigung in bewusster Spannung.
+GEWISSHEIT.
+@words
+<em>logos</em> · Wort
+<em>koinōnia</em> · Gemeinschaft
+<em>phōs</em> · Licht
+<em>katharizō</em> · reinigen
+<em>homologeō</em> · bekennen
+<em>agapē</em> · Liebe
+@people
+Jesus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Einfachster Wortschatz, doch schwer wiederzugeben, weil die Kraft im Rhythmus liegt. ⚠ In 1:4 lesen die ältesten Zeugen „UNSERE Freude“, viele andere „eure“. Das berühmte Problem kommt später: das „Comma Johanneum“ (5:7-8), ein trinitarischer Satz, der in den alten griechischen Handschriften fehlt.
+@forward
+Christus ist das greifbar gewordene Wort des Lebens. Gegen die, die Jesus von Christus trennen, steht der eine Sohn, „im Fleisch“ gekommen (4:2), „durch Wasser und Blut“ (5:6), dessen Blut „von aller Sünde reinigt“ (1:7). Er ist BEISTAND beim Vater und SÜHNE „für die ganze Welt“ (2:2). „Wer den Sohn hat, hat das Leben“ (5:12).
+@debates
+Die VERFASSERSCHAFT der johanneischen Schriften. Wer die Gegner waren (Vorläufer des Doketismus, Anhänger Kerinths, frühe Gnosis). Die Spannung zwischen 1:8 und 3:9. Das Comma Johanneum, in die lateinische Überlieferung und die King James eingedrungen. Die Bibliothek berichtet und stimmt nicht ab.

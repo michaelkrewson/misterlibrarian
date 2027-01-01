@@ -1,0 +1,50 @@
+@desc
+Titus: die Gemeinden auf Kreta ordnen und den Glauben in guten Werken zeigen. Verfasser, Datum und Debatten.
+@names
+Πρὸς Τίτον (Pros Titon) — „An Titus“, den nichtjüdischen Beauftragten des Paulus, der auf Kreta die Gemeinden ordnen sollte.
+@tagline
+Der kürzeste und praktischste PASTORALBRIEF: junge Gemeinden auf einer schwierigen Insel ordnen, Älteste einsetzen, Geschäftemacher zum Schweigen bringen und gesunden Glauben in guten Werken zeigen.
+@genre
+EIN Dienstbrief: Gemeindeordnung (Kap. 1), Verhalten jeder Gruppe (Kap. 2), Haltung zur Welt (Kap. 3), jeweils an ein Stück Lehre gebunden.
+@canon
+Das SIEBZEHNTE Buch des Neuen Testaments, der dritte Pastoralbrief.
+@author
+Nennt PAULUS und teilt den Streit um 1. und 2. Timotheus. ⚠ Die kritische Mehrheit hält die Pastoralbriefe für pseudonym; die Gegenseite verweist auf einen freien Sekretär, das neue Thema und schwer erfindbare Aufträge (3:12-13). Die Bibliothek nennt beides und stimmt nicht ab.
+@date
+Um 63-66; 90-110 nach der kritischen Mehrheit.
+@place
+An TITUS auf KRETA (1:5); der Verfasser will in Nikopolis überwintern (3:12).
+@audience
+TITUS, ein unbeschnittener Grieche (Galater 2:3), Leiter der kretischen Gemeinden, beunruhigt von Lehrern „aus der Beschneidung“ mit jüdischen Fabeln und Menschengeboten um schändlichen Gewinn.
+@structure
+1:1-4 | Langer Gruß: „Gott, der nicht lügt“.
+1:5-9 | Älteste in jeder Stadt.
+1:10-16 | Die Irrlehrer und der Vers über die Kreter.
+2:1-10 | Verhalten der Gruppen.
+2:11-15 | Die Mitte: „Die Gnade Gottes ist erschienen.“
+3:1-8 | Haltung zur Welt: „Er hat uns gerettet.“
+3:9-15 | Törichte Streitfragen meiden; letzte Aufträge.
+@themes
+GUTE WERKE, der Kehrreim.
+GESUNDE LEHRE als Gesundheit.
+ORDNUNG: Älteste Stadt für Stadt; Ältester und Aufseher ein Amt (1:5-7).
+GOTT UNSER RETTER, ein Titel für Vater und Sohn.
+GNADE, DIE ERZIEHT (2:11-14).
+FRÖMMIGKEIT und Besonnenheit.
+@words
+<em>eusebeia</em> · Frömmigkeit
+<em>sōtēr</em> · Retter
+<em>hygiainō</em> · gesund sein
+<em>presbyteros</em> · Ältester
+<em>apseudēs</em> · untrüglich
+<em>oikonomia</em> · Verwaltung
+@people
+Paulus
+Titus
+Jesus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Kleine Varianten. ⚠ Der bekannteste Satz, „Kreter sind immer Lügner“ (1:12), ist nicht von Paulus, sondern ein Hexameter des kretischen Sehers EPIMENIDES, den er zitiert und bejaht.
+@forward
+Christus ist „unser Retter“ (1:4; 3:6). ⚠ Titus 2:13 gehört zu den stärksten Stellen für seine Gottheit: „die Erscheinung der Herrlichkeit unseres großen Gottes und Retters Jesus Christus“, was das Griechische (ein Artikel für beide Nomen) natürlicherweise auf Jesus allein bezieht. 3:4-7 macht die ganze Rettung zum Werk der Güte Gottes, nicht unserer Werke.
+@debates
+Die VERFASSERSCHAFT. „Mann einer einzigen Frau“ (1:6): einmal verheiratet, monogam oder treu. Waren Ältester und Aufseher ein Amt? Paulus zitiert einen heidnischen „Propheten“. Die Lesart von 2:13. Die Bibliothek berichtet und stimmt nicht ab.
