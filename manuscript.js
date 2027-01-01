@@ -13,8 +13,9 @@
     exodus: ["Exodus", "Éxodo", "Exode"],
     psalms: ["Psalm", "Salmo", "Psaume"],
     hebrews: ["Hebrews", "Hebreos", "Hébreux"],
-    "1-corinthians": ["1 Corinthians", "1 Corintios", "1 Corinthiens"] }[BOOK.replace(/-\d+$/, "")];
-  var GREEK = /^(john|matthew|romans|1-corinthians|hebrews)-/.test(BOOK);     // the other codex pages are Hebrew
+    "1-corinthians": ["1 Corinthians", "1 Corintios", "1 Corinthiens"],
+    philippians: ["Philippians", "Filipenses", "Philippiens"] }[BOOK.replace(/-\d+$/, "")];
+  var GREEK = /^(john|matthew|romans|1-corinthians|hebrews|philippians)-/.test(BOOK);     // the other codex pages are Hebrew
   var CH = TAG.getAttribute("data-chapter") || ((document.querySelector("article.chapter .vrs[id]") || {}).id || "v53-").slice(1).split("-")[0];
   var LANG = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
   var L = LANG === "es" ? 1 : LANG === "fr" ? 2 : 0;     // which of the three texts this page is in
