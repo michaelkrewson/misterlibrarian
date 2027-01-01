@@ -264,7 +264,7 @@
         c.appendChild(el("span", "ms-lang", label));
         if (heb) { var h = el("span", "ms-dheb", heb); h.lang = ORIG.lang; h.dir = ORIG.dir;
           // one very long word is set smaller, so it stays inside its half of the card
-          if (heb.normalize("NFD").replace(/[\u0300-\u036f\u0591-\u05c7]/g, "").split(/\s+/).some(function (w) { return w.length > 11; })) h.style.fontSize = "17px";
+          if (heb.normalize("NFD").replace(/[\u0300-\u036f\u0591-\u05c7]/g, "").split(/\s+/).some(function (w) { return w.length > 10; })) h.style.fontSize = "17px";
           c.appendChild(h); }
         c.appendChild(el("span", heb ? "ms-dgloss" : "ms-none", gloss));
         if (image) [].concat(image).forEach(function (one) { c.appendChild(one); });
