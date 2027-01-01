@@ -1,0 +1,46 @@
+@desc
+2. Petrus: Irrlehrer, der Tag des Herrn und die eingegebene Weissagung. Verfasser, Datum, Aufbau und Debatten.
+@names
+Πέτρου Β (Petrou B) — „Von Petrus, 2“, der zweite Brief unter dem Namen des Apostels, nach eigenem Zeugnis sein Vermächtnis.
+@tagline
+Das UMSTRITTENSTE Buch des Kanons: Petrus' Abschied, der die Gemeinde gegen Irrlehrer und Spötter wappnet. Alles ruht auf der GESEHENEN Verklärung, und es gibt das klarste Wort zur Eingebung: Menschen, „vom heiligen Geist getrieben“.
+@genre
+EIN BRIEF als TESTAMENT, die Gattung der letzten Worte des Patriarchen (1. Mose 49, 5. Mose). Das lange Mittelkapitel, scharfe Polemik, läuft eng parallel zu Judas.
+@canon
+Das ZWEIUNDZWANZIGSTE Buch des Neuen Testaments und das LETZTE, das sich seinen Platz sicherte. Origenes vermerkt Zweifel, Eusebius zählt es zu den „umstrittenen“.
+@author
+Nennt sich PETRUS, „Simeon Petrus“ (1:1), Zeuge der Verklärung, nennt Paulus „geliebten Bruder“ (3:15). ⚠ Doch keine Zuschreibung wird so oft bezweifelt: ganz anderes Griechisch als 1. Petrus, fast der ganze Judasbrief aufgenommen, Paulus' Briefe als Schrift (3:16), die „Väter“ entschlafen (3:4). Die meisten datieren ihn auf 100-130 unter Petrus' Namen. Die Bibliothek legt es dar und stimmt nicht ab.
+@date
+Um 64-65 nach der Überlieferung; 100-130 nach der anderen Sicht, das späteste Datum, das für ein neutestamentliches Buch vorgeschlagen wird.
+@place
+ROM nach der Überlieferung, sonst unbekannt.
+@audience
+Christen allgemein, von innen bedroht: IRRLEHRER, die den Herrn verleugnen und die Gemeinde ausnutzen, und SPÖTTER: „Wo ist die Verheißung seiner Gegenwart?“ (3:4).
+@structure
+1:1-11 | Der Ruf zum Wachsen: Teilhaber der göttlichen Natur, die Stufen der Tugenden.
+1:12-21 | Das Vermächtnis: das Zelt bald abgebrochen, die Verklärung, die Weissagung.
+2:1-22 | Die Irrlehrer, parallel zu Judas.
+3:1-18 | Die Spötter und der Tag des Herrn: ein Tag wie tausend Jahre, neue Himmel und neue Erde.
+@themes
+WAHRE ERKENNTNIS (<em>epignōsis</em>) gegen hohles Wissen.
+TEILHABER DER GÖTTLICHEN NATUR (1:4), Keim der östlichen Lehre von der Vergöttlichung.
+AUGENZEUGE gegen „klug ersonnene Fabeln“.
+DIE EINGEBUNG der Weissagung (1:21).
+DAS KOMMEN DES HERRN: Der Verzug ist Gottes Geduld.
+WACHSEN, um fest zu bleiben.
+@words
+<em>isotimos</em> · gleichwertig
+<em>epignōsis</em> · Erkenntnis
+<em>aretē</em> · Tugend
+<em>phōsphoros</em> · Morgenstern
+<em>eusebeia</em> · Frömmigkeit
+<em>agapē</em> · Liebe
+@people
+Petrus
+Jesus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Das eigenwilligste Griechisch des Neuen Testaments, blumig, voll seltener Wörter, ganz anders als 1. Petrus. ⚠ Dieser Unterschied wiegt in der Debatte schwer. Kapitel 1 ist gut erhalten und fällt durch hellenistisches Tugendvokabular auf.
+@forward
+Christus heißt schon im ersten Vers Gott: „unser Gott und Retter Jesus Christus“ (1:1). Seine göttliche Kraft schenkt alles zum Leben, seine Majestät wurde auf dem Berg gesehen, und sein verspottetes KOMMEN ist die große Gewissheit des Briefes. Der Morgenstern, der in den Herzen aufgeht (1:19), wird auf ihn gedeutet.
+@debates
+VERFASSER und DATUM, die umstrittensten des Neuen Testaments. Das Verhältnis zu JUDAS (meist: 2. Petrus hat entlehnt). Der Sinn der „göttlichen Natur“. Meint 1:20 Ursprung oder Auslegung der Weissagung? Die Weltauflösung in Kapitel 3. Die Bibliothek berichtet und stimmt nicht ab.

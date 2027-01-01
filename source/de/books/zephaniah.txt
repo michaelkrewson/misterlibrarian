@@ -1,0 +1,46 @@
+@desc
+Zefanja: der Tag Jehovas und der Gott, der über sein Volk singt. Verfasser, Datierung, Aufbau, Themen und Debatten.
+@names
+<span class="bi-heb">צְפַנְיָה</span> <span class="bi-tr">Zefanja</span> — „Jehova hat geborgen, verwahrt“, von <em>zafan</em>, verbergen, schützen. ⚠ Ein seltsamer Name über drei Zornkapiteln, bis das Buch sich wendet: vielleicht werdet ihr geborgen am Tag des Zornes Jehovas (2:3).
+Σοφονίας (Sophonias) — die Septuaginta stellt ihn an die neunte Stelle. ⚠ Das Nachleben des Buches läuft vor allem über das Lateinische: Die Vulgata von 1:15, <em>dies irae, dies illa</em>, gab dem Mittelalter das DIES IRAE der Totenmesse, vertont von Mozart, Verdi und Berlioz.
+@tagline
+Der finsterste „Tag Jehovas“ der Zwölf und ganz am Ende eine der hellsten Verheißungen. Zefanja beginnt mit einer Rücknahme der Schöpfung, verengt sich auf ein mit Lampen durchsuchtes Jerusalem und steigt zum Tag des Zorns. Sein Name aber heißt „Jehova hat geborgen“, und das Buch endet mit Gott in der Mitte seines Volkes, jubelnd mit Liedern.
+@genre
+PROPHETENSPRUCH in Versen im klassischen Dreischritt: Gericht über Juda (1), Sprüche gegen die Nachbarvölker (2), dann Wehe und Wiederherstellung für Jerusalem (3). ⚠ Sein Kennzeichen ist der TAG JEHOVAS, hier dichter als irgendwo, mit Sturm, Schöpfungsumkehr, Feuer und Kriegsgeschrei zu einem Gesamtbild vereint.
+@canon
+Das NEUNTE der ZWÖLF in hebräischer Folge. Drei Kapitel, ohne Zählverschiebung. Das Buch steht an der Angel: der letzte vorexilische Prophet vor den drei nachexilischen (Haggai, Sacharja, Maleachi).
+@author
+ZEFANJA, aus königlichem Haus: Seine Überschrift führt vier Generationen bis HISKIA zurück (1:1), der längste Stammbaum eines Propheten, fast sicher der König. Er kennt Jerusalems Tore und Viertel und die Beamten nach Rang und schont „die Königssöhne“ nicht (1:8). Der Name seines Vaters Kuschi hat die Frage nach afrikanischer Herkunft geweckt, gegen die der Königsstammbaum spricht.
+@date
+Um 630 v. Chr., unter JOSIA. ⚠ Die inneren Anzeichen weisen vor die große Reform von 622: Zefanja verurteilt noch lebendigen Baalskult, Götzenpriester, Gestirnanbetung auf den Dächern und Schwüre bei Milkom (1:4-5), die Josia abschaffte. Er predigte wohl in den frühen Jahren, als älterer Zeitgenosse des jungen Jeremia.
+@place
+JERUSALEM und JUDA unter Josia, unter Manasse ein Jahrhundert assyrisch geprägt, reich und selbstzufrieden. Die Ortsangaben sind sehr genau (Fischtor, Neustadt, Maktesch), die Theologie kosmisch; Kapitel 2 weitet auf die Völker ringsum.
+@audience
+Juda in falscher Sicherheit, vor allem die satten Reichen, „auf ihren Hefen erstarrt“, die sagen: Jehova tut weder Gutes noch Böses (1:12). Die Hoffnung gilt nur den Demütigen im Land, die Jehova suchen (2:3).
+@structure
+1 | DER TAG JEHOVAS ÜBER JUDA: die Umkehr der Schöpfung, die Ausrottung Baals und der Gestirnanbeter, das Opfer, dessen Opfertier Juda ist, die Panik in den Gassen und das Gedicht vom Zornestag (das <em>Dies irae</em>).
+2 | DIE VÖLKER UND EINE TÜR DER HOFFNUNG: Sucht Jehova, vielleicht werdet ihr geborgen (2:3); dann Sprüche gegen Philistäa, Moab und Ammon, Kusch und Assyrien.
+3 | WEHE, DANN JUBEL: ein letztes Wehe über die widerspenstige Stadt und ihre Führer; dann die Wende: Juble, Tochter Zion, Jehova ist in deiner Mitte. Der hellste Schluss nach dem dunkelsten Anfang.
+@themes
+DER TAG JEHOVAS, TOTAL: Schöpfungsumkehr (1:2), Opfer (1:7), Durchsuchung (1:12), ein Tag der Finsternis (1:15), von dem weder Silber noch Gold loskauft.
+GEGEN SATTHEIT UND SYNKRETISMUS: Das Ziel sind nicht offene Heiden, sondern die GETEILTEN, die bei Jehova UND bei Milkom schwören, und die Reichen, die Gott für gleichgültig halten.
+DER GEBORGENE REST: die Hoffnung im Namen des Propheten.
+GOTT IN DER MITTE, SINGEND: Er wird über dich jauchzen mit Jubel (3:17): eines der zartesten Gottesbilder der Bibel.
+KOSMISCH UND ÖRTLICH ZUGLEICH: vom ganzen Erdboden zum Jerusalemer Markt: Das Gericht hat eine Anschrift.
+@words
+<em>jom JHWH</em> · Tag Jehovas
+<em>kemarim</em> · Götzenpriester
+<em>sevach</em> · Schlachtopfer
+<em>scho'a</em> · Verderben
+@people
+Zefanja
+Milkom
+Maktesch
+Josia
+Jerusalem
+@source
+Aus dem punktierten hebräischen masoretischen Text übersetzt (in der Ausgabe von Mechon-Mamre). Das Hebräisch ist meist klar und kräftig; die Schwierigkeiten sind lexikalisch: die Verdoppelung <em>asof asef</em> (1:2), das Bild der auf ihren Hefen Erstarrten (1:12) und einige seltene Wörter. Die Übersetzung behält die Reihenfolge der Schöpfungskategorien, unterscheidet <em>kemarim</em> von <em>kohanim</em> und lässt <em>scho'a</em> („Verderben“) in 1:15 sichtbar, das Wort, das die Neuzeit zum Namen der Schoah gemacht hat.
+@forward
+Zefanja erreicht das Neue Testament durch den TAG JEHOVAS und den SINGENDEN GOTT. ⚠ Seine Zornsprache (Finsternis, Posaune, Feuer) speist den „Tag des Herrn“ (1. Thessalonicher 5:2; 2. Petrus 3:10) und die Bilder der Offenbarung und wurde lateinisch zum <em>Dies irae</em>. Die tiefste christliche Resonanz aber ist sein ENDE: Jehova, dein Gott, ist in deiner Mitte (3:17) wird als Verheißung des Immanuel und der Freude des Heils gelesen. Und der „elende und geringe“ Rest, der nicht lügt (3:12-13), klingt in den Seligpreisungen und in den Nachfolgern des Lammes nach, in deren Mund keine Lüge gefunden wurde (Offenbarung 14:5).
+@debates
+DIE DATIERUNG unter Josia: vor der Reform von 622 (Mehrheit) oder danach. DER UMFANG des ursprünglichen Buches: Ist die Wiederherstellung in Kapitel 3 von Zefanja oder ein nachexilischer Zusatz? DER NAME DES VATERS Kuschi: Eigenname oder Hinweis auf kuschitische Herkunft? Und die Lage des MAKTESCH, der nur hier genannt wird.

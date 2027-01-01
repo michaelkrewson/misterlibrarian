@@ -1,0 +1,48 @@
+@desc
+Jakobusbrief: Glaube und Werke, Weisheit und Zunge. Verfasser, Datum, Aufbau, große Themen und offene Fragen.
+@names
+Ἰακώβου Ἐπιστολή (Iakōbou Epistolē) — „Brief des Jakobus“: <em>Iakōbos</em> ist griechisch für JAKOB; Empfänger sind „die zwölf Stämme in der Zerstreuung“.
+@tagline
+Das jüdischste und praktischste Buch des Neuen Testaments: Weisheit in christlicher Tonart, vielleicht vom Bruder des Herrn. Berühmt durch einen Satz, den Luther nicht ertrug („Glaube ohne Werke ist tot“), und einen über den reinen Gottesdienst an Waisen und Witwen.
+@genre
+WEISHEIT und Mahnrede, näher bei den Sprüchen und den Worten Jesu als bei paulinischer Argumentation: eine Kette praktischer Weisungen über Prüfungen, Reichtum, Zunge, Gebet und Werke.
+@canon
+Das ZWANZIGSTE Buch des Neuen Testaments und der erste der sieben „katholischen“ Briefe. ⚠ Der Weg in den Kanon war holprig: Eusebius zählte ihn zu den umstrittenen Büchern, und Luther stellte ihn zurück.
+@author
+Herkömmlich JAKOBUS „der Gerechte“, Bruder Jesu und Haupt der Jerusalemer Gemeinde (Apostelgeschichte 15; Galater 2:9). ⚠ Dagegen: zu gutes Griechisch für einen Galiläer und der Eindruck einer Antwort auf einen missverstandenen Paulus. Dafür: ein Sekretär, und er bekämpft eher ein verdrehtes Schlagwort. Die Bibliothek nennt die Möglichkeiten und stimmt nicht ab.
+@date
+Sehr umstritten: früh (45-49), vor dem Apostelkonzil, oder nach 70, vielleicht pseudonym. Die Chronologie setzt das frühe Datum an und sagt das.
+@place
+JERUSALEM, falls Jakobus der Gerechte schrieb.
+@audience
+„Die zwölf Stämme in der Zerstreuung“: wohl zerstreute Judenchristen, bei denen Reich und Arm schwer zusammensitzen, mit Streit, scharfen Zungen, vorenthaltenen Löhnen und einem Glauben, der richtig, aber tatenarm ist.
+@structure
+1:1-27 | Prüfungen, Weisheit, Reichtum und Täter des Wortes.
+2:1-13 | Gegen Bevorzugung.
+2:14-26 | Glaube und Werke: Abraham und Rahab.
+3:1-18 | Die Zunge und die Weisheit von oben.
+4:1-17 | Streit und Freundschaft mit der Welt.
+5:1-20 | An die Reichen; Geduld; Gebet und Salbung der Kranken.
+@themes
+GLAUBE UND WERKE (2:14-26), das berühmteste und umstrittenste Thema.
+DIE ZUNGE, das kleine Steuerruder des Lebens.
+REICH und ARM, unverblümt.
+WEISHEIT von oben, an Früchten erkannt.
+PRÜFUNGEN und AUSHARREN, mit Hiob und den Propheten.
+GEBET, das bittet und heilt.
+@words
+<em>peirasmos</em> · Prüfung
+<em>teleios</em> · vollkommen
+<em>dipsychos</em> · zweigeteilt
+<em>thrēskeia</em> · Gottesdienst
+<em>sophia</em> · Weisheit
+<em>hypomonē</em> · Ausharren
+@people
+Jakobus, der Bruder des Herrn
+Jesus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Erstaunlich gutes Griechisch, reich an seltenen Wörtern. ⚠ Die Anklänge an das Alte Testament und die Worte Jesu sind Anspielungen: Der Brief zitiert kein Evangelium, ist aber von der Bergpredigt durchtränkt. Gut erhalten; schwierig ist in Kapitel 1 nur 1:17.
+@forward
+Jakobus nennt Jesus nur zweimal (1:1; 2:1) und erzählt weder Tod noch Auferstehung. ⚠ Doch der Brief ist von seiner LEHRE erfüllt: Christus ist weniger Lehrsatz als Stimme. Was er behauptet, ist hoch: der Herr Jesus Christus neben Gott (1:1), „unser Herr Jesus Christus der Herrlichkeit“ (2:1), und der kommende Richter (5:7-9).
+@debates
+Das Verhältnis zu PAULUS über Glaube und Werke (2:24 gegen Römer 3:28), Wurzel von Luthers Wort von der „strohernen Epistel“. VERFASSER und DATUM, die zusammenhängen. Der Sinn der Krankensalbung (5:14-16). Die Bibliothek berichtet und stimmt nicht ab.

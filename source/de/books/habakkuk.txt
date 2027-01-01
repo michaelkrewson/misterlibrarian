@@ -1,0 +1,42 @@
+@desc
+Habakuk: der Prophet, der mit Gott streitet; der Gerechte wird durch seine Treue leben. Verfasser, Zeit, Aufbau, Themen.
+@names
+<span class="bi-heb">חֲבַקּוּק</span> <span class="bi-tr">Chavaqquq</span> — „Umarmung“ oder stärker „Ringen“, wohl von <em>chabaq</em>, umarmen, fassen. ⚠ Der Name passt vollkommen: Habakuk fasst Gott und lässt nicht los, bis er Antwort bekommt.
+Ἀμβακούμ (Ambakoum) — die Septuaginta stellt ihn an die achte Stelle. ⚠ Unter diesem Namen erscheint Habakuk in „Bel und der Drache“, wo ein Engel ihn am Schopf zu Daniel in die Löwengrube trägt: Legende, doch Zeichen dafür, wie fest die Überlieferung ihn an die Chaldäerzeit band.
+@tagline
+Der Prophet, der widerspricht. Als einziger der Zwölf bietet sein Buch nicht eine Botschaft Gottes ans Volk, sondern ein GESPRÄCH mit Gott über die älteste Frage: Wenn Gott gerecht ist, warum siegt das Unrecht, und warum benutzt der heilige Gott ein noch schlimmeres Volk (Babylon) zur Strafe für Juda? Am Ende steht keine Lösung, sondern der Entschluss zu vertrauen, und der meistzitierte Satz des Neuen Testaments daraus: Der Gerechte wird durch seine Treue leben (2:4).
+@genre
+EIN STREITGESPRÄCH mit folgendem PSALM. Kapitel 1-2 sind eine Auseinandersetzung (Klage, Antwort, Klage, Antwort), die in fünf Weherufe gegen den Tyrannen übergeht; Kapitel 3 ist ein selbständiges Gottesdienstgedicht, eine Theophanie mit musikalischer Überschrift, dreimal <em>Sela</em> und dem Vermerk „dem Chorleiter“. ⚠ Halb Prozess, halb Hymnus; Teile seines Hebräisch sind altertümlich und sehr schwer.
+@canon
+Das ACHTE der ZWÖLF in hebräischer Folge. Drei Kapitel, ohne Verschiebung der Zählung. ⚠ Kapitel 3 wirkt wie eine eigene Komposition und FEHLT im Habakuk-Kommentar aus Qumran (1QpHab), der mit Kapitel 2 endet, eines der Indizien im Streit.
+@author
+HABAKUK „DER PROPHET“, von dem sonst nichts bekannt ist: weder Vater noch Ort. Die Gottesdienstvermerke in Kapitel 3 lassen manche an einen levitischen Sänger denken. Er schrieb, als Babylon aufstieg, Zeitgenosse Jeremias und des jungen Daniel.
+@date
+Um 605 v. Chr., eng an die Krise gebunden, um die das Buch kreist. Er spricht von den CHALDÄERN als aufsteigender Macht, die Gott loslassen wird (1:6): die Jahre nach Nebukadnezars Sieg bei Karkemisch. Eine Minderheit setzt die erste Klage etwas früher an (Gewalt unter Jojakim).
+@place
+JUDA in den letzten freien Jahren, von innen verrottet: Gewalt, gelähmtes Gesetz, verdrehtes Recht. Die Bedrohung am Horizont ist BABYLON. Keine Stadt wird genannt: Das Drama spielt zwischen einem Propheten, seinem Gott und einem Reich.
+@audience
+Wer die Gottlosen triumphieren sah und fragte, wo Gott ist. Habakuk tadelt das Volk nicht, er SPRICHT FÜR es und trägt seine Fragen vor Gott. Ein Buch für Glaubende in dunkler Zeit.
+@structure
+1:1-2:1 | DAS GESPRÄCH: erste Klage (wie lange die Gewalt in Juda?); Antwort (ich erwecke die Chaldäer); zweite, härtere Klage (wie kann ein reines Auge ein schlimmeres Volk benutzen?); der Prophet steigt auf seine Warte.
+2:2-20 | DIE ANTWORT UND DIE FÜNF WEHE: Schreibe das Gesicht auf; der Gerechte wird durch seine Treue leben; dann fünf Wehe über den chaldäischen Tyrannen und die Schau der Erde, voll der Erkenntnis der Herrlichkeit Jehovas.
+3 | DER PSALM: Gott zieht im Sturm von Süden aus, sein Volk zu retten; und der höchste Glaubenston: Auch wenn der Feigenbaum nicht blüht, will er in Jehova jubeln.
+@themes
+THEODIZEE: Das Problem des Bösen nackter gestellt als sonst bei den Propheten: Deine Augen sind zu rein, Böses anzusehen (1:13), warum also? Habakuk löst es nicht, er hält Gottes Heiligkeit und scheinbare Untätigkeit zusammen.
+GLAUBE IM DUNKELN: Die Antwort ist keine Erklärung, sondern eine Haltung (2:4), die Kapitel 3 vorlebt.
+DER STREITENDE PROPHET: Er wird nicht bestraft, sondern beantwortet: Mit Hiob und den Klagepsalmen die Erlaubnis, Gott die härtesten Fragen zu stellen.
+GOTTES HERRSCHAFT ÜBER DIE REICHE: Der Gott eines kleinen Volkes lenkt auch die großen Räuber und hält Babylon für seinen Hochmut schuldig.
+DER ANBETER SEINER WAFFEN: Babylon opfert seinem Netz (1:16), seine Kraft ist sein Gott (1:11): die Vergötzung der Gewalt.
+@words
+<em>massa</em> · Last, Spruch
+<em>chamas</em> · Gewalttat
+<em>zur</em> · Fels
+@people
+Habakuk
+Chaldäer
+@source
+Aus dem punktierten hebräischen masoretischen Text übersetzt (in der Ausgabe von Mechon-Mamre). ⚠ Habakuks Hebräisch reicht vom Klaren (das Gespräch) bis zum Schwersten der Bibel (die Dichtung von Kapitel 3 und die Stelle 1:11). Die Übersetzung folgt dem masoretischen Text, auch wo er hart ist, ohne ihn zu glätten, und vermerkt die Unsicherheit. In 2:4 ist die Wahl zwischen „Glaube“ und „Treue“ (dasselbe Wort, <em>emuna</em>) die Auslegungsfrage selbst; hier steht „Treue“.
+@forward
+Habakuk gibt dem Neuen Testament einen Schlussstein. ⚠ 2:4 wird DREIMAL in griechischer Form „durch Glauben“ zitiert: Römer 1:17 (das Thema des Briefes), Galater 3:11 und Hebräer 10:38, und Luthers Wiederentdeckung entzündete die Reformation. Paulus zitiert auch 1:5 in Antiochia (Apostelgeschichte 13:41) als Warnung. Und der Weg des Buches, vom Schrei „Wie lange?“ bis zum Jubel über den Gott der Rettung, zeichnet die Gestalt des Glaubens, den das Neue Testament verlangt: Vertrauen auf ein gewisses, noch unsichtbares Heil.
+@debates
+DIE EINHEIT: Gehört der Psalm in Kapitel 3 zu Habakuk oder ist er liturgischer Zusatz (eigene Überschrift, alte Sprache, Fehlen im Qumrankommentar)? DATIERUNG und Reihenfolge der Klagen: Meint schon die erste die Chaldäer, und sind „Gottlose“ und „Gerechte“ Völker oder Gruppen in Juda? DER SINN VON 2:4: Glaube oder Treue, und wessen? Und die Crux in 1:11.

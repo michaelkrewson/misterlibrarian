@@ -1,0 +1,46 @@
+@desc
+Sophonie : le jour de Jéhovah et le Dieu qui chante sur son peuple. Auteur, date, plan, thèmes et débats.
+@names
+<span class="bi-heb">צְפַנְיָה</span> <span class="bi-tr">Tsephanyah</span> — « Jéhovah a caché, mis en réserve », de <em>tsaphan</em>, cacher, protéger. ⚠ Nom étrange pour trois chapitres de colère, jusqu'à ce que le livre tourne : « peut-être serez-vous cachés au jour de la colère de Jéhovah » (2:3).
+Σοφονίας (Sophonias) — la Septante le garde neuvième des Douze. ⚠ La postérité du livre passe surtout par le latin : la Vulgate de 1:15, <em>dies irae, dies illa</em>, a donné à l'Église du Moyen Âge le DIES IRAE, chanté à la messe des morts et mis en musique par Mozart, Verdi et Berlioz.
+@tagline
+Le « jour de Jéhovah » le plus sombre des Douze et, tout à la fin, l'une des promesses les plus lumineuses. Sophonie ouvre sur une dé-création qui défait Genèse 1, se resserre sur une Jérusalem fouillée à la lampe, et monte jusqu'au jour de colère. Mais son nom signifie « Jéhovah a caché », et le livre finit sur un Dieu au milieu de son peuple, qui exulte avec des chants.
+@genre
+ORACLE PROPHÉTIQUE en poésie, en trois temps classiques : jugement sur Juda (1), oracles contre les nations voisines (2), puis malheur et restauration pour Jérusalem (3). ⚠ Sa signature est le JOUR DE JÉHOVAH, plus présent ici que partout ailleurs, réunissant tempête, dé-création, feu et cri de guerre en un seul portrait.
+@canon
+NEUVIÈME des DOUZE dans l'ordre hébreu. Trois chapitres, sans décalage. Il est à la charnière : dernier des prophètes d'avant l'exil avant les trois livres d'après (Aggée, Zacharie, Malachie).
+@author
+SOPHONIE, de la maison royale : son titre remonte quatre générations jusqu'à ÉZÉKIAS (1:1), la plus longue généalogie d'un prophète, presque certainement le roi Ézéchias. Il connaît les portes et les quartiers de Jérusalem, les officiels par classe, et n'épargne pas « les fils du roi » (1:8). Le nom de son père, Koushi, a fait demander une ascendance africaine, que la généalogie royale contredit.
+@date
+Vers 630 av. J.-C., sous JOSIAS. ⚠ L'indice interne désigne les années avant la grande réforme de 622 : Sophonie condamne encore un culte de Baal vivant, les prêtres d'idoles, l'adoration des astres sur les toits et les serments par Milcom (1:4-5), que la réforme abolit. Il a probablement prêché au début du règne, aîné du jeune Jérémie.
+@place
+JÉRUSALEM et JUDA sous Josias, imprégnés d'influences assyriennes sous Manassé, riches et satisfaits. La géographie est très locale (la porte des Poissons, le second quartier, le Maktesh) tandis que la théologie est cosmique ; le chapitre 2 élargit aux nations des quatre côtés.
+@audience
+Juda dans sa fausse sécurité, surtout les riches COMPLAISANTS, « figés sur leur lie », qui disent : « Jéhovah ne fera ni bien ni mal » (1:12). Son espérance n'est offerte qu'aux « humbles de la terre » qui cherchent Jéhovah (2:3).
+@structure
+1 | LE JOUR DE JÉHOVAH SUR JUDA : la dé-création, le retranchement de Baal et des adorateurs d'astres, le sacrifice où Juda est la victime, la panique dans les rues, et le poème du jour de fureur (le <em>Dies irae</em>).
+2 | LES NATIONS ET UNE PORTE D'ESPÉRANCE : « Cherchez Jéhovah [...] peut-être serez-vous cachés » (2:3), puis des oracles contre la Philistie, Moab et Ammon, Koush et l'Assyrie.
+3 | MALHEUR, PUIS CHANT : un dernier « Malheur » sur la ville rebelle et ses chefs ; puis le grand retournement : « Chante, fille de Sion », Jéhovah au milieu de toi. La fin la plus lumineuse après le début le plus sombre.
+@themes
+LE JOUR DE JÉHOVAH, TOTAL : dé-création (1:2), sacrifice (1:7), fouille à la lampe (1:12), jour de ténèbres (1:15) dont ni argent ni or ne rachètent.
+CONTRE LA COMPLAISANCE ET LE SYNCRÉTISME : les vraies cibles ne sont pas les païens déclarés mais les PARTAGÉS, qui jurent par Jéhovah ET par Milcom, et les riches assis qui croient Dieu indifférent.
+LE RESTE CACHÉ : l'espérance contenue dans le nom du prophète.
+DIEU AU MILIEU, QUI CHANTE : « il exultera à ton sujet avec des chants » (3:17) : l'une des images les plus tendres de Dieu.
+COSMIQUE ET LOCAL À LA FOIS : de « tout de la surface du sol » à un marché de Jérusalem : le jugement a une adresse.
+@words
+<em>yom YHWH</em> · jour de Jéhovah
+<em>kemarim</em> · prêtres d'idoles
+<em>zevach</em> · sacrifice
+<em>sho'ah</em> · ruine
+@people
+Sophonie
+Milcom
+Maktesh
+Josias
+Jérusalem
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre). L'hébreu de Sophonie est généralement clair et fort ; les difficultés sont de vocabulaire : le redoublement <em>asof asef</em> (1:2), l'image des hommes figés sur leur lie (1:12) et quelques termes rares. La traduction garde l'ordre des catégories de Genèse 1, distingue <em>kemarim</em> (prêtres d'idoles) des <em>kohanim</em> et laisse voir <em>sho'ah</em> (« ruine ») en 1:15, mot dont l'époque moderne a fait le nom de la Shoah.
+@forward
+Sophonie atteint le Nouveau Testament par le JOUR DE JÉHOVAH et le DIEU QUI CHANTE. ⚠ Son langage de colère (ténèbres, trompette, feu) nourrit « le jour du Seigneur » (1 Thessaloniciens 5:2 ; 2 Pierre 3:10) et l'imagerie de l'Apocalypse, et par le latin devint le <em>Dies irae</em>. Mais sa résonance la plus profonde est sa FIN : « Jéhovah ton Dieu est au milieu de toi » (3:17) se lit comme la promesse d'Emmanuel et de la joie du salut. Et le reste « affligé et pauvre » qui ne dit pas de mensonge (3:12-13) se fait entendre dans les Béatitudes et dans les suivants de l'Agneau, dans la bouche desquels on ne trouve pas de mensonge (Apocalypse 14:5).
+@debates
+LA DATE sous Josias : avant la réforme de 622 (majorité) ou après. L'ÉTENDUE du livre original : la restauration du chapitre 3 est-elle de Sophonie ou un ajout d'après l'exil ? LE NOM DU PÈRE, Koushi : nom propre ou marque d'ascendance koushite ? Et l'emplacement du MAKTESH, nommé ici seulement.

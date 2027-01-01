@@ -1,0 +1,43 @@
+@desc
+3. Johannes: Gaius, Diotrephes und die Gastfreundschaft. Verfasser, Datum, Aufbau, Themen und Debatten.
+@names
+Ἰωάννου Γʹ (Iōannou G) — „Von Johannes, 3“. Kein Verfassername, nur „der Älteste“.
+@tagline
+Eine private Notiz des „Ältesten“ an einen Gaius: Lob eines Gastgebers, Warnung vor einem, der gern der Erste ist, und Empfehlung eines Reisenden, mit den wenigsten griechischen Wörtern aller Bücher der Bibel.
+@genre
+Ein persönlicher Brief, das privateste Schriftstück der Bibel: ein Empfänger, eine konkrete örtliche Lage.
+@canon
+Ein „katholischer“ Brief, mit 2. Johannes unter den am zögerndsten aufgenommenen.
+@author
+„Der Älteste“, wie im 2. Johannes: der Apostel oder „Johannes der Presbyter“. Beide Briefe gelten als Paar von einer Hand.
+@date
+Um 85-95 nach der Überlieferung.
+@place
+EPHESUS nach der Überlieferung, nah genug für einen baldigen Besuch (V. 14).
+@audience
+GAIUS, „der Geliebte“, der Wanderprediger beherbergt. Ein sehr häufiger Name, der sich keinem anderen Gaius sicher zuordnen lässt.
+@structure
+1-4 | Gruß und Freude: Gaius „wandelt in der Wahrheit“.
+5-8 | Lob seiner Gastfreundschaft.
+9-10 | Diotrephes, „der gern der Erste ist“.
+11-12 | Das Gute nachahmen; Demetrius empfohlen.
+13-15 | „Tinte und Feder genügen nicht“; die Freunde.
+@themes
+GASTFREUNDSCHAFT als Mitarbeit an der Wahrheit.
+GELEBTE WAHRHEIT.
+EHRGEIZ in der Gemeinde, tückischer als Irrlehre.
+ZURÜCKHALTENDE AUTORITÄT: Der Älteste will persönlich reden.
+Die Reisenden nehmen nichts von Ungläubigen.
+@words
+<em>propempō</em> · für die Reise ausrüsten
+<em>xenos</em> · Fremder, Gast
+<em>alētheia</em> · Wahrheit
+<em>ekklēsia</em> · Gemeinde
+@people
+Jesus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Ruhiger Text ohne lehrmäßig bedeutsame Varianten. Nach griechischen Wörtern das kürzeste Buch der Bibel (2. Johannes hat weniger Verse).
+@forward
+Der Brief sagt fast nichts ausdrücklich über Christus. Er zeigt seine Ethik im Kleinen: Die Reisenden ziehen „um DES NAMENS willen“ aus, und der Kreis nennt sich „DIE FREUNDE“, wie Jesus seine Jünger nannte (Johannes 15:15). Das Evangelium als Alltag: eine offene Tür, ein verbürgter Gast.
+@debates
+Dieselbe Verfasserfrage wie beim 2. Johannes. WER Gaius ist. Und worin Diotrephes' Vergehen bestand: Lehrstreit, Spannung zwischen Wander- und Ortsautorität oder schlicht Ehrgeiz, das Einzige, was der Brief ihm vorwirft. Die Bibliothek legt es dar und stimmt nicht ab.

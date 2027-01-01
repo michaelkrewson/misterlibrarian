@@ -1,0 +1,60 @@
+@desc
+Johannes: das Wort wurde Fleisch, die Zeichen und „Ich bin“. Verfasser, Datierung, Aufbau, große Themen und Debatten.
+@names
+Κατὰ Ἰωάννην (Kata Iōannēn) — „nach Johannes“, der überlieferte Titel. Das Evangelium nennt keinen Verfasser; die Schlussverse schreiben es „dem Jünger, den Jesus liebte“ zu (21:20-24), den es nie beim Namen nennt.
+@tagline
+Das vierte Evangelium, das für sich steht. Es beginnt vor der Schöpfung, „Im Anfang war das Wort“, und erzählt Jesus als das Wort, das „sein Zelt unter uns aufschlug“, durch eine Kette von ZEICHEN und langen Reden statt Gleichnissen. Es sagt offen, wozu es geschrieben ist: damit ihr glaubt, dass Jesus der Christus, der Sohn Gottes ist, und durch den Glauben Leben habt in seinem Namen (20:31).
+@genre
+EIN EVANGELIUM anderer Bauart: weniger, längere Szenen; Zeichen mit ausgedehnten Gesprächen und Reden; sieben „Ich bin“-Worte mit Ergänzung (das Brot des Lebens, das Licht der Welt, die Tür, der gute Hirte, die Auferstehung und das Leben, der Weg, die Wahrheit und das Leben, der wahre Weinstock) und ein Wortschatz der Gegensätze: Licht und Finsternis, Wahrheit und Lüge, Leben und Tod. Sein Griechisch ist einfach, sein Denken nicht.
+@canon
+Das vierte Evangelium, das NICHT zu den Synoptikern zählt: Das meiste hat keine Parallele. Sein Wirken umfasst drei Passafeste (2:13; 6:4; 11:55), und die Tempelreinigung steht am Anfang statt in der letzten Woche.
+@author
+Nach der Tradition seit Irenäus (um 180) JOHANNES, SOHN DES ZEBEDÄUS, mit „dem Jünger, den Jesus liebte“ gleichgesetzt, den die Schlussverse den nennen, „der dies bezeugt und geschrieben hat“ (21:24). Derselbe Vers fügt hinzu, „wir wissen, dass sein Zeugnis wahr ist“: Andere Stimmen schließen das Buch. ⚠ Viele Forscher bezweifeln, dass der Apostel es schrieb, und sprechen von einem Kreis, der die Überlieferung des Lieblingsjüngers trug; vorgeschlagen werden für diesen auch Lazarus und ein unbekannter Jerusalemer Jünger. Die Bibliothek geht von der Tradition aus, nennt die Alternativen und stimmt nicht ab.
+@date
+Meist um 90-100, das späteste der vier, passend zur Tradition vom alten Johannes in Ephesus. Eine Minderheit datiert vor 70, teils wegen des Präsens in 5:2 („es IST in Jerusalem… ein Teich“). Um 200 sind die Papyri P66 und P75 schon umfangreiche Abschriften.
+@place
+EPHESUS in der Provinz Asia nach der Tradition (Irenäus); auch Alexandria und Antiochia wurden vorgeschlagen. Die Handlung wechselt zwischen Galiläa und JERUSALEM, wo Johannes weit mehr geschehen lässt, um die Feste.
+@audience
+Leser, denen jüdische Wörter erklärt werden müssen („Rabbi, das heißt Lehrer“, 1:38; „Messias“, 1:41): wohl eine gemischte Gemeinde der griechischen Welt. Der Zweckvers (20:31) kann auf Gewinnung oder Bewahrung im Glauben zielen; die Handschriften unterscheiden sich im Verb um einen Buchstaben (siehe Anmerkung zu Johannes 20).
+@structure
+1:1-18 | Der Prolog: das Wort bei Gott im Anfang, das Licht, das die Finsternis nicht überwältigte, das Zeugnis des Täufers, das Wort wurde Fleisch.
+1:19-12:50 | Die Zeichen: von der Wasserwandlung in Kana, „dem Anfang der Zeichen“ (2:11), über Heilungen, die Speisung, den Blindgeborenen bis zur Auferweckung des Lazarus; Nikodemus, die Samariterin und der Streit an den Festen.
+13:1-17:26 | Der Abschied: Fußwaschung, angekündigter Verrat, „ein neues Gebot“, die Reden vom Vater, Beistand und Weinstock, das Gebet für die Seinen.
+18:1-20:31 | Die Stunde: Verhaftung, Verhöre vor Hannas, Kaiphas und Pilatus, Kreuz, leeres Grab, Erscheinungen vor Maria von Magdala und Thomas („Mein Herr und mein Gott!“), der Zweckvers.
+21:1-25 | Der Epilog: der Fischzug am See Tiberias, die dreifache Wiedereinsetzung des Petrus, der Lieblingsjünger als Zeuge.
+@themes
+ZEICHEN UND GLAUBE: Johannes nennt die Wunder <em>sēmeia</em>, Zeichen, die über sich hinausweisen; Ziel ist der Glaube (20:30-31). Das Verb „glauben“ durchzieht alles, das Substantiv „Glaube“ kommt nie vor.
+DAS WORT WURDE FLEISCH: Der <em>Logos</em>, der bei Gott war (1:1), „schlug sein Zelt unter uns auf“ (1:14), wie Gott in der Stiftshütte wohnte, sodass man seine Herrlichkeit sah.
+„ICH BIN“: sieben Worte mit Ergänzung und das absolute „Ehe Abraham war, bin ich“ (8:58), in dem viele Gottes Selbstbezeichnung bei Jesaja hören.
+LICHT, LEBEN und WAHRHEIT gegen Finsternis, Tod und Lüge in der „Welt“, die Gott liebt (3:16) und die „erkannte ihn nicht“ (1:10).
+LIEBEN UND BLEIBEN: „Liebt einander“ (13:34), in ihm bleiben wie die Reben, und der verheißene PARAKLET.
+DIE STUNDE: „Meine Stunde ist noch nicht gekommen“ (2:4) bis „die Stunde ist gekommen“ (12:23; 17:1): das Kreuz als Verherrlichung, wenn der Menschensohn „erhöht“ wird (3:14; 12:32).
+@words
+<em>logos</em> · Wort
+<em>monogenēs</em> · einzig
+<em>skēnoō</em> · zelten
+<em>sēmeion</em> · Zeichen
+<em>egō eimi</em> · ich bin
+<em>doxa</em> · Herrlichkeit
+<em>alētheia</em> · Wahrheit
+<em>menō</em> · bleiben
+<em>paraklētos</em> · Beistand
+<em>kosmos</em> · Welt
+<em>hōra</em> · Stunde
+<em>hypsoō</em> · erhöhen
+@people
+Johannes der Täufer
+der Lieblingsjünger
+Simon Petrus
+Nikodemus
+Lazarus
+Marta
+Maria von Magdala
+Thomas
+Pilatus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Johannes' Griechisch ist schlicht in Wortschatz und Grammatik und arbeitet wenige Wörter hart: glauben, erkennen, bleiben, Welt, Wahrheit, Licht, Leben. ⚠ Seine Textfragen gehören zu den bekanntesten und stehen mit ihren Zeugen in den Anmerkungen: In 1:18 lesen die ältesten Papyri „der einzige Gott“ gegen „der einzige Sohn“; in 1:34 druckt der SBL-Text „der Auserwählte Gottes“; 5:4, der Engel, der das Wasser bewegt, fehlt in den ältesten Handschriften und ist nicht gedruckt; und die Ehebrecherin (7:53-8:11), in den ältesten fehlend, steht am Anfang von Johannes 8, deutlich gekennzeichnet.
+@forward
+Das Christusbild des Johannes ist das ausdrücklichste der vier. Er ist das Wort, das im Anfang bei Gott war, „der einzige Gott, der an der Seite des Vaters ist“ (1:18), „das Lamm Gottes, das die Sünde der Welt wegnimmt“ (1:29), und den Thomas schließlich „Mein Herr und mein Gott!“ nennt (20:28). ⚠ Der erste Vers ist auch der umstrittenste: Diese Übersetzung druckt „und das Wort war göttlich“, und die Anmerkung zu Johannes 1 legt die drei Lesarten des Griechischen (bestimmt, qualitativ, unbestimmt) mit ihrer Herkunft dar.
+@debates
+VERFASSER (Johannes, ein anderer Jünger oder ein Kreis) und DATUM. Das Verhältnis zu den SYNOPTIKERN: Kannte Johannes Markus oder schrieb er aus eigener Überlieferung, und wie wiegt man seine Chronologie (drei Passafeste, Tempelszene früh, Tod am Rüsttag, 19:14)? Wie liest man das Ende von 1:1? Die Rede von „den Juden“ (oft die Jerusalemer Behörden) und ihre lange Missbrauchsgeschichte, die die Bibliothek offen benennt. Und die zwei großen Textfragen 5:4 und 7:53-8:11. Keine Abstimmung.
