@@ -38,10 +38,11 @@ STALE = {"en": set("""esther-3 esther-4 esther-5 esther-6 esther-7 esther-8 esth
 ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
 TENS = "twenty thirty forty fifty sixty seventy eighty ninety".split()
 TOKEN = re.compile(r"[^\s—–]+")      # the player splits words the same way
+REAL = re.compile("[0-9A-Za-z\u00c0-\u024f]")
 
 
 def words_of(text):
-    return [t for t in TOKEN.findall(text) if any(c.isalnum() for c in t)]
+    return [t for t in TOKEN.findall(text) if REAL.search(t)]      # a lone Hebrew stanza letter (Psalm 119) isn't one
 
 
 def said(word):
