@@ -14,6 +14,7 @@ Text is typed with plain spaces and straight apostrophes; typo() sets the French
 import html, json, os, re, sys
 import build as B
 import book_pages as BP
+import art_i18n
 
 OUT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(OUT, "source", "fr")
@@ -58,14 +59,6 @@ SHELF = {"LSG": ("LSG", "Louis Segond, 1910", "t-kjv"), "DBY": ("DBY", "Darby, r
 ENTRY = {"jesus": ("Jésus", "4193/jesus-of-nazareth"), "philippe": ("Philippe", "4444/philip-the-apostle"),
          "nazareth": ("Nazareth", "5084/nazareth"), "moise": ("Moïse", "4166/moses")}
 LINK = {"gen": "genesis-1.fr.html", "jean": "john-1.fr.html"}
-ART = {"genesis-1": dict(
-    file="creation-of-light-dore-1866.jpg", title="La Création de la lumière",
-    alt="Gravure de Gustave Doré : des rayons percent des nuages sombres au-dessus d'une mer sans rivage.",
-    line="Gustave Doré, gravé par H. Pisan, 1866 · gravure sur bois pour la Bible illustrée par Doré",
-    note="Doré ne dessine que le verset 3 : la lumière paraît, et il n'y a pas encore de soleil, qui ne viendra qu'au "
-         "quatrième jour. Les ténèbres ne disparaissent pas ; elles sont séparées de la lumière, comme au verset 4. "
-         "Les nuages sont l'invention du graveur.",
-    src="https://commons.wikimedia.org/wiki/File:001.The_Creation_of_Light.jpg")}
 QUOTE = re.compile(r"\[\[([A-Z0-9,]+) ([^|\]]+)\|((?:[^\]]|\](?!\]))+\]?)\]\]")
 NB, NNB = "\u00a0", "\u202f"
 
@@ -131,16 +124,7 @@ def render(src, book, ch):
 
 
 def art(name):
-    a = ART.get(name)
-    if not a:
-        return ""
-    return f"""<figure class="chapter-art">
-  <img src="img/art/{a['file']}" alt="{html.escape(a['alt'])}" loading="lazy"/>
-  <figcaption><div class="art-title"><em>{a['title']}</em></div>
-    <div class="art-meta">{a['line']}</div>
-    <p class="art-note">{a['note']}</p>
-    <div class="art-lic">Domaine public · <a href="{a['src']}" rel="noopener">Voir l'original</a></div>
-  </figcaption></figure>"""
+    return art_i18n.figures("fr", CHAPTERS[name][2])
 
 
 def theme_js():
@@ -352,7 +336,8 @@ def shell(stem, title, desc, body, active, en):
     nav = "".join(f'<a href="{h}"{" class=on" if k == active else ""}>{t}</a>\n' for k, h, t in MENU)
     theme_head = re.sub(r'<script[^>]*src="[^"]*theme\.js[^"]*"[^>]*></script>', "", B.THEME_HEAD)
     first = next(iter(CHAPTERS))
-    image = f"{B.SITE_URL}/img/" + ("art/" + ART[stem]["file"] if stem in ART else "great-isaiah-scroll.jpg")
+    pic = art_i18n.image("fr", CHAPTERS[stem][2]) if stem in CHAPTERS else None
+    image = f"{B.SITE_URL}/img/" + (f"art/{pic}" if pic else "great-isaiah-scroll.jpg")
     og = B._og_tags(title, desc, out, image, "article" if stem in CHAPTERS else "website").replace(
         'content="Mister Translation"', 'content="La Traduction Mister"')
     og += '\n<meta property="og:locale" content="fr_FR"/>'

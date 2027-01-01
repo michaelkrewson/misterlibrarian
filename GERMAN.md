@@ -1,7 +1,6 @@
 # The German edition: choices, word list and plan
 
-Status: pilot (2027-01-01): front page, contents, search, about, contact, privacy, Genesis 1 and John 1. **Waiting for
-Michael's go-ahead before any more chapters.** Which chapters exist is whatever is in `source/de/`.
+Status: Michael gave the go-ahead after the pilot; verses are being added, New Testament first. Which chapters exist is whatever is in `source/de/`.
 
 - Text: `source/de/<chapter>.html`; other pages: `source/de/pages/`, `search-de.js`
 - Build: `python3 build_de.py` (writes only German pages and `verses-de/`; `build.py` runs it before the sitemap)
@@ -13,9 +12,10 @@ Michael's go-ahead before any more chapters.** Which chapters exist is whatever 
 1. Branch from a fresh `origin/main`. `python3 tools/de_chapter.py show genesis-2` prints each verse with the Hebrew or Greek.
 2. Translate from our English, checking each verse against the Hebrew or Greek, **with no German Bible open**. One verse per
    line in a text file, `⟦…⟧` where `show` had `{…}`.
-3. Read the chapter's English notes: where they defend a wording or reject another, the German verse must carry that choice.
-4. `python3 tools/de_chapter.py make genesis-2 verses.txt "what happens in the chapter"`.
-5. `de_shelf_add.py`, then `build_de.py`, then `check_de.py`. Reword any long verse that matches a Bible under copyright.
+3. `python3 tools/de_batch.py show <stem>…` also prints the bold lead-ins of the English notes: where they defend a wording or reject another, the German verse must carry that choice.
+4. `python3 tools/de_batch.py make batch.txt` (several chapters; see its docstring). Read every `LOOK` line: a name from
+   `tools/de_names.txt` is missing or the verse is much shorter or longer than the English. Add new names to that file.
+5. `de_shelf_add.py`, then `build_de.py`, `build_fr.py` (French pages link their German twin), then `check_de.py`. Reword any long verse that matches a Bible under copyright.
 6. `python3 -c "import build; build.build_sitemap(); build.check_canonicals()"`, look at the page at desktop and phone width,
    PR, merge, check the live page.
 
@@ -72,7 +72,14 @@ sentences where the literal German leaves little choice. None matches the Neue-W
 | egeneto | entstehen, werden, auftreten |
 | martyria, martyreō | Zeugnis ablegen, Zeuge |
 | skēnoō | das Zelt aufschlagen |
-| ho christos | der Messias |
+| christos | follow our English word: „Christ“ → Christus (der Christus), „Messiah“ → Messias |
+| proskyneō | sich niederbeugen vor |
+| hē basileia tōn ouranōn | das Königreich der Himmel |
+| euangelion | die gute Botschaft |
+| metanoeō / metanoia | umkehren / Umkehr |
+| anachōreō | sich zurückziehen |
+| egennēsen (genealogies) | zeugte |
+| peirazō / ekpeirazō | prüfen / auf die Probe stellen |
 | hoi Ioudaioi (authorities) | die führenden Juden |
 | pneuma hagion without the article | heiliger Geist (lower-case adjective) |
 | amēn amēn | Amen, amen |
