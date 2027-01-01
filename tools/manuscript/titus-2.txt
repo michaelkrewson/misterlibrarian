@@ -1,0 +1,251 @@
+# Titus 2, Codex Sinaiticus. Lake photographs 0231 (front) column 4 and 0232 (back) column 1. Format: see assemble.py.
+# Read line by line from the photos; differences are our own reading, not checked by a specialist.
+== 1 4:6-8
+head: One more small word: ‘what’ | Una palabrita más: «lo que» | Un petit mot de plus : « ce que »
+0 you|tú|toi = 1 | 1 | 2
+1 But|Pero|Quant à = 0 | 0 | 0-1
+2 speak|habla|dis = 2 | 2 | 3
+3 what|lo que|ce qui = 3 | 3-4 | 4-5
+4 is fitting|corresponde|est conforme = 4-5 | 5 | 6-7
+5 for the|a la|à la = 6-7 | 6-7 | 8-9
+6 sound|sana|saine = 8 | 8 | 10
+7 teaching|enseñanza|doctrine = 9 | 9 | 11
+* - Α 4:6 240-285
+sg: one more ‘what’ | un «lo que» más | un « ce que » de plus
+why: The manuscript has the small word ἃ, ‘what’, before ‘speak’ as well as after it. Our Greek has it once, after ‘speak’. It may be a slip of the copyist. | El manuscrito tiene la palabrita ἃ, «lo que», antes de «habla» y también después. Nuestro griego la tiene una sola vez, después de «habla». Puede ser un descuido del copista. | Le manuscrit a le petit mot ἃ, « ce que », avant « dis » et aussi après. Notre grec ne l’a qu’une fois, après « dis ». Il peut s’agir d’une inadvertance du copiste.
+== 2 4:9-14
+0 Older men|los ancianos|les hommes âgés = 0-1 | 1-2 | 1-3
+1 temperate|sobrios|sobres = 5 | 4 | 5
+2 are to be|Que … sean|Que … soient = 2-4 | 0,3 | 0,4
+3 dignified|dignos|dignes = 6 | 5 | 6
+4 sensible|sensatos|sensés = 7 | 6 | 7
+5 sound|sanos|sains = 8 | 7 | 8
+6 in|en la|dans la = 9 | 8-9 | 9-10
+7 faith|fe|foi = 10 | 10 | 11
+8 in|en el|dans = 11 | 11-12 | 12
+9 love|amor|l’amour = 12 | 13 | 13
+10 in|en el|dans = 13 | 14-15 | 14
+11 endurance|aguante|l’endurance = 14 | 16 | 15
+== 3 4:15-21
+minor: ‘Reverent’ is spelled a little differently. | «Reverentes» está escrito de forma un poco distinta. | « Saintes » est orthographié un peu différemment.
+damage: The ink is pale in places here; some letters are faint. | La tinta está pálida en algunas partes; algunas letras se ven tenues. | L’encre est pâle par endroits ; certaines lettres sont faibles.
+0 older women|las ancianas|les femmes âgées = 0-1 | 0-1 | 3-5
+1 likewise|asimismo|de même que = 2 | 2 | 0-2
+2 in|en|– = 4 | 4 | -
+3 demeanor|su porte|un comportement = 5 | 5-6 | 7-8
+4 reverent|reverentes|qui convient à des saintes = 3 | 3 | 9-13
+5 not|no|ne soient ni = 6 | 7 | 15-17
+6 slanderers|calumniadoras|médisantes = 7 | 8 | 18
+7 nor|ni|ni = 8 | 9 | 19
+8 wine|vino|de vin = 12 | 13 | 23-24
+9 much|mucho|beaucoup = 11 | 12 | 22
+10 enslaved to|esclavizadas a|asservies à = 9-10 | 10-11 | 20-21
+11 teachers of what is good|maestras del bien|qu’elles enseignent ce qui est bon = 13-17 | 14-16 | 25-30
+== 4 4:21-24
+head: ‘They train’ in a different verb form | «Enseñen» con otra forma del verbo | « Apprendre » avec une autre forme du verbe
+0 so that|para que|afin = 0-1 | 0-1 | 0
+1 they may train … in good sense|enseñen la sensatez|d’apprendre … à être sensées = 2-4,8-10 | 2-4 | 1,5-7
+2 the|a las|aux = 5 | 5-6 | 2
+3 young women|jóvenes|jeunes femmes = 6-7 | 7 | 3-4
+4 to love their husbands|a amar a sus maridos|à aimer leur mari = 11-14 | 8-12 | 8-11
+5 –|–|– = - | - | -
+6 to love their children|a amar a sus hijos|à aimer leurs enfants = 15-18 | 13-17 | 12-15
+* 1 ϹΩΦΡΟΝΙΖΟΥϹΙ 4:22 105-705
+sg: they train | enseñan | apprennent
+og: they may train | enseñen | qu’elles apprennent
+why: The first writing has σωφρονίζουσι, the plain ‘they train’, where our Greek has σωφρονίζωσι, ‘that they may train’. A small letter written above changes it to our form; we cannot tell who added it. The sense is the same. | La primera escritura tiene σωφρονίζουσι, la forma de indicativo, donde nuestro griego tiene σωφρονίζωσι, «para que enseñen». Una letra pequeña encima la cambia a nuestra forma; no podemos saber quién la añadió. El sentido es el mismo. | La première écriture a σωφρονίζουσι, à l’indicatif, là où notre grec a σωφρονίζωσι, « afin qu’elles apprennent ». Une petite lettre écrite au-dessus donne notre forme ; nous ne pouvons pas dire qui l’a ajoutée. Le sens est le même.
+== 5 4:25-30
+minor: The end of ‘submitting’ looks altered. The letters now match our text. | El final de «sujetas» parece retocado. Las letras coinciden ahora con nuestro texto. | La fin de « soumises » semble retouchée. Les lettres s’accordent maintenant avec notre texte.
+0 to be sensible|a ser sensatas|à être sensées = 0-2 | 0-2 | 0-2
+1 pure|puras|pures = 3 | 3 | 3
+2 workers at home|trabajadoras en casa|occupées aux soins de leur maison = 4-6 | 4-6 | 4-9
+3 good|buenas|bonnes = 7 | 7 | 10
+4 submitting|sujetas|soumises = 8 | 8 | 11
+5 to their|a sus|à leur = 9-10 | 9-10 | 12-13
+6 own|propios|propre = 11 | 11 | 14
+7 husbands|maridos|mari = 12 | 12 | 15
+8 so that|para que|afin que = 13-14 | 13-14 | 16-17
+9 not|no|ne … pas = 20 | 19 | 22,24
+10 the|la|la = 15 | 15 | 18
+11 word|palabra|parole = 16 | 16 | 19
+12 of|de|de = 17 | 17 | 20
+13 God|Dios|Dieu = 18 | 18 | 21
+14 may … be blasphemed|sea blasfemada|soit … blasphémée = 19,21-22 | 20-21 | 23,25
+== 6 4:31-33
+0 the|a los|les = 1 | 2-3 | 3
+1 younger men|jóvenes|jeunes gens = 2-3 | 4 | 4-5
+2 likewise|asimismo|de même = 4 | 1 | 1-2
+3 Urge|Exhorta|Exhorte = 0 | 0 | 0
+4 to be sensible|a ser sensatos|à être sensés = 5-7 | 5-7 | 6-8
+== 7 4:34-39
+head: ‘Showing an example’ in another word order | «Mostrándote como ejemplo» con otro orden de palabras | « Te montrant un modèle » dans un autre ordre
+damage: The ink is pale in places here; some letters are faint. | La tinta está pálida en algunas partes; algunas letras se ven tenues. | L’encre est pâle par endroits ; certaines lettres sont faibles.
+0 in|en|en = 0 | 1 | 5
+1 all things|todo|tout = 1-2 | 2 | 6
+2 yourself|mostrándote|toi même = 4 | 0 | 3-4
+3 showing|mostrándote|en te montrant = 3 | 0 | 0-2
+4 an example|como ejemplo|un modèle = 5-6 | 3-4 | 7-8
+5 of good|de buenas|bonnes = 7-8 | 5-6 | 10
+6 works|obras|d’œuvres = 9 | 7 | 9
+7 in|en|dans = 10 | 8 | 11
+8 your|tu|ton = 11 | 9 | 12
+9 teaching|enseñanza|enseignement = 12 | 10 | 13
+10 integrity|integridad|fais preuve d’intégrité = 13 | 11 | 14-16
+11 dignity|dignidad|de dignité = 14 | 12 | 17-18
+* 3+4 ΤΥΠΟΝ_ΠΑΡΕΧΟΜΕΝΟϹ 4:35 100-790 ~4:36:115-265
+sg: an example showing | ejemplo mostrándote | un modèle montrant
+og: showing an example | mostrándote como ejemplo | montrant un modèle
+why: The manuscript has the two words the other way round. Slanting strokes mark a later change to our order; we cannot tell who made it. The sense is the same. | El manuscrito tiene las dos palabras en el orden contrario. Unos trazos inclinados señalan un cambio posterior a nuestro orden; no podemos saber quién lo hizo. El sentido es el mismo. | Le manuscrit a les deux mots dans l’ordre inverse. Des traits obliques signalent un changement ultérieur vers notre ordre ; nous ne pouvons pas dire qui l’a fait. Le sens est le même.
+== 8 4:39-44
+head: ‘Having’ first written as ‘I have’ | «Teniendo» se escribió primero como «tengo» | « Ayant » d’abord écrit « j’ai »
+0 speech|palabra|d’une parole = 1 | 0 | 0-1
+1 sound|sana|saine = 0 | 1 | 2
+2 that cannot be condemned|e irreprochable|et irrépréhensible = 2-5 | 2-3 | 3-4
+3 so that|para que|afin que = 6-7 | 4-5 | 5-6
+4 the one|el que está|l’adversaire = 8-9 | 6-8 | 7
+5 on|en|l’adversaire = 10 | 9 | 7
+6 the opposing side|el bando contrario|l’adversaire = 11-13 | 10-12 | 7
+7 may be put to shame|se avergüence|soit couvert de honte = 14-18 | 13-14 | 8-11
+8 nothing|no … nada|aucun = 20 | 15,17 | 13
+9 having|teniendo|n’ayant = 19 | 16 | 12
+10 to say|que decir|à dire = 22-23 | 19-20 | 15-16
+11 about|de|de = 24 | 21 | 17
+12 us|nosotros|nous = 25 | 22 | 18
+13 bad|malo|mal = 21 | 18 | 14
+* 9 ΕΧΩ 4:42 530-722 ^-16
+sg: I have | tengo | j’ai
+og: having | teniendo | n’ayant
+why: The first writing has ἔχω, ‘I have’, without the last letter of our ἔχων, ‘having’. A small ν written above adds it; we cannot tell who wrote it. It is likely a slip of the copyist. | La primera escritura tiene ἔχω, «tengo», sin la última letra de nuestro ἔχων, «teniendo». Una ν pequeña escrita encima la añade; no podemos saber quién la escribió. Probablemente fue un descuido del copista. | La première écriture a ἔχω, « j’ai », sans la dernière lettre de notre ἔχων, « ayant ». Un petit ν écrit au-dessus l’ajoute ; nous ne pouvons pas dire qui l’a écrit. C’est sans doute une inadvertance du copiste.
+== 9 4:45-48 5:1
+0 Slaves|los esclavos|les esclaves = 0 | 1-2 | 1-2
+1 their own|sus propios|leurs propres = 5-6 | 6-7 | 6-7
+2 masters|dueños|maîtres = 7 | 8 | 8
+3 are to submit to|Que … se sujeten a|Que … soient soumis à = 1-4 | 0,3-5 | 0,3-5
+4 in|en|en = 8 | 9 | 9
+5 everything|todo|toutes choses = 9 | 10 | 10-11
+6 acceptable|agradables|agréables = 12 | 13 | 15
+7 to be|que sean|qu’ils … soient = 10-11 | 11-12 | 12,14
+8 not|que no|sans = 13 | 14-15 | 16
+9 talking back|sean respondones|répliquer = 14-15 | 16-17 | 17
+== 10 5:1-8
+head: ‘Faithfulness’ is added above the line | «Fidelidad» está añadida encima del renglón | « Fidélité » est ajouté au-dessus de la ligne
+0 not|no|sans rien = 0 | 1 | 0-1
+1 pilfering|sisen|détourner = 1 | 2 | 2
+2 but|sino|mais = 2 | 3 | 3
+3 all|toda|une entière = 4 | 6 | 6-7
+4 faithfulness|fidelidad|fidélité = 6 | 8 | 10
+5 showing|que muestren|en montrant = 3 | 4-5 | 4-5
+6 good|buena|bonne = 5 | 7 | 9
+7 so that|para que|afin de = 7-8 | 9-10 | 11-12
+8 the|la|à = 14 | 14 | 17
+9 teaching|enseñanza|l’enseignement = 15 | 15 | 18
+10 –|–|– = - | - | -
+11 of|de|de = 16 | 16 | 19
+12 Saviour|Salvador|Sauveur = 19 | 19 | 22
+13 our|nuestro|notre = 18 | 18 | 21
+14 God|Dios|Dieu = 17 | 17 | 20
+15 they may adorn|adornen|faire honneur = 11-13 | 13 | 13-14
+16 in|en|en = 9 | 11 | 15
+17 everything|todo|tout = 10 | 12 | 16
+* 4 ΠΙϹΤΙΝ 5:3 570-735 ^-26
+sg: faithfulness (added above) | fidelidad (añadida encima) | fidélité (ajouté au-dessus)
+og: faithfulness | fidelidad | fidélité
+why: The word πίστιν, ‘faithfulness’, is not in the line itself; it is written small above it. We cannot tell who added it. With it the verse reads as our Greek does. | La palabra πίστιν, «fidelidad», no está en el renglón mismo; está escrita en pequeño encima. No podemos saber quién la añadió. Con ella el versículo queda como nuestro griego. | Le mot πίστιν, « fidélité », n’est pas dans la ligne même ; il est écrit en petit au-dessus. Nous ne pouvons pas dire qui l’a ajouté. Avec lui, le verset se lit comme notre grec.
+== 11 5:9-11
+head: ‘The grace of God the Saviour’ | «La gracia de Dios Salvador» | « La grâce de Dieu Sauveur »
+0 has appeared|ha aparecido|s’est manifestée = 5-6 | 1-2 | 5-6
+1 For|Porque|Car = 0 | 0 | 0
+2 the|la|la = 1 | 3 | 1
+3 grace|gracia|grâce = 2 | 4 | 2
+4 of|de|de = 3 | 5 | 3
+5 God|Dios|Dieu = 4 | 6 | 4
+6 bringing salvation|trayendo salvación|apportant le salut = 7-8 | 7-8 | 7-9
+7 to all|a todos|à tous = 9-10 | 9-10 | 10-11
+8 people|los seres humanos|les hommes = 11 | 11-13 | 12-13
+* 6 ϹΩΤΗΡΟϹ 5:10 355-716
+sg: the Saviour | Salvador | Sauveur
+og: bringing salvation | trayendo salvación | apportant le salut
+why: The first writing has σωτῆρος, so the line reads ‘the grace of God the Saviour’. Our Greek has σωτήριος, ‘bringing salvation’. A small mark shows a later change; we cannot tell who made it. | La primera escritura tiene σωτῆρος, y el renglón dice «la gracia de Dios Salvador». Nuestro griego tiene σωτήριος, «que trae salvación». Un pequeño signo muestra un cambio posterior; no podemos saber quién lo hizo. | La première écriture a σωτῆρος, et la ligne dit « la grâce de Dieu Sauveur ». Notre grec a σωτήριος, « qui apporte le salut ». Un petit signe montre un changement ultérieur ; nous ne pouvons pas dire qui l’a fait.
+== 12 5:12-20
+minor: ‘Training’ is spelled a little differently. | «Educándonos» está escrito de forma un poco distinta. | « Apprend » est orthographié un peu différemment.
+0 training|educándonos|elle … apprend = 0 | 0 | 0,2
+1 us|educándonos|nous = 1 | 0 | 1
+2 that|para que|à = 2 | 1-2 | 12
+3 denying|renunciando|à renier = 3 | 3 | 3-4
+4 –|a la|– = - | 4-5 | -
+5 ungodliness|impiedad|l’impiété = 4 | 6 | 5
+6 and|y|et = 5 | 7 | 6
+7 –|a los|les = - | 8-9 | 7
+8 worldly|mundanos|du monde = 6 | 11 | 9-10
+9 desires|deseos|désirs = 7 | 10 | 8
+10 sensibly|sensata|de manière sensée = 11 | 13 | 14-16
+11 and|–|– = 12 | - | -
+12 justly|justa|juste = 13 | 14 | 17
+13 and|y|et = 14 | 15 | 18
+14 godly|piadosamente|pieuse = 15 | 16 | 19
+15 we should live|vivamos|vivre = 8-10 | 12 | 13
+16 in|en|dans = 16 | 17 | 20
+17 the|el|la = 17 | 18 | 21
+18 present|presente|présente = 18 | 20 | 22
+19 age|siglo|époque = 19 | 19 | 23
+== 13 5:20-26
+head: ‘Christ Jesus’ instead of ‘Jesus Christ’ | «Cristo Jesús» en vez de «Jesucristo» | « Christ Jésus » au lieu de « Jésus Christ »
+0 awaiting|aguardando|en attendant = 0 | 0 | 0-1
+1 the|la|la = 1 | 1 | 2
+2 blessed|bienaventurada|bienheureuse = 2 | 3 | 3
+3 hope|esperanza|espérance = 3 | 2 | 4
+4 and|y|et = 4 | 4 | 5
+5 the appearing|la aparición|la manifestation = 5-6 | 5-6 | 6-7
+6 of the|de la|de la = 7-8 | 7-8 | 8-9
+7 glory|gloria|gloire = 9 | 9 | 10
+8 of|de|de = 10 | 10 | 11
+9 great|gran|grand = 12 | 12 | 13
+10 God|Dios|Dieu = 13 | 13 | 14
+11 and|y|et = 14 | 14 | 15
+12 Saviour|Salvador|Sauveur = 15 | 15 | 16
+13 our|nuestro|notre = 11 | 11 | 12
+14 Jesus|Jesucristo|Jésus = 16 | 16 | 17
+15 Christ|Jesucristo|Christ = 17 | 16 | 18
+* 14+15 ΧΥ_ΙΥ 5:26 85-280
+sg: Christ Jesus | Cristo Jesús | Christ Jésus
+og: Jesus Christ | Jesucristo | Jésus Christ
+why: The manuscript has ‘Christ Jesus’, in short sacred forms. Marks above show a later change to our order; we cannot tell who made it. | El manuscrito dice «Cristo Jesús», en formas sagradas abreviadas. Unos signos encima señalan un cambio posterior a nuestro orden; no podemos saber quién lo hizo. | Le manuscrit a « Christ Jésus », en formes sacrées abrégées. Des signes au-dessus indiquent un changement ultérieur vers notre ordre ; nous ne pouvons pas dire qui l’a fait.
+== 14 5:27-34
+head: ‘Him’ with a small letter added above | «Él», con una letra pequeña añadida encima | « Lui », avec une petite lettre ajoutée au-dessus
+0 who|que|qui = 0 | 0 | 0
+1 gave|dio|s’est donné = 1 | 2 | 1-2
+2 himself|se … a sí mismo|lui même = 2 | 1,3-5 | 3-4
+3 for|por|pour = 3 | 6 | 5
+4 us|nosotros|nous = 4 | 7 | 6
+5 to|para|afin de = 5 | 8 | 7-8
+6 redeem|redimirnos|racheter = 6 | 9 | 10
+7 us|redimirnos|nous = 7 | 9 | 9
+8 from|de|de = 8 | 10 | 11
+9 all|toda|toute = 9 | 11 | 12
+10 lawlessness|iniquidad|iniquité = 10 | 12 | 13
+11 and|y|et = 11 | 13 | 14
+12 to cleanse|purificar|de … purifier = 12-13 | 14 | 15,17
+13 for himself|para sí|se = 14-15 | 15-16 | 16
+14 a people|un pueblo|un peuple = 16-17 | 17-18 | 18-19
+15 as his treasured possession|como posesión atesorada|qui soit son bien précieux = 18-21 | 19-21 | 20-24
+16 zealous for|celoso de|zélé pour = 22-23 | 22-23 | 25-26
+17 good|buenas|bonnes = 24 | 24 | 29
+18 works|obras|les œuvres = 25 | 25 | 27-28
+* 2 ΑΥΤΟΝ 5:27 482-718 ^-10
+sg: him | él | lui
+og: himself | sí mismo | lui-même
+why: The first writing has αὐτόν, ‘him’, where our Greek has ἑαυτόν, ‘himself’. A small ε added above gives our form; we cannot tell who added it. The sense is the same. | La primera escritura tiene αὐτόν, «él», donde nuestro griego tiene ἑαυτόν, «a sí mismo». Una ε pequeña añadida encima da nuestra forma; no podemos saber quién la añadió. El sentido es el mismo. | La première écriture a αὐτόν, « lui », là où notre grec a ἑαυτόν, « lui-même ». Un petit ε ajouté au-dessus donne notre forme ; nous ne pouvons pas dire qui l’a ajouté. Le sens est le même.
+== 15 5:35-39
+minor: ‘No one’ is spelled a little differently. | «Nadie» está escrito de forma un poco distinta. | « Personne » est orthographié un peu différemment.
+0 these things|estas cosas|ces choses = 1-2 | 1-2 | 1-2
+1 Speak|Habla|Dis = 0 | 0 | 0
+2 and|y|– = 3 | 3 | -
+3 exhort|exhorta|exhorte = 4 | 4 | 3
+4 and|y|et = 5 | 5 | 4
+5 reprove|reprende|reprends = 6 | 6 | 5
+6 with|con|avec = 7 | 7 | 6
+7 all|toda|une pleine = 8 | 8 | 7-8
+8 authority|autoridad|autorité = 9 | 9 | 9
+9 Let no one|Que nadie|Que personne ne = 10-12 | 10-11 | 10-12
+10 you|te|te = 14 | 12 | 13
+11 disregard|tenga en menos|méprise = 13 | 13-15 | 14
