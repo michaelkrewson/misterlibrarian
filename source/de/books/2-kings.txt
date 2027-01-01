@@ -1,0 +1,50 @@
+@desc
+2. Könige: Elisa, der Fall Samarias und dann Jerusalems. Verfasser, Zeit, Aufbau, große Themen und offene Fragen.
+@names
+<span class="bi-heb">מְלָכִים ב</span> <span class="bi-tr">Melachim Bet</span> – „2. Könige“. Die hebräische Bibel hat nur EINE Königsrolle; die Teilung stammt aus der Septuaginta, der Länge wegen, und sie fällt mitten in eine Regierung: Ahasja, am Ende von 1. Könige durch sein Gitter gestürzt, liegt im zweiten Vers von 2. Könige noch da.
+Βασιλειῶν Δʹ (Basileion D) – ‚4. Königtümer‘: Die Septuaginta zählt Samuel und Könige als vier Bücher. Ihr Text weicht im Wortlaut und manchmal in den Regierungszahlen ab, die sie offenbar umgestellt hat, damit die Chronologie aufgeht.
+@tagline
+Das Ende zweier Reiche: Elia im Sturmwind entrückt, Elisas Wunder, eine lange Reihe von Königen, die fast alle an derselben Probe scheitern, dann nimmt Assur den Norden und Babel den Süden, und das Buch endet mit einem entlassenen Gefangenen am Tisch eines fremden Königs.
+@canon
+Im hebräischen Kanon ein Buch mit 1. Könige unter den Vorderen Propheten; im christlichen Alten Testament das vierte der Folge Samuel–Könige, vor der Chronik, die vieles aus anderem Blickwinkel neu erzählt.
+@genre
+GESCHICHTSERZÄHLUNG mit These in zwei Tonlagen: die PROPHETENGESCHICHTEN von Elia und Elisa (Kapitel 1–13), lebendig, mit schwimmendem Axteisen und geheiltem Feldherrn, und die ANNALEN der Könige beider Reiche, jeder mit derselben Formel beurteilt. Die zweite Hälfte kommt einer fortlaufenden politischen Geschichte in der Bibel am nächsten, und dort nennen biblische Erzählung und assyrische und babylonische Dokumente endlich dieselben Menschen.
+@author
+Anonym: derselbe deuteronomistische Historiker (oder dieselbe Schule) wie in 1. Könige, nach genannten, verlorenen Quellen, den Chroniken der Könige Israels und Judas. Die jüdische Tradition (Bava Batra 15a) nennt Jeremia; das letzte Ereignis, Jojachins Freilassung um 561, gibt den frühesten möglichen Abschluss.
+@date
+Die Erzählung reicht von etwa 852 v. Chr. (Ahasjas Sturz) bis 561. Meist nimmt man eine erste Ausgabe unter JOSIA an, dessen Reform (Kapitel 22–23) sich wie der Höhepunkt der ganzen Geschichte liest, und einen kurzen, düsteren Nachtrag im Exil, als alles rückgängig gemacht war.
+@place
+Samaria und Jerusalem, dann keins von beiden. Die Geographie weitet sich, während ihre Träger die Herrschaft über sie verlieren: Damaskus, Ninive, Babel, schließlich Ägypten und ein babylonisches Gefängnis.
+@audience
+Verbannte mit einer Verheißung über eine Dynastie und einen Tempel, die beide eben zerstört sind. Die Könige antworten auf die unausweichliche Frage: Nicht Gott hat den Bund gebrochen. Ein hartes Buch für Menschen in harter Lage, mehr Rechenschaft als Trost.
+@structure
+1–2 | Elias Ende: Ahasjas Sturz und das Feuer auf dem Hügel; dann Sturmwind, Feuerwagen und der Mantel an Elisa.
+3–8 | DER ELISA-ZYKLUS: das Öl der Witwe, der Sohn der Schunemiterin, der vergiftete Eintopf, Naaman, der aussätzige Syrer, das schwimmende Beil, das geblendete und dann bewirtete Heer, die durch vier Aussätzige beendete Belagerung Samarias.
+9–11 | JEHUS Umsturz, die blutigsten Kapitel: Joram, Ahasja, Isebel am Fenster, die siebzig Söhne, die Baalspriester; dann Atalja in Juda und der im Tempel versteckte Kindkönig.
+12–16 | Beide Reiche im Niedergang, während Assur heranrückt.
+17 | DER FALL SAMARIAS (722 v. Chr.), das einzige Kapitel, in dem der Erzähler innehält und ausführlich erklärt, warum.
+18–20 | HISKIA: Sanheribs Belagerung, die Rede des Rabschake vor der Mauer, der Engel im assyrischen Lager, der Tunnel und die Krankheit des Königs.
+21–23 | Manasses lange Herrschaft, dann JOSIA: eine beim Tempelbau gefundene Rolle, die gründlichste Reform des Buches und die nüchterne Feststellung, dass sie am Kommenden nichts änderte.
+24–25 | DER FALL JERUSALEMS (586): Belagerung, Hunger, der Tempel verbrannt, die Geräte fortgetragen; und ein letzter Absatz, in dem Jojachin aus der Haft kommt und einen Platz erhält.
+@themes
+DAS WORT, DAS EINTRIFFT: Eine Weissagung wird gesprochen, und der Erzähler vermerkt, manchmal Jahrhunderte später, ihre Erfüllung.
+PROPHET GEGEN KÖNIG: Elia und Elisa wiegen schwerer als jeder Monarch, und ihre Wunder sind meist klein und häuslich, für Menschen ohne Macht.
+EIN MASSSTAB FÜR ALLE: Die Urteilsformel ändert sich nie; alle Könige Israels scheitern, die meisten Judas; zwei (Hiskia und Josia) bestehen ganz, und es genügt nicht.
+ES WAR NICHT UNVERDIENT: Kapitel 17 spricht die These ohne Erzählung aus, damit kein Leser meint, Gott habe einfach verloren.
+UND DOCH BLEIBT DIE TÜR OFFEN: Das Buch endet nicht in der Asche: Ein König aus Davids Haus wird aus der Haft geholt, gekleidet und für den Rest seines Lebens an den Tisch gesetzt.
+@words
+<em>darasch</em> · befragen, suchen
+<em>isch ha-elohim</em> · Mann Gottes
+<em>Baal-Sebub</em> · ‚Herr der Fliegen‘
+<em>kisse</em> · Thron
+@people
+Elia
+Ahasja von Israel
+Samaria
+Ekron
+@source
+Übersetzt aus dem vokalisierten hebräischen masoretischen Text (Ausgabe von Mechon-Mamre). Zweierlei ist zu wissen. Zuerst die CHRONOLOGIE: Die Synchronismen gehen beim schlichten Lesen nicht auf; die gängige Lösung mit Mitregentschaften und zwei Jahresanfängen spiegelt alte Praxis, ist aber dehnbar genug, fast jede Abweichung aufzunehmen. Dann beschreiben in 2. Könige die Bibel und die ANNALEN ANDERER REICHE endlich dieselben Ereignisse: Der Schwarze Obelisk Salmanassars III. zeigt Jehu kniend, Sanheribs Prisma berichtet, Hiskia ‚wie einen Vogel im Käfig‘ eingeschlossen zu haben, die babylonische Chronik datiert die Einnahme Jerusalems auf März 597, und Rationentafeln aus Babel nennen Jojachin. Die Anmerkungen weisen darauf hin.
+@forward
+Elia ist der Faden, der aus diesem Buch geradewegs in die Evangelien führt. Er stirbt nicht; Maleachis letzte Worte verheißen seine Wiederkehr vor dem großen Tag Jehovas; und das Neue Testament beginnt mit einem Mann in genau seiner Kleidung, von dem Jesus sagt, er sei der Elia, der kommen sollte (Matthäus 11:14). Elia erscheint dann selbst neben Mose bei der Verklärung. Elisa bietet eine andere Vorwegnahme: vermehrte Brote mit Rest, ein auferwecktes Kind, ein geheilter Ausländer, die nächsten Entsprechungen zu den Evangelienwundern, und Jesus führt in Nazareth davon an (Lukas 4:25–27), um zu zeigen, dass Gottes Erbarmen Fremden galt. Und der letzte Absatz hält einen Sohn Davids im Exil am Leben, den Faden, den Matthäus im ersten Satz aufnimmt.
+@debates
+Vor allem DIE CHRONOLOGIE. Dann Geschichtlichkeit und Gestalt des Elisa-Zyklus, der wohl gesondert umlief; Zahl und Alter der DEUTERONOMISTISCHEN Ausgaben; das Verhältnis zur CHRONIK, die das Nordreich fast ganz übergeht und Manasse rehabilitiert; und Stellen, an denen Bibel und assyrische Quellen sich überschneiden, ohne ganz übereinzustimmen, besonders der Feldzug Sanheribs 701: Die Bibel berichtet eine durch eine Katastrophe im assyrischen Lager aufgehobene Belagerung, Sanherib einen empfangenen Tribut. Diese Seite legt dar und ergreift nicht Partei.

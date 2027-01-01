@@ -1,0 +1,50 @@
+@desc
+1 Chroniques : des généalogies depuis Adam, puis David et les préparatifs du temple. Auteur, date, plan, thèmes et débats, avec les chapitres.
+@names
+<span class="bi-heb">דִּבְרֵי הַיָּמִים א</span> <span class="bi-tr">Divrei ha-Yamim Alef</span> — « les événements des jours », c'est-à-dire les annales. La Bible hébraïque en fait un seul livre ; la division vient de la Septante. Dans le canon hébreu, les Chroniques sont le DERNIER livre : les Écritures juives s'achèvent sur un décret perse invitant les exilés à rentrer bâtir.
+Παραλειπομένων (Paraleipomenon) — « des choses omises » : un titre un peu condescendant, qui a pesé sur la réputation du livre. Jérôme en proposait un meilleur, « chronique de toute l'histoire sainte », d'où « Chroniques ».
+@tagline
+La même histoire racontée de nouveau, pour des gens qui recommencent : neuf chapitres de généalogies partant d'Adam, puis David et le temple, écrits pour une petite province sans roi, qui se demandait si elle comptait encore.
+@canon
+Dans la Bible hébraïque, le dernier livre des Écrits, donc le dernier de la Bible ; dans l'Ancien Testament chrétien, on l'a remonté après les Rois, à côté de l'histoire qu'il raconte de nouveau, et coupé en deux.
+@genre
+De l'HISTOIRE réécrite avec un dessein, le cas le plus net d'un livre biblique qui INTERPRÈTE un autre. Il puise dans Samuel et les Rois (souvent mot pour mot), dans des listes généalogiques et dans des sources que nous n'avons plus, et il choisit, omet, réordonne et ajoute librement. Les neuf premiers chapitres sont des généalogies, les plus suivies de l'Écriture.
+@author
+Anonyme, « le Chroniste ». La tradition talmudique nomme ESDRAS (Bava Batra 15a), ce qui convient à l'intérêt sacerdotal et lévitique, à l'hébreu de l'époque perse et au fait que les Chroniques finissent sur le décret qui ouvre Esdras. On discute beaucoup si les Chroniques et Esdras–Néhémie sont d'une même main.
+@date
+Après l'exil, souvent au IVe siècle av. J.-C. La lignée de David en 1 Chroniques 3 dépasse Zorobabel de plusieurs générations, ce qui fixe un plancher ; l'hébreu est tardif ; et les préoccupations sont celles de la province perse de Yehoud : qui en fait partie, quelles familles servent au temple, pourquoi une communauté sans roi reste Israël.
+@place
+Jérusalem, et un Juda réduit à un petit district. Le temple est rebâti, mais ce n'est pas celui de Salomon ; la lignée de David survit comme famille, non comme trône ; les prêtres et les lévites, à peine visibles dans Samuel et les Rois, sont partout.
+@audience
+La communauté revenue, surtout quiconque se demandait si l'histoire était finie. Les Chroniques répondent en la reprenant depuis Adam et en s'achevant sur l'ordre de monter bâtir. Ses omissions célèbres ne cachent rien à des lecteurs qui avaient Samuel sous les yeux : il écrit sur le trône et le temple, non sur la vie privée de David.
+@structure
+1–9 | Les GÉNÉALOGIES, d'Adam aux exilés revenus : les nations, les douze tribus (Juda et Lévi surtout), la lignée de David et le repeuplement de Jérusalem.
+10 | La mort de Saül en un chapitre, avec un verdict.
+11–12 | David roi de tout Israël, la prise de Jérusalem, les braves.
+13–16 | L'ARCHE amenée à Jérusalem : Ouzza, la première tentative manquée, puis la procession faite comme il faut par les lévites, avec le psaume que David institue.
+17–20 | La promesse dynastique (parallèle à 2 Samuel 7) et les guerres, résumées.
+21–27 | Le recensement et la peste ; l'aire d'Ornân, emplacement du temple ; les immenses préparatifs de David pour un temple qu'il ne bâtira pas, et l'organisation des prêtres, lévites, chantres et portiers.
+28–29 | La charge publique à Salomon, les dons, la prière de David (29:14) et sa mort.
+@themes
+TOUT ISRAËL : écrit bien après la disparition du royaume du nord, le livre tient à un seul peuple et remonte chaque tribu.
+LE TEMPLE ET SON CULTE : le vrai travail de David ici est la PRÉPARATION : matériaux, plans et rôles des lévites.
+LA PROMESSE À DAVID : le trône est l'épine dorsale, offert à des lecteurs qui voyaient bien que personne ne l'occupait.
+LA RÉTRIBUTION IMMÉDIATE : chaque génération récolte ce qu'elle sème, conviction propre au Chroniste et très discutée.
+CHERCHEZ, ET VOUS TROUVEREZ (28:9) : prières exaucées, humiliations et retours ; le livre est délibérément plus plein d'espérance que les Rois.
+LA GÉNÉALOGIE COMME ARGUMENT : pour un peuple à qui l'on demandait qui il était, une liste de noms EST l'argument.
+@words
+<em>toledot</em> · engendrements
+<em>alluf</em> · chef
+<em>pilegesh</em> · concubine
+<em>kisse</em> · trône
+@people
+Édom
+Ésaü
+Ismaël
+Isaac
+@source
+Traduit du texte massorétique hébreu vocalisé (édition de Mechon-Mamre). Les Chroniques sont précieuses pour le texte, car sur de longs passages on possède le MÊME texte deux fois, ici et dans Samuel et les Rois, et l'on voit comment noms et nombres dérivent à la copie. La liste des rois d'Édom au chapitre 1 le montre : presque toute différence avec Genèse 36 est une confusion entre <em>d</em> et <em>r</em> ou entre <em>w</em> et <em>y</em>. Ailleurs l'hébreu du Chroniste est tardif, les nombres souvent plus grands, et les rouleaux de Qumrân ont montré que certains « changements » reflètent un autre texte hébreu de Samuel, plus ancien.
+@forward
+Matthieu ouvre son Évangile par une généalogie, et c'est le geste des Chroniques : dire qui est quelqu'un en descendant la lignée jusqu'à lui. La lignée d'Adam, Abraham, Israël, Juda et David est celle que les dix-sept premiers versets de Matthieu reprennent, et 1 Chroniques 3 en fournit une partie. Le David du livre est aussi un liturge : il prépare une maison où il n'entrera pas et la remet à son fils. Le Nouveau Testament reprend les deux : un temple fait de personnes, et un fils de David qui le bâtit.
+@debates
+L'AUTEUR et l'unité des Chroniques et d'Esdras–Néhémie. Les NOMBRES, souvent bien plus grands que dans les textes parallèles, sans explication admise. Le rapport avec Samuel et les Rois : quelle part de révision théologique, quelle part d'un autre texte hébreu (les rouleaux de Qumrân ont fait pencher la balance vers le Chroniste). La rétribution immédiate. Et les omissions (Bethsabée, Absalom, le royaume du nord), qu'il vaut mieux lire comme la conséquence du sujet du livre que comme une dissimulation. Ce site expose et ne tranche pas.

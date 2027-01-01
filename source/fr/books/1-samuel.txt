@@ -1,0 +1,45 @@
+@desc
+1 Samuel : de Samuel à Saül, puis la montée de David. Auteur, date, plan, grands thèmes et débats, avec les chapitres en français.
+@names
+<span class="bi-heb">שְׁמוּאֵל א</span> <span class="bi-tr">Shemuel Alef</span> — « 1 Samuel ». Dans la Bible hébraïque, Samuel est un SEUL livre, au nom du prophète (« Dieu a entendu », ou « nom de Dieu ») ; la division en deux vient de la Septante, pour des raisons de longueur. C'est le livre du grand tournant des juges à la monarchie.
+Βασιλειῶν Αʹ (Basileion A) — « 1 Royaumes » : la Septante groupe Samuel et les Rois en quatre « livres des Royaumes », nommés d'après leur sujet.
+@tagline
+La charnière des juges aux rois : Samuel, dernier juge et premier grand prophète, Saül, premier roi, et sa chute, la montée de David ; et tout commence par la prière exaucée d'une femme stérile.
+@canon
+Dans la Bible hébraïque, un seul livre parmi les Premiers Prophètes ; dans l'Ancien Testament chrétien, 1 et 2 Samuel, après Ruth et avant les Rois : la deuxième étape du grand récit qui va du dernier juge à la chute de Jérusalem.
+@genre
+Un RÉCIT HISTORIQUE, d'un art narratif superbe : les histoires entrelacées de Samuel, Saül et David, racontées avec une profondeur psychologique et une ambiguïté morale rares dans la littérature ancienne.
+@author
+Anonyme. La tradition juive (Talmud, Bava Batra 14b) attribue à Samuel les premiers chapitres et aux prophètes Nathan et Gad le reste (voir 1 Chroniques 29:29), puisque Samuel meurt au chapitre 25. La critique y voit un tissage de sources plus anciennes (le « récit de l'arche », l'« histoire de l'ascension de David ») dans la grande histoire deutéronomiste, achevée pendant ou après l'exil.
+@date
+Les événements couvrent environ 1100 à 1010 av. J.-C., de la naissance de Samuel à la mort de Saül au Guilboa. Les sources sont anciennes ; la mise en forme finale est débattue, souvent placée sous la monarchie et achevée vers l'exil (VIe siècle av. J.-C.).
+@place
+La montagne d'Israël : Rama, Silo, Guibéa et les confins philistins, à l'heure où Israël, pressé par les Philistins et conduit par un sacerdoce corrompu, réclame un roi « comme toutes les nations ».
+@audience
+Israël sous la monarchie, ou qui s'en souvient, aux prises avec l'institution royale : demander un roi, était-ce rejeter le règne de Dieu, ou le moyen par lequel Dieu allait susciter David et la promesse d'un trône éternel ? Le livre tient les deux ensemble.
+@structure
+1–7 | Samuel : sa naissance à Anne, son appel à Silo, la perte et le retour de l'arche, son office de juge sur un Israël revenu à Dieu.
+8–15 | Saül : Israël exige un roi ; Samuel avertit et oint Saül ; ses premières victoires, sa désobéissance et son rejet.
+16–31 | La montée de David et la chute de Saül : l'onction secrète, Goliath, David à la cour, la jalousie et la poursuite, David fugitif, la mort de Saül au mont Guilboa.
+@themes
+LA ROYAUTÉ et son ambiguïté : Israël veut un roi, et Dieu dit à Samuel : « c'est moi qu'ils ont rejeté » (8:7) ; pourtant il l'accorde et s'en sert.
+DIEU RELÈVE LES HUMBLES : le chant d'Anne (2:1–10) l'annonce, et le Magnificat de Marie le reprend (Luc 1).
+OBÉIR VAUT MIEUX QUE SACRIFIER : Saül est rejeté pour avoir désobéi sous couvert de culte (15:22).
+L'OINT (<em>mashiach</em>) : Saül, puis David, « l'oint de Jéhovah » ; David, « un homme selon son cœur » (13:14), devient le modèle du roi à venir, car « Jéhovah voit jusque dans le cœur » (16:7).
+LA PAROLE DU PROPHÈTE : depuis l'appel de nuit à Samuel, c'est la parole qui dirige et juge le roi.
+@words
+<em>shaal</em> · demander
+<em>tsevaot</em> · des armées
+<em>neder</em> · vœu
+<em>nazir</em> · consacré
+@people
+Samuel
+Anne
+Éli
+Silo
+@source
+Traduit du texte massorétique hébreu vocalisé (édition de Mechon-Mamre). Samuel est célèbre pour la DIFFICULTÉ de son texte : le texte massorétique a souffert plus que d'autres des accidents de copie, et la Septante ainsi que les rouleaux de Samuel de la grotte 4 de Qumrân en diffèrent souvent, gardant parfois une meilleure leçon. La traduction suit l'hébreu massorétique et signale les principales variantes (dès 1:24, « trois taureaux » ou « un taureau de trois ans »).
+@forward
+Tout le livre penche vers DAVID, « l'oint de Jéhovah » (le mot d'où vient « messie »), le roi berger choisi pour son cœur et non pour sa taille, dont Dieu promettra d'affermir le trône à jamais (2 Samuel 7). Le Nouveau Testament rattache Jésus à sa lignée et le nomme « Fils de David ». Le livre s'ouvre sur un chant que les Évangiles reprennent : celui d'Anne (2:1–10), modèle du Magnificat de Marie (Luc 1:46–55).
+@debates
+Les grandes questions sont les SOURCES et la COMPOSITION (comment le récit de l'arche, l'ascension de David et le récit de la cour ont été assemblés), et les deux attitudes envers la ROYAUTÉ que les chapitres 8 à 12 semblent tenir à la fois. Le TEXTE est un problème permanent : là où le massorétique, la Septante et Qumrân divergent, lequel garde l'original ? Et des points précis (les deux récits de l'accession de Saül, les deux de l'entrée de David à son service, la taille de Goliath en hébreu et en grec) sont très discutés.

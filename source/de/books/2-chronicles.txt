@@ -1,0 +1,50 @@
+@desc
+2. Chronik: Salomos Tempel, die Teilung und der Weg ins Exil bis zum Erlass des Kyrus. Verfasser, Zeit, Aufbau, Themen und Fragen.
+@names
+<span class="bi-heb">דִּבְרֵי הַיָּמִים ב</span> <span class="bi-tr">Divre ha-Jamim Bet</span> – „2. Chronik“; die hebräische Bibel hat mit 1. Chronik eine Rolle, die die Septuaginta der Länge wegen teilte. Da die Chronik den hebräischen Kanon schließt, sind die letzten Verse dieses Buches die letzten der jüdischen Bibel.
+Παραλειπομένων Βʹ (Paraleipomenon B) – ‚der ausgelassenen Dinge, Buch 2‘: der ungerechte Titel der Septuaginta; ‚Chronik‘ ist der bessere Name.
+@tagline
+Salomos Tempel gebaut und geweiht, dann die Teilung des Reiches und der lange Weg ins Exil: dieselben Könige wie in den Königsbüchern, nach demselben Maß gerichtet, aber Menschen erzählt, die wiederaufbauen, nicht Menschen, die alles verlieren.
+@canon
+Die zweite Hälfte der Chronik, die die Schriften und damit die hebräische Bibel abschließt. Im christlichen Alten Testament steht sie vor Esra: eine natürliche Fuge, denn die letzten zwei Verse sind die ersten zwei Esras, der Erlass des Kyrus.
+@genre
+GESCHICHTE mit These über denselben Stoff wie 1. Könige 1 bis 2. Könige 25, oft wortgleich, aber anders ausgewählt und gewichtet: neun Kapitel über Salomo (sechs davon über den Tempel), das Nordreich fast abwesend, viel Raum für die Reformkönige Judas (Asa, Joschafat, Hiskia, Josia), für Priester, Leviten und Sänger.
+@author
+Derselbe anonyme ‚Chronist‘ wie in 1. Chronik; die talmudische Tradition nennt Esra. Ständig werden verlorene Quellen angeführt: das Buch der Könige von Juda und Israel, die Worte Samuels, Natans, Gads, Schemajas, Iddos, eine Auslegung zum Königsbuch.
+@date
+Nach dem Exil, meist im 4. Jahrhundert v. Chr. Das Buch endet mit dem Erlass des Kyrus (538), und seine Sorgen sind die der wiederhergestellten Gemeinde.
+@place
+Jerusalem, vor allem der Tempel. Mehr als die Hälfte des Salomo-Stoffs gilt einem einzigen Bau, und die Reformkönige werden daran gemessen, was sie mit ihm taten.
+@audience
+Die heimgekehrten Verbannten: Tempel wieder da, kein König und jeder Grund zu fragen, ob die Verheißungen verfallen seien. Die Chronik antwortet, indem sie das Königtum als Geschichte eines Gotteshauses statt einer Macht erzählt.
+@structure
+1–9 | SALOMO: Gibeon und die Gabe der Weisheit, der Brief an Hiram von Tyrus, Bau und Weihe des TEMPELS, die Königin von Saba, Reichtum und Tod. Ohne Batseba, ohne fremde Frauen, ohne geteiltes Herz.
+10–12 | DIE TEILUNG: Rehabeams Antwort in Sichem, der Verlust der zehn Stämme, Schischak von Ägypten plündert den Tempel.
+13–20 | Abija, ASA und JOSCHAFAT: Reformen, Vertrauen auf Gott im Kampf, Propheten, die siegreiche Könige zur Rede stellen.
+21–28 | Niedergang: Joram, Ahasja, Atalja und der im Tempel versteckte Joasch; Amazja; Usija, für das Räuchern mit einer Hautkrankheit geschlagen; Jotam; Ahas, der die Tore schließt.
+29–32 | HISKIA: der Tempel wieder geöffnet, ein großes Passa mit Einladung auch an die Nordstämme, Sanheribs Belagerung.
+33–35 | Manasse, dessen Gefangenschaft, Reue und Rückkehr nur dieses Buch erzählt; Amon; JOSIA, Reform, Passa und Tod bei Megiddo.
+36 | Die letzten vier Könige, der verbrannte Tempel, die siebzig Jahre, dann der Erlass des Kyrus mit dem Ruf, hinaufzuziehen.
+@themes
+DER TEMPEL ALS HANDLUNG: Der Bau ist der Schwerpunkt; die Regierungen werden danach bewertet, was jeder König mit ihm tat.
+UNMITTELBARE VERGELTUNG: Usijas Krankheit wird erklärt, Manasses Reue, Josias Tod begründet, wo die Königsbücher nichts erklären.
+WENN MEIN VOLK: 7:14, der meistzitierte Vers: sich demütigen, beten, Gottes Angesicht suchen und umkehren. Das ist das Programm aller folgenden Reformen.
+SUCHEN UND FINDEN: <em>darasch</em>, ‚suchen‘, kehrt immer wieder als das Verb wahrer Frömmigkeit.
+IMMER NOCH GANZ ISRAEL: Der Norden wird kaum erzählt, aber seine Menschen werden nach Süden zum Gottesdienst eingeladen.
+EIN OFFENES ENDE: Die hebräische Bibel schließt mitten in einem Erlass, mit dem Befehl, hinaufzuziehen und zu bauen.
+@words
+<em>bama</em> · Höhe
+<em>madda</em> · Erkenntnis
+<em>darasch</em> · suchen
+<em>kisse</em> · Thron
+@people
+Salomo
+Gibeon
+Bezalel
+David
+@source
+Übersetzt aus dem vokalisierten hebräischen masoretischen Text (Ausgabe von Mechon-Mamre). Zur Verszählung: Das hebräische Kapitel 1 hat achtzehn Verse, wo englische Bibeln siebzehn haben (hebräisch 1:18 ist dort 2:1), und die Verschiebung reicht durch Kapitel 2; diese Seiten folgen der englischen Zählung wie die Neue-Welt-Übersetzung. Der Parallellauf mit Samuel und Könige zeigt, wie frei ein alter Historiker umformulieren konnte: Das ‚hörende Herz‘ aus 1. Könige 3 wird hier in derselben Szene zu ‚Weisheit und Erkenntnis‘.
+@forward
+Die Chronik schließt die hebräische Bibel mit einem unvollendeten Satz, und das Neue Testament beginnt mit einem Stammbaum, der die hier gezeichnete Linie weiterführt. Dazwischen steht der Tempel: ein Haus für den NAMEN, von dem Salomo selbst sagt, es könne Gott nicht fassen (6:18), und das im Neuen Testament erst durch einen Leib, dann durch ein Volk ersetzt wird. Das andere Vermächtnis ist 7:14, wohl der meistgepredigte Vers der Chronik.
+@debates
+Der GESCHICHTSWERT, lange abgetan und weithin rehabilitiert: Mehrere eigene Einzelheiten (Hiskias Wasserwerke, Usijas Bauten, Manasses Gefangenschaft) passen zu Archäologie und assyrischen Zeugnissen, und die Samuelrollen aus Qumran zeigen, dass manche ‚Änderung‘ einen anderen Text spiegelt. Umstritten sind auch die unmittelbare Vergeltung, die ZAHLEN, das Verhältnis zu Esra–Nehemia und, zu Kapitel 1, ob das Zelt der Begegnung wirklich in Gibeon stand. Diese Seite legt dar und ergreift nicht Partei.

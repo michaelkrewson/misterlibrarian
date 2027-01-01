@@ -1,0 +1,49 @@
+@desc
+1 Rois : Salomon, le temple, le royaume divisé et Élie. Auteur, date, plan, grands thèmes et débats, avec les chapitres en français.
+@names
+<span class="bi-heb">מְלָכִים א</span> <span class="bi-tr">Melakhim Alef</span> — « 1 Rois ». Dans la Bible hébraïque, les Rois sont un SEUL livre ; la division vient de la Septante, pour la longueur. La coupure tombe au milieu d'une histoire : Achazia tombe à travers un treillis à la fin de 1 Rois et y est encore au début de 2 Rois.
+Βασιλειῶν Γʹ (Basileion C) — « 3 Royaumes » : la Septante compte Samuel et les Rois comme quatre « livres des Royaumes ». Son texte grec des Rois diffère de l'hébreu : il range autrement une partie de la matière et raconte Jéroboam de façon sensiblement différente.
+@tagline
+La montée et la division d'un royaume : le temple de Salomon, sa sagesse et sa lente corruption ; puis la scission d'Israël et de Juda, et une file de rois jugés sur un seul critère, qu'ils manquent presque tous, jusqu'à ce qu'un prophète surgisse de nulle part et arrête la pluie.
+@canon
+Dans la Bible hébraïque, un seul livre parmi les Premiers Prophètes ; dans l'Ancien Testament chrétien, 1 et 2 Rois, après Samuel : la dernière étape du récit qui va de la conquête à la chute de Jérusalem. 1 et 2 Chroniques couvrent en grande partie le même terrain sous un angle très différent.
+@genre
+Un RÉCIT HISTORIQUE écrit pour une thèse : l'histoire « deutéronomiste » juge chaque règne sur une question, le roi a-t-il gardé le culte de Jéhovah sans partage et à Jérusalem ? Il cite des sources plus anciennes (les Actes de Salomon, les Chroniques des rois d'Israël et de Juda) et tisse un grand cycle d'histoires prophétiques sur Élie, d'un tout autre ton.
+@author
+Anonyme. La tradition juive (Talmud, Bava Batra 15a) l'attribue à JÉRÉMIE : le livre finit de son vivant, sa prose lui ressemble souvent et sa théologie est proche du Deutéronome. La critique moderne voit un historien (ou une école) deutéronomiste compilant des sources, avec une première édition sous Josias et une courte mise à jour après l'exil, puisque le dernier événement est la libération de Jojakîn d'une prison de Babylone vers 561 av. J.-C.
+@date
+Le récit va de la mort de David (vers 970 av. J.-C.) à 561. La composition est placée par la plupart à la fin de la monarchie et achevée en exil. Les synchronismes, qui datent chaque roi de Juda d'après celui d'Israël et inversement, sont l'ossature de la chronologie de l'Ancien Testament et notoirement difficiles à concilier ; la solution courante (Edwin Thiele) suppose des corégences et deux calendriers, et n'est pas admise par tous.
+@place
+Jérusalem et Samarie, les deux capitales d'un peuple qui devient deux au chapitre 12. L'horizon s'élargit : Égypte, Tyr, Saba, Damas, puis les empires assyrien et babylonien qui mettent fin aux deux royaumes.
+@audience
+Un peuple qui a perdu, ou perd, tout ce que le livre décrit : un temple, un pays, une dynastie. Les Rois expliquent, pour des lecteurs qui doivent savoir si leur Dieu a failli ou leurs rois. La réponse est sans ambiguïté et peu flatteuse, et ne dit jamais que la promesse est finie.
+@structure
+1–2 | La succession : les derniers jours de David, le coup manqué d'Adonija, l'onction de Salomon et les comptes à régler.
+3–10 | SALOMON à son apogée : le rêve de Gabaon et la demande d'un cœur qui écoute, le jugement des deux mères, le TEMPLE bâti et dédié, la richesse, la reine de Saba.
+11 | Le déclin : femmes étrangères, dieux étrangers, et la sentence : le royaume sera déchiré, mais pas de son vivant, ni tout entier.
+12–16 | LA DIVISION : la réponse de Roboam, les veaux d'or de Jéroboam à Béthel et à Dan, puis deux lignées de rois jugés tour à tour, jusqu'à Omri et Achab.
+17–19 | ÉLIE : la sécheresse, la veuve de Sarepta, le duel du Carmel avec les prophètes de Baal, et à l'Horeb la voix d'un fin silence (19:12).
+20–22 | Achab et Jézabel : les guerres d'Aram, LA VIGNE DE NABOTH, le prophète Michée devant deux rois ; Achab meurt à Ramoth de Galaad.
+@themes
+UN SEUL DIEU, UN SEUL LIEU : le critère de chaque règne ; le péché récurrent, ce sont les « hauts lieux » et les veaux de Béthel et de Dan.
+LA PAROLE QUI S'ACCOMPLIT : une parole est dite, et des chapitres ou des siècles plus tard le narrateur note qu'elle s'est réalisée.
+LA PROMESSE À DAVID ET SA CONDITION : « Si tes fils veillent sur leur chemin… » (2:4). Promesse inconditionnelle et promesse conditionnelle sont tenues ensemble sans être réconciliées, et c'est tout le problème de l'exil.
+LA SAGESSE ET SES LIMITES : Salomon demande un cœur qui écoute (3:9), reçoit davantage, et finit par bâtir des sanctuaires aux dieux de ses femmes.
+LE PROPHÈTE CONTRE LE ROI : avec Élie, le palais devient un personnage secondaire et un homme en manteau de poil mène l'intrigue.
+ET POURTANT : une porte reste ouverte : une lampe pour David à Jérusalem, sept mille qui n'ont pas fléchi devant Baal, et un roi tiré d'une prison de Babylone au dernier paragraphe.
+@words
+<em>kisse</em> · trône
+<em>nagid</em> · chef désigné
+<em>mashiach</em> · oint
+<em>chayil</em> · vigueur, valeur
+@people
+Salomon
+David
+Adonija
+Le prophète Nathan
+@source
+Traduit du texte massorétique hébreu vocalisé (édition de Mechon-Mamre). L'hébreu narratif des Rois est classique et limpide ; 1 Rois 1–2, conclusion du récit de succession commencé en 2 Samuel, est souvent tenu pour la plus belle prose de la Bible. La Septante diffère de l'hébreu par l'ORDRE autant que par les mots, notamment sur Jéroboam ; le livre porte beaucoup de notes <em>ketiv/qere</em>, dont trois au seul chapitre 1 ; et le vocabulaire des chapitres du temple (6–7) contient des termes d'architecture dont le sens est reconstitué plutôt que connu.
+@forward
+Le trône de David est le fil conducteur. La promesse d'une maison et d'un royaume établis pour toujours (2 Samuel 7:16) est citée et mise à l'épreuve tout au long des Rois, et elle survit à la fin du livre : la dynastie est déportée, non éteinte. Le Nouveau Testament reprend ce fil dès sa première phrase, « Jésus-Christ, fils de David ». Salomon est à la fois figure et avertissement : Jésus se dit plus grand que Salomon (Matthieu 12:42) et voit les lis surpasser Salomon dans toute sa gloire (Matthieu 6:29). Et Élie, qui arrive sans présentation, est la figure que le Nouveau Testament va chercher sans cesse : celui que Malachie annonce avant le jour de Jéhovah, que Jésus identifie à Jean le Baptiste, et qui se tient près de Moïse à la transfiguration.
+@debates
+LA CHRONOLOGIE : les notices de règne ne concordent pas à première lecture, et la solution courante est une construction, non une donnée. LA COMPOSITION : combien d'éditions de l'histoire deutéronomiste, la première sous Josias ou en exil ? Le rapport avec les CHRONIQUES, qui racontent souvent la même histoire avec d'autres accents et parfois d'autres faits. L'historicité de l'empire de SALOMON, où la description biblique et l'archéologie de Jérusalem au Xe siècle s'accordent mal ; la datation des portes monumentales de Hazor, Meguiddo et Guézer (1 Rois 9:15) est vivement discutée. Et la question du chapitre 1 : le serment que Bethsabée invoque a-t-il jamais été prêté ? Ce site expose et ne tranche pas.

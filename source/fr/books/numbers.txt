@@ -1,0 +1,54 @@
+@desc
+Les Nombres : les années au désert, de la Loi au Sinaï aux plaines de Moab. Auteur, date, plan, thèmes et débats, avec les chapitres en français.
+@names
+<span class="bi-heb">בְּמִדְבַּר</span> <span class="bi-tr">Bemidbar</span> — « Dans le désert », tiré du début du premier verset : le titre hébreu nomme le vrai sujet du livre, les quarante années au désert.
+Ἀριθμοί (Arithmoi) — « Nombres » : le titre grec et latin (Numeri), d'après les deux grands recensements qui encadrent le livre, celui de la première génération (chapitre 1) et celui de la seconde (chapitre 26).
+@tagline
+Le livre des années au désert : un peuple racheté, compté et mis en ordre, qui refuse ensuite le pays à sa frontière et reste mourir au désert, tandis que Dieu tient sa promesse pour ses enfants.
+@canon
+Le quatrième livre de la TORAH et le quatrième de l'Ancien Testament chrétien.
+@genre
+Récit et loi entrelacés : un journal de marche tressé de recensements, de dispositions du camp, de lois sacerdotales et de pureté, et de scènes frappantes de révolte et de miséricorde, avec quelques poèmes très anciens (le chant de l'arche, les oracles de Balaam).
+@author
+Selon la tradition ancienne, juive comme chrétienne, les Nombres sont l'œuvre de {moise}, présent au centre de presque toutes les scènes ; le livre note que « Moïse écrivit leurs départs selon leurs étapes » (33:2). Les événements vont du Sinaï, la deuxième année après l'Exode, aux plaines de Moab la quarantième (XVe siècle av. J.-C. selon la date haute que suit cette traduction). Depuis Wellhausen, la critique y lit un tissage de sources, en grande partie attribué à une main « sacerdotale » tardive autour d'un noyau narratif plus ancien. Cette traduction met en avant l'attribution à Moïse ; voir « Les points débattus ».
+@date
+Dans la vision traditionnelle, composé au long de la marche au désert, vers 1445 à 1406 av. J.-C. Les événements vont du premier jour du deuxième mois de la deuxième année (1:1) à la quarantième année dans les plaines de Moab, peu avant la mort de Moïse. La critique date la matière sacerdotale vers les VIe et Ve siècles av. J.-C.
+@place
+Le désert : du SINAÏ (chapitres 1 à 10), par les errances et Kadesh, jusqu'aux plaines de MOAB, face à Jéricho (chapitres 22 à 36), au seuil de la terre promise.
+@audience
+La SECONDE génération, les enfants de ceux qui sont sortis d'Égypte, recensés de nouveau dans les plaines de Moab et sur le point d'entrer dans le pays que leurs parents ont refusé. Le livre les oriente et les avertit : voici comment la présence de Dieu s'ordonne dans le camp, et voici ce que l'incrédulité a coûté avant vous.
+@structure
+1–10 | Au Sinaï : le recensement et le camp rangé autour de la tente, les lévites mis à part, la Pâque et les trompettes d'argent ; puis la nuée se lève et Israël se met en marche.
+11–12 | La marche et les premiers murmures : les tombeaux de la convoitise, puis Miriam et Aaron qui parlent contre Moïse.
+13–14 | KADESH : les douze explorateurs, le mauvais rapport de la majorité, le refus d'entrer et la sentence : quarante ans au désert, et toute cette génération y mourra.
+15–19 | Lois et révolte : la rébellion de Koré, le fléau arrêté par l'encens, le bâton d'Aaron qui fleurit et tranche la question du sacerdoce.
+20–25 | La seconde génération avance : mort de Miriam et d'Aaron, Moïse frappe le rocher, le serpent de bronze, les victoires de Transjordanie, les oracles de Balaam et le péché de Peor.
+26–36 | Dans les plaines de Moab : second recensement, Josué désigné, les filles de Tselophehad, le calendrier des fêtes, les frontières du pays et les villes de refuge.
+@themes
+L'ORDRE du camp autour de la présence : Dieu au centre, les tribus rangées en armées, les lévites en anneau entre les deux : la sainteté mise en une forme qu'on pouvait parcourir.
+L'INCRÉDULITÉ et son prix : Kadesh est la charnière du livre ; le refus du pays, les quarante ans, « Dans ce désert tomberont vos cadavres » (14:29).
+LES MURMURES contre Dieu, et sa patience : plainte, jugement, intercession de Moïse, miséricorde, en cycle répété.
+LA FIDÉLITÉ de Dieu à travers l'infidélité du peuple : toute une génération est perdue, mais la promesse passe intacte à ses enfants.
+LA SUBSISTANCE au désert : la manne, l'eau du rocher, la nuée qui guide et les trompettes d'argent.
+L'INTERCESSION : Moïse se tient encore et encore sur la brèche, plaidant pour ceux qui viennent de se dresser contre lui (14:13–19).
+@words
+<em>paqad</em> · recenser
+<em>edah</em> · assemblée
+<em>matteh</em> · tribu, bâton
+<em>tsava</em> · armée
+<em>gulgolet</em> · tête (de recensé)
+<em>nasi</em> · chef
+<em>moed</em> · temps fixé
+<em>degel</em> · bannière
+@people
+{moise}
+Aaron
+Nahshon
+Juda
+Le mont Sinaï
+@source
+Traduit du TEXTE MASSORÉTIQUE hébreu, dans l'édition de Mechon-Mamre (tradition de Leningrad et d'Alep), avec les paragraphes du rouleau, {פ} et {ס}. Les Nombres portent l'une des marques de scribes les plus frappantes de la Torah, les deux NUN RENVERSÉS qui encadrent le petit chant de l'arche (10:35–36), un signe ancien dont la tradition discute encore le sens. Les notes comparent la traduction aux Bibles françaises.
+@forward
+Le Nouveau Testament lit la génération du désert comme un modèle voulu : ces choses leur sont arrivées pour nous servir d'avertissement (1 Corinthiens 10:11). Paul appelle la manne et l'eau une nourriture et une boisson spirituelles, et dit du rocher qui les suivait qu'il était le Christ (1 Corinthiens 10:4). Deux images portent le plus loin : le SERPENT DE BRONZE élevé sur une perche pour que celui qui le regarde vive (21:9), que Jésus applique à sa propre croix (Jean 3:14) ; et l'oracle de Balaam, « Une étoile sort de Jacob » (24:17), longtemps lu comme une promesse du Messie. Cette traduction signale ces échos ; elle ne les force pas.
+@debates
+Les questions portent sur l'AUTEUR, la DATE et, de façon aiguë dans ce livre, les NOMBRES eux-mêmes. Sur les deux premières, le tableau est celui de toute la Torah. La question propre est la taille du recensement : pris à la lettre, 603 550 combattants supposent un peuple d'environ deux millions de personnes traversant le désert, un miracle soutenu par la manne quotidienne. Comme le mot hébreu <em>eleph</em> signifie à la fois « mille » et « clan, unité militaire », certains savants lisent les totaux comme une troupe plus petite ; d'autres s'en tiennent aux chiffres. On discute aussi l'itinéraire du désert et l'emplacement de Kadesh et du Sinaï. Ce site imprime les nombres tels que le texte les donne, signale l'ambiguïté d'<em>eleph</em> sans la résoudre et expose les lectures avec leurs titres.

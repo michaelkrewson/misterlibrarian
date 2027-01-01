@@ -1,0 +1,53 @@
+@desc
+Le Deutéronome : les derniers discours de Moïse dans les plaines de Moab. Auteur, date, plan, grands thèmes et débats, avec les chapitres en français.
+@names
+<span class="bi-heb">דְּבָרִים</span> <span class="bi-tr">Devarim</span> — « Paroles » : d'après la première ligne, les paroles que Moïse a dites. Le titre hébreu nomme le livre d'après ce qu'il est : de la parole. Moïse n'y fait presque que parler.
+Δευτερονόμιον (Deuteronomion) — « seconde loi » : le titre grec et latin, un peu trompeur. Il vient de la traduction par la Septante d'une expression de 17:18 qui signifie en hébreu « une copie de cette instruction », écrite pour le roi. Le livre n'est pas une seconde loi, mais la première, prêchée.
+@tagline
+Les dernières paroles de Moïse : trois discours et un chant, prononcés dans les plaines de Moab devant une génération qui n'a pas vu l'Égypte, par un homme qui ne passera pas le fleuve avec elle.
+@canon
+Le cinquième et dernier livre de la TORAH. C'est la charnière du canon : le dernier livre avant l'entrée dans le pays, et l'un de ceux que le reste de la Bible cite le plus. Jésus répond à ses trois tentations avec ce livre.
+@genre
+De la loi prêchée : une série de DISCOURS plutôt qu'un récit ou un code, un document d'alliance dans la forme d'un traité antique (prologue historique, clauses, bénédictions et malédictions, témoins, dépôt écrit), avec au milieu l'une des proses les plus affectueuses de la Bible hébraïque.
+@author
+Selon la tradition ancienne, juive comme chrétienne, les discours sont de {moise} : le livre les présente ainsi d'un bout à l'autre, à la première personne, et dit qu'il les a écrits (31:9, 24). Le récit de sa mort (chapitre 34) est traditionnellement attribué à Josué ou à une main plus tardive ; le Talmud discute déjà la question. Depuis le XIXe siècle, la critique identifie largement le Deutéronome (ou son noyau) au « livre de la loi » trouvé au Temple sous Josias en 622 av. J.-C. (2 Rois 22) et date sa composition de cette époque ou un peu avant. Voir « Les points débattus ».
+@date
+Dans la vision traditionnelle, vers 1406 av. J.-C., le onzième mois de la quarantième année après l'Exode (1:3), aux dernières semaines de la vie de Moïse, juste avant le passage. Dans la vision qui le rattache à Josias, le VIIe siècle av. J.-C., avec des matériaux plus anciens.
+@place
+Les plaines de MOAB, à l'est du Jourdain, face à Jéricho. Israël ne bouge pas de tout le livre : il se tient debout à une frontière.
+@audience
+La SECONDE génération, les enfants de ceux qui sont sortis d'Égypte. Moïse le dit sans détour : l'alliance n'a pas été conclue seulement avec les pères, « mais avec nous — nous qui sommes ici aujourd'hui, tous vivants » (5:3). C'est un livre sur la manière de transmettre la foi à ceux qui n'y étaient pas.
+@structure
+1–4 | Premier discours : ce qui est arrivé et ce qu'il faut en retenir ; le désert raconté à une génération qui ne l'a pas vécu, jusqu'à l'appel à se souvenir de l'Horeb.
+5–11 | Deuxième discours, première partie : les Dix Paroles répétées, le SHEMA, le grand commandement d'aimer Dieu de tout son être, et l'avertissement que l'abondance est un danger plus grand que la peine.
+12–26 | Deuxième discours, deuxième partie : les décrets : un seul lieu de culte, rois, prophètes, tribunaux, guerre, terre, dettes, glanage, salaires, poids ; la loi à visage humain.
+27–28 | Bénédictions et malédictions sur Ébal et Garizim, les malédictions étant quatre fois plus longues.
+29–30 | Troisième discours : le renouvellement de l'alliance, « la vie et le bien, la mort et le mal » : choisis donc la vie.
+31–34 | La relève : Josué investi, le chant de Moïse, la bénédiction des tribus, la mort de Moïse sur le Nébo, enterré par Dieu dans un tombeau que nul ne connaît.
+@themes
+SE SOUVENIR, le verbe central : une génération qui n'a pas vu l'Exode doit le tenir pour sa propre histoire ; « souviens-toi » et « n'oublie pas » reviennent comme un tambour.
+AIMER, commandement et motif : Israël doit aimer Dieu de tout son cœur (6:5), et le choix que Dieu fait d'Israël ne s'explique que par son amour (7:7–8) : ni le nombre ni le mérite.
+Le danger de la RÉUSSITE : les avertissements portent moins sur la souffrance que sur le confort : rassasié et bien logé, prends garde de ne pas oublier (8:11–14).
+L'ÉTRANGER, l'orphelin et la veuve, protégés encore et encore, pour la même raison : vous avez été esclaves en Égypte.
+UN SEUL lieu, un seul Dieu : la centralisation du culte et le SHEMA : « Jéhovah est un » (6:4).
+LE CHOIX : le livre s'achève en mettant devant le peuple la vie et la mort et en lui disant de choisir. Il suppose qu'il le peut.
+@words
+<em>devarim</em> · paroles
+<em>torah</em> · instruction
+<em>chesed</em> · bonté fidèle
+<em>ahav</em> · aimer
+<em>zakhar</em> · se souvenir
+<em>ger</em> · étranger résident
+<em>mishpat</em> · droit, jugement
+@people
+{moise}
+L'Horeb
+Le mont Sinaï
+L'Égypte
+Édom
+@source
+Traduit du TEXTE MASSORÉTIQUE hébreu (édition de Mechon-Mamre), avec les paragraphes du rouleau, {פ} et {ס}. Le Deutéronome est aussi l'un des livres les mieux attestés à Qumrân : de nombreux exemplaires ont été trouvés parmi les manuscrits de la mer Morte, avec les plus anciens textes connus du Shema sur des phylactères et des mezuzot. Les notes comparent la traduction aux Bibles françaises.
+@forward
+C'est le livre que Jésus cite le plus aux moments décisifs. Les trois réponses de la tentation en viennent : l'être humain ne vit pas de pain seulement (8:3), on ne met pas Dieu à l'épreuve (6:16), c'est lui qu'on sert (6:13). Interrogé sur le plus grand commandement, il répond par le SHEMA et son commandement d'amour (6:4–5). Et la promesse de Moïse d'un prophète « comme moi » (18:15) est appliquée à Jésus en Actes 3:22 et 7:37. Cette traduction signale ces échos ; elle ne les force pas.
+@debates
+La question centrale est la DATE, plus aiguë ici que pour tout autre livre de la Torah. Le livre se donne pour les discours de Moïse la quarantième année, et la lecture traditionnelle le prend ainsi. Depuis W. M. L. de Wette en 1805, une grande partie des savants le relie au rouleau découvert au Temple en 622 (2 Rois 22–23), dont la lecture déclencha la réforme de Josias, qui ressemble de façon frappante au programme de ce livre, surtout la suppression des sanctuaires locaux. Les arguments vont dans les deux sens : la FORME du traité ressemble aux traités hittites du IIe millénaire plutôt qu'aux traités assyriens du Ier, ce qui plaide pour une date ancienne ; la langue et les préoccupations correspondent à la Juda de la fin de la monarchie, ce qui plaide pour une date tardive. D'autres questions touchent la mort de Moïse (chapitre 34), l'expression « au-delà du Jourdain » dite comme de l'ouest et des notes comme « jusqu'à ce jour ». Ce site expose les lectures avec leurs titres et ne tranche pas.

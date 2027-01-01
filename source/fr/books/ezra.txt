@@ -1,0 +1,48 @@
+@desc
+Esdras : le retour d'exil, le temple rebâti et le scribe au rouleau. Auteur, date, plan, grands thèmes et débats, avec les chapitres en français.
+@names
+<span class="bi-heb">עֶזְרָא</span> <span class="bi-tr">Ezra</span> — « secours », abrégé d'Azarya, « Jéhovah a secouru ». Dans la Bible hébraïque, Esdras et Néhémie forment UN seul livre ; la division est chrétienne, d'après les traditions grecque et latine.
+Ἔσδρας (Esdras) — la tradition grecque est un fourré : « Esdras A » (1 Esdras) est un livre différent, « Esdras B » est le grec d'Esdras–Néhémie ; la numérotation varie entre le grec, le latin et l'anglais.
+@tagline
+L'exil finit et rien n'est facile : un décret, une caravane, un autel sur des ruines, des fondations posées dans les cris et les pleurs, vingt ans d'obstruction, puis un scribe qui arrive avec un rouleau et un mandat.
+@canon
+Un seul livre avec Néhémie dans le canon hébreu, parmi les Écrits, juste AVANT les Chroniques ; dans l'Ancien Testament chrétien, il vient après les Chroniques, et le décret de Cyrus fait la jointure.
+@genre
+RÉCIT HISTORIQUE avec documents, rare dans l'Ancien Testament pour citer longuement ses sources (décrets royaux, lettres officielles) et changer de langue : 4:8–6:18 et 7:12–26 sont en ARAMÉEN, la langue de l'administration perse. Il contient aussi un registre (chapitre 2) et de longs passages à la première personne, les « mémoires d'Esdras ».
+@author
+Anonyme dans son ensemble. Des parties importantes sont écrites par ESDRAS lui-même (chapitres 7 à 9), prêtre et scribe habile dans la loi de Moïse (7:6), arrivé à Jérusalem la septième année d'Artaxerxès. Le compilateur a puisé dans les mémoires d'Esdras et de Néhémie, le dossier araméen et des listes ; s'il s'agit du Chroniste, la question reste discutée.
+@date
+Les événements vont de 538 av. J.-C. (le décret de Cyrus) au milieu du Ve siècle. La chronologie n'est pas simple : le chapitre 4 rassemble des lettres d'opposition de plusieurs règnes hors de l'ordre, et l'ordre des missions d'Esdras et de Néhémie, qui dépend de l'Artaxerxès visé, se discute depuis plus d'un siècle (458 ou 398 pour l'arrivée d'Esdras). La compilation est souvent placée au IVe siècle.
+@place
+Deux bouts d'une route : la Babylonie, où la plupart des Judéens restèrent et prospérèrent, et Jérusalem, petite ville en ruine d'une petite province perse, où une minorité choisit d'aller rebâtir.
+@audience
+La communauté qui a fait ce choix et qui doit vivre avec : la paperasse, les fonds, les objections des voisins, la déception des anciens qui avaient vu le premier temple, et la question : qui compte désormais comme Israël ?
+@structure
+1 | Le décret de Cyrus, les ustensiles du temple comptés et rendus, le premier groupe qui se met en route.
+2 | Le registre de ceux qui montèrent, dont les prêtres incapables de prouver leur ascendance.
+3 | L'autel rebâti avant toute fondation, la fête des Huttes, puis les fondations posées dans un bruit où l'on ne distinguait plus cris de joie et pleurs.
+4–6 | OPPOSITION et autorisation : les voisins éconduits, des lettres à la cour (en araméen), le chantier arrêté puis repris avec Aggée et Zacharie, les archives d'Ecbatane, et le temple achevé en 516.
+7–8 | ESDRAS arrive : prêtre et scribe muni d'une commission royale, une caravane, un jeûne au fleuve Ahava, beaucoup d'argent porté sans escorte.
+9–10 | La crise des mariages étrangers : la confession d'Esdras, l'assemblée sous la pluie, et les séparations douloureuses qui closent le livre.
+@themes
+DIEU AGIT PAR LES EMPIRES : le livre s'ouvre sur l'esprit d'un roi perse que Jéhovah réveille ; la providence a ici l'air d'une administration.
+LA MAISON : le temple occupe les six premiers chapitres ; les murs attendront Néhémie.
+LA TORAH ET LE SCRIBE : un homme dont l'autorité est un LIVRE, qui a appliqué son cœur à chercher la loi de Jéhovah, à la pratiquer et à l'enseigner (7:10). Une bonne part du judaïsme ultérieur commence là.
+QUI EST ISRAËL : généalogies, registres et la question des mariages. La réponse du livre est exclusive, et la Bible contient la réplique : Ruth la Moabite est l'arrière-grand-mère de David.
+L'ÉCART ENTRE LA PROMESSE ET SA RÉALISATION : les prophètes annonçaient une restauration glorieuse ; il vient un édifice modeste, un gouverneur et beaucoup de courrier.
+@words
+<em>alah</em> · monter
+<em>kelim</em> · ustensiles
+<em>nedavah</em> · offrande volontaire
+<em>darash</em> · chercher
+@people
+Cyrus
+Sheshbatsar
+Jérusalem
+Babylone
+@source
+Traduit du texte massorétique hébreu vocalisé (édition de Mechon-Mamre). Esdras est, avec Daniel, l'un des rares livres écrits en partie en ARAMÉEN. L'hébreu est tardif, avec des mots perses (satrape, trésor, décret). Au chapitre 1, l'inventaire des ustensiles est une difficulté célèbre : les chiffres détaillés font 2 499 et le total annoncé 5 400. La traduction imprime les nombres massorétiques et signale l'écart au lieu de le réparer.
+@forward
+L'apport d'Esdras est moins une série de prophéties qu'une forme. Le second temple que ce livre bâtit est celui des Évangiles, plus petit que celui de Salomon, pleuré à sa fondation, où Jésus enseigna, qu'il purifia et dont il annonça la destruction. La figure du SCRIBE qui étudie, pratique et enseigne la loi commence ici. Et le thème le plus dur, qui appartient au peuple, est celui que le Nouveau Testament rouvre par l'autre bout, quand l'alliance s'ouvre précisément aux étrangers dont Esdras 9–10 se séparait. Lire Esdras avec Ruth est la plus ancienne façon de sentir que le débat était déjà vif dans l'Ancien Testament.
+@debates
+LA CHRONOLOGIE surtout : Esdras avant Néhémie (458) ou après (398), selon l'Artaxerxès du chapitre 7, et l'ordre non chronologique du chapitre 4. L'authenticité des DOCUMENTS araméens, que la plupart des savants tiennent aujourd'hui pour largement authentiques. Le rapport avec les Chroniques. La valeur de 1 Esdras. Et l'éthique des chapitres 9 et 10, sur laquelle la Bible ne parle pas d'une seule voix, ce que ce site prend comme une donnée, non comme un problème à résoudre.

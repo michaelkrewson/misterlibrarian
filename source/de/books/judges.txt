@@ -1,0 +1,45 @@
+@desc
+Richter: die Abwärtsspirale eines vergesslichen Volkes und eines rettenden Gottes. Verfasser, Zeit, Aufbau, Themen und Fragen.
+@names
+<span class="bi-heb">שׁוֹפְטִים</span> <span class="bi-tr">Schofetim</span> – „Richter“: Doch der hebräische <em>Schofet</em> ist weiter als ein Gerichtsherr. Er RETTET so sehr, wie er entscheidet: Die ‚Richter‘ dieses Buches sind vor allem kriegerische Befreier gegen Unterdrücker und erst danach Schlichter.
+Κριταί (Kritai) – ‚Richter‘: der griechische und lateinische Titel, eine direkte Übersetzung, mit derselben Verengung auf das Gericht, die das hebräische Wort nicht meint.
+@tagline
+Was nach der Eroberung geschah: die Abwärtsspirale eines Volkes, das vergisst, ein Gott, der es trotzdem rettet, und ein Kehrvers am Ende: Es gab keinen König in Israel, und jeder tat, was ihm recht schien.
+@canon
+Das zweite Buch der VORDEREN PROPHETEN (Josua, Richter, Samuel, Könige), der großen Geschichte vom Einzug ins Land bis zu seinem Verlust. Im christlichen Alten Testament das siebte Buch. Es verbindet Josuas Eroberung mit dem Aufkommen des Königtums unter Samuel.
+@genre
+Geschichte, erzählt als THEOLOGIE DES KREISLAUFS: Israel tut Böses, wird unterdrückt, schreit, Gott erweckt einen Retter, das Land hat Ruhe, der Retter stirbt, Israel fängt von vorn an. Der Kreis windet sich abwärts: Jede Runde ist schlimmer. Hier stehen einige der lebendigsten und verstörendsten Erzählungen der Bibel.
+@author
+Anonym. Die alte jüdische Überlieferung (Talmud) nennt SAMUEL, und der Kehrvers, es habe keinen König in Israel gegeben, ist aus einer Zeit geschrieben, die einen hat: eine Hand aus der Königszeit, vielleicht früh. Die Kritik sieht darin einen Teil des ‚deuteronomistischen Geschichtswerks‘, im 7.–6. Jahrhundert v. Chr. um ältere Heldengeschichten gestaltet.
+@date
+Die EREIGNISSE füllen etwa die zwei Jahrhunderte zwischen Landnahme und Königtum (nach traditioneller Chronologie um 1380–1050 v. Chr.), ein Israel der Stämme ohne Zentralregierung. Die ABFASSUNG ist später: in jedem Fall aus der Königszeit, früh oder weit später.
+@place
+Das Land Kanaan, Stamm für Stamm: das Bergland, die Täler, die von den Philistern gehaltene Küstenebene, das Ostjordanland. Das Buch ist sehr geographisch: Unheil und Rettung sind örtlich.
+@audience
+Ein späteres Israel, das einen König HAT und liest, wie es war, als es keinen gab. Das Buch ist unter anderem ein Argument über Führung.
+@structure
+1:1–3:6 | Die doppelte Einleitung: die unvollendete Eroberung (Kapitel 1) und ihre Diagnose (Kapitel 2): Es wächst eine Generation heran, die Jehova nicht kennt, und der Kreislauf beginnt.
+3:7–16:31 | Die Richter selbst: Otniël, Ehud und der dicke König, Debora, Barak und Jaël mit dem Zeltpflock, Gideon und das Vlies, Jiftachs tragisches Gelübde, der lange Untergang Simsons. Jeder Kreis dunkler als der vorige.
+17–21 | Das doppelte Nachspiel: Michas Götzenbild und der Zug Dans, der Gräuel von Gibea und die beinahe Auslöschung Benjamins: zwei Geschichten ganz ohne Richter, die zeigen, wie weit es gekommen ist.
+@themes
+DER KREISLAUF: Sünde, Knechtschaft, Flehen, Rettung und wieder Sünde, abwärts.
+Gottes ermüdende TREUE: Er rettet ein Volk, das ihn immer wieder vergisst.
+DER FEHLBARE RETTER: ein linkshändiger Attentäter, ein zögernder Drescher, ein Mann, der seine Tochter einem unbedachten Gelübde opfert, ein weibertoller Kraftmensch. Gott wirkt durch tief kompromittierte Menschen, und das Buch verschweigt es nicht.
+DIE UNVOLLENDETE AUFGABE: Die nicht vertriebenen Völker werden zur Falle, die Israel zu ihren Göttern zieht.
+DIE KÖNIGSFRAGE: Der Kehrvers vom fehlenden König bereitet die Samuelbücher vor.
+Auffallende FRAUEN: Debora, Jaël, Achsa, Jiftachs Tochter, Delila, die Nebenfrau des Leviten, im Guten wie im Schrecklichen.
+@words
+<em>cherem</em> · Bann
+<em>mas</em> · Fronarbeit
+<em>chesed</em> · treue Güte
+<em>goral</em> · Los
+@people
+Juda
+Mose
+Jerusalem
+@source
+Übersetzt aus dem hebräischen MASORETISCHEN TEXT (Ausgabe von Mechon-Mamre). Richter enthält eine der ältesten Stellen der hebräischen Bibel, das DEBORALIED (Kapitel 5), altertümliche Dichtung, die viele nahe an die Ereignisse rücken, und eine Stelle, an der der masoretische Text bekanntlich schwierig ist.
+@forward
+Richter ist das lange Argument, dass fehlbare menschliche Retter nicht genügen. Jeder Richter rettet, und keine Rettung hält. Das Neue Testament sieht in dem ganzen Muster einen Verweis über sich hinaus: Hebräer 11 zählt Gideon, Barak, Simson und Jiftach samt ihren Schwächen unter die Glaubenshelden, die das Verheißene nicht erlangten, weil noch Besseres bevorstand.
+@debates
+VERFASSER UND ZEIT, wie bei den anderen Vorderen Propheten: die Zuschreibung an Samuel gegen ein deuteronomistisches Werk des 7.–6. Jahrhunderts; der Kehrvers vom fehlenden König liegt so oder so nach den Ereignissen. DIE CHRONOLOGIE: Die Zahlen (viele Zeiträume von 40 oder 80 Jahren) ergeben mehr Zeit, als zwischen Landnahme und Königtum Platz hat; darum lesen die meisten die Richter als teils GLEICHZEITIGE Regionalgestalten. Und die HARTE ETHIK: der Bann, Jiftachs Gelübde, die Untat von Gibea, die das Buch ungeschönt berichtet; es zeigt das Grauen, ohne es zu billigen, und man streitet seit jeher, was Beschreibung und was Urteil ist. Diese Seite legt die Deutungen dar, ohne Partei zu ergreifen.

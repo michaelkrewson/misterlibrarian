@@ -1,0 +1,47 @@
+@desc
+2. Samuel: Davids Herrschaft, die Verheißung eines Königshauses und die Schuld, die es zerbricht. Verfasser, Zeit, Aufbau, Themen.
+@names
+<span class="bi-heb">שְׁמוּאֵל ב</span> <span class="bi-tr">Schemuel Bet</span> – „2. Samuel“. Die hebräische Bibel kennt nur EINE Samuelrolle; die Teilung stammt aus der Septuaginta, die mehr Rollenlänge brauchte: eine Naht aus Schreibmaterial, nicht aus dem Inhalt. Sie fällt freilich gut: beim Tod Sauls, mit einem Boten aus einer verlorenen Schlacht.
+Βασιλειῶν Βʹ (Basileion B) – ‚2. Königtümer‘: Die Septuaginta benennt die Bücher nach der Einrichtung, das Hebräische nach dem Propheten.
+@tagline
+Davids Herrschaft: ein geeinter Thron, die Verheißung eines ewigen Königshauses, dann Ehebruch und Mord, die sein eigenes Haus zerbrechen. Ein Nationalepos, das das schlimmste Verbrechen seines Helden genau erzählt und einen Propheten dem König ins Gesicht sagen lässt: Du bist der Mann.
+@canon
+In der hebräischen Bibel die zweite Hälfte Samuels unter den Vorderen Propheten; im christlichen Alten Testament 2. Samuel, vor den Königen. 1. Chronika erzählt viel von dieser Herrschaft neu und lässt Batseba und Absaloms Aufstand aus: Beide Berichte zeigen, wozu ein Verfasser schreibt.
+@genre
+GESCHICHTSERZÄHLUNG. Die Kapitel 9–20 (mit 1. Könige 1–2), die ‚Thronfolgegeschichte‘, gehören zur besten Prosa der hebräischen Bibel. Dazu sehr alte DICHTUNG: die Klage in Kapitel 1, der Psalm in Kapitel 22 (Zwilling von Psalm 18) und die ‚letzten Worte‘ in Kapitel 23.
+@author
+Anonym. Die jüdische Überlieferung (Talmud, Bava Batra 14b) schreibt den Rest den Propheten NATAN und GAD zu, nach 1. Chronika 29:29, denn Samuel ist seit 1. Samuel 25 tot. Die Vertrautheit mit dem Hof spricht für einen palastnahen Verfasser.
+@date
+Die Ereignisse reichen etwa von 1010 bis 970 v. Chr., von Sauls Tod bis zu Davids Alter. Die Quellen sind alt (besonders die Dichtung; Kapitel 1 zitiert das verlorene Buch Jaschar); die Endgestalt ist umstritten, meist in die Königszeit gesetzt, mit späteren Bearbeitungen.
+@place
+Juda und das Bergland, dann JERUSALEM, eine Jebusiterfeste, die David zur Hauptstadt macht, die keinem Stamm gehört hatte, ein Schritt der Einigung so sehr wie ein militärischer. Der Horizont weitet sich bis zur Philisterküste, nach Moab, Ammon, Edom und Aram: Aus einem Stämmebund wird ein kleines Reich.
+@audience
+Israel unter der Dynastie, die das Buch erklärt: Warum GERADE diese Familie und zu welchen Bedingungen? Die Antwort ist ein Bund (Kapitel 7), der nicht an der Güte des Königs hängt, und das ist gut, denn dasselbe Buch zeigt ausführlich, wie schlimm er sein konnte.
+@structure
+1–4 | Das Ende des Hauses Saul: David beklagt Saul und Jonatan, wird in Hebron König über Juda; ein langer Bürgerkrieg endet mit den Morden an Abner und Isch-Boschet.
+5–10 | Der Aufstieg: König über ganz Israel, Jerusalem erobert, die Lade hinaufgebracht, der Bund von Kapitel 7, Siege nach allen Seiten und Güte an Jonatans gelähmtem Sohn.
+11–12 | Die Wende: Batseba, Uria durch einen Brief getötet, Natans Gleichnis: Du bist der Mann.
+13–20 | Die Folgen in der Familie: Amnon und Tamar, Absaloms Rache und Aufstand, David barfuß auf der Flucht, Absaloms Tod und Davids Klage, Schebas Rebellion.
+21–24 | Ein Anhang in Ringform: Hungersnot und Helden, in der Mitte zwei große Gedichte, Volkszählung und Pest, die auf der Tenne endet, wo der Tempel stehen wird.
+@themes
+BUND UND DYNASTIE: Kapitel 7 ist die theologische Mitte und eine Angel der ganzen Bibel. David will Gott ein Haus bauen; Gott will ihm eines bauen. Die Verheißung eines ewigen Thrones wird zur Wurzel der messianischen Hoffnung.
+DIE EHRLICHKEIT DES BERICHTS: Alte Königsliteratur schmeichelt; dieses Buch erzählt den Ehebruch des Königs, den arrangierten Tod eines treuen Soldaten und sein Versagen als Vater, und es lässt das Urteil des Propheten stehen.
+DIE FOLGEN: Das Schwert soll nicht von Davids Haus weichen. Vergebung wird gewährt (12:13), die Folgen laufen trotzdem.
+ZURÜCKHALTUNG GEGENÜBER DEM GESALBTEN: David nimmt den Thron nicht mit Gewalt; er verschont Saul, beklagt ihn, lässt die Mörder Isch-Boschets hinrichten und den, der sich rühmte, dem König den Rest gegeben zu haben. Die Krone wird empfangen.
+TRAUER: Klagen von großer Schönheit, über Saul und Jonatan, über Abner, und der Ruf um Absalom: mein Sohn, mein Sohn.
+@words
+<em>maschiach</em> · Gesalbter
+<em>qina</em> · Klagelied
+<em>zewi</em> · Gazelle, Zierde
+<em>sefer ha-jaschar</em> · Buch Jaschar
+@people
+David
+Saul
+Jonatan
+Das Gebirge Gilboa
+@source
+Übersetzt aus dem vokalisierten hebräischen masoretischen Text (Ausgabe von Mechon-Mamre). Samuel hat den schwierigsten Text des Alten Testaments: Die masoretischen Handschriften haben mehrere beschädigte oder dunkle Stellen, und die Septuaginta weicht oft ab, manchmal durch die Samuelrollen aus Qumran gestützt. Die Übersetzung folgt dem Masoretentext und VERMERKT wichtige Varianten; wo ein Wort unsicher bleibt, sagt es die Anmerkung.
+@forward
+Der Bund von Kapitel 7, der Thron, der für immer bestehen soll (7:16), wird in der ganzen Schrift zitiert und weitergeführt (Psalm 89; Jesaja 9; Lukas 1:32–33); darum führen die Evangelien Jesus auf David zurück, und darum ist ‚Sohn Davids‘ ein messianischer Titel. Das Band läuft durch das Wort, um das sich das Buch dreht: MASCHIACH, ‚Gesalbter‘, daraus Messias und griechisch Christus. Hier meint es noch einen Mann mit Öl auf dem Haupt, und das Buch zeigt diesen Mann sorgfältig in schwerer Sünde: Die Hoffnung an der Verheißung wächst über ihn hinaus.
+@debates
+QUELLEN UND ENTSTEHUNG: wie Aufstiegs- und Hofgeschichte verbunden wurden. GESCHICHTLICHKEIT: wie viel vom Ausmaß des vereinten Königtums sich fassen lässt; das ‚Haus Davids‘ auf der Inschrift von TEL DAN (9. Jahrhundert) gilt weithin als außerbiblischer Beleg der Dynastie, die Ausdehnung des Reiches aber ist umstritten. TEXT: die genannten Abweichungen. Und die alte literarische Frage, wie wohlwollend das Buch David gelesen haben will, dessen Bild zugleich bewundert und anklagt.

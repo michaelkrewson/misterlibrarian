@@ -1,0 +1,45 @@
+@desc
+Les Juges : la spirale d'un peuple qui oublie et d'un Dieu qui sauve encore. Auteur, date, plan, thèmes et débats, avec les chapitres en français.
+@names
+<span class="bi-heb">שׁוֹפְטִים</span> <span class="bi-tr">Shofetim</span> — « Juges » : mais le <em>shofet</em> hébreu est plus large qu'un juge de tribunal. Il DÉLIVRE autant qu'il tranche : les « juges » du livre sont surtout des sauveurs militaires suscités contre les oppresseurs, et seulement ensuite des arbitres.
+Κριταί (Kritai) — « Juges » : le titre grec et latin, traduction directe de l'hébreu, avec le même rétrécissement vers le tribunal que le mot hébreu n'a pas.
+@tagline
+Ce qui arriva après la conquête : la chute en spirale d'un peuple qui oublie, un Dieu qui le sauve quand même, et un refrain qui clôt le livre : il n'y avait pas de roi en Israël, et chacun faisait ce qui lui semblait bon.
+@canon
+Le deuxième livre des PREMIERS PROPHÈTES (Josué, Juges, Samuel, Rois), la grande histoire de l'entrée dans le pays à sa perte. Dans l'Ancien Testament chrétien, le septième livre. Il fait le pont entre la conquête de Josué et la naissance de la monarchie sous Samuel.
+@genre
+Une histoire racontée comme une THÉOLOGIE DU CYCLE : Israël fait le mal, il est opprimé, il crie, Dieu suscite un libérateur, le pays a du repos, le libérateur meurt, Israël recommence. Le cycle descend en spirale : chaque tour est pire. On y trouve certains des récits les plus vivants, et les plus troublants, de la Bible.
+@author
+Anonyme. La tradition juive ancienne (Talmud) l'attribue à SAMUEL, et le refrain, « il n'y avait pas de roi en Israël », est écrit depuis une époque qui en a un : une main du temps de la monarchie, peut-être ancienne. La critique y voit une partie de l'« histoire deutéronomiste », mise en forme aux VIIe et VIe siècles av. J.-C. autour de récits de héros plus anciens.
+@date
+Les ÉVÉNEMENTS couvrent environ les deux siècles entre la conquête et la monarchie (vers 1380 à 1050 av. J.-C. dans la chronologie traditionnelle), un Israël tribal sans gouvernement central. La RÉDACTION est plus tardive : de l'époque monarchique dans tous les cas, tôt ou bien plus tard selon les vues.
+@place
+Le pays de Canaan, tribu par tribu : la montagne, les vallées, la plaine côtière tenue par les Philistins, la Transjordanie. Le livre est très géographique : désastres et délivrances sont locaux.
+@audience
+Un Israël plus tardif, qui A un roi et lit ce qu'était la vie quand il n'y en avait pas. Le livre est entre autres un plaidoyer sur la direction d'un peuple.
+@structure
+1:1–3:6 | La double introduction : la conquête inachevée (chapitre 1) et son diagnostic (chapitre 2) : une génération se lève qui ne connaît pas Jéhovah, et le cycle commence.
+3:7–16:31 | Les juges eux-mêmes : Otniel, Éhoud et le gros roi, Débora, Barak et Yaël avec son piquet de tente, Gédéon et sa toison, le vœu tragique de Jephté, la longue ruine de Samson. Chaque cycle plus sombre que le précédent.
+17–21 | Le double épilogue : l'idole de Mika et la migration de Dan, l'horreur de Guibéa et la quasi-destruction de Benjamin : deux récits sans aucun juge, qui montrent jusqu'où est allé le mal.
+@themes
+LE CYCLE : péché, servitude, cri, salut, retour au péché, en spirale descendante.
+LA FIDÉLITÉ de Dieu, jusqu'à l'épuisement : il sauve un peuple qui l'oublie sans cesse.
+LE LIBÉRATEUR IMPARFAIT : un assassin gaucher, un paysan hésitant, un homme qui sacrifie sa fille à un vœu téméraire, un colosse coureur de femmes. Dieu agit par des gens très compromis, et le livre ne le cache pas.
+LA TÂCHE INACHEVÉE : les peuples qu'on « n'a pas chassés » deviennent le piège qui entraîne Israël vers leurs dieux.
+LA QUESTION DU ROI : « il n'y avait pas de roi en Israël », ce refrain prépare les livres de Samuel.
+DES FEMMES marquantes : Débora, Yaël, Aksa, la fille de Jephté, Dalila, la concubine du lévite, pour le bien comme pour le pire.
+@words
+<em>cherem</em> · interdit, vouer
+<em>mas</em> · corvée
+<em>chesed</em> · bonté fidèle
+<em>goral</em> · sort
+@people
+Juda
+{moise}
+Jérusalem
+@source
+Traduit du TEXTE MASSORÉTIQUE hébreu (édition de Mechon-Mamre). Les Juges renferment l'un des plus anciens passages de la Bible hébraïque, le CHANT DE DÉBORA (chapitre 5), une poésie archaïque que beaucoup datent près des événements, et un endroit où le texte massorétique est notoirement difficile. Les notes comparent la traduction aux Bibles françaises.
+@forward
+Les Juges sont le long argument que des libérateurs humains imparfaits ne suffisent pas. Chaque juge sauve, et chaque salut ne dure pas. Le Nouveau Testament voit tout ce schéma pointer au-delà de lui-même : Hébreux 11 compte Gédéon, Barak, Samson et Jephté parmi les héros de la foi, avec leurs défauts, eux qui n'ont pas obtenu ce qui était promis, parce que quelque chose de meilleur restait à venir.
+@debates
+L'AUTEUR ET LA DATE, comme pour les autres Premiers Prophètes : l'attribution traditionnelle à Samuel contre une histoire deutéronomiste éditée aux VIIe et VIe siècles ; le refrain sur l'absence de roi est postérieur aux événements dans les deux cas. LA CHRONOLOGIE : les durées additionnées (beaucoup de périodes de 40 ou 80 ans) dépassent l'intervalle entre conquête et monarchie, de sorte que la plupart lisent les juges comme des figures régionales en partie SIMULTANÉES. Et l'ÉTHIQUE : l'interdit, le vœu de Jephté, l'atrocité de Guibéa, que le livre rapporte sans arranger ; il montre l'horreur sans l'approuver, et l'on discute depuis toujours de ce qui est récit et de ce qui est jugement. Ce site expose les lectures et ne tranche pas.

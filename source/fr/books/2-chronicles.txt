@@ -1,0 +1,50 @@
+@desc
+2 Chroniques : le temple de Salomon, la scission et la route vers l'exil, jusqu'au décret de Cyrus. Auteur, date, plan, thèmes et débats.
+@names
+<span class="bi-heb">דִּבְרֵי הַיָּמִים ב</span> <span class="bi-tr">Divrei ha-Yamim Bet</span> — « 2 Chroniques » ; la Bible hébraïque n'en fait qu'un rouleau avec 1 Chroniques, coupé par la Septante pour la longueur. Comme les Chroniques ferment le canon hébreu, les derniers versets de ce livre sont les derniers de la Bible juive.
+Παραλειπομένων Βʹ (Paraleipomenon B) — « des choses omises, livre 2 » : le titre de la Septante, injuste ; « chronique » est le meilleur nom.
+@tagline
+Le temple de Salomon bâti et dédié, puis le royaume scindé et la longue route vers l'exil : les mêmes rois que dans les Rois, jugés sur le même critère, mais racontés à des gens qui rebâtissent et non à des gens qui perdent tout.
+@canon
+La seconde moitié des Chroniques, qui clôt les Écrits et donc la Bible hébraïque. Dans l'Ancien Testament chrétien, il précède Esdras : jointure naturelle, puisque les deux derniers versets sont les deux premiers d'Esdras, le décret de Cyrus.
+@genre
+Une HISTOIRE à thèse, qui couvre le même terrain que 1 Rois 1 à 2 Rois 25, souvent avec les mêmes mots, mais choisit et pèse autrement : neuf chapitres sur Salomon (dont six sur le temple), le royaume du nord presque absent, et beaucoup de place aux rois réformateurs de Juda (Asa, Josaphat, Ézéchias, Josias), aux prêtres, lévites et chantres.
+@author
+Le même « Chroniste » anonyme que 1 Chroniques ; la tradition talmudique nomme Esdras. Des sources nommées, aujourd'hui perdues, sont citées sans cesse : le livre des rois de Juda et d'Israël, les paroles de Samuel, de Nathan, de Gad, de Shemaya, d'Iddo, un commentaire sur le livre des rois.
+@date
+Après l'exil, souvent au IVe siècle av. J.-C. Le livre finit sur le décret de Cyrus (538), et ses soucis sont ceux de la communauté restaurée.
+@place
+Jérusalem, et surtout le temple. Plus de la moitié de la matière sur Salomon porte sur un seul édifice, et les rois réformateurs se mesurent à ce qu'ils en ont fait.
+@audience
+Les exilés revenus : le temple rebâti, pas de roi, et toute raison de demander si les promesses avaient expiré. Les Chroniques répondent en racontant la monarchie comme l'histoire d'une maison de culte plutôt que d'une puissance.
+@structure
+1–9 | SALOMON : Gabaon et le don de sagesse, la lettre à Houram de Tyr, la construction et la dédicace du TEMPLE, la reine de Saba, la richesse et la mort. Sans Bethsabée, sans femmes étrangères, sans cœur partagé.
+10–12 | LA SCISSION : la réponse de Roboam à Sichem, la perte des dix tribus, Shishaq d'Égypte dépouillant le temple.
+13–20 | Abiya, ASA et JOSAPHAT : réformes, confiance en Dieu au combat, prophètes qui interpellent les rois victorieux.
+21–28 | Le déclin : Joram, Achazia, Athalie et le petit Joas caché au temple ; Amatsia ; Ozias frappé d'une maladie de peau pour avoir brûlé l'encens ; Jotham ; Achaz qui ferme les portes.
+29–32 | ÉZÉCHIAS : le temple rouvert, une grande Pâque où les gens du nord sont invités, le siège de Sennakérib.
+33–35 | Manassé, dont seul ce livre raconte la captivité, le repentir et le retour ; Amôn ; JOSIAS, sa réforme et sa Pâque, sa mort à Meguiddo.
+36 | Les quatre derniers rois, le temple brûlé, les soixante-dix ans, puis le décret de Cyrus : « qu'il monte ! »
+@themes
+LE TEMPLE COMME INTRIGUE : l'édifice est le centre de gravité ; les règnes sont notés d'après ce que chaque roi en fait.
+LA RÉTRIBUTION IMMÉDIATE : la maladie d'Ozias expliquée, le repentir de Manassé, la mort de Josias motivée, là où les Rois n'expliquent rien.
+SI MON PEUPLE : 7:14, le verset le plus cité : s'humilier, prier, chercher la face de Dieu et revenir de ses mauvaises voies. C'est le programme de toutes les réformes qui suivent.
+CHERCHER ET TROUVER : <em>darash</em>, « chercher », revient sans cesse comme le verbe de la vraie religion.
+TOUT ISRAËL, ENCORE : le nord est à peine raconté, mais ses gens sont invités à venir adorer au sud.
+UNE FIN INACHEVÉE : la Bible hébraïque se ferme au milieu d'un décret, sur l'ordre de monter bâtir.
+@words
+<em>bamah</em> · haut lieu
+<em>madda</em> · connaissance
+<em>darash</em> · chercher
+<em>kisse</em> · trône
+@people
+Salomon
+Gabaon
+Betsalel
+David
+@source
+Traduit du texte massorétique hébreu vocalisé (édition de Mechon-Mamre). La numérotation : le chapitre 1 hébreu a dix-huit versets là où les Bibles anglaises en ont dix-sept (l'hébreu 1:18 est leur 2:1), et l'écart se prolonge au chapitre 2 ; ces pages suivent la numérotation anglaise, comme la Traduction du monde nouveau. Le parallèle avec Samuel et les Rois permet de voir comment un historien ancien se sentait libre de reformuler : le « cœur qui écoute » de 1 Rois 3 devient ici « la sagesse et la connaissance », dans la même scène.
+@forward
+Les Chroniques ferment la Bible hébraïque sur une phrase inachevée, et le Nouveau Testament s'ouvre sur une généalogie qui suit la lignée tracée ici. Entre les deux, le temple : une maison pour le NOM, dont Salomon dit lui-même qu'elle ne peut contenir Dieu (6:18), et que le Nouveau Testament remplace par un corps, puis par un peuple. L'autre legs du livre est 7:14, sans doute le verset le plus prêché des Chroniques.
+@debates
+La VALEUR HISTORIQUE du livre, longtemps écartée et largement réhabilitée : plusieurs détails propres (les travaux d'eau d'Ézéchias, les constructions d'Ozias, la captivité de Manassé) s'accordent avec l'archéologie et l'Assyrie, et les rouleaux de Samuel à Qumrân ont montré que certains « changements » reflètent un autre texte hébreu. On discute aussi la rétribution immédiate, les NOMBRES, le rapport avec Esdras–Néhémie, et, au chapitre 1, si la tente de la rencontre se trouvait vraiment à Gabaon. Ce site expose et ne tranche pas.
