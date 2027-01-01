@@ -1,0 +1,117 @@
+{
+ "source": {
+  "record": "https://archiv.ub.uni-marburg.de/ubfind/Record/urn:nbn:de:hebis:04-eb2025-0383",
+  "photos": {
+   "0041.jpg": "https://archiv.ub.uni-marburg.de/eb/2025/0383/jpg/def/0041.jpg",
+   "0042.jpg": "https://archiv.ub.uni-marburg.de/eb/2025/0383/jpg/def/0042.jpg",
+   "0043.jpg": "https://archiv.ub.uni-marburg.de/eb/2025/0383/jpg/def/0043.jpg"
+  },
+  "what": "Codex Sinaiticus, photographs by Helen and Kirsopp Lake, Oxford 1911. Public Domain Mark."
+ },
+ "half": 28,
+ "columns": {
+  "4": {
+   "photo": "0041.jpg",
+   "crop": [
+    2780,
+    900,
+    3680,
+    3990
+   ],
+   "ruling": [
+    70,
+    790,
+    205,
+    215,
+    3000,
+    3012
+   ]
+  },
+  "5": {
+   "photo": "0042.jpg",
+   "crop": [
+    960,
+    900,
+    1800,
+    3990
+   ],
+   "ruling": [
+    60,
+    785,
+    130,
+    135,
+    2942,
+    2944
+   ]
+  },
+  "6": {
+   "photo": "0042.jpg",
+   "crop": [
+    1790,
+    900,
+    2630,
+    3990
+   ],
+   "ruling": [
+    55,
+    750,
+    140,
+    145,
+    2944,
+    2942
+   ]
+  },
+  "7": {
+   "photo": "0042.jpg",
+   "crop": [
+    2610,
+    900,
+    3450,
+    3990
+   ],
+   "ruling": [
+    45,
+    765,
+    145,
+    145,
+    2938,
+    2938
+   ]
+  },
+  "8": {
+   "photo": "0042.jpg",
+   "crop": [
+    3420,
+    900,
+    4260,
+    3990
+   ],
+   "ruling": [
+    50,
+    805,
+    145,
+    135,
+    2940,
+    2925
+   ]
+  },
+  "1": {
+   "photo": "0043.jpg",
+   "crop": [
+    370,
+    900,
+    1210,
+    3990
+   ],
+   "ruling": [
+    55,
+    765,
+    95,
+    70,
+    2868,
+    2850
+   ],
+   "next": true
+  }
+ }
+}
