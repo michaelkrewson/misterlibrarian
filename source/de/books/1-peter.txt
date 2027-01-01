@@ -1,0 +1,46 @@
+@desc
+1. Petrus: lebendige Hoffnung im Leiden. Verfasser, Datum, Aufbau, große Themen und offene Fragen.
+@names
+Πέτρου Α (Petrou A) — „Von Petrus, 1“, der erste von zwei Briefen unter dem Namen des Apostels, an die erwählten Fremden in der Zerstreuung Kleinasiens.
+@tagline
+Der große Brief der HOFFNUNG im Leiden: an verstreute, bedrängte Christen, Fremde, neu geboren zu einer lebendigen Hoffnung. Zart und dicht an Altem Testament und Liturgie, lehrt er, ohne Bitterkeit zu leiden.
+@genre
+EIN seelsorgerlicher BRIEF, durchwoben von Zitaten, Anklängen an Jesus und Stücken von Hymnen (3:18-22) und Taufunterweisung. Manche sehen darin eine Taufpredigt in Briefform.
+@canon
+Das EINUNDZWANZIGSTE Buch des Neuen Testaments und anders als der 2. Petrusbrief eines der bestbezeugten, schon von Polykarp zitiert.
+@author
+Nennt PETRUS. ⚠ In der alten Kirche kaum bestritten, heute oft angezweifelt: sehr gutes Griechisch, Abhängigkeit von der Septuaginta, eine vielleicht spätere Verfolgung. Verteidiger verweisen auf SILVANUS, „durch“ den er schrieb (5:12), und auf örtliche Feindschaft. Die Bibliothek nennt beides und stimmt nicht ab.
+@date
+Um 62-64 nach herkömmlicher Sicht, vor Petrus' Tod unter Nero; 80-95 nach der Pseudonymitätsthese.
+@place
+ROM, unter dem Decknamen „Babylon“ (5:13), schon früh so verstanden.
+@audience
+Die „erwählten Fremden“ in fünf Provinzen: Pontus, Galatien, Kappadozien, Asia und Bithynien. Meist Nichtjuden (1:14, 18; 4:3), von ihrer alten Welt abgeschnitten und verleumdet. Der Brief gibt ihnen eine Identität, „ein auserwähltes Geschlecht, eine königliche Priesterschaft“ (2:9), und eine Art zu leiden, indem man Gutes tut.
+@structure
+1:1-2:10 | Neue Geburt und neues Volk: lebendige Hoffnung, „lebendige Steine“.
+2:11-3:12 | Als Fremde leben: Unterordnung, Sklaven, Eheleute, Christi Vorbild.
+3:13-4:19 | Für das Gute leiden: Christi Sieg und die „Geister im Gefängnis“.
+5:1-14 | An die Ältesten und die Herde; der Teufel „wie ein Löwe“; Grüße aus „Babylon“.
+@themes
+HOFFNUNG im Leiden, „eine kleine Zeit“ und läuterndes Feuer.
+FREMDSEIN und IDENTITÄT: ohne Platz in der Welt, mit den Würden Israels.
+CHRISTI VORBILD: Geschmäht schmähte er nicht zurück.
+NEUE GEBURT und HEILIGKEIT.
+LEIDEN, dann HERRLICHKEIT.
+GUTER WANDEL (<em>anastrophē</em>) als beste Verteidigung.
+@words
+<em>parepidēmos</em> · Fremder
+<em>anagennaō</em> · neu gebären
+<em>lytroō</em> · loskaufen
+<em>philadelphia</em> · Bruderliebe
+<em>elpis</em> · Hoffnung
+<em>hagios</em> · heilig
+@people
+Petrus
+Jesus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Eines der gepflegtesten Griechisch des Neuen Testaments, von der Septuaginta geprägt. ⚠ Gerade das steht im Zentrum der Verfasserfrage. Gut erhalten, in Kapitel 1 keine großen Varianten.
+@forward
+Christus ist hier vor allem der LEIDENDE und VERHERRLICHTE: „vor Grundlegung der Welt zuvor erkannt“ (1:20), „makelloses Lamm“ (1:19), Vorbild im Unrecht (2:21-23), der „unsere Sünden an seinem Leib auf das Holz getragen hat“ (2:24). ⚠ 3:18-20 und 4:6, die Predigt an die „Geister im Gefängnis“ und die „den Toten“ verkündete Botschaft, beschäftigen die Ausleger seit Jahrhunderten. Und er ist der kommende „Erzhirte“ (5:4).
+@debates
+VERFASSER und DATUM. Die Art der Bedrängnis. Die „Geister“ und „Toten“: Höllenfahrt, Verkündigung an die gefallenen Engel von 1. Mose 6 oder anderes. Steckt eine Taufliturgie darin? Die Bibliothek berichtet und stimmt nicht ab.

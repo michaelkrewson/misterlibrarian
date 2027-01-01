@@ -1,0 +1,52 @@
+@desc
+2. Timotheus: Paulus' Vermächtnis und die von Gott eingegebene Schrift. Verfasser, Datum, Aufbau und Debatten.
+@names
+Πρὸς Τιμόθεον Β (Pros Timotheon B) — „An Timotheus, 2“, der zweite und letzte Brief, nach herkömmlicher Lesart der letzte des Paulus.
+@tagline
+Paulus' Vermächtnis aus zweiter Haft, frierend und meist verlassen, die Hinrichtung vor Augen: „Ich habe den guten Kampf gekämpft, den Lauf vollendet, den Glauben bewahrt.“ Sein Auftrag: das anvertraute Gut hüten und weitergeben.
+@genre
+EIN BRIEF, kaum ein Handbuch: ein persönlicher Abschiedsauftrag voller Erinnerung und Einsamkeit, mit Namen derer, die gingen und blieben, der Bitte um Mantel und Bücher.
+@canon
+Das SECHZEHNTE Buch des Neuen Testaments, der zweite Pastoralbrief, dem eigenen Zeugnis nach der späteste Brief des Paulus.
+@author
+Nennt PAULUS und steht im Streit um die Pastoralbriefe (siehe 1. Timotheus). ⚠ Er ist aber der Sonderfall: so persönlich, dass auch viele Kritiker darin ECHTE Paulus-Fragmente sehen. Die Bibliothek nennt beide Sichten.
+@date
+Um 66-67, vor der Hinrichtung unter Nero; 90-110 nach der kritischen Mehrheit.
+@place
+Aus dem Gefängnis in ROM (1:16-17; 2:9) an Timotheus in Ephesus.
+@audience
+TIMOTHEUS, das „geliebte Kind“, soll rasch kommen und Markus, Mantel und Bücher bringen. Dahinter Leser, die das Vorbild der gesunden Worte bewahren und zuverlässigen Menschen anvertrauen sollen (2:2).
+@structure
+1:1-18 | Dank und Auftrag: der Glaube von Lois und Eunike; sich nicht schämen; Onesiphorus.
+2:1-13 | Soldat, Wettkämpfer, Bauer.
+2:14-26 | Das Wort recht handhaben; ein sanfter Diener.
+3:1-9 | Schwere Zeiten.
+3:10-17 | „Die ganze Schrift ist von Gott eingegeben.“
+4:1-8 | Der letzte Auftrag und der Kranz der Gerechtigkeit.
+4:9-22 | Letzte Worte, Abschiede und Grüße.
+@themes
+AUSHARREN im Leiden.
+DAS ANVERTRAUTE GUT, unversehrt weitergegeben.
+SICH NICHT SCHÄMEN des Zeugnisses und der Ketten.
+DIE SCHRIFT, „von Gott eingegeben“ (3:16).
+ABSCHIED: „Die Zeit meines Aufbruchs ist gekommen“ (4:6).
+TREUE und ABFALL, mit Namen.
+@words
+<em>parathēkē</em> · anvertrautes Gut
+<em>epiphaneia</em> · Erscheinung
+<em>deilia</em> · Feigheit
+<em>hypotypōsis</em> · Vorbild
+<em>eusebeia</em> · Frömmigkeit
+<em>sōtēr</em> · Retter
+@people
+Paulus
+Timotheus
+Eunike
+Onesiphorus
+Jesus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Kleine Varianten. ⚠ Der einflussreichste Vers, 3:16, hängt am Platz des zu ergänzenden Verbs: „Die ganze Schrift ist von Gott eingegeben und nützlich“ (meist) oder „Jede von Gott eingegebene Schrift ist auch nützlich“ (grammatisch mögliche Minderheit).
+@forward
+Christus hat „den Tod zunichtegemacht und Leben und Unvergänglichkeit ans Licht gebracht“ (1:10); er ist „aus den Toten auferweckt, aus dem Samen Davids“ (2:8) und der Richter „der Lebenden und Toten“ (4:1). Das zuverlässige Wort in 2:11-13 gründet das Ausharren auf seine Treue: „er bleibt treu“.
+@debates
+Die VERFASSERSCHAFT samt Fragmentthese. Die Lesart von 3:16. Betet 1:18 für einen schon Verstorbenen? Die zweite Haft, von der die Apostelgeschichte schweigt. Die Bibliothek berichtet und stimmt nicht ab.

@@ -428,6 +428,7 @@
   function onClick(e) {
     var s = window.getSelection();
     if (e.defaultPrevented || (s && !s.isCollapsed) || document.documentElement.classList.contains("agv-on")) return;
+    if (document.body.classList.contains("hide-heb")) return;   // the original is hidden: plain reading
     if (e.target.closest("a, button, input, textarea, mark.v-w, .v-pop, .v-menu, .ms-panel") || document.querySelector(".v-pop, .v-menu:not([hidden])")) return;
     var line = e.target.closest(SEL.h + ", .eng, .esp"), vrs = line && line.closest(".vrs[id]");
     if (!vrs || !verseData(vrs)) return;
@@ -447,7 +448,10 @@
       ".ms-on .vrs .heb,.ms-on .vrs .grk,.ms-on .vrs .eng,.ms-on .vrs .esp{cursor:pointer;-webkit-tap-highlight-color:transparent}" +
       ".ms-hint{margin:2px 4px 10px;font-size:13px;color:var(--muted)}" +
       "body.ms-open .mt-app-bar{display:none}" +        // the app card would cover the manuscript picture
-      ".ms-open-btn{margin-top:7px;font:inherit;font-size:12px;color:var(--muted);background:none;border:1px solid var(--border);border-radius:999px;padding:4px 11px;cursor:pointer}" +
+      ".ms-open-row{display:flex;justify-content:" + (ORIG.dir === "rtl" ? "flex-end" : "flex-start") + ";margin:3px 0 7px;-webkit-user-select:none;user-select:none}" +
+      "body.hide-heb .ms-open-row,body.hide-heb .ms-hint{display:none}" +
+      "body.hide-heb .ms-on .vrs .eng,body.hide-heb .ms-on .vrs .esp{cursor:auto}" +
+      ".ms-open-btn{min-height:32px;font:inherit;font-size:12px;color:var(--muted);background:none;border:1px solid var(--border);border-radius:999px;padding:4px 11px;cursor:pointer}" +
       ".ms-open-btn:hover,.ms-btn:hover{color:var(--text);border-color:var(--gold)}" +
       ".ms-panel{position:fixed;z-index:55;box-sizing:border-box;overflow-y:auto;overscroll-behavior:contain;background:var(--bg1);color:var(--text);border:1px solid var(--border);padding:0 16px 16px;top:12px;bottom:12px;right:12px;width:420px;border-radius:14px;box-shadow:0 10px 36px rgba(0,0,0,.35)}" +
       ".ms-head{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;background:var(--bg1);padding:8px 0 6px}" +
@@ -503,8 +507,18 @@
       var b = el("button", "ms-open-btn", T.open);
       b.type = "button";
       b.addEventListener("click", function () { show(vrs, [], null, null); });
-      (vrs.querySelector(".vbody") || vrs).appendChild(b);
+      // Directly under the original line, above the translation; outside the line itself, so that
+      // Listen, copy and share (which read only the line) never take its words.
+      var row = el("div", "ms-open-row"), orig = vrs.querySelector("." + ORIG.line);
+      row.dir = "ltr";
+      row.appendChild(b);
+      if (orig) orig.parentNode.insertBefore(row, orig.nextSibling);
+      else (vrs.querySelector(".vbody") || vrs).appendChild(row);
     });
+    // Hiding the original hides the hint and these buttons (the style below) and shuts an open panel.
+    new MutationObserver(function () {
+      if (panel && document.body.classList.contains("hide-heb")) close();
+    }).observe(document.body, { attributes: true, attributeFilter: ["class"] });
     document.addEventListener("click", onClick);
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
     var wait;

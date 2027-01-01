@@ -1,0 +1,54 @@
+@desc
+1. Korinther: Spaltungen, Skandale, Liebe und Auferstehung. Verfasser, Datum, Aufbau, Themen und offene Fragen.
+@names
+Πρὸς Κορινθίους Α (Pros Korinthious A) — „An die Korinther, 1“. Die spätere Zählung täuscht etwas: Paulus erwähnt in 5:9 einen früheren, verlorenen Brief. Was die Bibel 1. Korinther nennt, ist also mindestens der zweite, und der Briefwechsel umfasste wohl vier Briefe und mehrere Besuche.
+@tagline
+Das praktischste Buch des Neuen Testaments: ein Seelsorger antwortet auf das wirkliche Durcheinander einer Gemeinde (Parteien, Prozess, Skandal, Götzenfleisch, Sexualität, Geld, Gottesdienst), und mitten darin das Kapitel von der Liebe und der älteste schriftliche Bericht vom letzten Mahl.
+@genre
+EIN BRIEF, sehr sichtbar: Er antwortet auf mündliche Nachrichten (von Chloes Leuten, 1:11) und auf schriftliche Fragen, daher die Anfänge mit „Was nun … betrifft“ (7:1, 8:1, 12:1, 16:1). Man hört eine Seite eines Gesprächs und muss die Fragen aus den Antworten erschließen.
+@canon
+Das SIEBTE Buch des Neuen Testaments und der zweitlängste Paulusbrief. Seine Wirkung reicht weit über die Alltagsfragen: Kapitel 13 wird bei Hochzeiten gelesen, 11 bewahrt den ältesten Bericht vom Herrenmahl, 15 die älteste Formel von der Auferstehung, die Paulus „empfangen“ hat, also älter als der Brief.
+@author
+PAULUS, unbestritten, mit SOSTHENES in der ersten Zeile, vielleicht dem in Korinth geschlagenen Synagogenvorsteher (Apostelgeschichte 18:17). In 16:21 schreibt Paulus den Gruß eigenhändig: Das Übrige wurde diktiert.
+@date
+Um 54-55, aus Ephesus („Ich werde bis Pfingsten in Ephesus bleiben“, 16:8). ⚠ Er hängt am festesten Datum der neutestamentlichen Chronologie: Eine Inschrift aus Delphi legt das Prokonsulat GALLIOS, vor den Paulus in Korinth geschleppt wurde (Apostelgeschichte 18:12-17), auf 51-52 fest.
+@place
+EPHESUS.
+@audience
+Die um 50 von Paulus gegründete Gemeinde in einer kaum hundertjährigen römischen Kolonie, großenteils von Freigelassenen bewohnt, reich vom Handel zwischen zwei Häfen. Synagogenvorsteher und Stadtkämmerer saßen mit Sklaven und Tagelöhnern in einem Haus, dessen Speisezimmer vielleicht zwölf fasste, während die anderen im Hof standen. Manche Probleme des Briefes hängen an diesem Grundriss.
+@structure
+1:1-4:21 | Die Parteien („Ich gehöre zu Paulus“): Paulus zerlegt die Weisheit und das Ansehen, um die sie streiten.
+5:1-6:20 | Gemeldete Skandale: eine stolz geduldete Blutschande, Prozesse unter Gläubigen, Verkehr mit Prostituierten.
+7:1-11:1 | Die schriftlichen Fragen: Ehe und Ehelosigkeit; Götzenopferfleisch und die Rechte, auf die Paulus verzichtet.
+11:2-14:40 | Gottesdienst: Kopfbedeckung, Herrenmahl, Geistesgaben, die LIEBE und geordnetes Reden.
+15:1-58 | Die Auferstehung: das älteste erhaltene Bekenntnis und der geistliche Leib.
+16:1-24 | Die Sammlung, Pläne, Grüße und Paulus' eigene Unterschrift.
+@themes
+DAS KREUZ gegen das Ansehen: das Lösungsmittel, das Paulus dann auf jedes Problem anwendet.
+DER LEIB, das Leitbild: die Gemeinde, das Brot, der eigene Leib, die Auferstehung.
+FREIHEIT, von der Liebe begrenzt: Alles ist erlaubt, aber nicht alles baut auf.
+DIE LIEBE als Maß, mitten in den Streit um die Geistesgaben gestellt.
+LEIBLICHE AUFERSTEHUNG gegen eine Gemeinde, die sich schon am Ziel glaubt.
+ORDNUNG: Gott ist nicht ein Gott der Unordnung.
+@words
+<em>ekklēsia</em> · Gemeinde
+<em>schisma</em> · Spaltung
+<em>sophia</em> · Weisheit
+<em>mōria</em> · Torheit
+<em>skandalon</em> · Anstoß
+<em>stauros</em> · Kreuz
+<em>charisma</em> · Gnadengabe
+<em>koinōnia</em> · Gemeinschaft
+<em>kauchaomai</em> · sich rühmen
+@people
+Paulus
+Apollos
+Petrus
+Sosthenes
+Chloe
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Gut bezeugt (P46, um 200). In Vers 2 stellt der älteste Text „geheiligt in Christus Jesus“ vor „die in Korinth ist“, eine Härte, die spätere Abschreiber glätteten. ⚠ Die berühmten Textprobleme kommen später: 14:34-35 (Frauen sollen schweigen) steht in westlichen Handschriften an anderer Stelle, was manche als Zeichen eines Einschubs deuten; und 15:51 schwankt in den Zeugen.
+@forward
+Der Brief hat am wenigsten Erzählung und mit die älteste Überlieferung. Kapitel 1 setzt den Ton: Wir verkünden Christus als Gekreuzigten, Anstoß und Torheit, und dieser ist „Gottes Kraft und Gottes Weisheit“. Kapitel 11 gibt die Worte über Brot und Becher weiter. Kapitel 15 zitiert eine Formel, älter als jedes Evangelium: Christus starb für unsere Sünden, wurde begraben, am dritten Tag auferweckt und erschien Kephas, den Zwölfen, dann mehr als fünfhundert zugleich, von denen die meisten noch leben: eine Einladung, sie zu fragen.
+@debates
+„Ich gehöre zu Christus“ (1:12): vierte Partei oder Erwiderung des Paulus? Wer die „Weisen“ waren. Ist 14:34-35 von Paulus, und wie passt es zu 11:5, wo Frauen beten und prophezeien? Die Taufe „für die Toten“ (15:29), zu der es über dreißig Deutungen ohne Einigkeit gibt. Wie viele Briefe und Besuche es waren. Die Bibliothek berichtet und stimmt nicht ab.

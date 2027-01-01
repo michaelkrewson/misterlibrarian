@@ -1,0 +1,43 @@
+@desc
+2. Johannes: Wahrheit, Liebe und wen man ins Haus lässt. Verfasser, Datum, Aufbau, Themen und Debatten.
+@names
+Ἰωάννου Βʹ (Iōannou B) — „Von Johannes, 2“. Der Brief nennt keinen Namen: Er beginnt mit <em>ho presbyteros</em>, „der Älteste“.
+@tagline
+Ein Papyrusblatt, dreizehn Verse, von einem, der nur „der Älteste“ schreibt, an eine Frau, die niemand sicher bestimmt hat: Wahrheit, Liebe und wer zur Tür herein darf.
+@genre
+Der Form nach ein gewöhnlicher Brief: Absender, Empfänger, Gruß, Hauptteil, Besuchspläne, Grüße. Er passt auf ein Blatt.
+@canon
+Ein „katholischer“ Brief, unter den vier kurzen Schreiben, die die alte Kirche zögernd annahm (Eusebius zählt 2. und 3. Johannes zu den umstrittenen).
+@author
+„Der Älteste“. Dem 1. Johannesbrief und dem Evangelium so nah, dass fast alle denselben Verfasser annehmen. WER: der Apostel oder „JOHANNES DER PRESBYTER“, den Papias (um 130) in einem viel erörterten Satz zu unterscheiden scheint?
+@date
+Um 85-95 nach der Überlieferung.
+@place
+EPHESUS nach der Überlieferung, nah genug für einen Besuch (V. 12).
+@audience
+„Eine auserwählte Herrin und ihre Kinder“: eine Frau mit Familie, eine bildlich angeredete GEMEINDE oder eine Frau namens Kyria oder Eklekte? Die Frage ist alt und offen.
+@structure
+1-3 | Gruß, mit dem Wort „Wahrheit“ mehrfach.
+4-6 | Freude und das alte Gebot: die Liebe.
+7-9 | Die Verführer: „Jesus Christus, im Fleisch kommend“.
+10-11 | Kein Empfang für den, der diese Lehre nicht bringt.
+12-13 | Papier genügt nicht: Er will kommen.
+@themes
+WAHRHEIT und LIEBE untrennbar.
+BLEIBEN statt vorauslaufen.
+Bekenntnis zu Christus IM FLEISCH.
+GASTFREUNDSCHAFT als Unterstützung: Wer einen Wanderprediger aufnahm, finanzierte ihn.
+Die Grenzen des Geschriebenen.
+@words
+<em>agapē</em> · Liebe
+<em>alētheia</em> · Wahrheit
+<em>menō</em> · bleiben
+<em>entolē</em> · Gebot
+@people
+Jesus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Der Brief ist so kurz, dass jede Textfrage sichtbar wird: In V. 8 „was WIR“ oder „IHR“ erarbeitet habt; in V. 12 „unsere“ oder „eure“ Freude (ein Buchstabe). Die Anmerkung nennt die andere Lesart.
+@forward
+Der Prüfstein ist christologisch: „Jesus Christus, im Fleisch kommend“, gegen die Leugnung der Menschwerdung (später Doketismus genannt). In der Lehre bleiben heißt den Vater und den Sohn haben; sie verlassen heißt keinen von beiden haben.
+@debates
+Wer schrieb, wer die Herrin ist und was V. 10-11 verlangen. Der Rahmen sind klar die Wanderlehrer; dennoch wurde der Brief benutzt, Verwandte zu meiden und schlichte Höflichkeit zu verweigern, was sein Zusammenhang nicht deckt. Die Bibliothek legt es dar und stimmt nicht ab.

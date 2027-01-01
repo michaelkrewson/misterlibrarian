@@ -1,0 +1,50 @@
+@desc
+Malachie : le dernier des prophètes et la dispute avec un peuple las. Auteur, date, plan, thèmes et débats.
+@names
+<span class="bi-heb">מַלְאָכִי</span> <span class="bi-tr">Mal'akhi</span> — « mon messager » : le mot ordinaire <em>mal'akh</em> avec le possessif. Il n'est nom de personne nulle part ailleurs : le livre porte-t-il le nom de son prophète ou un titre tiré de 3:1, « Voici, j'envoie mon messager » ?
+Μαλαχίας (Malachias) — la Septante ne le traite pas comme un nom : elle rend la suscription « par la main de SON messager », le plus ancien témoin de la lecture comme titre. Le Targum ajoute au contraire « dont le nom est Esdras le scribe ».
+@tagline
+Le dernier des prophètes : une charge portée à un clergé ennuyé d'une petite province perse, qui discute avec un peuple qui a cessé de nier Dieu pour se mettre à l'interroger.
+@genre
+PROPHÉTIE sous une forme unique dans la Bible : la DISPUTE. Six fois le même mouvement : Dieu affirme, le peuple réplique par une question (« En quoi nous as-tu aimés ? »), Dieu répond. Le résultat ressemble à la transcription d'une querelle, en prose pour l'essentiel.
+@canon
+Douzième et dernier des petits prophètes et, dans l'ordre chrétien de l'Ancien Testament, tout dernier livre avant le Nouveau. Dans la Bible hébraïque les Écrits suivent les Prophètes : c'est l'ordre chrétien qui en fait la dernière voix avant quatre siècles de silence, puis un homme au bord d'un fleuve.
+@author
+Incertain dès le premier verset : un prophète nommé Malachie, ou un livre anonyme intitulé d'après 3:1. Le Talmud (Megillah 15a) garde le débat, avec l'identification à Esdras. Rien d'autre ne nomme l'auteur ni sa famille.
+@date
+Non daté, mais l'indice interne est clair : Juda est une PROVINCE avec un GOUVERNEUR (1:8), le second temple est debout et en service (donc après 515), et les abus attaqués (offrandes tarées, dîme négligée, mariages étrangers, divorces) sont ceux qu'affrontent Esdras et Néhémie. On estime vers 460-430 av. J.-C.
+@place
+Jérusalem et la province de Yehoud, le petit Juda pauvre de l'empire perse. La grande restauration annoncée était venue, et voilà ce qu'elle était : un temple modeste, des prêtres en service, des champs durs et une impression tenace de déception.
+@audience
+Un peuple désabusé, surtout ses PRÊTRES. Ses auditeurs ne sont pas idolâtres (l'exil les en a guéris) mais fatigués : ils font tourner la machine en croyant que cela ne change rien (« Il est vain de servir Dieu », 3:14). Le livre répond au cynisme plutôt qu'à l'apostasie, ce qui le rend moderne.
+@structure
+1:1-5 | « Je vous ai aimés » : la première dispute, répondue depuis les ruines d'Édom.
+1:6–2:9 | Contre les PRÊTRES : bêtes tarées à l'autel, table traitée avec mépris, alliance avec Lévi rompue ; « mon nom est grand parmi les nations ».
+2:10-16 | Contre le PEUPLE : mariage avec la fille d'un dieu étranger, femme de la jeunesse trahie.
+2:17–3:5 | « Où est le Dieu de la justice ? » : le Seigneur viendra soudain à son temple, comme le feu du fondeur.
+3:6-12 | La dîme : apportez-la tout entière et mettez-moi à l'épreuve.
+3:13–4:3 | « Il est vain de servir Dieu » et le livre de souvenir pour ceux qui le craignent.
+4:4-6 | La charge finale : souvenez-vous de la loi de {moise} ; j'envoie ÉLIE avant le jour grand et redoutable.
+@themes
+LA DISPUTE : la question lancée au ciel et répondue depuis le ciel.
+LE MÉPRIS, NON L'INCRÉDULITÉ : le péché n'est pas de nier Dieu mais de le tenir pour LÉGER : l'honneur est un poids (<em>kaved</em>).
+L'ALLIANCE AVEC LÉVI : le vrai prêtre est défini ici aussi pleinement que nulle part (2:6) et mis en face des titulaires.
+LA FIDÉLITÉ DANS LE MARIAGE : le mariage est une alliance dont Dieu est témoin, dans le passage que tout débat sur le divorce a cité.
+LES NATIONS : du lever au coucher du soleil le nom de Dieu est grand parmi elles (1:11), note étonnante dans le dernier livre.
+LE JOUR QUI VIENT : le fondeur, le messager, Élie : le livre finit penché en avant.
+@words
+<em>massa</em> · charge
+<em>bazah</em> · mépriser
+<em>minchah</em> · offrande
+<em>kaved</em> · honorer, peser
+@people
+Malachie
+Édom
+Ésaü
+Lévi
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre). ⚠️ NOTE DE NUMÉROTATION : le Malachie hébreu a TROIS chapitres, non quatre ; ce que les Bibles courantes impriment au chapitre 4 sont les six derniers versets du chapitre 3. Ces pages suivent la numérotation courante (4:1-6 = hébreu 3:19-24). Le texte est par ailleurs simple et bien conservé ; les difficultés sont de mots rares et d'interprétation, avec une exception célèbre : 1:13 figure sur la liste traditionnelle des <em>tiqqounê soferim</em>, passages que les scribes auraient adoucis par révérence.
+@forward
+Aucun livre de l'Ancien Testament ne sert plus directement aux chrétiens dans ses dernières pages. « J'envoie mon messager » (3:1) ouvre l'évangile de Marc, appliqué à Jean le Baptiste (Marc 1:2), et la promesse d'ÉLIE (4:5) est ce à quoi répond {jesus} quand les disciples l'interrogent (Matthieu 17:10-13). Le Seigneur qui viendra soudain à son temple et affinera comme l'argent a été lu du Christ dès les premiers siècles, et l'« offrande pure » de 1:11 est devenue le texte classique des Pères sur l'eucharistie (la Didachè, Justin, Irénée).
+@debates
+D'abord, QUI est Malachie, nom ou titre, et est-il Esdras ? Ensuite 1:2-3, « J'ai aimé Jacob, […] et Ésaü je l'ai haï » : langage d'alliance du choix, ou sens plein ? La citation de Paul (Romains 9:13) garde le débat vivant. Puis 1:11 : l'offrande pure parmi les nations est-elle PRÉSENTE, FUTURE (lue depuis le IIe siècle comme l'eucharistie) ou celle des Juifs dispersés ? Enfin l'unité : les versets sur {moise} et Élie sont-ils la fin de Malachie ou un sceau éditorial sur tous les prophètes ? La bibliothèque expose les positions et ne vote pas.

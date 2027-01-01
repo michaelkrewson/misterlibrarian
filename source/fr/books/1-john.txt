@@ -1,0 +1,46 @@
+@desc
+1 Jean : Dieu est lumière, Dieu est amour. Auteur, date, plan, grands thèmes et questions débattues.
+@names
+Ἰωάννου Αʹ (Iōannou A) — « De Jean, 1 », titre traditionnel. Le livre ne porte ni nom, ni salutation, ni adresse : il s'ouvre sur « ce qui était dès le commencement ».
+@tagline
+La lettre la plus chaleureuse et la plus pénétrante, à peine une lettre : à une assemblée déchirée par le départ de ceux qui niaient que le Christ soit venu en chair, elle répond par un témoignage qui a VU et TOUCHÉ la parole de vie, et par deux des plus grandes phrases de l'Écriture.
+@genre
+Sans aucun cadre épistolaire : un sermon écrit, ou une circulaire, qui avance en spirale autour de quelques thèmes (lumière, amour, vérité, le Fils). Son grec est le plus simple du Nouveau Testament par le vocabulaire.
+@canon
+Épître « catholique », à la différence des deux suivantes l'une des mieux attestées : citée par Polycarpe, rangée par Eusèbe parmi les livres non contestés.
+@author
+Anonyme, mais si proche de l'ÉVANGILE DE JEAN que l'auteur commun est presque unanimement admis. QUI ? L'apôtre Jean, fils de Zébédée, par une forte tradition ; ou « Jean l'Ancien », ou une « école johannique ». La bibliothèque rapporte les positions et ne vote pas.
+@date
+Vers 85-95 selon la tradition, déduit du lien avec l'évangile et du schisme en cours (2:19).
+@place
+ÉPHÈSE, selon une forte tradition ancienne.
+@audience
+Des assemblées johanniques ébranlées par un SCHISME : certains « sont sortis de chez nous » (2:19), niant que Jésus soit le Christ venu en chair et prétendant, semble-t-il, n'avoir pas de péché. La lettre rassure ceux qui sont restés : « pour que vous sachiez que vous avez la vie éternelle » (5:13).
+@structure
+1:1–4 | Prologue : la parole de vie, entendue, vue, touchée.
+1:5–2:17 | Marcher dans la lumière ; le Défenseur ; les commandements.
+2:18–3:24 | Les antichrists et les enfants de Dieu.
+4:1–5:12 | Éprouver les esprits ; « Dieu est amour ».
+5:13–21 | Conclusion et assurance ; « gardez-vous des idoles ».
+@themes
+DIEU EST LUMIÈRE, DIEU EST AMOUR.
+LA COMMUNION et DEMEURER en lui.
+LES CRITÈRES : la juste foi, la conduite, l'amour des frères.
+L'INCARNATION réelle.
+LE PÉCHÉ et la purification, en tension voulue.
+L'ASSURANCE.
+@words
+<em>logos</em> · parole
+<em>koinōnia</em> · communion
+<em>phōs</em> · lumière
+<em>katharizō</em> · purifier
+<em>homologeō</em> · confesser
+<em>agapē</em> · amour
+@people
+{jesus}
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. Vocabulaire très simple, mais difficile à rendre, car la force est dans le rythme. ⚠ En 1:4, les plus anciens témoins lisent « NOTRE joie », beaucoup d'autres « votre ». Le problème célèbre est plus loin : la « comma johannique » (5:7-8), phrase trinitaire absente des anciens manuscrits grecs.
+@forward
+Le Christ est la parole de vie rendue tangible. Contre ceux qui séparent Jésus du Christ, un seul Fils venu « en chair » (4:2), « par l'eau et le sang » (5:6), dont le sang « nous purifie de tout péché » (1:7). Il est le DÉFENSEUR auprès du Père et l'EXPIATION « pour le monde entier » (2:2). « Celui qui a le Fils a la vie » (5:12).
+@debates
+L'AUTEUR, commun aux écrits johanniques. Qui étaient les adversaires (protodocètes, disciples de Cérinthe, gnosticisme naissant). La tension entre 1:8 et 3:9. La comma johannique, entrée dans la tradition latine et la KJV. La bibliothèque rapporte les positions et ne vote pas.
