@@ -1,0 +1,794 @@
+# Matthew 6, Codex Sinaiticus
+
+== 1 4:18-27
+head: ‘Giving’, written over ‘righteousness’ | «Dar», escrito sobre «justicia» | « Don », écrit par-dessus « justice »
+minor: Any other differences in this verse are only spelling. | Las demás diferencias del versículo son solo de ortografía. | Les autres différences du verset ne sont que d’orthographe.
+0 take care|tengan cuidado|gardez vous = 0-1 | 0-1 | 0-1
+1 but|| = - | - | -
+2 your|su|votre = 5 | 5 | 4
+3 righteousness|justicia|justice = 6 | 6 | 5
+4 || = - | - | -
+5 not|no| = 2 | 3 | -
+6 to do|hacer|de pratiquer = 3-4 | 2,4 | 2-3
+7 before|delante|devant = 7 | 7 | 6
+8 the|de los|les = 8 | 8-9 | 7
+9 men|hombres|hommes = 8 | 10 | 8
+10 unto|para|pour = 9 | 11 | 9
+11 the|| = - | - | -
+12 be gazed at|ser contemplados|être regardés = 10-12 | 12-13 | 10-11
+13 by them|por ellos|par eux = 13-14 | 14-15 | 12-13
+14 if|de lo contrario|autrement = 15 | 16-18 | 14
+15 but|| = - | - | -
+16 not|| = - | - | -
+17 indeed|| = - | - | -
+18 reward|recompensa|de récompense = 19 | 21 | 18-19
+19 not|no|n’avez pas = 18 | 19 | 16-17
+20 you have|tienen|vous = 16-17 | 20 | 15
+21 with|con|auprès = 20 | 22 | 20
+22 the|su|de = 21 | 23 | 21-22
+23 Father|Padre|Père = 22 | 24 | 23
+24 your|su|votre = - | - | -
+25 the|que está|qui est = 23-24 | 25-26 | 24-25
+26 in|en|dans = 25 | 27 | 26
+27 the|los|les = 26 | 28 | 27
+28 heavens|cielos|cieux = 27 | 29 | 28
+* 3 ΔΟСΕΙΝ 4:19 430-715 ?
+sg: giving | dar | don
+og: righteousness | justicia | justice
+why: This place has been rewritten. What can be read now is δόσιν, ‘giving’, with faint dots above it. Editors report that the first scribe wrote δικαιοσύνην, ‘righteousness’, as our Greek does, and that a corrector replaced it. This photograph does not show the erased letters. | Este lugar ha sido reescrito. Lo que se lee ahora es δόσιν, «dar», con puntos tenues encima. Los editores informan que el primer escriba puso δικαιοσύνην, «justicia», como nuestro griego, y que un corrector lo sustituyó. Esta foto no muestra las letras borradas. | Cet endroit a été récrit. Ce qu’on lit aujourd’hui est δόσιν, « don », avec de petits points au-dessus. Les éditeurs indiquent que le premier scribe avait écrit δικαιοσύνην, « justice », comme notre grec, et qu’un correcteur l’a remplacé. Cette photo ne montre pas les lettres effacées.
+
+== 2 4:28-40
+head: ‘Amen, amen’ | «De cierto, de cierto» | « Amen, amen »
+0 so|Así que|donc = 0 | 0-1 | 1
+1 when|cuando|quand = 1 | 2 | 0
+2 you give|des|tu fais = 2-3 | 3 | 2-3
+3 alms|limosna|l’aumône = 4 | 4 | 4
+4 not|no|ne = 5-6 | 5 | 5
+5 sound a trumpet|toques trompeta|sonne de la trompette = 7-9 | 6-7 | 6-10
+6 before|delante|devant = 10 | 8 | 11
+7 you|de ti|toi = 11 | 9-10 | 12
+8 as|como|comme = 12 | 11 | 13
+9 the|los|les = 13 | 13 | 15
+10 hypocrites|hipócritas|hypocrites = 14 | 14 | 16
+11 do|hacen|font = 15 | 12 | 14
+12 in|en|dans = 16 | 15 | 17
+13 the|las|les = 17 | 16 | 18
+14 synagogues|sinagogas|synagogues = 18 | 17 | 19
+15 and|y|et = 19 | 18 | 20
+16 in|en|dans = 20 | 19 | 21
+17 the|los|les = 21 | 20 | 22
+18 alleys|callejones|ruelles = 22 | 21 | 23
+19 so that|para|pour = 23-24 | 22 | 24
+20 they may be glorified|ser glorificados|être glorifiés = 25-28 | 23-24 | 25-26
+21 by|por|par = 29 | 25 | 27
+22 the|los|les = - | 26 | 28
+23 men|hombres|hommes = 30 | 27 | 29
+24 Amen|De cierto|Amen = 31 | 28-29 | 30
+25 I tell|digo|je dis = 32-33 | 31 | 31,33-34
+26 you|les|vous = 34 | 30 | 32
+27 they have|tienen|ils ont reçu = 35-36 | 32-33 | 35-37
+28 the|su|leur = - | 34 | 39
+29 reward|recompensa|récompense = 38 | 35 | 40
+30 of them|completa|toute = 37,39-40 | 36 | 38
+* - ΑΜΗΝ 4:38 380-645
+sg: amen | de cierto | amen
+why: The first scribe wrote ἀμήν twice: ‘Amen, amen, I tell you’. Dots over the second one are a corrector’s cancellation. Our Greek has it once. | El primer escriba puso ἀμήν dos veces: «De cierto, de cierto les digo». Los puntos sobre la segunda son una anulación de un corrector. Nuestro griego la tiene una vez. | Le premier scribe a écrit ἀμήν deux fois : « Amen, amen, je vous le dis ». Les points sur le second sont une annulation d’un correcteur. Notre grec ne l’a qu’une fois.
+
+== 3 4:41-45
+0 of you|tú|toi = 1 | 1 | 1
+1 but|Pero|Mais = 0 | 0 | 0
+2 giving|des|tu fais = 2-5 | 2-3 | 2-4
+3 alms|limosna|l’aumône = 6 | 4 | 5
+4 not|no|ne = 7-8 | 5-6 | 10,12
+5 let know|sepa|sache = 12 | 7 | 11
+6 the|| = - | - | -
+7 left hand|mano izquierda|main gauche = 9-11 | 8-10 | 7-9
+8 of you|tu|ta = - | - | 6
+9 what|lo que|ce que = 13 | 11-12 | 13-14
+10 is doing|hace|fait = 17-18 | 13 | 15
+11 the|| = - | - | -
+12 right hand|derecha|droite = 14-16 | 14-15 | 17
+13 of you|tu|ta = - | - | 16
+
+== 4 4:45-48 5:1-3
+head: No ‘the’ before ‘alms’, and ‘may be’ twice | Sin artículo ante «limosna», y «sea» dos veces | Sans article devant « aumône », et « soit » deux fois
+0 so that|para que|pour que = 0-1 | 0-1 | 0-1
+1 may be|sea|reste = 4-5 | 4 | 4
+2 of you|tu|ton = 2 | 2 | 2
+3 the|| = - | - | -
+4 alms|limosna|aumône = 3 | 3 | 3
+5 in|en|dans = 6 | 5 | 5
+6 the|| = - | - | 6
+7 secret|secreto|secret = 7 | 6 | 7
+8 and|y|et = 8 | 7 | 8
+9 the|| = - | - | -
+10 Father|Padre|Père = 10 | 9 | 10
+11 of you|tu|ton = 9 | 8 | 9
+12 who|que|qui = 11 | 10 | 11
+13 sees|ve|voit = 12 | 11 | 12
+14 in|en|dans = 13 | 12 | 13
+15 the|| = - | - | 14
+16 secret|secreto|secret = 14 | 13 | 15
+17 will repay|pagará|rendra = 15-16 | 15 | 17-18
+18 you|te|te = 17 | 14 | 16
+* 3 - 4:46 200-310 ^-14
+og: the (alms) | la (limosna) | l’(aumône)
+why: The line does not have the article ἡ before ‘alms’. The small Η above it was added later. The meaning is the same. | La línea no tiene el artículo ἡ antes de «limosna». La pequeña Η encima se añadió después. El sentido es el mismo. | La ligne n’a pas l’article ἡ devant « aumône ». Le petit Η au-dessus a été ajouté après coup. Le sens est le même.
+* - Η 4:47 235-300
+sg: may be | sea | soit
+why: The first scribe wrote ᾖ, ‘may be’, a second time after ‘alms’. A dot above cancels it. | El primer escriba escribió ᾖ, «sea», una segunda vez después de «limosna». Un punto encima lo anula. | Le premier scribe a écrit ᾖ, « soit », une seconde fois après « aumône ». Un point au-dessus l’annule.
+
+== 5 5:4-16
+head: First written in the singular | Escrito primero en singular | D’abord écrit au singulier
+0 and|Y|Et = 0 | 0 | 0
+1 when|cuando|quand = 1 | 1 | 1
+2 you pray|oren|vous priez = 2-3 | 2 | 2-3
+3 not|no|ne = 6 | 3 | 4
+4 you shall be|serán|soyez pas = 4-5,7 | 4 | 5-6
+5 like|como|comme = 8 | 5 | 7
+6 the|los|les = 9 | 6 | 8
+7 hypocrites|hipócritas|hypocrites = 10 | 7 | 9
+8 for|porque| = 11 | 8 | -
+9 they love|les encanta|ils aiment = 12-13 | 9-12 | 10-11
+10 in|en|dans = 17 | 16 | 14
+11 the|las|les = 18 | 17 | 15
+12 synagogues|sinagogas|synagogues = 19 | 18 | 16
+13 and|y|et = 20 | 19 | 17
+14 on|en| = 21 | 20 | -
+15 the|las|aux = 22 | 21 | 18
+16 corners|esquinas|coins = 23 | 22 | 19
+17 of the|de las|des = 24-25 | 23-24 | 20
+18 broad streets|calles principales|grandes rues = 26-27 | 25-26 | 21-22
+19 standing|de pie|debout = 16 | 14-15 | 13
+20 to pray|orar|prier = 14-15 | 13 | 12
+21 so that|para|pour = 28-29 | 27 | 23
+22 they may appear|aparecer|paraître = 30-32 | 28 | 24
+23 to the|ante los|aux yeux des = 33 | 29-30 | 25-27
+24 men|hombres|hommes = 34 | 31 | 28
+25 Amen|De cierto|Amen = 35 | 32-33 | 29
+26 I tell|digo|je dis = 36-37 | 35 | 30,32-33
+27 you|les|vous = 38 | 34 | 31
+28 they have|tienen|ils ont reçu = 39-40 | 36-37 | 34-36
+29 the|su|leur = - | 38 | 38
+30 reward|recompensa|récompense = 42 | 39 | 39
+31 of them|completa|toute = 41,43-44 | 40 | 37
+* 2+3+4 ΠΡΟСΕΥΧΗ_ΟΥΚ_ΕСΕСΘΕ 5:4 420-780 ~5:5:80-700 ^-14 ?
+sg: when you (one person) pray, you shall not be | cuando ores, no seas | quand tu pries, ne sois pas
+og: when you (all) pray, you shall not be | cuando oren, no serán | quand vous priez, ne soyez pas
+why: The first line ends ΠΡΟСΕΥΧΗ, ‘you (one) pray’; small letters added above make it plural. The word ‘you shall be’ sits over a place that has been rubbed and rewritten. Editors report that the first scribe wrote both in the singular. | La primera escritura termina ΠΡΟСΕΥΧΗ, «ores»; unas letras pequeñas añadidas encima la hacen plural. La palabra «serán» está sobre un lugar raspado y reescrito. Los editores informan que el primer escriba puso las dos en singular. | La première écriture porte ΠΡΟСΕΥΧΗ, « tu pries » ; de petites lettres ajoutées au-dessus en font un pluriel. Le mot « vous serez » est écrit sur un endroit gratté et récrit. Les éditeurs indiquent que le premier scribe avait mis les deux au singulier.
+
+== 6 5:16-25
+0 you|tú|toi = 1 | 1 | 1
+1 but|Pero|Mais = 0 | 0 | 0
+2 when|cuando|quand = 2 | 2 | 2
+3 you pray|ores|tu pries = 3-4 | 3 | 3-4
+4 go|entra|entre = 5 | 4 | 5
+5 into|en|dans = 6 | 5 | 6
+6 the|| = - | - | -
+7 inner room|cuarto interior|chambre la plus retirée = 8-9 | 7-8 | 8-11
+8 of you|tu|ta = 7 | 6 | 7
+9 and|y| = 10 | - | -
+10 having shut|cierra|ferme = 11 | 9 | 12
+11 the|| = - | - | -
+12 door|puerta|porte = 13 | 11 | 14
+13 of you|tu|ta = 12 | 10 | 13
+14 pray|ora|prie = 14-15 | 12-13 | 15-16
+15 to the|a| = 16 | 14 | -
+16 Father|Padre|Père = 18 | 16 | 18
+17 of you|tu|ton = 17 | 15 | 17
+18 the|que está|qui est = 19-20 | 17-18 | 19-20
+19 in|en|dans = 21 | 19 | 21
+20 the|| = - | - | 22
+21 secret|secreto|secret = 22 | 20 | 23
+22 and|y|et = 23 | 21 | 24
+23 the|| = - | - | -
+24 Father|Padre|Père = 25 | 23 | 26
+25 of you|tu|ton = 24 | 22 | 25
+26 who|que|qui = 26 | 24 | 27
+27 sees|ve|voit = 27 | 25 | 28
+28 in|en|dans = 28 | 26 | 29
+29 the|| = - | - | 30
+30 secret|secreto|secret = 29 | 27 | 31
+31 will repay|pagará|rendra = 30-31 | 29 | 33-34
+32 you|te|te = 32 | 28 | 32
+
+== 7 5:26-32
+0 in praying|al orar|En priant = 1-2 | 1-2 | 0-1
+1 but|Y| = 0 | 0 | -
+2 not|no|ne = 3-4 | 3 | 2
+3 babble|parloteen|rabâchez pas = 5-6 | 4 | 3-4
+4 like|como|comme = 7 | 5 | 5
+5 the|los|les = 8 | 6 | 6
+6 Gentiles|gentiles|païens = 9 | 7 | 7
+7 they suppose|creen|s’imaginent = 11-12 | 9 | 9
+8 for|porque|qui = 10 | 8 | 8
+9 that|que|qu’à = 13 | 10 | 10
+10 by|por|force = 14 | 11 | 11
+11 the|| = - | - | -
+12 many words|muchas palabras|de paroles = 16-17 | 13-14 | 12-13
+13 of them|sus| = 15 | 12 | -
+14 they will be heard|serán oídos|ils seront exaucés = 18-21 | 15-16 | 14-16
+
+== 8 5:32-38
+minor: Editors record that a corrector added ὁ θεός, ‘God’, before ‘your Father’; only faint marks of it can be seen at the end of a line. The first writing has the same words as ours. | Las ediciones señalan que un corrector añadió ὁ θεός, «Dios», antes de «su Padre»; al final de una línea solo quedan señales tenues. La primera escritura tiene las mismas palabras que la nuestra. | Les éditions signalent qu’un correcteur a ajouté ὁ θεός, « Dieu », devant « votre Père » ; il n’en reste que de faibles traces au bout d’une ligne. La première écriture a les mêmes mots que la nôtre.
+0 not|no|Ne pas = 1-2 | 2 | 0,4
+1 therefore|Así que|donc = 0 | 0-1 | 3
+2 be like|sean como|ressemblez = 3-4 | 3-4 | 2
+3 them|ellos|leur = 5 | 5 | 1
+4 knows|sabe|sait = 9 | 9 | 8
+5 for|porque|car = 6 | 6 | 5
+6 the|| = - | - | -
+7 Father|Padre|Père = 8 | 8 | 7
+8 your|su|votre = 7 | 7 | 6
+9 of what|lo que|de quoi = 10 | 10-11 | 9-10
+10 need|necesitan|besoin = 12 | 13 | 13
+11 you have|ustedes|vous avez = 11 | 12 | 11-12
+12 before|antes|avant = 13 | 14 | 14
+13 of|de que|que = - | 15-16 | 15
+14 you||vous = 14 | - | 16
+15 ask|se lo pidan|le lui demandiez = 15 | 17-19 | 17-19
+16 him|| = 16 | - | -
+
+== 9 5:39-43
+0 thus|así|ainsi = 2-3 | 2 | 2
+1 therefore|pues|donc = 1 | 1 | 1
+2 pray|Oren|Priez = 0 | 0 | 0
+3 you|| = - | - | -
+4 Father|Padre|Père = 5 | 3 | 4
+5 our|nuestro|Notre = 4 | 4 | 3
+6 who|que estás|qui es = 6-7 | 5-6 | 5-6
+7 in|en|dans = 8 | 7 | 7
+8 the|los|les = 9 | 8 | 8
+9 heavens|cielos|cieux = 10 | 9 | 9
+10 let be sanctified|sea santificado|que soit sanctifié = 11,14-15 | 10-11 | 10,13-14
+11 the|| = - | - | -
+12 name|nombre|nom = 13 | 13 | 12
+13 your|tu|ton = 12 | 12 | 11
+
+== 10 5:44-47
+0 let come|venga|que vienne = 0,3 | 0 | 0,3
+1 the|| = - | - | -
+2 kingdom|reino|royaume = 2 | 2 | 2
+3 your|tu|ton = 1 | 1 | 1
+4 let be done|hágase|que advienne = 4,7-9 | 3 | 4,7
+5 the|| = - | - | -
+6 will|voluntad|volonté = 6 | 5 | 6
+7 your|tu|ta = 5 | 4 | 5
+8 as|como|comme = 10 | 6 | 11
+9 in|en|au = 11 | 7 | 12
+10 heaven|cielo|ciel = 12 | 8-9 | 13
+11 also|así también| = 13-14 | 10-11 | -
+12 on|en|sur = 15 | 12 | 8
+13 earth|tierra|terre = 16 | 13-14 | 9-10
+
+== 11 5:48 6:1-2
+0 the|| = - | - | -
+1 bread|pan|pain = 4 | 3 | 4
+2 of us|nuestro|notre = 3 | 2 | 3
+3 the|para el|pour le = 5-6 | 4-5 | 5-6
+4 coming day|día que viene|jour qui vient = 7-8 | 6-8 | 7-9
+5 give|Danos|Donne = 0 | 0 | 0
+6 us||nous = 1 | - | 1
+7 today|hoy|aujourd’hui = 2 | 1 | 2
+
+== 12 6:3-7
+0 and|y|et = 0 | 0 | 0
+1 forgive|perdónanos|remets = 1 | 1 | 1
+2 us||nous = 2 | - | 2
+3 the|| = - | - | -
+4 debts|deudas|dettes = 4 | 3 | 4
+5 our|nuestras|nos = 3 | 2 | 3
+6 as|como|comme = 5 | 4 | 5
+7 also|también|aussi = 7 | 5 | 7
+8 we|nosotros|nous = 6 | 6 | 6
+9 have forgiven|hemos perdonado|nous les avons remises = 8-9 | 7-8 | 8-11
+10 the|a|à = - | 9 | 12
+11 debtors|deudores|débiteurs = 11 | 11 | 14
+12 our|nuestros|nos = 10 | 10 | 13
+
+== 13 6:7-11
+0 and|y|et = 0 | 0 | 0
+1 not|no|ne pas = 1-2 | 1 | 1,4
+2 bring|lleves|fais entrer = 3 | 3 | 3,5
+3 us|nos|nous = 4 | 2 | 2
+4 into|a|dans = 5 | 4 | 6
+5 testing|la prueba|l’épreuve = 6 | 5-6 | 7
+6 but|sino|mais = 7 | 7 | 8
+7 rescue|líbranos|délivre = 8 | 8 | 9
+8 us||nous = 9 | - | 10
+9 from|del|du = 10 | 9 | 11
+10 the|| = - | - | -
+11 evil one|maligno|Mauvais = 11-13 | 10 | 12
+
+== 14 6:12-16
+0 if|si|si = 1 | 1 | 1
+1 for|Porque|Car = 0 | 0 | 0
+2 you forgive|perdonan|vous pardonnez = 2-3 | 2 | 2-3
+3 the|a los|aux = - | 3-4 | 4
+4 men|hombres|hommes = 4 | 5 | 5
+5 the|| = - | - | -
+6 missteps|pasos en falso|faux pas = 6 | 7-9 | 7-8
+7 their|sus|leurs = 5 | 6 | 6
+8 will forgive|perdonará|pardonnera = 10,12 | 12 | 13
+9 also|también|aussi = 11 | 10 | 14
+10 you|les|vous = 13 | 11,13-14 | 12
+11 the|| = - | - | -
+12 Father|Padre|Père = 9 | 16 | 10
+13 your|su|votre = 7 | 15 | 9
+14 the|| = - | - | -
+15 heavenly|celestial|céleste = 8 | 17 | 11
+
+== 15 6:17-21
+head: ‘The Father will forgive you your missteps’ | «El Padre les perdonará sus pasos en falso» | « Le Père vous pardonnera vos faux pas »
+0 if|si|si = 1 | 1 | 1
+1 but|pero|mais = 0 | 0 | 0
+2 not|no|ne pas = 3-4 | 2 | 3,5
+3 you forgive|perdonan|vous pardonnez = 2,5 | 3 | 2,4
+4 the|a los|aux = - | 4-5 | 6
+5 men|hombres|hommes = 6 | 6 | 7
+6 neither|tampoco|ne pas non plus = 7 | 7 | 10,12-14
+7 the|| = - | - | -
+8 Father|Padre|Père = 10 | 9 | 9
+9 your|su|votre = 9 | 8 | 8
+10 will forgive|les perdonará|pardonnera = 8,11 | 10-11 | 11
+11 the|| = - | - | -
+12 missteps|pasos en falso|faux pas = 13 | 13-15 | 16-17
+13 your|sus|vos = 12 | 12 | 15
+* 9 ΥΜΙΝ 6:19 225-420
+sg: to you | a ustedes | à vous
+og: your | su | votre
+why: The manuscript has ὑμῖν, ‘to you’, where our Greek has ὑμῶν, ‘your’: it reads ‘neither will the Father forgive you’, not ‘your Father’. | El manuscrito tiene ὑμῖν, «a ustedes», donde nuestro griego tiene ὑμῶν, «su»: dice «tampoco el Padre les perdonará», no «su Padre». | Le manuscrit a ὑμῖν, « à vous », là où notre grec a ὑμῶν, « votre » : il dit « le Père ne vous pardonnera pas non plus », et non « votre Père ».
+
+== 16 6:22-32
+head: ‘Their face’, and other small differences | «Su rostro» y otras pequeñas diferencias | « Leur visage » et d’autres petites différences
+0 when|cuando|quand = 1 | 1 | 0
+1 but|Y| = 0 | 0 | -
+2 you fast|ayunen|vous jeûnez = 2-3 | 2 | 1-2
+3 not|no|ne pas = 4-5 | 3 | 3,5
+4 become|se pongan|prenez = 6 | 4-5 | 4
+5 like|como|comme = 9 | 7 | 9
+6 the|los|les = 10 | 8 | 10
+7 hypocrites|hipócritas|hypocrites = 11 | 9 | 11
+8 gloomy|sombríos|un air sombre = 7-8 | 6 | 6-8
+9 they disappear|hacen desaparecer|font disparaître = 13-14,17 | 11-12 | 13-14
+10 for|porque|qui = 12 | 10 | 12
+11 the|| = - | - | -
+12 faces|rostro|visage = 16 | 14 | 16
+13 of them|su|leur = 15 | 13 | 15
+14 so that|para|pour = 18-19 | 15 | 17
+15 they may appear|aparecer|montrer = 20-22 | 16 | 18
+16 to the|ante los|aux = 23 | 17-18 | 19
+17 men|hombres|hommes = 24 | 19 | 20
+18 fasting|como que ayunan|qu’ils jeûnent = 25-26 | 20-22 | 21-22
+19 Amen|De cierto|Amen = 27 | 23-24 | 23
+20 I tell|digo|je dis = 28-29 | 26 | 24,26-27
+21 you|les|vous = 30 | 25 | 25
+22 they have|tienen|ils ont reçu = 31-32 | 27-28 | 28-30
+23 the|su|leur = - | 29 | 32
+24 reward|recompensa|récompense = 34 | 30 | 33
+25 of them|completa|toute = 33,35-36 | 31 | 31
+* - ΚΑΙ 6:22 60-190
+sg: and | y | et
+why: The first scribe began the sentence with καί, ‘and’. Dots above cancel it. Our Greek does not have it. | El primer escriba empezó la frase con καί, «y». Unos puntos encima lo anulan. Nuestro griego no lo tiene. | Le premier scribe a commencé la phrase par καί, « et ». Des points au-dessus l’annulent. Notre grec ne l’a pas.
+* 6 - 6:24 150-235 ^-22
+og: the (hypocrites) | los (hipócritas) | les (hypocrites)
+why: The article οἱ before ‘hypocrites’ is not in the line; the small letters above were added. | El artículo οἱ antes de «hipócritas» no está en la línea; las letras pequeñas encima se añadieron. | L’article οἱ devant « hypocrites » n’est pas dans la ligne ; les petites lettres au-dessus ont été ajoutées.
+* 11+12 ΤΟ_ΠΡΟСΩΠΟΝ 6:26 250-800 ?
+sg: the face | el rostro | le visage
+og: the faces | los rostros | les visages
+why: The first scribe wrote τὸ, ‘the’ in the singular. A small Α above, and a changed ending, make it ‘the faces’, which is our reading. Editors report that the first writing was τὸ πρόσωπον, ‘the face’. | El primer escriba puso τὸ, «el», en singular. Una pequeña Α encima y un final cambiado lo convierten en «los rostros», nuestra lectura. Los editores informan que la primera escritura era τὸ πρόσωπον, «el rostro». | Le premier scribe a écrit τὸ, « le », au singulier. Un petit Α au-dessus et une fin modifiée en font « les visages », notre leçon. Les éditeurs indiquent que la première écriture était τὸ πρόσωπον, « le visage ».
+* - ΓΑΡ 6:30 335-450
+sg: for | pues | car
+why: The line reads ‘Amen, for I tell you’. Dots above cancel the ‘for’. Our Greek does not have it. | La línea dice «De cierto, pues les digo». Unos puntos encima anulan el «pues». Nuestro griego no lo tiene. | La ligne dit « Amen, car je vous le dis ». Des points au-dessus annulent le « car ». Notre grec ne l’a pas.
+
+== 17 6:33-36
+0 you|tú|toi = 1 | 1 | 1
+1 but|Pero|Mais = 0 | 0 | 0
+2 when you fast|cuando ayunes|quand tu jeûnes = 2-4 | 2-3 | 2-4
+3 oil|unge|parfume = 5 | 4 | 5
+4 of you|tu|ta = 6 | 5 | 6
+5 the|| = - | - | -
+6 head|cabeza|tête = 7 | 6 | 7
+7 and|y|et = 8 | 7 | 8
+8 the|| = - | - | -
+9 face|rostro|visage = 11 | 10 | 11
+10 of you|tu|ton = 10 | 9 | 10
+11 wash|lava|lave = 9 | 8 | 9
+
+== 18 6:36-44
+head: No ‘your’ after ‘Father’ in the first writing | Falta «tu» en la primera escritura | « Ton » manque dans la première écriture
+0 so that|para|pour = 0-1 | 0 | 0
+1 not|no|ne pas = 4 | 1 | 1-2
+2 you may appear|aparecer|montrer = 2-3,5 | 2 | 3
+3 to the|ante los|aux = 6 | 3-4 | 4
+4 men|hombres|hommes = 7 | 5 | 5
+5 fasting|como que ayunas|que tu jeûnes = 8-9 | 6-8 | 6-8
+6 but|sino|mais = 10 | 9 | 9
+7 to the|ante|à = 11 | 10 | 10
+8 Father|Padre|Père = 13 | 12 | 12
+9 of you|tu|ton = 12 | 11 | 11
+10 who|que está|qui est = 14-15 | 13-14 | 13-14
+11 in|en| = 16 | 15 | -
+12 the|lo| = - | 16 | -
+13 hidden|oculto|caché = 17 | 17 | 15
+14 and|y|et = 18 | 18 | 16
+15 the|| = - | - | -
+16 Father|Padre|Père = 20 | 20 | 18
+17 of you|tu|ton = 19 | 19 | 17
+18 who|que|qui = 21 | 21 | 19
+19 sees|ve|voit = 22 | 22 | 20
+20 in|en| = 23 | 23 | -
+21 the|lo|ce qui est = - | 24 | 21-23
+22 hidden|oculto|caché = 24 | 25 | 24
+23 will repay|pagará|rendra = 25-26 | 27 | 26-27
+24 you|te|te = 27 | 26 | 25
+* 17 - 6:42 230-345 ^-16
+og: your | tu | ton
+why: The line reads ‘and the Father who sees’. The small ΣΟΥ, ‘your’, above it was added later. | La línea dice «y el Padre que ve». La pequeña ΣΟΥ, «tu», encima se añadió después. | La ligne dit « et le Père qui voit ». Le petit ΣΟΥ, « ton », au-dessus a été ajouté après coup.
+
+== 19 6:44-48 7:1-3
+0 not|No|Ne pas = 0-1 | 0 | 0,3
+1 store up|acumulen|vous amassez = 2-3 | 1 | 1-2
+2 for yourselves|para ustedes| = 4-5 | 3-4 | -
+3 treasures|tesoros|des trésors = 6 | 2 | 4-5
+4 on|en|sur = 7 | 5 | 6
+5 the|la|la = 8 | 6 | 7
+6 earth|tierra|terre = 9 | 7 | 8
+7 where|donde|où = 10 | 8 | 9
+8 moth|polilla|mite = 11 | 9-10 | 10-11
+9 and|y|et = 12 | 11 | 12
+10 devouring|carcoma|rouille = 13 | 12-13 | 13-14
+11 makes disappear|los hacen desaparecer|les font disparaître = 14-16 | 14-16 | 15-17
+12 and|y|et = 17 | 17 | 18
+13 where|donde|où = 18 | 18 | 19
+14 thieves|ladrones|voleurs = 19 | 19-20 | 20-21
+15 dig through|perforan|percent les murs = 20-21 | 21 | 22-24
+16 and|y|et = 22 | 22 | 25
+17 steal|roban|dérobent = 23 | 23 | 26
+
+== 20 7:4-10
+head: ‘And steal’, not ‘nor steal’ | «Y roban», no «ni roban» | « Et dérobent », non « ni ne dérobent »
+0 store up|Acumulen|Amassez = 1-2 | 0 | 0
+1 but|más bien|plutôt = 0 | 1-2 | 2
+2 for yourselves|para ustedes|vous = 3-4 | 4-5 | 1
+3 treasures|tesoros|des trésors = 5 | 3 | 3-4
+4 in|en|dans = 6 | 6 | 5
+5 heaven|cielo|ciel = 7 | 7-8 | 6-7
+6 where|donde|où = 8 | 9 | 8
+7 neither|ni|ni = 9 | 10 | 9
+8 moth|polilla|mite = 10 | 11-12 | 10-11
+9 nor|ni|ni = 11 | 13 | 12
+10 devouring|carcoma|rouille = 12 | 14-15 | 13-14
+11 makes disappear|los hacen desaparecer|les font disparaître = 13-15 | 16-18 | 15-18
+12 and|y|et = 16 | 19 | 19
+13 where|donde|où = 17 | 20 | 20
+14 thieves|ladrones|voleurs = 18 | 21-22 | 21-22
+15 not|no|ne pas = 19-20 | 23 | 23,25
+16 dig through|perforan|percent les murs = 21-22 | 24 | 24,26-27
+17 nor|ni|et ne = 23 | 25 | 28-29
+18 steal|roban|dérobent pas = 24 | 26 | 30-31
+* 17 ΚΑΙ 7:10 290-412
+sg: and | y | et
+og: nor | ni | ni
+why: The line reads καὶ κλέπτουσιν, ‘and steal’, where our Greek has οὐδὲ κλέπτουσιν, ‘nor steal’. | La línea dice καὶ κλέπτουσιν, «y roban», donde nuestro griego dice οὐδὲ κλέπτουσιν, «ni roban». | La ligne dit καὶ κλέπτουσιν, « et dérobent », là où notre grec a οὐδὲ κλέπτουσιν, « ni ne dérobent ».
+
+== 21 7:11-14
+0 where|donde|là où = 1 | 1 | 1-2
+1 for|Porque|Car = 0 | 0 | 0
+2 is|está|est = 4 | 2 | 3
+3 the|| = - | - | -
+4 treasure|tesoro|trésor = 3 | 4 | 5
+5 your|tu|ton = 2 | 3 | 4
+6 there|allí|là = 5 | 5 | 6
+7 will be|estará|sera = 8-9 | 6 | 8
+8 also|también|aussi = 10 | 7 | 7
+9 the|| = - | - | -
+10 heart|corazón|cœur = 7 | 9 | 10
+11 your|tu|ton = 6 | 8 | 9
+
+== 22 7:15-21
+head: No ‘therefore’ | Sin «así que» | Sans « donc »
+0 the|La|La = 0 | 0 | 0
+1 lamp|lámpara|lampe = 1 | 1 | 1
+2 of the|del|du = 2-3 | 2 | 2
+3 body|cuerpo|corps = 4 | 3 | 3
+4 is|es|c’est = 5 | 4 | 4
+5 the|el|l’ = 6 | 5 | 5
+6 eye|ojo|œil = 7 | 6 | -
+7 if|si|Si = 9 | 9 | 6
+8 therefore|Así que|donc = 8 | 7-8 | 7
+9 be|es|est = 12 | 12 | 10
+10 the|| = - | - | -
+11 eye|ojo|œil = 11 | 11 | 9
+12 your|tu|ton = 10 | 10 | 8
+13 undivided|indiviso|sans partage = 13 | 13 | 11-12
+14 whole|todo|tout = 15 | 14 | 13
+15 the|| = - | - | -
+16 body|cuerpo|corps = 16 | 16 | 15
+17 your|tu|ton = 14 | 15 | 14
+18 full of light|lleno de luz|dans la lumière = 19-21 | 18-20 | 17-19
+19 will be|estará|sera = 17-18 | 17 | 16
+* 8 - 7:17 530-700
+og: therefore | pues | donc
+why: The line reads ἐὰν ᾖ, ‘if is’, without οὖν, ‘therefore’. | La línea dice ἐὰν ᾖ, «si es», sin οὖν, «pues». | La ligne dit ἐὰν ᾖ, « si est », sans οὖν, « donc ».
+
+== 23 7:21-29
+head: ‘Is’ comes before ‘your eye’ | «Es» va antes de «tu ojo» | « Est » vient avant « ton œil »
+0 if|si|si = 1 | 1 | 1
+1 but|pero|mais = 0 | 0 | 0
+2 the|| = - | - | -
+3 eye|ojo|œil = 3 | 3 | 3
+4 your|tu|ton = 2 | 2 | 2
+5 evil|malo|mauvais = 5 | 5 | 5
+6 be|es|est = 4 | 4 | 4
+7 whole|todo|tout = 7 | 6 | 6
+8 the|| = - | - | -
+9 body|cuerpo|corps = 8 | 8 | 8
+10 your|tu|ton = 6 | 7 | 7
+11 dark|a oscuras|dans les ténèbres = 11 | 10-11 | 10-12
+12 will be|estará|sera = 9-10 | 9 | 9
+13 if|Si|Si = 12 | 12 | 13
+14 therefore|pues|donc = 13 | 13 | 14
+15 the|la|la = 14 | 14 | 15
+16 light|luz|lumière = 15 | 15 | 16
+17 that|que hay|qui est = - | 16-17 | 17-18
+18 in|en|en = 16 | 18 | 19
+19 you|ti|toi = 17 | 19 | 20
+20 darkness|oscuridad|ténèbres = 19 | 21 | 22
+21 is|es|est = 18 | 20 | 21
+22 the|la|les = 22 | 25 | 26
+23 darkness|oscuridad|ténèbres = 23 | 26 | 27
+24 how great|cuán grande es|combien grandes seront = 20-21 | 22-24 | 23-25
+* 6 Η 7:22 62-135
+sg: is (placed earlier) | sea (colocado antes) | soit (placé avant)
+why: The first scribe put ᾖ, ‘is’, before ‘your eye’. A dot cancels it there, and a small Η after ‘evil’ moves it to where our Greek has it. The meaning is the same. | El primer escriba puso ᾖ antes de «tu ojo». Un punto lo anula allí, y una pequeña Η después de «malo» lo lleva donde lo tiene nuestro griego. El sentido es el mismo. | Le premier scribe a mis ᾖ avant « ton œil ». Un point l’annule à cet endroit et un petit Η après « mauvais » le replace là où notre grec l’a. Le sens est le même.
+
+== 24 7:30-40
+0 no one|Nadie|Personne ne = 0-1 | 0 | 0-1
+1 can|puede|peut = 2 | 1 | 2
+2 two|dos|deux = 7 | 5 | 6
+3 masters|señores|maîtres = 8 | 6 | 7
+4 be a slave|ser esclavo|être l’esclave de = 3-6 | 2-4 | 3-5
+5 either|o|ou = 10 | 8 | 8
+6 for|porque|bien = 9 | 7 | 9
+7 the|al| = - | 10 | -
+8 one|uno|l’un = 15 | 11 | 12
+9 will hate|aborrecerá|il haïra = 11-13 | 9 | 10-11
+10 and|y|et = 16 | 12 | 13
+11 the|al| = 14 | 14 | -
+12 other|otro|l’autre = 18-19 | 15 | 15
+13 will love|amará|aimera = 17 | 13 | 14
+14 or|o|ou bien = 20 | 16 | 16-17
+15 to one|al uno|à l’un = 24-26 | 19-20 | 20-21
+16 will hold|se apegará|il s’attachera = 21-23 | 17-18 | 18-19
+17 and|y|et = 27 | 21 | 22
+18 the|al| = 29 | 23 | -
+19 other|otro|l’autre = 30 | 24 | 24
+20 will despise|despreciará|méprisera = 28 | 22 | 23
+21 not|No|ne pas = 32 | 25 | 26,28
+22 you can|pueden|Vous pouvez = 31 | 26 | 25,27
+23 God|Dios|Dieu = 36 | 30 | 32
+24 be slaves|ser esclavos de|être esclaves de = 33-35 | 27-29 | 29-31
+25 and|y|et = 37-38 | 31-32 | 33-34
+26 Mammon|Mammón|Mamon = 39 | 33 | 35
+
+== 25 7:41-48 8:1-2
+head: No ‘your’ after ‘body’ | Sin «su» después de «cuerpo» | Sans « votre » après « corps »
+0 because of|Por|C’est = 0-1 | 0 | 0
+1 this|eso|pourquoi = 2 | 1 | 1
+2 I say|digo|je dis = 3-4 | 3 | 2,4
+3 to you|les|vous = 5 | 2 | 3
+4 not|no|ne pas = 7 | 4 | 5,8
+5 be anxious|se angustien|vous inquiétez = 6,8-9 | 5-6 | 6-7
+6 for the|por|pour = 10 | 7 | 9
+7 life|vida|vie = 12 | 9 | 11
+8 your|su|votre = 11 | 8 | 10
+9 what|qué|de ce que = 13 | 10 | 12-14
+10 you will eat|comerán|vous mangerez = 14-16 | 11 | 15-16
+11 nor|ni|ni = 17-18 | 12-13 | 17-18
+12 the|| = - | - | -
+13 body|cuerpo|corps = 20 | 15 | 20
+14 your|su|votre = 19 | 14 | 19
+15 what|qué|de quoi = 21 | 16 | 21-22
+16 you will put on|se pondrán|vous le vêtirez = 22-25 | 17-18 | 23-25
+17 not|No|n’est pas = 27 | 19 | 28,30
+18 the|la|La = - | 21 | 26
+19 life|vida|vie = 28 | 22 | 27
+20 more|más|plus = 29 | 23 | 31
+21 is|es|est elle = 26 | 20 | 29
+22 than|que|que = 30 | 24 | 32
+23 food|alimento|nourriture = 31 | 25-26 | 33-34
+24 and|y|et = 32 | 27 | 35
+25 the|el|le = 33 | 28 | 36
+26 body|cuerpo|corps = 34 | 29 | 37
+27 than|más que|plus que = 35-36 | 30-31 | 38-39
+28 clothing|ropa|vêtement = 37 | 32-33 | 40-41
+* 14 - 7:45 470-580
+og: your | su | votre
+why: The line reads ‘for the body what you will put on’. The word ὑμῶν, ‘your’, stands in the margin with a sign showing where it belongs, added later. | La línea dice «ni por el cuerpo qué se pondrán». La palabra ὑμῶν, «su», está en el margen, con una señal que indica su lugar, añadida después. | La ligne dit « ni pour le corps de quoi vous le vêtirez ». Le mot ὑμῶν, « votre », est dans la marge avec un signe indiquant sa place, ajouté après coup.
+
+== 26 8:2-13
+minor: The small τάς, ‘the’, above the line before ‘barns’ was added later; the first writing has the same words as ours. | La pequeña τάς, «los», sobre la línea antes de «graneros» se añadió después; la primera escritura tiene las mismas palabras que la nuestra. | Le petit τάς, « les », au-dessus de la ligne devant « greniers » a été ajouté après coup ; la première écriture a les mêmes mots que la nôtre.
+0 look closely|Miren bien|Regardez bien = 0-1 | 0-1 | 0-1
+1 at|| = 2 | - | -
+2 the|las|les = 3 | 2 | 2
+3 birds|aves|oiseaux = 4 | 3 | 3
+4 of the|del|du = 5-6 | 4 | 4
+5 heaven|cielo|ciel = 7 | 5 | 5
+6 that||ils = 8 | - | 6
+7 not|no|ne = 9-10 | 6 | 7
+8 they sow|siembran|sèment = 11 | 7 | 8
+9 nor|ni|ni = 12 | 8 | 9
+10 reap|siegan|ne moissonnent = 13 | 9 | 10-11
+11 nor|ni|ils = 14 | 10 | 12
+12 gather|recogen|n’amassent rien = 15 | 11 | 13-14
+13 into|en|dans = 16 | 12 | 15
+14 barns|graneros|des greniers = 17 | 13 | 16-17
+15 and|y|et = 18 | 14 | 18
+16 the|| = - | - | -
+17 Father|Padre|Père = 21 | 16 | 20
+18 your|su|votre = 19 | 15 | 19
+19 the|| = - | - | -
+20 heavenly|celestial|céleste = 20 | 17 | 21
+21 feeds|alimenta|nourrit = 22 | 19 | 23
+22 them|las|les = 23 | 18 | 22
+23 not|No|Ne pas = 26 | 20 | 24,27
+24 you|ustedes|vous = 25 | 22 | 26
+25 more|más|plus = 28 | 23 | 28
+26 are worth|valen|valez = 24,27 | 21 | 25
+27 than they|que ellas|qu’eux = 29-30 | 24-25 | 29
+
+== 27 8:13-18
+0 who|quién|qui = 1 | 1 | 1
+1 but|Y|Et = 0 | 0 | 0
+2 of|de|de = 2 | 2 | 2
+3 you|ustedes|vous = 3 | 3 | 3
+4 by being anxious|por mucho que se angustie|à force de s’inquiéter = 4-6 | 4-8 | 4-7
+5 can|puede|peut = 7 | 9 | 8
+6 add|añadir|ajouter = 8 | 10 | 9
+7 to|al|à = 11 | 13 | 13
+8 the||la = - | - | 14
+9 span|tramo|durée = 13-15 | 14-15,17 | 15-16,18
+10 his|su|sa = 12 | 16 | 17
+11 cubit|codo|coudée = 10 | 12 | 12
+12 one|un|une seule = 9 | 11 | 10-11
+
+== 28 8:18-25
+minor: Scholars who studied this place under ultraviolet light report that the first scribe wrote ‘they do not card (wool)’, and that it was rubbed out and replaced with ‘they grow’. This photograph does not show the erased writing. What can be read now has the same words as ours. | Los estudiosos que examinaron este lugar con luz ultravioleta informan que el primer escriba puso «no cardan (lana)», y que se borró y se sustituyó por «crecen». Esta foto no muestra lo borrado. Lo que se lee hoy tiene las mismas palabras que lo nuestro. | Des spécialistes qui ont étudié cet endroit sous lumière ultraviolette rapportent que le premier scribe avait écrit « ils ne cardent pas (la laine) », effacé et remplacé par « ils poussent ». Cette photo ne montre pas l’écriture effacée. Ce qu’on lit aujourd’hui a les mêmes mots que le nôtre.
+0 and|Y|Et = 0 | 0 | 0
+1 about|por|pour = 5 | 1 | 4
+2 clothing|ropa|le vêtement = 6 | 2-3 | 5-6
+3 why|por qué|pourquoi = 1 | 4-5 | 1
+4 you are anxious|se angustian|vous inquiéter = 2-4 | 6-7 | 2-3
+5 study|Estudien|Observez = 7 | 8 | 7
+6 the|los|les = 8 | 9 | 10
+7 lilies|lirios|lis = 9 | 10 | 11
+8 of the|del|des = 10-11 | 11 | 12
+9 field|campo|champs = 12 | 12 | 13
+10 how|cómo|comment = 13 | 13 | 8
+11 they grow|crecen|poussent = 14-15 | 14 | 9
+12 not|no|ne pas = 18 | 15 | 15,17
+13 toil|se fatigan|ils peinent = 16-17,19 | 16-17 | 14,16
+14 nor|ni|et ne = 20 | 18 | 18-19
+15 spin|hilan|filent pas = 21 | 19 | 20-21
+
+== 29 8:26-30
+0 I say|digo|je dis = 1-2 | 2 | 1,3
+1 but|pero|or = 0 | 0 | 0
+2 to you|les|vous = 3 | 1 | 2
+3 that|que|que = 4 | 3 | 4
+4 not even|ni siquiera|pas = 5-6 | 4-5 | 13
+5 Solomon|Salomón|Salomon lui même = 7 | 6 | 5-7
+6 in|en|dans = 8 | 7 | 8
+7 all|toda|toute = 9 | 8 | 9
+8 the|| = - | - | -
+9 glory|gloria|gloire = 11 | 10 | 11
+10 his|su|sa = 10 | 9 | 10
+11 was clothed|se vistió|n’a été vêtu = 12-13 | 11-12 | 12,14-15
+12 like|como|comme = 14 | 13 | 16
+13 one|uno|l’un = 15 | 14 | 17
+14 of these|de ellos|d’eux = 16-17 | 15-16 | 18
+
+== 30 8:31-38
+0 if|si|Si = 1 | 1 | 0
+1 but|Y| = 0 | 0 | -
+2 the|a la| = 5 | 2-3 | -
+3 grass|hierba|l’herbe = 6 | 4 | 4
+4 of the|del|des = 7-8 | 5 | 5
+5 field|campo|champs = 9 | 6 | 6
+6 today|hoy|aujourd’hui = 11 | 8 | 10
+7 being|que está|qui est là = 10 | 7,9 | 7-9
+8 and|y|et = 12 | 10 | 11
+9 tomorrow|mañana|demain = 13 | 11 | 13
+10 into|al|au = - | 14 | 16
+11 oven|horno|four = 16-17 | 15 | 17
+12 thrown|es echada|qui sera jetée = 14-15 | 12-13 | 12,14-15
+13 God|Dios|Dieu = 2 | 16 | 1
+14 |la| = - | 17 | -
+15 thus|así|ainsi = 3 | 19 | 3
+16 clothes|viste|habille = 4 | 18 | 2
+17 not|no|ne pas = 20 | 20 | 18,23
+18 much|mucho|à bien plus forte raison = 21 | 23 | 24-28
+19 more|más| = 22 | 24 | -
+20 you|los vestirá|vous habillera = 18-19,23-24 | 21-22,25-26 | 19-22
+21 little faiths|hombres de poca fe|gens de peu de foi = 25-27 | 27-30 | 29-33
+
+== 31 8:39-43
+0 not|no|Ne pas = 2-3 | 2 | 0,4
+1 therefore|Así que|donc = 0-1 | 0-1 | 3
+2 be anxious|se angustien|vous inquiétez = 4 | 3-4 | 1-2
+3 saying|diciendo|en disant = 5 | 5 | 5-6
+4 what|Qué|Qu’allons = 6 | 6 | 7
+5 shall we eat|comeremos|nous manger = 7-9 | 7 | 8-9
+6 or|o|ou = 10 | 8 | 10
+7 what|Qué|Qu’allons = 11 | 9 | 11
+8 shall we drink|beberemos|nous boire = 12-14 | 10 | 12-13
+9 or|o|ou = 15 | 11 | 14
+10 what|Qué|De quoi = 16 | 12 | 15-16
+11 shall we wear|nos pondremos|allons nous nous vêtir = 17-19 | 13-14 | 17-20
+
+== 32 8:43-48
+head: ‘God your Father’, and no ‘heavenly’ | «Dios su Padre», y sin «celestial» | « Dieu votre Père », sans « céleste »
+0 all|todas|tout = 1 | 1 | 1
+1 for|Porque|Car = 0 | 0 | 0
+2 these|estas cosas|cela = 2-3 | 2-3 | 2
+3 the|las|les = 4 | 6 | 3
+4 nations|naciones|nations = 5 | 7 | 4
+5 chase after|persiguen|recherchent = 6-7 | 4-5 | 5-6
+6 knows|sabe|sait = 12 | 12 | 11
+7 for|y|et = 8 | 8 | 7
+8 the|| = - | - | -
+9 Father|Padre|Père = 11 | 10 | 9
+10 your|su|votre = 9 | 9 | 8
+11 the|| = - | - | -
+12 heavenly|celestial|céleste = 10 | 11 | 10
+13 that|que|que = 13 | 13 | 12
+14 you need|necesitan|vous avez besoin = 14-15 | 14,16 | 13-15
+15 these|las|de = 16 | 15 | 16,18
+16 all|todas|tout = 17 | 17 | 17
+* 0+1+2 ΤΑΥΤΑ_ΓΑΡ_ΠΑΝΤΑ 8:43 535-780 ~8:44:85-505
+sg: these for all | estas pues todas | cela car tout
+og: all for these | todas pues estas | tout car cela
+why: The manuscript puts the words in the order ταῦτα γὰρ πάντα; our Greek has πάντα γὰρ ταῦτα. The meaning is the same. | El manuscrito ordena las palabras ταῦτα γὰρ πάντα; nuestro griego dice πάντα γὰρ ταῦτα. El sentido es el mismo. | Le manuscrit met les mots dans l’ordre ταῦτα γὰρ πάντα ; notre grec a πάντα γὰρ ταῦτα. Le sens est le même.
+* - Ο_ΘС 8:46 440-610
+sg: God | Dios | Dieu
+why: The first scribe wrote ὁ θεὸς ὁ πατὴρ ὑμῶν, ‘God your Father’, with ‘God’ in its short sacred form. Dots above it are a later cancellation. | El primer escriba puso ὁ θεὸς ὁ πατὴρ ὑμῶν, «Dios su Padre», con «Dios» en su forma sagrada abreviada. Los puntos encima son una anulación posterior. | Le premier scribe a écrit ὁ θεὸς ὁ πατὴρ ὑμῶν, « Dieu votre Père », « Dieu » sous sa forme sacrée abrégée. Les points au-dessus sont une annulation postérieure.
+* 11+12 - 8:47 200-440
+og: the heavenly | celestial | céleste
+why: After ‘your’ the line goes straight on to ‘that’: ὁ οὐράνιος, ‘the heavenly’, is not there. | Después de «su» la línea pasa directamente a «que»: ὁ οὐράνιος, «celestial», no está. | Après « votre », la ligne passe directement à « que » : ὁ οὐράνιος, « céleste », n’y est pas.
+
+== 33 1:1-7
+0 seek|Busquen|Cherchez = 1 | 0 | 0
+1 but|| = 0 | - | -
+2 first|primero|d’abord = 2 | 1 | 1
+3 the|el|le = 3 | 2 | 2
+4 kingdom|reino|royaume = 4 | 3 | 3
+5 and|y|et = 5 | 4 | 4
+6 the|| = - | - | -
+7 righteousness|justicia|justice = 7 | 6 | 6
+8 his|su|sa = 6 | 5 | 5
+9 and|y|et = 8 | 7 | 7
+10 these|estas|cela = 10 | 9 | 9
+11 all|todas cosas|tout = 9,11 | 8,10 | 8
+12 will be added|serán añadidas|sera ajouté = 12-14 | 12-13 | 11-12
+13 to you|les|vous = 15-16 | 11 | 10
+
+== 34 1:7-13
+minor: The manuscript writes ἑαυτῆς, the long form of the word our Greek has as αὑτῆς, ‘itself’. The meaning is the same. | El manuscrito escribe ἑαυτῆς, la forma larga de la palabra que nuestro griego tiene como αὑτῆς, «sí mismo». El sentido es el mismo. | Le manuscrit écrit ἑαυτῆς, forme longue du mot que notre grec a sous la forme αὑτῆς, « lui même ». Le sens est le même.
+0 not|no|Ne pas = 2-3 | 2 | 0,4
+1 therefore|Así que|donc = 0-1 | 0-1 | 3
+2 be anxious|se angustien|vous inquiétez = 4 | 3-4 | 1-2
+3 for|por|pour = 5 | 5 | 5
+4 the|el| = - | 6 | -
+5 tomorrow|mañana|demain = 6 | 7 | 6
+6 the|el| = - | 9 | -
+7 for|porque|car = 7 | 8 | 7
+8 tomorrow|mañana|demain = 8 | 10 | 8
+9 will be anxious|se angustiará|s’inquiétera = 9-11 | 11-12 | 9
+10 for itself|por sí mismo|de lui même = 12-13 | 13-15 | 10-12
+11 sufficient|Le basta|suffit = 14,18 | 16-17 | 16
+12 for the|al|À chaque = 15-16 | 18 | 13-14
+13 day|día|jour = 17 | 19 | 15
+14 the|su|sa = 19 | 20 | 17
+15 trouble|dificultad|peine = 21 | 22 | 18
+16 its own|propia| = 20 | 21 | -
