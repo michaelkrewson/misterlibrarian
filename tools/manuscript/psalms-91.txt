@@ -3,6 +3,7 @@
 # (91:12) and one letter that is a judgement call (91:6). Vowel points and accents were not compared.
 # Not checked by a Hebrew specialist.
 == 1 3:2-3 eq
+damage: A reddish stain from the red capital runs down over these lines; every letter can still be read. | Una mancha rojiza de la mayúscula en rojo baja por estas líneas; todas las letras se leen. | Une tache rougeâtre venant de la majuscule rouge descend sur ces lignes ; toutes les lettres restent lisibles.
 0 one who sits|el que se sienta|celui qui habite = 0-3 | 0-3 | 0-2
 1 in the hiding place|en el escondite|dans la retraite = 4-7 | 4-6 | 3-5
 2 Most High|Altísimo|Très-Haut = 8-11 | 7-8 | 6-8
@@ -10,6 +11,7 @@
 4 Almighty|Todopoderoso|Tout-Puissant = 20-21 | 16 | 15-16
 5 will pass the night|pasará la noche|passera la nuit = 12-15 | 9-11 | 9-11
 == 2 3:3-4 eq
+damage: A reddish stain from the red capital runs down over these lines; every letter can still be read. | Una mancha rojiza de la mayúscula en rojo baja por estas líneas; todas las letras se leen. | Une tache rougeâtre venant de la majuscule rouge descend sur ces lignes ; toutes les lettres restent lisibles.
 0 I say|digo|je dis = 0-1 | 0 | 0-1
 1 of Jehovah|de Jehová|de Jéhovah = 2-3 | 1-2 | 2-3
 2 my refuge|mi refugio|mon refuge = 4-5 | 3-4 | 4-5
@@ -26,6 +28,7 @@
 5 from the pestilence|de la peste|de la peste = 10-12 | 10-12 | 10-12
 6 of ruin|de la ruina|de destruction = 13-14 | 13-15 | 13
 == 4 3:5-6 eq
+damage: Faint grey marks lie in the open space of the line; no word of the verse is missing there. | Hay unas marcas grises muy tenues en el espacio libre de la línea; ahí no falta ninguna palabra del versículo. | De pâles marques grises se voient dans l’espace libre de la ligne ; aucun mot du verset n’y manque.
 0 with his pinion|con su plumón|de ses plumes = 0-2 | 0-2 | 0-2
 1 he will cover|cubrirá|il couvrira = 3-5 | 4 | 3,5
 2 you|te|te = 6 | 3 | 4
@@ -44,7 +47,8 @@
 5 that flies|que vuela|qui vole = 12-13 | 10-11 | 12-13
 6 by day|de día|le jour = 14-15 | 12-13 | 14-15
 == 6 3:7-8
-minor: The same letters as ours, with one judgement call: in ‘lays waste’ (ישוד) the last letter has a rounder corner than this scribe’s clearest dalets and looks close to a resh. We read dalet, as ours does. | Las mismas letras que el nuestro, con una duda: en «asola» (ישוד) la última letra tiene la esquina más redonda que los dalet más claros de este escriba y se parece a un resh. Leemos dalet, como el nuestro. | Les mêmes lettres que le nôtre, avec une réserve : dans « ravage » (ישוד), la dernière lettre a l’angle plus arrondi que les dalet les plus nets de ce scribe et ressemble à un resh. Nous lisons dalet, comme le nôtre.
+head: We read the same words as ours; one letter can be read two ways | Leemos las mismas palabras que las nuestras; una letra se puede leer de dos maneras | Nous lisons les mêmes mots que les nôtres ; une lettre peut se lire de deux façons
+minor: In ‘lays waste’ the last letter has a rounder corner than this scribe’s clearest dalets. We read ישוד, as ours does; it could be read ישור, with a resh, which would be a different word. The other letters are the same as ours. | En «asola», la última letra tiene la esquina más redonda que los dalet más claros de este escriba. Leemos ישוד, como el nuestro; podría leerse ישור, con resh, que sería otra palabra. Las demás letras son las mismas que las nuestras. | Dans « ravage », la dernière lettre a l’angle plus arrondi que les dalet les plus nets de ce scribe. Nous lisons ישוד, comme le nôtre ; on pourrait lire ישור, avec un resh, ce qui serait un autre mot. Les autres lettres sont les mêmes que les nôtres.
 0 of the pestilence|la peste|la peste = 0-2 | 0-2 | 0-2
 1 in the dark|en la oscuridad|dans les ténèbres = 5-7 | 5-7 | 5-7
 2 that walks|que anda|qui marche = 3-4 | 3-4 | 3-4
@@ -64,9 +68,9 @@ minor: The same letters as ours, with one judgement call: in ‘lays waste’ (�
 0 only|solo|seulement = 2 | 0 | 0-3
 1 with your eyes|con tus ojos|de tes yeux = 4-6 | 2-4 | 4-6
 2 you will look|mirarás|tu regarderas = 0-1,3 | 1 | 0-3
-3 and the payment|y el pago|et le salaire = 11-12 | 7 | 10-11
+3 and the payment|y el pago|et le salaire = 7,11-12 | 5,7 | 7,10-11
 4 of the wicked|de los malvados|des méchants = 9-10 | 8-10 | 12-13
-5 you will see|verás|tu verras = 7-8 | 5-6 | 7-9
+5 you will see|verás|tu verras = 8 | 6 | 8-9
 == 9 3:10-11 eq
 0 for|porque|car = 0 | 0 | 0
 1 you|tú|toi = 1 | 1 | 1
@@ -93,7 +97,7 @@ minor: The same letters as ours, with one judgement call: in ‘lays waste’ (�
 5 in all|en todos|dans toutes = 11-12 | 11-12 | 14-15
 6 your ways|tus caminos|tes voies = 13-14 | 13-14 | 16-17
 == 12 3:13-14
-head: The manuscript writes ‘you strike’ with one more letter; the sense is the same | El manuscrito escribe «golpees» con una letra más; el sentido es el mismo | Le manuscrit écrit « tu heurtes » avec une lettre de plus ; le sens est le même
+head: The manuscript writes ‘you strike’ with one more letter; the sense is the same | El manuscrito escribe «golpees» con una letra más; el sentido es el mismo | Le manuscrit écrit « heurte » avec une lettre de plus ; le sens est le même
 minor: The other words have the same letters as ours. The vowel points and accents were not compared one by one. | Las demás palabras tienen las mismas letras que las nuestras. Los puntos vocálicos y los acentos no se han comparado uno por uno. | Les autres mots ont les mêmes lettres que les nôtres. Les points-voyelles et les accents n’ont pas été comparés un à un.
 0 on|sobre|sur = 0 | 0 | 3
 1 palms|las palmas|les paumes = 1-2 | 1-5 | 4-5
@@ -103,10 +107,11 @@ minor: The other words have the same letters as ours. The vowel points and accen
 5 against the stone|contra la piedra|contre la pierre = 12-14 | 14-16 | 13-14
 6 your foot|tu pie|ton pied = 10-11 | 12-13 | 9-10
 * 4 תגוף 3:14 775-915
-sg: you strike | golpees | tu heurtes
-og: you strike | golpees | tu heurtes
+sg: you strike | golpees | heurte
+og: you strike | golpees | heurte
 why: The manuscript has an extra letter, vav, carrying the ‘o’ sound with its dot: תגוף where ours has תגף. It is the same word; only the spelling differs. | El manuscrito tiene una letra de más, la vav, que lleva el sonido «o» con su punto: תגוף donde el nuestro tiene תגף. Es la misma palabra; solo cambia la ortografía. | Le manuscrit a une lettre de plus, le vav, qui porte le son « o » avec son point : תגוף là où le nôtre a תגף. C’est le même mot ; seule l’orthographe change.
 == 13 3:14-15 eq
+damage: Faint grey marks lie in the open space of the line; no word of the verse is missing there. | Hay unas marcas grises muy tenues en el espacio libre de la línea; ahí no falta ninguna palabra del versículo. | De pâles marques grises se voient dans l’espace libre de la ligne ; aucun mot du verset n’y manque.
 0 on|sobre|sur = 0 | 0 | 2
 1 lion|león|le lion = 1 | 1 | 3-4
 2 and cobra|y cobra|et le cobra = 2-3 | 2-3 | 5-7
