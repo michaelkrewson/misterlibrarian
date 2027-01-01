@@ -1,0 +1,43 @@
+@desc
+Nahoum : la chute de Ninive, consolation des opprimés. Titre, auteur, date, plan, grands thèmes et débats.
+@names
+<span class="bi-heb">נַחוּם</span> <span class="bi-tr">Nachum</span> — « consolation », de <em>nacham</em>, consoler (la racine de Noé, de Néhémie et de Menahem). ⚠ Le nom est exact, non ironique : trois chapitres de ruine sur un empire s'intitulent « Consolation », parce que la chute de Ninive EST la consolation pour toutes les nations que l'Assyrie avait écrasées.
+Ναούμ (Naoum) — la Septante le garde septième des Douze. ⚠ Sa phrase la plus citée atteint le Nouveau Testament par sa jumelle d'Ésaïe : 1:15, les pieds de celui qui apporte une bonne nouvelle, est presque mot pour mot Ésaïe 52:7, et le verbe hébreu du messager est derrière le grec <em>euangelion</em>, « évangile » (Romains 10:15). Le nom de Nahoum survit peut-être dans Capharnaüm (« village de Nahoum »).
+@tagline
+Le sombre jumeau de Jonas : la même ville, Ninive, un siècle et demi plus tard, et cette fois sans pitié. Un seul oracle soutenu célèbre la chute de l'empire le plus brutal du monde antique, s'ouvre sur un hymne à la colère bâti en alphabet inachevé, et tient que le Dieu lent à la colère est aussi grand en puissance et ne laisse pas le coupable impuni.
+@genre
+ORACLE PROPHÉTIQUE (un <em>massa</em>, une « charge ») en haute poésie : parmi les plus brillantes descriptions de bataille de la Bible (chars qui chargent, épées qui étincellent, monceaux de cadavres aux chapitres 2 et 3). ⚠ Le chapitre 1 s'ouvre sur un ACROSTICHE (versets 2-8) INCOMPLET, qui s'arrête vers la moitié de l'alphabet : texte endommagé, ou alphabet du jugement volontairement inachevé. Nahoum appelle son œuvre un « livre », ce qui la marque peut-être comme écrite d'emblée.
+@canon
+SEPTIÈME des DOUZE dans l'ordre hébreu. Trois chapitres. ⚠ Décalage aux chapitres 1 et 2 : le verset du messager est 2:1 en hébreu et 1:15 dans les Bibles courantes, que ces pages suivent.
+@author
+NAHOUM L'ELQOSHITE, dont on ne connaît que la ville, et ELQOSH ne se situe pas (Galilée, sud de Juda, ou un village près des ruines de Ninive, sans preuve réelle). Contrairement à Amos et Michée, il ne s'intéresse pas aux fautes de Juda : tout son sujet est le jugement d'un empire étranger, ce qui gêne certains lecteurs (prophétie ou nationalisme ?) et réjouit d'autres : la Bible prend le parti de l'écrasé.
+@date
+Vers 663-612 av. J.-C., probablement tard dans cet intervalle. Nahoum parle de la chute de THÈBES (No-Amôn, 3:8), saccagée par l'Assyrie en 663, comme d'un fait passé, et annonce la chute de NINIVE, accomplie par Babyloniens et Mèdes en 612. Il vient un siècle et demi après Jonas.
+@place
+NINIVE, la capitale assyrienne sur le Tigre, seul sujet du livre, vue depuis JUDA, vassal depuis Ézéchias, à qui 1:13 promet que le joug sera brisé. L'horizon atteint aussi THÈBES sur le Nil, miroir du sort de Ninive.
+@audience
+Juda sous la botte assyrienne, qui avait vu détruire le royaume du nord, déporter son peuple et presque prendre Jérusalem, et payé tribut un siècle. Pour eux ce livre n'est pas de la théologie abstraite mais la nouvelle qu'ils priaient d'entendre. Le seul verset de refuge (1:7, « Bon est Jéhovah, une forteresse au jour de la détresse ») leur est adressé ; le reste va à l'oppresseur.
+@structure
+1 | L'HYMNE DE LA COLÈRE ET LE VERDICT : le Dieu qui vient dans la tempête, lent à la colère et grand en puissance ; le verset de refuge ; la sentence : fin totale, joug brisé, tombeau du roi creusé.
+2 | LE SIÈGE DE NINIVE : le messager de bonne nouvelle sur les montagnes (1:15), les boucliers écarlates et les chars, les portes des fleuves ouvertes, la ville pillée, et la raillerie : où est la tanière des lions ?
+3 | MALHEUR À LA VILLE DE SANG : tromperie et rapine, monceaux de morts, la comparaison avec Thèbes (« Vaux-tu mieux que No-Amôn ? ») et un dernier mot au roi d'Assyrie qui finit en question : sur qui ta méchanceté n'a-t-elle pas passé ?
+@themes
+LA JUSTICE DE DIEU SUR L'EMPIRE : la Bible le dit ici le plus nettement : les grandes nations prédatrices répondent devant lui. L'Assyrie avait été sa verge (Ésaïe 10) mais n'en est pas pour autant quitte ; lui qui patiente ne dort pas et ne laisse pas le coupable impuni (1:3).
+LA CONSOLATION, REVERS DE LA RUINE : le nom du livre est sa thèse : pour la victime, la destruction du destructeur est grâce.
+LES DEUX MOITIÉS D'UNE FORMULE : Jonas et Nahoum tiennent ensemble Exode 34:6-7 : l'un en cite la miséricorde comme un reproche, l'autre la justice. C'est le même Dieu.
+L'ACROSTICHE QUI SE ROMPT : l'alphabet inachevé figure un monde ordonné qui se défait.
+LE MESSAGER SUR LES MONTAGNES : le coureur qui annonce que le tyran est mort devient chez Ésaïe et Paul celui qui annonce la venue de Dieu.
+@words
+<em>massa</em> · charge, oracle
+<em>beliyaal</em> · homme de néant
+<em>mevasser</em> · porteur de bonne nouvelle
+@people
+Nahoum
+Ninive
+Elqosh
+@source
+Traduit du texte massorétique hébreu vocalisé (dans l'édition de Mechon-Mamre). ⚠ L'hébreu de Nahoum est superbe et parfois dur : l'acrostiche du chapitre 1 est lâche et endommagé (le verset 10 est l'un des demi-versets les plus épineux des prophètes), et la poésie de bataille des chapitres 2 et 3 abonde en mots rares. La traduction garde le libellé massorétique au lieu de « réparer » l'alphabet et suit la division courante des chapitres.
+@forward
+Nahoum atteint le Nouveau Testament surtout par le verset du messager qu'il partage avec Ésaïe. ⚠ Les pieds de celui qui apporte une BONNE NOUVELLE et publie la PAIX (1:15 = Ésaïe 52:7) fournissent par le grec le mot même d'ÉVANGILE, et Paul les applique aux prédicateurs du Christ (Romains 10:15). Plus largement, Nahoum tient une vérité que garde le Nouveau Testament : la patience de Dieu n'est pas indifférence, et le jugement d'un mal enraciné est une bonne nouvelle pour ses victimes, la note de la chute de « Babylone la grande » (Apocalypse 18). La ruine de l'empire oppresseur rejoint le Magnificat : il a renversé les puissants de leurs trônes.
+@debates
+L'ACROSTICHE : authentique mais abîmé, volontairement incomplet, ou (minorité) pas un acrostiche. LE PROBLÈME MORAL : la joie non voilée devant la ruine de Ninive est-elle justice prophétique ou pur nationalisme ? (On répond que la Bible y prend le parti des victimes, et que 1:7 garde Dieu au centre.) L'UNITÉ : l'hymne du chapitre 1 est-il de Nahoum ou une liturgie plus ancienne ? Et le mystère d'ELQOSH.

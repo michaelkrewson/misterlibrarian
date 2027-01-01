@@ -1,0 +1,46 @@
+@desc
+2 Pierre : les faux enseignants, le jour du Seigneur et la prophétie inspirée. Auteur, date, plan et débats.
+@names
+Πέτρου Β (Petrou B) — « De Pierre, 2 », seconde lettre au nom de l'apôtre et, selon elle-même, son testament.
+@tagline
+Le livre le plus DISPUTÉ du canon : les adieux de Pierre, armant l'Église contre les faux enseignants et les moqueurs. Tout repose sur la Transfiguration VUE, et il donne la parole la plus claire sur l'inspiration : des hommes « portés par l'Esprit saint ».
+@genre
+UNE LETTRE en forme de TESTAMENT, genre des dernières paroles du patriarche (Genèse 49, le Deutéronome). Son long chapitre central, violente polémique, suit de très près Jude.
+@canon
+VINGT-DEUXIÈME livre du Nouveau Testament, et le DERNIER à s'être assuré une place au canon. Origène note les doutes, Eusèbe le range parmi les « discutés ».
+@author
+Se dit PIERRE, « Syméon Pierre » (1:1), témoin de la Transfiguration, appelant Paul « frère bien-aimé » (3:15). ⚠ C'est pourtant l'attribution la plus contestée : grec très différent de 1 Pierre, Jude presque entier absorbé, les lettres de Paul tenues pour Écriture (3:16), les « pères » endormis (3:4). La plupart des modernes la datent de 100-130, sous le nom de Pierre. La bibliothèque expose et ne vote pas.
+@date
+Vers 64-65 selon la tradition ; 100-130 dans l'autre vue, la date la plus tardive proposée pour un livre du Nouveau Testament.
+@place
+ROME selon la tradition ; inconnu autrement.
+@audience
+Des chrétiens en général, menacés de l'intérieur : de FAUX ENSEIGNANTS qui renient le Maître et exploitent l'Église, des MOQUEURS qui demandent « où est la promesse de sa présence ? » (3:4).
+@structure
+1:1–11 | L'appel à grandir : participants de la nature divine, l'échelle des vertus.
+1:12–21 | Le testament : la tente bientôt repliée, la Transfiguration, la prophétie.
+2:1–22 | Les faux enseignants, chapitre parallèle à Jude.
+3:1–18 | Les moqueurs et le jour du Seigneur : un jour comme mille ans, cieux nouveaux et terre nouvelle.
+@themes
+LA VRAIE CONNAISSANCE (<em>epignōsis</em>) contre le savoir creux.
+PARTICIPANTS DE LA NATURE DIVINE (1:4), germe de la doctrine orientale de la divinisation.
+LE TÉMOIN OCULAIRE contre les « fables habilement inventées ».
+L'INSPIRATION de la prophétie (1:21).
+LA VENUE DU SEIGNEUR : le délai est patience de Dieu.
+GRANDIR pour rester ferme.
+@words
+<em>isotimos</em> · de même prix
+<em>epignōsis</em> · connaissance
+<em>aretē</em> · vertu
+<em>phōsphoros</em> · étoile du matin
+<em>eusebeia</em> · piété
+<em>agapē</em> · amour
+@people
+Pierre
+{jesus}
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. Son grec est le plus singulier du Nouveau Testament, fleuri, aux mots rares, très différent de celui de 1 Pierre. ⚠ Cette différence pèse lourd dans le débat. Le chapitre 1 est bien conservé ; il frappe par son vocabulaire moral hellénistique.
+@forward
+Le Christ est appelé Dieu dès le premier verset : « notre Dieu et Sauveur Jésus Christ » (1:1). Sa puissance divine accorde tout pour la vie, sa majesté a été vue sur la montagne, et sa VENUE, raillée, est la grande certitude de la lettre. L'étoile du matin qui se lève dans les cœurs (1:19) se lit de lui.
+@debates
+L'AUTEUR et la DATE, les plus disputés du Nouveau Testament. Le lien avec JUDE : qui a emprunté à qui (la plupart : 2 Pierre). Le sens de « participants de la nature divine ». 1:20 vise-t-il l'origine ou la lecture de la prophétie ? La dissolution cosmique du chapitre 3. La bibliothèque rapporte les positions et ne vote pas.

@@ -1,0 +1,50 @@
+@desc
+Colossiens : la suprématie du Christ, en qui habite toute la plénitude. Auteur, date, plan, thèmes et débats.
+@names
+Πρὸς Κολοσσαεῖς (Pros Kolossaeis) — « Aux Colossiens », assemblée d'une petite ville lainière en déclin de la vallée du Lycus, en Phrygie, éclipsée par Laodicée et Hiérapolis. La moins importante des villes destinataires d'une lettre du Nouveau Testament a reçu l'une des plus hautes paroles jamais écrites sur le Christ.
+@tagline
+Une courte lettre à une ville que Paul n'avait jamais vue, qui répond à une religion de hiérarchies angéliques, de règles alimentaires et de savoir secret par un hymne, sans doute plus ancien que la lettre : toute la plénitude habite en un seul homme, et en lui tout subsiste.
+@genre
+UNE LETTRE polémique, qui traite ses adversaires par l'exposé plutôt que par l'attaque : Paul cite un HYMNE (1:15-20) puis en fait un argument. C'est la jumelle des ÉPHÉSIENS, portée par le même messager.
+@canon
+DOUZIÈME livre du Nouveau Testament, l'une des lettres de la captivité. Colossiens et Philémon s'adressent au même cercle : Onésime, l'esclave de la lettre à Philémon, est nommé en 4:9 parmi les porteurs de celle-ci.
+@author
+PAUL, avec TIMOTHÉE, signant de sa main (4:18). ⚠ L'auteur est DISPUTÉ, moins vivement que pour les Éphésiens : on objecte le style et une christologie jugée plus développée ; les défenseurs répondent que l'hymne cité et le vocabulaire emprunté à l'adversaire expliquent les deux. La bibliothèque rapporte les deux positions.
+@date
+Vers 60-62 si Paul l'écrivit, de Rome. ⚠ Un séisme ravagea la vallée du Lycus vers 60-61 ; si la ville était déjà en ruine, la lettre doit le précéder, ce que certains jugent favorable à une date haute, ou à une détention à Éphèse.
+@place
+Rome, selon l'opinion traditionnelle ; Éphèse et Césarée ont aussi été proposées.
+@audience
+Une assemblée que Paul n'avait JAMAIS VUE (2:1), fondée par ÉPAPHRAS. Un enseignement la pressait, que la lettre ne nomme pas : circoncision, règles d'aliments, fêtes et sabbats, « culte des anges », visions, « ne prends pas, ne goûte pas ». Mélange probable d'observances juives, d'ascèse et de ferveur phrygienne ; on ne le connaît que par la réponse.
+@structure
+1:1–14 | Action de grâces pour une assemblée dont il a seulement entendu parler, et prière.
+1:15–23 | L'HYMNE : image du Dieu invisible, premier-né, réconciliation par le sang de sa croix.
+1:24–2:5 | Le travail de Paul : « Christ en vous, l'espérance de la gloire ».
+2:6–23 | L'argument : contre la philosophie vaine, la dette clouée à la croix, les puissances désarmées, les règles qui sont « une ombre ».
+3:1–4:6 | La vie qui en découle : chercher les choses d'en haut, devoirs domestiques.
+4:7–18 | Salutations, échange de lettres avec LAODICÉE, et « souvenez-vous de mes chaînes ».
+@themes
+LA SUPRÉMATIE du Christ sur la création, les puissances et tout intermédiaire.
+LA PLÉNITUDE (plērōma), mot des adversaires repris pour le Christ (2:9).
+CHRIST EN VOUS : ce qu'ils cherchent est déjà en eux.
+LES PUISSANCES : non niées, mais créées par lui et menées en triomphe.
+L'OMBRE et LE CORPS : fêtes et règles comme ombre (2:17).
+LA MATURITÉ pour TOUT HOMME, mot réservé aux initiés et appliqué à n'importe qui (1:28).
+@words
+<em>prōtotokos</em> · premier-né
+<em>eikōn</em> · image
+<em>plērōma</em> · plénitude
+<em>mystērion</em> · mystère
+<em>apokatallassō</em> · réconcilier
+<em>ekklēsia</em> · assemblée
+@people
+Paul
+Timothée
+Épaphras
+{jesus}
+@source
+Traduit du grec du SBLGNT, édité par Michael W. Holmes. Le texte est sûr : en 1:2, les plus anciens témoins n'ont pas « et du Seigneur Jésus Christ » ; en 1:20, un « par lui » reste entre crochets. Le poids du chapitre tient à deux mots plutôt qu'à deux leçons : prōtotokos (1:15) et plērōma (1:19).
+@forward
+Avec le prologue de Jean, les Colossiens donnent la christologie la plus haute du Nouveau Testament, en hymne : image du Dieu invisible, premier-né de toute création, en qui, par qui et pour qui tout a été fait, tête du corps, premier-né d'entre les morts, en qui toute la plénitude s'est plu à habiter. Le chapitre 2 la resserre : « en lui habite corporellement toute la plénitude de la divinité » (2:9). ⚠ Et cette hauteur est ancrée à dessein : le paragraphe cosmique finit sur une exécution.
+@debates
+L'AUTEUR et le lien avec les Éphésiens. Ce qu'était l'« hérésie » de Colosses. Si prōtotokos (1:15) place le Christ dans la création ou au-dessus d'elle, débat central du IVe siècle, et raison du mot « autres » ajouté par la Traduction du monde nouveau en 1:16-17, qu'aucun manuscrit n'appuie. Jusqu'où va la réconciliation de toutes choses. En quel sens quelque chose « manque aux tribulations du Christ » (1:24). La bibliothèque rapporte les positions et ne vote pas.

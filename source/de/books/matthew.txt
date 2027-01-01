@@ -1,0 +1,52 @@
+@desc
+Matthäus: Jesus, der Messias Israels, „Gott ist mit uns“. Verfasser, Datierung, Aufbau, große Themen und offene Fragen.
+@names
+Κατὰ Μαθθαῖον (Kata Maththaion) — „nach Matthäus“, der überlieferte Titel; das Buch selbst nennt keinen Verfasser. Die Zuschreibung an den Zöllner Matthäus (auch Levi genannt) ist alt und von außen, zuerst bei Papias um 130.
+@tagline
+Das Evangelium, das die alte Kirche AN DEN ANFANG stellte: die Brücke vom Alten zum Neuen Testament, geschrieben, um jüdischen Lesern zu zeigen, dass Jesus der verheißene Messias ist, Sohn Davids und Sohn Abrahams, in dem die ganze Geschichte Israels ihr Ziel findet. Um fünf große Redeblöcke gebaut (die Bergpredigt zuerst) und von einer Verheißung gerahmt: Gott mit uns.
+@genre
+EIN EVANGELIUM, die von Markus eben erst geschaffene theologische Erzählform, hier um große Redesammlungen erweitert. Matthäus ist das am stärksten GEBAUTE der vier: Stammbaum und Kindheit, dann das Wirken um fünf Reden geordnet (jede beendet mit „als Jesus diese Worte beendet hatte“), dann Passion und Auferstehung. Es liest sich wie ein Lehrbuch der Gemeinde und war in den ersten Jahrhunderten das meistgebrauchte Evangelium.
+@canon
+Das ERSTE Buch des Neuen Testaments in allen Listen: ein Urteil über seine Brückenfunktion, nicht über sein Alter. Eines der vier Evangelien und eines der drei SYNOPTIKER (mit Markus und Lukas), die so viel Stoff teilen, dass man sie in Spalten nebeneinanderlegen kann.
+@author
+Nach starker, früher Überlieferung MATTHÄUS (Levi), der Zöllner, den Jesus von seiner Zollstätte rief (9:9), einer der Zwölf. ⚠ Die meisten kritischen Forscher bezweifeln direkte apostolische Verfasserschaft: Das Evangelium scheint Markus zu benutzen (seltsam für einen Augenzeugen), sein Griechisch ist gepflegt und nicht übersetzt, und Papias' Bemerkung über Worte „in hebräischer Mundart“ passt nicht klar auf dieses griechische Buch. Der Apostel oder ein späterer judenchristlicher Autor (oder eine Schule) in seiner Tradition und unter seinem Namen. Die Bibliothek berichtet und stimmt nicht ab.
+@date
+Meist um 80-90, nach Markus und wohl nach dem Fall Jerusalems 70, den manche in 22:7 gespiegelt sehen. Eine Minderheit, die apostolische Verfasserschaft und frühen Markus vertritt, plädiert für die 60er Jahre.
+@place
+Unsicher; ANTIOCHIA in Syrien ist die häufigste Vermutung: eine große gemischte Gemeinde, in der die Gläubigen zuerst „Christen“ hießen (Apostelgeschichte 11:26) und die dieses Evangelium als erste zitiert (Ignatius, um 110). Auch Palästina und Phönizien wurden vorgeschlagen.
+@audience
+Eine JUDENCHRISTLICHE Gemeinde im schmerzlichen Moment der Trennung von der Synagoge. Sie kennt Schrift und jüdischen Brauch (die Matthäus selten erklärt), es wird ständig aus den Propheten argumentiert („damit erfüllt würde“) und scharf mit den Pharisäern gerungen. Und doch endet das Buch mit der Sendung zu „allen Völkern“.
+@structure
+1:1-2:23 | Stammbaum und Kindheit: Sohn Davids und Abrahams, Jungfrauengeburt, Sterndeuter, Flucht nach Ägypten, „Gott ist mit uns“.
+3:1-7:29 | Das Königreich angekündigt: Johannes, Taufe, Versuchung und die BERGPREDIGT (erste Rede).
+8:1-10:42 | Vollmacht und Sendung: neun Wunder, Berufung der Zwölf, Aussendungsrede (zweite).
+11:1-13:58 | Wachsender Widerstand: Fragen und Konflikte, Gleichnisse vom Reich (dritte Rede).
+14:1-18:35 | Die Gemeinde entsteht: Petrusbekenntnis, Verklärung, Rede über Gemeinschaft und Vergebung (vierte).
+19:1-25:46 | Nach Jerusalem: Einzug, Streitgespräche im Tempel, Weherufe über die Pharisäer, Endzeitrede (fünfte).
+26:1-28:20 | Passion und Auferstehung: letztes Mahl, Gethsemane, Kreuz, leeres Grab, Missionsbefehl: „Ich bin bei euch alle Tage“.
+@themes
+ERFÜLLUNG: Matthäus' Kennzeichen: ein Dutzend Mal „damit erfüllt würde“; Jesu Leben als gewollte Vollendung der Schriften Israels.
+JESUS ALS NEUER MOSE und Sohn Davids: ein vom König bedrohtes Kind, aus Ägypten gerufen, Gesetz vom Berg, Lehre in fünf Büchern wie die Tora; dazu der königliche Messias.
+DAS KÖNIGREICH DER HIMMEL: Matthäus' ehrfürchtige Wendung für Gottes Herrschaft, von der Bergpredigt beschrieben, von Gleichnissen erläutert, von der Gemeinde zu verkörpern.
+DIE GEMEINDE (<em>ekklēsia</em>): als einziges Evangelium gebraucht es das Wort (16:18; 18:17) und sorgt sich am meisten um ihr Leben: Zucht, Vergebung, Christus, wo zwei oder drei versammelt sind.
+GERECHTIGKEIT, die die der Pharisäer übertrifft (5:20): tieferer Gehorsam des Herzens statt Religion der Schau.
+GOTT MIT UNS: der Rahmen des Buches: Es beginnt mit Immanuel (1:23) und schließt mit „Ich bin bei euch“ (28:20).
+@words
+<em>genesis</em> · Ursprung, Stammbaum
+<em>Emmanouēl</em> · Gott mit uns
+<em>Iēsous</em> · Jesus
+<em>christos</em> · Messias
+<em>metoikesia</em> · Wegführung
+<em>parthenos</em> · Jungfrau
+@people
+Jesus
+Josef von Nazareth
+Maria
+David
+Abraham
+@source
+Aus dem griechischen Text des SBL Greek New Testament (SBLGNT, Hrsg. Michael W. Holmes) übersetzt. Matthäus' Griechisch ist klar und geordnet, gepflegter als das des Markus und tief vom griechischen Alten Testament geprägt, das es ständig zitiert (meist nach der Septuaginta, wie <em>parthenos</em> in 1:23). ⚠ Kapitel 1 hat zwei erwähnenswerte Textstellen: „Asaf“ und „Amos“ im Stammbaum, wo die ältesten Handschriften diese Namen statt Asa und Amon lesen, hier wie im kritischen Text gedruckt; und das Ende von 1:25, das ein großer Teil der Überlieferung zu „ihren erstgeborenen Sohn“ erweitert (nach Lukas 2:7).
+@forward
+Der Christus des Matthäus ist der MESSIAS Israels und Sohn Davids, dessen Königslinie die erste Seite aufbaut, und schon dort mehr als ein König: „Gott ist mit uns“. Er ist der neue Mose, der vom Berg das Gesetz gibt, die Erfüllung, auf die das ganze Alte Testament zuläuft, der Lehrer mit Vollmacht („nicht wie ihre Schriftgelehrten“) und der Auferstandene, dem „alle Gewalt“ gegeben ist. ⚠ Und er ist gegenwärtig: Das Evangelium, das mit „Gott ist mit uns“ beginnt und mit „Ich bin bei euch“ endet, stellt alles dazwischen unter diese bleibende Gegenwart.
+@debates
+VERFASSER und DATUM, verbunden: der Apostel oder ein späterer judenchristlicher Autor in seiner Tradition; und damit das SYNOPTISCHE PROBLEM, das literarische Verhältnis von Matthäus, Markus und Lukas (Mehrheit: Matthäus benutzt Markus und eine Logienquelle „Q“). Das Verhältnis der beiden KINDHEITSGESCHICHTEN, die unabhängig und schwer zu harmonisieren sind. Und die scharfe Sprache gegen „die Pharisäer“ und „die Juden“ (Kapitel 23; 27:25), deren Missbrauchsgeschichte die Bibliothek offen benennt und die sie in ihren innerjüdischen Rahmen des 1. Jahrhunderts stellt. Keine Abstimmung.
