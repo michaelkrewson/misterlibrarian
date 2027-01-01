@@ -131,7 +131,6 @@ why: The first letter of this short sacred name is heavy and has been gone over.
 29 truth|verdad|vérité = 37 | 33 | 34
 
 == 7 8:37-43
-head: ‘On your behalf’ | «A favor de ustedes» | « Pour vous »
 0 just as|tal como|telle que = 0-1 | 0-1 | 0-1
 1 you learned it|lo aprendieron|vous l’avez apprise = 2-4 | 2-3 | 2-4
 2 from|de|de = 5 | 4 | -
@@ -148,11 +147,7 @@ head: ‘On your behalf’ | «A favor de ustedes» | « Pour vous »
 13 servant|servidor|serviteur = 13,15 | 12 | 15-16
 14 of the|de|du = 16 | 13 | 18
 15 Christ|Cristo|Christ = 17 | 14 | 19
-* 12 ΥΜΩΝ 8:42 225-495
-sg: you | ustedes | vous
-og: us | nosotros | nous
-why: The manuscript has ὑμῶν, ‘of you’, where our Greek has ἡμῶν, ‘of us’: Epaphras serves ‘on your behalf’. | El manuscrito tiene ὑμῶν, «de ustedes», donde nuestro griego tiene ἡμῶν, «de nosotros»: Epafras sirve «a favor de ustedes». | Le manuscrit a ὑμῶν, « de vous », là où notre grec a ἡμῶν, « de nous » : Épaphras est serviteur « pour vous ».
-
+minor: A later hand seems to have reworked the first letter of ‘our’ (ἡμῶν) to make ‘your’ (ὑμῶν); faint remains of the removed stroke can be seen. The first writing appears to be the same as ours. | Una mano posterior parece haber retocado la primera letra de «nosotros» (ἡμῶν) para que diga «ustedes» (ὑμῶν); se ven restos tenues del trazo quitado. La primera escritura parece igual a la nuestra. | Une main postérieure semble avoir retouché la première lettre de « nous » (ἡμῶν) pour en faire « vous » (ὑμῶν) ; on voit de faibles restes du trait effacé. La première écriture semble identique à la nôtre.
 == 8 8:43-46
 0 who|el cual|qui = 0 | 0-1 | 0-1
 1 also|también|aussi = 1 | 2 | 4
@@ -299,7 +294,6 @@ why: The manuscript has θεῷ, ‘God’, before ‘Father’, in its short sa
 9 creation|creación|création = 11 | 10-11 | 10
 
 == 16 1:45-48 2:1-8
-head: ‘And the things on earth’ | «Y las cosas de la tierra» | « Et les choses sur la terre »
 0 because|porque|parce qu’en = 0 | 0 | 0-1
 1 in|en| = 1 | 1 | -
 2 him|él|lui = 2 | 2 | 2
@@ -334,10 +328,7 @@ head: ‘And the things on earth’ | «Y las cosas de la tierra» | « Et les c
 31 for|para|pour = 35 | 39 | 32
 32 him|él|lui = 36 | 40 | 33
 33 have been created|han sido creadas|a été créé = 29-31 | 31-33 | 26-28
-* - ΤΑ 1:47 720-790
-sg: the things | las | les choses
-why: The manuscript repeats τὰ, ‘the things’, before ‘on earth’. Our Greek does not. The meaning is much the same. | El manuscrito repite τὰ, «las cosas», antes de «sobre la tierra». Nuestro griego no. El sentido es casi el mismo. | Le manuscrit répète τὰ, « les choses », avant « sur la terre ». Notre grec non. Le sens est à peu près le même.
-
+minor: The small τὰ, ‘the things’, before ‘on earth’ is squeezed past the edge of the column and appears to be a later addition. Without it the line reads as our Greek. | La pequeña palabra τὰ, «las cosas», antes de «sobre la tierra», está apretada fuera del borde de la columna y parece un añadido posterior. Sin ella, la línea dice lo mismo que nuestro griego. | Le petit τὰ, « les choses », avant « sur la terre », est serré au-delà du bord de la colonne et semble un ajout postérieur. Sans lui, la ligne dit la même chose que notre grec.
 == 17 2:8-11
 0 and|Y|Et = 0 | 0 | 0
 1 he|él|il = 1 | 1 | 1
@@ -503,7 +494,7 @@ minor: A later hand also added τῇ, ‘the’, above the word ‘creation’. 
 * 31 ΚΗΡΥΞ_ΚΑΙ_ΑΠΟСΤΟΛΟС 3:12 375-690 ~3:13:75-520
 sg: herald and apostle | heraldo y apóstol | héraut et apôtre
 og: servant | servidor | serviteur
-why: The first scribe wrote that Paul became a ‘herald and apostle’. A later hand put dots over those words to cancel them and added διάκονος, ‘servant’, in smaller letters running into the margin, which is our reading. | El primer escriba escribió que Pablo llegó a ser «heraldo y apóstol». Una mano posterior puso puntos sobre esas palabras para anularlas y añadió διάκονος, «servidor», en letra más pequeña que se sale al margen: es nuestra lectura. | Le premier scribe a écrit que Paul est devenu « héraut et apôtre ». Une main postérieure a mis des points sur ces mots pour les annuler et ajouté διάκονος, « serviteur », en lettres plus petites qui débordent dans la marge : c’est notre leçon.
+why: The first scribe wrote that Paul became a ‘herald and apostle’. A later hand put dots over those words to cancel them and added διάκονος, ‘servant’, in smaller letters running into the margin, which is our reading. The scribe writes ‘and’ short, as a Κ with a stroke. | El primer escriba escribió que Pablo llegó a ser «heraldo y apóstol». Una mano posterior puso puntos sobre esas palabras para anularlas y añadió διάκονος, «servidor», en letra más pequeña que se sale al margen: es nuestra lectura. El escriba abrevia «y» como una Κ con un trazo. | Le premier scribe a écrit que Paul est devenu « héraut et apôtre ». Une main postérieure a mis des points sur ces mots pour les annuler et ajouté διάκονος, « serviteur », en lettres plus petites qui débordent dans la marge : c’est notre leçon. Le scribe abrège « et » en un Κ avec un trait.
 
 == 24 3:14-22
 head: No ‘for’ before ‘you’ in the line | En la línea falta «por» antes de «ustedes» | « Pour » manque devant « vous » dans la ligne
@@ -536,7 +527,7 @@ head: No ‘for’ before ‘you’ in the line | En la línea falta «por» ant
 26 congregation|congregación|assemblée = 33 | 29 | 26
 * 5 - 3:15 520-630 ^-14
 og: for | por | pour
-why: The line reads ‘in the sufferings of you’, without ὑπὲρ, ‘for’. Small faint writing above the line appears to supply it. | La línea dice «en los padecimientos de ustedes», sin ὑπὲρ, «por». Una escritura pequeña y tenue sobre la línea parece añadirlo. | La ligne dit « dans les souffrances de vous », sans ὑπὲρ, « pour ». Une petite écriture pâle au-dessus de la ligne semble l’ajouter.
+why: The line reads ‘in the sufferings of you’, without ὑπὲρ, ‘for’. There is small faint writing above the line, added later, which this photo does not let us read. | La línea dice «en los padecimientos de ustedes», sin ὑπὲρ, «por». Sobre la línea hay una escritura pequeña y tenue, añadida después, que esta foto no permite leer. | La ligne dit « dans les souffrances de vous », sans ὑπὲρ, « pour ». Au-dessus de la ligne, une petite écriture pâle, ajoutée plus tard, reste illisible sur cette photo.
 
 == 25 3:22-29
 head: ‘I, Paul, became a servant’ | «Yo, Pablo, llegué a ser servidor» | « Moi, Paul, je suis devenu serviteur »
@@ -615,14 +606,13 @@ og: what the riches | cuáles las riquezas | quelles les richesses
 why: The manuscript writes τίς ὁ πλοῦτος, treating πλοῦτος, ‘riches’, as masculine; our Greek has τί τὸ πλοῦτος, neuter. The translation is the same. | El manuscrito escribe τίς ὁ πλοῦτος, tratando πλοῦτος, «riqueza», como masculino; nuestro griego tiene τί τὸ πλοῦτος, neutro. La traducción no cambia. | Le manuscrit écrit τίς ὁ πλοῦτος, traitant πλοῦτος, « richesse », comme masculin ; notre grec a τί τὸ πλοῦτος, au neutre. La traduction ne change pas.
 * 12 - 3:39 500-735
 og: this | este | ce
-why: After ‘mystery’ the line has only τοῦ and then ‘among’, not τούτου, ‘this’. Small faint writing above the end of the line appears to supply it. | Después de «misterio» la línea solo tiene τοῦ y luego «entre», no τούτου, «este». Una escritura pequeña y tenue sobre el final de la línea parece añadirlo. | Après « mystère », la ligne n’a que τοῦ puis « parmi », pas τούτου, « ce ». Une petite écriture pâle au-dessus de la fin de la ligne semble l’ajouter.
+why: After ‘mystery’ the line has only τοῦ and then ‘among’, not τούτου, ‘this’. There is small faint writing above the end of the line which this photo does not let us read. | Después de «misterio» la línea solo tiene τοῦ y luego «entre», no τούτου, «este». Sobre el final de la línea hay una escritura pequeña y tenue que esta foto no permite leer. | Après « mystère », la ligne n’a que τοῦ puis « parmi », pas τούτου, « ce ». Au-dessus de la fin de la ligne, une petite écriture pâle reste illisible sur cette photo.
 * 16 ΟС 3:41 35-130
 sg: who | el cual | qui
 og: which | que | qui
 why: The manuscript has ὅς, ‘who’, where our Greek has ὅ, ‘which’, referring to the mystery: ‘who is Christ in you’. | El manuscrito tiene ὅς, «el cual», donde nuestro griego tiene ὅ, «lo cual», referido al misterio: «el cual es Cristo en ustedes». | Le manuscrit a ὅς, « qui » au masculin, là où notre grec a le neutre ὅ, qui renvoie au mystère : « qui est Christ en vous ».
 
 == 28 3:43-48 4:1-4
-head: ‘In Christ Jesus’ | «En Cristo Jesús» | « En Christ Jésus »
 0 whom|A él|lui = 0 | 0-1 | 0-2
 1 we||nous = 1 | - | 3
 2 announce|anunciamos|annonçons = 2 | 2 | 4
@@ -643,10 +633,7 @@ head: ‘In Christ Jesus’ | «En Cristo Jesús» | « En Christ Jésus »
 17 mature|madura|parfait = 20 | 20 | 20
 18 in|en|en = 21 | 21 | 21
 19 Christ|Cristo|Christ = 22 | 22 | 22
-* - ΙΥ 4:4 215-290
-sg: Jesus | Jesús | Jésus
-why: The manuscript adds Ἰησοῦ, ‘Jesus’, after ‘Christ’, in its short sacred form. Our Greek does not have it. | El manuscrito añade Ἰησοῦ, «Jesús», después de «Cristo», en su forma sagrada abreviada. Nuestro griego no lo tiene. | Le manuscrit ajoute Ἰησοῦ, « Jésus », après « Christ », sous sa forme sacrée abrégée. Notre grec ne l’a pas.
-
+minor: ‘Jesus’ (ΙΥ) after ‘Christ’ at the end of the line is listed by editors as a later corrector’s addition; the first writing has the same words as ours. | «Jesús» (ΙΥ) después de «Cristo», al final de la línea, figura en las ediciones como añadido de un corrector posterior; la primera escritura tiene las mismas palabras que la nuestra. | « Jésus » (ΙΥ) après « Christ », à la fin de la ligne, est donné par les éditeurs comme l’ajout d’un correcteur postérieur ; la première écriture a les mêmes mots que la nôtre.
 == 29 4:5-10
 0 for|Para|C’est pour = 0 | 0 | 0-1
 1 which|esto|cela = 1 | 1 | 2
