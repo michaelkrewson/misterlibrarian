@@ -608,3 +608,4 @@ Added 2026-12-27 from Romans 12:
 | open (English note) | source/mister_translation.html | Exodus 16 note on 16:4 (n16-4) | "a root repeated nine times" / "nine times in eleven verses" | the root occurs eight times (v2, v7 x2, v8 x3, v9, v12) | French note says eight |
 | open (English note) | source/mister_translation.html | Exodus 16 note on 16:4 (n16-4) | "Six centuries later ... a crowd" (John 6) | about fourteen centuries after the exodus | French note says many centuries |
 | open (English note) | source/mister_translation.html | Exodus 17 note n17-1 | lun "fell nine times across last chapter" | it occurs eight times in Exodus 16 | French note says it kept returning |
+| open (English note) | source/mister_translation.html | Exodus 31 note n31-1, bigdei ha-serad (v10) | "occurs only here and twice more in Exodus 39" | it also occurs at 35:19 (31:10, 35:19, 39:1, 39:41) | French note says chapters 35 and 39 |
