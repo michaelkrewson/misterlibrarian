@@ -1,0 +1,52 @@
+@desc
+Römerbrief: Paulus über die Gerechtigkeit Gottes und den Glauben. Verfasser, Datum, Aufbau, Themen und offene Fragen.
+@names
+Πρὸς Ῥωμαίους (Pros Rhōmaious) — „An die Römer“. Kein Titel des Verfassers: Die Handschriften bezeichnen die Briefe nach den Empfängern. Hier ist er aber sehr sprechend, denn die Adresse ist das ganze Problem: Paulus schreibt an eine Gemeinde in der Hauptstadt, die er nicht gegründet und nie besucht hat und die er braucht.
+@tagline
+Der folgenreichste Brief, der je geschrieben wurde: hinter Augustins Bekehrung, Luthers Reformation, Wesleys erwärmtem Herzen und Barths Kommentar; und schlicht gelesen der sorgfältige Vorstellungsbrief eines Missionars an Unbekannte, deren Rückhalt er für eine Reise nach Spanien wünscht.
+@genre
+EIN BRIEF und die nachhaltigste Argumentation im Neuen Testament, aber ein wirklicher Brief: einem Schreiber diktiert, der am Ende mit Namen grüßt („ich, Tertius, der den Brief geschrieben hat“, 16:22), von einer namentlich genannten Frau überbracht, mit vielen Grüßen am Schluss. Er gebraucht die DIATRIBE, den Unterrichtsstil, in dem mit einem gedachten Gegner gestritten wird („Was sollen wir nun sagen?“). Wer ihn als Traktat liest, verliert die Stimmen.
+@canon
+Der ERSTE Paulusbrief in allen Bibeln, nicht weil er zuerst geschrieben wurde, sondern weil die Sammlung nach LÄNGE geordnet ist, wie antike Briefsammlungen. Er steht gleich nach der Apostelgeschichte, die sagt, wer Paulus ist.
+@author
+PAULUS, unbestritten: einer der sieben Briefe, die fast die ganze Forschung ihm zuerkennt. Er hat ihn diktiert: Der Schreiber Tertius meldet sich in 16:22 selbst zu Wort, eine Erinnerung daran, dass diese Texte gesprochen wurden, bevor man sie las.
+@date
+Um 56-57, ungewöhnlich sicher datierbar. Paulus will die Sammlung nach Jerusalem bringen (15:25), hat seine Arbeit im östlichen Mittelmeer abgeschlossen und plant Spanien über Rom (15:24). Alles passt zu Korinth im Winter der dritten Reise: Gaius, sein Gastgeber, und Erastus, der Stadtkämmerer (16:23), gehören dorthin, und ein korinthisches Pflaster des 1. Jahrhunderts nennt einen Ädilen Erastus.
+@place
+Fast sicher KORINTH oder sein Hafen Kenchreä: Phöbe, die den Brief bringt, ist Dienerin der Gemeinde in Kenchreä (16:1).
+@audience
+Die Gemeinden in ROM, mehrere Hausgemeinschaften, gemischt. Kaiser Claudius hatte um 49 die Juden aus Rom vertrieben (Sueton spricht von Unruhen „auf Anstiften eines Chrestus“); zurück blieben nichtjüdische Gemeinden. Nach seinem Tod 54 kehrten die Vertriebenen in Gemeinden zurück, die gelernt hatten, ohne sie zu leben. Die Kapitel 14-15 über Starke und Schwache zielen genau darauf.
+@structure
+1:1-17 | Gruß, Dank und These: Die gute Botschaft ist Gottes Kraft zur Rettung, und darin wird Gottes Gerechtigkeit offenbar.
+1:18-3:20 | Die Anklage: die Völker, dann die Frommen, dann alle: „Es gibt keinen Gerechten, auch nicht einen.“
+3:21-5:21 | Die Antwort: Gerechtigkeit durch Glauben, Abraham als Beweis, Frieden mit Gott, die zwei Adam.
+6:1-8:39 | Das neue Leben: der Sünde gestorben, vom Gesetz frei, vom Geist geleitet; die seufzende Schöpfung, und nichts kann uns trennen.
+9:1-11:36 | Israel: der schmerzlichste Abschnitt, der Grund, warum es „dem Juden zuerst“ heißen musste.
+12:1-15:13 | Das folgende Leben: Leiber als lebendiges Opfer, der Leib und seine Gaben, die Obrigkeit, die Starken tragen die Schwachen.
+15:14-16:27 | Reisepläne und ein Kapitel voller Grüße, ein Verzeichnis der ersten Christen.
+@themes
+DIE GERECHTIGKEIT GOTTES: das Schlüsselwort, über dessen Grammatik seit fünf Jahrhunderten gestritten wird: Gottes Bundestreue, eine Gerechtigkeit, die er schenkt, oder beides.
+DER GLAUBE und was er bewirkt, angekündigt mit Habakuk 2:4 und nie mehr losgelassen.
+JUDEN UND NICHTJUDEN in einem Volk: kein Anhang, sondern der Motor des Arguments.
+DIE SÜNDE als Macht, „unter“ der man steht: Die Antwort ist Befreiung, nicht Verbesserung.
+DER GEIST und die neue Menschheit: Kapitel 8, der Gipfel des Briefes.
+GOTTES TREUE zu seinen Verheißungen, die Israels Unglauben zum Notfall macht.
+@words
+<em>dikaiosynē</em> · Gerechtigkeit
+<em>doulos</em> · Sklave
+<em>hagios</em> · heilig
+<em>orgē</em> · Zorn
+<em>paradidōmi</em> · ausliefern
+<em>dynamis</em> · Kraft
+<em>sōtēria</em> · Rettung
+<em>adokimos</em> · verworfen
+@people
+Paulus
+David
+Jesus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Gut bezeugt (P46, um 200), mit einer berühmten Eigenheit: dem SCHLUSS. Das Schlusslob (16:25-27) wandert in den Handschriften, hinter Kapitel 14, 15 oder 16, und einige Zeugen lassen „in Rom“ in 1:7 und 1:15 weg. Meist erklärt man das mit einer gekürzten, ortlosen Ausgabe, die früh umlief.
+@forward
+Der Römerbrief erzählt wenig vom Leben Jesu und viel davon, was sein Tod und seine Auferstehung bewirkt haben. Schon der erste Satz führt ihn mit einer vielleicht älteren Formel ein (nach dem Fleisch Nachkomme Davids, durch die Auferstehung als Sohn Gottes eingesetzt); danach ist er der Ort, an dem sich Gottes Gerechtigkeit zeigt (3:21-26), der zweite Adam, der das Werk des ersten rückgängig macht (5:12-21), in dessen Tod der Glaubende getauft wird, und der zur Rechten Gottes, von dessen Liebe nichts trennen kann (8:34-39).
+@debates
+Der SINN der „Gerechtigkeit Gottes“ (seine eigene oder ein Stand, den er verleiht), Angelpunkt der Reformation und der „neuen Paulusperspektive“. Glaube AN Christus oder Treue Christi in 3:22. Was Kapitel 9-11 über Israel folgern. Wer das „Ich“ in Kapitel 7 ist: Paulus, Adam, Israel oder Stilfigur. Ob Kapitel 16 ursprünglich dazugehörte. Die Bibliothek berichtet und stimmt nicht ab.

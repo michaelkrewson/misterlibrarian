@@ -1,0 +1,46 @@
+@desc
+Lukas: das Evangelium der Außenseiter und der Freude. Verfasser, Datierung, Aufbau, große Themen und offene Fragen.
+@names
+Κατὰ Λουκᾶν (Kata Loukan) — „nach Lukas“. Das Buch nennt keinen Verfasser; die Zuschreibung an LUKAS, Arzt und Begleiter des Paulus, ist alt und unbestritten. Es ist der erste von zwei Bänden, Evangelium und Apostelgeschichte, beide an Theophilus, zusammen der längste Beitrag einer Hand zum Neuen Testament.
+@tagline
+Das längste und literarischste Evangelium: der geordnete Bericht eines Arztes und das Evangelium der Außenseiter, der Frauen, Armen, des Samariters, des Zöllners; ein Retter, dessen Kommen ein junges Mädchen besingt und zuerst Hirten angekündigt wird.
+@genre
+EIN EVANGELIUM, Band eins eines zweiteiligen Geschichtswerks (Lukas-Apostelgeschichte), das bewusst literarischste der vier: klassisches griechisches Vorwort, Datierung nach Kaisern und Statthaltern, der größte Wortschatz des Neuen Testaments und viel Sondergut (der barmherzige Samariter, der verlorene Sohn, der reiche Mann und Lazarus, die Emmausjünger).
+@canon
+Das DRITTE Evangelium und LÄNGSTE Buch des Neuen Testaments; mit der Apostelgeschichte rund ein Viertel des Neuen Testaments, mehr als Paulus. Einer der drei Synoptiker.
+@author
+Nach früher, fast einhelliger Überlieferung LUKAS, „der geliebte Arzt“ (Kolosser 4:14), ein nichtjüdischer Begleiter des Paulus, in den „Wir“-Abschnitten der Apostelgeschichte (16, 20, 27-28) gegenwärtig. Nach der Mehrheit der einzige nichtjüdische Autor der Bibel; der ärztliche Wortschatz und das Interesse an Paulus' Reisen passen dazu.
+@date
+Meist um 80-85, manche für die 60er-70er. Es hängt an der Benutzung des Markus und daran, wo die Apostelgeschichte abbricht: Paulus lebt unter Hausarrest in Rom (um 62).
+@place
+Unsicher: Rom, Achaja, Antiochia. Für eine griechisch-römische Leserschaft: Lukas glättet Semitisches, erklärt Palästina und rahmt die Erzählung im Reich.
+@audience
+Heidenchristen und Suchende: „hochverehrter Theophilus“ und seinesgleichen. Lukas weitet aus: Der Stammbaum reicht bis ADAM, „den Sohn Gottes“ (3:38), und die Apostelgeschichte endet in Rom.
+@structure
+1:1-4 | Das Vorwort: eine förmliche Widmung; der einzige Evangelienanfang wie bei einem griechischen Geschichtswerk.
+1:5-2:52 | Die Kindheit: zwei Ankündigungen, Heimsuchung, Geburten, Hirten, Simeon und Hanna, der Knabe im Tempel. Sondergut voller Lieder.
+3:1-4:13 | Johannes, Taufe, Stammbaum bis Adam, Versuchung.
+4:14-9:50 | Wirken in Galiläa: Heilungen, Gleichnisse, Berufung und Aussendung der Zwölf.
+9:51-19:27 | Die lange Reise nach Jerusalem: das Herz des Lukas mit den meisten seiner eigenen Gleichnisse.
+19:28-24:53 | Jerusalem: Einzug, Tempel, Abendmahl, Kreuz, leeres Grab und Emmaus.
+@themes
+DER AUSSENSEITER WILLKOMMEN: Frauen, Arme, Zöllner, Samariter, Sünder. Jesus isst mit den Falschen und macht sie zu Helden seiner Geschichten.
+DIE GROSSE UMKEHRUNG: angestimmt in Marias Lied, ausgeführt in Seligpreisungen und Weherufen, Lazarus, Letzte als Erste.
+HEILIGER GEIST und GEBET: Der Geist erfüllt Elisabeth, Maria, Zacharias und Simeon vor jedem Wunder; Jesus betet an jeder Wende.
+FREUDE und GESANG: Lukas 1-2 ist das Liederbuch der Kirche (Magnificat, Benedictus, Gloria, Nunc dimittis); das Evangelium beginnt und endet mit Lob.
+HEIL FÜR ALLE: der Stammbaum bis Adam, der samaritische Nächste, die Verheißung, dass alles Fleisch Gottes Heil sehen wird (3:6).
+@words
+<em>charis</em> · Gnade
+<em>parthenos</em> · Jungfrau
+<em>makarios</em> · glücklich
+<em>euangelion</em> · gute Botschaft
+@people
+Jesus
+Johannes der Täufer
+Nazareth
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Lukas' Griechisch ist das feinste der Evangelien: eine klassische Periode als Vorwort (1:1-4), dann ein bewusster Wechsel in septuagintagefärbtes Griechisch für die Kindheit, sodass man das Alte Testament wieder einsetzen hört. Die schärfsten Textfragen kommen später (der Schweiß „wie Blut“ in Gethsemane, 22:43-44; manche Kreuzesworte); Kapitel 1 ist ruhig.
+@forward
+Der Jesus des Lukas ist Retter der ganzen Welt, vor allem derer, die die Welt aussortiert. Er wird nicht Königen, sondern Hirten angekündigt; seine Mutter ist eine Unbekannte aus Nazareth, die von Umsturz singt; sein Stammbaum reicht über Abraham bis Adam und macht ihn zum zweiten Haupt der ganzen Menschheit. Er ist „Sohn des Höchsten“ und „ein Retter, der Christus, der Herr“, dessen ganze Sendung ist, „zu suchen und zu retten, was verloren ist“ (19:10).
+@debates
+Die VERFASSERSCHAFT des Arztes Lukas ist alt und selten bestritten, gestützt durch die „Wir“-Stellen. Die offenen Fragen: das DATUM (die 80er oder vor 63, je nach dem abrupten Ende der Apostelgeschichte), die QUELLEN (Lukas nennt „viele“ Vorgänger; Mehrheit: Markus, Logienquelle und Sondergut) und einige berühmte VARIANTEN. Die Einheit von Lukas und Apostelgeschichte ist weithin anerkannt.

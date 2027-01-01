@@ -1,0 +1,49 @@
+@desc
+Galaterbrief: Rechtfertigung durch Glauben und die Freiheit. Verfasser, Datum, Aufbau, Themen und offene Fragen.
+@names
+Πρὸς Γαλάτας (Pros Galatas) — „An die Galater“. ⚠ Der Name ist ein Rätsel, denn „Galatien“ bezeichnete zugleich die Landschaft in Zentralanatolien, in der im 3. Jahrhundert v. Chr. eingewanderte keltische GALLIER siedelten, und die gleichnamige römische PROVINZ, die bis zu den Städten der ersten Paulusreise reichte. Die Wahl entscheidet über das Datum, und die Frage ist offen.
+@tagline
+Der zornigste Brief des Neuen Testaments und der, der entschied, was das Christentum sein würde: eine kurze, heftige Verteidigung des Satzes, dass Nichtjuden durch Glauben gerecht werden, ohne zuerst Juden zu werden. Luther nannte ihn seine Ehefrau.
+@genre
+EIN BRIEF, der streitbarste des Paulus und der einzige OHNE Dank: Er geht von „Gnade sei mit euch“ gleich zu „Ich bin erstaunt“. Er folgt der Form einer Gerichtsrede: Anklage, Lebensgeschichte als Beweis, Schriftbeweis, Folgen für das Leben.
+@canon
+Das NEUNTE Buch des Neuen Testaments. Seine Wirkung übersteigt seine sechs Kapitel weit: die kürzeste volle Darlegung der Rechtfertigung aus Glauben, der Keim des Römerbriefs, Text von Luthers großem Kommentar, Quelle der „Frucht des Geistes“ und von „Da ist weder Jude noch Grieche“ (3:28).
+@author
+PAULUS, unbestritten und sehr persönlich: Am Ende greift er selbst zur Feder und kommentiert seine Schrift („Seht, mit wie großen Buchstaben“, 6:11), schlechte Augen, Nachdruck oder beides.
+@date
+⚠ Entweder um 48 oder Mitte der 50er Jahre: die schärfste offene Datierungsfrage bei Paulus. Nach der „Süd“-These (Provinz) vielleicht sein ERSTER erhaltener Brief, kurz vor dem Apostelkonzil von Apostelgeschichte 15, dessen Beschluss er nie zitiert. Nach der „Nord“-These (keltisches Hochland) steht er neben dem Römerbrief, dessen Argument er schroffer vorwegnimmt.
+@place
+Unbekannt: Antiochia, Ephesus, Korinth oder Mazedonien, je nach Datum.
+@audience
+Von Paulus gegründete Gemeinden, in die rivalisierende judenchristliche Missionare, die „Beschneidungspartei“ (JUDAISTEN), gekommen waren und lehrten, man müsse sich beschneiden lassen und das Gesetz Moses halten, um ganz zum Volk Gottes zu gehören. Sie hielten Paulus' Autorität wohl für abgeleitet; daher sein doppeltes Nein schon im ersten Satz.
+@structure
+1:1-10 | Kein Dank: ein anderes Evangelium, das keines ist, und der doppelte Fluch.
+1:11-2:21 | Lebensgeschichte als Beweis: Offenbarung, Arabien, Besuch bei Kephas, Übereinkunft in Jerusalem, Zusammenstoß in Antiochia.
+3:1-4:31 | Schriftbeweis: Abraham glaubte; das Gesetz als Aufseher bis zum Glauben; Söhne statt Sklaven; Hagar und Sara.
+5:1-6:10 | Die Freiheit und ihr Ziel: Werke des Fleisches und Frucht des Geistes; einer trage des anderen Lasten.
+6:11-18 | Die Nachschrift in großen Buchstaben: Kreuz, neue Schöpfung, die Male Jesu.
+@themes
+RECHTFERTIGUNG DURCH GLAUBEN, erstmals mitten im Kampf ausgesprochen (2:16).
+FREIHEIT: „Zur Freiheit hat uns Christus befreit“ (5:1).
+DAS EINE EVANGELIUM, an dem jedes andere gemessen wird, selbst das eines Engels.
+NICHTJUDEN ohne Übertritt zum Judentum: die praktische Frage des Briefes.
+GEIST gegen FLEISCH: die Antwort auf die Sorge, Freiheit führe ins Chaos.
+EINS IN CHRISTUS: weder Jude noch Grieche, Sklave noch Freier, Mann noch Frau.
+@words
+<em>euangelion</em> · gute Botschaft
+<em>anathema</em> · verflucht
+<em>aiōn</em> · Weltzeit
+<em>ioudaismos</em> · Judentum
+<em>apokalypsis</em> · Offenbarung
+<em>doulos</em> · Sklave
+<em>charis</em> · Gnade
+@people
+Paulus
+Petrus
+Jakobus, der Bruder des Herrn
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Gut bezeugt (P46). Sein Griechisch ist das rauste des Paulus: Sätze brechen ab, und 2:14-21 gleitet vom zitierten Tadel in eine Erörterung, ohne das Ende des Zitats zu markieren; die Übersetzung lässt diese Naht wie die meisten offen.
+@forward
+Christus wird hier durch das bestimmt, was er VOLLBRACHT hat. Er „hat sich selbst für unsere Sünden gegeben, um uns aus der gegenwärtigen bösen Weltzeit zu retten“ (1:4). Mit ihm ist Paulus gekreuzigt: „nicht mehr ich lebe, Christus lebt in mir“ (2:20); er wurde zum Fluch für uns; er ist der verheißene Nachkomme Abrahams, der Sohn, gesandt, als die Zeit erfüllt war. Käme die Gerechtigkeit durch das Gesetz, so „ist Christus umsonst gestorben“ (2:21).
+@debates
+WELCHES GALATIEN und also welches DATUM. Wie Galater 2:1-10 zu Apostelgeschichte 15 steht. Glaube AN Christus oder Treue Christi (2:16). Wo der Tadel an Petrus endet. Was „Werke des Gesetzes“ meint: sittliche Leistung überhaupt oder die Grenzzeichen (Beschneidung, Speisen, Sabbat), so die „neue Paulusperspektive“. Die Bibliothek berichtet und stimmt nicht ab.

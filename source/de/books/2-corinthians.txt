@@ -1,0 +1,50 @@
+@desc
+2. Korinther: Kraft in Schwachheit und Versöhnung. Verfasser, Datum, Aufbau, Themen und offene Fragen.
+@names
+Πρὸς Κορινθίους Β (Pros Korinthious B) — „An die Korinther, 2“. Wie die „1“ verdeckt die Zahl einen verwickelten Briefwechsel: Es ist mindestens der vierte Brief des Paulus nach Korinth, und er vereint vielleicht zwei oder mehr Schreiben.
+@tagline
+Das persönlichste, ungeordnetste, unverhüllteste Schreiben des Paulus: die Verteidigung seines Dienstes gegen Rivalen, die ihm die Zuneigung der Korinther genommen hatten, in einem Absatz von Verzweiflung zu Triumph, mit seinem tiefsten Satz über die Kraft: Sie vollendet sich in Schwachheit.
+@genre
+EIN BRIEF, der autobiographischste des Neuen Testaments, eher ein bedrängter Mann, der redet, als eine Abhandlung. Voller Wörter des Gefühls (Bedrängnis, Trost, Tränen, Ruhm, Torheit); die Kapitel 10-13 schlagen so schroff um, dass viele darin einen später angehängten, zornigeren Brief sehen.
+@canon
+Das ACHTE Buch des Neuen Testaments. Man schöpft daraus weniger Lehre als den Menschen: den Stachel im Fleisch, den dritten Himmel, die Sammlung für Jerusalem (Kapitel 8-9, die ausführlichste Lehre über das Geben) und den „Brief Christi“, nicht mit Tinte, sondern durch den Geist geschrieben.
+@author
+PAULUS, unbestritten, mit TIMOTHEUS, eine bezeichnende Wahl: Ihn hatte Paulus nach Korinth geschickt (1. Korinther 4:17), und er war dort wohl schlecht aufgenommen worden.
+@date
+Um 55-56, etwa ein Jahr nach dem 1. Korintherbrief, aus MAZEDONIEN (2:13; 7:5): Dort traf Paulus Titus mit der Nachricht, der Bruch sei geheilt, und aus dieser Erleichterung entstand der Brief.
+@place
+MAZEDONIEN, wohl Philippi oder Thessalonich.
+@audience
+Die Gemeinde in Korinth „samt allen Heiligen in ganz Achaia“ (1:1). Ein schmerzlicher Besuch war missglückt, jemand hatte Paulus beleidigt, ein „Tränenbrief“ hatte gewirkt, und Rivalen, die „Superapostel“, waren mit Empfehlungen, Redegabe und Visionen aufgetreten. Großenteils gewinnt der Brief die Gemeinde zurück.
+@structure
+1:1-2:13 | Die Versöhnung: der Gott allen Trostes, die Not in Asien, geänderte Pläne, der Aufruf zu vergeben.
+2:14-7:4 | Das Wesen des Dienstes: der neue Bund des Geistes, der Schatz in irdenen Gefäßen, die Versöhnung.
+7:5-16 | Das Treffen mit Titus und die Freude über gottgemäße Reue.
+8:1-9:15 | Die Sammlung für die Armen Jerusalems: das Beispiel der Mazedonier und eine Theologie der Großzügigkeit.
+10:1-13:10 | Die „Narrenrede“: Paulus überbietet die falschen Apostel mit seiner einzigen Währung, Schlägen, Schiffbrüchen, dem Stachel.
+13:11-13 | Abschied und der vollste dreifache Segen des Neuen Testaments.
+@themes
+TROST und BEDRÄNGNIS, die Zwillingswörter, die den Brief eröffnen und durchziehen.
+KRAFT IN SCHWACHHEIT: das Rückgrat des Briefes, Macht in irdenen Gefäßen.
+DER NEUE BUND nicht des Buchstabens, sondern des Geistes.
+VERSÖHNUNG, mit Korinth und in Gott begründet.
+RÜHMEN, umgekehrt: Paulus rühmt sich nur seiner Schwachheiten.
+GROSSZÜGIGKEIT: Geben als Gnade, nicht als Steuer.
+@words
+<em>paraklēsis</em> · Trost
+<em>arrabōn</em> · Anzahlung
+<em>sphragis</em> · Siegel
+<em>ekklēsia</em> · Gemeinde
+<em>hagios</em> · heilig
+<em>koinōnia</em> · Gemeinschaft
+@people
+Paulus
+Timotheus
+Silvanus
+Jesus
+@source
+Aus dem griechischen Text des SBLGNT (Hrsg. Michael W. Holmes) übersetzt. Der Text ist sicher, doch der Brief stellt eine berühmte Frage der TEILUNG: Die Kapitel 10-13 ändern den Ton so stark, dass man darin oft den „Tränenbrief“ (oder einen späteren) sieht, und 6:14-7:1 wirkt wie ein verirrtes Stück. Das sind Fragen der Komposition, nicht des Wortlauts (P46). In Vers 12 schwanken die Handschriften um einen Buchstaben zwischen „Heiligkeit“ und „Lauterkeit“.
+@forward
+Der Brief sagt wenig vom irdischen Leben Jesu und viel davon, was die Gemeinschaft mit ihm für einen geschundenen Apostel bedeutet. Die Leiden Christi fließen auf uns über, und alle Verheißungen Gottes sind in ihm „Ja“. Dann: „Gott war in Christus und versöhnte die Welt mit sich“ (5:19), das erstaunliche „er hat ihn für uns zur Sünde gemacht“ (5:21) und der Tausch von 8:9: Er, der reich war, wurde um euretwillen arm.
+@debates
+Wie viele Briefe der „2. Korinther“ enthält und ob 10-13 der Tränenbrief ist. Ob 6:14-7:1 eine Abschweifung des Paulus ist. Wer die „Superapostel“ und der Schuldige von 2:5-11 waren. Was der „Stachel im Fleisch“ (12:7) war, worüber endlos und ohne Sicherheit geraten wird. Die Not in Asien (1:8). Die Bibliothek berichtet und stimmt nicht ab.
