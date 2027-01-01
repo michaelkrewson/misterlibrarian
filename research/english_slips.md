@@ -598,3 +598,9 @@ Added 2026-12-27 from Romans 12:
 | ✅ done (French matched to EN/ES) | source/fr/genesis-43.html | 43:30 | « sa tendresse » | « sa compassion » (same word as 43:14, as in EN and ES) | EN and ES keep it |
 | open (English note) | source/genesis-48.html | note on 48:1-7 | "Sixty years on he still measures the distance" | Rachel died about forty to fifty years earlier (Jacob was 147 at death; Joseph born when he was about 91) | French note says decades later |
 | open (English note) | source/genesis-49.html | note on 49:28-33 | "carried four hundred miles to lie in it" | Goshen to Hebron is about two hundred miles | French note says hundreds of kilometres |
+| open (German session) | luke-10 / 11 / 14 | 10:23; 11:27-28; 14:14-15 | "Blessed" | "Happy" (makarios); German says „Glücklich“ | the site renders makarios "happy" elsewhere |
+| open (German session) | john-6 | 6:64, 6:71 | "betray" | "hand over" (paradidōmi); German says „ausliefern“ | same verb as Luke 22:48 |
+| open (German session) | luke-23 | 23:17 | the verse is missing with no notice | a notice like the one at Luke 17:36 | compared with the Luke 17 page |
+| open (German session) | john-10 | 10:32 | Jesus speaks with no red-letter marks | mark as Jesus speaking | read against 10:25 and 10:34 |
+| open (German session) | luke-24 | 24:5-7 | the angels’ quotation is never closed | close it after "rise again" | read on the English page |
+| open (German session) | john-3, john-5 to john-10 | amēn amēn | "Amen, amen" in chapter 3, "Truly, truly" in 5-10 | one rendering | compared across chapters |
