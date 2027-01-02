@@ -701,3 +701,4 @@ Added 2026-12-27 from Romans 12:
 | open (English note) | source/mister_translation.html | Numbers 33 note n33-55 | sikkim and tzeninim 'BOTH true hapax' | tzeninim is also at Josh 23:13 (the next paragraph says so) | French: only sikkim |
 | open (English note) | source/mister_translation.html | Numbers 33 note n33-50 | maskit 'in exactly three verses' | also Ps 73:7, Prov 18:11, 25:11 (maskiyyot forms) | French gives no count |
 | open (English note) | source/mister_translation.html | Numbers 33 note n33-41 | Israel made the bronze serpent crossing this frontier 'three chapters earlier' | it is Numbers 21, twelve chapters earlier | French gives no count |
+| open (English note) | source/mister_translation.html | Numbers 35 note n35-26 | title calls v27 the one verse where the verb of the sixth commandment describes a permitted killing | v30 uses it for the court's execution, as n35-30 says | says nothing of 'the one verse' |
