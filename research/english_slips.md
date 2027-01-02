@@ -693,3 +693,4 @@ Added 2026-12-27 from Romans 12:
 | open (English note) | source/mister_translation.html | Numbers 25 note n25-1 | hoqa 'stands in exactly two verses' | the hiphil/hophal is in Num 25:4 and 2 Sam 21:6, 9, 13 | French says only 'here and in 2 Samuel 21' |
 | open (English note) | source/mister_translation.html | Numbers 26 note n26-5 and notes block | v11 is 'three Hebrew words' | uvnei-Qorach lo-metu is four words (two maqqef units) | French says four |
 | open (English note) | source/mister_translation.html | Numbers 27 note n27-15 | 'sheep that have no shepherd' stands in exactly two verses | also 2 Chr 18:16, the parallel of 1 Kgs 22:17 | French names it |
+| open (English note) | source/mister_translation.html | Numbers 28 note n28-1 | shekhar's 'one other appearance in the Torah's ritual law' | also Num 6:3 (Nazirite) and Deut 14:26 | French makes no such claim |
