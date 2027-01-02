@@ -423,6 +423,7 @@ def chapter(name):
     en, es = f"{name}.html", f"{name}.es.html"
     page = f"""<div class="togglebar"><div class="tgl-group"><button class="tgl" id="hebtgl">Masquer {'l’' if tongue == 'hébreu' else 'le '}{tongue}</button></div></div>
 {strip("top")}
+{B.chrono_strip(slug, "fr")}
 <article class="chapter fra-page">
 {body}
 </article>
@@ -440,6 +441,29 @@ def chapter(name):
     return shell(name, f"{title} — La Traduction Mister", DESC[name], page, "", en)
 
 
+def check_chron():
+    """French timeline strips (chron_chapters_fr.py). A chapter with no entry yet simply has no strip; a wrong entry
+    stops the build. Prints how many have one and which were written from English text that has since changed."""
+    bad, stale = [], []
+    for slug, e in B.CHRON_CHAPTERS_FR.items():
+        en = B.CHRON_CHAPTERS.get(slug)
+        if not en:
+            bad.append(f"{slug}: no English CHRON_CHAPTERS entry"); continue
+        if not e.get("when") or not e.get("src") or bool(e.get("clock")) != bool(en.get("clock")):
+            bad.append(f"{slug}: needs src, when, and a clock exactly when the English has one")
+            continue
+        if e["src"] != B.strip_src(slug):
+            stale.append(slug)
+        for h in re.findall(r'href="([^"]*)"', e["when"] + e.get("clock", "")):
+            f = h.split("#")[0]
+            if not f.endswith(".fr.html") or f[:-8] not in CHAPTERS:
+                bad.append(f"{slug}: link {h} is not a French chapter")
+    if bad:
+        raise SystemExit("FRENCH TIMELINE-STRIP CHECK FAILED:\n" + "\n".join("  " + b for b in bad))
+    print(f"   timeline strips fr: {len(B.CHRON_CHAPTERS_FR)}/{len(B.CHRON_CHAPTERS)}"
+          + (f"; written from older English (redo): {', '.join(sorted(stale))}" if stale else ""))
+
+
 def write(rel, text):
     path = os.path.join(OUT, rel)
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -449,6 +473,7 @@ def write(rel, text):
 
 
 if __name__ == "__main__":
+    check_chron()
     for name in CHAPTERS:
         write(name + ".fr.html", chapter(name))
     for stem, (title, active, desc, en) in PAGES.items():
