@@ -695,3 +695,4 @@ Added 2026-12-27 from Romans 12:
 | open (English note) | source/mister_translation.html | Numbers 27 note n27-15 | 'sheep that have no shepherd' stands in exactly two verses | also 2 Chr 18:16, the parallel of 1 Kgs 22:17 | French names it |
 | open (English note) | source/mister_translation.html | Numbers 28 note n28-1 | shekhar's 'one other appearance in the Torah's ritual law' | also Num 6:3 (Nazirite) and Deut 14:26 | French makes no such claim |
 | open (English note) | source/mister_translation.html | Numbers 30 note n2 | forgiveness tradition cited as Mishnah Nedarim 3:1 | the discussion of a vow annulled without her knowing is Nazir 23a (worth checking) | French cites Nazir 23a |
+| open (English note) | source/mister_translation.html | Numbers 31 note n31-7 | Balaam 'spoke seven oracles no one commissioned' | Balak commissioned him; the count of oracles is also doubtful | French says only that he spoke his oracles |
