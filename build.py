@@ -37,6 +37,7 @@ from library_data import (DICTIONARY, ENCYCLOPEDIA, XREFS, VIDEO_CREDITS, VIDEO_
                            CHRON_ERAS, CHRON_CHAPTERS, CHRON_EVENTS, CHRON_ERAS_ES, CHRON_EVENTS_ES, BOOK_INTROS, BOOK_INTROS_ES,
                            DICTIONARY_ES, ENCYCLOPEDIA_ES, CHAPTER_ART, ART_SKIPPED)
 from chron_chapters_es import CHRON_CHAPTERS_ES
+from chron_chapters_fr import CHRON_CHAPTERS_FR
 
 def _hesc(s, quote=True):
     """html.escape for TEXT that may already carry HTML entities (library strings are
@@ -5247,26 +5248,34 @@ def nav_strip(book, num, position):
             f'<div class="side right">{next_html}</div></div>')
 
 
+CHRON_ERAS_FR = {"creation": "La création", "preflood": "Avant le déluge", "flood": "Le déluge",
+                 "postflood": "Après le déluge", "patriarchs": "Les patriarches", "exodus": "L’Égypte et l’Exode",
+                 "monarchy": "La royauté", "exile": "L’exil", "return": "Le retour",
+                 "intertestament": "Entre les Testaments", "gospels": "Les Évangiles", "apostolic": "L’âge apostolique"}
+
+
 def chrono_strip(slug, lang="en"):
     """The little where-you-are-in-time bar at the top of a chapter page: the six
     eras as chips (current one lit), the chapter's own when-line, and the honest
     clock note — linking to the full chronology page. Driven by CHRON_CHAPTERS;
     a chapter with no entry simply gets no strip. lang="es": the text comes from
     chron_chapters_es.py (the era, and so the lit chip, from the English entry);
-    no Spanish entry, no strip — never the English text on a Spanish page."""
+    no Spanish entry, no strip — never the English text on a Spanish page.
+    lang="fr" is the same with chron_chapters_fr.py; there is no French chronology
+    page, so its link goes to the English one and says so."""
     info = CHRON_CHAPTERS.get(slug)
     if not info:
         return ""
-    es = lang == "es"
-    text = CHRON_CHAPTERS_ES.get(slug) if es else info
+    text = {"en": CHRON_CHAPTERS, "es": CHRON_CHAPTERS_ES, "fr": CHRON_CHAPTERS_FR}[lang].get(slug)
     if not text:
         return ""
-    labels = CHRON_ERAS_ES if es else dict(CHRON_ERAS)
+    labels = {"en": dict(CHRON_ERAS), "es": CHRON_ERAS_ES, "fr": CHRON_ERAS_FR}[lang]
     chips = "".join(
         f'<span class="cs-era{" cs-on" if key == info["era"] else ""}">{labels[key]}</span>'
         for key, _ in CHRON_ERAS)
     clock = f'<div class="cs-clock">{text["clock"]}</div>' if text.get("clock") else ""
-    link = ("chronology.es.html", "Cronología completa →") if es else ("chronology.html", "Full chronology →")
+    link = {"en": ("chronology.html", "Full chronology →"), "es": ("chronology.es.html", "Cronología completa →"),
+            "fr": ("chronology.html", "Chronologie complète (en anglais) →")}[lang]
     return (f'<div class="chrono-strip">'
             f'<div class="cs-eras">{chips}</div>'
             f'<div class="cs-body"><span class="cs-icon">🕰</span>'
