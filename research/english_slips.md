@@ -698,3 +698,6 @@ Added 2026-12-27 from Romans 12:
 | open (English note) | source/mister_translation.html | Numbers 31 note n31-7 | Balaam 'spoke seven oracles no one commissioned' | Balak commissioned him; the count of oracles is also doubtful | French says only that he spoke his oracles |
 | open (English note) | source/mister_translation.html | Numbers 32 note n32-39 | Machir 'born on Joseph's own knees' | Gen 50:23: Machir's CHILDREN were born on Joseph's knees | French says his children |
 | open (English note) | source/mister_translation.html | Numbers 32 note n32-39 | Numbers 27:1 is 'two chapters earlier' | it is five chapters earlier | French gives no count |
+| open (English note) | source/mister_translation.html | Numbers 33 note n33-55 | sikkim and tzeninim 'BOTH true hapax' | tzeninim is also at Josh 23:13 (the next paragraph says so) | French: only sikkim |
+| open (English note) | source/mister_translation.html | Numbers 33 note n33-50 | maskit 'in exactly three verses' | also Ps 73:7, Prov 18:11, 25:11 (maskiyyot forms) | French gives no count |
+| open (English note) | source/mister_translation.html | Numbers 33 note n33-41 | Israel made the bronze serpent crossing this frontier 'three chapters earlier' | it is Numbers 21, twelve chapters earlier | French gives no count |
