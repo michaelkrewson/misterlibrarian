@@ -640,3 +640,4 @@ Added 2026-12-27 from Romans 12:
 | open (English note) | source/mister_translation.html | Leviticus 26 note on v3-13 | from 5:100 to 100:10,000 the ratio "jumps by a factor of twenty" | 1:20 becomes 1:100, a factor of five | French gives the two ratios |
 | open (English note) | source/mister_translation.html | Leviticus 27 note on v34 | v34 is the "identical colophon formula" as 26:46 | 26:46 reads statutes/ordinances/laws; 27:34 reads commandments | French says "du même genre" |
 | open (English note) | source/mister_translation.html | Leviticus 27 note on v30-33 | in Psalm 27:4 the psalmist asks "to be gone over by God" | in the verse it is the psalmist who inspects (levaqqer) the temple | French follows the verse |
+| open (English note) | source/mister_translation.html | Numbers 2 note on v25 | Dan's group (157,600) is the "largest of the four" | Judah's is larger (186,400, v. 9); Dan's is second | French says second |
