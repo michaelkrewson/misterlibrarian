@@ -692,3 +692,4 @@ Added 2026-12-27 from Romans 12:
 | open (English note) | source/mister_translation.html | Numbers 24 note n24-20 | 31:8 and 31:16 'cannot both be the last thing' | the tension is between v25 (he goes home) and dying among Midian, not between 31:8 and 31:16 | French says the former |
 | open (English note) | source/mister_translation.html | Numbers 25 note n25-1 | hoqa 'stands in exactly two verses' | the hiphil/hophal is in Num 25:4 and 2 Sam 21:6, 9, 13 | French says only 'here and in 2 Samuel 21' |
 | open (English note) | source/mister_translation.html | Numbers 26 note n26-5 and notes block | v11 is 'three Hebrew words' | uvnei-Qorach lo-metu is four words (two maqqef units) | French says four |
+| open (English note) | source/mister_translation.html | Numbers 27 note n27-15 | 'sheep that have no shepherd' stands in exactly two verses | also 2 Chr 18:16, the parallel of 1 Kgs 22:17 | French names it |
