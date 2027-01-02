@@ -709,3 +709,5 @@ Added 2026-12-27 from Romans 12:
 | open (English note) | source/mister_translation.html | Deuteronomy 4 note n4-3 | davaq is a marriage bond everywhere else, citing Numbers 36:6 | davaq is at Numbers 36:7 and 9 and is about land | cites 36:7, land |
 | open (English note) | source/mister_translation.html | Deuteronomy 4 note n4-15 | pesel and temunah appear together here for the first time | Exodus 20:4 already pairs them | cites Exodus 20:4 |
 | open (English note) | source/mister_translation.html | Deuteronomy 4 note n4-23 | qanna's second appearance, after Exodus 34:14 | Exodus 20:5 also has el qanna | cites Exodus 20:5 and 34:14 |
+| open (English note) | source/mister_translation.html | Numbers 34 note n34-6 | te'ta'u stands in six verses, four meaning crave, incl. Deuteronomy 5:21 | Deut 5:21 is titavveh, one letter more; the identical letters are at five verses | fixed in French: five verses, Deut 5:21 one letter apart |
+| open (English note) | source/mister_translation.html | Deuteronomy 5 note n5-21 | titavveh spelled identically to the surveyor's verb of Numbers 34:7-10 | not identical: one extra he | says one letter apart |
