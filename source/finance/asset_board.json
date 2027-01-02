@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02 07:08 UTC",
+ "generated": "2027-01-02 08:08 UTC",
  "assets": [
   {
    "chg_1y": -17.15,
@@ -779,7 +779,7 @@
    "chg_1y": -47.56,
    "ath": 124752.5312,
    "ath_date": "2025-10-06",
-   "ath_off": -62.4,
+   "ath_off": -62.39,
    "daily_at": "2027-01-02",
    "name": "Bitcoin",
    "symbol": "BTC",
@@ -787,9 +787,9 @@
    "country": "🌐",
    "emoji": "₿",
    "domain": null,
-   "market_cap": 944292379811.3281,
-   "price": 46901.609375,
-   "change_pct": -0.89,
+   "market_cap": 944675055546.4154,
+   "price": 46920.55078125,
+   "change_pct": -0.85,
    "spark": [
     45358.2891,
     43018.3359,
@@ -820,7 +820,7 @@
     49938.2031,
     49323.1875,
     47345.8477,
-    46901.6094
+    46920.5508
    ],
    "rank": 16
   },
@@ -934,7 +934,7 @@
  "constants": {
   "gold_tonnes": 216265,
   "silver_tonnes": 1750000,
-  "btc_circulating": 20133475.0,
-  "btc_block_height": 982727
+  "btc_circulating": 20133503.12,
+  "btc_block_height": 982736
  }
 }
