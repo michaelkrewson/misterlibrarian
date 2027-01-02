@@ -5233,7 +5233,7 @@ ENCYCLOPEDIA = [
               "already said in numbers: there is no sanctuary in it, because the whole city is one. \u26a0 The gates "
               "carry the twelve tribes and the foundations the twelve apostles, and nothing in the text reconciles "
               "or ranks them. The gates never shut, because there is no night to shut them against \u2014 and the "
-              "same chapter says nothing common will enter. Revelation holds both sentences twenty verses apart and "
+              "same chapter says nothing common will enter. Revelation holds both sentences seventeen verses apart and "
               "does not adjudicate.",
          refs=[("Revelation", 21, 2), ("Revelation", 21, 10), ("Revelation", 21, 16)], videos=[]),
     {'slug': 'tiberius', 'name': 'Tiberius', 'kind': 'person', 'aliases': ['Tiberius'], 'desc': "Tiberius Julius Caesar, stepson and adopted heir of Augustus, emperor of Rome from AD 14 to 37 — the Caesar of the whole public ministry of Jesus, and the emperor under whom Pilate governed Judea. ⚠ He is named once in the New Testament, in the date that opens Luke 3: 'in the fifteenth year of the rule of Tiberius Caesar' (Luke 3:1). Counted from Augustus's death on 19 August AD 14, that year falls in AD 28–29; some commentators count from AD 11 or 12, when he was given authority over the provinces jointly with Augustus (Suetonius, Tiberius 21), which gives AD 26–27, though no ancient source is known to number his years that way. He is also the unnamed 'Caesar' of the tribute question (Mark 12:16–17), and the lake and city of Tiberias in Galilee, founded by Herod Antipas, carry his name.", 'refs': [('Luke', 3, 1)], 'videos': []},
@@ -10239,7 +10239,7 @@ XREFS = [
     (("Leviticus", 27, 5), ("Genesis", 37, 28), "the fixed valuation for a boy five to twenty years old, twenty shekels — the exact price Joseph is sold for, before this chapter's own tariff even exists in the story's own timeline"),
     (("Leviticus", 27, 16), ("Leviticus", 25, 15), "field pricing tied to years-until-jubilee — the identical logic already used for selling land, now reused for dedicating it"),
     (("Leviticus", 27, 26), ("Exodus", 13, 2), "the firstborn already consecrated to Jehovah before Israel even left Egypt — the reason a firstborn animal cannot also be vowed here"),
-    (("Leviticus", 27, 33), ("Psalms", 27, 4), "levaqer, 'inspect' — the identical verb for a priest checking a tithe animal, reused by the psalmist asking to be gone over by God the same way"),
+    (("Leviticus", 27, 33), ("Psalms", 27, 4), "levaqer, 'inspect' — the identical verb for a priest checking a tithe animal, which the psalmist uses of his own looking in God’s temple"),
     # ---- Leviticus 26 ----
     (("Leviticus", 26, 12), ("Genesis", 3, 8), "God 'walking' among people — the identical verb for God walking in Eden, reused here as a covenant blessing offered back to a redeemed nation"),
     (("Leviticus", 26, 29), ("Lamentations", 2, 20), "the child-cannibalism curse — the covenant's own stated penalty for abandoning it, remembered as literally fulfilled at Jerusalem's fall"),
@@ -30262,8 +30262,8 @@ CHAPTER_ART = {
         "title_es": "San Pablo escribiendo sus epístolas",
         "artist": "Valentin de Boulogne",
         "year": "c. 1618\u20131620",
-        "location": "Museum of Fine Arts, Boston",
-        "location_es": "Museo de Bellas Artes, Boston",
+        "location": "Museum of Fine Arts, Houston",
+        "location_es": "Museo de Bellas Artes, Houston",
         "alt": "Saint Paul, bearded and in a red cloak, pauses over a letter at a table; a quill is in his hand, and open books and a rolled scroll lie beside him in a dark room",
         "note": "Chapter 7 opens with &ldquo;now concerning the things you wrote&rdquo;: Paul is answering a letter from Corinth. The painting shows the act of writing a letter, not the marriage question the letter answers. It is the letter-writer, not the letter&rsquo;s content.",
         "note_es": "El capítulo 7 empieza con «en cuanto a lo que ustedes escribieron»: Pablo responde a una carta de Corinto. El cuadro muestra el acto de escribir una carta, no la cuestión del matrimonio a la que responde. Es el que escribe, no el contenido de la carta.",
@@ -39899,7 +39899,7 @@ CHRON_CHAPTERS["rom16"] = dict(era='apostolic',
     when='The end of the same letter, written from Corinth. Chapter 15 ended with Paul on his way to Jerusalem with the collection and then to Spain. Here the letter closes with greetings from the city where it was written: Gaius hosts Paul and the whole congregation, Erastus is the city&rsquo;s treasurer, and Tertius, the scribe, adds his own name. <a href="acts-20.html#v20-3">Acts 20:3</a> places Paul in Greece for three months before he leaves for Jerusalem, and Timothy, who sends greetings here, is among those who travel with him.',
     clock='Undated by the text, continuous with chapters 1 to 15. The chapter names no date and no event. Its clock is the journey that chapter 15 set out: Jerusalem, then Rome, then Spain.')
 
-# --- Romans 16 (chapter art: a painting of Paul writing his letters, Museum of Fine Arts, Boston) ---
+# --- Romans 16 (chapter art: a painting of Paul writing his letters, Museum of Fine Arts, Houston) ---
 CHAPTER_ART["rom16"] = [dict(
     file="rom16-valentin-paul-writing-epistles.jpg",
     title="Valentin de Boulogne, Saint Paul Writing His Epistles (c. 1618&ndash;1620)",
@@ -39907,8 +39907,8 @@ CHAPTER_ART["rom16"] = [dict(
     artist="Valentin de Boulogne",
     artist_es="Valentin de Boulogne",
     year="between c. 1618 and c. 1620",
-    location="Painting, Museum of Fine Arts, Boston",
-    location_es="Pintura, Museum of Fine Arts, Boston",
+    location="Painting, Museum of Fine Arts, Houston",
+    location_es="Pintura, Museum of Fine Arts, Houston",
     alt="A painting of Saint Paul at a wooden table in a dark room, in a green tunic and a red cloak, dipping a quill into an inkwell while he writes; an open book, a scroll and loose sheets of paper lie before him.",
     note="Romans 16 is the end of a letter: greetings, the names of the people who carry them, and a scribe who writes his own. Tertius writes the letter at Paul&rsquo;s dictation (<a href=\"romans-16.html#v16-22\">verse 22</a>); the painting shows the writing itself, the pen moving over the page.",
     note_es="Romanos 16 es el final de una carta: saludos, los nombres de quienes los llevan, y un escriba que escribe su propio saludo. Tercio escribe la carta al dictado de Pablo (<a href=\"romans-16.es.html#v16-22\">versículo 22</a>); la pintura muestra la escritura misma, la pluma sobre la página.",
