@@ -648,3 +648,5 @@ Added 2026-12-27 from Romans 12:
 | open (English note) | source/mister_translation.html | Numbers 7 note on v1-3 | "Two centuries later" after Genesis 45 | Exodus 12:40 in the translation's Hebrew text gives 430 years | French says "many generations later" |
 | open (English note) | source/mister_translation.html | Numbers 11 note on v26-30 | "The man who forty verses ago wanted to die" | v15 to v29 is fourteen verses | French says fourteen |
 | open (English note) | source/mister_translation.html | Numbers 12 note on v3 | the setumah "closes it off at both ends" | the same chapter's closing notes list only one setumah, after v3 | French says a break after the remark |
+| open (English note) | source/mister_translation.html | Numbers 13 note on v4-15 | the paragraph on Levi absent and Joseph split appears twice in a row | one copy is enough | French says it once |
+| open (English note) | source/mister_translation.html | Numbers 13 note on v32-33 | "contradiction of the second thing they said forty days ago" | they said the milk and honey that same day (v27), after forty days of scouting | French says "what they have just said" |
