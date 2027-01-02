@@ -687,3 +687,4 @@ Added 2026-12-27 from Romans 12:
 | open (English note) | source/mister_translation.html | Numbers 20 note n20-1 | Miriam is buried "in eleven Hebrew words" | vattamot sham Miryam vattiqqaver sham is five words | French says five |
 | open (English note) | source/mister_translation.html | Numbers 20 note n20-14 | Edom's reply is "four Hebrew words" | lo ta'avor is two words (v18 adds bi) | French says two |
 | open (English note) | source/mister_translation.html | Numbers 20 note n20-22 | "gathered to his people" occurs in six verses, listed | also Gen 49:29, Num 20:26, 27:13, 31:2 use the idiom | French gives no count |
+| open (English note) | source/mister_translation.html | Numbers 22 note n22-31 | 'Yarat occurs in six verses' | as a verb it is Num 22:32 and Job 16:11 only | French says Job 16:11 only |
