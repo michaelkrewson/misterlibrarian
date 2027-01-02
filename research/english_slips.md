@@ -684,3 +684,6 @@ Added 2026-12-27 from Romans 12:
 | ✅ done (batch slips, 2027-01-01) | source/mister_translation.html | Numbers 12 note on v3 | the setumah "closes it off at both ends" | the same chapter's closing notes list only one setumah, after v3 | French says a break after the remark |
 | ✅ done (batch slips, 2027-01-01) | source/mister_translation.html | Numbers 13 note on v4-15 | the paragraph on Levi absent and Joseph split appears twice in a row | one copy is enough | French says it once |
 | ✅ done (batch slips, 2027-01-01) | source/mister_translation.html | Numbers 13 note on v32-33 | "contradiction of the second thing they said forty days ago" | they said the milk and honey that same day (v27), after forty days of scouting | French says "what they have just said" |
+| open (English note) | source/mister_translation.html | Numbers 20 note n20-1 | Miriam is buried "in eleven Hebrew words" | vattamot sham Miryam vattiqqaver sham is five words | French says five |
+| open (English note) | source/mister_translation.html | Numbers 20 note n20-14 | Edom's reply is "four Hebrew words" | lo ta'avor is two words (v18 adds bi) | French says two |
+| open (English note) | source/mister_translation.html | Numbers 20 note n20-22 | "gathered to his people" occurs in six verses, listed | also Gen 49:29, Num 20:26, 27:13, 31:2 use the idiom | French gives no count |
